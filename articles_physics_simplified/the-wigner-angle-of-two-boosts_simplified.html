@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Wigner Angle of Two Boosts: Closed Form, Axis and Composition (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Two frame changes compose to a frame change and a rotation of one angle, and it is that angle which makes the addition of velocities…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-wigner-angle-of-two-boosts-closed-form-axis-and-composition-simplified"><strong>The Wigner Angle of Two Boosts: Closed Form, Axis and Composition (simplified)</strong></h1>
+<p><strong>Claim.</strong> <strong>Two frame changes compose to a frame change and a rotation of one angle, and it is that angle which makes the addition of velocities non-associative</strong> — the defect is <strong>exactly a rotation of the last velocity by the gyration $\operatorname{gyr}[\vec u,\vec v]$, an orthogonal matrix of determinant one about $\pm\vec u\times\vec v$, whose angle obeys one closed form and whose laws are the gyrogroup laws.</strong></p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-failure-of-associativity-is-a-rotation-not-an-error">1. The failure of associativity is a rotation, not an error</h3>
+<p><strong>Three frame changes can be grouped in two ways, and the two groupings disagree</strong>: the first applies $\vec w$ first, then $\vec v$, then $\vec u$; the second applies $\vec w$ last — <strong>different sequences of frame changes, so there is no reason for one number, and there is none.</strong> <strong>The disagreement is not a numerical accident and it is not a rotation of the result</strong>: for $\vec u=0.6\vec e_x$, $\vec v=0.6\vec e_y$, $\vec w=0.5\vec e_x$ the two groupings give $(0.792120,0.436773,0)$ and $(0.806452,0.387097,0)$, <strong>moduli $0.904558$ and $0.894544$, directions differing by $3.231224^\circ$; for $\vec w=0.3(\vec e_x+\vec e_y+\vec e_z)$ they differ by $2.849898^\circ$ — and a rotation preserves the modulus, so no rotation relates them.</strong></p>
+<p><strong>The defect is in the third argument, and the law states where. Reassociating requires one operation and no approximation: rotate the last velocity by the gyration of the first two,</strong></p>
+<p>$$
+\vec u\oplus(\vec v\oplus\vec w)=(\vec u\oplus\vec v)\oplus\operatorname{gyr}[\vec u,\vec v]\,\vec w,
+$$</p>
+<p><strong>which holds exactly — deviation $4.4\times10^{-16}$ on a hundred random triples with moduli below $0.91$.</strong> <strong>The inverse spelling $(\vec u\oplus\vec v)\oplus\vec w=\vec u\oplus(\vec v\oplus\operatorname{gyr}[\vec u,\vec v]^{-1}\vec w)$ is the same identity read backwards, the inverse appearing because the reassociation runs the other way: one law, two spellings.</strong> <strong>And the identity is about the map and not the triple — the same matrix works for every $\vec w$, the rotation reconciling the two groupings not changing as the third velocity varies, residual $1.4\times10^{-15}$ on a hundred random values; that is what separates a gyration from a general path holonomy.</strong> <strong>The defect vanishes on the axis</strong>: for $\vec w=0.5\vec e_z$ both groupings give $(0.6,0.48,0.32)$ identically, <strong>because the gyration is a rotation about $\vec u\times\vec v=\vec e_z$ and fixes it — a check on the axis, not a coincidence.</strong></p>
+<h3 id="2-the-gyration-is-the-compact-factor-of-the-product">2. The gyration is the compact factor of the product</h3>
+<p>$$
+\tilde U_{\vec u}\,\tilde U_{\vec v}=\tilde U_{\vec u\oplus\vec v}\,\tilde U_{\mathrm{gyr}},\qquad \tilde U_{\mathrm{gyr}}=\cos\tfrac{\theta_{\mathrm{wgn}}}{2}e_t+\sin\tfrac{\theta_{\mathrm{wgn}}}{2}\vec u_{\mathrm{r}},
+$$</p>
+<p><strong>with $\tilde U_{\vec u}$ the boost rotor of rapidity $\theta_1=\operatorname{artanh}\lvert\vec u\rvert$ and $\tilde U_{\vec u\oplus\vec v}$ the rotor of the composed velocity — the Cartan decomposition applied to the pair, which determines $\tilde U_{\mathrm{gyr}}$ uniquely as the real unit quaternion the product contains.</strong> <strong>So the gyration is not an added convention: it is the part of the product the boost cannot account for, extracted by the polar split, and any convention for velocity addition agreeing with the group has the same product and hence the same gyration — the only freedom being the sign, fixed by the order of the two velocities.</strong></p>
+<p><strong>As a matrix it acts on $\mathbb{R}^{3}$ by $\operatorname{gyr}[\vec u,\vec v]\vec h=\operatorname{Vec}(\tilde U_{\mathrm{gyr}}\vec h\tilde U_{\mathrm{gyr}}^{*})$, the congruence; on a real element the congruence and the adjoint differ by nothing, since $\tilde U_{\mathrm{gyr}}^{*}=\tilde U_{\mathrm{gyr}}^{-1}$ — which is why the material and informational readings can share one matrix.</strong></p>
+<p><strong>The axis is normal to the plane of the two velocities</strong>: on fifty random pairs the eigenvector of eigenvalue one agrees with $\pm\vec u\times\vec v$ <strong>to $5.0\times10^{-15}$</strong>, and the determinant is one <strong>to $3.3\times10^{-16}$</strong>; <strong>the axis is defined up to sign by the geometry and fixed by the order — exchanging $\vec u$ and $\vec v$ inverts the gyration, to $2.1\times10^{-15}$.</strong></p>
+<h3 id="3-the-closed-form">3. The closed form</h3>
+<p>With $\theta_1,\theta_2$ the rapidities of the two velocities and $\xi_{\mathrm{pot}}$ the angle between their directions,</p>
+<p>$$
+\tan\frac{\theta_{\mathrm{wgn}}}{2}=\frac{\sinh\frac{\theta_1}{2}\sinh\frac{\theta_2}{2}\sin\xi_{\mathrm{pot}}}{\cosh\frac{\theta_1}{2}\cosh\frac{\theta_2}{2}+\sinh\frac{\theta_1}{2}\sinh\frac{\theta_2}{2}\cos\xi_{\mathrm{pot}}},
+$$</p>
+<p><strong>verified against the matrix arccosine on two hundred random pairs, worst deviation of the two sides $5.6\times10^{-14}$.</strong> <strong>At $\xi_{\mathrm{pot}}=\pi/2$ the right side is $\tanh^{2}(\theta/2)$, so $\theta_{\mathrm{wgn}}=2\arctan(\tanh^{2}\tfrac{\theta}{2})$.</strong> <strong>At $\lvert\vec u\rvert=\lvert\vec v\rvert=0.6$ the rapidity has $\tanh\theta=3/5$, hence $\tanh(\theta/2)=1/3$ and $\tan\tfrac{\theta_{\mathrm{wgn}}}{2}=1/9$</strong>: <strong>the gyration is the rational rotation of the $9$–$40$–$41$ triangle,</strong></p>
+<p>$$
+\operatorname{gyr}[0.6\vec e_x,0.6\vec e_y]=\frac{1}{41}\begin{pmatrix}40 &amp; 9 &amp; 0\\ -9 &amp; 40 &amp; 0\\ 0 &amp; 0 &amp; 41\end{pmatrix},
+$$</p>
+<p><strong>with $\cos\theta_{\mathrm{wgn}}=40/41$, $\sin\theta_{\mathrm{wgn}}=9/41$, an angle of $12.680383^\circ$.</strong></p>
+<p><strong>At fixed speeds the angle depends on the angle between them and on nothing else</strong>; with both speeds at $0.6$:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$\xi_{\mathrm{pot}}$</th>
+<th>$\theta_{\mathrm{wgn}}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$0$</td>
+<td>$0.000000^\circ$</td>
+</tr>
+<tr>
+<td>$30^\circ$</td>
+<td>$5.802418^\circ$</td>
+</tr>
+<tr>
+<td>$60^\circ$</td>
+<td>$10.417438^\circ$</td>
+</tr>
+<tr>
+<td>$90^\circ$</td>
+<td>$12.680383^\circ$</td>
+</tr>
+<tr>
+<td>$120^\circ$</td>
+<td>$11.635051^\circ$</td>
+</tr>
+<tr>
+<td>$180^\circ$</td>
+<td>$0.000000^\circ$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The angle vanishes at both ends and peaks near the right angle: parallel velocities gyrate by nothing, because the boosts commute, and antiparallel ones gyrate by nothing, because they compose along one axis.</strong> <strong>For equal speeds the maximum is $12.7589^\circ$, reached at $\xi_{\mathrm{pot}}=96.38^\circ$ and not at $90^\circ$ — the asymmetry is small and it is real.</strong></p>
+<p><strong>At small speeds the angle is the area of the parallelogram</strong>: for $\lvert\vec u\rvert=\lvert\vec v\rvert=\epsilon$ at a right angle the ratio of $\theta_{\mathrm{wgn}}$ to $\lvert\vec u\times\vec v\rvert/2$ is $1.020479$ at $\epsilon=0.2$, $1.005029$ at $\epsilon=0.1$ and $1.001252$ at $\epsilon=0.05$, <strong>so the leading term is the cross product over two and the correction is quadratic: the Wigner angle is the curvature of velocity space seen at first order, and the closed form is the exact statement.</strong></p>
+<h3 id="4-the-gyrogroup-laws">4. The gyrogroup laws</h3>
+<p><strong>Gyroassociativity</strong> is the law above — <strong>the right side is the left with the third velocity rotated, the only compensation available, and the law also fixes what the defect is not: not a failure of the addition to be well defined, not a failure of the grouping to be lawful — both groupings are lawful, of different maps.</strong> <strong>Gyrocommutativity</strong>: <strong>two velocities compose to the same speed in either order but not the same direction</strong>, $\vec u\oplus\vec v=\operatorname{gyr}[\vec u,\vec v](\vec v\oplus\vec u)$, <strong>verified to $1.1\times10^{-16}$ on fifty pairs.</strong> <strong>The two loop properties</strong> $\operatorname{gyr}[\vec u,\vec v]=\operatorname{gyr}[\vec u\oplus\vec v,\vec v]$ and $\operatorname{gyr}[\vec u,\vec v]=\operatorname{gyr}[\vec u,\vec v\oplus\vec u]$, <strong>verified to $1.2\times10^{-14}$ and $8.8\times10^{-15}$: the gyration is not an independent datum attached to a pair but the same datum attached to a family of pairs.</strong> <strong>The inverse law</strong> $\operatorname{gyr}[\vec v,\vec u]=\operatorname{gyr}[\vec u,\vec v]^{-1}$ <strong>to $2.1\times10^{-15}$ — reversing the order reverses the angle and keeps the axis up to sign, which is what a rotation about a line does.</strong></p>
+<h3 id="5-relational-not-absolute">5. Relational, not absolute</h3>
+<p><strong>The angle is frame-dependent and therefore relational</strong>: <strong>the pair $(0.6\vec e_x,0.6\vec e_y)$ reads $12.680383^\circ$, and after a boost of rapidity $0.8$ along $\vec e_x$ the transported pair reads $16.018431^\circ$.</strong> <strong>The angle is a function of a pair of frames and transforms as such, and a relational quantity is not a defect: the invariants of the group are the norm and the bracket, the angle is not one, and the article claims for it only what a relation can carry.</strong> <strong>The gyration is the price of forgetting that the group product is associative: it is the compact factor of an associative product, appearing in the addition law because the addition law records only the velocity, and the velocity is one coordinate of a Lorentz transformation that also carries a rotation — the defect is of the coordinate, not of the world, and it is measurable in the coordinate, Thomas precession being the measurement and the triangle's holonomy its finite form.</strong></p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li><strong>It does not give a dynamics</strong>: the gyration is kinematic, and Thomas precession requires an orbit and an acceleration, neither of which is supplied.</li>
+<li><strong>It does not say the two readings (material and informational) are two physical effects</strong> — they are one matrix read through two families of observables, and counting them as two results double-counts.</li>
+<li><strong>It does not claim a frame change is a channel</strong>: one factor of a product of two frame changes is, the other is not, with $2\operatorname{Sc}$ as the test.</li>
+<li><strong>It does not prove the closed form</strong>; it verifies it independently at $5.6\times10^{-14}$ and uses it. What it proves is the reassociation identity and the channel status of the compact factor.</li>
+<li><strong>It does not claim the angle is a fact independent of frame</strong>: $12.680383^\circ$ becomes $16.018431^\circ$ under a boost.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Two groupings of three frame changes disagree in modulus and direction, so the disagreement is not any rotation of the result, but the defect is exactly a rotation of the third velocity.</li>
+<li>That rotation, the gyration, is the compact factor of the product of two boost rotors, an orthogonal matrix of determinant one about $\pm\vec u\times\vec v$, fixed by the pair alone.</li>
+<li>Its angle obeys one closed form, verified to $5.6\times10^{-14}$, which at equal speeds $0.6$ and a right angle gives the $9$–$40$–$41$ rotation of $12.680383^\circ$ and at small speeds gives half the cross product.</li>
+<li>The gyroassociative, gyrocommutative, loop and inverse laws hold to between $1.1\times10^{-16}$ and $1.2\times10^{-14}$, making the gyration a function of the pair rather than an independent datum.</li>
+<li>The angle is relational — $12.680383^\circ$ in one frame, $16.018431^\circ$ after a boost of rapidity $0.8$ — and that is not a defect, since only the norm and the bracket are invariants.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Velocity addition fails to be associative by a single rotation of the third velocity — the gyration about $\pm\vec u\times\vec v$ with the closed-form angle — and that rotation is the compact factor of an associative group product, not an error.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The derivations in the §<em>Definition from the group</em>, the objection-and-answer passages in full, the pointers to the two companion readings, and the Summary of Notation and Further Reading.</li>
+</ul>
+<p>Kept: both groupings and their order of application; the $0.6$/$0.5$ modulus-and-angle numbers for both third velocities; the no-rotation argument from the modulus; the gyroassociative law in both spellings with $4.4\times10^{-16}$ and the hundred-triple sample; the map-not-triple residual $1.4\times10^{-15}$; the axis case with the identical triple and the fixing of $\vec e_z$; the product splitting with both rotors, the uniqueness and the not-a-convention statement; the sign freedom and the congruence/adjoint coincidence; the axis, determinant and inverse checks with $5.0\times10^{-15}$, $3.3\times10^{-16}$, $2.1\times10^{-15}$; the closed form with the whole fraction and the $5.6\times10^{-14}$ verification; the right-angle specialisation; the $0.6$/$3/5$/$1/3$/$1/9$ computation and the $9$–$40$–$41$ matrix with both cosine and sine; the six-row angle table; both vanishing cases; the $12.7589^\circ$ maximum at $96.38^\circ$; the three small-speed ratios with the area reading; the gyrocommutative, loop and inverse laws with all four tolerances; the frame-dependence pair of angles; the associative-product answer; and every item in "what is not claimed".</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

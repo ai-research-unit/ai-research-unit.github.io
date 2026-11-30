@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Carrier Roster: Three Spins and No Fourth, Fixed Before Any Group Acts (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The biquaternion algebra carries exactly three carriers — the line, the plane, and the vector part — of representation-space dimensions, and, and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-carrier-roster-three-spins-and-no-fourth-fixed-before-any-group-acts-simplified"><strong>The Carrier Roster: Three Spins and No Fourth, Fixed Before Any Group Acts (simplified)</strong></h1>
+<p><strong>Claim.</strong> <strong>The biquaternion algebra carries exactly three carriers — the line $\mathbb{R}e_t$, the plane $\Sigma(\vec u)$, and the vector part $\mathfrak{k}$ — of representation-space dimensions $1$, $2$ and $3$, and that roster is complete: it is fixed by the algebra alone, no force is named in its derivation, and no group can extend it — a sector may decline to use a carrier or fail to reach one, but it cannot add a fourth.</strong></p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-three-carriers-three-different-actions">1. Three carriers, three different actions</h3>
+<p><strong>The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}\cong M_2(\mathbb{C})$, and a carrier is a subspace <em>together with its action</em>; its closure is a different object.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>carrier</th>
+<th>subspace</th>
+<th>$\dim_{\mathbb{R}}$</th>
+<th>spin</th>
+<th>action</th>
+<th>its closure</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>the line</strong></td>
+<td>$\mathbb{R}e_t$</td>
+<td>$1$</td>
+<td>$0$</td>
+<td>trivial</td>
+<td>the centre $\mathbb{B}_{C}=\mathbb{C}e_t$, dim $2$</td>
+</tr>
+<tr>
+<td><strong>the plane</strong></td>
+<td>$\Sigma(\vec u)=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u)$</td>
+<td>$2$</td>
+<td>$\frac12$</td>
+<td>left multiplication by the circle about $\vec u$</td>
+<td>the spinor space $S_{+}\cong\mathbb{C}^{2}$, dim $4$; then the bispinor space, dim $8$</td>
+</tr>
+<tr>
+<td><strong>the vector part</strong></td>
+<td>$\mathfrak{k}=\mathbb{R}\vec e_x\oplus\mathbb{R}\vec e_y\oplus\mathbb{R}\vec e_z$</td>
+<td>$3$</td>
+<td>$1$</td>
+<td>conjugation</td>
+<td>the anti-Hermitian space $\mathbb{B}_{\Phi}$, the material sector, dim $4$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The actions are three different actions — trivial on the line, left multiplication on the plane ($\tilde\Xi\mapsto\tilde g\tilde\Xi$), conjugation on the vector part ($\tilde Q\mapsto\tilde g\tilde Q\tilde g^{-1}$) — and that is why the count is three and not one: counted as spaces alone the algebra is one eight-dimensional thing, counted as carriers it is three.</strong></p>
+<h3 id="2-carrier-is-not-closure-and-the-identity-math27-holds-on-the-carrier-column">2. Carrier is not closure, and the identity $2s+1=\dim_{\mathbb{R}}$ holds on the carrier column</h3>
+<p><strong>The carrier dimensions are $1$, $2$, $3$ and the closure dimensions are $2$, $4$, $8$, $4$, and the two lists are not one list.</strong> <strong>Every later confusion about the roster is a failure to keep the distinction: the centre is not the spin-zero carrier but where that carrier closes; the material sector is not the spin-one carrier ($\mathfrak{k}$ is, and $\mathbb{B}_{\Phi}$ is what it closes into); and $S_{+}$ is not the spin-half carrier — the <em>plane</em> is, and $S_{+}$ is the smallest real subspace containing it that is invariant under the whole rotation group.</strong> <strong>One caution belongs at the table and not in a footnote: the plane is a carrier only for the circle about its own axis, since left multiplication by a transverse axis sends $\tilde\Pi_{\mathrm{id},+}(\vec u_r)$ out of $\Sigma(\vec u_r)$; no real two-dimensional subspace is invariant under the whole rotation group, and the smallest invariant one has dimension four — which is why the closure exists, and why the axis is a frame and not a datum.</strong> <strong>The dimensions are representation-space dimensions and they are the numbers a group must match, so the representation is a function of the spin because the carrier's dimension is fixed first: the order runs from the algebra outward, and a field cannot be assigned a spin and then fitted to a representation.</strong></p>
+<h3 id="3-the-roster-does-not-classify-the-derivative">3. The roster does not classify the derivative</h3>
+<p><strong>The carrier fixes where a field takes its values, not where the derivative lives: Klein–Gordon, Dirac and Proca all differentiate with the same operator, $\tilde\nabla_{\Phi}$ — one operator, in the sector $\mathbb{B}_{\Phi}$, first order, acting by left multiplication, with $\tilde\nabla_{\Phi}(\tilde\nabla_{\Phi})^{\natural}=\Box_{\Phi}$.</strong> <strong>The subscript is $\Phi$ in all three equations: the same sector, the same element, the same left action; what differs is the value space and the order of the equation in that value — Klein–Gordon applies the gradient twice to a field in the centre, Dirac applies it once to a pair in the ideals, Proca applies it to a vector part with its own auxiliary condition.</strong> <strong>So writing the spin-half row as "the derivative in the ideal" and the spin-zero row as "the derivative in the centre" is wrong twice over: the gradient lives in the material sector and multiplies on the left whatever it meets, including a field valued in the centre or the ideals — a carrier tells you what the field is, the gradient tells you what acts on it, and the two are independent.</strong> <strong>The consequence is that the three free equations are three readings of one operator on three carriers, which is how the two routes to them agree; the roster makes that agreement possible rather than following from it.</strong></p>
+<h3 id="4-why-there-is-no-fourth">4. Why there is no fourth</h3>
+<p><strong>First, the tensor products: $\frac12\otimes\frac12=0\oplus1$, $1\otimes1=0\oplus1\oplus2$, and so on — the products return the three carriers and, beyond them, only the symmetric square of the vector carrier, where a spin-$2$ object would live; spin $\frac32$ is not in the list, and the corpus's Rarita–Schwinger article states the consequence, that the spin-$\frac32$ field is written in the literature's notation and named, not derived, because the algebra does not carry it.</strong> <strong>Second, the dimension count at the algebra's size: $\mathbb{B}\cong M_{2}(\mathbb{C})$ acts on a two-dimensional complex module, the carriers are the pieces of that action on the module and its conjugate, so the available dimensions are $1$, $2$ and $3$; a carrier of dimension $4$ would need a module the algebra does not have, and the corpus's $4=4$ count is the four real dimensions of one ideal read two ways, not a fourth carrier.</strong> <strong>Third, the boundary is the algebra's and not the corpus's: the corpus does not lack a spin-$\frac32$ article because nobody wrote one, it lacks a spin-$\frac32$ carrier and the article it has says so — a ceiling of reach versus a ceiling of the object.</strong> <strong>One caution about "no fourth": the absence is of a <em>fundamental</em> carrier; a spin-$2$ object exists as the symmetric square of the vector carrier, which is where the corpus's linearised graviton sits — a composite written on the frame and not on an element, and a composite is not a carrier, so the graviton is the count being used correctly and not a counter-example.</strong></p>
+<h3 id="5-the-roster-is-the-first-filter-because-it-can-be-applied-before-a-group-is-chosen">5. The roster is the first filter, because it can be applied before a group is chosen</h3>
+<p><strong>A sector cannot carry what the algebra does not have: no sector can be a spin-$\frac32$ theory whatever its group, which is stronger than any group-theoretic obstruction and is what makes the corpus's use of a <em>named</em> Rarita–Schwinger action consistent rather than lazy.</strong> <strong>Every sector draws from the same three, and the differences between sectors lie in acceptance and not in the roster — the primordial, strong, electroweak and electromagnetic sectors all have access to $1$, $2$ and $3$, differing only in which of the three they can put a field on.</strong> <strong>And the roster is why "fixed by the spin" is not circular: a field does not have a spin and then a representation; it has a carrier, and both follow.</strong> <strong>The order of the filters is not a matter of exposition: roster first, and the question "which spins can this force carry" has the finite answer set of three, of which any sector's answer is a subset; group first, and the question has no bound and a sector can look as though it might carry anything.</strong></p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li><strong>The roster decides availability and nothing else</strong>: not which of the three a given force uses (that is the group's business, and the electromagnetic sector's roster is spin $1$ alone for reasons of its group), not the action (a dimension-$3$ carrier can be a Proca field, a Maxwell field or a connection), not a mass (a question about which terms invariance admits), and not a coupling (a carrier is a carrier whether or not it is gauged).</li>
+<li><strong>It does not classify the particles</strong>, does not derive the tensor-product closure, and does not re-derive the carriers, whose definitions are the <em>Relativity</em> block's.</li>
+<li><strong>"No fourth" is not a gap in the corpus</strong> but a boundary of the algebra; and it concerns fundamental carriers only, since a spin-$2$ composite exists.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The algebra carries exactly three carriers — the line, the plane and the vector part, of dimensions $1$, $2$ and $3$ — each with its own action, and their closures are a different list of dimensions $2$, $4$, $8$, $4$.</li>
+<li>The identity $2s+1=\dim_{\mathbb{R}}$ holds on the carrier column, and the plane is a carrier only for the circle about its own axis, which is why its invariant closure has dimension four.</li>
+<li>The roster does not classify the derivative: one gradient in $\mathbb{B}_{\Phi}$ acts on all three value spaces, so the three free equations are three readings of one operator.</li>
+<li>There is no fourth carrier by three arguments — the tensor products return only the three carriers plus the symmetric square, the algebra's action on a two-dimensional module yields only dimensions $1$, $2$ and $3$, and the boundary is the algebra's own; the spin-$2$ graviton is a composite, not a carrier.</li>
+<li>Because it can be applied before any group, the roster is the first filter, bounding every sector's spin content to a subset of three.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The algebra's three carriers — line, plane and vector part, of dimensions $1$, $2$ and $3$ with three distinct actions — are the complete roster fixed before any group acts, and no sector can add a fourth.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The references to the <em>Relativity</em> block, the survey and the three spin-subspace articles, the fuller discussion of carrier versus closure vocabulary, the account of the three free equations' two derivations, the section on where the roster sits among the filters, the summary of notation, the summary, and the further reading.</li>
+</ul>
+<p>Kept: the full roster table with actions and closures, the three-actions count, the carrier/closure distinction with all three examples, the torus-of-axis caution and the dimension reading; the shared gradient with the $\Box_\Phi$ identity and the two wrong wordings; all three no-fourth arguments with the tensor-product examples, the $4=4$ remark and the graviton caveat; the three first-filter consequences and the argument for the order of filters; and all disclaimers.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Noether&#x27;s Theorem in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Every continuous symmetry of the action gives a conserved current whose divergence is the field equation contracted with the symmetry variation…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="noethers-theorem-in-biquaternionic-form-simplified"><strong>Noether's Theorem in Biquaternionic Form (simplified)</strong></h1>
+<p><strong>Claim.</strong> <strong>Every continuous symmetry of the action gives a conserved current whose divergence is the field equation contracted with the symmetry variation, and the biquaternion algebra fixes only the form — which subspace the conserved object lives in — so the central phase gives $\tilde{J}_{\Phi}=i[(\tilde\nabla_{\Phi}\tilde\Xi^{*})\tilde\Xi-\tilde\Xi^{*}(\tilde\nabla_{\Phi}\tilde\Xi)]$ in the material sector, translation gives $\tilde{P}_{\Phi}=m\tilde V_{\Phi}$, and Lorentz gives a bivector.</strong></p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symmetry</th>
+<th>conserved object</th>
+<th>where it lives</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>internal: central phase $\tilde\Xi\mapsto e^{i\theta_{\mathrm{cen}}}\tilde\Xi$</td>
+<td>the current $\tilde{J}_{\Phi}$</td>
+<td>$\mathbb{B}_{\Phi}$, the material sector</td>
+</tr>
+<tr>
+<td>spacetime: translation, particle</td>
+<td>four-momentum $\tilde{P}_{\Phi}=m\tilde V_{\Phi}$</td>
+<td>a vector in $\mathbb{B}_{\Phi}$</td>
+</tr>
+<tr>
+<td>spacetime: translation, field</td>
+<td>canonical $T_{\imath\jmath}$</td>
+<td>rank two; not one biquaternion</td>
+</tr>
+<tr>
+<td>spacetime: Lorentz, particle</td>
+<td>angular-momentum bivector $\tilde L$</td>
+<td>the bivector, as the field strength</td>
+</tr>
+<tr>
+<td>spacetime: Lorentz, field</td>
+<td>$L_{\imath\jmath\rho}$</td>
+<td>rank three; not a biquaternion</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="1-the-identity-behind-every-display">1. The identity behind every display</h3>
+<p><strong>The theorem is universal and the columns are not: for any carrier the current's divergence is the field equation contracted with the symmetry variation, and what the rung fixes is the pairing the current is read with — the Hermitian form for the complex scalar, the spinor bilinear for Dirac, the weighted vector sum for Proca, the trace for the matrix rung.</strong> <strong>For an internal symmetry there is a current biquaternion $\tilde J_{\Phi}=J_{t}e_{t}+\sum_{\imath}J_{\imath}\vec e_{\imath}$ with $\mathrm{Sc}((\tilde\nabla_{\Phi})^{\natural}\tilde J_{\Phi})=0$ on shell, the framework form of $\sum_{\imath}\partial J_{\imath}/\partial R_{\imath}=0$; for a spacetime symmetry the same construction applied to a transformation that moves the point yields a current with one index per generator — the energy–momentum for translations, the angular momentum for Lorentz — and the two forms differ only in what the symmetry variation acts on.</strong> <strong>The algebra supplies the home of each object and makes the divergence identities compact; it does not supply a symmetry the action did not already have, nor a conservation law beyond those the symmetries give, nor couplings or masses.</strong></p>
+<h3 id="2-the-central-phase-current">2. The central-phase current</h3>
+<p><strong>Multiplication of a complex biquaternion field by a central phase gives</strong></p>
+<p>$$
+\tilde{J}_{\Phi}=i\Bigl[(\tilde\nabla_{\Phi}\tilde\Xi^{*})\tilde\Xi-\tilde\Xi^{*}(\tilde\nabla_{\Phi}\tilde\Xi)\Bigr],
+$$</p>
+<p><strong>which lies in $\mathbb{B}_{\Phi}$ and satisfies $\mathrm{Sc}((\tilde\nabla_{\Phi})^{\natural}\tilde J_{\Phi})=i\,\mathrm{Sc}[(\Box_{\Phi}\tilde\Xi^{*})\tilde\Xi-\tilde\Xi^{*}(\Box_{\Phi}\tilde\Xi)]$, vanishing whenever the field obeys the Klein–Gordon equation — the sign of $\tilde J_{\Phi}$ being the one for which the charge density of a positive-frequency wave is positive.</strong> <strong>The conservation was checked on three cases and not on a plane wave, which is a trap: for $\tilde\Xi=\tilde\Xi_{0}\exp(-i\theta_{\mathrm{pwp}})$ the current is constant, so its divergence vanishes whether or not the field is on shell, and the plane wave that suggests the formula cannot test it.</strong> <strong>The checks were a superposition of three on-shell plane waves with $(\lvert 2\pi\vec\nu_{\Phi}\rvert,\omega)=(0,1),(\tfrac34,\tfrac54),(\tfrac{5}{12},\tfrac{13}{12})$, all satisfying $\omega^{2}=c^{2}4\pi^{2}\nu_{\Phi}^{2}+c^{2}4\pi^{2}\nu_{m}^{2}$, and amplitudes $1,\tfrac12,\tfrac13$, whose non-constant cross terms cancel identically; a standing wave $\tilde\Xi=\sin(2\pi\nu_{\Phi,x}x)\cos(\omega r'_{t}/c)+i\sin(2\pi\nu_{\Phi,x}x)\sin(\omega r'_{t}/c)$, on shell and not a plane wave, again cancelling identically; and an off-shell field, where the difference between the two sides reduces to zero identically and the divergence is $2\,\mathrm{Im}(\tilde\Xi^{*}\Box_{\Phi}\tilde\Xi)$ — the honest statement that the current is conserved whenever the field equation holds, and that off shell its divergence <em>is</em> the field equation.</strong> <strong>Comparing with the current the parent states, $\rho=\frac{i}{2mc^{2}}(\tilde\Xi^{*}\partial_{t}\tilde\Xi-\tilde\Xi\partial_{t}\tilde\Xi^{*})$ and $\vec j=-\frac{ic}{4\pi\nu_{m}}(\tilde\Xi^{*}\vec\nabla_{\Phi}\tilde\Xi-\tilde\Xi\vec\nabla_{\Phi}\tilde\Xi^{*})$, that current equals $+\frac{c}{4\pi\nu_{m}}\tilde J_{\Phi}$ — the derivation reproduces it up to the constant a current may always be multiplied by, and adds <em>why</em> the combination is the conserved one: it is forced by the phase symmetry rather than chosen.</strong> <strong>The Maxwell source is the same object: $Z\,\mathrm{Sc}((\tilde\nabla_{\Phi})^{\natural}\tilde J_{\Phi})=\partial_{t}\rho/\epsilon+Z\,\mathrm{div}\,\vec J$, so the integrability condition and the continuity equation are one equation, and the localized redundancy of minimal coupling is the localization of the symmetry that produces the current.</strong></p>
+<h3 id="3-the-dirac-field-and-the-axial-current">3. The Dirac field, and the axial current</h3>
+<p><strong>The same phase is a symmetry of the massive Dirac field and acts on both chiral parts alike — the central phase multiplies $\tilde\Xi_{L}$ and $\tilde\Xi_{R}$ by the same factor, which is why it survives the mass term — while the axial rotation multiplies them by opposite factors and does not.</strong> <strong>Hence the components $j_{\imath}=\mathrm{Sc}(\tilde\Xi^{*}e_{\imath}\tilde\Xi\,b_{\imath})$ with $b_{t}=e_{t}$ and $b_{\imath}=\vec e_{z}$ are conserved at every mass, and the axial current is conserved only at $m=0$ — a single phrase, "the phase symmetry of the Dirac field", would hide precisely the difference the axial current tests.</strong></p>
+<h3 id="4-translation-the-four-momentum-and-the-defect-in-the-naive-sum">4. Translation: the four-momentum, and the defect in the naive sum</h3>
+<p><strong>The particle action depends on $\tilde R_{\Phi}$ only through $d\tilde R_{\Phi}$, so a constant shift is a symmetry, and the Noether charges are $\vec p=\partial\,\mathrm{Lag}/\partial\vec v=\gamma m\vec v$ and $E=\vec p\cdot\vec v-\mathrm{Lag}=\gamma mc^{2}$, combining into</strong></p>
+<p>$$
+\tilde P_{\Phi}=m\tilde V_{\Phi}=i\frac{E}{c}e_{t}+\vec p,\qquad \tilde V_{\Phi}=\gamma(ic\,e_{t}+\vec v),
+$$</p>
+<p><strong>with the mass-shell relation $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=-(E/c)^{2}+\vec p^{2}=-m^{2}c^{2}$ following from $E^{2}=\vec p^{2}c^{2}+m^{2}c^{4}$.</strong> <strong>The boost check: with $\vec p=(0.6,0,0)$ and $E=\sqrt{1.36}$ in units of $mc$ and $mc^{2}$, and the rotor $\tilde U=\cosh(\theta_{\mathrm{rpd}}/2)+i\sinh(\theta_{\mathrm{rpd}}/2)\vec e_{x}$ at $\theta_{\mathrm{rpd}}=1.2$ acting as $\tilde U\tilde P_{\Phi}\tilde U^{*}$, the result is $E'=1.206$ and $p'_{x}=-0.674$ — the component formulas $E'=\cosh\theta_{\mathrm{rpd}}E-\sinh\theta_{\mathrm{rpd}}p_{x}$ and $p'_{x}=\cosh\theta_{\mathrm{rpd}}p_{x}-\sinh\theta_{\mathrm{rpd}}E$ — and the biquaternion norm is $-1$ in both frames, confirming the charge transforms as a four-vector.</strong></p>
+<p><strong>For a system the conserved object is the total four-momentum, $\tilde P_{\Phi,\mathrm{tot}}=\sum_{a}\tilde P_{\Phi,a}$ with $d\tilde P_{\Phi,\mathrm{tot}}/dt'=c\,d\tilde P_{\Phi,\mathrm{tot}}/dr'_{t}=0$, a vanishing <em>coordinate</em>-time derivative.</strong> <strong>The defect: the parent defines the four-force by the <em>proper</em>-time derivative, $\tilde{\mathcal F}_{\Phi,\mathrm{frc},a}=d\tilde P_{\Phi,a}/d\tau_{a}$, and since $d\tau_{a}=dr'_{t}/(c\gamma_{a})$, the sum $\sum_{a}\tilde{\mathcal F}_{\mathrm{frc},a}$ equals $d\tilde P_{\Phi,\mathrm{tot}}/dt'$ only when all the $\gamma_{a}$ agree; the correct statement is $\sum_{a}\frac{1}{c\gamma_{a}}\tilde{\mathcal F}_{\mathrm{frc},a}=d\tilde P_{\Phi,\mathrm{tot}}/dr'_{t}=0$, or in integrated form $\sum_{\mathrm{in}}\tilde P_{\Phi}=\sum_{\mathrm{out}}\tilde P_{\Phi}$.</strong> <strong>The numerical witness: two bodies exchanging $d\tilde P_{\Phi,2}/dr'_{t}=-d\tilde P_{\Phi,1}/dr'_{t}=ie_{t}+\vec e_{x}$ with $\gamma_{1}=5/3$ and $\gamma_{2}=5/4$ have $d\tilde P_{\Phi,\mathrm{tot}}/dr'_{t}=0$ but $\tilde{\mathcal F}_{\mathrm{frc},1}+\tilde{\mathcal F}_{\mathrm{frc},2}=c(\gamma_{2}-\gamma_{1})(ie_{t}+\vec e_{x})=-\frac{5c}{12}(ie_{t}+\vec e_{x})\neq0$; and for the collision with $E_{1}=3mc^{2}$ at $\theta^{*}=90^{\circ}$ the total four-momenta in and out agree component by component in the laboratory.</strong></p>
+<p><strong>On a plane wave a translation acts by a central phase: with $\tilde\Xi=\tilde\Xi_{0}\exp(-i\theta_{\mathrm{pwp}})$ and $\theta_{\mathrm{pwp}}=2\pi\vec\nu_{\Phi}\cdot\vec r-\omega r'_{t}/c$, $\tilde\Xi|_{\tilde R_{\Phi}+\tilde R_{\Phi,0}}=\exp(i\,\mathrm{Sc}(\tilde P_{\Phi}\tilde R_{\Phi,0}^{\natural}))\tilde\Xi|_{\tilde R_{\Phi}}$, whose multiplier is central and of unit modulus because $\mathrm{Sc}(\tilde P_{\Phi}\tilde R_{\Phi,0}^{\natural})=\langle\tilde P_{\Phi},\tilde R_{\Phi,0}\rangle_{\natural}$ is real.</strong> <strong>What makes it a phase is the $i$: for $\tilde P_{\Phi}=2ie_{t}+0.7\vec e_{x}-0.3\vec e_{y}+0.5\vec e_{z}$ and $\tilde R_{\Phi,0}=0.4ie_{t}+0.25\vec e_{x}-0.35\vec e_{y}+0.15\vec e_{z}$ one has $\mathrm{Sc}(\tilde P_{\Phi}\tilde R_{\Phi,0}^{\natural})=-0.445$ and multiplier $\exp(-0.445i)$ of modulus $1$, whereas $\exp(-0.445)=0.641$ is a dilation and not a phase at all.</strong> <strong>The $\natural$ inside the pairing must be the one the wave itself carries: the unconjugated $\mathrm{Sc}(\tilde P_{\Phi}\tilde R_{\Phi,0})$ belongs to the opposite sign convention for $\vec\nu_{\Phi}$ and mixing the two flips the sign of $\vec\nu_{\Phi}\cdot\tilde R_{0}$ alone.</strong> <strong>The phase is the finite form of the translation subgroup; its infinitesimal generator is $\partial/\partial R_{\imath}$, and it is not a rotor.</strong></p>
+<h3 id="5-the-fields-energymomentum-and-the-lorentz-currents">5. The field's energy–momentum and the Lorentz currents</h3>
+<p><strong>The same translation symmetry applied to the field gives the canonical tensor</strong></p>
+<p>$$
+T_{\imath\jmath}=\frac{\partial\xi_{\mathrm{scl}}^{*}}{\partial x_{\imath}}\frac{\partial\xi_{\mathrm{scl}}}{\partial x_{\jmath}}+\frac{\partial\xi_{\mathrm{scl}}}{\partial x_{\imath}}\frac{\partial\xi_{\mathrm{scl}}^{*}}{\partial x_{\jmath}}+\varepsilon_{\imath}\delta_{\imath\jmath}\mathcal{L}_{\mathrm{scl},\xi},
+$$</p>
+<p><strong>with $x_{\imath}=(r'_{t},r_{x},r_{y},r_{z})$ the real coordinates (the $i$ of $Q_{t}=iq'_{t}$ removed), both indices low, and the coefficient $\mathrm{Sc}(e_{\imath}e_{\jmath})=\varepsilon_{\imath}\delta_{\imath\jmath}$ plus on the time entry and minus on the three space entries.</strong> <strong>The identity behind it is the chain rule for $\partial_{\jmath}\mathcal{L}_{\mathrm{scl},\xi}$, which holds with no remainder because the Lagrangian has no explicit $x$-dependence — that absence <em>is</em> the translation invariance — the second-derivative terms cancelling against the first two terms of $T_{\imath\jmath}$ and the remainder of the divergence being the field equation contracted with the variation.</strong> <strong>The tensor is rank two and is not written as one biquaternion; for Maxwell its time row occupies $\mathbb{B}_{\Psi}$.</strong> <strong>For Lorentz invariance the particle's conserved quantity is $L_{\imath\jmath}=x_{\imath}p_{\jmath}-x_{\jmath}p_{\imath}$ with $dL_{\imath\jmath}/d\tau=0$, packaged as the bivector $\tilde L=\frac12\sum_{\imath,\jmath}L_{\imath\jmath}e_{\imath}^{\natural}e_{\jmath}$ — the same construction that packages the field strength, the six independent components being the angular momentum and the boost charges; the field's Lorentz current is rank three, $L_{\imath\jmath\rho}=x_{\jmath}T_{\imath\rho}-x_{\rho}T_{\imath\jmath}+S_{\imath\jmath\rho}$, and being rank three it is neither a biquaternion nor a single bilinear, with the spin term vanishing for the classical scalar field.</strong></p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li><strong>It does not claim the algebra adds physics</strong>: the theorem is standard, and the packaging is a representation-theoretic statement about which subspace carries which object — the physical reading of the currents is the standard interpretation, not an extra postulate.</li>
+<li><strong>It does not claim a scalar display is general</strong>: two columns are worked, the scalar and the Dirac, and at a rung whose values do not commute the order of the factors in the bilinear changes the current.</li>
+<li><strong>It does not claim the four-force sum is conserved</strong> unless all the Lorentz factors agree, and it does not claim the unconjugated pairing is equivalent to the conjugated one.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The divergence of a Noether current is the field equation contracted with the symmetry variation, and the rung fixes only the pairing the current is read with.</li>
+<li>The central phase gives $\tilde J_{\Phi}=i[(\tilde\nabla_{\Phi}\tilde\Xi^{*})\tilde\Xi-\tilde\Xi^{*}\tilde\nabla_{\Phi}\tilde\Xi]$ in the material sector, conserved on shell and verified on a superposition, a standing wave and an off-shell field.</li>
+<li>For Dirac the vector current is conserved at every mass while the axial one only at $m=0$, because the phase acts on both chiral parts alike.</li>
+<li>Translation gives $\tilde P_{\Phi}=m\tilde V_{\Phi}$ with $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=-m^{2}c^{2}$, conserved as a total over a system, and acting on a plane wave by the central phase $\exp(i\,\mathrm{Sc}(\tilde P_{\Phi}\tilde R_{\Phi,0}^{\natural}))$.</li>
+<li>The field's translation current is the rank-two canonical tensor and its Lorentz current rank three, with the particle's angular momentum a bivector.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Noether's theorem transcribes into the algebra with each conserved object assigned its subspace — current in $\mathbb{B}_{\Phi}$, four-momentum a vector, angular momentum a bivector, energy–momentum rank two — while the physics and the symmetries remain exactly those of the standard theorem.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full conventions section (the four conjugations, the sectors, the pairings' inertia $(4,4)$ and $(8,0)$, the imaginary temporal derivative and the units), the derivation of the phase variation in full, the current's sector proof, the Dirac chiral-pair derivation, the Maxwell packaging details, the caution on the $ir'_{t}$ convention, the Pauli gamma appendix, the open questions, the summary of notation, the summary, and the further reading.</li>
+</ul>
+<p>Kept: the identity behind every display with the pairing list and the subspace table; the central-phase current with its conservation identity, the plane-wave trap, all three checks with their wave numbers and amplitudes, the comparison with the parent current at $\frac{c}{4\pi\nu_{m}}$ and the Maxwell source identity; the Dirac vector and axial statements; the particle charge with $\vec p$, $E$, the mass-shell relation, the boost check at $\theta_{\mathrm{rpd}}=1.2$ giving $1.206$ and $-0.674$, the corrected total-momentum law with the $\gamma_{1}=5/3$, $\gamma_{2}=5/4$ witness and the $3mc^{2}$, $90^{\circ}$ collision; the plane-wave phase with the $-0.445$ and $0.641$ values and the pairing warning; the canonical tensor with its coefficient and chain-rule identity; and the bivector and rank-three Lorentz currents.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

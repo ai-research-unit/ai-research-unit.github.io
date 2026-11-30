@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wigner&#x27;s Classification: Two Casimirs, Three Orbits (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A relativistic particle is an irreducible unitary representation of the Poincaré group, and Wigner&#x27;s classification reduces it to two data — an…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="wigners-classification-two-casimirs-three-orbits-simplified"><strong>Wigner's Classification: Two Casimirs, Three Orbits (simplified)</strong></h1>
+<p><strong>Claim.</strong> <strong>A relativistic particle is an irreducible unitary representation of the Poincaré group, and Wigner's classification reduces it to two data — an orbit of momentum space, classified by the first Casimir $C_1=-N$ ($N$ the invariant norm of the momentum), and an irreducible unitary representation of the stabiliser of a point on that orbit, whose labels are the second Casimir $C_2$ where it distinguishes anything and the little group where it does not.</strong></p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-irreducibility-forces-a-single-orbit">1. Irreducibility forces a single orbit</h3>
+<p><strong>Momentum space is the dual of the translation space: four real components $p_{\imath}$, with norm $N=-\sum_{\imath}\varepsilon_{\imath}p_{\imath}p_{\imath}$; the Poincaré group acts by $p\mapsto\Lambda p$ ($\Lambda$ the Lorentz part), the translations acting trivially on momentum.</strong> <strong>So the orbit structure is the orbit structure of the Lorentz group on $\mathbb{R}^{4}$, and the translation part is invisible.</strong></p>
+<p><strong>A unitary representation of the Poincaré group is determined by how the translations act: their joint spectrum is a set of characters $p\mapsto e^{ip\cdot x}$, and irreducibility forces that set to be a single orbit.</strong> <strong>Hence the orbit is the momentum content, the fibre over a point is the little group's representation, and the induced representation assembles the two — Mackey's orbit method, of which Wigner's 1939 paper is the first and most important application.</strong></p>
+<p><strong>The Lorentz group preserves $N$ and nothing else continuous: the orbit of a point is the connected component of the level set of $N$, together with the sign of $p_0$ (the energy component) when $N\leq0$.</strong> <strong>So the orbit is labelled by $(N,\operatorname{sign}p_0)$ — one continuous and one discrete label.</strong></p>
+<h3 id="2-three-orbits-by-the-sign-of-the-invariant">2. Three orbits, by the sign of the invariant</h3>
+<p><strong>Timelike.</strong> <strong>$N=-m^{2}c^{2}&lt;0$ with $p_0&gt;0$: the future hyperboloid, a three-dimensional sheet, the momentum space of a massive particle, labelled by the mass:</strong></p>
+<p>$$
+\mathcal{O}_{m}=\{p:N=-m^{2}c^{2},\ p_0&gt;0\}\cong\mathbb{H}^{3}.
+$$</p>
+<p><strong>Null.</strong> <strong>$N=0$ with $p_0&gt;0$: the future cone minus its vertex, three-dimensional, whose rays are the sky; a point of the orbit is a ray plus a positive scale, so the orbit is a principal $\mathbb{R}_{&gt;0}$-bundle over $S^{2}$:</strong></p>
+<p>$$
+\mathcal{O}_{0}=\{p:N=0,\ p_0&gt;0\}\cong\mathbb{R}_{&gt;0}\times S^{2}.
+$$</p>
+<p><strong>Spacelike.</strong> <strong>$N=\mu^{2}&gt;0$: the one-sheeted hyperboloid, again three-dimensional — with $p_0=\mu\sinh s$ and $\lvert\vec p\rvert=\mu\cosh s$ it is $S^{2}\times\mathbb{R}$ — not the momentum space of a physical particle, but a perfectly good orbit, used for tachyons, for spacelike separations in Euclidean field theory, and as a mathematical object:</strong></p>
+<p>$$
+\mathcal{O}_{\imath}=\{p:N=\mu^{2}\}\cong S^{2}\times\mathbb{R}.
+$$</p>
+<p><strong>"Three orbits" means "three kinds", and the kinds are the three signs; the degenerate vertex $p=0$ is treated separately below.</strong></p>
+<h3 id="3-the-two-casimirs-label-different-things">3. The two Casimirs label different things</h3>
+<p><strong>$C_1=-N$ takes the same value everywhere on an orbit and different values on different orbits, so it classifies the orbit up to the discrete sign of $p_0$ and up to the vertex.</strong> <strong>$C_2=-\sum_{\imath}\varepsilon_{\imath}W_{\imath}W_{\imath}$ ($W$ the Pauli–Lubanski vector) is also constant on an orbit, being a Casimir, but it does not distinguish orbits from one another: it is constant on the orbit <em>and</em> on the fibre, and its value depends on which little-group representation sits over the orbit.</strong> <strong>The correct statement is</strong></p>
+<p>$$
+C_1\ \text{labels the orbit};\qquad C_2\ \text{labels the fibre};\qquad (C_1,C_2)\ \text{labels the representation}.
+$$</p>
+<p><strong>The common shorthand "the two Casimirs label the orbit" compresses this and is misleading in exactly one case: the null orbit, where $C_2$ vanishes for every representation and cannot label the fibre.</strong></p>
+<p><strong>That vanishing is forced by the orbit's geometry, not by a choice of representation: $\tilde W\cdot\tilde P=0$ identically, and on the cone $\tilde P$ is null and orthogonal to itself, so $\tilde W$ is orthogonal to a null vector and is either proportional to it or spacelike; in the physical case $W=hP$, and then $C_2=h^{2}P^{2}=0$.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>orbit</th>
+<th>$C_1$</th>
+<th>$C_2$</th>
+<th>representative momentum</th>
+<th>little group (dimension)</th>
+<th>labels</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>timelike</td>
+<td>$m^{2}c^{2}$</td>
+<td>$m^{2}c^{2}j(j+1)$, $j$ the spin</td>
+<td>$(m,\vec 0)$</td>
+<td>$SU(2)$, rotations ($3$)</td>
+<td>$(m,j)$</td>
+</tr>
+<tr>
+<td>null</td>
+<td>$0$</td>
+<td>$0$ for all physical representations</td>
+<td>$(\omega,0,0,\omega)$</td>
+<td>$E(2)$, double covered ($3$)</td>
+<td>$(0,h)$</td>
+</tr>
+<tr>
+<td>spacelike</td>
+<td>$-\mu^{2}$</td>
+<td>takes both signs</td>
+<td>$(0,0,0,\mu)$</td>
+<td>$SU(1,1)$ ($3$)</td>
+<td>none physical</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>On the massless orbit the two Casimirs are not independent, and the label distinguishing helicities must come from the little group directly.</strong> <strong>All three little groups are three-dimensional, as they must be: the orbit is three-dimensional and the group is six-dimensional.</strong></p>
+<h3 id="4-the-stabiliser-is-the-fibre">4. The stabiliser is the fibre</h3>
+<p><strong>The little group is $G_p=\{\Lambda:\Lambda p=p\}$: for each orbit a different group, and it is the group that acts on the fibre.</strong> <strong>Once the orbit and a fibre representation are fixed the induced representation is determined, so two data classify a particle — the orbit and an irreducible unitary representation of $G_p$ — and the second is where spin, helicity and the continuous-spin parameter live; that is why the labels are $(m,j)$ and $(0,h)$, first entry the orbit, second the fibre.</strong></p>
+<p><strong>For the timelike orbit the little group is compact, so its irreducible unitary representations are finite-dimensional and labelled by a half-integer $j$ with $2j+1$ states.</strong> <strong>For the null orbit it is not compact, so its irreducible unitary representations are either one-dimensional (the helicity) or infinite-dimensional (the continuous spin).</strong> <strong>That structural difference, and not any dynamical input, is why a massless particle has two helicity states rather than $2j+1$.</strong></p>
+<h3 id="5-the-induced-representation-and-the-wigner-rotation-as-its-cocycle">5. The induced representation, and the Wigner rotation as its cocycle</h3>
+<p><strong>Choose a measurable section $s:\mathcal{O}\to G$ with $s(p)\,p_{0}=p$, and let $\sigma$ be a representation of $G_{p_0}$ on a Hilbert space $V$.</strong> <strong>The induced module is the space of functions on $G$ taking values in $V$, with the equivariance $\digamma_{\mathrm{rep}}(g\,b)=\sigma(b)^{-1}\digamma_{\mathrm{rep}}(g)$ for $b\in G_{p_0}$, and the inner product integrated over the orbit; the Poincaré group acts by left multiplication, and the result is irreducible when $\sigma$ is.</strong></p>
+<p><strong>The orbit carries a Lorentz-invariant measure — induced by the invariant measure on the hyperboloid or the cone — and its existence is why the construction produces a <em>unitary</em> representation rather than merely a representation.</strong> <strong>The module is a space of $V$-valued sections over the orbit, of infinite dimension for every orbit because the orbit is a continuum; the finite-dimensional label $2j+1$ is the fibre's dimension, not the module's.</strong> <strong>This is worth stating because a reader who has just met the finite-dimensional Lorentz representations will expect a finite-dimensional module: there is none, since the Poincaré group, like the Lorentz group, has no nontrivial finite-dimensional unitary representation.</strong></p>
+<p><strong>In the momentum basis a state is $|p,\sigma\rangle$ with $p$ on the orbit and $\sigma$ a fibre label, and</strong></p>
+<p>$$
+U(\Lambda)|p,\sigma\rangle=\sum_{\sigma'}D_{\sigma\sigma'}\bigl(W(\Lambda,p)\bigr)|\Lambda p,\sigma'\rangle,
+$$</p>
+<p><strong>with $W(\Lambda,p)=s(\Lambda p)^{-1}\Lambda s(p)$ the <em>Wigner rotation</em> — the element of the little group that the transformation produces.</strong> <strong>That element is exactly the Thomas–Wigner rotation of the boosts, and here it is the cocycle that makes the representation work.</strong></p>
+<h3 id="6-the-physical-labels-and-what-is-not-physical">6. The physical labels and what is not physical</h3>
+<p><strong>Massive: $(m,j)$ with $m&gt;0$ and $j\in\{0,\tfrac12,1,\dots\}$, with $2j+1$ states per momentum, the spin projections in the rest frame.</strong> <strong>Massless: $(0,h)$ with $h\in\{0,\pm\tfrac12,\pm1,\dots\}$, one state per momentum per helicity, both signs present in a parity-invariant theory; the helicity is the eigenvalue of the $M$-part of the little group, and the two null rotations of $E(2)$ act trivially in the physical representations.</strong></p>
+<p><strong>Not physical: the spacelike orbits, whose representations describe tachyons or Euclidean continuations; the continuous-spin representations, whose fibre is infinite-dimensional and whose spectrum has a continuum of helicities; and the vertex $p=0$, whose little group is the whole Lorentz group and whose representations are the Lorentz modules themselves.</strong></p>
+<h3 id="7-the-exceptional-cases">7. The exceptional cases</h3>
+<p><strong>The vertex.</strong> <strong>$p=0$ is a fixed point of the whole Lorentz group, so its little group is $G$ itself and its representations are the Lorentz group's — the finite-dimensional ones or the principal and complementary series; physically the vertex is the vacuum, a state of zero momentum and zero energy on which the Lorentz group acts without a momentum to stabilise.</strong></p>
+<p><strong>The boundary of the null orbit.</strong> <strong>The null orbit is not closed in momentum space: its closure contains the vertex, so the massless representations are the boundary of the massive ones in the orbit space — the geometric form of the statement that the massless labels are not the term-by-term limit of the massive ones.</strong></p>
+<p><strong>The continuous spin.</strong> <strong>With $W$ spacelike instead of proportional to $P$, the translations of $E(2)$ act nontrivially and the fibre is infinite-dimensional: the representation is unitary and labelled by a continuous parameter.</strong> <strong>It is not realised in nature, and the reason is not known from the group theory — nothing in Wigner's classification forbids it.</strong></p>
+<p><strong>The two signs of $p_0$.</strong> <strong>The timelike and null orbits each come in a future and a past sheet related by time reversal; a physical theory uses one sheet and the other describes antiparticles in the crossed channel, so the classification treats the sheets as separate orbits and the choice as an input.</strong></p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li><strong>The two Casimirs do not label the orbit</strong> as the shorthand says: $C_1$ labels the orbit, $C_2$ the fibre, and only the pair labels the representation.</li>
+<li><strong>The massless labels are not the limit of the massive ones</strong>, the null orbit not being closed.</li>
+<li><strong>The group theory does not exclude continuous spin</strong>; the exclusion is empirical.</li>
+<li><strong>The spacelike and continuous-spin representations are not thereby meaningless</strong>, only not realised as particles.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A particle is an irreducible unitary representation of the Poincaré group, and irreducibility forces the translation spectrum onto a single Lorentz orbit in momentum space, labelled by $(N,\operatorname{sign}p_0)$.</li>
+<li>There are three orbit kinds — timelike $\cong\mathbb{H}^{3}$, null $\cong\mathbb{R}_{&gt;0}\times S^{2}$, spacelike $\cong S^{2}\times\mathbb{R}$ — with little groups $SU(2)$, $E(2)$ and $SU(1,1)$ respectively.</li>
+<li>$C_1=-N$ labels the orbit and $C_2$ labels the fibre, so the pair labels the representation, but on the null orbit $C_2$ vanishes identically because $W=hP$ there.</li>
+<li>The induced representation over the orbit with a fibre representation of the little group is what assembles the data, with the Wigner rotation as its cocycle, giving the labels $(m,j)$ with $2j+1$ states and $(0,h)$ with one state per helicity.</li>
+<li>The exceptions are the vertex $p=0$ with the whole Lorentz group as stabiliser, the non-closed boundary of the null orbit, and the unphysical continuous-spin family.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>An orbit of momentum space plus a representation of its little group is what a particle is, with $C_1$ naming the orbit, $C_2$ the fibre where it is non-zero, and the helicity supplied by the little group precisely where $C_2$ vanishes.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The cross-references to the Casimir, little-group, null-cone and series articles, the Mackey-construction detail beyond the section and measure, and the Summary of Notation and Further Reading.</li>
+</ul>
+<p>Kept: the momentum-space norm with its components; the trivial action of translations; the character spectrum and the irreducibility argument; the orbit label $(N,\operatorname{sign}p_0)$; all three orbits with their defining conditions, dimensions and isomorphisms including $\mu\sinh s$ and $\mu\cosh s$; the "three kinds" clarification; $C_1=-N$; $C_2$ with $W$ and its orbit-plus-fibre constancy; the three-clause correct statement; the null-orbit vanishing with $\tilde W\cdot\tilde P=0$, the proportionality $W=hP$ and $C_2=h^2P^2=0$; the combined table's $C_1$, $C_2$, representative momenta, little groups and dimensions; the $2j+1$ versus one-state contrast and its compactness explanation; the induced module with section, $\sigma$, $V$, the equivariance and the orbit integral; the invariant measure and unitarity; the infinite-dimensional module and the no-finite-dimensional-unitary-representation statement; the momentum-basis action with $D_{\sigma\sigma'}(W(\Lambda,p))$ and $W=s(\Lambda p)^{-1}\Lambda s(p)$; the Thomas–Wigner identification; $(m,j)$ and $(0,h)$ with their ranges and the $M$-part and null-rotation remarks; the three unphysical items; the vertex, the non-closed closure, the continuous spin and the two sheets; and all four disclaimers.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Two Readings of One Transformation: A Comparison (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. One unit-norm biquaternion acts on the material slice and the informational slice by the same congruence, and everything in the comparison follows…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="two-readings-of-one-transformation-a-comparison-simplified"><strong>Two Readings of One Transformation: A Comparison (simplified)</strong></h1>
+<p><strong>Claim.</strong> <strong>One unit-norm biquaternion acts on the material slice and the informational slice by the same congruence $\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$, and everything in the comparison follows from three dimensions: the rotors that preserve the interval form a six-dimensional group, the $*$-unitary elements that preserve the trace form a four-dimensional group $U(2)$, and the two intersect exactly in the rotations, of dimension three, where and only where one element is an isometry of both readings.</strong></p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-one-element-one-formula-two-slices">1. One element, one formula, two slices</h3>
+<p><strong>A frame change is one unit-norm biquaternion; it acts as $\tilde P_\Phi\mapsto\tilde U\tilde P_\Phi\tilde U^{*}$ on a four-momentum (anti-Hermitian, of norm $-m^{2}c^{2}$) and as $\tilde{Ϛ}_\Psi\mapsto\tilde U\tilde{Ϛ}_\Psi\tilde U^{*}$ on a state (Hermitian, of trace one).</strong> <strong>The formula does not know the difference: the group acts on the whole algebra, and the two slices are invariant subspaces because the star commutes with the congruence — $(\tilde U\tilde Q\tilde U^{*})^{*}=\tilde U\tilde Q\tilde U^{*}$ for Hermitian $\tilde Q$, and the same computation with two sign changes gives an anti-Hermitian element for anti-Hermitian $\tilde Q$.</strong> <strong>The invariants are not the same invariant: the material action preserves the biquaternion norm $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}$, the informational action preserves $\mathrm{Sc}\,\tilde Q$ and the doubled scalar part, and for a general element neither is preserved.</strong></p>
+<h3 id="2-the-three-isometry-statements-carry-the-whole-comparison">2. The three isometry statements carry the whole comparison</h3>
+<p><strong>A boost is in the rotor group and not in $U(2)$ — it preserves the interval, because $\tilde U\tilde P_\Phi\tilde U^{*}$ has the same natural norm by multiplicativity with a norm-one rotor, not by a cancellation, and it moves the trace, so it is not a channel and moves the state off the slice.</strong> <strong>A phase $\tilde U=e^{i\theta}e_t$ is in $U(2)$ and not in the rotors: being central, it gives $\tilde U\tilde{Ϛ}_\Psi\tilde U^{*}=e^{i\theta}e^{-i\theta}\tilde{Ϛ}_\Psi=\tilde{Ϛ}_\Psi$, so it is a channel that fixes every state and carries no information — the exact sense in which the centre of $U(2)$ acts trivially on the ball — while it changes the natural norm by $e^{2i\theta}$.</strong> <strong>A rotation is in both, and only there.</strong> <strong>Each reading is blind to what the other sees, and the blindness is a group-theoretic fact, not a limitation of a calculation.</strong></p>
+<h3 id="3-the-catalogue">3. The catalogue</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>material reading</th>
+<th>informational reading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the object acted on</td>
+<td>a four-vector $\tilde P_\Phi$, anti-Hermitian</td>
+<td>a state $\tilde{Ϛ}_\Psi$, Hermitian of trace one</td>
+</tr>
+<tr>
+<td>the space</td>
+<td>Minkowski space, inertia $(3,1)$</td>
+<td>the Bloch ball, radius below one</td>
+</tr>
+<tr>
+<td>the invariant</td>
+<td>$\langle\tilde Q\rangle_{\natural}$, the interval</td>
+<td>$2\,\mathrm{Sc}$, the trace, and the radius</td>
+</tr>
+<tr>
+<td>the isometry group</td>
+<td>the rotors, unit-norm, dimension six</td>
+<td>the $*$-unitary elements, dimension four</td>
+</tr>
+<tr>
+<td>the intersection</td>
+<td>the rotations, real unit quaternions, dimension three</td>
+<td>the same</td>
+</tr>
+<tr>
+<td>a boost</td>
+<td>an isometry</td>
+<td>not a channel; moves the slice</td>
+</tr>
+<tr>
+<td>a phase $e^{i\theta}$</td>
+<td>not an isometry</td>
+<td>a channel; fixes every state</td>
+</tr>
+<tr>
+<td>the compact part</td>
+<td>$SU(2)$, a double cover of $SO(3)$</td>
+<td>$SU(2)$, acting by the same matrices</td>
+</tr>
+<tr>
+<td>what a measurement reads</td>
+<td>an interval, an energy, a momentum</td>
+<td>a weight, a probability, a distance</td>
+</tr>
+<tr>
+<td>the physical name of the group</td>
+<td>the Lorentz group</td>
+<td>the same group, acting on states</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Every row is one of the three isometry statements above or a consequence of one.</strong></p>
+<h3 id="4-what-the-sector-map-carries-exactly">4. What the sector map carries exactly</h3>
+<p><strong>With $J(\tilde Q)=i\tilde Q$, centrality of $i$ and its being fixed by the star give $J(\tilde U\tilde Q\tilde U^{*})=\tilde U(i\tilde Q)\tilde U^{*}$, so any statement about the orbits of the group on one slice is a statement about the orbits on the other, and the two orbit spaces are the same set — the strongest exact statement available, and a statement about actions rather than about algebras.</strong> <strong>The Hermitian form is carried, $H(J\tilde Q)=H(\tilde Q)$, but the natural norm is negated, $\langle J\tilde Q\rangle_{\natural}=-\langle\tilde Q\rangle_{\natural}$: an amplitude on one side is a weight on the other, and an interval becomes the negative of itself, which is why the material interval is indefinite and the informational weight definite — one number and its negative, read at two points of one map.</strong> <strong>The compact part acts identically because for a real unit quaternion $\tilde u^{*}=\tilde u^{\natural}=\tilde u^{-1}$, so congruence by $\tilde u$ is simultaneously an isometry of both forms; this is why the rotation subgroup is the bridge, why the gyration of a boost pair is the one piece a frame change that both readings can see, and why $SU(2)$ appears on both rows of the table with the same matrices.</strong></p>
+<h3 id="5-where-the-readings-diverge">5. Where the readings diverge</h3>
+<p><strong>On composition, and the divergence is a sign: the sector map reverses the product, $J(\tilde Q\tilde Q')=-J(\tilde Q)J(\tilde Q')$, so a composite computed on one side and carried over arrives with a sign per factor; the corpus's rule is therefore to compare invariants and never to compose across the map.</strong> <strong>On what a measurement is: the material reading measures an interval, the informational reading a weight, different functionals of the same element, and no experiment measures both on one object — an interval from a clock and a ruler, a weight from a counting statistic.</strong> <strong>On the exceptional locus: the material degeneration (the Jordan part) needs a complex momentum and is unreachable on the real slice, while the informational one is the centre of the ball, real, semi-simple and present in every frame — one sector's degenerate point is a calculation and the other's is a place.</strong></p>
+<h2 id="what-the-comparison-does-not-claim">What the Comparison Does Not Claim</h2>
+<ul>
+<li><strong>It does not claim a duality of theories.</strong> A duality would carry every statement including composition; the sector map fails on composition, so no duality follows.</li>
+<li><strong>It does not claim a state is a four-vector.</strong> The map carries elements, not interpretations: the image of a four-momentum is an element, not a state, and is never written as one.</li>
+<li><strong>It does not claim the two readings are two physical effects.</strong> A single experiment is read in one vocabulary; the comparison is a statement about the algebra, and its physical content is exactly the three-group structure.</li>
+<li><strong>It does not claim the comparison is itself a result of physics</strong>; it compares two mathematical readings whose physical vocabularies are fixed elsewhere.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>One unit-norm biquaternion acts by one congruence on both slices, and each slice is invariant because the star commutes with the congruence.</li>
+<li>The material action preserves the biquaternion norm, the informational action preserves the trace, and the corresponding isometry groups have dimensions six and four and intersect in the three-dimensional rotations.</li>
+<li>A boost is an isometry and not a channel, a phase is a channel and not an isometry, and a rotation is both — and that exhausts the comparison.</li>
+<li>The sector map carries the action and the Hermitian form, negates the natural norm and reverses the product, which is why one compares invariants and never composes across it.</li>
+<li>The readings diverge on composition, on what a measurement is, and on the exceptional locus, where the material point is a calculation requiring complex momentum and the informational point is a real place in the ball.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The two readings of a frame change are two actions of one group on two invariant slices, and every agreement and divergence between them follows from the dimensions six, four and three of the rotor group, the $*$-unitary group and their intersection.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The list of four companion articles, the summary of notation, the summary paragraph, and the further reading.</li>
+</ul>
+<p>Kept: the one-element two-actions setup with both invariance computations and both invariants; the three isometry statements with the derivations of the boost's norm preservation and the phase's trivial action and $e^{2i\theta}$ scaling; the full ten-row catalogue table; the sector map's action, form, norm-negation and compact-part identities; all three divergences with the composition sign; and all four disclaimers.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

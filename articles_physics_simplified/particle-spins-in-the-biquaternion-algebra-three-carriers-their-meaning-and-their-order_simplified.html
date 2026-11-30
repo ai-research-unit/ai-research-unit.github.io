@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Particle Spins in the Biquaternion Algebra: Three Carriers, Their Meaning and Their Order (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The algebra has three carriers — the centre, the minimal left ideals, and the real vector part — and they are ranked by what a statement about each…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="particle-spins-in-the-biquaternion-algebra-three-carriers-their-meaning-and-their-order-simplified"><strong>Particle Spins in the Biquaternion Algebra: Three Carriers, Their Meaning and Their Order (simplified)</strong></h1>
+<p><strong>Claim.</strong> <strong>The algebra has three carriers — the centre $\mathbb{B}_{C}=\mathbb{C}e_{t}$, the minimal left ideals $S_{\pm}=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$, and the real vector part $\mathfrak{k}=\mathbb{R}\vec e_{x}\oplus\mathbb{R}\vec e_{y}\oplus\mathbb{R}\vec e_{z}$ — and they are ranked by what a statement about each costs: no choice, one idempotent, and the invariant of all choices; that order is the order in which the corpus builds its physics, operator then state then invariant, and the arithmetic of the carrier dimensions $3$, $2$, $1$ is the arithmetic $2s+1$ at $s=1$, $\tfrac12$, $0$.</strong></p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>carrier</th>
+<th>set</th>
+<th>action</th>
+<th>spin</th>
+<th>real dimension</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>centre</td>
+<td>$\mathbb{C}e_{t}$</td>
+<td>conjugation; fixed</td>
+<td>$0$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>ideals</td>
+<td>$\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$</td>
+<td>left multiplication</td>
+<td>$\tfrac12$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>vector part</td>
+<td>$\mathfrak{k}\subset\mathbb{B}_{V}$</td>
+<td>conjugation</td>
+<td>$1$ on $\mathfrak{k}$</td>
+<td>$3$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The criterion behind the table: ask of each carrier how much must be chosen before it can be named.</strong> <strong>The vector part is named by the algebra alone, since conjugation preserves it and a statement about it does not depend on which unit element conjugates; the ideal is named by an idempotent, so a statement about it carries the frame that produced it; the centre is named by a property with no free parameter — the elements that commute with everything — so no choice can move it and none is needed to define it.</strong> <strong>Three answers: no choice, one choice, and the invariant of all choices.</strong></p>
+<h3 id="1-the-non-commutativity-lives-exactly-on-math20">1. The non-commutativity lives exactly on $\mathfrak{k}$</h3>
+<p><strong>In the framework's basis $\vec e_{x}\vec e_{y}=\vec e_{z}$ while $\vec e_{y}\vec e_{x}=-\vec e_{z}$, so</strong></p>
+<p>$$
+[\vec e_{x},\vec e_{y}]=2\vec e_{z},
+$$</p>
+<p><strong>the bracket of any two elements of $\mathfrak{k}$ is again in $\mathfrak{k}$ — for all nine ordered pairs — and the <em>product</em> fails for exactly the three squares, $\vec e_{x}^{2}=\vec e_{y}^{2}=\vec e_{z}^{2}=-e_{t}$, which land on the Hermitian scalar while the other six products stay inside: so $\mathfrak{k}$ is a Lie algebra that is not an associative subalgebra, and the three failures are the three squares.</strong> <strong>This is where the algebra's non-commutativity lives and nowhere else: the centre commutes with everything, $[Q_{t}e_{t},\tilde Q]=[iq'_{t}e_{t},\tilde Q]=0$, and an algebra with no vector part is the centre $\mathbb{C}$, commutative by definition with nothing to rotate.</strong> <strong>The vector part is not a piece that happens to be three-dimensional; it is the piece that makes the algebra non-commutative, and the non-commutativity is what the framework reads as a connection.</strong></p>
+<h3 id="2-the-adjoint-action-rotates-math30-without-choosing-anything">2. The adjoint action rotates $\mathfrak{k}$ without choosing anything</h3>
+<p><strong>A unit rotor $\tilde u=\cos\frac{\theta}{2}e_{t}+\sin\frac{\theta}{2}\vec u$ acts by conjugation, $\tilde R_{\Phi}\mapsto\tilde u\tilde R_{\Phi}\tilde u^{*}$, and on the vector part this is a rotation; three numbers fix the statement, all verified on the matrix of the map in the basis $(\vec e_{x},\vec e_{y},\vec e_{z})$: the trace is $1+2\cos\theta$, the determinant is $1$, and the axis $\vec u$ is fixed.</strong> <strong>The spectrum is therefore $1$, $e^{i\theta}$, $e^{-i\theta}$ — weights $+1$, $0$, $-1$ — and the carrier is spin one with its three states.</strong> <strong>The generators are the same three units: the inner derivation $\mathrm{ad}_{\vec e_{z}}(v)=[\vec e_{z},v]$ has eigenvalues $-2i$ on $\vec e_{x}+i\vec e_{y}$, $+2i$ on $\vec e_{x}-i\vec e_{y}$ and $0$ on $\vec e_{z}$, so the one-parameter group it generates is that rotation, and the factor of two in the bracket is exactly the half angle carried by the rotor — no imported representation of $\mathrm{SU}(2)$ is needed.</strong> <strong>Nothing is chosen: no idempotent, no axis, no basis, no frame enters the definition of $\mathfrak{k}$, every rotor produces another rotation of the same subspace, and the subspace is the same in each — that is the precise sense in which the vector part is canonical.</strong> <strong>And three matters because the dimension is $2\cdot1+1$: a massive vector has three independent polarization directions, and the corpus does not add the third by hand — it is the number of dimensions the carrier has, so a carrier with two dimensions could not have it.</strong></p>
+<h3 id="3-the-ideal-costs-one-idempotent-and-an-idempotent-is-a-frame">3. The ideal costs one idempotent, and an idempotent is a frame</h3>
+<p><strong>With</strong></p>
+<p>$$
+\tilde\Pi=\tfrac12(e_{t}+i\vec u),\qquad \vec u\cdot\vec u=1
+$$</p>
+<p><strong>(axis along $\vec e_{z}$ for the check), $\tilde\Pi^{2}=\tilde\Pi$ and the left ideal $\mathbb{B}\tilde\Pi$ is four real dimensions, two complex; left multiplication acts on it irreducibly — the operators of left multiplication by the eight basis elements, written on a basis of the ideal, have a commutant of one complex dimension and no invariant subspace — which is the whole content of the spin-$\tfrac12$ carrier.</strong> <strong>The dimension is $2\cdot\tfrac12+1$, and that is why there is no spin-one module: every finite-dimensional module of $\mathbb{B}\cong M_{2}(\mathbb{C})$ is a direct sum of copies of the defining module, so its complex dimension is even; a three-dimensional module would need a unital algebra map $M_{2}(\mathbb{C})\to M_{3}(\mathbb{C})$, whose image would be a unital simple subalgebra of $M_{3}(\mathbb{C})$, and the only one is $M_{3}(\mathbb{C})$ itself, of complex dimension nine — the companion's counting argument $1+2+3&gt;4$ is the same obstruction stated on the weights.</strong> <strong>But conjugation does not preserve the ideal: conjugating the whole ideal by a rotor gives another ideal of the same dimension, and the two are different subspaces — their span has dimension eight, the whole algebra — so the ideal is a property of the algebra together with a chosen axis, which is the proof of the corpus's sentence that the axis is a frame and not a datum.</strong> <strong>Therefore the ideal carries states and not operators: an operator statement can be made without choosing anything, while a state statement needs the ideal because an amplitude is a component, and a component is a coefficient in a basis of an ideal — the cost of a state is one idempotent, paid once per frame.</strong></p>
+<h3 id="4-the-centre-is-what-no-frame-can-move">4. The centre is what no frame can move</h3>
+<p><strong>Solving $[\tilde Q,\tilde X]=0$ for all eight basis elements $\tilde X$ leaves exactly two real dimensions, spanned by $e_{t}$ and $ie_{t}$ — the corpus calls the centre the fixed line of the adjoint action, and the computation adds the dimension, two over $\mathbb{R}$ and one over $\mathbb{C}$.</strong> <strong>It is fixed pointwise by every unit element: conjugation by a rotor or by a central phase leaves $e_{t}$ and $ie_{t}$ unchanged, element by element and not up to a rotation — so the centre is not a subspace a frame rotates into itself, like $\mathfrak{k}$, but one no frame touches at all, and that distinction is the whole difference between spin one and spin zero here.</strong> <strong>The dimension is $2\cdot0+1$: a single state, no multiplet, no axis, no polarization — a scalar has one component in every frame.</strong> <strong>And the physics uses it as such: the vacuum value of the scalar sector is central, $\langle\tilde\Xi\rangle=\langle\xi\rangle e_{t}$, and the local redundancy that produces the connection is a localization of the central phase — a scalar has one thing to say, a phase and a magnitude, and the centre is exactly the carrier that can say it and nothing else.</strong></p>
+<h3 id="5-the-order-is-a-dependency-not-a-taste">5. The order is a dependency, not a taste</h3>
+<p><strong>The ideal presupposes an element and an element presupposes the decomposition: $\tilde\Pi$ is an element of $\mathbb{B}$, naming it requires the algebra, and the algebra is understood through the conjugacy decomposition into centre and vector part — an axis is a direction in $\mathfrak{k}$, so the choice that produces the ideal is a choice made on the spin-one carrier.</strong> <strong>The centre presupposes the action: it is defined as the commutant, the set of elements the adjoint action leaves alone, so its definition quotes the action of the first carrier.</strong> <strong>Hence the two later carriers are functions of the first — one an orbit of a chosen point under it, the other its fixed set — and the costs are $0$, $1$, and $0$-but-only-as-an-invariant.</strong> <strong>The limit: the three carriers are co-defined, the algebra is not assembled in time, and nothing here says $\mathfrak{k}$ is logically prior to the centre in every possible presentation; what is ordered is the cost of a statement, and a presentation that begins with the scalar must first choose a frame in order to say that the scalar does not depend on it.</strong></p>
+<h3 id="6-the-physics-in-the-same-order">6. The physics in the same order</h3>
+<p><strong>Operator — the bosons of the connection: the photon, $W_{+}$, $W_{-}$ and $Z$ are components of connections in $\mathbb{B}_{\Phi}=\mathbb{R}(ie_{t})\oplus\mathfrak{k}$, the central slot carrying the temporal component and $\mathfrak{k}$ the three spatial ones, with the conjugation above as transformation law; in the Primordial Model the connection has fifteen directions, nine massless above $M_{\mathrm{VR}}$ and six heavy (the leptoquarks), and the gluons enter as a residual reading of the same fifteen, the three lines being a coordinate label rather than a charge.</strong> <strong>The mass is not a vector statement: the Proca mass is an input $k_{m}$ put in by hand, and above $M_{\mathrm{VR}}$ the $\mathrm{SU}(4)$ mass form is the commutator double bracket $2v^{2}[D,[D,\cdot\,]]$, vanishing when the condensate does — the carrier supplies the three states and not their splitting.</strong> <strong>The graviton does not escape the order: its carrier is the symmetric trace-free square of the material vector, $(V\odot V)_{\mathrm{sym}}=0\oplus2$ with $6=1+5$, so spin two is built from the spin-one carrier by a symmetric square and a removal of the trace, the vector part being prior even to the spin above it.</strong> <strong>State — the fermions: sixteen Weyl fields in the Primordial Model; chirality is a property of the carrier and not of the algebra, left multiplication carrying the chiral spinor $(\tfrac12,0)$ and its conjugate $(0,\tfrac12)$ being the conjugate module with a conjugate-linear action, not a complex module at all, so the framework has one chiral carrier and reaches the other chirality by conjugation; the statistics sign $(-1)^{2s}$ is also a carrier property, since $-e_{t}$ acts as $-1$ on the ideal and trivially on the centre and on $\mathfrak{k}$; and the cost of a fermion mass is one more choice, the Yukawa matrix and its diagonalisation, an input — a state is free once a frame is fixed, a mass needs a second structure on the same frame.</strong> <strong>Invariant — the scalars: the Higgs doublet is imported with its representation, and the count balances at $4=4$ because the connection gains a longitudinal mode and the scalar loses one — the scalar's degree of freedom becomes a state of the vector, the order of the carriers performed on a single field; the pion is a rotor, the chiral field a unit quaternion whose diagonal case $g_{L}=g_{R}=g_{V}$ is the adjoint action, so the strong sector's scalar is a group element acting on $\mathfrak{k}$ rather than an element of the centre; and the axion and the sigma belong to the same two families, a phase of the centre and a radial mode of the rotor — no scalar in the corpus is a fourth kind of object, each is either an invariant or a rotation.</strong> <strong>Above: the Rarita–Schwinger field is a module tensored with a vector index with an imported constraint and equation, and spin two is the symmetric square of the vector — both outside the base algebra because a tensor product is not a subcarrier, the closure of the three carriers being a statement about $\mathbb{B}$ alone.</strong></p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li><strong>It does not claim the vector carrier is more important, more numerous or more fundamental</strong> (not composite). The menu as it stands holds $69$ spin-one entries, $115$ spin-$\tfrac12$ entries, $110$ spin-zero entries and $14$ other-spin entries, counted band by band — the thinnest band being the one the order puts last; the article's introduction quotes $67$ for the first band, which the later band-by-band count supersedes.</li>
+<li><strong>It does not claim the adjoint carrier is a state</strong>: no amplitude lives on $\mathfrak{k}$, and a Hilbert space of vectors is not what the algebra offers.</li>
+<li><strong>It does not claim the algebra is built in time</strong> or that $\mathfrak{k}$ is logically prior in every presentation.</li>
+<li><strong>It does not claim every sector uses the carriers equally</strong>: the electromagnetic block carries one carrier and no matter, and the strong block reads the non-abelian factor as the rotation group of space.</li>
+<li><strong>It does not derive the Standard Model</strong>: the algebra lists three carriers, not which particle occupies which.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Three carriers are ranked by what a statement about each costs: the vector part nothing, the ideal one idempotent, the centre nothing because it is the invariant of every choice.</li>
+<li>$\mathfrak{k}$ is where the algebra fails to commute, a Lie algebra that is not an associative subalgebra, with exactly the three squares failing.</li>
+<li>Conjugation rotates $\mathfrak{k}$ with weights $+1,0,-1$ without choosing anything, while the ideal needs an axis and a frame, and the centre is fixed pointwise.</li>
+<li>The two later carriers are an orbit and a fixed set of the first, so the order operator–state–invariant is a dependency.</li>
+<li>The physics follows: vector bosons and the graviton's symmetric square on the operator, sixteen Weyl fields with chirality and statistics from the ideal, and three scalars that are invariants or rotations.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The biquaternion algebra carries spin one, spin $\tfrac12$ and spin zero on three subspaces ranked by the number of choices each costs — none, one idempotent, and the invariant of all choices — and that ranking is the order in which its physics can be built.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's framing of why the article stands between the particle-free and particle-carrying blocks, the "consequences for reading the corpus" section on the menu arrangement and the other enumerations, the open question on deriving the ideal dynamically, the summary of notation, the summary, and the further reading.</li>
+</ul>
+<p>Kept: the carrier table and criterion; the commutator and product-failure argument with the three squares and the centre's triviality; the rotor's trace, determinant, fixed axis, weights, the $\mathrm{ad}$ eigenvalues and the $2\cdot1+1$ count; the idempotent, irreducibility, the even-dimension obstruction with the $M_{3}(\mathbb{C})$ argument and the $1+2+3&gt;4$ remark, the conjugation failure with the dimension-eight span, and the states-not-operators conclusion; the commutant dimension, pointwise fixing, the $2\cdot0+1$ count and the central vacuum; the dependency with its stated limit; and the operator/state/invariant physics with the fifteen directions, the $2v^{2}[D,[D,\cdot]]$ mass form, $6=1+5$, sixteen Weyl fields, $(-1)^{2s}$, $4=4$, the pion rotor and the tensor-product spins.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Index Theorem and the Zero-Mode Count in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The Atiyah–Singer index of the biquaternionic Dirac operator — the difference between positive- and negative-chirality zero modes — is (twice the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-index-theorem-and-the-zero-mode-count-in-biquaternionic-form-simplified"><strong>The Index Theorem and the Zero-Mode Count in Biquaternionic Form (simplified)</strong></h1>
+<p><strong>Claim.</strong> The Atiyah–Singer index of the biquaternionic Dirac operator — the difference $n_{+}-n_{-}$ between positive- and negative-chirality zero modes — is $2T(R)Q$ (twice the Dynkin index of the representation times the instanton charge), so the charge that classifies the field and the number of zero modes it supports are the same number up to a representation-theoretic factor: $n_{+}=k$ in the defining module and $n_{+}=4k$ in the adjoint, one and four modes for the unit self-dual instanton.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-operator-its-ellipticity-and-its-two-gradings">1. The operator, its ellipticity, and its two gradings</h3>
+<p>The derivative is the biquaternionic gradient</p>
+<p>$$
+\tilde\nabla_{\Phi}=\sum_{\imath\in\{t,x,y,z\}}e_{\imath}\frac{\partial}{\partial R_{\imath}},
+\qquad
+(\tilde\nabla_{\Phi})^{\natural}=\sum_{\imath}\varepsilon_{\imath}e_{\imath}\frac{\partial}{\partial R_{\imath}},
+\qquad
+\Box_{\Phi}=\mathrm{Sc}\bigl((\tilde\nabla_{\Phi})^{\natural}\tilde\nabla_{\Phi}\bigr)=\frac{\partial^{2}}{\partial R_{t}^{2}}+\Delta_{\Phi},
+$$</p>
+<p>with $\varepsilon=(1,-1,-1,-1)$, each term a left multiplication by one frame unit. The twisted operator in the representation $R$ is the covariant gradient $\tilde D_{R}=\sum_{\imath}e_{\imath}D_{\imath}$ with $D_{\imath}\tilde\Xi=\partial\tilde\Xi/\partial R_{\imath}+i\kappa\mathcal{A}_{\imath}\tilde\Xi$ ($\mathcal{A}_{\imath}$ the algebra-valued connection, multiplying from the left), and</p>
+<p>$$
+[D_{\imath},D_{\jmath}]\tilde\Xi=i\kappa F_{\imath\jmath}\tilde\Xi,\qquad
+F_{\imath\jmath}=\frac{\partial\mathcal{A}_{\jmath}}{\partial R_{\imath}}-\frac{\partial\mathcal{A}_{\imath}}{\partial R_{\jmath}}+i\kappa[\mathcal{A}_{\imath},\mathcal{A}_{\jmath}].
+$$</p>
+<p>The principal symbol at a covector $\zeta$ is left multiplication by $\sum_{\imath}\zeta_{\imath}e_{\imath}$, invertible for every real $\zeta\neq0$ because its norm is $\sum_{\imath}\zeta_{\imath}^{2}\neq0$ — so the operator is elliptic and its kernel and cokernel are finite-dimensional on a closed manifold. Its square is not a multiple of the identity, $(\sum\zeta_{\imath}e_{\imath})^{2}=\zeta_{t}^{2}-\sum_{\imath\in\{x,y,z\}}\zeta_{\imath}^{2}+2\zeta_{t}\sum_{\imath\in\{x,y,z\}}\zeta_{\imath}\vec e_{\imath}$, since $e_{t}$ commutes with the spatial units (mixed time–space terms add), the spatial units anticommute (their mixed terms vanish) and each spatial square is $-e_{t}$; ellipticity needs invertibility of the symbol, not of its square, so the vector term changes nothing. Only the composition with the conjugate is scalar.</p>
+<p>Two gradings must be kept apart. The frame's chirality is right multiplication by $-i\vec e_{z}$; its eigenvalues $\pm1$ label $\tilde\Xi_{L}$ (the minus value) and $\tilde\Xi_{R}$ (the plus), the split being unique, and since right multiplication commutes with every left multiplication the gradient commutes with it and preserves each value — the frame's chirality is even on the operator and does not grade it. The grading the index uses is not the algebra's: it is $G_{M}$, belonging to the spinor factor of the twisted operator, anticommuting with the manifold Dirac operator while the algebra commutes with it. The two sides carry $\tilde D_{R,+}$ and $\tilde D_{R,-}$ with $n_{+}=\dim\ker\tilde D_{R,+}$, $n_{-}=\dim\ker\tilde D_{R,-}$; the two are adjoints in the Hermitian form (the conjugate of the gradient being $(\tilde\nabla_{\Phi})^{\natural}$, the integration-by-parts sign moving no kernel), and nothing forces the dimensions to agree — that asymmetry is what the index measures.</p>
+<p>The massive equation is the chiral pair $\tilde\nabla_{\Phi}\tilde\Xi_{R}=2\pi\nu_{m}\tilde\Xi_{L}$, $(\tilde\nabla_{\Phi})^{\natural}\tilde\Xi_{L}=2\pi\nu_{m}\tilde\Xi_{R}$, with $\nu_{m}=mc/h$ the mass wave number; there is no one-field first-order massive form because $\tilde\nabla_{\Phi}^{2}$ is not scalar. The mass does not move the index: the index of an elliptic first-order operator is fixed by its symbol, which the mass leaves untouched.</p>
+<h3 id="2-the-index-is-math32-times-the-charge">2. The index is $2T(R)$ times the charge</h3>
+<p>The index $\mathrm{ind}\,\tilde D_{R}=n_{+}-n_{-}$ is an integer and locally constant in the connection and the metric, hence a topological invariant. Atiyah–Singer:</p>
+<p>$$
+\mathrm{ind}\,\tilde D_{R}=\int_{M}A_{\mathrm{aro}}(TM)\wedge\mathrm{ch}(E_{R}),
+$$</p>
+<p>with $A_{\mathrm{aro}}(TM)$ the A-roof genus of the tangent bundle and $\mathrm{ch}(E_{R})$ the Chern character of the twisting bundle — standard, transcribed, not derived; its power here is that the right-hand side is purely topological. On the flat four-dimensional slice the tangent bundle is trivial, $A_{\mathrm{aro}}=1-p_{1}/24+\cdots$ and $p_{1}$ vanishes, so only the degree-four part of the Chern character survives, proportional to $\mathrm{Tr}_{R}(F\wedge F)$ with constant $1/(8\pi^{2})$, the overall sign being fixed by the orientation of $M$ and the naming of positive chirality:</p>
+<p>$$
+\mathrm{ind}\,\tilde D_{R}=\frac{1}{8\pi^{2}}\int_{\mathbb{R}^{4}}\mathrm{Tr}_{R}\bigl(F\wedge F\bigr)=2T(R)\,Q,
+$$</p>
+<p>where $T(R)$ is the Dynkin index, normalised so that the defining representation of $\mathrm{SU}(2)$ has $T=\tfrac12$ (equivalently $2\,\mathrm{Sc}(T_{a}T_{b})=\tfrac12\delta_{ab}$ there), and $Q$ the integer topological charge of the instanton article, defined with the trace in the defining representation. Two statements are read from it: the index is proportional to the charge, and the constant of proportionality is a representation-theoretic number.</p>
+<p>From the Casimir relation $T(R)=\dim R\,C_{2}(R)/\dim G$ with $C_{2}(\text{defining})=\tfrac34$, $C_{2}(\text{adjoint})=2$, $\dim G=3$:</p>
+<p>$$
+T(\text{defining})=\frac{2\cdot\tfrac34}{3}=\frac12,\qquad T(\text{adjoint})=\frac{3\cdot2}{3}=2,
+\qquad\text{so}\qquad
+\mathrm{ind}\,\tilde D_{\text{defining}}=Q,\quad \mathrm{ind}\,\tilde D_{\text{adjoint}}=4Q.
+$$</p>
+<p>Both follow from the same commutation relations $[T_{a},T_{b}]=\varepsilon_{abc}T_{c}$ with $T_{a}=\tfrac12\vec e_{a}$ that define $\mathfrak{su}(2)\subset\mathbb{B}_{\Phi}$ — the group theory here is the framework's own. For a self-dual configuration of charge $Q=k&gt;0$ (the convention in which the self-dual unit instanton has $Q=+1$) all zero modes carry one chirality: $n_{+}=k$, $n_{-}=0$ in the defining representation, and $n_{+}=4k$, $n_{-}=0$ in the adjoint. A single BPST instanton supports one fermion zero mode in the doublet and four in the triplet.</p>
+<p>The abelian specialisation on the two-sphere is $\mathrm{ind}\,\tilde D_{n}=\frac{1}{2\pi}\int_{S^{2}}F=n$, the Chern number, which is $1$ for the Hopf bundle; because a $\mathrm{U}(1)$ curvature is a definite multiple of the area form, one kernel is empty and the index is the total number of zero modes, $\lvert n\rvert$, with the sign of $n$ naming the chirality that carries them.</p>
+<p>With a boundary the theorem takes the Atiyah–Patodi–Singer form</p>
+<p>$$
+\mathrm{ind}\,\tilde D_{R}=\int_{M}A_{\mathrm{aro}}(TM)\wedge\mathrm{ch}(E_{R})-\frac{h+\varsigma_{\mathrm{aPS}}(0)}{2},
+$$</p>
+<p>with $h$ the dimension of the boundary zero-mode space and $\varsigma_{\mathrm{aPS}}(0)$ the eta invariant of the boundary Dirac operator — a boundary term, and the reason a background with nontrivial boundary can support zero modes not counted by the bulk integral alone. The framework's instanton boundary is the Hopf three-sphere, and the eta invariant's evaluation is a standard analytic computation, not an algebraic statement about $\mathbb{B}$.</p>
+<h3 id="3-the-density-is-a-total-derivative-so-the-count-is-the-charge">3. The density is a total derivative, so the count is the charge</h3>
+<p>The reason the index is topological is that its density is a total derivative: the companion article established</p>
+<p>$$
+\mathrm{Tr}(F\wedge F)=d\,\Omega_{\mathrm{CS}},\qquad
+\Omega_{\mathrm{CS}}=\mathrm{Tr}\Bigl(\mathcal{A}\wedge d\mathcal{A}+\tfrac23 i\kappa\,\mathcal{A}\wedge\mathcal{A}\wedge\mathcal{A}\Bigr),
+\qquad
+Q=\frac{1}{8\pi^{2}}\oint_{\partial\mathbb{R}^{4}}\Omega_{\mathrm{CS}},
+$$</p>
+<p>a surface integral over the three-sphere at infinity. The coefficient $\tfrac23 i\kappa$ is exactly what makes the identity hold: the derivative of the cubic term contributes $3\cdot\tfrac23 i\kappa=2i\kappa$ times $\mathrm{Tr}(d\mathcal{A}\wedge\mathcal{A}\wedge\mathcal{A})$, the cross term of $\mathrm{Tr}(F\wedge F)$, and the quartic term vanishes because the trace is cyclic and the wedge graded antisymmetric — moving one of four factors past the other three multiplies by the sign of a four-cycle, which is $-1$. So the theorem's integral and the instanton's charge are the same integral computed twice: as the bulk index density, and as the Chern–Simons flux through the boundary. They agree in the defining representation and differ by $2T(R)$ otherwise.</p>
+<p>In the abelian case the density collapses to the framework's own invariant. With $\epsilon_{0123}=+1$ in the Lorentzian ordering and $\epsilon_{4123}=+1$ in the Euclidean one, and $F_{0k}=iE_{\imath}/c$, $F_{j\imath}=\epsilon_{j\imath l}B_{l}$ (Lorentzian) or $F_{4k}=E_{\imath}$ (Euclidean),</p>
+<p>$$
+\frac14\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}=
+\begin{cases}\dfrac{2i}{c}I_{2} &amp; (\text{Lorentzian}),\\[1mm] 2I_{2} &amp; (\text{Euclidean}),\end{cases}
+\qquad I_{2}=\vec E\cdot\vec B,
+$$</p>
+<p>so the abelian index density is the framework's invariant $I_{2}$ up to a constant.</p>
+<h3 id="4-a-worked-abelian-case-one-mode-per-unit-charge">4. A worked abelian case: one mode per unit charge</h3>
+<p>Take the two-sphere with a $\mathrm{U}(1)$ connection of first Chern number $n$ (the Hopf bundle being $n=1$). Then $\mathrm{ind}\,\tilde D_{n}=\int_{S^{2}}A_{\mathrm{aro}}(TS^{2})\wedge\mathrm{ch}(L)=\int_{S^{2}}c_{1}(L)=n$, since the A-roof genus of a surface is $1$; the count of zero modes is $\lvert n\rvert$ with the sign selecting the chirality, and for $n=1$ exactly one zero mode — a charge-$n$ background binds one fermion mode per unit charge. The modes are explicit: in the patch with $a=\tfrac12(1-\cos\theta)d\theta_{\mathrm{azm}}$, $\tilde\Xi_{n}^{(m)}=f_{n}(\theta)\exp(im\theta_{\mathrm{azm}})$ with $n_{\mathrm{mag}}=-j,\dots,j$ and $j=(n-1)/2$, numbering $2j+1=n$; for $n=1$ the single mode is the constant section allowed where the connection is regular. The count is not the scalar lowest-Landau-level degeneracy $n+1$ in the same flux: the Dirac operator counts spin-half harmonics, and the shift by one is the spin.</p>
+<h3 id="5-the-adjoint-index-is-the-moduli-dimension">5. The adjoint index is the moduli dimension</h3>
+<p>For a self-dual background of charge $k$ in the adjoint, $n_{+}=4k$, $n_{-}=0$, and the framed moduli space has real dimension $8k$ — for $\mathrm{SU}(2)$ a smooth hyperkähler manifold of real dimension $8k$ and complex dimension $4k$ in each complex structure. The $4k$ adjoint zero modes of one chirality are counted as complex objects and match that complex dimension, while the $8k$ real collective coordinates are the tangent space:</p>
+<p>$$
+\mathrm{ind}\,\tilde D_{\text{adjoint}}=4k=\tfrac12\dim_{\mathbb{R}}\mathcal{M}_{\imath}=\dim_{\mathbb{C}}\mathcal{M}_{\imath}.
+$$</p>
+<p>Two consequences: the adjoint zero modes are the infinitesimal deformations of the background, tangent to the moduli space, so integrating over the moduli in the semiclassical expansion is integrating over collective coordinates and the Grassmann integral over the zero modes fills that measure mode for mode; and the number of zero modes is a topological invariant and cannot change under deformation within its charge sector.</p>
+<h3 id="6-what-the-framework-supplies-and-the-rank-two-limitation">6. What the framework supplies, and the rank-two limitation</h3>
+<p>The framework's contribution is not the theorem but the identification of its ingredients: the operator is the covariant gradient with scalar composition $\Box_{\Phi}$; the carrier is $\mathbb{B}$ as a module over itself, with chiral halves $\mathbb{B}_{L}$ and $\mathbb{B}_{R}$; the adjoint representation is $\mathfrak{su}(2)=\mathrm{span}_{\mathbb{R}}\{\vec e_{x},\vec e_{y},\vec e_{z}\}\subset\mathbb{B}_{\Phi}$, the algebra's own commutator algebra; and the Dynkin indices come from $[\vec e_{a},\vec e_{b}]=2\varepsilon_{abc}\vec e_{c}$. So $k$ and $4k$ are statements about the algebra's modules: the defining module gives one mode per unit charge, and the adjoint, being the algebra acting on itself, gives four.</p>
+<p>What it does not supply is the <em>invariant</em> expression of the non-abelian index density. $\mathrm{Tr}(F\wedge F)$ needs the matrix trace over the group factor and the wedge of two algebra-valued two-forms, while the biquaternion norm pairs a <em>single</em> algebra element with its conjugate and returns one scalar — it has one algebra slot, and the index density needs two. This is the same rank-two limitation found for the topological density and for the stress tensor. The consequence is precise: the framework can write the index density in components with the matrix trace and identify its integral as the topological charge, but the density is not an object of the biquaternion-norm invariant calculus — the zero-mode count is expressible, the non-abelian invariant whose integral computes it is not one of the framework's invariants.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not derive the Atiyah–Singer theorem; it transcribes it and derives the specialisations the framework uses.</li>
+<li>It does not supply an invariant non-abelian index density: the biquaternion norm is rank-two and single-slot.</li>
+<li>It does not identify the counted modes with fermionic states by algebra: that identification is standard quantum field theory, and the axial-anomaly statement belongs to the spin-half programme.</li>
+<li>It does not evaluate the eta invariant algebraically: it is an analytic computation.</li>
+<li>It does not claim the index counts the scalar Landau degeneracy $n+1$; the Dirac count is $n$, the shift being the spin.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The index of the twisted biquaternionic Dirac operator is the difference of the graded kernel dimensions, and it equals the integral of $A_{\mathrm{aro}}\wedge\mathrm{ch}(E_{R})$.</li>
+<li>On the flat slice the A-roof genus is trivial, so the index is $2T(R)Q$, proportional to the instanton charge with a representation-theoretic constant.</li>
+<li>The Dynkin indices are $T(\text{defining})=\tfrac12$ and $T(\text{adjoint})=2$, giving $n_{+}=k$ and $n_{+}=4k$ for a self-dual charge-$k$ background.</li>
+<li>The density $\mathrm{Tr}(F\wedge F)$ is a total derivative, so the bulk count and the Chern–Simons flux through the boundary are the same integral, and in the abelian case the density is the framework's $I_{2}=\vec E\cdot\vec B$.</li>
+<li>The zero-mode counts are statements about the algebra's modules, but the non-abelian density itself lies outside the single-slot biquaternion-norm calculus — the rank-two limitation.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>In biquaternion form the index theorem says the number of Dirac zero modes a topological background supports is its charge times $2T(R)$ — one mode per unit charge in the defining module, four in the adjoint — and the algebra supplies the operator, the modules and the Dynkin indices, but not an invariant expression of the non-abelian density.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's inventory of the framework's three entry points and the list of companion articles, the conventions discussion of the frame and of right- versus left-acting multiplications, the detailed treatment of the pure-connection covariant derivative, the full derivation of the Chern–Simons identity, the summary, the summary of notation, and the further reading.</li>
+</ul>
+<p>Kept: the gradient, its conjugate, $\Box_{\Phi}$ and the twisted operator with its curvature; ellipticity and the symbol's square; both gradings with the adjoint relation; the chiral pair and the mass's invariance of the index; the index definition; Atiyah–Singer with the flat-slice reduction and the sign conventions; $T(R)$ with both computed values and the $[T_{a},T_{b}]$ relation; the counts $k$ and $4k$ and the BPST remark; the abelian reduction to $n$ and the Patodi–Singer boundary form; the total-derivative chain with the $\tfrac23i\kappa$ arithmetic and the $I_{2}$ table; the worked Hopf case with $j=(n-1)/2$ and the $n+1$ contrast; the moduli identity $4k=\tfrac12\dim_{\mathbb{R}}=\dim_{\mathbb{C}}$; and the rank-two limitation.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

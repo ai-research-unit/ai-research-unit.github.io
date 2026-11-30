@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Group of Unit-Norm Biquaternions (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The set of biquaternions of unit norm,, is a group — the spinor group of the restricted Lorentz group, isomorphic to — of real dimension six…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-group-of-unit-norm-biquaternions-simplified"><strong>The Group of Unit-Norm Biquaternions (simplified)</strong></h1>
+<p><strong>Claim.</strong> The set of biquaternions of unit norm, $G=\{\tilde U\in\mathbb{B}:\tilde U\tilde U^{\natural}=e_t\}$, <strong>is a group — the spinor group of the restricted Lorentz group, isomorphic to $SL(2,\mathbb{C})$ — of real dimension six, simply connected, non-compact, retracting onto $SU(2)$, and covered by an exponential chart that is not onto and not injective.</strong></p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-defining-condition-is-complex-and-that-matters">1. The defining condition is complex, and that matters</h3>
+<p>With $\tilde U^{\natural}=U_t-U_x\vec e_x-U_y\vec e_y-U_z\vec e_z$ and $\langle\tilde U\rangle_{\natural}=U_t^{2}+U_x^{2}+U_y^{2}+U_z^{2}$, the group is $\{\tilde U:\langle\tilde U\rangle_{\natural}=e_t\}$. <strong>The condition is complex — one equation over $\mathbb{C}$, that is two real equations, on eight real coordinates — and it is not the condition $\lvert\langle\tilde U\rangle_{\natural}\rvert=1$</strong>, which would define a larger set that is not the Lorentz group. Under the isomorphism the condition reads $\det\mathsf M_2(\tilde U)=1$, so $G\cong SL(2,\mathbb{C})$.</p>
+<p><strong>Closure is multiplicativity</strong>: $\langle\tilde U\tilde V\rangle_{\natural}=\langle\tilde U\rangle_{\natural}\langle\tilde V\rangle_{\natural}=e_t$, and <strong>this is the multiplicativity of the determinant</strong>, the single algebraic fact on which the group structure rests. <strong>The inverse is the quaternion conjugate</strong>, $\tilde U^{-1}=\tilde U^{\natural}$, two-sided because the norm is central; on a boost it reverses the rapidity, on a rotation the angle. <strong>The centre is $Z(G)=\{\pm e_t\}\cong\mathbb{Z}/2\mathbb{Z}$</strong> — the kernel of the double cover, and the reason every conjugation is blind to the sign of the rotor. <strong>The unit-norm set is neither compact nor the group of invertibles</strong>: that group is $\mathbb{B}^{\times}=\{\tilde Q:\langle\tilde Q\rangle_{\natural}\neq0\}\cong GL_2(\mathbb{C})$ of real dimension eight, and $G$ is the kernel of the norm inside it.</p>
+<h3 id="2-one-element-three-descriptions">2. One element, three descriptions</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>description</th>
+<th>the data</th>
+<th>what it shows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>unit norm</td>
+<td>one complex equation on eight real coordinates</td>
+<td>the set, with no frame</td>
+</tr>
+<tr>
+<td>Hermitian pair of factors</td>
+<td>a positive Hermitian factor and a unitary factor</td>
+<td>the boost and the rotation, and the Cartan word</td>
+</tr>
+<tr>
+<td>Hermitian pair of spinors</td>
+<td>two columns with pairing one</td>
+<td>the module and its two chiral halves</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>By factors</strong>: every $\tilde U=\tilde H\tilde\Upsilon$ with $\tilde H=\tilde H^{*}$, $\operatorname{Tr}\mathsf M_2(\tilde H)&gt;0$, $\det\mathsf M_2(\tilde H)=1$, and $\tilde\Upsilon^{*}\tilde\Upsilon=e_t$, <strong>the pair unique</strong>. The Hermitian factor is a pure boost $\exp(i\tfrac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b})$; the unitary factor is a pure rotation $\exp(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r})$; <strong>positivity is what makes the pair unique, and it is an open condition, so the pair varies smoothly.</strong> The group is thus the product of the two sets — <strong>not a direct product of groups</strong>: $P$ is a submanifold and not a subgroup, and the sets meet in $e_t$ alone, which is why one writes $P\cdot K$ and not $P\times K$. <strong>By spinors</strong>: $\mathsf M_2(\tilde U)=(\xi\ \ \upsilon_{\mathrm{spr}})$, two columns, with $\det(\xi\ \ \upsilon_{\mathrm{spr}})=1$ — the two spinors are paired to one by the antisymmetric Hermitian form of the module, and this is what makes the one-sided action on spinors and the two-sided action on four-vectors differ.</p>
+<h3 id="3-the-dimension-is-counted-twice-and-both-give-six">3. The dimension is counted twice and both give six</h3>
+<p>From the defining condition: eight real coordinates minus two real equations, so $8-2=6$. From the isomorphism: four complex entries, one complex equation, so complex dimension three and real dimension six. From the factors: <strong>three parameters from the boosts (the rapidity vector) and three from the rotations (the axis-angle vector, a genuine sum and not a product of independent sets, because the pair is unique once positivity is imposed)</strong>.</p>
+<p><strong>"The group is six-dimensional while the algebra is eight" is true of the associative algebra and false of the Lie algebra</strong>, and a sentence that does not say which is meant cannot be checked. The associative algebra $\mathbb{B}$ has real dimension eight and the group is cut out of it by one complex equation; the two directions lost are the <strong>scale $r$ and the central phase $\theta_{\mathrm{pha}}$</strong>, since a unit-norm element has neither and every invertible is a positive scale times a central phase times an element of $G$. <strong>The Lie algebra has real dimension six</strong> and is the traceless part — traceless in the $2\times2$ image, which means vanishing scalar part, $\operatorname{Tr}\mathsf M_2(\tilde Q)=2Q_t$ — and it is not the associative algebra under the commutator, whose two extra directions are the centre, exponentiating to the scale and the phase, neither of which lies in $G$.</p>
+<h3 id="4-the-shape-compact-part-non-compact-direction-one-end">4. The shape: compact part, non-compact direction, one end</h3>
+<p>The $*$-unitary elements $K=\{\tilde\Upsilon:\tilde\Upsilon^{*}\tilde\Upsilon=e_t\}\cong SU(2)$, of real dimension three, are the maximal compact subgroup; <strong>because they have real quaternion coefficients, $K=SL(2,\mathbb{C})\cap\mathbb{B}_H$ — the unit real quaternions, the rotation group's double cover — and on $K$ the norm condition and $*$-unitarity coincide, which is why rotations are both unit-norm and unitary.</strong> The complement holds the boosts: $P=\{\tilde H\in G:\tilde H^{*}=\tilde H,\ \operatorname{Tr}\mathsf M_2(\tilde H)&gt;0\}$, <strong>a closed submanifold of dimension three, diffeomorphic to $\mathbb{R}^{3}$ through the rapidity vector, and not a subgroup</strong> — it is the symmetric space $G/K$, and the identification is the polar decomposition.</p>
+<p><strong>Three consequences</strong>: the group <strong>retracts onto $SU(2)\cong S^{3}$</strong>, being homeomorphic to $\mathbb{R}^{3}\times SU(2)$, hence is connected and simply connected with trivial fundamental group — <strong>which is what makes the double cover of the Lorentz group a cover of a simply connected group</strong>; it is <strong>not compact</strong>, since the rapidity is unbounded and the measure on the boosts grows like $\sinh^{2}\theta_{\mathrm{rpd}}$; and <strong>it has one end</strong>, as does the Lorentz group obtained by quotienting by $\{\pm e_t\}$ — the topological reason a boost cannot be continuously undone by rotations alone.</p>
+<h3 id="5-the-exponential-chart-where-it-stops-and-why">5. The exponential chart, where it stops and why</h3>
+<p>$\exp:\mathfrak{sl}(2,\mathbb{C})\to G$, the scalar-free part of real dimension six, with the series closing on a pure generator because every scalar-free element satisfies a quadratic:</p>
+<p>$$
+\exp(a\vec u)=\cos a+\sin a\,\vec u,\qquad \exp(ia\vec u)=\cosh a+i\sinh a\,\vec u\qquad(\vec u^{2}=-e_t),
+$$</p>
+<p>these two lines being the rotation and the boost in exponential form (rotation $\exp(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r})$, boost $\exp(i\tfrac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b})$). <strong>The chart is not onto the group: it misses one conjugacy class, that of $-e_t+\tilde N$ with $\tilde N$ a nonzero nilpotent.</strong> <strong>It is not injective either, and the failure is entirely the compact direction's</strong>: $\theta_{\mathrm{axr}}$ and $\theta_{\mathrm{axr}}+4\pi$ give the same element while $\theta_{\mathrm{axr}}+2\pi$ gives its negative; at $\theta_{\mathrm{axr}}=2\pi$ every axis gives $-e_t$, so the sphere of radius $\pi$ collapses to a point and the chart is not injective on any neighbourhood of it; and $\exp(2\pi k\vec u)=e_t$, $\exp((2k+1)\pi\vec u)=-e_t$ for every integer $k$, so the fibre over each central element contains a whole family of spheres. <strong>Along a fixed boost axis the rapidity map is injective on $\mathbb{R}$.</strong></p>
+<p><strong>The fibre is what a laboratory would meet</strong>: an exponential coordinate is six numbers — three rapidities, three rotation angles — that do not determine the element uniquely, the same statement as the two-to-one cover at the level of coordinates, since a rotation by $2\pi$ returns $-e_t$ and by $4\pi$ returns $e_t$. <strong>The practical rule: an exponential coordinate is used where a path is meant — a continuous motion of a frame — and never where an element alone is meant.</strong> Verified: on four elements (a rotation by $0.7$, a boost of rapidity $0.9$, their product, a random unit-norm element) a traceless logarithm followed by exponentiation returns the element to $2\times10^{-16}$, while $\pm e_t$ lie on the cut locus and need the analytic values $\exp(0)=e_t$ and $\exp(\operatorname{diag}(i\pi,-i\pi))=-e_t$ — <strong>a naive numerical logarithm fails there, and that failure is the visible face of the excluded conjugacy class.</strong></p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not replace the norm condition by a modulus condition, and it states that doing so gives a set that is not the Lorentz group.</li>
+<li>It does not claim the factorisation is a direct product of groups, nor that $P$ is a subgroup.</li>
+<li>It does not claim the exponential chart is onto or injective, and it does not prove the exclusion of the class of $-e_t+\tilde N$ here — that belongs to the exponential-map article.</li>
+<li>The parametrisations of boost and rotation are taken from the companion and not re-derived.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The unit-norm set is defined by one complex equation on eight real coordinates, is closed under multiplication by multiplicativity of the norm, has the quaternion conjugate as its inverse and $\{\pm e_t\}$ as its centre, and is isomorphic to $SL(2,\mathbb{C})$.</li>
+<li>The same element reads three ways — a norm condition, a unique positive Hermitian factor times a unitary one, and a pair of spinor columns paired to one — and the second description is a product of sets, not of groups.</li>
+<li>The dimension is six whether counted from the equations, from the isomorphism, or as three boost parameters plus three rotation parameters, while the associative algebra has eight and the Lie algebra six, the extra pair being the scale and the phase.</li>
+<li>The group retracts onto $SU(2)$, is simply connected and non-compact with one end, and its exponential chart misses the class of $-e_t$ plus a nilpotent and is non-injective only along the compact direction, where $2\pi$ gives $-e_t$ and $4\pi$ the identity.</li>
+<li>Round trips through the chart return elements to $2\times10^{-16}$ away from the cut, and the cut itself is where a naive logarithm fails.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The unit-norm biquaternions form $SL(2,\mathbb{C})$: six-dimensional, simply connected, non-compact, retracting onto $SU(2)$, described equally by a complex norm equation, by a unique boost-times-rotation factorisation, or by a pair of spinor columns, and charted by an exponential that misses one conjugacy class and identifies rotation angles modulo $4\pi$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The proofs of closure, inverse and centre in full, the derivation of the Cartan word, the topology article's treatment of the cover, the proofs of the shape statements, and the Summary of Notation and Further Reading.</li>
+</ul>
+<p>Kept: the defining condition, its complex nature and the warning about the modulus; closure by multiplicativity; the inverse and its effect on boosts and rotations; the centre; the invertibles and their dimension; the three descriptions with the table; the factor conditions, the boost and rotation identifications, the positivity argument and the $P\cdot K$ caveat; the spinor-column description with the pairing; all three dimension counts; the scale-and-phase and tracelessness discussion with $\operatorname{Tr}\mathsf M_2(\tilde Q)=2Q_t$; $K$, its identification with $SL(2,\mathbb{C})\cap\mathbb{B}_H$ and the coincidence of conditions; $P$, its dimension, diffeomorphism and failure to be a subgroup; the retraction, simple connectivity, non-compactness with the $\sinh^{2}\theta_{\mathrm{rpd}}$ growth, and the one-end statement; the exponential chart with both closed forms, the excluded class, the $4\pi$ and $2\pi$ statements, the collapsed sphere, the fibre over the central elements, the injectivity of the rapidity; the numerical round trip at $2\times10^{-16}$ with both analytic values.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

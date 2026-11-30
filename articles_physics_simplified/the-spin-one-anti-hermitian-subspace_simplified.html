@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Introduction to the Spin-One Anti-Hermitian Subspace (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The spin-one carrier is the vector part (the real span of the three pure units, real dimension three), on which the group acts by the two-sided…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="introduction-to-the-spin-one-anti-hermitian-subspace-simplified"><strong>Introduction to the Spin-One Anti-Hermitian Subspace (simplified)</strong></h1>
+<p><strong>Claim.</strong> The spin-one carrier is the vector part $\mathfrak{k}=\mathbb{R}\vec e_x\oplus\mathbb{R}\vec e_y\oplus\mathbb{R}\vec e_z$ (the real span of the three pure units, real dimension three), on which the group acts by the <strong>two-sided adjoint action</strong>, so the commutator $[\tfrac12\vec u,\vec v]=\vec u\times\vec v$ cancels the half and the weights are $\pm1$ and $0$ — but <strong>a boost carries the triple out of itself</strong>, so its closure is the material sector $\mathbb{B}_\Phi=\mathbb{R}(ie_t)\oplus\mathfrak{k}$ (real dimension four), the triple plus one singlet.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-triple-the-action-and-the-weights">1. The triple, the action and the weights</h3>
+<p>The group is the unit-norm elements and the action is</p>
+<p>$$
+X\longmapsto\operatorname{Ad}_U(X)=U\,X\,U^{*},\qquad N(U)=1,
+$$</p>
+<p>a rotation when $U$ is a real unit quaternion and something else when $U$ carries the central imaginary. A rotation rotor is $\tilde u_{\mathrm r}=\exp(\theta A(\vec u))$ with $A(\vec u)=\tfrac12\vec u$, and the derived operator on the triple is the commutator. <strong>The identity that removes the computation:</strong></p>
+<p>$$
+\bigl[\tfrac12\vec u,\vec v\bigr]=\tfrac12(\vec u\vec v-\vec v\vec u)=\vec u\times\vec v,
+$$</p>
+<p>residual $0$ over one hundred random pairs — <strong>the half in the generator is cancelled by the factor two in the commutator, and this holds at every axis.</strong> The cross product with a unit vector annihilates the axis and quarter-turns the plane perpendicular to it, so with $\vec u_2,\vec u_3$ an oriented orthonormal pair completing the axis the eigenvectors are $\varepsilon_\pm=(\vec u_2\pm i\vec u_3)/\sqrt2$ with weights $\pm1$ and the axis with weight $0$. <strong>The weights are $\pm1,0$, the spin is $1$, $2s+1=\dim_{\mathbb{R}}$ reads $3=3$, and a full turn acts as $+\mathrm{id}$</strong>, while the kernel of the map to the rotations, $\{\pm e_t\}$, acts trivially.</p>
+<h3 id="2-why-the-action-is-two-sided-and-what-that-costs">2. Why the action is two-sided, and what that costs</h3>
+<p>The same generator acts on the spin-half carrier by a single multiplication and on the triple by the commutator: the two spectra are $\{\pm\tfrac12\}$ and $\{\pm1,0\}$, in the ratio two. <strong>The commutator consumes the axis twice, once on each side of the product, and a single multiplication consumes it once.</strong> The cost is that <strong>a two-sided action needs the inverse, hence an invertible norm, while a one-sided action needs only a product</strong> — so the triple is the carrier on which the group acts by an automorphism and the plane the carrier on which it acts from one side only.</p>
+<p><strong>Where the automorphism stops</strong>: $\operatorname{Ad}_U$ is multiplicative only when $U^{*}U=e_t$, which holds for rotation rotors and fails for boosts. For a boost of rapidity $\xi_{\mathrm{pot}}$ along $\vec u_{\mathrm b}$,</p>
+<p>$$
+U^{*}U=\cosh\xi_{\mathrm{pot}}e_t+i\sinh\xi_{\mathrm{pot}}\vec u_{\mathrm b},
+$$</p>
+<p>verified to $6.3\times10^{-16}$, so $\operatorname{Ad}_B(XY)$ and $\operatorname{Ad}_B(X)\operatorname{Ad}_B(Y)$ differ by that factor. The action is nevertheless a group action and it preserves the sector and the norm; the word conjugation suggests an automorphism and, for a boost, the suggestion is false.</p>
+<h3 id="3-the-triple-is-not-invariant-and-the-closure-is-the-material-sector">3. The triple is not invariant, and the closure is the material sector</h3>
+<p>A rotation keeps the triple (residual $2.2\times10^{-16}$ over one hundred random vectors). <strong>A boost does not.</strong> With $U_{\mathrm b}=\cosh\tfrac{\xi_{\mathrm{pot}}}{2}e_t+i\sinh\tfrac{\xi_{\mathrm{pot}}}{2}\vec u_{\mathrm b}$ Hermitian of unit norm, the action being $X\mapsto U_{\mathrm b}XU_{\mathrm b}$, a boost along $\vec e_z$ gives</p>
+<p>$$
+\operatorname{Ad}_{U_{\mathrm b}}(\vec e_x)=\vec e_x,\qquad \operatorname{Ad}_{U_{\mathrm b}}(\vec e_y)=\vec e_y,
+$$</p>
+<p>verified to $6.7\times10^{-16}$, while on the axis</p>
+<p>$$
+\operatorname{Ad}_{U_{\mathrm b}}(\vec e_z)=\cosh\xi_{\mathrm{pot}}\vec e_z-i\sinh\xi_{\mathrm{pot}},\qquad \operatorname{Ad}_{U_{\mathrm b}}(ie_t)=i\cosh\xi_{\mathrm{pot}}e_t-\sinh\xi_{\mathrm{pot}}\vec e_z,
+$$</p>
+<p>both verified to $4.4\times10^{-16}$ over one hundred rapidities: <strong>a pure vector becomes a sum of a pure vector and a multiple of $ie_t$, so the image leaves the triple but stays in the sector</strong> — the boost of the four-vector basis, with the time slot and the axis slot mixing hyperbolically.</p>
+<p><strong>The failure is not small and not removable by a frame choice</strong>: a vector parallel to the axis of length $r$ acquires a scalar of magnitude $r\sinh\xi_{\mathrm{pot}}$ and keeps $r\cosh\xi_{\mathrm{pot}}$ along the axis. The repair is forced because the image lies in the span of the triple and the line $\mathbb{R}(ie_t)$, which is closed:</p>
+<p>$$
+\mathfrak{k}\subset\mathbb{B}_\Phi=\mathbb{R}(ie_t)\oplus\mathfrak{k},
+$$</p>
+<p>of real dimension four, the smallest subspace containing the triple and stable under the whole group — <strong>the same mechanism as in the spin-half case, where two real dimensions were added, here one, and the resulting space is the material sector.</strong> <strong>The added direction is the central generator $ie_t$, not the identity</strong>: $e_t$ lies in the other half, so the closure is not the triple with a label attached but the triple with one more generator that the group needs in order to close.</p>
+<h3 id="4-the-two-numbers-one-measures-the-mass-the-other-the-motion">4. The two numbers: one measures the mass, the other the motion</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>On the triple $\mathfrak{k}$</th>
+<th>On the closure $\mathbb{B}_\Phi$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>norm</td>
+<td>$\lvert\vec v\rvert^{2}$, positive definite; least value on the unit sphere is $1$</td>
+<td>$\lvert\vec v\rvert^{2}-q_t'^{2}$, signs $(3,1)$; $-q_t'^{2}$ on the added line</td>
+</tr>
+<tr>
+<td>vector square</td>
+<td>$\lvert\vec v\rvert^{2}$, positive</td>
+<td>$\lvert\vec v\rvert^{2}$, zero only on the added line</td>
+</tr>
+<tr>
+<td>spectrum</td>
+<td>real</td>
+<td>$i(q_t'\pm\lvert\vec v\rvert)$</td>
+</tr>
+<tr>
+<td>region away from the origin</td>
+<td>$\Sigma_{11}$</td>
+<td>all four</td>
+</tr>
+</tbody>
+</table></div>
+<p>For real $q_t'$ and real $\vec v$,</p>
+<p>$$
+N(iq_t'+\vec v)=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}=(iq_t')^{2}+\lvert\vec v\rvert^{2}=\lvert\vec v\rvert^{2}-q_t'^{2},
+$$</p>
+<p>a real number, residual $0$ over one hundred random sector elements; on the imaginary triple $i\mathfrak{k}$ it is $-\lvert\vec v\rvert^{2}$, negative definite, to $0$ over one hundred draws. <strong>The square of the vector part is $B^{2}=\lvert\vec v\rvert^{2}$, non-negative, so the spectrally degenerate locus of the sector is the added line alone.</strong> <strong>One invariant measures the mass and the other the motion, both are real numbers, and no other carrier has that.</strong> Every nonzero element of the triple has $N\neq0$ and $B^{2}\neq0$, so the triple without its origin lies in $\Sigma_{11}$, <strong>the region the corpus names mass in motion</strong> — the centre confines itself to $\Sigma_{10}$ and the plane to $\Sigma_{01}$, so the triple is the third and last of the three and completes the sequence in which the two predicates are repaired one at a time.</p>
+<h3 id="5-the-two-namings-three-dimensions-and-four">5. The two namings: three dimensions and four</h3>
+<p><strong>The carrier of the spin is the triple</strong>, of real dimension three, fixed by $2s+1=\dim_{\mathbb{R}}$; <strong>the carrier of the amplitude is the sector</strong>, of real dimension four, fixed by the requirement that a field's amplitude be a four-vector. The two are nested and differ by one real dimension, and <strong>the difference is exactly the degree of freedom that the field equation's constraint removes</strong>: the Lorenz condition removes the time slot — the singlet the adjoint action annihilates — leaving the triple,</p>
+<p>$$
+\dim_{\mathbb{R}}\mathbb{B}_\Phi-1=3=\dim_{\mathbb{R}}\mathfrak{k},
+$$</p>
+<p>and the mass removes another, so the sequence of counts is $4\to3\to2$: four components in the potential, three physical states for a massive boson, two for a massless one. <strong>Each step is an equation rather than a convention.</strong> Naming either object the carrier is a convention with a warrant — with the other half named, the types, the weights $\{0,\pm1\}$ and the spin would be unchanged — and this entry keeps both namings and states the difference rather than choosing one and hiding the other.</p>
+<p><strong>The sector is not the carrier's double</strong>: the fourth dimension is a different object, of different signs, carrying a different weight string and fixed by the rotations; the closure adds a singlet, the carrier is the triplet. <strong>The reach differs too</strong>: the triple lies entirely in $\Sigma_{11}$, while the sector meets all four — the line away from the origin in $\Sigma_{10}$, the cone in $\Sigma_{01}$, the origin in $\Sigma_{00}$, the interior in $\Sigma_{11}$ — so <strong>the triple is the carrier of one regime and the sector the carrier of the classification.</strong></p>
+<h3 id="6-the-sign-is-a-convention-and-it-is-the-whole-causal-structure">6. The sign is a convention, and it is the whole causal structure</h3>
+<p>The interval of the closure is indefinite <strong>because one term carries $i$</strong>:</p>
+<p>$$
+N(iq_t'+\vec v)=-q_t'^{2}+\lvert\vec v\rvert^{2},
+$$</p>
+<p>the $i$ being what makes the time term negative while the three space terms are positive; with a real $q_t'$ in place of $iq_t'$ the same space would carry a Euclidean four-coordinate geometry and <strong>no cone at all</strong>. <strong>The placement of the central imaginary on the time slot is a convention of the corpus, not a theorem of the algebra</strong>: the other half gives $\mathbb{B}_\Psi=\mathbb{R}e_t\oplus i\mathfrak{k}$ with $N(q_t'+i\vec v)=q_t'^{2}-\lvert\vec v\rvert^{2}$, signs $(1,3)$, and a real spectrum $q_t'\pm\lvert\vec v\rvert$ instead of an imaginary one. Both halves are equally indefinite and both carry a cone; what differs is which triple is real, and the carrier is the real one. <strong>The convention changes the sign of the norm and with it the causal reading, but not the dimensions, the bracket, the weights, the invariance of the sector or the two-to-one cover.</strong> The Lorentzian signs are what make the light cone exist, and the light cone is what makes the causal structure, the mass shell and the speed limit exist — <strong>all of that follows from one sign, and the sign from one placement of $i$; the framework derives the signs from the convention and the convention from nothing.</strong></p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li><strong>No dynamics</strong>: no field equation, no Lagrangian, no solution; the Proca equation, the Lorenz condition and the mass shell are cited as users of the carrier.</li>
+<li><strong>The signs $(3,1)$ follow from writing the time slot as $iq_t'$ and not from the algebra</strong>; a reader who wants a Euclidean four-space can have one by moving the $i$, and the carrier of the spin is unaffected.</li>
+<li><strong>The identification of the triple with the three polarizations is an interpretation</strong>, supported by the corpus's Proca and Maxwell articles and not a theorem of the algebra; so is naming the fourth direction time — nothing distinguishes the scalar line from the three vector lines except the sign of the square.</li>
+<li><strong>The carrier is not the field strength</strong>: the potential takes values in the sector, the field strength in the complexified vector part of real dimension six.</li>
+<li><strong>No interaction, no coupling</strong>; and the corpus's ceiling on enlarging the carrier stands.</li>
+<li><strong>No quantisation</strong>: the weight operator is a classical Hermitian operator on a complexified real vector space, its eigenvalues are integers, and there is no Hilbert space, commutation relation or normal ordering — <strong>the integers come from the geometry of the commutator, not from a quantisation rule.</strong></li>
+<li><strong>No spin–statistics</strong>: $(-1)^{2s}=+1$ is a statement about the action of a full turn on the carrier, not about statistics.</li>
+<li>No statement about which particles exist.</li>
+<li>The list of three carriers is finite by the classification, not by survey; the ideals are two further subspaces of real dimension four, carriers of the left action but reducible for the adjoint.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The spin-one carrier is the three-dimensional real vector part, on which the group acts by the two-sided adjoint action, and the identity $[\tfrac12\vec u,\vec v]=\vec u\times\vec v$ cancels the half so that the weights are $\pm1$ and $0$, the spin is $1$ and a full turn acts as $+\mathrm{id}$.</li>
+<li>The two-sided action needs the inverse where the one-sided action of the spin-half plane needed only a product, which is why the same generator gives twice the weights and why the action is an automorphism for rotations but not for boosts, where $U^{*}U=\cosh\xi_{\mathrm{pot}}e_t+i\sinh\xi_{\mathrm{pot}}\vec u_{\mathrm b}$.</li>
+<li>A boost sends the axis to $\cosh\xi_{\mathrm{pot}}\vec e_z-i\sinh\xi_{\mathrm{pot}}$, so the triple leaves itself and the forced closure adds the one real dimension $\mathbb{R}(ie_t)$, giving the four-dimensional material sector.</li>
+<li>On the closure the norm is $\lvert\vec v\rvert^{2}-q_t'^{2}$ of signs $(3,1)$ and the vector square is $\lvert\vec v\rvert^{2}$, so one invariant measures the mass and the other the motion, and the triple away from the origin is $\Sigma_{11}$.</li>
+<li>The carrier of the spin is the triple and the carrier of the amplitude is the sector, the difference being the constraint's one degree of freedom in the chain $4\to3\to2$, and the indefinite signs follow from the conventional placement of the central imaginary on the time slot rather than from the algebra.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Spin one is the three-dimensional vector part on which the group acts twice, so the half cancels into integer weights, and the boost that breaks the triple forces the closure to the material sector, where one real invariant measures mass and the other motion.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The weight-basis expressions beyond $\varepsilon_\pm$, the interpretations subsection, the residual bookkeeping of the companion articles, the Summary of Notation and Further Reading.</li>
+</ul>
+<p>Kept: the adjoint action and its domain; the generator and the commutator identity with its residual; the eigenvector basis, the weights, $2s+1=3$, the full turn and the kernel; the two-sided/one-sided comparison with the ratio two and the inverse requirement; the $U^{*}U$ factor with its residual and the automorphism caveat; the rotation residual, both boost displays with their residuals, the transverse lines and the failure's size $r\sinh\xi_{\mathrm{pot}}$ and $r\cosh\xi_{\mathrm{pot}}$; the closure with $\mathbb{R}(ie_t)$ and the reason it is not $e_t$; the norm computation with its residual, the imaginary-triple value, the $(3,1)$ signs, $B^{2}$, the degenerate line, $\Sigma_{11}$ and the relation to the other two carriers; the two namings with the Lorenz condition and the chain $4\to3\to2$; the sector-versus-triple distinction and the four regions; the sign convention with both halves' signs and spectra, the light-cone consequence and the limit that the convention is underived.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

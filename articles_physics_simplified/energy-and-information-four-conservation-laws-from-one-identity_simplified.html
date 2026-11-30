@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Energy and Information: Four Conservation Laws from One Identity (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The biquaternion algebra attaches two numbers to an element — twice the scalar part, (with the scalar part, the coefficient of ), which is the sum…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="energy-and-information-four-conservation-laws-from-one-identity-simplified"><strong>Energy and Information: Four Conservation Laws from One Identity (simplified)</strong></h1>
+<p><strong>Claim.</strong> The biquaternion algebra attaches two numbers to an element — twice the scalar part, $2\,\mathrm{Sc}\,\tilde X=2X_t$ (with $\mathrm{Sc}$ the scalar part, the coefficient of $e_t=1$), which is the sum of the element's two eigenvalues, and the quaternionic norm $\langle\tilde X\rangle_{\natural}=\tilde X\tilde X^{\natural}$, which is their product — and conjugation by a $*$-unitary element fixes both; read on the material sector that one identity gives conservation of energy and of mass, and read on the informational sector it gives conservation of normalisation and of information.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-two-numbers-one-similarity">1. Two numbers, one similarity</h3>
+<p>A general element is $\tilde Q=Q_t e_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$ with $Q_{\imath}\in\mathbb{C}$ and $\vec e_{\imath}^{2}=-e_t$. The scalar part is $Q_t$, twice it is the sum of the two eigenvalues; the quaternionic norm is the product with the quaternion conjugate $\tilde Q^{\natural}=Q_t e_t-\vec Q$,</p>
+<p>$$
+2\,\mathrm{Sc}\,\tilde Q=2Q_t,\qquad \langle\tilde Q\rangle_{\natural}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}.
+$$</p>
+<p>In the $2\times2$ image ($e_t\mapsto I_2$, $\vec e_{\imath}\mapsto-i\sigma_{\imath}$, with $\sigma_{\imath}$ the Pauli matrices) twice the scalar part is the matrix trace and the norm is the determinant. Writing $B^{2}=\vec Q\cdot\vec Q$, the eigenvalues are $\eta_{\pm}=Q_t\pm iB$, and the two numbers are their sum and product: $\eta_{+}+\eta_{-}=2\,\mathrm{Sc}\,\tilde Q$ and $\eta_{+}\eta_{-}=\langle\tilde Q\rangle_{\natural}$. Both identities were checked on one hundred random elements to machine precision.</p>
+<h3 id="2-the-identity">2. The identity</h3>
+<p>Let $\tilde U$ be $*$-unitary, $\tilde U\tilde U^{*}=e_t$ (with ${}^{*}$ the Hermitian conjugation), and $\tilde X$ any element. Then</p>
+<p>$$
+2\,\mathrm{Sc}\bigl(\tilde U\tilde X\tilde U^{*}\bigr)=2\,\mathrm{Sc}\,\tilde X,\qquad \langle\tilde U\tilde X\tilde U^{*}\rangle_{\natural}=\langle\tilde X\rangle_{\natural}.
+$$</p>
+<p>The first is cyclicity of the scalar part, $2\,\mathrm{Sc}(AB)=2\,\mathrm{Sc}(BA)$; the second is multiplicativity of the norm, $\langle AB\rangle_{\natural}=\langle A\rangle_{\natural}\langle B\rangle_{\natural}$, with $\lvert\langle\tilde U\rangle_{\natural}\rvert^{2}=1$. Both were checked on one hundred random pairs to $2.7\times10^{-15}$ and $7.1\times10^{-15}$. The statement concerns a conjugation, so it applies to every element and needs no sector, no physical object and no dynamics: it is the statement that $\tilde U\tilde X\tilde U^{*}$ and $\tilde X$ are the same operator in two bases, and a similarity has the same spectrum, whose two symmetric functions are therefore fixed. That is why one identity carries four conservation laws: conservation here is never a separate postulate about a separate quantity.</p>
+<h3 id="3-the-four-conservations">3. The four conservations</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Sector</th>
+<th>Operation</th>
+<th>Value on the standard object</th>
+<th>Fixed by</th>
+<th>Conserved quantity</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}_{\Phi}$</td>
+<td>$2\,\mathrm{Sc}$</td>
+<td>$2iE/c$</td>
+<td>the $*$-unitary flow of the dynamics</td>
+<td>energy</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\Phi}$</td>
+<td>quaternionic norm</td>
+<td>$-m^{2}c^{2}$</td>
+<td>the flow, and every unit-norm congruence</td>
+<td>mass</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\Psi}$</td>
+<td>$2\,\mathrm{Sc}$</td>
+<td>$1$</td>
+<td>the flow, and every map that preserves it</td>
+<td>normalisation</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\Psi}$</td>
+<td>quaternionic norm</td>
+<td>$\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})$</td>
+<td>the reversible flow</td>
+<td>information</td>
+</tr>
+</tbody>
+</table></div>
+<p>The material pair and the informational pair are the same two lines of algebra with the sectors supplying the names: twice the scalar part is $2iE/c$ on one side and $1$ on the other (with $E$ the energy, $m$ the mass, $c$ the speed of light, and $\vec s_{\Psi}$ the Bloch vector of the state), and the norm is $-m^{2}c^{2}$ on one side and the impurity $\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})$ on the other.</p>
+<p>The temporal reading is the reason each conserved number is a temporal coefficient. The scalar part is the coefficient of $e_t$, the temporal unit, and $e_t$ is the only unit of the base with a scalar part at all: on $\mathbb{B}_{\Phi}$ the conserved number is $2iE/c$, twice the temporal coefficient of the four-momentum, and on $\mathbb{B}_{\Psi}$ it is $1$, twice the scalar part $\tfrac12$ of the state. Energy is the temporal coefficient of the four-momentum and normalisation the temporal coefficient of the state; both are conserved because the temporal direction is the scalar direction, the one the flow leaves alone. The factor of $i$ then places energy on the imaginary central line and normalisation on the real one, so the same preservation reads as a phase on one side and as a probability on the other.</p>
+<h3 id="4-conservation-is-not-invariance">4. Conservation is not invariance</h3>
+<p>The two words are not synonyms. <strong>Conservation</strong> means fixed by the dynamics, a $*$-unitary conjugation; <strong>invariance</strong> means fixed by the change of frame, a unit-norm congruence. The groups differ — a boost is a unit element and not a $*$-unitary one — so a boost fixes the quaternionic norm and moves the doubled scalar part. Applied to a four-momentum at rest, with $\theta_{\mathrm{rpd}}$ the rapidity:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$\theta_{\mathrm{rpd}}$</th>
+<th>$E/(mc^{2})$</th>
+<th>$\langle\tilde P_{\Phi}\rangle_{\natural}/(-m^{2}c^{2})$</th>
+<th>$\lvert BB^{*}-e_t\rvert$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$0$</td>
+<td>$1.000000$</td>
+<td>$1.000000$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$0.5$</td>
+<td>$1.127626$</td>
+<td>$1.000000$</td>
+<td>$0.649$</td>
+</tr>
+<tr>
+<td>$1.0$</td>
+<td>$1.543081$</td>
+<td>$1.000000$</td>
+<td>$1.718$</td>
+</tr>
+<tr>
+<td>$2.0$</td>
+<td>$3.762196$</td>
+<td>$1.000000$</td>
+<td>$6.389$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The residual in the quaternionic norm is $0$ at every rapidity. Energy is conserved and frame-dependent; mass is conserved and frame-independent. The norm is fixed by the larger group, so mass is invariant; the doubled scalar part is fixed only by the smaller group, so energy is conserved without being invariant. The same distinction settles the informational side: a coarse-graining preserves the doubled scalar part and is not reversible, so normalisation survives it and the norm does not, and information is conserved in the reversible regime and in no other.</p>
+<h3 id="5-information-is-the-norm">5. Information is the norm</h3>
+<p>A state of the informational sector is the Hermitian element $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$ with $\lvert\vec s_{\Psi}\rvert\le1$. Twice its scalar part is one — the total probability — and the Born weight is a ratio of two such doubled scalar parts. Its quaternionic norm is $\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}=\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})e_t$, running from $\tfrac14$ at the maximally mixed state to $0$ on the pure states, while the Hermitian norm $\langle\tilde{Ϛ}_{\Psi}\rangle_{*}=\tfrac14(1+\lvert\vec s_{\Psi}\rvert^{2})$ measures purity; the two are related by $P+2\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}=1$ with $P$ the purity.</p>
+<p>The entropy is a function of the quaternionic norm and nothing else: $S(\tilde{Ϛ}_{\Psi})=H(\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural})$, where $H(N)=h\bigl((1+\sqrt{1-4N})/2\bigr)$ and $h$ is the binary entropy. It is increasing on $[0,\tfrac14]$, vanishes on the pure states and reaches $\log2$ at the maximally mixed state. The direction is easy to get backwards: the Hermitian norm grows with $\lvert\vec s_{\Psi}\rvert$ and measures purity, the quaternionic norm falls with $\lvert\vec s_{\Psi}\rvert$ and measures the information the state fails to hold, and the entropy belongs to the second. On the state slice the two are affinely related, so no number is lost, but the names must not be exchanged.</p>
+<h3 id="6-the-duality-and-what-fixed-means-on-each-side">6. The duality, and what "fixed" means on each side</h3>
+<p>The two sectors use the same two operations in opposite roles. On $\mathbb{B}_{\Phi}$ the norm is fixed and the doubled scalar part varies: the particle has a definite mass and a frame-dependent energy, the orbit of the Lorentz action through a timelike element being the mass hyperboloid, whose label is the norm and whose coordinate is the doubled scalar part. On $\mathbb{B}_{\Psi}$ the doubled scalar part is fixed and the norm varies: every state has unit total probability and the information varies from state to state.</p>
+<p>The numbers bear this out. A muon has $mc^{2}=1.6929\times10^{-11}\ \mathrm{J}$; at $E=1.6022\times10^{-9}\ \mathrm{J}$ its rapidity is $\theta_{\mathrm{rpd}}=5.24$ because $\cosh\theta_{\mathrm{rpd}}=94.6$, its momentum is $5.344\times10^{-18}\ \mathrm{kg\,m\,s^{-1}}$, and the doubled scalar part grows by the factor $94.6$ while the norm is unchanged. An electron and a proton at $E=1.6022\times10^{-10}\ \mathrm{J}$ share the doubled scalar part but have norms $-6.700\times10^{-27}\ \mathrm{J^{2}}$ and $-2.259\times10^{-20}\ \mathrm{J^{2}}$, a ratio of $3.4\times10^{6}$. A photon has zero norm at every energy: at $1.6022\times10^{-19}\ \mathrm{J}$ and at $1.6022\times10^{-7}\ \mathrm{J}$ the doubled scalar parts differ by $10^{12}$ and the norm is $0$ in both. On the informational side every state has doubled scalar part one: at $\lvert\vec s_{\Psi}\rvert=1$, $0.8$, $0.5$, $0$ the norms are $0$, $0.09$, $0.1875$, $0.25$ and the entropies $0$, $0.47$, $0.81$, $1$ bit. A Bell pair's joint state is pure (norm zero, entropy zero) while either factor is maximally mixed (norm $0.25$, entropy one bit), so the norm distinguishes part from whole and the doubled scalar part does not.</p>
+<p>The word "fixed" therefore covers two freedoms: on $\mathbb{B}_{\Phi}$ "the doubled scalar part varies" means the frame varies, and on $\mathbb{B}_{\Psi}$ "the norm varies" means the state varies or information was lost. A second warning belongs here: a general congruence on $\mathbb{B}_{\Psi}$ can rescale the doubled scalar part and so move a state off the unit slice, and only the $*$-unitary case is a symmetry of both numbers.</p>
+<h2 id="what-the-identity-does-not-give">What the Identity Does Not Give</h2>
+<ul>
+<li><strong>No additive decomposition.</strong> Energy is not the sum of a mass term and an information term; the doubled scalar part is one number on each sector, one imaginary and one real.</li>
+<li><strong>No sector charge.</strong> The split is a grading of the operations and not a central decomposition of the state space; the algebra carries no additive label counting material against informational content.</li>
+<li><strong>No additivity of the conserved quantities.</strong> The doubled scalar part is additive for a sum and the norm is multiplicative for a product, so the norm of a sum carries a cross term: mass is conserved as the norm of the total, not as a sum of masses, and information as the norm of the whole, not as a share per part.</li>
+<li><strong>No dynamics.</strong> It says what a $*$-unitary flow leaves fixed, not what the flow is; the Hamiltonian is an input.</li>
+<li><strong>No falling probability from an anti-Hermitian element.</strong> An anti-Hermitian element generates a $*$-unitary flow and carries no rate. A survival probability can fall — measured, and irreversible over the life of a resonance — but the fall belongs to a reduced description in which a channel has been dropped, not to either sector.</li>
+</ul>
+<h2 id="the-candidate-math133">The Candidate $h_0$</h2>
+<p>The corpus contains three constants and one unit, and none of them is an information quantum: $c$ is the unit conversion of the temporal slot, setting the null cone at $\lvert\vec p\rvert=E/c$; $\frac{h}{2\pi}$ enters through the phase $\exp(i\theta_{\mathrm{act}})$ and the spin generators; $k_B$ enters the thermodynamic entropy as $S_{\mathrm{th}}=k_BS$; and the bit is $\log2$, the capacity of the two-dimensional carrier, algebraic from $\dim S=2$. Only the bit is informational, and it is independent of $\frac{h}{2\pi}$, which appears nowhere in the Born rule.</p>
+<p>Four readings of an $h_0$ are available and have different dimensions: action per nat, $h_0=\frac{h}{2\pi}$ (a convention, $1$ nat $=1$ radian); action per bit, $h_0=\frac{h}{2\pi}\log2$ (a convention joining two units); the Landauer quantum $h_0=k_BT\log2$ (energy, temperature-dependent, not a constant of nature); and $h_0=h$ as a phase-space basis operator (semiclassical, imported). <strong>The verdict: the corpus has no $h_0$.</strong> The slot a naive $h_0$ would occupy is already occupied twice, by two different rates — $c^{2}$ in mechanics, exact, with $E=mc^{2}\cosh\theta_{\mathrm{rpd}}$; and $T$ in thermodynamics, a state variable, with $Q_{\min}=k_BT\log2$ per bit erased. What would fix $h_0$ is a derivation of $\frac{h}{2\pi}$ from the algebra, and the corpus does not have one.</p>
+<h2 id="established-and-proposed">Established and Proposed</h2>
+<p>Established: the sum-and-product identities; $2\,\mathrm{Sc}\,\tilde P_{\Phi}=2iE/c$; $\langle\tilde P_{\Phi}\rangle_{\natural}=-m^{2}c^{2}$ with the central modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=imc$; $E=mc^{2}\cosh\theta_{\mathrm{rpd}}$; the preservation of the norm by unit-norm congruence and of both numbers by $*$-unitary conjugation; that an anti-Hermitian element generates a $*$-unitary flow. Corpus results: the entropy as a function of the norm, its increase under coarse-graining, the diabolic meeting of the two sectors with the discriminant locus, and the falling survival probability (band model, 2000 levels: $P_0$ falls $1\to0.135$ while the total norm stays $1.000000000$). Hypothesis: the informational reading of the norm. Proposal: $h_0$.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The algebra attaches two numbers to an element, twice the scalar part (the sum of the eigenvalues) and the quaternionic norm (their product), and a similarity fixes both because a similarity fixes the spectrum.</li>
+<li>Conjugation by a $*$-unitary element therefore preserves both numbers, and that single identity, checked to $2.7\times10^{-15}$ and $7.1\times10^{-15}$, is the whole warrant of the four conservation laws.</li>
+<li>On the material sector the doubled scalar part is $2iE/c$ and the norm is $-m^{2}c^{2}$, so energy is conserved but frame-dependent and mass is conserved and frame-independent.</li>
+<li>On the informational sector the doubled scalar part is the normalisation, fixed at $1$, and the norm is the information, $\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})$, which fixes the entropy and falls under coarse-graining.</li>
+<li>The identity gives no additive decomposition, no sector charge, no additivity of the conserved quantities and no dynamics, and the corpus has no constant $h_0$ converting energy into information.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>One algebraic identity — that a $*$-unitary conjugation fixes the sum and the product of an element's eigenvalues — is read on the material sector as the conservation of energy and mass and on the informational sector as the conservation of normalisation and information, a duality of two readings rather than a sum of two contributions.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The detailed proofs of cyclicity, multiplicativity and the eigenvalue identities beyond their statements.</li>
+<li>The full treatment of anti-Hermiticity, decay and the factor of $i$: the survival-probability law, the power-law tail, the width as the imaginary part of the central self-energy, the Lindblad flow and the Kraus bookkeeping.</li>
+<li>The factorisation of the four-momentum, $\tilde P_{\Phi}=\varrho e^{i\theta_{\mathrm{pha}}}e^{\vec U\Theta}$ with $\Theta=-i\theta_{\mathrm{rpd}}$, beyond its result $E=mc^{2}\cosh\theta_{\mathrm{rpd}}$.</li>
+<li>The two discriminants, the full ledger table, the five objections with their answers, the Summary of Notation and the Further Reading.</li>
+</ul>
+<p>All numbers, tolerances and qualifications that bear on the retained argument are kept above, including the table of rapidities and the statement that the exponential description of decay is an intermediate-time fit and not the law.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

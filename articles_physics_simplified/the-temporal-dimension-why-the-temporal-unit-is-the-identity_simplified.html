@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Temporal Dimension: Why the Temporal Unit Is the Identity (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. In the biquaternion framework the temporal direction is the scalar direction, and (the temporal basis unit, which is the algebra&#x27;s identity) is the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-temporal-dimension-why-the-temporal-unit-is-the-identity-simplified"><strong>The Temporal Dimension: Why the Temporal Unit Is the Identity (simplified)</strong></h1>
+<p><strong>Claim.</strong> In the biquaternion framework the temporal direction is the <strong>scalar</strong> direction, and $e_t=1$ (the temporal basis unit, which is the algebra's identity) is the algebraic expression of that fact: time is the dimension along which the algebra multiplies an element without turning it, so on the material sector the temporal coefficient is imaginary ($i r'_t$) and time is measured but not touched, while on the informational sector it is real ($h_t$) and is read as the sector's storage direction.</p>
+<p>The two halves of the article are of different standing: the algebraic facts — that $e_t$ is the identity, that the temporal direction is the centre, that the material coefficient is imaginary and the informational one real — are established and verified in the companion articles; the <strong>storage reading</strong> of $h_t$ is an interpretation offered here, subject to the standing hypothesis that the informational sector is physically realised.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-one-unit-of-the-base-is-unlike-the-other-three">1. One unit of the base is unlike the other three</h3>
+<p>The base is $e_t=1$, $\vec e_x$, $\vec e_y$, $\vec e_z$, with $\vec e_x^{2}=\vec e_y^{2}=\vec e_z^{2}=-e_t$, $\vec e_x\vec e_y=\vec e_z$ and cyclic companions. Three properties single out $e_t$.</p>
+<ul>
+<li><strong>It is the identity.</strong> $e_t\tilde Q=\tilde Q e_t=\tilde Q$ for every element $\tilde Q$: multiplication by $e_t$ is the operation that does nothing, and every other unit is a departure from it.</li>
+<li><strong>It is fixed by the conjugations.</strong> $e_t^{\natural}=\bar e_t=e_t^{*}=e_t$ (quaternion, complex and Hermitian conjugation), while each vector unit changes sign under the quaternion conjugation, $\vec e_{\imath}^{\natural}=-\vec e_{\imath}$. Only the anti-Hermitian conjugation $\flat=-{}^{*}$ negates $e_t$ while fixing the three vector units.</li>
+<li><strong>It is the direction the rotations fix and the boosts move.</strong> The Lorentz action is rotor conjugation $\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$ for $\tilde U$ of norm one, $\langle\tilde U\rangle_{\natural}=e_t$. A rotation is a unit real quaternion $\tilde u$ (an element of $Sp(1)$), and it fixes $e_t$ because $e_t$ is central and $\tilde u^{*}=\tilde u^{\natural}=\tilde u^{-1}$. A pure boost of rapidity $\theta_{\mathrm{rpd}}$ along a unit real vector $\vec u$ is $B=\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u$, and</li>
+</ul>
+<p>$$
+B\,e_t\,B^{*}=\cosh\theta_{\mathrm{rpd}}\,e_t+i\sinh\theta_{\mathrm{rpd}}\,\vec u\in\mathbb{B}_{\Psi},
+$$</p>
+<p>which is Hermitian of unit biquaternion norm: the boost carries the unit out of the centre and into the informational sector. It does not exchange $e_t$ for a vector unit; it mixes the temporal direction with a spatial one, which is what makes the temporal direction a coordinate of the element rather than a parameter outside the algebra.</p>
+<p>The three properties are one statement: <strong>$e_t$ spans the real line in the centre of the algebra</strong>, $\mathbb{B}_{C}=\mathrm{span}_{\mathbb{R}}\{e_t,ie_t\}=\{Q_t e_t: Q_t\in\mathbb{C}\}$ (the complex time sector), the set of elements commuting with the whole algebra. The temporal dimension is not one of four peers; it is the direction along which the element is a scalar, the direction every rotation fixes.</p>
+<h3 id="2-four-consequences-for-time">2. Four consequences for time</h3>
+<ol>
+<li><strong>The scalar part of an element is its temporal coefficient.</strong> For $\tilde Q=Q_t e_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$ the scalar part is $\mathrm{Sc}(\tilde Q)=Q_t$: asking for the time coordinate of a biquaternion and asking for its scalar part are the same question, and the three vector directions are exactly the non-scalar part.</li>
+<li><strong>The rotations fix the temporal axis and the boosts mix it.</strong> No other unit of the basis is fixed by the rotations, and both facts are read off the same element: $e_t$ is central, so a rotation cannot move it, and its complex coefficient is what a boost mixes.</li>
+<li><strong>The temporal coefficient is not invariant; the norm is.</strong> The Lorentz action preserves the biquaternion norm, $\langle\tilde U\tilde Q\tilde U^{*}\rangle_{\natural}=\langle\tilde Q\rangle_{\natural}$, so a boost changes $Q_t$ by mixing it with the spatial coefficients, as a Lorentz transformation of a four-vector should; the interval built from the four coefficients is what stays.</li>
+<li><strong>The signs are carried by the coefficients and not by the invertibles.</strong> The norm $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$ is a sum of four squares of the complex coefficients, with no modulus taken and no sign inserted; the temporal term enters as $Q_t^{2}$ and the spatial ones as $Q_{\imath}^{2}$, so the Lorentzian difference is carried entirely by the values of the coefficients.</li>
+</ol>
+<p>The four statements are one: <strong>time is the scalar dimension</strong> — the direction of the identity, whose coefficient is the scalar part, fixed by rotations and mixed by boosts, with the action carrying the norm and the coefficients carrying the signs.</p>
+<h3 id="3-the-material-reading-time-is-imaginary">3. The material reading: time is imaginary</h3>
+<p>The material sector is the fixed space of the anti-Hermitian conjugation, $\mathbb{B}_{\Phi}=\{\tilde Q:\tilde Q^{\flat}=\tilde Q\}$, and its general element is the four-position $\tilde Q_-=i r'_t e_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z$, with $r'_t,r_x,r_y,r_z$ real: the temporal coefficient is purely imaginary and the three spatial coefficients real. Its norm is</p>
+<p>$$
+\langle\tilde Q_-\rangle_{\natural}=(i r'_t)^{2}+r_x^{2}+r_y^{2}+r_z^{2}=-{r'_{t}}^{2}+r_x^{2}+r_y^{2}+r_z^{2},
+$$</p>
+<p>the Minkowski interval, with the minus not inserted into a metric but equal to $i^{2}$, the square of the coefficient the time direction carries. The material element is imaginary in its scalar coefficient and real in its three vector coefficients — the mirror, in this sector, of the statement that time is the scalar dimension: the sector condition forces the scalar coefficient imaginary and the vector coefficients real.</p>
+<p>The interpretation, already recorded in <em>Four-Vectors and the Interval</em>: the three real coefficients are the directions in which a material object <strong>extends</strong> — it has a size in each, can be displaced along any, can be held, and one can move through it — while the one imaginary coefficient is the direction the object does not extend along: a body has a position in time but no size in it, it is <em>at</em> a time, not <em>in</em> time. Time is measured, by the change of the other coordinates and the rate at which things happen, but it is measured and not touched: it cannot be held, displaced along, or revisited. <strong>Measured but not touched</strong> is the material reading of the $i$ on $r'_t$. The mathematics beneath it is only the placement of one letter; whether the placement <em>explains</em> the difference between time and space is a further step, taken by the article that owns the interpretation.</p>
+<h3 id="4-the-second-temporal-coefficient-and-the-mirror-of-the-sectors">4. The second temporal coefficient, and the mirror of the sectors</h3>
+<p>The centre carries one complex coordinate, $Q_t=q_t+i q'_t$, whose real part $q_t=h_t$ is the informational time and whose imaginary part $q'_t=r'_t$ is the material time; $h_t=ct$ with $c$ the speed of light in the medium, $c=1/\sqrt{\epsilon\mu}$. The informational sector is the fixed space of the Hermitian conjugation, $\mathbb{B}_{\Psi}=\{\tilde Q:\tilde Q^{*}=\tilde Q\}$, with element</p>
+<p>$$
+\tilde Q_+=h_t e_t+i\bigl(h'_{x}\vec e_x+h'_{y}\vec e_y+h'_{z}\vec e_z\bigr),
+$$</p>
+<p>the temporal coefficient real and the three spatial ones imaginary — exactly opposite to the material element.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Material $\mathbb{B}_{\Phi}$</th>
+<th>Informational $\mathbb{B}_{\Psi}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Temporal coefficient</td>
+<td>$i r'_t$, imaginary</td>
+<td>$h_t$, real</td>
+</tr>
+<tr>
+<td>Spatial coefficients</td>
+<td>$r_x,r_y,r_z$, real</td>
+<td>$i h'_{x},i h'_{y},i h'_{z}$, imaginary</td>
+</tr>
+<tr>
+<td>Biquaternion norm</td>
+<td>$-{r'_{t}}^{2}+r_x^{2}+r_y^{2}+r_z^{2}$, inertia $(3,1)$</td>
+<td>$h_t^{2}-{h'_{x}}^{2}-{h'_{y}}^{2}-{h'_{z}}^{2}$, inertia $(1,3)$</td>
+</tr>
+<tr>
+<td>Hermitian form</td>
+<td>real, $-$ the plain form</td>
+<td>$h_t^{2}+{h'_{x}}^{2}+{h'_{y}}^{2}+{h'_{z}}^{2}$, positive definite</td>
+</tr>
+</tbody>
+</table></div>
+<p>The reversal of the inertia is the reversal of who carries the $i$. On the informational sector the two forms agree in sign on the temporal direction and disagree on the spatial ones, and the temporal direction is the one both forms make positive: $h_t$ is the single positive direction of the biquaternion norm and a positive direction of the Hermitian form $\langle\tilde Q_+,\tilde Q_+\rangle_{*}=\mathrm{Sc}(\tilde Q_+\tilde Q_+^{*})$.</p>
+<h3 id="5-the-storage-reading">5. The storage reading</h3>
+<p>The informational sector is the state space: its Hermitian elements are the observables, its positive elements normalised by $\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\tfrac12$ are the states, the idempotents the pure states, and the normalised Hermitian form $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_{\Psi}^{*})$ is the Born rule. A state is what an apparatus prepares and a measurement reads: in the plain sense, a <strong>record</strong>.</p>
+<p><strong>Reading: the real temporal coefficient $h_t$ is the sector's storage direction — the direction along which the record is held.</strong> The argument is the placement of the two signs. A quantity can be ordered and compared only if it is real; the operations by which information is held and read — the positive cone, the trace, the comparison of the weight of a record — are operations on a real scalar. $h_t$ is real, and its contribution to every form of the sector is positive: the one direction that can be added up without cancellation, the one the positive cone includes on the same side as the state. The material time is imaginary, and its contribution to the material norm is negative: the direction that subtracts. The framework therefore places the recoverable quantity on the real time and the irrecoverable one on the imaginary time. Read in the two hands of the clock, the quarter turn of the central imaginary carries the record to the elapsed side, where it can no longer be held, and the elapsed time to the record side, where it appears as the phase of a state.</p>
+<p>The reading is a physical interpretation of the algebraic placement, not a derivation of memory from the algebra; it is the same kind of step as the material reading of the imaginary coefficient.</p>
+<h2 id="what-the-reading-does-not-claim">What the Reading Does Not Claim</h2>
+<ul>
+<li>It does not claim that the informational sector is observed; the physical realisation of $\mathbb{B}_{\Psi}$ is the standing hypothesis of <em>Introduction to the Biquaternion Universe</em>, and this article inherits it.</li>
+<li>It does not claim that a memory is a coordinate: no particular psychological or biological memory is identified with $h_t$, and no dynamics by which a record is written or read is offered.</li>
+<li>It does not claim an arrow of time: the exchange supplies a reference and a period, neither an arrow nor a rate, and the storage reading does not repair that.</li>
+<li>It does not claim that the material time is unreal: it is a coordinate of the algebra, it enters the interval, and the framework's physics is written on it; its being imaginary is a statement about algebraic character, not existence.</li>
+</ul>
+<h2 id="object-and-reading">Object and Reading</h2>
+<p>The invariant is the norm of the four coefficients; the reading is which coefficient is called time, and what its imaginary or real character is taken to mean. The article keeps the two apart: the algebra fixes where the real and imaginary coefficients sit, and the readings say what the placement is worth.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The temporal unit is the identity of the biquaternion algebra, fixed by the quaternion, complex and Hermitian conjugations and by every rotation, while the boosts carry it into the informational sector.</li>
+<li>The temporal direction is therefore the scalar direction — the real line in the centre — so the scalar part of an element is its temporal coefficient, the norm is what the Lorentz action preserves, and the signs are carried by the coefficients.</li>
+<li>On the material sector the temporal coefficient is $i r'_t$, and its square is the minus of the Minkowski interval, so time is measured but not touched.</li>
+<li>On the informational sector the temporal coefficient is the real $h_t$, the single positive direction of that sector's norm and a positive direction of its probability form, and it is read as the sector's storage direction.</li>
+<li>The storage reading inherits the informational-sector hypothesis, adds no dynamics, claims no arrow, and does not deny the reality of material time.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Because the temporal unit is the identity and therefore the scalar direction of the algebra, time appears as an imaginary coefficient on the material sector, where it is measured but not touched, and as a real coefficient on the informational sector, which the article reads as the direction in which records are held.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The detailed proofs that the conjugations fix $e_t$ and that rotations and boosts act on it as stated.</li>
+<li>The full algebra of the complex time sector and the six-subspace classification.</li>
+<li>The clock reading of the sector exchange (the quarter turn, the reference and the period) beyond its use in the storage argument.</li>
+<li>The three physical readings with their boundaries, the Summary of Notation and the Further Reading.</li>
+</ul>
+<p>All quantitative claims are kept: the three properties, the two inertia patterns $(3,1)$ and $(1,3)$, the four-square norm, the positive-definite Hermitian form, and $h_t=ct$ with $c=1/\sqrt{\epsilon\mu}$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Closure of the Term List: Dimension, Locality and the Count That Ends the Search (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The list of terms in a density closes because locality bounds the derivative count, dimension bounds the total degree, and the carrier bounds the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-closure-of-the-term-list-dimension-locality-and-the-count-that-ends-the-search-simplified"><strong>The Closure of the Term List: Dimension, Locality and the Count That Ends the Search (simplified)</strong></h1>
+<p><strong>Claim.</strong> <strong>The list of terms in a density closes because locality bounds the derivative count, dimension bounds the total degree, and the carrier bounds the available contractions — so at each dimension the number of ways to contract is finite and the search for terms ends by counting, which is what makes "the only dimension-four invariant" a conclusion and not a boast.</strong></p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-three-bounds">1. The three bounds</h3>
+<p><strong>Locality: the density at a point depends on the fields and finitely many of their derivatives — without it a term could carry any number of derivatives and the list would not close.</strong> <strong>Dimension: with $c=1$ and the action carrying no dimension, a derivative has dimension one, a vector field one, a scalar one, a fermion $\frac32$, and the density must have dimension four, so a term's dimension is</strong></p>
+<p>$$
+d=k+\sum_i p_i\,\delta_i
+$$</p>
+<p><strong>($k$ the derivative count, $p_i$ the number of fields of type $i$, $\delta_i$ their dimensions) — and since $d=4$ with every $\delta_i&gt;0$, the number of fields is bounded above, and with it the number of derivatives; that is the closure, and it is arithmetic.</strong> <strong>Contractions: at a given dimension and field content the ways to contract are finite because the carrier's invariant tensors are finitely many — the trace, the scalar part, the Hermitian form, $\varepsilon_{\imath\jmath\kappa\lambda}$ and the generators' symmetric and antisymmetric invariant tensors are the whole list used here.</strong> <strong>Locality bounds the derivatives, dimension bounds the fields, the carrier bounds the contractions.</strong></p>
+<h3 id="2-the-count-for-the-whole-density">2. The count for the whole density</h3>
+<p><strong>With one connection, one fermion and one scalar the dimension-four candidates are these and no others:</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>candidate</th>
+<th>dimension</th>
+<th>admitted?</th>
+<th>note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\operatorname{tr}\sum F_{\imath\jmath}F_{\imath\jmath}$</td>
+<td>$4$</td>
+<td><strong>yes</strong></td>
+<td>the gauge kinetic term</td>
+</tr>
+<tr>
+<td>$\bar\Xi\gamma_{\imath}D_{\imath}\Xi$</td>
+<td>$4$</td>
+<td><strong>yes</strong></td>
+<td>the fermion kinetic term</td>
+</tr>
+<tr>
+<td>$\operatorname{tr}(D_{\imath}\Xi)^{\dagger}(D_{\imath}\Xi)$</td>
+<td>$4$</td>
+<td><strong>yes</strong></td>
+<td>the scalar kinetic term</td>
+</tr>
+<tr>
+<td>$(\operatorname{tr}\Xi^{2})^{2}$ and the other quartics</td>
+<td>$4$</td>
+<td><strong>yes</strong></td>
+<td>all admitted, none selected — the residue</td>
+</tr>
+<tr>
+<td>$\bar\Xi\,\Xi\,\Xi$ (Yukawa)</td>
+<td>$4$</td>
+<td><strong>yes</strong></td>
+<td>with the scalar insertion</td>
+</tr>
+<tr>
+<td>$\sum\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{\kappa}\varepsilon_{\lambda}\varepsilon_{\imath\jmath\kappa\lambda}\operatorname{tr}F_{\imath\jmath}F_{\kappa\lambda}$</td>
+<td>$4$</td>
+<td><strong>yes, and inert</strong></td>
+<td>a total derivative</td>
+</tr>
+<tr>
+<td>$m^{2}\sum A_{\imath}A_{\imath}$</td>
+<td>$4$</td>
+<td><strong>no</strong></td>
+<td>the gauge mass fails invariance</td>
+</tr>
+<tr>
+<td>$\operatorname{tr}F^{3}$</td>
+<td>$6$</td>
+<td>out of range at $d=4$</td>
+<td>excluded by dimension <strong>here</strong>; at $d=6$ <strong>the group decides</strong> — $d_{abc}=0$ for $\mathrm{SU}(2)$ only</td>
+</tr>
+<tr>
+<td>$\bar\Xi\sum\varepsilon_{\imath}\varepsilon_{\jmath}\sigma_{\imath\jmath}F_{\imath\jmath}\Xi$</td>
+<td>$5$</td>
+<td>out of range</td>
+<td>the Pauli term; non-renormalisable</td>
+</tr>
+<tr>
+<td>$(\bar\Xi\Xi)^{2}$</td>
+<td>$6$</td>
+<td>out of range</td>
+<td>a four-fermion term</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Read the table as three verdicts per row — there is such a term, it is invariant or not, its dimension is admissible or not: the first is the count's, the second the filter's, the third the closure's, and a row can fail any of the three for a different reason.</strong> <strong>That is why sentences about excluded terms should say which of the three they use: the $F^{3}$ exclusion is dimensional and the gauge-mass exclusion is invariance, two different arguments — and the $d_{abc}$ question is a third, not idle, because at dimension four it does not arise while at dimension six it decides $\operatorname{tr}F^{3}$ by group.</strong> <strong>The table is short because the field content is short: add a second scalar and $\Xi_{1}^{\dagger}\Xi_{2}$ appears, add a second fermion and a mixing Yukawa appears — the claim is not that the list is short in general but that it is finite for a given content.</strong></p>
+<h3 id="3-three-things-the-count-does-not-close">3. Three things the count does not close</h3>
+<p><strong>Lower-dimension terms are not excluded by dimension, only by symmetry: a scalar mass $\operatorname{tr}\Xi^{2}$ has dimension two, a fermion mass $\bar\Xi\Xi$ and a cubic $\operatorname{tr}\Xi^{2}\operatorname{tr}\Xi$ dimension three; a dimension-four count forbids dimension five and above and never claimed more.</strong> <strong>Whether they appear is decided by the symmetry the corpus imposes — the primordial potential writes two cubics precisely because no $\Xi\mapsto-\Xi$ symmetry is imposed on that matrix, so a potential "with only quartics" is one with a discrete symmetry, and the symmetry is a choice.</strong></p>
+<p><strong>The topological term is admitted, dimension-four and inert: $\varepsilon\operatorname{tr}FF$ is the one further invariant at dimension four, its integral is quantised, and its coefficient is a free parameter — the primordial article calls $\theta_{4}$ "a free parameter of the Lagrangian and not a function of the group".</strong> <strong>The count finds it and invariance admits it; nothing in either excludes it, its coefficient is the residue, and its physical status is a separate question.</strong></p>
+<p><strong>And the count is silent about terms built from objects the corpus has not introduced: a dual curvature, a second connection, a torsion — each is dimension-four or not, and none is in the table because the object is not in the theory.</strong> <strong>The closure is relative to the field content, and the field content is the corpus's choice — weaker than "nothing else can be written" and stronger than "these are the terms we happen to use".</strong></p>
+<h3 id="4-why-the-count-is-what-ends-the-search">4. Why the count is what ends the search</h3>
+<p><strong>A filter without a finite domain is not a procedure: the invariance test is linear and computable, but "computable over what" has to be answered first, and the count answers it — so the filter runs to completion and the short list is a result rather than an impression.</strong> <strong>That is the ordering of the two filters: the count and the carrier fix the domain, invariance selects inside it, and neither substitutes for the other — a count without invariance gives every admissible-dimension contraction, invariance without a count has nothing finite to run on.</strong> <strong>The corpus's one action per force is the composition of the two, which is why four sectors with four groups arrive at the same short list: the domain is the same and the selection is the same.</strong> <strong>And the honest ceiling: the count proves finiteness and not uniqueness — several admitted terms of the same dimension remain, and their coefficients are declared, which is why the title says "the count that ends the search" and not "the count that fixes the answer".</strong></p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li><strong>It does not claim the list is short in general</strong>, only finite for a given field content.</li>
+<li><strong>It does not exclude lower-dimension terms</strong>: dimension forbids five and above, and symmetry decides the rest.</li>
+<li><strong>It does not exclude the topological term</strong>, which is admitted, inert, and carries a free coefficient.</li>
+<li><strong>It does not claim closure against objects the corpus has not introduced</strong>; the closure is relative to the field content, which is a choice.</li>
+<li><strong>It does not prove uniqueness</strong>, only finiteness; the residue is declared in the next article's subject.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Locality bounds the derivative count, dimension bounds the total field content through $d=k+\sum_i p_i\delta_i=4$, and the carrier bounds the contractions, so the candidate space at dimension four is finite.</li>
+<li>For one connection, one fermion and one scalar the candidates are the curvature square, the two kinetic terms, the quartics, the Yukawa and the topological density, with the gauge mass failing invariance and $F^{3}$, the Pauli term and the four-fermion term failing dimension.</li>
+<li>Each row fails for one of three different reasons — no such term, not invariant, out of range — and the corpus should name which, since the $F^{3}$ exclusion is dimensional at dimension four while the gauge-mass exclusion is invariance.</li>
+<li>Lower-dimension terms are excluded by symmetry and not by dimension (which is why two cubics are written), the topological term is admitted and inert with a free coefficient, and the closure is relative to the field content.</li>
+<li>The count makes the invariance filter runnable and their composition gives the shared short list, but it proves finiteness and not uniqueness.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Locality, dimension and the carrier's finite set of invariant tensors close the term list at each dimension, so the invariance filter runs over a finite domain and the short list of admitted terms is a result — finite, but not unique.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The comparison with the hub's curvature-only count, the summary of notation, the summary, and the further reading.</li>
+</ul>
+<p>Kept: all three bounds with the dimension formula, the field dimensions and the tensor list; the full ten-row candidate table with three-verdict reading, the $F^{3}$ and gauge-mass distinction, the $d_{abc}$ remark and the field-content caveat; all three exceptions with the dimension-two and dimension-three examples, the $\Xi\mapsto-\Xi$ remark, the quantised topological integral and $\theta_{4}$, and the silent-objects caveat with its two-sided formulation; the ordering argument, the one-action composition and the finiteness-not-uniqueness ceiling; and all five disclaimers.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

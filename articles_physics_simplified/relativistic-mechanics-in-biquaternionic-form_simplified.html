@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Relativistic Mechanics in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The eight equations of relativistic mechanics — four-position, invariant interval, four-velocity, four-momentum, mass-shell relation, four-force…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="relativistic-mechanics-in-biquaternionic-form-simplified"><strong>Relativistic Mechanics in Biquaternionic Form (simplified)</strong></h1>
+<p><strong>Claim.</strong> <strong>The eight equations of relativistic mechanics — four-position, invariant interval, four-velocity, four-momentum, mass-shell relation, four-force, action and current — can all be written in the biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ using the $i r'_t$ convention, and in that language each becomes an algebraic identity: the interval is the biquaternion norm of a displacement, the four-vectors are elements of the anti-Hermitian subspace $\mathbb{B}_{\Phi}$, the mass-shell relation is a fixed norm, and charge conservation is the vanishing scalar part of a quaternion-conjugate gradient.</strong></p>
+<p><strong>The purpose is not to derive new physics but to rewrite the established equations so that the algebraic structure of the theory is manifest; the identities are algebraic, not physical, and that is why the algebra is the natural home of relativistic mechanics.</strong></p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-interval-is-a-norm-and-the-metrics-minus-sign-is-algebraic">1. The interval is a norm, and the metric's minus sign is algebraic</h3>
+<p><strong>The four-position biquaternion is</strong></p>
+<p>$$
+\tilde R_\Phi=i r'_{t}\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,
+$$</p>
+<p><strong>with $r'_t\in\mathbb{R}$ the temporal coordinate and $r_x,r_y,r_z\in\mathbb{R}$ the three spatial coordinates, all four lengths; the scalar part is the imaginary time coordinate $i r'_t$ and the vector part is the spatial position.</strong> <strong>It lives in the anti-Hermitian subspace $\mathbb{B}_{\Phi}$ (imaginary scalar part, real vector part), matching the four-vector $x_{\imath}=(i r'_t,r_x,r_y,r_z)$; it is a material element, what is observed, and its observable is the Hermitian representative $i\tilde R_\Phi\in\mathbb{B}_{\Psi}$, whose eigenvalues are the readings.</strong></p>
+<p><strong>The invariant interval between two nearby events is the biquaternion norm of the displacement $d\tilde R_\Phi$:</strong></p>
+<p>$$
+ds^2=d\tilde R_\Phi\,d\tilde R_\Phi^{\natural}=(i\,dr'_t)^2+dr_x^2+dr_y^2+dr_z^2=-d{r'_{t}}^2+dr_x^2+dr_y^2+dr_z^2,
+$$</p>
+<p><strong>with $d\tilde R_\Phi^{\natural}=i\,dr'_t\,e_t-d(r_x\vec e_x+r_y\vec e_y+r_z\vec e_z)$ the quaternion conjugate.</strong> <strong>The minus sign in the time–time component arises algebraically from $i^{2}=-1$, not from an independently postulated metric.</strong> <strong>For a general element $\tilde{Q}=Q_te_t+\vec Q$ of $\mathbb{B}_{\Phi}$ with $Q_t=i q'_t$ imaginary and $\vec Q$ real, the norm is the real scalar $\langle\tilde{Q}\rangle_{\natural}=Q_t^{2}+\lvert\vec Q\rvert^{2}=-{r'_{t}}^{2}+r_x^{2}+r_y^{2}+r_z^{2}$ of inertia $(3,1)$ — the quadratic form used throughout — and it is invariant under the Lorentz group, which here is the group of rotor conjugations.</strong></p>
+<h3 id="2-four-velocity-and-four-momentum-and-their-fixed-norms">2. Four-velocity and four-momentum, and their fixed norms</h3>
+<p><strong>The four-velocity of a particle with velocity $\vec v$ is</strong></p>
+<p>$$
+\tilde{V}_{\Phi}=\gamma\bigl(ic\,e_t+\vec v\bigr),\qquad \gamma=\frac{1}{\sqrt{1-\vec v^{2}/c^{2}}},
+$$</p>
+<p><strong>with imaginary scalar part $i\gamma c$ and real vector part $\gamma\vec v$, so it too lies in $\mathbb{B}_{\Phi}$; it satisfies the normalisation</strong></p>
+<p>$$
+\tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural}=\gamma^{2}\bigl(-c^{2}+\vec v^{2}\bigr)=-c^{2},
+$$</p>
+<p><strong>the biquaternion form of $v_{\imath}v_{\imath}=-c^{2}$.</strong> <strong>This is a constraint and not an identity: not every biquaternion satisfies it, only the four-velocities of physical particles.</strong></p>
+<p><strong>The four-momentum is $\tilde{P}_{\Phi}=m\tilde{V}_{\Phi}=\gamma m(ic\,e_t+\vec v)=i\frac{E}{c}e_t+\vec p$, with $m$ the rest mass, $E=\gamma mc^{2}$ the relativistic energy and $\vec p=\gamma m\vec v$ the three-momentum; its scalar part is $iE/c$ and its vector part $\vec p$, so it also lies in $\mathbb{B}_{\Phi}$.</strong> <strong>Hence the mass-shell relation</strong></p>
+<p>$$
+\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=m^{2}\tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural}=-m^{2}c^{2},\qquad\text{i.e.}\qquad -\frac{E^{2}}{c^{2}}+\vec p^{2}=-m^{2}c^{2},\qquad E^{2}=\vec p^{2}c^{2}+m^{2}c^{4} :
+$$</p>
+<p><strong>the mass-shell relation is the <em>constraint that defines the physical four-momenta</em>, and in this language it says the biquaternion norm of the four-momentum is a fixed negative constant determined by the rest mass and the speed of light.</strong> <strong>Particles of different masses lie on different shells; massless particles lie on the <em>null shell</em> $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=0$, which is the light cone, the material-sector part of the zero-divisor set of the algebra.</strong></p>
+<h3 id="3-the-four-force-is-orthogonal-to-the-four-momentum">3. The four-force is orthogonal to the four-momentum</h3>
+<p><strong>The four-force is the proper-time derivative of the four-momentum,</strong></p>
+<p>$$
+\tilde{\mathcal F}_{\Phi,\mathrm{frc}}=\frac{d\tilde{P}_{\Phi}}{d\tau},
+$$</p>
+<p><strong>with $\tau$ the proper time, defined by $d\tau=dr'_t/(c\gamma)$; it lies in $\mathbb{B}_{\Phi}$ like $\tilde{P}_{\Phi}$.</strong> <strong>Since $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=-m^{2}c^{2}$ is constant along the worldline, differentiating gives</strong></p>
+<p>$$
+\tilde{\mathcal F}_{\Phi,\mathrm{frc}}\tilde{P}_{\Phi}^{\natural}+\tilde{P}_{\Phi}\tilde{\mathcal F}_{\Phi,\mathrm{frc}}^{\natural}=0,
+$$</p>
+<p><strong>the biquaternion form of $f_{\imath}p_{\imath}=0$: the four-force is orthogonal to the four-momentum, which is why it can change the four-momentum's direction but not its norm, and hence not the rest mass.</strong></p>
+<p><strong>For a charged particle in an electromagnetic field,</strong></p>
+<p>$$
+\tilde{\mathcal F}_{\Phi,\mathrm{frc}}=i\gamma\frac{q}{c}\bigl(\vec E\cdot\vec v\bigr)e_t+\gamma q\bigl(\vec E+\vec v\times\vec B\bigr),
+$$</p>
+<p><strong>with $q$ the charge and $\vec E$, $\vec B$ the electric and magnetic fields; the scalar part is the power delivered to the particle (imaginary, as the $i r'_t$ convention requires of a four-vector) and the vector part is the relativistic three-force.</strong> <strong>The component formula is standard and unambiguous, but the expression of the same four-force as a biquaternion product of the field strength $\tilde F$ and the four-velocity $\tilde{V}_{\Phi}$ is <em>not</em> simply the real part of $\tilde F\tilde{V}_{\Phi}$: the correct expression involves the representation theory of $\mathbb{B}$ in the even subalgebra of $\mathrm{Cl}_{1,3}$ and is left open; the structural fact — that the four-force is an element of $\mathbb{B}_{\Phi}$ built from the field strength and the four-velocity — is correct, the explicit formula is deferred.</strong></p>
+<h3 id="4-the-action-is-stated-not-derived">4. The action is stated, not derived</h3>
+<p><strong>The action is one of the eight formulas and is derived nowhere in the article: $S=-mc\int\sqrt{-d\tilde R_\Phi\,d\tilde R_\Phi^{\natural}}$, a real Lorentz scalar.</strong> <strong>The variation, the worldline equation and the Euler–Lagrange machinery belong to a companion article.</strong> <strong>Relativity states the objects and their motion; the action principle is apparatus — and the article takes $\tilde P_{\Phi}=m\tilde V_{\Phi}$ as the <em>definition</em> of the four-momentum rather than as a consequence.</strong></p>
+<h3 id="5-the-conserved-current-is-a-scalar-projection">5. The conserved current is a scalar projection</h3>
+<p><strong>The four-current is</strong></p>
+<p>$$
+\tilde{J}_{\Phi}=ic\,\rho\,e_t+\vec j,
+$$</p>
+<p><strong>with $\rho$ the charge density and $\vec j$ the current density, again in $\mathbb{B}_{\Phi}$.</strong> <strong>Charge conservation is the biquaternion equation</strong></p>
+<p>$$
+\mathrm{Sc}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi}\bigr)=0,
+$$</p>
+<p><strong>with $(\tilde\nabla_\Phi)^{\natural}=e_t\partial/\partial R_t-\vec e_x\partial/\partial R_x-\vec e_y\partial/\partial R_y-\vec e_z\partial/\partial R_z$ the quaternion conjugate of the biquaternionic gradient.</strong> <strong>Expanding the scalar part gives $\partial/\partial R_t(ic\rho)+\mathrm{div}\,\vec j=c\,\partial\rho/\partial r'_t+\mathrm{div}\,\vec j$, so the condition is the standard continuity equation $c\,\partial\rho/\partial r'_t+\mathrm{div}\,\vec j=0$.</strong></p>
+<p><strong>The condition is the <em>scalar part</em> of $(\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi}=0$, and the full equation is stronger, since the vector part does not vanish in general: it involves the spatial derivatives of $\rho$ and $\vec j$ and does not correspond to a standard physical conservation law.</strong> <strong>So the continuity equation is the scalar projection of the biquaternion conservation law.</strong></p>
+<h2 id="the-eight-formulas">The Eight Formulas</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Biquaternion formula</th>
+<th>Constraint</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Four-position</td>
+<td>$\tilde R_\Phi=i r'_{t}e_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z$</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Invariant interval</td>
+<td>$ds^2=d\tilde R_\Phi\,d\tilde R_\Phi^{\natural}$</td>
+<td>$=-d{r'_{t}}^{2}+dr_x^{2}+dr_y^{2}+dr_z^{2}$</td>
+</tr>
+<tr>
+<td>Four-velocity</td>
+<td>$\tilde{V}_{\Phi}=\gamma(ic\,e_t+\vec v)$</td>
+<td>$\tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural}=-c^{2}$</td>
+</tr>
+<tr>
+<td>Four-momentum</td>
+<td>$\tilde{P}_{\Phi}=m\tilde{V}_{\Phi}$</td>
+<td>$\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=-m^{2}c^{2}$</td>
+</tr>
+<tr>
+<td>Mass-shell relation</td>
+<td>$\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=-m^{2}c^{2}$</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Four-force</td>
+<td>$\tilde{\mathcal F}_{\Phi,\mathrm{frc}}=d\tilde{P}_{\Phi}/d\tau$</td>
+<td>$\tilde{\mathcal F}_{\Phi,\mathrm{frc}}\tilde{P}_{\Phi}^{\natural}+\tilde{P}_{\Phi}\tilde{\mathcal F}_{\Phi,\mathrm{frc}}^{\natural}=0$</td>
+</tr>
+<tr>
+<td>Action</td>
+<td>$S=-mc\int\sqrt{-d\tilde R_\Phi\,d\tilde R_\Phi^{\natural}}$</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Current</td>
+<td>$\tilde{J}_{\Phi}=ic\rho\,e_t+\vec j$</td>
+<td>$\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi})=0$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The structural reading of the table: all the four-vectors live in $\mathbb{B}_{\Phi}$, which is the biquaternion image of Minkowski four-vector space and is closed under addition, real scalar multiplication and rotor conjugation; the mass-shell relation is a norm condition; and the conserved current is a scalar projection.</strong></p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li><strong>No new physics is derived</strong>: the equations are the established ones, rewritten; the identities are algebraic, not physical.</li>
+<li><strong>No field equation is written</strong>: the mechanics closes without one, the mass-shell relation being the kinematic statement that a particle's four-momentum obeys whether or not a field is written for it; the Klein–Gordon and Dirac equations are not kinematics and are not stated here, and the article fixes no mass coefficient.</li>
+<li><strong>The action is not derived</strong>, and the four-momentum is taken as defined, not derived.</li>
+<li><strong>The Lorentz force as a biquaternion product of $\tilde F$ and $\tilde V_\Phi$ is not claimed</strong>: the component formula is standard, the product form is open.</li>
+<li><strong>The full biquaternion conservation law is not a physical conservation law</strong>: only its scalar part is the continuity equation.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The eight formulas of relativistic mechanics are rewritten in the biquaternion algebra with the $i r'_t$ convention, so that their structure is manifest.</li>
+<li>The four-position lies in the anti-Hermitian subspace $\mathbb{B}_{\Phi}$, and the interval is its displacement's biquaternion norm, whose time–time minus sign comes from $i^{2}=-1$.</li>
+<li>The four-velocity and four-momentum are elements of $\mathbb{B}_{\Phi}$ with fixed norms $-c^{2}$ and $-m^{2}c^{2}$, the latter being the mass-shell constraint, with the null shell as the zero-divisor cone.</li>
+<li>The four-force, being a proper-time derivative of a fixed-norm four-momentum, is orthogonal to it, so it changes direction and not mass; the action is stated but not derived.</li>
+<li>The conserved current is the four-current in $\mathbb{B}_{\Phi}$ whose quaternion-conjugate gradient has vanishing scalar part, which is exactly the continuity equation.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Relativistic mechanics in biquaternionic form is the observation that its eight standard equations become algebraic identities about the biquaternion norm and the anti-Hermitian subspace, with the mass shell a fixed norm and charge conservation a vanishing scalar part.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions paragraph on the gradient, $\vec e_{\imath}^{2}=-e_t$, $c=1/\sqrt{\epsilon\mu}$ and $c_0$, the section on where the wave equations are treated, the long reading of de Haas's tensor-dynamics formulation with its Lorenz-fixing condition and its sign cautions, the six open questions, and the Summary of Notation and Further Reading.</li>
+</ul>
+<p>Kept: the four-position with both compact and expanded forms, the subspace and observable statements; the interval with the conjugate, the $i^{2}=-1$ remark and the general norm with $(3,1)$ inertia; the four-velocity with $\gamma$, the normalisation $-c^{2}$ and the constraint-not-identity remark; the four-momentum with $E=\gamma mc^{2}$, $\vec p=\gamma m\vec v$, the component expansion and $E^{2}=\vec p^{2}c^{2}+m^{2}c^{4}$; the shell structure and the null shell as the zero-divisor cone; the four-force with $d\tau=dr'_t/(c\gamma)$, the orthogonality identity and its mass consequence; the electromagnetic component formula with the scalar power term; the open-product caveat with the $\mathrm{Cl}_{1,3}$ even subalgebra; the action with its integral, its Lorentz-scalar status and the definition-not-derivation remark; the four-current, $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J_\Phi)=0$, the conjugate gradient, the expansion to $c\,\partial\rho/\partial r'_t+\mathrm{div}\,\vec j=0$ and the scalar-projection caveat; the full eight-row table; the closure and subspace reading; and all five disclaimers.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

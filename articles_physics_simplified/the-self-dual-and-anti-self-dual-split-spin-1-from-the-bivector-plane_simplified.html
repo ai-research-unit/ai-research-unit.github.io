@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Self-Dual and Anti-Self-Dual Split: Spin 1 from the Bivector Plane (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Integer spin lives not in the spinor module but in the algebra&#x27;s antisymmetric tensors, where the Hodge dual of the field strength is nothing but…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-self-dual-and-anti-self-dual-split-spin-1-from-the-bivector-plane-simplified"><strong>The Self-Dual and Anti-Self-Dual Split: Spin 1 from the Bivector Plane (simplified)</strong></h1>
+<p><strong>Claim.</strong> <strong>Integer spin lives not in the spinor module but in the algebra's antisymmetric tensors, where the Hodge dual of the field strength is nothing but minus left multiplication by the scalar imaginary, $\star\tilde F=-i\tilde F$ — so that the six-dimensional two-form splits into a self-dual and an anti-self-dual half, each of which is pure spin one under rotations.</strong></p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-why-integer-spin-needs-another-representation">1. Why integer spin needs another representation</h3>
+<p><strong>The four-vector representation is $(\tfrac12,\tfrac12)$, of complex dimension four, and its restriction to rotations is $(\tfrac12,\tfrac12)|_{SU(2)}\cong\tfrac12\otimes\tfrac12\cong1\oplus0$ — dimension $3\oplus1$: a three-dimensional spin-one piece (the spatial components) and a one-dimensional spin-zero piece (the time component), which is why the four-vector alone does not isolate integer spin.</strong> <strong>The antisymmetric tensor representation is the antisymmetric square of the four-vector, $\Lambda^{2}((\tfrac12,\tfrac12))\cong(1,0)\oplus(0,1)$, of complex dimension $3+3=6$, the complexification of the real six-dimensional two-form space; its two summands are conjugate to one another and each restricts to a <em>pure</em> spin-one multiplet with no spin-zero piece.</strong> <strong>The dimension count is the whole content of the split</strong>: <strong>a real two-form has six real components, the same as a complex three-vector; the complexification doubles that to six complex components, and the Hodge dual, whose square is $-1$, separates them into two three-dimensional complex eigenspaces — the two summands, with the real two-form the real form on which the halves are conjugate.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>representation</th>
+<th>restriction to $SU(2)$</th>
+<th>weights</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$(\tfrac12,\tfrac12)$</td>
+<td>$1\oplus0$</td>
+<td>$\{+1,0,0,-1\}$</td>
+</tr>
+<tr>
+<td>$(1,0)\oplus(0,1)$</td>
+<td>$1\oplus1$</td>
+<td>$\{+1,0,-1\}\oplus\{+1,0,-1\}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>A single spin-one multiplet has one state of each weight; the extra weight-zero state in the four-vector is a spin-zero multiplet, and the two-form has no extra zero — so the antisymmetric tensor is pure integer spin.</strong> <strong>This is the algebraic content of the statement that the vector potential carries a scalar admixture while the field strength does not.</strong></p>
+<h3 id="2-the-carrier-the-vector-part-of-the-algebra">2. The carrier: the vector part of the algebra</h3>
+<p><strong>The vector part $\mathbb{B}_V=\{Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z\}$ has complex dimension three, equivalently real dimension six with basis $\{\vec e_x,\vec e_y,\vec e_z,i\vec e_x,i\vec e_y,i\vec e_z\}$ — the six bivectors of the Clifford algebra, the three rotation generators being the images of $\vec e_{\imath}$ and the three boost generators the images of $i\vec e_{\imath}$.</strong> <strong>The real vector part is therefore at once the space of real antisymmetric tensors, that is of bivectors and field strengths, and the Lorentz Lie algebra $\mathfrak{so}(1,3)$ with the commutator bracket — and that is not a coincidence of dimension: both are the antisymmetric square of the four-vector space, which in the $ir'_t$ convention is the material sector $\mathbb{B}_\Phi=\operatorname{span}\{ie_t,\vec e_x,\vec e_y,\vec e_z\}$.</strong> <strong>The field strength is a pure vector, $\tilde F=i\vec E-c\vec B\in\mathbb{B}_V$, imaginary electric part and real magnetic part, and the standard combination $\vec N=\vec E+ic\vec B$, $\tilde F=i\vec N$, is the Riemann–Silberstein vector: the complex structure appearing in $\vec N$ is the algebra's scalar imaginary, the same complex structure that defines the Hodge dual.</strong></p>
+<h3 id="3-the-hodge-dual-is-minus-the-scalar-imaginary">3. The Hodge dual is minus the scalar imaginary</h3>
+<p>$$
+\star(\vec E,\vec B)=\left(c\vec B,-\frac{\vec E}{c}\right),\qquad \star^{2}=-1,\qquad \star\vec N=-i\vec N,
+$$</p>
+<p><strong>since $\star(\vec E+ic\vec B)=c\vec B-i\vec E=-i(\vec E+ic\vec B)$; hence</strong></p>
+<p>$$
+\boxed{\ \star\tilde F=-i\tilde F\ }
+$$</p>
+<p><strong>The sign is worth checking without the shortcut: $\star\tilde F=i\star\vec E-c\star\vec B=ic\vec B+\vec E$ and $-i\tilde F=-i(i\vec E-c\vec B)=\vec E+ic\vec B$ — the same, with no assumption on the field's time dependence or wavevector.</strong> <strong>The identity is linear in the field, so one check covers all superpositions: with $\epsilon$ and $\mu$ fixed and $\vec E,\vec B$ taken as a sum of two unrelated uniform fields — two Fourier components with different wavevectors and independent amplitudes — the residual of $\star\tilde F+i\tilde F$ is at the level of $10^{-16}$ in units where the components are of order one, the floating-point round-off.</strong> <strong>Because $\star$ is real-linear with $\star^{2}=-1$ it is a complex structure on the six-dimensional real vector part, and the identity says this complex structure is, up to sign, the algebra's own: left multiplication by $i$ is central, squares to $-1$ and preserves the vector part, and $\star\tilde F=-i\tilde F=\tilde F(-i)$ since $i$ is central, so left and right multiplication agree — no Clifford generator, no gamma matrix, no choice of representation enters.</strong></p>
+<h3 id="4-the-projectors-and-the-split">4. The projectors and the split</h3>
+<p>$$
+\tilde\Pi_{\mathrm{id},sd,asd}=\tfrac12(1\pm i\star),\qquad \star\tilde\Pi_{\mathrm{id},sd,asd}=\mp i\,\tilde\Pi_{\mathrm{id},sd,asd},
+$$</p>
+<p><strong>and they are idempotent and orthogonal, $\tilde\Pi_{\mathrm{id},sd}^{2}=\tilde\Pi_{\mathrm{id},sd}$, $\tilde\Pi_{\mathrm{id},asd}^{2}=\tilde\Pi_{\mathrm{id},asd}$, $\tilde\Pi_{\mathrm{id},sd}\tilde\Pi_{\mathrm{id},asd}=\tilde\Pi_{\mathrm{id},asd}\tilde\Pi_{\mathrm{id},sd}=0$, $\tilde\Pi_{\mathrm{id},sd}+\tilde\Pi_{\mathrm{id},asd}=1$, decomposing the complexified vector part into two three-dimensional complex spaces.</strong> <strong>The $\star=-i$ space is the self-dual half and the $\star=+i$ space the anti-self-dual half, each a copy of $(1,0)$ respectively $(0,1)$.</strong> <strong>For a general complexified two-form,</strong></p>
+<p>$$
+\tilde F_{\mathbb{C}}=\tilde F_{+}+\tilde F_{-},\qquad \tilde F_{+}=\tfrac12\bigl(\tilde F_{\mathbb{C}}+i\star\tilde F_{\mathbb{C}}\bigr),\qquad \tilde F_{-}=\tfrac12\bigl(\tilde F_{\mathbb{C}}-i\star\tilde F_{\mathbb{C}}\bigr),
+$$</p>
+<p><strong>the two pieces independent and transforming separately under the Lorentz group.</strong></p>
+<p><strong>The subtlety</strong>: <strong>the real vector part is already complex, its complex structure supplied by the scalar imaginary, so on $\mathbb{B}_V$ itself the dual is the scalar $-i$, every element carries that one eigenvalue, and the split is invisible.</strong> <strong>The complexification the projectors require is a second, external one — coefficients in a new unit, the $i$ of the projectors, distinct from the algebra's $i$ in $\star\tilde F=-i\tilde F$ — making $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{B}_V$ of complex dimension six, on which the eigenvalues are $\pm i$ with three-dimensional eigenspaces.</strong> <strong>The real field strength is a real form of that space</strong>: with $\vec N=\vec E+ic\vec B$ and $\vec N^{*}=\vec E-ic\vec B$, <strong>the field strength and its coefficient conjugate are $\tilde F=i\vec N$, $\bar{\tilde F}=-i\vec N^{*}$, and the dual acts with opposite signs on the two coordinates, being $+i$ on $\vec N^{*}$ where it is $-i$ on $\vec N$</strong> — $\vec N(\star F)=-i\vec N(F)$ and $\vec N^{*}(\star F)=+i\vec N^{*}(F)$ — <strong>these being statements about the two coordinates, since the dual commutes with coefficient conjugation; the pair $(\vec N,\vec N^{*})$ is a real form of the pair of halves, and for a real field the two are complex conjugates, so $\tilde F$ with its conjugate already carries all six real components.</strong></p>
+<p><strong>The split is Lorentz covariant</strong>: <strong>the action on the field strength is complex-linear on the Riemann–Silberstein vector — a boost written as a complex $3\times3$ matrix $M$ acting on $\vec N$ acts on $i\vec N$ as $iM$ — so it commutes with multiplication by $i$ and consequently $\star$ commutes with the boost and maps each half to itself; the halves are invariant subspaces, which is what it means for them to be the two three-dimensional complex representations.</strong></p>
+<h3 id="5-the-spin-one-triplet-in-the-algebras-letters">5. The spin-one triplet in the algebra's letters</h3>
+<p><strong>The rotation algebra inside $\mathbb{B}$ is $\mathfrak{g}=\operatorname{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\}$ with $[\vec e_{\imath},\vec e_{\jmath}]=2\epsilon_{\imath\jmath k}\vec e_{\imath}$ (in the article's indexing), and its Hermitian normalisation $\tilde S_{\imath}=\tfrac12i\vec e_{\imath}$ satisfies $[\tilde S_i,\tilde S_j]=i\epsilon_{\imath\jmath\ell}\tilde S_{\imath}$ with $\tilde S_{\imath}^{*}=\tilde S_{\imath}$ — the factor $i$ the only difference.</strong> <strong>The carrier is the vector part itself, of complex dimension three, under the adjoint action $\tilde Q\mapsto[\tilde S_{\imath},\tilde Q]$, with weight basis</strong></p>
+<p>$$
+v_+=\vec e_x+i\vec e_y,\qquad v_0=\vec e_z,\qquad v_-=\vec e_x-i\vec e_y,
+$$</p>
+<p><strong>weights $+1,0,-1$, one state each, maximal weight $1$, and Casimir $2$ on $\mathbb{B}_V$ against $0$ on the centre $\mathbb{B}_C=\{Q_te_t\}$ — that is $s(s+1)$ at $s=1$ and at $s=0$, the adjoint module being $\mathbb{B}\cong\mathcal V_0\oplus\mathcal V_2$ in the maths convention where $\mathcal V_n$ has dimension $n+1$.</strong> <strong>The highest-weight vector is nilpotent, $v_+^{2}=(-e_t+i\vec e_z)+(-i\vec e_z+e_t)=0$ — a statement about the product and not about a length, since $v_+$ has a positive trace-form norm.</strong> <strong>The generators act by the commutator and not by left multiplication, so the triplet is a carrier and not a module; and the weights are integers where the spinor's are half-integers, so a rotation by $2\pi$ returns the triplet to itself and the spinor to minus itself.</strong> <strong>The generator of a physical rotation is the real $D_{\imath}=\tfrac12\operatorname{ad}_{\vec e_k}$, not the Hermitian $\tilde S_{\imath}$; on $v_+$ it has eigenvalue $-i$, and multiplication by $i$ recovers the integer weight $+1$ — the same factor $i$ makes the generators self-adjoint for the trace form and turns their anti-Hermitian spectrum into integer weights.</strong> <strong>Each half of the two-form is a copy of this triplet, and with the axis along the propagation direction the three weights are the three helicity states.</strong></p>
+<p><strong>The same halves as symmetric spinor products</strong>: $\operatorname{sym}^{2}(S)\cong(1,0)$ of complex dimension $3$, <strong>and the symmetric square of the conjugate module is $(0,1)$ — so the self-dual half is a symmetric two-spinor and the anti-self-dual half a symmetric two-spinor of the conjugate type, carriers that are representations of the group but not modules over $\mathbb{B}$.</strong></p>
+<h3 id="6-duality-helicity-and-the-reality-obstruction">6. Duality, helicity, and the reality obstruction</h3>
+<p><strong>The duality rotation $\vec N\mapsto\exp(-i\theta_{\mathrm{dua}})\vec N$, at $\theta_{\mathrm{dua}}=\pi/2$ the classical electric–magnetic duality, is multiplication of the field strength by a central phase</strong>, <strong>and it acts on the two halves by opposite phases — $\exp(-i\theta_{\mathrm{dua}})$ and $\exp(+i\theta_{\mathrm{dua}})$ — so each half is carried into itself while the relative phase runs through the circle.</strong> <strong>The invariants $I_1=\vec E^{2}-c^{2}\vec B^{2}$ and $I_2=\vec E\cdot\vec B$ are the real and imaginary parts of $\vec N\cdot\vec N=I_1+2icI_2$ and mix under the rotation, $I_1\mapsto I_1\cos2\theta_{\mathrm{dua}}+2cI_2\sin2\theta_{\mathrm{dua}}$ and $2cI_2\mapsto2cI_2\cos2\theta_{\mathrm{dua}}-I_1\sin2\theta_{\mathrm{dua}}$, so the modulus $I_1^{2}+4c^{2}I_2^{2}$ is invariant under duality while each of $I_1$ and $I_2$ separately is not.</strong></p>
+<p><strong>For a plane wave of definite wavevector $\vec u_\Phi$, Faraday's law gives $\vec B=\vec u_\Phi\times\vec E/c$ and the transverse amplitude splits into circular components with $\vec u_\Phi\times\varepsilon_{\mathrm{fop},\pm}=\mp i\varepsilon_{\mathrm{fop},\pm}$; then</strong></p>
+<p>$$
+\boxed{\ \vec E+ic\vec B=2E_+\varepsilon_{\mathrm{fop},+},\qquad \vec E-ic\vec B=2E_-\varepsilon_{\mathrm{fop},-}\ }
+$$</p>
+<p><strong>so the self-dual combination contains only helicity $+1$ and the anti-self-dual only helicity $-1$, and no transverse amplitude gives both.</strong> <strong>The third eigenvalue, zero, belongs to the propagation direction and is not a transverse polarization: for the massless field the longitudinal mode is removed by the redundancy.</strong></p>
+<p><strong>The reality obstruction</strong>: <strong>a real field strength is never an eigenform of the dual, and the reason is a count — with $\vec E,\vec B$ real the condition $\vec E\pm ic\vec B=0$ separates into $\vec E=0$ and $\vec B=0$, six real equations on six real components whose only solution is the zero field.</strong> <strong>Nullness is a different condition and does not help</strong>: $\vec N\cdot\vec N=0$ <strong>is one complex equation, met by a real field when $\vec E\cdot\vec B=0$ and $\lvert\vec E\rvert=c\lvert\vec B\rvert$, and it neither implies duality purity nor follows from it.</strong> <strong>Nothing is lost, because a real field is always the real part of a duality-pure complex field — $\vec N=\vec E+ic\vec B$ is that field — and that is the step by which complex solutions return to real physics.</strong> <strong>The split is therefore a decomposition and never a condition a real field could satisfy; any scheme imposing self-duality as an equation must take its field outside $\mathbb{B}_\Phi$.</strong></p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li><strong>The split does not hold on the real vector part</strong>; it requires the second, external complexification, and a real field lies in neither half.</li>
+<li><strong>Self-duality is not a condition on real fields</strong>: the projectors act on the complexified vector part, and the halves appear separately only as the circular polarizations.</li>
+<li><strong>The triplet is not a module over the algebra</strong>: it is a carrier under the adjoint action, and no module over $M_2(\mathbb{C})$ has odd complex dimension.</li>
+<li><strong>The two triplets preserved by the real rotations are not the chiral halves</strong>: rotations preserve the compact and hyperbolic triples separately, while the chiral halves mix them and need the external complexification.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A four-vector restricts to $1\oplus0$ and carries a scalar admixture, whereas the two-form $(1,0)\oplus(0,1)$ restricts to two pure spin-one multiplets of complex dimension three each.</li>
+<li>The carrier is the algebra's vector part, complex dimension three and real dimension six, which is at once the bivector and field-strength space and the Lorentz Lie algebra.</li>
+<li>On it the Hodge dual is minus left multiplication by the scalar imaginary, $\star\tilde F=-i\tilde F$, an identity linear in the field and verified to $10^{-16}$ on a superposition of two unrelated uniform fields.</li>
+<li>The projectors $\tfrac12(1\pm i\star)$ split the complexified vector part into the self-dual $(1,0)$ and anti-self-dual $(0,1)$ halves, each restricting to the pure spin-one triplet with weights $+1,0,-1$ and Casimir $2$.</li>
+<li>The halves are the two helicities of the radiation field, they mix under duality rotations while $I_1^{2}+4c^{2}I_2^{2}$ does not, and no real field is an eigenform — the split is a decomposition, not a condition.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Spin one is not a module of the biquaternion algebra but a three-dimensional complex vector part on which the Hodge dual is minus the scalar imaginary, so that self-dual and anti-self-dual halves are the two pure spin-one multiplets and the two helicities.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The derivation of the covariant-transformation argument in full, the closing tour of where the split sits in the module category with its adjoint-action examples, the algebrodynamical programme's self-dual Maxwell field, and the Summary of Notation and Further Reading.</li>
+</ul>
+<p>Kept: both Clebsch–Gordan restrictions with their dimensions and weights; the dimension count with the doubled complexification and the dual squaring to $-1$; the vector part with both bases and the Clifford and Lie-algebra identifications; the material sector and the antisymmetric-square reason; the field strength in both forms with the Riemann–Silberstein vector; the dual acting on $(\vec E,\vec B)$ with $\star^{2}=-1$; the identity with both sides computed; the $10^{-16}$ superposition check; the complex-structure reading with centrality of $i$; the projectors with all four algebraic relations and the assignment of signs to names; the general split formula; the invisibility on $\mathbb{B}_V$; the second complexification; both coordinates with their opposite-sign actions and the conjugation compatibility; the real-form statement; the covariance argument with the complex matrix $M$; the rotation algebra and its Hermitian normalisation; the weight basis and Casimir values with $s(s+1)$; the nilpotent highest weight; the carrier-not-module point; the $2\pi$ integer-versus-half-integer statement; the $D_{\imath}$ versus $\tilde S_{\imath}$ factor $i$; the helicity identification; the symmetric-square descriptions; the duality rotation with both phases and both invariant transformations plus the invariant modulus; the plane-wave circular components and the boxed combinations; the zero-helicity remark; the six-equation reality count; the nullness independence with both conditions; the real-part step; and the consequence for self-dual schemes.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

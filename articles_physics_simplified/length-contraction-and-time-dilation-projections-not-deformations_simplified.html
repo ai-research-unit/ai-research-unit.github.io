@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Length Contraction and Time Dilation: Projections, Not Deformations (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A moving rod is shorter and a moving clock slow, and both statements are about a comparison between two frames and not about a change in the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="length-contraction-and-time-dilation-projections-not-deformations-simplified"><strong>Length Contraction and Time Dilation: Projections, Not Deformations (simplified)</strong></h1>
+<p><strong>Claim.</strong> <strong>A moving rod is shorter and a moving clock slow, and both statements are about a comparison between two frames and not about a change in the object: nothing acts on the rod, no force compresses it, and its own length is exactly what it was — the contraction is a statement about which pairs of events an observer calls simultaneous, and the dilation is the same statement read on the time axis.</strong></p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-two-formulae-reciprocal-by-construction">1. The two formulae, reciprocal by construction</h3>
+<p><strong>Length contraction: a rod of proper length $L_0$ (its length in its own rest frame) has length $L_0/\gamma$ in a frame where it moves with speed $\beta c$ along its axis.</strong> <strong>Time dilation: a clock's proper interval $\Delta_\Phi\tau$ is observed as $\Delta t=\gamma\Delta_\Phi\tau$ in such a frame, with $\gamma=(1-\beta^{2})^{-1/2}$.</strong></p>
+<p>$$
+L=\frac{L_0}{\gamma}=L_0\sqrt{1-\beta^{2}},\qquad \Delta t=\gamma\,\Delta_\Phi\tau=\frac{\Delta_\Phi\tau}{\sqrt{1-\beta^{2}}} .
+$$</p>
+<p><strong>The two factors are reciprocal, and that reciprocity is the reason the effects look paradoxical when stated without their protocols.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$\beta$</th>
+<th>$\gamma$</th>
+<th>a $10$ m rod</th>
+<th>a $2.2$ µs lifetime</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$0.6$</td>
+<td>$1.25$</td>
+<td>$8$ m</td>
+<td>$2.75$ µs</td>
+</tr>
+<tr>
+<td>$0.8$</td>
+<td>$1.667$</td>
+<td>$6$ m</td>
+<td>$3.67$ µs</td>
+</tr>
+<tr>
+<td>$0.999$</td>
+<td>$22.366$</td>
+<td>$0.447$ m</td>
+<td>$49.21$ µs</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The last row is the muon: a lifetime of $2.2$ µs becomes $49.21$ µs, and at $\beta=0.999$ that is a flight distance of $14.7$ km, which is why cosmic-ray muons reach the ground.</strong> <strong>The common reading — the rod "is compressed", the clock "runs slow" — is a picture, and it is misleading because it attaches the effect to the object rather than to the frame.</strong></p>
+<h3 id="2-the-contraction-comes-out-of-the-simultaneity-condition">2. The contraction comes out of the simultaneity condition</h3>
+<p><strong>To measure a moving rod an observer marks the positions of the two ends <em>at the same time in the observer's frame</em> and measures the distance between the marks; the phrase "at the same time" is the whole protocol.</strong> <strong>With the rod at rest in $S'$ between $x'=0$ and $x'=L_0$, and $S'$ moving at $\beta$ along $+x$ relative to $S$, the transformation is</strong></p>
+<p>$$
+x=\gamma(x'+\beta c\,t'),\qquad t=\gamma\bigl(t'+\beta x'/c\bigr).
+$$</p>
+<p><strong>The observer in $S$ takes both ends at the same $t$, which is <em>not</em> the same $t'$, so</strong></p>
+<p>$$
+\Delta t=0\ \Longrightarrow\ \Delta t'=-\beta\,\Delta x'/c,
+$$</p>
+<p><strong>and substituting,</strong></p>
+<p>$$
+L=\Delta x=\gamma\bigl(\Delta x'+\beta c\,\Delta t'\bigr)=\gamma\bigl(L_0-\beta^{2}L_0\bigr)=\frac{L_0}{\gamma} :
+$$</p>
+<p><strong>the factor $1/\gamma$ comes out of the simultaneity condition, as $1-\beta^{2}$ times $\gamma$, which is exactly $1/\gamma$.</strong></p>
+<p><strong>The rod's proper length does not contract — measured in $S'$ the endpoints are still $L_0$ apart — what changes is the <em>set of event pairs</em> the observer in $S$ compares.</strong> <strong>The rod's world-sheet is a two-dimensional strip; the $S$-observer's simultaneity slice cuts it along a segment of length $L_0/\gamma$, the $S'$-observer's along one of length $L_0$.</strong> <strong>So the contraction is a statement about the slope of the slice, not the width of the strip.</strong> <strong>A rod perpendicular to the motion has the same length in both frames, because the transformation leaves the transverse coordinates alone — an asymmetry that makes the effect a contraction along the motion and not a scale transformation of space, which would shrink all three directions.</strong></p>
+<h3 id="3-the-dilation-is-the-projection-of-a-tilted-world-line">3. The dilation is the projection of a tilted world-line</h3>
+<p><strong>To compare two clocks one takes a clock at rest in $S'$ and reads it at two events on its world-line, comparing with clocks of $S$ that are <em>synchronised in $S$</em>: the moving clock's readings are compared with two different $S$-clocks, one at each event.</strong> <strong>With the clock at rest in $S'$ at $x'=0$,</strong></p>
+<p>$$
+\Delta t=\gamma\Delta t',
+$$</p>
+<p><strong>so the moving clock records less time between the two events than the $S$-clocks do.</strong> <strong>Nothing dilates in the clock: its proper interval is a single number, the length of its world-line, the same in any frame; what differs is the <em>projection</em> of that world-line onto the frame's time axis — a tilted world-line has a longer time coordinate between its endpoints than its proper length, by exactly $\gamma$.</strong></p>
+<p><strong>$S'$'s observer says the $S$-clocks are slow, and both are right, because each compares with a different pair of the other's clocks; the two statements are about different pairs of events, and the difference between the pairs is the relativity of simultaneity.</strong></p>
+<h3 id="4-why-it-is-not-a-deformation">4. Why it is not a deformation</h3>
+<p><strong>A deformation is a change caused by something acting: a stress, a temperature, a field; length contraction has no cause of that kind — it happens to an untouched rod, and to a single electron, which has no structure to deform.</strong> <strong>So "contraction" names a coordinate effect, not a physical process: the proper length is a Lorentz scalar, the coordinate length is not.</strong> <strong>The invariant statement is</strong></p>
+<p>$$
+L_0^{2}=(\Delta x)^{2}\ \text{in the rest frame},
+$$</p>
+<p><strong>i.e. the proper length is the interval between the endpoints' world-lines measured on a slice orthogonal to them, so in any frame $L_0=\gamma L$; the pair $(L,\beta)$ has the one invariant $L_0$, and the contraction is the statement that $L$ and $\gamma$ move together.</strong></p>
+<p><strong>The contrast with a fluid: a fluid's density does change when it is compressed, and the change is accompanied by a stress and by work done, while relativistic length contraction has no stress and does no work.</strong> <strong>A rod accelerated to a new speed and then measured has its proper length unchanged if the acceleration is applied uniformly in its own frame, and changed if applied otherwise — and the change in the second case is a real deformation, physically distinct from the contraction.</strong></p>
+<p><strong>If the contraction were a compression, the rod would have to be compressed <em>more</em> the faster it moves, in every frame at once and by a different amount in each — not a state any material can be in.</strong> <strong>The picture fails because it attributes a frame-dependent quantity to the object.</strong></p>
+<h3 id="5-the-protocols-must-be-kept-apart">5. The protocols must be kept apart</h3>
+<p><strong>There are two ways to measure a moving rod's length and they are different measurements: <em>simultaneous marking</em>, marking both ends at one time of the observer's frame, gives $L_0/\gamma$, the coordinate length; <em>photography</em>, recording the light arriving at one time at the camera, gives the <em>apparent</em> shape, which for a rod is not a contraction at all but a rotation, because the light from the far end left earlier and the rod has moved in the meantime.</strong> <strong>The photographic image of a moving object is rotated, not squeezed — the Terrell–Penrose effect — and a sphere photographs as a sphere; a reader who mixes the two gets the confusion the literature calls the "length paradox".</strong></p>
+<p><strong>Similarly, two ways to compare rates: <em>one clock against many</em>, comparing the moving clock with a lattice of synchronised clocks, gives dilation by $\gamma$ and is a statement about one frame's coordinate time; <em>two clocks passing each other</em>, reading both dials at the crossing events, is symmetric, and each observer sees the other's dial lag by the same factor.</strong> <strong>The first compares a proper time with a coordinate time, the second compares two proper times at two events; they agree when the protocols are kept apart, and the apparent conflict is the reciprocity of the dilation.</strong></p>
+<p><strong>Everything above is the relativity of simultaneity in disguise: the Lorentz transformation mixes $x$ and $t$, that mixing makes "the same time" frame-dependent, and a frame is a choice of simultaneity slices — the contraction and the dilation are the two ways that choice shows up.</strong></p>
+<h3 id="6-the-invariant-reading">6. The invariant reading</h3>
+<p><strong>The invariant object is the interval</strong></p>
+<p>$$
+s^{2}=t^{2}-x^{2}
+$$</p>
+<p><strong>(lengths in units of $c$ times a time, velocities in units of $c$), which every frame computes the same way; the proper length and proper time are the interval on the appropriate slice, and the coordinate length and coordinate time are its projections.</strong> <strong>Along a timelike world-line the invariant is</strong></p>
+<p>$$
+\tau=\int\sqrt{1-\beta^{2}(t)}\,dt,
+$$</p>
+<p><strong>which is maximal for the straight world-line between two events — the twin paradox's content — so the dilation is the statement that any other world-line is shorter.</strong></p>
+<p><strong>In the algebra the transformation is the congruence by a unit-norm element,</strong></p>
+<p>$$
+\tilde X\longmapsto\mathrm{Cg}_{\tilde U}(\tilde X),\qquad N\bigl(\mathrm{Cg}_{\tilde U}(\tilde X)\bigr)=N(\tilde X),
+$$</p>
+<p><strong>because the congruence preserves the norm $N$ exactly; the invariant statement is the algebra's multiplicativity of the norm, and "contraction" and "dilation" are the two components of the transformed element's coordinate decomposition.</strong> <strong>That is the algebraic reason the effects cannot be deformations: the norm is preserved by construction and only the coordinates move.</strong> <strong>The physical interpretation: a frame is a coordinatisation and the effects are coordinate effects; the invariant content is the interval, the proper time and the proper length, everything else is bookkeeping.</strong></p>
+<h3 id="7-the-three-pseudo-paradoxes">7. The three pseudo-paradoxes</h3>
+<p><strong>The pole and the barn.</strong> <strong>A pole of proper length $10$ m moves at $\beta=0.8$ through a barn of proper length $6$ m with doors at both ends: in the barn's frame the pole is $6$ m long and fits exactly, in the pole's frame the barn is $3.6$ m long and the pole does not fit at all.</strong> <strong>The resolution is the order of the door events — in the barn's frame both doors are shut at one moment, in the pole's frame the far door is shut and opened before the near door is shut — since "both doors are shut at once" is frame-dependent; the numbers are exact, $\gamma=5/3$ at $\beta=0.8$, $10/\gamma=6$ and $6/\gamma=3.6$.</strong></p>
+<p><strong>The twin paradox.</strong> <strong>One twin travels and returns younger; the asymmetry is that only one accelerates, so only one world-line is bent, and the proper time is the integral of $\sqrt{1-\beta^{2}}dt$ along each world-line, the bent one being shorter.</strong> <strong>The "paradox" arises from applying the dilation formula symmetrically: each twin sees the other's clock slow, which is correct while both are inertial, and the traveller's change of frame is what makes the comparison non-symmetric at the end; there is no frame in which the traveller ages more.</strong></p>
+<p><strong>The Bell ships.</strong> <strong>Two ships accelerate identically, separated by a fixed proper distance in the original frame; in that frame the distance stays constant, so a string joining them should not be stressed — yet the string breaks.</strong> <strong>It breaks because the ships' <em>proper</em> separation grows: the constant-distance condition in the original frame means the separation in the ships' instantaneous rest frames grows by $\gamma$, so the string's proper length is stretched, a real deformation with a real stress.</strong> <strong>This is the one case where a rod is genuinely deformed, and the deformation is caused by the acceleration protocol and not by the Lorentz contraction — the exception that proves the rule, since contraction alone does no work and the work comes from the differing accelerations.</strong></p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li><strong>The effects are not deformations</strong>: no stress, no work, no change in the object; the proper length and proper time are invariants.</li>
+<li><strong>The "compression" picture is not a valid reading</strong>: it would require the rod to be compressed by a frame-dependent amount in every frame at once.</li>
+<li><strong>The photographic and the simultaneously-marked lengths are not the same measurement</strong>: the photograph is rotated, not squeezed.</li>
+<li><strong>The reciprocity of the dilation is not a contradiction</strong>: the two statements concern different pairs of events.</li>
+<li><strong>The Bell ships' stretch is not a Lorentz contraction</strong>: it comes from the acceleration protocol.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A moving rod has coordinate length $L_0/\gamma$ and a moving clock a coordinate rate $1/\gamma$, with $\gamma=(1-\beta^{2})^{-1/2}$, and the two factors are reciprocal.</li>
+<li>The contraction follows from the simultaneity condition $\Delta t=0\Rightarrow\Delta t'=-\beta\Delta x'/c$, and the dilation from projecting a tilted world-line onto the frame's time axis.</li>
+<li>Both effects are coordinate effects: the proper length and proper time are invariants, the congruence preserves the norm exactly, and no stress or work is involved.</li>
+<li>The protocols must be kept apart — simultaneous marking versus photography, one clock against many versus two clocks crossing — and the reciprocity of the dilation is exactly that distinction.</li>
+<li>The pole and barn, the twins and the Bell ships resolve through the relativity of simultaneity, except that the Bell ships' string is genuinely stretched by the acceleration protocol rather than by the contraction.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Length contraction and time dilation are the two faces of the frame's simultaneity slices — reciprocal, protocol-dependent, and without stress or work — while the interval, the proper length and the proper time are what the motion leaves untouched.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The cross-references to the Lorentz-transformation, Cartan-decomposition, rest-frame and velocity-space articles, and the Summary of Notation and Further Reading.</li>
+</ul>
+<p>Kept: both definitions with $\beta c$, $L_0$, $\Delta_\Phi\tau$ and $\gamma$; both formulae with their square-root forms; the three-row table with $\gamma$ values, the $8$/$6$/$0.447$ m lengths, the $2.75$/$3.67$/$49.21$ µs lifetimes, the muon, the $2.2$ µs and the $14.7$ km; the common-reading critique; the simultaneity protocol; the transformation with both equations; the $\Delta t=0$ condition; the substitution chain to $L_0/\gamma$; the strip and slice picture; the transverse non-contraction and the scale-transformation contrast; the two-clock protocol with synchronised $S$-clocks; $\Delta t=\gamma\Delta t'$; the projection reading; the reciprocity; the deformation definition and the electron remark; the scalar/coordinate distinction; $L_0^{2}=(\Delta x)^{2}$ and $L_0=\gamma L$; the fluid contrast with stress and work; the uniform-acceleration caveat; the compression-picture failure; both length measurements with the Terrell–Penrose effect and the sphere; both time measurements; the simultaneity summary; $s^{2}=t^{2}-x^{2}$; the proper-time integral and its maximality; the congruence with $N(\mathrm{Cg}_{\tilde U}(\tilde X))=N(\tilde X)$; the interpretation; all three pseudo-paradoxes with $\beta=0.8$, $\gamma=5/3$, $10/\gamma=6$, $6/\gamma=3.6$; and all five disclaimers.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Brief History of Biquaternions in Physics (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The biquaternion algebra (the complexification of Hamilton&#x27;s quaternions) is older than special relativity and older by three quarters of a century…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="a-brief-history-of-biquaternions-in-physics-simplified"><strong>A Brief History of Biquaternions in Physics (simplified)</strong></h1>
+<p><strong>Claim.</strong> The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ (the complexification of Hamilton's quaternions) is older than special relativity and older by three quarters of a century than the quantum physics of spin, and it is the algebra in which the Pauli matrices, the two-component spinors and the double cover of the Lorentz group are written — but the history shows only that the algebra was old, rich and structurally sufficient, not that it is nature's, nor that the biquaternion tradition anticipated the physics that later used it.</p>
+<p>Two qualifications belong at the start. Most nineteenth-century physics that used "quaternions" used the <strong>real</strong> quaternions $\mathbb{H}$, not the biquaternions; the quaternion formulation of Maxwell's equations, the quaternionists' campaign and the vector revolt all concern real quaternions, and the biquaternion thread is narrower — the complexified algebra, whose principal physical use before 1950 is the formulation of the Lorentz group and of special relativity. And $\mathbb{B}$ <em>contains</em> $M_2(\mathbb{C})$ and therefore, as a matter of algebra, contains the objects quantum physics later used: that is a structural fact, not a historical one, and the word "near-miss" is a retrospective description.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-algebra-and-why-it-was-complexified">1. The algebra, and why it was complexified</h3>
+<p>$\mathbb{B}$ is four-dimensional over $\mathbb{C}$ and eight-dimensional over $\mathbb{R}$. Its four conjugations have fixed-point sets: the complex scalars (the centre of $\mathbb{B}$), the real quaternions $\mathbb{B}_{H}$, the Hermitian subspace $\mathbb{B}_{\Psi}$ (real scalar part, imaginary vector part — the informational sector) and the anti-Hermitian subspace $\mathbb{B}_{\Phi}$ (imaginary scalar part, real vector part — the material sector). The quadratic form is the biquaternion norm $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}=\sum_{\imath}Q_{\imath}^{2}$, with $\imath$ running over $t,x,y,z$, whose indefinite signs on $\mathbb{B}_{\Phi}$ arise algebraically from $i^{2}=-1$ in the imaginary temporal coordinate $i r'_t$ ($r'_t$ the temporal coordinate). The null elements are the zero divisors, and on $\mathbb{B}_{\Phi}$ they are the light cone.</p>
+<p>The motive for the complexification was algebraic, not physical: in $\mathbb{H}$ a quadratic equation has no quadratic formula, its solution set need not be finite, and its resolution can call for a scalar square root of $-1$ — that is, for complex coefficients. Hamilton introduced and named the biquaternions and treated them at length in his <em>Lectures on Quaternions</em> (1853).</p>
+<h3 id="2-the-single-structural-fact-that-organizes-the-history">2. The single structural fact that organizes the history</h3>
+<p>$$
+\mathbb{B}\cong M_{2}(\mathbb{C}),
+$$</p>
+<p>realised by sending the quaternion units $\vec e_{\imath}$ to $-i$ times the Pauli matrices $\sigma_{\imath}$. Equivalently $\mathbb{B}$ is the real Clifford algebra $Cl_{3,0}(\mathbb{R})$ — the Pauli algebra — and the even subalgebra of the spacetime algebra $Cl_{1,3}$. Under this isomorphism the biquaternion norm is the determinant, and the unit-norm elements $SL(2,\mathbb{C})=\{\tilde U:\tilde U\tilde U^{\natural}=e_t\}$ are the double cover of the proper orthochronous Lorentz group $SO^{+}(1,3)$, acting on $\mathbb{B}_{\Phi}$ by the rotor conjugation $\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$. The idempotents $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t\pm i\vec u)$ in $\mathbb{B}_{\Psi}$ are the pure states of a two-state system. None of these identifications was known to Hamilton.</p>
+<h3 id="3-rotors-lines-and-screws">3. Rotors, lines and screws</h3>
+<p>Hamilton's vectors have magnitude and direction but no position: $AB$ equals $CD$ whenever the two are equal, parallel and in the same sense. Many quantities of mechanics are not of this kind — the rotational velocity of a rigid body is about a definite axis, and a force has a definite line of action — so the statics and kinematics of solids call for the theory of the linear complex, the involution of lines in space. Clifford's rotors, built on the quaternion units in 1873 in elliptic space, gave the word "rotor" to the vocabulary.</p>
+<h3 id="4-electromagnetism-the-vector-revolt-and-the-mechanical-origin-of-the-field-equations">4. Electromagnetism, the vector revolt, and the mechanical origin of the field equations</h3>
+<p>Maxwell's <em>A Treatise on Electricity and Magnetism</em> (1873) employed quaternion notation for some vector operations, and in the decades after his death the quaternion calculus became a standard language: the quaternion product cuts the dot and cross products from a single operation, and the operator $\vec\nabla_{\Phi}$ carried gradient, divergence and curl together. P. G. Tait published an <em>Elementary Treatise on Quaternions</em> in 1867 (written with Hamilton's advice, published after Hamilton's death) and an <em>Introduction to Quaternions</em> with Philip Kelland in 1873. From the mid-1880s vector analysis, developed by Gibbs and Heaviside, displaced the quaternions: Heaviside's <em>Electromagnetic Theory</em> (1893) taught the field in vector form and Gibbs's lectures, published as <em>Vector Analysis</em> by E. B. Wilson (1901), gave the notation its textbook. The reasons were practical — notational cleanliness, separated products, the needs of electrical engineering — and the outcome was not close. The quaternionists organised in a Quaternion Association (Alexander Macfarlane its secretary from 1896 and president in 1909) and argued for years; Michael J. Crowe's <em>A History of Vector Analysis</em> (1967) is the standard account. This part concerns real quaternions almost entirely.</p>
+<p>A second and older strand runs from mechanics into the <em>content</em> of the field equations. Maxwell's <em>On Physical Lines of Force</em> (1861) was built on a mechanical model of incompressible "molecular vortices"; Helmholtz had written the equations of vorticity in fluids in 1858, and Kelvin's dictum states the standard — the test of whether a point of physics is understood is whether a mechanical model of it can be made. Two cautions: the model is not a derivation of the equations, and the correspondence was not maintained as the theory matured.</p>
+<h3 id="5-the-group-before-the-physics-and-the-biquaternion-formulation-of-relativity">5. The group before the physics, and the biquaternion formulation of relativity</h3>
+<p>The Lorentz group had a history of more than half a century before it took Lorentz's name, and it is geometry. Transformations equivalent to the Lorentz transformations were studied in the theory of quadratic forms, hyperbolic geometry, Möbius geometry and sphere geometry: the group of motions of hyperbolic space, the Möbius group $\mathrm{PSL}(2,\mathbb{C})$ and the Laguerre group are, up to finite covers, the Lorentz group. Bateman (1910–12) and Cunningham alluded to the identity between the Laguerre inversion and the Lorentz transformation; the general isomorphism was pointed out by Élie Cartan (1912, again in 1915) and Poincaré (1912); Herglotz (1909–10) classified the one-parameter Lorentz transformations as loxodromic, hyperbolic, parabolic and elliptic — the four types of Möbius transformation.</p>
+<p>The group also had a notation before it had a name, in the hyperbolic versor: $\cosh t+r\sinh t$ with $r^{2}=+1$, the exponential of a boost generator. It appeared in Cockle's tessarines (1848), was used with quaternion multiplication by Cox (1882), became Macfarlane's hyperbolic quaternions (1891) — whose difficulties, by his own account, put the subject on the road to the biquaternions after 1900 — and its parameter was identified with the change of frame by Robb (1911), whose <em>Optical Geometry of Motion</em> names the rapidity.</p>
+<p>Special relativity is where the biquaternions came closest to becoming a standard physical language. A four-vector is an element of $\mathbb{B}_{\Phi}$, a Lorentz transformation is an invertible biquaternion, and the invariance of the interval is the invariance of the biquaternion norm. The German route came first: Fritz Noether, in an appendix to Klein and Sommerfeld's <em>Über die Theorie des Kreisels</em> (1910), wrote the hyperbolic rotations with biquaternions whose imaginary unit $\omega$ obeys $\omega^{2}=-c^{2}$, tied that unit to the speed of light, and called the construction the principal ingredient of a rational representation of the Lorentz group; Klein himself published quaternion substitutions forming the group in August 1910 and again in March 1911. That is a year before the priority exchange between Conway (February 1911) and Silberstein (November 1911), and it shows the algebra entering relativity from geometry and group theory rather than from electromagnetism. Silberstein's <em>The Theory of Relativity</em> (1914) gave the fullest account. The formulation was published, and it lost a competition of notations to Minkowski's tensor formalism.</p>
+<h3 id="6-the-return">6. The return</h3>
+<p>The algebra returned in the mid-twentieth century along several routes:</p>
+<ul>
+<li><strong>Wave equations.</strong> Lanczos's 1929 papers write the spin-$\tfrac12$ equation as the coupled system $\tilde\nabla_{\Phi}\tilde Q_1=m\tilde Q_2$, $\tilde\nabla_{\Phi}\tilde Q_2=m\tilde Q_1$, and the doubling of the solution was later read as isospin: Gürsey's London thesis (1950) reviewed the quaternionic theory, and his papers of 1957–58 gave the neutron as the second idempotent superposition of the pair — equal mass, different charge. Einstein and Mayer (1933) promoted the mass to a biquaternion and treated the wave equations of different spins as semivectors of one system; Petiau (1958, 1965) closed the system by giving the mass field its own equation, at the price of nonlinearity. Weiss (1941) used the quaternion spinor decomposition of the four-velocity to derive the Lorentz–Dirac equation, plausibly the first significant use of spinors in classical physics.</li>
+<li><strong>Quantum theory.</strong> Finkelstein, Jauch, Schiminovich and Speiser gave "Foundations of Quaternion Quantum Mechanics" in 1962; Hestenes's <em>Space-Time Algebra</em> (1966) developed $Cl_{1,3}$ as the natural language of relativistic physics; Adler's <em>Quaternionic Quantum Mechanics and Quantum Fields</em> (1995) collected that programme.</li>
+<li><strong>Modern field theory.</strong> Silberstein's complex-vector Maxwell theory, Kassandrov's algebrodynamics, and the review work of Gsponer and Hurni continue to use the algebra directly. Gsponer and Hurni's rationale is methodological — the physics is in the mathematical structure, not in the formalism: biquaternions are whole symbols, expressive, suggestive and unifying — and the corpus records that rationale as the commentators', not as evidence that the algebra is nature's. Their 1994 four-page centenary contribution, presenting the Lanczos quaternionic equation as a replacement for Dirac's, is filed in the corpus's lowest evidential tier: claims reported, derivations not available in this source.</li>
+</ul>
+<h2 id="a-short-chronology">A Short Chronology</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Event</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1843</td>
+<td>Hamilton's quaternions</td>
+</tr>
+<tr>
+<td>1848</td>
+<td>Cockle's tessarines; the hyperbolic versor appears</td>
+</tr>
+<tr>
+<td>1853</td>
+<td>Hamilton's <em>Lectures on Quaternions</em> names the biquaternions</td>
+</tr>
+<tr>
+<td>1861</td>
+<td>Maxwell's mechanical <em>On Physical Lines of Force</em></td>
+</tr>
+<tr>
+<td>1867, 1873</td>
+<td>Tait's <em>Elementary Treatise</em>; Tait and Kelland's <em>Introduction</em></td>
+</tr>
+<tr>
+<td>1873</td>
+<td>Maxwell's <em>Treatise</em>; Clifford's rotors</td>
+</tr>
+<tr>
+<td>mid-1880s</td>
+<td>Gibbs and Heaviside displace the quaternions</td>
+</tr>
+<tr>
+<td>1891</td>
+<td>Macfarlane's hyperbolic quaternions</td>
+</tr>
+<tr>
+<td>1909–10</td>
+<td>Herglotz's classification; Noether's biquaternion Lorentz transformations</td>
+</tr>
+<tr>
+<td>1910</td>
+<td>Noether and Klein on the Lorentz group</td>
+</tr>
+<tr>
+<td>1911</td>
+<td>Conway and Silberstein on relativity; Robb's rapidity</td>
+</tr>
+<tr>
+<td>1914</td>
+<td>Silberstein's <em>The Theory of Relativity</em></td>
+</tr>
+<tr>
+<td>1929</td>
+<td>Lanczos's coupled spin-$\tfrac12$ system</td>
+</tr>
+<tr>
+<td>1933</td>
+<td>Einstein and Mayer's semivectors</td>
+</tr>
+<tr>
+<td>1957–58</td>
+<td>Gürsey's proton–neutron doublet</td>
+</tr>
+<tr>
+<td>1962</td>
+<td>Finkelstein–Jauch–Schiminovich–Speiser</td>
+</tr>
+<tr>
+<td>1966, 1995</td>
+<td>Hestenes's <em>Space-Time Algebra</em>; Adler's monograph</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-the-history-does-and-does-not-show">What the History Does and Does Not Show</h2>
+<p>The record shows that the algebra was Hamilton's and was named by him; that its structural identifications with the Pauli algebra, the Lorentz double cover and the qubit operator algebra are theorems about $\mathbb{B}$; that the geometry of lines and screws was built on the quaternion units in 1873 and gave the word "rotor"; that the group it generates was studied in hyperbolic, Möbius and Laguerre geometry before it had any physics; that biquaternions were applied to that group in 1910 and to special relativity in 1911 and then displaced by tensor and vector notation; and that the algebra returned through quaternionic quantum physics and geometric algebra.</p>
+<p>The record does not show that the biquaternion algebra is nature's, that any near-miss would have changed the physics, or that the tradition anticipated quantum physics. The needed structures were in the algebra; no documented path runs from Hamilton's or Conway's work to Pauli's or Dirac's, and the connection is a structural identity recognised in retrospect. Nor does the record support the corpus's material/informational interpretation, which is a proposal placed on an old algebra. The distinction is between an algebra <strong>containing</strong> a structure and a person <strong>using</strong> it: containment is a theorem of the 1840s, use is an event of the 1910s or the 1920s.</p>
+<h2 id="object-and-reading">Object and Reading</h2>
+<p>The old objects can be read in the framework's terms: Hamilton's bivectors of square zero are the null directions of the biquaternion norm, that is, the zero-divisor cone read as light; Clifford's rotors are the two-sided action, the isometries of the four forms; and the split-biquaternion algebra is the two-sector structure $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$. One further reading can be named: the displacement of the quaternions by the vector calculus can be read as the loss of the imaginary part of the complex coefficient — the vector calculus kept the real vector part and dropped the $i$ that the biquaternion coefficient carries, which is why the relativistic and the quantum interpretations of one algebra later appeared as two separate theories. That reading is historical and does not claim that the vector calculus is wrong, only that the algebra it kept is one real slice.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The biquaternions are the complex quaternions, introduced and named by Hamilton in 1853 to supply the quadratic formula and the complex coefficients that $\mathbb{H}$ lacks.</li>
+<li>As an algebra they are $M_2(\mathbb{C})$, the Pauli algebra, with unit-norm elements $SL(2,\mathbb{C})$ acting on the material sector $\mathbb{B}_{\Phi}$ as the Lorentz group.</li>
+<li>Real quaternions entered physics through Maxwell and Tait and were displaced by Gibbs and Heaviside; biquaternions were applied to the Lorentz group by Noether and Klein in 1910 and to relativity by Conway and Silberstein in 1911, then displaced by the tensor calculus.</li>
+<li>The group itself had a longer geometric history in hyperbolic, Möbius and Laguerre geometry and a notation in the hyperbolic versors, and the algebra returned in the mid-twentieth century through quaternionic quantum mechanics, geometric algebra and direct transcriptions of the relativistic wave equations.</li>
+<li>The history shows that the algebra was old, rich and structurally sufficient for relativity and for the qubit; it does not show that the algebra is nature's or that anyone anticipated the physics that later used it.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The biquaternion algebra, named by Hamilton in 1853, contains the Pauli algebra and the Lorentz double cover as theorems, was displaced from physics by vectors and tensors after brief use in relativity, and returned in the mid-twentieth century — a history that establishes the algebra's richness, not its necessity or anyone's anticipation of quantum physics.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The detail of Hamilton's complexification argument and the algebra of his bivectors.</li>
+<li>The full account of Clifford's line geometry, the link-polygon, the linear complex and screw theory.</li>
+<li>The nineteenth-century geometrical prehistory in quadratic forms, Cayley–Klein metrics and Lie sphere geometry.</li>
+<li>The itemised Gsponer–Hurni bibliography, the citation hazard of the duplicated arXiv identifier, and the Dublin names (minquat, nullquat).</li>
+<li>The physical readings beyond the lost-imaginary interpretation, the Summary of Notation and the Further Reading.</li>
+</ul>
+<p>Dates, attributions and the caution about near-misses are kept above. What the reader does not get is the full antiquarian record and the bibliographic apparatus.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

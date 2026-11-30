@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Introduction to the Biquaternion Algebra Physical Interpretations (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. This category is derived from the Mathematical menu and inherits its order: it takes the one hundred and fifty articles of the Biquaternions…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="introduction-to-the-biquaternion-algebra-physical-interpretations-simplified"><strong>Introduction to the Biquaternion Algebra Physical Interpretations (simplified)</strong></h1>
+<p><strong>Claim.</strong> This category is derived from the Mathematical menu and inherits its order: it takes the one hundred and fifty articles of the <em>Biquaternions</em> category in the order the menu gives them and asks of each group what the result means physically and how many articles that reading needs, answering with thirty-three articles in twenty-three subsections — and this introduction is the thirty-fourth entry, the index of the other thirty-three.</p>
+<p>The compression is a little under five to one, and the ratio is not a target but what the reading costs: a mathematics article proves one thing, and several of them prove facets of one thing that a reader of physics wants in one place, with one statement and its interpretations.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Mathematics articles</th>
+<th>Physics articles</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Algebra</td>
+<td>$80$</td>
+<td>$22$</td>
+</tr>
+<tr>
+<td>Topology</td>
+<td>$4$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>Analysis</td>
+<td>$36$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>Geometry</td>
+<td>$30$</td>
+<td>$6$</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>$150$</strong></td>
+<td><strong>$33$</strong></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-direction-of-the-derivation-is-the-whole-point">1. The direction of the derivation is the whole point</h3>
+<p>An article list assembled from the physics side inherits the history of the physics: that history put the spin at the head of the algebra, among the modules, and put the spectral reading in the same block. <strong>The mathematics places the spin at the end of the geometry</strong>, after the rotations and the Lorentz group, in a section of its own. A list built from the algebra first and corrected afterwards keeps the spin in the wrong place, and no amount of vocabulary repair moves it; a list built from the menu puts it where the mathematics puts it, by construction, and needs no correction.</p>
+<h3 id="2-five-rules-and-the-load-bearing-one">2. Five rules, and the load-bearing one</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Statement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R1</td>
+<td>the order of the physics articles is the order of the mathematics menu, section by section, with no reordering</td>
+</tr>
+<tr>
+<td>R2</td>
+<td>one physics article to one section of the mathematics menu</td>
+</tr>
+<tr>
+<td>R3</td>
+<td>a section may take more than one physics article only where the physics reads separate regimes or separate spaces, and every such exception is named</td>
+</tr>
+<tr>
+<td>R4</td>
+<td>every mathematics article of the section is visible in the physics article: as a link, as a stated result, or as an interpretation</td>
+</tr>
+<tr>
+<td>R5</td>
+<td>no derived article exists without at least one interpretation; the three articles taken whole from the archive are the only exceptions</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The two exceptions R3 names.</strong> <em>The Spectral Strata</em> takes five entries and <em>The Remarkable Subspaces</em> takes three. The first is four regimes a physicist names and uses — mass in motion, the rest frame, the light ray, the vacuum — and folding them into one article would put four dispersion relations in one file and lose the naming the rest of the menu relies on. The second is a state space: the split of the algebra into two geometries, the four-vector, and the state–observable–probability triple, which the mathematics does not contain at all because it is a reading and not a theorem.</p>
+<p><strong>Three companions sit beside an entry, and a companion is not an exception.</strong> A companion reads a construction or a general statement belonging to an entry but not a section of the mathematics, so it takes no subsection and changes no count: the Fubini–Study geometry beside I.12, the operator chirality beside I.13, and the wave–particle duality beside III.2. Every other section takes one entry that reads all of its mathematics — a section of eight mathematics articles does not become eight entries but one entry stating the section's result in brief, linking the articles and giving the readings.</p>
+<h3 id="3-the-order-is-the-order-of-dependence">3. The order is the order of dependence</h3>
+<p>The mathematics orders its category by dependency. The algebra comes first because every later section is a structure on it; the four general products after the element, because a product is a rule on elements; the forms and norms after the products, because a form is what a product preserves; the spectral strata after the norms, because a stratum is a pair of conditions on two norms; the operators after the forms, because an operator is what a form is invariant under; the topology, analysis and geometry last, because each is a structure <em>on</em> the algebra.</p>
+<p><strong>The spin comes last inside the geometry.</strong> A spin is a weight of a representation of the rotation, and the rotation is a geometric object, so the spin cannot precede the rotation; read from the algebra it looks like a property of the module, which is why a physics list built from the algebra files it there. The same order holds on this side: the carriers and the three spins are IV.2 to IV.5, after IV.1, the rotations, the boosts and the groups. <strong>The spin block is four entries for fourteen mathematics articles</strong> — fourteen proofs become four things to say, what carries the spin and then one entry to each spin, each reading its four mathematics articles as four readings (the subspace, the norm, the spectrum and the sectors).</p>
+<h3 id="4-the-form-of-an-article-source-table-statement-interpretations-limits">4. The form of an article: source table, statement, interpretations, limits</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Content</th>
+<th>Provided by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the source table</td>
+<td>the mathematical content used, with the article that owns each item</td>
+<td>the mathematics corpus</td>
+</tr>
+<tr>
+<td>the statement</td>
+<td>the result in brief, with its hypotheses</td>
+<td>the mathematics article</td>
+</tr>
+<tr>
+<td>the interpretations</td>
+<td>labelled physical interpretations of the result</td>
+<td>this category</td>
+</tr>
+<tr>
+<td>the limits</td>
+<td>what each interpretation does not claim</td>
+<td>this category</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The source table is the contract</strong>: two columns, <em>Mathematical Content</em> naming the result in the article's terms and <em>Source Mathematical Article</em> linking the article that states and proves it; a row without a link is not allowed, because the reader must be able to open the proof of every item the article interprets, and a result the corpus does not contain is named as missing rather than written as if proved.</p>
+<p><strong>An interpretation is a sentence, not a metaphor.</strong> It names a physical object, process or quantity and identifies it with the mathematical structure — <em>the norm is the interval</em>, <em>the minimal Hermitian idempotent is the pure state</em>, <em>the two-sided operator is the change of frame</em> — and several interpretations of one result are allowed, distinguished by the sector, the regime or the question they answer. The label is the reader's protection: it says which reading is meant at that point. <strong>Every interpretation carries its boundary</strong>, saying which object it does not identify, which regime it does not cover, which number it does not predict. The zero-divisor cone is the light cone on the material sector; on the informational sector its unit-weight slice is the boundary of the state space, the set of pure states — one set, two readings, two boundaries, and the article says which one it is using.</p>
+<p><strong>An interpretation does not derive the physics from the algebra.</strong> It identifies which physical object the algebraic structure is; the dynamics belongs to the other physics categories.</p>
+<p><strong>Five entries depart from the four-part form</strong>: two taken whole from the archive (the two sectors, and the group of invertibles) carry no source table and no readings and keep the archive's prose; three predating the template (<em>Biquaternion Physical Interpretation of Operator Chirality</em>, <em>Wave–Particle Duality and the Fourier Transform</em>, <em>The Fubini–Study Geometry and the Biquaternion Norm</em>) state their results and link their sources in prose. The remaining twenty-seven follow the form exactly. Labels are used where an entry is long enough to need them: the thirteen algebra entries and the three analysis entries label every reading with a letter after the subsection number (I.10.a, III.2.c), the carriers entry labels in bold (IV.2.a), and the three spin entries number theirs from one.</p>
+<h3 id="5-the-carrier-and-the-sentence-other-categories-need">5. The carrier, and the sentence other categories need</h3>
+<p><strong>A field is a function with values in the closure of its carrier.</strong> The carrier is a nonzero real subspace, invariant and irreducible under one of the algebra's own actions — and the action is part of the carrier, because the same subspace can be reducible for one action and irreducible for another. There are three: the centre, of real dimension two; the ideals, of real dimension four; and the material sector, of real dimension four. The closure is what a field takes values in, and its existence is what makes the weight of the carrier the spin of the field.</p>
+<h3 id="6-what-the-category-owns-and-the-archive">6. What the category owns, and the archive</h3>
+<p><strong>The category owns no theorem</strong>: every result it reads is proved in a mathematics article one click away, and where an interpretation needs a result the mathematics does not contain, the interpretation is not written. <strong>It predicts no number</strong>: it identifies a physical object with an algebraic structure and leaves the dynamics, the constants and the comparison with experiment to the other physics categories; an identification that would need a measurement to be true is a claim of those categories. <strong>It is complete</strong>: all thirty-three derived entries are written, so no link in the menu is dead for want of an article — though the writing followed the order of dependence (vocabulary and norm first, then the spin block, then the algebra the spin block cites) and the menu was filled in behind it.</p>
+<p><strong>The archive holds the forty articles the category carried before this derivation</strong> and that are not kept whole. Nothing is deleted; each is the source of readings the derived entries carry, and an archived article is retired once its readings have been carried into an entry and that entry checked against it. Three articles are not archived because they survive: <em>The Two Sectors: The Hermitian Split and the Four Bridges</em> as the first entry of I.12, <em>The Group of Invertibles, the Cone and the Orders</em> as II.1, and this introduction, rewritten in place. <strong>The archive is not maintained</strong>: a factual correction goes to a derived entry, and an archived article found wrong is retired rather than repaired, unless its readings have not yet been carried, in which case the error is recorded in the entry that carries them.</p>
+<p>Of the four parts: I has thirteen subsections (I.2 is two entries, I.10 five — one of them, <em>The Rest Frame and the Exceptional Point</em>, filed with the relativity articles — and I.12 four), II has one, III has three, IV has six.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The category is derived from the Mathematical menu and inherits its order, compressing one hundred and fifty mathematics articles in twenty sections into thirty-three physics entries in twenty-three subsections.</li>
+<li>Five rules govern the derivation, the load-bearing one being that no derived article exists without an interpretation, with three archived articles the only exceptions, plus two named multi-entry exceptions and three companions.</li>
+<li>The order is the order of dependence, so the spin comes last, after the rotations and the groups, because a spin is a weight of a representation of a rotation.</li>
+<li>Every entry links its mathematics in a source table that is a contract, states the result in brief, gives labelled interpretations that are sentences and not metaphors, and states the boundaries of each.</li>
+<li>The category owns no theorem and predicts no number, its thirty-three entries are all written, and the forty superseded articles are archived as sources and retired one at a time.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Derive the physics from the menu rather than from the algebra, one entry to one section with the exceptions named, and every entry links its proof, states its result, labels its readings and declares their limits.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full source listing of the one hundred and fifty mathematics articles, the per-subsection table of all twenty-three entries with their titles, and the Summary of Notation.</li>
+<li>The Further Reading and the detailed per-part discussion of IV.1's filing with the relativity articles.</li>
+</ul>
+<p>Kept: the inherited order and the five-to-one compression with the part-by-part counts; all five rules with the two named exceptions and the three companions; the dependency order and the spin's last position with its reason and the fourteen-to-four block; the four-part article form, the source table as contract, the interpretation-as-sentence rule with its examples, the boundary rule with the zero-divisor cone and its two readings, and the five departing entries; the carrier-and-closure sentence with the three carriers and their dimensions; and the four limits of the category plus the archive rules and the three articles kept whole.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

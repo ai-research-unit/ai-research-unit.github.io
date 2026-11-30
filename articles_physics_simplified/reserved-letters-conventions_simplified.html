@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reserved Letters Conventions (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Eleven scalar letters — (an angle), (a scale), (a wave number), (a wavelength), (an eigenvalue), (the scalar imaginary), (the speed of light), and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="reserved-letters-conventions-simplified"><strong>Reserved Letters Conventions (simplified)</strong></h1>
+<p><strong>Claim.</strong> Eleven scalar letters — $\theta$ (an angle), $\varrho$ (a scale), $\nu$ (a wave number), $\lambda$ (a wavelength), $\eta$ (an eigenvalue), $i$ (the scalar imaginary), $c$ (the speed of light), $\Phi$ and $\Psi$ (the two sectors), $\tau$ (the proper time) and $m$ (the mass) — and four element families — $Q$ (the generic element), $\Xi$ (the generic field), $Ζ$ (a root) and $\Pi$ (an idempotent or nilpotent) — are each spent once and carry no second sense, and every other scalar takes $\digamma$ with a subscript naming its sense.</p>
+<p>The article is the tenth and last conventions article of the physics corpus. It adds no glyph: five letters were fixed in the first statement of the rule and are repeated unchanged, six were added when the rule was read on the most frequent glyphs, and the element families are the ones <em>Algebra and Element Conventions</em> and <em>Special Element Conventions</em> already fix.</p>
+<p><strong>A convention is not a description.</strong> Nothing in the algebra forces $\theta$ rather than another letter for an angle; what is not free is that one letter has one sense in one article, which is what makes a display portable between the articles of the series. Two consequences follow: an angle is real in every article, so a reader who meets $i\theta$ knows the $i$ belongs to the exponential; and a glyph read as an angle in one article is an angle in every article.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-eleven-scalar-letters">1. The eleven scalar letters</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Letter</th>
+<th>Role</th>
+<th>Subscripted instances</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\theta$</td>
+<td>an angle, real</td>
+<td>$\theta_{\mathrm{cen}}$ the central phase, $\theta_{\mathrm{rat}}$ the rotation angle of an evolution, $\theta_{\mathrm{axr}}$ the rotor's rotation angle about $\vec u_{\mathrm r}$, $\theta_{\mathrm{rpd}}$ the rapidity</td>
+</tr>
+<tr>
+<td>$\varrho$</td>
+<td>a scale, $\varrho\ge0$ in $\tilde\Xi=\varrho\,\tilde u$ with $\lVert\tilde u\rVert=1$</td>
+<td>$\varrho_{\mathrm{num}}$ number density, $\varrho_{\mathrm{chg}}$ charge density, $\varrho_{\mathrm{ifm}}$ coefficient of an indefinite form</td>
+</tr>
+<tr>
+<td>$\nu$</td>
+<td>a wave number, $\nu=k/2\pi=1/\lambda$</td>
+<td>$\nu_m$, $\nu_\Phi$, $\nu'_t$</td>
+</tr>
+<tr>
+<td>$\lambda$</td>
+<td>a wavelength, $\lambda=1/\nu$</td>
+<td>$\lambda_m$, $\lambda_\Phi$, $\lambda_t$</td>
+</tr>
+<tr>
+<td>$\eta$</td>
+<td>an eigenvalue</td>
+<td>$\eta$, $\eta_\pm$, $\eta_{1,2}$, $\eta_1\dots\eta_N$, $\eta_i$, $\eta_n$, conjugate $\bar\eta$</td>
+</tr>
+<tr>
+<td>$i$</td>
+<td>the scalar imaginary, $i^{2}=-1$</td>
+<td>—</td>
+</tr>
+<tr>
+<td>$c$</td>
+<td>the speed of light, $t'=r'_t/c$</td>
+<td>$c_{\mathrm{loc}}$ for a local value</td>
+</tr>
+<tr>
+<td>$\Phi$</td>
+<td>the material sector</td>
+<td>$\mathbb{B}_\Phi$, $\tilde Q_\Phi$, $\tilde\nabla_\Phi$, $\lambda_\Phi$</td>
+</tr>
+<tr>
+<td>$\Psi$</td>
+<td>the informational sector</td>
+<td>$\mathbb{B}_\Psi$, $\tilde\Psi$ carriers, "the $\Psi$ slice"</td>
+</tr>
+<tr>
+<td>$\tau$</td>
+<td>the proper time, $q_t$ read along a world line</td>
+<td>a lifetime keeps the letter with the system as subscript</td>
+</tr>
+<tr>
+<td>$m$</td>
+<td>the mass</td>
+<td>species on the mass, $m_e$, $m_p$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>No other scalar borrows one of them.</strong> A scalar that is none of the eleven takes $\digamma$ with a subscript that names its sense. Each letter's exclusions are stated with it: $\varrho$ never carries an angle, a wave number, a wavelength or an eigenvalue; $\nu$ is never an index (the space index is $k$), never a frequency in hertz ($f$ or $\omega$), never a mass, never a particle species (the neutrino is $\xi_{\mathrm{neu}}$); $\lambda$ never carries an eigenvalue, a coupling, a scale factor or a family parameter (those are $\eta$, $\digamma_{\mathrm{qtc}}$, $\digamma_{\mathrm{scl}}$, $\digamma_{\mathrm{prm}}$); $\eta$ is never an index, a scale or an indefinite form, and the characteristic equation is $\eta^{2}-2Q_t\eta+N=0$; $c$ appears where a time in seconds is written and nowhere inside an element, whose four coefficients are lengths carrying no factor, and a generic constant takes $\digamma_{\mathrm{cph}}$; $\tau$ is never a family parameter ($\digamma_{\mathrm{prm}}$) and a decay width is $\Gamma$.</p>
+<p><strong>An imaginary angle is written $i\theta$ where it is used.</strong> A boost is the same exponential at an imaginary argument, $\theta=-i\theta_{\mathrm{rpd}}$, with $\theta_{\mathrm{rpd}}$ inside real: the sign carries the direction of the boost and the magnitude is the rapidity. The rotation and the boost are one formula at two values of the slot, and no formula changes between them. Where an element is written in the parent's expansion $\cos\theta+\sin\theta\,\vec u$, the angle in the slot is the half-angle and the rotation is through $2\theta$; the rotor itself is $\tilde u_{\mathrm r}=\exp(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r})$. The letter carries no second role: the involution and orbit map are $\mathrm{J}$, the curvature $\Omega$, the two-sided operator $\mathrm{Sd}$, the Heaviside step $\mathrm{H}_{\mathrm{hvs}}$, the generalised angle of a congruence $\vartheta_{\mathrm{cng}}$.</p>
+<h3 id="2-math102-is-the-imaginary-unit-and-the-index-is-the-dotless-math103">2. $i$ is the imaginary unit, and the index is the dotless $\imath$</h3>
+<p>$i$ is the complex unit of the complexification, $i^{2}=-1$, and it is <strong>central</strong>: it commutes with every element because it belongs to the $\mathbb{C}$ factor of the tensor product, whose one further display, $i(\tilde Q_1\tilde Q_2)=(i\tilde Q_1)\tilde Q_2$, spends no second sense. <strong>The letter is never an index, because the index is the dotless $\imath$</strong> — the space index $\imath$, the second one $\jmath$, written dotless precisely so that no reader has to ask whether an $i$ in a subscript is the imaginary unit; a summation reads $\sum_{\imath}\varepsilon_{\imath}Q_{\imath}$, never $\sum_i$. A rotation enters as $\exp(i\theta)$, so the $i$ is a factor of the exponential and the angle stays real. The complex structure $J=L_{ie_t}$ is written at capital size because it is a map and not a number, and the split and reduced layers keep their own unit $j^{2}=+1$, which is never the scalar $i$.</p>
+<h3 id="3-the-sector-letters-case-is-the-whole-difference">3. The sector letters: case is the whole difference</h3>
+<p>The uppercase $\Phi$ and $\Psi$ are the two sectors and nothing else; the pair is the whole sector vocabulary and no third letter joins it. <strong>There is no lowercase form of a sector</strong>: $\phi$, $\varphi$ and $\psi$ are forbidden, and a display that writes one has spent a glyph the sectors own. The reason is confusion, not taste: the shape is the same and the case is the only signal, so a lowercase $\phi$ one character from $\Phi$ is read as a sector by a reader scanning a formula. Objects that have carried the lowercase — a potential, an angle, a map, a wavefunction, the totient — take a glyph of their own instead: the fallback $\digamma$ with a role label, or a named glyph fixed where it is introduced.</p>
+<p><strong>Two positions and no third.</strong> The uppercase letters occur as a subscript on a carrier read on that sector ($\tilde\nabla_\Phi$, $\mathbb{B}_\Psi$, $\lambda_\Phi$) and as a bare noun naming the sector in a sentence. A base $\Phi$ or $\Psi$ naming an object is a defect even when the received notation gives it the letter — the Higgs doublet, the Newtonian potential, the Dirac spinor, a map, a form, a root system, a cyclotomic polynomial; such an object takes the field family or the fallback $\digamma$ with a sense label, and the received symbol is recorded once as a translation note at first use. A field is never written with either letter: it is $\xi$ or $\Xi$.</p>
+<h3 id="4-the-one-declared-exception-to-math135">4. The one declared exception to $m$</h3>
+<p>$m$ is the mass: never a count, never a modulus, never an index. <strong>The exception is the inertia pair.</strong> The symbols $\mathrm{Cl}_{n,m}$ and $O(n,m)$ carry a received notation in which the second slot is also $m$, and the corpus does not rename a symbol it did not invent; the pair is written $n,m$ inside those two symbols and nowhere else, and a bare $m$ outside them is the mass. A reader who meets $m$ in a Clifford symbol reads an inertia index; a reader who meets it in a display of an element reads a mass.</p>
+<h3 id="5-the-four-element-families">5. The four element families</h3>
+<p><strong>No letter outside the four stands for an element or a field</strong>: a letter not in them names a specific object, or an element bound where it is introduced.</p>
+<ul>
+<li><strong>$Q$ is the generic element.</strong> The case separates real from complex and the accent names the layer: $q$ real, $Q$ complex, split-complex or dual, $\breve Q$ reduced biquaternion (breve, no tilde), $\tilde q$ quaternion, $\tilde Q$ biquaternion. A statement holding for every element is written $\tilde Q$; two elements are $\tilde Q_1$, $\tilde Q_2$; the coefficients carry the letter of the element, $\tilde Q=\sum_\mu Q_\mu e_\mu$ with imaginary part $Q'_\mu$; the pure part carries the arrow, $\vec Q$, by the priority of the arrow over the tilde. $Q$ is never a scalar.</li>
+<li><strong>$\Xi$ is the generic field.</strong> A field is defined at each point of space-time and is not an element, so it takes its own letter: the case carries the coefficient and the tilde the vector part — $\xi$ a real scalar field, $\Xi$ a complex one, $\tilde\xi$ a quaternion-valued field, $\tilde{Ξ}$ an algebra-valued one. A field that stays in the centre takes no tilde whatever unit its central value carries, and the central field is the case alone, $Ξ=\xi_{\mathrm{scl}}e_t$ when the central value is displayed. <strong>The majuscule is the glyph, not the command</strong>: the upper-case field is written <code>Ξ</code> (U+039E), never <code>\Xi</code>, so that it is a glyph at reading speed; the minuscule keeps <code>\xi</code>. The caret names the role and never a second letter: $\xi_{\mathrm{scl}}$, $\xi_{\mathrm{neu}}$, $\tilde{Ξ}_{\mathrm{fop}}$, $\tilde{Ξ}_{\mathrm{deph}}$, $\tilde{Ξ}_{\mathrm{alt}}$. The two families do not overlap, and neither is one of the eleven scalars.</li>
+<li><strong>$Ζ$ is a root.</strong> A root of $1$ is $\tilde{Ζ}$ with $\tilde{Ζ}^{2}=1$, and a root of a central value $Q_t$ satisfies $\tilde{Ζ}^{2}=Q_te_t$, the square read in a named product, the algebra product unless another is named. The case rule splits the glyph: the plain capital for the complex, split-complex or dual layer; $Ζ_\pm$ for the reduced biquaternion layer; $\tilde\zeta$ for a quaternion or split-quaternion layer; $\tilde{Ζ}$ for a biquaternion or split-biquaternion layer. A pure root carries the arrow and no tilde, $\vec{Ζ}$ or $\vec\zeta$. The root takes no tag, its subscript is numeric when it counts and a role label when it names ($\tilde{Ζ}_1,\tilde{Ζ}_2,\tilde{Ζ}_3$), and it never doubles as an eigenvalue — the spectrum is $\eta$.</li>
+<li><strong>$\Pi$ is an idempotent or a nilpotent.</strong> $\tilde\Pi_{\mathrm{id}}$ has $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$ and $\tilde\Pi_{\mathrm{nil}}$ has $\tilde\Pi_{\mathrm{nil}}^{2}=0$; the kind is the first word of the subscript, so the tag is what makes the glyph a potent, and the subscript reads sector, kind, sign, index. The case names the layer: tilde for biquaternion and split-biquaternion, lower-case tilde $\tilde\pi$ for quaternion and split-quaternion, plain capital for complex, split-complex and dual, and the plain capital with the sign pair $\Pi_{\mathrm{id},\pm}$ for the reduced layer. <strong>The bare glyph is forbidden, with one exception</strong>: a potent always carries $\mathrm{id}$ or $\mathrm{nil}$ first, a projection carries its sign $\Pi_\pm$, and the one bare use is the number, the lowercase spent on it alone, $\pi=3.14159\ldots$, the ratio of a circumference to its diameter. A pure nilpotent carries the arrow, $\vec\Pi_{\mathrm{nil}}$ or $\vec\pi_{\mathrm{nil}}$; an idempotent has no pure form and no arrowed idempotent exists.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Eleven scalar letters — $\theta$, $\varrho$, $\nu$, $\lambda$, $\eta$, $i$, $c$, $\Phi$, $\Psi$, $\tau$, $m$ — each carry one sense across the whole series, and every other scalar takes $\digamma$ with a sense label.</li>
+<li>The convention buys portability: an angle is real everywhere, so $i\theta$ shows the $i$ belongs to the exponential, and a boost is that same exponential at $\theta=-i\theta_{\mathrm{rpd}}$.</li>
+<li>$i$ is the central imaginary with $i^{2}=-1$ and is never an index, since the indices are the dotless $\imath$ and $\jmath$, and the complex structure is the capital map $J=L_{ie_t}$.</li>
+<li>The sectors are the uppercase $\Phi$ and $\Psi$ in two positions only — a subscript on a carrier and a bare noun — with no lowercase form allowed, and $m$ is the mass except inside $\mathrm{Cl}_{n,m}$ and $O(n,m)$.</li>
+<li>Four element families carry the objects: $Q$ for elements by case and accent, $\Xi$ for fields by case and tilde, $Ζ$ for roots by case and layer, and $\Pi$ for idempotents and nilpotents with $\mathrm{id}$ or $\mathrm{nil}$ always written, the bare lowercase $\pi=3.14159\ldots$ being the single exception.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Eleven scalar letters and four element families are each spent once with no second sense, the lowercase sector forms are forbidden, and every other scalar is $\digamma$ with a label.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The Summary of Notation, the Further Reading, the per-letter historical notes (which roles once shared $\theta$, why the three sector confusions matter), and the remaining layer spellings of the root and potent families.</li>
+</ul>
+<p>Kept: all eleven letters with their roles, examples and exclusions; the fallback $\digamma$; the real-angle and imaginary-angle rules with the half-angle caution; the $\varrho$ scale, $\nu=k/2\pi=1/\lambda$, $\lambda=1/\nu$ and $\eta^{2}-2Q_t\eta+N=0$; $i^{2}=-1$, its centrality, the dotless indices, $J=L_{ie_t}$ and $j^{2}=+1$; the two sector positions and the ban on $\phi$, $\varphi$, $\psi$; the $m$ exception; and the four element families with $Ξ$ as U+039E, the layer cases, and $\pi=3.14159\ldots$ as the one bare use of $\Pi$'s shape.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

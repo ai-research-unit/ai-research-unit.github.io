@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fock Space and Creation/Annihilation Operators in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. &quot;Fock space and creation/annihilation operators in biquaternionic form&quot; names three different things, and they must be separated: the standard…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="fock-space-and-creationannihilation-operators-in-biquaternionic-form-simplified"><strong>Fock Space and Creation/Annihilation Operators in Biquaternionic Form (simplified)</strong></h1>
+<p><strong>Claim.</strong> <strong>"Fock space and creation/annihilation operators in biquaternionic form" names three different things, and they must be separated: the standard transcription — a Fock space built on a module over $\mathbb{B}$ — the finite-dimensional core, which is the exact statement that $\mathbb{B}\cong M_{2}(\mathbb{C})$ <em>is</em> the operator algebra of one fermionic mode, and the gap, that there is no Fock space inside $\mathbb{B}$ and no bosonic mode in it at all.</strong></p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-standard-construction-fixed-once-so-the-question-can-be-posed-against-it">1. The standard construction, fixed once so the question can be posed against it</h3>
+<p><strong>A one-particle space $\mathcal{H}_{1}$ is a complex vector space with a Hermitian form; the Fock space is</strong></p>
+<p>$$
+\mathcal{F}=\bigoplus_{n\ge0}\bigl(\mathcal{H}_{1}^{\otimes n}\bigr)_{\pm},
+$$</p>
+<p><strong>the antisymmetric projection for fermions and the symmetric for bosons, with the vacuum $|0\rangle$ spanning the $n=0$ term; creation and annihilation operators $a_{\mathrm{fop},i}^{\dagger},a_{\mathrm{fop},i}$ raise and lower the degree with $\{a_{\mathrm{fop},i},a_{\mathrm{fop},j}^{\dagger}\}=\delta_{ij}$ or $[a_{\mathrm{fop},i},a_{\mathrm{fop},j}^{\dagger}]=\delta_{ij}$; the number operator $N=\sum_{i}a_{\mathrm{fop},i}^{\dagger}a_{\mathrm{fop},i}$ grades the space, and the fermionic restriction $n_{i}\in\{0,1\}$ follows from $(a_{\mathrm{fop},i}^{\dagger})^{2}=0$, the algebraic form of Pauli exclusion.</strong> <strong>Two features govern everything below: the statistics is carried by the bracket, not by the Fock space, since the projections are consequences of the (anti)commutator; and the operator algebra is generated by the modes, with the Fock space a module for it — which sharpens the biquaternion question, because $\mathbb{B}$ is finite-dimensional and the algebra generated by a field's modes is not.</strong></p>
+<h3 id="2-the-one-particle-space-is-a-module-and-neither-it-nor-the-fock-space-is-a-subalgebra">2. The one-particle space is a module, and neither it nor the Fock space is a subalgebra</h3>
+<p><strong>$\mathbb{B}\cong M_{2}(\mathbb{C})$ has, up to equivalence, one nontrivial irreducible module — the two-dimensional complex spinor module on which it acts by matrix multiplication, which is the isomorphism $\mathbb{B}\cong\operatorname{End}(\mathbb{C}^{2})$ — and the Dirac one-particle space is a module of that type: at each momentum the positive-frequency solutions span a two-dimensional complex space, the antiparticle branch is a second copy, and the many-particle space is the antisymmetric tensor algebra.</strong> <strong>Maxwell is the same in structure and different in statistics: the one-particle space at each momentum is the four-dimensional polarization space with the indefinite form $(\sigma_{\mathrm{met},0},\sigma_{\mathrm{met},1},\sigma_{\mathrm{met},2},\sigma_{\mathrm{met},3})=(-1,+1,+1,+1)$, so the Fock space is the symmetric algebra and has indefinite norm; the physical subspace selected by the subsidiary condition $(a_{\mathrm{fop},0}-a_{\mathrm{fop},3})|\tilde\Xi\rangle=0$ has positive-semidefinite norm, positive-definite on the quotient by its zero-norm states, and carries exactly the two transverse polarizations.</strong> <strong>The structural point is the same for both: the one-particle space is a module over $\mathbb{B}$, the Fock space is an algebra built from that module, and neither is a subalgebra of $\mathbb{B}$.</strong></p>
+<h3 id="3-the-finite-dimensional-core-math20-is-exactly-the-operator-algebra-of-one-fermionic-mode">3. The finite-dimensional core: $\mathbb{B}$ is exactly the operator algebra of one fermionic mode</h3>
+<p><strong>A fermionic mode is a pair satisfying $\{a_{\mathrm{fop}},a_{\mathrm{fop}}^{\dagger}\}=e_{t}$ with $(a_{\mathrm{fop}})^{2}=(a_{\mathrm{fop}}^{\dagger})^{2}=0$; the algebra these generate is the one-mode CAR algebra, which is $M_{2}(\mathbb{C})$, because with both squares zero the only monomials are $e_{t}$, $a_{\mathrm{fop}}$, $a_{\mathrm{fop}}^{\dagger}$ and $a_{\mathrm{fop}}^{\dagger}a_{\mathrm{fop}}$ — four complex dimensions, equal to $\dim_{\mathbb{C}}\mathbb{B}$, so the one-mode algebra is all of $\mathbb{B}$.</strong> <strong>Conversely $m$ independent fermionic modes generate $\mathrm{Cl}(2m)\cong M_{2^{m}}(\mathbb{C})$ of complex dimension $4^{m}$, which for $m\ge2$ exceeds four — the operator algebra of two modes is $M_{4}(\mathbb{C})$, dimension sixteen — so, up to automorphisms, $\mathbb{B}$ carries exactly <em>one</em> fermionic mode and it is the whole algebra; no algebra of two fermionic modes is a subalgebra of $\mathbb{B}$.</strong> <strong>The explicit operators are the harmonic oscillator's two-level truncation,</strong></p>
+<p>$$
+\vec\Pi_{\mathrm{nil},x}=\tfrac12(i\vec e_{x}-\vec e_{y}),\qquad \vec\Pi_{\mathrm{nil},y}=\tfrac12(i\vec e_{x}+\vec e_{y}),\qquad \tilde\Pi_{\mathrm{id},-}=\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}=\tfrac12(e_{t}-i\vec e_{z}),
+$$</p>
+<p><strong>which the oscillator article reads as an unfaithful truncation of a <em>bosonic</em> oscillator (its commutator is $i\vec e_{z}\ne e_{t}$) — a correct reading — but which, asked the fermionic question, answer exactly: both squares vanish, $\{\vec\Pi_{\mathrm{nil},x},\vec\Pi_{\mathrm{nil},y}\}=e_{t}$, and $\tilde\Pi_{\mathrm{id},-}$ is idempotent, with no truncation error at all.</strong> <strong>They are the spin ladder up to the factor $\frac{h}{2\pi}$ ($\tilde S_{\Psi,+}=\frac{h}{4\pi}(i\vec e_{x}-\vec e_{y})$), and under $\mathsf{M}_{2}(\vec e_{\imath})=-i\sigma_{\imath}$ they have the images</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>operator</th>
+<th>matrix image</th>
+<th>action</th>
+<th>role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\vec\Pi_{\mathrm{nil},y}$</td>
+<td>$\lvert1\rangle\langle0\rvert$</td>
+<td>maps $\lvert0\rangle\mapsto\lvert1\rangle$, kills $\lvert1\rangle$</td>
+<td>creator</td>
+</tr>
+<tr>
+<td>$\vec\Pi_{\mathrm{nil},x}$</td>
+<td>$\lvert0\rangle\langle1\rvert$</td>
+<td>maps $\lvert1\rangle\mapsto\lvert0\rangle$, kills $\lvert0\rangle$</td>
+<td>annihilator</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},-}$</td>
+<td>$\lvert1\rangle\langle1\rvert$</td>
+<td>the occupied rung</td>
+<td>number operator</td>
+</tr>
+<tr>
+<td>$i\vec e_{z}$</td>
+<td>$\sigma_{3}$</td>
+<td>the parity</td>
+<td>grading</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Three consequences follow: the single-mode Fock space is the two-dimensional spinor module $\mathbb{C}^{2}$, on which $\mathbb{B}=\operatorname{End}(\mathbb{C}^{2})$ acts irreducibly, with the vacuum and occupied rays $\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_{t}+i\vec e_{z})$ and $\tilde\Pi_{\mathrm{id},-}$; fermion parity is an element of the algebra, $(-1)^{F}=e_{t}-2\tilde\Pi_{\mathrm{id},-}=i\vec e_{z}$, Hermitian, squaring to $e_{t}$, anticommuting the ladder, so the $\mathbb{Z}/2$ grading the Dirac article had to impose on the mode algebra is for one mode an <em>inner automorphism</em> inside $\mathbb{B}$; and the grading is not unique, since for any unit pure quaternion $\vec u$ the element $i\vec u$ is Hermitian and squares to $e_{t}$, so the family is parametrised by a two-sphere with $\vec u$ and $-\vec u$ giving the same grading.</strong></p>
+<h3 id="4-what-the-creator-creates-and-what-it-does-not">4. What the creator creates, and what it does not</h3>
+<p><strong>It creates one occupation quantum of the mode: the ray moves from $|0\rangle$ to $|1\rangle$, the created object being a state in the fundamental module $S=\mathbb{C}^{2}$ and not an element of $\mathbb{B}$ — the nilpotent is the operator, the state is what it acts on.</strong> <strong>The order of the product names the rung: $\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}=\tilde\Pi_{\mathrm{id},-}$ (annihilate then create, the number operator) and $\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}=\tilde\Pi_{\mathrm{id},+}$ (create then annihilate, the vacuum projector), the two rungs being the two orderings and the anticommutator their sum.</strong> <strong>It does not create a new nilpotent, a second mode (the dimension count forbids it), or a particle with momentum, mass or charge: those are labels of the mode once it is embedded in a field, where $a_{\mathrm{fop},r}^{\dagger}(\vec p)$ creates a fermion of momentum $\vec p$ and spin $r$; the algebra supplies the occupation slot, the field supplies the rest, and the one label the algebra carries is the two-valued rung.</strong> <strong>The names are frame-dependent in a precise way: under the reciprocal rescaling $\vec\Pi_{\mathrm{nil},x}\mapsto\mu\vec\Pi_{\mathrm{nil},x}$, $\vec\Pi_{\mathrm{nil},y}\mapsto\mu^{-1}\vec\Pi_{\mathrm{nil},y}$ the rungs and the number operator are unchanged while the pair is conjugate only up to $|\mu|^{2}$, equal to one exactly for $|\mu|=1$; and the same two matrix units are the spin ladder read the other way, $\tilde S_{\Psi,+}=\frac{h}{2\pi}\vec\Pi_{\mathrm{nil},x}$, so the Fock vacuum is the top spin rung and the spin-raising operator is the fermion annihilation operator.</strong> <strong>Also, $X^{2}=0$ alone does not make $X$ a creator — the BRST charge squares to zero but is a differential, shifts ghost number, creates no particle and pairs with no identity: what makes a creator is the pair, the two rungs and the module.</strong></p>
+<h3 id="5-the-gap-and-the-bosonic-impossibility">5. The gap, and the bosonic impossibility</h3>
+<p><strong>There is no Fock space in $\mathbb{B}$: the Fock space of one mode is the two-dimensional fundamental module, not a subalgebra; the Fock space of two modes has dimension four while the operator algebra of two modes has dimension sixteen; and the Fock space of a field is infinite-dimensional — so "biquaternion Fock space" must mean a Fock space built from a $\mathbb{B}$-module, and that is what the quantisation articles construct.</strong> <strong>The bosonic obstruction is parallel and absolute: a bosonic mode needs $[a_{\mathrm{fop}},a_{\mathrm{fop}}^{\dagger}]=e_{t}$, but a canonical commutator would have to be a central scalar $c\,e_{t}$, and the scalar part of a commutator vanishes, so</strong></p>
+<p>$$
+0=2\,\mathrm{Sc}\bigl([a_{\mathrm{fop}},a_{\mathrm{fop}}^{\dagger}]\bigr)=c\cdot2\,\mathrm{Sc}(e_{t})=2c,
+$$</p>
+<p><strong>hence $c=0$ — the trace argument is stronger than the oscillator article's, because it rules out any finite-dimensional realization of the Heisenberg pair at all.</strong> <strong>And since the centre of $M_{2}(\mathbb{C})$ is exactly the complex span of $e_{t}$, there is no other candidate for a canonical commutator: the finite-dimensional algebra carries the fermionic canonical relation exactly and the bosonic one not at all.</strong></p>
+<h3 id="6-three-gradings-not-one">6. Three gradings, not one</h3>
+<p><strong>The word grading names three distinct structures: the fixed-point splitting $\mathbb{B}=\mathbb{B}_{\Psi}\oplus\mathbb{B}_{\Phi}$ of the ${}^{*}$ conjugation, which is <em>not</em> an algebra grading since $(i\vec e_{x})(i\vec e_{y})=-\vec e_{z}\in\mathbb{B}_{\Phi}$, though it does grade the symmetrized product, making $\mathbb{B}$ $\mathbb{Z}/2$-graded as a Jordan algebra; the $\mathbb{N}$-grading of the Fock space by total particle number, which lives on the state space and never on $\mathbb{B}$; and the parity grading $(-1)^{F}$, which makes the <em>operator algebra</em> $\mathbb{Z}/2$-graded, $(-1)^{F}a_{\mathrm{fop}}(-1)^{F}=-a_{\mathrm{fop}}$ and $(-1)^{F}|0\rangle=|0\rangle$ — an algebra grading, and for one mode realized inside $\mathbb{B}$.</strong> <strong>The number operator also meets the Born rule: for a positive normalised state $\tilde\varsigma_{\Psi}$ the expectation is $\langle N\rangle_{\tilde\varsigma_{\Psi}}=2\,\mathrm{Sc}(\tilde\varsigma_{\Psi}N)/2\,\mathrm{Sc}(\tilde\varsigma_{\Psi})$, and for one fermionic mode $N$ is an idempotent with spectrum $\{0,1\}$, so the formula returns the occupation probability — the Born rule for the two-valued observable "is the mode occupied"; for a field $N$ acts on an infinite-dimensional space and is not in $\mathbb{B}$.</strong></p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li><strong>It does not claim the framework derives fermionic statistics</strong>: the anticommutation relations are imposed on the nilpotents; the identification exhibits a realization, not a derivation, and whether the framework selects the fermionic structure or merely has the dimension that hosts one mode is left open.</li>
+<li><strong>It does not claim a Fock space exists inside $\mathbb{B}$</strong>, nor a bosonic ladder: for a field the Fock space is a standard construction on an imported module.</li>
+<li><strong>It does not claim the two gradings are the same structure</strong>, nor that the $\mathbb{B}_{\Psi}/\mathbb{B}_{\Phi}$ splitting is an algebra grading.</li>
+<li><strong>It does not claim the creator creates a particle with quantum numbers</strong>: momentum, mass and charge come from the field, not the algebra.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The standard Fock construction carries its statistics in the bracket and builds the state space as a module for the mode algebra, which is the only sense in which a biquaternionic Fock space can exist.</li>
+<li>The algebra $\mathbb{B}\cong M_{2}(\mathbb{C})$ is exactly the operator algebra of one fermionic mode, since the one-mode CAR algebra has complex dimension four and two modes would need dimension sixteen.</li>
+<li>The explicit ladder is the two-level truncation of the oscillator, whose anticommutator is $e_{t}$ with no truncation error, and the creator moves the vacuum ray to the occupied ray inside the fundamental module.</li>
+<li>Fermion parity and the vacuum are both algebra elements, the grading being an inner automorphism and its family a two-sphere, while the number operator's expectation is the Born rule for a two-valued observable.</li>
+<li>No bosonic mode exists, because the scalar part of a commutator vanishes while $2\,\mathrm{Sc}(e_{t})=2$, so the algebra carries the fermionic canonical relation exactly and the bosonic one not at all.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The biquaternion algebra is precisely the operator algebra of one fermionic mode — ladder, number operator, vacuum and parity — and nothing more: no Fock space lives inside it and no bosonic pair can be formed in it.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's account of the two companion quantisation articles, the field expansions with the mode amplitude $A_{\vec p}$ and the anticommutators, the charge and total-number operators $N_{a},N_{b},F,\varrho_{\mathrm{fop}}$, the Maxwell mode expansion and photon number, the section on the capacity statement's limits, the comparison of fermionic and bosonic cases, the closing status section, the summary, the summary of notation, and the further reading.</li>
+</ul>
+<p>Kept: the standard construction with the projections, both canonical brackets, the number operator and Pauli exclusion, and the two governing features; the module structure for spinor and polarization spaces with the indefinite form and the subsidiary condition; the dimension count with $M_{2}(\mathbb{C})$, $4^{m}$ and $M_{4}(\mathbb{C})$; the explicit nilpotents, their matrix images and the operator table, the $\mathbb{C}^{2}$ module, the parity element and its non-uniqueness on $S^{2}$; the product-order reading, what the creator does not create, the rescaling remark and the spin-ladder identification, and the BRST contrast; the gap and the bosonic trace argument; and the three gradings with the Born-rule expectation.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

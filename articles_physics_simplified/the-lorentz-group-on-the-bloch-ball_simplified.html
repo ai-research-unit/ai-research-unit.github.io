@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Lorentz Group on the Bloch Ball: Projective Action and Two Metrics (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. One group acts on both sectors of the algebra because the norm (the biquaternion norm — unchanged by any congruence) changes sign under…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-lorentz-group-on-the-bloch-ball-projective-action-and-two-metrics-simplified"><strong>The Lorentz Group on the Bloch Ball: Projective Action and Two Metrics (simplified)</strong></h1>
+<p><strong>Claim.</strong> <strong>One group acts on both sectors of the algebra because the norm $N(\tilde Q)=\tilde Q\tilde Q^{\natural}$ (the biquaternion norm — unchanged by any congruence) changes sign under multiplication by $i$ and a form shares its automorphisms with its negative — so the congruence is a Lorentz transformation on states exactly as on four-momenta, but it moves the normalisation $2\,\mathrm{Sc}$ (twice the scalar part) and therefore acts on the Bloch ball only projectively, preserving the Klein metric and not the Bures metric.</strong></p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-one-form-two-signs-one-group">1. One form, two signs, one group</h3>
+<p><strong>On the Hermitian sector an element is $\tilde Q=h_te_t+i\vec h$ (real weight plus imaginary vector) with</strong></p>
+<p>$$
+N(\tilde Q)=h_t^{2}-\lvert\vec h\rvert^{2}\quad\text{signature }(1,3);
+$$</p>
+<p><strong>on the anti-Hermitian material sector an element is $\tilde P_\Phi=(iE/c)e_t+\vec p$ with $N(\tilde P_\Phi)=-E^{2}/c^{2}+\lvert\vec p\rvert^{2}$, signature $(3,1)$.</strong> <strong>Multiplication by $i$ is a real-linear bijection carrying one plane to the other, and $N(i\tilde Q)=i^{2}\tilde Q\tilde Q^{\natural}=-N(\tilde Q)$ (verified on a hundred random Hermitian elements, worst deviation $0$) because the natural conjugation commutes with multiplication by $i$.</strong> <strong>A form and its negative have the same automorphisms, so $O(1,3)$ and $O(3,1)$ are literally one group — that one line is the entire reason the word Lorentz appears on both sides, and everything else is about the spaces.</strong></p>
+<h3 id="2-the-state-is-a-four-vector-exactly">2. The state is a four-vector, exactly</h3>
+<p><strong>The map $\mathsf X:\tilde Q=h_te_t+i\vec h\mapsto(h_t,\vec h)\in\mathbb{R}^{1,3}$ is a real-linear bijection satisfying $N(\tilde Q)=t^{2}-\lvert\vec x\rvert^{2}$ at $\mathsf X(\tilde Q)=(t,\vec x)$: a linear isometry of $(\mathbb{B}_\Psi,N)$ onto Minkowski space, verified on a hundred random elements to $8.9\times10^{-16}$.</strong> <strong>A state is $\tilde{Ϛ}_\Psi=\frac12(e_t+i\vec s_\Psi)$ with $\lvert\vec s_\Psi\rvert&lt;1$, so</strong></p>
+<p>$$
+\mathsf X(\tilde{Ϛ}_\Psi)=\tfrac12\bigl(1,\vec s_\Psi\bigr),\qquad N(\tilde{Ϛ}_\Psi)=\tfrac14\bigl(1-\lvert\vec s_\Psi\rvert^{2}\bigr),
+$$</p>
+<p><strong>verified on a hundred states to $2.8\times10^{-17}$: the impurity is a quarter of the squared Minkowski length of the state's four-vector.</strong> <strong>The state space is a <em>section</em>: $N&gt;0$ cuts the cone's interior, $h_t&gt;0$ selects its future half, $h_t=\frac12$ cuts that half by a hyperplane, and the result is the open ball $\lvert\vec s_\Psi\rvert&lt;1$ whose centre is the maximally mixed state and whose boundary — not part of the ball, never reached — is the null cone where $N=0$ (the pure states).</strong> <strong>Two states differ by their direction and by nothing else; a four-momentum is a different object, with imaginary temporal component and fixed negative norm $-m^{2}c^{2}$.</strong></p>
+<h3 id="3-the-congruence-is-a-lorentz-transformation-and-does-not-preserve-the-slice">3. The congruence is a Lorentz transformation and does not preserve the slice</h3>
+<p><strong>For $\tilde U=\cosh(\theta_{\mathrm{rpd}}/2)e_t+i\sinh(\theta_{\mathrm{rpd}}/2)\vec u$ (rapidity $\theta_{\mathrm{rpd}}$, real unit axis $\vec u$) and $\tilde Q=h_te_t+i\vec h$, splitting $\vec h$ into $h_\parallel=\vec h\cdot\vec u$ and $\vec h_\perp$:</strong></p>
+<p>$$
+\mathrm{Cg}_{\tilde U}(\tilde Q)=\bigl(h_t\cosh\theta_{\mathrm{rpd}}+h_\parallel\sinh\theta_{\mathrm{rpd}}\bigr)e_t+i\bigl(h_\parallel\cosh\theta_{\mathrm{rpd}}+h_t\sinh\theta_{\mathrm{rpd}}\bigr)\vec u+i\vec h_\perp ,
+$$</p>
+<p><strong>which is the Lorentz transformation of $(h_t,\vec h)$ along $\vec u$ — a computation, not an analogy — verified on a hundred random boosts and states to $1.8\times10^{-15}$.</strong> <strong>On a state the doubled scalar part of the image is</strong></p>
+<p>$$
+2\,\mathrm{Sc}\,\mathrm{Cg}_{\tilde U}(\tilde{Ϛ}_\Psi)=\cosh\theta_{\mathrm{rpd}}+s_\parallel\sinh\theta_{\mathrm{rpd}},
+$$</p>
+<p><strong>equal to one only at $\theta_{\mathrm{rpd}}=0$: the image is not a normalised state, and the representative must be chosen again — that is what "projective" means here, and it is the definition of the Klein model, whose points are rays of the cone.</strong> <strong>The radius is therefore a coordinate the group discards and not one it preserves; after projection it moves by velocity addition, $r'=(r+\tanh\theta_{\mathrm{rpd}})/(1+r\tanh\theta_{\mathrm{rpd}})$.</strong> <strong>The invariance sits in $N$, and everything beside it runs:</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$\theta_{\mathrm{rpd}}$</th>
+<th>$2\,\mathrm{Sc}$ of image</th>
+<th>$N$ of image</th>
+<th>radius after projection</th>
+<th>$N$ of projected state</th>
+<th>its entropy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$0$</td>
+<td>$1.000000$</td>
+<td>$0.250000$</td>
+<td>$0.000000$</td>
+<td>$0.250000$</td>
+<td>$0.693147$</td>
+</tr>
+<tr>
+<td>$0.5$</td>
+<td>$1.127626$</td>
+<td>$0.250000$</td>
+<td>$0.462117$</td>
+<td>$0.196612$</td>
+<td>$0.582203$</td>
+</tr>
+<tr>
+<td>$1.0$</td>
+<td>$1.543081$</td>
+<td>$0.250000$</td>
+<td>$0.761594$</td>
+<td>$0.104994$</td>
+<td>$0.365334$</td>
+</tr>
+<tr>
+<td>$1.5$</td>
+<td>$2.352410$</td>
+<td>$0.250000$</td>
+<td>$0.905148$</td>
+<td>$0.045177$</td>
+<td>$0.190865$</td>
+</tr>
+<tr>
+<td>$2.5$</td>
+<td>$6.132289$</td>
+<td>$0.250000$</td>
+<td>$0.986614$</td>
+<td>$0.006648$</td>
+<td>$0.040180$</td>
+</tr>
+<tr>
+<td>$4.0$</td>
+<td>$27.308233$</td>
+<td>$0.250000$</td>
+<td>$0.999329$</td>
+<td>$0.000335$</td>
+<td>$0.003018$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>It is not that the norm runs in the informational sector and stays fixed in the material one: the norm never runs, and the coordinates beside it do.</strong> <strong>Nothing here says entropy is subjective — the entropy of a state on its own slice is a fact about that state, and every observer agrees once the slice is agreed; what the congruence shows is that the slice is an extra structure carried by the normalisation, so two observers who boost differently describe two different states, correctly.</strong> <strong>For the velocity state $\vec s_\Psi=-\vec v/c$ the projected image is exactly the Lorentz-transformed velocity, to $3.3\times10^{-16}$ over a hundred draws; at $\vec v=0.5c$ and a frame boost of $0.6c$ the image has norm $0.1875=\frac14(1-0.25)$ — the original's norm — and after dividing by its own $2\,\mathrm{Sc}$ it is the state of radius $0.142857$ and norm $0.244898$, with velocity addition giving $v'=(0.5-0.6)/(1-0.3)=-0.142857$.</strong></p>
+<h3 id="4-two-metrics-and-only-one-belongs-to-the-group">4. Two metrics, and only one belongs to the group</h3>
+<p><strong>The Klein distance is the Cayley–Klein distance of the ball,</strong></p>
+<p>$$
+d_K(\vec s_\Psi,\vec s_\Psi')=\operatorname{arccosh}\frac{1-\vec s_\Psi\cdot\vec s_\Psi'}{\sqrt{(1-\lvert\vec s_\Psi\rvert^{2})(1-\lvert\vec s_\Psi'\rvert^{2})}},
+$$</p>
+<p><strong>and the congruence preserves it exactly (verified on a hundred random pairs and boosts, worst deviation $1.7\times10^{-15}$); its geodesics are the chords, and a boost orbit is a hypercycle — at constant Klein distance from the axis (constant to nine decimals; $0.392638191$ at every rapidity from $0$ to $3$ for the state $(0.35,0.35,0)$ and axis $\vec e_x$), departing from the chord joining its ends by $0.083$ and ending at radius $0.998$.</strong> <strong>The Bures distance, $d_B=\arccos F$ with fidelity $F=\sqrt{\frac12(1+\vec s_\Psi\cdot\vec s_\Psi'+\sqrt{(1-\lvert\vec s_\Psi\rvert^{2})(1-\lvert\vec s_\Psi'\rvert^{2})})}$ ($F=0.948683$ for radius $0.6$ against the centre), is the metric of distinguishability: invariant under the rotation subgroup and under no boost.</strong> <strong>On $\vec s_\Psi=(0.3,0,0)$, $\vec s_\Psi'=(0.85,0,0)$ the two read $d_K=0.946633$ and $d_B=0.355646$, and after a boost of rapidity $1.2$ along $\vec e_x$ the Klein distance is still $0.946633$ while the Bures distance is $0.131964$.</strong> <strong>The polar split $\tilde U=\tilde L\tilde R$ ($\tilde R$ unitary, $\tilde L$ Hermitian positive) explains it: $\tilde R$ acts as a rotation and is a Bures isometry to $1.7\times10^{-15}$ over a hundred draws, $\tilde L$ acts as a boost and is not, changing by up to $0.431$ rad on the same draws.</strong> <strong>So a statement about frames must be written in the Klein metric and a statement about measurement in the Bures metric; a theory with only the first has no measurement, one with only the second has no Lorentz action.</strong></p>
+<h3 id="5-the-wigner-angle-is-one-number-read-twice">5. The Wigner angle is one number read twice</h3>
+<p><strong>The product of two boosts is a boost times a rotation, and the rotation has axis $\pm\vec u_1\times\vec u_2$ with</strong></p>
+<p>$$
+\tan\frac{\Omega}{2}=\frac{\sinh\frac{\theta_1}{2}\sinh\frac{\theta_2}{2}\sin\xi_{\mathrm{pot}}}{\cosh\frac{\theta_1}{2}\cosh\frac{\theta_2}{2}+\sinh\frac{\theta_1}{2}\sinh\frac{\theta_2}{2}\cos\xi_{\mathrm{pot}}},
+$$</p>
+<p><strong>$\xi_{\mathrm{pot}}$ the angle between the axes, verified on a hundred random pairs to $1.2\times10^{-15}$; at $\theta_1=1.5$, $\theta_2=1.2$ it is $0.000000$ at $\xi_{\mathrm{pot}}=0$, $0.261814$ at $\pi/6$, $0.494407$ at $\pi/3$ and $0.657460$ at $\pi/2$ — zero for parallel axes and growing with the angle between them, the signature of a curvature (in velocity space, the defect of a geodesic triangle).</strong> <strong>The same $\Omega$ is the rotation of the ball, because the two sectors share the group and the group element is one element; the angle is relational, since a rotation fixes the centre and no single state registers it — what registers it is a comparison of two states or of one state before and after.</strong> <strong>Thomas precession is the differential of this angle along a path: the same result, two names.</strong></p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li><strong>The shared group does not make the two sectors one theory.</strong> The two balls agree on group, metric and shape but disagree on the invariant, on the sign of the form and on what a point means: the material ball is filled by $\vec v/c$ (an anti-Hermitian element of norm $-c^{2}$, needing no projection), the informational one by $\vec s_\Psi$ (a Hermitian element of norm $\frac14(1-\lvert\vec s_\Psi\rvert^{2})$, needing one).</li>
+<li><strong>A boost is not a change of state</strong>, and entropy is not subjective; the slice is extra structure carried by the normalisation.</li>
+<li><strong>The velocity identification $\vec s_\Psi=-\vec v/c$ does not extend to a general state</strong>: a thermal state has radius $\tanh(\beta\lvert\vec h_\Psi\rvert)$, and that rapidity belongs to the Hamiltonian and temperature, not to a frame; equality in the special case is not an identity.</li>
+<li><strong>No dynamics</strong>: a congruence is reversible and preserves the norm, and no orbit of the group is a thermalisation.</li>
+<li><strong>No scale</strong>: mass enters as the value of the norm $-m^{2}c^{2}$ and temperature as the modulus of the Hamiltonian's vector part, both imported.</li>
+<li><strong>The two metrics are both natural</strong> and answer different questions; confusing them produces the table that puts a running quantity on the norm.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The norm is one polynomial up to sign on the two sectors, $h_t^{2}-\lvert\vec h\rvert^{2}$ of signature $(1,3)$ and $-E^{2}/c^{2}+\lvert\vec p\rvert^{2}$ of signature $(3,1)$, and because multiplication by $i$ negates it the two sectors have literally the same automorphism group.</li>
+<li>A state is a four-vector, $\frac12(1,\vec s_\Psi)$ with $N=\frac14(1-\lvert\vec s_\Psi\rvert^{2})$, living in the open ball cut from the future cone by the hyperplane $2\,\mathrm{Sc}=1$.</li>
+<li>The congruence is a Lorentz transformation — the temporal component mixes with the parallel one and the perpendicular one is untouched — but it sends $2\,\mathrm{Sc}$ to $\cosh\theta_{\mathrm{rpd}}+s_\parallel\sinh\theta_{\mathrm{rpd}}$, so it moves the state off its slice and acts only projectively, leaving the radius to change by velocity addition.</li>
+<li>The ball carries two metrics: the Klein metric, preserved exactly to $1.7\times10^{-15}$ and matching the velocity-space metric of the material sector, and the Bures metric, changed by a boost (from $0.355646$ to $0.131964$ on the sample pair), which the polar split explains since $\tilde R$ isometry and $\tilde L$ is not.</li>
+<li>The Wigner angle is one number read twice — the rotational part of a product of boosts and the residual rotation of the ball — and it is relational, registering only in a comparison, with Thomas precession as its differential.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Because a form and its negative share their automorphisms, one Lorentz group acts on four-momenta and on states alike; but it preserves the norm rather than the normalisation, so on the Bloch ball it acts only projectively and preserves the Klein metric while the Bures metric runs.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's full list of companion articles and the summary of notation, the rotation subgroup discussion beyond one clause, the detailed shape of boost orbits, the discussion of the two objections beyond their answers, the summary, and the further reading.</li>
+</ul>
+<p>Kept: the two planes with their norms, signatures, distinguished directions and the $N(i\tilde Q)=-N(\tilde Q)$ computation with its zero deviation, the shared-automorphism argument; the isometry $\mathsf X$ with its deviations, the state line and impurity identity, the cone–slice construction with the ball, centre and null boundary, the state/four-momentum contrast; the component boost formula with its deviation, the running $2\,\mathrm{Sc}$, the projective reading and Klein-model identification, the radius law; both metric formulas with all their numerical checks, the hypercycle data, the polar split figures and the frame-versus-measurement rule; the Wigner formula, its four tabulated values, the relational reading and the precession remark; the velocity-state check with its estimate and the $0.5c$/$0.6c$ worked case; and all six disclaimers.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

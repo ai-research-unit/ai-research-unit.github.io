@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Functional Determinant in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The biquaternion algebra&#x27;s determinant of a single element is the biquaternion norm,, so a zero determinant is a zero divisor, and left and right…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-functional-determinant-in-biquaternionic-form-simplified"><strong>The Functional Determinant in Biquaternionic Form (simplified)</strong></h1>
+<p><strong>Claim.</strong> <strong>The biquaternion algebra's determinant of a single element is the biquaternion norm, $\det\mathsf{M}_{2}(\tilde Q)=\mathrm{Sc}(\tilde Q\tilde Q^{\natural})=\langle\tilde Q\rangle_{\natural}$, so a zero determinant is a zero divisor, and left and right multiplication on the algebra both have determinant $\langle\tilde Q\rangle_{\natural}^{2}$; the further powers on an ideal and on the field's fibre ($\kappa^{2}$ and $\kappa^{4}$) are the algebra's, while the regularization that gives the divergent product its meaning is not.</strong></p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-fundamental-determinant-is-the-norm">1. The fundamental determinant is the norm</h3>
+<p><strong>For $\tilde Q\in\mathbb{B}$ with $\mathsf{M}_{2}$ the isomorphism onto $M_{2}(\mathbb{C})$ and $\langle\cdot\rangle_{\natural}$ the biquaternion norm,</strong></p>
+<p>$$
+\det\mathsf{M}_{2}(\tilde Q)=\mathrm{Sc}\bigl(\tilde Q\tilde Q^{\natural}\bigr)=\langle\tilde Q\rangle_{\natural},
+$$</p>
+<p><strong>a central scalar: both sides are polynomial in the four coefficients, they agree on the basis ($\mathsf{M}_{2}(e_{t})=I_{2}$ gives $1$; $\mathsf{M}_{2}(\vec e_{\imath})=-i\sigma_{\imath}$ has $\det=1$ and $\langle\vec e_{\imath}\rangle_{\natural}=-\vec e_{\imath}^{2}=e_{t}$, also $1$), and both are multiplicative, since $\langle\tilde Q_{3}\tilde Q_{1}\rangle_{\natural}=\tilde Q_{3}\langle\tilde Q_{1}\rangle_{\natural}\tilde Q_{3}^{\natural}=\langle\tilde Q_{3}\rangle_{\natural}\langle\tilde Q_{1}\rangle_{\natural}$ by the centrality of the norm.</strong> <strong>This is the same object that supplies the Minkowski interval.</strong></p>
+<h3 id="2-left-and-right-multiplication-have-the-square">2. Left and right multiplication have the square</h3>
+<p><strong>Regarded as a four-complex-dimensional space, the algebra's left and right multiplications have equal determinants:</strong></p>
+<p>$$
+\det L_{\tilde Q}=\det R_{\tilde Q}=\langle\tilde Q\rangle_{\natural}^{2}.
+$$</p>
+<p><strong>Under $\mathsf{M}_{2}$, left multiplication becomes $P\otimes I_{2}$ in the matrix-unit basis with $P=\mathsf{M}_{2}(\tilde Q)$ and determinant $(\det P)^{2}$; right multiplication becomes $I_{2}\otimes P^{T}$, with the same determinant — so both are the square of the fundamental one, and there is no separate "left determinant" and "right determinant".</strong> <strong>Numerically, for $\tilde Q=(0.7+0.2i)e_{t}+(0.3-0.5i)\vec e_{x}+(-0.2+0.4i)\vec e_{y}+(0.1+0.6i)\vec e_{z}$ one finds $\det\mathsf{M}_{2}(\tilde Q)=-0.180000-0.060000\,i=\mathrm{Sc}(\tilde Q\tilde Q^{\natural})$ to the accuracy shown, and the $4\times4$ multiplication matrices give</strong></p>
+<p>$$
+\det L_{\tilde Q}=0.0288000+0.0216000\,i=\det R_{\tilde Q}=\bigl(\det\mathsf{M}_{2}(\tilde Q)\bigr)^{2},
+$$</p>
+<p><strong>the eigenvalues of $\mathsf{M}_{2}(\tilde Q)$ being $1.520333+0.407233i$ and $-0.120333-0.007233i$, whose product is $-0.18-0.06i$ as required.</strong> <strong>The interpretation: a vanishing determinant is a vanishing norm, an element of the zero-divisor cone; in the material reading $Q_{t}=ir'_{t}$ that condition is $-r_{t}^{\prime2}+r_{x}^{2}+r_{y}^{2}+r_{z}^{2}=0$, the light cone, so there the singular locus and the light cone coincide — but over the whole algebra $Q_{t}^{2}+Q_{x}^{2}+Q_{y}^{2}+Q_{z}^{2}=0$ has real solutions forming a six-real-dimensional set for general complex coefficients, strictly larger than the three-dimensional light cone, which is the material-sector section of the zero-divisor cone.</strong></p>
+<h3 id="3-on-an-ideal-and-on-the-fields-fibre-the-powers-are-two-and-four">3. On an ideal and on the field's fibre the powers are two and four</h3>
+<p><strong>A field's fluctuation operator $S^{(2)}$ acts on the algebra's four complex dimensions — eight real — per mode, and the algebra is the direct sum of two minimal left ideals, each $\mathbb{B}\tilde\Pi_{\mathrm{id}}(\vec u)\cong\mathbb{C}^{2}$; for a central $S^{(2)}=\kappa e_{t}$ (for instance the free kinetic operator at a mode, $\kappa=N(\tilde Q_{\Phi})+4\pi^{2}\nu_{m}^{2}=\mathcal{M}(\tilde Q_{\Phi})$) the central eigenvalue contributes once per complex dimension and the second ideal doubles the count:</strong></p>
+<p>$$
+\det\bigl(\kappa e_{t}\bigr)\big|_{\text{ideal}}=\kappa^{2},\qquad
+\det\bigl(\kappa e_{t}\bigr)\big|_{\mathbb{B}}=\kappa^{4}.
+$$</p>
+<p><strong>The framework's determinant is defined once the fibre is chosen, and the fibre is the algebra on which the field takes its values; when $S^{(2)}$ is not central — the chirality-off-diagonal Dirac mass is the example — the two chiralities mix and the determinant does not factor.</strong></p>
+<h3 id="4-in-the-gaussian-integral-the-two-counts-agree-and-that-is-the-check">4. In the Gaussian integral the two counts agree, and that is the check</h3>
+<p><strong>For the quadratic action the Gaussian leaves $(\det W_{\mathrm{kinetic}})^{-1/2}$ with the determinant on the field's eight real dimensions; since a central operator's determinant there is the eighth power of its value, the inverse square root is the fourth power, $\kappa^{-4}$ per mode, which is four real dimensions per sector at power $-2$ multiplied together.</strong> <strong>Both routes must agree: the complex Gaussian on four complex dimensions gives $1/\det W=\kappa^{-4}$ with $\Gamma_{1}=\log\det W=4\log\kappa$, and the real Gaussian on eight real dimensions gives $(\kappa^{8})^{-1/2}=\kappa^{-4}$ with $\Gamma_{1}=\tfrac12\log\kappa^{8}=4\log\kappa$, identical because $(\det_{\mathbb{R}})^{-1/2}=\lvert\det_{\mathbb{C}}\rvert^{-1}$ for a central positive operator; only the intermediate powers differ, and only in the normalisation of $Z_{0}$.</strong> <strong>What would <em>not</em> be consistent is $\kappa^{2}$ beside $\tfrac12\log\kappa^{2}$ — that is the count of the centre, and the field is not the centre.</strong> <strong>So the one-loop effective action</strong></p>
+<p>$$
+\Gamma_{1}[\tilde\Xi_{\mathrm{cl}}]=\tfrac12\,\mathrm{Tr}\log S^{(2)}[\tilde\Xi_{\mathrm{cl}}]
+$$</p>
+<p><strong>and the determinant are the same object, and for the free scalar $\Gamma_{1}=\tfrac12\sum_{\text{modes}}\log(\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+4\pi^{2}\nu_{m}^{2})^{8}=4\sum_{\text{modes}}\log(4\pi^{2}\nu_{\mathrm{eu}}^{2}+4\pi^{2}\nu_{m}^{2})$ in the Euclidean case — eight times the free energy of a real scalar and four times that of a complex one.</strong></p>
+<h3 id="5-regularization-is-transcribed-and-only-ratios-are-meaningful">5. Regularization is transcribed, and only ratios are meaningful</h3>
+<p><strong>The determinant is a divergent product, so its regularized value is defined by</strong></p>
+<p>$$
+\zeta_{S^{(2)}}(s)=\sum_{n}\eta_{n}^{-s},\qquad \log\det S^{(2)}=-\left.\frac{d\zeta_{S^{(2)}}}{ds}\right|_{s=0},
+$$</p>
+<p><strong>which for a single mode with eigenvalue $\eta$ reduces to the ordinary logarithm; the zeta function is evaluated from the heat kernel, $\zeta(s)=\tfrac{1}{\Gamma(s)}\int_{0}^{\infty}dr'_{t}\,r_{t}^{\prime s-1}G_{\mathrm{prop}}(r'_{t})$ with $G_{\mathrm{prop}}(r'_{t})=\mathrm{Tr}\,e^{-r'_{t}S^{(2)}}$, whose small-$r'_{t}$ expansion $G_{\mathrm{prop}}\sim(4\pi r'_{t})^{-d/2}\sum_{n}a_{n}r_{t}^{\prime n}$ gives $\zeta(0)$ and the derivative at $0$ through the Seeley–DeWitt coefficients.</strong> <strong>Different schemes (zeta, proper time with a cutoff, dimensional regularization) differ by local counterterms, so only <em>ratios</em> of determinants of operators of the same type are scheme-independent; in the framework such a statement compares two determinants on the same module — the fibre's dimension cancels — and the variation $\tfrac{\delta}{\delta\xi}\log\det S^{(2)}=\mathrm{Tr}((S^{(2)})^{-1}\delta S^{(2)}/\delta\xi)$ is the practical route, computing the propagator and integrating the trace rather than the product.</strong></p>
+<h3 id="6-the-fermionic-determinant-its-phase-and-the-conformal-variation">6. The fermionic determinant, its phase, and the conformal variation</h3>
+<p><strong>Integrating out a fermion gives a determinant rather than an inverse square root: $\int\mathcal{D}\tilde\Xi^{\natural}\mathcal{D}\tilde\Xi\,e^{-\tilde\Xi^{\natural}\mathcal{F}\tilde\Xi}=\det\mathcal{F}$ with, for the chiral pair's module representative,</strong></p>
+<p>$$
+\mathcal{F}=\begin{pmatrix}-2\pi\nu_{m}&amp;\mathcal{F}_{R}\\ \mathcal{F}_{L}&amp;-2\pi\nu_{m}\end{pmatrix},
+$$</p>
+<p><strong>so the mass sits in the diagonal blocks and the derivative terms in the off-diagonal ones and the two chiralities are coupled; for scalar blocks the determinant is the elementary $4\pi^{2}\nu_{m}^{2}-\mathcal{F}_{R}\mathcal{F}_{L}$, checked at $2\pi\nu_{m}=1.3$, $\mathcal{F}_{R}=0.7+0.4i$, $\mathcal{F}_{L}=0.9-0.2i$, giving</strong></p>
+<p>$$
+\det\mathcal{F}=0.980000-0.220000\,i=4\pi^{2}\nu_{m}^{2}-\mathcal{F}_{R}\mathcal{F}_{L}.
+$$</p>
+<p><strong>In general $\det\mathcal{F}=\det(\mathcal{F}_{L}\mathcal{F}_{R}-4\pi^{2}\nu_{m}^{2})$ up to a sign fixed by the dimension; in the massless case the block formula $\det\begin{pmatrix}0&amp;A\\B&amp;0\end{pmatrix}=(-1)^{n}\det A\det B$ holds, checked at $n=2$ with $A=\begin{pmatrix}1&amp;2i\\0.5&amp;3\end{pmatrix}$, $B=\begin{pmatrix}2&amp;0.1\\0.3&amp;i\end{pmatrix}$ giving $1.91000+6.03000\,i=\det A\det B$ — so the determinant factorizes over the chiralities only when massless, and the mass term, being the right-multiplication operator that relates the ideals, is exactly what spoils the factorization, the same non-centrality that broke the sector factorization of the free integral.</strong> <strong>If $\mathcal{F}$ is Hermitian the determinant is real and its sign is physical (the fermion sign problem); if not — generic for a chiral or $\theta$-dependent operator — it is complex, $\det\mathcal{F}=\lvert\det\mathcal{F}\rvert e^{i\theta_{\mathrm{pha},\mathcal{F}}}$, and along a family interpolating between Hermitian endpoints the phase is the eta invariant,</strong></p>
+<p>$$
+\theta_{\mathrm{pha},\mathcal{F}(r'_{t})}=\frac{\pi}{2}\,\digamma_{\mathrm{fac}}\bigl(\mathcal{F}(r'_{t})\bigr)+\text{const},
+\qquad \digamma_{\mathrm{fac}}=\zeta_{\mathcal{F}}(0),\quad \zeta_{\mathcal{F}}(s)=\sum_{n}\mathrm{sign}(\eta_{n})\lvert\eta_{n}\rvert^{-s},
+$$</p>
+<p><strong>a spectral asymmetry in the Atiyah–Patodi–Singer sense; the $\pi/2$ with the plus sign is the convention in which $\det\mathcal{F}=\lvert\det\mathcal{F}\rvert e^{i\pi\eta/2}$, the opposite convention writing $-i\pi\eta/2$, and the additive constant absorbing the scheme-dependent part — and this eta invariant is the analytic home of the $\theta_{\mathrm{vac}}$ vacuum, the biquaternion content being that the asymmetry counted is the two-minimal-left-ideal structure and the mass term is the right-multiplication operator between them.</strong> <strong>Finally, under a Weyl rescaling $g_{\imath\jmath}\to e^{2\sigma}g_{\imath\jmath}$ the regularized determinant is not invariant even for a classically conformal theory, $\delta_{\sigma}\log\det S^{(2)}\neq0$, with $\langle\sum_{\imath}\varepsilon_{\imath}T_{\imath\imath}\rangle=-\tfrac{1}{\sqrt{g}}\sum_{\imath,\jmath}g_{\imath\jmath}\delta\Gamma_{1}/\delta g_{\imath\jmath}$ — the conformal anomaly, whose coefficient is the Seeley–DeWitt coefficient $a_{d/2}$ (in $d=4$ the standard combination of $C^{2}$, $E$ and $\Box R$), carrying the fibre's dimension and the sector structure.</strong> <strong>The magnitude's conformal variation and the phase's nontriviality are two faces of the same configuration-space topology: the anomaly and the $\theta_{\mathrm{vac}}$ vacuum.</strong></p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li><strong>It does not supply the regularization</strong>: zeta functions, heat kernels and proper time are standard and transcribed; the algebra supplies only the operator they act on.</li>
+<li><strong>It does not claim the unnormalised determinant is physical</strong>: it diverges, and only ratios on a fixed fibre are scheme-independent.</li>
+<li><strong>It does not claim the fermionic determinant factors</strong>: the mass couples the chiralities, and factorization holds only in the massless case.</li>
+<li><strong>It does not claim the zero-divisor cone is the light cone</strong>: it is six-real-dimensional in general, the light cone being the material-sector section.</li>
+<li><strong>It does not compute the anomaly or the $\theta_{\mathrm{vac}}$ vacuum</strong>, which are referred to the companion articles.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The determinant of a single biquaternion is the scalar part of its norm, so a vanishing determinant means a zero divisor.</li>
+<li>Left and right multiplication on the algebra have equal determinants, the square of that norm.</li>
+<li>On one minimal ideal a central operator contributes $\kappa^{2}$ and on the field's fibre $\kappa^{4}$, which reproduces the Gaussian power $\kappa^{-4}$ on eight real dimensions.</li>
+<li>The determinant is a divergent product regularized by the zeta function of the operator, with only ratios scheme-independent.</li>
+<li>The fermionic determinant does not factor because the mass couples the chiralities, and its phase and conformal variation are the eta invariant and the anomaly.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The biquaternion algebra's determinant is its norm — squared for the regular representation, and raised to the ideal and fibre dimensions for field operators — while every regularization step that makes the divergent product finite, and every consequence drawn from it, is standard field theory transcribed into the framework's notation.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's survey of findings, the mode-product and Ray–Singer torsion discussion, the propagator-variation identity's derivation, the section separating established results from interpretation, the summary, the summary of notation, and the further reading.</li>
+</ul>
+<p>Kept: the norm proposition with its basis-and-multiplicativity proof; the regular-representation proposition with both matrices and all the numerical values ($-0.180000-0.060000i$, $0.0288000+0.0216000i$, both eigenvalues); the zero-divisor and light-cone reading with the six-real-dimensional caveat; the $\kappa^{2}/\kappa^{4}$ powers; the two-route agreement in the Gaussian with $\Gamma_{1}$ and the free case; the zeta and heat-kernel formulas with scheme dependence; the fermionic determinant with both numerical checks ($0.980000-0.220000i$, $1.91000+6.03000i$) and the massless factorization; the eta-invariant phase with its convention; and the conformal variation with $a_{d/2}$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rotor, Spin, Pair and Carrier: A Survey of the Closure Block (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A carrier is a nonzero real subspace of the algebra that is invariant and irreducible under one of the algebra&#x27;s own actions (left multiplication…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="rotor-spin-pair-and-carrier-a-survey-of-the-closure-block-simplified"><strong>Rotor, Spin, Pair and Carrier: A Survey of the Closure Block (simplified)</strong></h1>
+<p><strong>Claim.</strong> A <strong>carrier</strong> is a nonzero real subspace of the algebra that is invariant and irreducible under one of the algebra's own actions (left multiplication, or conjugation by an invertible element), the <strong>spin is the largest weight of that action and not a name</strong>, the algebra carries exactly three: $\{0,\tfrac12,1\}$ — and a field takes values not in its carrier but in its <strong>closure</strong>, the smallest space the field's equation cannot push it out of.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-spin-is-a-spectrum-and-the-three-strings">1. The spin is a spectrum, and the three strings</h3>
+<p>The weights are the real numbers $\eta$ such that $i\eta$ is an eigenvalue of the generator on the carrier, and the spin is the largest weight, so $2s+1=\dim_{\mathbb{R}}$ relates two readings of one eigenvalue string rather than two independent numbers. <strong>Two identities carry every computation:</strong></p>
+<p>$$
+\vec u\,\tilde\Pi_{\mathrm{id},+}(\vec u)=-i\tilde\Pi_{\mathrm{id},+}(\vec u),\qquad \bigl[\tfrac12\vec u,\vec v\bigr]=\vec u\times\vec v\ \ (\vec v\in\mathfrak{k}),
+$$</p>
+<p>the first giving the scalar $-\tfrac i2$ on the plane (verified to $8.3\times10^{-17}$), the second the cross product on the vector part (verified to $0$). <strong>The commutator consumes the axis twice and the multiplication consumes it once, and that is the factor of two between the two spectra.</strong> A weight string that is simple and spaced by one is the string of an irreducible module of complex dimension $2s+1$; $\{0\}$, $\{\pm\tfrac12\}$ and $\{\pm1,0\}$ pass, while a repeated weight is a direct sum, which is what the whole algebra shows, its string being $\pm\tfrac12$ with multiplicity two. The operator of a full rotation is $+1$ on the line and on the vector part and $-1$ on the plane, that is $(-1)^{2s}$ — <strong>on the plane a full rotation of space is a half turn of the plane</strong>. The quadratic element $C=\sum_{\imath}\tilde S_{\imath}^{2}=\tfrac34e_t$ takes the values $0$, $\tfrac34$ and $2$ on the three modules, which are $s(s+1)$ at $s=0,\tfrac12,1$.</p>
+<h3 id="2-three-carriers-and-no-more">2. Three carriers and no more</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>carrier</th>
+<th>$\dim_{\mathbb{R}}$</th>
+<th>action</th>
+<th>weights</th>
+<th>closure</th>
+<th>$\dim_{\mathbb{R}}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>line $\mathbb{R}e_t$</td>
+<td>$1$</td>
+<td>trivial</td>
+<td>$0$</td>
+<td>centre $\mathbb{C}e_t$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u)$</td>
+<td>$2$</td>
+<td>left multiplication by the circle about $\vec u$</td>
+<td>$\pm\tfrac12$</td>
+<td>spinor space $S_+$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>vector part $\mathfrak{k}$</td>
+<td>$3$</td>
+<td>conjugation</td>
+<td>$\pm1,0$</td>
+<td>material sector $\mathbb{B}_\Phi$</td>
+<td>$4$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The count is one line of module theory plus one compactness argument.</strong> The algebra is $\mathbb{B}\cong M_2(\mathbb{C})$, which is simple, so it has one isomorphism class of simple modules, of complex dimension two, and every finite-dimensional left module is a sum of copies; a one-dimensional module would be a unital algebra map $M_2(\mathbb{C})\to\mathbb{C}$ whose kernel is a two-sided ideal, so zero or everything, neither possible — <strong>the left action has no spin zero.</strong> The conjugation adds two: $\mathbb{B}=\mathbb{C}e_t\oplus\mathfrak{k}$ with $\mathfrak{k}\cong\mathfrak{sl}_2(\mathbb{C})$, the centre the trivial module of weight $0$ and the traceless part the three-dimensional irreducible one; there is no other, the conjugation being a compact group action whose two summands are the fixed space and its orthogonal complement for the invariant form. <strong>A fourth value would need a second simple module, and the algebra has one.</strong> Higher spin needs a tensor product, which the algebra does not forbid: spin $2$ is the symmetric traceless square of the vector part, spin $\tfrac32$ the symmetric cube of the plane.</p>
+<h3 id="3-the-closure-two-repairs-and-one-thing-not-repaired">3. The closure: two repairs, and one thing not repaired</h3>
+<p>A carrier is a module and a field takes values in a subspace; the passage is the closure, defined as the smallest invariant space containing the carrier with a further property named by the rule of the case — <strong>and that property is not the same in the four cases</strong>: being a complex subspace (line), invariance under the whole group (plane), containing both members of the Peirce pair (spinor space), being the whole eigenspace of the conjugation (vector part).</p>
+<p><strong>The first repair is invariance.</strong> No real subspace of dimension two is invariant under the whole rotation group: the residual of $L_{\vec w}\Sigma$ on $\Sigma$ for an invertible $\vec w$ perpendicular to the axis is $2.24$ in the Euclidean norm on the eight real coordinates, over one hundred random axes, <strong>so the failure is not marginal</strong>; the real span of $L_X\Sigma$ over a basis of the algebra has dimension $4$ in every trial, and that span is $S_+$. <strong>The plane lacks the transverse direction, not the $i$</strong> — it is a complex line already — so the step is inside the ideal, from one complex line to two, costing two real dimensions.</p>
+<p><strong>The second repair is the norm, and it fails at the source</strong>: the norm vanishes identically on a minimal left ideal, because every element of an ideal has rank at most one as an endomorphism of the two-dimensional complex module and an element of rank at most one is a zero divisor. Verified on one hundred random elements of each of the two ideals at one hundred random axes: the largest $\lvert N\rvert$ is $1.4\times10^{-15}$. <strong>No length, no mass, no normalisation and no probability density from the algebra's own form</strong> — at every element, every axis, every point. What the closure supplies instead is a pairing:</p>
+<p>$$
+N(\tilde\Xi_L+\tilde\Xi_R)=2\,\mathrm{Sc}\bigl(\tilde\Xi_L\tilde\Xi_R^{\natural}\bigr),
+$$</p>
+<p>verified to $4.4\times10^{-15}$ on one hundred random pairs, with $\tilde\Xi_L\in S_+$ and $\tilde\Xi_R\in S_-$. <strong>So the norm of a bispinor is twice its pairing, and the pairing is the only place a norm can live: a mass term of a spin-half field cannot be a modulus of one value, which is zero at every point, but must couple two values.</strong> <strong>This is the one thing the closure does not repair</strong>, and the three carriers behave in three different ways under the operation a field theory needs most: on the centre the norm is a complex square (a modulus on the two real copies, not on the complex plane they span), on the material sector it is real and indefinite (a modulus that can have either sign), and on the ideals it is zero (a modulus only through a pair).</p>
+<p><strong>The boundary of the pairing reading</strong>: the two Peirce ideals are isomorphic copies of one module and the copy index is not a chirality; the chiral pairing is between a value and its conjugate space. The entry claims only the shape — <strong>a spin-half mass is off-diagonal in whatever two-slot structure the field is written in.</strong></p>
+<h3 id="4-the-four-closures-read-one-at-a-time">4. The four closures read one at a time</h3>
+<p><strong>The centre</strong> ($\dim_{\mathbb{R}}2$): the smallest complex subspace containing the line is the line plus $ie_t$, and that the result is the whole fixed space of the conjugation is a theorem, not part of the rule; <strong>the closure adds one degree of freedom and it is the phase</strong> — a real line has a magnitude, a complex line a magnitude and a phase, and a phase is what a charge is.</p>
+<p><strong>The spinor space</strong> ($\dim_{\mathbb{R}}4$, complex dimension two): a minimal left ideal, no nonzero left subspace of it invariant, carrying the same weights $\pm\tfrac12$; <strong>the step adds the transverse direction, which is not a second spin but the same spin in the other basis vector of the module.</strong></p>
+<p><strong>The bispinor spaces</strong> ($\dim_{\mathbb{R}}8$): the complementary idempotent gives $S_-$, the sum is direct, and one axis gives one bispinor space — <strong>the algebra read through that axis's Peirce basis</strong>; there is one per unit axis and two axes differing by a sign give the same unordered pair, so the family is indexed by the real projective plane. <strong>As sets the members coincide, since each is $\mathbb{B}$; what varies is the splitting</strong> — a family of decompositions, not of subspaces; the pair of values is a pair and not two particles, and the axis is a frame and not a datum.</p>
+<p><strong>The material sector</strong> ($\dim_{\mathbb{R}}4$): the whole $-1$ eigenspace of the star, containing the vector part plus the line $\mathbb{R}(ie_t)$ — <strong>a line that is not a second carrier but the degenerate summand, fixed by the action, the same carrier as the line of the centre.</strong> This half rather than the Hermitian one because of $(XY)^{*}=Y^{*}X^{*}$, which needs no axis: on $\mathbb{B}_\Phi$ the bracket of two elements stays in the half, on $\mathbb{B}_\Psi$ it does not (the bracket of two random anti-Hermitian elements is anti-Hermitian with defect $0$). <strong>The closure adds the time slot</strong> — the fourth real dimension, the temporal direction $ie_t$, generator of the central phase and not a state — and the constraint removes it, which is why this is the only closure whose dimension does not equal $2s+1$: on the centre $2$ versus $1$, on the ideal $4$ versus $2$, on the sector $4$ versus $3$; in the first two cases the closure is complex and its complex dimension is $2s+1$, in the third no complex dimension exists and the identity has no reading at all. <strong>The identity is a statement about the carrier, and reading it on the closure either doubles it or fails.</strong></p>
+<h3 id="5-the-field-equation-route-agrees-and-the-three-are-not-a-direct-sum">5. The field-equation route agrees, and the three are not a direct sum</h3>
+<p>A free field equation is an operator, and a subspace carries its solutions when the operator maps it into itself. <strong>The central second-order operator preserves every subspace closed under real scalars and therefore chooses nothing — the choice is made by the spin</strong>; the gradient is an element multiplying on the left, so it preserves exactly the left ideals, and <strong>no nonzero subspace of the material sector is a left ideal</strong>: if $W\subseteq\mathbb{B}_\Phi$ were one, $iW\subseteq W$ because $i$ is central, but $i\mathbb{B}_\Phi=\mathbb{B}_\Psi$, so $iW\subseteq\mathbb{B}_\Phi\cap\mathbb{B}_\Psi=\{0\}$ and $W=\{0\}$ (verified: a random left multiple of a random anti-Hermitian element leaves the sector by $22.4$) — <strong>so a spin-half field cannot be confined to the material sector, whatever the frame, and this is a theorem, not an opinion</strong>; the vector potential sits in the sector, preserved by the two-sided action and by real central multiplication, with the constraint removing the temporal slot.</p>
+<p><strong>The arithmetic of non-decomposition</strong>: the carriers are $1+2+3=6$ real dimensions while the algebra has $8$, and the closures are $2+4+8+4=18$, more than twice the algebra; the bispinor space is the whole algebra, the spinor space one of its summands, and the centre meets the material sector in $\mathbb{R}(ie_t)$. <strong>The only two decompositions available are the star's sectors ($4+4$) and the Peirce ideals ($4+4$), and neither is the list of carriers.</strong> A model that added the three carriers would have six real dimensions at each event and would not be this algebra; one that added the closures would have eighteen and would not be a space at all.</p>
+<p><strong>One asymmetry of the closures</strong>: each survives its own operator, but only the bispinor space survives an arbitrary left multiplication, which is what a general coupling would exert — <strong>so the bispinor space is the only one of the three whose home is stable against a coupling operator the algebra can supply.</strong></p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li><strong>No dynamics</strong>: no equation of motion, action or propagation; <strong>no mass value</strong> — the pairing is a shape and the number is dynamical.</li>
+<li>The label $s$ is the highest weight of the rotation generator; the Lorentz label is a pair and the massless case a helicity.</li>
+<li><strong>No spin–statistics</strong>: the split between the associative carrier and the adjoint carriers is algebraic, and the link to Fermi and Bose statistics is a separate theorem.</li>
+<li><strong>The particle match is a label match, not a prediction</strong>: the algebra supplies $\{0,\tfrac12,1\}$ and does not select which particle carries which spin; the hadrons of higher spin are composites, and the massless spin-one field keeps two of its three states.</li>
+<li><strong>The closure is not positivity</strong>: the material sector is indefinite and the norm on the ideal vanishes; nothing here produces a positive definite form on a carrier.</li>
+<li><strong>No canonical axis</strong>: the bispinor family is indexed by the real projective plane and the algebra singles out no member.</li>
+<li>Families, not spaces: the bispinor spaces coincide as sets and differ as splittings.</li>
+<li>One algebra: the classification is for $\mathbb{B}$ alone; copies are not chiralities.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A carrier is an invariant irreducible real subspace under one of the algebra's two actions, its spin is the largest weight of that action, and $2s+1$ counts its real dimension.</li>
+<li>There are exactly three — the line of dimension one with weight $0$, the plane of dimension two with weights $\pm\tfrac12$, and the vector part of dimension three with weights $\pm1,0$ — because $M_2(\mathbb{C})$ is simple and the conjugation is a compact action.</li>
+<li>The identities $\vec u\tilde\Pi_{\mathrm{id},+}=-i\tilde\Pi_{\mathrm{id},+}$ and $[\tfrac12\vec u,\vec v]=\vec u\times\vec v$ give the two spectra, and the factor of two between them is the commutator consuming the axis twice.</li>
+<li>The closure restores invariance — the plane becoming the ideal of dimension four — and restores the norm only as the pairing $N(\tilde\Xi_L+\tilde\Xi_R)=2\mathrm{Sc}(\tilde\Xi_L\tilde\Xi_R^{\natural})$, since a single value of a spin-half field has vanishing norm everywhere, so its mass is a coupling and not a modulus.</li>
+<li>The three are not a direct sum, the field-equation route names the same three spaces, and the match with the observed spins $\{0,\tfrac12,1\}$ is a match of labels rather than a prediction.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>One algebra of dimension eight carries exactly three elementary spins — $0$, $\tfrac12$, $1$ — as weights of its two own actions, and a field lives in the closure of its carrier, where the half-integer case gains invariance but never a norm for a single value.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The rotor and pair derivations from $SU(2)$ (the Casimir values $-3\mathrm{I}_4$ and $\{0,-2,-2,-2\}$ are quoted only in passing here), the interpretations subsection, the detailed carrier-by-carrier sections, the Summary of Notation and Further Reading.</li>
+</ul>
+<p>Kept: the definition of a carrier; the weight definition and $2s+1$; both mechanism identities with their residuals; the irreducible-string criterion and the whole algebra's repeated weight; the full turn; the quadratic element and its three values; the carrier table; the module-theory and compactness halves with the no-one-dimensional-module argument and the no-fourth conclusion; higher spin as tensor products; the closure definition and its four different rules; the invariance failure with $2.24$ and the dimension-$4$ span; the norm failure with $1.4\times10^{-15}$, the pairing formula with $4.4\times10^{-15}$ and the off-diagonal reading with its boundary; the centre's phase; the ideal's transverse direction; the bispinor family and projective-plane indexing; the material sector's bracket closure with defect $0$, the added time slot and the $2$/$4$/$4$ versus $1$/$2$/$3$ mismatch; the equation route with the sector impossibility and $22.4$; the arithmetic $6$ versus $8$ and $18$, the two real decompositions; the coupling asymmetry; every listed limit including the label-match status.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

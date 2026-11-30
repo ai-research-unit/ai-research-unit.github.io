@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Differentiating a First-Order Transport Law: Force, Transport and Product-Rule Terms (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Every force in this corpus is obtained by differentiating a first-order transport law once, and that single differentiation produces exactly three…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="differentiating-a-first-order-transport-law-force-transport-and-product-rule-terms-simplified"><strong>Differentiating a First-Order Transport Law: Force, Transport and Product-Rule Terms (simplified)</strong></h1>
+<p><strong>Claim.</strong> <strong>Every force in this corpus is obtained by differentiating a first-order transport law once, and that single differentiation produces exactly three kinds of term — the acceleration (the second derivative of the transported quantity $\mathcal Q$), the transport (the quantity's rate carried by the flow $u_{\imath}$), and the product rule (a term that exists because the differentiation was applied to a product and both factors vary) — and the third kind is the one that gets mislabelled, which is why the corpus's one recorded error was a naming error and why three tests exist to separate the kinds.</strong></p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-one-differentiation-three-kinds-forced-by-the-product-rule">1. One differentiation, three kinds, forced by the product rule</h3>
+<p><strong>The transport law of a quantity $\mathcal Q$ is</strong></p>
+<p>$$
+\partial_{t'}\mathcal Q+\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}(\mathcal Q\,u_{\imath})=\mathcal S,
+$$</p>
+<p><strong>a divergence equal to a source $\mathcal S$ (zero where the rung's law is a strict conservation), first order in $\mathcal Q$.</strong> <strong>Differentiating once with respect to $t'$ and using the flow's own equation to eliminate $\partial_{t'}\mathcal Q$ gives</strong></p>
+<p>$$
+\partial^{2}_{t'}\mathcal Q+\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}(\partial_{t'}\mathcal Q\,u_{\imath})+\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}(\mathcal Q\,\partial_{t'}u_{\imath})=\partial_{t'}\mathcal S,
+$$</p>
+<p><strong>and the middle two terms are of different kinds even though they look alike: the first carries the quantity's <em>rate</em> along the flow, the second carries the flow's <em>own variation</em> multiplied by the quantity.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>kind</th>
+<th>where it comes from</th>
+<th>its content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>acceleration</td>
+<td>the second derivative of $\mathcal Q$</td>
+<td>the rate of the rate; the only term second order in $\mathcal Q$</td>
+</tr>
+<tr>
+<td>transport</td>
+<td>$\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}(\partial_{t'}\mathcal Q\,u_{\imath})$</td>
+<td>the quantity's rate carried by the flow; at the matrix rung the commutator</td>
+</tr>
+<tr>
+<td>product rule</td>
+<td>$\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}(\mathcal Q\,\partial_{t'}u_{\imath})$</td>
+<td>the flow's own variation times the quantity; at the matrix rung $\Omega_{kl}\partial_{\imath}q_{kl}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The acceleration term is the only one that makes the equation second order, so a term that is not second order in the quantity is not the acceleration.</strong> <strong>The transport term is genuinely dynamical: it vanishes when the quantity's rate is uniform in space but not when the flow is uniform, because the flow's <em>carrying</em> is what it records — and at the matrix rung it is the commutator $[\Omega,\Pi]$, the exact form the transport takes when the quantity is matrix-valued and the chart is non-abelian, the flow carrying the momentum and rotating it as it carries.</strong> <strong>The product-rule term is named by its origin rather than its appearance: its size is set by how fast the flow's own derivative changes, multiplied by the quantity; where that derivative is uniform the term is a total derivative and integrates away, and where it is not the term is nonzero and carries no dynamical information about $\mathcal Q$ at all.</strong> <strong>The two derivatives that matter are the partial $\partial_{t'}$ (at fixed position) and the material derivative $\mathrm{D}/\mathrm{D}t=\partial_{t'}+\sum_{\imath}\varepsilon_{\imath}u_{\imath}\partial_{\imath}$ (along the flow); the convective term $\sum_{\imath}\varepsilon_{\imath}u_{\imath}\partial_{\imath}$ is their difference, and it is where the second kind of term is born.</strong></p>
+<h3 id="2-three-tests-and-only-three">2. Three tests, and only three</h3>
+<p><strong>A term that sits on the left-hand side where a force could sit is not thereby a force; each test is one a genuine force passes and the product-rule term fails, and they are independent.</strong></p>
+<ul>
+<li><strong>The vanishing test.</strong> Set the field's source to zero and ask whether the term survives. A force term is built from the source — the field strength, the potential's gradient, the curvature — so it vanishes when the source does; the product-rule term is built from the transported quantity and the flow's variation, neither of which is the source, so at a configuration with no source and a non-uniform flow it is nonzero while the force is zero. This is the cleanest test and the one the corpus's error would have failed; its limitation is that it needs such a configuration to exist, and where it cannot be run the other two still apply.</li>
+<li><strong>The uniform-inertia test.</strong> At the matrix rung the product-rule term is $\Omega_{kl}\partial_{\imath}q_{kl}$, with $q_{kl}=\rho_{k}-\rho_{l}$ the pair's inertia. If the four densities are equal, $q_{kl}=0$ for every pair and the term vanishes identically (and so does the guidance relation's denominator, the rung's singular locus, a separate matter); if the densities differ but their differences are uniform, $\partial_{\imath}q_{kl}=0$ and the term vanishes while the force need not. Its content is that the term is a derivative of the inertia and not of the state — at scalar rungs, set the density uniform and ask.</li>
+<li><strong>The uniform-flow test.</strong> Set the flow constant in space and time; the convective term vanishes and the product-rule term vanishes with it, both being built from derivatives of $u$ — while a force term does not vanish in a uniform flow, since a charged particle in a uniform electric field accelerates. The transport term also survives a uniform flow, so this test separates the three kinds pairwise: acceleration (survives, second order in $\mathcal Q$), transport (survives, first order), product rule (vanishes).</li>
+</ul>
+<p><strong>The natural fourth test — gauge invariance — does not discriminate, and the corpus's verification shows why: the connection $\Omega_{\imath}$ is gauge-covariant under a relabelling of the frame (checked and found unchanged to $10^{-8}$), so $\Omega_{kl}\partial_{\imath}q_{kl}$ is as gauge-invariant as the curvature term beside it, and the test passes both and separates neither.</strong> <strong>The invariance argument fails structurally, because the product-rule term is built from gauge-covariant objects; the three tests that do distinguish it use its <em>origin</em> rather than its transformation.</strong></p>
+<h3 id="3-the-matrix-rung-where-the-correspondence-is-exact">3. The matrix rung, where the correspondence is exact</h3>
+<p><strong>The corpus's sharpest case is the matrix rung, with the balance</strong></p>
+<p>$$
+\partial_{\jmath}\Pi_{\imath,kl}+[\Omega_{\jmath},\Pi_{\imath}]_{kl}+\Omega_{\jmath,kl}\,\partial_{\imath}q_{kl}=-[U_{\mathrm{frm}}D_{\jmath}D_{\imath}\Xi\,U_{\mathrm{frm}}^{\dagger}]_{kl},
+$$</p>
+<p><strong>where $\Pi$ (the pair momentum $M_{kl}$ in the notation of the conventions) is carried, $\Omega_{\imath,kl}=U_{\mathrm{frm}}^{\dagger}D_{\imath}U_{\mathrm{frm}}$ is the internal velocity, and $q_{kl}$ is the inertia:</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>the term</th>
+<th>its kind</th>
+<th>the test it passes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\partial_{\jmath}\Pi_{\imath,kl}$</td>
+<td>acceleration</td>
+<td>second order in the pair momentum; survives uniform inertia and uniform flow</td>
+</tr>
+<tr>
+<td>$[\Omega_{\jmath},\Pi_{\imath}]_{kl}$</td>
+<td>transport</td>
+<td>first order; survives uniform flow; vanishes when the momentum commutes with the connection</td>
+</tr>
+<tr>
+<td>$\Omega_{\jmath,kl}\partial_{\imath}q_{kl}$</td>
+<td>product rule</td>
+<td>vanishes at uniform inertia</td>
+</tr>
+<tr>
+<td>$-[U_{\mathrm{frm}}D_{\jmath}D_{\imath}\Xi U_{\mathrm{frm}}^{\dagger}]_{kl}$</td>
+<td>force</td>
+<td>vanishes when the field's second covariant derivative vanishes</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The correspondence is exact — the three kinds at the matrix rung are the three kinds of the scalar law under $\mathcal Q\to\Pi$, $u\to\Omega$, $\partial\to D$ — so the classification is not a scalar-only device.</strong> <strong>The commutator is the general form of the transport: in an abelian chart it vanishes and the transport reduces to the scalar $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}(\mathcal Q u_{\imath})$, so the scalar case is its abelian limit.</strong> <strong>The force term is the only one built from the field rather than from the pair: it vanishes when the field is covariantly constant, it carries the field's curvature, and setting the field flat leaves the other three terms and removes it.</strong></p>
+<h3 id="4-the-corpuss-error-and-why-it-looked-right">4. The corpus's error, and why it looked right</h3>
+<p><strong>The corpus's primordial force law's derivation produced a display with four terms: three assigned correctly — the derivative of the pair momentum, the commutator, the curvature — and the fourth, the product-rule term, displayed on the same side as the force and read as part of it.</strong> <strong>It looked right because the product-rule term is nonzero in exactly the configurations where the force is nonzero: a field with a spatially varying eigenvalue splitting also has a spatially varying inertia, so the two terms appear together and their sum looks like a single force — the error was not visible in any one configuration, only in the classification, so a reader checking the display against a solution would find agreement while a reader checking the <em>kind</em> of each term would find the misassignment.</strong> <strong>It was caught by the three tests in order: with the curvature set to zero the equation still holds with the product-rule term nonzero, so that term cannot be part of the force; with $\partial_{\imath}q_{kl}=0$ the term vanishes and the force does not, so it is a function of the inertia's variation; and it vanishes in a chart where $\Omega$ is uniform while the force does not.</strong> <strong>The repair puts the product-rule term on the left with the acceleration and the transport, leaving the force alone on the right; verification check F is the repaired display's numerical witness — a residual of $4.5\times10^{-8}$ on data of order $0.6$ with the term on the left, and no such agreement with it on the right — and the check is not what caught the error, being written after, but what keeps the repair from regressing.</strong> <strong>The general lesson: a term's position in a display is a claim about its kind, and a claim about its kind is testable independently of any solution.</strong></p>
+<h3 id="5-the-checklist-and-what-it-cannot-do">5. The checklist, and what it cannot do</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>step</th>
+<th>the question</th>
+<th>the failure it prevents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>which term is second order in the transported quantity?</td>
+<td>calling a first-order term the acceleration</td>
+</tr>
+<tr>
+<td>2</td>
+<td>which term vanishes when the source vanishes?</td>
+<td>calling the force something that is not the force</td>
+</tr>
+<tr>
+<td>3</td>
+<td>which term vanishes at uniform inertia?</td>
+<td><strong>calling the product-rule term a force</strong></td>
+</tr>
+<tr>
+<td>4</td>
+<td>which term vanishes at uniform flow?</td>
+<td>confusing the transport with the product rule</td>
+</tr>
+<tr>
+<td>5</td>
+<td>has each term's kind been <em>stated</em>, and not only its position?</td>
+<td>the corpus's error</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Line 5 is the methodological rule and worth more than the other four: a display that puts a term somewhere has made an implicit claim, while one that labels it has made an explicit claim that can be checked — which is why the corpus's house style asks for the labels.</strong> <strong>The checklist does not tell you whether the display is <em>correct</em>, only whether its terms are correctly classified; a display can classify every term correctly and still be wrong, and the numerical checks are for that — the checklist and the checks are complementary.</strong> <strong>And the classification has a boundary: the three kinds are the kinds a transport law of the divergence form produces, and a law of another form produces others, so the classification is not to be applied where it does not hold.</strong></p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li><strong>It does not claim a term on the force side is a force</strong>: position is not kind.</li>
+<li><strong>It does not claim gauge invariance is a usable fourth test</strong>, and does not offer a fourth test at all: the connection is gauge-covariant to $10^{-8}$, so the test passes both the force and the product-rule term.</li>
+<li><strong>It does not claim the numerical check caught the error</strong>: check F was written after the repair and prevents regression.</li>
+<li><strong>It does not claim the checklist replaces verification</strong>, nor that the three kinds exhaust transport laws of other forms.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Differentiating a first-order transport law once produces three kinds of term — acceleration, transport, product rule — and the split is forced by the product rule acting on two varying factors.</li>
+<li>Only the acceleration term is second order in the quantity, the transport term is the flow carrying and (at the matrix rung) rotating the quantity, and the product-rule term is the flow's own variation times the quantity.</li>
+<li>Three independent tests separate them: vanishing source, uniform inertia, uniform flow; a fourth, gauge invariance, fails because the connection is itself gauge-covariant.</li>
+<li>The matrix rung displays the correspondence exactly, with the commutator as the general transport form and the field's second covariant derivative as the only force term.</li>
+<li>The corpus's error put the product-rule term on the force side, was caught by the tests, and is now prevented from regressing by check F's $4.5\times10^{-8}$ residual.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>A term's position in a display is a claim about its kind, and the three tests — vanishing source, uniform inertia, uniform flow — check that claim on the term's origin rather than on its appearance.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's framing of why a product-rule article is needed, the worked scalar checklist application to the Schrödinger rung's transport law, the "what this article adds and what it relabels" section, the open questions, the summary of notation, the summary, and the further reading.</li>
+</ul>
+<p>Kept: the transport law, the differentiated display, the three kinds with the table and the material-derivative remark; the three tests with their limitations, the uniform-inertia mechanics with $q_{kl}=\rho_{k}-\rho_{l}$ and the singular locus, and the gauge test's $10^{-8}$ failure; the matrix rung balance and its four-term table with the abelian-limit remark and the force-term reading; the corpus's error with why it looked right, the three-test diagnosis, the repair and check F's $4.5\times10^{-8}$ on data of order $0.6$; and the five-line checklist with line 5's rule and the boundary statement.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

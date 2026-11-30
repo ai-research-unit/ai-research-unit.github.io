@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conceptual Conventions (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A concept is used in this corpus only when two conditions hold together — it must be consistent with mathematics, and no result of experiment may…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="conceptual-conventions-simplified"><strong>Conceptual Conventions (simplified)</strong></h1>
+<p><strong>Claim.</strong> A concept is used in this corpus only when two conditions hold together — it must be consistent with mathematics, and no result of experiment may contradict it — and a concept that passes is then used either as <strong>preferred</strong>, when the algebra already contains it, or as <strong>unpreferred</strong>, when it is a working tool that brings something the algebra does not contain and is admitted only where the article declares the missing piece.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-both-conditions-bite">1. Both conditions bite</h3>
+<p>These articles make physical claims, so neither condition can be met by silence: a concept that is mathematically inconsistent produces a wrong equation, and a concept a measurement contradicts produces a wrong prediction. There is no third shelter in which the question becomes purely mathematical.</p>
+<p><strong>The two conditions are not a demand for derivation.</strong> Most equations here are transcribed from the literature, and a transcribed equation is a correct one; the conditions ask only whether a concept is a sound object and a safe one. Where a claim comes from is a separate ledger — the corpus derives the arena and imports the dynamics — and that ledger classifies claims, not concepts. The field is an element whether the equation it appears in is derived or transcribed.</p>
+<h3 id="2-preferred-versus-unpreferred-not-true-versus-false">2. Preferred versus unpreferred, not true versus false</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Preferred</th>
+<th>Unpreferred</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What it is</td>
+<td>the algebra, its display and its two sectors, written down</td>
+<td>a working tool that brings a chosen frame, a basis other than the multiplication table, a root, or a piece of the algebra printed as though it were the whole</td>
+</tr>
+<tr>
+<td>What it needs</td>
+<td>nothing from outside: no root, idempotent, ideal, gamma matrix or metric supplied from outside</td>
+<td>the missing piece declared once, at the head of the display</td>
+</tr>
+<tr>
+<td>Status</td>
+<td>written with no comment at all</td>
+<td><strong>not false</strong>; written with the defect named</td>
+</tr>
+</tbody>
+</table></div>
+<p>The prose of the corpus argues one claim from the start, in short active sentences carrying one idea each, every claim with a warrant — a proof, a check, or a stated reading of the conventions.</p>
+<h3 id="3-the-four-preferred-concepts">3. The four preferred concepts</h3>
+<ul>
+<li><strong>Biquaternions.</strong> The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with units $e_t=1\otimes1$, $\vec e_x$, $\vec e_y$, $\vec e_z$, and an element $\tilde Q=Q_te_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$ with $Q_{\imath}=q_{\imath}+iq'_{\imath}$ (the scalar imaginary $i$ and real parts $q_{\imath}$, $q'_{\imath}$), that is <strong>eight real coordinates</strong>. One product fixes the rest, $e_{\imath}e_{\jmath}=\sum_\rho\varepsilon_{\imath\jmath\rho}e_\rho$ with $\varepsilon_{\imath\jmath\rho}\in\{0,+1,-1\}$ (the structure constants). No complex number appears in the table, because $i$ is central and carried by the coefficients; no matrix, column, ideal or projector appears in the definition.</li>
+<li><strong>The two sectors.</strong> The anti-Hermitian subspace $\mathbb{B}_\Phi$ (the material sector) carries the four-vectors and the interval; the Hermitian subspace $\mathbb{B}_\Psi$ (the informational sector) carries the observables, the states and the spin generators. The algebra supplies the subspaces and their forms; identifying a subspace with a physical role is the programme's step, stated at every use.</li>
+<li><strong>The unit metric of $\mathbb{B}$.</strong> The quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}=Q_t^2+Q_x^2+Q_y^2+Q_z^2$ (${}^{\natural}$ keeping the scalar and negating the three vectors), all four coefficients $+1$, so the metric is the unit metric $\delta_{\mu\nu}=(1,1,1,1)$: on real coefficients the ordinary Euclidean metric, positive definite, no direction singled out by a sign. The metric is the same on both sectors: with $Q_t=iq'_t$ the time square is negative because $i^{2}=-1$, and the interval is $-r_t^{\prime\,2}+r_x^2+r_y^2+r_z^2$. Nothing is absorbed — the $i$ stays in the coefficient and there is one metric.</li>
+<li><strong>The $4\times4$ AXF matrices.</strong> An element is four complex coordinates and left multiplication by it is an operator on that space; the AXF matrices represent that operator in the four-unit basis, $L_{\mathrm{axf}}(\tilde Q)_{\imath\jmath}=[\tilde Qe_{\jmath}]_{\imath}$. Their entries are the multiplication table, so the display adds no datum — no axis and no metric — and no other basis keeps them this sparse.</li>
+</ul>
+<h3 id="4-the-unpreferred-concepts-and-their-defects">4. The unpreferred concepts and their defects</h3>
+<ul>
+<li><strong>The Pauli matrices $\sigma_\eta$</strong>: the array carries a preferred axis, and neither the algebra nor the sentence names it; isotropy is measured, so the axis is a defect and not a notation.</li>
+<li><strong>The gamma matrices $\gamma_\mu$</strong>: the five basis operators carry a preferred frame, and with it a preferred axis, unnamed; the frame is a defect.</li>
+<li><strong>A Clifford algebra as a foundation</strong>: it starts from a quadratic form, so a metric is imposed on the algebra before the algebra is read. The biquaternion algebra carries its own form, $\tilde Q\tilde Q^{\natural}=\sum_\mu Q_\mu^2$, and the sector fixes the signs; a metric supplied from outside is a preferred datum. (The identification with $\mathrm{Cl}_{3,0}$ is exact, and it brings an inertia and a second simple factor that the algebra does not have.)</li>
+<li><strong>The Wick rotation, $r'_t\mapsto-i\tau$</strong>: the series uses one name for two operations. The contour rotation $r'_t\mapsto-i\tau$ continues the material coordinate off the real axis, and at real $\tau$ its source is not a point of $\mathbb{B}_\Phi$ — it is not a map between the subspaces. The relabelling of one coefficient, $ir'_t\mapsto\tau$, is the map $W=\mathrm{diag}(-i,1,1,1)$; it carries a point of $\mathbb{B}_\Phi$ to a point of $\mathbb{B}_H$, the inertia from $(3,1)$ to $(4,0)$, and the light cone away. That second operation is a change of the reality condition on one continued field, $\flat\to\bar{\cdot}$ with $\flat=\bar{\cdot}\circ W^{2}$, and not an identification of two objects: $\mathbb{B}_H$ is closed under multiplication and $\mathbb{B}_\Phi$ is not, so no ring map carries one onto the other.</li>
+<li><strong>The word <em>gauge</em></strong>: it names five different objects at once. Write the plain name — local frame for the choice of frame, local frame rotation for the transformation, connection for the field $A_\mu$, local frame independence for the invariance, choice of frame for the fixing. The rotor reading fits this algebra: a rotor for the transformation, a rotor-valued connection for the field. The word stays only where a transcribed result arrives with it.</li>
+</ul>
+<h3 id="5-the-line-letters-and-the-word-colour">5. The line letters and the word <em>colour</em></h3>
+<p>The letters $r,g,b$ and the phrase "four colours" read as though a property existed and as though four of them made a group. <strong>Neither is true here.</strong> Above $M_{\mathrm{VR}}$ (the scale at which the group structure changes) the group is one simple factor, $\mathrm{SU}(4)$, acting on a quartet of lines; a letter names one of those lines, and a cell label $i\bar j$ names the two lines a direction connects. <strong>No $\mathrm{SU}(3)$ is made local above $M_{\mathrm{VR}}$, so there is no strong group for a letter to be a charge of.</strong> Below $M_{\mathrm{VR}}$ an $\mathrm{SU}(3)$ factor exists and the eight directions of the $3\times3$ block are its connections, but even there the letters are coordinates on its adjoint, not charges: they rotate under a local transformation, so no invariant operator reads one off.</p>
+<p>The defects are precise. The phrase "four colours" is the one to avoid, because it reads as a group with four members when the object is four lines of one multiplet. <strong>Write <em>four lines</em> for $(t,x,y,z)$ and <em>twelve directions and three diagonal directions</em> for the fifteen.</strong> The letters are admitted only with <em>The Three Lines in $\mathrm{SU}(4)$</em> beside them, and that article states the test: a sentence that reads a letter as a property is physics only if it survives a relabelling of the four lines.</p>
+<p><strong>And the word standard physics uses for such a property — <em>colour</em> — is retired here: nothing of the kind is ever observed in nature.</strong> Confinement, imported as standard physics, keeps every non-singlet state out of the asymptotic spectrum: no isolated quark and no isolated gluon is observed, and every particle that is observed is a singlet. What the measurements fix is the count, three; none of them returns the property. That is the second condition biting. The letter is not a property a detector can report; it is a coordinate on a table. So the letter is admitted as notation and rejected as a physical property.</p>
+<p><strong>The word <em>gluon</em> above $M_{\mathrm{VR}}$</strong> has the same shape of defect: it names a particle of a phase and is written as though that particle existed at every scale. Above $M_{\mathrm{VR}}$ there is one coupling to one simple group and no octet of particles; what exists there is a set of eight directions — the ones that annihilate the declared lepton line — and a set is not a particle content. The word is kept for the phase below $M_{\mathrm{VR}}$, where the eight are the connections of an unbroken $\mathrm{SU}(3)$ factor, and above $M_{\mathrm{VR}}$ it is written only with its phase named. The same rule governs <em>leptoquark</em> and <em>the $B-L$ boson</em>: each is a cell name held on deposit until the breaking makes the cell a particle.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A concept enters the corpus only if it is consistent with mathematics and no measurement contradicts it, and both conditions bite because the articles make physical claims.</li>
+<li>The conditions do not demand derivation: they ask whether a concept is a sound and a safe object, while the derived-arena/imported-dynamics ledger classifies claims instead.</li>
+<li>Four concepts are preferred because the algebra contains them whole: the biquaternion algebra with eight real coordinates and structure constants in $\{0,+1,-1\}$, the two sectors, the unit metric $\delta_{\mu\nu}=(1,1,1,1)$ on which $i^{2}=-1$ alone makes the time square negative, and the $4\times4$ AXF display that adds no datum.</li>
+<li>The unpreferred concepts — Pauli matrices, gamma matrices, Clifford as foundation, the Wick rotation, the word <em>gauge</em> — are working tools, each admitted only with its defect declared once.</li>
+<li>The line letters are coordinates, not properties: above $M_{\mathrm{VR}}$ there is one $\mathrm{SU}(4)$ on four lines with no local $\mathrm{SU}(3)$, confinement leaves only singlets so no detector returns the property, and the measurements fix the count three.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Use a concept only when mathematics and experiment both allow it, prefer what the algebra already contains, and admit a working tool only when the article names the frame, sign, dimension or ambiguity it brings.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The Further Reading and the article's own summary of itself; the full prose of the two spatial entries and the remaining rhetorical framing of the introduction.</li>
+</ul>
+<p>Kept: both conditions and the no-third-shelter argument; the derivation-versus-transcription distinction; the preferred/unpreferred split with the not-false qualification; the four preferred concepts with the eight real coordinates, the structure constants, $\delta_{\mu\nu}$, $i^{2}=-1$, the interval $-r_t^{\prime\,2}+r_x^2+r_y^2+r_z^2$ and the AXF formula; the Pauli, gamma and Clifford defects; the two Wick operations with $W=\mathrm{diag}(-i,1,1,1)$ and $(3,1)\to(4,0)$; the five plain names for <em>gauge</em>; and the line-letter test with $M_{\mathrm{VR}}$, $\mathrm{SU}(4)$, the count three, the confinement half and the retirement of <em>colour</em>.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

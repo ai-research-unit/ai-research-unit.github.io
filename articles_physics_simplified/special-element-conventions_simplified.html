@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Special Element Conventions (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The central map is one -linear map — multiplication by the scalar imaginary — whose restrictions to the remarkable subspaces are read under four…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="special-element-conventions-simplified"><strong>Special Element Conventions (simplified)</strong></h1>
+<p><strong>Claim.</strong> The central map is one $\mathbb{C}$-linear map — multiplication by the scalar imaginary $i$ — whose restrictions to the remarkable subspaces are read under four names, and the special glyphs ($\tilde{Ζ}$ for a root, $\tilde\Pi_{\mathrm{id}}$ for an idempotent, $\tilde\Pi_{\mathrm{nil}}$ or $\tilde\pi_{\mathrm{nil}}$ for a nilpotent, plus chirality, spin and the two spinors) are notational: each records what the element is known to be at the point of use, not a different kind of object from a generic $\tilde Q$.</p>
+<p>No contravariant index appears in this article or anywhere in the series; the one metric is the unit metric $\delta_{\imath\jmath}=(1,1,1,1)$, which raises nothing.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-one-central-generator-four-names">1. One central generator, four names</h3>
+<p>The scalar imaginary $i$ is central, so multiplication by it is one $\mathbb{C}$-linear map of the algebra. The generator satisfies $(ie_t)^{2}=-e_t$, so its powers close on four values, and the group $\exp(i\theta_{\mathrm{cen}})e_t$ of the centre (with $\theta_{\mathrm{cen}}$ the central phase, the argument of a unit complex number, hence real) interpolates between them.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Subspace</th>
+<th>Action of $i\,\cdot$</th>
+<th>The name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}_{C}$, the complex time sector</td>
+<td>Itself</td>
+<td>The global phase</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{V}$, the complex space sector</td>
+<td>Itself</td>
+<td>The duality rotation</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{H}$ and $\mathbb{B}_{iH}$</td>
+<td>Each other</td>
+<td>The Wick rotation</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$</td>
+<td>Each other</td>
+<td>The material–informational exchange</td>
+</tr>
+</tbody>
+</table></div>
+<p>The rule tying the names is about the <em>generator</em>, not the subspaces: the map is central, so it acts the same way in every subspace and acts through the centre, never through the quaternion directions; a non-central generator would give one rotation per carrier. It is a <strong>rotation</strong>, not a projection, a collapse or a measurement — a loss of information is a non-invertible map and belongs to the operator articles. Two things must not be confused with it: the coordinate continuation $r'_t\mapsto-i\tau$ is a relabelling of one coordinate, and although it shares the generator and the temporal sign flip with the sector exchange it is not the same map; and the phase gate of the gate articles is a rotation about $\vec e_z$, a <strong>non-central</strong> generator, which is never the central rotation.</p>
+<h3 id="2-the-potent-family-idempotent-and-nilpotent">2. The potent family: idempotent and nilpotent</h3>
+<p>An <strong>idempotent</strong> satisfies $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$; one fixed by the star, $\tilde\Pi_{\mathrm{id}}^{*}=\tilde\Pi_{\mathrm{id}}$, is a <strong>Hermitian idempotent</strong>, and the rank-one Hermitian idempotents of $\mathbb{B}_{\Psi}$ are the <strong>pure states</strong> of the informational sector. A non-zero idempotent generates the minimal left ideal $\mathbb{B}\tilde\Pi_{\mathrm{id}}$, the state module.</p>
+<p>A <strong>nilpotent</strong> satisfies $\tilde\pi_{\mathrm{nil}}^{2}=0$. The square is read in a named product — the algebra product unless the statement names another — so the class is relative to the product. A nilpotent is never a Hermitian idempotent (a Hermitian nilpotent being zero) and <strong>never a state</strong>; it is the idempotent's partner in a minimal left ideal, $\mathbb{B}\vec\Pi_{\mathrm{nil},2}=\mathbb{B}\tilde\Pi_{\mathrm{id},1}$.</p>
+<p>The case rule splits both glyphs, and the tilde is the mark of the quaternion and biquaternion layers only: $\tilde\Pi_{\mathrm{id}}$, $\tilde\Pi_{\mathrm{nil}}$ in $\mathbb{B}$ and $\mathbb{B}_{\mathrm{spl}}$; $\tilde\pi_{\mathrm{id}}$, $\tilde\pi_{\mathrm{nil}}$ in $\mathbb{H}$ and $\mathbb{H}_{\mathrm{spl}}$; plain $\Pi_{\mathrm{id}}$, $\Pi_{\mathrm{nil}}$ in $\mathbb{C}$ and the dual numbers; and the plain capital with a sign pair, $\Pi_{\mathrm{id},\pm}$, $\Pi_{\mathrm{nil}}$, in the split-complex and reduced-biquaternion layers. The capital separates those layers' nilpotents from the lower-case ones of the quaternion layers, and the prose names the layer — the tilde never does that work on a tilde-free layer. A pure member carries the arrow and no tilde, so the pure nilpotent is $\vec\Pi_{\mathrm{nil}}$ or $\vec\pi_{\mathrm{nil}}$; <strong>an idempotent has no pure form</strong>, and no arrowed idempotent exists. The subscript reads sector, kind, sign, index, so $\tilde\Pi_{\mathrm{id},+}$ is a sign-pair member and $\tilde\Pi_{\mathrm{id},1}$ a numbered one; a complete pair satisfies $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$.</p>
+<p>The standard pair of nilpotents is the Peirce pair exchanged by the star, and it is <strong>pure</strong>, hence arrowed:</p>
+<p>$$
+\vec\Pi_{\mathrm{nil},1}=\tfrac12\left(i\vec e_x-\vec e_y\right),\qquad \vec\Pi_{\mathrm{nil},2}=\tfrac12\left(i\vec e_x+\vec e_y\right),
+$$</p>
+<p>written $\vec\Pi_{\mathrm{nil},1},\vec\Pi_{\mathrm{nil},2}$ and never with a tilde; the tilde is kept for a general nilpotent, which may carry a scalar part. This is the truncated ladder of the vacuum and Fock articles, those articles keeping the ladder letters for the abstract operators.</p>
+<h3 id="3-the-root-convention">3. The root convention</h3>
+<p>A <strong>root of $1$</strong> is an element $\tilde{Ζ}$ with $\tilde{Ζ}^{2}=1$; more generally a root of a central value $Q_t$ has $\tilde{Ζ}^{2}=Q_te_t$. The series uses the roots of $1$; the roots of a general element, and of the values $-1,0,+1$, belong to the mathematical corpus. The square is read in a named product, so the class is again relative to the product. The case rule splits the glyph: $\tilde{Ζ}$ (upper-case tilde) in the biquaternion and split-biquaternion layers, $\tilde\zeta$ (lower-case tilde) in the quaternion and split-quaternion ones, and the plain capital $Ζ$ in the complex, split-complex, dual and reduced-biquaternion layers, no tilde being written where there is no quaternionic factor. Coordinates carry the root's letter: in $\mathbb{B}$, $\tilde{Ζ}=Ζ_te_t+Ζ_x\vec e_x+Ζ_y\vec e_y+Ζ_z\vec e_z$ with $Ζ_{\imath}=\zeta_{\imath}+i\zeta'_{\imath}$ and vector part $\vec{Ζ}=\vec\zeta+i\vec\zeta'$.</p>
+<h3 id="4-chirality-the-operators-side-the-spinors-value">4. Chirality: the operator's side, the spinor's value</h3>
+<p>The word has two subjects and they are not rivals. <strong>Operator chirality</strong> is the <em>side</em> on which an operator multiplies — the left slot for a pure left multiplier $c\,L_{\tilde Q}$, the right slot for a pure right multiplier $c\,R_{\tilde P,\Phi}$, both slots for a basis operator with both multipliers occupied. It is read from the basis operator and from nothing else: no root, idempotent, ideal, spinor or Clifford relation enters it. <strong>Spinor chirality</strong> is the <em>value</em>: which eigenspace of the chirality operator an element occupies, left- or right-handed. A field's spinor chirality is read with the operator chirality of the operator that splits it — the side says how it acts, the value says which half the field lives in — and a value needs a declared axis $\vec u$, because the eigenspaces are the ideals of that $\vec u$, while a side needs none.</p>
+<p>One basis operator realises the split: for any scalar-free $u$ with $u^{2}=-e_t$, the pure right multiplier $-iR_u$ acting by $\tilde Q\mapsto-i\tilde Qu$ squares to the identity, has zero scalar part, and its two eigenspaces are of equal size — so it is an example of the right slot, and <strong>an example is never the definition of the label</strong>. Choose another $u$ and the basis operator changes while every label stays where it was. The glyph $\mathsf{V}_{\mathrm{vol}}=-iR_{\vec e_z}$ names one such operator for the third direction, and $\gamma_5$ prints the same operator inside one display, that index belonging to that display and no other. On an element, whose spectrum is $+1,+1,-1,-1$, the subscript takes the values $L$ and $R$: $\tilde Q_L$ is the $-1$ part and $\tilde Q_R$ the $+1$ part, in the Dirac letters; a product takes the letter of its right factor, and left multiplication keeps the letter. The subscript is a function of the element and of the chosen basis operator, and the choice fixes <em>which</em> operator, not which value is called left.</p>
+<p>What chirality is <strong>not</strong>: not the central form of the double (a sign of an adjoined layer), not a Peirce sign such as $R_{\mathrm{axf},i\vec e_z}=iR_{\mathrm{axf},\vec e_z}$ (a copy index of two ideals), and not the basis operator itself (an example of a side). The agreements between them are coincidences where the same element is used twice.</p>
+<h3 id="5-spin-and-the-two-spinors">5. Spin and the two spinors</h3>
+<p><strong>Spin is the intrinsic angular momentum of a particle.</strong> In the rest frame the one-particle states satisfy $\tilde S_{\Psi}^{2}=\frac{h^{2}}{4\pi^{2}}s(s+1)$ and $\tilde S_{\Psi,z}=\frac{h}{2\pi}s_z$ (with $h$ Planck's constant, $s$ an integer or half-integer, $s_z=-s,\dots,s$); relativistically $s$ labels the little-group $SU(2)$ representation, and for a massless particle the label is helicity. The algebra supplies the rotation action and the weights of its generator on a carrier, but neither the rest-frame one-particle space nor the unit $\frac{h}{2\pi}$. Algebraically, on an irreducible unitary carrier of the rotation algebra generated by $\tilde S_{\Psi,k}=\frac{h}{4\pi}i\vec e_{\imath}$, the operator $\rho(\vec u\cdot\vec S)$ is self-adjoint with $\vec u$-independent spectrum, so the carrier has <strong>one</strong> spin and not one per axis:</p>
+<p>$$
+s=\frac{2\pi}{h}\max\operatorname{spec}\bigl(\rho(\vec u\cdot\vec S)\bigr)\in\tfrac12\mathbb{Z}_{\ge0},
+$$</p>
+<p>a scalar label, equal to the dimension $2s+1$ of the carrier's representation space. A classical vector is a <em>spin vector</em> and the continuous $2+1$ parameter a <em>statistics parameter</em>; neither is a second definition.</p>
+<p><strong>Elementary spinor</strong>: an element of a complex two-dimensional space on which the left multiplications act irreducibly with weights $+\tfrac12$ and $-\tfrac12$, so that a rotation through $\theta_{\mathrm{cen}}$ about $\vec u$ multiplies it by $\exp\left(-\frac{2\pi i\theta_{\mathrm{cen}}\vec u\cdot\vec S}{h}\right)$. In $\mathbb{B}$ the carrier is a minimal left ideal,</p>
+<p>$$
+S_\pm(\vec u)=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u),\qquad \tilde\Pi_{\mathrm{id},\pm}(\vec u)=\tfrac12\left(e_t\pm i\vec u\right),
+$$</p>
+<p>of complex dimension two and spin $\tfrac12$, with the unit real vector $\vec u$ part of the datum; an element is $d_0\tilde\Pi_{\mathrm{id},+}(\vec u)+d_1\mathrm{spt}(\vec u)$ with $d_0,d_1\in\mathbb{C}$, so an elementary spinor is a pair of complex numbers in a chosen carrier.</p>
+<p><strong>Dirac spinor</strong>: an element $\tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R}$ of $\mathbb{B}$, its two parts being the components in the decomposition $\mathbb{B}=S_+(\vec u)\oplus S_-(\vec u)$ for a declared unit imaginary direction $\vec u$. Every element of the algebra is a Dirac spinor and only zero has both parts zero, so the definition costs one declared axis and nothing else. The basis operator $-iR_{\vec u}$ is $-1$ on $S_+(\vec u)$ and $+1$ on $S_-(\vec u)$, so $\tilde{Ξ}_{L}\in S_+(\vec u)$ and $\tilde{Ξ}_{R}\in S_-(\vec u)$; exchanging the two letters is the substitution $\vec u\mapsto-\vec u$, since $\tilde\Pi_{\mathrm{id},+}(\vec u)=\tilde\Pi_{\mathrm{id},-}(-\vec u)$ — the pair is unordered and the definition orders it only to name the parts. A column is a writing, not a definition: two components is an elementary spinor in a chosen carrier, four is a Dirac spinor in a matrix model, one pair per part, and the count $4=2\times2$ multiplies the spin dimension by the number of parts, the two factors having different origins.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Multiplication by the central $i$ is one map whose restrictions carry four names — global phase on the centre, duality rotation on the complex space sector, Wick rotation between the quaternion and antiquaternion halves, material–informational exchange between the two sectors — and it is a rotation, not a projection, and not the non-central phase gate.</li>
+<li>The potent family ties idempotents, which generate minimal left ideals and, when Hermitian and rank-one in $\mathbb{B}_{\Psi}$, are the pure states, to nilpotents, which are never states and are their ideal partners, with the Peirce pair $\vec\Pi_{\mathrm{nil},1}=\tfrac12(i\vec e_x-\vec e_y)$ and $\vec\Pi_{\mathrm{nil},2}=\tfrac12(i\vec e_x+\vec e_y)$ arrowed and tilde-free.</li>
+<li>Roots are elements with $\tilde{Ζ}^{2}=Q_te_t$, the series using the roots of $1$, and every special glyph is split by the case rule with the tilde marking only the quaternionic layers.</li>
+<li>Chirality names the operator's side and the spinor's value, one basis operator such as $\mathsf{V}_{\mathrm{vol}}=-iR_{\vec e_z}$ being an example of a side rather than its definition, with $\tilde Q_L$ the $-1$ and $\tilde Q_R$ the $+1$ part of an element.</li>
+<li>Spin is a scalar label $s\in\tfrac12\mathbb{Z}_{\ge0}$ fixed by the carrier's spectrum, an elementary spinor is a two-complex-dimensional minimal left ideal $S_\pm(\vec u)=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u)$, and a Dirac spinor is an element of $\mathbb{B}$ split into an $L$ and an $R$ part for a declared axis.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>One central generator read under four names, idempotents and nilpotents as the two ends of one Peirce structure with tilde-and-case glyphs, roots as square roots of a central value, chirality as an operator's side against a spinor's value, and spin as one scalar label per carrier — these are the special-element conventions, and each glyph promises only what it records.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The coordinate expansions of the idempotent and nilpotent glyphs, the subscript and numbering rules in full, the classification of idempotents, the polarisation identity and Peirce decomposition.</li>
+<li>The spin table and the mathematical-corpus cross-references, the Summary of Notation and the Further Reading.</li>
+</ul>
+<p>Kept: the four names of the central map with its subspace table, the rotation-not-projection and phase-gate warnings, the idempotent and nilpotent definitions with the Hermitian-idempotent and pure-state facts, the case-rule table in prose, the standard arrowed nilpotent pair with its values, the root definitions and layer glyphs, both chiralities with $\mathsf{V}_{\mathrm{vol}}$ and the $L$/$R$ assignment, and the spin and spinor definitions with $S_\pm(\vec u)$, $\tilde\Pi_{\mathrm{id},\pm}(\vec u)$, and $4=2\times2$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

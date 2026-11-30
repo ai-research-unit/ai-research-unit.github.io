@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BRST Symmetry in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The BRST construction — a nilpotent odd derivation whose cohomology at ghost number zero is the physical state space — transcribes into the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="brst-symmetry-in-biquaternionic-form-simplified"><strong>BRST Symmetry in Biquaternionic Form (simplified)</strong></h1>
+<p><strong>Claim.</strong> The BRST construction — a nilpotent odd derivation $s$ whose cohomology at ghost number zero is the physical state space — transcribes into the biquaternion framework, and the transcription shows two things: the nilpotency $s^{2}=0$ is <strong>inherited from associativity</strong> (the Jacobi identity of the realized Lie algebra being a rearrangement of the associativity of quaternion multiplication), and the ghost fields <strong>cannot live in $\mathbb{B}$</strong> because every element of the ungraded algebra is even, so they must be adjoined in the Grassmann envelope $\mathbb{B}\otimes\Lambda$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-gauge-fixing-problem-and-the-ghosts">1. The gauge-fixing problem and the ghosts</h3>
+<p>The Maxwell Lagrangian $\mathcal{L}_{\mathrm{M}}=-\tfrac14\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath\jmath}F_{\imath\jmath}$ is invariant under $\tilde A_{\Phi}\mapsto\tilde A_{\Phi}-\tilde\nabla_{\Phi}\Gamma$, so the kinetic operator is not invertible and the propagator exists only after a representative is chosen — fixed by adding a term that is not invariant but whose effect on physical quantities cancels. The modern way writes it with two auxiliary sorts of field: the Nakanishi–Lautrup field $B$ (a Lorentz scalar of ghost number zero) and the Faddeev–Popov ghosts $c$ and $\bar c$ (anticommuting Lorentz scalars of opposite ghost number). For the abelian theory</p>
+<p>$$
+\mathcal{L}_{\mathrm{gf}}=B\langle\tilde\nabla_{\Phi},\tilde A_{\Phi}\rangle_{\natural}+\tfrac12\zeta B^{2},\qquad
+\mathcal{L}_{\mathrm{gh}}=-\bar c\,\Box_{\Phi}c,
+$$</p>
+<p>with $\zeta$ the gauge parameter; $B$ is auxiliary, its equation of motion being $B=-\zeta^{-1}\langle\tilde\nabla_{\Phi},\tilde A_{\Phi}\rangle_{\natural}$, and eliminating it returns $-\tfrac{1}{2\zeta}(\partial\cdot A)^{2}$. Non-abelian: $\sum_{a}B_{a}\sum_{\imath}\partial A_{\imath a}/\partial R_{\imath}+\tfrac12\zeta\sum_{a}B_{a}B_{a}$ and $-\sum_{a}\bar c_{a}\sum_{\imath}\partial(D_{\imath}c)_{a}/\partial R_{\imath}$ with $D_{\imath}c_{a}=\partial c_{a}/\partial R_{\imath}+g\sum_{b,c}f_{abc}A_{\imath b}c_{c}$. The total $\mathcal{L}=\mathcal{L}_{\mathrm{con}}+\mathcal{L}_{\mathrm{gf}}+\mathcal{L}_{\mathrm{gh}}$ is no longer invariant, but carries a new invariance that replaces the old one.</p>
+<h3 id="2-the-ghosts-are-not-elements-of-math18">2. The ghosts are not elements of $\mathbb{B}$</h3>
+<p>The ghosts anticommute — $\{c(x),\bar c(y)\}=0$ at spacelike separation, formally $c^{2}=0$ classically. $\mathbb{B}$ contains no such element. It does contain nonzero nilpotents, among them $(\vec e_{x}+i\vec e_{y})/2$, since it is not a division algebra — but <strong>nilpotency is not oddness</strong>: the algebra is ungraded, every element of $\mathbb{B}$ is even, and a product of two elements cannot be odd. An element that anticommutes with its fellows does not exist in $\mathbb{B}$, whatever its square. The ghosts must therefore be adjoined, in the Grassmann envelope $\mathbb{B}\otimes\Lambda$ with $\Lambda=\Lambda^{0}\oplus\Lambda^{1}$, $\Lambda^{1}$ generated by anticommuting $\varkappa_{i}$: a ghost is $c=\sum_{a}c_{a}T_{a}\otimes\varkappa$, and the even fields are even in the envelope. This is the same move as the Fock companion's for ladder operators — the framework does not contain the odd coordinates; it is tensored with the algebra that does.</p>
+<p>The generators are a framework statement: a simple algebra is realized by the commutator on a subspace, and for $\mathrm{SU}(2)$ one may take the imaginary units</p>
+<p>$$
+T_{a}=i\vec e_{a},\qquad [T_{a},T_{b}]=2i\sum_{c}\varepsilon_{abc}T_{c},
+$$</p>
+<p>so the structure constants are $f_{abc}=2\varepsilon_{abc}$ and the generators lie in the informational sector $\mathbb{B}_{\Psi}$, while the connection lies in the material sector $\mathbb{B}_{\Phi}$: the BRST structure couples the two sectors — the odd parameter and the generators informational, the transforming field material.</p>
+<h3 id="3-the-transformation-and-its-nilpotency">3. The transformation and its nilpotency</h3>
+<p>The BRST transformation is a Grassmann-odd derivation. Abelian: $sA_{\imath}=\partial c/\partial R_{\imath}$, $sc=0$, $s\bar c=B$, $sB=0$. Non-abelian:</p>
+<p>$$
+sA_{\imath a}=(D_{\imath}c)_{a}=\frac{\partial c_{a}}{\partial R_{\imath}}+g\sum_{b,c}f_{abc}A_{\imath b}c_{c},\quad
+sc_{a}=-\tfrac{g}{2}\sum_{b,c}f_{abc}c_{b}c_{c},\quad
+s\bar c_{a}=B_{a},\quad sB_{a}=0.
+$$</p>
+<p>The connection's transformation is the local transformation $(D_{\imath}\Gamma)_{a}$ with the parameter $\Gamma_{a}$ <strong>replaced by the ghost</strong> $c_{a}$ — that is the sense in which the parameter is promoted to a field; the transformations of $c$ and $\bar c$ are the new content, chosen so that $s$ is nilpotent.</p>
+<p>Abelian nilpotency is immediate, since $s$ has Grassmann parity one and $c$ is odd: $s^{2}A_{\imath}=\partial(sc)/\partial R_{\imath}=0$, $s^{2}c=0$, $s^{2}\bar c=sB=0$, $s^{2}B=0$ — no structure identity used. Non-abelian is where the identity is needed. Applying $s$ with the graded Leibniz rule,</p>
+<p>$$
+s^{2}A_{\imath a}=\frac{\partial (sc_{a})}{\partial R_{\imath}}+g\sum_{b,c}f_{abc}\bigl[(sA_{\imath b})c_{c}+A_{\imath b}(sc_{c})\bigr],
+$$</p>
+<p>the two derivative pieces cancel: $\partial(sc_{a})/\partial R_{\imath}=-\tfrac{g}{2}\sum f_{abc}\partial(c_{b}c_{c})/\partial R_{\imath}$ and $(sA_{\imath b})c_{c}$ contributes $g\sum f_{abc}(\partial c_{b}/\partial R_{\imath})c_{c}$, and since $\partial(c_{b}c_{c})/\partial R_{\imath}=(\partial c_{b}/\partial R_{\imath})c_{c}+c_{b}\partial c_{c}/\partial R_{\imath}$ while the antisymmetry of $f_{abc}$ in its last two indices converts $f_{abc}c_{b}\partial c_{c}/\partial R_{\imath}$ into $f_{abc}(\partial c_{b}/\partial R_{\imath})c_{c}$, the sum is $g\sum f_{abc}[-(\partial c_{b}/\partial R_{\imath})c_{c}+(\partial c_{b}/\partial R_{\imath})c_{c}]=0$. What survives is the $A$-dependent part,</p>
+<p>$$
+s^{2}A_{\imath a}=g^{2}\sum_{b,c,d,e}f_{abc}f_{bde}A_{\imath d}c_{e}c_{c}-\tfrac{g^{2}}{2}\sum_{b,c,d,e}f_{abc}f_{cde}A_{\imath b}c_{d}c_{e},
+$$</p>
+<p>and the two surviving terms cancel by the <strong>Jacobi identity</strong> $\sum_{d}(f_{abd}f_{dce}+f_{bcd}f_{dae}+f_{cad}f_{dbe})=0$. The same identity controls</p>
+<p>$$
+s^{2}c_{a}=-\tfrac{g}{2}\sum_{b,c}f_{abc}\bigl[(sc_{b})c_{c}-c_{b}(sc_{c})\bigr]
+=\tfrac{g^{2}}{4}\sum_{b,c,d,e}f_{abc}\bigl[f_{bde}c_{d}c_{e}c_{c}-f_{cde}c_{b}c_{d}c_{e}\bigr]=0.
+$$</p>
+<p>Both were verified: with the $\mathrm{SU}(2)$ structure constants in both normalizations ($f_{abc}=2\varepsilon_{abc}$ realized, $f_{abc}=\varepsilon_{abc}$ as a rescaling check), a Grassmann algebra on odd generators and random connection components, the coefficient of every Grassmann monomial in $s^{2}A_{\imath a}$ and $s^{2}c_{a}$ was zero, the two derivative pieces of $s^{2}A_{\imath a}$ cancelled separately, and the Jacobi combination vanished identically.</p>
+<h3 id="4-nilpotency-from-associativity-the-frameworks-contribution">4. Nilpotency from associativity — the framework's contribution</h3>
+<p>The Jacobi identity is not an independent postulate here: the algebra is realized by the commutator inside $\mathbb{B}$, and the commutator of a real associative algebra automatically satisfies</p>
+<p>$$
+[[\tilde Q_{1},\tilde Q_{2}],\tilde Q_{3}]+[[\tilde Q_{2},\tilde Q_{3}],\tilde Q_{1}]+[[\tilde Q_{3},\tilde Q_{1}],\tilde Q_{2}]=0,
+$$</p>
+<p>which is a rearrangement of associativity. For $\mathrm{SU}(2)=\mathrm{span}_{\mathbb{R}}\{i\vec e_{x},i\vec e_{y},i\vec e_{z}\}$ the identity is exactly the statement that quaternion multiplication is associative, and the numerical check of the Jacobi combination for $f_{abc}=\varepsilon_{abc}$ is a check of that associativity through a chain: the algebra is a Lie algebra realized on a subspace of $\mathbb{B}$; its structure constants obey Jacobi because the product is associative; Jacobi makes the non-abelian $s$ nilpotent; nilpotency makes the physical-state condition $\mathcal{Q}\lvert\mathrm{phys}\rangle=0$ consistent and the physical subspace positive. So, to the extent that the algebra is realized inside $\mathbb{B}$, the nilpotency — and with it the consistency of gauge-fixed quantization — is <strong>inherited rather than imposed</strong>. This is the sharpest thing the framework says about BRST symmetry; what it does not do is select which algebra is realized, or fix $\zeta$.</p>
+<h3 id="5-the-gauge-fixing-fermion-and-the-brst-exact-lagrangian">5. The gauge-fixing fermion and the BRST-exact Lagrangian</h3>
+<p>The gauge-fixing and ghost terms are not merely invariant under $s$; they are $s$-exact. With the gauge-fixing fermion $\tilde\Xi=\bar c(\langle\tilde\nabla_{\Phi},\tilde A_{\Phi}\rangle_{\natural}+\tfrac{\zeta}{2}B)$ (abelian) or $\sum_{a}\bar c_{a}(\sum_{\imath}\partial A_{\imath a}/\partial R_{\imath}+\tfrac{\zeta}{2}B_{a})$ (non-abelian), a direct computation with the graded Leibniz rule gives</p>
+<p>$$
+s\tilde\Xi=(s\bar c)\Bigl(\langle\tilde\nabla_{\Phi},\tilde A_{\Phi}\rangle_{\natural}+\tfrac{\zeta}{2}B\Bigr)-\bar c\,s\Bigl(\langle\tilde\nabla_{\Phi},\tilde A_{\Phi}\rangle_{\natural}+\tfrac{\zeta}{2}B\Bigr)
+=B\langle\tilde\nabla_{\Phi},\tilde A_{\Phi}\rangle_{\natural}+\tfrac{\zeta}{2}B^{2}-\bar c\,\Box_{\Phi}c,
+$$</p>
+<p>the minus sign on the second term being the sign $(-1)^{\lvert\bar c\rvert}=-1$ that the oddness of $\bar c$ requires — exactly $\mathcal{L}_{\mathrm{gf}}+\mathcal{L}_{\mathrm{gh}}$, so that</p>
+<p>$$
+\mathcal{L}=\mathcal{L}_{\mathrm{con}}+s\tilde\Xi .
+$$</p>
+<p>Since $\mathcal{L}_{\mathrm{con}}$ is invariant and hence $s$-invariant, the whole Lagrangian is $s$-invariant, and the invariance is automatic once $s^{2}=0$: $s\mathcal{L}=s\mathcal{L}_{\mathrm{con}}+s^{2}\tilde\Xi=0$. Non-abelian is the same computation with the covariant derivative. This is why BRST is the natural framework for connection theories: the entire unphysical sector is the image of $s$, and the physical content is what remains after the image is quotiented out.</p>
+<h3 id="6-ghost-number-the-charge-and-cohomology">6. Ghost number, the charge, and cohomology</h3>
+<p>Ghost number is an additive grading: $\mathrm{gh}(\tilde A_{\Phi})=0$, $\mathrm{gh}(c)=+1$, $\mathrm{gh}(\bar c)=-1$, $\mathrm{gh}(B)=0$, with $\mathrm{gh}(s\tilde Q_{1})=\mathrm{gh}(\tilde Q_{1})+1$; so $s$ is a cochain map of degree $+1$ and $(\mathbb{B}\otimes\Lambda,s)$ is a cochain complex. The gauge-fixing fermion has ghost number $-1$, consistent with $s\tilde\Xi$ having ghost number $0$. Noether's theorem gives the Grassmann-odd <strong>BRST charge</strong> $\mathcal{Q}$ with</p>
+<p>$$
+\mathcal{Q}^{2}=0,\qquad s\tilde Q_{1}=[i\mathcal{Q},\tilde Q_{1}]_{\pm},
+$$</p>
+<p>the bracket a commutator for even $\tilde Q_{1}$ and an anticommutator for odd; $\mathcal{Q}^{2}=0$ is the operator statement of $s^{2}=0$, and the charge is not an element of $\mathbb{B}$ for the same reason the ghosts are not. Physical states are</p>
+<p>$$
+\mathcal{H}_{\mathrm{phys}}=\frac{\ker\mathcal{Q}}{\mathrm{im}\,\mathcal{Q}}\Big|_{\mathrm{gh}=0},
+$$</p>
+<p>i.e. $\mathcal{Q}\lvert\mathrm{phys}\rangle=0$ with states identified modulo $\mathcal{Q}\lvert\xi\rangle$ — sharper than the Gupta–Bleuler subsidiary condition, because it says the unphysical content is exactly the image of a nilpotent operator so that it decouples from every physical amplitude, making the positivity of the physical norm a theorem rather than a prescription (provided the cohomology is positive). The two transverse polarizations of the massless vector are the ghost-number-zero cohomology of the abelian charge: the timelike and longitudinal components of $\tilde A_{\Phi}$ together with ghost and antighost form the <strong>Kugo–Ojima quartet</strong>, four states in two zero-norm pairs removed by the cohomology. In biquaternion language the quartet is the non-transverse part of the material sector plus the odd envelope directions — the algebra supplies the material quartet, the envelope the odd pair — giving two physical states at each momentum, the same count as the Gupta–Bleuler route and the constraint analysis.</p>
+<h3 id="7-the-massive-control-case">7. The massive control case</h3>
+<p>The Proca field has no redundancy, so BRST has nothing to remove: the Legendre transform is singular but the constraints are second class, no local transformations and no ghosts appear, and the phase-space count gives three physical polarizations directly. That isolates what BRST does — it is a device for theories with a redundancy, and its entire output is empty when the redundancy is absent. The two descriptions agree where both apply: the massive theory at $\mu\to0$ and the massless theory with gauge fixing both give the two transverse polarizations, and the longitudinal state the Proca theory keeps is the one the local symmetry removes.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim the ghosts live in $\mathbb{B}$: they require the Grassmann envelope, and nilpotency of an element is not oddness.</li>
+<li>It does not derive the gauge-fixing Lagrangian, the Nakanishi–Lautrup field, the Faddeev–Popov determinant, the Noether charge, the quartet mechanism or the Slavnov–Taylor identities: these are imported.</li>
+<li>It does not select the symmetry group, fix $\zeta$, supply the odd coordinates, or supply empirical content.</li>
+<li>It does not claim the physical norm's positivity unconditionally: it is a theorem provided the cohomology is positive.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Fixing a representative for a massless connection requires a Nakanishi–Lautrup field and a pair of Faddeev–Popov ghosts, and the resulting Lagrangian is not invariant but carries the BRST symmetry instead.</li>
+<li>The ghosts anticommute, and no element of the ungraded algebra $\mathbb{B}$ is odd, so they must be adjoined in the Grassmann envelope $\mathbb{B}\otimes\Lambda$.</li>
+<li>The non-abelian transformation is nilpotent because of the Jacobi identity, which here is a rearrangement of the associativity of quaternion multiplication — the framework's contribution.</li>
+<li>The whole gauge-fixing and ghost sector is $s$-exact, $\mathcal{L}=\mathcal{L}_{\mathrm{con}}+s\tilde\Xi$, so invariance follows from $s^{2}=0$.</li>
+<li>Physical states are the ghost-number-zero cohomology of the nilpotent BRST charge, with the Kugo–Ojima quartet removed, and the Proca field is the control case where there is no redundancy to remove.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>In biquaternion form the BRST construction reproduces the standard gauge-fixed theory and its cohomological physical-state definition, with the one genuine algebraic gain that nilpotency is inherited from the associativity of the algebra rather than postulated, and the one genuine limitation that the ghosts must be imported in a Grassmann envelope.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's orientation and the list of companion articles, the Faddeev–Popov derivation (attributed to the companion subcategory), the detailed discussion of the two-sector assignment, the open questions, the accounting of what is standard and what is the framework's, the summary, the summary of notation, and the further reading.</li>
+</ul>
+<p>Kept: the gauge-fixing and ghost Lagrangian in both the abelian and non-abelian forms with $\zeta$ and $B$'s equation of motion; the nilpotent-but-not-odd argument with $(\vec e_{x}+i\vec e_{y})/2$; the Grassmann envelope and the generator realization with $f_{abc}=2\varepsilon_{abc}$; all four abelian and four non-abelian transformations; the full nilpotency computation with both cancellation mechanisms and the numerical verification in both normalizations; the Jacobi–associativity chain; the gauge-fixing fermion, the $s$-exactness with the sign, and $\mathcal{L}=\mathcal{L}_{\mathrm{con}}+s\tilde\Xi$; ghost number, the charge with $\mathcal{Q}^{2}=0$, the cohomology, the quartet and the two-state count; and the Proca control case.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

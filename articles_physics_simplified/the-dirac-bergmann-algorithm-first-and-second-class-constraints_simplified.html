@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Dirac–Bergmann Algorithm: First- and Second-Class Constraints (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. When a Legendre transform is singular the Hamiltonian formulation does not fail: it gains constraints, and the constraints carry the whole of the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-diracbergmann-algorithm-first-and-second-class-constraints-simplified"><strong>The Dirac–Bergmann Algorithm: First- and Second-Class Constraints (simplified)</strong></h1>
+<p><strong>Claim.</strong> <strong>When a Legendre transform is singular the Hamiltonian formulation does not fail: it gains constraints, and the constraints carry the whole of the gauge structure — primary ones from the kernel of the Hessian, secondary ones from a consistency condition, a split into first and second class decided by one bracket, and a bracket that replaces the Poisson bracket, with the number of physical degrees of freedom per point given by $N_{\mathrm{dof}}=\frac12(N_{\mathrm{phase}}-2f-s)$.</strong></p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-a-singular-hessian-produces-primary-constraints">1. A singular Hessian produces primary constraints</h3>
+<p><strong>Writing the density in first-order form with $\dot\xi_{a}=\partial\xi_{a}/\partial r'_{t}$ and $W_{ab}=\partial^{2}\mathcal{L}/\partial\dot\xi_{a}\partial\dot\xi_{b}$, the transform $\pi_{a}=\partial\mathcal{L}/\partial\dot\xi_{a}$ is invertible exactly when $W$ is invertible.</strong> <strong>When $W$ is singular the velocities are not determined by the momenta, and the directions in its kernel are the primary constraints: for $v_{a}$ in the kernel, $\pi_{a}v_{a}$ is independent of $\dot\xi$ along $v$, hence a function of the fields alone, and the phase-space point must lie on its zero set because no velocity would otherwise produce that momentum.</strong></p>
+<p><strong>The corpus's three cases: the central scalar has $W=1$ and no constraint; the Dirac spinor is first order in the time derivative, so $W=0$ in the spinor indices and $\pi-i\tilde\Xi^{\dagger}\approx0$ holds one constraint per component — the extreme case, where the momentum is not an independent variable at all but fixed by the field, so a first-order density has no velocity to invert; and the Maxwell connection has $W_{\imath\jmath}$ with the temporal row and column zero, because $F_{\imath\jmath}$ carries no $\dot A_{t}$, giving $\pi_{0}\approx0$ — the statement that $A_{t}$ is not a dynamical variable, from which every consequence of gauge theory follows.</strong></p>
+<h3 id="2-the-consistency-condition-produces-the-secondary-ones">2. The consistency condition produces the secondary ones</h3>
+<p><strong>A constraint must hold at every time, so if $\digamma_{\mathrm{cns},a}\approx0$ then $\dot\digamma_{\mathrm{cns},a}=\{\digamma_{\mathrm{cns},a},H_{T}\}+\partial\digamma_{\mathrm{cns},a}/\partial r'_{t}\approx0$, with $H_{T}$ the total Hamiltonian (the canonical one plus a combination of the primary constraints with arbitrary multipliers).</strong> <strong>Three outcomes: satisfied identically, and the constraint is a constraint and nothing more; a multiplier is determined, and the constraint is second class in embryo; or a new function of the fields must vanish, which is a secondary constraint — and one iterates until the list closes, the termination being the statement that the constraint surface is stable.</strong> <strong>For Maxwell the consistency of $\pi_{0}\approx0$ gives $\{\pi_{0},H_{T}\}=\mathrm{div}\,\vec\pi\approx0$, Gauss's law — secondary because it is not a restriction on the initial data of the transform but a consequence of the dynamics; for Proca the same step gives $\mathrm{div}\,\vec\pi+m^{2}A_{t}\approx0$, the massive version, in which the constraint <em>determines</em> $A^{0}$ instead of restricting it — the linear shadow of a massive vector having one more state than a massless one.</strong> <strong>A secondary constraint is not weaker than a primary one; the difference is provenance only, and it matters for the count only through the class.</strong></p>
+<h3 id="3-one-bracket-decides-first-class-from-second">3. One bracket decides first class from second</h3>
+<p><strong>A constraint is first class when $\{\digamma_{\mathrm{cns},a},\digamma_{\mathrm{cns},b}\}\approx0$ for all $b$, and second class otherwise — a statement about the constraint set and not the constraint alone, which is why the split is performed after the list has closed.</strong> <strong>First class means the constraint generates a transformation leaving the surface and the Hamiltonian invariant: a redundancy of the description, not a restriction on the physics — the Maxwell pair $\pi_{0}$ and $\partial_{\imath}\pi_{\imath}$ is first class and together generates the gauge transformation of $A_{\imath}$, so first class is gauge symmetry stated in one bracket.</strong> <strong>Second class means a genuine restriction: it removes a pair of phase-space directions and leaves a bracket that must be modified, the Proca pair and the Dirac constraint being second class.</strong> <strong>The split is stable because the bracket of two first-class constraints is first class by the Jacobi identity while the second-class set is not closed in that sense — the asymmetry is the classification, not a defect of it.</strong> <strong>In the corpus's own letters: $U_{\mathrm{gau}}(x)$, the local gauge transformation against which $D_{\imath}$ covariantises, is generated by first-class constraints and is a redundancy, while $U_{\mathrm{frm}}$, the polar frame of $\Xi=U_{\mathrm{frm}}PU_{\mathrm{frm}}^{\dagger}$ with twelve physical parameters, is a change of variables on the physical configuration and is not — a reader who conflates them counts the frame's twelve parameters as gauge and loses them from the fluid.</strong></p>
+<h3 id="4-the-dirac-bracket-is-the-repair">4. The Dirac bracket is the repair</h3>
+<p><strong>For second-class $\digamma_{\mathrm{cns},a}$ the matrix $C_{ab}=\{\digamma_{\mathrm{cns},a},\digamma_{\mathrm{cns},b}\}$ is invertible on the surface, and the ordinary Poisson bracket is inconsistent with the constraints; the repair is</strong></p>
+<p>$$
+\{A,B\}_{\mathrm{D}}=\{A,B\}-\sum_{a,b}\{A,\digamma_{\mathrm{cns},a}\}(C^{-1})_{ab}\{\digamma_{\mathrm{cns},b},B\},
+$$</p>
+<p><strong>the Poisson bracket projected onto the constraint surface, and the unique bracket that agrees with the Poisson bracket for first-class quantities, annihilates the second-class constraints and satisfies the Jacobi identity.</strong> <strong>It buys the classical bracket of the physical variables: quantising it gives the constrained theory's commutators directly with no gauge fixing, which is the route to the Dirac field's anticommutators and the Maxwell field's physical commutators.</strong> <strong>It costs locality whenever $C^{-1}$ is nonlocal — for the Dirac field $C^{-1}$ is the inverse of the equal-time anticommutator, a delta function, so the bracket stays local but changes sign structure; for a gauge theory whose second-class set arises from gauge fixing, $C^{-1}$ is the Green's function of the gauge condition.</strong> <strong>The alternative of fixing the gauge first is equivalent and not identical: gauge fixing breaks the redundancy explicitly and makes the bracket nonlocal, while the Dirac bracket keeps the redundancy and makes the algebra of invariants well defined — and the corpus needs the second, because its fluid reading is a reading of invariants, and a divergence, a vorticity and a density are gauge-invariant objects.</strong></p>
+<h3 id="5-the-count-and-the-corpuss-numbers">5. The count, and the corpus's numbers</h3>
+<p>$$
+N_{\mathrm{dof}}=\tfrac12\bigl(N_{\mathrm{phase}}-2f-s\bigr),
+$$</p>
+<p><strong>with $f$ first-class and $s$ second-class constraints per point: each first-class constraint removes two components (the constraint and the gauge direction it generates) and each second-class removes one pair, two components and one degree of freedom.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>rung</th>
+<th>$N_{\mathrm{phase}}$</th>
+<th>primary</th>
+<th>secondary</th>
+<th>$f$</th>
+<th>$s$</th>
+<th>$N_{\mathrm{dof}}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>central scalar</td>
+<td>$2$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>Maxwell</td>
+<td>$8$</td>
+<td>$\pi_{0}$</td>
+<td>$\mathrm{div}\,\vec\pi$</td>
+<td>$2$</td>
+<td>$0$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>Proca</td>
+<td>$8$</td>
+<td>$\pi_{0}$</td>
+<td>$\mathrm{div}\,\vec\pi+m^{2}A_{t}$</td>
+<td>$0$</td>
+<td>$2$</td>
+<td>$3$</td>
+</tr>
+<tr>
+<td>Dirac</td>
+<td>$16$</td>
+<td>$8$ real: $\pi-i\tilde\Xi^{\dagger}$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$8$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>primordial</td>
+<td>$60$</td>
+<td>$15$ (the Gauss laws' primary halves)</td>
+<td>$15$ (the Gauss laws)</td>
+<td>$15$</td>
+<td>$0$</td>
+<td>$15$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Three of these numbers are the corpus's own sentences — the Maxwell rung's two polarizations, the Proca rung's three states, and the primordial rung's closure on thirty of sixty after fifteen first-class constraints remove thirty — and the primordial entry corrects a relabelling: "closes on fifteen" is the number of degrees of freedom after the count, while the thirty is the number of remaining phase-space components.</strong> <strong>The Proca row is the one worth pausing on: its two constraints are second class, so it has one more degree of freedom than Maxwell's two — the longitudinal mode; the mass converts a first-class pair into a second-class pair and the count rises by one, which is the linear statement of how a would-be Goldstone mode becomes the third polarization of a massive vector.</strong> <strong>The Dirac row is the one the fluid block calls degenerate: the corpus's corank four at the spinor rung is the second-class count in complex components, and the algorithm says the same in real components and says why — the momentum is not independent, so half the phase space is a constraint surface.</strong></p>
+<h3 id="6-what-the-fluid-block-has-been-calling-these">6. What the fluid block has been calling these</h3>
+<p><strong>The closure test is the count: count closure (equations enough for coordinates) versus rank closure (rates determined), where rank closure is the nondegeneracy of the Hessian and its failure is a constraint — so the two closures are the regular and singular cases of one transform, and the algorithm is the singular case's bookkeeping.</strong> <strong>The "family of fluids" is the gauge orbit, of dimension $2f$ per point: a reader wanting a single fluid must fix the gauge, choosing one representative per orbit; a reader wanting the physics takes the invariants, which is the Dirac bracket's algebra.</strong> <strong>The state slot is the secondary constraint, solved: the fluid's sixth slot is an algebraic relation among pressure, density and temperature, and at the Maxwell rung the secondary constraint is an algebraic relation between charge density and field momentum — a constraint is a state equation's field-theoretic form, which is why the state slot is never a transport law.</strong> <strong>And the frame–gauge split is the class split: first-class constraints are $U_{\mathrm{gau}}$; the physical frame $U_{\mathrm{frm}}$ is what remains after the count — the corpus's fluid has twelve frame parameters at the primordial rung because thirty of sixty components survive fifteen first-class removals, and twelve is the frame's share of the thirty.</strong></p>
+<h2 id="what-the-algorithm-does-not-give">What the Algorithm Does Not Give</h2>
+<ul>
+<li><strong>The transport equations</strong>: it produces the arena — which variables are independent, which brackets they obey — and says nothing about the constitutive relations; a constraint is not a conservation law and the count is not a solution.</li>
+<li><strong>The gauge</strong>: Bergmann's coordinate conditions are a choice, and different choices give different nonlocal brackets; the corpus's invariants do not depend on the choice, which is why it can leave the choice open.</li>
+<li><strong>The global questions</strong>: the split is local, and on a nontrivial bundle the constraint surface can have several sheets and the orbit non-constant dimension (Gribov's problem), which the corpus's patched objects such as the vorticity potential meet.</li>
+<li><strong>The quantisation</strong>: the Dirac bracket is the classical input, and promotion has its own ordering and anomaly questions; the corpus's promotion article takes the bracket over and does not re-derive it.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A singular Hessian means the velocities are not determined by the momenta, and each kernel direction gives a primary constraint, as with $\pi-i\tilde\Xi^{\dagger}\approx0$ for Dirac and $\pi_{0}\approx0$ for Maxwell.</li>
+<li>Requiring each constraint to hold at every time gives the consistency condition, whose third outcome is a secondary constraint — Gauss's law for Maxwell, and its massive version that determines $A^{0}$ for Proca.</li>
+<li>One bracket decides the class: first-class constraints generate a redundancy, which is gauge symmetry, while second-class ones restrict, and the split is stable because the first-class set is closed by Jacobi.</li>
+<li>The Dirac bracket projects the Poisson bracket onto the constraint surface and is the bracket of the gauge-invariant variables, at the cost of possible nonlocality.</li>
+<li>The count $N_{\mathrm{dof}}=\frac12(N_{\mathrm{phase}}-2f-s)$ gives one scalar, two Maxwell polarizations, three Proca states, four Dirac degrees of freedom and fifteen of the primordial sixty, which is exactly what the fluid block's corank, family and state slot have been naming.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>A singular Legendre transform replaces variables with constraints, and Dirac and Bergmann's algorithm turns them into a count — $N_{\mathrm{dof}}=\frac12(N_{\mathrm{phase}}-2f-s)$ — whose values are the corpus's polarization counts and whose first-class half is the gauge redundancy the fluid block has been calling its family of fluids.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The framing on what is new and on the article's position after the Hamiltonian article, the summary of notation, the summary, and the further reading.</li>
+</ul>
+<p>Kept: the Hessian and kernel argument with all three corpus cases; the consistency condition with the total Hamiltonian, the three outcomes, the stopping rule, both Gauss laws and the primary/secondary provenance remark; the class definitions, the two readings, the Jacobi stability and the $U_{\mathrm{gau}}$/$U_{\mathrm{frm}}$ split with the twelve parameters; the Dirac bracket formula, its three properties, what it buys and costs, and the gauge-fixing alternative; the count formula with the full five-row table, the relabelling correction, the Proca longitudinal-mode reading and the Dirac corank; the four fluid dictionary entries; and all four exclusions.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

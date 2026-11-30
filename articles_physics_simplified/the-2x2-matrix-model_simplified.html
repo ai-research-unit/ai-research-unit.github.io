@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The $2\times2$ Matrix Model: Determinant and Trace, Two-to-One on the Group (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Through, the determinant is the algebra&#x27;s complex form and the trace is twice the time — while the Minkowski interval is a different function…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-math0-matrix-model-determinant-and-trace-two-to-one-on-the-group-simplified"><strong>The $2\times2$ Matrix Model: Determinant and Trace, Two-to-One on the Group (simplified)</strong></h1>
+<p><strong>Claim.</strong> Through $\mathsf M_2$, the <strong>determinant is the algebra's complex form $N$ and the trace is twice the time — while the Minkowski interval is a different function, which the determinant equals only on the Hermitian slice</strong> — and <strong>the trace and the determinant, being two scalars of eight real data, cannot show the interior of either wall or separate the scale from the phase.</strong></p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-convention-box-two-facts-and-the-confusion-they-invite">1. The convention box: two facts, and the confusion they invite</h3>
+<p>$$
+\mathsf M_2(\tilde Q)=\begin{pmatrix}Q_t-iQ_z &amp; -iQ_x-Q_y\\ -iQ_x+Q_y &amp; Q_t+iQ_z\end{pmatrix},
+$$</p>
+<p>and the two facts that are the whole box:</p>
+<p>$$
+\det\mathsf M_2(\tilde Q)=N(\tilde Q)\ \text{for every }\tilde Q,\qquad \det\mathsf M_2(\tilde Q)=q_t^{2}-\lvert\vec q\rvert^{2}\ \text{on the Hermitian slice},
+$$</p>
+<p>with $N(\tilde Q)=Q_t^{2}+B^{2}$, $B^{2}:=Q_x^{2}+Q_y^{2}+Q_z^{2}$. <strong>The entries of the array are complex numbers and the element is a biquaternion; the map relates them, and no statement about one is a statement about the other until it is translated.</strong> $N$ is the algebra's quadratic form, multiplicative, $N(\tilde Q\tilde P)=N(\tilde Q)N(\tilde P)$, <strong>vanishing exactly on the zero divisors.</strong> <strong>The Minkowski interval is not $N$</strong>: it is what $N$ becomes when the four-vector $(q_t,\vec q)$ is put in as $\tilde Q=q_t+\sum_{\imath}iq_{\imath}\vec e_{\imath}$ with $q_t,q_{\imath}$ real, where the image $q_tI_2+q_x\sigma_x+q_y\sigma_y+q_z\sigma_z$ is Hermitian and $B^{2}=-\lvert\vec q\rvert^{2}$.</p>
+<p><strong>The disagreement is not pedantic, and the cases are explicit</strong>: for $\tilde Q=e_t+\vec e_x$, $N=1+1=2$, while the element has no interval at all — it is not a displacement; for $\tilde Q=e_t+i\vec e_x$, which <em>is</em> the image of $(1,1,0,0)$, $N=1-1=0$ and the determinant is $0$, the four-vector null, so both stories agree — <strong>the case where a reader who confuses the two forms gets the right answer for the wrong reason</strong>; for $\tilde Q=2e_t+i\vec e_x$, $N=4-1=3$ and the interval is $3$, agreement again; <strong>and the disagreement appears the moment a coefficient breaks the pattern</strong>: $\tilde Q=2e_t+\vec e_x$ has $N=5$ and no interval at all. <strong>The rule: every sentence that says "the determinant is the interval" means the determinant on the Hermitian slice; every sentence that says "$N$" means the complex form — a computation that mixes them produces a positive-definite metric where the physics has a Lorentzian one.</strong> Verified on a hundred random real four-vectors: the image is Hermitian to $10^{-15}$, the determinant equals $N$, and the determinant equals $q_t^{2}-\lvert\vec q\rvert^{2}$; off the slice, on a hundred random complex elements, the determinant equals $N$ and neither of the other two in general.</p>
+<h3 id="2-what-the-matrix-computes">2. What the matrix computes</h3>
+<p><strong>The trace is twice the time</strong>: $\operatorname{Tr}\mathsf M_2(\tilde Q)=2Q_t$, <strong>the one linear datum of the model</strong>, its factor of two coming with $\mathsf M_2(e_t)=I_2$ and not dividable out without changing the map. <strong>It carries the time and nothing else</strong> — blind to the vector part, hence to the direction of motion, the axis of rotation and the modulus.</p>
+<p><strong>The determinant is the modulus squared</strong>: with modulus $\varrho e^{i\theta_{\mathrm{pha}}}$ a chosen square root of $N$, $\det\mathsf M_2(\tilde Q)=\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$ — <strong>which is why the model computes every norm in the series, since the determinant is multiplicative and the modulus of a product is the product of the moduli.</strong></p>
+<p><strong>The singular values are the two scales</strong>: on the invertibles, with $\tilde U=\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ a boost of rapidity $\theta_{\mathrm{rpd}}$ times a rotation, $s_{\pm}=e^{\pm\theta_{\mathrm{rpd}}/2}$, and in general $s_{\pm}=\varrho e^{i\theta_{\mathrm{pha}}}e^{\pm\theta_{\mathrm{rpd}}/2}$. <strong>Check</strong>: for $\theta_{\mathrm{rpd}}=1.7$ and $\theta_{\mathrm{axr}}=0.9$ the two singular values are $2.33964685$ and $0.42741493$, against $e^{0.85}=2.33964685$ and $e^{-0.85}=0.42741493$, their product $1$. <strong>Their product is the modulus and the rotation contributes nothing: singular values are invariant under the unitary factor, so they see the boost and only the boost</strong> — a rotation changes the matrix and leaves the two singular values alone.</p>
+<p><strong>The spectrum is the eigenstructure</strong>: $\eta_{\pm}=Q_t\pm iB$; and the model displays not only the eigenvalues but <strong>the eigenlines, because an eigenvector of $\mathsf M_2(\tilde Q)$ is a spinor and the eigenline is a point of the projective line — the one place where the matrix model shows more than the four scalar data of trace and determinant.</strong></p>
+<h3 id="3-each-wall-has-exactly-one-image">3. Each wall has exactly one image</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>wall</th>
+<th>algebraic condition</th>
+<th>condition on the image</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>null cone</td>
+<td>$N=0$</td>
+<td>$\det M=0$</td>
+</tr>
+<tr>
+<td>spectral wall</td>
+<td>$B^{2}=0$, $N\neq0$</td>
+<td>$(\operatorname{tr}M)^{2}=4\det M$, $\det M\neq0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The null cone's image is <strong>the singular matrices, one complex hypersurface of the four-dimensional space of matrices — the algebra and the matrix agree exactly here, and no information is lost in the condition itself.</strong> The spectral wall's image comes from the discriminant of the characteristic polynomial, $(\operatorname{tr}M)^{2}-4\det M=4Q_t^{2}-4N=-4B^{2}$, so it is the set of matrices with a repeated eigenvalue; <strong>on the invertibles the repeated eigenvalue is $\pm1$, so the wall elements are the unipotent ones, shown as matrices similar to a Jordan block with eigenvalue $1$ or $-1$.</strong> <strong>Two numbers decide which wall an element is on, and they are $\operatorname{tr}M$ and $\det M$ — that is the whole of what the model shows about the walls.</strong></p>
+<h3 id="4-what-the-matrix-cannot-show">4. What the matrix cannot show</h3>
+<p><strong>The interior of each wall.</strong> The condition says <em>that</em> an element is on the wall, not <em>where</em>: the null cone is a three-dimensional cone and its image a three-dimensional hypersurface, the map injective, so no element is lost — but <strong>no scalar reading of the image distinguishes two points of the wall.</strong> A reader who wants the null direction must look at the matrix's null space, and one who wants the phase along the wall must look at the entries. <strong>The practical warning: a computation that classifies a frame transformation by trace and determinant alone classifies it only up to the two walls, and two different frames with the same trace and determinant are indistinguishable to it.</strong></p>
+<p><strong>Scale and phase are both a modulus.</strong> The central factor $re^{i\theta_{\mathrm{pha}}}$ enters only through $\det\mathsf M_2(\tilde Q)=r^{2}e^{2i\theta_{\mathrm{pha}}}$, <strong>so the model sees one complex number where the algebra has two real data and cannot separate them.</strong> Two consequences: the four-factor word $(r,\theta_{\mathrm{pha}},\tilde U_{\mathrm b},\tilde u_{\mathrm r})$ has seven named data, of which the determinant sees two as one complex number and <strong>therefore neither separately</strong>; and <strong>two elements differing by $r\to-r$, $\theta_{\mathrm{pha}}\to\theta_{\mathrm{pha}}+\pi$ have the same matrix</strong>, since $(-r)e^{i(\theta_{\mathrm{pha}}+\pi)}=re^{i\theta_{\mathrm{pha}}}$ — <strong>the coordinate description of the group is two-to-one even where the group map is one-to-one</strong>, the redundancy proved from $\mathbb{C}^{\times}\cap SL(2,\mathbb{C})=\{\pm I\}$.</p>
+<p><strong>What it does show completely</strong>: being an isomorphism of associative algebras, it shows the multiplication, the inverses, the group, the group of invertibles, the spectrum, the eigenlines and the involutions once translated — <strong>nothing about the algebra is lost</strong>. <strong>What is lost is what a <em>scalar</em> reading of the image can recover: the trace and the determinant see two numbers out of the eight real data of an element, the singular values and the spectrum see four more, and the remaining two are the relative angle of the two axes, which no scalar of the matrix can carry.</strong></p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li><strong>The determinant is not the interval</strong>: it equals $N$ for every element and equals the interval only on the Hermitian slice, and the article's rule forbids mixing the two.</li>
+<li><strong>The factor of two in the trace is not a normalisation</strong> and cannot be divided out; on the four-vector representation the corresponding trace is twice the trace here, and a reader comparing the two must keep the factor.</li>
+<li><strong>The model is not lossy about the algebra</strong>; it is lossy about what scalar readings recover.</li>
+<li>It does not claim the trace and determinant classify a frame, and it does not settle how much two eigenvalues leave undetermined.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The determinant equals the complex form $N$ for every biquaternion, and equals the Minkowski interval $q_t^{2}-\lvert\vec q\rvert^{2}$ only on the Hermitian slice, the two agreeing on $e_t+i\vec e_x$ and $2e_t+i\vec e_x$ and diverging the moment a coefficient breaks the pattern.</li>
+<li>The trace is twice the time and is blind to everything else, while the determinant is the modulus squared and is multiplicative, which is what makes the whole polar machinery run on one determinant.</li>
+<li>The singular values are $e^{\pm\theta_{\mathrm{rpd}}/2}$ times the modulus, verified as $2.33964685$ and $0.42741493$ at rapidity $1.7$, and they see the boost and only the boost.</li>
+<li>Each of the two walls has one image — the singular matrices for the null cone, and the repeated-eigenvalue condition $(\operatorname{tr}M)^{2}=4\det M$ with $\det M\neq0$ for the spectral wall — and trace and determinant decide only which wall is meant.</li>
+<li>The matrix cannot show where on a wall an element lies, nor separate the scale from the phase, since both appear as one modulus and $r\to-r$ with $\theta_{\mathrm{pha}}\to\theta_{\mathrm{pha}}+\pi$ is invisible.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The $2\times2$ image is exact — the determinant carries the complex norm, the trace twice the time — but its scalar readings see two numbers of eight, so the walls' interiors, and the distinction between scale and phase, remain outside it.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The derivation of the singular values, the treatment of the eigenlines and the projective line, the forward references to the spectrum, Cartan-word and exceptional-point articles, and the Summary of Notation and Further Reading.</li>
+</ul>
+<p>Kept: the map with both facts displayed; the multiplicativity and zero-divisor statement; the Hermitian slice with its matrix and $B^{2}=-\lvert\vec q\rvert^{2}$; all four numerical examples with both values each; the rule and the positive-definite warning; both verifications with $10^{-15}$ and both on- and off-slice statements; the trace with its factor-of-two caveat and its blindness; the determinant as $\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$ and the multiplicativity consequence; the singular values with the general form, the check with all four numbers, and the rotation-invariance reading; the spectrum with the eigenline remark; the walls table; the null-cone image; the discriminant and the unipotent/Jordan-block statement; the interior-of-the-wall loss with both remedies and the classification warning; the scale/phase loss with both consequences and $\mathbb{C}^{\times}\cap SL(2,\mathbb{C})=\{\pm I\}$; the complete-showing statement with the two-of-eight and four-more count and the relative angle of axes.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

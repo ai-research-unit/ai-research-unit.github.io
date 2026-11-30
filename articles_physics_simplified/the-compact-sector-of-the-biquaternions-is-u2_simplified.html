@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The symmetry group of fields valued in the biquaternion algebra is — its compact sector is the four-real-dimensional algebra — and, of real…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-compact-sector-of-the-biquaternions-is-math0-no-math1-among-the-operators-simplified"><strong>The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators (simplified)</strong></h1>
+<p><strong>Claim.</strong> The symmetry group of fields valued in the biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ is $\mathrm{U}(2)$ — its compact sector is the four-real-dimensional algebra $\mathbb{B}_{\Phi}=\mathfrak{u}(2)=\mathfrak{su}(2)\oplus\mathfrak{u}(1)$ — and $SU(3)$, of real dimension $8$, cannot be contained in it, on three independent grounds; the ceiling is a result about the algebra and is passed only by enlarging the carrier, at the stated cost of canonicity.</p>
+<p>Three questions must be kept apart, because conflating them produces a spurious problem: what is the symmetry group of fields that live <em>in</em> the algebra (answer: $\mathrm{U}(2)$); what group can be embedded in an enlarged matrix algebra $M_n(\mathbb{B})\cong M_{2n}(\mathbb{C})$ (answer: $\mathrm{U}(2n)$, so $SU(3)$ for $n\ge2$); and can the colour triplet be a module of the algebra (answer: no). A fourth question — whether a group not in the algebra can still be legitimate — is not answered by the ceiling: a group may be given an <em>address</em> by endomorphisms of $\mathbb{B}$ (sums of the words $e_{\imath}[\,]e_{\jmath}$) and a module the algebra supplies. An address is not a containment, and the two verdicts are about different objects.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-algebras-own-compact-structure">1. The algebra's own compact structure</h3>
+<p>The connections of the framework are elements of the algebra. The Lie algebra generated by its commutators is $[\mathbb{B},\mathbb{B}]=\mathrm{SL}(2,\mathbb{C})$ (the traceless part of $\mathbb{B}\cong M_2(\mathbb{C})$, real dimension $6$): the quaternion units close as $[\vec e_a,\vec e_b]=2\varepsilon_{abc}\vec e_c$, and the mixed commutators give their Hermitian partners $[i\vec e_a,\vec e_b]=2i\varepsilon_{abc}\vec e_c$ (with $\varepsilon_{abc}$ the antisymmetric symbol). The algebra therefore splits as a real vector space into $\mathbb{B}=\mathrm{SL}(2,\mathbb{C})\oplus\mathbb{C}_{\mathbb{B}}$, with $\dim_{\mathbb{R}}\mathrm{SL}(2,\mathbb{C})=6$ and the centre $\mathbb{C}_{\mathbb{B}}=\mathrm{span}_{\mathbb{R}}\{e_t,ie_t\}$ of real dimension $2$ commuting with everything — both checked on explicit matrices to machine precision.</p>
+<p>The unitary group is built from the anti-Hermitian sector. With $\flat=-{}^{*}$ the anti-Hermitian and ${}^{*}$ the Hermitian conjugation,</p>
+<p>$$
+\mathbb{B}_{\Phi}=\{x:x^{\flat}=x\}=\mathrm{span}_{\mathbb{R}}\{ie_t,\vec e_x,\vec e_y,\vec e_z\},\qquad \mathbb{B}_{\Psi}=\{x:x^{*}=x\}=\mathrm{span}_{\mathbb{R}}\{e_t,i\vec e_x,i\vec e_y,i\vec e_z\},
+$$</p>
+<p>each of real dimension $4$. Exponentiating the anti-Hermitian sector gives the $*$-unitary group of the defining module:</p>
+<p>$$
+\exp(\mathbb{B}_{\Phi})=\mathrm{U}(2),\qquad \mathbb{B}_{\Phi}=\mathfrak{u}(2)=\mathfrak{su}(2)\oplus\mathfrak{u}(1),\qquad \dim_{\mathbb{R}}\mathrm{U}(2)=4.
+$$</p>
+<p>The three $\vec e_a$ close on $\mathrm{SU}(2)$ with structure constants $\varepsilon_{abc}$ and generate the unit quaternions $S^3=\mathrm{Spin}(3)$, the spatial rotations; the central $ie_t$ spans the $\mathrm{U}(1)$. So $G_{\mathbb{B}}=\mathrm{U}(2)$, or $SU(2)\times\mathrm{U}(1)$ if the determinant phase is separated, the two being locally isomorphic since $\mathrm{U}(2)=(SU(2)\times\mathrm{U}(1))/\mathbb{Z}_2$ (with $\mathbb{Z}_2$ the two-element group). Four independent constructions give the same answer: the unitaries of the defining module $\mathbb{C}^{2}$; the automorphisms $PGL(2,\mathbb{C})=PSL(2,\mathbb{C})$, whose maximal compact subgroup is $PU(2)=SO(3)=SU(2)/\mathbb{Z}_2$; the norm-preserving rotors $SU(2)_{\mathrm{L}}\times SU(2)_{\mathrm{R}}/\mathbb{Z}_2=SO(4)$ (subscripts marking the two sides of the multiplication, not electroweak factors), whose diagonal subgroup is the $SU(2)$ of the connection theory; and the stabiliser of a unit pure-imaginary element, a maximal torus of $SU(2)$.</p>
+<h3 id="2-why-math46-cannot-fit-three-independent-arguments">2. Why $SU(3)$ cannot fit: three independent arguments</h3>
+<ul>
+<li><strong>Dimension.</strong> $\dim_{\mathbb{R}}SU(3)=8$ against $\dim_{\mathbb{R}}\mathrm{U}(2)=4$: a subalgebra cannot be larger than its parent. The full algebra also has real dimension $8$, but its dimensions are the six of $\mathrm{SL}(2,\mathbb{C})$ — three compact and three non-compact — plus the centre, of which one direction is compact and one is not, so the compact directions number only four. The equality is a numerical coincidence, not an embedding: $\mathrm{SL}(2,\mathbb{C})$ is not compact and no change of basis turns its non-compact directions compact, since compactness is a property of the conjugation that defines the norm and is preserved by it.</li>
+<li><strong>Module.</strong> A field is valued in a module of $\mathbb{B}$, and the simple module is $S\cong\mathbb{C}^{2}$; every $\mathbb{B}$-module is a direct sum of copies of $S$, so $\dim_{\mathbb{C}}V=2r$ is even. The colour triplet $\mathbf{3}$ is an irreducible complex three-dimensional representation, and $3$ is odd; nor can it sit inside a $\mathbb{B}$-module, since a submodule is again a $\mathbb{B}$-module and would have even complex dimension. Enlarging to $M_n(\mathbb{B})\cong M_{2n}(\mathbb{C})$ gives simple modules of dimension $2n$, still even: the parity is not removed by enlargement.</li>
+<li><strong>Algebraic.</strong> The real algebras carrying a three-fold internal structure are the octonions $\mathbb{O}$, whose automorphism group $G_2$ contains $SU(3)$ as the stabiliser of a preferred imaginary unit; that route passes through a real eight-dimensional algebra. By the Frobenius theorem the associative normed division algebras over $\mathbb{R}$ are exactly $\mathbb{R}$, $\mathbb{C}$, $\mathbb{H}$, of dimensions $1,2,4$: there is no associative division algebra of dimension $3$ or $8$, and the dimension-$8$ one is the non-associative $\mathbb{O}$. A three-dimensional complex internal space with $SU(3)$ symmetry has no associative-division-algebra home at the algebra's own dimension, and the framework is associative by construction.</li>
+</ul>
+<p>Each argument alone is sufficient.</p>
+<h3 id="3-the-cartan-form-of-the-ceiling">3. The Cartan form of the ceiling</h3>
+<p>The involution $\theta(x)=-x^{*}$ has $\theta^{2}=\mathrm{id}$, fixes $\mathbb{B}_{\Phi}$ and negates $\mathbb{B}_{\Psi}$, and the brackets obey</p>
+<p>$$
+[\mathbb{B}_{\Phi},\mathbb{B}_{\Phi}]\subset\mathbb{B}_{\Phi},\qquad [\mathbb{B}_{\Phi},\mathbb{B}_{\Psi}]\subset\mathbb{B}_{\Psi},\qquad [\mathbb{B}_{\Psi},\mathbb{B}_{\Psi}]\subset\mathbb{B}_{\Phi},
+$$</p>
+<p>verified on the eight basis elements with no violation. This is a <strong>Cartan decomposition</strong>: $\mathbb{B}_{\Phi}$ is a maximal compact subalgebra and $\mathbb{B}_{\Psi}$ its complement. The Killing form (the invariant bilinear form of the Lie algebra) is negative semidefinite on $\mathbb{B}_{\Phi}$ and positive semidefinite on $\mathbb{B}_{\Psi}$, with the kernel the centre in each case: $K(\vec e_a,\vec e_b)=-16\,\delta_{ab}$, $K(i\vec e_a,i\vec e_b)=+16\,\delta_{ab}$ for $a,b=1,2,3$, and $K(ie_t,\cdot)=K(e_t,\cdot)=0$ in the defining representation. Since negative semidefiniteness on a subalgebra is what compactness of a real Lie algebra means, every compact subalgebra lies in a conjugate of $\mathbb{B}_{\Phi}$ and has dimension at most $4$. No compact eight-dimensional subalgebra can exist — not because of a basis choice but because the maximal compact dimension is four. The non-closure $[\mathbb{B}_{\Psi},\mathbb{B}_{\Psi}]\subset\mathbb{B}_{\Phi}$ is exactly what prevents the eight real dimensions from organising into a compact eight-dimensional algebra.</p>
+<p>For comparison, in $M_n(\mathbb{C})$ the map $x\mapsto-x^{*}$ has maximal compact fixed space $\mathrm{U}(n)$ of real dimension $n^{2}$, so the largest compact subalgebra grows quadratically; for $\mathbb{B}$ ($n=2$) the maximum is $4$, and for $M_n(\mathbb{B})\cong M_{2n}(\mathbb{C})$ it is $(2n)^{2}$, so $SU(3)$ of dimension $8$ fits once $(2n)^{2}\ge8$, that is $n\ge2$. The ceiling is exactly the statement $n=1$ in this family.</p>
+<h3 id="4-what-it-costs-to-pass-the-ceiling">4. What it costs to pass the ceiling</h3>
+<p>Passing from $\mathbb{B}$ to $M_n(\mathbb{B})\cong M_{2n}(\mathbb{C})$ gives compact part $\mathrm{U}(2n)$ of real dimension $(2n)^{2}=4n^{2}$; for $n=2$ that is $\mathrm{U}(4)$, dimension $16$, and $SU(3)$ embeds with commutant $\mathrm{U}(1)\times\mathrm{U}(1)$ (a phase on the triplet and one on the complement, by Schur's lemma), the remaining $16-10=6$ generators carrying $\mathbf{3}\oplus\bar{\mathbf{3}}$ and no triplet quantum number. The cost is twofold: the group is no longer the algebra's own but a subgroup of the enlarged unitaries, so the embedding is not canonical; and the extra $\mathrm{U}(1)$ factors and broken generators must be lifted or projected away by a mechanism outside the algebra. The embedded $SU(3)$ elements do have explicit closed forms — an ordered product of three exponentials with eight biquaternion parameters — but those parameters are the triplet data, adjoined and not drawn from the algebra.</p>
+<p>The thresholds are necessary but not sufficient: the carrier $\mathbb{C}^{2n}$ must contain a faithful representation of the group embedded, which raises the floor.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Group</th>
+<th>Smallest faithful representation</th>
+<th>Carrier</th>
+<th>$n$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$SU(3)$</td>
+<td>$\mathbf{3}$</td>
+<td>$\mathrm{U}(4)$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>$SU(5)$</td>
+<td>$\mathbf{5}$</td>
+<td>$\mathrm{U}(6)$</td>
+<td>$3$</td>
+</tr>
+<tr>
+<td>$SO(10)$</td>
+<td>spinor $\mathbf{16}$</td>
+<td>$\mathrm{U}(10)$</td>
+<td>$5$</td>
+</tr>
+<tr>
+<td>$E_6$</td>
+<td>$\mathbf{27}$</td>
+<td>$\mathrm{U}(28)$</td>
+<td>$14$</td>
+</tr>
+<tr>
+<td>$E_7$</td>
+<td>$\mathbf{56}$</td>
+<td>$\mathrm{U}(56)$</td>
+<td>$28$</td>
+</tr>
+<tr>
+<td>$E_8$</td>
+<td>$\mathbf{248}$</td>
+<td>$\mathrm{U}(248)$</td>
+<td>$124$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The even-dimension obstruction is finer than the dimension count and is the one that bites: a generation of the Standard Model in $SU(5)$ sits in $\bar{\mathbf{5}}\oplus\mathbf{10}$, of complex dimension $5+10=15$ — odd — so it fits no module without an extra singlet, $\bar{\mathbf{5}}\oplus\mathbf{10}\oplus\mathbf{1}=\mathbb{C}^{16}$, giving $2n=16$, $n=8$, $\mathrm{U}(16)$. The economical embedding of $SU(5)$ is therefore not available once the matter content is required, and the minimal carrier for a generation is $M_8(\mathbb{B})$, one full rung above the group's own floor, carrying a spurious singlet. The module structure rules out the economical unified embeddings, not the existence of an embedding.</p>
+<p>The rank ladder is the compact statement of the whole ceiling: $2$ (the framework's $\mathrm{U}(2)$) $&lt;4$ ($G_{\mathrm{SM}}$, $SU(5)$) $&lt;5$ ($SO(10)$, left–right) $&lt;6$ ($E_6$) $&lt;7$ ($E_7$) $&lt;8$ ($E_8$) $&lt;16$ ($E_8\times E_8$). Every rung above the first is inaccessible to the algebra's intrinsic structure.</p>
+<p>Two further enlargements deserve their cost statement. The Clifford algebra $\mathrm{Cl}_{1,3}\cong M_2(\mathbb{H})$ has complexification $M_2(\mathbb{B})\cong M_4(\mathbb{C})$ and is no home for $SU(3)$ either; the octonionic routes abandon associativity. But one enlargement keeps associativity: the left multiplications of the complex octonions form $\mathbb{C}\otimes_{\mathrm{chain}}\mathbb{O}\cong\mathrm{Cl}(6)\cong M_8(\mathbb{C})$, of complex dimension $64$, a Clifford algebra with a genuine Lie bracket, carrying an intrinsic $SU(3)$ as the stabiliser of a maximal totally isotropic subspace. There the strong group is the algebra's own and the triplet has a home as a minimal left ideal — but only after the algebra has been replaced by one of complex dimension $64$.</p>
+<h3 id="5-what-this-means-for-the-standard-model">5. What this means for the Standard Model</h3>
+<p>The Standard Model group $G_{\mathrm{SM}}=SU(3)_c\times SU(2)_L\times\mathrm{U}(1)_Y$ has real dimension $8+3+1=12$. The framework reaches the <em>algebra</em> of the second and third factors, not the group of the Standard Model. The three imaginary quaternions span $\mathfrak{su}(2)$ and the central phase spans $\mathfrak{u}(1)$, so $\mathfrak{u}(2)=\mathbb{B}_{\Phi}$ is the algebra's own, of dimension $4=3+1$, and the group it exponentiates is $\mathrm{U}(2)=(SU(2)\times\mathrm{U}(1))/\mathbb{Z}_2$ — a quotient, not the product $SU(2)_L\times\mathrm{U}(1)_Y$. The two are locally isomorphic and globally different, and the difference is not a defect: the $\mathbb{Z}_2$ is the parity lock, forcing $q\equiv2j\pmod 2$ on the abelian charge $q$ and the spin $j$ when read on representations.</p>
+<p>The name $SU(2)_L$ must not be used for the factor. The algebra's $SU(2)$ is generated by the imaginary quaternions and its group is $\mathrm{Spin}(3)$, the spatial rotations: it does not commute with the boosts, $[\vec e_x,i\vec e_y]=2i\vec e_z\neq0$, so it is not an internal group commuting with the Lorentz action; its action on matter is left multiplication, which multiplies both chiral letters by the same element, and $\mathbb{B}\cong M_2(\mathbb{C})$ has no one-dimensional module, so no sub-object of any carrier is a singlet; and left multiplication by $\cos\frac{\omicron_{\mathrm{ang}}}{2}+\sin\frac{\omicron_{\mathrm{ang}}}{2}\vec u$ rotates the vector part by $\omicron_{\mathrm{ang}}/2$ rather than by $\omicron_{\mathrm{ang}}$. The algebra supplies a group <em>isomorphic</em> to the abstract $SU(2)$ but not the chiral assignment that makes it act on doublets and singlets. The doublet and singlet content, the hypercharge table and the two couplings are imported. $SU(3)_c$ is not reached at all, so a quark triplet index is not obtainable from fields valued in $\mathbb{B}$ alone.</p>
+<p>That last sentence is a statement about the group whose generators are <em>elements of the algebra</em>; a strong group addressed by endomorphisms and acting on a formal copy of the carrier is a different object, and the ceiling does not speak to it. One part of the ceiling does carry over unchanged: chirality is not a question of dimension or carrier, and no enlargement supplies the one-sided action a chiral connection coupling needs. Two consequences follow: any biquaternionic account of strong interactions must be an account of the invariant composites — hadrons and, more precisely, singlet operators — because the non-singlet fields do not exist as algebra-valued fields; and the electroweak kinematics and the abelian sector are the framework's own, exactly because they are the $\mathrm{U}(2)$ the algebra carries, while the chiral coupling is not. The framework also cannot predict a unification scale or a proton lifetime: it has no simple group and no unified coupling of its own.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The compact sector of the biquaternion algebra is $\mathbb{B}_{\Phi}$, of real dimension $4$, whose exponential is $\mathrm{U}(2)=\mathfrak{su}(2)\oplus\mathfrak{u}(1)$, and four independent constructions give the same group.</li>
+<li>$SU(3)$ cannot be contained in it: its dimension $8$ exceeds $4$; the algebra's modules have even complex dimension and the triplet $\mathbf{3}$ is odd; and the only normed division algebra carrying $SU(3)$ inside its automorphisms is the non-associative octonions.</li>
+<li>The Cartan decomposition makes the ceiling exact: $\mathbb{B}_{\Phi}$ is a maximal compact subalgebra, the Killing form is negative semidefinite on it with the centre as kernel, and every compact subalgebra has dimension at most $4$.</li>
+<li>Passing the ceiling means enlarging to $M_n(\mathbb{B})\cong M_{2n}(\mathbb{C})$ with compact part $\mathrm{U}(2n)$, which brings $SU(3)$ inside $\mathrm{U}(4)$ at $n=2$ but costs canonicity, commuting factors and, for a full generation ($\bar{\mathbf{5}}\oplus\mathbf{10}\oplus\mathbf{1}=\mathbb{C}^{16}$), a rung up to $M_8(\mathbb{B})$.</li>
+<li>The framework reaches the algebra $\mathfrak{u}(2)$ of the electroweak factors as a quotient $\mathrm{U}(2)=(SU(2)\times\mathrm{U}(1))/\mathbb{Z}_2$ that is not $SU(2)_L\times\mathrm{U}(1)_Y$, does not reach $SU(3)_c$, and does not supply the chiral matter assignment.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The biquaternion algebra's intrinsic compact group is $\mathrm{U}(2)$ and nothing larger, so $SU(3)$ exists for it only after the carrier is enlarged at a stated price, and the electroweak factor it supplies is the spatial rotation group read as weak isospin rather than the Standard Model's chiral $SU(2)_L$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The four independent constructions of the intrinsic group in their detail, and the full verification tables for the brackets and the Killing form.</li>
+<li>The discussion of the exceptional Jordan algebra, the Freudenthal–Tits magic square, the Distler–Garibaldi no-go for $E_8$, and the Layer-B address construction with its carrier split.</li>
+<li>The consequences for the connection articles, the Summary of Notation and the Further Reading.</li>
+</ul>
+<p>Numbers kept: real dimensions $4$, $6$, $8$, $12$, $16$; $\dim_{\mathbb{R}}SU(3)=8&gt;4$; $(2n)^{2}=4n^{2}$; the Killing values $-16$ and $+16$; the commutant count $16-10=6$; the representations $\mathbf{3}$, $\mathbf{5}$, $\mathbf{16}$, $\mathbf{27}$, $\mathbf{56}$, $\mathbf{248}$; $15+1=16$ with $n=8$; and the rank ladder $2&lt;4&lt;5&lt;6&lt;7&lt;8&lt;16$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

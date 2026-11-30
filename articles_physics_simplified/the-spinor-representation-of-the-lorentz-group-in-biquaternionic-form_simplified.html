@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Spinor Representation of the Lorentz Group in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The spinor representation is the action of the unit-norm biquaternions on the two-dimensional complex module by left multiplication,; it is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-spinor-representation-of-the-lorentz-group-in-biquaternionic-form-simplified"><strong>The Spinor Representation of the Lorentz Group in Biquaternionic Form (simplified)</strong></h1>
+<p><strong>Claim.</strong> <strong>The spinor representation is the action of the unit-norm biquaternions on the two-dimensional complex module $S=\mathbb{C}^{2}$ by left multiplication, $\tilde\Xi\mapsto\mathsf M_2(\tilde U_{\mathrm{lor}})\tilde\Xi$; it is irreducible, faithful and not $*$-unitary, its conjugate is the second chirality, the four-vector representation is their tensor product carried by the algebra under conjugation, and the algebra carries nothing beyond that.</strong></p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-representation-and-its-three-properties">1. The representation and its three properties</h3>
+<p>$$
+SL(2,\mathbb{C})=\{\tilde U_{\mathrm{lor}}\in\mathbb{B}:\tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}{}^{\natural}=e_t\}\cong\{g\in M_2(\mathbb{C}):\det g=1\}
+$$</p>
+<p><strong>acts on $S$ by left multiplication, $\tilde\Xi\mapsto\mathsf M_2(\tilde U_{\mathrm{lor}})\tilde\Xi$.</strong> <strong>The carrier $S$ is the unique simple module of $\mathbb{B}\cong M_2(\mathbb{C})$, realized inside $\mathbb{B}$ as the Peirce carrier $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ with $\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i\vec e_z)$ primitive</strong> ($i\vec e_z$ being a root of $+1$, $(i\vec e_z)^{2}=e_t$).</p>
+<p><strong>Three properties distinguish it from the representations a physics reader meets first.</strong> <strong>It is irreducible</strong>: since $\mathbb{B}$ is simple it has exactly one simple module up to isomorphism, and Schur's lemma gives $\operatorname{End}_{\mathbb{B}}(S)=\mathbb{C}$. <strong>It is faithful</strong>: the kernel is trivial, since $\mathsf M_2(-e_t)=-I_2$, so $\pm\tilde U_{\mathrm{lor}}$ act differently on every spinor — <strong>in contrast with the four-vector action on $\mathbb{B}_\Phi$, whose kernel is $\{\pm e_t\}$; the spinor representation is a representation of the double cover that does <em>not</em> descend to $SO^{+}(1,3)$.</strong> <strong>It is not $*$-unitary</strong>: a finite-dimensional $*$-unitary representation maps every generator to an anti-self-adjoint operator, so $\rho(B_{\mathrm{boost},k})=\rho(i\vec e_{\imath})$ Hermitian would force $\rho(B_{\mathrm{boost},k})=0$, and since the boost generators and their brackets generate the whole algebra, $\rho=0$ — <strong>hence the only finite-dimensional $*$-unitary representation of $SL(2,\mathbb{C})$ is the trivial one.</strong></p>
+<p><strong>The obstruction is visible concretely</strong>: the standard Hermitian form $h(\tilde\Xi,\xi_{\mathrm{alt}})=\tilde\Xi^{\dagger}\xi_{\mathrm{alt}}$ is invariant under the rotation subgroup $SU(2)$ but not under a boost, since $\tilde U_{\Psi,\mathrm b}^{*}\tilde U_{\Psi,\mathrm b}=\tilde U_{\Psi,\mathrm b}^{2}=\cosh\theta_{\mathrm{rpd}}+i\sinh\theta_{\mathrm{rpd}}\vec u\neq e_t$ — <strong>along $\vec e_z$ this operator is $\operatorname{diag}(e^{\theta_{\mathrm{rpd}}},e^{-\theta_{\mathrm{rpd}}})$, which differs from the identity for every $\theta_{\mathrm{rpd}}\neq0$.</strong> <strong>The invariant bilinear form on $S$ is instead the antisymmetric $\varepsilon(\tilde\Xi,\xi_{\mathrm{alt}})=\tilde\Xi^{T}\epsilon\xi_{\mathrm{alt}}$, which is symplectic rather than Hermitian.</strong></p>
+<h3 id="2-the-two-chiralities-and-why-they-are-inequivalent">2. The two chiralities, and why they are inequivalent</h3>
+<p><strong>Conjugation of the representation gives a second two-dimensional irreducible one, the right-handed spinor $\bar S$, with action $\xi\mapsto\overline{\mathsf M_2(\tilde U_{\mathrm{lor}})}\xi$, equivalent to $\xi\mapsto\mathsf M_2(\tilde U_{\mathrm{lor}}{}^{*})\xi$.</strong> <strong>The two modules are the two chiralities, exchanged by parity, and they are the two fundamental representations.</strong> <strong>They are inequivalent</strong>: with the two commuting $\mathrm{SU}(2)$ halves generated by $N_{\imath,\pm}=\tfrac12(\vec e_{\imath}\pm\mathsf i\,i\vec e_{\imath})$ ($\mathsf i$ the complexification unit, distinct from the scalar imaginary $i$), and with $\vec e_{\imath}\mapsto-i\sigma_{\imath}$, $i\vec e_{\imath}\mapsto\sigma_{\imath}$ on $S$,</p>
+<p>$$
+N_{\imath,+}\mapsto0,\qquad N_{\imath,-}\mapsto-i\sigma_{\imath},\qquad\text{so}\qquad \Omega_+=\sum(N_{\imath,+})^{2}\mapsto0,\quad \Omega_-=\sum(N_{\imath,-})^{2}\mapsto-3I_2,
+$$</p>
+<p><strong>and on the conjugate module the two Casimirs are interchanged; since they are invariants, the ordered pair $(0,-3)$ against $(-3,0)$ separates the modules:</strong></p>
+<p>$$
+\boxed{\ S=\left(\tfrac12,0\right)\ncong\left(0,\tfrac12\right)=\bar S\ }
+$$</p>
+<p><strong>One $\mathrm{SU}(2)$ half acts as spin $\tfrac12$ on $S$ and trivially on the conjugate half, and the roles are interchanged on $\bar S$ — exactly the statement that a Weyl spinor has spin $\tfrac12$ and is annihilated by one of the two chiral Casimirs.</strong></p>
+<p><strong>A dimension count confirms the elementary cases</strong>: an irreducible $(s,s_2)$ has complex dimension $(2s+1)(2s_2+1)$, and setting this equal to $2$ forces either $s=0,s_2=\tfrac12$ or $s=\tfrac12,s_2=0$ — <strong>so these are the only two-dimensional irreducible representations.</strong></p>
+<p><strong>Two cautions</strong>: <strong>the two chiralities are <em>not</em> the two minimal left ideals $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ and $\mathbb{B}\tilde\Pi_{\mathrm{id},-}$, because $\mathbb{B}$ is simple, both ideals are isomorphic to $S$, and left multiplication acts by the same representation on each</strong>; and <strong>the right-handed chirality is <em>not</em> obtained by right multiplication either, since as a right module $\mathbb{B}\cong S^{*}\oplus S^{*}$ and $S^{*}\cong S$ via the invariant tensor $\epsilon$ ($g^{T}\epsilon g=\epsilon$ for $\det g=1$).</strong> <strong>The chirality distinction is therefore invisible to the complex algebra and requires the real structure — complex conjugation — to be seen.</strong> <strong>The Dirac spinor is the direct sum, $\mathcal S_{\mathrm{rep}}=S\oplus\bar S=(\tfrac12,0)\oplus(0,\tfrac12)$, of complex dimension $4$.</strong></p>
+<h3 id="3-the-four-vector-representation-is-the-tensor-product-carried-by-conjugation">3. The four-vector representation is the tensor product, carried by conjugation</h3>
+<p>$$
+\boxed{\ (\tfrac12,0)\otimes(0,\tfrac12)=(\tfrac12,\tfrac12),\qquad \dim_{\mathbb{C}}(\tfrac12,\tfrac12)=2\times2=4\ }
+$$</p>
+<p><strong>The algebra carries this representation not by multiplication but by conjugation, $\tilde Q\mapsto\tilde U_{\mathrm{lor}}\tilde Q\tilde U_{\mathrm{lor}}{}^{*}$</strong>, <strong>the correspondence with the tensor product being the outer product of a spinor and a conjugate spinor, $\tilde\Xi\otimes\bar\xi\mapsto\tilde Q=\tilde\Xi\xi^{\dagger}$ in matrix coordinates, whose Hermitian part $\tfrac12(\tilde\Xi\xi^{\dagger}+\xi\tilde\Xi^{\dagger})$ is the element of $\mathbb{B}_\Psi$ with four-vector image $iH$.</strong></p>
+<p><strong>The tensor decomposition itself is checked by eigenvalues.</strong> <strong>On $S\otimes\bar S$ the rotation generator has eigenvalues $-is_a+is_b$ with $s_a,s_b\in\{+1,-1\}$, that is $\{0,0,+2i,-2i\}$; on $\mathbb{B}$ the conjugation action of the same generator is $\tilde Q\mapsto\vec e_z\tilde Q-\tilde Q\vec e_z$ (the signs opposite because $\vec e_z^{\dagger}=-\vec e_z$), with eigenvalues $0$ on $I$ and $\sigma_3$ and $\pm2i$ on the combinations of $\sigma_1,\sigma_2$ — the same multiset.</strong> <strong>The boost generator agrees as well</strong>: on $\mathbb{B}$ the action is $\tilde Q\mapsto K_3\tilde Q+\tilde QK_3$ (the signs equal because $K_3^{\dagger}=K_3$), with eigenvalues $\{+2,-2,0,0\}$, <strong>matching $K_3\otimes I+I\otimes K_3$ on $S\otimes\bar S$. Both representations are four-dimensional and irreducible, so agreement of the Cartan eigenvalues identifies them: the algebra under conjugation <em>is</em> the tensor product of the two chiralities.</strong></p>
+<p><strong>Physically</strong>, restricting to $SU(2)$ the Clebsch–Gordan rule gives $(\tfrac12,\tfrac12)|_{SU(2)}\cong V_{\tfrac12}\otimes V_{\tfrac12}\cong V_1\oplus V_0$ <strong>(dimension $3\oplus1$) — the spatial vector plus the time component — and the weight multiset $\{0,0,\pm2i\}$ splits as $\{0,\pm2i\}$ for the spin-1 piece and $\{0\}$ for the scalar, exactly the $3\oplus1$ of the four-vector.</strong></p>
+<h3 id="4-the-math102-tower-its-reality-structure-and-its-dimensions">4. The $(s,s_2)$ tower, its reality structure, and its dimensions</h3>
+<p><strong>Every finite-dimensional irreducible representation is an outer tensor product $(s,s_2)=V_s\boxtimes V_{s_2}$ with $s,s_2\in\tfrac12\mathbb{Z}_{\geq0}$ and $\dim_{\mathbb{C}}=(2s+1)(2s_2+1)$</strong>, <strong>and in terms of the spinor module $V_s\cong\operatorname{sym}^{2s}(S)$, $V_{s_2}\cong\operatorname{sym}^{2s_2}(\bar S)$, so $(s,s_2)\cong\operatorname{sym}^{2s}(S)\otimes\operatorname{sym}^{2s_2}(\bar S)$ under the diagonal action — the whole tower is generated by the spinor module and its conjugate, symmetrized.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Representation</th>
+<th>$\dim_{\mathbb{C}}$</th>
+<th>Object</th>
+<th>Carrier</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$(0,0)$</td>
+<td>$1$</td>
+<td>scalar</td>
+<td>$\mathbb{C}$</td>
+</tr>
+<tr>
+<td>$(\tfrac12,0)$</td>
+<td>$2$</td>
+<td>left-handed Weyl spinor</td>
+<td>$S=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$</td>
+</tr>
+<tr>
+<td>$(0,\tfrac12)$</td>
+<td>$2$</td>
+<td>right-handed Weyl spinor</td>
+<td>$\bar S$</td>
+</tr>
+<tr>
+<td>$(\tfrac12,\tfrac12)$</td>
+<td>$4$</td>
+<td>four-vector</td>
+<td>$\mathbb{B}$ (conjugation)</td>
+</tr>
+<tr>
+<td>$(1,0)$</td>
+<td>$3$</td>
+<td>self-dual 2-form</td>
+<td>$\operatorname{sym}^{2}(S)$</td>
+</tr>
+<tr>
+<td>$(0,1)$</td>
+<td>$3$</td>
+<td>anti-self-dual 2-form</td>
+<td>$\operatorname{sym}^{2}(\bar S)$</td>
+</tr>
+<tr>
+<td>$(1,1)$</td>
+<td>$9$</td>
+<td>symmetric traceless rank-2 tensor</td>
+<td>$\operatorname{sym}^{2}(S)\otimes\operatorname{sym}^{2}(\bar S)$</td>
+</tr>
+<tr>
+<td>$(\tfrac32,0)$</td>
+<td>$4$</td>
+<td>chiral spin-$\tfrac32$ field</td>
+<td>$\operatorname{sym}^{3}(S)$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Reality</strong>: <strong>complex conjugation exchanges the two factors and hence the two indices, $\overline{(s,s_2)}=(s_2,s)$, so $(s,s_2)$ is self-conjugate if and only if $s=s_2$.</strong> <strong>For $s\neq s_2$ the representation is of complex type: not isomorphic to its conjugate, not makeable real, and $(s,s_2)$ and $(s_2,s)$ form a conjugate pair, as the two chiralities do.</strong> <strong>For $s=s_2$ it is of real type</strong>: it occurs as totally symmetric traceless tensors of rank $2s$ over the real four-vector space — <strong>$(\tfrac12,\tfrac12)$ has real form $\mathbb{B}_\Phi$ of real dimension $4$, and $(1,1)$ has real form of real dimension $9$, both equal to their complex dimensions.</strong> <strong>No $(s,s_2)$ is of quaternionic type: the self-conjugate ones are all real, the others complex.</strong></p>
+<p><strong>Descent</strong>: <strong>since $-e_t$ acts on $(s,s_2)$ by $(-1)^{2s+2s_2}$, the representation descends to $SO^{+}(1,3)$ when $s+s_2\in\mathbb{Z}$ and is a genuine spin representation of the double cover otherwise — the vector and two-form representations descend, the two chiralities and $(\tfrac32,0)$ do not.</strong> <strong>Unitarity</strong>: <strong>all of these are non-$*$-unitary except the trivial one, by the same argument; the finite-dimensional representation theory of the Lorentz group is a theory of non-$*$-unitary representations, a property of the group and not a defect of the biquaternion realization.</strong></p>
+<h3 id="5-where-the-algebra-stops">5. Where the algebra stops</h3>
+<p><strong>$\mathbb{B}$ is a complex vector space of dimension $4$, and its natural self-actions carry a short list.</strong> <strong>As a left module over itself $\mathbb{B}\cong S\oplus S$, so left multiplication carries two copies of the defining representation, $\mathbb{B}\cong2\times(\tfrac12,0)$.</strong> <strong>As a right module $\mathbb{B}\cong S^{*}\oplus S^{*}$ with $S^{*}\cong S$, so right multiplication carries two copies of the same chirality and does <em>not</em> produce the right-handed one — both one-sided multiplications see a single chirality.</strong> <strong>Under conjugation the algebra is irreducible, $\mathbb{B}\cong(\tfrac12,\tfrac12)$.</strong> <strong>So</strong></p>
+<p>$$
+\boxed{\ (\tfrac12,0)\ \text{(left or right multiplication)},\qquad (\tfrac12,\tfrac12)\ \text{(conjugation)}\ }
+$$</p>
+<p><strong>with the left-handed chirality of multiplicity two; $\bar S$ requires the conjugate complex structure and is not a submodule of either regular module.</strong></p>
+<p><strong>What the algebra does not carry</strong>: <strong>dimension alone excludes $(1,1)$ (dimension $9$) and $(\tfrac32,\tfrac12)$ (dimension $8$), but dimension is not the operative obstruction in the first interesting cases — $(1,0)$, $(0,1)$ (dimension $3$) and $(\tfrac32,0)$, $(0,\tfrac32)$ (dimension $4$) all fit inside a four-dimensional space, and none is carried</strong>: <strong>under left or right multiplication the only irreducible submodules are copies of $S$ of dimension $2$, and under conjugation the algebra is irreducible with no proper invariant subspace.</strong> <strong>So $(1,0)$, the self-dual two-form, has no home inside $\mathbb{B}$ even though it is smaller, its carrier being $\operatorname{sym}^{2}(S)$ of dimension $3$ — a representation of the group under the diagonal action but <em>not</em> a module over $\mathbb{B}$, since the finite-dimensional modules of $M_2(\mathbb{C})$ are direct sums of copies of $S$ alone and have even dimension.</strong> <strong>Likewise $(\tfrac32,0)$ lives on $\operatorname{sym}^{3}(S)$ of dimension $4$ — the same dimension as the algebra, a different object, not a $\mathbb{B}$-module.</strong> <strong>The module category of the algebra contains only the left-handed chirality and its multiples; the rest of the tower lives in the tensor category generated by $S$ and $\bar S$, whose objects are representations of the group but not modules over the algebra. Any statement that "the biquaternion algebra contains the Lorentz representations" must be read with this restriction.</strong></p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li><strong>The spinor representation does not descend to $SO^{+}(1,3)$</strong>: it is faithful on the double cover, and $-e_t$ acts as $-I_2$.</li>
+<li><strong>It is not $*$-unitary</strong>, and no finite-dimensional non-trivial $*$-unitary representation of $SL(2,\mathbb{C})$ exists.</li>
+<li><strong>The two chiralities are not the two minimal left ideals</strong>, and the right-handed one is not obtained by right multiplication.</li>
+<li><strong>The algebra does not contain the higher $(s,s_2)$</strong>, and not merely because it is small: $(1,0)$ and $(\tfrac32,0)$ fit dimensionally and are still absent.</li>
+<li><strong>No $(s,s_2)$ is of quaternionic type.</strong></li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The unit-norm biquaternions act on $S=\mathbb{C}^{2}$ by left multiplication, irreducibly, faithfully, and without a $*$-unitary structure, the invariant form being symplectic rather than Hermitian.</li>
+<li>Complex conjugation gives the second chirality $\bar S$, separated from $S$ by the ordered Casimir pair $(0,-3)$ against $(-3,0)$, and the dimension formula leaves only these two as two-dimensional irreducibles.</li>
+<li>The four-vector representation is $(\tfrac12,0)\otimes(0,\tfrac12)=(\tfrac12,\tfrac12)$, carried by the algebra under conjugation, identified by matching Cartan eigenvalues $\{0,0,\pm2i\}$ and $\{+2,-2,0,0\}$ and decomposing as $3\oplus1$ over $SU(2)$.</li>
+<li>The whole $(s,s_2)$ tower is generated from symmetric powers of $S$ and $\bar S$, with conjugation sending $(s,s_2)$ to $(s_2,s)$, real type exactly when $s=s_2$, and descent to the Lorentz group exactly when $s+s_2$ is an integer.</li>
+<li>The algebra itself carries only $(\tfrac12,0)$ with multiplicity two and $(\tfrac12,\tfrac12)$; the self-dual two-form and the chiral spin-$\tfrac32$ fit dimensionally but are not $\mathbb{B}$-modules, so the rest of the tower is built from the spinor module rather than contained in the algebra.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The biquaternion algebra carries the left-handed spinor by multiplication and the four-vector by conjugation, and that is where it stops — the higher Lorentz representations are generated by the spinor module, not contained in the algebra.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full proof of the Casimir computation, the Peirce-idempotent construction and the bilinear pairings, the world-index spinor alternative of Fredsted, and the Summary of Notation and Further Reading.</li>
+</ul>
+<p>Kept: the group definition and the left-multiplication action; the Peirce carrier with its idempotent and the $i\vec e_z$ root; all three properties with the Schur-lemma, kernel and generator-killing arguments; the Hermitian-form failure with $\tilde U^{*}\tilde U=\tilde U^{2}$ and the diagonal example; the symplectic alternative; the conjugate representation and both equivalent actions; the Casimir computation with $N_{\imath,\pm}$ and $\Omega_\pm$; the boxed inequivalence; the dimension count; both cautions with $S^{*}\cong S$ and $\epsilon$; the Dirac spinor; the tensor product identity with dimension $2\times2$; the outer-product correspondence and the Hermitian part; both eigenvalue computations with the sign explanations; the irreducibility identification; the Clebsch–Gordan split $3\oplus1$; the tower formula and symmetric-power carriers; the eight-row table; the reality rules with both real forms and dimension checks; the quaternionic exclusion; the descent criterion with the $(-1)^{2s+2s_2}$ sign; the non-unitarity statement; all three self-actions with their multiplicities; the boxed carried list; the dimension-versus-module obstruction with both counterexamples; the odd-versus-even dimension reason; and the closing restriction on what "contains" means.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frame and Metric Conventions (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A frame in the series is a choice of coordinates on the biquaternion space — there are two, the frame and the frame, and every display is written…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="frame-and-metric-conventions-simplified"><strong>Frame and Metric Conventions (simplified)</strong></h1>
+<p><strong>Claim.</strong> A <em>frame</em> in the series is a choice of coordinates on the biquaternion space — there are two, the $\mathbb{B}$ frame and the $\mathbb{B}_{\Phi}$ frame, and every display is written in one of them — while the <em>metric</em> is one object, the unit metric $\delta_{\imath\jmath}=(1,1,1,1)$, the same in both frames, so that the minus a reader sees in a Minkowski interval is never a metric sign but the square of the $i$ in $Q_t=iq'_t$ ($q'_t$ the material time), made once on the time slot.</p>
+<p>A reader who mixes the two frames changes a sign or a factor of $i$ and has no way to see it in the result. The article is read after the algebra-and-element conventions and before the matrix-representation conventions, and uses no left or right multiplication and no explicit array.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-a-frame-is-a-coordinate-not-part-of-the-object">1. A frame is a coordinate, not part of the object</h3>
+<p>A frame is a rule that turns an element into four labelled components, together with a stated law for passing to another such rule; the object is what the rule leaves fixed. The coordinate is part of the frame, not a separate choice: each frame carries its interval, and the two intervals differ by the one $i$ inside a coefficient, while the metric is $\delta_{\imath\jmath}$ in both. The test of a frame statement is that it <strong>names the frame and its coordinate</strong>; the test of an invariant statement is that it does not. A coordinate taken from one frame and read in the other is an object of neither, and no algebraic check detects it.</p>
+<p>$Q_{\imath}$ stays the name of the complex coordinate and $x_{\imath}$ the name of the real one; the frame name and the coordinate name are separate. No $r$ attaches to $Q$: the material reading is $Q_t=iq'_t$ with $q'_t=r'_t$ (written $x_0$ in the real chart) and $Q_{\imath}=q_{\imath}=r_{\imath}$ (written $x_{\imath}$). The frame is named on the coordinate and <strong>never on the array</strong> — the four values of the Clifford map are one set of arrays, the same in both frames.</p>
+<h3 id="2-the-math18-frame-complex-coefficients-euclidean-form">2. The $\mathbb{B}$ frame: complex coefficients, Euclidean form</h3>
+<p>The $\mathbb{B}$ frame reads the four coefficients with no reality condition,</p>
+<p>$$
+\tilde Q=Q_te_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z,\qquad Q_{\imath}\in\mathbb{C},
+$$</p>
+<p>and its interval is the quaternion norm $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$, with every coefficient $+1$ and the value complex in general. The tuple is a coefficient tuple, not a real sign pattern; signs appear only when a sector is imposed. On real coefficients this is the ordinary Euclidean metric — positive definite, no direction singled out — and in general it is the complexified Euclidean form. A Lorentzian sign pattern is not a property of this frame.</p>
+<p>The two real sectors are <strong>conditions on these coefficients, not other frames</strong>. On $\mathbb{B}_{\Phi}$, with $Q_t=iq'_t$ (that is $q'_t=r'_t$) and $Q_{\imath}=q_{\imath}$, the norm reads $-{r'_{t}}^{2}+r_x^{2}+r_y^{2}+r_z^{2}$; on $\mathbb{B}_{\Psi}$, with $Q_t=q_t=h_t$ and $Q_{\imath}=iq'_{\imath}=ih'_{x_k}$, it reads $h_t^{2}-{h'_{x}}^{2}-{h'_{y}}^{2}-{h'_{z}}^{2}$. The metric is $\delta_{\imath\jmath}=(1,1,1,1)$ throughout, and on $\mathbb{B}_{\Phi}$ the interval is still the plain sum $\sum_{\imath}Q_{\imath}^{2}$, read on the complex coefficient $Q_t=iq'_t$.</p>
+<h3 id="3-the-math36-frame-the-same-frame-in-a-real-coordinate">3. The $\mathbb{B}_{\Phi}$ frame: the same frame in a real coordinate</h3>
+<p>The material real coordinate is</p>
+<p>$$
+x_0=r'_t,\qquad x_1=r_x,\qquad x_2=r_y,\qquad x_3=r_z,
+$$</p>
+<p>with $r'_t,r_{\imath}$ real and all four in metres. It is the $\mathbb{B}$ frame restricted to $\mathbb{B}_{\Phi}$ — not a second universe and not a second algebra — and its one change is the time coordinate: $Q_t=iq'_t$ becomes the real $x_0=r'_t$, so a display writes $r'_t$ with no $i$ attached. The $i$ does not disappear; its square becomes the sign of the time term, so the interval reads $-x_0^{2}+x_1^{2}+x_2^{2}+x_3^{2}$, with one minus on time and none on space. The sign is now explicit in the coordinate, and no metric is written. The purpose of the frame is display — familiar equations in their familiar shape — and nothing is added to the content.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>$\mathbb{B}$ frame</th>
+<th>$\mathbb{B}_{\Phi}$ frame</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>coordinate</td>
+<td>$Q_{\imath}\in\mathbb{C}$; on $\mathbb{B}_{\Phi}$, $Q_t=iq'_t$</td>
+<td>the same $Q_{\imath}$; on $\mathbb{B}_{\Phi}$, $x_0=r'_t$ and $Q_t=iq'_t$</td>
+</tr>
+<tr>
+<td>interval</td>
+<td>coefficients $(1,1,1,1)$, complex in general</td>
+<td>$-{r'_{t}}^{2}+r_x^{2}+r_y^{2}+r_z^{2}$ on $\mathbb{B}_{\Phi}$</td>
+</tr>
+<tr>
+<td>metric</td>
+<td>$\delta_{\imath\jmath}=(1,1,1,1)$</td>
+<td>$\delta_{\imath\jmath}=(1,1,1,1)$</td>
+</tr>
+<tr>
+<td>plain weight $\varepsilon$</td>
+<td>$(1,-1,-1,-1)$</td>
+<td>$(1,-1,-1,-1)$</td>
+</tr>
+<tr>
+<td>squares of the four units</td>
+<td>$\mathrm{Sc}(e_t^{2})=+1$, $\mathrm{Sc}(\vec e_{\imath}^{2})=-1$</td>
+<td>the same</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="4-one-metric-one-weight-and-they-are-two-different-objects">4. One metric, one weight, and they are two different objects</h3>
+<p>The metric is $\delta_{\imath\jmath}=(1,1,1,1)$ in both frames; it is the coefficient tuple of $\sum_{\imath}Q_{\imath}^{2}$, and it has real coefficients everywhere. <strong>The $i$ is never put into the metric</strong>: what changes is which coordinate carries the $i$ — on the material case it is $Q_t$, in the $\mathbb{B}_{\Phi}$ frame it is none. A metric with an $i$ in it is not a metric of this series.</p>
+<p>The plain weight is a different object, and it is an <strong>invariant</strong>: $\mathrm{Sc}(e_t^{2})=+1$ and $\mathrm{Sc}(\vec e_{\imath}^{2})=-1$, that is $\varepsilon=(1,-1,-1,-1)$, hold in both frames, so the weight belongs to the product and not to a frame. A reader who carries the weight from one frame to the other as if it were the interval gets a sign that no algebra check will catch. And neither real sector adds a metric: $\mathbb{B}_{\Phi}$ makes $Q_t$ imaginary, so its one minus is the square of one $i$; $\mathbb{B}_{\Psi}$ makes the three space coefficients imaginary, so its three minuses are the squares of three $i$'s. The sign a reader sees belongs to the coordinate the square was taken in, not to the metric.</p>
+<p>The substitution is the material one. $Q_t=iq'_t$ is made on $\mathbb{B}_{\Phi}$ and the informational sector is <strong>not</strong> obtained by the same substitution; an article that writes both sectors states which coordinate belongs to which.</p>
+<h3 id="5-the-clifford-map-is-a-dictionary-not-a-structure-of-the-algebra">5. The Clifford map is a dictionary, not a structure of the algebra</h3>
+<p>Its source is the four directions of one chosen frame and its target is $M_4(\mathbb{C})$; nothing in the multiplication of $\mathbb{B}$ produces it. It is kept for one reason — the physics papers are written in gamma matrices, and a reader who comes from them needs the translation — and it is <strong>cited, not assumed</strong>: a display that uses it declares it. What the framework does instead is change the frame; the map translates that change into matrices, it does not produce it.</p>
+<p>$$
+\mathsf{K}(e_{\imath})=\gamma_{\imath},\qquad \{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4,\qquad \varepsilon=(1,-1,-1,-1).
+$$</p>
+<p>The squares are $\gamma_0^{2}=+I_4$ and $\gamma_{\imath}^{2}=-I_4$ in both frames — the weight written in the arrays. One map serves both frames, linear over $\mathbb{C}$ in either. The image is <strong>four-dimensional and not closed</strong>: four elements span four dimensions, $M_4(\mathbb{C})$ has sixteen, a product of two distinct images is a bivector that leaves the image, and the basis is the sixteen graded products $1+4+6+4+1$ — so calling the four "the basis" hides both the count and the place each product lands. The map carries one weight, $4\varepsilon_{\imath}\delta_{\imath\jmath}=\operatorname{tr}\bigl(\mathsf{K}(e_{\imath})\mathsf{K}(e_{\jmath})\bigr)$ in the defining representation, and that weight is the same in both frames; the metric is not a second object of the frame. The fifth element is a <strong>product, not a direction</strong>: $\gamma_5=i\gamma_0\gamma_1\gamma_2\gamma_3$ with $\gamma_5^{2}=I_4$, fixed by the four images and carrying no frame label, and it differs from the volume element of the frame, which is the same product without the phase $i$.</p>
+<h3 id="6-the-rules-and-the-word-the-series-does-not-use">6. The rules, and the word the series does not use</h3>
+<ol>
+<li>Declare the frame before the first display; a formula that does not name its frame is read in the article's declared default, and an article declares one default only.</li>
+<li>One product, one coordinate; the coordinate fixes the interval; the matrices carry no frame and are never relabelled.</li>
+<li>The index is low and labels a direction — it is not a tensor slot and nothing is raised, because the weight does that work, $\gamma_{\imath}\gamma_{\imath}=\varepsilon_{\imath}I_4$; the fifth is a product, so it is $\gamma_5$ without a label.</li>
+<li>Name the frame with its coordinate; an interval is never moved from one frame to another.</li>
+<li>The $i$ is in the coordinate or in the signs, never in the metric.</li>
+<li>$Q_t=iq'_t$ is material, and is not carried to $\mathbb{B}_{\Psi}$ without saying so.</li>
+<li>A change of frame is a written substitution with a law, $Q_t=iq'_t$; it does not touch the matrices, and a display is read only in the frame that produced it.</li>
+<li>The interval is a norm, not a metric: the interval of an element is squared by multiplying it by its conjugate, $\langle\tilde X\rangle_{\natural}=\tilde X\tilde X^{\natural}$. The weight is not the negative of a metric — it records the square of each unit and is the same in both frames. The letter $\delta$ is the metric and nothing else.</li>
+<li><strong>The word <em>signature</em> is not used</strong>, and the metric has no signature to carry: an object with four equal coefficients has nothing to sign. The signs a reader meets belong to the coordinate ($i^{2}=-1$ in $Q_t=iq'_t$) and to the plain weight. What is counted is named directly — the <strong>inertia</strong> of a form is the triple $(n,m,r)$ of its positive, negative and null directions, and $\sigma=n-m$ is the <strong>excess</strong> — so a metric, an interval and a norm take no such word at all.</li>
+</ol>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A frame is a choice of coordinate and each frame carries its interval, so a frame statement must name both, while an invariant statement names neither.</li>
+<li>The $\mathbb{B}$ frame reads complex coefficients with interval coefficients $(1,1,1,1)$ — the complexified Euclidean form — and the two real sectors are conditions on those coefficients, not other frames.</li>
+<li>The $\mathbb{B}_{\Phi}$ frame is that frame on the material sector in the real coordinate $x_0=r'_t$, where the interval reads $-x_0^{2}+x_1^{2}+x_2^{2}+x_3^{2}$ and the one minus is $i^{2}=-1$ on the time slot.</li>
+<li>There is one metric $\delta_{\imath\jmath}=(1,1,1,1)$ with real coefficients in both frames, and one plain weight $\varepsilon=(1,-1,-1,-1)$ belonging to the product and unchanged by any frame.</li>
+<li>The Clifford map is a declared dictionary to $M_4(\mathbb{C})$ whose four images are not a basis and whose weight is not the metric, and the series never speaks of a signature, naming inertia $(n,m,r)$ and excess $\sigma=n-m$ instead.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Two coordinate frames on one algebra with one identity metric and one product weight — the material frame differing only by the single substitution $Q_t=iq'_t$, whose squared $i$ is the interval's one minus — and a Clifford map that translates the frame into gamma matrices without being a structure of the algebra.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The Clifford map's five arrays as displayed, the earlier naming of the gamma frame, and the calculus and operator conventions that follow.</li>
+<li>The Summary of Notation, the Further Reading, and the intermediate remarks on real charts and sector conditions.</li>
+</ul>
+<p>Kept: the frame-versus-invariant test, the coordinate and interval of both frames, the side-by-side comparison with metric and weight rows, the $i$-never-in-the-metric rule, the sector-minus accounting ($1$ and $3$ squares of $i$), the Clifford map's anticommutator, weight, non-closure and $16=1+4+6+4+1$ grading, and the nine rules including the refusal of <em>signature</em> with inertia $(n,m,r)$ and excess $n-m$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

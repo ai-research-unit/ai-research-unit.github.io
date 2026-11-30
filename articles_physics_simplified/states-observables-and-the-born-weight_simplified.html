@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>States, Observables and the Born Weight (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. In the informational sector (the Hermitian half of the algebra, real dimension four) the observable and the state are two elements of one cone —…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="states-observables-and-the-born-weight-simplified"><strong>States, Observables and the Born Weight (simplified)</strong></h1>
+<p><strong>Claim.</strong> <strong>In the informational sector $\mathbb{B}_\Psi$ (the Hermitian half of the algebra, real dimension four) the observable and the state are two elements of one cone — $\tilde H_\Psi=h_t e_t+i\vec h_\Psi$ (real weight plus imaginary direction) and $\tilde{Ϛ}_\Psi=\frac12(e_t+i\vec s_\Psi)$ at unit weight — and the Born weight is nothing but their normalised Hermitian pairing, $p=h_t+\vec s_\Psi\cdot\vec h_\Psi$.</strong></p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-one-real-four-space-two-quadratic-forms-two-jobs">1. One real four-space, two quadratic forms, two jobs</h3>
+<p><strong>The sector is the fixed space of the star, $\mathbb{B}_\Psi=\{\tilde Q:\tilde Q^{*}=\tilde Q\}=\mathbb{R}e_t\oplus i\vec K$ (one real scalar slot, three imaginary vector slots), and on it the star is the identity, so two of the four forms of the algebra collapse pairwise: the Hermitian form equals the plain form, and the K norm equals the quaternionic norm.</strong> <strong>What survives is two distinct forms answering two different questions:</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>form</th>
+<th>value on $\tilde H_\Psi=h_te_t+i\vec h_\Psi$</th>
+<th>inertia</th>
+<th>what it defines</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hermitian $\langle\cdot,\cdot\rangle_*$</td>
+<td>$h_{1t}h_{2t}+\vec h_{\Psi,1}\cdot\vec h_{\Psi,2}$</td>
+<td>$(4,0)$</td>
+<td>the probabilities</td>
+</tr>
+<tr>
+<td>quaternionic $N$</td>
+<td>$h_t^{2}-\lvert\vec h_\Psi\rvert^{2}$</td>
+<td>$(1,3)$</td>
+<td>the interval and the mixedness</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The Hermitian form is positive definite (Euclidean); the quaternionic norm is indefinite (Minkowski).</strong> <strong>The sector is not a subalgebra — the product of two Hermitian elements falls out of it by the cross-product term — but the anticommutator closes and the commutator lands in the material sector, so the sector is a special Jordan algebra ($J_2(\mathbb{C})$, the spin factor $S_3$).</strong> <strong>Every square is positive, $\tilde H_\Psi^{2}=(h_t^{2}+\lvert\vec h_\Psi\rvert^{2})e_t+2h_t i\vec h_\Psi$, and the positive cone is generated by the squares.</strong> <strong>The scalar part $\mathrm{Sc}(\tilde H_\Psi)=h_t$ reads the weight and forgets the direction: it is the functional against which states are normalised.</strong></p>
+<h3 id="2-an-observable-is-an-element-with-two-eigenvalues">2. An observable is an element, with two eigenvalues</h3>
+<p><strong>The spectral theorem here is one multiplication: with $\vec u_\Psi=\vec h_\Psi/\lvert\vec h_\Psi\rvert$ and the idempotents $\tilde\Pi_{\mathrm{id},1,2}(\vec u)=\frac12(e_t\pm i\vec u)$,</strong></p>
+<p>$$
+\tilde H_\Psi=h_te_t+i\vec h_\Psi=(h_t+\lvert\vec h_\Psi\rvert)\tilde\Pi_{\mathrm{id},1}(\vec u_\Psi)+(h_t-\lvert\vec h_\Psi\rvert)\tilde\Pi_{\mathrm{id},2}(\vec u_\Psi),
+$$</p>
+<p><strong>because $(i\vec u)^{2}=e_t$ for a unit $\vec u$, so $i\vec u$ is a root of $+e_t$ and the halves of the axis are idempotents.</strong> <strong>The eigenvalues are $\eta_\pm=h_t\pm\lvert\vec h_\Psi\rvert$: two numbers per axis and one overall, all real.</strong> <strong>The idempotents are a two-sphere (one per unit direction), the axis is a parameter the algebra does not supply, and at $\vec h_\Psi=0$ the observable is central with coincident eigenvalues and no direction — a measurement of it gives the same number in every state.</strong></p>
+<p><strong>Positivity has four equivalent readings: $\tilde H_\Psi\ge0$ iff both eigenvalues $\ge0$ iff $h_t\ge\lvert\vec h_\Psi\rvert$ iff $N(\tilde H_\Psi)\ge0$ with $h_t\ge0$ — the cone of the sector is <em>half</em> the cone of the norm, the half selected by the sign of the weight.</strong> <strong>The order is that cone's order, hence partial: two elements are incomparable exactly when their difference is spacelike ($h_t&lt;\lvert\vec h_\Psi\rvert$).</strong></p>
+<h3 id="3-a-state-is-the-same-cone-at-unit-weight">3. A state is the same cone at unit weight</h3>
+<p><strong>The state is $\tilde{Ϛ}_\Psi=\frac12(e_t+i\vec s_\Psi)$ with $\mathrm{Sc}(\tilde{Ϛ}_\Psi)=\frac12$ and $\lvert\vec s_\Psi\rvert\le1$; normalisation removes one of the four numbers and positivity confines the other three to a ball — the Bloch ball.</strong> <strong>Its eigenvalues are $\frac12(1\pm r)$ with $r=\lvert\vec s_\Psi\rvert$, its purity is $P=2\langle\tilde{Ϛ}_\Psi,\tilde{Ϛ}_\Psi\rangle_*=\frac12(1+r^{2})$ (so $r=\sqrt{2P-1}$), and its mixedness is the quaternionic norm read twice:</strong></p>
+<p>$$
+N(\tilde{Ϛ}_\Psi)=\tfrac14(1-r^{2})e_t,\qquad S_{\mathrm{lin}}(\tilde{Ϛ}_\Psi)=2\,\mathrm{Sc}(\tilde{Ϛ}_\Psi-\tilde{Ϛ}_\Psi^{2})=\tfrac12(1-r^{2})=2N(\tilde{Ϛ}_\Psi).
+$$</p>
+<p><strong>That the cone cuts out the state space and that the same form measures mixedness are one fact, both governed by the product of the eigenvalues, $\eta_+\eta_-=\frac14(1-r^{2})$.</strong> <strong>The pure states ($r=1$) are the idempotents, the extreme points, and exactly the zero divisors — the boundary of the ball is the intersection of the sector with the zero-divisor cone; a mixed state is invertible, a pure one is not.</strong> <strong>The centre $r=0$ is $\frac12e_t$, central, fixed by every rotor, carrying maximal entropy $\log2$ and maximal $N=\frac14$ on the slice.</strong> <strong>The condition $\mathrm{Sc}=\frac12$ is a slice and not a law: any $\tau&gt;0$ would do, and the convention cancels from every probability.</strong> <strong>Entropy depends on the radius alone,</strong></p>
+<p>$$
+S(\tilde{Ϛ}_\Psi)=-\frac{1+r}{2}\log\frac{1+r}{2}-\frac{1-r}{2}\log\frac{1-r}{2},
+$$</p>
+<p><strong>so its level sets are the concentric spheres.</strong></p>
+<h3 id="4-the-born-weight-is-that-pairing-normalised">4. The Born weight is that pairing, normalised</h3>
+<p><strong>For a state and an observable,</strong></p>
+<p>$$
+\langle\tilde H_\Psi\rangle_{\tilde{Ϛ}_\Psi}=\frac{\langle\tilde{Ϛ}_\Psi,\tilde H_\Psi\rangle_*}{\langle\tilde{Ϛ}_\Psi,e_t\rangle_*}=\frac{\mathrm{Sc}(\tilde{Ϛ}_\Psi\tilde H_\Psi^{*})}{\mathrm{Sc}(\tilde{Ϛ}_\Psi)}=h_t+\vec s_\Psi\cdot\vec h_\Psi ,
+$$</p>
+<p><strong>the three-line derivation turning on the fact that the cross-product term of $\tilde{Ϛ}_\Psi\tilde H_\Psi$ is a real pure quaternion with no scalar part, so its sign cancels in the quotient.</strong> <strong>For a measurement along a unit axis $\vec u$ (the projector $\tilde\Pi_{\mathrm{id},1}(\vec u)$, eigenvalues one and zero),</strong></p>
+<p>$$
+p_\pm=\tfrac12(1\pm\vec u\cdot\vec s_\Psi),\qquad p_++p_-=1,
+$$</p>
+<p><strong>the analyser transmission law, since the two idempotents add to the unit; written with $\vec u\cdot\vec s_\Psi=r\cos\theta$ it is $p_+=\frac12(1+r\cos\theta)$, which for a pure state is $\cos^{2}(\theta/2)$ — the half-angle being the double cover — and for the maximally mixed state the constant $\frac12$.</strong></p>
+<p><strong>Reality, positivity and normalisation are algebraic, not postulated: the pairing on Hermitian arguments is the real symmetric form; $2\,\mathrm{Sc}(\tilde{\mathcal E}\tilde{Ϛ}_\Psi)\ge0$ for positive elements (reduce both to one idempotent family); and a resolution of the unit sums to $e_t$ with the pairing linear.</strong> <strong>The variance is what the state cannot predict,</strong></p>
+<p>$$
+\langle\tilde H_\Psi^{2}\rangle-\langle\tilde H_\Psi\rangle^{2}=\lvert\vec h_\Psi\rvert^{2}\bigl(1-r^{2}\cos^{2}\theta\bigr),
+$$</p>
+<p><strong>vanishing exactly when $r=1$ and the axes coincide: only a pure state can be an eigenstate of anything.</strong> <strong>What is <em>not</em> derived is that these numbers are observed frequencies — that identification is the Born rule, a postulate here as in the standard formalism; what is derived is that the structure of the assignment is forced by the pairing, the idempotents and the cone.</strong> <strong>An effect is any element of the interval $[0,e_t]$ (the conditions $a\ge\lvert\vec w\rvert$ and $1-a\ge\lvert\vec w\rvert$); the projections are its extreme points, a resolution of the unit is a POVM with weights $p_k=a_k+\vec w_k\cdot\vec s_\Psi$, and the sharpness $\digamma_{\mathrm{blc}}\in[0,1]$ names a two-outcome measurement's resolution, projective only at $1$.</strong> <strong>The interval gives statistics and not the post-measurement state: the update needs Kraus operators, which the effect does not fix.</strong></p>
+<h3 id="5-what-the-slice-is-preserved-by-and-what-a-boost-does">5. What the slice is preserved by, and what a boost does</h3>
+<p><strong>Positivity survives every invertible congruence; the scalar part is preserved exactly by the star-unitary elements ($\tilde U^{*}\tilde U=e_t$, the group $U(2)$); the quaternionic norm by the unit-norm elements ($U(1)\cdot SL(2,\mathbb{C})$, which contains $U(2)$).</strong> <strong>The state space, being the intersection of the cone and the slice, is preserved by $U(2)$ and by nothing larger.</strong> <strong>A boost therefore moves a mixed state off the slice: for rapidity $\theta$ along $\vec e_x$ and radius $r$ on that axis,</strong></p>
+<p>$$
+\Gamma_{\tilde U_{\mathrm b}}(\tilde{Ϛ}_\Psi)=\tfrac12\bigl[(\cosh\theta+r\sinh\theta)e_t+i(\sinh\theta+r\cosh\theta)\vec e_x\bigr],\qquad r'=\frac{r+\tanh\theta}{1+r\tanh\theta},
+$$</p>
+<p><strong>the scalar part is no longer $\frac12$, and after renormalisation the radius has grown — the addition law of velocities, which is the next idea.</strong> <strong>A preparation is Lorentz-covariant as a ray and not as a normalised state.</strong></p>
+<p><strong>The unit of the flow is forced into the centre.</strong> <strong>For $ic\,\partial_{r'_t}\tilde\Xi=\tilde Z\tilde H_\Psi\tilde\Xi$ with $\tilde Z^{2}=-e_t$ and $\tilde H_\Psi\in\mathbb{B}_\Psi$, the norm $2\,\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$ is preserved for every Hermitian $\tilde H_\Psi$ exactly when $\tilde Z$ commutes with the whole sector; the centre contains exactly the two roots $\pm i$.</strong> <strong>Over the real quaternions the Hermitian elements are only the reals — too few to generate the algebra — and a non-central root such as $\vec e_x$ would do the job, so the complex field is not a convenience of notation but what a norm-preserving flow requires.</strong></p>
+<h3 id="6-a-particle-of-definite-velocity-has-a-state-and-the-ball-is-velocity-space">6. A particle of definite velocity has a state, and the ball is velocity space</h3>
+<p><strong>For a particle of mass $m$, velocity $\vec v$ and energy $E$, the state is $\frac12(e_t+i\vec s_\Psi)$ with</strong></p>
+<p>$$
+\vec s_\Psi=-\frac{\vec v}{c},\qquad N(\tilde{Ϛ}_\Psi)=\tfrac14\Bigl(\frac{mc^{2}}{E}\Bigr)^{2},\qquad S_{\mathrm{lin}}(\tilde{Ϛ}_\Psi)=\tfrac12\Bigl(\frac{mc^{2}}{E}\Bigr)^{2}=\tfrac12\gamma^{-2}.
+$$</p>
+<p><strong>Positivity of the state and causality of the momentum are one condition: $\lvert\vec s_\Psi\rvert\le1$ iff $\lvert\vec v\rvert\le c$ iff $E\ge\lvert\vec p\rvert c$ —</strong></p>
+<p>$$
+\lvert\vec s_\Psi\rvert&lt;1\ \leftrightarrow\ \text{timelike},\qquad \lvert\vec s_\Psi\rvert=1\ \leftrightarrow\ \text{null, a pure state},\qquad \lvert\vec s_\Psi\rvert&gt;1\ \leftrightarrow\ \text{spacelike, no state} .
+$$</p>
+<p><strong>The interval of a state is a quarter of the inverse Lorentz factor squared; the mixedness falls as the particle is made relativistic, and the rest frame is the maximally mixed state.</strong> <strong>With $r=\tanh\rho$ the boost law is $\rho'=\rho+\theta$: the ball is the Klein model of velocity space, its centre the rest frame, its boundary the speed of light, and a boost a hyperbolic translation.</strong> <strong>The velocity is read off the state as $\tilde V_\Phi/c=i\,e_t-\vec s_\Psi$.</strong> <strong>The two sectors are one cone read twice:</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>the fact</th>
+<th>material sector</th>
+<th>informational sector</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the cone</td>
+<td>future cone of $N$, four-dimensional</td>
+<td>positive cone, half of the same cone</td>
+</tr>
+<tr>
+<td>the slice</td>
+<td>mass shell $N(\tilde P_\Phi)=-m^{2}c^{2}$</td>
+<td>unit-scalar slice $2\,\mathrm{Sc}=1$</td>
+</tr>
+<tr>
+<td>the boundary</td>
+<td>light cone</td>
+<td>pure states</td>
+</tr>
+<tr>
+<td>classifier</td>
+<td>timelike, null, spacelike</td>
+<td>mixed, pure, not a state</td>
+</tr>
+<tr>
+<td>preserved group</td>
+<td>$U(1)\cdot SL(2,\mathbb{C})$ for the form</td>
+<td>$U(2)$ for the slice</td>
+</tr>
+<tr>
+<td>form vanishing on the boundary</td>
+<td>$N$</td>
+<td>$N$, hence the linear entropy</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li><strong>It does not derive the Born rule.</strong> Every weight is a number the algebra assigns; that experiments produce those numbers as frequencies is an empirical postulate here as in the standard formalism.</li>
+<li><strong>It has no dynamics</strong>: no Hamiltonian is derived, and the flow is the group generated by a <em>given</em> Hermitian element.</li>
+<li><strong>It is about one two-dimensional carrier</strong>: the idempotents are a two-sphere and the ball is three-dimensional; nothing is claimed for spin $s&gt;\frac12$.</li>
+<li><strong>The cone coincidence is a property of this norm</strong>: a different quadratic form on the same sector would give a different ball.</li>
+<li><strong>It does not supply the interior metric</strong>: the algebra gives Fubini–Study on the boundary and a flat form inside, and the Bures metric is neither.</li>
+<li><strong>No element is both a position and a state</strong>, and nothing is claimed about the measurement problem, about when a measurement occurs, or about the reality of the state before it.</li>
+<li><strong>The reading of mass as mixedness and of a state as a spin state is an interpretation</strong>; the arithmetic of the map is exact and is what is checked.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The informational sector is one real four-space carrying two forms — the positive-definite Hermitian form $(4,0)$ that supplies probabilities and the indefinite quaternionic norm $(1,3)$ that supplies the cone, the interval and the mixedness.</li>
+<li>An observable is an element $h_te_t+i\vec h_\Psi$ with eigenvalues $h_t\pm\lvert\vec h_\Psi\rvert$ and idempotents $\frac12(e_t\pm i\vec u)$ that are a two-sphere of axes, its positivity being $h_t\ge\lvert\vec h_\Psi\rvert$.</li>
+<li>A state is the same cone at unit weight, $\frac12(e_t+i\vec s_\Psi)$ with $\lvert\vec s_\Psi\rvert\le1$, whose eigenvalues are $\frac12(1\pm r)$, whose purity is $\frac12(1+r^{2})$, whose mixedness is $S_{\mathrm{lin}}=2N$, and whose pure states are exactly the null elements.</li>
+<li>The Born weight is the normalised Hermitian pairing, $h_t+\vec s_\Psi\cdot\vec h_\Psi$, giving the analyser law $p_\pm=\frac12(1\pm\vec u\cdot\vec s_\Psi)$ with reality, positivity and normalisation from the algebra — though the frequency identification remains a postulate.</li>
+<li>The state space is preserved by $U(2)$ alone, so a boost moves a mixed state off the slice with radius $r'=(r+\tanh\theta)/(1+r\tanh\theta)$, the flow's unit is forced to be the central $\pm i$, and a particle of velocity $\vec v$ has $\vec s_\Psi=-\vec v/c$ with $S_{\mathrm{lin}}=\frac12\gamma^{-2}$ — the ball being the velocity space.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The state and the observable are two elements of one cone in the Hermitian sector, and the Born weight is the normalised pairing of the two — whose structure the algebra forces, though its identification with observed frequencies it does not.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The source table of mathematical antecedents and the list of four physics companions, the derivation of the Jordan and matrix identifications beyond the one line kept, the effect-algebra detail beyond the sharpness family, the Fubini–Study geometry (line element $\frac14\lvert d\vec u\rvert^{2}$, the commutator complex structure, symplectic area $\pi$), the distance and absolute-value formulas, the thirteen interpretation labels I.12.m–I.12.y, the summary of notation and the further reading.</li>
+</ul>
+<p>Kept: the sector and its two blocks, the pairwise collapse of the four forms, the sector's non-closure under products with the Jordan reading, the square and the cone, the scalar part as weight; the spectral decomposition with the idempotents and eigenvalues, the two-sphere of axes, the degenerate case, the four forms of positivity, the partial order; the state with its normalisation, eigenvalues, purity, mixedness and the $S_{\mathrm{lin}}=2N$ identity, the pure/null/zero-divisor equivalence, the centre and its entropy, the slice convention, the radius-only entropy; the Born weight with its derivation, the analyser law, the pure and maximally mixed limits, the three algebraic properties, the variance, and the derived-versus-postulated split; the effects, the POVM weights and sharpness with the non-update caveat; the $U(2)$ result, the boost radius law, and the centrality theorem with the quaternion contrast; the particle state with $\vec s_\Psi=-\vec v/c$, the causality correspondence, $\frac12\gamma^{-2}$, the Klein-model reading, the velocity identification and the two-sector table; and all seven disclaimers.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

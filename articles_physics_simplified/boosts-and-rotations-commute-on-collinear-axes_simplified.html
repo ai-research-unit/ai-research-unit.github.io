@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boosts and Rotations Commute on Collinear Axes: The Normal Transformations (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A boost and a rotation commute exactly when their axes are collinear, or when one factor is the identity, and the criterion is the one-line…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="boosts-and-rotations-commute-on-collinear-axes-the-normal-transformations-simplified"><strong>Boosts and Rotations Commute on Collinear Axes: The Normal Transformations (simplified)</strong></h1>
+<p><strong>Claim.</strong> A boost and a rotation commute <strong>exactly when their axes are collinear, or when one factor is the identity</strong>, and the criterion is the one-line commutator $[\tilde U_\Psi,\tilde u_{\mathrm r}]=2i\sinh\tfrac{\theta_{\mathrm{rpd}}}{2}\sin\tfrac{\theta_{\mathrm{axr}}}{2}(\vec u_{\mathrm b}\times\vec u_{\mathrm r})$; <strong>the elements that can be written as such a product are exactly the normal elements, which are the unitarily diagonalisable ones, form a four-dimensional submanifold rather than a subgroup, and have both physically named numbers in their spectrum.</strong></p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-commutator-and-the-three-ways-it-vanishes">1. The commutator, and the three ways it vanishes</h3>
+<p>$$
+\tilde U_\Psi=\cosh\tfrac{\theta_{\mathrm{rpd}}}{2}+i\sinh\tfrac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b},\qquad \tilde u_{\mathrm r}=\cos\tfrac{\theta_{\mathrm{axr}}}{2}+\sin\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r},
+$$</p>
+<p>with $\vec u_{\mathrm b},\vec u_{\mathrm r}$ real unit vectors, $\vec u^{2}=-e_t$ for each. Writing $a=\tfrac12\theta_{\mathrm{rpd}}$ and $b=\tfrac12\theta_{\mathrm{axr}}$, the two products differ only in the last term, $\vec u_{\mathrm b}\vec u_{\mathrm r}$ against $\vec u_{\mathrm r}\vec u_{\mathrm b}$, <strong>and for two real pure quaternions $\vec u_{\mathrm b}\vec u_{\mathrm r}-\vec u_{\mathrm r}\vec u_{\mathrm b}=2\vec u_{\mathrm b}\times\vec u_{\mathrm r}$, so</strong></p>
+<p>$$
+\boxed{\ [\tilde U_\Psi,\tilde u_{\mathrm r}]=2i\sinh a\,\sin b\,(\vec u_{\mathrm b}\times\vec u_{\mathrm r})\ }
+$$</p>
+<p><strong>That is the whole proof, and it is checked numerically to machine precision on random axes and random angles.</strong> The product vanishes in exactly three ways:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>condition</th>
+<th>meaning</th>
+<th>which family</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\vec u_{\mathrm b}\times\vec u_{\mathrm r}=0$</td>
+<td>the axes are parallel or antiparallel</td>
+<td>the interesting case</td>
+</tr>
+<tr>
+<td>$\sinh a=0$, i.e. $a=0$</td>
+<td>the boost is the identity</td>
+<td>degenerate</td>
+</tr>
+<tr>
+<td>$\sin b=0$, i.e. $\theta_{\mathrm{axr}}\in2\pi\mathbb{Z}$</td>
+<td>the rotation is $\pm e_t$</td>
+<td>degenerate</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>So "the axes commute" is that the first row holds, and the other two rows are the cases in which one factor is central.</strong> <strong>A vector product vanishes for parallel as well as antiparallel axes, so the condition is that the two axes lie on a common <em>line</em>, not that they point the same way; the parallel-versus-antiparallel distinction does not affect commutation — it affects the sign of the second factor's parameters.</strong></p>
+<h3 id="2-why-collinearity-is-the-structural-reason">2. Why collinearity is the structural reason</h3>
+<p><strong>If $\vec u_{\mathrm r}=\pm\vec u_{\mathrm b}=\pm\vec u$, both factors are polynomials in $\vec u$ and $i\vec u$, hence both lie in $\operatorname{span}_{\mathbb{C}}\{e_t,\vec u\}$ — a two-dimensional commutative algebra — and two elements of a commutative algebra commute, which is the structural reason the criterion has the form it has.</strong> The product is then</p>
+<p>$$
+\tilde U_\Psi\tilde u_{\mathrm r}=\bigl(\cosh a\cos b-i\sinh a\sin b\bigr)e_t+\bigl(\cosh a\sin b+i\sinh a\cos b\bigr)\vec u,
+$$</p>
+<p>since $\vec u^{2}=-e_t$; <strong>the scalar part is complex, its imaginary part being the cross term, and the vector part mixes a real and an imaginary coefficient.</strong> <strong>The modulus is $1$, so the two eigenvalues are reciprocals whatever the angles, and the element is determined by the two angles and the common axis — three parameters, not four.</strong> <strong>The antiparallel case is the parallel one with the rotation angle measured from the opposite axis</strong>: $\vec u_{\mathrm r}=-\vec u_{\mathrm b}$ gives $\cos b-\sin b\,\vec u_{\mathrm b}$, the rotation about $-\vec u_{\mathrm b}$ by the same angle, <strong>so the two families coincide as sets and reversing the axis with negating the angle is a relabelling.</strong> <strong>The literature's statement is "the axes are parallel", and it is wrong: the correct statement is "collinear", and a reader who takes the former literally will wrongly exclude the boost along $+\vec e_z$ with the rotation about $-\vec e_z$.</strong></p>
+<h3 id="3-normal-elements-are-exactly-the-ones-with-commuting-factors">3. Normal elements are exactly the ones with commuting factors</h3>
+<p><strong>A complex matrix is unitarily diagonalisable if and only if it is normal</strong>, $\tilde U\tilde U^{*}=\tilde U^{*}\tilde U$, <strong>and in the word that condition is exactly the commutation condition: $\tilde U_\Psi\tilde u_{\mathrm r}$ is normal if and only if $[\tilde U_\Psi,\tilde u_{\mathrm r}]=0$.</strong> <strong>One direction is immediate: a product of two commuting elements that are individually normal is normal. The other uses the spectral theorem — the product gets an orthonormal eigenbasis, and the two factors are polynomials in the product, hence diagonal in the same basis, hence commuting</strong> — <strong>and the converse needs the extra fact that the factors are functions of the product, which they are: the boost factor is the positive Hermitian square root of $\tilde U\tilde U^{*}$ and the rotation factor is $\tilde U$ times its inverse, both depending on $\tilde U$ alone with no choice.</strong></p>
+<p><strong>For a general element there is no orthonormal eigenbasis and no unitary diagonalisation</strong>, and the spectrum is not enough even to describe the action. <strong>The normal elements are closed under inverses and under conjugation by unitaries, but not under products: the product of two normal elements with different axes is generally not normal, and the failure is the commutator above. So the normal class is a union of conjugacy classes and not a subgroup — "the normal transformations" is a <em>kind of transformation</em> and not a group.</strong></p>
+<h3 id="4-the-four-dimensional-family">4. The four-dimensional family</h3>
+<p><strong>A normal element with fixed axis is described by two angles, the rapidity and the rotation angle, both measured in the plane spanned by $e_t$ and the axis; adding the axis, a point of $S^{2}$, gives four — one dimension fewer than the group's six, and the missing two are exactly the parameters measuring the failure of the axes to be collinear.</strong> <strong>The elements with a given axis form a two-dimensional commutative surface, cylinder-like: one direction is the boost, which is open, the other the rotation, which is periodic.</strong> <strong>The whole class is the union of these surfaces over the axis sphere, with the surface depending only on the axis <em>line</em>, so the fibration is over $\mathbb{RP}^{2}$ and not $S^{2}$:</strong></p>
+<p>$$
+\{\text{normal elements of }G\}\cong\mathbb{R}^{2}\times\mathbb{RP}^{2}
+$$</p>
+<p><strong>up to the identifications at the degenerate points, of dimension four; the two open directions are the rapidity and the two parameters of the axis line, and the compact direction is the rotation angle.</strong></p>
+<h3 id="5-the-spectrum-and-the-only-thing-it-loses">5. The spectrum, and the only thing it loses</h3>
+<p><strong>With a common axis the element is diagonal in the basis of spin states along that axis, and its two eigenvalues are the products of the two factors' eigenvalues:</strong></p>
+<p>$$
+\eta_{+}=\mu,\qquad \eta_{-}=\mu^{-1},\qquad \mu=\exp\Bigl(\tfrac12\bigl(\theta_{\mathrm{rpd}}-i\theta_{\mathrm{axr}}\bigr)\Bigr),
+$$</p>
+<p><strong>the relative sign of the two angles fixed by the relative sense of the two axes: if the rotation axis is $-\vec u_{\mathrm b}$ the phase is the complex conjugate.</strong> <strong>So for the normal class the spectrum carries <em>both</em> physically named numbers, in an additive combination, and the axis is the only thing it loses — the case in which "the spectrum of a Lorentz transformation" is nearly honest.</strong> <strong>The eigenvalues coincide exactly when both parameters vanish modulo the periods, $\theta_{\mathrm{rpd}}=0$ and $\theta_{\mathrm{axr}}\in\{0,2\pi\}$, that is at $\pm e_t$ — the two central elements, and the only points at which the normal surface's spectrum degenerates.</strong></p>
+<h3 id="6-the-half-turn-and-the-central-rotation">6. The half-turn, and the central rotation</h3>
+<p><strong>A rotation by the physical angle $\pi$ has $b=\tfrac{\pi}{2}$, so $\tilde u_{\mathrm r}=\cos\tfrac{\pi}{2}+\sin\tfrac{\pi}{2}\vec u_{\mathrm r}=\vec u_{\mathrm r}$ — a pure real quaternion, an element of the algebra's real vector subspace of trace zero: at once a group element and a generator-shaped object. No other rotation has that property, and that is what makes the half-turn exceptional.</strong> <strong>Its eigenvalues are $e^{\pm i\pi/2}=\pm i$, purely imaginary, so the half-turn is the rotation whose spectrum is as far from real as it can be and whose rotor is scalar-free.</strong></p>
+<p><strong>Since $\sin b=\sin\tfrac{\pi}{2}=1$, a half-turn commutes with a boost only when the axes are collinear — the half-turn is <em>not</em> an exception to the criterion, and a reader who expects it to be should check the algebra rather than the geometry.</strong> <strong>What commutes with everything is the rotation by $2\pi$, which is $-e_t$ and central.</strong> <strong>In the half-angle convention of this corpus the central rotation is by $2\pi$; the rotation by $\pi$ is exceptional for a different and more useful reason, namely that its rotor is scalar-free and a pure real quaternion — both statements are true, about different elements.</strong> <strong>The half-turn's rotor being a generator means a half-turn can be written as $\exp(\tfrac{\pi}{2}\vec u)$ with a real vector exponent of length $\pi/2$ — the largest distance from the origin at which the rotation chart is still one-to-one along that axis — and in the exponential chart the half-turn sits on the sphere where the chart begins to identify points, which is why a naive logarithm of a half-turn returns an axis whose sign is arbitrary.</strong></p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li><strong>The criterion is collinearity, not parallelism</strong>, and the antiparallel case is a relabelling, not a separate family.</li>
+<li><strong>The normal class is not a subgroup</strong>: it is closed under inverses and unitary conjugation, not under products.</li>
+<li><strong>The half-turn is not an exception to the commutation criterion</strong>; the central element is $-e_t$, the rotation by $2\pi$.</li>
+<li><strong>Normality is what makes the spectrum nearly sufficient</strong>, not what makes it sufficient: the axis is still lost.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The commutator of a boost factor and a rotation factor is $2i\sinh a\sin b$ times the vector product of the axes, so it vanishes only when the axes are collinear or one factor is central.</li>
+<li>The structural reason is that collinear factors live in the commutative complex span of $e_t$ and the common axis, and the product is then determined by two angles and the axis line.</li>
+<li>The products with commuting factors are exactly the normal elements, which are the unitarily diagonalisable ones, closed under inverses and unitary conjugation but not under products.</li>
+<li>They form a four-dimensional manifold $\mathbb{R}^{2}\times\mathbb{RP}^{2}$, and their spectrum carries the rapidity and the rotation angle additively as $\mu=\exp(\tfrac12(\theta_{\mathrm{rpd}}-i\theta_{\mathrm{axr}}))$ with $\eta_\pm=\mu^{\pm1}$, losing only the axis.</li>
+<li>The half-turn is the rotation whose rotor is a pure real quaternion with eigenvalues $\pm i$, still commuting only on collinear axes, while the element that commutes with everything is $-e_t$, the rotation by $2\pi$.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Boosts and rotations commute exactly on a common axis line, and those products are precisely the normal elements — a four-dimensional, non-subgroup kind of transformation whose spectrum keeps both angles and loses only the axis.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full expansion of the two products, the numerical verification run, the spectral-theorem proof in full, the references to the four kinds of frame transformation, and the Summary of Notation and Further Reading.</li>
+</ul>
+<p>Kept: both factors with their parametrisations; the half-angle substitution; the quaternion identity and the boxed commutator; the machine-precision check; the three-row table with all three conditions and their families; the line-not-ray remark and its consequence for the sign of parameters; the commutative-subalgebra argument; the expanded product with both parts and the modulus-one reading; the three-parameter count; the antiparallel relabelling; the literature correction with the $+\vec e_z$ example; the normality equivalence with both directions and the polynomials-in-the-product fact; the failure and non-subgroup statements; the two-angle-plus-axis count with the missing dimensions; the cylinder geometry and the $\mathbb{RP}^{2}$ base; the manifold statement; the eigenvalue formula with $\eta_\pm=\mu^{\pm1}$ and the conjugation remark; both named numbers and the axis-only loss; the degeneracy at $\pm e_t$; the half-turn's rotor, trace-zero character and $\pm i$ spectrum; the collinear-only commutation; the $2\pi$ versus $\pi$ convention; and the $\exp(\tfrac{\pi}{2}\vec u)$ reading with its logarithm caveat.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

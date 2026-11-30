@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Exceptional Point of a Boosted State (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The state has spectrum (with the Bloch radius) and degenerates only at the centre, which is the exceptional point of the state — real, semi-simple…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-exceptional-point-of-a-boosted-state-simplified"><strong>The Exceptional Point of a Boosted State (simplified)</strong></h1>
+<p><strong>Claim.</strong> <strong>The state $\tilde{Ϛ}_\Psi=\frac12(e_t+i\vec s_\Psi)$ has spectrum $\frac12(1\pm r)$ (with $r=\lvert\vec s_\Psi\rvert$ the Bloch radius) and degenerates only at the centre $\frac12e_t$, which is the exceptional point of the state — real, semi-simple, fixed by every channel, and carried by every boost to the axial state of its own rapidity — while every state, the centre included, is driven out to the ball's boundary without any finite boost reaching the trace-zero plane.</strong></p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-one-spectral-datum-degenerating-only-at-the-centre">1. One spectral datum, degenerating only at the centre</h3>
+<p><strong>Diagonalising along the axis of $\vec s_\Psi$ gives eigenvalues $\eta_\pm=\frac12(1\pm r)$, positive, summing to one, separated by the radius; the characteristic polynomial is $\eta^{2}-\eta+\frac14(1-r^{2})$ with discriminant $r^{2}/4$, so the spectrum is degenerate exactly at $r=0$.</strong> <strong>The radius is the only spectral datum — every state of radius $r$ has that spectrum, and the axis lives in the eigenvectors — so the state is pure at $r=1$, the purity being $\operatorname{tr}\tilde{Ϛ}_\Psi^{2}=\frac12(1+r^{2})$, and the information quantity $\frac14(1-r^{2})$ (the determinant) vanishes exactly on the boundary.</strong></p>
+<h3 id="2-the-centre-is-the-exceptional-point-of-the-state">2. The centre is the exceptional point of the state</h3>
+<p><strong>At $r=0$ the state is $\frac12e_t$: a scalar, with both eigenvalues $\frac12$, eigenspace the whole of $\mathbb{C}^{2}$, and no axis selected because none can be.</strong> <strong>Every other state has a unique axis and a unique orthogonal complement; the centre has neither.</strong> <strong>The congruence of the centre is $\tilde U(\frac12e_t)\tilde U^{*}=\frac12\tilde U\tilde U^{*}$: for a $*$-unitary $\tilde U$ it is fixed exactly (so the centre is the unique state fixed by all channels), while for a boost, being Hermitian, $\tilde U^{2}=\cosh\theta_{\mathrm{rpd}}+i\sinh\theta_{\mathrm{rpd}}\vec n$ and the image renormalises to the state of radius $\tanh\theta_{\mathrm{rpd}}$ along the boost axis — the Gibbs state of the Hamiltonian with that axis and gap $\beta\omega=\theta_{\mathrm{rpd}}$.</strong> <strong>The centre is the fixed point of the compact part and the starting point of every thermal path, which are one statement: it has no axis, so a channel has nothing to move and a boost has everything to give it.</strong> <strong>The degeneracy is stable — not a coincidence a perturbation splits but the vanishing of the only spectral datum — and the element is semi-simple, its minimal polynomial linear, so it is not a Jordan defect; it is the other kind of exceptional point, where the eigenvalue map itself is critical, a minimum of the spread and a maximum of the entropy $S(r)=-\frac{1+r}{2}\ln\frac{1+r}{2}-\frac{1-r}{2}\ln\frac{1-r}{2}$, which is $\ln2$ at $r=0$ and $0$ at $r=1$.</strong></p>
+<h3 id="3-what-a-boost-does-exactly">3. What a boost does, exactly</h3>
+<p><strong>With the boost rotor $\tilde U_{\mathrm b}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec n$ (unit quaternionic norm, not $*$-unitary) and $\vec s_\Psi=s_\parallel\vec n+\vec s_\perp$ (components along and across the boost axis),</strong></p>
+<p>$$
+2\,\mathrm{Sc}\bigl(\mathrm{Cg}_{\tilde U_{\mathrm b}}\tilde{Ϛ}_\Psi\bigr)=\cosh\theta_{\mathrm{rpd}}+s_\parallel\sinh\theta_{\mathrm{rpd}},\qquad
+\mathrm{Cg}_{\tilde U_{\mathrm b}}\tilde{Ϛ}_\Psi=\tfrac12\bigl(\cosh\theta_{\mathrm{rpd}}+s_\parallel\sinh\theta_{\mathrm{rpd}}\bigr)e_t+\tfrac12 i\bigl(\vec s_\perp+(s_\parallel\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}})\vec n\bigr),
+$$</p>
+<p><strong>so the transverse part is carried unchanged while the axial part is replaced by $s_\parallel\cosh\theta+\sinh\theta$: a longitudinal part appears.</strong> <strong>At $\theta=0.8$ with $s_\parallel=0.6$ the doubled scalar part is $1.870299$, the axial coefficient becomes $0.845283$ and the renormalised radius is $0.903996$; the same boost applied to $s_\perp=0.6$ leaves the transverse coefficient at $0.300000$, creates the axial coefficient $0.444041$ and gives radius $0.801374$ — all four numbers being the formulas evaluated at those arguments.</strong> <strong>The renormalised radius is</strong></p>
+<p>$$
+r'=\frac{\sqrt{s_\perp^{2}+(s_\parallel\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}})^{2}}}{\cosh\theta_{\mathrm{rpd}}+s_\parallel\sinh\theta_{\mathrm{rpd}}},
+$$</p>
+<p><strong>and the denominator is positive for every state and every finite rapidity, since $\cosh\theta&gt;\lvert\sinh\theta\rvert$ and $\lvert s_\parallel\rvert&lt;1$.</strong></p>
+<h3 id="4-every-orbit-runs-to-the-boundary-no-finite-boost-gets-there">4. Every orbit runs to the boundary; no finite boost gets there</h3>
+<p><strong>No finite boost sends a state to the trace-zero plane, because the denominator never vanishes — every image is a state after normalisation.</strong> <strong>For fixed $r&lt;1$ numerator and denominator have the same leading behaviour, $\frac12(1+s_\parallel)e^{\theta}$ when $s_\parallel&gt;-1$, so the leading terms cancel and $r'\to1$ from below, monotonically in $\theta$: the boundary is the limit set of every orbit and no orbit is a point inside.</strong> <strong>The only fixed points of the boost are the two ends of the axis, $\vec s_\Psi=\pm\vec n$, which sit on the boundary from the beginning; a pure state on the axis is fixed up to normalisation — it is the eigenstate of the boost — and a state off the axis runs out along a curve of constant perpendicular component, a hypercycle of the Klein ball and not a chord.</strong></p>
+<h3 id="5-the-two-exceptional-points-are-different-in-kind">5. The two exceptional points are different in kind</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>material</th>
+<th>informational</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the degenerate element</td>
+<td>the Jordan part, $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}=0$ with $\vec Q\neq0$</td>
+<td>$\tilde{Ϛ}_\Psi=\frac12e_t$</td>
+</tr>
+<tr>
+<td>what degenerates</td>
+<td>the eigenvalues and the eigenbasis</td>
+<td>the eigenvalues only</td>
+</tr>
+<tr>
+<td>the minimal polynomial</td>
+<td>quadratic</td>
+<td>linear</td>
+</tr>
+<tr>
+<td>reached by</td>
+<td>a complex isotropic momentum</td>
+<td>nothing; it is the centre</td>
+</tr>
+<tr>
+<td>the flow there</td>
+<td>polynomial in the parameter</td>
+<td>the identity</td>
+</tr>
+<tr>
+<td>the physical name</td>
+<td>an exceptional point of a generator</td>
+<td>the maximally mixed state</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>On the real slice $B^{2}$ is a sum of three real squares and vanishes only at $\vec Q=0$, so a real four-momentum is on the open stratum or the rest line and never on the Jordan part; the informational point is a real element of a real three-dimensional ball that every observer can name.</strong> <strong>There the eigenvalues coalesce <em>and</em> the eigenbasis disappears (quadratic minimal polynomial, dual-number centraliser, double pole in the inverse, polynomial flow); here they coalesce and the eigenbasis becomes everything (scalar element, linear minimal polynomial, inverse a multiple of itself, identity flow).</strong> <strong>The material sector is non-compact with a complexified degenerate locus; the informational sector is compact, the ball bounded and its group $U(2)$, with a degenerate locus in the real interior.</strong> <strong>A single notion of exceptional point for both sectors does not exist, and the reason is the sign of the norm.</strong></p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li><strong>It does not claim the boost has a fixed point in the ball</strong>: the only fixed points of the flow are the two axial pure states, on the boundary.</li>
+<li><strong>It does not claim the centre is a Jordan defect</strong>; the degeneracy is semi-simple and stable, of the critical-point kind rather than the defective kind.</li>
+<li><strong>It does not claim one notion of exceptional point covers both sectors</strong> — one is unreachable and defective, the other unavoidable and harmless.</li>
+<li><strong>It does not claim any finite rapidity reaches the boundary or the trace-zero plane</strong>, only that the limit is the boundary.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The state's spectrum is $\frac12(1\pm r)$, degenerate exactly at the centre $r=0$, where it is the scalar $\frac12e_t$ with no axis.</li>
+<li>That centre is the exceptional point of the state: semi-simple, of stable degeneracy, fixed by every channel, moved by every boost to the axial state of radius $\tanh\theta_{\mathrm{rpd}}$, and the maximum of the entropy at $\ln2$.</li>
+<li>A boost rescales the state by $\cosh\theta_{\mathrm{rpd}}+s_\parallel\sinh\theta_{\mathrm{rpd}}$, leaves the transverse Bloch vector untouched, and adds the axial component $s_\parallel\cosh\theta+\sinh\theta$, as the numbers $1.870299$, $0.845283$, $0.903996$ and $0.300000$, $0.444041$, $0.801374$ at $\theta=0.8$ show.</li>
+<li>The renormalised radius tends to one monotonically as the rapidity grows, so the boundary is the limit set of every orbit, no finite boost reaches the trace-zero plane, and the only fixed points are the two axial pure states.</li>
+<li>The material exceptional point is a Jordan defect reached only by complexifying the momentum, whereas the informational one is a real, semi-simple, unavoidable point — the two ways a spectrum can degenerate, one supplied by each sector.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The centre of the Bloch ball is the state's exceptional point — a real, semi-simple, unavoidable degeneracy that every channel fixes and every boost carries to the axial state of its own rapidity — while the boost flow drives every state to a boundary no finite rapidity reaches.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The pointers to the three companion articles and the summary of notation table, the explicit $2\times2$ image of the state, the derivation of the entropy's extremality beyond the values at the two ends, the comparison of the two kinds of degeneration beyond the table's six rows, and the further reading.</li>
+</ul>
+<p>Kept: the state and its spectrum with the discriminant, the radius as the only spectral datum, the purity and determinant; the centre as scalar with its fixed-point property under channels, its image under a boost with the Gibbs reading, the stability of the degeneracy, semi-simplicity, the entropy function and its endpoint values; the exact boost action with both component formulas, all six numbers at $\theta=0.8$, the renormalised-radius formula and the positivity of its denominator; the limit $r'\to1$ with the asymptotic argument, the absence of any finite boost reaching the trace-zero plane, the two axial fixed points and the hypercycle reading; the comparison table with the square-vanishing argument on the real slice and the compact/non-compact contrast; and all four disclaimers.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

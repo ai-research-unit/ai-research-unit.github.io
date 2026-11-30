@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Two Filters That Never Meet: Invariance and Helmholtz&#x27;s Conditions (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Not every equation is some action&#x27;s Euler–Lagrange equation, and the test that decides is a finite list of algebraic and differential identities on…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="two-filters-that-never-meet-invariance-and-helmholtzs-conditions-simplified"><strong>Two Filters That Never Meet: Invariance and Helmholtz's Conditions (simplified)</strong></h1>
+<p><strong>Claim.</strong> <strong>Not every equation is some action's Euler–Lagrange equation, and the test that decides is a finite list of algebraic and differential identities on the equation itself — Helmholtz's conditions — while the filter that decides which terms a density may contain is invariance; the two are about different objects, an equation and a term, they are decided by different mathematics, and neither constrains the other, so "the viscous term has no action" and "not admitted, because it is not invariant" are not one sentence.</strong></p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-two-questions-side-by-side">1. The two questions, side by side</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>invariance</th>
+<th>Helmholtz</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>about</strong></td>
+<td>a term $T$ in a density</td>
+<td>an equation $E$</td>
+</tr>
+<tr>
+<td><strong>asks</strong></td>
+<td>does $\delta_{\alpha}T=0$ for every generator?</td>
+<td>is $DE=(DE)^{\dagger}$ in the $L^{2}$ pairing?</td>
+</tr>
+<tr>
+<td><strong>mathematics</strong></td>
+<td>linear algebra on the candidate space</td>
+<td>differential identities on the linearisation</td>
+</tr>
+<tr>
+<td><strong>depends on the group</strong></td>
+<td><strong>yes</strong>, essentially</td>
+<td><strong>no</strong>, not at all</td>
+</tr>
+<tr>
+<td><strong>answer</strong></td>
+<td>admitted, not admitted, admitted after breaking</td>
+<td>variational at unit multiplier, at a multiplier, not at all</td>
+</tr>
+<tr>
+<td><strong>failure means</strong></td>
+<td>the term is absent</td>
+<td>no density produces this equation</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The rows that matter are the fourth and the last: the second filter has no group in it, and the two failures mean different things — a term's absence and an equation's non-existence are not the same absence, and the corpus's shorthand uses one phrase for both.</strong> <strong>The confusion is natural because both filters produce the phrase "there is no action for that", but one means the density cannot contain this term and the other means the equation cannot be the variation of any density — and the corpus's cleanest case shows the difference, since a viscous fluid has no gauge group at all, so the phrase as applied to viscosity cannot be the first filter's at any group.</strong></p>
+<h3 id="2-the-test-is-self-adjointness-of-the-linearisation">2. The test is self-adjointness of the linearisation</h3>
+<p><strong>Given $E_{a}(\xi,\partial_{\imath}\xi,\partial_{\imath}\partial_{\jmath}\xi)=0$ with $a=1,\dots,N$, the question is not whether a solution can be found — every equation has solutions — but whether $E_{a}=\delta S/\delta\xi_{a}$ for some $S=\int d^{4}r\,\mathcal{L}$, where $\delta/\delta\xi_{a}$ is the variational derivative.</strong> <strong>With $u_{a}$ a variation, $DE$ the linearisation, and the pairing $\langle u,v\rangle=\int d^{4}r\sum_{a}u_{a}v_{a}$, the test is</strong></p>
+<p>$$
+E\text{ is variational at unit multiplier}\iff DE=(DE)^{\dagger},
+$$</p>
+<p><strong>the adjoint taken in that pairing for all $u,v$ of compact support; the adjoint moves every derivative by integration by parts and changes its sign once per derivative, which is why the conditions below are differential identities and not algebraic ones.</strong> <strong>If $E=\delta S/\delta\xi$ then $DE$ is the Hessian of $S$, and a Hessian is symmetric because mixed partials commute; the converse is Helmholtz's theorem, and it is the direction that is not obvious — a self-adjoint linearisation can be integrated along a path in field space, and the integrability of that path integral is the self-adjointness.</strong> <strong>The theorem is local: it produces a local density when the equation is local and the multiplier is a function of the fields, and the corpus's word "action" means a local density.</strong></p>
+<h3 id="3-three-checkable-conditions-for-a-second-order-system">3. Three checkable conditions for a second-order system</h3>
+<p><strong>Define the mass matrix $\Lambda_{ab}=\partial E_{a}/\partial(\partial_{\imath}\partial_{\jmath}\xi_{b})$ (symmetrised in $\imath,\jmath$), $A_{ab}=\partial E_{a}/\partial(\partial_{\imath}\xi_{b})$ and $B_{ab}=\partial E_{a}/\partial\xi_{b}$; then $E$ is variational at unit multiplier exactly when, for every $a,b$ and every direction $\imath$,</strong></p>
+<ol>
+<li><strong>symmetry of the mass matrix</strong>, $\Lambda_{ab}=\Lambda_{ba}$;</li>
+<li><strong>the damping condition</strong>, $A_{ab}+A_{ba}=2\,\partial_{\imath}\Lambda_{ab}$;</li>
+<li><strong>the curl condition</strong>, $B_{ab}-B_{ba}=\frac12\partial_{\imath}(A_{ab}-A_{ba})$.</li>
+</ol>
+<p><strong>The first says the highest-derivative coefficient is symmetric, as a Hessian's is; the second says the first-order-in-velocity part is the total derivative of the mass matrix, a term removable by a total derivative and unable to survive as genuine damping; the third says the algebraic part is a gradient up to the antisymmetric piece the first-order part may carry.</strong> <strong>These constrain no solution but the form of the equation, so a single counterexample settles the question with no search over candidate Lagrangians — the test is finite, and it is a differentiation.</strong> <strong>In the field case $d/dt$ becomes $\partial_{\imath}$ summed over four directions, the total derivative a four-divergence, and the list is unchanged: a field equation and a mechanical equation are graded by the same list.</strong></p>
+<h3 id="4-damping-the-failure-the-escape-and-why-the-escape-is-not-taken">4. Damping: the failure, the escape, and why the escape is not taken</h3>
+<p><strong>For $E=m\ddot\xi+\gamma\dot\xi+k\xi=0$ with $m,k&gt;0$ and $\gamma\ge0$, the mass matrix $\Lambda=m$ is symmetric, so condition 1 holds, while $A=\gamma$ makes condition 2 read $\gamma+\gamma=2\frac{d}{dt}m=0$, which fails for every $\gamma\ne0$: the term that makes the equation dissipative is precisely the term the condition excludes, and the failure is one line, exact.</strong> <strong>In words, a first-order term in the equation comes from a first-order term in the density, and a first-order term in a density is a total derivative unless something breaks the integration by parts; in one variable there is nothing to contract with, so a damping that survives the integration by parts is not the variation of anything.</strong></p>
+<p><strong>The escape: multiply the equation by a nowhere-zero $\mu(t)$; condition 2 becomes $2\mu\gamma=2\dot\mu m$, so $\dot\mu=(\gamma/m)\mu$ and $\mu=e^{\gamma t/m}$ — the Caldirola–Kanai Lagrangian</strong></p>
+<p>$$
+\mathcal{L}=\tfrac12e^{\gamma t/m}\bigl(m\dot\xi^{2}-k\xi^{2}\bigr),
+$$</p>
+<p><strong>whose Euler–Lagrange equation is $e^{\gamma t/m}(m\ddot\xi+\gamma\dot\xi+k\xi)=0$, the damped equation; so a multiplier exists and it is a function of the time alone.</strong> <strong>The corpus does not take it for three reasons, of which only the third is decisive: the Lagrangian is explicitly time-dependent, so the energy it defines is not conserved and the Hamiltonian is not the physical energy; the multiplier depends on absolute time and not on the state; and the escape does not survive the field case — when the damping is a spatial operator, the multiplier condition 2 demands is $\hat\mu=\exp\bigl(\frac1m\int^{t}\hat\gamma\,dt'\bigr)$ with $\hat\gamma$ an operator on the spatial dependence, which is not a function of the event and is not local, so a multiplier nonlocal in space repairs the equation only by an action nonlocal in space.</strong> <strong>This separates Rayleigh's function from viscosity: a damping algebraic in the velocity, $\mathcal{R}=\frac12\gamma\dot\xi^{2}$ with force $\partial\mathcal{R}/\partial\dot\xi$, can be absorbed by a time-only multiplier; a damping that is a spatial operator, the $\nu\nabla^{2}\vec v$ of viscosity, cannot be absorbed by any local multiplier, because the operator it must invert is the Laplacian.</strong></p>
+<h3 id="5-the-multiplier-is-where-the-corpuss-criterion-is-stricter">5. The multiplier is where the corpus's criterion is stricter</h3>
+<p><strong>Helmholtz allows a multiplier: $E$ is variational up to a multiplier when there is an invertible matrix $M_{ab}$ of functions on the jet with $M_{ab}E_{b}=\delta S/\delta\xi_{a}$.</strong> <strong>The fluid block's criterion asks a strictly narrower question — is this equation the Euler–Lagrange equation of <em>this</em> coordinate, at multiplier one? — and three grades follow: at unit multiplier and a named coordinate the equation is that coordinate's momentum balance; at a nonzero multiplier Helmholtz passes and the criterion fails, so the equation is variational but not as that coordinate's momentum and carries no conjugate charge; with no multiplier and no $S$ neither passes.</strong> <strong>The middle grade is the interesting one and the corpus meets it twice: the Caldirola–Kanai oscillator, and the combination of the criterion article, where the real part of the field equation multiplied by the conjugate is a genuine equation and not one coordinate's variation.</strong> <strong>A multiplier destroys the current reading, because it multiplies the current by a matrix that is not the identity, so the object whose divergence vanishes is no longer the momentum of the named coordinate: at multiplier one the equation's own left side is the divergence, at any other multiplier it is a linear combination of divergences.</strong> <strong>So the criterion implies Helmholtz at unit multiplier, but not conversely — it is strictly stronger, and every failure of Helmholtz is a failure of the criterion while not every failure of the criterion is a failure of Helmholtz.</strong></p>
+<h3 id="6-the-interaction-is-one-way-and-passing-helmholtz-is-not-having-an-admitted-term">6. The interaction is one-way, and passing Helmholtz is not having an admitted term</h3>
+<p><strong>A group cannot manufacture a density: invariance is a condition on a density and not a construction of one, so if the linearisation is not self-adjoint no group's invariance requirement can create an action.</strong> <strong>As a containment, the variation map takes densities onto the variational equations; invariance selects a subspace of the densities and Helmholtz characterises the image, and narrowing the domain cannot enlarge the image — so a non-variational equation is non-variational in every sector, and the group does not bound what Helmholtz can accept.</strong></p>
+<p><strong>The converse error is that a carrier can pass the second filter and carry no admitted term: a massless abelian vector before gauge fixing has a quadratic kernel satisfying Helmholtz, and the kernel is not invertible — the gauge orbit being a flat direction — and non-invertibility is not non-existence of an action but the absence of a propagator, a different diagnosis with a different repair.</strong> <strong>A non-invertible kernel is repaired by a term (gauge fixing, or ghosts) added to an action that exists; a non-variational equation is repaired by nothing, because the obstruction is in the equation's structure.</strong> <strong>Hence four grades must be kept apart: variational at unit multiplier and invertible (Klein–Gordon, Proca); variational but not invertible (Maxwell, Yang–Mills); variational at a constant local multiplier (Dirac, with $\gamma_{0}$, which is the $\bar{\tilde\Xi}$ multiplier); and not variational at any local multiplier (the viscous term).</strong> <strong>Only the fourth is Helmholtz's veto — the second is gauge degeneracy, the third a change of pairing — and reading the second as the fourth is why gauge fixing must not be described as repairing a missing action.</strong></p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li><strong>It does not claim the filters are unrelated in practice</strong>: they are sequential in the construction and independent in their verdicts — a term failing invariance is absent, and the resulting equation is what Helmholtz then grades.</li>
+<li><strong>It does not claim Helmholtz is the tighter filter</strong>: in the corpus it vetoes exactly one thing, the viscous term, and passes every carrier used, while invariance excludes far more (every gauge mass, every non-invariant contraction, every wrong reality type) — the emphasis is not that one is deep and the other shallow.</li>
+<li><strong>It does not settle whether the viscous equations might become variational in an enlarged setting</strong> — a nonlocal action, an operator multiplier, hidden degrees of freedom are all outside the corpus's definition of action as a local density.</li>
+<li><strong>It does not decide sign, normalisation, stability, a single-history reading of dissipation, or uniqueness of the multiplier</strong>; a variational equation has infinitely many actions differing by a constant, a total derivative and a positive factor, and any constant multiple of an admissible multiplier is admissible.</li>
+<li><strong>It does not claim global existence</strong>: Helmholtz's conditions are local integrability conditions, like a closed form that is not exact, and a reader applying them to a patched object such as a connection on a nontrivial bundle must state which patch — the corpus's actions are global by construction, so the local theorem suffices here.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Invariance asks whether a term is allowed inside a density; Helmholtz asks whether an equation comes from any density at all, testing the self-adjointness of the equation's linearisation in the field pairing.</li>
+<li>For a second-order system that test is three conditions — symmetric mass matrix, first-order part equal to the total derivative of the mass matrix, algebraic part a gradient up to the antisymmetric piece.</li>
+<li>The damped oscillator fails the second condition for every $\gamma\ne0$, and the Caldirola–Kanai multiplier $e^{\gamma t/m}$ repairs only algebraic damping, leaving viscosity, a spatial operator, with no local multiplier and hence no local action.</li>
+<li>The corpus's criterion is Helmholtz at multiplier one and one coordinate, so it is strictly stronger, and the grades — unit multiplier, nonzero multiplier, no multiplier, and separately non-invertibility — must not be conflated.</li>
+<li>The interaction is one-way: invariance selects a subspace of densities and Helmholtz characterises their image, so no group can manufacture a density, while passing Helmholtz does not mean an admitted term exists.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Invariance and Helmholtz answer different questions about different objects — a term's place in a density and an equation's provenance from any density — and neither constrains the other, which is why the viscous term's failure is a failure of self-adjointness, group-blind and final, and not a statement about symmetry.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The framing about the corpus's most-quoted and most-used sentences, the note on what the corpus adds to Helmholtz and why the article sits where it does, the pairing's provenance in the algebra, the composition paragraph ordering the filters, the summary of notation, the summary, and the further reading.</li>
+</ul>
+<p>Kept: the six-row side-by-side table with both critical rows and the viscous-fluid argument; the problem statement, the self-adjointness criterion, the Hessian and converse-theorem argument and the locality remark; all three conditions with their readings and the mechanical-to-field transcription; the damped oscillator's exact failure, the integration-by-parts explanation, the Caldirola–Kanai multiplier with all three reasons and the operator multiplier, and the Rayleigh-versus-viscosity separation; the multiplier definition and all three grades, the two meetings of the middle grade and the current argument; the containment argument, the non-invertibility-versus-non-existence distinction with its two repairs, and all four grades; and all five disclaimers.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

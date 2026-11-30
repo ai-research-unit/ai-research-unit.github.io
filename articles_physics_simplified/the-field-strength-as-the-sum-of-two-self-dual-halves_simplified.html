@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Field Strength as the Sum of Two Self-Dual Halves: $(1,0)\oplus(0,1)$ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A field strength is a two-form — six real components, the same six the Lorentz algebra has in its adjoint — and the Hodge dual, squaring to, is a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-field-strength-as-the-sum-of-two-self-dual-halves-math0-simplified"><strong>The Field Strength as the Sum of Two Self-Dual Halves: $(1,0)\oplus(0,1)$ (simplified)</strong></h1>
+<p><strong>Claim.</strong> <strong>A field strength is a two-form — six real components, the same six the Lorentz algebra has in its adjoint — and the Hodge dual, squaring to $-1$, is a complex structure whose $\pm i$ eigenspaces split it into two self-dual halves of three complex components each, the two three-dimensional complex representations $(1,0)$ and $(0,1)$, which are the two helicities.</strong></p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-six-components-that-are-the-lie-algebra">1. Six components that are the Lie algebra</h3>
+<p><strong>The two-form is</strong></p>
+<p>$$
+F=\tfrac12\sum_{\imath,\jmath}F_{\imath\jmath}\,dR_{\imath}\wedge dR_{\jmath},\qquad F_{\imath\jmath}=\frac{\partial A_{\jmath}}{\partial R_{\imath}}-\frac{\partial A_{\imath}}{\partial R_{\jmath}},
+$$</p>
+<p><strong>with the six independent components organised into electric and magnetic three-vectors, $F_{0k}=E_{\imath}$ and $F_{k\chi}=-\epsilon_{k\chi\kappa}cB_\kappa$ — so the split into $\vec E$ and $\vec B$ is a choice of observer's frame.</strong> <strong>The bivector space is the vector part of $\mathbb{B}$: the six-dimensional real space spanned by the products $\vec e_{\imath}\vec e_\chi$, equivalently the scalar-free part, equivalently the Lorentz Lie algebra itself; the corpus's field-strength biquaternion</strong></p>
+<p>$$
+\tilde F=i\vec E-c\vec B
+$$</p>
+<p><strong>is an element of that space, with the components of $F$.</strong> <strong>Since the bivector space <em>is</em> $\mathfrak{so}(1,3)$, the field strength is a Lie-algebra-valued field and the identification is not an analogy — one fact that decides the transformation law below.</strong></p>
+<p><strong>The six are not a four-vector and not a pair of three-vectors glued together by hand: a four-vector has four components, a pair of three-vectors six arbitrary ones, and the six of a two-form are the <em>antisymmetric</em> six, transforming into one another under boosts so that electric and magnetic components mix.</strong> <strong>That mixing is the physical content of "a moving charge's electric field has a magnetic field".</strong></p>
+<h3 id="2-the-dual-is-a-complex-structure">2. The dual is a complex structure</h3>
+<p><strong>In four dimensions the Hodge dual of a two-form is a two-form,</strong></p>
+<p>$$
+\star F_{\imath\jmath}=\tfrac12\sum_{\rho\sigma}\varepsilon_\rho\varepsilon_\sigma\,\epsilon_{\imath\jmath\rho\sigma}F_{\rho\sigma},\qquad \star:(\vec E,\vec B)\longmapsto\bigl(c\vec B,\,-\vec E/c\bigr),
+$$</p>
+<p><strong>a quarter turn in each of the three planes spanned by $(E_{\imath},cB_{\imath})$, and</strong></p>
+<p>$$
+\star^{2}=-1 .
+$$</p>
+<p><strong>So the dual is a complex structure on the six-dimensional bivector space with eigenvalues $\pm i$; the minus sign is the Lorentzian sign pattern's, since in four Euclidean dimensions the dual's square would be $+1$ and the split $\pm1$ rather than $\pm i$.</strong> <strong>In the algebra the dual is multiplication by a scalar imaginary,</strong></p>
+<p>$$
+\star\tilde F=-i\,\tilde F,
+$$</p>
+<p><strong>the identity the corpus's split article proves — so the two halves are the eigenspaces of <em>left multiplication</em> by $i$ on the complexified vector part, and the split is an algebraic operation on the element, not a tensor operation on the components.</strong> <strong>The two descriptions agree because the bivector basis is real and the dual's action on it is multiplication by $i$ up to the orientation convention.</strong></p>
+<h3 id="3-the-split-the-naming-and-the-reality-condition">3. The split, the naming, and the reality condition</h3>
+<p>$$
+\mathcal{F}_{+}=\tfrac12\bigl(F+i\star F\bigr),\qquad \mathcal{F}_{-}=\tfrac12\bigl(F-i\star F\bigr),\qquad \star\mathcal{F}_{\pm}=\mp i\,\mathcal{F}_{\pm},\qquad F=\mathcal{F}_{+}+\mathcal{F}_{-},
+$$</p>
+<p><strong>the two being the <strong>self-dual</strong> and <strong>anti-self-dual</strong> halves.</strong> <strong>The naming is fixed by the sign convention of that display: the $\star$-eigenvalue $-i$ half is the self-dual one, and it is the half the Riemann–Silberstein combination $\vec N=\vec E+ic\vec B$ represents, $F+i\star F\leftrightarrow2\vec N$.</strong> <strong>The opposite naming is used in some of the literature, and reversing the orientation density exchanges the names and changes nothing else — so a reader must check the convention before comparing two sources, and this article uses the corpus's.</strong></p>
+<p><strong>Each half is a three-dimensional <em>complex</em> space carrying one of the two three-dimensional complex representations of the Lorentz algebra — the two $\mathfrak{sl}_2$ summands of the complexification, written $(1,0)$ and $(0,1)$ in the labelling by a pair of half-integers:</strong></p>
+<p>$$
+\mathcal{F}_{+}\in(1,0),\qquad \mathcal{F}_{-}\in(0,1).
+$$</p>
+<p><strong>So the split of the field strength is the split <em>The Two Commuting Complex Triples</em> performs on the algebra.</strong></p>
+<p><strong>For a <em>real</em> field the halves are complex conjugates, $\overline{\mathcal{F}_{+}}=\mathcal{F}_{-}$, so the anti-self-dual half carries no data beyond the self-dual one and $\vec N$ alone contains the six real components of $(\vec E,\vec B)$.</strong> <strong>On the complexified field space the two halves are independent, and only there do the pair of triples act independently.</strong> <strong>That is the precise content of the title: the sum is a sum of conjugate halves for a real field and a sum of independent halves for a complexified one.</strong></p>
+<h3 id="4-the-riemannsilberstein-vector-collapses-maxwells-equations">4. The Riemann–Silberstein vector collapses Maxwell's equations</h3>
+<p><strong>With</strong></p>
+<p>$$
+\vec N=\vec E+ic\vec B,\qquad \tilde F=i\vec N,
+$$</p>
+<p><strong>a complex vector whose real part is the electric field and whose imaginary part is the magnetic induction in units of $c$ — six real components packed into three complex ones — the sourceless Maxwell equations</strong></p>
+<p>$$
+\vec\nabla_\Phi\cdot\vec E=0,\quad \vec\nabla_\Phi\cdot\vec B=0,\quad \vec\nabla_\Phi\times\vec E=-\partial_t\vec B,\quad \vec\nabla_\Phi\times\vec B=\frac{1}{c^{2}}\partial_t\vec E
+$$</p>
+<p><strong>collapse pairwise into two complex equations:</strong></p>
+<p>$$
+\vec\nabla_\Phi\cdot\vec N=0,\qquad \vec\nabla_\Phi\times\vec N=\frac{i}{c}\,\partial_t\vec N .
+$$</p>
+<p><strong>The first combines Gauss's law with the absence of magnetic charge, the second Faraday's law with Ampère's law.</strong> <strong>The collapse is checked on a plane wave: with $2\pi\vec\nu_\Phi=\omega\hat z/c$, a right-handed triad $\vec B=\hat k\times\vec E/c$ and $\vec N=\vec E+ic\vec B$, the divergence vanishes identically and the curl equation holds for one circular polarisation with the eigenvalue $2\pi\vec\nu_\Phi\times\vec N=-i\omega\vec N/c$, reproducing $\vec\nabla_\Phi\times\vec N=\tfrac ic\partial_t\vec N$ under $\partial_t\to-i\omega$ and $\vec\nabla_\Phi\to2\pi i\vec\nu_\Phi$.</strong> <strong>For the opposite circular polarisation the same convention gives $\vec N=0$: that mode is purely anti-self-dual in this naming, and the vanishing of $\vec N$ is the statement that its self-dual half is zero.</strong></p>
+<p><strong>So the two circular polarisations are the two eigenfields — one annihilated by the self-dual projector, the other by the anti-self-dual one — and the two nonzero halves are the two helicities $\pm1$.</strong> <strong>That is why the split is called a helicity decomposition, and why the field's two degrees of freedom are the two halves and not the six components.</strong></p>
+<h3 id="5-the-transformation-law-is-the-adjoint-not-the-congruence">5. The transformation law is the adjoint, not the congruence</h3>
+<p><strong>Because the field strength is Lie-algebra-valued, the Lorentz group acts on it by the <strong>adjoint</strong>,</strong></p>
+<p>$$
+\tilde F\longmapsto\mathrm{Ad}_{\tilde U}(\tilde F)=\tilde U\tilde F\tilde U^{-1},
+$$</p>
+<p><strong>and not by the congruence $\tilde U\tilde F\tilde U^{*}$ that acts on momenta and on four-vectors.</strong> <strong>The congruence is an isometry of the norm and not an automorphism of the algebra, so it does not preserve the bivector space as a Lie algebra: applied to a field strength it gives the right answer for rotations — where the two actions coincide — and the wrong answer for boosts.</strong> <strong>So a computation using the congruence on $\tilde F$ passes every rotation test and fails on every boost, which is the worst failure mode and why the warning is stated twice in the corpus.</strong></p>
+<p><strong>The adjoint preserves the split, because it preserves the complex structure, $\mathrm{Ad}_{\tilde U}(\star\tilde F)=\star\,\mathrm{Ad}_{\tilde U}(\tilde F)$ — both being built from the same invariant tensors — and on each half it acts through the corresponding $\mathfrak{sl}_2$ summand: the $(1,0)$ action on $\mathcal{F}_{+}$ and the $(0,1)$ action on $\mathcal{F}_{-}$.</strong> <strong>Over $\mathbb{C}$ the two actions are independent, and that is the sense in which the field strength is a sum of two independent halves; over $\mathbb{R}$ they are tied by the reality condition, which is why a real field's two halves are not separately observable — the split is a change of basis in the field space and not a decomposition into two physical fields.</strong></p>
+<h3 id="6-the-potential-the-phase-shift-and-one-complex-equation">6. The potential, the phase shift, and one complex equation</h3>
+<p><strong>The field strength is not fundamental: it is the exterior derivative of a potential one-form $A$, $F=dA$, and under the Lorentz group a one-form transforms as a vector, so its carrier is $(\tfrac12,\tfrac12)$ — the same carrier as the momentum and the coordinate — while the two-form has the carrier $(1,0)\oplus(0,1)$.</strong></p>
+<p><strong>The potential is not unique: for any function $\chi$, $A\mapsto A+d\chi$ gives the same $F$, because $d(A+d\chi)=dA+d^{2}\chi=dA$ and $d^{2}=0$ is the statement that mixed partial derivatives commute.</strong> <strong>So the shift is a symmetry of the theory and not of the potential, and the physical content is the equivalence class.</strong> <strong>A one-form assigns to each direction of a curve a rate, $A(\dot x)$ — what a connection does — and the field strength is its curvature, $F_{\imath\jmath}=\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}$; in the abelian case the field tensor is invariant, and the absence of a commutator $[A_{\imath},A_{\jmath}]$ is why the carrier is the bivector and not a tensor product of two vector carriers.</strong></p>
+<p><strong>The shift moves the potential <em>within its own carrier</em>, so $(\tfrac12,\tfrac12)$ is not invariant under the shift as a space of fields — infinitely many potentials describe one field, and the shift is the redundancy — while $(1,0)\oplus(0,1)$ is untouched, because $d$ of the exact part is zero.</strong> <strong>So the field strength's carrier carries a representation and nothing more, and the potential's carries one only after the exact one-forms are quotiented out; that quotient is why the potential's longitudinal and scalar parts are not physical, and it is the representation-theoretic form of the statement that the photon has two helicities and not four.</strong></p>
+<p><strong>With $F=dA$, $dF=0$ is automatic (the Bianchi identity, equivalent to the two homogeneous Maxwell equations), and the vacuum field equation is $d\star F=0$ (equivalent to the two inhomogeneous equations with zero sources): two equations for one object, of the same differential order and the same form.</strong> <strong>Letting $\mathcal{F}=F+i\star F$, one has $d\mathcal{F}=dF+i\,d\star F$, so</strong></p>
+<p>$$
+d\mathcal{F}=0\iff dF=0\ \text{and}\ d\star F=0 :
+$$</p>
+<p><strong>the real part is the Bianchi identity and the imaginary part the field equation — the title in one line.</strong> <strong>It is not a trick: $d\mathcal{F}=0$ is four complex equations on three complex components, not independent because $d^{2}=0$ gives one relation among them, so the system imposes exactly three complex conditions on three complex unknowns — $6$ real conditions on $6$ real components, the same count as the four real Maxwell equations of a free field.</strong> <strong>With sources the field equation becomes $d\star F=\star j$ and the complex equation acquires an inhomogeneous right-hand side, $d\mathcal{F}=\star j$ with $j$ the current one-form, while the Bianchi identity remains automatic — one complex inhomogeneous equation and one identity.</strong></p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li><strong>The six components are not a four-vector and not an arbitrary pair of three-vectors</strong>; they are the antisymmetric six.</li>
+<li><strong>The split is not a decomposition into two physical fields for a real field</strong>: over $\mathbb{R}$ the halves are conjugate and only their combination is observable.</li>
+<li><strong>The naming of self-dual versus anti-self-dual is convention</strong>, exchanged by reversing the orientation density.</li>
+<li><strong>The congruence is not the field strength's transformation law</strong>; it passes rotation tests and fails on boosts.</li>
+<li><strong>The complex equation is not a trick</strong>: the equation counts match.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A field strength is a two-form with six real components and is an element of the Lorentz Lie algebra, with electric and magnetic three-vectors as its frame-dependent split.</li>
+<li>The Hodge dual squares to $-1$, so it is a complex structure whose $\pm i$ eigenspaces split the complexified field into self-dual and anti-self-dual halves of three complex components each, the representations $(1,0)$ and $(0,1)$.</li>
+<li>The self-dual half is the Riemann–Silberstein vector $\vec N=\vec E+ic\vec B$, in which the four vacuum Maxwell equations collapse into two complex ones, the two circular polarisations being the two helicities $\pm1$.</li>
+<li>The Lorentz group acts by the adjoint and not the congruence, preserving each half, while the reality condition ties the halves together over $\mathbb{R}$.</li>
+<li>The field is the curvature $F=dA$ of a potential whose carrier $(\tfrac12,\tfrac12)$ is quotiented by the exact forms, and the pair of Maxwell equations is the single complex equation $d\mathcal{F}=0$ with $\mathcal{F}=F+i\star F$.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Because the Hodge dual is a complex structure on the six-dimensional bivector space, the field strength is one complex three-component field whose real and imaginary parts carry the Bianchi identity and the field equation, and whose two halves are the two helicities.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The cross-references to the field-strength biquaternion, self-dual split, duality-rotation exercise and Maxwell-formulation articles, the detailed derivation of the dual on the algebra's vector part, and the Summary of Notation and Further Reading.</li>
+</ul>
+<p>Kept: the two-form with its component formula; the electric and magnetic identifications with $F_{0k}$ and $F_{k\chi}$; the bivector space as the vector part, the scalar-free part and $\mathfrak{so}(1,3)$; $\tilde F=i\vec E-c\vec B$; the not-a-four-vector argument with the boost mixing; the dual's definition and action on $(\vec E,\vec B)$ with the quarter-turn reading; $\star^{2}=-1$ with the Euclidean contrast; $\star\tilde F=-i\tilde F$ and the left-multiplication statement; the two eigenfields with both eigenvalues and the sum; the naming convention with $F+i\star F\leftrightarrow2\vec N$ and the orientation warning; $(1,0)$ and $(0,1)$ with the $\mathfrak{sl}_2$ summands; the reality condition, the conjugate halves and the complexified independence; $\vec N$ with $\tilde F=i\vec N$; all four Maxwell equations and both collapsed complex equations with their pairings; the plane-wave verification with $2\pi\vec\nu_\Phi$, the right-handed triad, the eigenvalue and the substitution rules; the vanishing $\vec N$ on the opposite polarisation; the helicities $\pm1$; the adjoint action with $\tilde U\tilde F\tilde U^{-1}$; the congruence's failure on boosts and the rotation coincidence; the split's preservation with the commuting identity and the two restricted actions; the independence over $\mathbb{C}$ and the tie over $\mathbb{R}$; $F=dA$ with the $(\tfrac12,\tfrac12)$ carrier; the shift with $d^{2}=0$; the connection and curvature reading with the abelian and non-abelian cases; the carrier behaviour under the shift with the quotient and the two-helicities remark; $dF=0$, $d\star F=0$, $\mathcal{F}=F+i\star F$ and the real/imaginary decomposition; the equation count $6$ real on $6$ real; the sourced form $d\mathcal{F}=\star j$; and all five disclaimers.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

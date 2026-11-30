@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Mass Shell and the Scalar Part: What a Congruence Preserves (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. One quadratic form, (the real part of the sum of the four squared coefficients ), is on the material plane and on the informational plane, and a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-mass-shell-and-the-scalar-part-what-a-congruence-preserves-simplified"><strong>The Mass Shell and the Scalar Part: What a Congruence Preserves (simplified)</strong></h1>
+<p><strong>Claim.</strong> One quadratic form, $\mathcal{N}(\tilde Q)=\mathrm{Re}\sum_{\imath}q_{\imath}^{2}$ (the real part of the sum of the four squared coefficients $q_{\imath}$), is $-m^{2}c^{2}$ on the material plane and $\tfrac14(1-\lvert\vec s\rvert^{2})$ on the informational plane, and a congruence — the map $\mathrm{Cg}_{\tilde U}:\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$ (the frame action, with ${}^{*}$ the Hermitian conjugation) — preserves $\mathcal{N}$ and moves twice the scalar part $2\,\mathrm{Sc}$ in both sectors without exception; so in the material sector the definition and the group pin the same coordinate, while in the informational sector they pin different ones, and that asymmetry is the article's whole subject.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-one-form-two-planes">1. One form, two planes</h3>
+<p>Write the element as $\tilde Q=q_0e_t+q_1e_1+q_2e_2+q_3e_3$. The material plane is the anti-Hermitian one ($q_0$ imaginary, $\vec q$ real), the informational plane the Hermitian one ($q_0$ real, $\vec q$ imaginary). On the informational plane $q_0$ is real and $q_j=is_j/2$, so</p>
+<p>$$
+\mathcal{N}=\tfrac14-\tfrac14\lvert\vec s_{\Psi}\rvert^{2},
+$$</p>
+<p>which is the impurity: at most $\tfrac14$, and zero on the pure states. On the material plane $q_0=iE/c$ and $q_j=p_j$, so</p>
+<p>$$
+\mathcal{N}=-\frac{E^{2}}{c^{2}}+\lvert\vec p\rvert^{2}=-m^{2}c^{2},
+$$</p>
+<p>minus the mass shell (with $E$ the energy, $\vec p$ the momentum, $m$ the mass and $c$ the speed of light). There are not two definitions of one symbol but one polynomial evaluated on two linear subspaces of the complexification. The two ranges look unrelated — one bounded above by $\tfrac14$, the other unbounded below — and they are the same function of different arguments. The signs are inherited from the algebra, not conventional: the impurity is positive and bounded because a state has unit scalar part and a vector no longer than one, and the mass shell is negative because the Minkowski signature puts the time component in with the opposite sign.</p>
+<h3 id="2-in-both-sectors-the-congruence-does-exactly-two-things">2. In both sectors the congruence does exactly two things</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Material, $\mathbb{B}_{\Phi}$</th>
+<th>Informational, $\mathbb{B}_{\Psi}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Plane</td>
+<td>anti-Hermitian</td>
+<td>Hermitian</td>
+</tr>
+<tr>
+<td>$\mathcal{N}$</td>
+<td>$-m^{2}c^{2}$</td>
+<td>$\tfrac14(1-\lvert\vec s\rvert^{2})$</td>
+</tr>
+<tr>
+<td>What the <em>definition</em> fixes</td>
+<td>$\mathcal{N}=-m^{2}c^{2}$</td>
+<td>$2\,\mathrm{Sc}=1$</td>
+</tr>
+<tr>
+<td>$\mathcal{N}$ under the congruence</td>
+<td>fixed</td>
+<td>fixed</td>
+</tr>
+<tr>
+<td>$2\,\mathrm{Sc}$ under the congruence</td>
+<td>runs, $2iE/c$</td>
+<td>runs</td>
+</tr>
+<tr>
+<td>Does the group preserve the fixed coordinate?</td>
+<td>yes</td>
+<td>no</td>
+</tr>
+<tr>
+<td>What the sector's own reading does</td>
+<td>stays put</td>
+<td>must project, then runs</td>
+</tr>
+</tbody>
+</table></div>
+<p>The numbers behind the table: over one hundred random (state, boost) pairs the worst deviation in $\mathcal{N}$ is $3.3\times10^{-16}$, while the change in $2\,\mathrm{Sc}$ from its value of one has median $0.165$, minimum $6.7\times10^{-5}$ and maximum $2.314$. The group is an isometry of the form and a shear of the slice.</p>
+<p><strong>Material.</strong> On shell at nine rapidities from $-2$ to $2$, the invariant $E^{2}/c^{2}-\lvert\vec p\rvert^{2}$ stays at $m^{2}c^{2}$ to $1.8\times10^{-15}$ while $E/c$ runs from $1.000$ to $3.762$ and $\lvert\vec p\rvert$ to $3.627$: a boost carries an on-shell element to another on-shell element of the same mass, and the mass does not move.</p>
+<p><strong>Informational.</strong> At $\beta=0.5$ and $\lvert\vec h_{\Psi}\rvert=1.6$, so $\Theta=0.8$ (with $\beta$ the boost parameter and $\Theta$ the angle read from the state's vector), a boost of $+0.4$ along the axis sends $2\,\mathrm{Sc}$ from $1$ to $0.808317724032$, and a boost of $-0.3$ sends it to $1.247551186271$; both match $\cosh\theta-\tanh\Theta\sinh\theta$ to twelve digits. The image is a positive element off the slice.</p>
+<h3 id="3-the-asymmetry-fixed-twice-versus-fixed-once">3. The asymmetry: fixed twice versus fixed once</h3>
+<p>In the material sector the two mechanisms are one: mass is fixed by the definition of the object (a particle is on its mass shell) and fixed by the group, because the group preserves $\mathcal{N}$ — which is why <em>the frame cannot move the mass</em> is true twice over and a reader never has to ask which statement is meant. In the informational sector the mechanisms differ, and only one holds: the definition fixes $2\,\mathrm{Sc}=1$, because a state is a density operator and the trace of its $2\times2$ image is one, but the group does not preserve $2\,\mathrm{Sc}$, moving it by $\cosh\theta+s_{\parallel}\sinh\theta$ (with $s_{\parallel}$ the component along the boost).</p>
+<p>That is not a defect. A state is a normalised object, so its normalisation is a convention that has to be restored after every group element; a four-momentum is not normalised, so there is nothing to restore. The asymmetry is the asymmetry between a <em>ray</em> and a <em>vector</em>, and it explains why the material articles never divide the element by anything while the informational ones all divide — and the division is the reason the impurity runs.</p>
+<h3 id="4-the-running-impurity-is-a-consequence-not-a-second-fact">4. The running impurity is a consequence, not a second fact</h3>
+<p>Divide the image by its own $2\,\mathrm{Sc}$ and the radius obeys velocity addition. With $z=-\tanh\Theta$ and $t=\tanh\theta$,</p>
+<p>$$
+z'=\frac{z+t}{1+zt},
+$$</p>
+<p>verified to $2.2\times10^{-16}$ over twelve pairs, and the read modulus is $\tanh\lvert\Theta-\theta\rvert$ to the same accuracy; the impurity follows because it is a function of the radius alone. So the running is not an extra postulate about thermodynamics: it is what a normalised object does when a group that ignores its normalisation acts on it. The material sector has no analogue because it has no normalisation to spend.</p>
+<p>Off the slice $\mathcal{N}$ has a scale, and the scale-free combination is the state's own. Doubling an element multiplies $\mathcal{N}$ by four and $\mathrm{Sc}$ by two, so $\mathcal{N}/(\mathrm{Sc}\,\tilde Q)^{2}$ is unchanged. Measured on one state under scales $0.5$, $2$ and $7.3$: $\mathcal{N}$ runs $0.018750$, $0.300000$ and $3.996750$, $2\,\mathrm{Sc}$ runs $0.5$, $2$ and $7.3$, and the ratio is $0.300000000000000$ in all four cases including the original. That is what makes the impurity a property of the state and not of the representative; the companions use the slice because the slice is conventional, and the ratio is what the conventional choice is protecting.</p>
+<h3 id="5-the-two-statements-and-the-two-misreadings">5. The two statements, and the two misreadings</h3>
+<p>The correct statement: the frame cannot move $\mathcal{N}$; it moves the slice, and the impurity read on the re-fixed slice therefore runs. The wrong statement: <em>a boost purifies a state</em>, or <em>a boost lowers its entropy</em>, without qualification. No boost purifies anything — $\mathcal{N}$ of the element is fixed, and the only route to a lower read impurity is a different frame, not a different state. The wrong statement is a category error: purity is a property of the cone and a boost is a symmetry of the cone, and symmetries do not change invariants. What a boost changes is which state an observer holds.</p>
+<p><strong>$\mathcal{N}=0$ is not masslessness on the informational plane.</strong> There $\mathcal{N}=0$ means pure: at $\lvert\vec s\rvert=1$ the form is $0$, at $0.999$ it is $4.9975\times10^{-4}$, at $0.5$ it is $0.1875$. On the material plane $\mathcal{N}=0$ means null, the light cone reached by $E^{2}/c^{2}=\lvert\vec p\rvert^{2}$. The two zero sets are different subsets of different planes written with the same equation; confusing them yields the false claims that a pure state is trivial or that a photon is a pure state. Nullness is nullness for this form and says nothing about zero energy, zero probability, or the Hermitian form, whose value on an idempotent is $\tfrac12$ (verified on a rank-one projector: $\tfrac12\operatorname{tr}\rho=0.5$ and $\rho^{2}=\rho$). The maximally mixed state has $\tfrac12\operatorname{tr}=0.5$ and $\mathcal{N}=\tfrac14$; the idempotents have $\tfrac12\operatorname{tr}=0.5$ and $\mathcal{N}=0$: the Hermitian form does not distinguish them, the quaternionic form does, and the second is the one the geometry is drawn with.</p>
+<p><strong>$\mathcal{N}$ needs the slice or the ratio.</strong> Off the slice, $\mathcal{N}$ alone is a form with a scale, not a property of a state. The remedy is one of two, both in use: place the element on the slice $2\,\mathrm{Sc}=1$ and read $\mathcal{N}$ there, or take the scale-free ratio $\mathcal{N}/(\mathrm{Sc})^{2}$; they agree on the slice, and only the second survives a rescaling.</p>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It does not claim the two sectors are unrelated: they share the form, the group and the sign structure, and what differs is which coordinate the definition pins.</li>
+<li>It does not claim that mass runs in any frame: $\mathcal{N}$ is preserved by the congruence in both sectors, so there is no frame in which a particle's mass changes.</li>
+<li>It does not claim that entropy is an invariant: the entropy of the <em>element</em> is fixed and the entropy of the <em>read state</em> moves.</li>
+<li>It does not extend beyond one element: one particle, one state, no interaction; a multi-element object would need the tensor structure, which the article does not have.</li>
+</ul>
+<h2 id="object-and-reading">Object and Reading</h2>
+<p>The object is the element and its form $\mathcal{N}$; the reading is which coordinate the sector pins. The material reading pins $\mathcal{N}$ and lets $2\,\mathrm{Sc}$ run; the informational reading pins $2\,\mathrm{Sc}$ and must re-pin it after every group element, so its $\mathcal{N}$ appears to run. The article's point is that the run is a fact about the reading, not about the object.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>One polynomial $\mathcal{N}=\mathrm{Re}\sum q_{\imath}^{2}$ reads as the impurity $\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})$ on the Hermitian plane and as $-m^{2}c^{2}$ on the anti-Hermitian one.</li>
+<li>The congruence preserves $\mathcal{N}$ to $3.3\times10^{-16}$ over one hundred boosts and moves $2\,\mathrm{Sc}$ by a median of $0.165$ and at most $2.314$.</li>
+<li>In the material sector definition and group agree, so $E/c$ runs from $1.000$ to $3.762$ at a mass fixed to $1.8\times10^{-15}$.</li>
+<li>In the informational sector the group moves $2\,\mathrm{Sc}$ from $1$ to $0.808317724032$ at $\theta=+0.4$, $\Theta=0.8$, so the projection is forced and the radius then follows velocity addition to $2.2\times10^{-16}$.</li>
+<li>What survives a rescaling is the ratio $\mathcal{N}/(\mathrm{Sc})^{2}$, unchanged at $0.300000000000000$ under scales $0.5$, $2$ and $7.3$, and $\mathcal{N}=0$ means pure in one sector and null in the other.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>A congruence preserves the quadratic form and moves the scalar part in both sectors, so mass is fixed twice in the material sector — by definition and by the group — while normalisation is fixed only once in the informational sector, which forces the projection and makes the read impurity run while the scale-free ratio stands still.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full derivation that $\mathcal{N}$ is one polynomial on two subspaces, and the detailed numerical survey of the hundred boosts.</li>
+<li>The inverted table presented as a warning, and the two-objections section on whether the asymmetry is bookkeeping.</li>
+<li>The treatment of the maximally mixed state and the idempotents as the two fixed points of the sector.</li>
+<li>The Summary of Notation and the Further Reading.</li>
+</ul>
+<p>All numbers and tolerances are kept: $3.3\times10^{-16}$, median $0.165$, minimum $6.7\times10^{-5}$, maximum $2.314$, $1.8\times10^{-15}$, $1.000$ to $3.762$, $3.627$, $0.808317724032$, $1.247551186271$, $2.2\times10^{-16}$, $4.9975\times10^{-4}$, $0.1875$, the scale triple and the ratio $0.300000000000000$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

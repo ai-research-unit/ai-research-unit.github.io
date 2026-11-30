@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One Obstruction, Four Groups: The Gauge Mass That Is Never Admitted (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A connection transforms inhomogeneously,, so a mass term — quadratic, with no derivative, hence a tensor built from a connection — cannot be…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="one-obstruction-four-groups-the-gauge-mass-that-is-never-admitted-simplified"><strong>One Obstruction, Four Groups: The Gauge Mass That Is Never Admitted (simplified)</strong></h1>
+<p><strong>Claim.</strong> <strong>A connection transforms inhomogeneously, $A_{\imath}\mapsto\tilde gA_{\imath}\tilde g^{-1}+\tilde g\,\partial_{\imath}\tilde g^{-1}$, so a mass term $m^{2}\sum_{\imath}A_{\imath}A_{\imath}$ — quadratic, with no derivative, hence a tensor built from a connection — cannot be invariant in any group: the same computation forbids the gluon's mass, the photon's, the $W$'s and $Z$'s before breaking, and the fifteen generators' of $\mathrm{SU}(4)$, differing only in the index range.</strong></p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-argument-once">1. The argument, once</h3>
+<p><strong>The second term of the transformation is the whole difference between a connection and a tensor, and it is why a coordinate cannot be a vector: expanding the transformed mass term, the conjugation part gives back $m^{2}\sum A_{\imath}A_{\imath}$ by cyclicity, the derivative part gives a positive-definite contribution, and the cross term, linear in $\partial\tilde g^{-1}$, is nonzero whenever $\tilde g$ varies.</strong> <strong>The failure is not a cancellation gone wrong but the absence of a partner: there is no second term in a mass term that could cancel the cross term.</strong></p>
+<p><strong>Infinitesimally, with $\tilde g=e^{\alpha^{a}\tau_{a}}$ and $\tau_{a}$ anti-Hermitian, $\delta A_{\imath}=[A_{\imath},\alpha]+\partial_{\imath}\alpha$, so</strong></p>
+<p>$$
+\delta\Bigl(m^{2}\sum_{\imath}A_{\imath}A_{\imath}\Bigr)=2m^{2}\sum_{\imath}A_{\imath}\bigl([A_{\imath},\alpha]+\partial_{\imath}\alpha\bigr),
+$$</p>
+<p><strong>which vanishes for every $\alpha$ only if $m=0$ — this is the invariance filter applied to one candidate, with the same answer in every group.</strong> <strong>The obstruction is not the mass but the inhomogeneous term of the transformation; were $A$ a tensor, the mass term would be admitted, and that is Proca.</strong></p>
+<h3 id="2-the-four-cases-one-computation">2. The four cases, one computation</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>group</th>
+<th>index range</th>
+<th>what fails</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathrm{U}(1)$</td>
+<td>$1$</td>
+<td>the derivative term alone: $\delta A_{\imath}=\partial_{\imath}\lambda$, so the variation $2m^{2}A_{\imath}\partial_{\imath}\lambda$ is a total derivative only for constant $\partial_{\imath}\lambda$, that is never for a local $\lambda$</td>
+</tr>
+<tr>
+<td>$\mathrm{SU}(2)$</td>
+<td>$3$</td>
+<td>both pieces: $[A_{\imath},\alpha]$ is generically nonzero, so even a constant $\alpha$ fails</td>
+</tr>
+<tr>
+<td>$\mathrm{SU}(3)$</td>
+<td>$8$</td>
+<td>both pieces, with the eight Gell-Mann generators</td>
+</tr>
+<tr>
+<td>$\mathrm{SU}(4)$</td>
+<td>$15$</td>
+<td>both pieces, with the fifteen generators and sixteen arrays</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The abelian case is the weakest form — no commutator, and the obstruction survives on the derivative term alone — and the non-abelian cases fail on the commutator as well.</strong> <strong>What changes across the four is only the index range $1$, $3$, $8$, $15$; what does not change is the inhomogeneous term, the cross term it produces, and the verdict; the group's dimension never enters.</strong> <strong>The corpus's sentences are four statements of this: the photon's mass is forbidden by the abelian case; the electroweak vector masses must come from a scalar's expectation, because the mass term is not admitted and the only route to a massive vector is an admitted term that produces an effective mass (the scalar's kinetic term with $\langle\Xi\rangle\ne0$), which is why "spontaneous symmetry breaking" is not decoration; "a mass term $m^{2}\sum_{a}\sum_{\imath}G_{a,\imath}G_{a,\imath}$ is not admitted, because it is not invariant; the gluon is therefore massless by what the action permits and not because its mass happens to be small" — note that this does not say the mass is unobserved, only that the action has no place to put one; and "no mass for the fifteen", with the masses coming from $\langle\Xi\rangle$ and being the restructuring's.</strong> <strong>A reader who takes the four sector sentences as four discoveries looks for a common cause and finds, correctly, that the group is not it — the invariance requirement is.</strong></p>
+<h3 id="3-the-contrast-that-makes-it-sharp-proca">3. The contrast that makes it sharp: Proca</h3>
+<p><strong>A Proca field carries the same carrier and admits the mass term, because it is not a connection: it transforms as a tensor, with no inhomogeneous term, so</strong></p>
+<p>$$
+\mathcal{L}_{\mathrm{Proca}}=-\tfrac14\sum_{\imath\jmath}F_{\imath\jmath}F_{\imath\jmath}+\tfrac12m^{2}\sum_{\imath}A_{\imath}A_{\imath}
+$$</p>
+<p><strong>has both terms admitted — same symbol, same carrier, same dimension, opposite verdict, because the transformation law differs.</strong> <strong>The mass term there also does two jobs: varying it produces $m^{2}\partial_{\imath}A_{\imath}=0$ as part of the field equation, so the Lorenz condition is a consequence of the action and not an extra constraint, whereas in the gauge theory that role is played by a gauge choice imposed by hand because no admitted term imposes it.</strong> <strong>The Proca action is the anti-gauge action: its mass is precisely the candidate the gauge filter rejects, which is why a massive vector and a gauge field cannot be the same object and why the electroweak vector masses require breaking.</strong></p>
+<h3 id="4-the-exclusion-is-group-blind-the-survivor-set-is-not">4. The exclusion is group-blind; the survivor set is not</h3>
+<p><strong>The invariant polynomials of the adjoint are generated by $\operatorname{tr}F^{k}$ for $k=2,\dots,N$ ($N$ the size of the defining representation): $\mathrm{SU}(2)$ has no cubic, $d_{abc}\equiv0$, so $\operatorname{tr}F^{3}\equiv0$ identically; $\mathrm{SU}(3)$ has a nonzero cubic generated by $d_{abc}$; $\mathrm{SU}(4)$ has the cubic and a quartic — so the number of admissible terms at a given dimension is a function of the group, and the function is the rank.</strong> <strong>At dimension four this does not bite: $\operatorname{tr}F^{3}$ has dimension six and the Pauli term dimension five, so the four groups' dimension-four lists coincide, and the corpus's one action per force is a fact about dimension four and not about groups.</strong> <strong>At dimension six the term is admitted by $\mathrm{SU}(3)$ and $\mathrm{SU}(4)$ and forbidden by $\mathrm{SU}(2)$, with the carrier, the transformation law and the dimension all unchanged — a verdict that is the group's and no other filter's.</strong> <strong>Two further facts are the group's: the reality type of the fundamental — $\mathrm{SU}(2)$'s is pseudo-real, so a single doublet admits a Majorana mass, while $\mathrm{SU}(3)$'s is complex, so a triplet alone does not and the term needs a triplet–antitriplet pair — and the Casimir, which fixes the normalisation the group assigns to a term it admits, so the same $\operatorname{tr}F^{2}$ carries a different coefficient at each force, and that coefficient is the group's index and not a convention.</strong> <strong>So the gauge-mass obstruction is group-blind, which is why four sectors state it identically, and the survivor set is group-specific, which is why their actions are not one action with a different index range.</strong></p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li><strong>It does not claim every group forbids every mass</strong>: a group acting on a tensor forbids nothing, and a <em>global</em> symmetry forbids nothing either — the whole argument is the locality of the transformation; a mass term is forbidden by a local symmetry, not by a symmetry.</li>
+<li><strong>It does not claim the obstruction is dynamical</strong>: nothing says a massive gluon is unstable or inconsistent, only that the density cannot contain the term; whether the resulting theory is healthy is a separate question.</li>
+<li><strong>It does not explain the masses that do occur</strong> — the $W$'s, the $Z$'s and the fifteen's come from a scalar's expectation, a different mechanism in a different article; this article explains the absence and only the absence.</li>
+<li><strong>It does not claim the group decides nothing</strong>, since the survivor set outside the mass term is group-specific.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A connection's transformation carries an inhomogeneous derivative term, so a derivative-free quadratic mass term produces a cross term with no partner to cancel it.</li>
+<li>Infinitesimally the variation is $2m^{2}\sum_{\imath}A_{\imath}([A_{\imath},\alpha]+\partial_{\imath}\alpha)$, which vanishes for every generator only at $m=0$.</li>
+<li>The same computation covers $\mathrm{U}(1)$, $\mathrm{SU}(2)$, $\mathrm{SU}(3)$ and $\mathrm{SU}(4)$, differing only in the index range $1$, $3$, $8$, $15$, with the abelian case the weakest form and the obstruction surviving on the derivative term alone.</li>
+<li>The Proca field, being a tensor, admits the same mass term, and there the mass imposes the Lorenz condition instead of needing a gauge choice imposed by hand — the anti-gauge action.</li>
+<li>What the group decides is everything else: the cubic $\operatorname{tr}F^{3}$ exists for $\mathrm{SU}(3)$ and $\mathrm{SU}(4)$ and vanishes for $\mathrm{SU}(2)$, so at dimension six the survivor sets differ even though the mass verdict does not.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Because a connection transforms with an inhomogeneous derivative term, no local group — abelian or not, of any dimension — admits a mass term for it, and that one group-blind verdict is why four sectors' actions share their short list while differing in everything else.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The audit framing about one action per force and the shape-of-the-article paragraph, the summary of notation, the summary, and the further reading.</li>
+</ul>
+<p>Kept: the inhomogeneous law, the three-part expansion with the partnerless cross term, the infinitesimal variation and the $m=0$ conclusion, the tensor-versus-connection qualification; the four-case table, all four corpus quotations, the abelian weakness and the electroweak mass route; the Proca density, the Lorenz-condition consequence and the anti-gauge reading; the invariant-ring statement with $d_{abc}\equiv0$, the dimension-four versus dimension-six contrast, the Majorana reality types and the Casimir normalisation; and all three disclaimers plus the group-decides-nothing correction.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

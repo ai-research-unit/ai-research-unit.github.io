@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What the Biquaternion Algebra Cannot Do: A Catalogue of Algebraic Obstructions (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Twenty-three statements of the form &quot;there is no element, subalgebra or operation of (the biquaternion algebra, complex numbers tensored with the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions-simplified"><strong>What the Biquaternion Algebra Cannot Do: A Catalogue of Algebraic Obstructions (simplified)</strong></h1>
+<p><strong>Claim.</strong> Twenty-three statements of the form "there is no element, subalgebra or operation of $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ (the biquaternion algebra, complex numbers tensored with the quaternions) with such-and-such a property" can each be proved from the algebra's defining relations, and together they mark the boundary at which the algebra's own resources end and something else — an extended space of functions, an imported statistical metric, an explicitly chosen direction, or a physical posit — must take over.</p>
+<p>The catalogue is not a list of defects. It is the ledger of what the algebra supplies exactly (the state space, the two forms, the unitarity group, the centre) and what it does not, with each entry carrying its consequence and its minimal remedy.</p>
+<h2 id="how-an-obstruction-is-certified">How an Obstruction Is Certified</h2>
+<p>An item qualifies only if three conditions hold. <strong>The statement is purely algebraic</strong>: it says no element, subspace or operation of $\mathbb{B}$ has a stated property, not that a particular writing fails to exhibit one. <strong>The proof is from the defining relations</strong>: $\vec e_{\imath}^{2}=-e_t$ for $\imath=x,y,z$, $\vec e_x\vec e_y=\vec e_z$ with cyclic companions, and the centrality of the scalar imaginary $i$, together with standard facts about finite-dimensional simple algebras (transitivity of the $*$-unitary group on directions, tensor-dimension counts, innerness of derivations, cyclicity of the trace, the Bures/Fisher metric). <strong>The consequence and the remedy are both stated</strong>: what must be adjoined, chosen or imported for the framework to proceed.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-obstructions-of-commutativity-and-the-centre-o1o4">1. Obstructions of commutativity and the centre (O1–O4)</h3>
+<p>The algebra is not commutative, and its centre is the two-real-dimensional $\mathbb{C}e_t$ (the scalar multiples of the identity). The only central elements equal to their own square are $0$ and $e_t$, since $\tilde Q_3=ce_t$ with $c^{2}=c$ gives $c\in\{0,1\}$, so there is no non-trivial central split and no intrinsic superselection structure; the two-sided span of any non-zero element is the whole algebra, $\mathbb{B}\tilde Q\mathbb{B}=\mathbb{B}$ for $\tilde Q\neq0$, which is the algebra's simplicity.</p>
+<p>There is no maximal commutative subalgebra invariant under the full symmetry group. The maximal commutative subalgebras are two-complex-dimensional: the semisimple ones $\mathbb{A}_{\vec u}=\mathbb{C}e_t\oplus\mathbb{C}(i\vec u)$ for a unit direction $\vec u$ (parametrised by $\mathbb{RP}^{2}$, the real projective plane of directions) and the nilpotent ones, the centralizers of a non-zero element of vanishing square. A subalgebra invariant under the $*$-unitary group would contain, with each non-central element, all its conjugates; for $\tfrac12(e_t+i\vec u)$ those conjugates span all four complex dimensions, and for a nilpotent element they span the three complex dimensions of the vector subspace, so neither fits in two. The only invariant commutative subalgebra is the centre, which is not maximal.</p>
+<p>Consequences: no canonical classical bit, no preferred pointer basis, no observable global phase (the centre acts trivially on the states), and no internal determination of the algebra's own parameters. Remedies: choose a context (a Hermitian observable) and work in its centralizer; adjoin a label algebra; import the parameters.</p>
+<h3 id="2-obstructions-of-the-two-quadratic-forms-o5o10">2. Obstructions of the two quadratic forms (O5–O10)</h3>
+<p>The framework needs two forms and neither alone will do. The Hermitian form is positive definite but fixed only up to its scale; the biquaternion norm is canonical but indefinite, of inertia $(1,3)$ on the informational sector $\mathbb{B}_{\Psi}$ (one positive direction, three negative) and $(3,1)$ on the material sector $\mathbb{B}_{\Phi}$, and it vanishes on non-zero elements — the null cone. So no single form is both canonical and positive: the form the algebra fixes canonically is indefinite, and the positive form is fixed only up to a normalisation that must be stated.</p>
+<p>Three further limits follow. The norm's flat quadratic form gives a flat interior, not the Bures metric of mixed states, so the statistically distinguished metric must be imported (the Fisher metric). There is no intrinsic norm without a representation: the norm is defined on a chosen representation, which must be fixed once. And the invariance group of the biquaternion norm, $G_N$, is not $\mathrm{U}(2)$, because the norm is multiplicative rather than additive, so the two preservation problems — preserving the norm and preserving the state space — must be kept separate. Physically, the canonical form of a relativistic element is the interval, indefinite, which is the algebraic shape of why a relativistic one-particle description needs an added positive structure rather than an available one.</p>
+<h3 id="3-obstructions-of-finite-dimension-and-zero-divisors-o11o14">3. Obstructions of finite dimension and zero divisors (O11–O14)</h3>
+<p>The algebra is four-complex-dimensional, hence not a division algebra: it has zero divisors, which are not a defect but the light cone. There are no canonical commutation relations inside it — no commutator can take a central value, by cyclicity of the trace — so a field algebra requires passing to function spaces. There is no internal tensor factorisation, by a dimension count: the two-mode arena is $\mathbb{B}\otimes\mathbb{B}\cong M_4(\mathbb{C})$ and must be built, so the algebra is intrinsically a one-mode (one-qubit) theory, the single-mode truncation being exact and the many-mode theory the tensor tower over it. And an invertible element that preserves the norm for every Hermitian generator is forced into the centre: there is no genuinely biquaternionic norm-preserving quantum physics, only a complex scalar field with a two-level carrier.</p>
+<h3 id="4-obstructions-of-the-sector-structure-o15o17">4. Obstructions of the sector structure (O15–O17)</h3>
+<p>The split $\mathbb{B}=\mathbb{B}_{\Psi}\oplus\mathbb{B}_{\Phi}$ is a grading of the Lie algebra but not of the associative algebra, since $\mathbb{B}_{\Psi}\mathbb{B}_{\Psi}\not\subseteq\mathbb{B}_{\Psi}$: the product of two Hermitian elements need not be Hermitian. The Hermitian sector is not a subalgebra and carries no intrinsic complex structure, because $i\mathbb{B}_{\Psi}=\mathbb{B}_{\Phi}$ — multiplication by $i$ leaves the sector. And the two parts of an element are not canonical: the decomposition depends on a chosen direction, since the group acts transitively on the directions. Consequences: the material and informational sectors cannot be treated as independent algebras; the complex structure must be put on the elements rather than on the sector; and a declared direction must be checked for invariance. The remedy for the grading failure is to use commutators or the trace instead of products.</p>
+<h3 id="5-obstructions-of-dynamics-multiplication-and-brackets-o18o23">5. Obstructions of dynamics, multiplication and brackets (O18–O23)</h3>
+<p>The algebra contains no time and no Hamiltonian: its derivations are inner, so $[H,\cdot]$ with $H$ in the algebra generates no translation group, and the dynamics must be imported (a channel semigroup for thermodynamics). It contains no value for its own central parameters and no algebraic scale. It contains no stable classical sector under a generic dynamics, since generic rotations move axes, so classicality needs decoherence or coarse-graining. The measurement problem is untouched: O1, O2 and O18 together leave the choice of context, the absence of superselection structure and the absence of dynamics, and an interpretive structure must be added.</p>
+<p>Every operation the algebra supplies is a product $\tilde Q\mapsto a\tilde Q b$, and a left multiplication acts by the same element on the two parts $\tilde Q_L$ and $\tilde Q_R$, so it is chirality-blind: the framework's apparatus is vector-like by construction, and the chiral structure, the discrete operations and the energy-sign split have no left-multiplicative representative. A mass term is therefore not a left multiplication but a breaking, realised by the right multiplication by $\tfrac12(i\vec e_x-\vec e_y)$.</p>
+<p>Of the four antisymmetric parts of the products, only the plain one closes as a Lie bracket; the three that carry a conjugation fail the Jacobi identity. The bracket that interference and the quantum pairings need is thus not a Lie algebra, and the failures are read as the first operations of a higher structure.</p>
+<h2 id="the-catalogue-in-one-table">The Catalogue in One Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Obstruction</th>
+<th>Algebraic locus</th>
+<th>Remedy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>O1 no canonical maximal commutative subalgebra</td>
+<td>transitive action on the directions</td>
+<td>choose a context</td>
+</tr>
+<tr>
+<td>O2 no central split</td>
+<td>the only central idempotents are $0$ and $e_t$</td>
+<td>adjoin a label algebra</td>
+</tr>
+<tr>
+<td>O3 centre acts trivially on states</td>
+<td>$Z(\mathbb{B})\cong\mathbb{C}$</td>
+<td>none needed</td>
+</tr>
+<tr>
+<td>O4 parameters not determined</td>
+<td>centrality of the parameters</td>
+<td>import the data</td>
+</tr>
+<tr>
+<td>O5 biquaternion norm indefinite</td>
+<td>inertia $(1,3)$ on $\mathbb{B}_{\Psi}$</td>
+<td>use the Hermitian form for positivity</td>
+</tr>
+<tr>
+<td>O6 norm vanishes on states</td>
+<td>null cone</td>
+<td>read the metric from the second variation</td>
+</tr>
+<tr>
+<td>O7 no form both canonical and positive</td>
+<td>scale-free relations</td>
+<td>state the normalisation</td>
+</tr>
+<tr>
+<td>O8 no Bures metric</td>
+<td>flat quadratic form</td>
+<td>import the Fisher metric</td>
+</tr>
+<tr>
+<td>O9 no intrinsic norm</td>
+<td>representation required</td>
+<td>fix the representation once</td>
+</tr>
+<tr>
+<td>O10 $G_N\neq\mathrm{U}(2)$</td>
+<td>multiplicativity of the norm</td>
+<td>separate the two preservation problems</td>
+</tr>
+<tr>
+<td>O11 zero divisors</td>
+<td>four complex dimensions</td>
+<td>none needed</td>
+</tr>
+<tr>
+<td>O12 no commutator with a central value</td>
+<td>cyclicity of the trace</td>
+<td>pass to function spaces</td>
+</tr>
+<tr>
+<td>O13 no internal tensor factorisation</td>
+<td>dimension count</td>
+<td>use $\mathbb{B}^{\otimes n}$</td>
+</tr>
+<tr>
+<td>O14 unit forced central</td>
+<td>norm preservation for all $\tilde H_{\Psi}$</td>
+<td>accept the complex scalar field</td>
+</tr>
+<tr>
+<td>O15 sectors not an algebra grading</td>
+<td>$\mathbb{B}_{\Psi}\mathbb{B}_{\Psi}\not\subseteq\mathbb{B}_{\Psi}$</td>
+<td>use commutators or the trace</td>
+</tr>
+<tr>
+<td>O16 no complex structure on $\mathbb{B}_{\Psi}$</td>
+<td>$i\mathbb{B}_{\Psi}=\mathbb{B}_{\Phi}$</td>
+<td>put it on the elements</td>
+</tr>
+<tr>
+<td>O17 the two parts are not canonical</td>
+<td>transitive action on the directions</td>
+<td>declare the direction and check invariance</td>
+</tr>
+<tr>
+<td>O18 no time or Hamiltonian</td>
+<td>inner derivations only</td>
+<td>import the dynamics</td>
+</tr>
+<tr>
+<td>O19 measurement problem untouched</td>
+<td>O1, O2, O18 together</td>
+<td>add interpretive structure</td>
+</tr>
+<tr>
+<td>O20 no algebraic scale</td>
+<td>scale-free relations</td>
+<td>import the scales</td>
+</tr>
+<tr>
+<td>O21 no stable classical sector</td>
+<td>generic rotations move axes</td>
+<td>decoherence or coarse-graining</td>
+</tr>
+<tr>
+<td>O22 multiplication chirality-blind</td>
+<td>a left multiplication acts by the same element on both parts</td>
+<td>carry the exchange by a right multiplication and a direction</td>
+</tr>
+<tr>
+<td>O23 no conjugation-carrying bracket closes</td>
+<td>the associator defect of each conjugated product</td>
+<td>read the defect as the first operation of a higher structure</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-the-catalogue-does-not-say">What the Catalogue Does Not Say</h2>
+<p>It does not withdraw the algebra's positive results: the state space as the unit-weight slice of the future cone, the transition probability as the normalised Hermitian form read through the trace, the Fubini–Study metric as the second variation of the biquaternion norm, the Kähler structure, the unitarity theorem and the centre as the classical sector all stand. The obstructions concern what those structures cannot additionally be asked to do.</p>
+<p>Most of them are shared with ordinary complex quantum physics: no canonical maximal commutative subalgebra, no preferred basis, the measurement problem, the external status of the Hamiltonian and of the arrow of time, the absence of a derivation of dimensionful parameters, the need for a representation to define a norm, and the impossibility of canonical commutation relations in a finite-dimensional algebra are generic, and complex quantum physics meets all of them with an external Hilbert space, an external Hamiltonian and an interpretation. What is <strong>specific</strong> to this framework is the coexistence of two quadratic forms with different invariance groups (O5–O10), the Hermitian sector being no subalgebra and carrying no complex structure (O15–O16), the unit forced into the centre so that no genuinely biquaternionic norm-preserving quantum physics exists (O14), the non-canonicity of the split (O17), the two-real-dimensional centre used as the whole classical sector with the resulting absence of superselection structure (O2), and the chirality-blindness of every operation (O22). Among the consequences is a localisation ceiling: the algebra reaches $SU(2)$ but not $SU(3)$, so a Standard-Model-like internal group cannot be generated from the algebra alone and must be carried by an enlarged algebra.</p>
+<p>An algebra that could be asked to do everything would determine its own parameters, select its own bases, fix its own scales and contain its own time; no algebra does, and demanding it is not a standard of adequacy in physics. What a structural framework owes its reader is an exact account of the division of labour, and the list is that account for $\mathbb{B}$.</p>
+<h2 id="physical-readings">Physical Readings</h2>
+<p>Each obstruction has a positive interpretation, and the catalogue is best read as their index: the zero divisors are the light cone, the absence of a central split is the absence of intrinsic superselection structure, the failure of commutativity is the orientation of the material composition, and the failure of the sesquilinear brackets to close is the absence of a Lie algebra for interference. Read as a whole it is the framework's <strong>ledger of forbidden structures</strong> — not conservation laws, since a forbidden structure is not a conserved quantity — and it is what a proposed addition must be checked against.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Twenty-three no-go statements about $\mathbb{B}$ are certified by being purely algebraic, proved from the defining relations, and stated with both their consequence and their remedy.</li>
+<li>The obstructions of the centre and the forms say that no classical bit, no superselection structure and no single canonical positive form exist, the biquaternion norm being indefinite with inertia $(1,3)$ on the informational sector.</li>
+<li>The obstructions of dimension and sectors say that the algebra is a one-mode theory with zero divisors and no internal tensor factorisation, that its sectors form no algebra grading, and that a norm-preserving unit is forced into the centre.</li>
+<li>The obstructions of dynamics, multiplication and brackets say that time, the Hamiltonian, the scales and the classical sector are all imported, that every left multiplication is chirality-blind, and that only the plain antisymmetric part closes as a Lie bracket.</li>
+<li>Most of these are shared with ordinary complex quantum physics; what is specific — two forms with different groups, a non-subalgebra Hermitian sector, a central unit, a non-canonical split, a two-real-dimensional classical sector and chirality-blind multiplication — is the set a reader must weigh.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The biquaternion algebra exactly supplies a state space, two quadratic forms, a unitarity group and a two-real-dimensional centre, and provably supplies nothing else — no canonical basis, no superselection structure, no internal time or scale, no chirality-carrying multiplication and no closing conjugation-carrying bracket — so the catalogue's twenty-three entries, each with a remedy, are the framework's map of where imported structure must begin.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The individual proofs of O1–O23, each given in the original in the form statement–proof–consequence–remedy.</li>
+<li>The physical readings in full (the no-go set for internal symmetry, the canonical-versus-positive trade-off, the one-mode reading, basis-freedom, and mass as a breaking rather than a product).</li>
+<li>The certification section's discussion of which standard theorems are invoked where, the Legacy Pauli Gamma formulation, the Summary of Notation and the Further Reading.</li>
+</ul>
+<p>Retained: all twenty-three statements and remedies, the count and grouping, the inertia patterns $(1,3)$ and $(3,1)$, the four complex dimensions, $\mathbb{B}\otimes\mathbb{B}\cong M_4(\mathbb{C})$, the two central idempotents $\{0,e_t\}$, $G_N\neq\mathrm{U}(2)$, the ceiling at $SU(2)$ without $SU(3)$, and the mass breaking $\tfrac12(i\vec e_x-\vec e_y)$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

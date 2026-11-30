@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biquaternion Physical Interpretation of Operator Chirality (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Chirality is a side: a pure left multiplier carries the left slot, a pure right multiplier the right slot, a scalar both slots at once, and the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="biquaternion-physical-interpretation-of-operator-chirality-simplified"><strong>Biquaternion Physical Interpretation of Operator Chirality (simplified)</strong></h1>
+<p><strong>Claim.</strong> <strong>Chirality is a side</strong>: a pure left multiplier carries the left slot, a pure right multiplier the right slot, a scalar both slots at once, and the remaining operators no single side — physics uses one basis operator $-iR_u$ (for a scalar-free $u$ with $u^2=-e_t$) which <strong>is an example of the right slot and never the definition of it</strong>, the Dirac operator is a pure left multiplier, the two therefore commute, and <strong>what carries a field from one value to the other is not the mass of the pair but a right multiplication by an element that anticommutes with $u$.</strong></p>
+<p><strong>Two words, one used here.</strong> <em>Operator</em> chirality is the side on which an operator multiplies; <em>spinor</em> chirality is the value an element takes under the chirality operator, and belongs to the bispinor entry. <strong>A value needs a declared axis; a side does not</strong>, and no statement below is about a value.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-definition-the-dimensions-and-what-it-costs">1. The definition, the dimensions, and what it costs</h3>
+<p>A basis operator has two slots — the left one, where $a$ multiplies, and the right one, where $b$ multiplies — and <strong>operator chirality is the slot</strong>: left for a pure left multiplier, right for a pure right multiplier, both for the scalars, and no single side otherwise. <strong>The definition names the two regular maps and nothing else</strong>: no element, root, idempotent, projection, module or axis is needed to state it.</p>
+<p>The two families are four-dimensional each, they overlap in the scalars, and their sum is seven-dimensional inside the sixteen-dimensional endomorphism algebra: $L(\mathbb{B})$ has dimension $4$, $R(\mathbb{B})$ has $4$, $L\cap R$ is the $1$ of the scalars carrying the label <em>both slots</em>, $L+R$ has $7$, and $\operatorname{End}_{\mathbb{C}}(\mathbb{B})$ has $16$ — <strong>the other nine directions have no single side</strong>. <strong>What this buys physically</strong>: the object the older routes obtained after adjoining a root and complexifying the algebra is here one operator, reached without adjoining anything. <strong>What it costs</strong>: nothing is said about states; the slot is a property of an operator.</p>
+<h3 id="2-the-basis-operator-and-its-four-properties">2. The basis operator and its four properties</h3>
+<p>For a single element $u$, scalar-free and with $u^2=-e_t$,</p>
+<p>$$
+-iR_u:\quad \tilde X\mapsto-i\tilde X u,
+$$</p>
+<p>seen by multiplying basis operators: $(-iR_u)^{2}=R_{u^{2}}\ \text{with a sign}=\mathrm I$; $\operatorname{tr}(-iR_u)=0$, because the trace of $R_u$ is four times the scalar part of $u$ and the hypothesis is exactly that this part vanishes; the spectrum is $+1$ and $-1$ with <strong>two dimensions each</strong>; and $[\,L(a),-iR_u\,]=0$ for every $a$, <strong>since a left multiplier and a right multiplier never fail to commute</strong>. <strong>Its side is not chosen but read</strong>: it is a pure right multiplier by construction, so it carries the right slot — the label is a membership in one of the two images, fixed with no element chosen, and the basis operator happens to lie in the right image. <strong>The twin on the other side shows that the slot, not the element, tells the two apart</strong>: for the same $u$, $iL_u$ also squares to the identity, also has trace zero, the same spectrum, and also splits the algebra in two, differing in one respect only — the slot. <strong>The physics does not single out an element; it singles out a side, and $u$ merely picks which member of that side is used.</strong></p>
+<h3 id="3-how-the-sides-read-the-field-equation">3. How the sides read the field equation</h3>
+<p>The free field equation of a massive field is a pair of first-order lines, one member per side, <strong>both acting by left multiplication</strong> — one by the gradient $\tilde\nabla_\Phi$, the other by its quaternion conjugate $(\tilde\nabla_\Phi)^{\natural}$ — related by $\mathsf{C}\,L(a^{\natural})\,\mathsf{C}=R(a)$, so the conjugate member is the same operator read on the other side.</p>
+<p><strong>The two letters of the pair are not the two values of the basis operator</strong>: the pair is two equations for two elements and the mass is the number relating them, each element being the gradient of the other divided by the mass — a change of variable at nonzero mass; the two values of the basis operator are <strong>a second partition of the same algebra, cut by an operator the pair never uses</strong>. A reader who conflates them finds the pair has only the zero solution, the reason being one line: both members of every line are left multiplications, a left multiplication keeps the value, so each line would equate a field of one value with a field of the other.</p>
+<p><strong>The derivative carries each value into itself</strong>, because $L(a)R(b)=R(b)L(a)$ for all $a,b$ and hence $[\,L(a),-iR_u\,]=0$ for every $a$, the gradient included: if $\tilde\Xi$ has a value then so does $\tilde\nabla_\Phi\tilde\Xi$, and a field of definite value stays of definite value under differentiation. <strong>At zero mass the pair decouples</strong>: for a null gradient the solution space of either member is two-dimensional over $\mathbb{C}$, and $-iR_u$ acts on it with $+1$ and $-1$, one state each — <strong>so a massless biquaternion Dirac field carries one state of each value, the standard statement that a massless Dirac fermion has both helicities.</strong></p>
+<h3 id="4-the-mass-two-appearances-two-different-statements">4. The mass: two appearances, two different statements</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Term</th>
+<th>Multiplier</th>
+<th>Slot</th>
+<th>What it does to the value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde\nabla_\Phi\tilde\Xi_R$</td>
+<td>left by $\tilde\nabla_\Phi$</td>
+<td>left</td>
+<td>keeps it</td>
+</tr>
+<tr>
+<td>$(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L$</td>
+<td>left by the conjugate</td>
+<td>left</td>
+<td>keeps it</td>
+</tr>
+<tr>
+<td>$m\tilde\Xi$</td>
+<td>central scalar</td>
+<td>both slots, hence no single side</td>
+<td>keeps it</td>
+</tr>
+<tr>
+<td>$\tilde\Xi v$, $uv+vu=0$</td>
+<td>right by $v$</td>
+<td>right</td>
+<td>exchanges it</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The mass of the pair is a number, and a number has both slots</strong>: $m$ is central, a left multiplier and a right multiplier at once, so it holds both slots and has no single side; <strong>being in both slots it acts on the two values alike, and a term that acts on them alike does not move a field from one to the other</strong> — in the projectors $P_\pm=\tfrac12(\mathrm I\mp iR_u)$ the mass term is diagonal, so no projector of that decomposition carries a field from one value to the other. <strong>The mass is the constant of proportionality that lets the pair say each component is the derivative of the other, and a constant of proportionality is not a carrier.</strong></p>
+<p><strong>What carries a field from one value to the other is a right-slot operation whose condition is anticommutation with $u$:</strong></p>
+<p>$$
+uv+vu=0\ \Longrightarrow\ R_v(-iR_u)=-(-iR_u)R_v,
+$$</p>
+<p>since $R_vR_u=R_{uv}$ and $R_uR_v=R_{vu}$; <strong>when $v$ is invertible perpendicular to $u$ the exchange is isometric</strong>, $\langle R_vP_+\rangle_*^{1/2}=\langle P_+\rangle_*^{1/2}=\sqrt2$ with $P_+$ a rank-two projector, and for $-iR_{\vec e_z}$ the elements that work are the complex combinations $a\vec e_x+b\vec e_y$, not the two units alone.</p>
+<p><strong>The corpus's operator form of the mass is a breaking, not the $m$ of the pair</strong>: since a left multiplication acts by the same element on the two parts and cannot couple them, a mass term is not a left multiplication but a breaking, realised in the conventions as right multiplication by $\tfrac12(i\vec e_x-\vec e_y)$ — which anticommutes with $\vec e_z$ and is <strong>nilpotent</strong>, $\bigl(\tfrac12(i\vec e_x-\vec e_y)\bigr)^{2}=0$, so the map is one-way: it carries the $-1$ part onto the $+1$ part and applying it twice gives zero. <strong>The word breaking is a computation</strong>: the carrier is nilpotent, the term is one-way, and it sits in the right slot.</p>
+<p><strong>Two readings of one word, kept apart</strong>: a mass shell, a dispersion relation or a plane wave uses the pair, because the value plays no part in them; a chiral current, an axial rotation, a condensate or an anomaly coefficient uses the right multiplier, because there the value is the whole subject. <strong>The anticommutation a reader will expect is a statement about the display's derivative and not about the algebra's left multiplier</strong>: on $\mathbb{B}$ the basis operator multiplies on the right and the derivative on the left, so they commute, and the commutation says the basis operator preserves each of its own eigenspaces; in a matrix display the basis operator is diagonal and the derivative off-diagonal, and their anticommutation is that display's way of saying the derivative carries one eigenspace into the other — a property of the display's four frame basis operators $iL_{e_a}R_{e_{\mathrm{spt}(a)}}$, each of which anticommutes with the basis operator. <strong>The conclusion for a solution is the same in either account: if $\tilde\Xi$ is massless then $-iR_u\tilde\Xi$ is massless too.</strong></p>
+<h3 id="5-the-eleven-objects-the-physics-does-not-need">5. The eleven objects the physics does not need</h3>
+<p><strong>No root</strong> (the basis operator needs one element with a stated square and trace, not a root with an idempotent beside it); <strong>no idempotent</strong> (the basis operator is an involution, a sign, not a projection — a projection is a state preparation); <strong>no spectrum as the definition</strong> (chirality is not the two eigenvalues $+1$ and $-1$: <strong>the label has four cases, a spectrum is a list of numbers, and two of the four cases have no spectrum at all</strong>; what the spectrum supplies is the balance, two of each sign); <strong>no Peirce decomposition or basis</strong> (four one-dimensional corners are not the same partition as two two-dimensional halves); <strong>no spinor and no module $S$</strong> (a spinor is an element of a minimal left ideal, a subspace of $\mathbb{B}$, and <strong>the label is not in that space at all</strong> — a spinor is an object the algebra multiplies, the label a property of the thing that multiplies); <strong>no ideal</strong> (the label is a membership in the sixteen-dimensional operator space, an ideal a subspace of the four-dimensional algebra acted on, and the ideals are indexed by the points of a projective line besides, so a definition routed through one would carry that choice, while <strong>the basis operator selects nothing</strong>); <strong>no Clifford algebra</strong> (the anticommutation identity holds here as a fact about five basis operators, not an axiom, and a Clifford algebra fixes a dimension and an inertia while the two images exist for every algebra in every dimension — <strong>a display of the algebra, and a correct display, but not a foundation</strong>); <strong>no matrix unit</strong> (written in any display the basis operator is a sum of four matrix units, and $4$ is the display's number, not the algebra's); and <strong>not the basis operator itself as the definition</strong> — it is an example of the right slot, and an example cannot be the definition.</p>
+<p><strong>Why no anticommutation can give the sign</strong>: if the sign were characterised by anticommuting with the generators it would have to anticommute with $L(e_t)$, which is the identity, and an operator anticommuting with the identity is zero — there is no such operator. <strong>The sign is not produced by an anticommutator; it is produced by the side.</strong></p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li><strong>No derivation of the symmetry group</strong>: the algebra supplies the sign, not the Standard Model group, its representations or its breaking pattern.</li>
+<li><strong>No second kind of field</strong>: the two values belong to fields of one kind — every left multiplier commutes with the basis operator and acts on both alike, so <strong>the algebra is vector-like</strong>, and the Standard Model's distinction between the left-handed field and its conjugate is not an operator distinction of $\mathbb{B}$.</li>
+<li>No matter content and no generations: the number of copies is an input.</li>
+<li><strong>No mass value and no spectrum</strong>: the algebra fixes the slot of the mass term (the right slot) and the element that can carry it (any $v$ with $uv+vu=0$); the number $m$ is dynamical.</li>
+<li><strong>No dynamics</strong>: the algebra names the term that carries a field from one value to the other, not when it acts or with what coefficient beyond $m$.</li>
+<li><strong>The element is a choice</strong>: another scalar-free $u$ gives another basis operator with the same four properties and the same slot, while every label stays where it was — the choice is invisible to the physics, which uses the side.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Operator chirality is the slot in which an operator multiplies, with four cases — left, right, both (the scalars) and none — inside a sixteen-dimensional operator space whose one-sided part is seven-dimensional.</li>
+<li>The basis operator $-iR_u$ for scalar-free $u$ with $u^2=-e_t$ squares to the identity, has trace zero, has spectrum $\pm1$ two-fold, and commutes with every left multiplier, and it is an example of the right slot rather than the definition of chirality.</li>
+<li>Because the Dirac operator is a left multiplier and the basis operator a right one, they commute, so differentiation keeps a field's value and a massless field carries one state of each value.</li>
+<li>The mass appears twice: as the central coefficient $m$ it holds both slots and keeps the value, while as a right multiplication by a $v$ anticommuting with $u$ it exchanges the values, isometrically when $v$ is invertible and one-way when $v$ is nilpotent like $\tfrac12(i\vec e_x-\vec e_y)$.</li>
+<li>None of the eleven usual objects is needed to reach the operator, and the limit is exact: the two values separate fields of one kind, so the algebra is vector-like and cannot supply the Standard Model's second kind of field.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Chirality is the side on which an operator multiplies, so one basis operator reaching the sign without adjoining anything is an example of the right slot, commuting with the left-multiplying Dirac operator, while only a right multiplication anticommuting with $u$ — not the central mass — can carry a field from one value to the other.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The article's order-of-sections and conventions paragraphs, the eleven-object table's full rows (summarised above), the detailed no-Clifford and no-matrix-unit paragraphs beyond their conclusions, the Summary of Notation and Further Reading.</li>
+</ul>
+<p>Kept: the definition with its four cases and its cost; all five dimensions with the nine sidelong directions; the basis operator's display and all four properties with their reasons; its side-read-not-chosen status and the $iL_u$ twin; the pair's structure, the conjugate identity and the two letters versus the two values with the zero-solution argument; the commutation and the derivative's value-preservation; the massless two-state statement; the term table with all four rows; the mass-both-slots argument and $P_\pm$; the anticommutation exchange with both relations and the $\sqrt2$ isometry; the $\tfrac12(i\vec e_x-\vec e_y)$ breaking with its nilpotency and one-way action; the two readings kept apart; the display-versus-algebra anticommutation; the eleven objects with their physical reasons; the identity-anticommutation impossibility; every listed limit including vector-likeness and the choice of $u$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
