@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Left-Right Models with Light Neutrino Mass Prediction and Dominant Neutrinoless Double Beta Decay Rate — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.08_neutrinoless-double-beta/Patra - Left-right models with light neutrino mass prediction…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="left-right-models-with-light-neutrino-mass-prediction-and-dominant-neutrinoless-double-beta-decay-rate"><strong>Left-Right Models with Light Neutrino Mass Prediction and Dominant Neutrinoless Double Beta Decay Rate</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1211.5000 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>M. K. Parida, Sudhanwa Patra</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 14 January 2013</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>6 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.08_neutrinoless-double-beta/Patra - Left-right models with light neutrino mass prediction and dominant neutrinoless double beta decay rate - 1211.5000-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.08_neutrinoless-double-beta/Patra - Left-right models with light neutrino mass prediction and dominant neutrinoless double beta decay rate - 1211.5000.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.08_neutrinoless-double-beta/Patra - Left-right models with light neutrino mass prediction and dominant neutrinoless double beta decay rate - 1211.5000.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the last author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper notes that a large decay rate and light neutrino masses usually contradict each other in TeV-scale models, and shows that a class with high-scale parity restoration escapes the conflict through the gauged inverse see-saw, with the decay dominated by $W_L^-$–$W_R^-$ mediation.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-conflict">The Conflict</h3>
+<p>"In TeV scale left-right symmetric models, new dominant predictions to neutrinoless double beta decay and light neutrino masses are in mutual contradiction because of large contribution to the latter through popular seesaw mechanisms."</p>
+<h3 id="the-resolution">The Resolution</h3>
+<p>"We show that in a class of left-right models with high-scale parity restoration, these results coexist without any contravention with neutrino oscillation data and the relevant formula for light neutrino masses is obtained via gauged inverse seesaw mechanism."</p>
+<h3 id="the-dominant-diagram">The Dominant Diagram</h3>
+<p>"The most dominant contribution to the double beta decay is shown to be via $W_L^--W_R^-$ mediation involving both light and heavy neutrino exchanges"</p>
+<h3 id="the-discriminator">The Discriminator</h3>
+<p>"the model predictions are found to discriminate whether the Dirac neutrino mass is of quark-lepton symmetric origin or without it"</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-stated-tension-then-a-way-out">1. A stated tension, then a way out</h3>
+<p><strong>the idea.</strong> <em>(an argument form.)</em> Two desirable features are shown to conflict in general, and a restricted class is found where they do not.</p>
+<p><strong>What it would add.</strong> A model of how to resolve a genuine tension rather than tune around it.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-inverse-see-saw-as-the-escape">2. Inverse see-saw as the escape</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> Light masses come from an approximate symmetry rather than from a very heavy scale, so the decay rate can stay large.</p>
+<p><strong>What it would add.</strong> A third see-saw type the corpus does not treat.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-neutrino-and-majorana-fermions-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-the-dirac-mass-origin-as-an-observable">3. The Dirac mass origin as an observable</h3>
+<p><strong>the idea.</strong> <em>(a test.)</em> Whether the Dirac mass follows the quark pattern leaves a trace in the decay rate.</p>
+<p><strong>What it would add.</strong> A link from unification assumptions to a measurable number.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-high-scale-parity-low-scale-gauge">4. High-scale parity, low-scale gauge</h3>
+<p><strong>the idea.</strong> <em>(a structure.)</em> Parity restores at a high scale while the right gauge group is accessible, so the two scales differ by orders of magnitude.</p>
+<p><strong>What it would add.</strong> Another two-scale pattern for the corpus's hierarchies.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

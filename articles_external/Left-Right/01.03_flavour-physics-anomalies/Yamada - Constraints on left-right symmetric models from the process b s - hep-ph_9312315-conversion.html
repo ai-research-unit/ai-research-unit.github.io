@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Constraints on Left-Right Symmetric Models from the Process $b\to s\gamma$ — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Yamada - Constraints on left-right symmetric models from the…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="constraints-on-left-right-symmetric-models-from-the-process-math10"><strong>Constraints on Left-Right Symmetric Models from the Process $b\to s\gamma$</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/9312315</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>K. S. Babu, Kazuo Fujikawa, Atsushi Yamada</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 20 December 1993</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (UT-662, BA-93-69)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>17 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.03_flavour-physics-anomalies/Yamada - Constraints on left-right symmetric models from the process b s - hep-ph_9312315-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Yamada - Constraints on left-right symmetric models from the process b s - hep-ph_9312315.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Yamada - Constraints on left-right symmetric models from the process b s - hep-ph_9312315.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for Yamada; the first author is Babu.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper shows that $W_L$–$W_R$ mixing and the charged Higgs both enter $b\to s\gamma$ with an $m_t/m_b$ enhancement, and uses CLEO data to bound the mixing angle and the charged Higgs mass.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-sources">The Sources</h3>
+<p>"In left-right symmetric models, large contributions to the decay amplitude $b\to s\gamma$ can arise from the mixing of the $W_L$ and $W_R$ gauge bosons as well as from the charged Higgs boson."</p>
+<h3 id="the-enhancement">The Enhancement</h3>
+<p>"These amplitudes are enhanced by the factor $m_t/m_b$ compared to the contributions in the standard model."</p>
+<h3 id="the-bounds">The Bounds</h3>
+<p>"We use the recent CLEO results on the radiative $B$ decay to place constraints on the $W_L-W_R$ mixing angle $\zeta$ and the mass of the charged Higgs boson $m_{H^\pm}$."</p>
+<h3 id="the-departure-threshold">The Departure Threshold</h3>
+<p>"Significant departures from the standard model predictions occur when $|\zeta|\gtrsim0.003$ and/or when $m_{H^\pm}\lesssim$ a few TeV."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-chirality-flip-buys-an-enhancement">1. Chirality flip buys an enhancement</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> A right-handed current inserted into a $b\to s$ transition flips the chirality of the internal top, and the flip costs a factor $m_t$ in the numerator against $m_b$ in the denominator. The new contribution is not loop-suppressed relative to the standard one.</p>
+<p><strong>What it would add.</strong> The clearest statement in the corpus of why right-handed currents are not automatically small — a point the corpus's helicity article makes structurally but without this consequence.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/helicity-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-two-sources-one-observable">2. Two sources, one observable</h3>
+<p><strong>The idea.</strong> <em>(a degeneracy.)</em> Mixing and the charged Higgs enter the same amplitude with the same sign structure, so the data bound a combination, and one can be traded against the other.</p>
+<p><strong>What it would add.</strong> A concrete degeneracy the corpus's data article could use as an example of why a single bound rarely fixes a single parameter.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-a-small-number-to-remember">3. A small number to remember</h3>
+<p><strong>The idea.</strong> <em>(a datum.)</em> $|\zeta|\gtrsim0.003$ is where the model departs from the Standard Model in this channel. The mixing angle is bounded at the permille level.</p>
+<p><strong>What it would add.</strong> A numerical anchor for the corpus's statements about how small $W_L$–$W_R$ mixing must be.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-w-and-z-bosons-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-filename-that-misattributes">4. A filename that misattributes</h3>
+<p><strong>The idea.</strong> <em>(a pipeline note.)</em> The file is named for Yamada but Babu is first author. Sorting a corpus by filename puts the paper in the wrong place.</p>
+<p><strong>What it would add.</strong> A concrete case for the conversion rules: the author field must come from the paper, not the filename.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

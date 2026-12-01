@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wilsonian flows and background fields — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Litim - Wilsonian flows and background fields - hep-th_0208216.pdf — a PDF in a subfolder of…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="wilsonian-flows-and-background-fields"><strong>Wilsonian flows and background fields</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-th/0208216</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Daniel F. Litim, Jan M. Pawlowski</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 17 September 2002</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (preprints CERN-TH-2002-213, FAU-TP3-02-24)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>10 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Litim - Wilsonian flows and background fields - hep-th_0208216-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Litim - Wilsonian flows and background fields - hep-th_0208216.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Litim - Wilsonian flows and background fields - hep-th_0208216.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Examines what happens when the regulator itself depends on a background field. The cutoff then carries an implicit scale dependence of its own, which contributes extra terms to the flow. The paper identifies those terms, shows proper-time flows are a special case of the general background-field flow, and quantifies the effect numerically at criticality.</p>
+<p>The useful content is a small, sharp point about bookkeeping: <strong>a cutoff that depends on a field is not a cutoff; it is a cutoff plus a field-dependent coupling</strong>, and the second part has to be accounted for.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-three-roles-of-math9">The three roles of $\Gamma^{(2,0)}$</h3>
+<blockquote>
+<p>"Conceptually, the role of $\Gamma^{(2,0)}$ has been threefold. First of all, its appearance in the regulator has lead to an important simplification. The background field flow becomes essentially diagonal leading to a natural expansion in the eigenfunctions of $\Gamma^{(2,0)}$. Secondly, the deviation from this property is proportional to $\partial_t\Gamma^{(2,0)}$ leading to additional flow terms. Their numerical treatment was more difficult than the standard flow. Thirdly, the regulator cuts off both large momentum and large field amplitude contributions to the flow."</p>
+</blockquote>
+<p>The third point is the one not present elsewhere: a background-field-dependent regulator restricts the <em>field</em> integration as well as the momentum integration. It is a cutoff in field space, not only in momentum space. That is a qualitatively different object from a momentum cutoff.</p>
+<h3 id="the-approximation-and-its-cost">The approximation and its cost</h3>
+<blockquote>
+<p>"We expect that the background field flows presented here are useful for examining 'local' properties such as critical exponents as done in the present case. Global flows have to be studied separately as more care is required concerning the irrelevance of the neglected terms."</p>
+</blockquote>
+<h3 id="the-numbers">The numbers</h3>
+<blockquote>
+<p>"Numerically, a coherent picture has emerged as well. The implicit dependences leave the qualitative result unaffected, supporting the viability of the approximation (9). Still, the corrections are quantitatively large and cannot be neglected for high precision computations. Best agreement with experimental data is achieved for the flows A′ and C′, despite the fact that implicit dependences are suppressed in both cases. This deserves further study, in particular in view of the full background field dependence."</p>
+</blockquote>
+<p>So: the effect never changes a conclusion, and always changes a number. That is the signature of a systematic error that has been correctly identified but not yet removed.</p>
+<h3 id="proper-time-flows-as-a-special-case">Proper-time flows as a special case</h3>
+<p>From the abstract: "It is shown that proper-time flows are approximations to exact background field flows for a specific class of regulators." This is a unification result — a widely used technique is located as one point in a family.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-field-dependent-regulator-is-also-a-field-space-cutoff">1. A field-dependent regulator is also a field-space cutoff</h3>
+<p><strong>The idea.</strong> If the regulator depends on a background field, then it suppresses not only high momenta but also large fluctuations of the field away from the background. The integration is over a bounded region of field space, not just a truncated region of momentum space. That is a different kind of cutoff and it changes what "integrating out" means.</p>
+<p><strong>What it would add.</strong> A distinction the corpus's cutoff language does not make. "Integrate out momenta above $\Lambda$" and "integrate out field configurations far from the background" are different operations with different effects on the effective action; conflating them is easy and this paper shows the cost. If the corpus's regulator is a function of the field as well as of the scale — and an algebraic cutoff often is — then this distinction is live.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the definition of the cutoff.</p>
+<p><strong>What stands in the way.</strong> The setting is a background-field formulation of a scalar theory. The corpus's cutoff may not be expressible as a background-dependent function.</p>
+<h3 id="2-implicit-scale-dependence-must-be-counted-explicitly">2. Implicit scale dependence must be counted explicitly</h3>
+<p><strong>The idea.</strong> When the regulator depends on the field, and the field's expectation value runs, the regulator runs too. That running is an extra contribution to the flow, proportional to $\partial_t\Gamma^{(2,0)}$, and omitting it is an error of the same order as the terms one is keeping.</p>
+<p><strong>What it would add.</strong> A bookkeeping discipline. Any scale-dependent object in the corpus that is built from a running quantity carries a hidden derivative, and the flow equation must contain a term for it. The paper's diagnosis — that these terms are numerically large but qualitatively harmless — is exactly the pattern to expect in a well-controlled truncation, and it is a useful benchmark: if removing such a term changes a conclusion, the truncation was not under control.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the derivation of the flow.</p>
+<p><strong>What stands in the way.</strong> Requires identifying which of the corpus's regulator ingredients run.</p>
+<h3 id="3-a-widely-used-technique-can-be-a-special-case-of-a-general-one">3. A widely used technique can be a special case of a general one</h3>
+<p><strong>The idea.</strong> Proper-time flows are one member of a family of background-field flows, selected by the choice of regulator. Recognising this turns a technique into a point in a space, which means its artefacts are identifiable as the artefacts of that point.</p>
+<p><strong>What it would add.</strong> A way to place the corpus's method. If the corpus's scheme is one point in a family, then its artefacts are characteristic of that point and can be checked against neighbouring points. That is a stronger statement than "the result is scheme independent" because it identifies the direction of the scheme space in which to test.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the scheme discussion.</p>
+<p><strong>What stands in the way.</strong> Requires a family to embed into.</p>
+<p><em>Not absorbed:</em> the explicit flow equations, the numerical comparison of flows A, A′, C, C′ at criticality, the scalar critical exponents, and the discussion of gauge-theory implications.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

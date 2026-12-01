@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wilsonian renormalization group and the Lippmann-Schwinger equation with a multitude of cutoff parameters — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Epelbaum - Wilsonian renormalization group and the Lippmann-Schwinger equation with a multitude…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="wilsonian-renormalization-group-and-the-lippmann-schwinger-equation-with-a-multitude-of-cutoff-parameters"><strong>Wilsonian renormalization group and the Lippmann-Schwinger equation with a multitude of cutoff parameters</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1710.04178 [nucl-th]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>E. Epelbaum, J. Gegelia, U.-G. Meißner</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 11 October 2017</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>6 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Epelbaum - Wilsonian renormalization group and the Lippmann-Schwinger equation with a multitude of cutoff parameters - 1710.04178-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Epelbaum - Wilsonian renormalization group and the Lippmann-Schwinger equation with a multitude of cutoff parameters - 1710.04178.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Epelbaum - Wilsonian renormalization group and the Lippmann-Schwinger equation with a multitude of cutoff parameters - 1710.04178.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>A short, pointed paper about a structural defect in the standard Wilsonian formulation. The Wilsonian RG normally introduces <strong>one</strong> cutoff and flows everything with it. But an effective field theory has many couplings, and each has its own renormalisation condition, which in this language means its own cutoff. Introducing a <em>set</em> of cutoffs, the authors derive a system of integro-differential equations for the potential in the Lippmann–Schwinger equation and show that the resulting perturbative potential obeys <strong>Weinberg</strong> power counting, whereas a single cutoff gives the KSW counting instead. The lesson is that the single-cutoff Wilsonian setup does not have enough parameters to express the freedom available, and that the frequently repeated statement "Weinberg counting means expansion about a trivial fixed point" is an artefact of that under-parametrisation.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="why-one-cutoff-is-not-enough">Why one cutoff is not enough</h3>
+<p>The contrast is drawn at the outset. The Wilsonian approach integrates out modes above a scale and exploits the cutoff dependence of the couplings to keep low-energy physics fixed; the Gell-Mann–Low equations determine the dependence on the renormalisation scale. In a renormalisable theory only logarithmic divergences matter and the two correspond directly. In an EFT with non-renormalisable interactions power divergences appear, the direct link is lost, and — the authors' point — "in theories with more than one coupling constant each coupling is attributed its own renormalization scale", while the Wilsonian approach "usually introduces a single cutoff scale". The economy is not innocent: it restricts which renormalisation conditions can be represented.</p>
+<h3 id="the-construction">The construction</h3>
+<p>The starting point is the off-shell Lippmann–Schwinger equation,</p>
+<p>$$
+T(p,q,k)=V(p,q,k)+\int\frac{d^3l}{(2\pi)^3}\,V(p,l,k)\,G(k,l)\,T(l,q,k) \qquad(\text{paper 1}),
+$$</p>
+<p>with $G(k,l)=2m/(k^2-l^2+i\epsilon)$, regarded as the underlying model. One then introduces $2N$ cutoffs $\Lambda_1,\bar\Lambda_1,\dots,\Lambda_N,\bar\Lambda_N$ and splits the potential and amplitude into $N\times N$ blocks, writing $V=\bar U\,\mathsf V\,U$ and $T=\bar U\,\mathsf T\,U$ with $\bar U=(1,1,\dots,1)$ (paper 2, 3), and demands that the matrix equation hold. The non-Hermitian bookkeeping ($\Lambda_i\ne\bar\Lambda_i$ allowed) is kept for generality, although practical applications use Hermitian cutoff potentials. The outcome is a system of integro-differential equations for the cutoff-dependent potential which reduces to the single-cutoff RG equation of the earlier literature when $N=1$ (paper 8 and following).</p>
+<h3 id="the-result">The result</h3>
+<p>Solving the system perturbatively to two cutoffs, with the potential as a Taylor series in momenta and energy, the expansion follows Weinberg's power counting for a system near the unitary limit, $a\gg\Lambda_{\text{hard}}^{-1}$ — whereas with a single cutoff the same procedure yields the KSW counting. The authors state the moral explicitly: enlarging the space of RG parameters by using the full freedom in the choice of renormalisation conditions is an advantage, not a complication, in the EFT for nucleon–nucleon scattering. They note that extending the formalism to long-range potentials is in progress.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-one-cutoff-is-a-restriction-not-a-simplification">1. One cutoff is a restriction, not a simplification</h3>
+<p><strong>The idea.</strong> A flow with a single scale can express only those renormalisation conditions that a single parameter can label. An EFT with many couplings has a renormalisation condition per coupling, so the honest Wilsonian formulation needs a cutoff per coupling — a matrix of cutoffs, not a line. With only one, you do not get a slightly poorer approximation; you get a <em>different power counting</em>, because the truncations available are different.</p>
+<p><strong>What it would add.</strong> A precise statement of what "the cutoff" means in a theory with several interactions, and a warning that the choice is not neutral. The corpus's RG article introduces "the cutoff $\Lambda$" as a single object and uses it to regulate a single loop integral; the paper shows that for a theory with several vertices this is a commitment, and one that can silently remove a scheme from consideration. It also gives the clean diagnosis of a literature confusion — "Weinberg counting = trivial fixed point" — as an artefact of exactly this restriction.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, where the cutoff is introduced, and the corpus's effective-field-theory article, where power counting is discussed.</p>
+<p><strong>What stands in the way.</strong> The construction is for a two-body Lippmann–Schwinger equation in non-relativistic quantum mechanics, with a potential as the object that flows; the corpus has no potential and no two-body amplitude. The import is the diagnostic — "how many independent scales does this theory's scheme space have?" — which is answerable in the corpus, since its interaction terms are countable.</p>
+<h3 id="2-the-same-physics-two-power-countings-decided-by-the-scheme">2. The same physics, two power countings, decided by the scheme</h3>
+<p><strong>The idea.</strong> KSW and Weinberg counting are two reorganisations of the same expansion, and which one the Wilsonian procedure produces depends on how many cutoffs were introduced. Neither is wrong; they are the perturbative expansions generated by two different points in the space of renormalisation conditions. A statement that one of them "corresponds to a trivial fixed point" is therefore a statement about the scheme, not about the theory.</p>
+<p><strong>What it would add.</strong> A worked case of the corpus's own caution that scheme-dependent statements must be labelled as such, and a stronger version of it: here two whole <em>power countings</em>, not just two values of a coefficient, are scheme-dependent. That is a sharper warning than the corpus's, which concerns numerical values and the truncation point.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, in the paragraph on scheme dependence, and the corpus's effective-field-theory article for the counting.</p>
+<p><strong>What stands in the way.</strong> The demonstration is perturbative, in a two-cutoff truncation, for a contact potential; whether the two countings are scheme-dependent in the same sense outside that setting is not established by this paper. And the corpus does not presently run two schemes to compare, so the observation is a caution rather than something it can reproduce.</p>
+<p><em>Not absorbed:</em> the block decomposition, the explicit integro-differential system, and the perturbative solution to two cutoffs, which are the technical content of a six-page letter.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

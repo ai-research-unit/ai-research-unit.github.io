@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leptogenesis from Low-Energy CP Violation in the Minimal Left-Right Symmetric Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.09_leptogenesis-baryogenesis/Zhang - Leptogenesis from low-energy CP violation in minimal…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="leptogenesis-from-low-energy-cp-violation-in-the-minimal-left-right-symmetric-model"><strong>Leptogenesis from Low-Energy CP Violation in the Minimal Left-Right Symmetric Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2008.06433 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Xinyi Zhang, Jiang-Hao Yu, Bo-Qiang Ma</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v4, 23 February 2023</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>35 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.09_leptogenesis-baryogenesis/Zhang - Leptogenesis from low-energy CP violation in minimal left-right symmetric model - 2008.06433-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.09_leptogenesis-baryogenesis/Zhang - Leptogenesis from low-energy CP violation in minimal left-right symmetric model - 2008.06433.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.09_leptogenesis-baryogenesis/Zhang - Leptogenesis from low-energy CP violation in minimal left-right symmetric model - 2008.06433.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the first author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper computes thermal unflavoured leptogenesis in the minimal model for both discrete symmetries, shows that unbroken left-right symmetry in the Yukawa sector fixes the Dirac coupling from the measured masses and angles, so all CP violation sits at low energy, and finds the observed asymmetry can come from the Dirac phase alone.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-setting">The Setting</h3>
+<p>"We perform a thermal unflavored leptogenesis analysis on minimal left-right symmetric models with discrete left-right symmetry identified as generalized parity or charge conjugation."</p>
+<h3 id="the-fixing">The Fixing</h3>
+<p>"When left-right symmetry is unbroken in the lepton Yukawa sector, the neutrino Dirac coupling matrix is completely determined by neutrino masses and mixing angles, allowing CP violation needed to generate leptogenesis totally resides in the low-energy sector."</p>
+<h3 id="the-cases">The Cases</h3>
+<p>"With two lepton asymmetry generation ways, both type I and mixed type I+II neutrino mass generation mechanisms are considered."</p>
+<h3 id="the-result">The Result</h3>
+<p>"After solving the Boltzmann equations numerically, we find that the low-energy CP phases in the lepton mixing matrix can successfully produce the observed baryon asymmetry, and in some cases, the Dirac CP phase can be the only source of CP violation."</p>
+<h3 id="the-probe">The Probe</h3>
+<p>"We show that the viable models for successful leptogenesis can be probed in next-generation neutrinoless double-beta decay experiments."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-symmetry-that-removes-freedom">1. A symmetry that removes freedom</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> Requiring the Yukawa sector to respect the discrete symmetry fixes the Dirac matrix completely, leaving no adjustable input.</p>
+<p><strong>What it would add.</strong> A case where a symmetry does the work usually done by fitting.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-all-cp-violation-at-low-energy">2. All CP violation at low energy</h3>
+<p><strong>the idea.</strong> <em>(a claim.)</em> No high-energy phases exist, so cosmology is fixed by measurable phases.</p>
+<p><strong>What it would add.</strong> A sharp testable statement.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-one-phase-sufficient">3. One phase sufficient</h3>
+<p><strong>the idea.</strong> <em>(a result.)</em> The Dirac phase alone can carry the asymmetry, so the Majorana phases are not needed.</p>
+<p><strong>What it would add.</strong> A minimality result.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-majorana-representation-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-cosmological-prediction-handed-to-an-experiment">4. A cosmological prediction handed to an experiment</h3>
+<p><strong>the idea.</strong> <em>(a strategy.)</em> The surviving models are told apart by the next decay experiment, so cosmology becomes testable.</p>
+<p><strong>What it would add.</strong> A concrete falsification route the corpus's data article only gestures at.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Single Higgs Boson Production at the ILC in the Left-Right Twin Higgs Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Twin Higgs/Liu - Single Higgs boson production at the ILC in the left-right twin Higgs model -…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="single-higgs-boson-production-at-the-ilc-in-the-left-right-twin-higgs-model"><strong>Single Higgs Boson Production at the ILC in the Left-Right Twin Higgs Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1412.5905 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Yao-Bei Liu, Zhen-Jun Xiao</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 8 May 2015</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>15 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Twin Higgs/Liu - Single Higgs boson production at the ILC in the left-right twin Higgs model - 1412.5905-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Twin Higgs/Liu - Single Higgs boson production at the ILC in the left-right twin Higgs model - 1412.5905.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-scalar-content-one-matrix-and-ten-survivors.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Twin Higgs/Liu - Single Higgs boson production at the ILC in the left-right twin Higgs model - 1412.5905.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the first author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper analyses the three dominant single production processes of the standard-like scalar at a linear electron collider — radiation off a neutral boson, fusion of two bosons, and associated production with a top pair — for three energy stages, compares the results with the expected experimental accuracies of the accessible decay channels, finds moderate contributions with polarised beams, notes the bottom-pair signal strength is the most sensitive because of the high precision expected and may deviate by more than 8.7 percent at a 1 TeV machine, and derives lower limits on the scale parameter, for instance above 1150 GeV at 250 GeV centre-of-mass energy.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-processes">The Processes</h3>
+<p>"we analyze three dominant single SM-like Higgs boson production processes in the left-right twin Higgs model (LRTHM): the Higgs-strahlung (HS) process $e^+e^-\to Zh$, the vector boson fusion (VBF) process $e^+e^-\to\nu\bar\nu h$ and the associate production with top pair process $e^+e^-\to t\bar th$ for three possible energy stages of the International Linear Collider (ILC)"</p>
+<h3 id="the-comparison">The Comparison</h3>
+<p>"and compared our results with the expected experimental accuracies for various accessible Higgs decay channels"</p>
+<h3 id="the-findings">The Findings</h3>
+<p>"In the reasonable parameter space, the LRTHM can generate moderate contributions to theses processes with polarized beams"</p>
+<h3 id="the-sensitivity">The Sensitivity</h3>
+<p>"Among various Higgs boson decay channels, the $b\bar b$ signal strength is most sensitive to the LRTHM due to the high expected precision. For the $t\bar th$ production process, the absolute value of $\mu_{b\bar b}$ may deviate from the SM prediction by over 8.7% and thus may be detectable at the future ILC with $\sqrt s=1$ TeV"</p>
+<h3 id="the-limit">The Limit</h3>
+<p>"The future ILC experiments may give strong limit on the scale parameter $f$: for the case of ILC-250 GeV, for example, the lower limit for parameter $f$ of the LRTHM is $f&gt;1150$ GeV"</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-three-routes-to-one-scalar">1. Three routes to one scalar</h3>
+<p><strong>The idea.</strong> <em>(a comparison.)</em> Radiation, fusion and associated production are set side by side.</p>
+<p><strong>What it would add.</strong> The full production picture.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-scalar-content-one-matrix-and-ten-survivors.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-precision-favours-one-channel">2. Precision favours one channel</h3>
+<p><strong>The idea.</strong> <em>(a selection.)</em> The bottom-pair channel is the sharpest test.</p>
+<p><strong>What it would add.</strong> A reason to concentrate effort.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-polarised-beams">3. Polarised beams</h3>
+<p><strong>The idea.</strong> <em>(a tool.)</em> Beam polarisation changes the size of the effect.</p>
+<p><strong>What it would add.</strong> A control the corpus does not mention.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-limit-from-a-future-machine">4. A limit from a future machine</h3>
+<p><strong>The idea.</strong> <em>(a prospective.)</em> The collider would push the scale above 1150 GeV.</p>
+<p><strong>What it would add.</strong> A bound not yet measured.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-threshold-scales.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

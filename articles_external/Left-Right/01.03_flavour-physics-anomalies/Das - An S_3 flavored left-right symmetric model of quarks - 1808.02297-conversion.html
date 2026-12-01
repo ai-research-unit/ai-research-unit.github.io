@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>An $S_3$ Flavored Left-Right Symmetric Model of Quarks — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Das - An S_3 flavored left-right symmetric model of quarks -…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="an-math10-flavored-left-right-symmetric-model-of-quarks"><strong>An $S_3$ Flavored Left-Right Symmetric Model of Quarks</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1808.02297 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Dipankar Das, Palash B. Pal</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 7 August 2018</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>12 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.03_flavour-physics-anomalies/Das - An S_3 flavored left-right symmetric model of quarks - 1808.02297-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Das - An S_3 flavored left-right symmetric model of quarks - 1808.02297.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Das - An S_3 flavored left-right symmetric model of quarks - 1808.02297.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper adds $S_3$ to the left-right group, which cuts the Yukawa count to six and ties the small light-quark masses to the small CKM elements and to the $W_L$–$W_R$ mixing.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-model">The Model</h3>
+<p>"We construct a model based on the electroweak gauge group $SU(2)_L\times SU(2)_R\times U(1)_{B-L}$ augmented by an $S_3$ symmetry. We assign nontrivial $S_3$ transformation properties to the quarks and consequently we need two scalar bidoublets. Despite the extra bidoublet we have only six Yukawa couplings thanks to the discrete symmetry."</p>
+<h3 id="the-leading-order-spectrum">The Leading-Order Spectrum</h3>
+<p>"Diagonalization of the quark mass matrices shows that at the leading order only the first two generations mix, resulting in a block diagonal CKM matrix, and the first generation quarks are massless."</p>
+<h3 id="what-the-corrections-give">What the Corrections Give</h3>
+<p>"Inclusion of subleading terms produce an acceptable CKM matrix up to corrections of $O(\lambda^4)$. As for the first generation quark masses, we obtain satisfactory value of $m_u/m_d$. The masses themselves, though being in the same ballpark, turn out to be somewhat smaller than the accepted range."</p>
+<h3 id="the-central-link">The Central Link</h3>
+<p>"We have demonstrated that the smallness of the first generation quark masses is related to the smallness of the 13 and 23 elements of the CKM matrix as well as to the smallness of the $W_L$-$W_R$ mixing. We have also shown that, under some reasonable assumptions about the relative magnitudes of the VEVs, the CKM matrix can be reproduced within an accuracy of $O(\lambda^4)$."</p>
+<h3 id="the-honest-cost">The Honest Cost</h3>
+<p>"The only sore point seems to be the light quark masses that we obtain from the model, which, although being in the same ballpark, turn out to be a bit smaller than expected. Yet the model deserves careful attention since we believe that the successes of the model with the CKM matrix outweigh the dissatisfaction with the light quark masses."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-one-small-quantity-explains-three-small-ones">1. One small quantity explains three small ones</h3>
+<p><strong>The idea.</strong> <em>(a relation.)</em> The first-generation masses, the $V_{13}$, $V_{23}$ elements and the $W_L$–$W_R$ mixing all vanish together at leading order. They are not three coincidences but one structure.</p>
+<p><strong>What it would add.</strong> The corpus's CKM article counts parameters; this is a case where a symmetry makes several apparently independent small numbers proportional. That is exactly the kind of relation the corpus asks for and rarely finds.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-a-block-diagonal-ckm-from-a-discrete-symmetry">2. A block-diagonal CKM from a discrete symmetry</h3>
+<p><strong>The idea.</strong> <em>(a construction.)</em> $S_3$ lets only the 1-2 block be populated at leading order, so the CKM is block diagonal by symmetry and the third family decouples.</p>
+<p><strong>What it would add.</strong> A mechanism for the observed hierarchy of mixing angles — large 12, small 13 and 23 — that does not rely on tuning Yukawa entries by hand.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-excitation-ladder-theory-of-flavour.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-two-bidoublets-for-one-symmetry">3. Two bidoublets for one symmetry</h3>
+<p><strong>The idea.</strong> <em>(a trade.)</em> Non-trivial $S_3$ charges on quarks force a second bi-doublet, but the discrete symmetry removes more Yukawas than the extra field adds. The parameter count falls from both sides.</p>
+<p><strong>What it would add.</strong> A worked ledger of the corpus's parameter-count rule: adding a field is only worth it if a symmetry pays for it, and here the payment is explicit.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-model-that-states-where-it-fails">4. A model that states where it fails</h3>
+<p><strong>The idea.</strong> <em>(a caveat.)</em> The light quark masses come out too small and the authors say so without repair. The claim is then local: the CKM works, the masses do not.</p>
+<p><strong>What it would add.</strong> A model for how a conversion should record partial success — naming the sector that fails, not smoothing it over.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

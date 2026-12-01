@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explaining the Diphoton Excess in the Alternative Left-Right Symmetric Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/04_alternative-asymmetric/Hati - Explaining the diphoton excess in Alternative Left-Right…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="explaining-the-diphoton-excess-in-the-alternative-left-right-symmetric-model"><strong>Explaining the Diphoton Excess in the Alternative Left-Right Symmetric Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1601.02457 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Chandan Hati</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 17 January 2016</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>10 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/04_alternative-asymmetric/Hati - Explaining the diphoton excess in Alternative Left-Right Symmetric Model - 1601.02457-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/04_alternative-asymmetric/Hati - Explaining the diphoton excess in Alternative Left-Right Symmetric Model - 1601.02457.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-scalar-content-one-matrix-and-ten-survivors.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/04_alternative-asymmetric/Hati - Explaining the diphoton excess in Alternative Left-Right Symmetric Model - 1601.02457.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper proposes an explanation of the reported diphoton excess near 750 GeV within the alternative model descended from a unified group, which also addresses $B$ decay anomalies, the same-sign dilepton and lepton-jet excesses of the first run and allows high-scale leptogenesis, shows that gluon fusion through a loop of scalar leptoquarks below a few TeV gives the observed production, and notes that the subsequent decay into two photons through the same loops, and particularly the extra loop, can reach the observed rate.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-proposal">The Proposal</h3>
+<p>"We propose a possible explanation of the recent diphoton excess reported by ATLAS and CMS collaborations, at around 750 GeV diphoton invariant mass, within the framework of $E_6$ motivated Alternative Left-Right Symmetric Model (ALRSM)"</p>
+<h3 id="the-virtues">The Virtues</h3>
+<p>"which is capable of addressing the B decay anomalies in the flavor sector, the eejj and ep/Tjj excesses reported by CMS in run 1 of LHC and has the feature of high scale leptogenesis"</p>
+<h3 id="the-production">The Production</h3>
+<p>"We find that gluon-gluon fusion can give the observed production rate of the 750 GeV resonance, $\tilde n$, through a loop of scalar leptoquarks ($\tilde h^{(c)}$) with mass below a few TeV range"</p>
+<h3 id="the-decay">The Decay</h3>
+<p>"$\tilde n$ can subsequently decay into $\gamma\gamma$ final state via loops of $\tilde h^{(c)}$ and $\tilde E^{(c)}$"</p>
+<h3 id="the-enhancement">The Enhancement</h3>
+<p>"the $\tilde E^{(c)}$ loop can enhance the diphoton branching ratio significantly to successfully explain the observed cross section of the diphoton signal"</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-one-model-many-excesses">1. One model, many excesses</h3>
+<p><strong>the idea.</strong> <em>(a claim.)</em> The same construction is offered for several anomalies at once.</p>
+<p><strong>What it would add.</strong> A case of accumulated successes.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-leptoquarks-as-the-loop">2. Leptoquarks as the loop</h3>
+<p><strong>the idea.</strong> <em>(a content.)</em> Coloured scalar states carry the loop.</p>
+<p><strong>What it would add.</strong> A field type absent from the corpus tables.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-scalar-content-one-matrix-and-ten-survivors.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-production-and-decay-from-the-same-particles">3. Production and decay from the same particles</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> The same loop makes and unmakes the resonance.</p>
+<p><strong>What it would add.</strong> A closed explanation of a rate.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-effective-potential-and-the-coleman-weinberg-mechanism-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-an-excess-that-later-dissolved">4. An excess that later dissolved</h3>
+<p><strong>the idea.</strong> <em>(a caution.)</em> The explanation is tied to a signal that may not persist.</p>
+<p><strong>What it would add.</strong> A reminder about dated evidence.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

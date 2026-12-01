@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PeV Scale Left-Right Symmetry and Baryon Asymmetry of the Universe — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.09_leptogenesis-baryogenesis/Yajnik - PeV scale Left-Right symmetry and baryon asymmetry of…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="pev-scale-left-right-symmetry-and-baryon-asymmetry-of-the-universe"><strong>PeV Scale Left-Right Symmetry and Baryon Asymmetry of the Universe</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>0710.5410 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Anjishnu Sarkar, Abhishek, Urjit A. Yajnik</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 3 April 2008</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>25 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.09_leptogenesis-baryogenesis/Yajnik - PeV scale Left-Right symmetry and baryon asymmetry of the Universe - 0710.5410-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.09_leptogenesis-baryogenesis/Yajnik - PeV scale Left-Right symmetry and baryon asymmetry of the Universe - 0710.5410.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>three-gaps-in-the-standard-model.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.09_leptogenesis-baryogenesis/Yajnik - PeV scale Left-Right symmetry and baryon asymmetry of the Universe - 0710.5410.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the last author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper studies the cosmology of two supersymmetric left-right models with $B-L$ breaking between $10^4$ and $10^6$ GeV, simulates the domain walls of the first-order parity transition, shows they supply the CP-violating phase, and constrains soft supersymmetry parameters.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-setting">The Setting</h3>
+<p>"We study the cosmology of two versions of supersymmetric Left-Right symmetric model. The scale of the $B-L$ symmetry breaking in these models is naturally low, $10^4-10^6$ GeV."</p>
+<h3 id="the-transition">The Transition</h3>
+<p>"Spontaneous breakdown of parity is accompanied by a first order phase transition."</p>
+<h3 id="the-simulation">The Simulation</h3>
+<p>"We simulate the domain walls of the phase transition and show that they provide requisite conditions, specifically, CP violating phase needed for leptogenesis."</p>
+<h3 id="the-second-route">The Second Route</h3>
+<p>"Additionally soft resonant leptogenesis is conditionally viable in the two models considered."</p>
+<h3 id="the-spin-off">The Spin-Off</h3>
+<p>"Some of the parameters in the soft supersymmetry breaking terms are shown to be constrained from these considerations."</p>
+<h3 id="the-prospect">The Prospect</h3>
+<p>"It is argued that the models may be testable in upcoming collider and cosmology experiments."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-simulated-domain-wall">1. A simulated domain wall</h3>
+<p><strong>the idea.</strong> <em>(a method.)</em> The wall is modelled numerically and shown to carry the phase needed, rather than assumed to.</p>
+<p><strong>What it would add.</strong> A quantitative treatment of a topological defect.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-theta-vacuum-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-soft-terms-constrained-by-cosmology">2. Soft terms constrained by cosmology</h3>
+<p><strong>the idea.</strong> <em>(a link.)</em> Parameters of the hidden supersymmetry breaking sector are bounded by the asymmetry, so cosmology reaches into the soft Lagrangian.</p>
+<p><strong>What it would add.</strong> A constraint direction the corpus never uses.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-a-naturally-low-math15-scale">3. A naturally low $B-L$ scale</h3>
+<p><strong>the idea.</strong> <em>(a result.)</em> The breaking scale comes out between $10^4$ and $10^6$ GeV without being put in.</p>
+<p><strong>What it would add.</strong> A derivation of a scale, which the corpus's hierarchy discussions lack.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-one-transition-one-asymmetry">4. One transition, one asymmetry</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> The parity transition and the asymmetry production are the same event.</p>
+<p><strong>What it would add.</strong> A tight coupling of cosmology to symmetry breaking.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/cosmology-in-the-biquaternion-framework-the-carried-metric-and-the-missing-source.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

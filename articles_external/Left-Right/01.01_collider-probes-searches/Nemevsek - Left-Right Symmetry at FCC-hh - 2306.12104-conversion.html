@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Left-Right Symmetry at FCC-hh — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Nemevsek - Left-Right Symmetry at FCC-hh - 2306.12104.pdf — a…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="left-right-symmetry-at-fcc-hh"><strong>Left-Right Symmetry at FCC-hh</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2306.12104 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Miha Nemevšek, Fabrizio Nesti</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 24 July 2023</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>19 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.01_collider-probes-searches/Nemevsek - Left-Right Symmetry at FCC-hh - 2306.12104-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Nemevsek - Left-Right Symmetry at FCC-hh - 2306.12104.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Nemevsek - Left-Right Symmetry at FCC-hh - 2306.12104.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper estimates the reach of a $100$ TeV proton-proton collider for $W_R$ and the heavy neutrino $N$ with $3\ \mathrm{ab}^{-1}$, taking the $W_L$–$W_R$ mixing into account. It finds $3\sigma$ sensitivity to $M_{W_R}=35$ TeV in the Keung-Senjanović channel and $37$ TeV in the missing-energy channel, and shows that the light-$N$ window overlaps the region where forthcoming neutrinoless double beta decay experiments would be saturated by the same new physics.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="one-signal-three-faces">One Signal, Three Faces</h3>
+<p>$W_R$ is produced by Drell-Yan and decays into a right-handed lepton and $N$; because $N$ is Majorana the two leptons have the same charge half the time, which is lepton-number violation. The final state changes with $m_N$: "from i) $\ell\ell jj$ in the KS process for $M_{W_R}\gtrsim m_N\gtrsim1$ TeV, to ii) $\ell j_N$ in case the $N$ decay products are merged in a single fat jet for few TeV $\gtrsim m_N\gtrsim100$ GeV, to iii) the $\ell+\not{E}$ signature when $N$ decays outside the detector, for $m_N&lt;300$ GeV". A detector of $5$ m is assumed for the third case, and $N$ below about $100$ GeV "becomes long lived".</p>
+<p>The gauge-boson mixing is</p>
+<p>$$
+|\xi_{LR}|\simeq\sin2\beta\,\frac{M_W^2}{M_{W_R}^2} \qquad (\text{paper 1})
+$$</p>
+<p>with $t_\beta=v_2/v_1$. It matters because it lets the $W$ produce the $W_R$ and vice versa, and the $W_R$ mass reach at $3\sigma$ in the KS and merged channels is $35$ TeV, in the invisible channel $37$ TeV, falling to $33$ TeV at $5\sigma$; at $30\ \mathrm{fb}^{-1}$ the $5\sigma$ discovery reach is about $15$ TeV. The maximum boost is</p>
+<p>$$
+\gamma_{W_R}^{\max}\simeq\frac{\sqrt s}{2M_{W_R}} \qquad (\text{paper 3})
+$$</p>
+<p>so "the parent $W_R$ is never produced with a high boost", and the two-body decay products are back to back — which is why the merging into a fat jet happens only in a narrow window of $m_N$. For a $W_R$ at rest,</p>
+<p>$$
+p_T^{\max}(\ell_1)\simeq\frac{M_{W_R}}{2}\sqrt{1-\frac{m_N^2}{M_{W_R}^2}} \qquad (\text{paper 6})
+$$</p>
+<h3 id="where-the-three-probes-meet">Where the Three Probes Meet</h3>
+<p>The paper places three bounds on one plane. The collider reaches $35$–$37$ TeV. Neutrinoless double beta decay, with "the calculable seesaw Dirac mixing $U_{\nu N}\simeq(m_\nu/m_N)^{1/2}$", can be saturated by this model up to $M_{W_R}\simeq30$ TeV for $t_\beta=0.3$ (GERDA-II at $m_{ee}&lt;92$ meV, LEGEND-1000 at $9$–$21$ meV), and $15$ TeV for $t_\beta=0.12$. Big Bang nucleosynthesis excludes $m_N&lt;0.14$–few GeV, because such an $N$ is thermal, long-lived with $\tau_N\gtrsim1$ s, and spoils the abundances. Hence "a positive $0\nu\beta\beta$ finding, in absence of the standard contribution ... would imply an upper bound on $M_{W_R}$ ... in the range of $10-30$ TeV", and that window is exactly where the invisible-$N$ channel is sensitive.</p>
+<h3 id="the-cross-section-and-its-approximation">The Cross Section and Its Approximation</h3>
+<p>The on-shell production is $\frac{d^2\sigma}{dx_1dx_2}=\frac{\pi^2\alpha_2^2}{N_c}\delta(\hat s-M_{W_R}^2)\sum_{u,d}|V_{ud}|^2f_u(x_1)f_d(x_2)+1\leftrightarrow2$ (<strong>paper 2</strong>), and the $2\to2$ version $pp\to\ell^+N$ carries the propagator $\left[(\hat s-M_{W_R}^2)^2+(\Gamma M_{W_R})^2\right]^{-1}$ times $\hat t(\hat t-m_N^2)/\hat s^2$ (<strong>papers 4–5</strong>). The narrow-width approximation "does pretty well compared to the exact case of $2\to2$ scattering ... but starts to fail at about $20$ TeV, missing the relevant fraction of $W_R$ produced off-shell", while overestimating the scale and PDF uncertainty, which stays below $10\%$ for the exact cross section. The $M_{W_R}^{-4}$ scaling is "a very good proxy ... up to about a few $10$ TeV".</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-one-production-three-detectors-the-final-state-is-a-function-of-one-mass">1. One production, three detectors: the final state is a function of one mass</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> The same $W_R\to\ell N$ process appears as four separated objects, as one merged jet, or as a lepton plus missing energy, according to $m_N$ alone. Nothing in the model changes; only the boost of $N$ and hence its decay length does.</p>
+<p><strong>What it would add.</strong> A clean worked case of an observable that is not a property of the process but of the process <em>and</em> the detector's size. The corpus's articles treat an observable as a matrix element; here a $5$ m detector decides which of three analyses is the right one, and the three cover different $m_N$.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code> and <code>articles_physics/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus has no long-lived particle and no detector size, so the lesson is a principle rather than a quantity. The paper also does not state the decay-length formula in the main text, only the qualitative thresholds, so the numbers would need the appendix.</p>
+<h3 id="2-a-maximum-boost-fixed-by-the-beam-energy-and-the-resonance-mass">2. A maximum boost fixed by the beam energy and the resonance mass</h3>
+<p><strong>The idea.</strong> <em>(a formula.)</em> $\gamma^{\max}_{W_R}\simeq\frac{\sqrt s}{2M_{W_R}}$: the boost a resonance can have is set by how far above threshold it is produced, so a heavy resonance at a fixed beam energy is <em>never</em> boosted, and its decay products stay back to back.</p>
+<p><strong>What it would add.</strong> A short, exact statement of why heavy-resonance searches look the way they do. The corpus's kinematics articles give the decay angles in the rest frame; this gives the one number that says whether the rest frame is the lab frame, and hence whether the two-body topology survives.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/exercise-the-relativistic-kinematics-of-a-two-body-decay.md</code> and <code>articles_physics/the-mass-matrix-of-the-fifteen-connections.md</code>.</p>
+<p><strong>What stands in the way.</strong> The formula is a statement about a collider, not about the algebra; the corpus's articles have no beam. It would enter as an aside, not as a derivation.</p>
+<h3 id="3-three-bounds-that-carve-the-same-window-from-different-sides">3. Three bounds that carve the same window from different sides</h3>
+<p><strong>The idea.</strong> <em>(a comparison.)</em> The collider reaches up from below in $M_{W_R}$, the double beta decay reaches down from above once a signal is assumed, and nucleosynthesis excludes a strip of $m_N$. The interesting region is where all three edges cross.</p>
+<p><strong>What it would add.</strong> A worked example of what the corpus's closure-test article asks for in the abstract: not one test, but several whose <em>boundaries</em> meet, so that a measurement in the meeting region is over-determined.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test.md</code>, §on independent determinations.</p>
+<p><strong>What stands in the way.</strong> The three bounds belong to three different experiments with three different systematic errors, and the corpus's closure test compares quantities within one framework. The pattern of "bounds that cross" is transferable; the numbers are not.</p>
+<h3 id="4-the-narrow-width-approximation-fails-where-the-search-is-most-sensitive">4. The narrow-width approximation fails where the search is most sensitive</h3>
+<p><strong>The idea.</strong> <em>(a caution.)</em> The delta-function production is accurate to $20$ TeV and then misses the off-shell tail; it also overstates the theoretical uncertainty. An approximation can be safe where it is usually checked and unsafe where the answer is decided.</p>
+<p><strong>What it would add.</strong> A concrete threshold for a habit the corpus uses silently when it writes a resonance as a pole. The corpus's propagator articles write $1/(s-M^2)$ and take the pole; here the pole description loses the very events the analysis needs, at a mass one fifth of the beam energy.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-feynman-propagator-in-biquaternionic-form.md</code> and <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> The failure is a collider phase-space effect — the PDF tail — and the corpus's propagators have no beam. The caution transfers; the $20$ TeV number is specific to $100$ TeV collisions.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

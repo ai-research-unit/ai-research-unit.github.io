@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TeV Scale Left-Right Symmetry and Flavor Changing Neutral Higgs Effects — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.07_higgs-scalar-spectrum/Mohapatra - TeV Scale Left Right Symmetry and Flavor Changing…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="tev-scale-left-right-symmetry-and-flavor-changing-neutral-higgs-effects"><strong>TeV Scale Left-Right Symmetry and Flavor Changing Neutral Higgs Effects</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1008.1074 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Diego Guadagnoli, Rabindra N. Mohapatra</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v3, 27 October 2010</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (TUM-HEP-768/10, UMD-PP-10-012)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>10 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.07_higgs-scalar-spectrum/Mohapatra - TeV Scale Left Right Symmetry and Flavor Changing Neutral Higgs Effects - 1008.1074-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.07_higgs-scalar-spectrum/Mohapatra - TeV Scale Left Right Symmetry and Flavor Changing Neutral Higgs Effects - 1008.1074.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.07_higgs-scalar-spectrum/Mohapatra - TeV Scale Left Right Symmetry and Flavor Changing Neutral Higgs Effects - 1008.1074.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the second author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper notes that in the minimal model the flavour-changing neutral Higgs mass is tied to the parity breaking scale, so a 15 TeV Higgs bound would push the right-handed boson far above the 2.5 TeV allowed by loop effects, and then presents a model that decouples the two.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-coupling-of-two-scales">The Coupling of Two Scales</h3>
+<p>"In minimal left-right symmetric models, the mass of the neutral Higgs field mediating tree-level flavor changing effects (FCNH) is directly related to the parity breaking scale."</p>
+<h3 id="the-tension">The Tension</h3>
+<p>"the lower bound on the Higgs mass coming from Higgs-induced tree-level effects, and exceeding about 15 TeV, would tend to imply a $W_R$ mass bound much higher than that required by gauge exchange loop effects – the latter allowing $W_R$ masses as low as 2.5 TeV."</p>
+<h3 id="the-motivation">The Motivation</h3>
+<p>"Since a $W_R$ mass below 4 TeV is accessible at the LHC, it is important to investigate ways to decouple the FCNH effects from the $W_R$ mass."</p>
+<h3 id="the-solution">The Solution</h3>
+<p>"In this Letter, we present a model where this happens, providing new motivation for LHC searches for $W_R$ in the $1-4$ TeV mass range."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-two-bounds-tied-by-the-potential">1. Two bounds tied by the potential</h3>
+<p><strong>the idea.</strong> <em>(a problem.)</em> In the minimal model one scalar mass is proportional to the scale, so a flavour bound on one becomes a bound on the other.</p>
+<p><strong>What it would add.</strong> A structural tension the corpus's separate flavour and collider articles never meet.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-scalar-content-one-matrix-and-ten-survivors.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-decoupling-by-construction">2. Decoupling by construction</h3>
+<p><strong>the idea.</strong> <em>(a fix.)</em> Adding a field or a coupling can break a relation that the minimal model enforces.</p>
+<p><strong>What it would add.</strong> A legitimate use of extra structure, showing when it is motivated.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-tree-versus-loop">3. Tree versus loop</h3>
+<p><strong>the idea.</strong> <em>(a comparison.)</em> Tree-level scalar exchange gives a stronger bound than the loop-level gauge exchange, because loops carry a suppression.</p>
+<p><strong>What it would add.</strong> A reminder that new scalars are often more dangerous than new vectors.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-window-for-the-lhc">4. A window for the LHC</h3>
+<p><strong>the idea.</strong> <em>(a target.)</em> The decoupling model puts the boson in a range the collider can reach, so the argument produces a search programme.</p>
+<p><strong>What it would add.</strong> A direct line from a theoretical fix to an experimental target.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

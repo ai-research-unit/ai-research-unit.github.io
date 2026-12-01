@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>On holographic Wilsonian renormalization group of massive scalar theory with its self-interactions in AdS — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Oh - On holographic Wilsonian renormalization group of massive scalar theory with its…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="on-holographic-wilsonian-renormalization-group-of-massive-scalar-theory-with-its-self-interactions-in-ads"><strong>On holographic Wilsonian renormalization group of massive scalar theory with its self-interactions in AdS</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2111.07600 [hep-th]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Gitae Kim, Jae-Hyuk Oh</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 15 November 2021</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>20 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Oh - On holographic Wilsonian renormalization group of massive scalar theory with its self-interactions in AdS - 2111.07600-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Oh - On holographic Wilsonian renormalization group of massive scalar theory with its self-interactions in AdS - 2111.07600.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Oh - On holographic Wilsonian renormalization group of massive scalar theory with its self-interactions in AdS - 2111.07600.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Derives the logarithmic scale dependence of <strong>marginal multi-trace couplings</strong> in a holographic model of a massive scalar with $\lambda\phi^n$ self-interaction — and does it by a route completely different from the one used earlier in the literature.</p>
+<p>The interest is twofold: the physics (marginal couplings acquire logs, which is what makes them marginal rather than exactly constant), and the methodology (two independent computations of the same logarithm agreeing).</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-claim">The claim</h3>
+<blockquote>
+<p>"Holographic model of massive scalar field with its self-interaction $\lambda\phi^n$ in AdS space is able to give a logarithmic scale dependence to marginal multi trace deformation couplings on its dual conformal field theory, where $\lambda$ is the self-interaction coupling of the scalar field, $\phi$ and $n$ is an integral number."</p>
+</blockquote>
+<h3 id="the-two-methods">The two methods</h3>
+<blockquote>
+<p>"In arXiv:1501.06664, the authors realize this feature by looking at bulk scalar solutions near AdS boundary imposing a specific boundary condition between the coefficients of non-normalizable and normalizable modes of the scalar field excitations. We study the same holographic model to see scale dependence of marginal deformations on the dual conformal field theory by employing completely different method: holographic Wilsonian renormalization group."</p>
+</blockquote>
+<p>Two routes: expand solutions near the boundary and read off the mode mixing; or solve the Hamilton–Jacobi equation of the Wilsonian flow and read the coupling's trajectory. They agree.</p>
+<blockquote>
+<p>"We solve Hamilton-Jacobi equation derived from the holographic model of massive scalar with $\lambda\phi^n$ interaction and obtain the solution of marginal multi trace deformations up to the leading order in $\lambda$. It turns out that the solution of marginal multi trace deformation also presents logarithmic behavior"</p>
+</blockquote>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-marginal-couplings-acquire-logarithms-and-that-is-the-content-of-marginality">1. Marginal couplings acquire logarithms, and that is the content of marginality</h3>
+<p><strong>The idea.</strong> A marginal multi-trace coupling is not constant: at leading order in the interaction it runs logarithmically. "Marginal" means the <em>classical</em> dimension is zero, not that the coupling is fixed; the log is the first quantum correction and it is what makes the operator marginal rather than exactly free.</p>
+<p><strong>What it would add.</strong> A precise account of the marginal case, which the corpus's fixed-point discussions will need. Marginal operators are the ones that decide where a theory sits — exactly marginal, marginally relevant, marginally irrelevant — and the discriminator is the sign of the logarithmic running. Stating it this way turns a classification into a computation.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the marginal-operator discussion; compare the Lizana conversion in this folder, where marginal operators are what force a non-diagonalisable beta function.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-two-independent-methods-that-agree-are-worth-more-than-one-method-checked-twice">2. Two independent methods that agree are worth more than one method checked twice</h3>
+<p><strong>The idea.</strong> The same logarithm is obtained by near-boundary mode analysis and by solving the Hamilton–Jacobi flow. The methods share the bulk model but nothing else — one is an asymptotic expansion, the other a flow equation.</p>
+<p><strong>What it would add.</strong> A model for how to establish a result in the corpus. Checking a computation by refining the truncation is not independent; checking it by an unrelated technique is. When the corpus reports a coefficient — a beta function, an anomaly — the standard should be a second, structurally different derivation.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, as a methodological note.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-multi-trace-couplings-are-the-natural-home-of-momentum-dependent-running">3. Multi-trace couplings are the natural home of momentum-dependent running</h3>
+<p><strong>The idea.</strong> Single-trace deformations are the usual ones, but the flow generates multi-trace couplings, and they are where the momentum dependence and the logarithmic structure live (see the Oh–Jatkar conversion in this folder: nonzero momentum forces double-trace couplings into the flow).</p>
+<p><strong>What it would add.</strong> An enlargement of the corpus's operator inventory. If the corpus's flows are computed with single-trace operators only, the multi-trace sector is missing, and that is where the interesting scale dependence sits. This paper shows the sector is tractable, not merely present.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Requires a notion of multi-trace operator in the corpus's framework.</p>
+<p><em>Not absorbed:</em> the $AdS$ scalar Hamilton–Jacobi computation, the leading-order-in-$\lambda$ solution, the comparison with the near-boundary method of arXiv:1501.06664, and the details of the boundary condition between normalisable and non-normalisable coefficients.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>$0\nu\beta\beta$ Decay Process in Left-Right Symmetric Models without Scalar Bidoublet — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.07_higgs-scalar-spectrum/Patra - 0, decay process in left-right symmetric models without…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="math10-decay-process-in-left-right-symmetric-models-without-scalar-bidoublet"><strong>$0\nu\beta\beta$ Decay Process in Left-Right Symmetric Models without Scalar Bidoublet</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1212.0612 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Sudhanwa Patra</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 31 January 2013</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>9 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.07_higgs-scalar-spectrum/Patra - 0, decay process in left-right symmetric models without scalar Bidoublet - 1212.0612-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.07_higgs-scalar-spectrum/Patra - 0, decay process in left-right symmetric models without scalar Bidoublet - 1212.0612.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-neutrino-and-majorana-fermions-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.07_higgs-scalar-spectrum/Patra - 0, decay process in left-right symmetric models without scalar Bidoublet - 1212.0612.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The filename writes the neutrino symbol as a plain digit.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper replaces the bidoublet and triplets by two doublets plus heavy isosinglets that are integrated out to give fermion masses, and shows that with a right-handed Majorana mass near an MeV the right-handed current contributes to neutrinoless double beta decay comparably to the standard one for a right boson near 5 TeV.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-alternative">The Alternative</h3>
+<p>"We present an alternative formulation of the left-right symmetric theory where the scalar sector consists of two Higgs doublets which differs from the standard version of the left-right model that makes use of $L$- and $R$- Higgs triplets and a Higgs bi-doublet."</p>
+<h3 id="the-mechanism">The Mechanism</h3>
+<p>"The basic idea is to consider few extra charged iso-singlet fields and the fermion masses can be realized by integrating out these heavy isosinglet fields."</p>
+<h3 id="the-decay">The Decay</h3>
+<p>"We also give a detailed discussion on neutrinoless double beta decay in this particular left-right symmetric theory where the right-handed Majorana neutrino can be of MeV range."</p>
+<h3 id="the-number">The Number</h3>
+<p>"With this right-handed Majorana mass around MeV scale, the contribution to neutrinoless double beta decay coming from the right-handed current can be comparable with the contributions coming from the standard left-handed sector only if the right-handed gauge boson mass is around 5 TeV."</p>
+<h3 id="the-reach">The Reach</h3>
+<p>"with this operative scale of $W_R$ around few TeV, it is possible to probe at LHC."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-masses-from-integrated-out-states">1. Masses from integrated-out states</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> The light fermions get their masses from operators generated by heavy isosinglets, so no bidoublet is needed.</p>
+<p><strong>What it would add.</strong> A route to fermion masses the corpus's Higgs article does not consider.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-an-mev-right-handed-neutrino">2. An MeV right-handed neutrino</h3>
+<p><strong>the idea.</strong> <em>(a range.)</em> The right-handed Majorana mass need not be at the breaking scale; at an MeV it changes the phenomenology completely.</p>
+<p><strong>What it would add.</strong> A cosmological and experimental constraint the corpus's see-saw articles assume away.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-neutrino-and-majorana-fermions-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-two-contributions-of-equal-size">3. Two contributions of equal size</h3>
+<p><strong>the idea.</strong> <em>(a coincidence used.)</em> The left and right currents contribute equally only at a particular boson mass, which makes the measurement a scale meter.</p>
+<p><strong>What it would add.</strong> A decay rate that reads off a mass.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-cosmology-as-an-extra-check">4. Cosmology as an extra check</h3>
+<p><strong>the idea.</strong> <em>(a constraint.)</em> Big-bang nucleosynthesis limits how many light right-handed neutrinos may exist.</p>
+<p><strong>What it would add.</strong> A cosmological bound on a particle-physics parameter.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/cosmology-in-the-biquaternion-framework-the-carried-metric-and-the-missing-source.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

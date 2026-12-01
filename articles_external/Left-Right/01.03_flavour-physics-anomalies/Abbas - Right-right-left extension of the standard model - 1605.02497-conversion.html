@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Right-Right-Left Extension of the Standard Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Abbas - Right-right-left extension of the standard model -…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="right-right-left-extension-of-the-standard-model"><strong>Right-Right-Left Extension of the Standard Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1605.02497 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Gauhar Abbas</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 17 June 2016</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (IFIC preprint)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>11 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.03_flavour-physics-anomalies/Abbas - Right-right-left extension of the standard model - 1605.02497-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Abbas - Right-right-left extension of the standard model - 1605.02497.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Abbas - Right-right-left extension of the standard model - 1605.02497.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper replaces parity with a mirror copy of both weak groups, so $SU(2)_L$ and $SU(2)_R$ need not share a coupling, and shows that four symmetry-breaking stages consume exactly four scalars.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-group">The Group</h3>
+<p>"A right-right-left extension of the standard model (SM) is proposed. In this model, the standard model gauge group $SU(2)_L\otimes U(1)_Y$ is extended to $SU(2)_L\otimes SU(2)_R\otimes SU(2)'_R\otimes SU(2)'_L\otimes U(1)_Y$. The gauge symmetries $SU(2)'_R$, $SU(2)'_L$ are the mirror counter-parts of the $SU(2)_L$ and $SU(2)_R$, respectively. Parity is spontaneously broken when the scalar Higgs fields acquire vacuum expectation values (VEVs) in a certain pattern. Parity is restored at the scale of $SU(2)'_L$."</p>
+<h3 id="why-not-parity">Why Not Parity</h3>
+<p>"The central idea of the present work is that the SM fermions live in the fundamental representations of the gauge groups $SU(2)_L$ and $SU(2)_R$ and their coupling constants are completely independent. This means, there is no parity invariance at this level. Now, the question is whether parity can be restored. The one possible option is to embed $SU(2)_L$ and $SU(2)_R$ in a larger symmetry. The other option is to assume that there are mirror symmetries $SU(2)'_R$ and $SU(2)'_L$ having mirror fermions in their fundamental representations."</p>
+<h3 id="the-motivation-from-data">The Motivation From Data</h3>
+<p>"Since coupling constant of $SU(2)_L$ and $SU(2)_R$ are independent, this is a different scenario in contrast to the MLRSM where both coupling constant are same due to parity invariance. In fact, it has been shown that a recent excess observed by the ATLAS and CMS collaborations may be explained with different coupling constant for $SU(2)_L$ and $SU(2)_R$."</p>
+<h3 id="the-scalar-ledger">The Scalar Ledger</h3>
+<p>"There are four non-abelian gauge fields which acquire masses at the four stages of the SSB which occurs when exactly four scalar Higgs fields acquire the VEVs." And: "we have added two mirror symmetries $SU(2)'_R$ and $SU(2)'_L$ at the cost of only one scalar field $\chi$."</p>
+<h3 id="the-vev-that-is-inverted">The VEV That Is Inverted</h3>
+<p>"The noted feature of the scalar sector is that the scale of the scalar Higgs fields $\Delta_L$ or $\chi_L$ is heavier than the scale of the Higgs fields $\Delta_R$ or $\chi_R$. In the MLRSM, the scalar Higgs fields $\Delta_L$ or $\chi_L$ is supposed to have a tiny or vanishing VEV. In this model, the VEV of $\Delta_L$ is the heaviest one."</p>
+<h3 id="the-yukawa-relation">The Yukawa Relation</h3>
+<p>"due to parity, Yukawa couplings and mass matrices of the SM quarks are Hermitian conjugate to those of their mirror counter-parts."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-parity-without-equal-couplings">1. Parity without equal couplings</h3>
+<p><strong>The idea.</strong> <em>(a construction.)</em> The left-right symmetry is usually taken to force $g_L=g_R$. Here parity is recovered only at a much higher scale by doubling the groups, so at accessible energies the two couplings are free — and a fit can use that freedom.</p>
+<p><strong>What it would add.</strong> A clean distinction the corpus does not draw: "left-right symmetric" and "$g_L=g_R$" are separate assumptions, and dropping the second costs a doubling of the gauge sector.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-four-breakings-four-scalars">2. Four breakings, four scalars</h3>
+<p><strong>The idea.</strong> <em>(a counting argument.)</em> Each stage of breaking eats one scalar. Four stages, four fields, no surplus. The paper presents the coincidence as the model's best feature.</p>
+<p><strong>What it would add.</strong> A worked instance of the corpus's parameter-count rule: the number of scalars should equal the number of stages, and a model that overshoots is carrying unused fields.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-the-heaviest-vev-belongs-to-the-left-triplet">3. The heaviest VEV belongs to the left triplet</h3>
+<p><strong>The idea.</strong> <em>(an inversion.)</em> Every other paper in this folder needs $v_L$ tiny to keep neutrino masses small. Here $v_L$ is the largest scale, which is only possible because the model gives up the usual type-II relation.</p>
+<p><strong>What it would add.</strong> A marker of what is actually load-bearing in the folder's standard construction — the smallness of $v_L$ is not decoration, and inverting it costs the neutrino sector.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-mirror-fermions-with-no-singlets">4. Mirror fermions with no singlets</h3>
+<p><strong>The idea.</strong> <em>(an economy.)</em> The mirror sector has no gauge-singlet fermions, unlike other mirror constructions, so every new state is charged under something.</p>
+<p><strong>What it would add.</strong> A short case of a model built to avoid a class of states — the negative kind of economy, where the achievement is what is absent.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/an-introduction-to-flavour.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

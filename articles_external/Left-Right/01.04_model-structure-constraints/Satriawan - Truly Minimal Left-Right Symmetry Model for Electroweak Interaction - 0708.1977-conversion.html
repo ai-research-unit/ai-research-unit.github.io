@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Truly Minimal Left-Right Symmetry Model for Electroweak Interaction — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.04_model-structure-constraints/Satriawan - Truly Minimal Left-Right Symmetry Model for…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="truly-minimal-left-right-symmetry-model-for-electroweak-interaction"><strong>Truly Minimal Left-Right Symmetry Model for Electroweak Interaction</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>0708.1977 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Asan Damanik, Mirza Satriawan, Arief Hermanto, Pramudita Anggraita</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 15 August 2007</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>6 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.04_model-structure-constraints/Satriawan - Truly Minimal Left-Right Symmetry Model for Electroweak Interaction - 0708.1977-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.04_model-structure-constraints/Satriawan - Truly Minimal Left-Right Symmetry Model for Electroweak Interaction - 0708.1977.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-scalar-content-one-matrix-and-ten-survivors.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.04_model-structure-constraints/Satriawan - Truly Minimal Left-Right Symmetry Model for Electroweak Interaction - 0708.1977.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the second author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper replaces the bidoublet by two primary doublets whose interaction induces one, computes the resulting gauge boson and lepton masses, and reports a right-handed charged-current fraction of about $0.0073\%$, with mixing angles $45^\circ$ for bosons, near $45^\circ$ for neutrinos and $0^\circ$ for the electron.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-construction">The Construction</h3>
+<p>"By using two primary doublets and one induced bidoublet Higgs fields as a result of the interactions of the two doublets, we evaluate the predictive power of the left-right symmetry model based on $SU(2)_L\otimes SU(2)_R\otimes U(1)$ gauge group to the gauge bosons masses, leptons masses, and the structure of electroweak interactions."</p>
+<h3 id="the-main-number">The Main Number</h3>
+<p>"We found that the contribution of the right charge-current to the electroweak interaction is only around 0.0073 percent."</p>
+<h3 id="the-neutrino-mass">The Neutrino Mass</h3>
+<p>"The neutrino mass emerges naturally without introducing exotic particles."</p>
+<h3 id="the-angles">The Angles</h3>
+<p>"We obtain that the mixing angle $\theta=45^\circ$ for boson sector, $\theta\approx45^\circ$ for neutrino sector, and $\theta=0^\circ$ for electron sector."</p>
+<h3 id="the-interpretation">The Interpretation</h3>
+<p>"The parity violation in our model could be associated with the mass mixing in the bosons and leptons masses arise from the induced bidoublet Higgs via symmetry breaking."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-parity-violation-from-mass-mixing">1. Parity violation from mass mixing</h3>
+<p><strong>The idea.</strong> <em>(an interpretation.)</em> Parity is broken not by the gauge couplings, which are equal, but by the mixing of the two massless-before-breaking neutral states, which favours the left component.</p>
+<p><strong>What it would add.</strong> A statement of the mechanism that the corpus's Weinberg-angle article reaches from the other direction.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-weinberg-angle-and-the-three-neutral-states.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-a-maximal-mixing-in-the-boson-sector">2. A maximal mixing in the boson sector</h3>
+<p><strong>The idea.</strong> <em>(a prediction.)</em> $\theta=45^\circ$ is the value a symmetric two-doublet breaking would give, and the paper takes it as the model's answer rather than a fit.</p>
+<p><strong>What it would add.</strong> An example of a symmetry fixing an angle at the maximum, which the corpus discusses for neutrinos only.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-pmns-matrix-and-lepton-mixing.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural; the value is not derived from the potential here.</p>
+<h3 id="3-induce-the-bidoublet-do-not-postulate-it">3. Induce the bidoublet, do not postulate it</h3>
+<p><strong>The idea.</strong> <em>(a device.)</em> Two doublets that interact generate an effective bidoublet, which reduces the number of independent scalars.</p>
+<p><strong>What it would add.</strong> A route to minimality that the corpus's scalar-counting article does not consider.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-scalar-content-one-matrix-and-ten-survivors.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-fraction-to-compare-with">4. A fraction to compare with</h3>
+<p><strong>The idea.</strong> <em>(a number.)</em> The right-handed charged current contributes at the $10^{-4}$ level, which is why it has not been seen.</p>
+<p><strong>What it would add.</strong> A quantitative statement of the suppression the corpus describes qualitatively.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-w-and-z-bosons-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

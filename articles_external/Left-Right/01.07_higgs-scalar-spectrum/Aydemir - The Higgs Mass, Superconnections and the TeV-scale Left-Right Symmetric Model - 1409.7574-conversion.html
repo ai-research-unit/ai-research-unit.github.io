@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Higgs Mass, Superconnections and the TeV-Scale Left-Right Symmetric Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.07_higgs-scalar-spectrum/Aydemir - The Higgs Mass, Superconnections and the TeV-scale…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-higgs-mass-superconnections-and-the-tev-scale-left-right-symmetric-model"><strong>The Higgs Mass, Superconnections and the TeV-Scale Left-Right Symmetric Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1409.7574 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Ufuk Aydemir, Djordje Minic, Chen Sun, Tatsu Takeuchi</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v3, 5 March 2015</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (IPMU14-0307)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>37 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.07_higgs-scalar-spectrum/Aydemir - The Higgs Mass, Superconnections and the TeV-scale Left-Right Symmetric Model - 1409.7574-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.07_higgs-scalar-spectrum/Aydemir - The Higgs Mass, Superconnections and the TeV-scale Left-Right Symmetric Model - 1409.7574.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-higgs-mechanism-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.07_higgs-scalar-spectrum/Aydemir - The Higgs Mass, Superconnections and the TeV-scale Left-Right Symmetric Model - 1409.7574.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper shows that the superconnection formulation with the superalgebra $su(2/1)$ predicts a Higgs mass near 170 GeV, in conflict with experiment, and that extending to $su(2/2)$ gives the left-right model with a 126 GeV Higgs emerging at about 4 TeV from a discrete extra dimension.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-framework">The Framework</h3>
+<p>"We discuss the physical implications of formulating the Standard Model (SM) in terms of the superconnection formalism involving the superalgebra $su(2/1)$."</p>
+<h3 id="the-failure">The Failure</h3>
+<p>"we discuss the prediction of the Higgs mass according to the formalism and point out that it is $\sim 170$ GeV, in clear disagreement with experiment."</p>
+<h3 id="the-repair">The Repair</h3>
+<p>"To remedy this problem, we extend the formalism to the superalgebra $su(2/2)$, which extends the SM to the left-right symmetric model (LRSM) and accommodates a $\sim 126$ GeV Higgs."</p>
+<h3 id="the-origin">The Origin</h3>
+<p>"Both the SM in the $su(2/1)$ case and the LRSM in the $su(2/2)$ case are argued to emerge at $\sim 4$ TeV from an underlying theory in which the spacetime geometry is modified by the addition of a discrete extra dimension."</p>
+<h3 id="the-conjecture">The Conjecture</h3>
+<p>"The implication is that spontaneous symmetry breaking could actually be geometric/quantum gravitational in nature."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-the-higgs-mass-as-a-prediction-of-algebra">1. The Higgs mass as a prediction of algebra</h3>
+<p><strong>the idea.</strong> <em>(a result.)</em> A choice of superalgebra fixes the quartic coupling, so the mass is not a free parameter. The prediction is then either right or the algebra is wrong.</p>
+<p><strong>What it would add.</strong> A derivation of the Higgs quartic, which the corpus's Higgs article treats as input.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-higgs-mechanism-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-extending-the-algebra-to-fit-the-data">2. Extending the algebra to fit the data</h3>
+<p><strong>the idea.</strong> <em>(a method.)</em> The failure of $su(2/1)$ motivates $su(2/2)$, and the larger algebra is exactly the left-right gauge group.</p>
+<p><strong>What it would add.</strong> A reason for left-right symmetry that is not phenomenological.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-electroweak-pair-in-the-biquaternion-framework-the-quotient-and-the-parity-lock.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-breaking-by-geometry">3. Breaking by geometry</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> The symmetry breaks because the space has a discrete extra dimension, so the order parameter is geometric.</p>
+<p><strong>What it would add.</strong> A third route to breaking beside the potential and the condensate.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-biquaternion-vacuum-as-a-minimal-idempotent.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-non-decoupling-reinterpreted">4. Non-decoupling reinterpreted</h3>
+<p><strong>the idea.</strong> <em>(an interpretation.)</em> The heavy states do not decouple because low- and high-energy physics are mixed in the geometry.</p>
+<p><strong>What it would add.</strong> A counterexample to the corpus's decoupling expectations.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

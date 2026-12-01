@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Top-Down and Bottom-Up Excursions Beyond the Standard Model: The Example of Left-Right Symmetries in Supersymmetry — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Alloul - Top-down and bottom-up excursions beyond the Standard Model - The…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="top-down-and-bottom-up-excursions-beyond-the-standard-model-the-example-of-left-right-symmetries-in-supersymmetry"><strong>Top-Down and Bottom-Up Excursions Beyond the Standard Model: The Example of Left-Right Symmetries in Supersymmetry</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1404.4564 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Adam Alloul</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 17 April 2014</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>doctoral thesis, Université de Strasbourg (defended 20 September 2013)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>168 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/02_supersymmetric/Alloul - Top-down and bottom-up excursions beyond the Standard Model  - The example of left-right symmetries in supersymmetry - 1404.4564-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Alloul - Top-down and bottom-up excursions beyond the Standard Model  - The example of left-right symmetries in supersymmetry - 1404.4564.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/supersymmetric-quantum-physics-in-the-biquaternion-framework.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Alloul - Top-down and bottom-up excursions beyond the Standard Model  - The example of left-right symmetries in supersymmetry - 1404.4564.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The thesis is in two halves: a top-down study of chargino and neutralino production at the LHC in the supersymmetric left-right model, built from an explicit gauge and superfield content, and a bottom-up set of computer tools, contributed to FeynRules, that extract two-loop renormalisation group equations and diagonalise mass matrices into SLHA output.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-motivation">The Motivation</h3>
+<p>"In essayant de joindre la motivation d'avoir une théorie prédisant l'unification des couplages de jauge ainsi que la supersymétrie, mes directeurs de thèse, notre collaboratrice et moi-même avons mené une étude phénoménologique sur le modèle supersymétrique symétrique gauche-droit."</p>
+<h3 id="the-field-content">The Field Content</h3>
+<p>"le contenu en matière en termes de superchamps chiraux" is listed with the gauge superfields $V_3$, $V_{2L}$, $V_{2R}$, $V_1$ for the group $SU(3)_c\times SU(2)_L\times SU(2)_R\times U(1)_{B-L}$</p>
+<h3 id="the-approach">The Approach</h3>
+<p>"nous avons investigué, dans le cadre d'une approche « top-down », la phénoménologie que les charginos et neutralinos de ce modèle induiraient au LHC"</p>
+<h3 id="the-tools">The Tools</h3>
+<p>"j'ai été impliqué dans le développement de deux outils informatiques automatisant, pour l'un, l'extraction des équations du groupe de renormalisation à deux boucles pour tout modèle supersymétrique renormalisable et, pour l'autre, l'extraction et la diagonalisation des matrices de masses"</p>
+<h3 id="the-platform">The Platform</h3>
+<p>"ces deux programmes ayant été inclus dans le programme FeynRules"</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-model-built-twice-from-both-ends">1. A model built twice, from both ends</h3>
+<p><strong>the idea.</strong> <em>(a method.)</em> The same theory is approached top-down from the group and bottom-up from the data and the tools.</p>
+<p><strong>What it would add.</strong> An explicit two-way methodology.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-confusion-about-the-generators">2. Confusion about the generators</h3>
+<p><strong>the idea.</strong> <em>(a critique.)</em> The thesis notes that the matrices generating the fundamental representation are often misdefined in the literature.</p>
+<p><strong>What it would add.</strong> A case where notation, not physics, causes disagreement.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/su2l-times-su2r-two-sides-six-generators-one-group.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-automation-as-a-result">3. Automation as a result</h3>
+<p><strong>the idea.</strong> <em>(a product.)</em> Part of the output of a theory thesis is software, not a prediction.</p>
+<p><strong>What it would add.</strong> A genre the corpus does not contain.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-two-loop-running-as-a-service">4. Two-loop running as a service</h3>
+<p><strong>the idea.</strong> <em>(a tool.)</em> The renormalisation equations are extracted automatically for any renormalisable supersymmetric model.</p>
+<p><strong>What it would add.</strong> A generalisation the corpus's single-model calculations lack.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-effective-potential-and-the-coleman-weinberg-mechanism-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

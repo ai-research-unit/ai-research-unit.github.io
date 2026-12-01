@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Strong P Invariance, Neutron EDM and Minimal Left-Right Parity at LHC — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Nemevsek - Strong P invariance, neutron EDM and minimal…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="strong-p-invariance-neutron-edm-and-minimal-left-right-parity-at-lhc"><strong>Strong P Invariance, Neutron EDM and Minimal Left-Right Parity at LHC</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1407.3678 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Alessio Maiezza, Miha Nemevšek</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 15 October 2014</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>9 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.01_collider-probes-searches/Nemevsek - Strong P invariance, neutron EDM and minimal Left-Right parity at LHC - 1407.3678-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Nemevsek - Strong P invariance, neutron EDM and minimal Left-Right parity at LHC - 1407.3678.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-theta-parameter-and-strong-cp-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Nemevsek - Strong P invariance, neutron EDM and minimal Left-Right parity at LHC - 1407.3678.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper computes the strong CP angle in the minimal left-right model with spontaneous $P$ breaking, finds it proportional to the spontaneous phase $\alpha$, and uses kaon CP violation and the neutron EDM to bound $M_{W_R}$. The result depends entirely on which discrete symmetry — $P$ or $C$ — is chosen.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="two-symmetries-two-matrix-conditions">Two Symmetries, Two Matrix Conditions</h3>
+<p>The left-right symmetry can be imposed on the Yukawa matrices in two ways:</p>
+<p>$$
+P:\ M=M^\dagger,\qquad C:\ M=M^T \qquad (\text{paper 9})
+$$</p>
+<p>and "Imposing LR parity in the Yukawa sector brings about two consequences. First, the flavor structure of gauge interactions is not free. ... For the case of $C$, the right-handed mixing matrix can be written as $V_R=K_uV_L^*K_d$ where $K_{u,d}$ are arbitrary diagonal complex phases. As for $P$, a universal $SU(3)_{L,R}$ transformation can be used to rotate e.g. $M$ to a real diagonal form and simultaneously remove two phases from $\tilde M$. This model therefore contains only two CP phases: spontaneous phase $\alpha$ and another 'hard' phase in the Yukawa sector."</p>
+<h3 id="strong-cp-becomes-computable-for-math25-only">Strong CP Becomes Computable — for $P$ Only</h3>
+<p>The vacuum angle is a determinant:</p>
+<p>$$
+\bar\theta=\arg\det M_uM_d \qquad (\text{paper 12})
+$$</p>
+<p>and "In the LRSM with $C$, $\theta$ remains a free parameter and $\bar\theta$ is not computable. Conversely, for the case of $P$, $\bar\theta$ can be approximated for a given $\alpha$ and $\beta$", with the relation</p>
+<p>$$
+V_Lm_dV_R^\dagger s_u-s_us_VV_Rm_dV_L^\dagger=i\sin\alpha\,t_{2\beta}\,m_us_u \qquad (\text{paper 16})
+$$</p>
+<p>"from which it is clear that $\bar\theta\propto\alpha\,(v_2/v_1)$".</p>
+<h3 id="the-bound-and-its-price">The Bound, and Its Price</h3>
+<p>"Following the recent results of [17], the indirect CP violation in the kaon sector ($\epsilon_K$) then sets the limit on the LR scale, $M_{W_R}\gtrsim20$ TeV. This bound can be non-trivially avoided if a relaxation PQ mechanism or explicit breaking in the strong sector is invoked." The summary line is "P &amp; nEDM &amp; $\epsilon_K$: $M_{W_R}\gtrsim20$ TeV" (<strong>paper 42</strong>), and "Such high scale is outside the reach of LHC, but may be accessible to a future generation 100 TeV collider". Combining the next-to-leading-order chiral loop estimate of the weak contribution with other kaon CP observables instead "allows for $M_{W_R}\gtrsim3$ TeV".</p>
+<h3 id="why-math41-escapes">Why $C$ Escapes</h3>
+<p>"Regarding strong CP and other CPV constraints, the case of $C$ parity is entirely different." The abstract states the contrast: "$C$-symmetry is free from such constraints, leaving the right-handed scale within the experimental reach", and the closing line: "low scale LR parity realized as $C$ requires no additional protection from a large $\bar\theta$ and remains to be probed at the LHC."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-predictivity-and-vulnerability-are-the-same-property">1. Predictivity and vulnerability are the same property</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> $P$ makes $\bar\theta$ computable, and therefore falsifiable — and the computation gives $20$ TeV, out of reach. $C$ leaves $\bar\theta$ free, so nothing is predicted and nothing is excluded. The model that says more is the model that is in trouble.</p>
+<p><strong>What it would add.</strong> The sharpest statement of a trade-off the corpus's strong-CP article discusses only on the SM side: a symmetry that removes a free parameter also removes the freedom to escape a bound. Predictivity is not free; it is paid for in exposure.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-theta-parameter-and-strong-cp-in-biquaternionic-form.md</code> and <code>articles_physics/p-t-and-the-representation-labels.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus treats $\bar\theta$ as a single parameter of one theory; here two theories differ only in a discrete choice, and that choice is the whole physics.</p>
+<h3 id="2-a-discrete-symmetry-as-a-matrix-equation">2. A discrete symmetry as a matrix equation</h3>
+<p><strong>The idea.</strong> <em>(a formula.)</em> $P$ says $M=M^\dagger$; $C$ says $M=M^T$. Hermiticity versus symmetry — two conditions on the same matrix, and everything downstream (number of phases, size of $\bar\theta$, collider reach) follows from which one is imposed.</p>
+<p><strong>What it would add.</strong> A concrete instance of the corpus's claim that discrete symmetries act as constraints on the Yukawa sector rather than as operations on states. It also gives a counting: the constraint removes phases, and the number removed is the number of predictions gained.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/charge-conjugation-and-the-division-ring-charged-neutral-and-truly-neutral-particles-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's $C$ acts on fields; here it acts on a matrix of couplings, and the identification of the two uses is left implicit in the paper.</p>
+<h3 id="3-math58-as-a-determinant-of-a-product">3. $\bar\theta$ as a determinant of a product</h3>
+<p><strong>The idea.</strong> <em>(a formula.)</em> $\bar\theta=\arg\det M_uM_d$. The strong CP angle is the phase of a determinant, so it is invariant under the rotations one uses to diagonalise the masses, and computable from the eigenvalues alone.</p>
+<p><strong>What it would add.</strong> A useful identity for the corpus's $\theta$ article: the parameter that must be small is not a coupling but a rotational invariant of the mass matrices, which is why it cannot be removed by rephasing.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-theta-parameter-and-strong-cp-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural; it is a clarification the corpus can absorb directly.</p>
+<h3 id="4-an-escape-that-costs-a-new-hypothesis">4. An escape that costs a new hypothesis</h3>
+<p><strong>The idea.</strong> <em>(a caution.)</em> The $20$ TeV bound "can be non-trivially avoided if a relaxation PQ mechanism or explicit breaking in the strong sector is invoked". Each escape is a new postulate, and the paper says so rather than choosing.</p>
+<p><strong>What it would add.</strong> A model of how to present an unwelcome bound: state it, list the exits, and mark each exit as a cost. The corpus's articles tend to present one route; this one shows the accounting.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-theta-parameter-and-strong-cp-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural; it is a matter of exposition.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wilsonian Renormalization as a Quantum Channel and the Separability of Fixed Points — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Costa - Wilsonian Renormalization as a Quantum Channel and the Separability of Fixed Points -…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="wilsonian-renormalization-as-a-quantum-channel-and-the-separability-of-fixed-points"><strong>Wilsonian Renormalization as a Quantum Channel and the Separability of Fixed Points</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2211.10238 [hep-th]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Matheus H. Martins Costa, Jeroen van den Brink, Flavio S. Nogueira, Gastão I. Krein</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 13 April 2023</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (letter format)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>7 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Costa - Wilsonian Renormalization as a Quantum Channel and the Separability of Fixed Points - 2211.10238-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Costa - Wilsonian Renormalization as a Quantum Channel and the Separability of Fixed Points - 2211.10238.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/coarse-graining-and-the-biquaternion-entropy-functional.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Costa - Wilsonian Renormalization as a Quantum Channel and the Separability of Fixed Points - 2211.10238.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper proves that one Wilsonian step, taken on the momentum-space density matrix of a quantum field theory, is a completely positive trace-preserving map: integrating out the modes above a scale $\mu$ is a partial trace, and the rescalings of momenta, fields and Euclidean time are a unitary. Hence the whole RG trajectory is a quantum channel, and it can be written in operator-sum form. The consequence the authors draw is that a theory sitting at a fixed point has a ground state with <strong>no entanglement between momentum scales at all</strong>, however strongly interacting it is, because the channel must then be the inverse of the partial trace, so the reduced state is pure and the inter-scale entropy vanishes. They then read off what separability forbids in the momentum-space correlators of a fixed-point theory, and note that the analogous theorem is false at finite temperature.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-channel">The Channel</h3>
+<p>Partition the Hilbert space by spatial momentum, $\mathcal H=\bigotimes_k\mathcal H_k$, each factor generated by the field mode $\varphi_k$. The ground-state matrix elements between definite-amplitude configurations are given by a path integral over Euclidean time with a discontinuity at $\tau=0$ (paper 1), and the point of that representation is the identity</p>
+<p>$$
+\langle O\rangle=\frac{1}{Z}\int\mathcal D\varphi_k(\tau)\,O\!\left(\varphi_k,i\frac{\delta}{\delta\varphi_k}\right)e^{-S[\varphi_k(\tau)]}
+=\frac{1}{Z}\int\mathcal D\varphi_{|k|\le\mu}(\tau)\,O\!\left(\varphi_k,i\frac{\delta}{\delta\varphi_k}\right)e^{-S_\mu[\varphi_k(\tau)]} \qquad(\text{paper 3}),
+$$</p>
+<p>which is $\mathrm{Tr}(\rho O)=\mathrm{Tr}_A(\rho_A O)$ for the subsystem of modes with $|k|\le\mu$. So integrating out fast modes <strong>is</strong> a partial trace, and the low-momentum state is $\rho_\mu$ with</p>
+<p>$$
+\langle\phi_{|k|&lt;\mu}|\rho_\mu|\tilde\phi_{|k|&lt;\mu}\rangle=\frac{1}{Z}\int_{\varphi_k(0^-)=\tilde\phi_{|k|&lt;\mu}}^{\varphi_k(0^+)=\phi_{|k|&lt;\mu}}\mathcal D\varphi_k\,e^{-S_\mu} \qquad(\text{paper 4}).
+$$</p>
+<p>The authors stress that only <strong>spatial</strong> momenta are cut: the path integral runs over all energies, with no restriction on $k_0$, and $\tau$ serves only to project onto the ground state. The cutoff is therefore a tensor-product structure in $|\vec k|$ and not a constraint on $k_0^2+\vec k^2$, which is the structure a relativistic cutoff or an AdS radial cutoff would impose.</p>
+<p>The second half of the step is the rescaling,</p>
+<p>$$
+k\to\sigma k,\qquad \varphi_k\to\sigma^{d_\varphi}\varphi_{\sigma k},\qquad \tau\to\sigma^{-z}\tau \qquad(\text{paper 5, 6}),
+$$</p>
+<p>with $\sigma=\Lambda/\mu$, $d_\varphi$ the scaling dimension at the fixed point and $z$ the dynamical exponent, kept generic so that non-relativistic theories are covered. Applied to a general density matrix on the modes below $\mu$ (paper 9–10), it gives $\tilde\rho$ with</p>
+<p>$$
+\tilde\rho(\varphi_k,\varphi'_{k'})=\frac{1}{\mathcal N}\,\rho\!\left(\sigma^{d_\varphi}\varphi_{\sigma^{-1}k},\sigma^{d_\varphi}\varphi'_{\sigma^{-1}k'}\right),\qquad
+\mathcal N=\int\prod_{|k|\le\Lambda}\mathcal D\varphi_k\,\rho\!\left(\sigma^{d_\varphi}\varphi_{\sigma^{-1}k},\sigma^{d_\varphi}\varphi'_{\sigma^{-1}k'}\right) \qquad(\text{paper 12, 13}),
+$$</p>
+<p>and the operator</p>
+<p>$$
+U\equiv\sqrt{\mathcal N}\int\prod_{|k|\le\mu}\mathcal D\varphi_k\,\sigma^{-d_\varphi}\varphi_{\sigma k}\langle\varphi_k| \qquad(\text{paper 14})
+$$</p>
+<p>satisfies $\tilde\rho=U\rho U^\dagger$ and $UU^\dagger=U^\dagger U=1$, so the rescaling is unitary. The measure normalisation $\mathcal N\approx\sigma^{-d_\varphi}\mu^dV$ requires a box of volume $V$, an infrared cutoff, so that the number of degrees of freedom is finite. Because a channel composed with a unitary is a channel, the full Wilsonian transformation is CPTP, and it has an operator-sum representation. That the entropies before and after scaling agree is checked explicitly at the lowest non-trivial order in $\lambda\varphi^4$, where the Rényi entropies reduce to contractions of the same diagrams and the time rescaling is undone by a change of variables at zero temperature.</p>
+<h3 id="the-fixed-point-consequence">The Fixed-Point Consequence</h3>
+<p>At a fixed point the scaled action equals the fixed-point action whatever the number of modes integrated out, so $\rho_{(\sigma)}=\rho=|\Omega\rangle\langle\Omega|$ is pure and $S_{EE}(\rho_{(\sigma)})=0$. Since the rescaling is unitary, and unitary invariance of the entropy is the check that it is,</p>
+<p>$$
+S_{EE}(\rho_\mu)=S_{EE}(\rho_{(\sigma)})=0 \qquad(\text{paper 15}).
+$$</p>
+<p>The only assumption is that a fixed point exists. The physical reading the authors give is a Page-curve argument: the inter-scale entropy vanishes at $\mu=\Lambda$ (nothing integrated out, pure vacuum) and at $\mu=0$ (the reduced state of a pure global state has the same entropy as its complement, which is the pure vacuum), it is non-negative, so it must have a maximum at some intermediate scale, which defines a characteristic scale of the theory. A scale-invariant theory has no characteristic scale, hence the function is constant, hence zero. The authors note this is the field-theoretic analogue of the Page curve of a finite-dimensional system traced out gradually.</p>
+<p>The vacuum is therefore a tensor product, $|\Omega\rangle=\bigotimes_\mu|\Omega_\mu\rangle$, with $|\Omega_\mu\rangle$ the state in the modes of magnitude $\mu$, and for any two operators built respectively from modes below and above $\mu$ (paper 16, 17) the expectation factorises,</p>
+<p>$$
+\langle O_&lt;O_&gt;\rangle=\langle O_&lt;\rangle\langle O_&gt;\rangle .
+$$</p>
+<p>At the level of field correlators this says that an $n$-point function at a fixed point must either have all momenta of the same magnitude or factorise; for four points,</p>
+<p>$$
+\langle\varphi_{k_1}\varphi_{k_2}\varphi_{k_3}\varphi_{k_4}\rangle=F(k_1,k_2,k_3,k_4)+\langle\varphi_{k_1}\varphi_{k_2}\rangle\langle\varphi_{k_3}\varphi_{k_4}\rangle+\langle\varphi_{k_1}\varphi_{k_3}\rangle\langle\varphi_{k_2}\varphi_{k_4}\rangle+\langle\varphi_{k_1}\varphi_{k_4}\rangle\langle\varphi_{k_2}\varphi_{k_3}\rangle \qquad(\text{paper 18}),
+$$</p>
+<p>with $F$ vanishing unless $|k_1|=|k_2|=|k_3|=|k_4|$, and with the momentum-conserving delta still in place. The statement is about the fundamental field and its polynomials, which must form an irreducible set of operators; a generic scaling operator of a CFT need not satisfy the irreducibility condition and its correlators need not factorise. Two disclaimers are given: entanglement in one tensor-product structure says nothing about another, so a free theory can be entangled in real space and separable in momentum space; and the time rescaling changes the temperature periodicity, so the result is a zero-temperature statement, with the finite-temperature case left as an open problem.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-the-rg-step-is-a-channel-and-at-a-fixed-point-it-loses-nothing">1. The RG step is a channel, and at a fixed point it loses nothing</h3>
+<p><strong>The idea.</strong> Coarse-graining by scale is a completely positive trace-preserving map, and the map is a <em>partial trace followed by a unitary</em>. At a fixed point the unitary is the inverse of the partial trace, so the image of the vacuum is the vacuum: the channel carries the pure state to a pure state and creates no entropy whatsoever. The information discarded by integrating out the modes is exactly the information that scale invariance forces to be absent from the state.</p>
+<p><strong>What it would add.</strong> A statement that the corpus's entropy functional cannot make, and a sharpening of what "coarse-graining" means. The corpus's article on coarse-graining identifies the coarse-grainings with the conditional expectations of the sector — completely positive, trace-preserving, idempotent maps onto a commutative subalgebra — and its second law says that the entropy of the image is never less than the entropy of the state. That is correct for <em>observational</em> coarse-graining: discarding distinctions raises the Shannon entropy of the record. The paper's channel is of a different kind: it is a partial trace of a <em>pure</em> state in a chosen tensor-product structure, and it raises the von Neumann entropy of the reduced state too — unless the state is a tensor product in that structure, which is what scale invariance enforces. The corpus's article is explicit that its functional is classical and that the von Neumann entropy of entanglement belongs elsewhere; the paper supplies the missing case, where the channel's output entropy is fixed by a symmetry rather than by the coarse-graining.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/coarse-graining-and-the-biquaternion-entropy-functional.md</code>, for the distinction between the two kinds of channel; and <code>articles_physics/quantum-channels-and-the-reversible-irreversible-dichotomy.md</code>, where the corpus already separates reversible rotor flow from irreversible dephasing and would gain a third case: a channel reversible <em>because of a symmetry of the state</em>, not because of the map.</p>
+<p><strong>What stands in the way.</strong> The corpus has no momentum-space tensor-product structure. Its states are elements of $\mathbb{B}_\Psi$, its coarse-grainings are conditional expectations onto commutative subalgebras of a finite-dimensional algebra, and its only scale is a central scalar $\Lambda$ acting on the biquaternion norm. A partial trace over modes labelled by $|\vec k|$ presupposes a field with infinitely many modes and a partition of their Hilbert space, which the framework never constructs; and the fixed-point argument needs a second structure, scale invariance, that the corpus states through beta functions and not through a state. The import is a mechanism plus a theorem, both requiring structures the algebra does not host.</p>
+<h3 id="2-separability-across-scales-as-a-constraint-on-correlators">2. Separability across scales as a constraint on correlators</h3>
+<p><strong>The idea.</strong> If the vacuum factorises across momentum scales, the correlators of the fundamental field must obey it: all momenta at one magnitude, or a factorised product. That is a constraint on the form of a fixed-point theory's correlation functions, derived from the state rather than from the action.</p>
+<p><strong>What it would add.</strong> An independent handle on what a fixed point is. The corpus states a fixed point as a simultaneous zero of the beta functions, and reads the linearisation about it as the relevant and irrelevant directions; the paper's handle is the state, and it constrains the correlators directly. The two are logically independent: the beta functions are properties of the couplings, the factorisation is a property of the vacuum.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, in the section that defines fixed points and classifies directions by the eigenvalues of $\partial\beta/\partial g$. The corpus's two-point function is computed from the quadratic action and does not factorise across scales in the paper's sense, but the corpus also has no interacting fixed point at which to test the statement.</p>
+<p><strong>What stands in the way.</strong> The corpus has no momentum-space $n$-point functions of an interacting theory. Its Green's functions are built from the quadratic form and its loops are computed in a scheme; a factorisation statement about a four-point function at a Wilson–Fisher or Banks–Zaks point is a statement the corpus cannot evaluate even in principle without a mode decomposition it does not have. The import would be a claim about objects the corpus does not possess.</p>
+<h3 id="3-inter-scale-entropy-as-a-monotone-that-pins-scale-invariance">3. Inter-scale entropy as a monotone that pins scale invariance</h3>
+<p><strong>The idea.</strong> $S_{EE}(\rho_\mu)$ as a function of the separation scale is zero at both ends, non-negative, and positive somewhere unless the theory is scale invariant. Its maximum defines a characteristic scale; its flatness is scale invariance. That is a diagnostic of a fixed point built from a state rather than from couplings.</p>
+<p><strong>What it would add.</strong> A reading of the corpus's own sentence that the fixed points "and their stability, not the trajectories, are the scheme-independent content of the RG". The paper's function is a scheme-independent candidate for the same content, and it is monotone in a way the corpus's beta functions are not.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code> and <code>articles_physics/the-area-law-of-entanglement-entropy-in-biquaternionic-form.md</code>, the latter for the imported statements about entanglement monotones under RG, where the corpus records the running of entropy as imported and does not use it as a definition of scale invariance.</p>
+<p><strong>What stands in the way.</strong> The function is defined through a partial trace over modes, which the corpus lacks, and its computation at a genuine fixed point is available only perturbatively — the paper itself checks the entropy equality at $O(\lambda^2)$ and not the vanishing at a strong-coupling fixed point. The corpus's rule against unverified import applies: the object is a diagnostic whose value at the interesting points is not computed anywhere.</p>
+<p><em>Not absorbed, already present:</em> that the RG is irreversible in the sense that degrees of freedom are lost. The corpus has this in the channels article and in the entropy functional; the paper adds that the loss is a partial trace with a unitary glued on, which is the sharper form.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

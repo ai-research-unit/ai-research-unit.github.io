@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enabling Precise Predictions for Left-Right Symmetry at Colliders — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Nemevsek - Enabling Precise Predictions for Left-Right Symmetry…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="enabling-precise-predictions-for-left-right-symmetry-at-colliders"><strong>Enabling Precise Predictions for Left-Right Symmetry at Colliders</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2403.07756 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Jonathan Kriewald, Miha Nemevšek, Fabrizio Nesti</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v3, 11 December 2024</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>23 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.01_collider-probes-searches/Nemevsek - Enabling Precise Predictions for Left-Right Symmetry at Colliders - 2403.07756-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Nemevsek - Enabling Precise Predictions for Left-Right Symmetry at Colliders - 2403.07756.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-partition-two-invariants-and-four-regimes.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Nemevsek - Enabling Precise Predictions for Left-Right Symmetry at Colliders - 2403.07756.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper turns the minimal left-right model into something a collider can use: it diagonalises the gauge, scalar and neutrino sectors analytically, expresses the Lagrangian couplings in terms of physical masses and angles instead of potential parameters, writes the heavy-light neutrino mixing in closed form with the Cayley-Hamilton theorem, and ships the whole thing as FeynRules and UFO files with the one-loop QCD corrections.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-couplings-run-backwards">The Couplings Run Backwards</h3>
+<p>The paper's method is stated as "Our approach is to start from physical quantities, masses and mixing angles and use them to compute the potential couplings." Concretely, it "revisit[s] and re-derive[s] the minimization conditions and compute[s] the spectrum to give a closed form solution for the potential parameters in terms of physical inputs", with a perturbativity check on the chosen inputs. Two assumptions make this possible: $v_L=0$ ("limited to $v_L\lesssim$ GeV by the $\rho$ parameter") and $\lambda_2=2\lambda_3$, which "removes a part of the mixing between the scalar and pseudo-scalar components and drastically simplifies the neutral mass matrix, thus allowing for analytic diagonalization". The hierarchy is $v_L\lesssim\mathrm{GeV}$, $v=174$ GeV, $v_R\gtrsim$ TeV, with $0\le\tan\beta=v_2/v_1&lt;1$ (<strong>papers 4–6</strong>).</p>
+<h3 id="a-square-root-with-eight-branches">A Square Root With Eight Branches</h3>
+<p>Under charge conjugation the Dirac mass follows from the Majorana masses, and "the Dirac mass in terms of Majorana masses, via a square root of a matrix". The square root is computed from the invariants. With $T=\operatorname{tr}A$, $T_2=\operatorname{tr}A^2$, $\Delta=\det A$ and $\tilde T=\frac12(T^2-T_2)$, the characteristic equation is</p>
+<p>$$
+A^3-TA^2+\tilde TA-\Delta\,\mathbf1=0 \qquad (\text{paper A4})
+$$</p>
+<p>and the root obeys its own cubic $A^{3/2}-T_{1/2}A+\tilde T_{1/2}\sqrt A-\sqrt\Delta\,\mathbf1=0$ with $\tilde T_{1/2}=\frac12(T_{1/2}^2-T)$ (<strong>papers A5–A6</strong>), so that $T_{1/2}$ solves a "depressed quartic with four possible solutions" $T_{1/2}=\frac{\pm\eta_s+s\chi}{\sqrt{2\cdot6\xi}}$, $s=\pm$ (<strong>paper A12</strong>), the shorthands depending only on the three invariants. Including an overall sign gives "the total of 8 matrix roots", and the inverse root is $A^{-1/2}=\frac{1}{\sqrt\Delta}\left(A-T_{1/2}\sqrt A+\tilde T_{1/2}\mathbf1\right)$ (<strong>paper A17</strong>).</p>
+<h3 id="the-scalar-that-proves-where-the-mass-comes-from">The Scalar That Proves Where the Mass Comes From</h3>
+<p>The rate $\Delta_R\to NN$ "is proportional to $m_N$", by exact analogy with $\Gamma_{h\to ff}\propto m_f^2$ where the mass is already known. Since the two scalars $h$ and $\Delta_R$ mix, one gets both $h\to NN$ from the $125$ GeV resonance and possibly $\Delta_R\to NN$ at an unknown $m_\Delta$; measuring the rate and the mass kinematically would "finalize the program of determining the neutrino mass origin". The bi-doublet states $H$, $A$, $H^\pm$ all mediate tree-level flavour change and so must sit well above the TeV scale, beyond the LHC but perhaps visible at future machines.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-invert-the-potential-take-the-masses-as-the-inputs">1. Invert the potential: take the masses as the inputs</h3>
+<p><strong>The idea.</strong> <em>(a method.)</em> Masses and mixing angles are what experiments give, so solve the minimisation conditions for the potential's couplings instead of the other way round. The parameters of the Lagrangian become functions of measurable numbers, and the free ones are only those no measurement fixes.</p>
+<p><strong>What it would add.</strong> A discipline the corpus states but does not practise. Its articles write the potential in terms of couplings and then compute masses; this paper argues that the physically meaningful parameterisation is the reverse, because only then does one see which points are reachable and which are artefacts of a choice of coupling. Perturbativity then becomes a restriction on the <em>measured</em> region, not on the couplings.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.md</code> and <code>articles_physics/the-higgs-mechanism-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> The inversion is possible here because the scalar sector is small and the two assumptions ($v_L=0$, $\lambda_2=2\lambda_3$) kill the hard part; the corpus's potential is not written in a form whose inversion has been attempted.</p>
+<h3 id="2-a-matrix-square-root-is-eight-matrices-not-one">2. A matrix square root is eight matrices, not one</h3>
+<p><strong>The idea.</strong> <em>(a count.)</em> The Cayley-Hamilton reduction turns $\sqrt A$ into a quadratic polynomial in $A$ with one scalar to be found, and that scalar solves a quartic with four roots, times a sign — eight roots. The root is not unique, so a physical relation that needs a square root of a mass matrix has eight candidate solutions, and choosing one is a physical input.</p>
+<p><strong>What it would add.</strong> A concrete instance of a fact the corpus asserts abstractly: an algebraic operation can be multi-valued, and physics must pick a branch. The corpus's partition article finds four regimes from two invariants; here it is eight branches from three, and each branch is a different set of Dirac masses.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-partition-two-invariants-and-four-regimes.md</code> and <code>articles_physics/the-spectrum-of-a-lorentz-rotor-what-two-eigenvalues-leave-undetermined.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's multi-valuedness is in the <em>classification</em> of one element, not in an operation performed on it. And the paper's root is of a general complex $3\times3$ matrix, while the corpus's square roots are of operators with a known spectrum; the parallel is real but the machinery is different.</p>
+<h3 id="3-a-higgs-decay-rate-proportional-to-the-fermion-mass-it-produces">3. A Higgs decay rate proportional to the fermion mass it produces</h3>
+<p><strong>The idea.</strong> <em>(a formula.)</em> $\Gamma_{h\to ff}\propto m_f^2$ in the Standard Model, and $\Gamma_{\Delta_R\to NN}\propto m_N$ in the left-right model, because the coupling <em>is</em> the mass over the vacuum value. Measuring the rate then measures the mass independently, and matching the two numbers confirms that the mass came from that vacuum value.</p>
+<p><strong>What it would add.</strong> The cleanest statement of the mechanism behind the corpus's Yukawa article: the coupling is not a free strength beside a mass, it is the mass divided by the vacuum value, so a decay rate and a mass are two readings of one number. The paper makes the comparison explicit across two models.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-higgs-mechanism-in-biquaternionic-form.md</code>, §on the fermion couplings, and <code>articles_physics/the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's fermion masses come from one Yukawa matrix and the decay rates are not computed; the proportionality can be stated but not tested.</p>
+<h3 id="4-two-assumptions-that-make-an-exact-diagonalisation-possible">4. Two assumptions that make an exact diagonalisation possible</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> Setting $v_L=0$ and $\lambda_2=2\lambda_3$ is presented as phenomenological, not fundamental, and justified by showing that neither moves the spectrum much. The exact solution exists only inside that restricted region.</p>
+<p><strong>What it would add.</strong> A worked example of the trade the corpus makes implicitly everywhere: an exact answer on a special locus, or a numerical answer everywhere. The paper is unusually explicit that the special locus is chosen because the physics there is representative, and it says what is lost ($\rho$-parameter consistency, some CP violation in the heavy scalars).</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.md</code> and <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus rarely diagonalises anything exactly, so the trade is not yet visible in it. The point would be an addition, not a correction.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

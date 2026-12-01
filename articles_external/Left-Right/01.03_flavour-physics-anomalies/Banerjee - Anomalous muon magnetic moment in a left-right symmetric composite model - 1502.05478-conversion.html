@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anomalous Muon Magnetic Moment in a Left-Right Symmetric Composite Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Banerjee - Anomalous muon magnetic moment in a left-right…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="anomalous-muon-magnetic-moment-in-a-left-right-symmetric-composite-model"><strong>Anomalous Muon Magnetic Moment in a Left-Right Symmetric Composite Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1502.05478 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Piyali Banerjee</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 19 February 2015</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>15 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.03_flavour-physics-anomalies/Banerjee - Anomalous muon magnetic moment in a left-right symmetric composite model - 1502.05478-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Banerjee - Anomalous muon magnetic moment in a left-right symmetric composite model - 1502.05478.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-anomalous-magnetic-moment-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Banerjee - Anomalous muon magnetic moment in a left-right symmetric composite model - 1502.05478.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper computes the one-loop QED contribution to $a_\mu$ from excited muons that carry a left-right structure, finds that gauge invariance leaves a single diagram, and extracts a modest coupling bound.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-object">The Object</h3>
+<p>"We calculate the anomalous magnetic moment for muons at one loop level arising from left right symmetric excited leptons which are excited states of known standard model leptons. Such excited states arise in compositeness theories where the known leptons are assumed to be made of more fundamental particles. In this work, we assume that the excited leptons possess a left right symmetry also."</p>
+<h3 id="the-simplification">The Simplification</h3>
+<p>"We show that at the one loop level, the QED contribution to the muon anomalous magnetic moment from these excited leptons comes from only one Feynman diagram, which turns out to be a natural analog of the only diagram contributing to anomalous muon magnetic moment in the Standard Model."</p>
+<h3 id="the-discrepancy-being-addressed">The Discrepancy Being Addressed</h3>
+<p>"results are at about $3\sigma$ away from the Standard Model (SM) theoretical predictions ... considering both the experimental result and the SM calculation on equally firm footings, the $3\sigma$ discrepancy clearly" calls for new physics.</p>
+<h3 id="the-assumption-about-higher-states">The Assumption About Higher States</h3>
+<p>"in principle excited states with higher spin and various isospin values might exist and contribute to the anomalous muon magnetic moment, there is to date no compelling reason proposed for any fine cancellation between the contributions from the first excited state and other excited states. Hence, for a conservative order of magnitude estimation we will consider only the contribution of the lowest lying excited state of spin and isospin 1/2 at the one loop level, and obtain constraints on the couplings $f_1$, $f_2$, $f''$ by comparing it with the discrepancy between theoretical SM and experimental results."</p>
+<h3 id="the-bound">The Bound</h3>
+<p>"For $\Lambda=5000$ GeV/$c^2$, the resulting constraint on the absolute value of the sum of the couplings $|f_1+f_2+f''|$ has been plotted in Fig. 2 as a function of $M/\Lambda$ and found to be modest, of order 1."</p>
+<h3 id="the-conclusion">The Conclusion</h3>
+<p>"We obtain constraints on the parameter space of the left right symmetric composite model of [25], which are similar in spirit to the constrains obtained earlier by [13] for left handed excited muons." The single diagram is a consequence of "the gauge invariance of the underlying theory".</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-local-invariance-prunes-the-diagrams">1. Local Invariance prunes the diagrams</h3>
+<p><strong>The idea.</strong> <em>(a technique.)</em> Of the several one-loop graphs with an excited lepton, only one survives the Ward identities. The reduction is not an approximation.</p>
+<p><strong>What it would add.</strong> A worked case of the corpus's claim that gauge symmetry is a computational tool, not only a statement about photons: it removes diagrams before any integral is done.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/redundancy-and-the-information-in-the-orbit-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-a-magnetic-moment-needs-a-chirality-flip">2. A magnetic moment needs a chirality flip</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> The anomalous moment is generated where the excited state changes handedness; the left-right structure supplies a second coupling for that flip, so the same diagram carries two coupling products instead of one.</p>
+<p><strong>What it would add.</strong> The corpus's magnetic-moment article treats the flip abstractly; here the flip is tied to a physical second group, which makes the size of $a_\mu$ a measurement of a mixing angle.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-anomalous-magnetic-moment-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-a-compositeness-scale-enters-as-a-power">3. A compositeness scale enters as a power</h3>
+<p><strong>The idea.</strong> <em>(a scaling.)</em> The result is organised in powers of $M/\Lambda$, with $\Lambda=5000$ GeV fixed by hand. The moment is a series in the ratio of the fermion mass to the compositeness scale.</p>
+<p><strong>What it would add.</strong> A concrete expansion parameter for the corpus: when the new physics is compositeness, the small number is a mass ratio, not a coupling.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-which-discrepancy-is-being-explained">4. Which discrepancy is being explained</h3>
+<p><strong>The idea.</strong> <em>(a caveat.)</em> The paper uses the $3\sigma$ discrepancy of 2015 as its target. That number has since moved, so the bound quoted here is conditional on a benchmark that no longer holds.</p>
+<p><strong>What it would add.</strong> A reminder for the corpus's data article: a bound derived from a discrepancy expires when the discrepancy does, and the conversion must record which value was used.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

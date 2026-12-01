@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Direct Bounds on Left-Right Gauge Boson Masses at LHC Run 2 — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Silva - Direct bounds on Left-Right gauge boson masses at LHC…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="direct-bounds-on-left-right-gauge-boson-masses-at-lhc-run-2"><strong>Direct Bounds on Left-Right Gauge Boson Masses at LHC Run 2</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2309.06094 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Sergio Ferrando Solera, Antonio Pich, Luiz Vale Silva</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 4 October 2024</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (preprint IFIC/23-28)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>39 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.01_collider-probes-searches/Silva - Direct bounds on Left-Right gauge boson masses at LHC Run 2 - 2309.06094-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Silva - Direct bounds on Left-Right gauge boson masses at LHC Run 2 - 2309.06094.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-mass-matrix-of-the-fifteen-connections.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Silva - Direct bounds on Left-Right gauge boson masses at LHC Run 2 - 2309.06094.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper recasts LHC Run 2 searches into bounds on $Z_R$ and $W_R$ for three scalar realisations, without assuming any discrete left-right symmetry and without assuming the right-handed quark mixing matrix equals the left-handed one. It obtains $M_{W_R}&gt;2.0$–$4.3$ TeV and $M_{Z_R}&gt;4.2$–$5.4$ TeV depending on the realisation, and an absolute bound on the left-right scale of $4.9$ to $10$ TeV.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="one-angle-for-the-whole-right-sector">One Angle for the Whole Right Sector</h3>
+<p>With $e=g_L\sin\theta_W=g_R\sin\gamma\cos\theta_W=g_X\cos\gamma\cos\theta_W$ (<strong>paper 2.3</strong>) and perturbative couplings, the analogue of the weak angle in the right sector is restricted to $70^\circ\gtrsim\gamma\gtrsim20^\circ$; "the parity symmetric scenario $g_L=g_R$ corresponds to $\sin\gamma=\tan\theta_W$, so $\gamma\approx33^\circ$". Because a larger group may sit above $v_R$, the running produces $g_L\ne g_R$ there, and the paper does not assume $P$ or $C$ at all: the right-handed CKM matrix is left free, including "general textures ... with non-manifest LR symmetry". The mass ratio follows from the scalar realisation:</p>
+<p>$$
+M_{W_R}=\cos\gamma\,M_{Z_R}\ \ \text{(doublets)},\qquad \sqrt2\,M_{W_R}=\cos\gamma\,M_{Z_R}\ \ \text{(triplets)} \qquad (\text{papers 3.27–3.28})
+$$</p>
+<h3 id="a-bound-that-maximises-what-it-does-not-know">A Bound That Maximises What It Does Not Know</h3>
+<p>The three realisations are (D) bidoublet plus two doublets, (T) bidoublet plus two triplets, and (Eff) two doublets with no bidoublet, where fermion masses come from dimension-five operators. Since only the <em>total width</em> of the heavy vector depends on the scalar sector, the authors take "the limit in which the extended scalar sector is light, i.e., kinematically accessible", which maximises the width at fixed $g_R$ via the equivalence theorem, lowers the fermionic branching ratios, and so gives the weakest and therefore the safest bound. The widths found are below $10\%$ of the masses, with $\Gamma_{Z_R}/M_{Z_R}$ between $2\%$ and $10\%$ and $\Gamma_{W_R}/M_{W_R}\lesssim5\%$ for $\gamma&gt;30^\circ$, so the narrow-width approximation is adequate. Interference with the Standard-Model vectors is neglected as mixing- or chirality-suppressed.</p>
+<h3 id="the-bounds">The Bounds</h3>
+<p>From $Z_R\to\ell_i\bar\ell_i$ and $W_R\to\ell_i\bar\nu_R$ and $W_R\to jj$, with light right-handed neutrinos for the most conservative case:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>channel</th>
+<th>(D)</th>
+<th>(T)</th>
+<th>(Eff)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$M_{Z_R}$ [TeV] from $\ell\ell$</td>
+<td>4.3</td>
+<td>4.2</td>
+<td>4.3</td>
+</tr>
+<tr>
+<td>$M_{W_R}$ [TeV], anti-diagonal $V_R$, $jj$</td>
+<td>2.1</td>
+<td>2.0</td>
+<td>2.1</td>
+</tr>
+<tr>
+<td>$M_{W_R}$ [TeV], anti-diagonal $V_R$, $\ell\nu$</td>
+<td>4.3</td>
+<td>4.2</td>
+<td>4.3</td>
+</tr>
+<tr>
+<td>$M_{W_R}$ [TeV], diagonal $V_R$, $jj$</td>
+<td>2.9</td>
+<td>2.7</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td>$M_{W_R}$ [TeV], diagonal $V_R$, $\ell\nu$</td>
+<td>5.1</td>
+<td>5.0</td>
+<td>5.1</td>
+</tr>
+</tbody>
+</table></div>
+<p>Combining direct and indirect (mass-ratio) information: (D) $M_{W_R}&gt;4.3$ and $M_{Z_R}&gt;5.4$ TeV, (T) $M_{W_R}&gt;2.0$ and $M_{Z_R}&gt;4.2$ TeV, (Eff) $M_{W_R}&gt;2.1$ and $M_{Z_R}&gt;4.3$ TeV, at $95\%$ confidence. At the lowest allowed $\gamma=20^\circ$ the left-right scale obeys $|v_R|_D\gtrsim10$ TeV, $|v_R|_T\gtrsim4.9$ TeV and $|v_R|_{\mathrm{Eff}}\gtrsim10$ TeV (<strong>paper 3.29</strong>). In (D) the neutrinos are Dirac and essentially massless, which is why its bounds are the strongest. The anti-diagonal right-handed mixing gives the weakest $W_R$ bound because the produced quarks' parton densities differ; a diagonal texture strengthens it by about $20\%$.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-the-scalar-representation-leaves-a-fingerprint-in-the-vector-mass-ratio">1. The scalar representation leaves a fingerprint in the vector mass ratio</h3>
+<p><strong>The idea.</strong> <em>(a formula pair.)</em> The same breaking gives $M_{W_R}=\cos\gamma\,M_{Z_R}$ with doublets and $\sqrt2M_{W_R}=\cos\gamma\,M_{Z_R}$ with triplets. Which scalars do the breaking is readable from the ratio of the two new vector masses, once the right-sector angle is known.</p>
+<p><strong>What it would add.</strong> A second, independent handle on the scalar content. The corpus fixes the vector spectrum from the algebra of the breaking (its kernel and its six broken directions) and takes the scalar content as given; here the <em>representation</em> of the breaking field changes the ratio of two measurable masses, which turns a scalar-sector question into a vector measurement.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-mass-matrix-of-the-fifteen-connections.md</code> and <code>articles_physics/the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.md</code>.</p>
+<p><strong>What stands in the way.</strong> The factor $\sqrt2$ comes from the triplet's $B-L=2$ against the doublet's $1$; the corpus's breaking fields have fixed charges, so the phenomenon — the same group broken two ways giving two ratios — has no room to vary. The corpus would have to compare its own ratio with this one, which needs the right-sector angle it does not have.</p>
+<h3 id="2-bound-the-unknown-at-its-worst-value">2. Bound the unknown at its worst value</h3>
+<p><strong>The idea.</strong> <em>(a method.)</em> The scalar sector is unknown, so the authors compute the total width with every scalar light — the configuration that maximises the width, minimises the branching ratio into the searched final state, and therefore gives the <em>weakest</em> bound. The result is a bound that cannot be invalidated by discovering a scalar later.</p>
+<p><strong>What it would add.</strong> A technique the corpus's data-boundary article argues for in the abstract. The corpus prints measured strengths and asks what a bound may claim; this is the concrete recipe: extremise over the unknown in the direction that weakens the claim, and state the weakest number as the claim.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>, §on what a bound may claim.</p>
+<p><strong>What stands in the way.</strong> Nothing structural; it is a method. The corpus would need a place where an unknown parameter enters a prediction, and its articles mostly have no free parameter of this kind.</p>
+<h3 id="3-the-right-sector-angle-is-not-the-weak-angle-because-couplings-run">3. The right-sector angle is not the weak angle, because couplings run</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> If left-right symmetry is restored at a scale above $v_R$, then $g_L\ne g_R$ at $v_R$, the right-sector mixing angle $\gamma$ ranges over $20^\circ$–$70^\circ$, and the parity-symmetric value $\sin\gamma=\tan\theta_W$ ($\gamma\approx33^\circ$) is one point in that range rather than a prediction.</p>
+<p><strong>What it would add.</strong> A caution about "the" left-right model. The corpus's articles often speak of $g_L=g_R$ as the defining property; here it is a special value of a running quantity, and the bounds vary by a factor of two across the allowed range.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-one-coupling-that-returns-the-standard-model.md</code> and <code>articles_physics/asymptotic-freedom-and-the-running-of-the-strong-coupling.md</code>.</p>
+<p><strong>What stands in the way.</strong> The statement needs a desert between $v_R$ and the larger group; the corpus's running articles have one threshold. The point transfers as a caution, not as a calculation.</p>
+<h3 id="4-the-right-handed-quark-mixing-is-not-the-ckm-and-production-depends-on-it">4. The right-handed quark mixing is not the CKM, and production depends on it</h3>
+<p><strong>The idea.</strong> <em>(a dependence.)</em> Without manifest left-right symmetry the right-handed mixing matrix is free. The paper scans textures for it and finds the $W_R$ production cross section moving with the choice, so the mass bound moves with it.</p>
+<p><strong>What it would add.</strong> A second, unfixed matrix where the corpus has one. The corpus derives a single mixing matrix from the Yukawa sector; here an independent one enters the rate and nothing determines it.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus builds one mixing matrix by construction; a second would need a second Yukawa sector, and it does not have one.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

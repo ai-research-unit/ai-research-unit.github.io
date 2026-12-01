@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Left-Right Symmetric Model from the Geometric Formulation of Gauge Theory on $M_4\times Z_2\times Z_2$ — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.04_model-structure-constraints/Saito - Left-Right Symmetric Model from Geometrical…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="left-right-symmetric-model-from-the-geometric-formulation-of-gauge-theory-on-math10"><strong>Left-Right Symmetric Model from the Geometric Formulation of Gauge Theory on $M_4\times Z_2\times Z_2$</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-th/9812065</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Gaku Konisi, Ziro Maki, Mikio Nakahara, Takesi Saito</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 8 December 1998</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>14 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.04_model-structure-constraints/Saito - Left-Right Symmetric Model from Geometrical Formulation of Gauge Theory in M_4 x Z_2 x Z_2 - hep-th_9812065-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.04_model-structure-constraints/Saito - Left-Right Symmetric Model from Geometrical Formulation of Gauge Theory in M_4 x Z_2 x Z_2 - hep-th_9812065.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/maxwells-theory-on-non-commutative-spaces-and-quaternions.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.04_model-structure-constraints/Saito - Left-Right Symmetric Model from Geometrical Formulation of Gauge Theory in M_4 x Z_2 x Z_2 - hep-th_9812065.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the last author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper rebuilds the left-right model as a gauge theory on a four-point discrete space, where the Higgs fields are the components of the connection in the discrete directions, and finds that the Yukawa terms and the potential come out more restricted than in the usual construction.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="what-was-done">What Was Done</h3>
+<p>"The left-right symmetric model (LRSM) with gauge group $SU(2)_L\times SU(2)_R\times U(1)_{B-L}$ is reconstructed from the geometric formulation of gauge theory in $M_4\times Z_2\times Z_2$ where $M_4$ is the four-dimensional Minkowski space and $Z_2\times Z_2$ the discrete space with four points."</p>
+<h3 id="the-gain">The Gain</h3>
+<p>"The geometrical structure of this model becomes clearer compared with other works based on noncommutative geometry."</p>
+<h3 id="the-payoff">The Payoff</h3>
+<p>"As a result, the Yukawa coupling terms and the Higgs potential are derived in more restricted forms than in the standard LRSM."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-the-higgs-as-a-connection">1. The Higgs as a connection</h3>
+<p><strong>The idea.</strong> <em>(a premise.)</em> On a discrete space the components of the gauge field in the discrete directions behave as scalars in four dimensions. The Higgs is not an extra field; it is part of the same connection.</p>
+<p><strong>What it would add.</strong> A structural identification close to the corpus's own treatment of the scalar sector, reached from geometry rather than from representation theory, and a concrete case where the scalar content is derived rather than chosen.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-higgs-mechanism-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-four-points-two-symmetry-groups">2. Four points, two symmetry groups</h3>
+<p><strong>The idea.</strong> <em>(a construction.)</em> $Z_2\times Z_2$ has four points, which is exactly what a two-sided gauge structure needs: one pair for the left group, one for the right.</p>
+<p><strong>What it would add.</strong> A geometric reason for the left-right pair, which the corpus takes as a postulate.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/su2l-times-su2r-two-sides-six-generators-one-group.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-restrictions-are-predictions">3. Restrictions are predictions</h3>
+<p><strong>The idea.</strong> <em>(a result.)</em> The geometric construction allows fewer Yukawa terms than the standard model-building allows, so it makes statements the usual model cannot.</p>
+<p><strong>What it would add.</strong> The clearest case in the corpus of a construction reducing free parameters rather than adding them.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-discrete-space-not-continuous-extra-dimensions">4. Discrete space, not continuous extra dimensions</h3>
+<p><strong>The idea.</strong> <em>(a contrast.)</em> The extra structure is a finite set of points, not a small circle, so there are no Kaluza–Klein towers and no new particles from the geometry.</p>
+<p><strong>What it would add.</strong> A distinction the corpus's extra-dimension sources blur.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/grand-unification-in-the-biquaternion-framework-where-the-embedding-fails.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

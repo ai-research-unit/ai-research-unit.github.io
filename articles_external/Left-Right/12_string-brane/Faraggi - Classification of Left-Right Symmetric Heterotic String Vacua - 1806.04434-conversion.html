@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Classification of Left-Right Symmetric Heterotic String Vacua — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/12_string-brane/Faraggi - Classification of Left-Right Symmetric Heterotic String Vacua -…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="classification-of-left-right-symmetric-heterotic-string-vacua"><strong>Classification of Left-Right Symmetric Heterotic String Vacua</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1806.04434 [hep-th]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Alon E. Faraggi, Glyn Harries, John Rizos</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 6 October 2018</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>37 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/12_string-brane/Faraggi - Classification of Left-Right Symmetric Heterotic String Vacua - 1806.04434-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/12_string-brane/Faraggi - Classification of Left-Right Symmetric Heterotic String Vacua - 1806.04434.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-number-of-generations-and-the-biquaternion-algebra.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/12_string-brane/Faraggi - Classification of Left-Right Symmetric Heterotic String Vacua - 1806.04434.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the first author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper extends the classification method of free fermionic heterotic vacua to models in which the tenfold unified symmetry is broken directly at the string scale to the symmetric subgroup, using a fixed set of basis vectors defined by boundary conditions on the free fermions and enumerating vacua by varying the projection coefficients, which allows algebraic expressions for the projection in each sector and a computerised analysis of the whole massless spectrum; it reports a total of $2^{66}$ vacua in the chosen class, a statistical sample of $10^{11}$ with the symmetric group, and notes that contrary to the previous classification of Pati-Salam models no three-generation exophobic models were found, while three-generation models with the needed scalar content do exist.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-method">The Method</h3>
+<p>"The classification method of the free fermionic heterotic string vacua is extended to models where the $SO(10)$ GUT symmetry is broken directly at the string scale to the Left-Right Symmetric subgroup."</p>
+<h3 id="the-enumeration">The Enumeration</h3>
+<p>"Our method involves using a fixed set of basis vectors which are defined by the boundary conditions assigned to the free fermions before enumerating the string vacua by varying the Generalised GSO (GGSO) projection coefficients."</p>
+<h3 id="the-size">The Size</h3>
+<p>"The total number of vacua in the class of models chosen is $2^{66}\approx7.38\times10^{19}$."</p>
+<h3 id="the-sample">The Sample</h3>
+<p>"A statistical sampling is performed and a sample size of $10^{11}$ vacua with the Left-Right Symmetric gauge group is extracted."</p>
+<h3 id="the-negative-result">The Negative Result</h3>
+<p>"contrary to the previous classification of Pati-Salam models, no three generation exophobic models were found"</p>
+<h3 id="the-positive-result">The Positive Result</h3>
+<p>"The results obtained demonstrate the existence of three generation models with the necessary Higgs"</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-counting-vacua-as-a-method">1. Counting vacua as a method</h3>
+<p><strong>the idea.</strong> <em>(a technique.)</em> The space of models is enumerated and sampled.</p>
+<p><strong>What it would add.</strong> A statistical notion of plausibility.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-a-number-of-order-ten-to-the-nineteen">2. A number of order ten to the nineteen</h3>
+<p><strong>the idea.</strong> <em>(a scale.)</em> The landscape is astronomically large but finite.</p>
+<p><strong>What it would add.</strong> A measure of underdetermination.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-exophobia">3. Exophobia</h3>
+<p><strong>the idea.</strong> <em>(a criterion.)</em> A vacuum is rejected if it predicts unseen states.</p>
+<p><strong>What it would add.</strong> A filter the corpus never applies.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-three-generations-as-a-selection">4. Three generations as a selection</h3>
+<p><strong>the idea.</strong> <em>(a result.)</em> The number three survives the filter.</p>
+<p><strong>What it would add.</strong> Empirical support for the count.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-number-of-generations-and-the-biquaternion-algebra.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

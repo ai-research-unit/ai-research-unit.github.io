@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Radiative Corrections to the Theta Term in the Left-Right Supersymmetric Models — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Pospelov - Radiative corrections to theta term in the left-right…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="radiative-corrections-to-the-theta-term-in-the-left-right-supersymmetric-models"><strong>Radiative Corrections to the Theta Term in the Left-Right Supersymmetric Models</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/9609458</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>M. E. Pospelov</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 24 September 1996</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (UQAM-PHE/96-08)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>7 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/02_supersymmetric/Pospelov - Radiative corrections to theta term in the left-right supersymmetric models - hep-ph_9609458-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Pospelov - Radiative corrections to theta term in the left-right supersymmetric models - hep-ph_9609458.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-theta-parameter-and-strong-cp-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Pospelov - Radiative corrections to theta term in the left-right supersymmetric models - hep-ph_9609458.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper computes the radiative correction to the theta parameter from the quark mixing source of CP violation, finds it very sensitive to the ratios of the two bidoublet vacuum values, obtains a minimum of order $10^{-9}$ for one ratio near one and two vanishing entries, which satisfies the experimental constraint without an axion or fine tuning, and notes other parameter regions give unacceptably large neutron dipole moments.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-calculation">The Calculation</h3>
+<p>"We calculate the radiative correction to the theta term in the generic left-right supersymmetric model due to the Kobayashi-Maskawa source of CP-violation."</p>
+<h3 id="the-sensitivity">The Sensitivity</h3>
+<p>"We found that the value of $\bar\theta$ is very sensitive to the relations between vacuum expectation values of bidoublet scalars $\langle\Phi_1\rangle=\mathrm{diag}(\kappa_1,\kappa'_1)$ and $\langle\Phi_2\rangle=\mathrm{diag}(\kappa'_2,\kappa_2)$."</p>
+<h3 id="the-minimum">The Minimum</h3>
+<p>"The minimal value of $\bar\theta$ in the model is found to be of order $10^{-9}$ for $\kappa_1/\kappa_2\sim1$, $\kappa'_1=\kappa'_2=0$ in agreement with the experimental constraint without an axion mechanism or fine tuning."</p>
+<h3 id="the-warning">The Warning</h3>
+<p>"In other regions of the parameter space, the radiatively induced $\bar\theta$ gives unacceptably large contributions to the electric dipole moment of the neutron."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-small-theta-without-an-axion">1. A small theta without an axion</h3>
+<p><strong>the idea.</strong> <em>(a result.)</em> The parameter comes out small from the structure of the vacuum values.</p>
+<p><strong>What it would add.</strong> A second route beside the Peccei-Quinn mechanism.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-theta-parameter-and-strong-cp-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-vacuum-pattern-decides-the-answer">2. Vacuum pattern decides the answer</h3>
+<p><strong>the idea.</strong> <em>(a dependence.)</em> Choosing which entries vanish fixes whether the model survives.</p>
+<p><strong>What it would add.</strong> A discrete choice with large consequences.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-vacuum-and-the-nilpotent-ladder.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-the-mixing-matrix-as-the-source">3. The mixing matrix as the source</h3>
+<p><strong>the idea.</strong> <em>(a link.)</em> CP violation in mixing feeds the strong CP parameter radiatively.</p>
+<p><strong>What it would add.</strong> A connection between the two CP problems.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-regions-that-fail-loudly">4. Regions that fail loudly</h3>
+<p><strong>the idea.</strong> <em>(a caution.)</em> Part of the parameter space is excluded by the neutron dipole moment.</p>
+<p><strong>What it would add.</strong> A sharp boundary inside the model.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

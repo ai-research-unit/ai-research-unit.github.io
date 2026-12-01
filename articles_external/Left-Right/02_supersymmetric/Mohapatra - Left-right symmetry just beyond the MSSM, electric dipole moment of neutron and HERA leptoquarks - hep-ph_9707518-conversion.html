@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Left-Right Symmetry Just Beyond the MSSM, Electric Dipole Moment of the Neutron and HERA Leptoquarks — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Mohapatra - Left-right symmetry just beyond the MSSM, electric dipole moment…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="left-right-symmetry-just-beyond-the-mssm-electric-dipole-moment-of-the-neutron-and-hera-leptoquarks"><strong>Left-Right Symmetry Just Beyond the MSSM, Electric Dipole Moment of the Neutron and HERA Leptoquarks</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/9707518</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>R. N. Mohapatra</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 30 July 1997</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (UMD-PP-98-04)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>28 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/02_supersymmetric/Mohapatra - Left-right symmetry just beyond the MSSM, electric dipole moment of neutron and HERA leptoquarks - hep-ph_9707518-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Mohapatra - Left-right symmetry just beyond the MSSM, electric dipole moment of neutron and HERA leptoquarks - hep-ph_9707518.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/supersymmetric-quantum-physics-in-the-biquaternion-framework.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Mohapatra - Left-right symmetry just beyond the MSSM, electric dipole moment of neutron and HERA leptoquarks - hep-ph_9707518.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper argues the supersymmetric left-right model solves the R parity and supersymmetric CP problems of the minimal model, shows that with a TeV right boson it also solves the strong CP problem without an axion, predicts a neutron electric dipole moment of order $10^{-25}$ to $10^{-26}$ e cm from a one-loop contribution to the theta parameter, predicts a light doubly charged scalar and its partner in the few hundred GeV range, and notes an extension with leptoquarks that could explain the HERA anomaly while keeping R parity.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-claim">The Claim</h3>
+<p>"The supersymmetric left-right (SUSYLR) models solve many of the problems of the minimal supersymmetric standard model (MSSM) such as the R-parity and SUSYCP problems."</p>
+<h3 id="the-first-consequence">The First Consequence</h3>
+<p>"The first one implies that supersymmetry can provide a naturally stable LSP (lightest supersymmetric particle) which can serve as the cold dark matter of the universe."</p>
+<h3 id="the-second">The Second</h3>
+<p>"if $W_R$ mass in the TeV range, the SUSYLR models also provide a natural solution to the strong CP problem without the need for an axion"</p>
+<h3 id="the-conclusion">The Conclusion</h3>
+<p>"it is therefore argued that the theory just beyond the MSSM is the SUSYLR model"</p>
+<h3 id="the-prediction">The Prediction</h3>
+<p>"A crucial prediction of the model is the prediction of the electric dipole moment of the neutron of $d_e n\simeq10^{-25}-10^{-26}$ e cm arising from one-loop contribution to the strong CP parameter $\bar\theta$."</p>
+<h3 id="the-rest">The Rest</h3>
+<p>"Other predictions are a light doubly charged scalar boson and its fermionic superpartner with masses in the few hundred GeV range."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-three-problems-one-structure">1. Three problems, one structure</h3>
+<p><strong>the idea.</strong> <em>(an argument.)</em> R parity, supersymmetric CP and strong CP are all addressed together.</p>
+<p><strong>What it would add.</strong> The strongest case the corpus's supersymmetry article could host.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/supersymmetric-quantum-physics-in-the-biquaternion-framework.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-no-axion-needed">2. No axion needed</h3>
+<p><strong>the idea.</strong> <em>(a claim.)</em> The theta parameter is driven small without a new pseudoscalar.</p>
+<p><strong>What it would add.</strong> An alternative to the corpus's axion article.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-axion-and-the-peccei-quinn-mechanism-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-a-dipole-moment-as-the-test">3. A dipole moment as the test</h3>
+<p><strong>the idea.</strong> <em>(a number.)</em> A specific range is predicted, so a measurement decides.</p>
+<p><strong>What it would add.</strong> A falsifiable target.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-theta-parameter-and-strong-cp-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-leptoquarks-without-r-parity-violation">4. Leptoquarks without R parity violation</h3>
+<p><strong>the idea.</strong> <em>(an extension.)</em> The anomaly is explained by states that carry both quantum numbers.</p>
+<p><strong>What it would add.</strong> A way to have leptoquarks safely.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

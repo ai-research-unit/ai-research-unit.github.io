@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phenomenological Study of a Heavy Neutral Gauge Boson in the Left-Right Symmetric Model at a Future Muon Collider — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Li - Phenomenological study of heavy neutral gauge boson in the…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="phenomenological-study-of-a-heavy-neutral-gauge-boson-in-the-left-right-symmetric-model-at-a-future-muon-collider"><strong>Phenomenological Study of a Heavy Neutral Gauge Boson in the Left-Right Symmetric Model at a Future Muon Collider</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2408.15471 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Zongyang Lu, Jianing Qin, Honglei Li, Zhi-Long Han, Fei Huang, Chun-Yuan Li, Xing-Hua Yang, Zhong-Juan Yang</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 28 August 2024</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>22 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.01_collider-probes-searches/Li - Phenomenological study of heavy neutral gauge boson in the left-right symmetric model at future muon collider - 2408.15471-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Li - Phenomenological study of heavy neutral gauge boson in the left-right symmetric model at future muon collider - 2408.15471.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-feynman-propagator-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Li - Phenomenological study of heavy neutral gauge boson in the left-right symmetric model at future muon collider - 2408.15471.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper studies $\mu^+\mu^-\to q\bar q$ and $\mu^+\mu^-\to\ell^+\ell^-$ with a $Z'$ of the left-right model exchanged, at a future muon collider with $\sqrt s=6$ TeV. Its two tools are the interference of the $Z'$ with the photon and the $Z$ — which can make the rate fall <em>below</em> the Standard Model — and a table of forward-backward asymmetries in four channels that together identify the right-handed couplings.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-signal-can-be-a-deficit">The Signal Can Be a Deficit</h3>
+<p>"before reaching the resonance energy, i.e., within a partial interval where the collision energy is about between $2$ and $4$ TeV, the total cross-section for $\mu^+\mu^-\to\gamma^*/Z/Z'\to q\bar q$ is smaller than the total cross-section for $\mu^+\mu^-\to\gamma^*/Z\to q\bar q$. This phenomenon is attributed to the negative contribution from the interference of $Z$–$Z'$ and $Z'$–$\gamma^*$", written as</p>
+<p>$$
+M_{Z'}^2+2\left(M_{Z'}M_{\gamma^*}+M_{Z'}M_Z\right)&lt;0 \qquad (\text{paper 10})
+$$</p>
+<p>and the sharpest case is "with $\kappa^R_f=0.75$ and $\sqrt s=5.4$ TeV, a pronounced minimum of $1.74\times10^{-3}$ pb is observed". Also "When the C.M.S energy is less than the resonance mass, the interference term of Equation (10) is greater than $0$, however the $Z'$ propagator term is negative in this energy region. These two factors provide a negative contribution" — the sign of the effect changes with energy, so a resonance is not a bump.</p>
+<h3 id="a-table-of-four-asymmetries">A Table of Four Asymmetries</h3>
+<p>$$
+A_{FB}=\frac{\sigma(\cos\theta\ge0)-\sigma(\cos\theta&lt;0)}{\sigma(\cos\theta\ge0)+\sigma(\cos\theta&lt;0)},\qquad \cos\theta=\frac{\mathbf p_f^*\cdot\mathbf p_i}{|\mathbf p_f^*|\,|\mathbf p_i|} \qquad (\text{paper 11, 12})
+$$</p>
+<p>and at $m_{Z'}=6$ TeV the values are</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$\kappa^R_f$</th>
+<th>$u,c$</th>
+<th>$d,s,b$</th>
+<th>$e^+e^-$</th>
+<th>$\mu^+\mu^-$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.67</td>
+<td>0.290</td>
+<td>$-0.314$</td>
+<td>0.262</td>
+<td>0.649</td>
+</tr>
+<tr>
+<td>0.79</td>
+<td>$-0.472$</td>
+<td>$-0.667$</td>
+<td>0.726</td>
+<td>0.969</td>
+</tr>
+<tr>
+<td>1</td>
+<td>0.186</td>
+<td>0.196</td>
+<td>0.052</td>
+<td>0.848</td>
+</tr>
+<tr>
+<td>1.5</td>
+<td>0.700</td>
+<td>0.700</td>
+<td>0.66</td>
+<td>0.733</td>
+</tr>
+<tr>
+<td>2.5</td>
+<td>0.751</td>
+<td>0.743</td>
+<td>0.738</td>
+<td>0.746</td>
+</tr>
+<tr>
+<td>SM</td>
+<td>0.611</td>
+<td>0.648</td>
+<td>0.488</td>
+<td>0.998</td>
+</tr>
+</tbody>
+</table></div>
+<p>(<strong>paper table III</strong>). The Standard Model entry in the last row is the reference, and every entry above it is a <em>displacement</em> from a large number. Note that the mapping is not monotone: $\kappa^R_f=0.79$ gives a large negative asymmetry in the quark channels and the largest leptonic ones, while $1$ gives small values everywhere. "κ^R_f at 0.67, 0.79, and 1 result in a reduction in asymmetry, even reaching negative values", and "the main impact on the asymmetry ... comes from $\kappa^R_l$".</p>
+<h3 id="the-shield-inside-the-signal">The Shield Inside the Signal</h3>
+<p>"in the double-muon process, regions outside the resonance state are minimally influenced by $Z'$. This is attributed to the fact that the double-muon process includes contributions not only from the $s$-channel Feynman diagrams but also from the $t$-channel Feynman diagrams. The existence of $t$-channel Feynman diagrams mitigates the interference of $Z'$ with the $s$-channel diagrams of $Z$ boson and $\gamma^*$." The same resonance is therefore clearer in $e^+e^-$ than in $\mu^+\mu^-$, because the initial state's own quantum numbers put a $t$-channel diagram in the way.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-interference-makes-the-new-physics-visible-as-an-absence">1. Interference makes the new physics visible as an absence</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> A new $s$-channel exchange does not only add a bump. It subtracts, over a range of energies, and the subtraction is a sharper signal than the bump because the Standard Model prediction there is large and well known.</p>
+<p><strong>What it would add.</strong> The corpus's propagator article computes a single exchange; here two exchanges add with a relative sign, and the <em>difference</em> is the observable. This is the cleanest statement in the batch of what interference does to a search: it turns "look for an excess" into "look for a deficit".</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-feynman-propagator-in-biquaternionic-form.md</code> and <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus never adds two propagators with different masses, so the mechanism would arrive as a new calculation rather than as an application.</p>
+<h3 id="2-a-parameter-recovered-only-from-a-vector-of-observables">2. A parameter recovered only from a vector of observables</h3>
+<p><strong>The idea.</strong> <em>(a measurement.)</em> One number, $A_{FB}$, is not monotone in $\kappa^R_f$ — the table goes $0.290\to-0.472\to0.186\to0.700$ — so a single channel cannot invert the map. Four channels give four numbers, and the <em>pattern</em> is what identifies the coupling.</p>
+<p><strong>What it would add.</strong> A worked case of degeneracy and its cure: the observable is a vector because the map is not injective, not because more data is better. The corpus's closure-test article wants exactly this kind of argument.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test.md</code> and <code>articles_physics/the-spectrum-of-a-lorentz-rotor-what-two-eigenvalues-leave-undetermined.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus deals with one-dimensional determinations, so the vectorial character is new. The idea transfers; the machinery does not.</p>
+<h3 id="3-the-same-resonance-hidden-by-a-diagram-the-initial-state-requires">3. The same resonance, hidden by a diagram the initial state requires</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> In $\mu^+\mu^-$ the $t$-channel photon and $Z$ diagrams dilute the $s$-channel interference, because the initial state is muonic and can scatter without annihilating. In $e^+e^-$ they cannot, so the same $Z'$ shows up more strongly. Whether a resonance is visible depends on what the initial state is allowed to do.</p>
+<p><strong>What it would add.</strong> A concrete, quantitative instance of "the background is not additive noise but structure". The corpus's data-boundary article treats a measurement as a number with an error; here the Standard Model's own diagrams shape where the signal can appear.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-feynman-propagator-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus does not compute cross sections, so the point would be a remark about what a cross section is.</p>
+<h3 id="4-comparing-machines-not-models">4. Comparing machines, not models</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> The paper's claim is about reach: "the future muon collider has a great potential to explore the new parameter space", with "the detection capability for the diquark process ... up to $10$ TeV or even higher at a $6$ TeV muon collider", against LHC limits of $3.9$–$4.5$ TeV. The physics is unchanged; the energy and the clean initial state do the work.</p>
+<p><strong>What it would add.</strong> A reminder that a bound is a property of a machine as much as of a model — which matters for the corpus's habit of quoting numbers as if they were theoretical. It also shows why a lepton collider with tunable energy can scan a resonance line shape instead of sitting off it.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus does not discuss colliders, so this would be context rather than content.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

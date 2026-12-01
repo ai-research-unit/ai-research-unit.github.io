@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forward-Backward CP Asymmetry in $\tau^-\to K\pi\nu_\tau$ in the Left-Right Inverse Seesaw Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/03_nonstandard-seesaw/Khalil - Forward backward CP asymmetry in-K _ in the Left-Right Inverse…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="forward-backward-cp-asymmetry-in-math10-in-the-left-right-inverse-seesaw-model"><strong>Forward-Backward CP Asymmetry in $\tau^-\to K\pi\nu_\tau$ in the Left-Right Inverse Seesaw Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2604.24924 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>David Delepine, Shaaban Khalil</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 23 July 2026</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (manuscript prepared for EPJC)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>24 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/03_nonstandard-seesaw/Khalil - Forward backward CP asymmetry in-K _ in the Left-Right Inverse seesaw model - 2604.24924-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/03_nonstandard-seesaw/Khalil - Forward backward CP asymmetry in-K _ in the Left-Right Inverse seesaw model - 2604.24924.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/03_nonstandard-seesaw/Khalil - Forward backward CP asymmetry in-K _ in the Left-Right Inverse seesaw model - 2604.24924.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the second author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper examines a further independent test of the same scalar sector in the semileptonic tau decay, identifies an unsuppressed signal in the differential forward-backward asymmetry driven by interference between the standard vector current and a scalar operator generated by a top-quark box diagram with heavy neutrinos and charged Goldstone bosons, derives the effective Hamiltonian, checks consistency with mixing, radiative and non-unitarity constraints, and finds a resonant enhancement near the $K_0^*(1430)$ reaching order $10^{-4}$, within reach of Belle II.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-model">The Model</h3>
+<p>"The Left-Right Inverse Seesaw (LRIS) model, in which TeV-scale right-handed neutrinos can carry $O(1)$ Yukawa couplings while light neutrino masses remain protected by a small lepton-number-violating scale, provides a testable link between the neutrino-mass mechanism and flavor and collider observables"</p>
+<h3 id="the-prior-work">The Prior Work</h3>
+<p>"the same non-decoupling dynamics has recently been shown to enable viable TeV-scale non-thermal leptogenesis and to explain the $B\to K\mu^+\mu^-$ anomaly"</p>
+<h3 id="the-new-test">The New Test</h3>
+<p>"Here we examine a further, independent test of the same scalar sector in the semileptonic decay $\tau\to K\pi\nu_\tau$."</p>
+<h3 id="the-signal">The Signal</h3>
+<p>"We identify a distinct, unsuppressed signal in the differential forward-backward CP asymmetry $A_{CP}^{FB}(s)$, driven by interference between the SM vector current and a non-decoupling scalar operator $g_S$ generated by a top-quark flavor-changing neutral-current box diagram with internal heavy neutrinos and charged Goldstone bosons."</p>
+<h3 id="the-checks">The Checks</h3>
+<p>"We derive the effective $|\Delta S|=1$ Hamiltonian, verify consistency with $K^0$--$\bar K^0$ and $B_d^0$--$\bar B_d^0$ mixing, $B\to X_s\gamma$, and neutrino non-unitarity constraints"</p>
+<h3 id="the-size">The Size</h3>
+<p>"$A_{CP}^{FB}(s)$ is resonantly enhanced near the $K_0^*(1430)$ state, reaching $O(10^{-4})$ -- within reach of Belle II"</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-an-asymmetry-read-in-a-shape">1. An asymmetry read in a shape</h3>
+<p><strong>the idea.</strong> <em>(an observable.)</em> The interference shows up in the differential distribution, not the rate.</p>
+<p><strong>What it would add.</strong> A second kind of CP observable.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-one-sector-three-tests">2. One sector, three tests</h3>
+<p><strong>the idea.</strong> <em>(a strategy.)</em> The same fields are probed by leptogenesis, a rare decay and a tau asymmetry.</p>
+<p><strong>What it would add.</strong> A demonstration of convergent evidence.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-resonance-at-a-known-state">3. Resonance at a known state</h3>
+<p><strong>the idea.</strong> <em>(a prediction.)</em> The effect peaks near a measured resonance.</p>
+<p><strong>What it would add.</strong> A place to look.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-fermionic-path-integral-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-small-lepton-number-scale">4. A small lepton-number scale</h3>
+<p><strong>the idea.</strong> <em>(a parameter.)</em> The lightness of neutrinos is protected by a small breaking, not a large mass.</p>
+<p><strong>What it would add.</strong> The logic of the inverse scheme.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

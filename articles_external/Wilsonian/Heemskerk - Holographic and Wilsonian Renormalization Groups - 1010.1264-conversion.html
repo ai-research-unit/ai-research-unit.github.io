@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Holographic and Wilsonian Renormalization Groups — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Heemskerk - Holographic and Wilsonian Renormalization Groups - 1010.1264.pdf — a PDF in a…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="holographic-and-wilsonian-renormalization-groups"><strong>Holographic and Wilsonian Renormalization Groups</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1010.1264 [hep-th]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Idse Heemskerk, Joseph Polchinski</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 8 April 2011</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>32 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Heemskerk - Holographic and Wilsonian Renormalization Groups - 1010.1264-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Heemskerk - Holographic and Wilsonian Renormalization Groups - 1010.1264.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Heemskerk - Holographic and Wilsonian Renormalization Groups - 1010.1264.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Takes seriously the idea that a radial cutoff in an asymptotically AdS bulk should correspond to a Wilsonian cutoff in the dual field theory, and works out the consequences of <em>postulating</em> that correspondence without knowing its precise form. Two consequences are surprising enough to be the paper's headline: the Wilsonian action necessarily contains <strong>multi-trace</strong> operators, and the gravitational path integral must be taken in <strong>gauge-fixed</strong> form rather than Wheeler–DeWitt form. The paper is also uncommonly honest about what it does not do: the question in its own abstract — "what cutoff on the field theory corresponds to a radial cutoff in the bulk?" — is "left unanswered", with the sharpening of the analogy offered as the route to an answer.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-postulate">The postulate</h3>
+<p>Split the bulk path integral at a radius $z=\ell$:</p>
+<p>$$
+Z=\int\mathcal D\tilde\varphi\,\Psi_{\text{IR}}(\ell,\tilde\varphi)\Psi_{\text{UV}}(\ell,\tilde\varphi),\qquad \tilde\varphi_i(x)=\varphi_i(\ell,x) \qquad(\text{paper 2.2}),
+$$</p>
+<p>and identify the IR factor with a cut-off field theory path integral,</p>
+<p>$$
+\Psi_{\text{IR}}(\ell,\tilde\varphi)=\int\mathcal DM\big|_{k\delta&lt;1}\exp\left(-S_0+\frac{2}{\kappa^2}\int d^dx\,\tilde\varphi^i(x)\mathcal O_i(x)\right) \qquad(\text{paper 2.3}).
+$$</p>
+<p>"We take Eq. (2.3) as a postulate, and explore its consequences. Of course we would like to be explicit about the precise form of the cutoff $\delta$ and action $S_0$. This is the hard question, whose solution would allow us to discuss local physics in the bulk."</p>
+<h3 id="consequence-one-multi-trace-operators-are-obligatory">Consequence one: multi-trace operators are obligatory</h3>
+<p>This is the paper's central technical finding and it follows from a short calculation. Suppose the UV factor is a local Gaussian, $\Psi_{\text{UV}}=\exp(-\frac{d}{2\hbar\kappa^2}\int(\tilde\varphi+g)^2)$ (paper 2.8). Integrating out $\tilde\varphi$ gives</p>
+<p>$$
+Z\propto\int\mathcal DM\big|_{k\delta&lt;1}\exp\left(-S_0-\frac d{\kappa^2}\int g\,\mathcal O-\frac{d\,h}{2\kappa^2}\!\!\int\!\!\mathcal O^2\right) \qquad(\text{paper 2.9}),
+$$</p>
+<p>so the effective action has a double-trace term. The general statement is an integral transform:</p>
+<p>$$
+\exp\left(-\kappa^{-2}s(\delta)\right)=\int\mathcal D\tilde\varphi\,\exp\left(\frac{1}{\kappa^2}\int d^dx\,\tilde\varphi^i\mathcal O_i\right)\Psi_{\text{UV}}(\delta,\tilde\varphi) \qquad(\text{paper 2.10}),
+$$</p>
+<p>and "the action $S(\delta)=\kappa^{-2}s(\delta)$ has general multi-trace terms, and is localized on the scale $\delta$."</p>
+<p>The authors flag how this collides with standard practice:</p>
+<blockquote>
+<p>"That renormalization group flow generically leads to multi-trace operators, and moreover that these contribute to connected correlators even in the planar limit, has been discussed in a number of situations ... Nevertheless, it comes as a bit of a surprise, because most of the HRG literature focuses on flows within the space of single-trace couplings, and because of the apparently misplaced prejudice that single-trace actions are the norm in taking large-$N$ limits."</p>
+</blockquote>
+<p>The Wilsonian action "is not $\Psi_{\text{UV}}(\ell,\varphi)$ directly, but rather an integral transform of it" — and it is the transform, not the amplitude, that flows.</p>
+<h3 id="consequence-two-the-path-integral-must-be-gauge-fixed">Consequence two: the path integral must be gauge-fixed</h3>
+<p>Because the Wilsonian action is defined at a definite radius with a definite slicing, the lapse must be fixed. Carrying out the gravitational path integral in Wheeler–DeWitt form — integrating over all slicings — would correspond to a weighted average over cutoffs rather than a flow. This is stated as one of the "two somewhat unexpected results" of the paper and is the reason the Hamiltonian constraint does not apply to the Wilsonian boundary action.</p>
+<h3 id="the-cutoff-scale-itself">The cutoff scale itself</h3>
+<p>The paper cannot fix $\delta$ but it can estimate it, from the geodesic that reaches down to radius $z$:</p>
+<p>$$
+\delta\approx\int_0^\ell dz\,n(z)e^{-A(z)}\approx-\frac{e^{-A(\ell)}}{\partial_sA(\ell)} \qquad(\text{paper 2.5}),
+$$</p>
+<p>where $s$ is proper distance. For pure AdS, $s=L\ln(z/L)$, $A(z)=-s/L$, and "$\delta(\ell)=\ell$" (paper 2.6), which is the expected answer. In general</p>
+<p>$$
+e^{A(\ell)}\delta\sim-1/\partial_sA(\ell) \qquad(\text{paper 2.7}),
+$$</p>
+<p>"meaning that the proper length corresponding to the cutoff is of the order of the effective AdS radius at the given scale. This is also consistent with one degree of freedom per Planck area."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-coarse-graining-creates-multi-trace-operators-structurally">1. Coarse graining creates multi-trace operators, structurally</h3>
+<p><strong>The idea.</strong> The object that flows under a Wilsonian RG is not the amplitude $\Psi_{\text{UV}}$ but its integral transform against $e^{\int\tilde\varphi\mathcal O}$. Transform and amplitude are different functionals, and the transform generically has terms of every trace number. So a flow restricted to single-trace couplings is not a truncation of the full flow in the usual sense — it is a restriction to a subspace the flow leaves.</p>
+<p><strong>What it would add.</strong> A precise reason why a truncated operator basis can be qualitatively wrong rather than merely imprecise. The corpus truncates to a fixed set of local terms, all single-trace by construction. If this argument applies — and it is a general argument about integral transforms, not about holography — then products of composite operators are being generated and discarded, and their effect is not a small correction but a structural omission. Whether the corpus's own coarse graining generates such terms is checkable: does the flowed action contain $(\bar\psi\psi)^2$-type products that were not in the original?</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the truncation rule.</p>
+<p><strong>What stands in the way.</strong> The argument is made in the holographic setting, where the transform is between a boundary amplitude and a bulk-derived functional. The field-theoretic version — that Polchinski flow generates multi-trace terms — is cited rather than proved here, so the corpus should take the general claim from the field-theory literature and this paper only as the holographic instance.</p>
+<h3 id="2-the-cutoff-has-a-geometric-measure-and-it-is-not-the-coordinate">2. The cutoff has a geometric measure, and it is not the coordinate</h3>
+<p><strong>The idea.</strong> Given a bulk geometry, the field-theory cutoff length at radius $\ell$ is the proper size of the region a boundary probe can see, $\delta\approx e^{-A(\ell)}/(-\partial_sA(\ell))$ — of order the effective AdS radius, one degree of freedom per Planck area. In pure AdS this reduces to $\delta=\ell$, which is why the naive identification usually works; away from pure AdS it does not.</p>
+<p><strong>What it would add.</strong> The quantitative version of the Ellwanger point in this folder that the RG scale is not the radial coordinate. Here the discrepancy is computed rather than argued: it is a factor involving the derivative of the warp factor. For any corpus analogy between its flow and a geometric one, this gives the conversion factor.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the holographic correspondence.</p>
+<p><strong>What stands in the way.</strong> The formula requires a metric and a warp factor; the corpus has neither. The import is the <em>form</em> — cutoff equals proper size of the visible region, not the coordinate — which is a statement the corpus can carry abstractly.</p>
+<h3 id="3-the-correspondence-is-a-postulate-with-consequences-not-a-derivation">3. The correspondence is a postulate with consequences, not a derivation</h3>
+<p><strong>The idea.</strong> The paper's method is to assume the mapping and see what follows. Two nontrivial structures — multi-trace operators and gauge-fixing — fall out. That is evidence the postulate is on the right track, but it is not a derivation, and the authors say so repeatedly.</p>
+<p><strong>What it would add.</strong> A model for how to use an unproved correspondence honestly. The corpus elsewhere adopts identifications because they are suggestive; this paper shows the productive middle ground — assume, derive, check that the derived structure is not trivial. It also shows the discipline of naming the open question in the abstract.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, as a methodological remark.</p>
+<p><strong>What stands in the way.</strong> Nothing structural; this is a note about method, and its value is in the example rather than in a result the corpus can use.</p>
+<p><em>Not absorbed:</em> the double-trace and single-trace flow examples, the bulk gauge field, the domain-wall flow, the backreaction treatment, and the proposed unusual regulator in section 5.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

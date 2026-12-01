@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>$\Delta F=2$ Observables and $B\to X_q\gamma$ Decays in the Left-Right Model: Higgs Particles Striking Back — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.07_higgs-scalar-spectrum/Blanke - Delta F = 2 observables and B-X_q gamma decays in the…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="math10-observables-and-math11-decays-in-the-left-right-model-higgs-particles-striking-back"><strong>$\Delta F=2$ Observables and $B\to X_q\gamma$ Decays in the Left-Right Model: Higgs Particles Striking Back</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1111.5014 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Monika Blanke, Andrzej J. Buras, Katrin Gemmler, Tillmann Heidsieck</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 2 April 2012</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>prepared for JHEP (as printed in the PDF); TUM-HEP-820/11</td>
+</tr>
+<tr>
+<td>length</td>
+<td>88 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.07_higgs-scalar-spectrum/Blanke - Delta F = 2 observables and B-X_q gamma decays in the Left-Right Model  - Higgs particles striking back - 1111.5014-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.07_higgs-scalar-spectrum/Blanke - Delta F = 2 observables and B-X_q gamma decays in the Left-Right Model  - Higgs particles striking back - 1111.5014.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.07_higgs-scalar-spectrum/Blanke - Delta F = 2 observables and B-X_q gamma decays in the Left-Right Model  - Higgs particles striking back - 1111.5014.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The filename contains a doubled space before the dash.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper presents a complete study of $\Delta S=2$ and $\Delta B=2$ processes in the left-right model, including tree-level heavy neutral Higgs contributions and new box diagrams with the right-handed boson and charged Higgs, together with the radiative decays.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-scope">The Scope</h3>
+<p>"We present a complete study of $\Delta S=2$ and $\Delta B=2$ processes in the left-right model (LRM) based on the weak gauge group $SU(2)_L\times SU(2)_R\times U(1)_{B-L}$."</p>
+<h3 id="the-observables">The Observables</h3>
+<p>"This includes $\epsilon_K$, $\Delta M_K$, $\Delta M_q$, $A_{SL}^q$, $\Delta\Gamma_q$ with $q=d,s$ and the mixing induced CP asymmetries $S_{\psi K_S}$ and $S_{\psi\phi}$."</p>
+<h3 id="the-new-contributions">The New Contributions</h3>
+<p>"Compared to the Standard Model (SM) these observables are affected by tree level contributions from heavy neutral Higgs particles ($H^0$) as well as new box diagrams with $W_R$ gauge boson and charged Higgs ($H^\pm$) exchanges."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-tree-level-scalar-exchange-dominates">1. Tree-level scalar exchange dominates</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> A heavy neutral scalar couples to flavour at tree level, so its contribution can exceed the loop effects the Standard Model relies on.</p>
+<p><strong>What it would add.</strong> A reason the scalar sector, not the gauge sector, sets the flavour bounds.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-scalar-content-one-matrix-and-ten-survivors.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-a-complete-basis-of-observables">2. A complete basis of observables</h3>
+<p><strong>the idea.</strong> <em>(a method.)</em> Every $\Delta F=2$ observable is computed in one framework, so no channel is left as an afterthought.</p>
+<p><strong>What it would add.</strong> The systematic coverage the corpus's phenomenological articles lack.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-scalars-return">3. Scalars return</h3>
+<p><strong>the idea.</strong> <em>(a title with a claim.)</em> Earlier analyses neglected the scalars; including them changes the bounds substantially, which the title announces.</p>
+<p><strong>What it would add.</strong> A case where an approximation, not a measurement, was the error.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-width-differences-and-asymmetries-together">4. Width differences and asymmetries together</h3>
+<p><strong>the idea.</strong> <em>(a set.)</em> The oscillation frequency, width difference and semileptonic asymmetry are computed as one correlated set.</p>
+<p><strong>What it would add.</strong> A joint treatment of correlated observables.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

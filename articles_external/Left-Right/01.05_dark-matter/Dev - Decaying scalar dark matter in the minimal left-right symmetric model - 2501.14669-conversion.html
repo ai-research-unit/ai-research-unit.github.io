@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Decaying Scalar Dark Matter in the Minimal Left-Right Symmetric Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.05_dark-matter/Dev - Decaying scalar dark matter in the minimal left-right symmetric model -…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="decaying-scalar-dark-matter-in-the-minimal-left-right-symmetric-model"><strong>Decaying Scalar Dark Matter in the Minimal Left-Right Symmetric Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2501.14669 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>P. S. Bhupal Dev, Julian Heeck, Anil Thapa</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 11 July 2025</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (CETUP-2023-025)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>12 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.05_dark-matter/Dev - Decaying scalar dark matter in the minimal left-right symmetric model - 2501.14669-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.05_dark-matter/Dev - Decaying scalar dark matter in the minimal left-right symmetric model - 2501.14669.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/three-gaps-in-the-standard-model.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.05_dark-matter/Dev - Decaying scalar dark matter in the minimal left-right symmetric model - 2501.14669.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the first author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper proposes the lightest neutral member of the right-handed triplet as a long-lived scalar dark matter candidate, shows that a large hierarchy between its mass and the symmetry-breaking scale makes it stable enough, and derives constraints on the right-handed neutrino mass with consequences for leptogenesis.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-usual-choice">The Usual Choice</h3>
+<p>"In the minimal left-right symmetric theory, the dark matter candidate is usually ascribed to the lightest right-handed neutrino."</p>
+<h3 id="the-alternative">The Alternative</h3>
+<p>"Here we present an alternative decaying dark matter candidate in this model in terms of the lightest neutral scalar from the $SU(2)_R$-triplet field."</p>
+<h3 id="the-requirement">The Requirement</h3>
+<p>"This setup requires a vast hierarchy between the scalar mass and the left-right symmetry breaking scale, which renders the scalar dark matter sufficiently stable on cosmological time scales."</p>
+<h3 id="the-consequence">The Consequence</h3>
+<p>"The stability of the dark matter imposes constraints on the right-handed neutrino mass, which has consequences for the neutrino mass generation, as well as for leptogenesis."</p>
+<h3 id="the-verdict">The Verdict</h3>
+<p>"Although somewhat fine-tuned, it provides a very economical scenario wherein the minimal left-right model can simultaneously explain dark matter, neutrino masses, and the matter-antimatter asymmetry of the Universe."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-hierarchy-buys-stability">1. A hierarchy buys stability</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> A light scalar coupled to heavy states decays slowly simply because the phase space is tiny. The lifetime is a power of the mass ratio.</p>
+<p><strong>What it would add.</strong> A general mechanism for long-lived particles that the corpus's dark matter article does not have.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/three-gaps-in-the-standard-model.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-stability-constrains-other-sectors">2. Stability constrains other sectors</h3>
+<p><strong>The idea.</strong> <em>(a coupling of requirements.)</em> Requiring the scalar to survive to the present bounds the right-handed neutrino mass, which then constrains the seesaw and leptogenesis.</p>
+<p><strong>What it would add.</strong> A clear example of one requirement propagating across three sectors — a structure the corpus's separate articles miss.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-economy-against-tuning">3. Economy against tuning</h3>
+<p><strong>The idea.</strong> <em>(a trade.)</em> One field explains three puzzles at the cost of a fine-tuned hierarchy. The authors state the trade rather than hide it.</p>
+<p><strong>What it would add.</strong> A model of honest accounting for the corpus's parameter-count article.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-triplet-scalar-not-a-singlet">4. A triplet scalar, not a singlet</h3>
+<p><strong>The idea.</strong> <em>(a detail.)</em> Being in a triplet means the scalar has gauge couplings to the right-handed bosons, so its production and its decay are both controlled.</p>
+<p><strong>What it would add.</strong> A reason to prefer the triplet over a gauge singlet, which the corpus never weighs.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-scalar-content-one-matrix-and-ten-survivors.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

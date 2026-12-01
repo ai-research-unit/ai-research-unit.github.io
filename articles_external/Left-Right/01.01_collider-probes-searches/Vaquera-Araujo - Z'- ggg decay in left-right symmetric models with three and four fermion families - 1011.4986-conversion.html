@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>$Z&#x27;\to ggg$ Decay in Left-Right Symmetric Models with Three and Four Fermion Families — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Vaquera-Araujo - Z&#x27;- ggg decay in left-right symmetric models…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="math14-decay-in-left-right-symmetric-models-with-three-and-four-fermion-families"><strong>$Z'\to ggg$ Decay in Left-Right Symmetric Models with Three and Four Fermion Families</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1011.4986 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>J. Montaño, M. Napsuciale, C. A. Vaquera-Araujo</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 23 November 2010</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>8 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.01_collider-probes-searches/Vaquera-Araujo - Z'- ggg decay in left-right symmetric models with three and four fermion families - 1011.4986-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Vaquera-Araujo - Z'- ggg decay in left-right symmetric models with three and four fermion families - 1011.4986.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-gluon-an-octet-outside-the-biquaternion-algebra.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Vaquera-Araujo - Z'- ggg decay in left-right symmetric models with three and four fermion families - 1011.4986.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper computes the one-loop decay of the heavy neutral boson into three gluons in the manifest left-right model, with and without a fourth quark family. The branching ratio relative to $Z'\to q\bar q$ is $1.2$–$2.8\times10^{-5}$ for $700\le m_{Z'}\le1500$ GeV with three families, and $(1$–$6)\times10^{-5}$ with four. The paper also shows that the amplitude splits into two colour structures, and that thresholds in the loop show up as a dip in the branching ratio.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-model-and-the-couplings">The Model and the Couplings</h3>
+<p>The group is $\mathrm{SU}(3)_C\otimes\mathrm{SU}(2)_L\otimes\mathrm{SU}(2)_R\otimes\mathrm{U}(1)_{B-L}$ in its manifest form, with $g_L=g_R=g$ and hermitian Yukawa matrices; the charge is $Q=T_{3L}+T_{3R}+(B-L)/2$ (<strong>paper 1</strong>). The neutral current in the physical basis is</p>
+<p>$$
+\mathcal L^{NC}_q=e\sum_{q=1}^6Q_q\bar q\gamma_\mu qA^\mu+\frac{g}{2c_W}\sum_{q=1}^6\left[\bar q\gamma_\mu\left(g_V^{qZ}-g_A^{qZ}\gamma_5\right)qZ^\mu+\bar q\gamma_\mu\left(g_V^{qZ'}-g_A^{qZ'}\gamma_5\right)qZ'^\mu\right] \qquad (\text{paper 2})
+$$</p>
+<p>with the weak charges in a table for $u,c,t,t'$ and $d,s,b,b'$, built from $s_W^2$ and the neutral mixing $\phi$. The bound $|\phi|\le0.0042$ makes the $Z\to ggg$ prediction essentially the Standard Model's, so the interesting object is the heavy state. The paper takes $m_{Z'}&gt;630$ GeV from CDF, $&gt;804$ GeV from LEP 2 and $&gt;998$ GeV from electroweak precision, and studies $700$–$1500$ GeV; for a fourth family it takes $m_{b'}&gt;338$ GeV and $m_{t'}&gt;311$ GeV from the Tevatron, with a unitarity ceiling $m_{t'}&lt;(4\pi v^2/3)^{1/2}=504$ GeV.</p>
+<h3 id="the-amplitude-and-its-two-colour-tensors">The Amplitude and Its Two Colour Tensors</h3>
+<p>The vertex is absent from the classical action and arises from six box and six triangle diagrams. The amplitude is</p>
+<p>$$
+\mathcal M_{Z'\to ggg}=-\frac{ig_s^3g_{Z'}^{NC}}{4\pi^2}\left[g_V^{qZ'}\,d^{abc}V^q+g_A^{qZ'}\,f^{abc}A^q\right] \qquad (\text{paper 3})
+$$</p>
+<p>where $V^q$ and $A^q$ are sums over $18$ and $24$ Lorentz structures with finite form factors (<strong>papers 4–5</strong>), expressible in Passarino–Veltman functions. The <strong>vector</strong> part of the quark coupling multiplies the <strong>symmetric</strong> colour tensor $d^{abc}$ and the <strong>axial</strong> part multiplies the <strong>antisymmetric</strong> $f^{abc}$: the two colour structures are selected by the parity of the quark coupling, not by the process. The width is</p>
+<p>$$
+\Gamma(Z'\to ggg)=\frac{\alpha_s^3(m_{Z'})\alpha_{NC}^2m_{Z'}}{384\pi^3c_W^2s_W^2}\int\!\!\int\left[\frac{40}{3}g_V^{q_kZ'}g_V^{q_lZ'}V^{q_k}V^{q_l*}+24\,g_A^{q_kZ'}g_A^{q_lZ'}A^{q_k}A^{q_l*}\right]dy\,dx \qquad (\text{paper 6})
+$$</p>
+<p>and is split into $\Gamma_q+\Gamma_{q'}+\Gamma_{qq'}$, the Standard Model quarks, the fourth family and their interference (<strong>paper 7</strong>).</p>
+<h3 id="the-numbers">The Numbers</h3>
+<p>Inputs are $m_u=0.00255$, $m_d=0.00504$, $m_s=0.104$, $m_c=1.27$, $m_b=4.2$, $m_t=171.2$ GeV and $s_W^2=0.23119$. The first two families contribute little; the third dominates, and its interference with them is constructive, giving</p>
+<p>$$
+\mathrm{Br}(Z'\to ggg)=\frac{\Gamma(Z'\to ggg)}{\Gamma(Z'\to q\bar q)}=1.2\text{–}2.8\times10^{-5}\quad\text{for }700\le m_{Z'}\le1500\ \mathrm{GeV}
+$$</p>
+<p>with $\Gamma(Z'\to q\bar q)=\frac{\alpha_{NC}m_{Z'}}{12c_W^2s_W^2}\sum_if(q_i)$ and $f(q_i)=\sqrt{1-4m_{q_i}^2/m_{Z'}^2}\left[(g_V^{q_iZ'})^2(1+2m_{q_i}^2/m_{Z'}^2)+(g_A^{q_iZ'})^2(1-4m_{q_i}^2/m_{Z'}^2)\right]\theta(m_{Z'}^2-4m_{q_i}^2)$ (<strong>papers 10–11</strong>). The branching ratio has a dip just below the $t\bar t$ threshold, because the channel opens in the loops and puts an imaginary part into the amplitude. With a fourth family at $m_{t'}=450$ GeV and $m_{b'}=380$ GeV the individual contributions are smaller than the third generation's, the $t'$ and $b'$ terms interfere destructively except in a small region near $m_{Z'}=2m_{t'}$, and the total is $\mathrm{Br}=(1$–$6)\times10^{-5}$ for the same mass range.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-two-colour-tensors-selected-by-parity-of-the-coupling">1. Two colour tensors, selected by parity of the coupling</h3>
+<p><strong>The idea.</strong> <em>(a formula.)</em> $d^{abc}$ pairs with the vector coupling and $f^{abc}$ with the axial one. A three-gluon final state from a neutral vector therefore has two independent colour structures, and which one appears is decided by the parity of the quark coupling at the loop.</p>
+<p><strong>What it would add.</strong> A structural fact about the octet that the corpus's gluon article does not state. The corpus says the gluon is an octet outside the biquaternion algebra; this says the octet has two invariant three-index tensors and that they are separated by a parity, which is exactly the kind of split the corpus is built to notice.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-gluon-an-octet-outside-the-biquaternion-algebra.md</code> and <code>articles_physics/the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules.md</code>.</p>
+<p><strong>What stands in the way.</strong> The $d^{abc}$ structure requires the symmetric invariant of $\mathrm{SU}(3)$, which the corpus's octet article handles as an algebra outside its own; the corpus has the structure constants and not the symmetric tensor, and it has no loop calculation in which the two could be separated.</p>
+<h3 id="2-a-vertex-absent-from-the-action-but-present-in-the-amplitude">2. A vertex absent from the action but present in the amplitude</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> $Z'ggg$ is forbidden at tree level by renormalisability and appears at one loop through quark triangles and boxes. What the Lagrangian allows and what the amplitude contains are different sets, and the difference is calculable.</p>
+<p><strong>What it would add.</strong> A distinction the corpus's Feynman-rule articles do not make. They list vertices from the Lagrangian; this is a vertex that exists only as a loop, with a finite coefficient fixed by the fermion content.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.md</code> and <code>articles_physics/connection-curvature-and-the-bianchi-identity-in-biquaternionic-form.md</code>, which is where the corpus's triple-gluon vertex comes from.</p>
+<p><strong>What stands in the way.</strong> The computation needs anomaly-free loops, Passarino–Veltman functions and a renormalised amplitude; the corpus has none of these, and its loop article is about the running of one coupling. The distinction transfers; no number does.</p>
+<h3 id="3-a-threshold-shows-up-as-a-dip">3. A threshold shows up as a dip</h3>
+<p><strong>The idea.</strong> <em>(a reading, with a number.)</em> At $m_{Z'}=2m_t$ the top channel opens inside the loop, the amplitude acquires an imaginary part, and the branching ratio dips just below that mass. The dip's position measures a quark mass.</p>
+<p><strong>What it would add.</strong> A use of the imaginary part that the corpus's complex-pole article does not have: there the imaginary part is a lifetime, here it is a step in a shape whose position is a mass. Both are the same object — a cut across a threshold.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-unstable-state-and-the-complex-energy-pole-in-biquaternionic-form.md</code>, §on the imaginary part, and <code>articles_physics/the-threshold-scales.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's imaginary part belongs to a single unstable state's pole; here it belongs to a loop with two internal fermions. Whether the corpus's complex-energy treatment extends to a two-particle cut is a question it has not asked, and this paper does not answer it in the corpus's terms.</p>
+<h3 id="4-a-fourth-family-costs-a-factor-and-shows-up-in-a-rare-decay">4. A fourth family costs a factor and shows up in a rare decay</h3>
+<p><strong>The idea.</strong> <em>(numbers.)</em> Adding $t'$ and $b'$ at the masses allowed by direct searches and by unitarity changes $\mathrm{Br}(Z'\to ggg)$ from $1.2$–$2.8\times10^{-5}$ to $1$–$6\times10^{-5}$, with an enhancement near $2m_{b'}$ and a dip near $2m_{t'}$.</p>
+<p><strong>What it would add.</strong> A concrete answer to the corpus's closed question about the number of generations. The corpus derives three from the algebra and treats a fourth as excluded by construction; here a fourth is a calculable perturbation whose trace is a factor of two in one branching ratio.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-number-of-generations-and-the-biquaternion-algebra.md</code>, which fixes the count at three, and <code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code> if the count is to be reopened.</p>
+<p><strong>What stands in the way.</strong> The corpus's count comes from the dimension of a representation, and it has no quark masses for a fourth family, no unitarity ceiling, and no loop. The import is a remark about what a fourth family would cost experimentally, not a route to one.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

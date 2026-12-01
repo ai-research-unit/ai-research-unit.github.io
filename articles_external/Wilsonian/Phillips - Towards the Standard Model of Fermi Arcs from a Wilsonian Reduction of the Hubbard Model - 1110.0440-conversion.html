@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Towards the Standard Model for Fermi Arcs from a Wilsonian Reduction of the Hubbard Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Phillips - Towards the Standard Model of Fermi Arcs from a Wilsonian Reduction of the Hubbard…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="towards-the-standard-model-for-fermi-arcs-from-a-wilsonian-reduction-of-the-hubbard-model"><strong>Towards the Standard Model for Fermi Arcs from a Wilsonian Reduction of the Hubbard Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1110.0440 [cond-mat.str-el]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Seungmin Hong, Philip Phillips</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>12 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Phillips - Towards the Standard Model of Fermi Arcs from a Wilsonian Reduction of the Hubbard Model - 1110.0440-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Phillips - Towards the Standard Model of Fermi Arcs from a Wilsonian Reduction of the Hubbard Model - 1110.0440.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Phillips - Towards the Standard Model of Fermi Arcs from a Wilsonian Reduction of the Hubbard Model - 1110.0440.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Performs an <strong>exact</strong> Wilsonian integration of the high-energy scale in the Hubbard model, and reports a consequence that changes what the low-energy theory can be: at low energies, the number of excitations that couple minimally to the electromagnetic gauge field is <strong>less than the conserved charge</strong>.</p>
+<p>That mismatch implies a breakdown — of the Fermi-liquid assumption that the charge is carried by the gapless modes, and hence of the usual counting arguments (Luttinger's theorem and the adiabatic continuity behind it).</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<blockquote>
+<p>"Two remarkable features emerge from the exact Wilsonian procedure for integrating out the high-energy scale in the Hubbard model. At low energies, the number of excitations that couple minimally to the electromagnetic gauge is less than the conserved charge, thereby implying a breakdown [...]"</p>
+</blockquote>
+<p>Two features are announced; the one quoted is the charge/gauge mismatch. Note the word <em>exact</em>: this is not a truncation artefact but a property of the exact reduction.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-exact-coarse-graining-can-make-the-gauge-charge-exceed-the-number-of-gapless-charged-modes">1. Exact coarse-graining can make the gauge charge exceed the number of gapless charged modes</h3>
+<p><strong>The idea.</strong> Charge is conserved. Gauge minimally couples to the excitations that carry it. But after an exact Wilsonian reduction, fewer excitations couple minimally to the gauge field than the total charge requires. Something carries charge without coupling to the photon in the low-energy description — and that is a non-Fermi liquid by definition.</p>
+<p><strong>What it would add.</strong> A sharp, structural criterion for when a low-energy description cannot be a conventional one. If the corpus's effective theory has a conserved charge and a gauge coupling, the count of modes that actually couple is a computable number, and a mismatch is a decisive signal that the description must be reconceived. That is much better than waiting for a computation to fail.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/quantum-thermodynamics-in-biquaternionic-form.md</code> (where charge and gauge coupling enter) and <code>articles_physics/the-schwinger-dyson-equations-and-the-ward-takahashi-identities-in-biquaternionic-form.md</code> (where the Ward identity ties charge to the coupling).</p>
+<p><strong>What stands in the way.</strong> Requires a gauge coupling and a conserved charge in the effective description.</p>
+<h3 id="2-an-exact-reduction-can-forbid-a-whole-class-of-effective-theories">2. An exact reduction can forbid a whole class of effective theories</h3>
+<p><strong>The idea.</strong> The result is not "the Fermi liquid has small corrections" — it is that the Fermi liquid description is unavailable. The exact reduction closes off an option.</p>
+<p><strong>What it would add.</strong> A different use of the Wilsonian method: not to compute corrections to a known description, but to establish which descriptions are possible at all. For the corpus, this suggests asking the eliminative question — "which effective descriptions does an exact reduction rule out?" — alongside the constructive one. An eliminative result is often more robust, because it does not depend on the details of the truncation.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-the-word-exact-is-what-gives-the-result-its-force">3. The word "exact" is what gives the result its force</h3>
+<p><strong>The idea.</strong> The charge-mode mismatch is a statement about the exact flow, not about a truncation. Had it been a one-loop result, it would be a hint.</p>
+<p><strong>What it would add.</strong> A standard: eliminative claims should come from exact statements. If the corpus wants to say "this description is impossible", the argument should be exact — a symmetry, a conservation law, an index — because approximate arguments cannot exclude, they can only discourage.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, as a methodological note.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<p><em>Not absorbed:</em> the exact Wilsonian reduction of the Hubbard model, the second feature announced in the abstract, and the construction of the Fermi-arc low-energy theory.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

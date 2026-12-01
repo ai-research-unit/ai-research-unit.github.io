@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dimensional renormalization of Yukawa theories via Wilsonian methods — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Pernici - Dimensional renormalization of Yukawa theories wia Wilsonian methods -…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="dimensional-renormalization-of-yukawa-theories-via-wilsonian-methods"><strong>Dimensional renormalization of Yukawa theories via Wilsonian methods</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-th/9912248</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>M. Pernici, M. Raciti, F. Riva</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 20 January 2000</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (preprint IFUM 649/FT)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>12 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Pernici - Dimensional renormalization of Yukawa theories wia Wilsonian methods - hep-th_9912248-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Pernici - Dimensional renormalization of Yukawa theories wia Wilsonian methods - hep-th_9912248.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Pernici - Dimensional renormalization of Yukawa theories wia Wilsonian methods - hep-th_9912248.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Uses Wilsonian methods as a <em>computational tool</em> for a problem that has nothing to do with the Wilsonian picture: in 't Hooft–Veltman dimensional regularisation, chiral Ward identities require finite counterterms, and computing those counterterms is painful beyond one loop.</p>
+<p>The claim is that the Wilsonian flow reduces their computation to simple master integrals — a reuse of the technology across purposes.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-problem">The problem</h3>
+<blockquote>
+<p>"In the 't Hooft-Veltman dimensional regularization scheme it is necessary to introduce finite counterterms to satisfy chiral Ward identities. It is a non-trivial task to evaluate these counterterms even at two loops."</p>
+</blockquote>
+<p>The reason: 't Hooft–Veltman treats $\gamma_5$ inconsistently with the $D$-dimensional algebra, so the chiral Ward identities fail unless finite counterterms are added. Those counterterms are the price of using the scheme.</p>
+<h3 id="the-proposal">The proposal</h3>
+<blockquote>
+<p>"We suggest the use of Wilsonian exact renormalization group techniques to reduce the computation of these counterterms to simple master integrals. We illustrate this method by a detailed study of a generic Yukawa model with massless fermions at two loops."</p>
+</blockquote>
+<p>That is the whole content: a change of technique for a known problem, with the two-loop Yukawa model as the demonstration.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-regulators-symmetry-defects-are-repaired-by-finite-counterterms-and-those-are-computable-by-another-schemes-technology">1. A regulator's symmetry defects are repaired by finite counterterms, and those are computable by another scheme's technology</h3>
+<p><strong>The idea.</strong> A scheme that breaks a symmetry — 't Hooft–Veltman breaks chiral symmetry — does not give wrong answers, it gives answers needing finite counterterms. Those counterterms are determined by the symmetry, not by the physics. And they can be computed in a scheme where the symmetry is manifest, then translated.</p>
+<p><strong>What it would add.</strong> A practical strategy for the corpus, which uses a scheme that breaks Lorentz. The Lorentz-breaking counterterms needed to restore the Ward identities could, in principle, be computed in a Lorentz-preserving scheme and translated back. That is a way to have the cutoff's advantages and the symmetry's answers. The paper is a worked example of the translation in the other direction.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, and <code>articles_physics/the-schwinger-dyson-equations-and-the-ward-takahashi-identities-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> The translation requires a common renormalisation condition between the two schemes, which is the hard part and is not automatic.</p>
+<h3 id="2-finite-counterterms-are-scheme-artefacts-with-a-computable-value">2. Finite counterterms are scheme artefacts with a computable value</h3>
+<p><strong>The idea.</strong> The finite counterterms are not ambiguities: once the scheme and the symmetry are fixed, they have definite values. Their existence is a nuisance, their value is computable, and after adding them the scheme is as good as any other.</p>
+<p><strong>What it would add.</strong> A reassurance and a discipline: "this scheme needs counterterms" is not an objection to the scheme, only a cost. The corpus should state the cost rather than avoid the scheme, if the scheme has other advantages.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-techniques-migrate-between-problems">3. Techniques migrate between problems</h3>
+<p><strong>The idea.</strong> A formalism developed to understand scale dependence turns out to be a good way to compute a finite counterterm in a scheme that has nothing to do with scale dependence. The flow is used as an integrator, not as a picture.</p>
+<p><strong>What it would add.</strong> A reminder that the corpus's machinery may be useful for problems it was not built for — computing counterterms, resumming logs, evaluating master integrals. Worth keeping in mind when a computation looks intractable.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, as a remark.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<p><em>Not absorbed:</em> the 't Hooft–Veltman scheme details, the Wilsonian flow construction for Yukawa theories, the two-loop master-integral reduction, and the explicit counterterm results.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

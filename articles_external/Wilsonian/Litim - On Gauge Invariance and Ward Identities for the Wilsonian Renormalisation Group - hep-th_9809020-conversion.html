@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>On Gauge Invariance and Ward Identities for the Wilsonian Renormalisation Group — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Litim - On Gauge Invariance and Ward Identities for the Wilsonian Renormalisation Group -…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="on-gauge-invariance-and-ward-identities-for-the-wilsonian-renormalisation-group"><strong>On Gauge Invariance and Ward Identities for the Wilsonian Renormalisation Group</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-th/9809020 [hep-th]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Daniel F. Litim, Jan M. Pawlowski</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 3 September 1998</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (the PDF marks it a talk at QCD 98, Montpellier, July 1998, to appear in the proceedings)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>4 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Litim - On Gauge Invariance and Ward Identities for the Wilsonian Renormalisation Group - hep-th_9809020-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Litim - On Gauge Invariance and Ward Identities for the Wilsonian Renormalisation Group - hep-th_9809020.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Litim - On Gauge Invariance and Ward Identities for the Wilsonian Renormalisation Group - hep-th_9809020.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper asks whether a momentum cutoff can be used at all in a non-Abelian gauge theory, given that the cutoff term added to the action is itself not gauge invariant. Working in the Polchinski formulation, where the regulator is quadratic in the fields, it derives the modified Ward identity satisfied by the regulated effective action and proves that this identity commutes with the flow. Hence an initial action that satisfies it at the initial scale gives a full effective action that satisfies the ordinary Ward identity at $k=0$. It then removes the modification at every finite scale by letting the regulator depend on an auxiliary gauge field $\bar A$, at the price of one extra equation for the $\bar A$ dependence. As a check it reproduces the universal one-loop coefficient of the non-Abelian coupling in a general linear gauge.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-flow-and-the-cutoff-term">The Flow and the Cutoff Term</h3>
+<p>A scale-dependent term quadratic in the fields is added to the action,</p>
+<p>$$
+\Delta_k S[\Phi]=\tfrac12\int d^dx\;\Phi^{*}R_k^{\Phi}[P_\Phi]\Phi \qquad(\text{paper 1}),
+$$</p>
+<p>with $P_\Phi^{-1}$ proportional to the bare propagator of $\Phi$, $\Phi_i$ running over all fields, and $d$ the spacetime dimension. The regulator $R_k^\Phi$ suppresses modes with $p^2\ll k^2$ and vanishes for $p^2\gg k^2$, with the scaling stated in the paper's (2). The resulting effective action interpolates between the gauge-fixed classical action and the full one,</p>
+<p>$$
+S_{\mathrm{cl}}+S_{\mathrm{gf}}\ \xleftarrow{\ k\to\infty\ }\ \Gamma_k\ \xrightarrow{\ k\to0\ }\ \Gamma \qquad(\text{paper 3}).
+$$</p>
+<p>The flow equation for the generating functional of one-particle-irreducible functions is</p>
+<p>$$
+\partial_t\Gamma_k[\Phi]=\tfrac12\,\mathrm{STr}\left\{G_k^{\Phi^{*}\Phi}[\Phi]\,\partial_tR_k^{\Phi}[P_\Phi]\right\} \qquad(\text{paper 4}),
+$$</p>
+<p>with $t=\ln k$ and</p>
+<p>$$
+\left(G_k^{\Phi^{*}\Phi}[\Phi]\right)^{-1}_{ij}=\frac{\delta^2\Gamma_k[\Phi]}{\delta\Phi_i^{*}\delta\Phi_j}+R_{k,ij}^{\Phi}[P_\Phi] \qquad(\text{paper 5}).
+$$</p>
+<p>$\mathrm{STr}$ sums over momenta, indices and fields, with a minus sign for fermions. Because $\partial_tR_k$ is a smeared delta function peaked at $p^2\approx k^2$, lowering $k$ integrates out one momentum shell at a time.</p>
+<h3 id="the-modified-ward-identity">The Modified Ward Identity</h3>
+<p>For QCD with $N_c$ colours and $N_f$ flavours the action is $S_{\mathrm{cl}}+S_{\mathrm{gf}}+\Delta_kS_A+\Delta_kS_\psi$ (paper 6), with the general linear gauge fixing</p>
+<p>$$
+S_{\mathrm{gf}}[A]=\frac{1}{2\xi}\int d^4x\,\left(l_\mu A^a_\mu\right)\left(l_\mu A^a_\mu\right) \qquad(\text{paper 7}),
+$$</p>
+<p>which covers Lorentz gauges ($l_\mu=\partial_\mu$) and general axial gauges. The regulators are taken as</p>
+<p>$$
+R_k^{A,ab}[p^2]=\delta_{\mu\nu}\delta^{ab}\,\frac{p^2}{e^{p^2/k^2}-1},
+\qquad
+\hat R_k^{\psi,AB}[p^2]=\delta^{AB}\,\frac{p^2\,/\,2}{e^{p^2/k^2}-1} \qquad(\text{paper 9}),
+$$</p>
+<p>with indices $s,t$ summed over flavours and $A,B$ and $a,b$ in the fundamental and adjoint representations. The cutoff terms add terms to the Ward identity, and the identity the regulated theory satisfies is</p>
+<p>$$
+W^a_k(x)=D^{ab}_\mu\frac{\delta\Gamma_k}{\delta A^b_\mu}-D^{ab}_\nu\frac{l^{*}_\mu l_\nu}{\xi}A^b_\nu+J^{\psi,a}
+-g\!\int\! d^4y\,f^{abc}\frac{l^{*}_\mu l^{cd}_\nu}{\xi}\left(\delta+R^{A,cd}_k\right)_{\mu\nu}\!G^{AA,db}_{k,\nu\mu}
++g\!\int\! d^4y\,(t_a)_{BC}R^{\psi,CD}_{k,st}G^{\psi\bar\psi,DB}_{k,ts}=0 \qquad(\text{paper 10}),
+$$</p>
+<p>where $D_\mu$ is the covariant derivative, $l_\mu$ the gauge-fixing vector, $\xi$ the gauge parameter, $f^{abc}$ the structure constants, $t_a$ the generators in the fundamental representation, and</p>
+<p>$$
+J^{\psi,a}=\bar\psi_A(t_a)_{AB}\frac{\delta\Gamma_k}{\delta\bar\psi_B}+\frac{\delta\Gamma_k}{\delta\psi_A}(t^a)_{AB}\psi_B \qquad(\text{paper 11}).
+$$</p>
+<p>The cutoff-dependent terms vanish as $k\to0$, so the identity reduces to the ordinary Ward identity in that limit.</p>
+<h3 id="compatibility-with-the-flow">Compatibility with the Flow</h3>
+<p>The identity is of use only if the flow preserves it. Differentiating $W^a_k$ in $t$ gives terms in $\partial_tR_k^A$, $\partial_tR_k^\psi$ and $\partial_t\Gamma_k$; the last is replaced by the flow equation, and the result is</p>
+<p>$$
+\partial_tW^a_k=-\tfrac12\,\mathrm{STr}\left\{G^{\Phi^{*}\Phi}_k\partial_tR^\Phi_kG^{\Phi^{*}\Phi}_k\frac{\delta^2}{\delta\Phi^{*}_l\delta\Phi_i}W^a_k\right\} \qquad(\text{paper 12}),
+$$</p>
+<p>with $\Phi=(A,\psi,\bar\psi)$ and $\Phi^{*}=(A,-\bar\psi,\psi)$. If the initial effective action satisfies $W^a_{k_0}=0$, then $\partial_kW_k|_{k_0}=0$ and the identity holds at every scale, in particular at $k=0$. <strong>The whole of gauge invariance of the full theory therefore rests on the initial condition.</strong> The authors note that such an initial action can be arranged at least order by order in perturbation theory.</p>
+<h3 id="the-auxiliary-field">The Auxiliary Field</h3>
+<p>The modified identity is inconvenient because the number of admissible terms in $\Gamma_k$ is not restricted by the ordinary symmetry. The authors choose the regulators to depend on an auxiliary field $\bar A$,</p>
+<p>$$
+\left(R^A_k[p^2],R^\psi_k[p^2]\right)\to\left(R_k[D_T(\bar A)],R^\psi_k[D\!\!\!/^{\,2}(\bar A)]\right) \qquad(\text{paper 13}),
+$$</p>
+<p>$$
+D^{ab}_{T,\mu\nu}=-D^{ac}_\rho D^{cb}_\rho-2g\,f^{cab}F^c_{\mu\nu} \qquad(\text{paper 14}),
+$$</p>
+<p>with $D\!\!\!/$ the Dirac operator in the fundamental representation, so that $\Gamma_k=\Gamma_k[A,\bar A]$. Since a regulator with non-trivial group structure runs over the same set as a regulator in $p$, $\bar A$ may be read as a label on a family of cutoffs. The cutoff-dependent terms of the modified identity then become an infinitesimal gauge transformation of $\bar A$, and the action $\hat\Gamma_k[A,\psi,\bar\psi]:=\Gamma_k[A,\bar A=A,\psi,\bar\psi]$ satisfies the ordinary Ward identity without cutoff terms,</p>
+<p>$$
+D^{ab}_\mu(A)\frac{\delta\hat\Gamma_k}{\delta A^b_\mu}-\frac{l^{*}_\mu l_\nu}{\xi}D^{ab}_\nu A^b_\nu+J^{\psi,a}(x)-g\!\int\! d^4y\,f^{abc}\frac{l^{*}_\mu l^{cd}_\nu}{\xi}G^{AA,db}_{k,\nu\mu}=0 \qquad(\text{paper 16}),
+$$</p>
+<p>the derivative in the first term hitting both $A$ and $\bar A=A$. The price is that the propagator $G^{AA}_k$ remains the one derived from $\delta^2\Gamma_k/\delta A^2$ at $\bar A=A$, so the flow equation for $\hat\Gamma_k$ still needs it, and the $\bar A$ dependence obeys its own equation,</p>
+<p>$$
+\frac{\delta}{\delta\bar A}\partial_t\Gamma_k=\partial_t\,\mathrm{STr}\left\{G^{\Phi^{*}\Phi}_k[\Phi,\bar A]\frac{\delta}{\delta\bar A}R^\Phi_k\right\} \qquad(\text{paper 17}).
+$$</p>
+<p>If neither $\xi$ nor $l_\mu$ carries derivatives, the integral terms in (paper 16) vanish and the identity is local.</p>
+<h3 id="the-one-loop-coefficient">The One-Loop Coefficient</h3>
+<p>At one loop it suffices to insert the classical action with multiplicative renormalisation, $A\to Z^{1/2}_{F,k}A$ and $g\to g_k=Z_{g,k}g$; the modified identity and (paper 17) then fix the usual relation between $Z_{g,k}$ and $Z_{F,k}$, which is gauge dependent (in the axial gauge $\partial_tZ^2_{g,k}/Z^2_{g,k}=-\partial_tZ_{F,k}/Z_{F,k}$). Projecting the term $\mathrm{tr}\,F^2$ on the right-hand side of the flow gives</p>
+<p>$$
+\beta_{g^2}=\partial_tg_k^2=-\frac{1}{16\pi^2}\,g_k^4\left(\frac{22}{3}N_c-\frac{4}{3}N_f\right)+O(g^6_k) \qquad(\text{paper 18}),
+$$</p>
+<p>the universal one-loop result, and the authors state that it holds for general linear gauges. They add that the same machinery gives the two-loop coefficient and the correction terms to the effective action at two loops to all orders in the fields, and that the heat kernel may be used because the flow is a one-loop equation even though the propagators inside it are the full field-dependent ones.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-the-modified-ward-identity-that-the-flow-preserves">1. The modified Ward identity that the flow preserves</h3>
+<p><strong>The idea.</strong> The cutoff breaks the symmetry by terms of a definite kind, and those terms satisfy an identity of their own, which is preserved by the flow. Gauge invariance of the full theory is then not lost; it is carried by the initial condition $W_{k_0}=0$. The statement is a mechanism, not a repair: the breaking is written down, its flow is computed, and it closes.</p>
+<p><strong>What it would add.</strong> A mechanism where the corpus has a verdict. This is the one point at which a regulator question is settled in the corpus by refusal — see below — and the paper supplies the missing construction.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, section <em>What the sharp cutoff costs</em>: "The Ward and Slavnov–Taylor identities that protect the invariant structure of the theory are violated at the cutoff scale, and the violations must be cancelled by counterterms that themselves break the symmetry. For the abelian case the breaking can be controlled; for the non-abelian case the cutoff is not a practical regulator." The paper shows the non-abelian case is practical: the violations are the modified identity, and they are consistent.</p>
+<p><strong>What stands in the way.</strong> The corpus's regulator is a sharp condition on a central scalar, $\langle\tilde P_{\Phi,E},\tilde P_{\Phi,E}\rangle_*\le\Lambda^2$, with no group index and no field dependence. The paper's regulator is smooth, exponential in $p^2/k^2$, and its gauge-invariant version depends on $D_T(\bar A)$ — that is, on the connection. A regulator carrying an adjoint index and a dependence on the background field is a structure the corpus does not have, and the sharp cutoff it does have is the case in which the modified identity is hardest to write. The import is the mechanism plus its price, and the price is a regulator the algebra does not host, which the article already concedes.</p>
+<h3 id="2-an-extra-field-whose-only-job-is-to-carry-the-cutoff">2. An extra field whose only job is to carry the cutoff</h3>
+<p><strong>The idea.</strong> Letting the regulator depend on an auxiliary $\bar A$ restores the ordinary Ward identity at every finite $k$, on the slice $\bar A=A$. The cost is one more equation, (paper 17), because the flow still needs the propagator taken at $\bar A=A$.</p>
+<p><strong>What it would add.</strong> A reading of what "gauge invariant at the cutoff" can mean when the cutoff itself is not: invariant with respect to one of two copies of the connection, the copy that the regulator sees.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, which treats the regulator as an external datum and the connection as one field. The corpus's nearest statement about a second copy of a gauge field is in <code>articles_physics/brst-symmetry-in-biquaternionic-form.md</code>, where the ghost is the partner that restores what the gauge slice removes; the auxiliary $\bar A$ is a different device with a similar shape — a second object introduced so that a broken identity can be written.</p>
+<p><strong>What stands in the way.</strong> The corpus reads the connection as a single element of the algebra and the flow as a flow of central scalars. Splitting the connection into $A$ and $\bar A$ doubles the field without doubling the physics, and the extra equation is not a biquaternion statement. The device transfers as a method, not as a structure.</p>
+<p><em>Not imported, already present:</em> the universal coefficient $\beta_{g^2}=-\frac{g^4}{16\pi^2}(\frac{22}{3}N_c-\frac{4}{3}N_f)$ is the corpus's own, computed in the same article from the same one-loop bubble, with $b_0$ and the $N_f\le16$ threshold verified there and used in <code>articles_physics/asymptotic-freedom-and-the-running-of-the-strong-coupling.md</code>.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Testing Left-Right Symmetric Models — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.04_model-structure-constraints/Dekens - Testing left-right symmetric models - 1505.06599.pdf…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="testing-left-right-symmetric-models"><strong>Testing Left-Right Symmetric Models</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1505.06599 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>W. Dekens</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 25 May 2015</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (conference proceedings)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>4 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.04_model-structure-constraints/Dekens - Testing left-right symmetric models - 1505.06599-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.04_model-structure-constraints/Dekens - Testing left-right symmetric models - 1505.06599.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.04_model-structure-constraints/Dekens - Testing left-right symmetric models - 1505.06599.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The proceedings summarise the two symmetric versions of the model, the bounds that apply to each, and the fine-tuning in the Higgs potential, which the author reports as large in every symmetric case.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-reason-to-care">The Reason to Care</h3>
+<p>"Due to this symmetry these models are quite predictive with regards to experimental observables, making them interesting beyond the SM candidates. Here we discuss the more symmetric LRMs, the experimental constraints, and the fine-tuning present in the Higgs sector."</p>
+<h3 id="the-bounds">The Bounds</h3>
+<p>"in both the $C$- and $P$-symmetric cases the combination of $B$- and $K$-mixing constraints result in a lower limit on the LR scale of roughly $M_{W_R}\gtrsim3$ TeV. In the often considered case of the minimal manifest LRM, which has $P$-symmetric Yukawa couplings and $\alpha=0$, the lower bound is extended to $M_{W_R}\gtrsim20$ TeV."</p>
+<h3 id="what-the-manifest-case-costs">What the Manifest Case Costs</h3>
+<p>"This limit places the manifest scenario beyond the reach of future direct searches at the LHC or foreseen LHCb limits."</p>
+<h3 id="telling-them-apart">Telling Them Apart</h3>
+<p>"Although the current limits for the $C$- and $P$-symmetric cases are similar, $M_{W_R}\gtrsim3$ TeV in each case, in principle, $B$- and $K$-mixing observables could distinguish between the two possibilities, as the two scenarios lead to different right-handed CKM matrices."</p>
+<h3 id="the-tuning">The Tuning</h3>
+<p>"The huge amount of fine-tuning, $\sim v_R^2/v_L^2$, arises from the so-called 'vev see-saw' relation, $2\rho_1-\rho_3\sim\beta_i\kappa\kappa'/v_Lv_R$. This minimum condition calls for precise cancellations on the right-hand side if the $\rho_i$ parameters are to be $O(1)$."</p>
+<h3 id="the-escape-and-its-limit">The Escape and Its Limit</h3>
+<p>"the fine-tuning may be considerably decreased by setting $v_L=\beta_i=0$. In this case, however, still a fine-tuning of order $\Delta=O(v_R^4/\kappa^4)\gtrsim100$ remains."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-falsifiable-and-unfalsifiable-at-once">1. Falsifiable and unfalsifiable at once</h3>
+<p><strong>The idea.</strong> <em>(a tension.)</em> The most symmetric model gives the cleanest predictions and, at 20 TeV, sits beyond any planned machine. Its predictivity is what puts it out of reach.</p>
+<p><strong>What it would add.</strong> A case where a bound's strength removes the test — the corpus's data article treats a high bound as a success.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-a-symmetry-with-two-faces">2. A symmetry with two faces</h3>
+<p><strong>The idea.</strong> <em>(a distinction.)</em> The bounds for $P$ and $C$ coincide, but the right-handed mixing matrices differ, so meson mixing can separate them where the mass limit cannot.</p>
+<p><strong>What it would add.</strong> A worked example of an observable that discriminates between models that a single number cannot — the corpus's parameter-count article argues this in general.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-tuning-that-survives-the-fix">3. Tuning that survives the fix</h3>
+<p><strong>The idea.</strong> <em>(a result.)</em> Removing the two parameters that cause the $v_R^2/v_L^2$ tuning leaves a tuning of order $v_R^4/\kappa^4$, still above a hundred. The problem is not one term.</p>
+<p><strong>What it would add.</strong> A model for stating a naturalness problem that is not cured by its obvious remedy.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-scalar-content-one-matrix-and-ten-survivors.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-proceedings-is-a-pointer">4. A proceedings is a pointer</h3>
+<p><strong>The idea.</strong> <em>(a form.)</em> Four pages, no new calculation, and references to the full papers for each claim. The value is the assembly, not the content.</p>
+<p><strong>What it would add.</strong> A conversion rule: cite a proceedings for the summary and the primary paper for the number.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

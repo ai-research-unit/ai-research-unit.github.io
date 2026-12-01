@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Twin Higgs with Exact $\mathbb{Z}_2$ — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Twin Higgs/Csaki - Twin Higgs with Exact Z_2 - 1910.14085.pdf — a PDF in a subfolder of…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="twin-higgs-with-exact-math10"><strong>Twin Higgs with Exact $\mathbb{Z}_2$</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1910.14085 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Csaba Csáki, Cong-Sen Guan, Teng Ma, Jing Shu</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v3, 24 September 2020</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>34 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Twin Higgs/Csaki - Twin Higgs with Exact Z_2 - 1910.14085-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Twin Higgs/Csaki - Twin Higgs with Exact Z_2 - 1910.14085.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-hierarchy-problem-and-naturalness.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Twin Higgs/Csaki - Twin Higgs with Exact Z_2 - 1910.14085.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper proposes a mechanism for realistic electroweak symmetry breaking in twin Higgs and neutral naturalness models in which the $\mathbb{Z}_2$ exchange symmetry is never broken. The exchange acts in the Yukawa sector as an "$N$-trigonometric parity", $\sin^N(h/f)\leftrightarrow\cos^N(h/f)$, so that the Yukawa couplings are suppressed and the Higgs quadratic term is suppressed by $N$ while the quartic is essentially unaffected. A concrete implementation is given for odd $N$ using the maximal symmetry framework, with the electroweak vacuum arising radiatively. The potential is computed in the effective theory; the model is a construction and the phenomenology is outlined rather than simulated.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-problem-with-breaking-the-symmetry">The Problem With Breaking the Symmetry</h3>
+<p>Twin Higgs models normally require the $\mathbb{Z}_2$ exchange to be broken in order to obtain a hierarchy between the two vacuum expectation values, and that breaking feeds back into the scalar mass. The paper's aim is a realistic vacuum with "the $\mathbb{Z}_2$ exchange symmetry ... exactly unbroken".</p>
+<h3 id="the-mechanism">The Mechanism</h3>
+<p>"The exchange symmetry in the Yukawa sector will be implemented as an '$N$-trigonometric parity' $\sin^N hf \leftrightarrow \cos^N hf$. The Yukawa couplings will be suppressed leading to an $N$-suppressed Higgs quadratic term, without significantly affecting the quartic."</p>
+<h3 id="the-implementation">The Implementation</h3>
+<p>"We present a concrete implementation of this idea for general (odd) values of $N$ using maximal symmetry, and a real" — the maximal symmetry structure is what makes the higher-order trigonometric form stable under radiative corrections.</p>
+<h3 id="the-gain">The Gain</h3>
+<p>Because the two vacua are related by an exact symmetry, the tuning associated with the explicit breaking is absent, and the electroweak scale is generated radiatively from the suppressed quadratic term. The price is a non-linear realisation of the exchange on the Yukawa couplings, which is what the $N$-trigonometric parity provides.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-discrete-symmetry-realised-non-linearly-on-couplings">1. A discrete symmetry realised non-linearly on couplings</h3>
+<p><strong>The idea.</strong> <em>(a formula.)</em> An exchange symmetry that acts as a power of a trigonometric function of the Goldstone field, not as a linear swap.</p>
+<p><strong>What it would add.</strong> A symmetry type the corpus does not use, in which the transformation itself depends on the field.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-lagrangian-and-the-goldstone-effective-action.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's symmetries act linearly on its fields.</p>
+<h3 id="2-suppressing-the-quadratic-term-by-a-power-of-a-coupling">2. Suppressing the quadratic term by a power of a coupling</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> The divergent part is proportional to $\sin^N$ rather than $\sin$, so the mass is suppressed by $N$ factors while the quartic is not.</p>
+<p><strong>What it would add.</strong> A quantitative way to decouple the mass from the quartic, which the corpus's potential ties together.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-higgs-self-pieces-two-couplings-and-one-quartic.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's mass and quartic come from the same doublet with fixed relations.</p>
+<h3 id="3-maximal-symmetry-as-a-protective-structure">3. Maximal symmetry as a protective structure</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> A enlarged symmetry of the scalar sector keeps the higher-order form stable.</p>
+<p><strong>What it would add.</strong> A second example (besides the twin parity) of a symmetry imposed to keep radiative corrections in a chosen form.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's one-loop computation has no symmetry beyond the gauge one to preserve a form.</p>
+<h3 id="4-a-vacuum-generated-radiatively">4. A vacuum generated radiatively</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> The electroweak vacuum is not put in at tree level but appears through the suppressed quadratic term.</p>
+<p><strong>What it would add.</strong> A concrete radiative-symmetry-breaking example, of the type the corpus's potential articles discuss only in general.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's tadpole condition fixes the vacuum at tree level.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

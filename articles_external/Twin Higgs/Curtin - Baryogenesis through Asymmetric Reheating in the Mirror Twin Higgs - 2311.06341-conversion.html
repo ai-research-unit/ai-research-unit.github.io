@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Baryogenesis through Asymmetric Reheating in the Mirror Twin Higgs — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Twin Higgs/Curtin - Baryogenesis through Asymmetric Reheating in the Mirror Twin Higgs - 2311.06341.pdf —…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="baryogenesis-through-asymmetric-reheating-in-the-mirror-twin-higgs"><strong>Baryogenesis through Asymmetric Reheating in the Mirror Twin Higgs</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2311.06341 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Gonzalo Alonso-Álvarez, David Curtin, Andrija Rasovic, Zhihan Yuan</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 28 May 2024</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>45 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Twin Higgs/Curtin - Baryogenesis through Asymmetric Reheating in the Mirror Twin Higgs - 2311.06341-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Twin Higgs/Curtin - Baryogenesis through Asymmetric Reheating in the Mirror Twin Higgs - 2311.06341.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/three-gaps-in-the-standard-model.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Twin Higgs/Curtin - Baryogenesis through Asymmetric Reheating in the Mirror Twin Higgs - 2311.06341.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper presents a mirror twin Higgs in which the out-of-equilibrium decay of a right-handed neutrino does three jobs: it reheats the two sectors asymmetrically, it generates the visible baryon asymmetry, and by the same symmetry it generates a twin baryon asymmetry. No hard $\mathbb{Z}_2$ breaking is needed. Coloured and twin-coloured scalars with top-philic couplings provide the CP violation with a large enough asymmetry, and the authors identify the unique coupling pattern that satisfies cosmology, proton decay and LHC constraints while reproducing the observed baryon asymmetry. The viable regime allows any twin baryon fraction of dark matter from negligible to unity. The relic and asymmetry calculations are computed; the cosmological and astrophysical signatures are surveyed.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-model">The Model</h3>
+<p>"We present the $\nu\phi$MTH, a Mirror Twin Higgs (MTH) model realizing asymmetric reheating, baryogenesis and twin-baryogenesis through the out-of-equilibrium decay of a right-handed neutrino without any hard $\mathbb{Z}_2$ breaking."</p>
+<h3 id="the-cosmological-part">The Cosmological Part</h3>
+<p>"The asymmetric reheating cools the twin sector compared to the visible one, thus evading cosmological bounds on $\Delta N_{\mathrm{eff}}$."</p>
+<h3 id="the-baryogenesis-part">The Baryogenesis Part</h3>
+<p>"The addition of (twin-)colored scalars allows for the generation of the visible baryon asymmetry and, by the virtue of the $\mathbb{Z}_2$ symmetry, also results in the generation of a twin baryon asymmetry. We identify a unique scenario with top-philic couplings for the new scalars that can satisfy all cosmological, proton decay and LHC constraints; yield the observed SM baryon asymmetry; and generate a wide range of possible twin baryon DM fractions, from negligible to unity."</p>
+<h3 id="the-interpretation">The Interpretation</h3>
+<p>"The viable regime of the theory contains several hints as to the possible structure of the Twin Higgs UV completion. Our results motivate the search for the rich cosmological and astrophysical signatures of twin baryons, and atomic dark matter more generally, at cosmological, galactic and stellar scales."</p>
+<h3 id="why-it-matters">Why It Matters</h3>
+<p>The same decay that fixes the radiation excess also produces the matter asymmetry in both sectors, so the three cosmological problems of the twin Higgs are solved by one sector. The baryon and twin-baryon asymmetries are related by the exchange symmetry, and their ratio is a prediction of the model rather than a tuning.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-one-out-of-equilibrium-decay-doing-three-jobs">1. One out-of-equilibrium decay doing three jobs</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> A single late-decaying state sets the entropy split, generates the visible asymmetry and, by symmetry, the twin one.</p>
+<p><strong>What it would add.</strong> An economy argument of the kind the corpus uses for its own couplings — one structure, several consequences.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/inverse-temperature-as-a-rapidity.md</code> and <code>articles_physics/three-gaps-in-the-standard-model.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus has no decaying state and no second sector.</p>
+<h3 id="2-cp-violation-from-a-coupling-pattern-rather-than-a-phase">2. CP violation from a coupling pattern rather than a phase</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> Top-philic couplings of new coloured scalars fix the sign and size of the asymmetry, and the pattern is selected by the constraints.</p>
+<p><strong>What it would add.</strong> A case in which the CP-violating structure is determined by consistency conditions.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's CP violation is one complex phase in one matrix.</p>
+<h3 id="3-a-dark-matter-fraction-that-runs-from-zero-to-one">3. A dark matter fraction that runs from zero to one</h3>
+<p><strong>The idea.</strong> <em>(a prediction.)</em> Twin baryons may be all, some, or none of the dark matter, depending on the reheating parameters.</p>
+<p><strong>What it would add.</strong> A dark matter model with a continuous fraction, which the corpus's dark matter gap cannot express.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/three-gaps-in-the-standard-model.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus has one dark matter abundance and no component structure.</p>
+<h3 id="4-proton-decay-as-a-constraint-on-a-coloured-sector">4. Proton decay as a constraint on a coloured sector</h3>
+<p><strong>The idea.</strong> <em>(a bound.)</em> The new coloured scalars must not mediate proton decay, which restricts their couplings.</p>
+<p><strong>What it would add.</strong> A consistency bound that is independent of the collider.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-running-of-the-gauge-couplings.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus does not discuss baryon number violation at all.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

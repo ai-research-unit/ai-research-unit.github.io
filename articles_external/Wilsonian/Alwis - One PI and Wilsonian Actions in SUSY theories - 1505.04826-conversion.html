@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One PI and Wilsonian Actions in SUSY theories — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Alwis - One PI and Wilsonian Actions in SUSY theories - 1505.04826.pdf — a PDF in a subfolder of…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="one-pi-and-wilsonian-actions-in-susy-theories"><strong>One PI and Wilsonian Actions in SUSY theories</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1505.04826 [hep-th]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>S. P. de Alwis</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 26 May 2015</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>15 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Alwis - One PI and Wilsonian Actions in SUSY theories - 1505.04826-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Alwis - One PI and Wilsonian Actions in SUSY theories - 1505.04826.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Alwis - One PI and Wilsonian Actions in SUSY theories - 1505.04826.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>A short, careful note on the relation between the two functionals, in the setting where the distinction has experimental consequences. Soft supersymmetry-breaking masses are computed at a high scale and run down to the TeV scale; but what is compared to experiment is a <em>pole mass</em>, an object of the 1PI action, while what the running gives is a Wilsonian mass. The paper asks whether the difference can contain something the Wilsonian action does not have — in particular an additive gaugino mass — and argues no. The mechanism is that infrared divergences which would violate the supersymmetric non-renormalisation theorems are absent if the 1PI action is computed at a <strong>generic point in field space</strong>, where the non-zero field value acts as an infrared regulator.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-two-masses">The two masses</h3>
+<p>The physical mass is the pole of the exact propagator, the solution of</p>
+<p>$$
+\Delta^{-1}(p)=p^2+M^2(\mu)+M^2(\mu)\tilde\Sigma\left(-\frac{p^2}{\mu^2},g_i(\mu),\frac{M^2}{\mu^2}\right)=0 \qquad(\text{paper 1}),
+$$</p>
+<p>with $\tilde\Sigma$ the sum of 1PI two-point diagrams and the couplings and masses taken at scale $\mu$, the input action being the Wilsonian action $S_W(\varphi_i,\Lambda)$ from which the 1PI action is computed. The distinction matters because the pole mass includes "not only the effects of high mass scales but also the effect of functionally integrating over all low energy scales", while the running mass stops at $\mu$. The expectation — correct, but worth verifying — is that the difference is perturbatively small, so that the Wilsonian running mass at a TeV is the leading approximation to the physical mass.</p>
+<h3 id="the-mechanism-the-background-field-as-an-infrared-regulator">The mechanism: the background field as an infrared regulator</h3>
+<p>The technical heart is a one-loop supergraph whose naive evaluation violates the non-renormalisation theorem. The standard calculation takes the massless propagator and sets $\Psi\bar\Psi\to0$ in the denominator. But, as the author points out, "in actual fact even in the massless theory, in the calculation of the effective potential, there is an effective infra-red regulator since $\Psi\bar\Psi=|\lambda\Phi|^2\neq0$ at a generic point in field space." What the literature implicitly does is expand that denominator in powers of $\lambda$ and keep only the coupling-independent term. Keeping it instead means the background value supplies the mass scale the loop needs, and the apparent violation disappears.</p>
+<p>The conclusion is stated as a rule with content: <strong>the constraints of supersymmetry present in the Wilsonian action are present in the local terms of the 1PI action</strong>, because the infrared effects that could have broken them are artefacts of evaluating at a special point. Consequently, if a gaugino mass term is absent in the Wilsonian action it is absent in the 1PI action, and there is no additive contribution to the physical gaugino mass. The author also argues that two recent claims of such a contribution come from breaking general covariance by working in a fixed metric background, and that the so-called anomaly-mediated term is spurious in this sense.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-where-you-evaluate-is-part-of-the-definition">1. Where you evaluate is part of the definition</h3>
+<p><strong>The idea.</strong> A one-loop effective potential evaluated at a generic field value has a built-in infrared regulator: the background itself provides the mass. Evaluated at a special point — the origin, or a point where a composite vanishes — the regulator disappears, infrared divergences appear, and one is tempted to read them as violations of a theorem. The divergences are artefacts of the evaluation point, not properties of the theory.</p>
+<p><strong>What it would add.</strong> A third instance of a theme that has now appeared three times in this folder, stated most precisely here. The Branchina paper finds that the critical surface is only visible off the symmetric point; Bilal finds that the odd terms that seem to break gauge invariance live on a specific surface; here the "special point" is the origin and the artefact is a would-be violation of a non-renormalisation theorem. The general statement is: <strong>a computation at a symmetric point can produce effects that are not in the theory</strong>, and the remedy is to compute at a generic point and take the limit. The corpus evaluates its potentials at zero field as a matter of course, which is exactly the special point.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, and wherever the corpus evaluates a one-loop potential, plus <code>articles_physics/the-hierarchy-problem-and-naturalness.md</code>, where the same caution appears as the difference between tuning at the origin and off it.</p>
+<p><strong>What stands in the way.</strong> The argument is specific to theories with massless directions and to a background that can supply the missing mass. In a theory with a gap at the origin the regulator is unnecessary and the generic-point prescription changes nothing — so the corpus would need to establish that it has a massless direction before the caution applies.</p>
+<h3 id="2-constraints-on-the-wilsonian-action-survive-into-the-1pi-actions-local-terms">2. Constraints on the Wilsonian action survive into the 1PI action's local terms</h3>
+<p><strong>The idea.</strong> A symmetry or non-renormalisation statement proved for the Wilsonian action is not automatically true of the 1PI action, since the latter integrates over all scales. But it <em>is</em> true of the local terms of the 1PI action, provided the infrared is handled honestly. So the Wilsonian action is the right place to prove things, and the 1PI action is the right place to compare with experiment, with a controlled dictionary between them.</p>
+<p><strong>What it would add.</strong> A division of labour the corpus does not draw. The corpus has one "effective action" and asks it to do both jobs — carry the symmetry structure and give the physical masses. The note says these are different objects with different guarantees: prove in the Wilsonian action, measure in the 1PI, and the transfer is legitimate for local terms but not for non-local ones.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the effective action, and the corpus's article on the generating functional and the Legendre transform.</p>
+<p><strong>What stands in the way.</strong> The corpus's effective action is already a 1PI object (a Legendre transform of $W$), and it has no separate Wilsonian counterpart to compare against. Applying the division of labour would require constructing the second object, which is the same task the Alexandre and Berges notes describe.</p>
+<h3 id="3-a-pole-mass-is-not-a-running-mass-and-the-difference-is-a-prediction">3. A pole mass is not a running mass, and the difference is a prediction</h3>
+<p><strong>The idea.</strong> The running mass at scale $\mu$ and the pole mass differ by the self-energy evaluated on shell with running parameters, and the difference is computable. In a theory where masses are inputs this is bookkeeping; in a theory where masses are predicted it is the difference between the prediction and the observable.</p>
+<p><strong>What it would add.</strong> A concrete, small, computable gap between what a flow produces and what an experiment measures — the kind of statement the corpus's predictions never make explicit. The corpus quotes coefficients at a scale and stops; here the further step is named and shown to be perturbatively small rather than assumed.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code> and <code>articles_physics/the-hierarchy-problem-and-naturalness.md</code>, where predicted masses are compared with observed ones.</p>
+<p><strong>What stands in the way.</strong> The corpus has no propagator to find a pole of, in the sense used here; its masses are parameters of a potential. The import is the reminder that a running parameter is not an observable, which the corpus could honour by labelling every quoted mass as a parameter at a scale.</p>
+<p><em>Not absorbed:</em> the supergravity soft-term formulae, the supergraph calculation, the anomaly-mediation discussion and the string-model remarks, all of which are specific to the supersymmetric application.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

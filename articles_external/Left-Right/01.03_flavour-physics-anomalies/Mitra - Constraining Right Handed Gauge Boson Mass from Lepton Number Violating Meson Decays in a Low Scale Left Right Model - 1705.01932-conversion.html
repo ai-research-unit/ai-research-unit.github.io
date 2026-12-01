@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Constraining Right-Handed Gauge Boson Mass from Lepton Number Violating Meson Decays in a Low Scale Left-Right Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Mitra - Constraining Right Handed Gauge Boson Mass from Lepton…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="constraining-right-handed-gauge-boson-mass-from-lepton-number-violating-meson-decays-in-a-low-scale-left-right-model"><strong>Constraining Right-Handed Gauge Boson Mass from Lepton Number Violating Meson Decays in a Low Scale Left-Right Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1705.01932 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Sanjoy Mandal, Manimala Mitra, Nita Sinha</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 4 May 2017</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>14 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.03_flavour-physics-anomalies/Mitra - Constraining Right Handed Gauge Boson Mass from Lepton Number Violating Meson Decays in a Low Scale Left Right Model - 1705.01932-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Mitra - Constraining Right Handed Gauge Boson Mass from Lepton Number Violating Meson Decays in a Low Scale Left Right Model - 1705.01932.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-neutrino-and-majorana-fermions-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Mitra - Constraining Right Handed Gauge Boson Mass from Lepton Number Violating Meson Decays in a Low Scale Left Right Model - 1705.01932.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper uses lepton-number-violating meson decays, resonantly enhanced by a right-handed neutrino of 100 MeV to 5 GeV, to project a bound on the $W_R$ mass far above what the LHC can reach.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-channel">The Channel</h3>
+<p>"We analyze the lepton number violating (LNV) meson decays that arise in a TeV scale Left Right Symmetry model. The right handed Majorana neutrino $N$ along with the right handed or Standard Model gauge bosons mediate the meson decays and provide a resonant enhancement of the rates if the mass of $N$ ($M_N$) lies in the range $\sim(100\text{ MeV}-5\text{ GeV})$."</p>
+<h3 id="the-projection">The Projection</h3>
+<p>"Using the expected upper limits on the number of events for the LNV decay modes $M_1^+\to\ell^+\ell^+\pi^-$ ($M_1=B,D,D_s,K$), we derive constraints plausible on the mass of the right handed charged gauge boson by future searches at the ongoing NA62 and LHCb experiments at CERN, the upcoming Belle II at SuperKEK, as well as at the proposed future experiments, SHiP and FCC-ee."</p>
+<h3 id="the-comparison">The Comparison</h3>
+<p>"These bounds are complimentary to the limits from same-sign dilepton search at Large Hadron Collider (LHC). The very high intensity of Charmed mesons expected to be produced at SHiP will result in a far more stringent bound, $M_{W_R}&gt;18.4$ TeV (corresponding to $M_N=1.46$ GeV), than the other existing bounds from collider and neutrinoless double beta decay searches."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-resonance-in-a-decay-not-a-collision">1. A resonance in a decay, not a collision</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> When the heavy neutrino mass matches the kinematic window of the meson decay, the rate is resonantly enhanced. The meson mass sets the scale that selects which $M_N$ is testable.</p>
+<p><strong>What it would add.</strong> A flavour-physics route to a heavy particle that no direct search reaches — the corpus's articles separate flavour and collider probes.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-neutrino-and-majorana-fermions-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-intensity-beats-energy">2. Intensity beats energy</h3>
+<p><strong>The idea.</strong> <em>(a strategy.)</em> SHiP's charm yield gives 18.4 TeV where the LHC gives a few TeV. The reach comes from the number of mesons produced, not from the collision energy.</p>
+<p><strong>What it would add.</strong> A concrete demonstration of the corpus's claim that rare decays and high luminosity can substitute for high energy.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-a-projection-labelled-as-a-projection">3. A projection labelled as a projection</h3>
+<p><strong>The idea.</strong> <em>(a form.)</em> The bound is on "expected upper limits", for experiments not yet run. The paper says so.</p>
+<p><strong>What it would add.</strong> A correct form for a projection that the corpus should imitate when it records future sensitivities.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-two-diagrams-one-final-state">4. Two diagrams, one final state</h3>
+<p><strong>The idea.</strong> <em>(a detail.)</em> The decay proceeds through $W_R$–$N$–$W_R$ and $W_L$–$N$–$W_L$ and crossed combinations, so the chirality of the mediators can be read from the angular distributions.</p>
+<p><strong>What it would add.</strong> A case where the same final state carries information about which gauge boson mediated it — relevant to distinguishing left- and right-handed currents.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

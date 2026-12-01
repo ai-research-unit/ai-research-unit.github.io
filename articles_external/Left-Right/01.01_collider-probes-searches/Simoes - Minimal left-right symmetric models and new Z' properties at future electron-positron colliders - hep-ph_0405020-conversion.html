@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minimal Left-Right Symmetric Models and New $Z&#x27;$ Properties at Future Electron-Positron Colliders — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Simoes - Minimal left-right symmetric models and new Z&#x27;…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="minimal-left-right-symmetric-models-and-new-math11-properties-at-future-electron-positron-colliders"><strong>Minimal Left-Right Symmetric Models and New $Z'$ Properties at Future Electron-Positron Colliders</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/0405020</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>F. M. L. Almeida Jr., Y. A. Coutinho, J. A. Martins Simões, J. Ponciano, A. J. Ramalho, Stenio Wulck, M. A. B. Vale</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 22 September 2004</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>21 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.01_collider-probes-searches/Simoes - Minimal left-right symmetric models and new Z' properties at future electron-positron colliders - hep-ph_0405020-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Simoes - Minimal left-right symmetric models and new Z' properties at future electron-positron colliders - hep-ph_0405020.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-w-and-z-bosons-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Simoes - Minimal left-right symmetric models and new Z' properties at future electron-positron colliders - hep-ph_0405020.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper studies left-right models built with only two Higgs doublets, where the new neutral boson $Z'$ has its mass as the sole extra parameter, and asks which $e^+e^-\to\mu^+\mu^-$ asymmetries at $500$ GeV, $1$ TeV and $3$ TeV can tell the models apart.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="one-new-parameter">One New Parameter</h3>
+<p>"It was recently shown that left-right symmetric models for elementary particles can be built with only two Higgs doublets. The general consequence of these models is that the left and right fermionic sectors can be connected by a new neutral gauge boson $Z'$ having its mass as the only additional new parameter." The paper then asks what the <em>fermion representation</em> changes: "we study the influence of the fundamental fermionic representation for this new neutral gauge boson."</p>
+<h3 id="vector-against-axial">Vector Against Axial</h3>
+<p>One class of models gives a dominantly vector coupling and another a dominantly axial one: "coupling is dominantly axial, whereas the SLRM is dominantly vectorial. This property will give different asymmetries, as will be shown in the next section." The rate alone does not separate them; the shape of the asymmetry does, and "the forward-backward asymmetry is quite sensitive to $M_{Z'}$, and can also be used" as a mass measure.</p>
+<h3 id="an-asymmetry-that-must-be-corrected-for-the-beams">An Asymmetry That Must Be Corrected for the Beams</h3>
+<p>The measured quantity is defined with the beam polarizations,</p>
+<p>$$
+A(P_-,P_+)=\frac{(1-P_-)(1+P_+)\sigma_{-+}-(1+P_-)(1-P_+)\sigma_{+-}}{(1-P_-)(1+P_+)\sigma_{-+}+(1+P_-)(1-P_+)\sigma_{+-}} \qquad (\text{paper 15})
+$$</p>
+<p>and it is not the parity-violating asymmetry. The relation is</p>
+<p>$$
+A_{LR}=\frac{A(P_-,P_+)-P_{\rm eff}}{1-P_{\rm eff}\,A(P_-,P_+)},\qquad P_{\rm eff}=\frac{P_+-P_-}{1-P_-P_+} \qquad (\text{paper 16})
+$$</p>
+<p>"where the first (second) subscript in $\sigma_{\pm\mp}$ refers to the electron (positron) helicity". With perfect beams, $P_{\rm eff}=0$ and the two coincide.</p>
+<h3 id="what-is-compared">What Is Compared</h3>
+<p>"The total cross sections, forward-backward and left-right asymmetries and model differences are calculated for the process $e^+e^-\to\mu^+\mu^-$. Bounds on $Z'$ masses are estimated", at "$\sqrt s=500$ GeV, $1$ TeV and $3$ TeV", with the Standard Model, one left-right variant (SLRM) and a mirror variant (MLRM) shown on the same axes.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-correction-formula-with-the-right-limits">1. A correction formula with the right limits</h3>
+<p><strong>The idea.</strong> <em>(a formula.)</em> $A_{LR}=(A-P_{\rm eff})/(1-P_{\rm eff}A)$ reduces to $A$ when the beams are perfect, and it is the only relation of that form that does. The polarization is not an error to be subtracted but a change of basis.</p>
+<p><strong>What it would add.</strong> A small, checkable algebraic object the corpus's $Z$ article could own: an asymmetry measured with imperfect apparatus and the unique map back to the theoretical one. It also shows why the denominator is needed — a naive subtraction would leave a residual of order $P^2$.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-w-and-z-bosons-in-biquaternionic-form.md</code> and <code>articles_physics/helicity-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural; it is a formula the corpus can absorb and check.</p>
+<h3 id="2-the-shape-separates-what-the-rate-cannot">2. The shape separates what the rate cannot</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> Two models with the same $Z'$ mass give similar total cross sections but opposite-looking asymmetries, because one coupling is vector and the other axial. The discriminating information is in the angular dependence.</p>
+<p><strong>What it would add.</strong> A concrete case of a degeneracy broken by a distribution rather than a number. The corpus repeatedly notes that one number cannot fix two parameters; this is the remedy, in a real analysis.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-spectrum-of-a-lorentz-rotor-what-two-eigenvalues-leave-undetermined.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus has no angular distributions; the idea enters as a principle.</p>
+<h3 id="3-a-model-with-a-single-new-number">3. A model with a single new number</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> With two doublets and no triplet, the entire new physics is one mass, $M_{Z'}$. Every prediction is then a curve in one variable, and any measurement either agrees or does not.</p>
+<p><strong>What it would add.</strong> The counterpart of the determinism found in the Dirac-mass paper of this folder: the fewer the parameters, the more each measurement decides. The corpus's "what a model may predict" question gets a second worked case.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-two-higgs-doublets-instead-of-a-triplet">4. Two Higgs doublets instead of a triplet</h3>
+<p><strong>The idea.</strong> <em>(a construction.)</em> Parity can be restored without the right-handed triplet, using only doublets, at the cost of a different neutrino-mass story. The scalar sector is a choice, not a consequence of the gauge group.</p>
+<p><strong>What it would add.</strong> A reminder for the corpus's triplet-based discussions that $SU(2)_R$ breaking does not dictate the representation used to do it. The same gauge structure admits several scalar sectors with different phenomenology.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's left-right material is triplet-based; the doublet variant would need its own treatment.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

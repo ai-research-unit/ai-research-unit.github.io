@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Left-Right $SU(4)$ Vector Leptoquark Model for Flavor Anomalies — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/09_331-su4-bilepton/Fornal - Left-Right SU4 Vector Leptoquark Model for Flavor Anomalies -…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="left-right-math10-vector-leptoquark-model-for-flavor-anomalies"><strong>Left-Right $SU(4)$ Vector Leptoquark Model for Flavor Anomalies</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1812.01603 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Bartosz Fornal, Sri Aditya Gadam, Benjamín Grinstein</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 21 March 2019</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>16 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/09_331-su4-bilepton/Fornal - Left-Right SU4 Vector Leptoquark Model for Flavor Anomalies - 1812.01603-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/09_331-su4-bilepton/Fornal - Left-Right SU4 Vector Leptoquark Model for Flavor Anomalies - 1812.01603.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/09_331-su4-bilepton/Fornal - Left-Right SU4 Vector Leptoquark Model for Flavor Anomalies - 1812.01603.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the first author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper builds on an earlier proposal to explain the experimental hints in meson decays within quark-lepton unification through the interactions of a vector leptoquark, constructs a realistic model of this type with two fourfold factors, the weak twofold factor and an Abelian charge, consistent with all experimental constraints, notes that the key feature is the breaking of the right fourfold factor at a high scale which suppresses right-handed flavour-changing currents at low energy and evades the bounds from flavour-violation searches, allows the leptoquark mass to be as low as 10 TeV without new vector-like fermions, and provides a list of model-independent bounds from low-energy processes applied to the model, with meson channels and collider prospects.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-basis">The Basis</h3>
+<p>"Building on our recent proposal to explain the experimental hints of new physics in $B$ meson decays within the framework of Pati-Salam quark-lepton unification, through the interactions of the $(3,1)_{2/3}$ vector leptoquark, we construct a realistic model of this type"</p>
+<h3 id="the-group">The Group</h3>
+<p>"based on the gauge group $SU(4)_L\times SU(4)_R\times SU(2)_L\times U(1)'$ and consistent with all experimental constraints"</p>
+<h3 id="the-key-feature">The Key Feature</h3>
+<p>"The key feature of the model is that $SU(4)_R$ is broken at a high scale, which suppresses right-handed lepton flavor changing currents at the low scale and evades the stringent bounds from searches for lepton flavor violation."</p>
+<h3 id="the-mass">The Mass</h3>
+<p>"The mass of the leptoquark can be as low as 10 TeV without the need to introduce mixing of quarks or leptons with new vector-like fermions."</p>
+<h3 id="the-bounds">The Bounds</h3>
+<p>"We provide a comprehensive list of model-independent bounds from low energy processes on the couplings in the effective Hamiltonian that arises from generic leptoquark interactions, and then apply these to the model presented here."</p>
+<h3 id="the-probes">The Probes</h3>
+<p>"We discuss various meson decay channels that can be used to probe the model and we investigate the prospects for discovering the new gauge boson at future colliders."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-state-carrying-both-numbers">1. A state carrying both numbers</h3>
+<p><strong>the idea.</strong> <em>(a content.)</em> One boson couples to quarks and leptons at once.</p>
+<p><strong>What it would add.</strong> The concrete object behind quark-lepton symmetry.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/charge-quantisation-from-the-fourth-colour-one-trace-one-third.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-high-right-scale-as-a-shield">2. High right scale as a shield</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> Breaking the right factor early hides its flavour effects.</p>
+<p><strong>What it would add.</strong> A use of the hierarchy as protection.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-threshold-scales.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-an-anomaly-as-the-target">3. An anomaly as the target</h3>
+<p><strong>the idea.</strong> <em>(a motivation.)</em> A measured discrepancy sets the construction.</p>
+<p><strong>What it would add.</strong> A data-first method.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-bounds-collected-model-independently">4. Bounds collected model-independently</h3>
+<p><strong>the idea.</strong> <em>(a technique.)</em> The limits are stated before the model is applied.</p>
+<p><strong>What it would add.</strong> A reusable table.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

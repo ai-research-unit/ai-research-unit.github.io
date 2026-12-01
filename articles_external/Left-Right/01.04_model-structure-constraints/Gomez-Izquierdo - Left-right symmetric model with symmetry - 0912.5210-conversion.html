@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Left-Right Symmetric Model with $\mu\leftrightarrow\tau$ Symmetry — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.04_model-structure-constraints/Gomez-Izquierdo - Left-right symmetric model with symmetry -…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="left-right-symmetric-model-with-math10-symmetry"><strong>Left-Right Symmetric Model with $\mu\leftrightarrow\tau$ Symmetry</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>0912.5210 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Juan Carlos Gómez-Izquierdo, Abdel Pérez-Lorenzana</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v3, 11 August 2010</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>9 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.04_model-structure-constraints/Gomez-Izquierdo - Left-right symmetric model with symmetry - 0912.5210-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.04_model-structure-constraints/Gomez-Izquierdo - Left-right symmetric model with symmetry - 0912.5210.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-pmns-matrix-and-lepton-mixing.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.04_model-structure-constraints/Gomez-Izquierdo - Left-right symmetric model with symmetry - 0912.5210.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper dresses the left-right model with a $(Z_2)^3$ symmetry that produces a slightly broken $\mu\leftrightarrow\tau$ symmetry, and derives $\theta_{13}$ and the deviation of $\theta_{23}$ from maximal in terms of the lightest mass scale and one free parameter.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-model">The Model</h3>
+<p>"We analyze the leptonic sector in the left-right symmetric model dressed with a $(Z_2)^3$ discrete symmetry which realizes, after weak spontaneous breaking, a small broken $\mu\leftrightarrow\tau$ symmetry that is suggested to explain observable neutrino oscillation data."</p>
+<h3 id="where-the-breaking-sits">Where the Breaking Sits</h3>
+<p>"$\mu\leftrightarrow\tau$ symmetry is broken at tree level in the effective neutrino mass matrix due to the mass difference $\tilde m_\tau\neq\tilde m_\mu$ in the diagonal Dirac mass terms, whereas all lepton mixings arise from a Majorana mass matrix."</p>
+<h3 id="the-output">The Output</h3>
+<p>"In the limit of a small breaking we determined $\theta_{13}$, and the deviation from the maximal value of $\theta_{23}$, in terms of the light neutrino hierarchy scale, $m_3$, and a single free parameter $h_s$ of the model."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-mixing-from-one-matrix-breaking-from-another">1. Mixing from one matrix, breaking from another</h3>
+<p><strong>The idea.</strong> <em>(a division of labour.)</em> All the lepton mixing comes from the Majorana mass matrix, while the $\mu$–$\tau$ breaking comes from the Dirac masses. Two matrices, two jobs.</p>
+<p><strong>What it would add.</strong> A clean structural split the corpus's PMNS article does not make when it attributes mixing to the neutrino sector.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-pmns-matrix-and-lepton-mixing.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-a-broken-symmetry-gives-the-small-numbers">2. A broken symmetry gives the small numbers</h3>
+<p><strong>The idea.</strong> <em>(a logic.)</em> Maximal $\theta_{23}$ and vanishing $\theta_{13}$ are the symmetric limit; the observed deviations measure the breaking. Small breaking, small deviations.</p>
+<p><strong>What it would add.</strong> The clearest instance in the corpus of a mixing angle interpreted as a symmetry-breaking parameter.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-pmns-matrix-and-lepton-mixing.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural; the observed $\theta_{13}$ is larger than a "small" breaking comfortably allows.</p>
+<h3 id="3-one-parameter-for-two-angles">3. One parameter for two angles</h3>
+<p><strong>The idea.</strong> <em>(a prediction.)</em> Both $\theta_{13}$ and the $\theta_{23}$ deviation follow from $h_s$ and $m_3$, so the two are correlated.</p>
+<p><strong>What it would add.</strong> A testable relation between two mixing angles — a form the corpus could use as its example of predictivity in the lepton sector.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-discrete-symmetry-of-order-eight">4. A discrete symmetry of order eight</h3>
+<p><strong>The idea.</strong> <em>(a device.)</em> $(Z_2)^3$ is chosen to allow the needed Yukawa terms and forbid the rest. The flavour symmetry is doing bookkeeping, not dynamics.</p>
+<p><strong>What it would add.</strong> A reminder that these symmetries are assignments, and that their "prediction" is the absence of operators.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

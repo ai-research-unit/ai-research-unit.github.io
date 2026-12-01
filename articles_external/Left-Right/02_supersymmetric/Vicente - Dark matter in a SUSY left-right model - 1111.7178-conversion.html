@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dark Matter in a SUSY Left-Right Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Vicente - Dark matter in a SUSY left-right model - 1111.7178.pdf — a PDF in a…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="dark-matter-in-a-susy-left-right-model"><strong>Dark Matter in a SUSY Left-Right Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1111.7178 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>A. Vicente</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 30 November 2011</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (conference proceedings)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>4 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/02_supersymmetric/Vicente - Dark matter in a SUSY left-right model - 1111.7178-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Vicente - Dark matter in a SUSY left-right model - 1111.7178.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/three-gaps-in-the-standard-model.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Vicente - Dark matter in a SUSY left-right model - 1111.7178.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The talk studies a model where triplets break the symmetry at a high scale giving automatic R parity at low energies, shows the superpartner spectrum differs from the constrained minimal expectation and that this changes the relic abundance of the lightest neutralino, and discusses two examples, the stau co-annihilation region and flavoured co-annihilation.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-motivation">The Motivation</h3>
+<p>"Supersymmetric left-right models are well motivated extensions of the Minimal Supersymmetric Standard Model since they automatically contain the ingredients to explain the observed neutrino masses and mixings."</p>
+<h3 id="the-model">The Model</h3>
+<p>"we study a SUSY model in which the left-right symmetry is broken by triplets at a high scale leading to automatic R-parity conservation at low energies"</p>
+<h3 id="the-effect">The Effect</h3>
+<p>"The sparticle spectra in this model differ from the usual constrained MSSM expectations and these changes affect the relic abundance of the lightest neutralino."</p>
+<h3 id="the-examples">The Examples</h3>
+<p>"We discuss two examples: (1) the standard stau co-annihilation region, and (2) flavoured co-annihilation."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-two-motivations-in-one-line">1. Two motivations in one line</h3>
+<p><strong>the idea.</strong> <em>(an argument.)</em> Neutrino masses and R parity come from the same extension.</p>
+<p><strong>What it would add.</strong> A compact case for the model.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/supersymmetric-quantum-physics-in-the-biquaternion-framework.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-spectra-shifted-by-the-high-scale">2. Spectra shifted by the high scale</h3>
+<p><strong>the idea.</strong> <em>(a dependence.)</em> The relic density responds to the breaking scale through the running.</p>
+<p><strong>What it would add.</strong> A cosmological handle on a high scale.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/three-gaps-in-the-standard-model.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-flavoured-co-annihilation">3. Flavoured co-annihilation</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> Particles of different flavour annihilate together.</p>
+<p><strong>What it would add.</strong> A channel the minimal model lacks.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-pmns-matrix-and-lepton-mixing.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-four-page-summary">4. A four-page summary</h3>
+<p><strong>the idea.</strong> <em>(a form.)</em> Two scenarios reported in a few pages.</p>
+<p><strong>What it would add.</strong> A quick comparison point.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

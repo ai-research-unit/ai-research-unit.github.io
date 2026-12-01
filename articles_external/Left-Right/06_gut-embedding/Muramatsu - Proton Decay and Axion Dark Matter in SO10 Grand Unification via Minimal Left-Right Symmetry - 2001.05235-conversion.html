@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proton Decay and Axion Dark Matter in SO(10) Grand Unification via Minimal Left-Right Symmetry — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/06_gut-embedding/Muramatsu - Proton Decay and Axion Dark Matter in SO10 Grand Unification via…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="proton-decay-and-axion-dark-matter-in-so10-grand-unification-via-minimal-left-right-symmetry"><strong>Proton Decay and Axion Dark Matter in SO(10) Grand Unification via Minimal Left-Right Symmetry</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2001.05235 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Yuta Hamada, Masahiro Ibe, Yu Muramatsu, Kin-ya Oda, Norimi Yokozaki</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 30 January 2020</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>20 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/06_gut-embedding/Muramatsu - Proton Decay and Axion Dark Matter in SO10 Grand Unification via Minimal Left-Right Symmetry - 2001.05235-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/06_gut-embedding/Muramatsu - Proton Decay and Axion Dark Matter in SO10 Grand Unification via Minimal Left-Right Symmetry - 2001.05235.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/grand-unification-in-the-biquaternion-framework-where-the-embedding-fails.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/06_gut-embedding/Muramatsu - Proton Decay and Axion Dark Matter in SO10 Grand Unification via Minimal Left-Right Symmetry - 2001.05235.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the third author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper studies the proton lifetime in the unified theory whose intermediate stage is the left-right symmetric gauge theory, focusing on the minimal model without the bidoublet scalar where the intermediate breaking scale lies around $10^{10}$ to $10^{12}$ GeV, finds the coefficients of the decay operators considerably larger than in the minimal fivefold model especially when the standard Yukawa interactions arise by integrating out extra vector-like multiplets, shows the lifetime can fall within reach of the next water-Cherenkov detector even for a unified boson mass of $10^{16}$ to $10^{17}$ GeV, and shows the mass of those multiplets can be generated by the breaking of the Peccei-Quinn symmetry consistently with axion dark matter.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-setting">The Setting</h3>
+<p>"We study the proton lifetime in the SO(10) Grand Unified Theory (GUT), which has the left-right (LR) symmetric gauge theory below the GUT scale."</p>
+<h3 id="the-focus">The Focus</h3>
+<p>"In particular, we focus on the minimal model without the bi-doublet Higgs field in the LR symmetric model, which predicts the LR-breaking scale at around $10^{10-12}$ GeV."</p>
+<h3 id="the-enhancement">The Enhancement</h3>
+<p>"The Wilson coefficients of the proton decay operators turn out to be considerably larger than those in the minimal $SU(5)$ GUT model especially when the Standard Model Yukawa interactions are generated by integrating out extra vectorlike multiplets."</p>
+<h3 id="the-reach">The Reach</h3>
+<p>"As a result, we find that the proton lifetime can be within the reach of the Hyper-Kamiokande experiment even when the GUT gauge boson mass is in the $10^{16-17}$ GeV range."</p>
+<h3 id="the-axion-link">The Axion Link</h3>
+<p>"We also show that the mass of the extra vector-like multiplets can be generated by the Peccei-Quinn symmetry breaking in a consistent way with the axion dark matter scenario."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-coefficients-above-the-minimal-case">1. Coefficients above the minimal case</h3>
+<p><strong>the idea.</strong> <em>(a number.)</em> The same operator comes with a larger weight.</p>
+<p><strong>What it would add.</strong> A quantitative comparison of two unified schemes.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/grand-unification-in-the-biquaternion-framework-where-the-embedding-fails.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-yukawas-from-heavy-multiplets">2. Yukawas from heavy multiplets</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> The fermion couplings are generated by integrating out new states.</p>
+<p><strong>What it would add.</strong> A route the corpus states only abstractly.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-one-breaking-gives-two-scales">3. One breaking gives two scales</h3>
+<p><strong>the idea.</strong> <em>(a connection.)</em> The Peccei-Quinn breaking sets the vector-like masses.</p>
+<p><strong>What it would add.</strong> A link between axion physics and unification.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-axion-and-the-peccei-quinn-mechanism-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-test-within-reach">4. A test within reach</h3>
+<p><strong>the idea.</strong> <em>(a prospect.)</em> The next detector may settle it.</p>
+<p><strong>What it would add.</strong> A concrete falsification path.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

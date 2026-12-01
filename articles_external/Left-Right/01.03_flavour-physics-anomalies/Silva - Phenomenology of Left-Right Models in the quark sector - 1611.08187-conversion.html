@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phenomenology of Left-Right Models in the Quark Sector — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Silva - Phenomenology of Left-Right Models in the quark sector…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="phenomenology-of-left-right-models-in-the-quark-sector"><strong>Phenomenology of Left-Right Models in the Quark Sector</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1611.08187 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Luiz Henrique Vale Silva (doctoral thesis, Université Paris-Saclay)</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 24 November 2016</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>PhD thesis, NNT 2016SACLS249</td>
+</tr>
+<tr>
+<td>length</td>
+<td>206 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.03_flavour-physics-anomalies/Silva - Phenomenology of Left-Right Models in the quark sector - 1611.08187-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Silva - Phenomenology of Left-Right Models in the quark sector - 1611.08187.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Silva - Phenomenology of Left-Right Models in the quark sector - 1611.08187.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. This is a doctoral thesis, not a paper; the conversion is written from the abstract and the table of contents.</p>
+<h2 id="what-the-thesis-does">What the Thesis Does</h2>
+<p>The thesis computes the next-to-leading QCD corrections to left-right contributions in meson mixing, then performs a global fit of the doublet model to precision, collider and oscillation data, and separately compares frequentist treatments of theoretical uncertainty.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-framing">The Framing</h3>
+<p>"A natural avenue to extend the Standard Model (SM) is to embed it into a more symmetric framework. Here, I focus in Left-Right (LR) Models, which treat left- and right-handed chiralities on equal footing."</p>
+<h3 id="the-calculation">The Calculation</h3>
+<p>"Important information about the structure of LR Models comes from meson-mixing observables. Due to the impact of the new contributions to these processes, I consider the calculation of the short-distance QCD effects correcting the LR Model contributions to meson-mixing observables at the Next-to-Leading Order."</p>
+<h3 id="the-fit">The Fit</h3>
+<p>"I then revisit the phenomenology of a simple realization of LR Models, containing doublet scalars, and combine in a global fit electroweak precision observables, direct searches of the new gauge bosons and meson oscillation observables, a task performed within the CKMfitter statistical framework."</p>
+<h3 id="the-third-part">The Third Part</h3>
+<p>"I also cover a different issue, namely the modeling of theoretical uncertainties, a class of uncertainties specially important for flavour physics. Different frequentist schemes are compared, and their differences are illustrated with flavour-oriented examples."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-three-kinds-of-data-in-one-fit">1. Three kinds of data in one fit</h3>
+<p><strong>The idea.</strong> <em>(a method.)</em> Electroweak precision, direct searches and meson oscillations are fitted together in one framework. No single set is treated as prior to the others.</p>
+<p><strong>What it would add.</strong> The most complete instance of the corpus's intersection argument, with the machinery named (CKMfitter) rather than gestured at.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-theoretical-uncertainty-is-a-modelling-choice">2. Theoretical uncertainty is a modelling choice</h3>
+<p><strong>The idea.</strong> <em>(a premise.)</em> How one treats a theory error — as a nuisance parameter, as a flat prior, as an Rfit term — changes the answer. The thesis compares schemes and shows the differences.</p>
+<p><strong>What it would add.</strong> A precise statement that the corpus's quoted intervals depend on a convention that is rarely stated.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-next-to-leading-qcd-for-a-new-physics-operator">3. Next-to-leading QCD for a new-physics operator</h3>
+<p><strong>The idea.</strong> <em>(a calculation.)</em> The left-right contribution to meson mixing needs its own short-distance QCD correction, not the standard-model one rescaled.</p>
+<p><strong>What it would add.</strong> A reminder that a new operator has its own anomalous dimension — relevant to the corpus's matching article.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-thesis-is-a-different-object">4. A thesis is a different object</h3>
+<p><strong>The idea.</strong> <em>(a form.)</em> Two hundred pages, three self-contained parts, and a pedagogical first chapter. Citing it as one reference loses which part is meant.</p>
+<p><strong>What it would add.</strong> A rule for the conversion pipeline: a thesis should be cited by section, and its summary separated from its original results.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

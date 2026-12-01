@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LHC and Lepton Flavour Violation Phenomenology of a Left-Right Extension of the MSSM — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Hirsch - LHC and lepton flavour violation phenomenology of a left-right…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="lhc-and-lepton-flavour-violation-phenomenology-of-a-left-right-extension-of-the-mssm"><strong>LHC and Lepton Flavour Violation Phenomenology of a Left-Right Extension of the MSSM</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1011.0348 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>J. N. Esteves, J. C. Romão, M. Hirsch, A. Vicente, W. Porod, F. Staub</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 1 November 2010</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (CFTP/10-014, IFIC/10-43)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>43 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/02_supersymmetric/Hirsch - LHC and lepton flavour violation phenomenology of a left-right extension of the MSSM - 1011.0348-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Hirsch - LHC and lepton flavour violation phenomenology of a left-right extension of the MSSM - 1011.0348.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-pmns-matrix-and-lepton-mixing.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Hirsch - LHC and lepton flavour violation phenomenology of a left-right extension of the MSSM - 1011.0348.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the third author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper studies the model with minimal supergravity boundary conditions where both symmetries break somewhat below unification and neutrinos get mass by see-saw, computes the evolution equations to two loops, finds flavour violation and small charged slepton mass splittings appear in both the left and the right sector, and shows ratios of slepton decay rates and a positron polarization asymmetry distinguish this from the three pure see-saw schemes.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-setting">The Setting</h3>
+<p>"We study the phenomenology of a supersymmetric left-right model, assuming minimal supergravity boundary conditions. Both left-right and ($B-L$) symmetries are broken at an energy scale close to, but significantly below the GUT scale. Neutrino data is explained via a seesaw mechanism."</p>
+<h3 id="the-calculation">The Calculation</h3>
+<p>"We calculate the RGEs for superpotential and soft parameters complete at 2-loop order."</p>
+<h3 id="the-consequence">The Consequence</h3>
+<p>"At low energies lepton flavour violation (LFV) and small, but potentially measurable mass splittings in the charged scalar lepton sector appear, due to the RGE running."</p>
+<h3 id="the-difference">The Difference</h3>
+<p>"Different from the supersymmetric "pure seesaw" models, both, LFV and slepton mass splittings, occur not only in the left- but also in the right slepton sector."</p>
+<h3 id="the-discriminators">The Discriminators</h3>
+<p>"ratios of LFV slepton decays, such as $\mathrm{Br}(\tilde\tau_R\to\mu\tilde\chi^0_1)/\mathrm{Br}(\tilde\tau_L\to\mu\tilde\chi^0_1)$ are sensitive to the ratio of ($B-L$) and left-right symmetry breaking scales. Also the model predicts a polarization asymmetry of the outgoing positrons in the decay $\mu^+\to e^+\gamma$, $A\sim[0,1]$, which differs from the pure seesaw "prediction" $A=1$."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-running-generates-the-violation">1. Running generates the violation</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> Flavour violation is absent at the boundary and appears through evolution.</p>
+<p><strong>What it would add.</strong> A predictive origin for a small effect.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-a-ratio-that-measures-a-scale-ratio">2. A ratio that measures a scale ratio</h3>
+<p><strong>the idea.</strong> <em>(a method.)</em> The ratio of two decay rates is sensitive to the ratio of two breaking scales.</p>
+<p><strong>What it would add.</strong> An indirect measurement of a high scale.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-threshold-scales.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-a-second-sector-copies-the-first">3. A second sector copies the first</h3>
+<p><strong>the idea.</strong> <em>(a symmetry consequence.)</em> The right sleptons show what the left ones show.</p>
+<p><strong>What it would add.</strong> A doubling the minimal model lacks.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/su2l-times-su2r-two-sides-six-generators-one-group.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-polarization-distinguishes-models">4. Polarization distinguishes models</h3>
+<p><strong>the idea.</strong> <em>(an observable.)</em> The asymmetry of the emitted positron separates this from the pure see-saw.</p>
+<p><strong>What it would add.</strong> A spin-level discriminator.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/helicity-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

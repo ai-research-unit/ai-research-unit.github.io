@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Left-Right Symmetric Gauge Model in a Noncommutative Geometry on $M_4\times Z_4$ — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/11_noncommutative-geometry/Okumura - Left-right symmetric gauge model in a noncommutative…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="left-right-symmetric-gauge-model-in-a-noncommutative-geometry-on-math10"><strong>Left-Right Symmetric Gauge Model in a Noncommutative Geometry on $M_4\times Z_4$</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-th/9703213</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Yoshitaka Okumura</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 29 March 1997</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>22 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/11_noncommutative-geometry/Okumura - Left-right symmetric gauge model in a noncommutative geometry on M_4 x Z_4 - hep-th_9703213-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/11_noncommutative-geometry/Okumura - Left-right symmetric gauge model in a noncommutative geometry on M_4 x Z_4 - hep-th_9703213.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-grading-fermion-parity-and-the-two-sectors-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/11_noncommutative-geometry/Okumura - Left-right symmetric gauge model in a noncommutative geometry on M_4 x Z_4 - hep-th_9703213.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper reconstructs the symmetric gauge model with colour, two weak factors and one Abelian charge in a new scheme of noncommutative differential geometry on the product of Minkowski space with a four-point space, whose characteristic point is to take the fermion field as a vector in a twenty-four-dimensional space containing all leptons and quarks, with all gauge and scalar fields represented as square matrices of that size; it incorporates two scalar doublets and an adjoint scalar of the right group, and reports that owing to revised algebraic rules one obtains the needed potential and interaction terms, that one neutral scalar survives at the weak scale while four scalars acquire the breaking scale, that the adjoint scalar breaks the right group down to hypercharge and so explains the see-saw, and that the up and down quarks get different masses through the vacuum value of the doublet.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-scheme">The Scheme</h3>
+<p>"The left-right symmetric gauge model with the symmetry of $SU(3)_c\times SU(2)_L\times SU(2)_R\times U(1)$ is reconstructed in a new scheme of the noncommutative differential geometry (NCG) on the discrete space $M_4\times Z_4$ which is a product space of Minkowski space and four points space."</p>
+<h3 id="the-characteristic-point">The Characteristic Point</h3>
+<p>"The characteristic point of this new scheme is to take the fermion field to be a vector in a 24–dimensional space which contains all leptons and quarks. Corresponding to this specification, all gauge and Higgs boson fields are represented in $24\times24$ matrix forms."</p>
+<h3 id="the-scalars">The Scalars</h3>
+<p>"We incorporate two Higgs doublet bosons $h$ and $SU(2)_R$ adjoint Higgs $\xi_R$ which are as usual transformed as $(2,2^*,0)$ and $(1,3,-2)$"</p>
+<h3 id="the-spectrum">The Spectrum</h3>
+<p>"Among the Higgs doublet bosons, one CP even scalar boson survives in the weak energy scale and other four scalar bosons acquire the mass of the $SU(2)_R\times U(1)$ breaking scale, which is similar to the situation in the standard model."</p>
+<h3 id="the-breaking-and-the-see-saw">The Breaking and the See-Saw</h3>
+<p>"$\xi_R$ is responsible to spontaneously break $SU(2)_R\times U(1)$ down to $U(1)_Y$ and so well explains the seesaw mechanism."</p>
+<h3 id="the-mass-split">The Mass Split</h3>
+<p>"Up and down quarks have the different masses through the vacuum expectation value of $h$."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-finite-space-with-four-points">1. A finite space with four points</h3>
+<p><strong>the idea.</strong> <em>(a construction.)</em> The internal directions are a discrete set.</p>
+<p><strong>What it would add.</strong> A concrete alternative to the biquaternionic manifold.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-discrete-lattice-and-the-thermal-circle.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-one-vector-holding-everything">2. One vector holding everything</h3>
+<p><strong>the idea.</strong> <em>(a content.)</em> All leptons and quarks in a single column.</p>
+<p><strong>What it would add.</strong> The maximal unification of the fermion list.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/classification-of-the-fermions-in-the-primordial-model-sixteen-weyl-fields-closed-under-c-and-cp.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-an-adjoint-scalar-that-breaks-the-right-side">3. An adjoint scalar that breaks the right side</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> A triplet performs the second stage.</p>
+<p><strong>What it would add.</strong> A definite job for a specific multiplet.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-scalar-content-one-matrix-and-ten-survivors.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-one-scalar-at-the-weak-scale">4. One scalar at the weak scale</h3>
+<p><strong>the idea.</strong> <em>(a count.)</em> The light spectrum contains a single neutral scalar.</p>
+<p><strong>What it would add.</strong> A testable content.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

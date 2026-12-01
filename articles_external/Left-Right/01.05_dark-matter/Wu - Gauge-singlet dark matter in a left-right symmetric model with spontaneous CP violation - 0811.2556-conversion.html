@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gauge-Singlet Dark Matter in a Left-Right Symmetric Model with Spontaneous CP Violation — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.05_dark-matter/Wu - Gauge-singlet dark matter in a left-right symmetric model with…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="gauge-singlet-dark-matter-in-a-left-right-symmetric-model-with-spontaneous-cp-violation"><strong>Gauge-Singlet Dark Matter in a Left-Right Symmetric Model with Spontaneous CP Violation</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>0811.2556 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Wan-Lei Guo, Li-Ming Wang, Yue-Liang Wu, Yu-Feng Zhou, Ci Zhuang</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 26 November 2008</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (KIAS-P08078)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>21 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.05_dark-matter/Wu - Gauge-singlet dark matter in a left-right symmetric model with spontaneous CP violation - 0811.2556-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.05_dark-matter/Wu - Gauge-singlet dark matter in a left-right symmetric model with spontaneous CP violation - 0811.2556.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.05_dark-matter/Wu - Gauge-singlet dark matter in a left-right symmetric model with spontaneous CP violation - 0811.2556.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the third author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper shows that a gauge-singlet scalar becomes stable for free when parity and CP are broken only spontaneously, fits the relic density, and predicts a spin-independent cross section close to the experimental bound.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-candidate">The Candidate</h3>
+<p>"We propose a dark matter (DM) scenario in an extension of a left-right symmetric model with a gauge-singlet scalar field."</p>
+<h3 id="the-stability">The Stability</h3>
+<p>"The gauge-singlet scalar can automatically become a DM candidate, provided that both P and CP symmetries are only broken spontaneously. Thus no extra discrete symmetries are needed to make the DM candidate stable."</p>
+<h3 id="the-fit">The Fit</h3>
+<p>"After constraining the model parameters from the observed relic DM density we make predictions for direct detection experiments."</p>
+<h3 id="the-prediction">The Prediction</h3>
+<p>"We show that for some parameter range, the predicted WIMP-nucleon elastic scattering cross section can reach the current experimental upper bound, which can be tested by the experiments in the near future."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-spontaneous-breaking-leaves-a-remnant">1. Spontaneous breaking leaves a remnant</h3>
+<p><strong>the idea.</strong> <em>(a theorem.)</em> If a symmetry is broken only by vacuum expectation values, a discrete remnant survives and protects the singlet. Stability follows from how the breaking happens.</p>
+<p><strong>What it would add.</strong> A general statement linking the vacuum to the stability of a state — the corpus states examples but not the principle.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-grading-fermion-parity-and-the-two-sectors-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-cp-violation-as-a-vacuum-choice">2. CP violation as a vacuum choice</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> CP is broken by phases in the vacuum, not by complex parameters put in by hand, so the strong CP question changes shape.</p>
+<p><strong>What it would add.</strong> A direct counterpoint to the corpus's CKM treatment, where the phase is a parameter.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-a-prediction-at-the-current-bound">3. A prediction at the current bound</h3>
+<p><strong>the idea.</strong> <em>(a test.)</em> The cross section reaches the existing limit, so the model is decidable in the near term rather than eventually.</p>
+<p><strong>What it would add.</strong> A notion of near-term decidability the corpus's data article would benefit from.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-singlet-with-no-connection-couplings">4. A singlet with no connection couplings</h3>
+<p><strong>the idea.</strong> <em>(a constraint.)</em> The candidate couples only through the Higgs, so its annihilation is p-wave suppressed or resonant, and its detection is purely nuclear.</p>
+<p><strong>What it would add.</strong> A clear case of a candidate whose signals are fixed by one coupling.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-scalar-content-one-matrix-and-ten-survivors.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wilsonian vs. 1PI renormalization group flow irreversibility — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Comellas - Wilsonian vs. 1PI renormalization group flow irreversibility - hep-th_9602123.pdf — a…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="wilsonian-vs-1pi-renormalization-group-flow-irreversibility"><strong>Wilsonian vs. 1PI renormalization group flow irreversibility</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-th/9602123 [hep-th]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Jordi Comellas, José Ignacio Latorre</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 11 April 1996</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>withdrawn by the authors; not published in this form (see the note below)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>9 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Comellas - Wilsonian vs. 1PI renormalization group flow irreversibility - hep-th_9602123-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Comellas - Wilsonian vs. 1PI renormalization group flow irreversibility - hep-th_9602123.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Comellas - Wilsonian vs. 1PI renormalization group flow irreversibility - hep-th_9602123.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="why-this-paper-is-not-converted-in-full">Why This Paper Is Not Converted in Full</h2>
+<p><strong>The paper is withdrawn, and the withdrawal is on the point that would be worth importing.</strong> The PDF carries a note on its first page, immediately under the abstract:</p>
+<blockquote>
+<p><em>An error in section 2 (which does not affect sections 3 and 4) invalidates the flow equation for $c_W$. The paper has been temporarily withdrawn from publication.</em></p>
+</blockquote>
+<p>Section 2 is the whole of the paper's positive proposal: it defines the candidate $c$-function from the Wilsonian partition function on a sphere and derives its flow. Since that flow equation is the thing the arXiv note declares invalid, there is no verified statement in the paper to place beside the corpus. Writing a summary of section 2 as the authors' result would propagate a retracted equation into a corpus that has no way to mark it as retracted later.</p>
+<p>Two further observations from reading the PDF, recorded for the record rather than as content:</p>
+<ul>
+<li><strong>The preprint number and the arXiv identifier disagree.</strong> The header line reads <code>UB-ECM-PF 96/7</code> and <code>hep-ph/9602123</code>, while the arXiv stamp reads <code>arXiv:hep-th/9602123v2</code>. The file name and the identifier used here follow the arXiv stamp, which is what the download was keyed to.</li>
+<li><strong>The v2 stamp is April 1996 and the note is present in this version</strong>, so the withdrawal is not a later overlay on an older text; the version on arXiv is the withdrawn one.</li>
+</ul>
+<h2 id="what-the-paper-contains-so-that-a-reader-knows-what-is-missing">What the Paper Contains, So That a Reader Knows What Is Missing</h2>
+<p>The parts that the note says survive are sections 3 and 4, which concern the 1PI effective action rather than the Wilsonian partition function. Their content is a discussion of subtleties of subtraction when the ultraviolet cutoff is traded for a subtraction point and the infrared cutoff sent to zero: the curvature of the sphere supplies a natural infrared cutoff, so the stress-tensor correlators remain well defined in that limit, and the renormalisation of the composite operator $\theta$ is arranged so that $\theta_{\text{bare}}=\theta_{\text{ren}}$ and it carries no anomalous dimension. Sections 1 and 3 also summarise, accurately and compactly, the state of the irreversibility question in 1996: Zamolodchikov's $c$-theorem in two dimensions and its three ingredients (Lorentz invariance, a conserved stress tensor, unitarity); Cardy's proposal to integrate the trace of the stress tensor over $S^n$ and its reduction to the Euler-density coefficient $b$ of the trace anomaly in four dimensions, with $b=1,11,62$ for a free boson, fermion and vector; the spectral representation of $\langle TT\rangle$ and the definition of $c(\nu)$ with $c_{UV}\ge c_{IR}$ from positivity; and the observation that in $n$ dimensions the spin-zero spectral density behaves as $c^{(0)}(\nu)\to c^{(0)}\nu^{n-2}\delta(\nu)$ at a conformal point, so that $c^{(0)}$ is not a well-defined quantity of the conformal theory and must be defined by a limit along the flow.</p>
+<p>That summary is history and is already in the literature surveys. It is not in the corpus, and the corpus's RG article states the fixed-point classification without any irreversibility statement, so a reader looking for the state of the question will not find it there — but a retracted paper is the wrong source for it, and the standard references (Zamolodchikov 1986; Cardy 1988; Osborn 1991; Cappelli, Friedan and Latorre 1991) are the right ones.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>One idea stands out, and it is one the corpus can be told about without importing the retracted equation, because it is a statement about what a $c$-function must be and not a formula for one.</p>
+<h3 id="1-what-an-irreversibility-proof-needs-and-why-the-wilsonian-partition-function-is-the-natural-candidate">1. What an irreversibility proof needs, and why the Wilsonian partition function is the natural candidate</h3>
+<p><strong>The idea.</strong> The paper's opening argument is a criterion rather than a construction. A $c$-function adequate to prove irreversibility must (a) be sensitive to every degree of freedom of the theory, and (b) have the sign of its derivative along the flow fixed by unitarity. Everything built from the stress tensor satisfies (a) — the stress tensor exists in every theory, couples to all degrees of freedom, takes no anomalous dimension and obeys Ward identities — but the attempts to extract (b) from it in more than two dimensions ran into the trace anomaly's second coefficient, which is only empirically positive. The paper's proposal was that the Wilsonian partition function, with both an ultraviolet and an infrared cutoff, is the object that is (a) by construction, and that a term in $\ln Z$ supplies what Cardy's integrated trace lacks.</p>
+<p><strong>What it would add.</strong> A criterion, and a diagnosis of why the obvious candidates fail. The corpus's RG article classifies fixed points by the eigenvalues of $\partial\beta/\partial g$ and says that "the fixed points and their stability, not the trajectories, are the scheme-independent content of the RG". It says nothing about whether some quantity must decrease, and it has no $c$-theorem. The criterion (a)+(b) is a way of stating what such a theorem would have to be, independent of which candidate satisfies it.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the fixed-point classification. The corpus's statement that the eigenvalues' signs sort directions into relevant, irrelevant and marginal is exactly the structure an irreversibility theorem would have to be compatible with: a monotone decreasing along every trajectory forces a partial order on fixed points, which the eigenvalue signs alone do not supply.</p>
+<p><strong>What stands in the way.</strong> The criterion is the paper's framing, and the paper is withdrawn; the parts of it that survive are the parts about the 1PI action, not the parts about the Wilsonian partition function. What transfers is a question — does the corpus's framework contain any quantity that must decrease? — and the answer the corpus gives elsewhere is that its entropy functional increases under coarse-graining, which is the opposite direction and about states rather than theories. The question is worth recording; the paper's answer is not available for import.</p>
+<p><em>Recorded but not converted:</em> the surviving discussion of the 1PI limit and of subtraction-point subtleties, which is a technical remark about schemes and has no counterpart in the corpus; and the historical survey of $c$-theorem candidates, which is available in better sources than a withdrawn preprint.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

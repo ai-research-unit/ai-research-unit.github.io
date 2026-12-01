@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connecting the Holographic and Wilsonian Renormalization Groups — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Radicevic - Connecting the Holographic and Wilsonian Renormalization Groups - 1105.5825.pdf — a…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="connecting-the-holographic-and-wilsonian-renormalization-groups"><strong>Connecting the Holographic and Wilsonian Renormalization Groups</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1105.5825 [hep-th]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Đorđe Radičević</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v4, 21 February 2012</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>11 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Radicevic - Connecting the Holographic and Wilsonian Renormalization Groups - 1105.5825-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Radicevic - Connecting the Holographic and Wilsonian Renormalization Groups - 1105.5825.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Radicevic - Connecting the Holographic and Wilsonian Renormalization Groups - 1105.5825.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>This is the shortest paper in the holography cluster and it makes the cleanest structural point in it: the holographic RG and the Wilsonian RG are <strong>the same equation</strong>, once you transform the Wilsonian action appropriately. The transform is a generalized Hubbard–Stratonovich change of variables that moves the burden of being integrated out from the quantum fields to the couplings. After that, Polchinski's equation for the transformed action is literally the Hamilton–Jacobi equation for a bulk field, and the AdS/CFT dictionary can be written without invoking string theory.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-obstacle-stated-precisely">The obstacle, stated precisely</h3>
+<p>Both RGs flow, but they flow different things. The holographic side is straightforward: "for a bulk action $S[\Phi;\epsilon]$, the fields $\Phi$ both flow and get integrated out, and the $I$ entering (1) is just the on-shell value of $S$ which depends on $\epsilon$ and on the boundary fields $\varphi\equiv\Phi|_{z=\epsilon}$." The Wilsonian side is not:</p>
+<blockquote>
+<p>"On the other hand, for a theory with matrix fields $M$ and action $S[M;\Lambda]$, fields $M$ are being integrated out while couplings $\varphi$ flow, and it is unclear what $I$ should be."</p>
+</blockquote>
+<p>That is the whole problem in two sentences. In one case the thing in the Hamilton–Jacobi functional is fields; in the other it is couplings. A Hamilton–Jacobi equation requires a functional whose arguments are the variables that flow.</p>
+<h3 id="the-resolution-transform-the-variables-not-the-physics">The resolution: transform the variables, not the physics</h3>
+<p>$$
+e^{-S[M;\Lambda]}\equiv\int[d\phi]\,e^{-N^2\phi_n\mathrm{Tr}M^n-N^2\tilde S[\phi;\Lambda]} \qquad(\text{paper 2}).
+$$</p>
+<p>"This transformation transfers the burden of 'having to be integrated out' from quantum fields $M$ to couplings $\varphi$; the cutoff dependence is transferred from the Wilsonian action $S[M;\Lambda]$ to an action functional $\tilde S[\phi;\Lambda]$ which does not depend on the quantum fields $M$. The transformed action $\tilde S[\phi;\Lambda]$ is now the natural candidate for $I$."</p>
+<p>Then the calculation goes through and lands on</p>
+<p>$$
+\Lambda\frac{\partial\tilde S}{\partial\Lambda}=\int d^dx\left[\frac12\gamma^{mn}\frac{\delta\tilde S}{\delta\phi_n}\frac{\delta\tilde S}{\delta\phi_m}-\beta_n\frac{\delta\tilde S}{\delta\phi_n}\right] \qquad(\text{paper 24}),
+$$</p>
+<p>which the author identifies, term by term, with the holographic flow. "This is formally the same equation as the one coming from the holographic RG (9)."</p>
+<h3 id="the-bulk-potential-is-the-squared-beta-function">The bulk potential is the squared beta function</h3>
+<p>The most quotable structural result:</p>
+<p>$$
+V=\frac12\left(\frac{\epsilon^d}{R^{d+1}}\right)^2G^{nm}\beta_n\beta_m \qquad(\text{paper 32}),
+$$</p>
+<p>and the author draws the consequence immediately: "This potential clearly depends on the square of $\beta$-functions of boundary couplings". So the bulk potential of a scalar field is not an independent object — it is the metric-weighted norm squared of the boundary beta functions at that point in coupling space. Where the boundary theory does not run, the bulk has no potential. Where it runs slowly, the potential is shallow.</p>
+<p>The scaling follows: "couplings with large scaling dimensions (and with $\beta_n\sim\Delta_{nm}\phi_m$) will have potentials $V\sim\Delta_n^2\phi_n^2$. In the bulk, large $\Delta_n$ would correspond to very massive fields; in the boundary, it would correspond to highly irrelevant operators. In either case, we expect these fields to effectively remain static." Which gives the locality statement: "This seems connected to the notion that locality of the bulk potential is related to gaps in the operator spectrum on the boundary."</p>
+<h3 id="what-it-does-not-claim">What it does not claim</h3>
+<p>The author is explicit that this is a formal correspondence and not a working dictionary: "In principle, the equivalence of eqs. (9) and (31) allows us to write some form of an AdS/CFT dictionary from 'scratch,' ignoring string theory completely. However, this is not so simple at present. The most obvious hurdle is that going from bulk to boundary (or vice versa) requires inverting $G^{nm}$ or $\gamma^{nm}$, and this is difficult because we are working with an infinite number of couplings on each side." And "we have managed to mimic the AdS/CFT correspondence so closely gives us hope that considerations such as ours might be used to derive more aspects of string theory from deep properties of quantum field theories" — hope, stated as hope.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-bulk-potential-is-the-squared-norm-of-the-beta-function">1. A bulk potential is the squared norm of the beta function</h3>
+<p><strong>The idea.</strong> In a holographic description, the potential energy of a bulk scalar at a given point in field space equals the metric-weighted sum of squares of the boundary beta functions there. A conformal point has zero potential; a slowly running point has a small one; departure from the fixed point is exactly the activation of the potential.</p>
+<p><strong>What it would add.</strong> A dictionary entry of unusual directness: an object the corpus computes (the beta function) <em>is</em> an object with a geometric meaning (a potential). It also gives a dynamical reason for flows to settle: a flow minimises $G^{nm}\beta_n\beta_m$, so fixed points are minima of the potential, which is the gradient-flow statement with a physical interpretation. And it explains the stability of near-conformal directions — large dimension, large mass, static field — without any dynamical input.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the fixed-point classification, as the "why fixed points attract" remark.</p>
+<p><strong>What stands in the way.</strong> The correspondence is formal, requires large $N$, and needs the metric $G^{nm}$ which is not computable in practice. The corpus can take the identification as a structural analogy — beta function squared behaves like a potential — but not as a calculational tool.</p>
+<h3 id="2-holography-as-a-change-of-variables">2. Holography as a change of variables</h3>
+<p><strong>The idea.</strong> The extra dimension is not an added physical space; it is what the coupling space looks like after a transform that makes the couplings, rather than the fields, the dynamical variables. The transform is a generalized Hubbard–Stratonovich, and the bulk field is the transformed coupling.</p>
+<p><strong>What it would add.</strong> The strongest available demystification of the holographic direction. The corpus is rightly wary of extra dimensions; this says there is nothing extra — a Legendre-like transform of a path integral produces a functional whose argument lives in one more slot, and the flow in that slot is the bulk. That is a statement about functional integrals, not about gravity, and it is the kind of statement the corpus's algebraic style can absorb.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the holographic correspondence.</p>
+<p><strong>What stands in the way.</strong> The transform is defined for matrix fields in a global $\mathrm{O}(N)$ theory at large $N$; the corpus's fields are not of that type. The <em>logic</em> — transform, then the flow is a HJ equation — is general; the construction is not.</p>
+<h3 id="3-locality-in-the-bulk-follows-from-a-gap-in-the-boundary-spectrum">3. Locality in the bulk follows from a gap in the boundary spectrum</h3>
+<p><strong>The idea.</strong> Operators of large scaling dimension give bulk fields of large mass, which are effectively static and therefore localised. So a bulk that looks local is a bulk whose dual has a gap above the low-lying operators. No gap, no locality.</p>
+<p><strong>What it would add.</strong> A criterion for when a geometric description should work at all. The corpus's holography-adjacent remarks assume a bulk description is available; this says availability is conditional on the operator spectrum, and gives the condition. It also explains the failure mode: a theory with a continuum of low dimensions has no local bulk.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, and <code>articles_physics/confinement-and-the-loss-of-partonic-information-in-biquaternionic-form.md</code> where a mass gap is at issue.</p>
+<p><strong>What stands in the way.</strong> Stated as an expectation ("This seems connected to the notion"), not proved here; the author cites the conformal-block argument of a separate paper as the existing evidence. So it is a conjecture with a plausible mechanism.</p>
+<p><em>Not absorbed:</em> the double-line diagrammatics of the Polchinski equation, the explicit $\beta_n$ and $\gamma_{nm}$, the position-space derivation, and the detailed comparison of the two flow equations.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

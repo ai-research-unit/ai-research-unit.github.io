@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Viability of Minimal Left-Right Models with Discrete Symmetries — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.04_model-structure-constraints/Dekens - Viability of minimal left-right models with discrete…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="viability-of-minimal-left-right-models-with-discrete-symmetries"><strong>Viability of Minimal Left-Right Models with Discrete Symmetries</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1409.4052 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Wouter Dekens, Daniël Boer</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 20 November 2014</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>33 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.04_model-structure-constraints/Dekens - Viability of minimal left-right models with discrete symmetries - 1409.4052-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.04_model-structure-constraints/Dekens - Viability of minimal left-right models with discrete symmetries - 1409.4052.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.04_model-structure-constraints/Dekens - Viability of minimal left-right models with discrete symmetries - 1409.4052.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper catalogues the minimal left-right models invariant under $P$, $C$ and/or $CP$, gives each Yukawa and Higgs sector, checks each against collider, mixing, beta-decay and dipole data, and finds that all of them are finely tuned and that the $P$-and-$C$ model is already excluded.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-scope">The Scope</h3>
+<p>"We provide a systematic study of minimal left-right models that are invariant under $P$, $C$, and/or $CP$ transformations."</p>
+<h3 id="why-symmetry-predicts">Why Symmetry Predicts</h3>
+<p>"Due to the high amount of symmetry such models are quite predictive in the amount and pattern of CP violation they can produce or accommodate at lower energies. Using current experimental constraints some of the models can already be excluded."</p>
+<h3 id="the-data-used">The Data Used</h3>
+<p>The overview of constraints considers "bounds from colliders, meson-mixing and low-energy observables, such as beta decay and electric dipole moments."</p>
+<h3 id="what-is-worked-out">What Is Worked Out</h3>
+<p>"The features of the various Yukawa and Higgs sectors are discussed in detail. In particular, we give the Higgs potentials for each case, discuss the possible vacua and investigate the amount of fine-tuning present in these potentials."</p>
+<h3 id="the-main-verdict">The Main Verdict</h3>
+<p>"all left-right models with $P$, $C$, and/or $CP$ symmetry have a high degree of fine-tuning, unless supplemented with mechanisms to suppress certain parameters. The models that are symmetric under both $P$ and $C$ are not in accordance with present observations, whereas the models with either $P$, $C$, or $CP$ symmetry can not be excluded by data yet."</p>
+<h3 id="where-the-next-constraints-come-from">Where the Next Constraints Come From</h3>
+<p>"measurements of $B$-meson observables at LHCb and $B$-factories will be especially important, while measurements of the EDMs of light nuclei in particular could provide complementary tests of the LRMs."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-symmetry-is-a-parameter-not-a-label">1. Symmetry is a parameter, not a label</h3>
+<p><strong>The idea.</strong> <em>(a taxonomy.)</em> $P$, $C$, $CP$ and their combinations define distinct models with distinct Yukawa sectors, potentials and vacua. "Left-right symmetric" names a family, not a theory.</p>
+<p><strong>What it would add.</strong> The systematic version of the distinction the corpus meets one paper at a time; it belongs in the framework article as a table.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-exclusion-by-combination">2. Exclusion by combination</h3>
+<p><strong>The idea.</strong> <em>(a result.)</em> The $P$-and-$C$ model falls to the joint weight of several measurements, none of which excludes it alone. The combination is the instrument.</p>
+<p><strong>What it would add.</strong> A concrete exclusion produced by intersection — the corpus's data article asks for one and does not have it.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-fine-tuning-graded-across-a-family">3. Fine-tuning graded across a family</h3>
+<p><strong>The idea.</strong> <em>(a comparison.)</em> Every model in the family is tuned, and the paper quantifies how much for each. Naturalness stops being a pass-fail test and becomes a ranking.</p>
+<p><strong>What it would add.</strong> A way to use tuning as a discriminator between models rather than as a criticism of one.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-scalar-content-one-matrix-and-ten-survivors.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-nuclei-as-dipole-laboratories">4. Nuclei as dipole laboratories</h3>
+<p><strong>The idea.</strong> <em>(a projection.)</em> The complementary test the authors expect is the electric dipole moment of light nuclei, not of the electron or the neutron alone.</p>
+<p><strong>What it would add.</strong> A case where a composite system gives a cleaner signal than its constituents — a point the corpus's EDM discussion omits.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-theta-parameter-and-strong-cp-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

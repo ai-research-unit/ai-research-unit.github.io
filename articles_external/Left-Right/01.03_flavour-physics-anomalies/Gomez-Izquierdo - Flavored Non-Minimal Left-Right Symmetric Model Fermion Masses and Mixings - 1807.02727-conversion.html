@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flavored Non-Minimal Left-Right Symmetric Model: Fermion Masses and Mixings — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Gomez-Izquierdo - Flavored Non-Minimal Left-Right Symmetric…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="flavored-non-minimal-left-right-symmetric-model-fermion-masses-and-mixings"><strong>Flavored Non-Minimal Left-Right Symmetric Model: Fermion Masses and Mixings</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1807.02727 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>E. A. Garcés, Juan Carlos Gómez-Izquierdo, F. Gonzalez-Canales</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v3, 28 October 2018</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (CIFFU-18-XX)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>23 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.03_flavour-physics-anomalies/Gomez-Izquierdo - Flavored Non-Minimal Left-Right Symmetric Model Fermion Masses and Mixings - 1807.02727-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Gomez-Izquierdo - Flavored Non-Minimal Left-Right Symmetric Model Fermion Masses and Mixings - 1807.02727.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Gomez-Izquierdo - Flavored Non-Minimal Left-Right Symmetric Model Fermion Masses and Mixings - 1807.02727.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper fits both quark and lepton sectors of a non-minimal left-right model in which an $S_3\otimes Z_2\otimes Z_2^e$ flavour symmetry fixes the textures and a soft breaking of $\mu\leftrightarrow\tau$ produces the reactor and atmospheric angles.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-model">The Model</h3>
+<p>"A complete study on the fermion masses and flavor mixing is presented in a non-minimal left-right symmetric model (NMLRMS) where the $S_3\otimes Z_2\otimes Z_2^e$ flavor symmetry drives the Yukawa couplings."</p>
+<h3 id="the-quark-sector">The Quark Sector</h3>
+<p>"In the quark sector, the mass matrices possess a kind of the generalized Fritzsch textures that allow us to fit the CKM mixing matrix in good agreement to the latest experimental data."</p>
+<h3 id="the-lepton-sector">The Lepton Sector</h3>
+<p>"in the lepton sector, on the other hand, a soft breaking of the $\mu\leftrightarrow\tau$ symmetry provides a non zero and non maximal reactor and atmospheric angles, respectively. The inverted and degenerate hierarchy are favored in the model where a set of free parameters is found to be consistent with the current neutrino data."</p>
+<h3 id="the-scalar-content">The Scalar Content</h3>
+<p>"We performed a complete study on the fermion masses and flavor mixing in the non-minimal left-right symmetric model where the scalar sector was extended by three Higgs bidoublets, three right-handed (left-handed) triplets."</p>
+<h3 id="the-two-frameworks">The Two Frameworks</h3>
+<p>"the quark mass matrices come out being symmetric and hermitian in the PLRT and MLRT framework, respectively ... the difference between the CKM matrices obtained in the PLRT and MLRT framework lies in the number of phase factors, namely in PLRT we have two phase factors, $\Gamma_1$ and $\Theta_1$, while in MLRT only one, $\Theta_2$. Whereby the quarks flavor mixing matrix in MLRT is a particular case of the CKM matrix obtained in PLRT, since we only need take $\Theta_2=0$."</p>
+<h3 id="the-method">The Method</h3>
+<p>"we obtained precise formulas for the mixing angles with arbitrary Majorana phases and a chi squared statistical analysis was performed in order to fix the relevant free parameters using the updated neutrino oscillation data."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-soft-breaking-of-an-exchange-symmetry">1. Soft breaking of an exchange symmetry</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> $\mu\leftrightarrow\tau$ symmetry gives a maximal atmospheric angle and a vanishing reactor angle. Breaking it softly — in the mass terms, not the couplings — moves both to their measured values.</p>
+<p><strong>What it would add.</strong> A reason for two angles to be near, but not at, their symmetric values, which is what the data show. The corpus's PMNS article quotes the angles; it does not explain why they sit near a symmetric point.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-pmns-matrix-and-lepton-mixing.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-textures-from-a-discrete-group-not-from-hand">2. Textures from a discrete group, not from hand</h3>
+<p><strong>The idea.</strong> <em>(a construction.)</em> The Fritzsch zeros are consequences of $S_3\otimes Z_2$, so the mass matrix has its zeros by symmetry. A texture imposed by hand is a fit; a texture imposed by a group is a prediction.</p>
+<p><strong>What it would add.</strong> The distinction the corpus's flavour article needs: which zeros in a mass matrix are structural and which are chosen.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/an-introduction-to-flavour.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-two-frameworks-one-a-special-case-of-the-other">3. Two frameworks, one a special case of the other</h3>
+<p><strong>The idea.</strong> <em>(a relation.)</em> The CKM in one framework is the other's with a phase set to zero. The two models are not rivals but nested.</p>
+<p><strong>What it would add.</strong> A compact case of the corpus's habit of asking whether two constructions differ in a parameter or in structure — here the answer is one parameter.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-hierarchy-preferred-by-the-fit">4. Hierarchy preferred by the fit</h3>
+<p><strong>The idea.</strong> <em>(a result.)</em> The inverted and degenerate orderings fit better than the normal one in this model. The model states a preference, which the oscillation data alone do not force.</p>
+<p><strong>What it would add.</strong> A record that a flavour model can discriminate between orderings — a prediction the corpus's neutrino articles treat as still open.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

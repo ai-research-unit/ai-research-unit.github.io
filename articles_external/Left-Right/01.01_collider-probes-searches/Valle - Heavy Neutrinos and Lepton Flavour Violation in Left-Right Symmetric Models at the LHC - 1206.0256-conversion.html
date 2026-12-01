@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Heavy Neutrinos and Lepton Flavour Violation in Left-Right Symmetric Models at the LHC — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Valle - Heavy Neutrinos and Lepton Flavour Violation in…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="heavy-neutrinos-and-lepton-flavour-violation-in-left-right-symmetric-models-at-the-lhc"><strong>Heavy Neutrinos and Lepton Flavour Violation in Left-Right Symmetric Models at the LHC</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1206.0256 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>S. P. Das, F. F. Deppisch, O. Kittel, J. W. F. Valle</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 20 September 2012</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>34 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.01_collider-probes-searches/Valle - Heavy Neutrinos and Lepton Flavour Violation in Left-Right Symmetric Models at the LHC - 1206.0256-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Valle - Heavy Neutrinos and Lepton Flavour Violation in Left-Right Symmetric Models at the LHC - 1206.0256.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Valle - Heavy Neutrinos and Lepton Flavour Violation in Left-Right Symmetric Models at the LHC - 1206.0256.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper computes lepton-flavour-violating signals from heavy right-handed neutrino production at the LHC and compares them with $\mu\to e\gamma$, $\mu\to3e$ and $\mu$–$e$ conversion. The comparison turns on one ratio, $\Delta m_N^2/m_{W_R}^2$, which decides which of the two kinds of experiment can see the effect.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="where-the-crossover-is">Where the Crossover Is</h3>
+<p>"If the mass splitting of the heavy right-handed neutrinos is large, $\Delta m_N^2/m_{W_R}^2\gtrsim1$, these processes already heavily constrain the presence of LFV in the right-handed neutrino sector. On the other hand, if the mass splittings are small, $\Delta m_N^2/m_{W_R}^2\lesssim0.01$, the low energy LFV processes are GIM suppressed whereas LFV can still be observed at the LHC through the resonant production of right-handed neutrinos."</p>
+<p>The two regimes are not two experiments racing; they are two limits of one amplitude. In the degenerate limit the low-energy loop amplitude cancels and the collider amplitude does not, because the collider produces the heavy state on shell.</p>
+<h3 id="intensity-against-energy">Intensity Against Energy</h3>
+<p>"This analysis provides an example of the general complementarity between LFV searches at the LHC and at low energies. Being based on high intensity experiments, low energy probes such as $\mu\to e\gamma$ have a further reach to higher scales of new physics as well as smaller LFV couplings and mixing angles. On the other hand, collider searches are limited by the available energy and luminosity, but have the potential to probe individual particles and couplings."</p>
+<h3 id="what-the-lhc-can-do">What the LHC Can Do</h3>
+<p>"Because right-handed neutrinos can be produced at gauge coupling strength in left-right symmetric models, the LHC has the potential to discover right-handed $W_R$ bosons up to $m_{W_R}\approx3-4$ TeV and heavy neutrinos up to $m_{N_R}\approx2-2.5$ TeV, at $14$ TeV and $L=30$ fb$^{-1}$. No signal has been found so far, and current bounds from LHC searches are already stringent, with the excluded area extending to $(m_{W_R},m_{N_R})\approx(2.5,1.5)$ TeV. Outside these limits, LFV couplings, described by the heavy neutrino mixing matrix $V$ entering the right-handed charged current interaction $\frac{g_R}{\sqrt2}V_{N\ell}\bar N_R\gamma^\mu\ell_R$, as low as $V_{N\ell}\approx0.3$ can still be probed at the LHC."</p>
+<h3 id="tev-masses-need-a-reason">TeV Masses Need a Reason</h3>
+<p>"Either through the assumption of small Yukawa couplings or suitable model constructions implementing a low-scale seesaw, for example inverse or linear seesaw, right-handed neutrinos can have masses of order TeV, and are hence accessible at the LHC." The TeV scale is not predicted; it is arranged.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-gim-suppression-is-why-the-collider-wins">1. GIM suppression is why the collider wins</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> Both probes involve the same heavy neutrinos. The low-energy amplitude is a sum over them and cancels when they are degenerate — the GIM mechanism. The collider produces one on shell and cannot cancel. So a <em>degeneracy</em> can hide a coupling from a loop experiment and leave it visible in a resonance.</p>
+<p><strong>What it would add.</strong> The sharpest statement in this batch of why resonance searches and precision searches probe different combinations. The corpus's flavour articles treat the GIM cancellation as a property of the Standard Model; here it becomes a dial: bring the spectrum together and the low-energy signal dies while the collider signal survives.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code> and <code>articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's GIM is a statement about the unitarity of a mixing matrix; the on-shell/off-shell contrast needs the notion of a produced resonance, which the corpus lacks.</p>
+<h3 id="2-intensity-against-energy">2. Intensity against energy</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> Two ways to reach a high scale: many events at low energy, or few events at high energy. The first reaches further in coupling and scale; the second resolves individual particles.</p>
+<p><strong>What it would add.</strong> A compact statement of a trade-off that recurs across this folder (the LHeC, the FCC-ee, the beam-dump experiments). The corpus can use it as a frame for comparing bounds that look incompatible.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-a-tev-mass-that-is-arranged-not-derived">3. A TeV mass that is arranged, not derived</h3>
+<p><strong>The idea.</strong> <em>(a caution.)</em> The paper is explicit: TeV right-handed neutrinos follow from small Yukawas <em>or</em> from an inverse or linear seesaw. The scale that makes the LHC relevant is a choice, and the choice is announced.</p>
+<p><strong>What it would add.</strong> A reminder for the corpus's "why this scale" question: a collider-motivated mass is a hypothesis about the Yukawa sector, not a prediction of the gauge structure.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-three-channels-one-mixing-matrix">4. Three channels, one mixing matrix</h3>
+<p><strong>The idea.</strong> <em>(a method.)</em> $\mu\to e\gamma$, $\mu\to3e$ and $\mu$–$e$ conversion depend on different combinations of the same $V_{N\ell}$, so measuring all three over-determines the matrix.</p>
+<p><strong>What it would add.</strong> A worked case of several observables sharing one set of parameters — the situation the corpus's "one matrix and its diagonalisation" articles describe — with the extra twist that the number of measurements exceeds the number of unknowns.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus has no loop calculations for these processes; the idea would arrive as a claim about counting, not as a computation.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

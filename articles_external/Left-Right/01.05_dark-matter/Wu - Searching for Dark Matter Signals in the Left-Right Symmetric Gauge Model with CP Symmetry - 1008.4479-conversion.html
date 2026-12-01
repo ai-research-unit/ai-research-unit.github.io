@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Searching for Dark Matter Signals in the Left-Right Symmetric Gauge Model with CP Symmetry — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.05_dark-matter/Wu - Searching for Dark Matter Signals in the Left-Right Symmetric Gauge…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="searching-for-dark-matter-signals-in-the-left-right-symmetric-gauge-model-with-cp-symmetry"><strong>Searching for Dark Matter Signals in the Left-Right Symmetric Gauge Model with CP Symmetry</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1008.4479 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Wan-Lei Guo, Yue-Liang Wu, Yu-Feng Zhou</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 16 November 2010</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>24 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.05_dark-matter/Wu - Searching for Dark Matter Signals in the Left-Right Symmetric Gauge Model with CP Symmetry - 1008.4479-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.05_dark-matter/Wu - Searching for Dark Matter Signals in the Left-Right Symmetric Gauge Model with CP Symmetry - 1008.4479.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-scalar-content-one-matrix-and-ten-survivors.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.05_dark-matter/Wu - Searching for Dark Matter Signals in the Left-Right Symmetric Gauge Model with CP Symmetry - 1008.4479.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper computes direct and indirect detection rates for a singlet scalar in a two-bidoublet left-right model, where $P$ and $CP$ do the stabilising, over a mass range from 10 to 500 GeV, and finds that the spin-independent rate depends on the light-Higgs mixing and Yukawa couplings while the indirect rate does not.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-model">The Model</h3>
+<p>"We investigate singlet scalar dark matter (DM) candidate in a left-right symmetric gauge model with two Higgs bidoublets (2HBDM) in which the stabilization of the DM particle is induced by the discrete symmetries P and CP."</p>
+<h3 id="the-scope">The Scope</h3>
+<p>"According to the observed DM abundance, we predict the DM direct and indirect detection cross sections for the DM mass range from 10 GeV to 500 GeV."</p>
+<h3 id="the-asymmetry">The Asymmetry</h3>
+<p>"We show that the DM indirect detection cross section is not sensitive to the light Higgs mixing and Yukawa couplings except the resonance regions. The predicted spin-independent DM-nucleon elastic scattering cross section is found to be significantly dependent on the above two factors."</p>
+<h3 id="the-reach">The Reach</h3>
+<p>"Our results show that the future DM direct search experiments can cover the most parts of the allowed parameter space."</p>
+<h3 id="the-exception">The Exception</h3>
+<p>"The PAMELA antiproton data can only exclude two very narrow regions in the 2HBDM."</p>
+<h3 id="the-blind-spot">The Blind Spot</h3>
+<p>"It is very difficult to detect the DM direct or indirect signals in the resonance regions due to the Breit-Wigner resonance effect."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-blind-spot-at-resonance">1. A blind spot at resonance</h3>
+<p><strong>the idea.</strong> <em>(a subtlety.)</em> Exactly where the annihilation is enhanced, the scattering signatures become hard to see. The region with the most model freedom is the least testable.</p>
+<p><strong>What it would add.</strong> A structural blind spot the corpus's data article never notes.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-direct-and-indirect-are-sensitive-to-different-things">2. Direct and indirect are sensitive to different things</h3>
+<p><strong>the idea.</strong> <em>(a lesson.)</em> One rate depends on the mixing and Yukawas, the other does not, so combining them separates couplings.</p>
+<p><strong>What it would add.</strong> A practical reason to keep both kinds of experiment — the corpus treats them as one bound.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-two-bidoublets">3. Two bidoublets</h3>
+<p><strong>the idea.</strong> <em>(a variant.)</em> A second bidoublet changes the scalar potential and the mixing, and is what the stabilising symmetries require here.</p>
+<p><strong>What it would add.</strong> A scalar content the corpus's single-bidoublet default excludes.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-scalar-content-one-matrix-and-ten-survivors.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-stabilisation-from-two-discrete-symmetries">4. Stabilisation from two discrete symmetries</h3>
+<p><strong>the idea.</strong> <em>(a construction.)</em> $P$ and $CP$ together, both spontaneously broken, do the job that a $Z_2$ usually does.</p>
+<p><strong>What it would add.</strong> A third entry in the corpus's list of ways to stabilise a candidate.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-grading-fermion-parity-and-the-two-sectors-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

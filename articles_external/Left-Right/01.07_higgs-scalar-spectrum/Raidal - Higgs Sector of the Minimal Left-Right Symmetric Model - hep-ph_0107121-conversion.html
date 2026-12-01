@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Higgs Sector of the Minimal Left-Right Symmetric Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.07_higgs-scalar-spectrum/Raidal - Higgs Sector of the Minimal Left-Right Symmetric Model -…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="higgs-sector-of-the-minimal-left-right-symmetric-model"><strong>Higgs Sector of the Minimal Left-Right Symmetric Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/0107121</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Gabriela Barenboim, Martin Gorbahn, Ulrich Nierste, Martti Raidal</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v3, 1 March 2002</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (FERMILAB-Pub-01/213-T, TUM-HEP-384-01, CERN-TH/2001-181)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>5 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.07_higgs-scalar-spectrum/Raidal - Higgs Sector of the Minimal Left-Right Symmetric Model - hep-ph_0107121-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.07_higgs-scalar-spectrum/Raidal - Higgs Sector of the Minimal Left-Right Symmetric Model - hep-ph_0107121.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.07_higgs-scalar-spectrum/Raidal - Higgs Sector of the Minimal Left-Right Symmetric Model - hep-ph_0107121.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the last author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper shows that the CP properties of the vacuum control the Higgs spectrum: spontaneous CP violation prevents decoupling, while vanishing phases decouple only under a fine-tuning, and in between the model is excluded either by flavour-violating doublets or by very light triplets.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-scope">The Scope</h3>
+<p>"We perform an exhaustive analysis of the most general Higgs sector of the minimal left-right symmetric model (MLRM)."</p>
+<h3 id="the-link">The Link</h3>
+<p>"We find that the CP properties of the vacuum state are connected to the Higgs spectrum: if CP is broken spontaneously, the MLRM does not approach the Standard Model in the limit of a decoupling left-right symmetry breaking scale."</p>
+<h3 id="the-two-failures">The Two Failures</h3>
+<p>"Depending on the size of the CP phases scenarios with extra non-decoupling flavor-violating doublet Higgses or very light SU(2) triplet Higgses emerge, both of which are ruled out by phenomenology."</p>
+<h3 id="the-fine-tuning">The Fine Tuning</h3>
+<p>"For zero CP phases the non-standard Higgses decouple only if a very unnatural fine-tuning condition is fulfilled."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-decoupling-can-fail">1. Decoupling can fail</h3>
+<p><strong>the idea.</strong> <em>(a result.)</em> Sending a mass to infinity does not always remove a particle's effect; with spontaneous CP violation the heavy scalars leave a finite trace.</p>
+<p><strong>What it would add.</strong> A concrete counterexample to the corpus's decoupling article, which presents decoupling as the rule.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-the-vacuums-cp-property-sets-the-spectrum">2. The vacuum's CP property sets the spectrum</h3>
+<p><strong>the idea.</strong> <em>(a link.)</em> Whether CP breaks spontaneously decides which scalars are light.</p>
+<p><strong>What it would add.</strong> A connection between the CP articles and the scalar articles that the corpus keeps apart.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-biquaternion-vacuum-as-a-minimal-idempotent.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-fine-tuning-as-a-decoupling-price">3. Fine tuning as a decoupling price</h3>
+<p><strong>the idea.</strong> <em>(a trade.)</em> Switching off the CP phases restores decoupling, but only for one unnatural choice of parameters.</p>
+<p><strong>What it would add.</strong> A quantitative naturalness argument.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-exhaustive-rather-than-illustrative">4. Exhaustive rather than illustrative</h3>
+<p><strong>the idea.</strong> <em>(a method.)</em> The paper enumerates all cases instead of presenting one working example.</p>
+<p><strong>What it would add.</strong> A standard of completeness the corpus's model surveys could adopt.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-scalar-content-one-matrix-and-ten-survivors.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

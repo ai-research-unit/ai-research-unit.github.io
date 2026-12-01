@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wilsonian renormalisation group and thermal field theory in the Schwinger-Keldysh closed-time-path formalism — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Grozdanov - Wilsonian renormalisation group and thermal field theory in the Schwinger-Keldysh…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="wilsonian-renormalisation-group-and-thermal-field-theory-in-the-schwinger-keldysh-closed-time-path-formalism"><strong>Wilsonian renormalisation group and thermal field theory in the Schwinger-Keldysh closed-time-path formalism</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2501.16441 [hep-th]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Giorgio Frangi, Sašo Grozdanov</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 30 January 2025</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>40 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Grozdanov - Wilsonian renormalisation group and thermal field theory in the Schwinger-Keldysh closed-time-path formalism - 2501.16441-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Grozdanov - Wilsonian renormalisation group and thermal field theory in the Schwinger-Keldysh closed-time-path formalism - 2501.16441.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-free-energy-functional-at-finite-temperature.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Grozdanov - Wilsonian renormalisation group and thermal field theory in the Schwinger-Keldysh closed-time-path formalism - 2501.16441.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Does Wilsonian RG for $\phi^4$ at finite temperature in the Schwinger–Keldysh closed-time-path formalism, at one loop, <strong>by explicitly integrating out the UV modes</strong>. Two results.</p>
+<p>First, integrating out generates effective interactions that <strong>couple the two branches of the CTP contour</strong> — a microscopic derivation of the cross-terms that appear in phenomenological CTP effective actions.</p>
+<p>Second, the full effective theory has <em>no</em> critical points; criticality appears only in a reduced space of <strong>complex couplings</strong> characterising time-ordered correlators, where two fixed points exist in $d=4$ — one related to Wilson–Fisher, one to Gaussian.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-setup">The setup</h3>
+<blockquote>
+<p>"We study perturbative Wilsonian renormalisation group (RG) for the scalar $\phi^4$ theory at finite temperature to one loop order in the Schwinger-Keldysh closed-time-path (CTP) formalism."</p>
+</blockquote>
+<h3 id="the-generated-cross-terms">The generated cross-terms</h3>
+<blockquote>
+<p>"By explicitly integrating out the UV modes, we show how effective interactions coupling the two branches of the CTP contour arise. This provides a microscopic derivation of the type of effective CTP actions used in the literature."</p>
+</blockquote>
+<p>This is the important part. In the CTP formalism the field lives on two copies, forward and backward in time. An effective action can contain terms mixing them, and those terms are the ones responsible for dissipation and noise. The paper shows they are <em>generated by the coarse-graining</em> — not postulated, not inserted by hand. So dissipation is what integrating out looks like on a CTP contour.</p>
+<h3 id="the-criticality-result">The criticality result</h3>
+<blockquote>
+<p>"While the full effective theory has no critical points, we instead proceed to study critical properties of the RG flow in a reduced space of complex couplings that characterise certain time-ordered correlators and show the existence of two novel fixed points in $d=4$ spacetime dimensions. We relate one to the Wilson-Fisher fixed point known to exist only in $4-\epsilon$ dimensions, and the other to the standard Gaussian fixed point."</p>
+</blockquote>
+<p>Two claims to separate. The real flow has no critical points — so thermal $\phi^4$ in $d=4$ is not critical in the naive sense. The complex-coupling reduction has two, one of which is Wilson–Fisher, which normally exists only in $4-\epsilon$. So the fixed point has not disappeared; it has moved off the real axis into the complex coupling plane, where the time-ordered correlators see it.</p>
+<h3 id="the-framing">The framing</h3>
+<blockquote>
+<p>"In Wilsonian RG, one integrates the UV degrees of freedom from the partition function and absorbs this 'information' into couplings and also new operators of the theory."</p>
+</blockquote>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-dissipation-and-noise-are-what-coarse-graining-produces-on-a-ctp-contour">1. Dissipation and noise are what coarse-graining produces on a CTP contour</h3>
+<p><strong>The idea.</strong> Put the theory on a closed time path. Integrate out UV modes. The result contains couplings between the forward and backward branches. Those cross-couplings are exactly the dissipative and stochastic terms of a phenomenological effective action — so they are derived, not inserted.</p>
+<p><strong>What it would add.</strong> A derivation of dissipation from the corpus's own structure, if the corpus has a thermal or real-time sector. The corpus's thermodynamics article presumably has an entropy and a temperature; a genuine derivation of dissipative coefficients (rather than an appeal to hydrodynamics) would be a substantial strengthening. And the mechanism is general: whenever a doubled description is coarse-grained, cross-terms appear.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-free-energy-functional-at-finite-temperature.md</code> and <code>articles_physics/quantum-thermodynamics-in-biquaternionic-form.md</code> — this would be an addition with real content.</p>
+<p><strong>What stands in the way.</strong> Requires a doubled (CTP-like) description. Whether the corpus's complex structure supplies one is the question — and given that biquaternions contain both a real and an imaginary sector, it is not an unreasonable hope.</p>
+<h3 id="2-a-fixed-point-can-move-off-the-real-axis-and-still-govern-the-physics">2. A fixed point can move off the real axis and still govern the physics</h3>
+<p><strong>The idea.</strong> The real flow has no critical point. The complex-coupling flow, restricted to the couplings that appear in time-ordered correlators, has two. Wilson–Fisher, normally confined to $4-\epsilon$, reappears at $d=4$ in the complex plane.</p>
+<p><strong>What it would add.</strong> A resolution of a "missing fixed point" problem, and a caution. If the corpus searches for fixed points of real couplings and finds none where one is expected on physical grounds, the fixed point may be complex — and the correct question is which correlators see it. This also gives complex couplings a structural role rather than treating them as an analytic continuation: they are where the criticality of a dissipative theory lives.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code> and <code>articles_physics/the-free-energy-functional-at-finite-temperature.md</code>.</p>
+<p><strong>What stands in the way.</strong> Requires a reduced set of complex couplings with a physical interpretation.</p>
+<h3 id="3-thermal-and-quantum-criticality-are-different-objects">3. Thermal and quantum criticality are different objects</h3>
+<p><strong>The idea.</strong> At finite temperature the flow is not the vacuum flow; the effective theory has different fixed-point structure, and critical properties must be extracted in a subspace tied to particular correlators.</p>
+<p><strong>What it would add.</strong> A distinction the corpus should make explicitly. Statements about "the fixed point of the theory" are ambiguous between the vacuum theory and its thermal version, and this paper shows the two can differ qualitatively (fixed points present in one, absent in the other). Making the distinction is cheap and prevents a class of confusions.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-free-energy-functional-at-finite-temperature.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<p><em>Not absorbed:</em> the one-loop CTP computation, the explicit generation of cross-branch interactions, the reduced complex-coupling space, and the identification of the two $d=4$ fixed points.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One-Loop Corrections to the $\rho$ Parameter in the Left-Right Twin Higgs Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/05_twin-higgs/Jung - 1-loop Corrections to the Parameter in the Left-Right Twin Higgs Model -…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="one-loop-corrections-to-the-math10-parameter-in-the-left-right-twin-higgs-model"><strong>One-Loop Corrections to the $\rho$ Parameter in the Left-Right Twin Higgs Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>0710.2589 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Dong-Won Jung, Jae Yong Lee</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 16 October 2007</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>4 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/05_twin-higgs/Jung - 1-loop Corrections to the Parameter in the Left-Right Twin Higgs Model - 0710.2589-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/05_twin-higgs/Jung - 1-loop Corrections to the Parameter in the Left-Right Twin Higgs Model - 0710.2589.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-effective-potential-and-the-coleman-weinberg-mechanism-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/05_twin-higgs/Jung - 1-loop Corrections to the Parameter in the Left-Right Twin Higgs Model - 0710.2589.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the first author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper implements a one-loop analysis of the $\rho$ parameter in the left-right twin model including the logarithmically enhanced contributions from both fermion and scalar loops, finds the one-loop terms dominate over the tree-level corrections in most of parameter space, shows the experimentally allowed values split the space into two regions roughly below 670 GeV and above 1100 GeV in the breaking scale, and notes that this shrinks the region accessible to the LHC.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-calculation">The Calculation</h3>
+<p>"We implement a one-loop analysis of the $\rho$ parameter in the Left Right Twin Higgs model, including the logarithmically enhanced contributions from both fermion and scalar loops."</p>
+<h3 id="the-hierarchy">The Hierarchy</h3>
+<p>"Numerical results show that the one-loop contributions are dominant over the tree level corrections in most regions of parameter space."</p>
+<h3 id="the-split">The Split</h3>
+<p>"The experimentally allowed values of $\rho$-parameter divide the allowed parameter space into two regions; less than 670 GeV and larger than 1100 GeV roughly, for symmetry breaking scale $f$."</p>
+<h3 id="the-consequence">The Consequence</h3>
+<p>"Our numerical analysis significantly reduces the parameter space which are favorably accessible to the LHC."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-loop-over-tree">1. Loop over tree</h3>
+<p><strong>the idea.</strong> <em>(a hierarchy.)</em> The correction outweighs the leading term.</p>
+<p><strong>What it would add.</strong> A warning about trusting tree-level numbers.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-effective-potential-and-the-coleman-weinberg-mechanism-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-a-split-parameter-space">2. A split parameter space</h3>
+<p><strong>the idea.</strong> <em>(a constraint.)</em> The allowed values form two disjoint windows.</p>
+<p><strong>What it would add.</strong> A topology rather than a bound.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-a-precision-observable">3. A precision observable</h3>
+<p><strong>the idea.</strong> <em>(a test.)</em> The oblique parameter carries the constraint.</p>
+<p><strong>What it would add.</strong> The standard precision route to new physics.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/electroweak-precision-observables-the-oblique-parameters-s-t-u.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-access-restricted-by-data">4. Access restricted by data</h3>
+<p><strong>the idea.</strong> <em>(a consequence.)</em> Precision makes the LHC target smaller.</p>
+<p><strong>What it would add.</strong> A note on how constraints interact with discovery.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

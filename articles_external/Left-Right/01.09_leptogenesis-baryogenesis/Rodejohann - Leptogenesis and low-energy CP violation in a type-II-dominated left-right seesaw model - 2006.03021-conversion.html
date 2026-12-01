@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leptogenesis and Low-Energy CP Violation in a Type-II-Dominated Left-Right Seesaw Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.09_leptogenesis-baryogenesis/Rodejohann - Leptogenesis and low-energy CP violation in a…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="leptogenesis-and-low-energy-cp-violation-in-a-type-ii-dominated-left-right-seesaw-model"><strong>Leptogenesis and Low-Energy CP Violation in a Type-II-Dominated Left-Right Seesaw Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2006.03021 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Thomas Rink, Werner Rodejohann, Kai Schmitz</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 28 September 2021</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>40 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.09_leptogenesis-baryogenesis/Rodejohann - Leptogenesis and low-energy CP violation in a type-II-dominated left-right seesaw model - 2006.03021-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.09_leptogenesis-baryogenesis/Rodejohann - Leptogenesis and low-energy CP violation in a type-II-dominated left-right seesaw model - 2006.03021.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.09_leptogenesis-baryogenesis/Rodejohann - Leptogenesis and low-energy CP violation in a type-II-dominated left-right seesaw model - 2006.03021.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the second author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper assumes a Dirac mass matrix with a single entry at the top-quark scale so that the low-energy phases are the only CP sources, computes the flavoured Boltzmann equations in a density-matrix framework, reproduces the observed asymmetry, and finds flavour effects are of limited importance.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-setting">The Setting</h3>
+<p>"We consider leptogenesis in a left-right-symmetric seesaw scenario in which neutrino mass generation and leptogenesis are dominated by the type-II seesaw term."</p>
+<h3 id="the-assumption">The Assumption</h3>
+<p>"Motivated by grand unification, we assume that the neutrino Dirac mass matrix is dominated by a single entry of the order of the top-quark mass, which leaves the low-energy phases of the lepton mixing matrix as the only sources of CP violation."</p>
+<h3 id="the-regime">The Regime</h3>
+<p>"Working in a regime where the triplet scalar predominantly decays into leptons, this results in a predictive scenario based on a minimal number of parameters."</p>
+<h3 id="the-calculation">The Calculation</h3>
+<p>"We perform a detailed analysis of the flavored Boltzmann equations within a revised density matrix framework and demonstrate that the observed baryon asymmetry can be successfully generated in this simple model."</p>
+<h3 id="the-finding">The Finding</h3>
+<p>"We point out that the significance of flavor effects is limited, and we discuss the implications for low-energy observables such as the Dirac CP phase and neutrinoless double beta decay."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-single-entry-as-the-whole-mass-matrix">1. A single entry as the whole mass matrix</h3>
+<p><strong>the idea.</strong> <em>(a limit.)</em> One number of order the top mass replaces a full matrix, so the model has almost no freedom left.</p>
+<p><strong>What it would add.</strong> An extreme economy the corpus's parameter-count article would admire.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-low-energy-phases-as-the-only-source">2. Low-energy phases as the only source</h3>
+<p><strong>the idea.</strong> <em>(a claim.)</em> All CP violation relevant to cosmology comes from phases measurable in oscillation experiments.</p>
+<p><strong>What it would add.</strong> A direct link between laboratory CP and the asymmetry.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-flavour-effects-checked-then-downplayed">3. Flavour effects checked, then downplayed</h3>
+<p><strong>the idea.</strong> <em>(a negative result.)</em> A complication is computed and shown to matter little, which is also information.</p>
+<p><strong>What it would add.</strong> An example of a null check.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-density-matrix-framework">4. A density-matrix framework</h3>
+<p><strong>the idea.</strong> <em>(a method.)</em> The Boltzmann equations are replaced by a quantum kinetic treatment for the flavours.</p>
+<p><strong>What it would add.</strong> A formalism the corpus's cosmology article lacks.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-matsubara-thermal-formalism-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

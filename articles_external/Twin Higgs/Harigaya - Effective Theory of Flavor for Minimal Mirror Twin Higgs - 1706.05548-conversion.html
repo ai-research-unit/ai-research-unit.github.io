@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Effective Theory of Flavor for Minimal Mirror Twin Higgs — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Twin Higgs/Harigaya - Effective Theory of Flavor for Minimal Mirror Twin Higgs - 1706.05548.pdf — a PDF in…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="effective-theory-of-flavor-for-minimal-mirror-twin-higgs"><strong>Effective Theory of Flavor for Minimal Mirror Twin Higgs</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1706.05548 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Riccardo Barbieri, Lawrence J. Hall, Keisuke Harigaya</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 17 June 2017</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>39 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Twin Higgs/Harigaya - Effective Theory of Flavor for Minimal Mirror Twin Higgs - 1706.05548-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Twin Higgs/Harigaya - Effective Theory of Flavor for Minimal Mirror Twin Higgs - 1706.05548.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/an-introduction-to-flavour.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Twin Higgs/Harigaya - Effective Theory of Flavor for Minimal Mirror Twin Higgs - 1706.05548.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper takes two copies of the Standard Model interchanged by an exact parity and describes the observed fermion mass hierarchy by suppression factors $\epsilon^{n_i}$ for charged fermion $i$, as in Froggatt–Nielsen or extra-dimensional models. The mirror factors are $\bar\epsilon^{\,n_i}$, so the spontaneous breaking of the parity follows from a single small ratio $\bar\epsilon/\epsilon$. This makes the minimal mirror twin Higgs tightly constrained: the entire mirror quark and charged-lepton spectrum, the mirror QCD scale and the decoupling temperature between the sectors are predicted in terms of that one ratio. Mirror helium-, hydrogen- and neutron-like dark matter are constrained by self-scattering and relic ionization, and correlated predictions are made for the Higgs signal strength and the dark radiation. The predictions are computed within the effective theory for simple choices of the exponents $n_i$.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-setup">The Setup</h3>
+<p>"We consider two copies of the Standard Model, interchanged by an exact parity symmetry, $P$. The observed fermion mass hierarchy is described by suppression factors $\epsilon^{n_i}$ for charged fermion $i$, as can arise in Froggatt-Nielsen and extra-dimensional theories of flavor. The corresponding flavor factors in the mirror sector are $\bar\epsilon^{\,n_i}$, so that spontaneous breaking of the parity $P$ arises from a single parameter $\bar\epsilon/\epsilon$, yielding a tightly constrained version of Minimal Mirror Twin Higgs, introduced in our previous paper."</p>
+<h3 id="the-predictions">The Predictions</h3>
+<p>"Models are studied for simple values of $n_i$, including in particular one with $SU(5)$-compatibility, that describe the observed fermion mass hierarchy. The entire mirror quark and charged lepton spectrum is broadly predicted in terms of $\bar\epsilon/\epsilon$, as are the mirror QCD scale and the decoupling temperature between the two sectors."</p>
+<h3 id="the-dark-matter">The Dark Matter</h3>
+<p>"Helium-, hydrogen- and neutron-like mirror dark matter candidates are constrained by self-scattering and relic ionization. In each case, the allowed parameter space can be fully probed by proposed direct detection experiments."</p>
+<h3 id="the-correlations">The Correlations</h3>
+<p>"Correlated predictions are made as well for the Higgs signal strength and the amount of dark radiation." The single ratio controls the mirror spectrum, the mirror confinement scale, the dark matter candidate and the amount of dark radiation at once, so a measurement of any one of them fixes the others.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-hierarchy-from-exponents">1. A hierarchy from exponents</h3>
+<p><strong>The idea.</strong> <em>(a formula.)</em> Mass ratios as powers $\epsilon^{n_i}$ of one small number, with integer exponents carrying the structure.</p>
+<p><strong>What it would add.</strong> A one-parameter description of the nine charged-fermion masses, which the corpus records as nine independent numbers.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/an-introduction-to-flavour.md</code> and <code>articles_physics/the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's Yukawa couplings are free parameters; the exponents are additional structure the corpus does not have.</p>
+<h3 id="2-a-second-copy-with-a-slightly-different-small-number">2. A second copy with a slightly different small number</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> The mirror sector's suppression factor $\bar\epsilon$ differs from $\epsilon$ by a small ratio, and that ratio is the only source of parity breaking.</p>
+<p><strong>What it would add.</strong> A breaking generated by a flavour parameter rather than by a potential term.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-fermion-connection-pieces-above-m-c-one-lorentz-structure-two-blocks-and-one-untouched-index.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus has one flavour structure and one small parameter, not two compared.</p>
+<h3 id="3-one-ratio-fixing-a-spectrum-a-confinement-scale-and-a-temperature">3. One ratio fixing a spectrum, a confinement scale and a temperature</h3>
+<p><strong>The idea.</strong> <em>(a prediction.)</em> A single number predicts the mirror QCD scale and the sector decoupling temperature along with the masses.</p>
+<p><strong>What it would add.</strong> An example of a parameter that fixes several apparently unrelated scales, which is what the corpus's threshold-scale article would need.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-threshold-scales.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's scales are not derived from any single parameter.</p>
+<h3 id="4-a-dark-matter-candidate-whose-chemistry-is-predicted">4. A dark matter candidate whose chemistry is predicted</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> Whether the dark matter is helium-, hydrogen- or neutron-like follows from the mirror quark masses, so the candidate's nuclear physics is a prediction.</p>
+<p><strong>What it would add.</strong> A dark matter candidate with a specified chemistry.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/three-gaps-in-the-standard-model.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus has no dark chemistry to predict.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

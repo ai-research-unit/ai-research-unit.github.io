@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planck-Scale Induced Left-Right Gauge Theory at the LHC and Experimental Tests — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/07_extra-dimensions/Sahoo - Planck-scale induced left-right gauge theory at LHC and…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="planck-scale-induced-left-right-gauge-theory-at-the-lhc-and-experimental-tests"><strong>Planck-Scale Induced Left-Right Gauge Theory at the LHC and Experimental Tests</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1411.6748 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>M. K. Parida, Biswonath Sahoo</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v4, 1 March 2016</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>47 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/07_extra-dimensions/Sahoo - Planck-scale induced left-right gauge theory at LHC and experimental tests - 1411.6748-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/07_extra-dimensions/Sahoo - Planck-scale induced left-right gauge theory at LHC and experimental tests - 1411.6748.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-threshold-scales.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/07_extra-dimensions/Sahoo - Planck-scale induced left-right gauge theory at LHC and experimental tests - 1411.6748.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the second author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper notes that recent collider measurements have inspired searches for a TeV-scale symmetric gauge theory descending from unification, shows that including gravitational effects through a dimension-five operator removes all the additional intermediate symmetries and predicts a minimal set of light scalars tailored to the masses and to two- and three-lepton signals, derives the heavy-light neutrino mixings from charged fermion mass fits and flavour-violating constraints, and predicts a right boson mass near $10^{4.3}$ GeV and a proton lifetime near $10^{36}$ years, with lepton-flavour and lepton-number signals accessible to running experiments and the di-electron excess consistent with a right boson above about 2 TeV.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-motivation">The Motivation</h3>
+<p>"Recent measurements at LHC has inspired searches for TeV scale left-right gauge theory originating from grand unified theories."</p>
+<h3 id="the-simplification">The Simplification</h3>
+<p>"We show that inclusion of Planck-scale induced effects due to dim.5 operator not only does away with all the additional intermediate symmetries, but also it predicts the minimal set of light Higgs scalars tailored after neutrino masses and dilepton, or trilepton signals."</p>
+<h3 id="the-mixings">The Mixings</h3>
+<p>"The heavy-light neutrino mixings are predicted from charged fermion mass fits in SO(10) and LFV constraints which lead to new predictions for dilepton or trilepton production signals."</p>
+<h3 id="the-numbers">The Numbers</h3>
+<p>"Including fine-structure constant matching and two-loop, and threshold effects predict $M_{W_R}=g_{2R}10^{4.3\pm1.5\pm0.2}$ GeV and proton lifetime $\tau_p=10^{36.15\pm5.8\pm0.2}$ yrs with $W_R$ gauge boson coupling $g_{2R}=0.56-0.57$."</p>
+<h3 id="the-comparison">The Comparison</h3>
+<p>"Current CMS data on di-electron excess at $\sqrt s=8$ TeV are found to be consistent with $W_R$ gauge boson mass $M_{W_R}\ge1.9-2.2$ TeV which also agrees with the values obtained from dijet resonance production data."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-one-operator-replaces-a-chain">1. One operator replaces a chain</h3>
+<p><strong>the idea.</strong> <em>(a simplification.)</em> A gravitational correction removes intermediate stages.</p>
+<p><strong>What it would add.</strong> A tension with the usual hierarchy of scales.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-threshold-scales.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-scalars-chosen-by-the-signal">2. Scalars chosen by the signal</h3>
+<p><strong>the idea.</strong> <em>(a method.)</em> The light content is selected by what is observed.</p>
+<p><strong>What it would add.</strong> A data-driven spectrum.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-scalar-content-one-matrix-and-ten-survivors.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-a-proton-lifetime-prediction">3. A proton lifetime prediction</h3>
+<p><strong>the idea.</strong> <em>(a number.)</em> The decay rate follows from the couplings.</p>
+<p><strong>What it would add.</strong> A second testable number beside the mass.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/three-diagrams-of-the-primordial-model-the-kaon-the-proton-chain-and-a-gluon-exchange.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-the-excess-explained-twice">4. The excess explained twice</h3>
+<p><strong>the idea.</strong> <em>(a consistency.)</em> Two channels give the same mass range.</p>
+<p><strong>What it would add.</strong> A stronger inference than one channel.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

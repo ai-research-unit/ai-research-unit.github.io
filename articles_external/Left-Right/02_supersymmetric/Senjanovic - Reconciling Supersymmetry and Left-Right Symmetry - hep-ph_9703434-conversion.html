@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reconciling Supersymmetry and Left-Right Symmetry — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Senjanovic - Reconciling Supersymmetry and Left-Right Symmetry -…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="reconciling-supersymmetry-and-left-right-symmetry"><strong>Reconciling Supersymmetry and Left-Right Symmetry</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/9703434</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Charanjit S. Aulakh, Karim Benakli, Goran Senjanović</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 26 March 1997</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>4 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/02_supersymmetric/Senjanovic - Reconciling Supersymmetry and Left-Right Symmetry - hep-ph_9703434-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Senjanovic - Reconciling Supersymmetry and Left-Right Symmetry - hep-ph_9703434.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/supersymmetric-quantum-physics-in-the-biquaternion-framework.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Senjanovic - Reconciling Supersymmetry and Left-Right Symmetry - hep-ph_9703434.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the third author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper constructs the minimal supersymmetric left-right theory and shows that at the renormalisable level it requires an intermediate $B-L$ breaking scale, that the subsequent breaking to the minimal supersymmetric model preserves the R symmetry automatically, that the see-saw takes its canonical form unlike the non-supersymmetric version, and that a scalar triplet much lighter than the $B-L$ scale is predicted.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-construction">The Construction</h3>
+<p>"We construct the minimal supersymmetric left-right theory and show that at the renormalizable level it requires the existence of an intermediate $B-L$ breaking scale."</p>
+<h3 id="the-automatic-part">The Automatic Part</h3>
+<p>"The subsequent symmetry breaking down to MSSM automatically preserves R-symmetry."</p>
+<h3 id="the-difference">The Difference</h3>
+<p>"unlike in the nonsupersymmetric version of the theory, the see-saw mechanism takes its canonical form"</p>
+<h3 id="the-prediction">The Prediction</h3>
+<p>"The theory predicts the existence of a triplet of Higgs scalars much lighter than the $B-L$ breaking scale."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-two-stages-forced">1. Two stages forced</h3>
+<p><strong>the idea.</strong> <em>(a result.)</em> Renormalisability itself requires an intermediate scale.</p>
+<p><strong>What it would add.</strong> A structural reason for a scale the corpus takes as free.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-threshold-scales.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-canonical-see-saw-only-after-supersymmetrising">2. Canonical see-saw only after supersymmetrising</h3>
+<p><strong>the idea.</strong> <em>(a comparison.)</em> The ordinary version needs a variant; the supersymmetric one gives the textbook form.</p>
+<p><strong>What it would add.</strong> A point in favour of supersymmetry.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-r-symmetry-preserved-by-construction">3. R symmetry preserved by construction</h3>
+<p><strong>the idea.</strong> <em>(a consequence.)</em> The breaking path cannot violate it.</p>
+<p><strong>What it would add.</strong> An argument from the order of breakings.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-vacuum-and-the-nilpotent-ladder.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-four-page-reconstruction">4. A four-page reconstruction</h3>
+<p><strong>the idea.</strong> <em>(a form.)</em> The minimal theory is fixed in a short note.</p>
+<p><strong>What it would add.</strong> A reference point for the field content.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-scalar-content-one-matrix-and-ten-survivors.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wilsonian Flow and Mass-Independent Renormalization — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Pernici - Wilsonian Flow and Mass-Independent Renormalization - hep-th_9803212.pdf — a PDF in a…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="wilsonian-flow-and-mass-independent-renormalization"><strong>Wilsonian Flow and Mass-Independent Renormalization</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-th/9803212</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>M. Pernici, M. Raciti</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 25 March 1998</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (preprint IFUM 614/FT)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>30 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Pernici - Wilsonian Flow and Mass-Independent Renormalization - hep-th_9803212-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Pernici - Wilsonian Flow and Mass-Independent Renormalization - hep-th_9803212.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Pernici - Wilsonian Flow and Mass-Independent Renormalization - hep-th_9803212.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Derives the Gell-Mann–Low RG equation <strong>from</strong> the Wilsonian flow, rather than assuming both, and in doing so isolates exactly when the familiar shortcut is legitimate. The shortcut is: the beta function equals the gradient of the flow of the relevant coupling. This paper gives the exact formula in a Wilsonian hard-soft scheme and finds correction terms — the "$\alpha$ terms" — that come from the nonlinearity of the flow.</p>
+<p>The result with teeth: those corrections vanish for a <strong>sharp</strong> cutoff, and are nonzero for a <strong>smooth</strong> one, starting at three loops. So the identification of beta function with a gradient of the relevant coupling's flow is a sharp-cutoff artefact. It is also the cleanest available explanation of why "beta function" is scheme-dependent in a way that survives everything else.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-two-flows-and-why-they-differ">The two flows and why they differ</h3>
+<p>The paper sets up a Wilsonian hard-soft (HS) scheme: the renormalisation scale $\Lambda_R$ separates hard modes $p&gt;\Lambda_R$ from soft, and "roughly speaking, only hard modes propagate in the internal lines of the graphs of the Wilsonian effective action. The exact way in which the soft modes are frozen depends on the form of the cut-off function."</p>
+<p>Then the structural remark, which is the key to the whole problem:</p>
+<blockquote>
+<p>"We start observing that, assuming the validity of the renormalization group equation, it is possible to obtain its extension to the case of the Wilsonian effective action at scale $\Lambda&gt;0$. This is an effective renormalization group equation which is non-linear; in the limit of $\Lambda\to0$ it becomes the usual renormalization group equation. The situation is analogous to the Ward identities in gauge theory; at scale $\Lambda\neq0$ the Wilsonian effective action satisfies 'effective Ward identities' [11], which in the limit $\Lambda\to0$ become the usual Ward identities. In both cases there are non-linear terms due to the fact that, in general, field transformations (respectively rescalings and gauge transformations) do not commute with the Wilsonian renormalization flow."</p>
+</blockquote>
+<p>So the nonlinear terms exist for one reason: <strong>the operation you want to commute with the flow does not commute with it.</strong> Scale transformations do not, gauge transformations do not, and the failure is what the $\alpha$ terms measure. This is the same mechanism as the "modified Ward identity" of Ellwanger and the Jacobian of Igarashi–Itoh–Sō.</p>
+<h3 id="the-exact-formula">The exact formula</h3>
+<p>$$
+\beta=\frac{\beta_3+\gamma_\varphi\,[4g+\alpha_3]+\gamma_m\,\alpha_4}{2+\alpha_2},\qquad
+\gamma_\varphi=-\frac{\ \cdot\ }{2+\alpha_2},\qquad
+\gamma_m=-\frac{\ \cdot\ }{1+\alpha_6} \qquad(\text{paper 17}),
+$$</p>
+<p>where the numerator terms</p>
+<p>$$
+\beta_1=\Lambda\frac{\partial}{\partial\Lambda}\Big|_{\Lambda_R}m^{-2}\Gamma^{\Lambda}_{I2}(m;0),\quad
+\beta_2=\Lambda\frac{\partial}{\partial\Lambda}\Big|_{\Lambda_R}\frac{\partial}{\partial p^2}\Big|_0\Gamma^\Lambda_{I2}(m;p),\quad
+\beta_3=\Lambda\frac{\partial}{\partial\Lambda}\Big|_{\Lambda_R}\Gamma^\Lambda_4|_{p_i=0}
+$$</p>
+<p>"are the gradients of the flow of the relevant terms at $\Lambda_R$", and</p>
+<blockquote>
+<p>"the alpha coefficients are related to the non-linear terms of (14)" — $\alpha_1=-m^{-2}T^{\Lambda_R}_{\varphi^2}(m;0)$, $\alpha_2=-\partial_{p^2}|_0T^{\Lambda_R}_{\varphi^2}(m;p)$, and so on, where the $T$'s are the $n$-point functions built from $K_\Lambda(1-K_\Lambda)$.</p>
+</blockquote>
+<h3 id="when-the-shortcut-is-exact">When the shortcut is exact</h3>
+<blockquote>
+<p>"In the limit of step-function cut-off $K_\Lambda(m;p)\to\theta(\Lambda-|p|)$ the n-point functions $T^\Lambda_n(m;p_1,\dots,p_{n-1})$ vanish since $K_\Lambda(1-K_\Lambda)\to0$, so that the Wilsonian vertices satisfy in this limit the ordinary renormalization group equation; the beta and the gamma functions are gradients of the flow of relevant couplings, since their alpha terms vanish, in agreement with [7]."</p>
+<p>"For a generic cut-off function the alpha terms in the beta and the gamma functions are absent at lowest orders in perturbation theory, so that the gradient flow property holds in this approximation, as checked in [9]; however this property fails at higher loops."</p>
+</blockquote>
+<p>And from the summary: "At the first two loops they are simply related to the gradient of the flow of the relevant couplings. ... $\gamma_m$ is also mass-independent; at one loop it has the gradient flow expression and the standard value. Beyond two loops this gradient flow property fails for generic cut-off functions."</p>
+<h3 id="why-mass-independent">Why mass-independent</h3>
+<p>The scheme is Weinberg's mass-independent one, adapted: "This equation has the advantage, in comparison with the Gell-Mann and Low or the Callan-Symanzik equations, that it can be solved exactly; this is a useful property in studying the asymptotic behavior of the Green functions." And the HS version avoids the infrared problem of the original: "in the latter case there are problems in dealing with scalars, due to the fact that mass insertions on the massless theory are infrared-singular. In the HS schemes these infrared singularities are absent; in fact mass insertions are made on the Wilsonian vertices at $\Lambda_R$, which are trivially infrared finite."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-the-beta-function-is-a-gradient-of-the-relevant-flow-only-for-a-sharp-cutoff">1. The beta function is a gradient of the relevant flow only for a sharp cutoff</h3>
+<p><strong>The idea.</strong> In the sharp-cutoff Wilsonian scheme, the beta function is literally the derivative of the flow of the relevant coupling, and this is why the two are often identified. For a smooth cutoff the identification fails: extra terms appear, they are zero through two loops, and nonzero from three. The failure is not an error — the exact beta function is still known — but the <em>identity</em> between the two objects is gone.</p>
+<p><strong>What it would add.</strong> A precise answer to "is the beta function the same as the flow of the coupling?" — which the corpus treats as a definitional triviality. It is not: the identification holds only in a scheme the corpus probably is not using. Since the corpus's flow is likely on a discrete or algebraic structure rather than a sharp momentum shell, this paper predicts the existence of correction terms, and gives their origin (non-commutation of rescaling with the flow). That is a concrete, falsifiable expectation.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the definition of the beta function.</p>
+<p><strong>What stands in the way.</strong> The derivation is for $\varphi^4$ in a momentum-space HS scheme with an analytic cutoff. The corpus's scheme is not of that type, so the $\alpha$ coefficients would have to be recomputed — but the structural prediction (identity for sharp, corrections otherwise) is scheme-independent in form.</p>
+<h3 id="2-scheme-dependence-has-a-structural-origin-non-commutation">2. Scheme dependence has a structural origin: non-commutation</h3>
+<p><strong>The idea.</strong> A beta function measures the response of couplings to a change of scale. But changing scale involves rescaling fields, and rescaling does not commute with the coarse-graining step. The failure of commutation generates nonlinear terms, and it is these terms that make the beta function scheme-dependent. The same mechanism makes gauge Ward identities "modified" at finite cutoff.</p>
+<p><strong>What it would add.</strong> A unified explanation of three phenomena the corpus otherwise meets separately: the scheme dependence of beta functions, the modified Ward identities, and the non-invariance of the measure. All three are the same non-commutation. That is worth stating once, in one place, rather than three times implicitly.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the discussion of scheme dependence, with cross-reference to <code>articles_physics/the-schwinger-dyson-equations-and-the-ward-takahashi-identities-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural; the statement is conceptual and the paper supplies the worked example.</p>
+<h3 id="3-a-mass-independent-scheme-removes-infrared-singularities-from-mass-insertions">3. A mass-independent scheme removes infrared singularities from mass insertions</h3>
+<p><strong>The idea.</strong> The standard mass-independent schemes have a defect for scalars: mass insertions on the massless theory are infrared divergent. A hard-soft scheme fixes this because the mass insertions act on the Wilsonian vertices at $\Lambda_R$, which are infrared finite by construction — the soft modes have not been integrated out yet.</p>
+<p><strong>What it would add.</strong> A technical but useful option for any theory with a light or massless sector: define the renormalisation at the hard scale so that the mass insertions never see the infrared. The corpus has a massless sector (the gauge field of the compact direction) and a massive one (the condensate); a scheme that keeps them separated would simplify the flow.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, in the scheme discussion, and <code>articles_physics/the-free-energy-functional-at-finite-temperature.md</code>.</p>
+<p><strong>What stands in the way.</strong> Requires a momentum-space hard-soft splitting, which presupposes a momentum-space formulation.</p>
+<p><em>Not absorbed:</em> the proof of UV finiteness via propagator bounds, the flow equation for $n$-point functions at $l$ loops, the Maclaurin expansion of the Wilsonian action in momenta and mass up to dimension four, and the detailed construction of the mass-independent HS scheme.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

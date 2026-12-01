@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wilsonian Renormalization Group for a Multitrace Matrix Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Ydri - Wilsonian Matrix Renormalization Group - 2008.09564.pdf — a PDF in a subfolder of…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="wilsonian-renormalization-group-for-a-multitrace-matrix-model"><strong>Wilsonian Renormalization Group for a Multitrace Matrix Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2008.09564 [hep-th]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Badis Ydri, Rachid Ahmin</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>20 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Ydri - Wilsonian Matrix Renormalization Group - 2008.09564-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Ydri - Wilsonian Matrix Renormalization Group - 2008.09564.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Ydri - Wilsonian Matrix Renormalization Group - 2008.09564.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Applies the Wilsonian RG to <strong>matrix models</strong> — multitrace ones in particular — with emphasis on computing the fixed points that could describe the continuum limit of the matrix model, i.e. of a discretised geometry.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<blockquote>
+<p>"The Wilsonian renormalization group approach to matrix models is outlined and applied to multitrace matrix models with emphasis on the computation of the fixed points which could describe [the continuum limit]"</p>
+</blockquote>
+<p>The object of interest is the same as everywhere else in the folder — fixed points — but in a setting where the "field" is a matrix and the theory is a model of geometry rather than of particles. The multitrace structure is what makes the model nontrivial: single-trace models have a different large-$N$ structure.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-matrix-models-are-a-setting-where-the-wilsonian-flow-and-the-geometry-coincide">1. Matrix models are a setting where the Wilsonian flow and the geometry coincide</h3>
+<p><strong>The idea.</strong> In a matrix model the dynamical variable is a matrix, and the Wilsonian flow on the space of matrix-model couplings is a flow on the space of <em>geometries</em> (in the discretised sense). Fixed points of that flow are candidate continuum geometries.</p>
+<p><strong>What it would add.</strong> A precedent for treating the corpus's own algebraic objects as the dynamical variables of a flow. If the corpus's algebra elements are matrices — or are represented by them — then this is the closest available template: couple the flow to the matrix structure directly rather than to components, and look for fixed points in the space of matrix-model couplings. The payoff is that a fixed point then has a geometric meaning, not only a field-theoretic one.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code> and <code>articles_physics/quantum-thermodynamics-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Requires a matrix-model formulation, which the corpus may or may not admit.</p>
+<h3 id="2-multitrace-couplings-make-the-model-nontrivial">2. Multitrace couplings make the model nontrivial</h3>
+<p><strong>The idea.</strong> Single-trace matrix models are the solvable starting point; multitrace deformations change the structure and are where the interesting fixed points live.</p>
+<p><strong>What it would add.</strong> The same lesson as the holographic papers in this folder (nonzero momentum forces double-trace couplings; the interesting structure is in the multi-trace sector). Here it appears in a purely matrix context. Three independent settings in one folder pointing at multi-trace couplings as the locus of nontrivial structure is worth noting.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the operator content.</p>
+<p><strong>What stands in the way.</strong> Requires a trace structure, which an algebra usually has.</p>
+<h3 id="3-fixed-points-of-a-matrix-flow-as-candidate-continuum-limits">3. Fixed points of a matrix flow as candidate continuum limits</h3>
+<p><strong>The idea.</strong> The fixed point is not an end in itself: it is the candidate for a continuum limit of the discretised model. A fixed point with the right properties defines a continuum geometry.</p>
+<p><strong>What it would add.</strong> A purpose for the fixed-point search that goes beyond classification. In the corpus's case the analogous question is what a fixed point would <em>mean</em> — a continuum limit of what? Answering that changes the search from a technical exercise into a physical programme.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<p><em>Not absorbed:</em> the matrix-model Wilsonian formalism, the multitrace fixed-point computations, and the discussion of the continuum limit.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

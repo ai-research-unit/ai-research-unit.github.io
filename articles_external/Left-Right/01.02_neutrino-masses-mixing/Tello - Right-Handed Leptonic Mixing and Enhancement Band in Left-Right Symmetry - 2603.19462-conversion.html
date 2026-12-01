@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Right-Handed Leptonic Mixing and Enhancement Band in Left-Right Symmetry — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Tello - Right-Handed Leptonic Mixing and Enhancement Band in…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="right-handed-leptonic-mixing-and-enhancement-band-in-left-right-symmetry"><strong>Right-Handed Leptonic Mixing and Enhancement Band in Left-Right Symmetry</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2603.19462 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Vladimir Tello</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v4, 29 June 2026</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>8 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.02_neutrino-masses-mixing/Tello - Right-Handed Leptonic Mixing and Enhancement Band in Left-Right Symmetry - 2603.19462-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Tello - Right-Handed Leptonic Mixing and Enhancement Band in Left-Right Symmetry - 2603.19462.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-pmns-matrix-and-lepton-mixing.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Tello - Right-Handed Leptonic Mixing and Enhancement Band in Left-Right Symmetry - 2603.19462.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper solves the left-right consistency condition for the right-handed lepton mixing in a purely Dirac setup, and finds that small parity breaking can produce a large misalignment, localised in a band where the light neutrinos are nearly degenerate.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-equation-and-its-signs">The Equation and Its Signs</h3>
+<p>The consistency condition reduces to "a single nonlinear equation governing the neutrino sector. Defining $X\equiv U_\nu m_\nu$, one finds</p>
+<p>$$
+X^2=m_\nu^2+i\epsilon\,HX,\qquad H\equiv V_L^{(\ell)\dagger}\hat m_eV_L^{(\ell)} \qquad (\text{paper 8--9})
+$$</p>
+<p>"Here $S_e=\mathrm{diag}(s_{e_i})$ and $S_\nu=\mathrm{diag}(s_{\nu_i})$, with $s_{e_i}=\pm1$ and $s_{\nu_i}=\pm1$." The square root of a matrix has several branches, and the signs select among them.</p>
+<h3 id="a-denominator-that-turns-into-a-difference">A Denominator That Turns Into a Difference</h3>
+<p>$$
+(V_R)_{ij}=s_{e_i}(V_L)_{ik}\delta_{kj}+i\epsilon\,\frac{H_{kj}}{\hat m_{\nu_k}+\hat m_{\nu_j}}+O(\epsilon^2),\qquad \hat m_{\nu_i}=s_{\nu_i}m_{\nu_i} \qquad (\text{paper 13})
+$$</p>
+<p>"The denominators $(\hat m_{\nu_i}+\hat m_{\nu_j})^{-1}$ can become enhanced for specific sign configurations. In particular, in mixed-sign branches the sum can effectively turn into a difference, and the $(12)$ channel becomes the most sensitive one in practice. For $s_{\nu_1}=-s_{\nu_2}$ the leading solar-angle deviation $\delta\theta_{12}\equiv\theta_{12}^R-\theta_{12}^L$ scales as</p>
+<p>$$
+\delta\theta_{12}\simeq-\epsilon\,\frac{\Im H_{12}}{\hat m_{\nu_1}+\hat m_{\nu_2}} \qquad (\text{paper 14})
+$$</p>
+<p>revealing the enhancement associated with small neutrino mass splittings." And "the mixed-sign choice identifies the branches that can be enhanced, but it is the spectral compression of the corresponding neutrino pair that controls whether the enhancement becomes parametrically large."</p>
+<h3 id="a-blow-up-that-is-not-a-singularity">A Blow-Up That Is Not a Singularity</h3>
+<p>"The small-$\epsilon$ expansion can cease to be reliable in the presence of near-degenerate neutrino masses, where mixed-sign denominators become small ... This motivates a complementary expansion tailored to the quasi-degenerate regime", giving</p>
+<p>$$
+\delta\theta_{12}\simeq 2s_{\nu_1}\frac{c_{23}^L}{c_{13}^L}\,\frac{\Im\left[V_L^{(\ell)}\Delta m^2_\nu V_L^{(\ell)\dagger}\right]_{12}}{\epsilon\,m_0(\hat m_\mu-\hat m_e)} \qquad (\text{paper 19})
+$$</p>
+<p>and the warning: "The apparent $1/\epsilon$ behavior should not be interpreted as a physical singularity: as $\epsilon\to0$ the quasi-degenerate expansion leaves its domain of validity and the perturbative small-$\epsilon$ expansion must be used instead."</p>
+<h3 id="why-leptons-differ-from-quarks">Why Leptons Differ From Quarks</h3>
+<p>"In the quark sector, this relation has been understood in detail: despite sizable parity breaking, the RH mixing matrix closely tracks its left-handed counterpart, a consequence of the strong hierarchy of quark masses." For leptons the hierarchy is absent, so "this establishes the Dirac leptonic sector of the minimal LR model as a predictive and structurally distinct regime", with "the lightest neutrino mass" as "a control parameter" and "the discrete sign branches" deciding "whether RH leptonic mixing remains aligned or becomes enhanced".</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-when-a-sum-of-masses-is-secretly-a-difference">1. When a sum of masses is secretly a difference</h3>
+<p><strong>The idea.</strong> <em>(a formula with a sign.)</em> The correction term carries $\hat m_{\nu_k}+\hat m_{\nu_j}$ where the hats are signed masses. On a branch where one sign is negative, the denominator is a mass <em>difference</em>, and a near-degeneracy makes it small. The same formula therefore describes both an unobservable correction and a large one.</p>
+<p><strong>What it would add.</strong> A very clean instance of the corpus's recurring point that the sign of a square root is physics: the principal branch hides the effect, the mixed-sign branch reveals it. It also explains why degeneracies matter precisely where mass differences are small.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-pmns-matrix-and-lepton-mixing.md</code> and <code>articles_physics/the-spectrum-of-a-lorentz-rotor-what-two-eigenvalues-leave-undetermined.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural; the corpus has the matrix square root and the branch question.</p>
+<h3 id="2-the-sensitivity-sits-in-one-angle">2. The sensitivity sits in one angle</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> Parity breaking enters the right-handed mixing mostly through $\theta_{12}$; the other angles are corrected only subleadingly. The information is concentrated, so the measurement to make is the solar one.</p>
+<p><strong>What it would add.</strong> A concrete case where a specific entry of a matrix is the observable. The corpus's mixing articles treat the whole matrix; this says which element carries the signal and why.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-pmns-matrix-and-lepton-mixing.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-the-blow-up-marks-the-end-of-the-expansion">3. The blow-up marks the end of the expansion</h3>
+<p><strong>The idea.</strong> <em>(a caution.)</em> $1/\epsilon$ is not a divergence of the theory but of the approximation; the correct statement is to switch expansions. Two asymptotics meet in the middle, where only a numerical solution is trustworthy.</p>
+<p><strong>What it would add.</strong> A precise version of a warning the corpus makes in general terms: a series that diverges tells you where to stop using it, not that the quantity is infinite. It also gives the method — solve exactly in the middle.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-hierarchy-determines-whether-a-symmetry-is-visible">4. Hierarchy determines whether a symmetry is visible</h3>
+<p><strong>The idea.</strong> <em>(a comparison.)</em> Quarks are hierarchical, so parity breaking barely moves the right-handed mixing. Leptons are nearly degenerate, so the same breaking moves it a lot. The symmetry is the same; the spectrum decides whether it can be seen.</p>
+<p><strong>What it would add.</strong> A sharp answer to "why look in leptons": not because the coupling is larger, but because the spectrum does not hide the effect. The corpus's quark and lepton articles can be tied together by this observation.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code> and <code>articles_physics/the-pmns-matrix-and-lepton-mixing.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

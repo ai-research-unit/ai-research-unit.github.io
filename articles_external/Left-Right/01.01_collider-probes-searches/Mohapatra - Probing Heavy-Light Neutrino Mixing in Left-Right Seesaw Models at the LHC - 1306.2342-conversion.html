@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Probing Heavy-Light Neutrino Mixing in Left-Right Seesaw Models at the LHC — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Mohapatra - Probing Heavy-Light Neutrino Mixing in Left-Right…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="probing-heavy-light-neutrino-mixing-in-left-right-seesaw-models-at-the-lhc"><strong>Probing Heavy-Light Neutrino Mixing in Left-Right Seesaw Models at the LHC</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1306.2342 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Chien-Yi Chen, P. S. Bhupal Dev, R. N. Mohapatra</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 14 August 2013</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>6 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.01_collider-probes-searches/Mohapatra - Probing Heavy-Light Neutrino Mixing in Left-Right Seesaw Models at the LHC - 1306.2342-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Mohapatra - Probing Heavy-Light Neutrino Mixing in Left-Right Seesaw Models at the LHC - 1306.2342.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Mohapatra - Probing Heavy-Light Neutrino Mixing in Left-Right Seesaw Models at the LHC - 1306.2342.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the corpus's full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper identifies a fourth contribution to the same-sign dilepton plus two jets signal that had been left out of left-right collider analyses: production through one $W_R$ and decay through one $W$ (the mixed-chirality diagram). It shows this contribution dominates over a wide band of heavy–light mixing, down to $|V_{\ell N}|^2\ge10^{-8}$, because its production rate does not depend on the mixing while its decay is two-body. It then derives improved limits on the mixing, and proposes two kinematic variables to tell the four diagrams apart.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-seesaw-matrix-and-the-texture">The Seesaw Matrix and the Texture</h3>
+<p>In the $(\nu_L,N)$ space the mass matrix is $\begin{pmatrix}0&amp;m_D\\m_D^T&amp;M_N\end{pmatrix}$ (<strong>paper 1</strong>), giving $M_\nu\simeq-m_DM_N^{-1}m_D^T$ (<strong>paper 2</strong>) and a mixing $V_{\ell N}\simeq m_DM_N^{-1}$. For generic matrices this is $\sqrt{m_\nu/M_N}$, unobservably small at the TeV scale. The paper exhibits a texture,</p>
+<p>$$
+m_D=\begin{pmatrix}a&amp;\delta_1&amp;\epsilon_1\\b&amp;\delta_2&amp;\epsilon_2\\c&amp;\delta_3&amp;\epsilon_3\end{pmatrix},\qquad M_N=\begin{pmatrix}0&amp;M_1&amp;0\\M_1&amp;\delta_M&amp;0\\0&amp;0&amp;M_2\end{pmatrix} \qquad (\text{paper 3})
+$$</p>
+<p>with $\epsilon_i,\delta_i\ll a,b,c$ and $\delta_M\ll M_i$. The light masses vanish as $\epsilon_i,\delta_i,\delta_M\to0$ while $V_{\ell N_i}=m/M_i$ with $m=a,b,c$ stays large, because the masses are products of the two small parameters and the mixing is linear in one of them.</p>
+<h3 id="the-four-diagrams">The Four Diagrams</h3>
+<p>Same-sign dileptons plus two jets arise from four combinations of the exchanged bosons, labelled by the chirality of the lepton pair: $LL$, $RR$, $RL$ and $LR$. The $LL$ diagram is the Standard-Model-seesaw one and needs $|V_{\ell N}|^2$; the $RR$ one is the standard left-right one, with production through $W_RW_R$ and a three-body decay through an off-shell $W_R$, and its rate is independent of the mixing but suppressed by $(M_W/M_{W_R})^4$. The $RL$ diagram has production $\sigma(pp\to W_R\to N\ell^\pm)$ independent of the mixing and a two-body decay $N\to\ell^\pm W\to\ell^\pm jj$, so it escapes both suppressions. The $LR$ diagram is doubly suppressed and never dominates. The paper calls the resulting map of dominant regions by mixing and $W_R$ mass the left-right phase diagram, and states that the $RL$ band covers $|V_{\ell N}|^2\ge10^{-8}$, close to the vanilla expectation.</p>
+<p>The signal is $\sigma(pp\to N\ell^\pm\to\ell^\pm\ell^\pm jj)=\sigma_{\text{prod}}(pp\to W_{L,R}\to N\ell^\pm)\,\mathrm{BR}(N\to\ell^\pm jj)$ (<strong>paper 4</strong>) with $\mathrm{BR}(N\to\ell^\pm jj)=\Gamma(N\to\ell^\pm W)/\Gamma^{\text{tot}}_N\times\mathrm{BR}(W\to jj)$ and $\mathrm{BR}(W\to jj)=0.676$ (<strong>paper 5</strong>). The widths are $\Gamma(N\to\ell^\pm W)=\frac{g^2|V_{\ell N}|^2M_N^3}{64\pi M_W^2}(1-M_W^2/M_N^2)^2(1+2M_W^2/M_N^2)$, the same pattern for $Z$ with $g^2/(128\pi\cos^2\theta_WM_Z^2)$ and for the Higgs with $g^2|V_{\ell N}|^2M_N^3/(128\pi M_W^2)(1-M_h^2/M_N^2)^2$, and the mixed-chirality three-body widths</p>
+<p>$$
+\Gamma(N\to\ell^\pm W_R^*\to\ell^\pm jj)\simeq\frac{3g_R^4M_N^5}{2048\pi^3M_{W_R}^4},\qquad \Gamma(N\to\nu Z_R^*\to\nu jj)\simeq\frac{3g_R^4\cos^8\theta_WM_N^5}{4096\pi^3\cos^22\theta_WM_{Z_R}^4}
+$$</p>
+<p>with $M_{Z_R}/M_{W_R}=\cos\theta_W/\cos2\theta_W$ when the breaking is by an $\mathrm{SU}(2)_R$ triplet.</p>
+<h3 id="limits-and-the-post-discovery-test">Limits and the Post-Discovery Test</h3>
+<p>Cross-sections are computed at $14$ TeV with CalcHEP and CTEQ6L1 for $m_h=125$ GeV, $g_L=g_R$, $|V_{\ell N}|^2=3\times10^{-3}$ and the vanilla $|V_{\ell N}|^2=\Delta m^2_{\text{atm}}/M_N$ with $\Delta m^2_{\text{atm}}=2.35\times10^{-3}$ eV$^2$; only muons are used, since the electron mixing is bounded by $M_{W_R}^2|\sum_iV_{eN_i}^2/M_{N_i}|&lt;0.1$ TeV$^{-2}$ from neutrinoless double beta decay. Adding $RL$ to $LL$ sharpens the $7$ TeV limit on $|V_{\ell N}|^2$ by about $10\%$ at $M_{W_R}=2.5$ TeV and $M_N=300$ GeV, up to $60\%$ at $14$ TeV; the projected limits are $0.0011$, $0.0013$ and $0.0042$ at $M_{W_R}=4$ TeV for $M_N=100$, $200$ and $300$ GeV, against $0.0012$, $0.0029$ and $0.0102$ for the $LL$ mode alone, and roughly double at $5$ TeV. To separate the modes after a discovery, the paper uses the dilepton invariant mass distribution and the angular correlation between the two leptons, after cuts $p_T^j&gt;20$ GeV, $p_T^\ell&gt;20$ GeV, $p_T^{\ell,\text{lead}}&gt;25$ GeV, $|\eta_j|&lt;2.8$, $|\eta_\ell|&lt;2.5$, $E_T^{\text{miss}}&lt;35$ GeV and $m_{jj}\in[55,120]$ GeV.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-one-final-state-four-chiralities">1. One final state, four chiralities</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> The same external particles — two same-sign leptons, two jets — come from four internal configurations, named by the handedness at each of the two vertices. Which one runs is not visible in the final state's particle content; it is visible only in the distributions.</p>
+<p><strong>What it would add.</strong> A sharpening of the corpus's central claim. The corpus says the material sector's action is one-sided, so only one chirality assignment is natural; here all four are written down for the same process, and the paper shows the one the corpus would forbid is in fact the dominant one over a wide band. That is the most direct meeting between this batch and the corpus's structure.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-connection-carrier-of-the-material-sector-why-the-action-is-one-sided.md</code> and <code>articles_physics/the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.md</code>.</p>
+<p><strong>What stands in the way.</strong> Everything: the corpus's one-sidedness is a statement about which products of the algebra appear in the action, and the paper's four diagrams are four Feynman rules of a field theory with two gauge groups. The corpus cannot label its vertices by handedness without saying which half of the algebra carries the vertex, which is exactly the question it answers differently.</p>
+<h3 id="2-a-mass-that-is-a-product-of-two-small-numbers-can-hide-a-large-mixing">2. A mass that is a product of two small numbers can hide a large mixing</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> With $m_D$ textured so that the light mass depends on $\epsilon_i\delta_i$ while the mixing depends on $\epsilon_i$ alone, the mass is doubly small and the mixing singly small. The two are then not tied by $V_{\ell N}\simeq\sqrt{m_\nu/M_N}$.</p>
+<p><strong>What it would add.</strong> A way out of the corpus's tightest coupling. Its seesaw article derives $m_\nu\sim m_D^2/M_R$, so a light neutrino forces a small $m_D$, and the corpus reads that as a <em>reason</em> the heavy state is invisible. This is a construction in which the same lightness costs only one power.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>, §on the coefficient, and <code>articles_physics/the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.md</code>, which carries a single Yukawa matrix with no texture.</p>
+<p><strong>What stands in the way.</strong> The texture is three matrices with six small parameters, arranged so that two of them multiply in the mass. The corpus's Yukawa sector is one matrix of fixed dimension; the construction needs a second heavy sector and a symmetry to keep $\delta_i$ small, and the corpus has no such symmetry to offer.</p>
+<h3 id="3-which-diagram-dominates-is-decided-by-which-suppression-is-absent">3. Which diagram dominates is decided by which suppression is absent</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> Each of the four contributions is suppressed by one of two things — the mixing, or the ratio of masses to the fourth power. The mixed-chirality one has neither suppression in its production and a two-body decay, so it wins over a band of two orders of magnitude in $|V_{\ell N}|^2$.</p>
+<p><strong>What it would add.</strong> A method: to know which contribution matters, tabulate the suppressions rather than the diagrams. The corpus's coupling articles do something kinematically similar — they ask what each piece multiplies — so this is the closest transferable habit in the batch.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-connection-below-the-breaking.md</code>, whose whole method is the tabulation of what multiplies what.</p>
+<p><strong>What stands in the way.</strong> The tabulation here runs over diagrams of a scattering amplitude. The corpus's tabulation runs over the terms of a Lagrangian. The habit transfers; no number does.</p>
+<h3 id="4-an-angular-correlation-that-remembers-the-helicity">4. An angular correlation that remembers the helicity</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> The two leptons' angular correlation, and the dilepton invariant-mass distribution, separate $LL$ from $RR$ from $RL$, because the helicity structure of the decay survives in the shape of the distribution after detector simulation.</p>
+<p><strong>What it would add.</strong> A statement that a spin correlation is an observable of shape and not only of rate — which is the one place in this batch where the algebra's handedness becomes a curve.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/exercise-the-relativistic-kinematics-of-a-two-body-decay.md</code>, which sets up the two-body kinematics the correlation is read in, and <code>articles_physics/the-four-products-composition-probability-causality-and-the-indefinite-form.md</code> for the composition of two-body products.</p>
+<p><strong>What stands in the way.</strong> The shapes are produced by a parton shower and a detector simulation and are not analytic. The corpus's kinematics exercise is exact and free of hadrons; importing the curves would import the whole simulation chain.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

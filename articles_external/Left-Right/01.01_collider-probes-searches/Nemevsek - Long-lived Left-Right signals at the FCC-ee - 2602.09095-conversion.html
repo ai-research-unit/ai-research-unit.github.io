@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Long-Lived Left-Right Signals at the FCC-ee — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Nemevsek - Long-lived Left-Right signals at the FCC-ee -…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="long-lived-left-right-signals-at-the-fcc-ee"><strong>Long-Lived Left-Right Signals at the FCC-ee</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2602.09095 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Benjamin Fuks, Jonathan Kriewald, Miha Nemevšek, Fabrizio Nesti</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 9 February 2026</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>prepared for JHEP</td>
+</tr>
+<tr>
+<td>length</td>
+<td>59 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.01_collider-probes-searches/Nemevsek - Long-lived Left-Right signals at the FCC-ee - 2602.09095-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Nemevsek - Long-lived Left-Right signals at the FCC-ee - 2602.09095.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Nemevsek - Long-lived Left-Right signals at the FCC-ee - 2602.09095.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper computes every production channel of a long-lived heavy Majorana neutrino at a future $e^+e^-$ collider — gauge mediation, scalar mixing, fusion — and shows that vertex displacement, not like-sign charge, is the right selection. The reach in the right-handed scale then exceeds the LHC's by a wide margin.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-selection-criterion-changes-with-the-machine">The Selection Criterion Changes With the Machine</h3>
+<p>"rather than relying on a conventional same-sign leptons signature for background rejection, as is typically done at hadron colliders, we base our analysis on vertex displacement and reconstructed LLP kinematics, thus retaining all charge combinations in the signal samples. The ultimate sensitivity to the LR scale is therefore primarily driven by the number of reconstructable signal events". The like-sign requirement existed to fight hadronic backgrounds; in a clean environment it only throws events away.</p>
+<h3 id="reach-is-not-energy">Reach Is Not Energy</h3>
+<p>"Remarkably, for relatively light heavy neutrinos with $m_N&lt;100$ GeV, the FCC-ee sensitivity extends well beyond the reach of the LHC, probing LR scales in the deep multi-$10$ TeV range. The channel with the highest sensitivity is the associated $Z\Delta$ production mode during the FCC-ee $Zh$ run, which approaches an impressive reach of $M_{W_R}\simeq100$ TeV". A machine at a few hundred GeV bounds a scale of $100$ TeV, because the signature is a soft displaced vertex rather than a hard inclusive rate.</p>
+<h3 id="channels-divide-the-energy-range-between-them">Channels Divide the Energy Range Between Them</h3>
+<p>"We find that the various production channels are largely complementary and dominate in different centre-of-mass energy regimes, especially for fusion topologies", and "we systematically investigate both gauge-mediated and scalar-mixing-mediated production channels over a wide range of currently proposed centre-of-mass energy and luminosity benchmarks". A single collider run at several $\sqrt s$ values behaves as several experiments.</p>
+<h3 id="a-shorter-lifetime-helps">A Shorter Lifetime Helps</h3>
+<p>"the Dirac mass mixings predicted by the model contribute to the heavy neutrino decay width, slightly reducing its lifetime and thereby enhancing the overall sensitivity." The signal is a vertex inside the detector, so the response is not monotone: too long a life and nothing decays where it can be seen, too short and the vertex is prompt. Sensitivity peaks at an intermediate lifetime.</p>
+<h3 id="reconstruction-as-the-bottleneck">Reconstruction as the Bottleneck</h3>
+<p>"We further perform a realistic simulation of the response of a detector ... For this task we rely on a newly developed vertexing algorithm. Large portions of the parameter space indeed yield significantly displaced heavy neutrinos ... The reach in $M_{W_R}$ is hence mildly reduced with respect to the theoretical estimate, corresponding to an overall signal reconstruction efficiency of approximately $75\%-80\%$." The gap between theory and experiment is now the vertexing efficiency, not the cross section.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-criterion-that-outlives-its-purpose">1. A criterion that outlives its purpose</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> Like-sign dileptons were chosen because hadronic backgrounds are charge-blind. In $e^+e^-$ that reason is gone, and keeping the cut costs half the signal. A selection rule is a response to a specific nuisance, and it should be re-derived when the nuisance changes.</p>
+<p><strong>What it would add.</strong> A concrete case where a convention carried between experiments becomes a liability. The corpus's data-boundary article treats measurements one at a time; this shows a <em>method</em> travelling badly between contexts.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus has no notion of background or selection; the lesson is transferable but the setting is not.</p>
+<h3 id="2-sensitivity-to-a-high-scale-from-a-low-energy-machine">2. Sensitivity to a high scale from a low-energy machine</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> $M_{W_R}\simeq100$ TeV from a collider that never exceeds the top threshold. The bound comes from a rare, soft, displaced event, not from the centre-of-mass energy. Reach is a property of the <em>signature</em>, not of the machine's energy alone.</p>
+<p><strong>What it would add.</strong> A correction to the intuitive scaling the corpus's heavy-sector article implies, where a scale is probed by producing it. Here the scale is probed through a lifetime and a mixing, and the energy is almost irrelevant.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural, but the corpus would have to accept a bound that is not a production threshold.</p>
+<h3 id="3-a-non-monotone-response-to-lifetime">3. A non-monotone response to lifetime</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> The number of observed events is maximal at an intermediate $\tau$: long enough to be displaced, short enough to decay in the tracker. Both limits are geometric, not dynamical.</p>
+<p><strong>What it would add.</strong> A clean example of an observable that is not a monotone function of the parameter one wants to measure, which is exactly the degeneracy problem the corpus worries about — except here it is an advantage, since the peak locates the value.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-spectrum-of-a-lorentz-rotor-what-two-eigenvalues-leave-undetermined.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's observables are monotone in their parameters; the geometric window has no analogue.</p>
+<h3 id="4-one-machine-several-experiments">4. One machine, several experiments</h3>
+<p><strong>The idea.</strong> <em>(a method.)</em> Different channels dominate at the $Z$ pole, at the $WW$ threshold, at the $Zh$ run and at $t\bar t$. Scanning energies changes which diagram is in charge, so a single facility resolves several mechanisms.</p>
+<p><strong>What it would add.</strong> A practical form of the "phase diagram" idea: the parameter that selects the dominant mechanism is the beam energy, and it can be dialled.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-partition-two-invariants-and-four-regimes.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural; it is a remark about experimental design.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

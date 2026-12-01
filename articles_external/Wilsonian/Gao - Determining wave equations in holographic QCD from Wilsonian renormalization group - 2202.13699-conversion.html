@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Determining wave equations in holographic QCD from Wilsonian renormalization group — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Gao - Determining wave equations in holographic QCD from Wilsonian renormalization group -…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="determining-wave-equations-in-holographic-qcd-from-wilsonian-renormalization-group"><strong>Determining wave equations in holographic QCD from Wilsonian renormalization group</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2202.13699 [hep-th]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Fei Gao, Masatoshi Yamada</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 1 December 2022</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>20 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Gao - Determining wave equations in holographic QCD from Wilsonian renormalization group - 2202.13699-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Gao - Determining wave equations in holographic QCD from Wilsonian renormalization group - 2202.13699.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Gao - Determining wave equations in holographic QCD from Wilsonian renormalization group - 2202.13699.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Attempts the inverse of the usual holographic construction: build the extra dimension and its wave equations <em>from</em> the field theory, using the renormalisation scale as the extra coordinate. The bulk potential is then determined by field-theory data.</p>
+<p>The sharp result is a limitation: <strong>the bulk potential is fully constrained only near a fixed point.</strong> Away from fixed points the correspondence does not pin it down.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-programme">The programme</h3>
+<blockquote>
+<p>"We show a possible way to build the AdS/CFT correspondence starting from the quantum field theory side based on renormalization group approach. An extra dimension is naturally introduced in our scheme as the renomalization scale. The holographic wave equations are derived, with the potential term being determined by the QFT properties."</p>
+</blockquote>
+<h3 id="the-limitation">The limitation</h3>
+<blockquote>
+<p>"We discover that only around the fixed point, i.e. the conformal limit, the potential in the bulk equations can be fully constrained, and upon this foundation, the correspondence is build."</p>
+</blockquote>
+<p>Only near a fixed point is the bulk potential determined. The conformal limit is where the dictionary closes.</p>
+<h3 id="the-demonstration">The demonstration</h3>
+<blockquote>
+<p>"We demonstrate this fact using a 3D scalar theory in which, besides the trivial fixed point, there exists the Wilson-Fisher fixed point. From the energy scalings around those fixed points, we determine the behavior of the potential in the bulk [wave] equations"</p>
+</blockquote>
+<p>Two fixed points in one theory — Gaussian and Wilson–Fisher — and the scaling around each fixes a different bulk potential. So the bulk is not a property of the theory as a whole; it is a property of the theory near whichever fixed point you expanded around.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-an-extra-dimension-built-from-the-rg-scale-is-determined-only-near-fixed-points">1. An extra dimension built from the RG scale is determined only near fixed points</h3>
+<p><strong>The idea.</strong> Take the renormalisation scale seriously as a coordinate and derive the wave equation in that coordinate from the flow. Near a fixed point the scaling dimensions fix the potential completely. Away from it, they do not — different flows with the same endpoints give different potentials.</p>
+<p><strong>What it would add.</strong> A boundary on what a "geometric" reformulation of the corpus can achieve. If the corpus ever constructs an extra dimension from its scale, this paper says the construction is well defined only near a fixed point, and that a claimed geometric dual away from one is underdetermined. Knowing this in advance prevents an over-claim.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-two-fixed-points-in-one-theory-give-two-different-geometries">2. Two fixed points in one theory give two different geometries</h3>
+<p><strong>The idea.</strong> A 3D scalar theory has a Gaussian and a Wilson–Fisher fixed point. Expanding the flow around each gives a different bulk potential. One theory, two dual geometries, distinguished by which fixed point the expansion is anchored to.</p>
+<p><strong>What it would add.</strong> A refinement of "the dual of a theory". If a theory has several fixed points, it has several geometric descriptions, and the correct one depends on the regime. The corpus, which presumably has more than one fixed point available, should expect the same: a single "geometric dual" is likely a category error, and the right object is a family indexed by fixed points.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Requires a geometric construction to exist at all.</p>
+<h3 id="3-the-conformal-limit-is-where-the-dictionary-closes">3. The conformal limit is where the dictionary closes</h3>
+<p><strong>The idea.</strong> Scale invariance is what makes the bulk potential computable. Conformal symmetry is not a convenience for the correspondence — it is the condition under which the correspondence is determined.</p>
+<p><strong>What it would add.</strong> A reason, not a slogan, for why the corpus should care about its conformal limit. If the corpus's structure is to be given a geometric reading, that reading will be sharpest at the conformal point and will degrade as the theory flows away. This also suggests the right order of work: establish the conformal case completely, then perturb.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-conformal-anomaly-in-biquaternionic-form.md</code> and <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<p><em>Not absorbed:</em> the derivation of the wave equation from the flow, the 3D scalar model details, the energy scalings around the Gaussian and Wilson–Fisher fixed points, and the resulting bulk potentials.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

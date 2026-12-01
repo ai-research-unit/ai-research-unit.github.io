@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stochastic quantization and holographic Wilsonian renormalization group — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Oh - Stochastic quantization and holographic Wilsonian renormalization group - 1209.2242.pdf — a…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="stochastic-quantization-and-holographic-wilsonian-renormalization-group"><strong>Stochastic quantization and holographic Wilsonian renormalization group</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1209.2242 [hep-th]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Jae-Hyuk Oh, Dileep P. Jatkar</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 16 October 2012</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>33 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Oh - Stochastic quantization and holographic Wilsonian renormalization group - 1209.2242-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Oh - Stochastic quantization and holographic Wilsonian renormalization group - 1209.2242.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Oh - Stochastic quantization and holographic Wilsonian renormalization group - 1209.2242.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Proposes and verifies an identification that reorganises the whole holographic RG picture: <strong>the AdS radial coordinate is a stochastic time</strong>, $r=t$. Under this identification the radial flow of double-trace couplings in the boundary effective action is exactly the stochastic time evolution of the two-point function in stochastic quantization, and the radial evolution of the double-trace deformations coincides with the evolution of the Fokker–Planck action.</p>
+<p>Verified for massless scalars in AdS$_2$ and $U(1)$ vectors in AdS$_4$.</p>
+<p>This is the origin paper of the eight-paper series by Oh in this folder, and the idea is the strongest structural import available: RG flow as diffusion.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-proposal">The proposal</h3>
+<blockquote>
+<p>"Considering stochastic quantization of the boundary on-shell actions with the Dirichlet boundary condition for certain AdS bulk gravity theories, we find that the radial flows of double trace deformations in the boundary effective actions are completely captured by stochastic time evolution with identification of the AdS radial coordinate '$r$' with the stochastic time '$t$' as $r=t$."</p>
+<p>"We also show that the radial evolution of double trace deformations in the boundary effective action and the stochastic time evolution of the Fokker-Planck action are the same."</p>
+</blockquote>
+<h3 id="the-dictionary">The dictionary</h3>
+<blockquote>
+<p>"In the dual theory defined in AdS space, AdS radial coordinate $r$ is identified with Wilsonian RG-direction, in other words, the radial direction is related to the energy scale of the CFT. AdS boundary ($r=0$) is treated as the UV-region whereas Poincaré horizon ($r=\infty$) is treated as the IR-region. For finite nonvanishing values of $r$, one can define a CFT at the intermediate energy scale."</p>
+<p>"The flow equation has a form of the Hamilton-Jacobi equation in the limit when bulk action is restricted to the terms up to two derivatives."</p>
+</blockquote>
+<h3 id="why-double-trace-couplings-are-unavoidable">Why double-trace couplings are unavoidable</h3>
+<blockquote>
+<p>"The most important feature of this computation is that even though one has a free theory in the dual gravity, the flow equations necessarily contain double trace deformations as long as non-zero momenta along boundary directions are turned on. For zero momentum case, the flow becomes rather trivial without these double trace couplings."</p>
+</blockquote>
+<p>This is worth dwelling on. A free bulk theory would seem to dualise to a free boundary theory with a trivial flow. It does not: the momenta along the boundary force double-trace couplings into the flow, and with them the nontrivial structure. Zero momentum is trivial; any nonzero momentum is not. The nontriviality of holographic RG is momentum-driven.</p>
+<h3 id="two-quantizations-two-fixed-points">Two quantizations, two fixed points</h3>
+<blockquote>
+<p>"The most important property of both bulk theories is that they allow alternative quantization. In this case, one can impose both Neumann boundary condition as well as Dirichlet boundary condition on the conformal boundary. These boundary conditions correspond to alternative and standard quantization respectively and they lead to different UV fixed points."</p>
+</blockquote>
+<p>One bulk theory, two admissible boundary conditions, two different UV fixed points — hence two different boundary theories. The choice of quantisation is the choice of theory.</p>
+<blockquote>
+<p>"Moreover, there are many classes of flows which do not start from fixed points in the UV region."</p>
+</blockquote>
+<h3 id="the-infrared-universality">The infrared universality</h3>
+<blockquote>
+<p>"However, in the IR region, near Poincaré horizon, it turns out that most of the flows converge to a single fixed point for these examples (where background geometry of the bulk is Poincaré patch of the pure AdS space). Moreover, it turns out that the boundary effective action in IR region has the same form as the classical effective action $\Gamma$. $\Gamma$ is derived from the on-shell action $I_{os}$ by Legendre transform"</p>
+</blockquote>
+<p>Many UV starts, one IR end, and the IR object is the Legendre transform of the on-shell action — i.e. the 1PI effective action.</p>
+<p>Also on the double-trace couplings' physical meaning:</p>
+<blockquote>
+<p>"for double trace couplings of transverse(longitudinal) boundary $U(1)$ gauge fields appearing in the boundary effective actions with bulk $U(1)$ gauge fields in AdS$_4$, the equations of these couplings correspond to the flow equations of transverse(longitudinal) conductivities in the dual fluid system defined on AdS boundary"</p>
+</blockquote>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-the-rg-scale-can-be-a-stochastic-time">1. The RG scale can be a stochastic time</h3>
+<p><strong>The idea.</strong> Stochastic quantisation introduces a fictitious time in which the field diffuses toward its equilibrium distribution, with the Langevin equation as the dynamics and the Fokker–Planck equation for the distribution. Identify that time with the AdS radial coordinate and the Wilsonian flow of double-trace couplings <em>is</em> the stochastic evolution of the two-point function. The RG direction is not merely analogous to a time — it is one.</p>
+<p><strong>What it would add.</strong> A dynamics for the RG direction. In the standard picture the flow direction is a bookkeeping parameter with no equation of motion for the "time" itself; here it is a real time in which a diffusion happens, so the flow has a Langevin equation, a noise, and a fluctuation–dissipation structure. If the corpus has any extra scalar direction — and it does, in the biquaternionic structure — this is a candidate interpretation with far more content than "the flow parameter". The gradient-flow formulation (see the Suzuki conversions in this folder) is a close cousin: there too the flow is a diffusion in an auxiliary time.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the definition of the flow — this would be a substantial addition, not a remark.</p>
+<p><strong>What stands in the way.</strong> The identification is established in holographic models with a specific bulk. Whether a diffusion interpretation is available for the corpus's flow is a separate question, but it is a well-posed one.</p>
+<h3 id="2-nonzero-momentum-forces-double-trace-couplings-zero-momentum-is-trivial">2. Nonzero momentum forces double-trace couplings; zero momentum is trivial</h3>
+<p><strong>The idea.</strong> In the holographic flow, the equations of motion generate double-trace deformations whenever boundary momentum is nonzero. At zero momentum they are absent and the flow degenerates. So the richness of the flow is entirely in the momentum dependence.</p>
+<p><strong>What it would add.</strong> A specific prediction about where the corpus's flow will be interesting. If the corpus computes the flow at zero momentum, it will see a trivial structure; the nontrivial couplings — the analogue of double-trace — will appear only when momentum is retained. This is consistent with Helias' point in this folder that momentum dependence is what makes the flow equation what it is, and it gives a reason: the momentum is what carries the information about the operator being inserted.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the operator content of the flow.</p>
+<p><strong>What stands in the way.</strong> The statement is derived in the holographic two-derivative truncation; its generality is the question.</p>
+<h3 id="3-the-choice-of-quantisation-is-the-choice-of-theory">3. The choice of quantisation is the choice of theory</h3>
+<p><strong>The idea.</strong> A bulk theory admitting alternative quantisation has two admissible boundary conditions, Dirichlet and Neumann, giving standard and alternative quantisation. Those are two different UV fixed points and hence two different boundary theories from one bulk.</p>
+<p><strong>What it would add.</strong> A precise instance of a theme the corpus will need: a theory is not specified by its action alone, but by its action plus the class of configurations admitted. Two boundary conditions, two theories, one Lagrangian. If the corpus's framework has a similar freedom — a choice of which solutions are admissible — this is the cleanest example of how much that choice matters.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the fixed-point discussion; also relevant to <code>articles_physics/quantum-thermodynamics-in-biquaternionic-form.md</code> if boundary conditions select a state.</p>
+<p><strong>What stands in the way.</strong> Requires a notion of alternative quantisation in the corpus's setting.</p>
+<p><em>Not absorbed:</em> the Hamilton–Jacobi derivation, the AdS$_2$ scalar and AdS$_4$ vector worked examples, the Fokker–Planck action comparison, and the conductivity-flow correspondence.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

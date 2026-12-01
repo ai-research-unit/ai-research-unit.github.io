@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Left-Right Symmetric Theory with Light Sterile Neutrinos — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Lindner - Left-Right Symmetric Theory with Light Sterile Neutrinos…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="left-right-symmetric-theory-with-light-sterile-neutrinos"><strong>Left-Right Symmetric Theory with Light Sterile Neutrinos</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1306.0568 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Michael Duerr, Pavel Fileviez Pérez, Manfred Lindner</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 2 October 2013</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>5 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.02_neutrino-masses-mixing/Lindner - Left-Right Symmetric Theory with Light Sterile Neutrinos - 1306.0568-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Lindner - Left-Right Symmetric Theory with Light Sterile Neutrinos - 1306.0568.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/anomalies-and-anomaly-cancellation.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Lindner - Left-Right Symmetric Theory with Light Sterile Neutrinos - 1306.0568.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper gauges baryon and lepton number separately, defines parity through the left-right symmetry, and finds that the leptoquarks needed to cancel the anomalies also generate neutrino masses, with two light sterile neutrinos left over.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-symmetry-group">The Symmetry Group</h3>
+<p>"A simple theoretical framework for the spontaneous breaking of parity, and baryon and lepton numbers is proposed. In this context, the baryon and lepton numbers are independent local gauge symmetries, while parity is defined making use of the left-right symmetry." The group is $SU(2)_L\otimes SU(2)_R\otimes U(1)_B\otimes U(1)_L$, and "there is no need to postulate the existence of a great desert in order to satisfy the experimental bounds on proton decay. On top of that we can understand the spontaneous breaking of $B$ and $L$ at the low scale."</p>
+<h3 id="anomalies-and-what-they-cost">Anomalies, and What They Cost</h3>
+<p>"As one expects, without extra fields we cannot define an anomaly-free theory. Here, the nontrivial anomalies are" $A_1(SU(2)_L^2\otimes U(1)_B)=3/2$, $A_2(SU(2)_L^2\otimes U(1)_L)=3/2$, $A_3(SU(2)_R^2\otimes U(1)_B)=-3/2$, $A_4(SU(2)_R^2\otimes U(1)_L)=-3/2$. The cure is a set of leptoquark fields, and "in the minimal model the new leptoquark fields needed to define an anomaly-free theory also generate neutrino masses through the type III seesaw mechanism."</p>
+<h3 id="what-parity-does-to-the-new-fields">What Parity Does to the New Fields</h3>
+<p>"Notice that the Higgs sector is quite simple. Now, under the left--right parity the new fields transform as $P:\ \rho_L\leftrightarrow\rho_R,\ \Phi\leftrightarrow\Phi^\dagger,\ H_L\leftrightarrow H_R$."</p>
+<h3 id="two-relations-and-two-sterile-neutrinos">Two Relations and Two Sterile Neutrinos</h3>
+<p>The two type-III mass matrices obey "a simple relation between them: $M_{\nu_L}^{III}=\frac{v_L^2}{v_R^2}M_{\nu_R}^{III}$", and "parity violation, $v_L\ll v_R$, tells us that one must" have the left-handed one small. The fermion content then gives "two extra sterile neutrinos", which "can have mass below or at the eV scale", and "this theory predicts the possible existence of two light sterile neutrinos" without assuming extra symmetries.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-anomaly-freedom-forces-a-second-job-on-the-new-fields">1. Anomaly freedom forces a second job on the new fields</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> The gauge group as written is anomalous; the fields required to fix it turn out to be exactly the ones that mediate neutrino mass. A consistency requirement does the work of a model-building choice.</p>
+<p><strong>What it would add.</strong> The strongest available statement of the corpus's anomaly article: anomalies are not only a constraint to satisfy but a source of structure. If the corpus ever asks why a particular exotic field should exist, this is an answer that does not invoke taste.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/anomalies-and-anomaly-cancellation.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural; the corpus has the anomaly coefficients and needs this worked example.</p>
+<h3 id="2-parity-as-a-definition-not-an-assumption">2. Parity as a definition, not an assumption</h3>
+<p><strong>The idea.</strong> <em>(a construction.)</em> Here parity is not postulated on the Lagrangian; it is <em>defined</em> as the operation exchanging the two gauge factors, and then imposed on the field content. The discrete symmetry is read off the gauge group.</p>
+<p><strong>What it would add.</strong> A useful sharpening for the corpus's $P$ article: the same symbol can be a primitive or a derived operation, and which one it is changes what can be said about it.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/p-t-and-the-representation-labels.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-two-light-sterile-neutrinos-as-a-prediction">3. Two light sterile neutrinos as a prediction</h3>
+<p><strong>The idea.</strong> <em>(a counting.)</em> The fermion content fixes the number of light sterile states; no extra symmetry is needed to make them light. A count of representations becomes a prediction for an experiment.</p>
+<p><strong>What it would add.</strong> A case where "how many neutrinos are there" is answered by anomaly bookkeeping rather than by data. The corpus already has an article on the number of generations; this is the same question asked in a different model.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-number-of-generations-and-the-biquaternion-algebra.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-one-relation-between-the-two-seesaws">4. One relation between the two seesaws</h3>
+<p><strong>The idea.</strong> <em>(a formula.)</em> $M_{\nu_L}=\frac{v_L^2}{v_R^2}M_{\nu_R}$ says the left-handed and right-handed type-III contributions differ only by the squared ratio of the two vacuum expectation values. The structure is parity-symmetric; only the scale differs.</p>
+<p><strong>What it would add.</strong> A very compact instance of "the same object on both sides, at different scales" — the recurring shape of left-right predictions, in its simplest form.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/su2l-times-su2r-two-sides-six-generators-one-group.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

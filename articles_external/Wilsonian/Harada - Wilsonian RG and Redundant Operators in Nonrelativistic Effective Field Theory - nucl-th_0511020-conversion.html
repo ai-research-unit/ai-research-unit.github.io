@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wilsonian RG and Redundant Operators in Nonrelativistic Effective Field Theory — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Harada - Wilsonian RG and Redundant Operators in Nonrelativistic Effective Field Theory -…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="wilsonian-rg-and-redundant-operators-in-nonrelativistic-effective-field-theory"><strong>Wilsonian RG and Redundant Operators in Nonrelativistic Effective Field Theory</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>nucl-th/0511020 [nucl-th]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Koji Harada, Kenzo Inoue, Hirofumi Kubo</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v3, 21 April 2006</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>6 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Harada - Wilsonian RG and Redundant Operators in Nonrelativistic Effective Field Theory - nucl-th_0511020-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Harada - Wilsonian RG and Redundant Operators in Nonrelativistic Effective Field Theory - nucl-th_0511020.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-action-as-input-the-quadratic-part-the-interaction-part-and-the-truncation.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Harada - Wilsonian RG and Redundant Operators in Nonrelativistic Effective Field Theory - nucl-th_0511020.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper takes the "pionless" nuclear effective theory, two nucleons with contact interactions and a momentum cutoff, and asks what a Wilsonian step does to operators that are proportional to the equation of motion. Such operators are called redundant and are normally removed by a field redefinition; the authors show that removing them is not free, because the redefinition carries a Jacobian that is itself a series of local interactions and therefore shifts the other couplings. They prove that the off-shell two-nucleon amplitude cannot be renormalized at all without the redundant operator — three equations, one for each of $p_0$, $p_1$, $p_2$, for two couplings — and then derive the exact relation between the couplings of the theory with the operator and those of the theory without it. With that relation they write the flow of the reduced set of couplings, find a non-trivial fixed point, and renormalize the off-shell amplitude there.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-pionless-theory-and-its-operator-list">The Pionless Theory and Its Operator List</h3>
+<p>The theory is</p>
+<p>$$
+\mathcal L=N^{\dagger}\left(i\partial_t+\frac{\nabla^2}{2M}\right)N-C_0\left(N^{\mathsf T}N\right)^{\dagger}\left(N^{\mathsf T}N\right)+C_2\left[\left(N^{\dagger}N\right)N^{\mathsf T}\overleftrightarrow{\nabla}^{2}N+\text{h.c.}\right]+\cdots \qquad(\text{paper 3.1}),
+$$</p>
+<p>with $N$ a spinless nucleon field, $M$ the nucleon mass and $C_0$, $C_2$ the leading contact couplings. The operator $\overleftrightarrow{\nabla}^2$ is defined in the paper's (3.2) by left- and right-acting gradients; its only role here is the momentum-space vertex it produces,</p>
+<p>$$
+V(p_1,p_2)=C_0+4C_2\left(p_1^2+p_2^2\right)+\cdots \qquad(\text{paper 3.4}),
+$$</p>
+<p>with $p_0$ the centre-of-mass energy and $p_1$, $p_2$ the initial and final relative momenta, held independent of $p_0$ because the amplitude is off shell. Spin is neglected; the authors state the results are identical to the spin-singlet channel. Galilean boost invariance must be preserved, and six-nucleon operators such as $(N^{\dagger}N)^3$ do not contribute in the two-particle sector.</p>
+<p>The two-particle amplitude obeys the Lippmann–Schwinger equation, and with a cutoff $\Lambda$ on the relative momentum and an expansion to quadratic order in each momentum,</p>
+<p>$$
+A(p_0,p_1,p_2)=x(p_0)+y(p_0)\left(p_1^2+p_2^2\right)+z(p_0)\,p_1^2p_2^2 \qquad(\text{paper 3.5}),
+$$</p>
+<p>it solves in closed form, $x=C_0+16C_2^2I_2/D$, $y=4C_2(1-4C_2I_1)/D$, $z=16C_2^2I_0/D$ (paper 3.6–3.8), with</p>
+<p>$$
+D=1-C_0I_0-8C_2I_1+16C_2^2I_1^2-16C_2^2I_0I_2 \qquad(\text{paper 3.9}),
+$$</p>
+<p>$$
+I_n=-\frac{M}{2\pi^2}\int_0^{\Lambda}dk\,\frac{k^{2n+2}}{k^2+\mu^2},
+\qquad
+\mu^2=-Mp_0-i\epsilon \qquad(\text{paper 3.10}).
+$$</p>
+<h3 id="why-the-off-shell-amplitude-cannot-be-renormalized-without-it">Why the Off-Shell Amplitude Cannot Be Renormalized Without It</h3>
+<p>On shell, the inverse amplitude is fitted to the scattering length $\alpha$ and effective range $r$,</p>
+<p>$$
+A^{-1}_{\text{on-shell}}=-\frac{M}{4\pi}\left(-\frac{1}{\alpha}+\frac{1}{2}rp^2+O(p^4)\right)-ip,
+\qquad p=\sqrt{Mp_0}=|p_1|=|p_2| \qquad(\text{paper 3.11}),
+$$</p>
+<p>which determines $C_0$ and $C_2$ as functions of $\Lambda$. Off shell, $\mu$ is an independent variable: the same three unknown functions $x$, $y$, $z$ must be matched with two couplings, and the authors state that the conventional method therefore does not renormalize the off-shell amplitude. The offending terms contain $p_1^2+\mu^2$ or $p_2^2+\mu^2$, that is $\nabla^2+Mp_0$ in position space, and the operator proportional to the equation of motion is what removes them. That operator is</p>
+<p>$$
+2B\left(N^{\dagger}N\right)\left[N^{\mathsf T}\left(i\partial_t+\frac{\nabla^2}{2M}\right)N\right]+\text{h.c.} \qquad(\text{paper 3.12}),
+$$</p>
+<p>with $B$ a coupling constant; it is local and symmetry-allowed, so the Wilsonian step generates it, and it is usually discarded by the field redefinition</p>
+<p>$$
+N\to N-2B\,N^{\dagger}N^{\mathsf T}N \qquad(\text{paper 3.13}).
+$$</p>
+<h3 id="the-jacobian-and-the-equivalence-relation">The Jacobian and the Equivalence Relation</h3>
+<p>The standard argument that the $S$-matrix does not depend on the choice of field variables multiplies the Klein–Gordon operator into each leg and uses the single-particle pole; the authors restate it and then point out that in the path integral the two theories differ by the Jacobian $\det|Df/D\varphi|^{-1}$, which introduces new interactions. For a fermionic theory the transformation mixes $N$ and $N^{\dagger}$, which is neither a point transformation nor in general a canonical one, and the Jacobian is non-trivial. It may usually be dropped because in perturbation theory it gives higher orders and in dimensional regularisation it vanishes; the pionless theory, however, is solved non-perturbatively and a Wilsonian analysis cannot use dimensional regularisation, so the Jacobian must be kept. Since the transformation is local and derivative-free, the Jacobian is a series of local operators satisfying the symmetry of the theory, all of which are already in the Lagrangian, so its net effect is to shift the couplings. The shifts are fixed indirectly, by requiring the transformed theory (without $B$) to have the same amplitude as the original one (with $B$): the vertex becomes</p>
+<p>$$
+V'(p_0,p_1,p_2)=C_0'+4C_2'\left(p_1^2+p_2^2\right)-2B\left[p_0-\left(p_1^2+p_2^2\right)/2M\right]+\cdots \qquad(\text{paper 3.14}),
+$$</p>
+<p>that is, $C_0\to C_0'-2Bp_0$ and $4C_2\to 4C_2'+B/M$ inside $V$. Demanding the off-shell proportionality of the denominators,</p>
+<p>$$
+D(C_0,C_2)=R(B)\,D'(C_0',C_2',B) \qquad(\text{paper 3.20}),
+$$</p>
+<p>gives the solution</p>
+<p>$$
+C_2=\frac{1}{4L_3}\left[1-R\sqrt{1-\left(4C_2'+\frac{B}{M}\right)L_3}\right],
+\qquad
+R=\left(1-\frac{2B}{M}L_3\right)^{-1},
+\qquad
+L_n=-\frac{1}{n}\frac{M\Lambda^n}{2\pi^2} \qquad(\text{paper 3.21b, 3.21c, 3.22}),
+$$</p>
+<p>together with (paper 3.21a), which gives $C_0$ in the same closed form, built from $R$, the same square root, and the combination $\left(4C_2'+B/M\right)^2L_5$. The expression for $C_2$ above is quoted as printed; the argument of its square root is not recovered cleanly by the text extraction, and the printed form does not visibly reduce to $C_2=C_2'$ at $B=0$, which the authors state it does. The authors stress four features: with $B=0$ the solution reduces to the identity, $C_0=C_0'$, $C_2=C_2'$, $R=1$; $C_0$ and $C_2$ are linear in $C_0'$ and $C_2'$; $C_0$ contains $C_2'$; and the coefficient of $C_0'$ in $C_0$ and that of $C_2'$ in $C_2$ are not equal. The last is not what a Jacobian depending only on $B$ would give, and they state that they suspect it comes from the definition of the composite operator $N^{\dagger}N$.</p>
+<h3 id="the-flow-in-the-reduced-variables">The Flow in the Reduced Variables</h3>
+<p>The dimensionless couplings are</p>
+<p>$$
+\gamma_0=\frac{M\Lambda}{2\pi^2}C_0',
+\qquad
+\gamma_2=\frac{M\Lambda^3}{2\pi^2}\,4C_2',
+\qquad
+\beta=\frac{\Lambda^3}{2\pi^2}B \qquad(\text{paper 4.1}),
+$$</p>
+<p>and demanding that the inverse amplitude, expanded in $p_1^2$, $p_2^2$ and $\mu^2$, be independent of $\Lambda$ gives, with $X=1+(\gamma_2+\beta)/3$, $Y=\gamma_0-(\gamma_2+\beta)^2/5$, $Z=2\gamma_2+(\gamma_2+\beta)^2/3$,</p>
+<p>$$
+\Lambda\frac{dX}{d\Lambda}=-\frac{(1-X)(Y+3X^2)}{X},
+\qquad
+\Lambda\frac{dY}{d\Lambda}=\frac{Y(6X^3-5X^2+2XY-Y)}{X^2},
+\qquad
+\Lambda\frac{dZ}{d\Lambda}=\frac{Y^2}{X^2}-3Z+6XZ+\frac{2YZ}{X} \qquad(\text{paper 4.2}).
+$$</p>
+<p>Besides the trivial fixed point $(X,Y,Z)=(1,0,0)$, that is $(\gamma_0,\gamma_2,\beta)=(0,0,0)$, there is</p>
+<p>$$
+(X^*,Y^*,Z^*)=(1,-1,-1),
+\qquad
+(\gamma_0^*,\gamma_2^*,\beta^*)=\left(-1,-\tfrac12,\tfrac12\right) \qquad(\text{paper 4.3}),
+$$</p>
+<p>at which the theory is scale invariant and the scattering length is infinite. Linearising, $\gamma_i=\gamma_i^*+\epsilon_i$, gives $\Lambda\dot\epsilon_0=-\epsilon_0-2\epsilon_2-2\epsilon_\beta$, $\Lambda\dot\epsilon_2=-2\epsilon_0-\frac23\epsilon_2-\frac53\epsilon_\beta$, $\Lambda\dot\epsilon_\beta=2\epsilon_0+\frac83\epsilon_2+\frac{11}{3}\epsilon_\beta$ (paper 4.5), with eigenvalues $2$, $1$ and $-1$ and eigenvectors $(2,1,-4)$, $(0,-1,1)$, $(1,1,-1)$ (paper 4.6). The negative eigenvalue means one relevant combination of operators; the inverse scattering length is identified as the order parameter, and the real world sits a little away from the fixed point. The reduced flow, for the set $(C_0',C_2')$ with $B=0$, is obtained by lowering the cutoff one step, keeping the generated $\delta B$ in the intermediate set and eliminating it with (paper 3.21); the authors note that the equations so obtained are identical to those from the $\Lambda$ independence of the on-shell amplitude.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-redundant-operators-are-generated-and-must-be-kept">1. Redundant operators are generated and must be kept</h3>
+<p><strong>The idea.</strong> A Wilsonian step produces every local operator the symmetry allows, including those proportional to the equation of motion. Dropping them is legitimate only if their coefficients are carried into the others by the correct relation; a calculation that simply omits them is not renormalizable off shell, and the failure is visible as three conditions on two couplings.</p>
+<p><strong>What it would add.</strong> A mechanism, and a sharp criterion for when the operator list may be shortened: by the equivalence relation, not by taste.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-action-as-input-the-quadratic-part-the-interaction-part-and-the-truncation.md</code>, which already contains the closest statement in the corpus — "Only the sum is physical. The split into $\mathcal L_2$ and $\mathcal L_{\ge3}$ is bookkeeping, and it moves under field redefinitions and changes of expansion point" — and which exhibits the movement on the corpus's quartic, where expanding about a background gives the fluctuation two masses in the ratio $3:1$. What the article does not have is the other half: that the redefinition also shifts the <em>coefficients</em>, through a Jacobian, so that the shortened list is a different list and not the same list regrouped.</p>
+<p><strong>What stands in the way.</strong> The corpus's criterion is the $S$-matrix and the on-shell residue; the paper's criterion is the off-shell amplitude, which the corpus never forms. And the mechanism needs the non-perturbative, finite-cutoff setting: in dimensional regularisation the Jacobian vanishes, and the corpus's invariance-safe regulator <em>is</em> dimensional regularisation. The two requirements — a cutoff one can flow and a regulator that leaves the Jacobian visible — are the same conflict the corpus records in <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<h3 id="2-the-jacobian-of-a-field-redefinition-is-a-physical-shift">2. The Jacobian of a field redefinition is a physical shift</h3>
+<p><strong>The idea.</strong> Removing a redundant operator by redefining the field is a change of integration variable in a path integral, and a change of variable has a Jacobian. For a transformation that mixes a field with its conjugate the Jacobian is neither trivial nor a point transformation; it is a series of local operators, and its effect is to redefine the couplings in a way that depends on the eliminated coupling $B$ and, unexpectedly, on the surviving ones.</p>
+<p><strong>What it would add.</strong> A formula and a caution: the corpus's statement that a field redefinition moves the split is true but incomplete, because it ignores the measure factor that moves with it.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-action-as-input-the-quadratic-part-the-interaction-part-and-the-truncation.md</code>, for the statement being completed, and <code>articles_physics/the-path-integral-and-the-proca-equation-in-biquaternionic-polar-variables.md</code>, where the corpus does carry a Jacobian, for the change to polar variables. Neither carries a Jacobian for a transformation mixing a field with its conjugate.</p>
+<p><strong>What stands in the way.</strong> The corpus's path integral is written on a measure it declares to be outside the algebra; a Jacobian for a field redefinition is a statement about that measure and would sit where the algebra has no purchase. The import is a warning about a manipulation, not an object the corpus can hold: it changes what the corpus is allowed to say about field redefinitions, and nothing it can compute from $\mathbb{B}$.</p>
+<h3 id="3-the-off-shell-amplitude-as-the-object-that-fixes-the-basis">3. The off-shell amplitude as the object that fixes the basis</h3>
+<p><strong>The idea.</strong> The on-shell amplitude determines fewer combinations than exist; the off-shell one determines more, and the gap is exactly the redundant direction. Renormalizing off shell therefore forces the extra operator into the list, and the flow written in the reduced variables is the flow of a <em>different</em> set of couplings, related to the original by (paper 3.21).</p>
+<p><strong>What it would add.</strong> A reading of what a coupling in an effective theory is a coupling <em>of</em>: a coefficient in a basis, with the basis fixed by the class of observables one keeps, not by the theory alone.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/scattering-for-the-quaternionic-dirac-operator-the-lippmann-schwinger-equation-the-radiation-condition-and-faddeevs-greens-function.md</code>, which treats the Lippmann–Schwinger equation for the quaternionic Dirac operator with the radiation condition and Faddeev's Green function, and <code>articles_physics/the-leading-order-tree-diagrams-as-the-stationary-phase-of-the-path-integral.md</code>, whose "observables" section places amputation and the on-shell residue on the ladder and states what each rung discards. The corpus is on-shell throughout; the off-shell amplitude as a renormalization condition is not among its objects.</p>
+<p><strong>What stands in the way.</strong> Off-shell amplitudes are not observables, and the corpus's reduction is built to end at observables. Keeping the off-shell object means keeping a gauge-, scheme- and basis-dependent intermediate, and defending it as the thing renormalized. That is coherent — the paper does it — but it is a change in what the corpus counts as a result, not an extra formula. Rank last for that reason, though it is the paper's own sharpest claim.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

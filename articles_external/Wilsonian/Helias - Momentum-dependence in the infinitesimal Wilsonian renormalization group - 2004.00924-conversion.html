@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Momentum-dependence in the infinitesimal Wilsonian renormalization group — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Helias - Momentum-dependence in the infinitesimal Wilsonian renormalization group -…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="momentum-dependence-in-the-infinitesimal-wilsonian-renormalization-group"><strong>Momentum-dependence in the infinitesimal Wilsonian renormalization group</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2004.00924 [cond-mat.stat-mech]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Moritz Helias</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 20 August 2020</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>12 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Helias - Momentum-dependence in the infinitesimal Wilsonian renormalization group - 2004.00924-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Helias - Momentum-dependence in the infinitesimal Wilsonian renormalization group - 2004.00924.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Helias - Momentum-dependence in the infinitesimal Wilsonian renormalization group - 2004.00924.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Derives the infinitesimal momentum-shell RG without the projector formalism, diagrammatically, and shows two things about its structure.</p>
+<ol>
+<li><strong>The one-loop appearance is exact, not an approximation.</strong> A single-loop diagrammatic structure is not a truncation; it is what the exact flow looks like once the propagator is the full one.</li>
+<li><strong>Momentum dependence of vertices turns the flow into a delay differential equation</strong> in the flow parameter, with delays set by the external momenta.</li>
+</ol>
+<p>The second is a structural novelty worth understanding: the flow at scale $\ell$ refers to values of the couplings at <em>other</em> scales, so the equation is not local in $\ell$.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-problem-with-the-standard-derivation">The problem with the standard derivation</h3>
+<blockquote>
+<p>"Wilson's original formulation of the renormalization group is perturbative in nature. We here present an alternative derivation of the infinitesimal momentum shell RG, akin to the Wegner and Houghton scheme, that is a priori exact."</p>
+</blockquote>
+<h3 id="the-one-loop-point">The one-loop point</h3>
+<blockquote>
+<p>"To this end we show that in fact a continuous Wilsonian RG equation with sharp cutoff can be derived naturally without the projector formalism by Wegner and Houghton and be interpreted diagrammatically. Our derivation in particular shows that there is no approximation implied by going to only a single loop."</p>
+</blockquote>
+<p>This corrects a persistent misreading. The exact RG is often described as "one-loop", and that is taken to mean "approximate". It is not: the one-loop topology is exact, because the contracted propagator is the full, scale-dependent one and the vertex is the full one. Only the <em>truncation</em> of the vertex expansion is an approximation.</p>
+<blockquote>
+<p>"We find that again tree diagrams appear, but their treatment is actually quite simple: one can systematically keep only those tree diagrams that are needed to integrate the remainder of the flow equation that is composed of individual vertices with a single pair of legs contracted."</p>
+</blockquote>
+<h3 id="the-delay-equation">The delay equation</h3>
+<blockquote>
+<p>"This leads to a delayed functional differential equation in the cutoff parameter, where the delays depend on the external momenta. The structure of the resulting diagrams is in fact identical to those of the Wetterich equation."</p>
+</blockquote>
+<p>And the conclusion:</p>
+<blockquote>
+<p>"In conclusion, the dependence of vertices on external momenta is crucial to understand the integration of the flow equation. Formally this means that treating momentum-dependence of vertices requires the solution of a delay differential equation in $\ell$, where the delay is determined by the value of the external momenta."</p>
+</blockquote>
+<h3 id="why-the-delay-mechanically">Why the delay, mechanically</h3>
+<blockquote>
+<p>"all other propagators $G_{\ell'}$ belong to scales $\ell'&lt;\ell$ that have already been integrated out, so they carry momenta $|k'|&gt;\Lambda_\ell$; combined with the contribution akin to the second line of (14), the last statement extends to $\ell'=\ell$."</p>
+</blockquote>
+<p>A vertex appearing at scale $\ell$ with external momentum $k$ can only be contracted with propagators whose momenta are constrained by momentum conservation to be on or above the shell. So its value at $\ell$ depends on the vertex values at shells that were already integrated — hence a delay, and the delay length is set by $k$.</p>
+<h3 id="the-reassuring-ending">The reassuring ending</h3>
+<blockquote>
+<p>"Tree diagrams disappear from the final effective long-range theory, as one evaluates all quantities on the long-distance scale of small momenta."</p>
+</blockquote>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-the-exact-rg-is-one-loop-in-topology-and-exact-in-content">1. The exact RG is one-loop in topology and exact in content</h3>
+<p><strong>The idea.</strong> The flow equation contracts a single pair of legs with a full propagator between two full vertices. That is the topology of a one-loop diagram. It is exact — not because loops are being neglected but because the only thing the flow can do at a single step is contract one pair.</p>
+<p><strong>What it would add.</strong> A correction to a common framing. If the corpus describes its flow as "one-loop" and readers infer "approximate", this is the paragraph to cite. It also gives the right way to think about improving a computation: not by adding loops, but by improving the vertex and propagator that enter the one-loop structure.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-solving-the-flow-properly-requires-a-delay-equation">2. Solving the flow properly requires a delay equation</h3>
+<p><strong>The idea.</strong> Because a vertex at scale $\ell$ with external momentum $k$ depends on vertices at other scales, the flow is a functional delay differential equation, with delays determined by momentum. Treating it as an ODE in $\ell$ — which every truncation does implicitly — is an assumption about momentum dependence, not a property of the equation.</p>
+<p><strong>What it would add.</strong> An explanation of <em>why</em> the derivative expansion truncates so brutally. Ignoring momentum dependence is not only dropping terms; it is changing the type of the equation. That reframes the truncation error: it is not a small perturbation of a well-posed problem, it is a different problem. Worth stating, because it explains a phenomenon (slow convergence of derivative expansions) that the corpus will encounter.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the truncation discussion.</p>
+<p><strong>What stands in the way.</strong> Requires keeping momentum dependence, which is the hard part.</p>
+<h3 id="3-tree-diagrams-drop-out-of-the-long-distance-theory">3. Tree diagrams drop out of the long-distance theory</h3>
+<p><strong>The idea.</strong> Tree-level structures appear in the intermediate steps of the flow but do not survive into the effective long-distance description; evaluated at small momenta, they vanish.</p>
+<p><strong>What it would add.</strong> A reason not to worry about tree-level contributions when extracting long-distance physics from a flow — and a caution about reading them off at intermediate scales, where they are present but transient. Useful when the corpus compares a flow result with a classical (tree-level) computation: agreement or disagreement at intermediate scales may be an artefact.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> The statement is made for the sharp-cutoff scheme; other schemes differ in detail.</p>
+<p><em>Not absorbed:</em> the diagrammatic derivation itself, the treatment of the sharp cutoff without projectors, the two approximations used to close the equations, and the worked examples.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

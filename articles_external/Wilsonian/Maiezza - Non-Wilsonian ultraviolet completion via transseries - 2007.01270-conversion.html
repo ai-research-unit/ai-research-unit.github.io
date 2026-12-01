@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Non-Wilsonian ultraviolet completion via transseries — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Maiezza - Non-Wilsonian ultraviolet completion via transseries - 2007.01270.pdf — a PDF in a…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="non-wilsonian-ultraviolet-completion-via-transseries"><strong>Non-Wilsonian ultraviolet completion via transseries</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2007.01270 [hep-th]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Alessio Maiezza, Juan Carlos Vasquez</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v3, 28 November 2020</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (preprints RBI-ThPhys-2020-19, ACFI-T20-06)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>25 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Maiezza - Non-Wilsonian ultraviolet completion via transseries - 2007.01270-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Maiezza - Non-Wilsonian ultraviolet completion via transseries - 2007.01270.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Maiezza - Non-Wilsonian ultraviolet completion via transseries - 2007.01270.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Asks what happens to the renormalisation programme when the perturbative series is resummed properly rather than treated as an asymptotic expansion. The answer has three parts. Borel–Écalle resummation introduces an arbitrary constant $C$ into the solution of the renormalisation group equation, and $C$ parametrises genuinely new physics. For one range of $C$ the $\phi^4$ model acquires a non-perturbative ultraviolet fixed point and is self-complete without any new particles. For another range there is no fixed point, and then the scalar mass is quadratically sensitive to the cutoff <strong>even in dimensional regularisation</strong>, where naive power counting says it cannot be. And neither option is Wilsonian: the completion "cannot be obtained by integrating out heavy degrees of freedom".</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="why-resummation-changes-the-question">Why resummation changes the question</h3>
+<p>Perturbative renormalisation is defined order by order, and at any finite order the Bogoliubov counterterms suffice. The $n!$ growth of the expansion coefficients does not produce divergences until $n\to\infty$, at which point the series must be Borel–Laplace resummed, and the resummation is obstructed by renormalons — poles on the integration path. "The presence of renormalons obscures the idea of renormalization because they make it to depend on the size of the coupling constant", and they "make fuzzy the border between a renormalizable and a non-renormalizable model".</p>
+<p>The framework is resurgent transseries: a solution of the form</p>
+<p>$$
+\beta_{\text{eff}}=\beta_{\text{pert}}+\sigma\,e^{-2/(\beta_1 g)}\beta_{\text{non-pert}}+\dots
+$$</p>
+<p>with $\sigma$ an arbitrary transseries parameter, which the authors call $C$. Two facts about $C$ carry the paper. It is <strong>not fixed by any local condition</strong> — it is the residue of the renormalon ambiguity, and choosing it is a choice of resummation prescription. And <strong>different choices give different physics</strong>, not different approximations to the same physics.</p>
+<h3 id="the-two-outcomes">The two outcomes</h3>
+<p><strong>A UV fixed point.</strong> For a range of $C$, $\beta_{\text{eff}}$ acquires a zero at accessible coupling, and it is ultraviolet-attractive. The paper's figure plots $\beta_{\text{eff}}$ against the critical coupling for several $C$ and marks the fixed points. Then "when there is a fixed point dimensional transmutation does not take place ... the coupling becomes a function of the transseries parameter $C$ and in practice, the interactive model is modified via the effective coupling $g(\mu)\mapsto g_{\text{eff}}(\mu,C)$", so that "for given values of $C$ ... the model remains fundamental at any scale and is truly UV-complete". No $\phi^6$ or higher operators are needed — unlike the asymptotic-safety route, where the fixed point requires the higher-dimension terms and its existence is hostage to the truncation.</p>
+<p><strong>No fixed point.</strong> Then the theory is an effective theory with a cutoff, and — the striking claim — "the scalar mass is quadratically-sensitive to the cut-off, even working in dimensional regularization". The mechanism is the non-local counterterm forced by the resummation,</p>
+<p>$$
+\Delta\mathcal L=\phi(x)\int d^4y\,F(x-y)\phi(y) \qquad(\text{paper 51}),
+$$</p>
+<p>which by the operator product expansion generates the whole tower $\sum_{2n}g_{2n}\phi^{2n}$ (paper 52, 53) — but only asymptotically, so "OPE captures only a part of the non-local term", and the term as a whole "is per se a non-Wilsonian modification of the lagrangian".</p>
+<h3 id="why-it-is-not-wilsonian">Why it is not Wilsonian</h3>
+<p>The argument is a clean dilemma, and it is the part most worth importing. Suppose the non-renormalisable Lagrangian with all the higher operators is obtained by integrating out heavy states. Then there is a cutoff $\Lambda=M$, and "the notion of scale invariance is by definition in contradiction with any finite energy scale". Suppose instead no heavy states are referenced. Then "the hierarchy of the higher-order operators ... is lost", there is "no rationale to stop the expansion", and "even finding a UV fixed point from a given number of higher-order operators, one cannot guarantee that the result is not invalidated by the inclusion of additional terms".</p>
+<p>So a Wilsonian UV fixed point is either a fixed point with a cutoff in it — which is not scale invariance — or a fixed point in an uncontrolled expansion. Resurgence, the authors claim, supplies the missing rationale because the transseries is generated by an ordinary differential equation rather than by truncation.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-fixed-point-with-a-cutoff-is-a-contradiction">1. A fixed point with a cutoff is a contradiction</h3>
+<p><strong>The idea.</strong> Scale invariance means no preferred scale. A Wilsonian fixed point lives in a theory with a cutoff $\Lambda$, and $\Lambda$ is a preferred scale. So a "Wilsonian UV fixed point" is either scale invariance emergent below $\Lambda$ — in which case it is not UV — or a statement about a truncated expansion — in which case it is not established. Either the fixed point is exact and the cutoff is gone, or the cutoff is there and the fixed point is approximate.</p>
+<p><strong>What it would add.</strong> A sharp constraint on the corpus's fixed-point language, which treats fixed points as exact objects of a flow that has a cutoff. The corpus says "the fixed points and their stability, not the trajectories, are the scheme-independent content"; this paper says the fixed point itself may be a truncation artefact unless something fixes the operator content independently. That is a stronger and more uncomfortable claim, and it should be recorded as such.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the fixed-point classification and the truncation rule.</p>
+<p><strong>What stands in the way.</strong> The argument is about a specific route to a UV fixed point (asymptotic safety with higher operators) and does not touch fixed points in the infrared, where the cutoff is removed and no contradiction arises. The corpus's fixed points are mostly IR, so the constraint may apply only to the parts of the corpus that claim UV completion.</p>
+<h3 id="2-resummation-brings-in-a-constant-that-is-physics-not-bookkeeping">2. Resummation brings in a constant that is physics, not bookkeeping</h3>
+<p><strong>The idea.</strong> The Borel–Écalle resummation of a renormalon-ambiguous series is not unique; it requires a choice, and the choice is a parameter $C$. Different $C$ give different beta functions and different ultraviolet behaviour. So the theory does not determine its own UV completion — a one-parameter family of completions exists, and something outside perturbation theory must select one.</p>
+<p><strong>What it would add.</strong> A concrete counterexample to "the theory is its perturbative expansion plus renormalisation conditions". The corpus treats a beta function as determined by the couplings; here it is determined by the couplings <em>and</em> a number that no local computation fixes. It is the same shape of problem as a vacuum angle, and it is more serious because it afflicts the ultraviolet rather than the vacuum.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the beta function, as a limitation on what a perturbative beta function can determine.</p>
+<p><strong>What stands in the way.</strong> The whole construction requires renormalons, i.e. a non-asymptotically-free theory with an infrared Landau-type singularity. The corpus's $\mathrm{SU}(3)$ sector is asymptotically free and has no such ambiguity. The import is a scope statement about which theories have it.</p>
+<h3 id="3-quadratic-sensitivity-without-a-cutoff">3. Quadratic sensitivity without a cutoff</h3>
+<p><strong>The idea.</strong> In dimensional regularisation, power divergences are absent by construction, and the standard statement is that the scalar mass is protected. Here the mass is quadratically sensitive to a high scale <em>anyway</em>, because the resummation forces a non-local term whose OPE expansion has a quadratic piece. The sensitivity was never absent; it was hidden by the regularisation.</p>
+<p><strong>What it would add.</strong> A third position on the tuning question, distinct from Branchina's (real, a property of the off-critical flow) and Rosaler's (convention, a property of a parametrisation). Here the tuning is real <em>and</em> dimensionally-regularisation-invisible, which explains why the two camps in the literature could each be right within their own scheme and wrong about the other's.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-hierarchy-problem-and-naturalness.md</code>, alongside the Branchina and Rosaler notes, as the third reading of the same number.</p>
+<p><strong>What stands in the way.</strong> The derivation depends on the transseries structure of a specific model and on a particular treatment of the renormalon ambiguity; it is not a general theorem. And the corpus works with a sharp cutoff, where the sensitivity is manifest rather than hidden, so the point is explanatory rather than corrective for the corpus.</p>
+<p><em>Not absorbed:</em> the resurgence machinery for ordinary differential equations, the Borel-plane analysis, the Meijer-G approximants, the discussion of classicalisation, and the comparison with the lattice $\phi^4$ and $\phi^6$ results.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

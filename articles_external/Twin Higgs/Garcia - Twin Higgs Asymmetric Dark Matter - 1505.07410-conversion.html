@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Twin Higgs Asymmetric Dark Matter — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Twin Higgs/Garcia - Twin Higgs Asymmetric Dark Matter - 1505.07410.pdf — a PDF in a subfolder of…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="twin-higgs-asymmetric-dark-matter"><strong>Twin Higgs Asymmetric Dark Matter</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1505.07410 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Isabel García García, Robert Lasenby, John March-Russell</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 16 September 2015</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>Phys. Rev. Lett. 115, 121801 (2015)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>6 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Twin Higgs/Garcia - Twin Higgs Asymmetric Dark Matter - 1505.07410-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Twin Higgs/Garcia - Twin Higgs Asymmetric Dark Matter - 1505.07410.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/three-gaps-in-the-standard-model.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Twin Higgs/Garcia - Twin Higgs Asymmetric Dark Matter - 1505.07410.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper studies asymmetric dark matter in the fraternal twin Higgs, where the twin sector has gauged $SU(3)'\times SU(2)'$ and only third-generation twin fermions. Naturalness requires a twin QCD scale of $0.5$–$20$ GeV and a heavy twin top, and the paper works in the regime of a light twin bottom, $m_{b'}\ll\Lambda'_{QCD}$, where the twin theory has a single scale and no light pions. A twin baryon asymmetry then gives a dark matter candidate: the spin-$3/2$ twin baryon $\Delta'\sim b'b'b'$, whose mass is dynamically about $5\Lambda'_{QCD}$, which lands in the preferred range for the observed dark matter to baryon ratio of about five. Gauging $U(1)'$ gives twin atoms, bound states of $\Delta'$ and $\tau'$, which also work and can change halo properties. The mass and relic estimates are computed from the twin QCD dynamics.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-setting">The Setting</h3>
+<p>"We study Asymmetric Dark Matter (ADM) in the context of the minimal (Fraternal) Twin Higgs solution to the little hierarchy problem, with a twin sector with gauged $SU(3)'\times SU(2)'$, a twin Higgs, and only third generation twin fermions."</p>
+<h3 id="the-scales">The Scales</h3>
+<p>"Naturalness requires the QCD$'$ scale $\Lambda'_{QCD}\simeq 0.5-20$ GeV, and $t'$ to be heavy. We focus on the light $b'$ quark regime, $m_{b'}\ll\Lambda'_{QCD}$, where QCD$'$ is characterised by a single scale $\Lambda'_{QCD}$ with no light pions."</p>
+<h3 id="the-candidate">The Candidate</h3>
+<p>"A twin baryon number asymmetry leads to a successful DM candidate: the spin-3/2 twin baryon, $\Delta'\sim b'b'b'$, with a dynamically determined mass ($\sim 5\Lambda'_{QCD}$) in the preferred range for the DM-to-baryon ratio $\Omega_{DM}/\Omega_{baryon}\simeq 5$."</p>
+<h3 id="the-atoms">The Atoms</h3>
+<p>"Gauging the $U(1)'$ group leads to twin atoms ($\Delta'$-$\tau'$ bound states) that are successful ADM candidates in significant regions of parameter space, sometimes with observable changes to DM halo properties."</p>
+<h3 id="why-it-is-attractive">Why It Is Attractive</h3>
+<p>The dark matter mass is not a free parameter: it is the mass of a bound state of three twin bottoms, fixed by the twin confinement scale, which naturalness already restricts. The coincidence $\Omega_{DM}/\Omega_{baryon}\simeq 5$ follows from the same asymmetry that makes the visible baryons, transferred to a sector whose baryon mass is a few GeV.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-mass-from-confinement">1. A mass from confinement</h3>
+<p><strong>The idea.</strong> <em>(a number.)</em> The dark matter mass is about five times a confinement scale, which is the only scale in the sector.</p>
+<p><strong>What it would add.</strong> A mass that is a dynamical output, in the way the proton mass is.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-chiral-condensate-and-dynamical-symmetry-breaking-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus has one confinement scale, the visible one.</p>
+<h3 id="2-an-asymmetry-shared-between-sectors">2. An asymmetry shared between sectors</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> A baryon asymmetry in the twin sector mirrors the visible one, and the observed ratio of dark to visible matter follows from the mass ratio of the two baryons.</p>
+<p><strong>What it would add.</strong> A reason for the order-one coincidence $\Omega_{DM}/\Omega_b\simeq 5$ rather than an accident.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/three-gaps-in-the-standard-model.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus lists the abundances as inputs.</p>
+<h3 id="3-a-spin-32-bound-state">3. A spin-3/2 bound state</h3>
+<p><strong>The idea.</strong> <em>(a formula.)</em> Three constituent fermions with no light pions give a spin-$3/2$ ground state, so the dark matter has spin two units above the proton's.</p>
+<p><strong>What it would add.</strong> A dark matter candidate with a specified spin, hence a specified scattering structure.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-dirac-equation.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's fermion discussion is for spin one-half only.</p>
+<h3 id="4-bound-states-of-dark-matter-and-a-dark-lepton">4. Bound states of dark matter and a dark lepton</h3>
+<p><strong>The idea.</strong> <em>(a prediction.)</em> Twin atoms change the halo properties because they are dissipative and can cool.</p>
+<p><strong>What it would add.</strong> A dark sector with chemistry, of the kind the corpus lacks entirely.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/cosmology-in-the-biquaternion-framework-the-carried-metric-and-the-missing-source.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural, but the corpus has no second sector.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

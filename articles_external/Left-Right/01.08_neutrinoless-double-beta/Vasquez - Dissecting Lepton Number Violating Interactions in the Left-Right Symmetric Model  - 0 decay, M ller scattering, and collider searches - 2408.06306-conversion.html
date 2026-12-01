@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dissecting Lepton Number Violating Interactions in the Left-Right Symmetric Model: $0\nu\beta\beta$ Decay, Møller Scattering and Collider Searches — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.08_neutrinoless-double-beta/Vasquez - Dissecting Lepton Number Violating Interactions in the…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="dissecting-lepton-number-violating-interactions-in-the-left-right-symmetric-model-math10-decay-mller-scattering-and-collider-searches"><strong>Dissecting Lepton Number Violating Interactions in the Left-Right Symmetric Model: $0\nu\beta\beta$ Decay, Møller Scattering and Collider Searches</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2408.06306 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Gang Li, Michael J. Ramsey-Musolf, Sebastián Urrutia Quiroga, Juan Carlos Vasquez</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 30 December 2025</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (ACFI-T24-06, INT-PUB-24-045)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>14 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.08_neutrinoless-double-beta/Vasquez - Dissecting Lepton Number Violating Interactions in the Left-Right Symmetric Model  - 0 decay, M ller scattering, and collider searches - 2408.06306-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.08_neutrinoless-double-beta/Vasquez - Dissecting Lepton Number Violating Interactions in the Left-Right Symmetric Model  - 0 decay, M ller scattering, and collider searches - 2408.06306.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-neutrino-and-majorana-fermions-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.08_neutrinoless-double-beta/Vasquez - Dissecting Lepton Number Violating Interactions in the Left-Right Symmetric Model  - 0 decay, M ller scattering, and collider searches - 2408.06306.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the last author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper studies the doubly charged right-handed scalar coupling to electrons, which escapes flavour-violation bounds, and works out how the decay, parity-violating Møller scattering and collider searches divide the parameter space, with the left-right mixing shifting the relative sensitivities.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-three-probes">The Three Probes</h3>
+<p>"we study the interplay of neutrinoless double beta ($0\nu\beta\beta$) decay, parity-violating Møller scattering, and high-energy colliders, resulting from the Yukawa interaction of the right-handed doubly-charged scalar to electrons, which could evade the severe constraints from charged lepton flavor violation."</p>
+<h3 id="the-extra-contribution">The Extra Contribution</h3>
+<p>"The $0\nu\beta\beta$ decay amplitude receives additional contributions from right-handed sterile neutrinos."</p>
+<h3 id="the-method">The Method</h3>
+<p>"The half-life, calculated in the effective field theory framework, allows for an improved description of the contributions involving non-zero mixing between left- and right-handed W bosons and those arising from exchanging a light right-handed neutrino."</p>
+<h3 id="the-shift">The Shift</h3>
+<p>"We find that the relative sensitivities between the low-energy (or high-precision) and high-energy experiments are affected by the left-right mixing."</p>
+<h3 id="the-gain">The Gain</h3>
+<p>"our results show how the interplay of collider and low-energy searches provides a manner to explore regions that are inaccessible to $0\nu\beta\beta$ decay experiments."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-coupling-that-escapes-the-usual-bounds">1. A coupling that escapes the usual bounds</h3>
+<p><strong>the idea.</strong> <em>(a loophole.)</em> The doubly charged scalar couples to electrons in a way flavour-violation searches do not constrain, so an entire channel stays open.</p>
+<p><strong>What it would add.</strong> A case where the standard constraint does not apply, which the corpus never considers.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-scattering-as-a-partner-to-decay">2. Scattering as a partner to decay</h3>
+<p><strong>the idea.</strong> <em>(a probe.)</em> Parity-violating Møller scattering measures the same coupling in a different process.</p>
+<p><strong>What it would add.</strong> A precision observable the corpus's low-energy discussions omit.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-relative-sensitivity-moves-with-a-parameter">3. Relative sensitivity moves with a parameter</h3>
+<p><strong>the idea.</strong> <em>(a subtlety.)</em> Which experiment is stronger depends on the mixing, so no single probe is best everywhere.</p>
+<p><strong>What it would add.</strong> A nuanced statement the corpus's bound comparisons lack.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-effective-field-theory-for-a-nuclear-process">4. Effective field theory for a nuclear process</h3>
+<p><strong>the idea.</strong> <em>(a method.)</em> The half-life is computed in an effective theory with all operators, so the result is systematically organised.</p>
+<p><strong>What it would add.</strong> A template for the corpus's own operator expansions.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-operators-of-the-algebra.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

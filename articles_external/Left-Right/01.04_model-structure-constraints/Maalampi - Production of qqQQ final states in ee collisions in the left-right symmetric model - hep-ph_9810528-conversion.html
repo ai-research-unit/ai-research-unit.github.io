@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Production of Four-Quark Final States in $e^-e^-$ Collisions in the Left-Right Symmetric Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.04_model-structure-constraints/Maalampi - Production of qqQQ final states in ee collisions…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="production-of-four-quark-final-states-in-math10-collisions-in-the-left-right-symmetric-model"><strong>Production of Four-Quark Final States in $e^-e^-$ Collisions in the Left-Right Symmetric Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/9810528</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>J. Maalampi, N. Romanenko</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 29 October 1998</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (HIP-1998-71/TH)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>24 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.04_model-structure-constraints/Maalampi - Production of qqQQ final states in ee collisions in the left-right symmetric model - hep-ph_9810528-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.04_model-structure-constraints/Maalampi - Production of qqQQ final states in ee collisions in the left-right symmetric model - hep-ph_9810528.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-neutrino-and-majorana-fermions-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.04_model-structure-constraints/Maalampi - Production of qqQQ final states in ee collisions in the left-right symmetric model - hep-ph_9810528.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper computes $e^-e^-\to q\bar q q\bar q$ in the left-right model, where the amplitude needs Majorana neutrino exchange and doubly charged Higgs exchange with a $W_R$ pair, and finds rates detectable below the $W_R$ threshold.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-reaction">The Reaction</h3>
+<p>"We consider the reaction $e^-e^-\to q\bar q q\bar q$ as a test of lepton number non-conservation in the framework of the left-right-symmetric electroweak model."</p>
+<h3 id="the-contributions">The Contributions</h3>
+<p>"The main contributions to this process are due to Majorana neutrino exchange in $t$-channel and doubly charged Higgs ($\Delta^{--}$) exchange in $s$-channel with a pair of right-handed weak bosons ($W_R$) as intermediate state."</p>
+<h3 id="the-rates">The Rates</h3>
+<p>"We show that in a linear $e^-e^-$ collider with the collision energy of 1 TeV (1.5 TeV) the cross section of this process is 0.01 fb (1 fb), and it will, for the anticipated luminosity of $10^{35}$ cm$^{-2}$, be detectable below the $W_R$ threshold."</p>
+<h3 id="the-sensitivity">The Sensitivity</h3>
+<p>"We study the sensitivity of the reaction on the masses of the heavy neutrino, $W_R$ and $\Delta^{--}$."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-two-diagrams-one-violation">1. Two diagrams, one violation</h3>
+<p><strong>The idea.</strong> <em>(a structure.)</em> Lepton number is violated in the $t$-channel by a Majorana neutrino and in the $s$-channel by a doubly charged scalar. Either alone gives a signal; together they may interfere.</p>
+<p><strong>What it would add.</strong> A case where two different fields carry the same quantum-number violation, so measuring the rate cannot separate them without further information.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-neutrino-and-majorana-fermions-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-below-threshold-is-where-the-reach-is">2. Below threshold is where the reach is</h3>
+<p><strong>The idea.</strong> <em>(a strategy.)</em> The signal survives below the energy needed to produce $W_R$ pairs, so the collider probes the model at energies where it cannot produce the mediator directly.</p>
+<p><strong>What it would add.</strong> A general strategy the corpus rarely records: virtual exchange buys reach below a production threshold.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-a-cross-section-of-a-hundredth-of-a-femtobarn">3. A cross section of a hundredth of a femtobarn</h3>
+<p><strong>The idea.</strong> <em>(a number.)</em> At 1 TeV the rate is 0.01 fb; at 1.5 TeV it is 1 fb. The growth is steep and the feasibility rests on luminosity.</p>
+<p><strong>What it would add.</strong> A concrete illustration of how a collider proposal is judged: rate against luminosity, not rate alone.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parton-model-and-deep-inelastic-scattering.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-four-quarks-and-no-background">4. Four quarks and no background?</h3>
+<p><strong>The idea.</strong> <em>(an assumption.)</em> The paper's claim of detectability depends on controlling the four-jet background, which is not computed here.</p>
+<p><strong>What it would add.</strong> A caution for the corpus: a signal rate is not a significance.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/jets-the-qcd-cross-section-and-the-infrared-structure.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

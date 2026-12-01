@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neutrino Jets from High-Mass $W_R$ Gauge Bosons in TeV-Scale Left-Right Symmetric Models — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Mitra - Neutrino Jets from High-Mass W_R Gauge Bosons in…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="neutrino-jets-from-high-mass-math12-gauge-bosons-in-tev-scale-left-right-symmetric-models"><strong>Neutrino Jets from High-Mass $W_R$ Gauge Bosons in TeV-Scale Left-Right Symmetric Models</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1607.03504 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Manimala Mitra, Richard Ruiz, Darren J. Scott, Michael Spannowsky</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 14 March 2017</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>36 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.01_collider-probes-searches/Mitra - Neutrino Jets from High-Mass W_R Gauge Bosons in TeV-Scale Left-Right Symmetric Models - 1607.03504-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Mitra - Neutrino Jets from High-Mass W_R Gauge Bosons in TeV-Scale Left-Right Symmetric Models - 1607.03504.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/exercise-the-relativistic-kinematics-of-a-two-body-decay.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Mitra - Neutrino Jets from High-Mass W_R Gauge Bosons in TeV-Scale Left-Right Symmetric Models - 1607.03504.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper examines the regime $m_N\ll M_{W_R}$, where the heavy neutrino is emitted so fast that its three decay products merge into one jet. It shows that the standard search definition then fails, proposes "neutrino jets" as the replacement, and computes the reach with NLO+NNLL production.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-collimation-is-fixed-by-a-mass-ratio">The Collimation Is Fixed by a Mass Ratio</h3>
+<p>"The decay products of $N$, which proceed dominantly through far off-shell $W_R$ to quarks, i.e., $N\to W_R^*\ell\to qq'\ell$, are subsequently collimated ... forming a single neutrino jet $j_N$. This is akin to the formation of top jets from boosted top quarks." The angular size obeys</p>
+<p>$$
+\Delta R_{qX}\sim\frac{2p^N_\perp}{p_T}\sim\frac{4m_N}{M_{W_R}} \qquad (\text{paper 79})
+$$</p>
+<p>and "the separation peaks at $\Delta R\sim0.2\ (0.4)$ for $r_N=m_N/M_{W_R}=0.05\ (0.1)$". The boost factor is not a free parameter: it is the ratio of two masses, so the <em>shape</em> of the event is predicted once the spectrum is fixed. "Multi-TeV bounds on $M_{W_R}$ ... nearly guarantee that $p^{\ell_{W_R}}_T$ is very large", with a Jacobian peak at $p_T\sim M_{W_R}/2$.</p>
+<h3 id="the-definition-breaks-before-the-model-does">The Definition Breaks Before the Model Does</h3>
+<p>"The canonical collider definition $pp\to W_R\to e^\pm N(\to e^\pm jj)$ breaks down due to failing isolation criteria of the final-state charged leptons." The physics is unchanged; the sentence describing it is no longer usable. The replacement is</p>
+<p>$$
+pp\to W_R\to e^\pm N\to e^\pm j_N \qquad (\text{paper 99})
+$$</p>
+<p>"where $j_N$ is a color-singlet neutrino jet and consists of the collimated $N$ decay products". The paper's own summary calls this "the concept of neutrino jets, which has widespread applicability to other processes and models".</p>
+<h3 id="reach-and-what-dominates-it">Reach, and What Dominates It</h3>
+<p>"a $5-6\sigma$ discovery is achievable at $13$ TeV with $10\ (100)\ [2000]$ fb$^{-1}$ for $M_{W_R}=3\ (4)\ [5]$ TeV and $(m_N/M_{W_R})&lt;0.1$" and at $100$ TeV "$5\sigma$ ... for $W_R$ masses up to $M_{W_R}=15\ (30)$ TeV with approximately $100$ fb$^{-1}$ ($10$ ab$^{-1}$)". On the theory side, "At $13$ TeV, the NLO+NNLL contributions increase the Born (NLO)-level predictions by $40-140\ (4-70)\%$ for $M_{W_R}=4-5$ TeV, well beyond the NLO scale uncertainty", while "The PDF uncertainty at NLO+NNLL exceeds $100\%$ in the threshold regions." The precision improves but the uncertainty migrates from the coupling expansion to the parton densities.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-definition-with-a-domain-of-validity">1. A definition with a domain of validity</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> "Prompt isolated lepton plus two jets" is a <em>sentence about an event</em>, valid while the decay products are separated. Past a boost the sentence becomes false while the process stays the same, and the fix is a new sentence — one jet. The catalogue of possible signatures is a function of the kinematics, not a fixed list.</p>
+<p><strong>What it would add.</strong> Something the corpus lacks entirely: the observation that the <em>language</em> used to describe a process can expire. It is a sharper version of the corpus's data-boundary question — what an article may assert — because here the assertion fails for a reason internal to the model's own parameter space.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/exercise-the-relativistic-kinematics-of-a-two-body-decay.md</code> and <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus has no jets, no isolation, no detector; the example is instructive but its vocabulary is foreign.</p>
+<h3 id="2-a-mass-ratio-that-sets-an-angle">2. A mass ratio that sets an angle</h3>
+<p><strong>The idea.</strong> <em>(a formula.)</em> $\Delta R\sim4m_N/M_{W_R}$. Two masses, one angle: the geometry of a decay is a dimensionless function of the spectrum, so a measurement of collimation is a measurement of a mass ratio.</p>
+<p><strong>What it would add.</strong> A clean example of the corpus's own habit — dimensionless ratios carrying the physics — in a setting where the ratio is measured as an opening angle. It complements the corpus's kinematics exercises, where angles come from energies rather than from masses.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/exercise-the-relativistic-kinematics-of-a-two-body-decay.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's two-body decay is exact and has no parton shower; the $\Delta R$ formula is a parametric estimate, valid up to $O(1)$ factors. Presenting it as a formula would overstate its status.</p>
+<h3 id="3-the-heavy-particle-is-the-instrument">3. The heavy particle is the instrument</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> Decoupling usually says a heavy particle is irrelevant below its threshold. Here the heavy $W_R$ is what makes the light $N$ visible, by boosting it into a single jet with large $p_T$. The hierarchy $m_N/M_{W_R}\ll1$ is the resource.</p>
+<p><strong>What it would add.</strong> A counterexample to the decoupling instinct, which the corpus's heavy-sector article states as a principle: the heavy field can be the lever rather than the obstacle. The distinction is that $W_R$ is produced on shell, so it is not integrated out — but the shape of the argument is worth noting.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.md</code>.</p>
+<p><strong>What stands in the way.</strong> Strictly, decoupling is not violated: the $W_R$ is above threshold in the process considered. The idea is a corrective reading rather than a contradiction, and must be stated carefully.</p>
+<h3 id="4-precision-that-changes-hands">4. Precision that changes hands</h3>
+<p><strong>The idea.</strong> <em>(a caution.)</em> At NLO the scale uncertainty is the problem; at NLO+NNLL the scale uncertainty is "maximally sub-percent" but "The PDF uncertainty ... exceeds $100\%$ in the threshold regions". Improving the calculation does not remove the uncertainty; it moves it to the input that was previously negligible.</p>
+<p><strong>What it would add.</strong> A precise instance of an error budget being reallocated rather than reduced — the same lesson the corpus's data-boundary article needs, from a different direction. It also explains why "next-to-next-to-leading logarithm" and "we do not know the gluon" can coexist.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code> and <code>articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus has no PDFs and no resummation, so the example is illustrative only.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

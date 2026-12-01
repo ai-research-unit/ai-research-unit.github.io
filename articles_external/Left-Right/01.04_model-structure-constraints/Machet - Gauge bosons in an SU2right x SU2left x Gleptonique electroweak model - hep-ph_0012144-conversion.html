@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gauge Bosons in an $SU(2)_L\times SU(2)_R\times G_{\rm lept}$ Electroweak Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.04_model-structure-constraints/Machet - Gauge bosons in an SU2right x SU2left x Gleptonique…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="gauge-bosons-in-an-math10-electroweak-model"><strong>Gauge Bosons in an $SU(2)_L\times SU(2)_R\times G_{\rm lept}$ Electroweak Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/0012144</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>B. Machet</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 13 December 2000</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (PAR-LPTHE 00/48)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>18 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.04_model-structure-constraints/Machet - Gauge bosons in an SU2right x SU2left x Gleptonique electroweak model - hep-ph_0012144-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.04_model-structure-constraints/Machet - Gauge bosons in an SU2right x SU2left x Gleptonique electroweak model - hep-ph_0012144.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-w-and-z-bosons-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.04_model-structure-constraints/Machet - Gauge bosons in an SU2right x SU2left x Gleptonique electroweak model - hep-ph_0012144.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper derives a chiral extension of the Standard Model from a composite-meson construction, in which the right-handed charged bosons take the right-handed coupling and their mass is fixed by the relation $M_{W_L}^2+M_{W_R}^2=M_Z^2$.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-origin">The Origin</h3>
+<p>"By considering its generalization to composite $J=0$ mesons proposed in [1], I show how and why a chiral extension of the Glashow-Salam-Weinberg standard model of electroweak interactions calls, there, for right-handed charged $W_{\mu R}^\pm$'s coupled with $g_R=e/\cos\theta_W$."</p>
+<h3 id="the-mass-relation">The Mass Relation</h3>
+<p>"the masses of $W_{\mu R}^\pm$'s [are] related to the ones of the left-handed $W_{\mu L}^\pm$'s through the relation $M_{W_L}^2+M_{W_R}^2=M_Z^2$."</p>
+<h3 id="why-they-were-missed">Why They Were Missed</h3>
+<p>"The mesonic sector, having vanishing baryonic and leptonic number, is neutral with respect to the corresponding $U(1)_I$ symmetries, making the natural chiral gauge group to be $SU(2)_L\times SU(2)_R$, blind to the presence of extra $Z_\mu'$'s. The $W_{\mu R}^\pm$ gauge bosons cannot have been detected in hadronic colliders and can be very elusive in electroweak processes involving, in particular, pseudoscalar mesons."</p>
+<h3 id="the-selection-by-data">The Selection by Data</h3>
+<p>"Present data select one among two possible extensions for which, in the right sector: a specific breaking of universality occurs between families of quarks, which belong to inequivalent representations of $SU(2)_R$; the mixing angle is a free parameter, constrained to be smaller than the Cabibbo angle by the box diagrams controlling the $K_L-K_S$ mass difference; this also minimizes contributions to $\mu\to e\gamma$."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-mass-sum-rule-instead-of-a-free-scale">1. A mass sum rule instead of a free scale</h3>
+<p><strong>The idea.</strong> <em>(a prediction.)</em> $M_{W_L}^2+M_{W_R}^2=M_Z^2$ leaves no freedom: the right-handed boson mass follows from measured ones, which the data then contradict or confirm.</p>
+<p><strong>What it would add.</strong> The strongest form of a prediction in the corpus — a mass fixed, not bounded. Worth recording even though the relation is hard to sustain.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-w-and-z-bosons-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> The relation puts $W_R$ at the $Z$ mass, which is excluded by direct search.</p>
+<h3 id="2-invisible-by-construction">2. Invisible by construction</h3>
+<p><strong>The idea.</strong> <em>(an argument.)</em> Because the mesonic sector carries no baryon or lepton number, it is neutral under the extra $U(1)$ and the new neutral bosons decouple from it. The model hides its own states.</p>
+<p><strong>What it would add.</strong> A worked case where the reason a state is unobserved is structural, not a matter of energy.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-photon-as-the-unbroken-mixture.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-a-first-principles-origin-for-the-coupling">3. A first-principles origin for the coupling</h3>
+<p><strong>The idea.</strong> <em>(a derivation.)</em> The right-handed coupling is not chosen but follows from the composite-meson construction, $g_R=e/\cos\theta_W$.</p>
+<p><strong>What it would add.</strong> A contrast with the corpus's models, where $g_R$ is a parameter.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-weinberg-angle-and-the-three-neutral-states.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-data-choosing-between-two-completions">4. Data choosing between two completions</h3>
+<p><strong>The idea.</strong> <em>(a method.)</em> Two extensions are possible from the same starting point, and the kaon mass difference plus $\mu\to e\gamma$ pick one.</p>
+<p><strong>What it would add.</strong> A clean example of selection by low-energy data, not by collider reach.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

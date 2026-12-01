@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resonant Slepton Production and Right Sneutrino Dark Matter in Left-Right Supersymmetry — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Frank - Resonant slepton production and right sneutrino dark matter in…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="resonant-slepton-production-and-right-sneutrino-dark-matter-in-left-right-supersymmetry"><strong>Resonant Slepton Production and Right Sneutrino Dark Matter in Left-Right Supersymmetry</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1702.02112 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Mariana Frank, Benjamin Fuks, Katri Huitu, Santosh Kumar Rai, Harri Waltari</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 27 April 2017</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>prepared for JHEP (CUMQ/HEP 191, HIP-2017-01/TH, HRI-RECAPP-2017-001)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>29 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/02_supersymmetric/Frank - Resonant slepton production and right sneutrino dark matter in left-right supersymmetry - 1702.02112-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Frank - Resonant slepton production and right sneutrino dark matter in left-right supersymmetry - 1702.02112.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/three-gaps-in-the-standard-model.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Frank - Resonant slepton production and right sneutrino dark matter in left-right supersymmetry - 1702.02112.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the first author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper argues the right sneutrino is a viable dark matter candidate because here it sits in a doublet and annihilates through gauge interactions, shows the relic density and all low-energy and search constraints can be met, gives benchmarks for sneutrino and neutralino lightest states, and finds that resonant slepton production through the right boson gives lepton-rich, jet-poor signals discoverable above 1 TeV with 100 inverse femtobarns.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-candidate">The Candidate</h3>
+<p>"Right-handed sneutrinos are natural components of left-right symmetric supersymmetric models where the gauge sector is extended to include right-handed weak interactions."</p>
+<h3 id="the-difference">The Difference</h3>
+<p>"Unlike in other models where right-handed sneutrinos are gauge singlets, here the right sneutrino is part of a doublet and could be a dark matter candidate whose annihilation proceeds via gauge interactions."</p>
+<h3 id="the-consistency">The Consistency</h3>
+<p>"relic density, low-energy observable and direct supersymmetry search constraints can be satisfied when the lightest supersymmetric particle is a right-handed sneutrino"</p>
+<h3 id="the-signal">The Signal</h3>
+<p>"We then study the LHC signals arising through resonant right-handed slepton production via a $W_R$ gauge-boson exchange that lead to final states enriched in leptons, additionally containing a large amount of missing transverse momentum, and featuring a low jet multiplicity."</p>
+<h3 id="the-reach">The Reach</h3>
+<p>"such a resonant production would boost the chances of discovering these weakly interacting supersymmetric particles for a mass range extending beyond 1 TeV already with a luminosity of 100 fb$^{-1}$"</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-doublet-dark-matter-candidate">1. A doublet dark matter candidate</h3>
+<p><strong>the idea.</strong> <em>(a distinction.)</em> Being in a doublet rather than a singlet makes the sneutrino annihilate strongly enough.</p>
+<p><strong>What it would add.</strong> A reason the relic density works.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/three-gaps-in-the-standard-model.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-resonance-from-a-heavy-mediator">2. Resonance from a heavy mediator</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> The right boson produces the sleptrons in the s channel, raising the rate.</p>
+<p><strong>What it would add.</strong> A production route the corpus lacks.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-w-and-z-bosons-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-lepton-rich-jet-poor">3. Lepton-rich, jet-poor</h3>
+<p><strong>the idea.</strong> <em>(a signature.)</em> The final state is described by three properties at once.</p>
+<p><strong>What it would add.</strong> A combined cut strategy.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-two-candidates-compared">4. Two candidates compared</h3>
+<p><strong>the idea.</strong> <em>(a comparison.)</em> Sneutrino and neutralino scenarios are set side by side.</p>
+<p><strong>What it would add.</strong> A controlled alternative.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

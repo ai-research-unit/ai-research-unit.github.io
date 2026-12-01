@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wilsonian Approach to Fluid-Gravity Duality — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Bredberg - Wilsonian Approach to Fluid-Gravity Duality - 1006.1902.pdf — a PDF in a subfolder of…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="wilsonian-approach-to-fluid-gravity-duality"><strong>Wilsonian Approach to Fluid-Gravity Duality</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1006.1902 [hep-th]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Irene Bredberg</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>32 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Bredberg - Wilsonian Approach to Fluid-Gravity Duality - 1006.1902-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Bredberg - Wilsonian Approach to Fluid-Gravity Duality - 1006.1902.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/quantum-thermodynamics-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Bredberg - Wilsonian Approach to Fluid-Gravity Duality - 1006.1902.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Puts a cutoff surface at radius $r=r_c$ outside a black hole horizon, studies the gravitational fluctuations confined between the cutoff and the horizon, and finds that at long wavelengths they obey the dispersion relation of a <strong>linearised Navier–Stokes fluid living on the cutoff surface</strong>. The diffusion constant is given by a line integral over the region, and its dependence on $r_c$ is interpreted as RG flow in the fluid.</p>
+<p>This is the cleanest available example of a transport coefficient whose scale dependence is an explicit geometric integral.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-setup-and-the-result">The setup and the result</h3>
+<blockquote>
+<p>"The problem of gravitational fluctuations confined inside a finite cutoff at radius $r=r_c$ outside the horizon in a general class of black hole geometries is considered. Consistent boundary conditions at both the cutoff surface and the horizon are found and the resulting modes analyzed. For general cutoff $r_c$ the dispersion relation is shown at long wavelengths to be that of a linearized Navier-Stokes fluid living on the cutoff surface."</p>
+</blockquote>
+<p>The fluid does not live in the bulk or in the boundary: it lives <em>on the cutoff surface</em>. Move the surface and you have a different fluid, with different transport coefficients.</p>
+<h3 id="the-formula">The formula</h3>
+<blockquote>
+<p>"A cutoff-dependent line-integral formula for the diffusion constant $D(r_c)$ is derived. The dependence on $r_c$ is interpreted as renormalization group flow in the fluid."</p>
+<p>"Taking the cutoff to infinity in an asymptotically AdS context, the formula for $D(\infty)$ reproduces as a s[pecial case the known result]"</p>
+</blockquote>
+<p>So $D$ at any scale is a line integral, and the RG flow of $D$ is the variation of the endpoint of that integral.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-transport-coefficient-at-scale-math19-is-an-integral-over-a-region">1. A transport coefficient at scale $k$ is an integral over a region</h3>
+<p><strong>The idea.</strong> The diffusion constant at cutoff $r_c$ is not a local quantity computed from the horizon; it is a line integral from the horizon out to $r_c$. Running it means moving the upper limit.</p>
+<p><strong>What it would add.</strong> A concrete realisation of the idea that a running coupling is a <em>sum over shells</em> — which is what the Wilsonian picture asserts but rarely shows so explicitly for a transport coefficient. If the corpus computes transport (conductivity, viscosity, diffusion), this supplies the picture: the coefficient at scale $k$ is an accumulation over the region between the horizon and the scale, and its beta function is the integrand evaluated at the endpoint. That immediately gives the beta function without solving a flow equation.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/quantum-thermodynamics-in-biquaternionic-form.md</code>, and <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Requires a geometric region whose boundary is the scale, which the corpus may not have in the same form.</p>
+<h3 id="2-the-fluid-lives-on-the-cutoff-surface-not-in-the-theory">2. The fluid lives on the cutoff surface, not in the theory</h3>
+<p><strong>The idea.</strong> The hydrodynamic description is attached to the cutoff surface. Different cutoffs give different fluids, each a valid long-wavelength description of the same underlying system at a different scale.</p>
+<p><strong>What it would add.</strong> A precise relativisation of hydrodynamic descriptions. The corpus may want to say "the system is a fluid" or "the system is not a fluid"; this says the statement is scale-dependent, and the family of fluids indexed by scale is the real content. Worth having when a hydrodynamic limit is claimed or denied.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/quantum-thermodynamics-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Requires a family of effective descriptions indexed by scale.</p>
+<h3 id="3-consistent-boundary-conditions-at-both-ends">3. Consistent boundary conditions at both ends</h3>
+<p><strong>The idea.</strong> Modes confined between a cutoff and a horizon need boundary conditions at both — and getting a consistent pair is the technical crux.</p>
+<p><strong>What it would add.</strong> A reminder that a two-ended problem has two sets of conditions and that the spectrum depends on both. This is the same structural point as the Evans–Kim–Magou conversion in this folder (compare only configurations with matching boundary conditions) and the Elander conversion (two fixed points at each end). Three papers in this folder make the same demand from three directions.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-free-energy-functional-at-finite-temperature.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<p><em>Not absorbed:</em> the black-hole metric class, the mode analysis, the derivation of the dispersion relation, and the explicit line-integral formula for $D(r_c)$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

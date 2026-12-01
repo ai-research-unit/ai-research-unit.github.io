@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Light Sterile Neutrinos, Left-Right Symmetry, and $0\nu\beta\beta$ Decay — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.08_neutrinoless-double-beta/Vasquez - Light Sterile Neutrinos, Left-Right Symmetry, and 0…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="light-sterile-neutrinos-left-right-symmetry-and-math10-decay"><strong>Light Sterile Neutrinos, Left-Right Symmetry, and $0\nu\beta\beta$ Decay</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2209.03031 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Jordy de Vries, Gang Li, Michael J. Ramsey-Musolf, Juan Carlos Vasquez</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 7 September 2022</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (ACFI-T22-08)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>37 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.08_neutrinoless-double-beta/Vasquez - Light Sterile Neutrinos, Left-Right Symmetry, and 0 Decay - 2209.03031-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.08_neutrinoless-double-beta/Vasquez - Light Sterile Neutrinos, Left-Right Symmetry, and 0 Decay - 2209.03031.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-neutrino-and-majorana-fermions-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.08_neutrinoless-double-beta/Vasquez - Light Sterile Neutrinos, Left-Right Symmetry, and 0 Decay - 2209.03031.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the last author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper computes the decay rate in the minimal model with relatively light right-handed neutrinos in an effective field theory, including their mass dependence, and finds that masses above about ten MeV make a next-generation detection possible even for the normal ordering, with a remark on the strong CP problem.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-setting">The Setting</h3>
+<p>"We investigate neutrinoless double beta ($0\nu\beta\beta$) decay rates in minimal left-right symmetric models in presence of relatively light right-handed neutrinos."</p>
+<h3 id="the-method">The Method</h3>
+<p>"By use of an effective field theory approach, we systematically include all contributions in the model as well as the dependence of the decay amplitude on the masses of right-handed neutrinos."</p>
+<h3 id="the-result">The Result</h3>
+<p>"In type-I and type-II seesaw scenarios, we analyze the impact of right-handed neutrinos heavier than about 10 MeV, showing that this effect can lead to a detection of $0\nu\beta\beta$ decay in the next-generation experiments even for the normal hierarchy and a relatively large right-handed scale set by the mass of hypothetical right-handed gauge bosons."</p>
+<h3 id="the-aside">The Aside</h3>
+<p>"we comment on a possible connection between light right-handed neutrinos and the strong CP problem."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-mass-dependence-kept-not-approximated">1. Mass dependence kept, not approximated</h3>
+<p><strong>the idea.</strong> <em>(a refinement.)</em> Instead of treating right-handed neutrinos as infinitely heavy, the amplitude is computed as a function of their mass.</p>
+<p><strong>What it would add.</strong> A treatment that interpolates between regimes, which the corpus's decoupling article presents only as an extreme.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-normal-ordering-can-still-be-seen">2. Normal ordering can still be seen</h3>
+<p><strong>the idea.</strong> <em>(a result.)</em> The usual claim that a positive signal needs the inverted ordering is relaxed once light sterile states are included.</p>
+<p><strong>What it would add.</strong> A correction to a widely repeated statement.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-pmns-matrix-and-lepton-mixing.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-an-unexpected-bridge-to-strong-cp">3. An unexpected bridge to strong CP</h3>
+<p><strong>the idea.</strong> <em>(a connection.)</em> The same light states could bear on why the QCD angle vanishes.</p>
+<p><strong>What it would add.</strong> A cross-link between two corpus folders kept apart.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-theta-parameter-and-strong-cp-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> The connection is only a comment.</p>
+<h3 id="4-one-framework-two-regimes">4. One framework, two regimes</h3>
+<p><strong>the idea.</strong> <em>(a method.)</em> A single effective theory covers both the light and heavy neutrino cases with the mass as a free parameter.</p>
+<p><strong>What it would add.</strong> An economy the corpus's case-by-case articles lack.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-operators-of-the-algebra.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

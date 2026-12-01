@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lepton Flavour Violating $\tau$ Decays in the Left-Right Symmetric Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.12_lepton-flavour-violation/Okada - Lepton Flavour Violating tau Decays in the Left-Right…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="lepton-flavour-violating-math10-decays-in-the-left-right-symmetric-model"><strong>Lepton Flavour Violating $\tau$ Decays in the Left-Right Symmetric Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/0610344</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>A. G. Akeroyd, Mayumi Aoki, Yasuhiro Okada</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v3, 5 June 2007</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (KEK–TH–1106)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>25 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.12_lepton-flavour-violation/Okada - Lepton Flavour Violating tau Decays in the Left-Right Symmetric Model - hep-ph_0610344-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.12_lepton-flavour-violation/Okada - Lepton Flavour Violating tau Decays in the Left-Right Symmetric Model - hep-ph_0610344.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-pmns-matrix-and-lepton-mixing.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.12_lepton-flavour-violation/Okada - Lepton Flavour Violating tau Decays in the Left-Right Symmetric Model - hep-ph_0610344.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the last author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper uses the doubly charged scalars of the triplet version, whose couplings are tied to the mixing matrix, to compute the correlations between three-body tau decays and $\mu\to e\gamma$ under stated assumptions about the mixing, and shows an angular asymmetry distinguishes the left from the right doubly charged contribution.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-setting">The Setting</h3>
+<p>"The Left-Right symmetric extension of the Standard Model with Higgs isospin triplets can provide neutrino masses via a TeV scale seesaw mechanism."</p>
+<h3 id="the-coupling">The Coupling</h3>
+<p>"The doubly charged Higgs bosons $H_L^{\pm\pm}$ and $H_R^{\pm\pm}$ induce lepton flavour violating decays $\tau^\pm\to lll$ at tree-level via a coupling which is related to the Maki-Nakagawa-Sakata matrix ($V_{MNS}$)."</p>
+<h3 id="the-study">The Study</h3>
+<p>"We study the magnitude and correlation of $\tau^\pm\to lll$ and $\mu\to e\gamma$ with specific assumptions for the origin of the large mixing in $V_{MNS}$ while respecting the stringent bound for $\mu\to eee$."</p>
+<h3 id="the-discriminator">The Discriminator</h3>
+<p>"It is also shown that an angular asymmetry for $\tau^\pm\to lll$ is sensitive to the relative strength of the $H_L^{\pm\pm}$ and $H_R^{\pm\pm}$ mediated contributions and provides a means of distinguishing models with doubly charged Higgs bosons."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-coupling-fixed-by-the-mixing-matrix">1. A coupling fixed by the mixing matrix</h3>
+<p><strong>the idea.</strong> <em>(a structure.)</em> The scalar's Yukawa couplings are not free but read off the measured mixing.</p>
+<p><strong>What it would add.</strong> A predictive link between the scalar sector and oscillation data.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-pmns-matrix-and-lepton-mixing.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-an-asymmetry-that-separates-two-sources">2. An asymmetry that separates two sources</h3>
+<p><strong>the idea.</strong> <em>(a signature.)</em> The angular distribution tells which of two contributions dominates.</p>
+<p><strong>What it would add.</strong> A discriminating observable rather than a rate.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-multipole-expansion-and-the-quadrupole-interaction-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-a-tree-level-process">3. A tree-level process</h3>
+<p><strong>the idea.</strong> <em>(a simplification.)</em> The three-body decay does not need loops, so the prediction is clean.</p>
+<p><strong>What it would add.</strong> A contrast with the loop-dominated papers in this folder.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-scalar-content-one-matrix-and-ten-survivors.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-assumptions-about-the-mixing-stated">4. Assumptions about the mixing stated</h3>
+<p><strong>the idea.</strong> <em>(a practice.)</em> The result depends on where the large mixing comes from, and the paper says so.</p>
+<p><strong>What it would add.</strong> Honesty about conditional claims.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

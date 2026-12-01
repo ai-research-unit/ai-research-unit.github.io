@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Intermediate Left-Right Gauge Symmetry, Unification of Couplings and Fermion Masses in Supersymmetric $SO(10)\times S_4$ — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Parida - Intermediate left-right gauge symmetry, unification of couplings and…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="intermediate-left-right-gauge-symmetry-unification-of-couplings-and-fermion-masses-in-supersymmetric-math10"><strong>Intermediate Left-Right Gauge Symmetry, Unification of Couplings and Fermion Masses in Supersymmetric $SO(10)\times S_4$</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>0804.4571 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>M. K. Parida</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 16 September 2008</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>17 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/02_supersymmetric/Parida - Intermediate left-right gauge symmetry, unification of couplings and fermion masses in SUSY SO10 x S_4 - 0804.4571-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Parida - Intermediate left-right gauge symmetry, unification of couplings and fermion masses in SUSY SO10 x S_4 - 0804.4571.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/grand-unification-in-the-biquaternion-framework-where-the-embedding-fails.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Parida - Intermediate left-right gauge symmetry, unification of couplings and fermion masses in SUSY SO10 x S_4 - 0804.4571.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper notes that the left-right group as an intermediate symmetry gives a see-saw scale with a Majorana coupling of order one but that all previous attempts at one-loop unification with it had failed, attributes the failure to the absence of a flavour symmetry, shows that breaking the unified group times $S_4$ produces intermediate scales from $5\times10^9$ to $10^{15}$ GeV, fits all charged fermion masses at the see-saw scale near $4\times10^{13}$ GeV, and predicts a reactor angle of 3 to 5 degrees and a leptonic phase near 3 radians.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-advantage">The Advantage</h3>
+<p>"If left-right gauge theory, $SU(2)_L\times SU(2)_R\times U(1)_{B-L}\times SU(3)_C$ ($g_L=g_R$), occurs as an intermediate symmetry in a grand unified theory then, apart from other advantages, it is possible to obtain the seesaw scale necessary to understand small neutrino masses with Majorana coupling of order unity."</p>
+<h3 id="the-obstacle">The Obstacle</h3>
+<p>"all other attempts to achieve manifest one-loop gauge coupling unification in SUSY SO(10) with such intermediate symmetry have not been successful so far"</p>
+<h3 id="the-diagnosis">The Diagnosis</h3>
+<p>"Attributing this failure to lack of flavor symmetry in the grand unified theory"</p>
+<h3 id="the-result">The Result</h3>
+<p>"we show how the spontaneous symmetry breaking of $SO(10)\times S_4$ leads to such left-right intermediate breaking scale extending over the range $M_R\simeq5\times10^9$ GeV to $10^{15}$ GeV"</p>
+<h3 id="the-fit">The Fit</h3>
+<p>"All the charged fermion masses are fitted at the intermediate see-saw scale, $M_N\simeq M_R\simeq4\times10^{13}$ GeV which is obtained with Majorana coupling $f_0\simeq1$."</p>
+<h3 id="the-predictions">The Predictions</h3>
+<p>"the reactor mixing angle is found to be $\theta_{13}\simeq3^\circ-5^\circ$ ... The leptonic Dirac phase turns out to be $\delta\simeq2.9-3.1$ radians"</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-flavour-symmetry-fixes-unification">1. A flavour symmetry fixes unification</h3>
+<p><strong>the idea.</strong> <em>(a diagnosis.)</em> The failure is blamed on missing flavour structure, and adding it repairs the running.</p>
+<p><strong>What it would add.</strong> A new reason for the corpus's unification difficulty.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/grand-unification-in-the-biquaternion-framework-where-the-embedding-fails.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-a-scale-range-not-a-point">2. A scale range, not a point</h3>
+<p><strong>the idea.</strong> <em>(a result.)</em> The intermediate scale may lie anywhere across six orders of magnitude.</p>
+<p><strong>What it would add.</strong> Freedom the corpus's single-scale articles deny.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-threshold-scales.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-coupling-of-order-one">3. Coupling of order one</h3>
+<p><strong>the idea.</strong> <em>(a naturalness point.)</em> The see-saw works without a tiny Dirac coupling.</p>
+<p><strong>What it would add.</strong> A removal of one fine tuning.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-predicted-mixing-angle">4. A predicted mixing angle</h3>
+<p><strong>the idea.</strong> <em>(a forecast.)</em> The reactor angle and the phase are given as ranges.</p>
+<p><strong>What it would add.</strong> Numbers the corpus's mixing article can compare with.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-pmns-matrix-and-lepton-mixing.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

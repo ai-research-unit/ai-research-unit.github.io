@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interference Between Light and Heavy Neutrinos for $0\nu\beta\beta$ Decay in the Left-Right Symmetric Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.08_neutrinoless-double-beta/Ahmed - Interference Between Light and Heavy Neutrinos for 0…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="interference-between-light-and-heavy-neutrinos-for-math10-decay-in-the-left-right-symmetric-model"><strong>Interference Between Light and Heavy Neutrinos for $0\nu\beta\beta$ Decay in the Left-Right Symmetric Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1701.03177 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Fahim Ahmed, Andrei Neacsu, Mihai Horoi</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 11 January 2017</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>15 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.08_neutrinoless-double-beta/Ahmed - Interference Between Light and Heavy Neutrinos for 0 Decay in the Left-Right Symmetric Model - 1701.03177-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.08_neutrinoless-double-beta/Ahmed - Interference Between Light and Heavy Neutrinos for 0 Decay in the Left-Right Symmetric Model - 1701.03177.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-neutrino-and-majorana-fermions-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.08_neutrinoless-double-beta/Ahmed - Interference Between Light and Heavy Neutrinos for 0 Decay in the Left-Right Symmetric Model - 1701.03177.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper computes the interference between the light left-handed and heavy right-handed Majorana neutrino exchange in neutrinoless double beta decay, deriving the interference phase-space factors for several nuclei with relativistic electron distortion and finite nuclear size, and studies how the effect varies with the decay $Q$ value.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-framing">The Framing</h3>
+<p>"Neutrinoless double-beta decay is proposed as an important low energy phenomenon that could test beyond the Standard Model physics."</p>
+<h3 id="the-problem">The Problem</h3>
+<p>"There are several potentially competing beyond the Standard Model mechanisms that can induce the process. It thus becomes important to disentangle the different processes."</p>
+<h3 id="the-calculation">The Calculation</h3>
+<p>"In the present study we consider the interference effect between the light left-handed and heavy right-handed Majorana neutrino exchange mechanisms. The decay rate, and consequently, the phase-space factors for the interference term are derived, based on the left-right symmetric model."</p>
+<h3 id="the-nuclear-input">The Nuclear Input</h3>
+<p>"The numerical values for the interference phase-space factors for several nuclides are calculated, taking into consideration the relativistic Coulomb distortion of the electron wave function and finite-size of the nucleus."</p>
+<h3 id="the-dependence">The Dependence</h3>
+<p>"The variation of the interference effect with the Q-value of the process is studied."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-interference-is-not-a-small-correction">1. Interference is not a small correction</h3>
+<p><strong>the idea.</strong> <em>(a subtlety.)</em> Two mechanisms that each contribute separately also multiply, and the cross term can dominate the discrimination between them.</p>
+<p><strong>What it would add.</strong> A treatment of cross terms, which the corpus's amplitude discussions always take one at a time.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-neutrino-and-majorana-fermions-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-phase-space-as-a-computed-object">2. Phase space as a computed object</h3>
+<p><strong>the idea.</strong> <em>(a method.)</em> The interference has its own phase-space factor, computed per nucleus with electron distortion.</p>
+<p><strong>What it would add.</strong> A reminder that a rate is not just a nuclear matrix element.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-the-math12-value-as-a-lever">3. The $Q$ value as a lever</h3>
+<p><strong>the idea.</strong> <em>(an experimental fact.)</em> Different isotopes have different $Q$ values, and the interference changes with it, so isotope choice selects the mechanism.</p>
+<p><strong>What it would add.</strong> A design principle for experiments that the corpus's data article never states.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-two-exchanges-one-diagram">4. Two exchanges, one diagram</h3>
+<p><strong>the idea.</strong> <em>(a structure.)</em> The light and heavy neutrinos appear in the same diagram, so the amplitude is a sum rather than a choice.</p>
+<p><strong>What it would add.</strong> A concrete realization of the corpus's remark that mass eigenstates superpose.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

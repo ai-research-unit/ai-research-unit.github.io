@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Truly Minimal Left-Right Model of Quark and Lepton Masses — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Ma - Truly Minimal Left-Right Model of Quark and Lepton Masses…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="truly-minimal-left-right-model-of-quark-and-lepton-masses"><strong>Truly Minimal Left-Right Model of Quark and Lepton Masses</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/0301041</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Biswajoy Brahmachari, Ernest Ma, Utpal Sarkar</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v3, 23 June 2003</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>15 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.03_flavour-physics-anomalies/Ma - Truly Minimal Left-Right Model of Quark and Lepton Masses - hep-ph_0301041-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Ma - Truly Minimal Left-Right Model of Quark and Lepton Masses - hep-ph_0301041.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Ma - Truly Minimal Left-Right Model of Quark and Lepton Masses - hep-ph_0301041.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper strips the scalar sector to two doublets, so that every fermion mass — Dirac or Majorana — must come from a dimension-five operator, and one mechanism then covers quarks and leptons.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-scalar-content">The Scalar Content</h3>
+<p>"We propose a left-right model of quarks and leptons based on the gauge group $SU(3)_C\times SU(2)_L\times SU(2)_R\times U(1)_{B-L}$, where the scalar sector consists of only two doublets: $(1,2,1,1)$ and $(1,1,2,1)$."</p>
+<h3 id="the-consequence">The Consequence</h3>
+<p>"As a result, any fermion mass, whether it be Majorana or Dirac, must come from dimension-five operators. This allows us to have a common view of quark and lepton masses, including the smallness of Majorana neutrino masses as the consequence of a double seesaw mechanism."</p>
+<h3 id="the-spectrum-required">The Spectrum Required</h3>
+<p>"All fermion masses, be they Majorana or Dirac, have a common origin, i.e. dimension-five operators. Whereas Dirac fermions have masses at the electroweak scale, the observed neutrinos have naturally small Majorana masses from a double seesaw mechanism. The existence of singlet right-handed neutrinos with masses in the range $10^9$ to $10^{13}$ GeV are required."</p>
+<h3 id="the-by-product">The By-product</h3>
+<p>"their decays establish a lepton asymmetry which is converted at the electroweak phase transition to the present observed baryon asymmetry of the Universe."</p>
+<h3 id="what-is-given-up">What Is Given Up</h3>
+<p>"In the standard model, Yukawa couplings of quarks and leptons to Higgs doublets are renormalizable." Here they are not: the minimal scalar content costs renormalizability, and the paper takes that as the point.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-removing-a-field-can-unify-two-sectors">1. Removing a field can unify two sectors</h3>
+<p><strong>The idea.</strong> <em>(a construction.)</em> With only two doublets, no renormalizable Yukawa exists, so all masses come from the same operator type. Quarks and leptons then differ only in the coefficient.</p>
+<p><strong>What it would add.</strong> A structural reason for quark-lepton similarity that the corpus's flavour article lacks: not a unified group, but a shared operator dimension.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/an-introduction-to-flavour.md</code>.</p>
+<p><strong>What stands in the way.</strong> The cost is renormalizability, which the corpus's framework treats as a starting point.</p>
+<h3 id="2-a-double-seesaw">2. A double seesaw</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> The singlet neutrinos of $10^9$–$10^{13}$ GeV give the right-handed neutrinos their mass, and the ordinary seesaw then runs twice. Smallness is compounded.</p>
+<p><strong>What it would add.</strong> A third seesaw type in a folder that mostly uses the first two — and one that does not need a heavy triplet.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-mass-from-operator-dimension">3. Mass from operator dimension</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> Once the renormalizable coupling is removed, the mass of a fermion is set by the dimension of the operator that generates it. The hierarchy becomes a hierarchy of dimensions, not of Yukawas.</p>
+<p><strong>What it would add.</strong> A different counting principle for the corpus's excitation-ladder article, which builds the hierarchy from couplings.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-excitation-ladder-theory-of-flavour.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-the-same-sector-makes-the-asymmetry">4. The same sector makes the asymmetry</h3>
+<p><strong>The idea.</strong> <em>(a consequence.)</em> The $10^9$–$10^{13}$ GeV singlets decay and produce a lepton asymmetry, which the sphalerons convert. The masses needed for the neutrino sector are the masses needed for baryogenesis.</p>
+<p><strong>What it would add.</strong> A case where one new scale does two jobs — a form of economy the corpus's baryogenesis article does not record.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/three-gaps-in-the-standard-model.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

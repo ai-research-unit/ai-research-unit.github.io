@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Towards Gauge Coupling Unification in Left-Right Symmetric $SU(3)_c\times SU(3)_L\times SU(3)_R\times U(1)_X$ Theories — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/09_331-su4-bilepton/Patra - Towards gauge coupling unification in left-right symmetric SU3_c x…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="towards-gauge-coupling-unification-in-left-right-symmetric-math10-theories"><strong>Towards Gauge Coupling Unification in Left-Right Symmetric $SU(3)_c\times SU(3)_L\times SU(3)_R\times U(1)_X$ Theories</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1703.09647 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Chandan Hati, Sudhanwa Patra, Mario Reig, José W. F. Valle, C. A. Vaquera-Araujo</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 28 March 2017</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>15 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/09_331-su4-bilepton/Patra - Towards gauge coupling unification in left-right symmetric SU3_c x SU3_L x SU3_R x U1_X theories - 1703.09647-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/09_331-su4-bilepton/Patra - Towards gauge coupling unification in left-right symmetric SU3_c x SU3_L x SU3_R x U1_X theories - 1703.09647.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/grand-unification-in-the-biquaternion-framework-where-the-embedding-fails.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/09_331-su4-bilepton/Patra - Towards gauge coupling unification in left-right symmetric SU3_c x SU3_L x SU3_R x U1_X theories - 1703.09647.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the second author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper considers the possibility of coupling unification within the simplest realisations of the three-three-three-one gauge theory, presents a first exploration of the renormalisation group equations governing the bottom-up evolution with free normalisation for the generators, finds that for a symmetry breaking scale as low as a few TeV unification can be achieved in the presence of leptonic octets, and comments on unified frameworks able to embed the model and on implications such as flavour-violating physics at the collider.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-scope">The Scope</h3>
+<p>"We consider the possibility of gauge coupling unification within the simplest realizations of the $SU(3)_c\times SU(3)_L\times SU(3)_R\times U(1)_X$ gauge theory."</p>
+<h3 id="the-method">The Method</h3>
+<p>"We present a first exploration of the renormalization group equations governing the 'bottom-up' evolution of the gauge couplings in a generic model with free normalization for the generators."</p>
+<h3 id="the-result">The Result</h3>
+<p>"Interestingly, we find that for a $SU(3)_c\times SU(3)_L\times SU(3)_R\times U(1)_X$ symmetry breaking scale $M_X$ as low as a few TeV one can achieve unification in the presence of leptonic octets."</p>
+<h3 id="the-outlook">The Outlook</h3>
+<p>"We briefly comment on possible grand unified theory frameworks which can embed the $SU(3)_c\times SU(3)_L\times SU(3)_R\times U(1)_X$ model as well as possible implications, such as lepton flavour violating physics at the LHC."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-unification-at-a-few-tev">1. Unification at a few TeV</h3>
+<p><strong>the idea.</strong> <em>(a number.)</em> The meeting point can be low.</p>
+<p><strong>What it would add.</strong> A counterexample to the usual desert.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/grand-unification-in-the-biquaternion-framework-where-the-embedding-fails.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-octets-of-leptons">2. Octets of leptons</h3>
+<p><strong>the idea.</strong> <em>(a content.)</em> The leptons come in threes under a threefold group.</p>
+<p><strong>What it would add.</strong> A colour-like multiplicity for leptons.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/lepton-flavour-in-the-primordial-model.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-free-normalisation">3. Free normalisation</h3>
+<p><strong>the idea.</strong> <em>(a freedom.)</em> The generator normalisation is left open.</p>
+<p><strong>What it would add.</strong> A parameter that changes the running.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-running-from-below">4. Running from below</h3>
+<p><strong>the idea.</strong> <em>(a method.)</em> The evolution is integrated upward from the data.</p>
+<p><strong>What it would add.</strong> The practical side of unification.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-threshold-scales.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wilsonian Renormalization Group and the Non-Commutative IR-UV Connection — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Griguolo - Wilsonian Renormalization Group and the Non-Commutative IR-UV Connection -…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="wilsonian-renormalization-group-and-the-non-commutative-ir-uv-connection"><strong>Wilsonian Renormalization Group and the Non-Commutative IR-UV Connection</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-th/0104217</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Luca Griguolo, Massimo Pietroni</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 25 April 2001</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (preprints DFPD 01/TH/15, UPRF-2001-09)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>27 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Griguolo - Wilsonian Renormalization Group and the Non-Commutative IR-UV Connection - hep-th_0104217-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Griguolo - Wilsonian Renormalization Group and the Non-Commutative IR-UV Connection - hep-th_0104217.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Griguolo - Wilsonian Renormalization Group and the Non-Commutative IR-UV Connection - hep-th_0104217.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Takes the Wilsonian flow to noncommutative $\phi^4$ and finds that the defining property of the Wilsonian picture — <strong>the infrared is insensitive to the ultraviolet</strong> — fails. It then shows by how much: the failure is confined to two- and four-point functions, is resummable, and if the matching scale is far above the noncommutativity scale the residual sensitivity to the UV is <em>exponentially</em> suppressed.</p>
+<p>This is the sharpest statement in the folder of what the Wilsonian picture actually asserts, because it states it as something that can break.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-property-that-the-flow-is-built-on">The property that the flow is built on</h3>
+<blockquote>
+<p>"The Wilsonian RG equations exhibit a remarkable momentum ordering; a given irrelevant coupling evaluated at cut-off $\Lambda$ receives contributions only from loop momenta $\lambda\ge\Lambda$. In this paper we have used this basic property in order to split the analysis of the perturbative behavior of the non-commutative scalar theory in two steps."</p>
+</blockquote>
+<p>That is the Wilsonian picture in one sentence: a coupling's scale dependence is produced by the shell being integrated out, and nothing else.</p>
+<h3 id="the-uv-works">The UV works</h3>
+<blockquote>
+<p>"by taking $\Lambda$ much larger than any physical mass scale, we have inspected the UV sector of the theory. In this regime, if the external momenta are all $\gg M_{NC}^2/\Lambda_0$, the contribution of the non-planar diagrams is damped by the non-commutative phases while that of the planar ones is the same as for the commutative theory. The proof of perturbative renormalizability at any order in perturbation theory is then just a straightforward generalization of that given for the commutative case."</p>
+</blockquote>
+<h3 id="the-ir-does-not">The IR does not</h3>
+<blockquote>
+<p>"Then we turned to the IR sector by lowering $\Lambda$ towards the physical limit, $\Lambda\to0$. In this regime the well-known IR/UV connection spoils perturbation theory completely, as IR divergences appear in the contributions to any Green function."</p>
+</blockquote>
+<h3 id="how-the-failure-is-repaired">How the failure is repaired</h3>
+<blockquote>
+<p>"The IR divergences can be completely resummed in a way analogous to what is customarily done in finite temperature field theory, i.e. by using a resummed propagator and introducing a corresponding counterterm in the interaction lagrangian. The resummation procedure does not change the UV sector of the theory, so that the previous discussion of UV renormalizability holds unaltered."</p>
+</blockquote>
+<p>The analogy with thermal field theory is structural, not decorative: in both cases a perturbative expansion of an exact object breaks down because a class of diagrams must be summed, and the summation reorganises the expansion without changing what is being computed.</p>
+<h3 id="what-survives-of-the-wilsonian-picture">What survives of the Wilsonian picture</h3>
+<blockquote>
+<p>"the usual Wilsonian picture, i.e. the insensitivity of the IR regime to the UV, does not hold in the non-commutative case. Nevertheless it can be partially recovered by a matching procedure, in which a high-energy theory, defined in the deep non-commutative regime, is connected at some intermediate scale to a commutative low-energy theory. The latter knows about non-commutativity only through the boundary conditions for two would-be irrelevant couplings."</p>
+<p>"since in the resummed theory the IR/UV connection affects only the two- and four- point functions, the situation is less dramatic. ... If the scale at which the high-energy theory is defined, $\Lambda_0$, is well above the non-commutative scale, the low-energy theory sensitivity to $\Lambda_0$ is exponentially suppressed."</p>
+</blockquote>
+<p>So the failure is localised, bounded, and exponentially small once the separation of scales is large. The Wilsonian picture is recovered as a limit, but the limit is quantitative.</p>
+<h3 id="the-open-problem-stated-honestly">The open problem, stated honestly</h3>
+<blockquote>
+<p>"The extension of those results to the non-commutative case requires close scrutiny, the main complication being the need of a resummation in order to get a finite $\Lambda\to0$ limit. It is not presently clear to us how such a resummation can be performed. It is evident that the simple resummation of the self-energy in the propagator is not a gauge invariant operation."</p>
+</blockquote>
+<p>And where to look for a fix: "Again, the example of thermal field theories might be of help for us. In the pure QCD case, Ward identities connect $n$ to $n+1$-point functions, so that not only the gluon self-energy has to be resummed, but all $n$-gluon functions."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-the-wilsonian-picture-is-a-claim-that-can-fail-and-here-is-how-it-fails">1. The Wilsonian picture is a claim that can fail, and here is how it fails</h3>
+<p><strong>The idea.</strong> "IR insensitivity to UV" is equivalent to momentum ordering: a coupling at scale $\Lambda$ gets contributions only from loops with momentum above $\Lambda$. Anything that lets a large loop momentum produce an effect at small external momentum breaks the ordering — and then the picture fails, quantitatively.</p>
+<p><strong>What it would add.</strong> The corpus uses the Wilsonian picture as a starting point, presumably as a given. This paper turns it into a checkable property. The check is: does any diagram weight large loop momenta into small external momenta? If yes — through a nonlocal vertex, a θ-dependent phase, a boundary condition, a finite-density background — the picture degrades and the amount of degradation can be computed.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the statement of what the flow assumes.</p>
+<p><strong>What stands in the way.</strong> The mechanism here is the Moyal phase $e^{ik\theta p}$, which requires a noncommutative product. The corpus's product may or may not produce an analogous phase. If it does, this paper is the template; if not, the Wilsonian picture is safe by exactly the argument given here.</p>
+<h3 id="2-a-truncated-flow-can-need-resummation-exactly-as-at-finite-temperature">2. A truncated flow can need resummation, exactly as at finite temperature</h3>
+<p><strong>The idea.</strong> The exact flow equation is finite in the infrared; its perturbative truncations are not. The divergences come from a class of diagrams that must be summed before the expansion makes sense — the same diagnosis, and the same cure, as hard-thermal-loop resummation.</p>
+<p><strong>What it would add.</strong> A pattern the corpus can expect and recognise. If a truncation of the corpus's flow develops infrared divergences that the full equation does not have, the cause is not a mistake in the truncation but the truncation's failure to reorganise; and the fix is a resummation, not more terms. The finite-temperature article in the corpus is the natural place to carry this analogy.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at truncation, and <code>articles_physics/the-free-energy-functional-at-finite-temperature.md</code>.</p>
+<p><strong>What stands in the way.</strong> Requires a truncation with infrared sensitivity.</p>
+<h3 id="3-recovery-is-quantitative-exponential-suppression-with-the-separation-of-scales">3. Recovery is quantitative: exponential suppression with the separation of scales</h3>
+<p><strong>The idea.</strong> When the picture fails, it fails in a controlled way: matching a high-energy theory to a low-energy one at an intermediate scale, the low-energy theory's dependence on the high scale is exponentially small provided the high scale is far above the noncommutativity scale. So "the picture fails" and "the failure is irrelevant" can both be true.</p>
+<p><strong>What it would add.</strong> A way to quantify a broken Wilsonian picture rather than abandon it. The corpus should want to say not "the flow is valid" but "the flow is valid up to a computable correction", and this is the shape of such a statement.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> The exponential factor is specific to the resummed noncommutative propagator.</p>
+<p><em>Not absorbed:</em> the extension of the flow equation to the noncommutative case, the proof of UV renormalisability to all orders, the hard noncommutative loop resummation, and the next-to-leading two-point computation with its non-analytic coupling dependence.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Majorana Neutrino Transition Magnetic Moments in Left-Right Symmetric Models — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Gluza - Majorana neutrino transition magnetic moments in…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="majorana-neutrino-transition-magnetic-moments-in-left-right-symmetric-models"><strong>Majorana Neutrino Transition Magnetic Moments in Left-Right Symmetric Models</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/9811477</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>M. Czakon, J. Gluza, M. Zralek</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 26 November 1998</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (conference contribution)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>4 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.02_neutrino-masses-mixing/Gluza - Majorana neutrino transition magnetic moments in left-right symmetric models - hep-ph_9811477-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Gluza - Majorana neutrino transition magnetic moments in left-right symmetric models - hep-ph_9811477.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-majorana-equation-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Gluza - Majorana neutrino transition magnetic moments in left-right symmetric models - hep-ph_9811477.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper computes the transition magnetic moments of Majorana neutrinos in the minimal left-right model and finds the largest value to be about $6\times10^{-13}\mu_B$, at the edge of physical interest.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="a-majorana-neutrino-can-only-flip-flavour">A Majorana Neutrino Can Only Flip Flavour</h3>
+<p>"Transition magnetic moments of Majorana neutrinos are discussed in the frame of the most natural version of the LR model (with left- and right-handed triplets and a bidoublet in the Higgs sector)." The reason the diagonal vanishes: "Majorana character meaning only transition magnetic mo-" ments exist — a self-conjugate state cannot have a diagonal moment, and "there is a chirality change which makes it necessary to have both left and right handed particle states."</p>
+<h3 id="the-result">The Result</h3>
+<p>"We show that their largest values could be at most $6\cdot10^{-13}\mu_B$ from diagrams with $W_L$ in the loop. This could happen for specific models where (i) neutrino-charged lepton mixing is maximal and (ii) $\kappa_1\simeq\kappa_2$ (VEVs for neutral Higgs fields in the bidoublet $\phi$ are equal). Contributions from diagrams with charged Higgses in the loop are smaller than those in the SM with right-handed neutrinos."</p>
+<h3 id="the-numbers-behind-it">The Numbers Behind It</h3>
+<p>"Taking also that (limits from fits to low energy data) $M_W^2\geq477$ GeV, $\xi\leq0.031$ rad, we obtain (for $e(\mu)$ transition to $\tau$ neutrino) $\mu_{ab}\leq6\cdot10^{-13}\mu_B$." And on the loop cancellation: "The numerical value of $\mu_{\alpha\beta}$ depends on the mixing angle $\xi$ and the $K_{R(L)}$ matrix elements ... The claim that some diagrams contain terms proportional to the heavy neutrino masses was incorrect. Only light masses remain after cancellation due to the Majorana nature of neutrinos."</p>
+<h3 id="when-it-vanishes">When It Vanishes</h3>
+<p>"We also see that $\mu_{\alpha\beta}\neq0$ if $K_{L(R)}$ matrices are complex which is the case of broken CP symmetry. When CP is conserved the magnetic transition is possible only for neutrinos of opposite CP eigenvalues. For three light neutrinos this leaves two nonzero values at most."</p>
+<h3 id="verdict">Verdict</h3>
+<p>"This value is at the edge of physical interest. However, (9) is very optimistic. For $M_{W_2}\gg M_{W_1}$" it falls further, and for the $\nu_e$–$\nu_\tau$ case "we can safely assume that $\mu_{\nu_e\nu_\tau}\leq10^{-16}\mu_B$ for $m_{\nu_\tau}$ of order of a few MeV. This discouraging conclusion shows that we need more sophisticated models than the SM alone (with right-handed neutrinos) to get experimentally viable magnetic moments."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-self-conjugate-state-has-no-diagonal-moment">1. A self-conjugate state has no diagonal moment</h3>
+<p><strong>The idea.</strong> <em>(a selection rule.)</em> A magnetic moment is antisymmetric in the two states it connects; a Majorana neutrino is its own conjugate, so the diagonal entry is zero. Only transition moments survive.</p>
+<p><strong>What it would add.</strong> A structural consequence of Majorana-ness that is not about lepton number at all: the mass term's reality has a magnetic counterpart. The corpus's Majorana articles derive the mass; this derives the moment.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-majorana-equation-in-biquaternionic-form.md</code> and <code>articles_physics/the-majorana-representation-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-the-heavy-masses-cancel">2. The heavy masses cancel</h3>
+<p><strong>The idea.</strong> <em>(a correction.)</em> Diagrams with the heavy neutrino in the loop appear to scale with $M_N$, but the Majorana nature makes them cancel, leaving light masses only. A naive dimensional argument gives the wrong answer by many orders of magnitude.</p>
+<p><strong>What it would add.</strong> A worked case where a symmetry removes what power counting suggests. The corpus's decoupling article describes the general fact; this gives the explicit cancellation.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-cp-conservation-reduces-the-allowed-set-to-a-pair">3. CP conservation reduces the allowed set to a pair</h3>
+<p><strong>The idea.</strong> <em>(a counting.)</em> If CP is conserved, only neutrinos of opposite CP eigenvalue can have a transition moment; with three states that leaves at most two nonzero entries.</p>
+<p><strong>What it would add.</strong> A neat counting argument tying a discrete symmetry to the number of nonzero entries in an observable matrix. The corpus's CP article counts phases; this counts entries.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-maximum-not-a-range">4. A maximum, not a range</h3>
+<p><strong>The idea.</strong> <em>(a result.)</em> The paper does not predict a value; it bounds one, under two named conditions (maximal mixing, equal bidoublet VEVs). The bound is then called "optimistic".</p>
+<p><strong>What it would add.</strong> A precise example of the corpus's distinction between a prediction and an upper bound, with the conditions for saturating it spelled out.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

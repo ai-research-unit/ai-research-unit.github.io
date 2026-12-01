@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quark Mixing with Soft Breaking of the Parity in the Minimal Left-Right Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Maiezza - Quark mixing with soft breaking of the parity in the…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="quark-mixing-with-soft-breaking-of-the-parity-in-the-minimal-left-right-model"><strong>Quark Mixing with Soft Breaking of the Parity in the Minimal Left-Right Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2012.01960 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Alessio Maiezza</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 3 December 2020</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (RBI-ThPhys-2020-46)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>18 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.03_flavour-physics-anomalies/Maiezza - Quark mixing with soft breaking of the parity in the minimal Left-Right model - 2012.01960-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Maiezza - Quark mixing with soft breaking of the parity in the minimal Left-Right model - 2012.01960.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Maiezza - Quark mixing with soft breaking of the parity in the minimal Left-Right model - 2012.01960.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper argues that exact parity is not a sound assumption for the strong CP problem, parametrises its explicit breaking in the right-handed quark mixing matrix, and converts the $\bar\theta$ bound into a limit on that breaking.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-target">The Target</h3>
+<p>"We study the possibility of soft breaking effects of the generalized parity within the minimal Left-Right model. One aim of the paper is to elaborate on the potentiality, the limit, and the predictivity of a restored parity at high scale."</p>
+<h3 id="the-argument-against-setting-math11-to-zero">The Argument Against Setting $\theta$ to Zero</h3>
+<p>"we have argued that the argument of setting the topological QCD $\theta$ to zero is not robust. The basic concept is that this anomalous term is not just a coupling among the others in the lagrangian, because it is generated dynamically by the vacuum structure, the instantons, and the barrier penetration. Requiring that the restored parity also selects the symmetric vacuum with absolute precision, is equivalent to promote $P$ as a gauge symmetry, which is not the state-of-art."</p>
+<h3 id="what-instanton-effects-do">What Instanton Effects Do</h3>
+<p>"Instantons may then induce a $P$-breaking effect on the quark masses, which manifests itself through a non-hermiticity of the Yukawa couplings."</p>
+<h3 id="why-breaking-is-expected">Why Breaking Is Expected</h3>
+<p>"$P$ also may be explicitly broken by high energy physics because the generalized parity seems not to have a UV completion. Usually, one has to assume that the explicit breaking is small in comparison with the spontaneous one. We have provided a parametrization that enables us to quantify the meaning of this 'small'."</p>
+<h3 id="the-parametrisation">The Parametrisation</h3>
+<p>"we have parameterized the RH analogous of the CKM matrix in terms of the non-hermiticity of the Yukawa couplings that follows from the explicit breaking. As a result, we have written in a closed-form the corrections to the ST matrix, which in turn we have reproduced in a slightly different way, coming from the $P$-breaking."</p>
+<h3 id="why-it-matters">Why It Matters</h3>
+<p>"The form of $V_R$ is phenomenologically relevant because it enters into very sensitive CP-violation observables as the EDM of the neutron and $\epsilon'$. Not less important, $(V_R)_{ud}$ matters" for the $W_R$ contribution to $K$ physics. "The strong CP parameter $\bar\theta$ is also parameterized in terms of the breaking ... the constraint provided by $\bar\theta$ enables us to quantify the maximal deviation of the right-handed quark mixings from the standard case with exact parity in term of a single parameter."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-an-anomalous-term-is-not-a-coupling">1. An anomalous term is not a coupling</h3>
+<p><strong>The idea.</strong> <em>(a distinction.)</em> $\theta$ is generated by the vacuum's instanton structure, so its vanishing is a statement about which vacuum is chosen, not a parameter set to zero. Requiring parity to pick that vacuum exactly is requiring a gauge symmetry.</p>
+<p><strong>What it would add.</strong> The sharpest statement available that $\bar\theta$ is a property of the vacuum sector — the corpus's anomaly article treats $\theta$ as a Lagrangian parameter.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/anomalies-and-anomaly-cancellation.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-non-hermitian-yukawas-as-the-measure-of-breaking">2. Non-hermitian Yukawas as the measure of breaking</h3>
+<p><strong>The idea.</strong> <em>(a parametrisation.)</em> Exact parity makes the quark Yukawa matrices hermitian. Any departure shows up as a non-hermitian part, and the right-handed CKM is written in terms of it.</p>
+<p><strong>What it would add.</strong> A quantitative meaning for "small explicit breaking" — a single parameter, with the $\bar\theta$ bound fixing its maximum. The corpus asks for such measures and does not have them.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-the-right-handed-mixing-is-observable">3. The right-handed mixing is observable</h3>
+<p><strong>The idea.</strong> <em>(a consequence.)</em> $V_R$ enters the neutron EDM and $\epsilon'$, and $(V_R)_{ud}$ enters $K$ physics. It is not a bookkeeping device.</p>
+<p><strong>What it would add.</strong> A list of the places $V_R$ appears, which the corpus's CKM article lacks because it treats the right-handed matrix as free.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-symmetry-with-no-ultraviolet-completion">4. A symmetry with no ultraviolet completion</h3>
+<p><strong>The idea.</strong> <em>(a meta-argument.)</em> The paper's reason to allow breaking is that generalized parity has no known embedding at high energy. The symmetry is then an accident of the infrared.</p>
+<p><strong>What it would add.</strong> A criterion the corpus's articles on symmetry do not use: a symmetry that cannot be completed is expected to break explicitly, so its exactness is not a prediction.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

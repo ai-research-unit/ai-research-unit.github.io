@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Failure of JoAnne&#x27;s Global Fit to the Wilson Coefficients in Rare $B$ Decays: A Left-Right Model Example — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Rizzo - Failure of JoAnne&#x27;s Global Fit to the Wilson…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="failure-of-joannes-global-fit-to-the-wilson-coefficients-in-rare-math10-decays-a-left-right-model-example"><strong>Failure of JoAnne's Global Fit to the Wilson Coefficients in Rare $B$ Decays: A Left-Right Model Example</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/9802401</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Thomas G. Rizzo</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 23 February 1998</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (SLAC-PUB-7702)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>30 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.03_flavour-physics-anomalies/Rizzo - Failure of JoAnne's Global Fit to the Wilson Coefficients in Rare B Decays  - A Left-Right Model Example - hep-ph_9802401-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Rizzo - Failure of JoAnne's Global Fit to the Wilson Coefficients in Rare B Decays  - A Left-Right Model Example - hep-ph_9802401.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Rizzo - Failure of JoAnne's Global Fit to the Wilson Coefficients in Rare B Decays  - A Left-Right Model Example - hep-ph_9802401.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper asks whether a three-parameter fit to the Wilson coefficients can be fooled by new operators, and shows with Monte Carlo that a left-right model can make the fit fail in an observable way.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-standard-assumption">The Standard Assumption</h3>
+<p>"In the Standard Model and many of its extensions, it is well known that all of the observables associated with the rare decays $b\to s\gamma$ and $b\to s\ell^+\ell^-$ can be expressed in terms of the three Wilson coefficients, $C_{7L,9L,10L}(\mu\sim m_b)$, together with several universal kinematic functions."</p>
+<h3 id="the-fit">The Fit</h3>
+<p>"it has been shown that the numerical values of these coefficients can be uniquely extracted by a three parameter global fit to data obtainable at future $B$-factories given sufficient integrated luminosity."</p>
+<h3 id="the-question">The Question</h3>
+<p>"we examine if such global fits are also sensitive to new operators beyond those which correspond to the above coefficients, i.e., whether is it possible that new operators can be of sufficient importance for the three parameter fit to fail and for this to be experimentally observable."</p>
+<h3 id="the-answer">The Answer</h3>
+<p>"Using the Left-Right Symmetric Model as an example of a scenario with an extended operator basis, we demonstrate via Monte Carlo techniques that such a possibility can indeed be realized."</p>
+<h3 id="the-reframing">The Reframing</h3>
+<p>"In some sense this potential failure of the global fit approach can actually be one of its greatest successes in identifying the existence of new physics."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-fits-failure-is-a-measurement">1. A fit's failure is a measurement</h3>
+<p><strong>The idea.</strong> <em>(a reframing.)</em> If the three-parameter fit does not close, that fact is itself evidence for operators outside the basis. The residual is the signal.</p>
+<p><strong>What it would add.</strong> A general principle the corpus's data article lacks: the goodness of a fit is an observable, not a technicality.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-three-coefficients-are-an-assumption">2. Three coefficients are an assumption</h3>
+<p><strong>The idea.</strong> <em>(a premise.)</em> The basis $\{C_{7L},C_{9L},C_{10L}\}$ assumes only left-handed operators. A right-handed operator $C_{7R}$ is outside it, and the fit has no slot for it.</p>
+<p><strong>What it would add.</strong> A precise statement of when an effective-theory fit is complete — the corpus's article on operators does not name a counterexample.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-monte-carlo-as-the-argument">3. Monte Carlo as the argument</h3>
+<p><strong>The idea.</strong> <em>(a method.)</em> The paper does not prove the fit fails; it generates pseudo-experiments and shows how often. The claim is statistical.</p>
+<p><strong>What it would add.</strong> A model for stating a claim of the form "this will be visible", with its basis in simulated data.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-an-operator-that-cannot-be-fitted-away">4. An operator that cannot be fitted away</h3>
+<p><strong>The idea.</strong> <em>(a structural point.)</em> The left-right model's extra coefficient enters the same observables but with a different kinematic shape, so no choice of the three standard coefficients reproduces it.</p>
+<p><strong>What it would add.</strong> The criterion for a new-physics effect to be identifiable: it must differ in shape, not only in magnitude.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

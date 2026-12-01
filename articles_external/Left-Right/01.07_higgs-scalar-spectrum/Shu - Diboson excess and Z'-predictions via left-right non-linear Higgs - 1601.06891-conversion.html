@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diboson Excess and $Z&#x27;$-Predictions via Left-Right Non-Linear Higgs — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.07_higgs-scalar-spectrum/Shu - Diboson excess and Z&#x27;-predictions via left-right non-linear…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="diboson-excess-and-math10-predictions-via-left-right-non-linear-higgs"><strong>Diboson Excess and $Z'$-Predictions via Left-Right Non-Linear Higgs</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1601.06891 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Jing Shu, Juan Yepes</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 26 January 2016</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>11 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.07_higgs-scalar-spectrum/Shu - Diboson excess and Z'-predictions via left-right non-linear Higgs - 1601.06891-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.07_higgs-scalar-spectrum/Shu - Diboson excess and Z'-predictions via left-right non-linear Higgs - 1601.06891.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-w-and-z-bosons-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.07_higgs-scalar-spectrum/Shu - Diboson excess and Z'-predictions via left-right non-linear Higgs - 1601.06891.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the last author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper models the 1.8 to 2 TeV excesses as decays of a heavy boson in a non-linear dynamical Higgs left-right framework, predicts a $Z'$ between 2.5 and 4 TeV, and gives cross sections for the dijet, dilepton and top-pair channels at 13 TeV.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-interpretation">The Interpretation</h3>
+<p>"The excess events reported by the ATLAS Collaboration in the $WZ$-final state, and by the CMS Collaboration in the $e^+e^-jj$, $Wh$ and $jj$-final states, may be induced by the decays of a heavy boson $W'$ in the $1.8-2$ TeV mass range, here modelled via the larger local group $SU(2)_L\times SU(2)_R\times U(1)_{B-L}$ in a non-linear dynamical Higgs scenario."</p>
+<h3 id="the-production">The Production</h3>
+<p>"The $W'$-production cross section at the 13 TeV LHC is around $700-1200$ fb."</p>
+<h3 id="the-prediction">The Prediction</h3>
+<p>"This framework also predicts a heavy $Z'$ boson with a mass of $2.5-4$ TeV, and some decay channels testable in the LHC Run II."</p>
+<h3 id="the-numbers">The Numbers</h3>
+<p>"We determine the cross section times branching fractions for the dijet, dilepton and top-pair $Z'$-decay channels at the 13 TeV LHC around 2.3, 7.1, 70.2 fb respectively, for $M_{Z'}=2.5$ TeV, while one/two orders of magnitude smaller for the dijet/dilepton and top-pair modes at $M_{Z'}=4$ TeV."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-prediction-in-the-same-breath-as-explanation">1. Prediction in the same breath as explanation</h3>
+<p><strong>the idea.</strong> <em>(a method.)</em> The model that fits the excess also predicts a second particle, so it can be broken even if the excess fades.</p>
+<p><strong>What it would add.</strong> A standard of testability the corpus's model papers rarely meet.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-w-and-z-bosons-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> The excess did fade.</p>
+<h3 id="2-ratios-between-channels">2. Ratios between channels</h3>
+<p><strong>the idea.</strong> <em>(an observable set.)</em> Dijet, dilepton and top-pair rates stand in fixed ratios that identify the boson.</p>
+<p><strong>What it would add.</strong> A pattern-based identification the corpus's single-channel discussions lack.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/jets-the-qcd-cross-section-and-the-infrared-structure.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-a-non-linear-higgs-in-a-collider-study">3. A non-linear Higgs in a collider study</h3>
+<p><strong>the idea.</strong> <em>(a setting.)</em> The scalar is composite, so the effective operators of the chiral Lagrangian set the couplings.</p>
+<p><strong>What it would add.</strong> A bridge between the corpus's effective-operator and collider articles.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-operators-of-the-algebra.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-multi-tev-reach-at-13-tev">4. Multi-TeV reach at 13 TeV</h3>
+<p><strong>the idea.</strong> <em>(a number.)</em> A 2.5 TeV boson gives tens of femtobarns, which is why the search was possible.</p>
+<p><strong>What it would add.</strong> A concrete scale of feasibility.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

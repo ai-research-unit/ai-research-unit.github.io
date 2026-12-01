@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Left-Right Symmetry and the Charged Higgs Bosons at the LHC — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Chakrabortty - Left-Right Symmetry and the Charged Higgs Bosons…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="left-right-symmetry-and-the-charged-higgs-bosons-at-the-lhc"><strong>Left-Right Symmetry and the Charged Higgs Bosons at the LHC</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1311.4144 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>G. Bambhaniya, J. Chakrabortty, J. Gluza, M. Kordiaczyńska, R. Szafron</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 15 April 2014</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>prepared for JHEP; not printed as published</td>
+</tr>
+<tr>
+<td>length</td>
+<td>34 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.01_collider-probes-searches/Chakrabortty - Left-Right Symmetry and the Charged Higgs Bosons at the LHC - 1311.4144-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Chakrabortty - Left-Right Symmetry and the Charged Higgs Bosons at the LHC - 1311.4144.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-scalars-two-colour-indices-and-the-count-sixteen.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Chakrabortty - Left-Right Symmetry and the Charged Higgs Bosons at the LHC - 1311.4144.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper scans the charged part of the left-right scalar spectrum under the constraint that the neutral scalars must be heavy enough for flavour-changing neutral currents, and finds that only three of the four charged states can be light. It computes pair and associated production, the tri- and four-lepton signals in $300\ \mathrm{fb}^{-1}$ at $14$ TeV, and the contribution of the light charged scalars to $R_{\gamma\gamma}$.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-counting">The Counting</h3>
+<p>The LHC limits on $W_2$ put $v_R&gt;5$ TeV. The neutral $A_1^0$ and $H_1^0$ enter flavour-changing neutral currents and must lie above $10$ TeV, which fixes $\alpha_3=7.1$ in the scan; the lightest neutral scalar is held between $124.7$ and $126.2$ GeV and the quartic parameters are varied in $(-10,10)$ with $|\rho_i|,|\alpha_i|,|\lambda_i|&lt;10$. Since "both charged and neutral scalar sectors are connected through the Higgs potential parameters", the result is a counting: "only three of four charged Higgs bosons, namely $H_{1,2}^{\pm\pm}$ and $H_1^\pm$, can be simultaneously light". Six neutral, two singly charged and two doubly charged scalars exist in all; a scan of twenty spectra at $v_R=8$ TeV shows that masses naturally fall at the $v_R$ scale but individual spectra can have several states well below $1$ TeV.</p>
+<h3 id="what-is-produced-and-decayed">What Is Produced and Decayed</h3>
+<p>The processes are $pp\to H_1^+H_1^-$, $H_2^+H_2^-$, $pp\to H_1^{++}H_1^{--}$, $H_2^{++}H_2^{--}$, $pp\to H_1^{\pm\pm}H_1^\mp$, $H_2^{\pm\pm}H_2^\mp$, and the associated $W_{1/2}^\mp H_{1/2}^\pm$, $Z_{1/2}H_{1/2}^\pm$, $\gamma H_{1/2}^\pm$, computed with CalcHEP and using FeynRules rules. The branching ratios of $W_2$, $Z_2$ and the heavy neutrino into charged scalars are computed and are "substantial enough and cannot be neglected", the largest being $W_2\to H_2^\mp H_2^{\pm\pm}$ and $Z_2\to\tilde H_2^{\mp}H_2^{\pm\pm}$, which shift the familiar $W_2\to\ell N$ and $Z_2\to\ell\ell$ rates that the searches assume.</p>
+<h3 id="the-signals">The Signals</h3>
+<p>Benchmark spectra have $m_{H_1^{\pm\pm}}=483$ GeV, $m_{H_2^{\pm\pm}}=527$ GeV, $m_{H_1^\pm}=355$ GeV, $m_{H_2^\pm}=15066$ GeV, with the doubly charged pair also taken degenerate at $400$ and $600$ GeV and non-degenerate at $400$ and $500$ GeV. The Standard-Model backgrounds after cuts are $32.722$ fb for three leptons ($17.751$ fb for $\ell^+\ell^+\ell^-$, $14.962$ fb for $\ell^-\ell^-\ell^+$) and $0.1178$ fb for four leptons, dominated by $t\bar t$ ($18.973$ fb), $W^\pm(Z/\gamma^*)$ ($10.832$ fb) and $t\bar t(Z/\gamma^*)$. At $300\ \mathrm{fb}^{-1}$ this is $9569.7$ background three-lepton events against $554$ signal, and $34.8$ background four-lepton events against $360$ for the $600$ GeV degenerate pair or $53$ for the $400$ and $500$ GeV pair. Cross-sections are "about 1 fb for their masses in vicinity of $400\div500$ GeV", and doubly charged scalars up to about $600$ GeV can be seen. The observables proposed are the same-sign and opposite-sign dilepton invariant masses, the lepton-lepton separation $\Delta R_{\ell\ell}$, and the charge asymmetry; because the doubly charged scalar decays to two leptons of equal charge, the same-sign pair is the signature and the four-lepton final state has almost no background.</p>
+<h3 id="the-two-photons">The Two Photons</h3>
+<p>The $H_0^0\gamma\gamma$ vertex receives charged-scalar loops with couplings such as $c_{H_0^0H_1^{++}H_1^{--}}=-\frac{1}{k^+}\left[\alpha_1k_+^2+k_1(4\alpha_2k_2+\alpha_3k_1)\right]$ (<strong>paper 4.4</strong>), and the loop functions are $A_{1/2}(x)=2x^2[x^{-1}+(x^{-1}-1)f(x^{-1})]$, $A_1(x)=-x^2[2x^{-2}+3x^{-1}+3(2x^{-1}-1)f(x^{-1})]$, $A_0(x)=-x^2[x^{-1}-f(x^{-1})]$ with $f(x)=\arcsin^2\sqrt x$ below threshold (<strong>papers 4.5–4.7</strong>). With $m_{H_1^{++}}=m_{H_1^+}$ the ratio $R_{\gamma\gamma}$ can be brought anywhere from about $0.1$ to $1.1$ by the charged masses alone, against the then-current ATLAS value $1.65\pm0.24$ and CMS value $0.78^{+0.28}_{-0.26}$.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-heavy-neutral-scalar-forces-a-counting-among-the-charged-ones">1. A heavy neutral scalar forces a counting among the charged ones</h3>
+<p><strong>The idea.</strong> <em>(a counting.)</em> Charged and neutral masses come from the same quartics, so "the neutral must be above $10$ TeV" becomes "at most three of the four charged can be light". Heaviness in one channel is not independent of lightness in another.</p>
+<p><strong>What it would add.</strong> A constraint of a kind the corpus lacks. Its scalar masses are the eigenvalues of one matrix, so a spectrum is whatever the matrix gives; here a <em>bound on one part</em> of the spectrum restricts the <em>number</em> of light states elsewhere. It is the counting question — how many of a set may be light at once — asked of a sector with more states than the corpus's.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-scalars-two-colour-indices-and-the-count-sixteen.md</code> and <code>articles_physics/the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components.md</code>, §on the spectrum.</p>
+<p><strong>What stands in the way.</strong> The corpus has one scalar multiplet and one mass matrix; the counting here needs two triplets and a bidoublet with ten quartics. The corpus can pose the question and cannot answer it in its own content.</p>
+<h3 id="2-a-charge-two-scalar-decays-into-two-leptons-of-the-same-sign">2. A charge-two scalar decays into two leptons of the same sign</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> $H^{\pm\pm}\to\ell^\pm\ell^\pm$ gives a same-sign dilepton pair, so the four-lepton signal has essentially no Standard-Model background ($0.1178$ fb against hundreds of events) and the same-sign invariant mass reconstructs the scalar. Lepton number changes by two units in one decay.</p>
+<p><strong>What it would add.</strong> A clean signature for the corpus's doubly charged state. The corpus's sextet carries charge and decays; the paper shows that the <em>charge</em> of the decaying scalar fixes the <em>sign</em> pattern of the final leptons, which is the sharpest handle a hadron collider has. It also makes $\Delta L=2$ visible without a neutrino mass.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.md</code> and <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> The background number belongs to the LHC's acceptance and the paper's cuts; the corpus would own only the sign statement, which is elementary. The corpus's sextet is not a scalar triplet and its decays are fixed by its own content, not by a triplet's coupling to the lepton doublet.</p>
+<h3 id="3-a-loop-of-new-charged-scalars-can-move-math94-but-not-far">3. A loop of new charged scalars can move $R_{\gamma\gamma}$ but not far</h3>
+<p><strong>The idea.</strong> <em>(a number.)</em> Over the whole scanned range of couplings and charged masses the ratio stays in $0.1$–$1.1$: the new scalars add a term of the same size as the $W$ loop, with a sign that can cancel it, and the diphoton rate cannot be raised by much.</p>
+<p><strong>What it would add.</strong> A quantitative ceiling on what new scalars can do to a loop-induced coupling. The corpus computes the $W$-loop width of its Higgs; this says that any additional charged scalar can at most double or cancel it, so $R_{\gamma\gamma}$ is a poor discriminator among scalar extensions — a useful limit on the corpus's expectations for its own extra scalars.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-higgs-mechanism-in-biquaternionic-form.md</code> and <code>articles_physics/the-photon-as-the-unbroken-mixture.md</code>, §on loop-induced couplings.</p>
+<p><strong>What stands in the way.</strong> The range is a scan result at one $v_R$ with $m_{H_1^{++}}=m_{H_1^+}$ imposed; the corpus would have to reproduce the two loop functions to own the ceiling, and its scalar content differs.</p>
+<h3 id="4-flavour-physics-decides-which-collider-search-is-worth-running">4. Flavour physics decides which collider search is worth running</h3>
+<p><strong>The idea.</strong> <em>(a consequence.)</em> Mixing constraints push the two neutral scalars to $10$ TeV and above, past any reach, and the large right-handed vacuum value suppresses their production besides. The neutral signals are lost before the search begins, and three of the four charged scalars are all that remain to look for.</p>
+<p><strong>What it would add.</strong> An ordering the corpus never states: the low-energy measurement runs first and assigns the collider its targets. The corpus treats meson mixing as a constraint on parameters; here it is a filter on signatures.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test.md</code> and <code>articles_physics/the-scalar-content-one-matrix-and-ten-survivors.md</code>.</p>
+<p><strong>What stands in the way.</strong> The $10$ TeV figure belongs to this scalar content; another content moves it, and with it the list of reachable states.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

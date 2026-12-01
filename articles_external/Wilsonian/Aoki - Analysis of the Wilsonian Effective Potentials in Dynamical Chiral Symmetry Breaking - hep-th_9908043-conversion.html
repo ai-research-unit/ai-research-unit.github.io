@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analysis of the Wilsonian Effective Potentials in Dynamical Chiral Symmetry Breaking — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Aoki - Analysis of the Wilsonian Effective Potentials in Dynamical Chiral Symmetry Breaking -…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="analysis-of-the-wilsonian-effective-potentials-in-dynamical-chiral-symmetry-breaking"><strong>Analysis of the Wilsonian Effective Potentials in Dynamical Chiral Symmetry Breaking</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-th/9908043</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Ken-Ichi Aoki, Keiichi Morikawa, Jun-Ichi Sumi, Haruhiko Terao, Masashi Tomoyose</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 5 August 1999</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (preprints KANAZAWA-99-12, KUCP-0140)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>22 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Aoki - Analysis of the Wilsonian Effective Potentials in Dynamical Chiral Symmetry Breaking - hep-th_9908043-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Aoki - Analysis of the Wilsonian Effective Potentials in Dynamical Chiral Symmetry Breaking - hep-th_9908043.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Aoki - Analysis of the Wilsonian Effective Potentials in Dynamical Chiral Symmetry Breaking - hep-th_9908043.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper confronts a paradox: the Wilsonian effective action of a massless gauged Nambu–Jona-Lasinio theory preserves chiral symmetry manifestly at every scale, so a fermion mass appears to have no way in — and yet the theory breaks chiral symmetry dynamically. The resolution is that the breaking shows up not as a term in the action but as a <strong>non-analyticity of the effective potential at the origin</strong>. The authors derive a non-perturbative flow for the effective potential in a ladder-like truncation, solve it, identify the phase diagram, show that the equation reproduces the ladder Schwinger–Dyson result for the dynamical mass exactly, and then show that inserting a collective field for the fermion composite makes the order parameters computable.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-paradox-and-the-flow">The paradox and the flow</h3>
+<p>The model is massless QED with a chiral-invariant four-fermion interaction,</p>
+<p>$$
+S_0=\int d^4x\left[\bar\psi(i\partial\!\!\!/-gA\!\!\!/)\psi-\frac14F_{\mu\nu}^2+\frac{G}{2\Lambda_0^2}\left((\bar\psi\psi)^2+(\bar\psi i\gamma_5\psi)^2\right)\right] \qquad(\text{paper 1}),
+$$</p>
+<p>which is the effective theory at scale $\Lambda_0$. With $\sigma=\bar\psi\psi$, $\pi=\bar\psi i\gamma_5\psi$ and $\rho=(\sigma^2+\pi^2)/2$, the ladder-like truncation reduces the exact flow to a partial differential equation for the potential:</p>
+<p>$$
+\frac{\partial V}{\partial t}=4V-6\rho V_\rho-\frac{1}{4\pi^2}\ln\left[1+2\rho\left(V_\rho-3\pi\alpha\right)^2\right] \qquad(\text{paper 16}),
+$$</p>
+<p>with $t=\ln(\Lambda_0/\Lambda)$. The authors are careful about one technical point: the zero-mode evaluation of the matrix of fluctuations is replaced by a small-momentum evaluation at finite shell thickness $\delta\Lambda$, so that $V$ is an infinite-order polynomial in $\sigma$ and $\pi$ and the sharp-cutoff limit is taken as $\delta\Lambda&gt;|p|\to0$ — otherwise, they note, the zero-mode part would terminate at finite order unless $N_f\to\infty$, and would not represent the bulk of the Green functions.</p>
+<p>The phase diagram in the ladder approximation is a line separating symmetric from broken phases in the plane of $(3\alpha/\pi, G/4\pi^2)$ (paper Fig. 1). Evolving the potential in the broken phase, $G=0$, $\alpha=1.5\alpha_{cr}$, the potential becomes non-analytic at $\sigma=\pi=0$. Hence the dynamical mass, defined as the second derivative at the origin, is not well defined; introducing a small bare mass and taking it to zero gives a finite limit. This is how the breaking is represented: <strong>not by a mass term in the action — which chiral invariance forbids — but by the loss of analyticity of the potential in the infrared.</strong> The authors note the obvious improvement (couple the flow to the perturbative running of $\alpha$, in the spirit of the improved ladder approximation) is available inside the RG framework as it is not inside the SD one.</p>
+<h3 id="the-correspondence-with-the-schwingerdyson-equation">The correspondence with the Schwinger–Dyson equation</h3>
+<p>Section 4 shows analytically that the flow equation and the ladder SDE give the same effective mass over the whole coupling space, which identifies the ladder SDE as a particular RG equation and explains why it is as good as it is. Because the correspondence is explicit, every improvement of the truncation is an improvement beyond the ladder SDE — and the authors report that including non-ladder diagrams removes the gauge dependence that has been a persistent problem for the SD approach.</p>
+<h3 id="the-collective-field">The collective field</h3>
+<p>Since the non-analytic potential makes direct extraction of order parameters awkward, the authors enlarge theory space by a collective field $\varphi$ for the fermion composite. This is efficient: the potential's singularity is avoided by construction, the collective field acquires an expectation value at a scale during the evolution, and the dynamical mass and chiral condensate follow. The flow with the collective field is then shown to reduce to the same content as the ladder SDE. The natural continuation, stated in the discussion, is the description of bound states and of the quark-to-hadron change of effective degrees of freedom within the same picture.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-broken-symmetry-leaves-a-singularity-not-a-term">1. A broken symmetry leaves a singularity, not a term</h3>
+<p><strong>The idea.</strong> If the action is invariant at every scale, no invariant-breaking local operator exists in it, and the order parameter cannot be read off any coefficient. The breaking nevertheless happens, and it shows up as the potential ceasing to be analytic at the origin: the second derivative at $\sigma=0$ does not exist, the dynamical mass is the limit of the mass as a small explicit breaking is removed, and that limit is nonzero. Symmetry breaking is a statement about differentiability, not about the presence of a term.</p>
+<p><strong>What it would add.</strong> A third way for symmetry to break, alongside the two the corpus uses. The corpus computes spontaneous breaking by the shape of a potential (a double well, an expectation value at a nonzero field) and by the existence of degenerate vacua; both require the broken configuration to be reachable by a field value. Here the field value at the origin is zero, the potential is symmetric, no minimum moves — and the breaking is in the regularity of the function. It also settles a question the corpus raises implicitly whenever it says the effective action "keeps chiral invariance manifestly": manifest invariance of the action is compatible with breaking, because the invariant object can fail to be analytic rather than fail to be symmetric.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, in the discussion of what the flow can and cannot express, and <code>articles_physics/electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.md</code>, where breaking is a minimum of a quartic potential — the contrast is exact: there the order parameter is a coordinate of the minimum, here there is no minimum and the order parameter is a failure of the Taylor expansion.</p>
+<p><strong>What stands in the way.</strong> The non-analyticity appears in an infinite-order potential obtained as the $t\to\infty$ limit of a truncation, and its identification with a dynamical mass relies on the ladder correspondence. A corpus object built from a polynomial in the fields has, by construction, a terminating expansion — so the mechanism cannot be reproduced unless the corpus's effective potential is allowed to be a limit rather than a polynomial. That is exactly the corpus's own open point about the coupling expansion not terminating, and the paper is evidence that the non-termination is not a defect but where the physics sits.</p>
+<h3 id="2-adding-the-composite-as-a-field-is-a-change-of-theory-space-and-it-is-legitimate">2. Adding the composite as a field is a change of theory space, and it is legitimate</h3>
+<p><strong>The idea.</strong> The order parameter is a composite $\bar\psi\psi$ and is not a field. Adding it as an independent field $\varphi$, with its own flow, removes the infrared singularity, gives the order parameter an expectation value, and — as the authors verify — changes nothing physical, since the resulting flow reproduces the same content as the ladder SDE.</p>
+<p><strong>What it would add.</strong> A worked precedent for a move the corpus makes without argument: enlarging the field content so that a composite object becomes elementary. The corpus's algebras are built from products of the fundamental objects, and the question of whether a composite can be treated as an independent degree of freedom is answered there by algebra (does the product close?) rather than by dynamics. Here it is answered dynamically: the composite can be added because the flow with and without it agrees.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, and the corpus's article on the algebra of biquaternions, where closure is the criterion for admitting a product as an object.</p>
+<p><strong>What stands in the way.</strong> The equality of the two descriptions is verified in the ladder truncation only, and the collective field's normalisation and kinetic term are fixed by matching rather than derived. In a framework where products close by construction, the "composite as independent field" question may be vacuous — which would be a finding, but not one this paper can supply.</p>
+<h3 id="3-two-approximation-schemes-coincide-which-explains-why-one-of-them-works">3. Two approximation schemes coincide, which explains why one of them works</h3>
+<p><strong>The idea.</strong> The ladder Schwinger–Dyson equation and the ladder-truncated Wilsonian flow give the same dynamical mass across the whole coupling space. That is not a coincidence: the SDE in that truncation <em>is</em> an RG equation, and the correspondence can be exhibited analytically. It also explains the gauge dependence of the ladder SDE — it is the gauge dependence of a particular truncation — and shows that including non-ladder diagrams removes it.</p>
+<p><strong>What it would add.</strong> A criterion for judging an approximation: a truncation is trustworthy to the extent that it can be recognised as a truncation of a flow. The corpus's approximation rules are algebraic (terminate the expansion, keep terms of a given order); this gives a dynamical criterion, and an example in which the recognised truncation's known defect is attributed to the truncation rather than to the method.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the discussion of truncation.</p>
+<p><strong>What stands in the way.</strong> The equivalence is established within one model and one truncation; the general claim that an SDE is an RG equation requires the same care the paper exercises, and the corpus has no SDE to compare against.</p>
+<p><em>Not absorbed:</em> the phase diagram construction, the numerical solutions of the flow, the QCD-like extension with colour factors and the Fierz identities, and the numerical values of $f_\pi$ and the condensates.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

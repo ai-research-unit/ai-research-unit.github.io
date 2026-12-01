@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Left-Right Gauge Model in Nonassociative Geometry — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/11_noncommutative-geometry/Benslama - Left-Right Gauge Model in Nonassociative Geometry -…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="left-right-gauge-model-in-nonassociative-geometry"><strong>Left-Right Gauge Model in Nonassociative Geometry</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/9907558</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>A. Benslama, N. Mebarki</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 30 July 1999</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>24 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/11_noncommutative-geometry/Benslama - Left-Right Gauge Model in Nonassociative Geometry - hep-ph_9907558-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/11_noncommutative-geometry/Benslama - Left-Right Gauge Model in Nonassociative Geometry - hep-ph_9907558.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-higgs-mechanism-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/11_noncommutative-geometry/Benslama - Left-Right Gauge Model in Nonassociative Geometry - hep-ph_9907558.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper reformulates the Pati-Mohapatra symmetric gauge model using the nonassociative geometry approach, and at tree level obtains the mass relations between the charged boson and the top mass and between the scalar and the top mass, together with the values of the weak and the strong mixing angles, which it reports to be identical to those obtained in the tenfold unified theory. The introduction notes the achievement of the approach in geometrising the standard model, providing a framework in which the scalar may be introduced on the same footing as the gauge fields.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-reformulation">The Reformulation</h3>
+<p>"We reformulate the left-right gauge model of Pati-Mohapatra using nonassociative geometry approach."</p>
+<h3 id="the-masses">The Masses</h3>
+<p>"At the tree level we obtain the mass relations $M_W=\frac12 m_t$, $M_H=\frac32 m_t$"</p>
+<h3 id="the-angles">The Angles</h3>
+<p>"the mixing angles are $\sin^2\theta_W=\frac38$ and $\sin^2\theta_s=\frac35$, which are identical to the ones obtained in $SO(10)$ GUT"</p>
+<h3 id="the-framework">The Framework</h3>
+<p>"NCG provides a framework where the Higgs boson $H$ may be introduced on the"</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-scalar-mass-tied-to-the-top">1. A scalar mass tied to the top</h3>
+<p><strong>the idea.</strong> <em>(a relation.)</em> The scalar and the charged boson are fixed by one number.</p>
+<p><strong>What it would add.</strong> A prediction the corpus leaves open.</p>
+<p><strong>Where it lands.</strong> <code>electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-an-angle-of-three-eighths">2. An angle of three eighths</h3>
+<p><strong>the idea.</strong> <em>(a number.)</em> The weak angle takes a rational value at the breaking scale.</p>
+<p><strong>What it would add.</strong> A boundary condition the corpus does not fix.</p>
+<p><strong>Where it lands.</strong> <code>the-weinberg-angle-and-the-three-neutral-states.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-geometry-that-yields-the-scalar-sector">3. Geometry that yields the scalar sector</h3>
+<p><strong>the idea.</strong> <em>(a method.)</em> The potential is an output, not an input.</p>
+<p><strong>What it would add.</strong> The strongest economy claim in the corpus.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-higgs-mechanism-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-two-routes-one-answer">4. Two routes, one answer</h3>
+<p><strong>the idea.</strong> <em>(a coincidence.)</em> Geometry and unification give the same numbers.</p>
+<p><strong>What it would add.</strong> Convergence as evidence.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/grand-unification-in-the-biquaternion-framework-where-the-embedding-fails.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

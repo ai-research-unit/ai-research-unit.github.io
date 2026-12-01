@@ -593,6 +593,45 @@
 <p><strong>Item E's third entry is left where the sixth pass left it.</strong> The $\mu_{\Xi}$ "value" is not a disagreement between articles: the corpus sets $\mu_{\Xi}=\mu_{s}=0$ at the symmetric point, uses $[\mu_{\Xi}]=2$ everywhere, and nowhere fixes it numerically, so there is no second number to reconcile. Recording it as an inconsistency was over-reading; it is a free parameter.</p>
 <p><strong>Verification.</strong> <code>build.py</code> unchanged and rerun; the sitemap moved once, $+6$, and not twice. Both menus carry <strong>934</strong> article anchors and <strong>0</strong> broken links after resolution against the deploy folder (this pass's counter; the 941 the earlier passes quote counts anchors inside the comment blocks' sample text as well). The three new pages carry 31, 31 and 8 internal links with none broken; the eight existing articles this pass edited carry 33, 29, 38, 24, 23, 14, 18 and 21, none broken. Dollar parity, inline and display, is even in every edited file, and no edited file contains a tab. The frame article's mirror stands at $0.28$ of the full text by the source count and $0.31$ after the added section; the two companions' mirrors at $0.30$ and $0.28$ — at or just under the sixth pass's $0.30$–$0.35$ band, and recorded rather than rounded up.</p>
 <p><strong>What this pass changed in the plan.</strong> §2 was described in §3 as five articles and is six. The frame article was not in the plan at all: §11 Step 2's "no new article text" and §12's "do not restate the measure, the dimensional identity, the boundary or the zero" both assumed <em>The Complete Action</em> covered the frame case by citation, and the citation pointed at a model article. The general case was the missing object, and §12's prohibition was about the flat statements, which this article cites and does not restate.</p>
+<p><strong>Review, and five defects it found.</strong> The three articles were re-read against the corpus rather than against themselves, and five things were wrong.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>where</th>
+<th>the defect</th>
+<th>the repair</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the frame article's dimension table</td>
+<td>two rows mixed the length dimension with the ledger's integers: $R\operatorname{tr}\Xi^{2}$ written $L^{-2}$ where $R$ (two derivatives) times $\operatorname{tr}\Xi^{2}$ (two) is $L^{-4}$, and $R\operatorname{tr}\Xi$ written $L^{-2}$ where it is $L^{-3}$</td>
+<td>the two rows corrected, $\sqrt{\lvert g\rvert}$ written $L^{0}$, and one clause added tying the table's powers to the ledger's integers at two derivatives to the $L^{-2}$</td>
+</tr>
+<tr>
+<td>the SM one-loop article, twice</td>
+<td>"thirty-two orders of magnitude too small" in the introduction and "a relative shift of $10^{-80}$" in the body; $R\sim H_{0}^{2}=10^{-66}\ \mathrm{eV^{2}}$ against $\lambda v^{2}=7.8\times10^{21}\ \mathrm{eV^{2}}$ is $10^{-88}$</td>
+<td>both corrected to eighty-eight, and the mirror with them</td>
+</tr>
+<tr>
+<td>the primordial one-loop article</td>
+<td>the vacuum-energy display wrote $\mu_{\Xi}^{4}$ and $\ln(\mu_{\Xi}^{2}/\mu^{2})$; $\mu_{\Xi}$ is a mass squared, so the summand is $\mu_{\Xi}^{2}$ and the logarithm is $\ln(\mu_{\Xi}/\mu^{2})$ — the display as written was dimensionally $M^{8}$</td>
+<td>corrected in the display and in the mirror</td>
+</tr>
+<tr>
+<td>the primordial one-loop article</td>
+<td>"diverges as $R\to R_{c}$ ... where the singlet's mass vanishes"; the singlet's zero is $R_{s}=-(\mu_{\Xi}+4\mu_{s})/(\xi_{1}+4\xi_{2})$, not $R_{c}=-\mu_{\Xi}/\xi_{1}$, and the two coincide only on $\mu_{s}\xi_{1}=\mu_{\Xi}\xi_{2}$</td>
+<td>the paragraph rewritten as two boundaries, with the coincidence condition named, and check 6 corrected from $4\mu_{s}+\xi_{\mathrm{eff}}R_{c}$ to $4\mu_{s}+4\xi_{2}R_{c}$ (verified symbolically)</td>
+</tr>
+<tr>
+<td>the frame article</td>
+<td>no remark on the corpus's two spellings of the Einstein–Hilbert coefficient: <em>The Exact Gravitational Action</em> writes the bulk as $1/16\pi G$ and its boundary term as $c^{4}/8\pi G$, which differ by $c^{4}$</td>
+<td>one paragraph naming the discrepancy and stating that the $c^{4}$ belongs to the bulk, since only $c^{4}/16\pi G$ has the dimension the action requires</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Checked and found sound</strong>, so that the record shows what the review actually covered: $\beta$-function structure and its vanishing at $\xi=1/6$; the $m_{h}^{2}/M_{W}^{2}$ ratio and the $-2\xi R$ cancellation, symbolically; $\frac{d}{dx}\left[x^{2}\left(\ln x-\frac32\right)\right]=2x(\ln x-1)$, symbolically; $a$ and $c$ for both contents by addition; $M_{\mathrm{VR}}=2.5\times10^{5}\ \mathrm{GeV}$ against $6.2\times10^{18}\ \mathrm{GeV^{4}}$ and $2.5\times10^{65}$; the SM's $1.7\times10^{7}$ and $6.8\times10^{53}$; the ledger's sixteen entries in <em>Power Counting on a Frame</em> and the four the SM adds; $g_{4}^{2}(M_{X})=0.730$, $b_{0}=34/3$ and $0.1048$; the parent's $5.5\times10^{120}$, $9.1\times10^{53}$, $4.0\times10^{41}$; and the trace article's $0.673$ and $0.144$.</p>
+<p><strong>One ordering change, on the author's instruction.</strong> The four minimal-coupling entries in both menus now read primordial first and Standard Model second, at each rung — <em>with the Primordial Model</em>, <em>with the Standard Model</em>, <em>at One Loop: the Primordial Model</em>, <em>at One Loop: the Standard Model</em> — and the four blocks keep their comments, which are moved with them. The frame article's closing instance list and its mirror were reordered to match, with two clauses rewritten so that "the same three" still points backwards: the primordial paragraph now states the three rules and the Standard Model one takes them as given. No link, count or sitemap entry changed.</p>
 <p><strong>What remains.</strong> Nothing in the chain as now written: density → integral → frame integral → variation → promotion → the two packs. The two open items are the author's: whether the frame article should absorb the GHY term's derivation from <em>The Exact Gravitational Action</em> rather than cite it, and whether the corpus should fix $\mu_{\Xi}$ numerically so that the primordial phase has one measured scale rather than none.</p>
 <h2 id="1-the-diagnosis-measured">1. The Diagnosis, Measured</h2>
 <p>Read from <code>physics.md</code> lines 450–1223 on 2026-12-01. The category is eight sections and 74 articles.</p>
@@ -1099,7 +1138,7 @@
 <p><strong>Claim.</strong> Five statements. (i) <strong>Why a source at all</strong>: the source is an external, non-dynamical probe; it is the only way to ask what the vacuum does under a displacement, and the derivative with respect to it is the only definition of a correlator that does not presuppose one. (ii) <strong>$Z[0]$ is the vacuum amplitude, and it is the third sense of <em>vacuum</em></strong> — the algebraic idempotent of <em>The Biquaternion Vacuum as a Minimal Idempotent</em>, the Fock vector of <em>Fock Space…</em>, and this number; the three are one object read at three levels, and the third is the one the normalisation uses. (iii) <strong>$G_n=(-i)^nZ^{-1}[0]\,\delta^nZ/\delta J^n$</strong>, and the division is what removes the disconnected vacuum bubbles, stated as a combinatorial identity and not as a convention. (iv) <strong>The Taylor expansion</strong> of $Z$ and of $W$ in the source, with the free Gaussian as the term that closes and the interacting series as the sum over $J$-insertions; the symmetry factor of an insertion differs from that of a correlator by the automorphism of the external points, and the ratio is exhibited on one diagram. (v) <strong>All against connected</strong>, with the exponential formula $Z=\exp(iW/\hbar)$ as the statement that connects them, handed forward to the effective action in §11.</p>
 <p><strong>Warrant.</strong> The Gaussian normalisation on one finite-dimensional case with an explicit matrix; the bubble cancellation as a two-vertex count; the Legendre identity $W+\Gamma=\langle J,\Xi_{\mathrm{cl}}\rangle$ on the existing $3\times3$ check, which the Γ article already carries and which N2 may cite; the symmetry-factor ratio on one diagram pair.</p>
 <p><strong>Must not repeat.</strong> The definition of the integral (that is <code>the-functional-integral</code>'s), the Gaussian evaluation for each carrier (the three path-integral articles), the fermionic sources (<code>the-fermionic-path-integral</code>, §<em>Sources</em> — which already states the odd parity of $\varsigma_{\mathrm{grs}}$ and the degree-two termination).</p>
-<h3 id="n1-the-expectation-value-and-the-correlation-function-from-the-vacuum-expectation-to-math372">N1 — The Expectation Value and the Correlation Function: From the Vacuum Expectation to $G_n$</h3>
+<h3 id="n1-the-expectation-value-and-the-correlation-function-from-the-vacuum-expectation-to-math424">N1 — The Expectation Value and the Correlation Function: From the Vacuum Expectation to $G_n$</h3>
 <p><strong>Section.</strong> §6, second entry, before N2. <strong>Slug.</strong> <code>the-expectation-value-and-the-correlation-function-from-the-vacuum-expectation-to-g-n</code>. <strong>Length.</strong> 4,000 words.</p>
 <p><strong>Object.</strong> $\langle\tilde\Xi\rangle$ and $G_n$, the two objects every later rung uses and no rung introduces.</p>
 <p><strong>Claim.</strong> Four statements. (i) <strong>The one-point function vanishes for every carrier, and the reason is the grading, not a choice of frame</strong>: a correlator of an odd number of odd fields is zero, which is why the corpus's perturbation theory never needs a tadpole, and why the classical field is a <em>source-dependent</em> object and not a vacuum expectation at $J=0$. (ii) <strong>$G_n$ and the time-ordered product</strong>, with the $i\epsilon$ that makes the ordering well defined and the statement that the ordering is a property of the contour and not of the algebra. (iii) <strong>The two-point function is the propagator</strong>, and this is the only rung where that identification is trivial; it is stated here so that §6's later entries can cite it. (iv) <strong>The module-valued correlator</strong>: $G_n$ takes values in $\tilde\Xi^{\otimes n}$, the sector split factorises the two-point for a central kernel, and the reduction from $G_n$ to the amputated object is stated and not performed — that is LSZ's.</p>

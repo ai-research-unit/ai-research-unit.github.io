@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minimal Left-Right Symmetric Dark Matter — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.05_dark-matter/Patra - Minimal Left-Right Symmetric Dark Matter - 1507.01584.pdf — a PDF in…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="minimal-left-right-symmetric-dark-matter"><strong>Minimal Left-Right Symmetric Dark Matter</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1507.01584 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Julian Heeck, Sudhanwa Patra</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v3, 3 September 2015</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (ULB-TH/15-10)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>6 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.05_dark-matter/Patra - Minimal Left-Right Symmetric Dark Matter - 1507.01584-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.05_dark-matter/Patra - Minimal Left-Right Symmetric Dark Matter - 1507.01584.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-grading-fermion-parity-and-the-two-sectors-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.05_dark-matter/Patra - Minimal Left-Right Symmetric Dark Matter - 1507.01584.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the last author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper shows that a new multiplet in the left-right model is stable either accidentally, as in minimal dark matter, or because of the unbroken $Z_2$ inside $B-L$, so that no stabilising symmetry has to be added and only the multiplet's mass is new.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-claim">The Claim</h3>
+<p>"We show that left-right symmetric models can easily accommodate stable TeV-scale dark matter particles without the need for an ad-hoc stabilizing symmetry."</p>
+<h3 id="the-two-routes">The Two Routes</h3>
+<p>"The stability of a newly introduced multiplet arises either accidentally as in the Minimal Dark Matter framework or comes courtesy of the remaining unbroken $Z_2$ subgroup of $B-L$."</p>
+<h3 id="the-cost">The Cost</h3>
+<p>"Only one new parameter is introduced: the mass of the new multiplet."</p>
+<h3 id="the-examples">The Examples</h3>
+<p>"As minimal examples we study left-right fermion triplets and quintuplets and show that they can form viable two-component dark matter."</p>
+<h3 id="the-application">The Application</h3>
+<p>"This approach is in particular valid for $SU(2)\times SU(2)\times U(1)$ models that explain the recent diboson excess at ATLAS in terms of a new charged gauge boson of mass 2 TeV."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-remnant-math15-inside-math16">1. A remnant $Z_2$ inside $B-L$</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> $B-L$ contains a discrete subgroup that survives the breaking and forbids the decay of the multiplet. The symmetry is already there.</p>
+<p><strong>What it would add.</strong> The cleanest derivation of a stabilising parity the corpus could adopt.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-grading-fermion-parity-and-the-two-sectors-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-stability-by-accident">2. Stability by accident</h3>
+<p><strong>the idea.</strong> <em>(a route.)</em> If no renormalisable operator connects the multiplet to the Standard Model, it cannot decay. No symmetry needs to be postulated.</p>
+<p><strong>What it would add.</strong> A precise criterion for accidental stability, sharper than the corpus's vague references.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/operator-and-calculus-conventions.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-one-parameter-one-mass">3. One parameter, one mass</h3>
+<p><strong>the idea.</strong> <em>(a count.)</em> The whole dark sector is a single mass. That is the strongest possible economy and the easiest to test.</p>
+<p><strong>What it would add.</strong> A benchmark for the corpus's counting article.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-two-components-from-two-multiplets">4. Two components from two multiplets</h3>
+<p><strong>the idea.</strong> <em>(a structure.)</em> A triplet and a quintuplet together share the relic density, so each is heavier than a single candidate would be.</p>
+<p><strong>What it would add.</strong> A concrete multi-component example with fixed group theory.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Implications of the Diphoton Excess on Left-Right Models and Gauge Unification — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.07_higgs-scalar-spectrum/Patra - Implications of the diphoton excess on Left-Right models…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="implications-of-the-diphoton-excess-on-left-right-models-and-gauge-unification"><strong>Implications of the Diphoton Excess on Left-Right Models and Gauge Unification</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1601.00952 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Frank F. Deppisch, Chandan Hati, Sudhanwa Patra, Prativa Pritimita, Utpal Sarkar</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v3, 12 April 2016</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>11 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.07_higgs-scalar-spectrum/Patra - Implications of the diphoton excess on Left-Right models and gauge unification - 1601.00952-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.07_higgs-scalar-spectrum/Patra - Implications of the diphoton excess on Left-Right models and gauge unification - 1601.00952.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/grand-unification-in-the-biquaternion-framework-where-the-embedding-fails.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.07_higgs-scalar-spectrum/Patra - Implications of the diphoton excess on Left-Right models and gauge unification - 1601.00952.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the third author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper interprets the 750 GeV diphoton excess with an additional scalar singlet and vector-like fermions in the left-right model, and notes that a real bi-triplet scalar containing a dark matter candidate makes the gauge couplings unify near $10^{17.7}$ GeV.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-interpretation">The Interpretation</h3>
+<p>"The recent diphoton excess signal at an invariant mass of 750 GeV can be interpreted in the framework of left-right symmetric models with additional scalar singlets and vector-like fermions."</p>
+<h3 id="the-side-effects">The Side Effects</h3>
+<p>"Extending the LRSM framework to include these new vector-like fermionic fields, on the other hand, results in interesting phenomenological implications for the LRSM fermion masses and mixing."</p>
+<h3 id="the-cosmology">The Cosmology</h3>
+<p>"Furthermore, existence of such vector-like fermions can also have interesting implications for baryogenesis and the dark matter sector."</p>
+<h3 id="the-unification">The Unification</h3>
+<p>"The introduction of a real bi-triplet scalar which contains a potential DM candidate will allow the gauge couplings to unify at $\approx 10^{17.7}$ GeV."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-one-field-with-three-roles">1. One field with three roles</h3>
+<p><strong>the idea.</strong> <em>(a coincidence.)</em> A single scalar supplies a dark matter candidate, an intermediate scale, and the unification condition.</p>
+<p><strong>What it would add.</strong> An economical multi-tasking field the corpus's separate articles would treat as three particles.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/grand-unification-in-the-biquaternion-framework-where-the-embedding-fails.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-unification-through-an-intermediate-step">2. Unification through an intermediate step</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> The three couplings meet only because intermediate scalars change the running between scales.</p>
+<p><strong>What it would add.</strong> A concrete running calculation for the corpus's coupling article.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/asymptotic-freedom-and-the-running-of-the-strong-coupling.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-vector-like-fermions-as-a-resource">3. Vector-like fermions as a resource</h3>
+<p><strong>the idea.</strong> <em>(a device.)</em> Fermions with both chiralities can be added without anomalies and give a new source of mass mixing.</p>
+<p><strong>What it would add.</strong> A particle type the corpus's content article excludes.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-dark-matter-from-the-breaking-sector">4. Dark matter from the breaking sector</h3>
+<p><strong>the idea.</strong> <em>(a link.)</em> The scalar that breaks the symmetry also provides the stable relic.</p>
+<p><strong>What it would add.</strong> A candidate that the corpus's dark matter article could contrast with the usual ones.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/three-gaps-in-the-standard-model.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

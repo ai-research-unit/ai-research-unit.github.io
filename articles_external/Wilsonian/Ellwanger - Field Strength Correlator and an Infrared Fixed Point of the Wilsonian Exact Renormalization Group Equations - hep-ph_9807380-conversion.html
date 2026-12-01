@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Field Strength Correlator and an Infrared Fixed Point of the Wilsonian Exact Renormalization Group Equations — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Ellwanger - Field Strength Correlator and an Infrared Fixed Point of the Wilsonian Exact…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="field-strength-correlator-and-an-infrared-fixed-point-of-the-wilsonian-exact-renormalization-group-equations"><strong>Field Strength Correlator and an Infrared Fixed Point of the Wilsonian Exact Renormalization Group Equations</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/9807380 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Ulrich Ellwanger</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 15 July 1998</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (preprint LPTHE Orsay 98-48)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>28 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Ellwanger - Field Strength Correlator and an Infrared Fixed Point of the Wilsonian Exact Renormalization Group Equations - hep-ph_9807380-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Ellwanger - Field Strength Correlator and an Infrared Fixed Point of the Wilsonian Exact Renormalization Group Equations - hep-ph_9807380.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/confinement-and-the-loss-of-partonic-information-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Ellwanger - Field Strength Correlator and an Infrared Fixed Point of the Wilsonian Exact Renormalization Group Equations - hep-ph_9807380.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Two results, and the second is the important one.</p>
+<p>First, the correlator of two field strengths is computed in an effective action for Yang–Mills containing gluons plus an auxiliary rank-two antisymmetric tensor, and it falls off exponentially at large distance with a slope set by $M=\sqrt{m/h}$ — a slope that is <strong>not</strong> the parameter governing the $1/q^4$ behaviour of the gluon propagator. So two quantities often treated as two faces of the same confinement mechanism are controlled by different parameters.</p>
+<p>Second: the Landau singularity that has blocked every previous Wilsonian integration of Yang–Mills into the infrared is <strong>avoided</strong> once a higher-dimensional operator in the ghost sector is included. The running coupling does not diverge; it drops to essentially zero at a critical scale $k_c$, after which nothing flows. The infrared effective action is then free abelian plus a massive Kalb–Ramond field — Polyakov's confining string.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-auxiliary-field-formulation">The auxiliary-field formulation</h3>
+<p>The Yang–Mills partition function is multiplied by a Gaussian integral over an auxiliary antisymmetric field,</p>
+<p>$$
+1=\frac{1}{\mathcal N'}\int\mathcal DH\,e^{-\frac14\int d^4x(F_{\mu\nu}^a-H_{\mu\nu}^a)^2} \qquad(\text{paper 2.4}),
+$$</p>
+<p>which makes the field strength a local variable. The virtue claimed is that this "allows for an explicit duality transformation of its abelian projection, and allows thus to relate explicitly a $1/q^4$ behaviour of the gluon propagator to a monopole condensate in a dual Higgs theory", while its parameters "can be computed from the bare Yang Mills action by integrating the Wilsonian exact renormalization group equations".</p>
+<h3 id="two-slopes-not-one">Two slopes, not one</h3>
+<p>The correlator decays exponentially, "in agreement with results on the lattice, from the dual Higgs model and from confining strings". And then the sentence to keep:</p>
+<blockquote>
+<p>"Notably we find that the parameters which characterize the slope of the exponential decrease are not the ones which parametrize a $1/q^4$ behaviour of the gluon propagator."</p>
+</blockquote>
+<p>The two dimensionful parameters are $\Lambda_c=\sqrt{m/\beta}$ for the propagator's $1/p^4$ and $M=\sqrt{m/h}$ for the correlator's exponential. Both are generated by dimensional transmutation from the same scale, and the paper finds $h\sim\beta$ so that $\Lambda_c\sim M$ — but they are distinct parameters with distinct beta functions, and there is no reason for them to coincide in general.</p>
+<h3 id="the-landau-singularity-and-how-it-is-removed">The Landau singularity, and how it is removed</h3>
+<p>The flow is parametrised by six parameters $\{Z,n,m,h,\beta,\bar g\}$, with the reduced coupling tied to the ghost wave-function normalisation through the Slavnov–Taylor identity: "the ghost-gluon coupling receives no quantum corrections in the Landau gauge. In terms of the exact renormalization group equations this implies $\partial_k(Z_g\bar g)=0$" (paper 3.8), so the running of $\bar g$ follows from that of $Z_g$, "which is much easier to compute".</p>
+<p>With that truncation, "it was not possible to reach $k=0$, since a Landau singularity appeared in $\bar g(k)$ at some small, but finite value of $k=k_c$: within the present approximation of $\Gamma_k$ the right-hand side of the equation for $\partial_k\bar g(k)$ is negative definite and proportional to $\bar g^2$ ... thus a Landau singularity cannot be avoided." And the diagnosis is explicit: "Clearly, this is an artifact of the neglect of the contributions of higher dimensional operators."</p>
+<p>Adding higher <em>derivatives</em> does not help — those "do not modify the negative definiteness of $\partial_k\bar g(k)$". So the paper adds a higher <em>power</em> of the fields in the ghost sector,</p>
+<p>$$
+\Gamma_k^{\text{ghost}}=Z_g\partial_\mu\bar cD_\mu c+\lambda\,\partial_\mu\bar cD_\mu\left(cF_{\nu\rho}F_{\nu\rho}\right) \qquad(\text{paper 3.10}),
+$$</p>
+<p>with the covariant derivative placed so that "the effective BRST variation of the gluon field $A_\mu^a$ is still a total covariant derivative as before" and the Slavnov–Taylor identities survive.</p>
+<p>The result is a <strong>quasi-singular</strong> flow, and the description is vivid: "at some critical scale $k_c$, a violent transition occurs ... First, the right-hand side of eq. (3.13) turns negative, since $\lambda$ continued to increase. As a consequence $Z_g$ increases for decreasing $k$, i.e. the reduced coupling $\bar g$ decreases. This decrease is very rapid; nearly instantly $\bar g$ drops to a value very close to 0." After that "all evolution comes practically to an end", with $k^2\,dP/dk^2&lt;10^{-10}$ for every parameter (paper 3.18).</p>
+<p>The author is honest that this is not an analytic fixed point: "Strictly speaking, we have not yet obtained an analytic infrared fixed point ... the evolutions would vanish identically for $k\to0$ only for $\bar g=0$. However, with $\bar g\sim10^{-12}$ for $k&lt;k_c$ we are so close to this fixed point that the tiny deviation plays no role for all practical purposes."</p>
+<h3 id="why-the-infrared-action-is-a-confining-string">Why the infrared action is a confining string</h3>
+<p>"First, the fact that the reduced gauge coupling $\bar g$ practically vanishes turns the action into a free quadratic action of $N$ abelian gauge fields $A_\mu^a$ and $N$ antisymmetric tensor fields $H_{\mu\nu}^a$. This justifies a posteriori the abelian projection" — and the quadratic action is precisely the Quevedo–Trugenberger / Polyakov form for a condensed monopole. The scale is generated by dimensional transmutation with the correct one-loop coefficient,</p>
+<p>$$
+\Lambda_c^2\sim M^2\sim\Lambda^2e^{-\left(16\pi^2/11g_0^2\right)}\left(1+O(g_0^2)\right) \qquad(\text{paper 3.20}),
+$$</p>
+<p>and the critical scale sits at a fixed fraction of the physical scale: $k_c/M\sim10^{-1}$ (paper 3.19).</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-the-landau-pole-is-a-truncation-artefact-and-a-specific-operator-removes-it">1. The Landau pole is a truncation artefact, and a specific operator removes it</h3>
+<p><strong>The idea.</strong> A one-loop-like truncation has $\partial_k\bar g\propto-\bar g^2$, which is negative definite and therefore must produce a singularity at finite $k$. That is not a fact about Yang–Mills; it is a fact about the truncation. Including one higher-dimensional operator in the ghost sector changes the sign of the right-hand side at large $\lambda$, the coupling turns around, and the theory flows to a free infrared instead of a singular one.</p>
+<p><strong>What it would add.</strong> A worked example of a claim the corpus makes abstractly: that a truncation's pathologies are the truncation's, not the theory's. It also gives the specific mechanism — not "more operators" in general, but one operator with the right structure and the right sign — and shows that the turnaround is sharp and numerically robust (checked against a range of initial couplings). For the corpus's confinement story this is the most direct constructive route in this folder: the infrared is free abelian plus a massive two-form, obtained by flow rather than assumed.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/confinement-and-the-loss-of-partonic-information-in-biquaternionic-form.md</code>, as the constructive counterpart to the information-loss argument, and <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code> for the truncation rule.</p>
+<p><strong>What stands in the way.</strong> The turnaround is quasi-singular and not analytically controlled: "We have not been able to describe the quasi-singular behaviour of $\bar g$ and $\lambda$ around the critical scale analytically." The result rests on a numerical integration of a seven-parameter truncation, with a toy model as the only analytic check. It is evidence, strongly suggestive evidence, but not a proof.</p>
+<h3 id="2-two-confinement-diagnostics-are-controlled-by-different-parameters">2. Two confinement diagnostics are controlled by different parameters</h3>
+<p><strong>The idea.</strong> The exponential decay of the field-strength correlator is governed by $M=\sqrt{m/h}$; the $1/q^4$ behaviour of the gluon propagator is governed by $\Lambda_c=\sqrt{m/\beta}$. These are different functions of different couplings. Agreement between them is a numerical accident of this truncation ($h\sim\beta$), not a structural identity.</p>
+<p><strong>What it would add.</strong> A caution against using one as evidence for the other. The corpus's confinement discussion moves between the Wilson-loop area law, the gluon propagator, and correlation functions as if they were interchangeable signatures. Here they are computed in one framework and shown to depend on different combinations — so a model that reproduces one need not reproduce the other, and agreement is a check rather than a tautology.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/confinement-and-the-loss-of-partonic-information-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> The two parameters happen to come out nearly equal here, which blunts the point; the author presents the distinction as a caution rather than a result. The corpus should take it as a caution.</p>
+<h3 id="3-a-dual-description-can-be-derived-rather-than-postulated">3. A dual description can be derived rather than postulated</h3>
+<p><strong>The idea.</strong> The Kalb–Ramond field is not inserted by hand; it is the auxiliary field for the field strength, its mass is generated by the flow, and at $k_c$ the gauge coupling vanishes so that the quadratic action is exactly the dual form. Monopole condensation is thus not an assumption about the vacuum but a consequence of the flow having reached a regime where the coupling is zero and the two-form is massive.</p>
+<p><strong>What it would add.</strong> A derivation of the dual (magnetic) description of the infrared from the electric variables, within the same flow. The corpus treats confinement via a loss of partonic information, which is a statement about what is not there; this note supplies a positive description of what <em>is</em> there — a free abelian gauge field and a massive two-form — obtained from the same starting point. The two accounts are complementary, and having both is much stronger than having either.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/confinement-and-the-loss-of-partonic-information-in-biquaternionic-form.md</code>, as the constructive dual picture.</p>
+<p><strong>What stands in the way.</strong> It relies on the maximal-Abelian-gauge projection and on the auxiliary-field trick, both of which presuppose the abelian dominance the result is supposed to explain — a circularity the paper acknowledges by calling the vanishing coupling a justification "a posteriori" for the abelian projection.</p>
+<p><em>Not absorbed:</em> the lattice derivation of compact QED, the explicit one-loop diagrams, the seven coupled flow equations (3.13)–(3.16), and the numerical plots of $Z_{\text{eff}}$, $\bar g$ and $\lambda$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

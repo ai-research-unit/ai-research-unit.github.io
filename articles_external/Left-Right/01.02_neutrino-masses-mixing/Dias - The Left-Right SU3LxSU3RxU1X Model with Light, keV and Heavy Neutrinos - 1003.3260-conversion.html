@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Left-Right $SU(3)_L\otimes SU(3)_R\otimes U(1)_X$ Model with Light, keV and Heavy Neutrinos — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Dias - The Left-Right SU3LxSU3RxU1X Model with Light, keV and…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-left-right-math11-model-with-light-kev-and-heavy-neutrinos"><strong>The Left-Right $SU(3)_L\otimes SU(3)_R\otimes U(1)_X$ Model with Light, keV and Heavy Neutrinos</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1003.3260 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Alex G. Dias, C. A. de S. Pires, P. S. Rodrigues da Silva</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v3, 16 August 2010</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>11 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.02_neutrino-masses-mixing/Dias - The Left-Right SU3LxSU3RxU1X Model with Light, keV and Heavy Neutrinos - 1003.3260-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Dias - The Left-Right SU3LxSU3RxU1X Model with Light, keV and Heavy Neutrinos - 1003.3260.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-number-of-generations-and-the-biquaternion-algebra.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Dias - The Left-Right SU3LxSU3RxU1X Model with Light, keV and Heavy Neutrinos - 1003.3260.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper extends both weak groups from $SU(2)$ to $SU(3)$, finds that anomaly cancellation allows only a multiple of three families, and obtains three neutrinos at eV, three at keV and six near $10^{11}$ GeV from one construction.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-group">The Group</h3>
+<p>"We construct a full left-right model for the electroweak interactions based on the $SU(3)_L\otimes SU(3)_R\otimes U(1)_X$ gauge symmetry. The fermion content of the model is such that anomaly cancellation restricts the number of families to be a multiple of three." The charge operator is "a combination of $SU(3)_{L,R}$ and $U(1)_X$ generators": $Q=T_L^3+T_R^3+b(T_L^8+T_R^8)+X$.</p>
+<h3 id="why-three">Why Three</h3>
+<p>"The matter representation content is defined by requiring cancellation of all gauge anomalies involving three fermionic families, concomitantly. In fact, the model can be extended to any integer multiple of three fermionic families, although the asymptotic freedom in the strong interaction sector restricts this number to be exactly three."</p>
+<h3 id="three-scales-from-one-model">Three Scales From One Model</h3>
+<p>"One of the most important features of the model is the joint presence of three light active neutrinos, three additional neutrinos at keV mass scale, and six heavy ones with masses around $10^{11}$ GeV. They form a well-motivated part of the spectrum in the sense that they address challenging problems related to neutrino oscillation, warm dark matter, and baryogenesis through leptogenesis."</p>
+<h3 id="two-mass-formulas">Two Mass Formulas</h3>
+<p>$$
+M_{\nu_L}\approx y^D(y^M)^{-1}(y^D)^T\ \mathrm{eV},\qquad M_{N_L}\approx10\,g^D(g^M)^{-1}(g^D)^T\ \mathrm{keV} \qquad (\text{paper 19})
+$$</p>
+<h3 id="and-no-x-ray-line">And No X-Ray Line</h3>
+<p>"the keV scale may be related to new physics at the TeV scale. The 3L3R model has such a new energy scale, $v_{\chi'_L}$, that makes it possible for the appearance of keV neutrinos mass scale." Crucially: "The second nice result is that $N_L$ does not mix with $\nu_L$. In view of this, we have that the lightest $N_L$ turns out to be a stable particle. Moreover, one problem that could jeopardize sterile neutrino as a warm dark matter candidate is its decay in x-ray $\nu_S\to\gamma+\nu$. The advantage of $N_L$ as dark matter candidate is that, due to the absence of mixing among $N_L$ and $\nu_L$, it gets free from the x-ray constraint ... All this makes $N_L$ a safe warm dark matter candidate."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-anomalies-fix-the-number-of-generations">1. Anomalies fix the number of generations</h3>
+<p><strong>The idea.</strong> <em>(a counting.)</em> With $SU(3)$ families in the fundamental, the anomaly coefficients balance only when the number of families is a multiple of three. Asymptotic freedom then reduces the multiple to exactly three.</p>
+<p><strong>What it would add.</strong> The strongest known answer to "why three generations": not a symmetry of the flavour sector but a consistency condition of the gauge sector, with QCD breaking the tie between three and six. The corpus's generation article argues from the algebra; this argues from anomaly sums.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-number-of-generations-and-the-biquaternion-algebra.md</code> and <code>articles_physics/anomalies-and-anomaly-cancellation.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural; both articles exist.</p>
+<h3 id="2-one-construction-three-mass-scales">2. One construction, three mass scales</h3>
+<p><strong>The idea.</strong> <em>(a construction.)</em> The same fermion content gives eV, keV and $10^{11}$ GeV states, each from a different pair of Yukawa matrices, and each scale corresponds to a different intermediate vacuum.</p>
+<p><strong>What it would add.</strong> A vivid instance of the corpus's point that a gauge group plus a scalar content determines a <em>spectrum</em>, not just a mass. Here the spectrum spans fourteen orders of magnitude and each window answers a different question.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-spectrum-and-the-two-modes.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-stability-from-the-absence-of-a-coupling">3. Stability from the absence of a coupling</h3>
+<p><strong>The idea.</strong> <em>(a consequence.)</em> $N_L$ does not mix with $\nu_L$, so it cannot decay to a photon and a neutrino; the x-ray constraint that kills most keV dark matter candidates does not apply. A dark matter candidate can be defined by a missing term rather than by a conserved charge.</p>
+<p><strong>What it would add.</strong> A precise alternative to the $Z_2$ stabilisation used in the other papers of this folder: here the stability is a property of the mass matrix's block structure.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-neutrino-and-majorana-fermions-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-factor-of-ten-sitting-in-a-formula">4. A factor of ten sitting in a formula</h3>
+<p><strong>The idea.</strong> <em>(a formula.)</em> The keV matrix carries an explicit factor $10$ relative to the eV one, with the same structure. The two sectors differ by a coefficient, not by a mechanism.</p>
+<p><strong>What it would add.</strong> A small but useful observation for the corpus's seesaw article: the same inversion applied to two blocks gives two scales differing by the coefficient in front, which is where model-building freedom lives.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

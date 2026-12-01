@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Left-Right Symmetry and Supersymmetric Unification — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Ma - Left-Right Symmetry and Supersymmetric Unification - hep-ph_9405329.pdf…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="left-right-symmetry-and-supersymmetric-unification"><strong>Left-Right Symmetry and Supersymmetric Unification</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/9405329</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Ernest Ma</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 19 May 1994</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (UCRHEP-T124)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>13 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/02_supersymmetric/Ma - Left-Right Symmetry and Supersymmetric Unification - hep-ph_9405329-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Ma - Left-Right Symmetry and Supersymmetric Unification - hep-ph_9405329.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/grand-unification-in-the-biquaternion-framework-where-the-embedding-fails.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Ma - Left-Right Symmetry and Supersymmetric Unification - hep-ph_9405329.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper shows that a left-right symmetry with equal couplings at the TeV scale is consistent with supersymmetric grand unification near $10^{16}$ GeV if certain new particles are assumed, that a discrete symmetry then gives a generalised R parity definition and highly suppressed neutrino masses, and it discusses a second model based on two unified groups.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-main-claim">The Main Claim</h3>
+<p>"The existence of an $SU(3)\times SU(2)_L\times SU(2)_R\times U(1)$ gauge symmetry with $g_L=g_R$ at the TeV energy scale is shown to be consistent with supersymmetric $SO(10)$ grand unification at around $10^{16}$ GeV if certain new particles are assumed."</p>
+<h3 id="the-consequence">The Consequence</h3>
+<p>"The additional imposition of a discrete $Z_2$ symmetry leads to a generalized definition of R parity as well as highly suppressed Majorana neutrino masses."</p>
+<h3 id="the-alternative">The Alternative</h3>
+<p>"Another model based on $SO(10)\times SO(10)$ is also discussed."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-two-scales-reconciled">1. Two scales reconciled</h3>
+<p><strong>the idea.</strong> <em>(a result.)</em> A low left-right scale and a high unification scale can coexist once extra states are added.</p>
+<p><strong>What it would add.</strong> An answer to the corpus's central unification objection.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/grand-unification-in-the-biquaternion-framework-where-the-embedding-fails.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-a-discrete-symmetry-with-two-jobs">2. A discrete symmetry with two jobs</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> The same $Z_2$ defines R parity and suppresses neutrino masses.</p>
+<p><strong>What it would add.</strong> An economy the corpus notes separately.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-equal-couplings-at-a-low-scale">3. Equal couplings at a low scale</h3>
+<p><strong>the idea.</strong> <em>(a premise.)</em> The equality is assumed to persist down to the TeV range.</p>
+<p><strong>What it would add.</strong> A sharp condition to test.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/su2l-times-su2r-two-sides-six-generators-one-group.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-doubled-unification">4. A doubled unification</h3>
+<p><strong>the idea.</strong> <em>(a variant.)</em> Two unified groups are considered instead of one.</p>
+<p><strong>What it would add.</strong> A more symmetric starting point.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

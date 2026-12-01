@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Supersymmetric Left-Right Models with Gauge Coupling Unification and Fermion Mass Universality — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Borah - Supersymmetric Left-Right models with Gauge Coupling Unification and…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="supersymmetric-left-right-models-with-gauge-coupling-unification-and-fermion-mass-universality"><strong>Supersymmetric Left-Right Models with Gauge Coupling Unification and Fermion Mass Universality</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1010.6289 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Debasish Borah, Urjit A. Yajnik</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 27 May 2011</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>21 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/02_supersymmetric/Borah - Supersymmetric Left-Right models with Gauge Coupling Unification and Fermion Mass Universality - 1010.6289-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Borah - Supersymmetric Left-Right models with Gauge Coupling Unification and Fermion Mass Universality - 1010.6289.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/grand-unification-in-the-biquaternion-framework-where-the-embedding-fails.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Borah - Supersymmetric Left-Right models with Gauge Coupling Unification and Fermion Mass Universality - 1010.6289.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the first author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper compares two supersymmetric left-right models, one with triplets and one with triplets and bitriplets, finds the minimal versions fail to unify and need extra fields, shows one can keep the $B-L$ gauge symmetry unbroken down to the TeV scale after the addition, and identifies the weak-scale parameters that give unified fermion masses at the high scale.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-comparison">The Comparison</h3>
+<p>"We explore the unification of gauge couplings and fermion masses in two different types of supersymmetric left-right models, one with Higgs triplets and the other with both Higgs triplets as well as bitriplets."</p>
+<h3 id="the-failure">The Failure</h3>
+<p>"The minimal versions of these models do not give rise to the desired unification and some extra fields have to be added."</p>
+<h3 id="the-gain">The Gain</h3>
+<p>"After such a modification, it is possible in one model to get gauged $B-L$ symmetry to be unbroken down to TeV scale."</p>
+<h3 id="the-condition">The Condition</h3>
+<p>"We also identify the parameter space at the electroweak scale which gives rise to fermion mass unification at a high scale $M_G$."</p>
+<h3 id="the-neutrinos">The Neutrinos</h3>
+<p>"Type I seesaw emerges as the natural explanation of the small neutrino masses in both the models."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-minimality-failing">1. Minimality failing</h3>
+<p><strong>the idea.</strong> <em>(a result.)</em> The minimal version does not unify, so extra fields are forced.</p>
+<p><strong>What it would add.</strong> A case where minimality is refuted by data.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/grand-unification-in-the-biquaternion-framework-where-the-embedding-fails.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-a-symmetry-kept-to-the-tev-scale">2. A symmetry kept to the TeV scale</h3>
+<p><strong>the idea.</strong> <em>(a possibility.)</em> The $B-L$ factor can survive far below unification.</p>
+<p><strong>What it would add.</strong> A new gauge boson within reach.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-electroweak-symmetry-group-and-the-hypercharge-assignment.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-mass-universality-as-a-boundary-condition">3. Mass universality as a boundary condition</h3>
+<p><strong>the idea.</strong> <em>(a premise.)</em> Equal Yukawa couplings at the high scale are imposed and then run down.</p>
+<p><strong>What it would add.</strong> A testable relation among masses.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-two-models-compared-on-the-same-footing">4. Two models compared on the same footing</h3>
+<p><strong>the idea.</strong> <em>(a method.)</em> The scalar content is varied while the criteria are held fixed.</p>
+<p><strong>What it would add.</strong> A controlled comparison.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-scalar-content-one-matrix-and-ten-survivors.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

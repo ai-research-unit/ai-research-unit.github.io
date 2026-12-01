@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Left-Right Theory: Lepton Number Violation at the LHC — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Perez - Simple Left-Right Theory - Lepton Number Violation at…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="simple-left-right-theory-lepton-number-violation-at-the-lhc"><strong>Simple Left-Right Theory: Lepton Number Violation at the LHC</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1607.00246 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Pavel Fileviez Perez, Clara Murgui, Sebastian Ohmer</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 12 September 2016</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>5 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.01_collider-probes-searches/Perez - Simple Left-Right Theory  - Lepton Number Violation at the LHC - 1607.00246-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Perez - Simple Left-Right Theory  - Lepton Number Violation at the LHC - 1607.00246.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Perez - Simple Left-Right Theory  - Lepton Number Violation at the LHC - 1607.00246.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper builds the smallest left-right model with Majorana neutrinos: no triplets, only a bidoublet, two doublets $H_L$ and $H_R$, and one charged singlet $\delta^+$. Neutrino masses arise at one loop through the Zee mechanism, so the scalar sector has fewer degrees of freedom than the canonical triplet model. The paper computes the loop mass, the gauge boson spectrum, and the lepton-number-violating LHC signal $pp\to\delta^+\delta^-\to e_i^\pm e_j^\mp+\text{missing energy}$. The result is a mass estimate and a set of event contours, not a bound.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-scalar-sector">The Scalar Sector</h3>
+<p>The group is $\mathrm{SU}(2)_L\otimes\mathrm{SU}(2)_R\otimes\mathrm{U}(1)_{B-L}$, with $Q_L\sim(2,1,1/3)$, $Q_R\sim(1,2,1/3)$, $\ell_L\sim(2,1,-1)$, $\ell_R\sim(1,2,-1)$, a bidoublet $\Phi\sim(2,2,0)$ with vacuum expectation values $v_1$ and $v_2$, and the doublets $H_L\sim(2,1,1)$ and $H_R\sim(1,2,1)$. Charged fermion masses are $M_U=Y_1v_1+Y_2v_2^*$, $M_D=Y_1v_2+Y_2v_1^*$ and $M_E=Y_3v_2+Y_4v_1^*$ (<strong>papers 1–3</strong>), and the Dirac neutrino mass is $M_\nu^D=Y_3v_1+Y_4v_2^*$ (<strong>paper 4</strong>). With $v_2\ll v_1$ and $Y_3\ll Y_4$ the light neutrinos can be Dirac with masses $M_E\approx Y_4v_1^*$ and $M_\nu^D=v_1\left(Y_3+M_Ev_2^*/|v_1|^2\right)$ (<strong>papers 5–6</strong>) and no fine-tuning.</p>
+<p>Majorana masses need the singlet, through $-\mathcal L\supset\lambda_L\ell_L\ell_L\delta^++\lambda_R\ell_R\ell_R\delta^++\lambda_1H_L^Ti\sigma_2\Phi H_R\delta^-+\lambda_2H_L^Ti\sigma_2\tilde\Phi H_R\delta^-+\mathrm{h.c.}$ (<strong>paper 7</strong>). The discrete left-right parity is assumed in the gauge sector only, and is explicitly broken by the Yukawa interactions and the scalar potential, because spontaneous breaking of a discrete symmetry gives domain walls.</p>
+<h3 id="the-one-loop-mass">The One-Loop Mass</h3>
+<p>The neutrino mass matrix $(\nu_L,\nu_L^c)$ is block form with $M_\nu^L$, $M_\nu^D$ and $M_\nu^R$, and</p>
+<p>$$
+\left(M_\nu^L\right)_{\alpha\gamma}=\frac{\lambda_L}{4\pi^2}m_{e_\beta}\sum_i\frac{M_{h_i}^2}{m_{e_\beta}^2}\log\frac{M_{h_i}^2}{m_{e_\beta}^2}\left[V_{5i}(Y_3^\dagger)_{\beta\gamma}V_{2i}^*-(Y_4^\dagger)_{\beta\gamma}V_{1i}^*\right]+\alpha\leftrightarrow\gamma \qquad (\text{paper 8})
+$$</p>
+<p>where $V$ diagonalises the five charged scalars $(\phi_1^+,\phi_2^+,h_L^+,h_R^+,\delta^+)$, $M_{h_i}$ are their masses, $m_{e_\beta}$ the charged lepton masses, and the same expression with $\lambda_R$ gives $M_\nu^R$ (<strong>paper 9</strong>). The two entries are proportional to $\lambda_L$ or $\lambda_R$ times $V_{5i}$: that product is where total lepton number is broken. Taking $Y_3,Y_4,\lambda_R\sim1$, $m_\tau=1.78$ GeV, the lightest charged scalar at $100$ GeV and the heaviest at the TeV scale gives $M_\nu^R\approx0.4$ GeV — the right-handed neutrinos are light in this model.</p>
+<h3 id="the-connections-and-their-ratio">The Connections and Their Ratio</h3>
+<p>With $v_L\to0$ the photon decouples through $\tan\theta_R=g_{B-L}/g_R$ and $\tan\theta_W=g_Y/g_L$ with $g_Y=g_{B-L}g_R/\sqrt{g_{B-L}^2+g_R^2}$, leaving the mass matrix</p>
+<p>$$
+M^2_{Z-Z'}=\begin{pmatrix}M_{RR}^2&amp;M_{LR}^2\\M_{LR}^2&amp;M_{LL}^2\end{pmatrix} \qquad (\text{paper 10})
+$$</p>
+<p>whose entries (<strong>papers 11–13</strong>) give the mixing $\tan2\xi\approx-4g_R^2\sqrt{g_L^2g_R^2+g_{B-L}^2(g_L^2+g_R^2)}\,\epsilon/\left[(g_{B-L}^2+g_R^2)^2\right]$ (<strong>paper 14</strong>), with $\epsilon=(v_1^2+v_2^2)/v_R^2$; electroweak precision requires $\tan2\xi&lt;10^{-3}$, satisfied when $v_R^2\gg v_1^2+v_2^2$. Then</p>
+<p>$$
+M_{W_R}\simeq\tfrac12g_Rv_R,\qquad M_{Z'}\simeq\frac{\sqrt{g_{B-L}^2+g_R^2}}{g_R}M_{W_R}\simeq1.2\,M_{W_R} \qquad (\text{papers 15–16})
+$$</p>
+<p>with $g_L=g_R$, and $M_{W_R}&gt;3$ TeV gives $M_{Z'}&gt;3.6$ TeV. Because the right-handed neutrinos are light, they take part in the decays $W_R^+\to\bar e_R\nu_R$ and $Z'\to\bar\nu_R\nu_R$.</p>
+<h3 id="the-lhc-signal">The LHC Signal</h3>
+<p>The singlet is produced by Drell–Yan, $pp\to\gamma,Z,Z'\to\delta^+\delta^-\to e_i^\pm e_j^\mp+E_T^{\text{miss}}$, with $N=L\,\sigma(pp\to\delta^+\delta^-)\,\mathrm{BR}(\delta^+\to e_i^+\nu)\,\mathrm{BR}(\delta^-\to\bar\nu e_j^-)$. The $Z'$ raises the cross-section above the Standard Model's; $\sigma&gt;1$ fb for $M_\delta&lt;650$ GeV. The decay to quarks is suppressed because the coupling $H_L^Ti\sigma_2\Phi H_R\delta^-$ is the same one that generates the neutrino mass. At $3\ \mathrm{fb}^{-1}$ and $13$ TeV more than ten events are expected for $M_\delta&lt;500$ GeV with $\mathrm{BR}(\delta^+\to e_i^+\nu_j)&gt;0.6$; at $25\ \mathrm{fb}^{-1}$ and $14$ TeV the rate stays large up to $M_\delta\approx1$ TeV. Backgrounds are $WW$ and $ZZ$, the second unable to give two different lepton flavours and the first separable by a cut on lepton transverse momentum.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-majorana-mass-without-a-triplet">1. Majorana mass without a triplet</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> A singly charged singlet, coupled to two lepton doublets and to the two Higgs doublets, generates a Majorana mass at one loop. No triplet, no right-handed neutrino mass at tree level.</p>
+<p><strong>What it would add.</strong> The corpus states in its seesaw article that type II needs a scalar triplet which it cannot supply, and that <em>type II is the one whose agent the algebra can name</em>. This mechanism removes the need for that agent altogether: the loop needs one charged scalar and the two doublets, and the corpus's electroweak article already builds a doublet and a potential.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>, §<em>Which of the three is the framework-native one</em>, and <code>articles_physics/electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.md</code> for the scalar content it would extend.</p>
+<p><strong>What stands in the way.</strong> The loop mass in Eq. (paper 8) is a product of five objects — two Yukawa matrices, two mixing-matrix entries and a logarithm of mass ratios — and the corpus's Yukawa article carries one matrix and no second doublet. Importing the mechanism imports a whole scalar sector with five charged states; the corpus cannot compute the loop without them.</p>
+<h3 id="2-the-two-right-handed-bosons-are-not-degenerate">2. The two right-handed bosons are not degenerate</h3>
+<p><strong>The idea.</strong> <em>(a formula.)</em> In the doublet model $M_{Z'}=1.2\,M_{W_R}$; in the canonical triplet model the ratio is about $1.7$. The ratio is a diagnostic of the Higgs sector, not a free parameter.</p>
+<p><strong>What it would add.</strong> A way to date the scalar content from a mass measurement. The corpus says the three right vectors sit <em>at the same scale</em> and calls that scale exact in its value; it never asks whether the neutral one is heavier, and by how much.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/matching-at-m-c.md</code>, row <em>the three right vectors</em>, and <code>articles_physics/the-mass-matrix-of-the-fifteen-connections.md</code> for the mass-matrix method the corpus already uses.</p>
+<p><strong>What stands in the way.</strong> Both ratios belong to left-right models with a $B-L$ factor. The corpus's right-handed bosons come from an $\mathrm{SU}(2)_R$ that appears at the matching, with no $B-L$ factor of its own and no bidoublet, so neither number is its ratio. The comparison is instructive and not transferable.</p>
+<h3 id="3-a-discrete-symmetry-that-must-be-broken-explicitly">3. A discrete symmetry that must be broken explicitly</h3>
+<p><strong>The idea.</strong> <em>(a reading, with a cost.)</em> Leaving parity exact in the gauge sector but breaking it explicitly in the Yukawa sector and the potential is a choice made to avoid the domain-wall problem that follows from spontaneous breaking of a discrete symmetry.</p>
+<p><strong>What it would add.</strong> A named cost that the corpus does not pay. The corpus's right-handed factor is produced by a vacuum, and nothing in it says whether a discrete symmetry is broken spontaneously — the question of what such a breaking would leave behind is not asked anywhere.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/three-gaps-in-the-standard-model.md</code>, which is the corpus's one article on cosmological relics, and <code>articles_physics/rank-five-from-three-the-weak-factors-as-a-condensate-index.md</code> for the vacuum that would do the breaking.</p>
+<p><strong>What stands in the way.</strong> The corpus has no cosmological sector at all — no wall tension, no percolation, no network evolution. The import is a sentence of warning, and it cannot be made quantitative there.</p>
+<h3 id="4-a-singly-charged-scalar-as-the-lepton-number-carrier">4. A singly charged scalar as the lepton-number carrier</h3>
+<p><strong>The idea.</strong> <em>(a signature.)</em> The same singlet that closes the neutrino-mass loop decays to two leptons, so the lepton-number violation is visible as two charged leptons of different flavour plus missing energy, with the cross-section fixed by the Drell–Yan coupling to the $Z'$.</p>
+<p><strong>What it would add.</strong> A name and a decay for a scalar the corpus could in principle carry: singly charged, colour neutral, coupling to two lepton doublets.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.md</code> — the corpus's vertex inventory — and the seesaw article for the loop it would close.</p>
+<p><strong>What stands in the way.</strong> The corpus's scalar is the doublet and its excitations; a colour-singlet, singly charged, $\mathrm{SU}(2)$-singlet scalar has no place in the fifteen or the sixteen. It is a new field, not a new reading of an old one.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

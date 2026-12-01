@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Naturally Light Dirac Neutrino in Left-Right Symmetric Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Borah - Naturally Light Dirac Neutrino in Left-Right Symmetric…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="naturally-light-dirac-neutrino-in-left-right-symmetric-model"><strong>Naturally Light Dirac Neutrino in Left-Right Symmetric Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1702.02877 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Debasish Borah, Arnab Dasgupta</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 5 June 2017</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>prepared for JCAP</td>
+</tr>
+<tr>
+<td>length</td>
+<td>24 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.02_neutrino-masses-mixing/Borah - Naturally Light Dirac Neutrino in Left-Right Symmetric Model - 1702.02877-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Borah - Naturally Light Dirac Neutrino in Left-Right Symmetric Model - 1702.02877.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Borah - Naturally Light Dirac Neutrino in Left-Right Symmetric Model - 1702.02877.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper generates a Dirac neutrino mass at one loop in the left-right model without any extra discrete symmetry, and finds that a Dirac neutrino — which doubles the relativistic energy density — pushes the right-handed gauge boson above a few TeV.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="no-new-symmetry-needed">No New Symmetry Needed</h3>
+<p>"We study the possibility of generating tiny Dirac masses of neutrinos in Left-Right Symmetric Model (LRSM) without requiring the existence of any additional symmetries. The charged fermions acquire masses through a universal seesaw mechanism due to the presence of additional vector like fermions. The neutrinos acquire a one-loop Dirac mass from the same additional vector like charged leptons without requiring any additional discrete symmetries." Earlier proposals "all of them considered additional discrete symmetries apart from the gauge symmetry", and "we incorporate an additional $Z_2$ discrete symmetry only when we take dark matter into account."</p>
+<h3 id="why-the-loop-loops">Why the Loop Loops</h3>
+<p>"we study a simpler and more minimal version of [23, 25] where we can generate tiny Dirac neutrino masses in scotogenic fashion just with $Z_2$ as an additional discrete symmetry", and for the quoted figure: "The charged fermion mass hierarchies can arise due to hierarchies in these heavy fermion masses." The same heavy vector-like leptons serve both jobs: "The heavy charged leptons can also take part in lepton flavour violating decays like $\mu\to e\gamma$ as well as generating electric dipole moments."</p>
+<h3 id="a-dirac-neutrino-counts-double">A Dirac Neutrino Counts Double</h3>
+<p>"Due to the Dirac nature of light neutrinos, the effective number of relativistic degrees of freedom $N_{\rm eff}$ is doubled from the scenarios where the light neutrinos are of Majorana type. In order to satisfy the Planck upper bound on $N_{\rm eff}$ we find that the right handed gauge interactions which affect the decoupling of the right handed neutrinos must be suppressed giving a lower bound on the respective gauge boson mass." With the quoted bound $N_{\rm eff}=3.15\pm0.23$ the result is $M_{W_R}&gt;3.548$ TeV, from a decoupling temperature of about $0.3$ GeV; imposing instead $N_{\rm eff}=3.04\pm0.18$ (Planck TT, TE, EE+lowP+BAO) gives the stricter value. The paper also notes "$M_{W_R}=8.387$ TeV" in its dark matter scans.</p>
+<h3 id="the-collider-bound-is-close">The Collider Bound Is Close</h3>
+<p>"the LHC at $13$ TeV centre of mass energy has excluded heavy $W_R$ boson masses below $2.9$ TeV", so the cosmological bound and the direct bound are within a factor of two.</p>
+<h3 id="and-the-dark-sector">And the Dark Sector</h3>
+<p>"The model can also be extended by an additional $Z_2$ symmetry in order to have a scotogenic version of this scenario predicting a stable dark matter candidate", where the candidate is a "right scalar doublet", and "such a bound also affects the relic abundance of right scalar doublet dark matter."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-dirac-neutrino-leaves-a-cosmological-footprint">1. A Dirac neutrino leaves a cosmological footprint</h3>
+<p><strong>The idea.</strong> <em>(a consequence.)</em> A Majorana neutrino is its own antiparticle and contributes one state to the radiation bath; a Dirac neutrino contributes two. The difference is a measurable shift in $N_{\rm eff}$, hence a bound on how long the right-handed states stayed in equilibrium.</p>
+<p><strong>What it would add.</strong> A clean case where the <em>statistics</em> of a particle — not its mass or coupling — sets a bound. The corpus's cosmology articles treat $N_{\rm eff}$ as a parameter; this gives it a structural reading.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-neutrino-and-majorana-fermions-in-biquaternionic-form.md</code> and <code>articles_physics/the-thermal-circle-inverse-temperature-is-an-inverse-time.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-one-sector-does-two-jobs">2. One sector does two jobs</h3>
+<p><strong>The idea.</strong> <em>(a construction.)</em> Vector-like leptons give the charged fermions their masses by a universal seesaw and give the neutrinos a one-loop Dirac mass. No new field is introduced for the neutrino.</p>
+<p><strong>What it would add.</strong> An economy argument the corpus's model-building articles rarely state: the same heavy sector explains the charged hierarchy and the neutrino mass, so it cannot be removed without losing both.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-a-loop-instead-of-a-suppression">3. A loop instead of a suppression</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> The light mass is small because it is a loop effect, not because a coupling is tiny. The suppression factor is $1/16\pi^2$ times mass ratios, and the coupling can be of order one.</p>
+<p><strong>What it would add.</strong> The third distinct way of being small in this folder: tree-level inverse (type I), cancellation (texture), and loop (radiative). The corpus's seesaw article would gain the full taxonomy.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-the-bound-is-set-by-decoupling-not-by-production">4. The bound is set by decoupling, not by production</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> $W_R$ interactions keep right-handed neutrinos in equilibrium; if $W_R$ is heavy, they decouple early and their energy density is diluted. The bound on $M_{W_R}$ comes from a decoupling temperature, not from a cross section at a collider.</p>
+<p><strong>What it would add.</strong> A precise instance of the corpus's recurring point that a mass bound can come from history rather than from an event. It also shows the bound weakening as the decoupling temperature rises.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Charged Right-Handed Higgsino Field Contribution to the Chargino Mass Spectrum and Inverse Parameter Problem in Left-Right Supersymmetric Models — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Alvarez-Moraga - Charged right-handed Higgsino field contribution to the…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="charged-right-handed-higgsino-field-contribution-to-the-chargino-mass-spectrum-and-inverse-parameter-problem-in-left-right-supersymmetric-models"><strong>Charged Right-Handed Higgsino Field Contribution to the Chargino Mass Spectrum and Inverse Parameter Problem in Left-Right Supersymmetric Models</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/0612259</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Nibaldo Alvarez-Moraga, Artorix de la Cruz de Oña</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 20 December 2006</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>26 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/02_supersymmetric/Alvarez-Moraga - Charged right-handed Higgsino field contribution to the chargino mass spectrum and inverse parameter problem in Left-Right Supersymmetric Models - hep-ph_0612259-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Alvarez-Moraga - Charged right-handed Higgsino field contribution to the chargino mass spectrum and inverse parameter problem in Left-Right Supersymmetric Models - hep-ph_0612259.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/supersymmetric-quantum-physics-in-the-biquaternion-framework.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Alvarez-Moraga - Charged right-handed Higgsino field contribution to the chargino mass spectrum and inverse parameter problem in Left-Right Supersymmetric Models - hep-ph_0612259.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper isolates the contribution of the charged right-handed Higgsino to the chargino masses with arbitrary CP phases, solves part of the inverse problem analytically, and proposes a general inversion algorithm based on cross-section measurements for chargino pair production in electron-positron annihilation.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-object">The Object</h3>
+<p>"The contribution of the charged right-handed higgsino fields to the chargino mass spectrum in the context of the Left-Right Supersymmetric Model is studied."</p>
+<h3 id="the-formula">The Formula</h3>
+<p>"Analytical expressions for the chargino masses assuming arbitrary CP-violating phases are given."</p>
+<h3 id="the-inversion">The Inversion</h3>
+<p>"the corresponding inverse parameter problem is studied. Analytical disentangling of some relevant parameters is presented."</p>
+<h3 id="the-algorithm">The Algorithm</h3>
+<p>"A general inversion algorithm, based on suitable measurement of cross-section type observables associated to chargino pair production in electron positron annihilation, is proposed."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-one-fields-share-of-a-mass">1. One field's share of a mass</h3>
+<p><strong>the idea.</strong> <em>(a decomposition.)</em> The spectrum is split into named contributions so each can be traced.</p>
+<p><strong>What it would add.</strong> An attribution the corpus's mass formulas do not make.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/supersymmetric-quantum-physics-in-the-biquaternion-framework.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-cross-sections-as-the-input">2. Cross sections as the input</h3>
+<p><strong>the idea.</strong> <em>(a method.)</em> The inversion uses measured rates rather than masses.</p>
+<p><strong>What it would add.</strong> A different observable to fit.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-partial-analytic-inversion">3. Partial analytic inversion</h3>
+<p><strong>the idea.</strong> <em>(a limit.)</em> Only some parameters can be untangled in closed form.</p>
+<p><strong>What it would add.</strong> An honest boundary on what is solvable.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-second-paper-on-the-same-problem">4. A second paper on the same problem</h3>
+<p><strong>the idea.</strong> <em>(a practice.)</em> The previous paper is extended field by field.</p>
+<p><strong>What it would add.</strong> Evidence of a research programme in fragments.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-operators-of-the-algebra.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

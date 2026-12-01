@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fine-tuning and vacuum stability in Wilsonian effective action — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Krajewski - Fine-tuning and vacuum stability in Wilsonian effective action - 1411.6435.pdf — a…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="fine-tuning-and-vacuum-stability-in-wilsonian-effective-action"><strong>Fine-tuning and vacuum stability in Wilsonian effective action</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1411.6435 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Tomasz Krajewski, Zygmunt Lalak</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v3, 21 May 2015</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>24 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Krajewski - Fine-tuning and vacuum stability in Wilsonian effective action - 1411.6435-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Krajewski - Fine-tuning and vacuum stability in Wilsonian effective action - 1411.6435.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-hierarchy-problem-and-naturalness.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Krajewski - Fine-tuning and vacuum stability in Wilsonian effective action - 1411.6435.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Computes the Wilsonian effective action in a model with a spontaneously broken discrete (chiral parity) symmetry and heavy fermions, runs the relevant parameters, and compares the Wilsonian running with the Gell-Mann–Low one. Three findings matter. The Wilsonian running differs markedly from Gell-Mann–Low because it integrates heavy degrees of freedom automatically. The finetuning measure grows as a power of the cutoff, fitted at $\Lambda^{2.2}$ — the quadratic sensitivity, visible directly because Wilsonian running subtracts no power-law terms. And the stability conclusions are truncation-dependent in a way that is easy to get wrong: at field amplitudes near the cutoff the suppression from the scale cancels.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-comparison">The comparison</h3>
+<p>The model has a scalar with a broken $\mathbb Z_2$, a large fermionic radiative correction capable of driving the quartic negative, and the Wilsonian flow computed for the relevant parameters. The authors are careful to state what the truncation is: "we have explained in what sense the truncation adopted in the calculations corresponds to 1-loop Gell-Mann–Low running. In fact, in both cases the approximations used correspond to lowest-order quantum effects within each renormalization scheme." So this is not a contest between exact and approximate; it is the same order of physics in two different schemes, and the schemes differ in what they do with power-law terms.</p>
+<h3 id="the-running-can-go-the-wrong-way">The running can go the wrong way</h3>
+<p>"An operator relevant near Gaussian fixed point (for example mass parameter for scalar particles) can run like marginal or even irrelevant operator, rather than decrease with growing scale." A relevant operator, in the Wilsonian sense, need not shrink as the scale rises — it can grow. And the flow of different physical quantities converges as the scale increases: "solutions for different physical quantities flow close to each other with increasing scale. The flow in the direction of some common value indicates severe fine-tuning. In such a situation small changes of boundary values of parameters at high scale produce very different vacuum expectation values for scalar field and other measurable quantities at low energies."</p>
+<p>The finetuning measure is</p>
+<p>$$
+\Delta_{c_i}=\left|\frac{\partial\log c_i}{\partial\log v^2}\right|^{-1},\qquad \Delta=\left(\sum_i\Delta_{c_i}^2\right)^{1/2} \qquad(\text{paper 5.1, 5.2}),
+$$</p>
+<p>with $v$ the symmetry-breaking vacuum expectation value, and its scaling with the cutoff is fitted to a power: $p=2.24,2.19,2.20,2.20,2.16$ for the five parameters, $2.19$ combined, with standard deviations around $0.04$. So the finetuning grows as $\Lambda^{2.2}$ over the range $10&lt;\Lambda&lt;10^6$ — close to, and slightly steeper than, the quadratic behaviour expected, and measured rather than assumed. Because Wilsonian running does not subtract power-law terms, "one can clearly observe the quadratic sensitivity of fine-tuning measure to the change of the cut-off scale".</p>
+<h3 id="the-truncation-caveat">The truncation caveat</h3>
+<p>The most useful part is the warning, and it is sharper than the usual "higher orders may matter". Two distinct effects are named. First, "taking scalar field's amplitude near the cut-off $\Lambda$ may cancel suppression due to the scale and only suppression due to small couplings partially justifies truncation in this region" — the expansion parameter is not $(\phi/\Lambda)^2$ alone but that times a coefficient, so near the cutoff the two suppressions can conspire. Second, "when taking the cut-off higher, to include larger amplitudes of the fields, higher-order irrelevant operators, whose coefficients grow with scale, may affect the conclusion about stability". And a structural asymmetry is admitted: Gell-Mann–Low running "allows one to resume relatively easily a class of operators corresponding to large logarithms to form RGE improved effective potential valid over a huge range of scales. In the Wilsonian approach this would correspond to following the running of a large number of irrelevant operators, which is technically problematic."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-relevant-does-not-mean-shrinking-and-irrelevant-does-not-mean-negligible">1. Relevant does not mean shrinking, and irrelevant does not mean negligible</h3>
+<p><strong>The idea.</strong> Classification by eigenvalue at the Gaussian fixed point is a local statement about that point. Away from it, a relevant operator can grow with scale and behave like a marginal or irrelevant one, and irrelevant operators whose coefficients grow can dominate at large field amplitude. "Relevant" names a direction, not a behaviour.</p>
+<p><strong>What it would add.</strong> A correction to the corpus's fixed-point taxonomy, which is used as if relevance determined growth. The corpus's RG article classifies directions by eigenvalue sign and then speaks of relevant couplings as the ones that matter at low energy; here the same coupling grows with scale in a numerically computed flow. Both statements are true — the eigenvalue is the linearisation, the growth is the trajectory — and the corpus conflates them.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the classification of directions.</p>
+<p><strong>What stands in the way.</strong> The demonstration is a specific model with a specific truncation and a heavy fermion; the departure from power counting is driven by the same diagrams that give the quadratic divergence, which is a strong-coupling-like effect in the scalar sector. Whether the corpus's flows show it depends on their own beta functions, which the corpus would have to evaluate rather than assume.</p>
+<h3 id="2-quadratic-sensitivity-is-directly-visible-when-nothing-is-subtracted">2. Quadratic sensitivity is directly visible when nothing is subtracted</h3>
+<p><strong>The idea.</strong> In a scheme that subtracts power-law terms, the quadratic sensitivity is hidden inside the relation between bare and renormalised parameters and appears only as a finetuning of a subtraction. In a Wilsonian scheme with a physical cutoff and no such subtraction, it appears as a measured power law: the finetuning measure scales as $\Lambda^{2.2}$ over four decades. The number is not put in; it comes out of the flow.</p>
+<p><strong>What it would add.</strong> A quantitative, computed confirmation of the qualitative tuning the corpus asserts, in the scheme where the assertion is meaningful. It also supplies a number — the exponent — which is a sharper statement than "quadratically sensitive", and the fact that it is slightly above 2 is itself informative: the flow's own contributions steepen it.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-hierarchy-problem-and-naturalness.md</code>, as the computed version of the tuning claim, and <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code> for the scheme comparison.</p>
+<p><strong>What stands in the way.</strong> The exponent is a fit over a finite range in a toy model, and the authors report it with a spread; the deviation from 2 may be a fit artefact rather than physics. The corpus should take the qualitative point and treat the number as indicative.</p>
+<h3 id="3-truncation-is-not-uniformly-valid-in-field-space">3. Truncation is not uniformly valid in field space</h3>
+<p><strong>The idea.</strong> A derivative or operator expansion is organised by powers of $\phi/\Lambda$; when a coefficient is large, the expansion can fail at amplitudes well below $\Lambda$, and when a coefficient grows with scale, the failure moves inward as the cutoff rises. Validity is a region in field space, not a single inequality.</p>
+<p><strong>What it would add.</strong> A refinement of the corpus's truncation rule, which is stated as a condition on the order of the expansion. Here the condition is two-dimensional — order and amplitude — and the boundary between them is where the truncation is legitimate. It gives the corpus a way to say not just "this expansion is truncated" but "this expansion is valid for $|\phi|$ below such and such".</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the truncation rule, and <code>articles_physics/the-hierarchy-problem-and-naturalness.md</code> where large field values are considered.</p>
+<p><strong>What stands in the way.</strong> The observation is made in a model where the quartic can go negative and the potential is unstable, so the interesting amplitudes are precisely the ones where the expansion is worst — the caveat may be intrinsic to that model rather than general. Also the corpus has no continuous field amplitude to bound.</p>
+<p><em>Not absorbed:</em> the explicit model and its RGEs, the numerical solutions, the symmetry-breaking analysis and the plots of the running parameters.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

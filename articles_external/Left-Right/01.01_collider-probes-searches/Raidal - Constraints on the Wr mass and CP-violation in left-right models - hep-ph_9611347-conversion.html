@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Constraints on the $W_R$ Mass and CP-Violation in Left-Right Models — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Raidal - Constraints on the Wr mass and CP-violation in…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="constraints-on-the-math14-mass-and-cp-violation-in-left-right-models"><strong>Constraints on the $W_R$ Mass and CP-Violation in Left-Right Models</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/9611347</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Gabriela Barenboim, José Bernabéu, Joaquim Prades, Martti Raidal</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 18 November 1996</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (preprint FTUV/96-51, IFIC/96-59)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>18 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.01_collider-probes-searches/Raidal - Constraints on the Wr mass and CP-violation in left-right models - hep-ph_9611347-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Raidal - Constraints on the Wr mass and CP-violation in left-right models - hep-ph_9611347.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Raidal - Constraints on the Wr mass and CP-violation in left-right models - hep-ph_9611347.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper extracts bounds on the right-handed gauge boson from two places: muon decay, which needs no assumption about quarks, and the neutral kaon system, which does. It gets $M_{W_R}\ge485$ GeV and $|\zeta|\le0.0327$ from muon decay with $g_R/g_L=0.94\pm0.09$, and $M_{W_R}\gtrsim1.6^{+1.2}_{-0.7}$ TeV from the positivity of the $K_L$–$K_S$ mass difference in manifestly left-right symmetric models.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-mixing-angle">The Mixing Angle</h3>
+<p>$W_L$ and $W_R$ mix with</p>
+<p>$$
+\zeta\equiv\frac{2r}{1+r^2}\beta,\qquad r\equiv\frac{\kappa_1}{\kappa_2},\qquad \beta\equiv\frac{M_{W_L}^2}{M_{W_R}^2} \qquad (\text{paper 7})
+$$</p>
+<p>so the mixing is a <em>product</em> of a ratio of the two bidoublet vacuum values and a ratio of the two masses squared. The CP phase count is quoted as $[(N-1)(N-2)+N(N+1)]/2$ for $N$ families — seven for three families — against one in the Standard Model. CP can be broken hard (complex $f$ and $h$ in $\mathcal L_Y=\bar\Psi_Lf\varphi\Psi_R+\bar\Psi_Lh\tilde\varphi\Psi_R+\mathrm{h.c.}$) or spontaneously through complex vacuum values $\kappa_1,\kappa_2,v_L,v_R$.</p>
+<h3 id="muon-decay">Muon Decay</h3>
+<p>The contact Lagrangian $\mathcal L_{\mathrm{eff}}=g_{LL}J_L^+J_L^-+g_{LR}J_R^+J_L^-+g_{RL}J_L^+J_R^-+g_{RR}J_R^+J_R^-$ (<strong>paper 8</strong>) has coefficients</p>
+<p>$$
+g_{LL}=\frac{g_L^2}{2M_{W_L}^2}\left(\cos^2\zeta+\beta\sin^2\zeta\right),\quad g_{LR}=\frac{g_L^2}{2M_{W_L}^2}\alpha(1-\beta)\sin\zeta\cos\zeta e^{i\phi},\quad g_{RR}=\frac{g_L^2}{2M_{W_L}^2}\left(\alpha^2\sin^2\zeta+\beta\cos^2\zeta\right) \qquad (\text{paper 11})
+$$</p>
+<p>with $\alpha\equiv g_R/g_L$, and the decay width fixes $8G_F^\mu=g_{LL}^2+2|g_{LR}|^2+g_{RR}^2$. The Michel parameters are then functions of $\alpha$, $\zeta$ and $\beta$ (<strong>paper 16</strong>), and a $\chi^2$ fit to the 1996 data with $\Delta r=0.053\pm0.003$ gives the table</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$\alpha=g_R/g_L$</th>
+<th>0.50</th>
+<th>0.75</th>
+<th>1.00</th>
+<th>1.50</th>
+<th>2.00</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$M_{W_R}$ [GeV] $\ge$</td>
+<td>286</td>
+<td>379</td>
+<td>549</td>
+<td>825</td>
+<td>1015</td>
+</tr>
+<tr>
+<td>$|\zeta|\le$</td>
+<td>0.0324</td>
+<td>0.0321</td>
+<td>0.0333</td>
+<td>0.0330</td>
+<td>0.0327</td>
+</tr>
+</tbody>
+</table></div>
+<p>and, with $\alpha$ free, $\alpha=0.94\pm0.09$, $M_{W_R}\ge485$ GeV, $|\zeta|\le0.0327$ (<strong>paper 17</strong>).</p>
+<h3 id="the-kaons">The Kaons</h3>
+<p>The $\Delta S=2$ Lagrangian gains an $LR$ piece with operators $O_{LL}=\bar d_L\gamma^\mu s_L\bar d_L\gamma_\mu s_L$, $O_{LR}=\bar d_L\gamma^\mu s_L\bar d_R\gamma_\mu s_R$ and $O_S=\bar d_Rs_L\bar d_Ls_R$, with $x_c\ln x_c$ terms and a $2O_S/N_c$ piece (<strong>papers 19–21</strong>). The charm-charm box dominates the right-handed sector, by $\lambda^8(m_t^2/m_c^2)|\ln(m_t/M_{W_L})/\ln(m_c/M_{W_L})|\simeq0.02$ over top-top, because the right-handed phases do not require the third family. The matrix elements are estimated in large $N_c$ and chiral perturbation theory, $\langle K^0|O_S|\bar K^0\rangle$ with a $50\%$ uncertainty and $\langle K^0|O_{LR}+2O_S/N_c|\bar K^0\rangle=-(3\pm3)\cdot10^{-3}\ \mathrm{GeV}^4$ (<strong>paper 27</strong>). The results are</p>
+<p>$$
+\Delta m_K\simeq\left[(0.40\pm0.20)-(4.5\pm2.5)\frac{g_R^2}{g_L^2}\lambda_R^2\left(1-\frac{\lambda_R^2}{2}\right)\cos(\delta_2-\delta_1)\left(\frac{1\ \mathrm{TeV}}{M_{W_R}}\right)^2\right]\Delta m_K^{\mathrm{exp}} \qquad (\text{paper 30})
+$$</p>
+<p>$$
+\epsilon_K\simeq e^{i\pi/4}\left[(2.7\pm1.0)\cdot10^{-3}\sin\delta-(1.6\pm0.9)\frac{g_R^2}{g_L^2}\lambda_R^2\left(1-\frac{\lambda_R^2}{2}\right)\sin(\delta_2-\delta_1)\left(\frac{1\ \mathrm{TeV}}{M_{W_R}}\right)^2\right] \qquad (\text{paper 31})
+$$</p>
+<p>In manifestly left-right models with spontaneous CP breaking all three phases are proportional to $r=|\kappa_1/\kappa_2|\sin\phi$, with $r&lt;|m_b/m_t|$, so $\cos(\delta_2-\delta_1)\simeq1$ and the right-handed term must be positive: $M_{W_R}\gtrsim1.6^{+1.2}_{-0.7}$ TeV (<strong>paper 32</strong>), or $0.9$ TeV with realistic uncertainties. The authors note that one earlier bound "coincides with the central value in (32)" only by numerical accident.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-mixing-angle-that-is-a-product-of-a-vacuum-ratio-and-a-mass-ratio">1. A mixing angle that is a product of a vacuum ratio and a mass ratio</h3>
+<p><strong>The idea.</strong> <em>(a formula.)</em> $\zeta=\frac{2r}{1+r^2}\beta$ with $r=\kappa_1/\kappa_2$ and $\beta=M_{W_L}^2/M_{W_R}^2$: the mixing of two vectors is the product of how the vacuum is aligned and how far apart the masses are, so an alignment can be undone by a hierarchy and a hierarchy by an alignment.</p>
+<p><strong>What it would add.</strong> A structure the corpus's mixing articles do not have. The corpus's mixing angles come from diagonalising one matrix — an angle is a property of the matrix alone. Here the angle factorises into a matter piece and a mass piece, which says <em>why</em> a mixing can be small for two different reasons.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-weinberg-angle-and-the-three-neutral-states.md</code> and <code>articles_physics/the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.md</code>.</p>
+<p><strong>What stands in the way.</strong> The factorisation needs two doublets of vacuum values, which the corpus does not have; its bidoublet-like object has one. The formula would have to be re-derived for the corpus's content before it could be stated there.</p>
+<h3 id="2-seven-phases-for-three-families-and-a-formula-that-counts-them">2. Seven phases for three families, and a formula that counts them</h3>
+<p><strong>The idea.</strong> <em>(a count.)</em> $[(N-1)(N-2)+N(N+1)]/2$: one phase for $N=3$ in the Standard Model, seven in a general left-right model, and the count is a function of $N$ alone.</p>
+<p><strong>What it would add.</strong> An external count to set beside the corpus's own. The corpus counts fields, generators and cells; this counts the <em>phases that remain after the field content is fixed</em>, which is the quantity that decides how much CP violation a model can hold. It is the counting habit applied to a different object with a clean formula.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code>, §on the number of phases, and <code>articles_physics/the-counts-of-the-fifteen-sixteen-cells-six-pairs-twelve-arrays-fifteen-generators.md</code>.</p>
+<p><strong>What stands in the way.</strong> The formula counts flavour-mixing phases in an $N$-family gauge model with two chiralities; the corpus's phases sit in one Yukawa matrix. Whether the corpus's count can be written as a function of its family number is not settled in the article, and the two counts would have to be derived side by side to be compared.</p>
+<h3 id="3-a-cp-violating-phase-enters-a-cp-conserving-observable">3. A CP-violating phase enters a CP-conserving observable</h3>
+<p><strong>The idea.</strong> <em>(a formula.)</em> $\Delta m_K$ carries $\cos(\delta_2-\delta_1)$: a phase that breaks CP multiplies a quantity that conserves it, so the bound on a mass weakens or strengthens according to a phase one cannot measure there.</p>
+<p><strong>What it would add.</strong> A warning for the corpus's use of mixing observables as closure tests. The corpus's meson-mixing article treats the mass difference as a CP-conserving test; here the same observable contains the cosine of a CP phase, so a clean test is not clean.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test.md</code> and <code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> The effect needs two sectors with independent phases; the corpus's single phase cannot produce a difference $\delta_2-\delta_1$. The caution transfers, the formula does not.</p>
+<h3 id="4-one-lifetime-fixes-the-ratio-of-the-two-couplings">4. One lifetime fixes the ratio of the two couplings</h3>
+<p><strong>The idea.</strong> <em>(a fit.)</em> Muon decay alone gives $g_R/g_L=0.94\pm0.09$ and $|\zeta|\leq0.0327$, with no assumption about the quark sector. Fixing the ratio to one then yields $M_{W_R}\gtrsim549$ GeV and $|\zeta|\lesssim0.0333$.</p>
+<p><strong>What it would add.</strong> A measured ratio of couplings with a nine-percent error, of a kind the corpus never carries. It also splits the bound in two: what the lepton sector alone establishes, and what needs the kaon system.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/electroweak-precision-observables-the-oblique-parameters-s-t-u.md</code> and <code>articles_physics/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's couplings are fixed by the algebra and are not fitted to a lifetime, so the number would enter as a comparison and not as an input.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

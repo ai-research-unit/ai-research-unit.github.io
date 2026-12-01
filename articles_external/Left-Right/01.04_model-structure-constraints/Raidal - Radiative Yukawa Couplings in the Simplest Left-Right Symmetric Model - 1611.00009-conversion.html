@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Radiative Yukawa Couplings in the Simplest Left-Right Symmetric Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.04_model-structure-constraints/Raidal - Radiative Yukawa Couplings in the Simplest…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="radiative-yukawa-couplings-in-the-simplest-left-right-symmetric-model"><strong>Radiative Yukawa Couplings in the Simplest Left-Right Symmetric Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1611.00009 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Emidio Gabrielli, Luca Marzola, Martti Raidal</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 28 March 2018</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>25 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.04_model-structure-constraints/Raidal - Radiative Yukawa Couplings in the Simplest Left-Right Symmetric Model - 1611.00009-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.04_model-structure-constraints/Raidal - Radiative Yukawa Couplings in the Simplest Left-Right Symmetric Model - 1611.00009.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.04_model-structure-constraints/Raidal - Radiative Yukawa Couplings in the Simplest Left-Right Symmetric Model - 1611.00009.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the last author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper takes the idea that Yukawa couplings are generated radiatively by hidden-sector interactions and shows that the left-right gauge group is exactly what is needed to forbid them at tree level, with the $SU(2)_R$ breaking transferring the flavour structure to the Standard Model at one loop.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-paradigm">The Paradigm</h3>
+<p>"We revisit a recent solution to the flavour hierarchy problem based on the paradigm that Yukawa couplings are, rather than fundamental constants, effective low energy couplings radiatively generated by interactions in a hidden sector of the theory."</p>
+<h3 id="the-main-claim">The Main Claim</h3>
+<p>"we show that the setup required by this scenario can be set by gauge invariance alone, provided that the Standard Model gauge group be extended to the left-right symmetric group of $SU(2)_L\times SU(2)_R\times U(1)_Y$."</p>
+<h3 id="the-simplest-scheme">The Simplest Scheme</h3>
+<p>"The simplest scheme in which Yukawa couplings are forbidden at the tree-level organises the right-handed fermions into doublets and presents an additional Higgs $SU(2)_R$ doublet, responsible for the spontaneous breaking of the $SU(2)_R$ gauge sector."</p>
+<h3 id="the-transfer">The Transfer</h3>
+<p>"The flavour and chiral symmetry breaking induced by the $SU(2)_R$ breaking is transferred at the one-loop level to the Standard Model via the dynamics of the hidden sector, which effectively regulates the spread of the effective Yukawa couplings."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-hierarchy-with-no-small-numbers">1. A hierarchy with no small numbers</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> If the Yukawas are loop effects, their smallness is a loop factor and their spread comes from the hidden sector's dynamics. No coupling is tuned.</p>
+<p><strong>What it would add.</strong> A fourth route to the mass hierarchy for the corpus's flavour article, alongside large couplings, symmetry, and geometry.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/an-introduction-to-flavour.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-local-invariance-as-a-selection-tool">2. Local Invariance as a selection tool</h3>
+<p><strong>The idea.</strong> <em>(a method.)</em> The left-right group is not motivated here by parity but by the need to forbid a renormalisable Yukawa. The symmetry is chosen by what it excludes.</p>
+<p><strong>What it would add.</strong> A model-building criterion the corpus never states: pick the group that forbids the term you dislike.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-flavour-from-a-hidden-sector">3. Flavour from a hidden sector</h3>
+<p><strong>The idea.</strong> <em>(a premise.)</em> The observed mixing is a shadow of interactions in a sector that carries no Standard Model charge. The flavour problem is exported.</p>
+<p><strong>What it would add.</strong> A different answer to "where does flavour come from" than the corpus's in-model assignments.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-chiral-symmetry-breaking-transferred-at-one-loop">4. Chiral symmetry breaking transferred at one loop</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> The breaking of the right-handed chiral symmetry feeds the left-handed Yukawas through loops, so the pattern is a calculable consequence rather than an input.</p>
+<p><strong>What it would add.</strong> An example of symmetry breaking propagating between sectors, which the corpus discusses only within one sector.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-chiral-condensate-and-dynamical-symmetry-breaking-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

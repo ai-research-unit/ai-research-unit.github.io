@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monopole Condensation and Antisymmetric Tensor Fields: Compact QED and the Wilsonian RG Flow in Yang-Mills Theories — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Ellwanger - Monopole Condensation and Antisymmetric Tensor Fields - Compact QED and the…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="monopole-condensation-and-antisymmetric-tensor-fields-compact-qed-and-the-wilsonian-rg-flow-in-yang-mills-theories"><strong>Monopole Condensation and Antisymmetric Tensor Fields: Compact QED and the Wilsonian RG Flow in Yang-Mills Theories</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-th/9906061 [hep-th]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Ulrich Ellwanger</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 8 June 1999</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (preprint LPT Orsay 99-24)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>19 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Ellwanger - Monopole Condensation and Antisymmetric Tensor Fields - Compact QED and the Wilsonian RG Flow in Yang-Mills Theories - hep-th_9906061-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Ellwanger - Monopole Condensation and Antisymmetric Tensor Fields - Compact QED and the Wilsonian RG Flow in Yang-Mills Theories - hep-th_9906061.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/confinement-and-the-loss-of-partonic-information-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Ellwanger - Monopole Condensation and Antisymmetric Tensor Fields - Compact QED and the Wilsonian RG Flow in Yang-Mills Theories - hep-th_9906061.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>This is the sequel to <code>hep-ph/9710326</code> (converted separately in this folder) and it supplies the piece that paper could only assert. The claim is that <strong>monopole condensation is the validity of a Ward identity</strong> — specifically a vector-like Ward identity for the rank-two antisymmetric tensor $B_{\mu\nu}$ — and the paper shows two things: that the identity follows from summing over monopole configurations in compact QED, and that in the Wilsonian flow of Yang–Mills it is a <strong>fixed hyperplane</strong>, invariant under the flow and stable in one direction.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="monopole-condensation-derived-directly-from-compact-qed">Monopole condensation, derived directly from compact QED</h3>
+<p>The usual route to Polyakov's confining-string action goes through a dual formulation with a massive vector. The paper takes a shortcut: starting from the lattice action $S=\frac{1}{2e^2}\sum_x(1-\cos F_{\mu\nu})$ (paper 2.1), it sums explicitly over monopole configurations and obtains the Kalb–Ramond field directly. Two equivalent forms result.</p>
+<p>In the first, "the original Abelian gauge field $A_\mu$ has disappeared completely (it has been 'eaten' by $B_{\mu\nu}$ in order to become massive, in the same way as Goldstone bosons are eaten by massive vector fields)". So the mass of the two-form and the absence of the photon are one phenomenon: the monopole condensate gives the two-form a mass by eating the gauge field, exactly as a Higgs condensate gives a vector a mass by eating a Goldstone mode. That is a precise and unusual statement of what confinement is, and it is the reason the infrared spectrum has a mass gap with no propagating vector in it.</p>
+<p>In the second form "both the gauge field $A_\mu$ and the Kalb–Ramond field $B_{\mu\nu}$" are present, "but additional gauge fixing terms which fix, in particular, the vector-like gauge symmetry under which $B_{\mu\nu}$ transforms". Here the key object appears:</p>
+<blockquote>
+<p>"we have emphasized a Ward identity related to the vector gauge symmetry, whose validity is a sufficient condition on the action in order to be of the Quevedo–Trugenberger form."</p>
+</blockquote>
+<h3 id="the-ward-identity-as-a-fixed-hyperplane">The Ward identity as a fixed hyperplane</h3>
+<p>The second half puts Yang–Mills in the maximal Abelian gauge with collective fields $B_{\mu\nu}^a$ for the diagonal components $F_{\mu\nu}^a$, $a$ running over the $N-1$ $\mathrm{U}(1)$ subgroups, and constructs a modified, $k$-dependent vector-like Ward identity $\Omega^a_{\mu,k}(\Gamma_k)=0$ with two properties: it "is invariant under the ERG flow, and describes thus fixed 'points' (actually still an infinite dimensional stable subclass) of Wilsonian effective actions", and it "turns into the Ward identity satisfied by the Quevedo–Trugenberger and Polyakov actions for $k\to0$".</p>
+<p>The geometry is stated clearly. Validity of the identity "does not fix $\Gamma_k$ completely, but constrains the infinitely many couplings in $\Gamma_k$ to lay inside a fixed 'hyperplane' in the infinite dimensional space of couplings." The flow starts at a point $P$ ("perturbation theory") which is "certainly not on" the hyperplane $W$, and the question is whether the flow reaches $W$ as $k\to0$. The answer: "We have shown that it is a fixed point of the ERG flow, and that it is IR stable in a particular direction in the space of couplings; the general IR stability remains to be shown."</p>
+<p>And the direction of approach is understood: "perturbatively the ERG flow is from $P$ towards $Q$ ... this is related to the decrease of the wave function renormalization of the diagonal gluons, which gives the increase of the gauge coupling in the maximal Abelian gauge due to the Abelian Ward identity."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-confinement-as-a-ward-identity-being-satisfied">1. Confinement as a Ward identity being satisfied</h3>
+<p><strong>The idea.</strong> Monopole condensation is not an extra dynamical assumption; it is the statement that a particular Ward identity — the vector-like one for the antisymmetric tensor — holds in the infrared. The identity is a codimension-one condition in coupling space, it is preserved by the flow, and reaching it is what condensing means. So "has the theory confined?" becomes "is the flow on the hyperplane?", a yes/no question about a surface rather than a narrative about condensates.</p>
+<p><strong>What it would add.</strong> The criterion the corpus's confinement article lacks. That article argues confinement is the loss of partonic information; this one gives an equivalent, checkable criterion in terms of a symmetry identity, and shows the two are consistent: when the identity holds, the action is of the dual form in which the gauge field has been eaten and there are no partonic degrees of freedom left to be information about. A loss and a Ward identity, describing the same transition from two sides.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/confinement-and-the-loss-of-partonic-information-in-biquaternionic-form.md</code>, as the symmetry-based criterion, set beside the information-based one.</p>
+<p><strong>What stands in the way.</strong> The identity is established in the maximal Abelian gauge with collective fields, and its general infrared stability "remains to be shown" — only one direction is demonstrated. The criterion is therefore a candidate, and should be labelled as one.</p>
+<h3 id="2-a-condensate-that-eats-a-gauge-field">2. A condensate that eats a gauge field</h3>
+<p><strong>The idea.</strong> The Kalb–Ramond field becomes massive by absorbing the photon, in direct analogy with the Higgs mechanism. The counting works: a massless two-form in four dimensions has one degree of freedom, a massive one has three, and a massless vector has two — so the two-form plus the vector gives three, exactly a massive two-form. Nothing is left over, and nothing is missing.</p>
+<p><strong>What it would add.</strong> A degree-of-freedom accounting for the confined phase that is exact rather than approximate. The corpus's article on the gauge mass obstruction notes that a mass term for a gauge field is never admitted; here the mass appears not on the vector but on the two-form, by the vector being eaten, which is the consistent way to have a mass gap without breaking the gauge symmetry explicitly. That is precisely the resolution the corpus's "one obstruction" article is looking for.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/one-obstruction-four-groups-the-gauge-mass-that-is-never-admitted.md</code>, as the allowed route to a mass gap, and <code>articles_physics/confinement-and-the-loss-of-partonic-information-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> The construction is four-dimensional and specific to the abelian projection; whether the corpus's field content admits an analogue depends on whether it has a two-form available, which it currently does not.</p>
+<h3 id="3-fixed-sets-of-the-flow-need-not-be-points">3. Fixed sets of the flow need not be points</h3>
+<p><strong>The idea.</strong> What the flow preserves is not a fixed point but an infinite-dimensional hyperplane: a stable subclass of actions, all of which satisfy the identity. The flow moves within the hyperplane once it reaches it, rather than stopping. So "fixed point" and "invariant manifold" are different, and the physically relevant object here is the manifold.</p>
+<p><strong>What it would add.</strong> A correction to the corpus's fixed-point-centrism. The corpus's RG article says "the fixed points and their stability, not the trajectories, are the scheme-independent content"; here the scheme-independent content is an <em>invariant surface</em>, and the individual fixed points on it are secondary. For a theory with a marginal direction — which the corpus's is — this is the right structure, and treating the flow as if it ended at a point would misdescribe it.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the fixed-point classification.</p>
+<p><strong>What stands in the way.</strong> The hyperplane is defined by a Ward identity, so this is really the statement that a symmetry's solution set is an invariant manifold — which the corpus can state without the monopole machinery. The import is the distinction, which is general.</p>
+<p><em>Not absorbed:</em> the lattice compact-QED derivation, the duality transformation details, the gauge-fixing structure, and the explicit form of the modified Ward identity.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

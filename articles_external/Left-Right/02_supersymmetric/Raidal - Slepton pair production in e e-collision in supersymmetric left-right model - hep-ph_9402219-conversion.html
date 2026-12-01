@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slepton Pair Production in $e^+e^-$ Collision in Supersymmetric Left-Right Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Raidal - Slepton pair production in e e-collision in supersymmetric…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="slepton-pair-production-in-math10-collision-in-supersymmetric-left-right-model"><strong>Slepton Pair Production in $e^+e^-$ Collision in Supersymmetric Left-Right Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/9402219</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>K. Huitu, J. Maalampi, M. Raidal</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 7 February 1994</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (HU-SEFT R 1993-17)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>20 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/02_supersymmetric/Raidal - Slepton pair production in e e-collision in supersymmetric left-right model - hep-ph_9402219-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Raidal - Slepton pair production in e e-collision in supersymmetric left-right model - hep-ph_9402219.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-pmns-matrix-and-lepton-mixing.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Raidal - Slepton pair production in e e-collision in supersymmetric left-right model - hep-ph_9402219.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the third author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper computes slepton pair production in electron-positron annihilation and finds the cross section much larger than in the minimal model because more graphs contribute, identifies exchange of a doubly charged higgsino in the $u$ channel as a new process that changes the angular distribution and asymmetries, notes it allows the flavour non-diagonal final states $\tilde e\tilde\mu$, $\tilde e\tilde\tau$ and $\tilde\mu\tilde\tau$ forbidden in the minimal model, and observes that these give indirect information on neutrino mixings through the same couplings.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-result">The Result</h3>
+<p>"The cross section is found considerably larger than in the minimal supersymmetric version of the Standard Model (MSSM) because of more contributing graphs."</p>
+<h3 id="the-new-process">The New Process</h3>
+<p>"A novel process is a doubly charged higgsino exchange in $u$-channel, which makes the angular distribution of the final state particles and the final state asymmetries to differ from those of the MSSM."</p>
+<h3 id="the-forbidden-states">The Forbidden States</h3>
+<p>"It also allows for the flavour non-diagonal final states $\tilde e\tilde\mu$, $\tilde e\tilde\tau$ and $\tilde\mu\tilde\tau$, forbidden in the MSSM."</p>
+<h3 id="the-link">The Link</h3>
+<p>"These processes also give indirect information about neutrino mixings since they depend on the same couplings as the Majorana mass terms of the right-handed neutrinos."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-more-graphs-bigger-cross-section">1. More graphs, bigger cross section</h3>
+<p><strong>the idea.</strong> <em>(a consequence.)</em> Extra exchange channels raise the rate substantially.</p>
+<p><strong>What it would add.</strong> A quantitative distinction with no new principle.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-fermionic-path-integral-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-an-exchange-that-bends-the-distribution">2. An exchange that bends the distribution</h3>
+<p><strong>the idea.</strong> <em>(a signature.)</em> One new graph shows up in the shape, not only the total.</p>
+<p><strong>What it would add.</strong> An angular observable.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-flavour-mixing-in-the-final-state">3. Flavour mixing in the final state</h3>
+<p><strong>the idea.</strong> <em>(a prediction.)</em> Pairs of different flavours appear where the minimal model forbids them.</p>
+<p><strong>What it would add.</strong> A clean discriminator.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-pmns-matrix-and-lepton-mixing.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-one-coupling-two-jobs">4. One coupling, two jobs</h3>
+<p><strong>the idea.</strong> <em>(a link.)</em> The same coupling sets the collider process and the neutrino mass.</p>
+<p><strong>What it would add.</strong> A bridge between laboratory and neutrino physics.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

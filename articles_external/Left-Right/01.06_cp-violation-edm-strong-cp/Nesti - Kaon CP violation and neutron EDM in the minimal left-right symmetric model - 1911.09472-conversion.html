@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kaon CP Violation and Neutron EDM in the Minimal Left-Right Symmetric Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.06_cp-violation-edm-strong-cp/Nesti - Kaon CP violation and neutron EDM in the minimal…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="kaon-cp-violation-and-neutron-edm-in-the-minimal-left-right-symmetric-model"><strong>Kaon CP Violation and Neutron EDM in the Minimal Left-Right Symmetric Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1911.09472 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Stefano Bertolini, Alessio Maiezza, Fabrizio Nesti</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v3, 5 March 2020</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>20 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.06_cp-violation-edm-strong-cp/Nesti - Kaon CP violation and neutron EDM in the minimal left-right symmetric model - 1911.09472-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.06_cp-violation-edm-strong-cp/Nesti - Kaon CP violation and neutron EDM in the minimal left-right symmetric model - 1911.09472.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-electric-dipole-moment-and-the-biquaternion-anti-hermitian-structure.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.06_cp-violation-edm-strong-cp/Nesti - Kaon CP violation and neutron EDM in the minimal left-right symmetric model - 1911.09472.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the last author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper revisits the kaon observables $\epsilon$ and $\epsilon'$ together with the neutron EDM, treating parity and charge conjugation as the discrete symmetry and allowing a Peccei-Quinn symmetry, and derives the left-right scale for two scenarios according to whether the Standard Model saturates $\epsilon'/\epsilon$.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-scope">The Scope</h3>
+<p>"Within the minimal Left-Right (LR) symmetric model we revisit the predictions for the kaon CP violating observables $\epsilon$ and $\epsilon'$ in correlation with the neutron electric dipole moment."</p>
+<h3 id="the-programme">The Programme</h3>
+<p>"We perform a complete study of the cross constraints on the model parameters, phases and the $M_{W_R}$ scale, considering the two cases of extended parity or charge conjugation as LR discrete symmetries, together with the possible presence of a Peccei-Quinn symmetry."</p>
+<h3 id="the-open-question">The Open Question</h3>
+<p>"We discuss in particular two scenarios: whether the Standard Model saturates the experimental value of $\epsilon'/\epsilon$ or whether new physics is needed, still an open issue after the recent lattice results on the QCD penguin matrix elements."</p>
+<h3 id="the-first-scenario">The First Scenario</h3>
+<p>"Within the first scenario, we find no constraints on the LR scale in the charge-conjugation case while in the parity case we show that $M_{W_R}$ can be as low as 13 TeV."</p>
+<h3 id="the-second-scenario">The Second Scenario</h3>
+<p>"On the other side, the request that new physics contributes dominantly to $\epsilon'$ implies strong correlations among the model parameters, with an upper bound of $M_{W_R} &lt; 8$–100 TeV depending on $\tan\beta$ in the case of charge conjugation and a range of $M_{W_R}\simeq 7$–45 TeV in the parity setup."</p>
+<h3 id="the-reach">The Reach</h3>
+<p>"Both scenarios may be probed directly at future colliders and only indirectly at the LHC."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-parity-or-charge-conjugation">1. Parity or charge conjugation</h3>
+<p><strong>the idea.</strong> <em>(a fork.)</em> The discrete symmetry relating the sectors can be $P$ or $C$, and the two give different bounds. The choice is physical.</p>
+<p><strong>What it would add.</strong> A distinction the corpus's parity-lock article never makes.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-electroweak-pair-in-the-biquaternion-framework-the-quotient-and-the-parity-lock.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-an-open-hadronic-question-decides-the-bound">2. An open hadronic question decides the bound</h3>
+<p><strong>the idea.</strong> <em>(a dependence.)</em> Whether the Standard Model explains $\epsilon'/\epsilon$ changes the left-right scale by an order of magnitude.</p>
+<p><strong>What it would add.</strong> A clear case of a lattice uncertainty propagating into a model bound.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/lattice-connection-theory-and-the-biquaternion-path-integral.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-correlated-phases-not-independent-bounds">3. Correlated phases, not independent bounds</h3>
+<p><strong>the idea.</strong> <em>(a method.)</em> Imposing one scenario forces relations among the phases, so the allowed region is thin and the prediction sharp.</p>
+<p><strong>What it would add.</strong> An example of how extra assumptions sharpen rather than weaken.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-peccei-quinn-option-on-top">4. A Peccei-Quinn option on top</h3>
+<p><strong>the idea.</strong> <em>(a variant.)</em> Adding the axion symmetry changes which phases are physical, so the model has a family of versions.</p>
+<p><strong>What it would add.</strong> A structured enumeration the corpus's axion article does not attempt.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-axion-and-the-peccei-quinn-mechanism-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

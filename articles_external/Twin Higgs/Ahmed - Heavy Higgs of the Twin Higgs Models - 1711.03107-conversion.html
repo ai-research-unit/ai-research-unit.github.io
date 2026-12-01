@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Heavy Higgs of the Twin Higgs Models — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Twin Higgs/Ahmed - Heavy Higgs of the Twin Higgs Models - 1711.03107.pdf — a PDF in a subfolder of…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="heavy-higgs-of-the-twin-higgs-models"><strong>Heavy Higgs of the Twin Higgs Models</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1711.03107 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Aqeel Ahmed</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v3, 22 February 2018</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>JHEP 02 (2018) 048</td>
+</tr>
+<tr>
+<td>length</td>
+<td>33 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Twin Higgs/Ahmed - Heavy Higgs of the Twin Higgs Models - 1711.03107-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Twin Higgs/Ahmed - Heavy Higgs of the Twin Higgs Models - 1711.03107.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-hierarchy-problem-and-naturalness.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Twin Higgs/Ahmed - Heavy Higgs of the Twin Higgs Models - 1711.03107.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper studies the radial mode of twin Higgs models, the heavy twin Higgs, in the mirror and fraternal variants, with the general scalar potential including explicit soft and hard breaking of the $\mathbb{Z}_2$ and of the global $SU(4)$. It derives the mixing of the heavy Higgs with the Standard Model Higgs, constrains the parameter space with LHC direct searches and with Higgs signal-strength measurements, and computes twin glueball and bottomonium production in the fraternal model, whose decays back into Standard Model fermions give displaced vertices. The constraints and the high-luminosity reach are computed in an effective field theory; the hadronic inputs of the twin sector are quoted from lattice and from QCD analogue estimates.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-symmetry-breaking-pattern">The Symmetry Breaking Pattern</h3>
+<p>The model uses "an $SU(4)$ global symmetry for TH models which is spontaneously broken to $SU(3)$ and gives 7 Goldstone bosons. Out of these 7 Goldstone bosons, 6 are 'eaten' by the SM and twin weak gauge bosons, and hence leaving only one Goldstone boson which plays the role of the SM Higgs boson."</p>
+<h3 id="the-potential-and-the-breaking-terms">The Potential and the Breaking Terms</h3>
+<p>The author "employs the most general symmetry breaking structure for the TH scalar potential including explicit soft and hard breaking $\mathbb{Z}_2$ discrete and $SU(4)$ global symmetries. These explicit breaking terms are the source of generating the SM Higgs mass. These terms are model dependent quantities and are calculable in a given perturbative UV complete TH model."</p>
+<h3 id="the-fixed-branching-ratios">The Fixed Branching Ratios</h3>
+<p>"Since the SM Higgs and weak gauge bosons, and twin weak gauge bosons are the Goldstone bosons of same broken symmetry, therefore their interactions with the radial mode (heavy twin Higgs) are fixed. As a result, the heavy twin Higgs branching fractions to the SM Higgs and weak gauge bosons $W^\pm$, $Z$ are equal. Furthermore, the twin Higgs branching fractions to the SM sector as compared to the twin sector are approximately $\sim 4/3$." The author adds that "this universal behavior changes considerably when explicit hard breaking is turned on."</p>
+<h3 id="the-constraints">The Constraints</h3>
+<p>Direct searches for a heavy scalar into a pair of weak gauge bosons "constrain a small region of the MTH parameter space, in particular excluding the twin Higgs $\lesssim 500$ GeV mass", while searches into a pair of Standard Model Higgs bosons "are not constraining with the available data". The high-luminosity LHC "at 14 TeV with $3000\ \mathrm{fb}^{-1}$, can discover/exclude the heavy twin Higgs up to 1 TeV mass". Indirectly, "the current LHC data excludes $f/v \lesssim 3$ without explicit hard breaking contributions", and the HL-LHC "could potentially exclude the MTH parameter space up to $f/v \lesssim 6$".</p>
+<h3 id="the-twin-hadrons">The Twin Hadrons</h3>
+<p>In the fraternal model, "twin QCD confinement/hadronization leads to the formation of twin glueball/bottomonium states", and "the $0^{++}$ glueball $\hat G_{0+}$ and bottomonium $\hat\chi_0$ states have the correct quantum numbers" to mix with the Standard Model Higgs and decay back into Standard Model fermions. Production proceeds through the heavy twin Higgs, and the author states that the resulting signature is a displaced vertex, potentially observable with the stated luminosities.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-radial-mode-whose-couplings-are-fixed-by-the-breaking-pattern">1. A radial mode whose couplings are fixed by the breaking pattern</h3>
+<p><strong>The idea.</strong> <em>(a formula.)</em> Because the Standard Model Higgs, the twin Higgs and the twin gauge bosons are Goldstones of one broken $SU(4)$, the couplings of the radial mode to all of them are fixed, and the branching fractions are equal up to $\sim 4/3$ between the two sectors.</p>
+<p><strong>What it would add.</strong> A case in which a heavy scalar's couplings follow from the symmetry alone, expressible in the corpus's Goldstone article and checkable numerically.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-lagrangian-and-the-goldstone-effective-action.md</code> and <code>articles_physics/the-higgs-self-pieces-two-couplings-and-one-quartic.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus has one global group and no second sector; the $4/3$ uses twin gauge couplings the corpus does not carry.</p>
+<h3 id="2-soft-and-hard-breaking-as-the-source-of-the-higgs-mass">2. Soft and hard breaking as the source of the Higgs mass</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> The Standard Model Higgs mass is generated by explicit soft and hard breaking terms whose size is a model-dependent input.</p>
+<p><strong>What it would add.</strong> A bookkeeping of which term in the potential does which job, at the level of the corpus's own potential.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-higgs-kinetic-and-mass-pieces-and-the-tadpole-condition-that-fixes-v.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's $\mu^2$ is a free parameter; the mechanism reproduces the parameter rather than explaining it.</p>
+<h3 id="3-confinement-in-a-sector-with-no-light-quarks">3. Confinement in a sector with no light quarks</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> A QCD-like sector whose lightest states are a glueball and a bottomonium, each mixing with the visible Higgs and decaying with a displaced vertex.</p>
+<p><strong>What it would add.</strong> A long-lived state with a computable lifetime, which the corpus's decay articles lack.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-chiral-condensate-and-dynamical-symmetry-breaking-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's condensate article is about the visible sector's chiral condensate and has no metastable hadron spectrum.</p>
+<h3 id="4-a-reach-estimate-as-a-bound">4. A reach estimate as a bound</h3>
+<p><strong>The idea.</strong> <em>(a bound.)</em> $f/v \lesssim 3$ excluded now, $\lesssim 6$ at the high-luminosity LHC.</p>
+<p><strong>What it would add.</strong> One number that fixes the scale at which the mechanism must sit.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-threshold-scales.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus has no $f$, and the bound is on a ratio the corpus would have to define first.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

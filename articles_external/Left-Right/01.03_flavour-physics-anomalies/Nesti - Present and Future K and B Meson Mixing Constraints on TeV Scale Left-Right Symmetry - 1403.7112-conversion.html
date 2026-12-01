@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Present and Future $K$ and $B$ Meson Mixing Constraints on TeV Scale Left-Right Symmetry — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Nesti - Present and Future K and B Meson Mixing Constraints on…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="present-and-future-math10-and-math11-meson-mixing-constraints-on-tev-scale-left-right-symmetry"><strong>Present and Future $K$ and $B$ Meson Mixing Constraints on TeV Scale Left-Right Symmetry</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1403.7112 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Stefano Bertolini, Alessio Maiezza, Fabrizio Nesti</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 3 April 2014</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>16 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.03_flavour-physics-anomalies/Nesti - Present and Future K and B Meson Mixing Constraints on TeV Scale Left-Right Symmetry - 1403.7112-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Nesti - Present and Future K and B Meson Mixing Constraints on TeV Scale Left-Right Symmetry - 1403.7112.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Nesti - Present and Future K and B Meson Mixing Constraints on TeV Scale Left-Right Symmetry - 1403.7112.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper redoes the $\Delta F=2$ fit for the minimal left-right model with up-to-date inputs, finds that $B$ mesons now constrain as much as $K$ mesons, and rules out very hierarchical bidoublet VEVs.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-fit">The Fit</h3>
+<p>"We revisit the $\Delta F=2$ transitions in the $K$ and $B_{d,s}$ neutral meson systems in the context of the minimal Left-Right symmetric model."</p>
+<h3 id="what-is-new-in-it">What Is New in It</h3>
+<p>The $B$ system now enters through "CP violating observables, so that for the first time these imply constraints on the LR scenario which compete with those of the $K$ sector (plagued by long-distance uncertainties). Second, they sizably contribute to the indirect kaon CP violation parameter $\epsilon$."</p>
+<h3 id="the-two-symmetries">The Two Symmetries</h3>
+<p>"We discuss the bounds from $B$ and $K$ mesons in both cases of LR symmetry: generalized parity (P) and charge conjugation (C)."</p>
+<h3 id="the-excluded-regime">The Excluded Regime</h3>
+<p>"In the case of P, the interplay between the CP-violation parameters $\epsilon$ and $\epsilon'$ leads us to rule out the regime of very hierarchical bidoublet vacuum expectation values $v_2/v_1&lt;m_b/m_t\simeq0.02$."</p>
+<h3 id="the-allowed-mass">The Allowed Mass</h3>
+<p>"by minimizing the scalar field contribution up to the limit of the perturbative regime and by definite values of the relevant CP phases in the charged right-handed currents, we find that a right-handed gauge boson $W_R$ as light as 3 TeV is allowed at the 95% CL. This is well within the reach of direct detection at the next LHC run."</p>
+<h3 id="the-projection">The Projection</h3>
+<p>"If not discovered, within a decade the upgraded LHCb and Super B factories may reach an indirect sensitivity to a Left-Right scale of 8 TeV."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-cp-violation-puts-back-what-mixing-loses">1. CP violation puts back what mixing loses</h3>
+<p><strong>The idea.</strong> <em>(a result.)</em> The $K$ constraints carry long-distance uncertainty; the $B$ CP observables do not, and they now constrain the model as much. A second system repairs the weakness of the first.</p>
+<p><strong>What it would add.</strong> A concrete case of two experiments covering each other's systematic — the corpus's mixing article treats the systems as separate tests.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-a-ratio-of-vevs-gets-a-bound">2. A ratio of VEVs gets a bound</h3>
+<p><strong>The idea.</strong> <em>(a prediction.)</em> Very hierarchical bidoublet VEVs, $v_2/v_1$ below $m_b/m_t$, are excluded by $\epsilon$ and $\epsilon'$ together. A vacuum parameter becomes an experimental number.</p>
+<p><strong>What it would add.</strong> The clearest case in the corpus of a constraint on the scalar sector from meson physics rather than from a direct search.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.md</code>.</p>
+<p><strong>What stands in the way.</strong> The exclusion depends on the fit assumptions; it is a bound within a scheme.</p>
+<h3 id="3-an-allowed-window-not-a-preferred-value">3. An allowed window, not a preferred value</h3>
+<p><strong>The idea.</strong> <em>(a presentation.)</em> The result is that 3 TeV is allowed, not that it is favoured. A fit that leaves a window open is a weaker statement than a fit that points somewhere, and the paper says which it is.</p>
+<p><strong>What it would add.</strong> A model for how to state a non-exclusion — a case the corpus's data article mentions but never shows.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-parity-and-charge-conjugation-are-different-models">4. Parity and charge conjugation are different models</h3>
+<p><strong>The idea.</strong> <em>(a distinction.)</em> Both are called left-right symmetry, and the bounds differ between them. A conversion that records "the bound on the left-right scale" without naming which one loses the content.</p>
+<p><strong>What it would add.</strong> A precision the corpus's framework article needs: the discrete symmetry is a parameter of the model, not a label.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

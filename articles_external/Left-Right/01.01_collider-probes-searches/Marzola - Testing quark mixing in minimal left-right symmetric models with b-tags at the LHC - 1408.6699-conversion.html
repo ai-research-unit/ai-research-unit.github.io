@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Testing Quark Mixing in Minimal Left-Right Symmetric Models with b-Tags at the LHC — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Marzola - Testing quark mixing in minimal left-right symmetric…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="testing-quark-mixing-in-minimal-left-right-symmetric-models-with-b-tags-at-the-lhc"><strong>Testing Quark Mixing in Minimal Left-Right Symmetric Models with b-Tags at the LHC</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1408.6699 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Andrew Fowlie, Luca Marzola</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 10 November 2014</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>14 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.01_collider-probes-searches/Marzola - Testing quark mixing in minimal left-right symmetric models with b-tags at the LHC - 1408.6699-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Marzola - Testing quark mixing in minimal left-right symmetric models with b-tags at the LHC - 1408.6699.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Marzola - Testing quark mixing in minimal left-right symmetric models with b-tags at the LHC - 1408.6699.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper turns a detector capability into a measurement of the right-handed quark mixing matrix. It counts how many $b$-tags the hadronic decay of a $W_R$ produces, writes the three probabilities as functions of the mixing angles, and asks how well the hypothesis $V_R=V_L$ can be rejected. The answer: mixing angles as small as $30^\circ$ at $20\ \mathrm{fb}^{-1}$, and $7.5^\circ$ at $3000\ \mathrm{fb}^{-1}$.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-observable-depends-on-one-number">The Observable Depends on One Number</h3>
+<p>The hadronic decay of the $W_R$ yields $0$, $1$ or $2$ $b$-tags with probabilities built from</p>
+<p>$$
+C_0:=V_{11}^{R2}+V_{12}^{R2}+V_{21}^{R2}+V_{22}^{R2}=1+\cos^2\theta_{13}\cos^2\theta_{23} \qquad (\text{paper 7})
+$$</p>
+<p>$$
+C_1:=V_{31}^{R2}+V_{32}^{R2}+V_{23}^{R2}+V_{13}^{R2}=2\left(1-\cos^2\theta_{13}\cos^2\theta_{23}\right) \qquad (\text{paper 8})
+$$</p>
+<p>$$
+C_2:=V_{33}^{R2}=\cos^2\theta_{13}\cos^2\theta_{23} \qquad (\text{paper 9})
+$$</p>
+<p>and "As anticipated, the probabilities are independent of phases in the RH mixing matrix and, interestingly, depend on only the $\theta_{13}$ and $\theta_{23}$ mixing angles ... The dependence on the remaining mixing angle, $\theta_{12}$, is lost because this quantity regulates the mixing of first- and second-generation light quarks and therefore cannot affect the expected fraction of $b$-jets or light jets." The three coefficients also satisfy $C_0+C_1+C_2=3$, so the whole measurement is a function of the single combination $c=\cos^2\theta_{13}\cos^2\theta_{23}$, with $C_0=1+c$, $C_1=2(1-c)$, $C_2=c$.</p>
+<h3 id="the-detector-is-a-matrix">The Detector Is a Matrix</h3>
+<p>With efficiency $\epsilon=0.7$ and purity $\rho=0.99$, the observed tag multiplicities are</p>
+<p>$$
+p_0\propto\rho^2C_0+\rho(1-\epsilon)C_1+(1-\epsilon)^2C_2 \qquad (\text{paper 4})
+$$</p>
+<p>$$
+p_1\propto2\rho(1-\rho)C_0+\rho\epsilon C_1+(1-\rho)(1-\epsilon)C_1+2\epsilon(1-\epsilon)C_2 \qquad (\text{paper 5})
+$$</p>
+<p>$$
+p_2\propto(1-\rho)^2C_0+\epsilon(1-\rho)C_1+\epsilon^2C_2 \qquad (\text{paper 6})
+$$</p>
+<p>"which include all possible mistaggings with the appropriate weights" — the detector acts on the true multiplicity by a stochastic matrix, and each term is one path to the observed count.</p>
+<h3 id="two-hypotheses-one-count">Two Hypotheses, One Count</h3>
+<p>"The null hypothesis, $H_0$: the RH mixing matrix is equal to the LH CKM matrix, $V_R=V_L$" against "The alternative hypothesis, $H_1$: the RH mixing matrix is independent of the LH CKM matrix". The counts are Poisson, $o_i\sim\mathrm{Po}(s_i+b_i)$ (<strong>paper 13</strong>) with $s_i=p_i\times s$ and $b_i$ taken from $t\bar t$ because "tt̄ contaminates all $b$-tag categories with appreciable probabilities" — "this approximation is conservative". The benchmark is a $2$ TeV $W_R$ explaining a CMS $eejj$ excess, and the result is "with an integrated luminosity of about $20$/fb, our test is sensitive to right-handed quark-mixing angles as small as about $30^\circ$ and with $3000$/fb, our test's sensitivity improves to right-handed mixing angles as small as about $7.5^\circ$", with "our test's sensitivity might be further enhanced by tuning $b$-tagging efficiency against purity."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-an-observable-that-sees-one-combination-of-three-angles">1. An observable that sees one combination of three angles</h3>
+<p><strong>The idea.</strong> <em>(an algebraic fact.)</em> $C_0+C_1+C_2=3$ and each depends only on $c=\cos^2\theta_{13}\cos^2\theta_{23}$. Three angles, one number: the observable is blind to $\theta_{12}$ for a reason one can state — $\theta_{12}$ permutes two quarks that both produce light jets, so it cannot move the $b$-count. The blindness is a symmetry of the observable, not a limitation of the apparatus.</p>
+<p><strong>What it would add.</strong> A precise instance of what an observable can and cannot see, in the corpus's own language: a function of a matrix that factors through one invariant. The corpus's partition article counts invariants; here an experimental procedure selects a subset of them for a stated reason.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code> and <code>articles_physics/the-partition-two-invariants-and-four-regimes.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's CKM is a single matrix with its own parameter count; the two-matrix structure ($V_L$ and $V_R$) is the source of the question and does not exist there.</p>
+<h3 id="2-degeneracy-that-costs-nothing">2. Degeneracy that costs nothing</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> Because the three probabilities live on a one-dimensional curve parametrised by $c$, many mixing matrices give identical predictions. The paper does not treat this as a problem: it asks a yes/no question about a <em>relation</em> between two matrices, not about the value of one.</p>
+<p><strong>What it would add.</strong> A clean case where degeneracy is irrelevant because the hypothesis is relational. The corpus's spectrum article worries about what two eigenvalues leave undetermined; here the degeneracy is a whole surface and the question is immune to it.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-spectrum-of-a-lorentz-rotor-what-two-eigenvalues-leave-undetermined.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural; it is a remark about how a question can be posed so that a degeneracy does not matter.</p>
+<h3 id="3-counting-tags-as-a-measurement-of-a-symmetrys-size">3. Counting tags as a measurement of a symmetry's size</h3>
+<p><strong>The idea.</strong> <em>(a method.)</em> The result is quoted in degrees: the test excludes $V_R=V_L$ unless the mixing angles are smaller than $30^\circ$, then $7.5^\circ$. A discrete symmetry hypothesis becomes a continuous bound, and its violation is measured in an angle.</p>
+<p><strong>What it would add.</strong> A way to state what "the symmetry is broken" means numerically, which the corpus's $C$ and $P$ articles assert qualitatively. The corpus says parity is violated; this says by how much a particular implementation can hide it.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/charge-conjugation-and-the-division-ring-charged-neutral-and-truly-neutral-particles-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's symmetries act on fields exactly; here the symmetry is a relation between two matrices imposed by hand, and its "violation" is a model parameter, not a measured asymmetry.</p>
+<h3 id="4-an-anomaly-used-as-a-target-with-the-conservative-reading-attached">4. An anomaly used as a target, with the conservative reading attached</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> The test is designed against a specific excess, and the background is modelled by the channel that "contaminates all $b$-tag categories", deliberately overestimating it. The benchmark is chosen to be the least favourable interpretation of the data.</p>
+<p><strong>What it would add.</strong> A small lesson in how to build a test when the motivation is a fluctuation: fix the signal by the excess, inflate the background, and report the reach. If the test survives the pessimistic reading, the result is worth more.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus does not discuss anomalies or backgrounds, so this is context rather than content.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

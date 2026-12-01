@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neutrino Exotica in the Skew $E_6$ Left-Right Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/06_gut-embedding/Ma - Neutrino Exotica in the Skew E_6 Left-Right Model - hep-ph_0002284.pdf —…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="neutrino-exotica-in-the-skew-math10-left-right-model"><strong>Neutrino Exotica in the Skew $E_6$ Left-Right Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/0002284</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Ernest Ma</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 28 February 2000</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>12 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/06_gut-embedding/Ma - Neutrino Exotica in the Skew E_6 Left-Right Model - hep-ph_0002284-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/06_gut-embedding/Ma - Neutrino Exotica in the Skew E_6 Left-Right Model - hep-ph_0002284.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-neutrino-and-majorana-fermions-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/06_gut-embedding/Ma - Neutrino Exotica in the Skew E_6 Left-Right Model - hep-ph_0002284.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper recalls that with the particle content of the fundamental representation of the exceptional group a skew left-right supersymmetric model was proposed years earlier with various interesting implications, and argues that its neutrino sector offers a natural framework for small Majorana masses of the three known neutrinos with the added bonus of accommodating two light sterile neutrinos. The body explains that an unconventional decomposition of that representation gives the absence of flavour-changing neutral currents at tree level despite the right group, and the possibility of breaking the right group at or below the TeV scale.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-setting">The Setting</h3>
+<p>"With the particle content of the 27 representation of $E_6$, a skew left-right supersymmetric gauge model was proposed many years ago, with a variety of interesting phenomenological implications."</p>
+<h3 id="the-claim">The Claim</h3>
+<p>"The neutrino sector of this model offers a natural framework for obtaining small Majorana masses for $\nu_e$, $\nu_\mu$, and $\nu_\tau$, with the added bonus of accommodating 2 light sterile neutrinos."</p>
+<h3 id="the-decomposition">The Decomposition</h3>
+<p>"A very different and unique alternative was proposed many years ago, which considers instead an unconventional $SU(3)_C\times SU(2)_L\times SU(2)_R\times U(1)$ decomposition of the 27 representation of $E_6$, resulting in a variety of interesting phenomenological implications."</p>
+<h3 id="the-two-consequences">The Two Consequences</h3>
+<p>"Among these are the natural absence of flavor-changing neutral currents at tree level despite the presence of $SU(2)_R$, the possibility of breaking $SU(2)_R$ at or below the TeV scale"</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-two-sterile-partners">1. Two sterile partners</h3>
+<p><strong>the idea.</strong> <em>(a content.)</em> The sector admits two light sterile states.</p>
+<p><strong>What it would add.</strong> A further class of light neutral fermions.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-neutrino-and-majorana-fermions-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-flavour-neutrality-without-decoupling">2. Flavour neutrality without decoupling</h3>
+<p><strong>the idea.</strong> <em>(a result.)</em> The right group is present yet tree-level flavour violation is absent.</p>
+<p><strong>What it would add.</strong> A counterexample to the usual worry.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-an-unconventional-decomposition">3. An unconventional decomposition</h3>
+<p><strong>the idea.</strong> <em>(a structure.)</em> The same content is read with a different group.</p>
+<p><strong>What it would add.</strong> A case of two readings of one multiplet.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/grand-unification-in-the-biquaternion-framework-where-the-embedding-fails.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-low-breaking-scale">4. A low breaking scale</h3>
+<p><strong>the idea.</strong> <em>(a number.)</em> The right group may break at a TeV.</p>
+<p><strong>What it would add.</strong> Another route to accessible energies.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-threshold-scales.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

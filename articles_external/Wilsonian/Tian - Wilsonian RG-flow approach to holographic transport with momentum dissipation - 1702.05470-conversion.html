@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wilsonian RG-flow approach to holographic transport with momentum dissipation — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Tian - Wilsonian RG-flow approach to holographic transport with momentum dissipation -…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="wilsonian-rg-flow-approach-to-holographic-transport-with-momentum-dissipation"><strong>Wilsonian RG-flow approach to holographic transport with momentum dissipation</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1702.05470 [hep-th]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Yu Tian</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>12 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Tian - Wilsonian RG-flow approach to holographic transport with momentum dissipation - 1702.05470-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Tian - Wilsonian RG-flow approach to holographic transport with momentum dissipation - 1702.05470.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/quantum-thermodynamics-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Tian - Wilsonian RG-flow approach to holographic transport with momentum dissipation - 1702.05470.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Reduces the coupled linear transport problem to a <strong>single first-order non-linear ordinary differential equation</strong> — a radial RG flow equation for a matrix of transport coefficients. DC and AC conductivities are then read off from the flow, and the method also handles a magnetic field.</p>
+<p>The structural point: a transport matrix satisfies a first-order non-linear flow, which makes it a Wilsonian object like any coupling.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-method">The method</h3>
+<blockquote>
+<p>"We systematically present a new approach for studying the coupled linear transport of holographic systems. In this approach, the set of equations for the linear perturbations can be reduced to a first-order nonlinear ordinary differential equation expressed as the radial (renormalization group) flow equation of the transport matrices."</p>
+</blockquote>
+<h3 id="the-payoff">The payoff</h3>
+<blockquote>
+<p>"As an important application, we use this approach to compute the DC and AC conductivities of a holographic model with momentum dissipation, which can be easily read off from the nonlinear flow equations. This method also works for transport in the presence of an external magnetic field."</p>
+</blockquote>
+<p>Momentum dissipation is the case where momentum is not conserved — impurity/breaking of translations — and it is exactly where naive hydrodynamic intuition fails. Getting the conductivities from a flow of a transport matrix rather than from a hydrodynamic expansion is a real gain.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-transport-matrix-obeys-a-first-order-non-linear-flow">1. A transport matrix obeys a first-order non-linear flow</h3>
+<p><strong>The idea.</strong> Collect the transport coefficients into a matrix, and the linearised fluctuation equations collapse into one first-order non-linear ODE for that matrix in the radial direction. Conductivities are the solutions at a specified point of the flow.</p>
+<p><strong>What it would add.</strong> An organising principle: transport coefficients are couplings, they run, and their running is first-order and non-linear. The corpus's transport discussion can be recast as a flow problem with one matrix and one equation, which is far more tractable than solving fluctuation equations separately for each mode. The non-linearity is the interesting part — it means transport coefficients do not run independently.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/quantum-thermodynamics-in-biquaternionic-form.md</code> and <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Requires a set of transport coefficients forming a closed system.</p>
+<h3 id="2-momentum-dissipation-changes-the-structure-not-just-the-numbers">2. Momentum dissipation changes the structure, not just the numbers</h3>
+<p><strong>The idea.</strong> With momentum conserved, hydrodynamics constrains the conductivities to specific functional forms. With momentum dissipation (translation-breaking), those constraints are gone and the transport is governed by the flow instead.</p>
+<p><strong>What it would add.</strong> A precise statement of when hydrodynamic formulas can be trusted. If the corpus's framework breaks translation invariance — and a lattice-like or discrete structure would — then standard hydrodynamic relations do not apply, and this is the alternative route. Worth flagging, because the failure is silent: the formulas still evaluate, they are just wrong.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/quantum-thermodynamics-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Requires translation-breaking to be characterised.</p>
+<h3 id="3-magnetic-field-as-a-deformation-of-the-flow">3. Magnetic field as a deformation of the flow</h3>
+<p><strong>The idea.</strong> The method extends to transport in a background magnetic field, which enters the flow equation as a parameter.</p>
+<p><strong>What it would add.</strong> A precedent for treating an external field as a deformation of a flow rather than as a separate computation. The corpus, if it has an external parameter of this kind, can compute families of flows rather than repeating the analysis.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/quantum-thermodynamics-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<p><em>Not absorbed:</em> the reduction of the linear perturbation equations, the specific momentum-dissipation model, the extraction of DC and AC conductivities, and the magnetohydrodynamic extension.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

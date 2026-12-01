@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gradient flow and the Wilsonian renormalization group flow — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Suzuki - Gradient flow and the Wilsonian renormalization group flow - 1802.07897.pdf — a PDF in…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="gradient-flow-and-the-wilsonian-renormalization-group-flow"><strong>Gradient flow and the Wilsonian renormalization group flow</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1802.07897 [hep-th]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Hiroki Makino, Okuto Morikawa, Hiroshi Suzuki</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v3, 8 July 2021</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (typeset in the PTEP class; subject index B32, B01, B37)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>10 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Suzuki - Gradient flow and the Wilsonian renormalization group flow - 1802.07897-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Suzuki - Gradient flow and the Wilsonian renormalization group flow - 1802.07897.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/asymptotic-freedom-and-the-running-of-the-strong-coupling.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Suzuki - Gradient flow and the Wilsonian renormalization group flow - 1802.07897.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper argues that the gradient flow of Lüscher — the evolution of fields along a flow time $t$ of mass dimension $-2$ — realises the Wilsonian RG step, and that the correspondence can be made an identity between <em>observables</em> and <em>couplings</em>: the set of one-point functions of flowed operators at flow time $t$ is in one-to-one correspondence with the set of running couplings at the corresponding scale, so the flow can be measured on the lattice instead of solved. The scaling relation that defines the Wilsonian flow is written down even for a gauge theory, where a momentum cutoff is incompatible with gauge invariance. The claim is then illustrated on two theories with infrared fixed points, the four-dimensional many-flavour gauge theory at the Banks–Zaks point and the three-dimensional $O(N)$ linear sigma model at the Wilson–Fisher point, in both of which the flow of the one-point functions is obtained in closed form and orbits are drawn in the space of one-point functions.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-correspondence">The Correspondence</h3>
+<p>The flow equations are Lüscher's,</p>
+<p>$$
+\partial_tB_\mu(t,x)=D_\nu G_{\nu\mu}(t,x),\qquad B_\mu(0,x)=A_\mu(x);
+\qquad
+\partial_t\chi(t,x)=\Delta\chi(t,x),\qquad \partial_t\bar\chi(t,x)=\bar\chi(t,x)\overleftarrow{\Delta} \qquad(\text{paper 1.1–1.3}),
+$$</p>
+<p>with $B$ the flowed gauge potential, $G_{\mu\nu}$ its field strength, $\chi$ the flowed Dirac field and $\Delta=D_\mu D_\mu$. The flow coarsens as $t$ grows, and the flow time carries mass dimension $-2$. The Wilsonian flow of the couplings $\{g_i\}\to\{g_i(\xi)\}$ is characterised by the scaling relation</p>
+<p>$$
+\left\langle O_1(e^{2\xi}t_1,e^{\xi}x_1)\cdots O_N(e^{2\xi}t_N,e^{\xi}x_N)\right\rangle_{\{g_i\}}
+=Z(\xi)\left\langle O_1(t_1,x_1)\cdots O_N(t_N,x_N)\right\rangle_{\{g_i(\xi)\}} \qquad(\text{paper 1.6}),
+$$</p>
+<p>where $Z(\xi)$ is the multiplicative renormalisation of the operators and mixing is neglected for notational simplicity. The exponents are the point: flow time scales as $e^{2\xi}$ and space as $e^{\xi}$, the ratio being the diffusion kernel of the flow equation (paper 3.19). When the operators need no renormalisation, the relation collapses to</p>
+<p>$$
+\left\langle O_1(e^{2\xi}t)\right\rangle_{\{g_i\}}=\left\langle O_1(t)\right\rangle_{\{g_i(\xi)\}} \qquad(\text{paper 1.7}),
+$$</p>
+<p>and the assumption that</p>
+<p>$$
+\left\{\langle O_i(t)\rangle\right\}\;\Leftrightarrow\;\{g_i(\xi)\} \qquad(\text{paper 1.8})
+$$</p>
+<p>is one to one turns the one-point functions into coordinates on coupling space. The known instance is the gauge coupling,</p>
+<p>$$
+g^2\!\left(\mu=1/\sqrt{8t}\right)\propto t^2\left\langle G^a_{\mu\nu}G^a_{\mu\nu}(t)\right\rangle \qquad(\text{paper 1.9}),
+$$</p>
+<p>which is why the flowed field strength needs no multiplicative renormalisation and why its one-point function is a renormalised observable at a definite scale.</p>
+<h3 id="the-many-flavour-gauge-theory">The Many-Flavour Gauge Theory</h3>
+<p>For $N_f$ degenerate Dirac fermions the two operators are</p>
+<p>$$
+O_1(t,x)\equiv\frac{8(4\pi)^2t^2}{3\dim(G)}\frac14G^a_{\mu\nu}(t,x)G^a_{\mu\nu}(t,x),
+\qquad
+O_2(t,x)\equiv\frac{\bar\chi(t,x)\chi(t,x)}{t^{1/2}\left\langle\bar\chi(t,x)\slash{D}\chi(t,x)\right\rangle}\equiv-\frac{(4\pi)^2t^{3/2}}{2\dim(R)N_f}\mathring{\bar\chi}(t,x)\mathring{\chi}(t,x) \qquad(\text{paper 2.1, 2.2}),
+$$</p>
+<p>the second divided by its own expectation value so that it too is free of multiplicative renormalisation. With the two-loop running coupling $\bar g(\mu)$ and running mass $\bar m(\mu)$ in the $\overline{\text{MS}}$ scheme, written through the invariants $\Lambda$ and $M$ (paper 2.3, 2.4) with</p>
+<p>$$
+b_0=\frac{1}{(4\pi)^2}\left(\frac{11}{3}C_2(G)-\frac43T(R)N_f\right),\qquad
+b_1=\frac{1}{(4\pi)^4}\left(\frac{34}{3}C_2(G)^2-4C_2(R)+\frac{20}{3}C_2(G)T(R)N_f\right),\qquad
+d_0=\frac{1}{(4\pi)^2}6C_2(R) \qquad(\text{paper 2.5–2.7}),
+$$</p>
+<p>the one-point functions are known to the order retained,</p>
+<p>$$
+\left\langle O_1(t)\right\rangle=\bar g(1/\sqrt{8t})^2\left[1+\frac{\bar g(1/\sqrt{8t})^2}{(4\pi)^2}K_1(t)+\frac{\bar g(1/\sqrt{8t})^4}{(4\pi)^4}K_2\right] \qquad(\text{paper 2.8}),
+$$</p>
+<p>$$
+\left\langle O_2(t)\right\rangle=\bar m(1/\sqrt{8t})\,t^{1/2}\,\frac{\bar g(1/\sqrt{8t})^2}{(4\pi)^2}\left[3\gamma_E+4+2\ln2-\ln432\right]C_2(R) \qquad(\text{paper 2.11}),
+$$</p>
+<p>with the constants $K_1$, $K_2$ given in the paper. Taking flow-time derivatives and eliminating the running parameters in favour of the one-point functions gives</p>
+<p>$$
+t\frac{d}{dt}\langle O_1(t)\rangle=b_0\langle O_1(t)\rangle^2+b_1\langle O_1(t)\rangle^3+\frac{16T(R)N_f}{(4\pi)^2}\langle O_1(t)\rangle^2\langle O_2(t)\rangle^2 \qquad(\text{paper 2.12}),
+$$</p>
+<p>$$
+t\frac{d}{dt}\langle O_2(t)\rangle=\frac12\left[1+d_0\langle O_1(t)\rangle\right]\langle O_2(t)\rangle \qquad(\text{paper 2.13}),
+$$</p>
+<p>which are the RG equations written in observables. The coefficients are universal. The Banks–Zaks fixed point sits at $(\langle O_1\rangle,\langle O_2\rangle)=(-b_0/b_1,0)$, and $\langle O_2(t)\rangle\to\infty$ in the infrared signals the relevant direction.</p>
+<h3 id="the-linear-sigma-model">The Linear Sigma Model</h3>
+<p>For the $3d$ $O(N)$ model with</p>
+<p>$$
+S=\int d^3x\left[\frac12\partial_\mu\varphi_i\partial_\mu\varphi_i+\frac12m_0^2\varphi_i\varphi_i+\frac{\lambda_0}{8N}\left(\varphi_i\varphi_i\right)^2\right] \qquad(\text{paper 3.1}),
+$$</p>
+<p>the large-$N$ solution gives the inverse propagator $\tilde\Gamma^{(2)}_{i_1i_2}=\delta_{i_1i_2}(p^2+M^2)$ and the four-point vertex (paper 3.4, 3.5) with $M$ fixed by the gap equation $M^2+\frac{\lambda_0}{8\pi}M=m_0^2+\frac{1}{4\pi^2}\lambda_0\Lambda$ (paper 3.6); the mass-independent scheme with the renormalisation conditions (paper 3.8–3.10) gives $\delta m_0^2=-\frac{1}{4\pi}\lambda_0\Lambda$, $Z_m=1+\frac{\lambda_0}{8\pi\mu}$, and</p>
+<p>$$
+\frac{\lambda}{\mu}=\frac{\lambda_0}{\mu}\left(1+\frac{\sqrt3\lambda_0}{96\mu}\right)^{-1},
+\qquad
+\beta\!\left(\frac{\lambda}{\mu}\right)\equiv\left(\mu\frac{\partial}{\partial\mu}\right)_0\frac{\lambda}{\mu}=-\frac{\lambda}{\mu}+\frac{\sqrt3}{96}\left(\frac{\lambda}{\mu}\right)^2 \qquad(\text{paper 3.12, 3.13}),
+$$</p>
+<p>with slopes $-1$ at the Gaussian and $+\sqrt3/96$ at the Wilson–Fisher zero (paper 3.14). The flowed scalar obeys $\partial_t\phi_i=\partial_\mu\partial_\mu\phi_i$ (paper 3.18) and is the bare field smeared with the heat kernel,</p>
+<p>$$
+\phi_i(t,x)=\int d^3y\int\frac{d^3p}{(2\pi)^3}e^{ip(x-y)}e^{-tp^2}\varphi_i(y) \qquad(\text{paper 3.19}),
+$$</p>
+<p>so that every correlator of flowed fields is that of the bare fields with that substitution. The two operators are built from a wave-function-free variable $\mathring\phi$,</p>
+<p>$$
+O_1\equiv-\frac{4(2\pi)^3}{N}t\left[\mathring\phi_i\mathring\phi_i\right]^2+(N+2),
+\qquad
+O_2\equiv\frac{16\pi^{3/2}}{N}t\,\partial_\mu\mathring\phi_i\partial_\mu\mathring\phi_i-\frac{1}{(2\pi)^{1/2}} \qquad(\text{paper 3.24, 3.25}),
+$$</p>
+<p>and their one-point functions have the limits $\langle O_1\rangle\to K\lambda_0t^{1/2}$ as $t\to0$ and $\langle O_1\rangle\to K\lambda_0/M\,(1+\lambda_0/16\pi M)^{-1}$ as $t\to\infty$ (paper 3.27, 3.28), $\langle O_2\rangle\to Mt^{1/2}$ and then $\langle O_2\rangle\to\frac{2^{1/2}}{\pi}-\frac{3}{(8\pi)^{1/2}M^2t}$ (paper 3.32, 3.33). The initial condition of the flow in coupling space is therefore $(\lambda_0,M)$, the trajectory is obtained numerically, and the infrared endpoint is the point $(\langle O_1\rangle,\langle O_2\rangle)=(1.42596,0)$, identified with $\lambda_*/\mu=\sqrt{96/3}$. In the figures $\langle O_2\rangle$ is the relevant coupling about the fixed point and $\langle O_1\rangle$ the irrelevant one.</p>
+<p>The authors state the motivation plainly: for models whose infrared fixed point can only be established non-perturbatively, a measured one-point function is a substitute for a solved flow. They also record the advantage over a momentum cutoff, which cannot be imposed on a gauge theory without breaking the symmetry — the scaling relation (paper 1.6) has no cutoff in it, only a scale.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-gauge-invariant-definition-of-the-wilsonian-flow">1. A gauge-invariant definition of the Wilsonian flow</h3>
+<p><strong>The idea.</strong> The Wilsonian step can be defined by its <em>scaling relation</em> on correlation functions of smeared fields rather than by a cutoff on modes. The smearing is the gradient flow, which is gauge covariant because it evolves the connection with its own covariant Laplacian; the scale enters through the flow time, and the relation (paper 1.6) contains no momentum restriction. A gauge theory therefore has a Wilsonian flow without a gauge-breaking regulator.</p>
+<p><strong>What it would add.</strong> A second answer to a gap the corpus states as a verdict. The corpus's RG article says the sharp cutoff "cannot assign the sectors different scales, and it is a sharp cutoff, which breaks local invariance", and concludes "for the non-abelian case the cutoff is not a practical regulator". Litim and Pawlowski answer that with a modified Ward identity carried by the flow; this paper answers it by declining the cutoff altogether and keeping only the scaling relation. The two are complementary: one repairs the broken identity, the other never breaks it.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, sections <em>What the sharp cutoff costs</em> and <em>The framework-specific point</em>, where the corpus argues that the regulator is external to the algebra — the algebra hosts the invariant $\tilde P_\Phi\tilde P_\Phi^\natural$ but not the restriction to modes below $\Lambda$. The flow time is a mass scale of dimension $-2$ carried by the smearing kernel $e^{-tp^2}$; it is no less external, but it acts on the field rather than on the measure, and that is a structural difference worth recording.</p>
+<p><strong>What stands in the way.</strong> The construction needs a gauge connection and a covariant Laplacian, which the corpus has, and a <em>statistical</em> reading of a one-point function as a coupling, which it does not: the corpus's couplings are coefficients in a Lagrangian, and its Green's functions are computed from that Lagrangian at a scale by scheme. Identifying $\langle O_i(t)\rangle$ with $g_i$ presupposes a one-parameter family of theories related by a definite flow, and the corpus's flow is the Wetterich equation on $\Gamma_k$, a different object. The import is a definitional alternative, and adopting it would change what the corpus means by "coupling", not add a formula to what it already computes.</p>
+<h3 id="2-the-flow-time-is-not-the-cutoff-scale">2. The flow time is not the cutoff scale</h3>
+<p><strong>The idea.</strong> Flow time has mass dimension $-2$ while a cutoff has dimension $-1$, and the scaling relation reflects the difference: the operators scale as $e^{2\xi}$ in $t$ and $e^{\xi}$ in $x$, the ratio being the heat kernel. The flow is a diffusion, so the exponent relating time to length is $2$, not $1$; the correspondence with a Wilsonian scale is $\mu\sim1/\sqrt{8t}$, not $\mu\sim1/t$.</p>
+<p><strong>What it would add.</strong> A precision about what "the scale" means when the scale is carried by an evolution equation rather than a window. The corpus treats the cutoff as a single central scalar $\Lambda$ with dimension of momentum and imposes $\langle\tilde P_\Phi,\tilde P_\Phi\rangle_*\le\Lambda^2$; a diffusive scale would enter as $\Lambda^2t$, and the corpus's shell condition would become a condition on a parabolic evolution rather than an instantaneous one.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, in the derivation of the sharp cutoff and the shell integration. The corpus's nearest object is the heat-kernel and proper-time representation imported in <code>articles_physics/the-functional-determinant-in-biquaternionic-form.md</code>, where $e^{-s\Box}$ with $s$ a proper time is used to regulate a determinant and the article states that the technique is not the algebra's; it is the flow-time kernel, used for a different purpose.</p>
+<p><strong>What stands in the way.</strong> The dimensional mismatch is the point and also the obstacle: a corpus statement of the form "the cutoff is $\Lambda$" cannot be replaced by "the cutoff is $1/\sqrt{8t}$" without saying what plays the role of $t$ in a theory whose fields are not smeared. Diffusion needs a second-order operator and a Euclidean signature; the corpus has both, but its flow time would have to be a new parameter with no algebraic home, and the algebra's only scale is the norm.</p>
+<h3 id="3-the-beta-function-as-a-derivative-of-an-observable">3. The beta function as a derivative of an observable</h3>
+<p><strong>The idea.</strong> Differentiating a one-point function in flow time and eliminating the running parameters in its favour gives the RG equations of the theory (paper 2.12, 2.13, and the orbit in the $\langle O_1\rangle$–$\langle O_2\rangle$ plane). The relevant and irrelevant directions around a fixed point are then read off the behaviour of the one-point functions — one diverging, one tending to a constant — rather than from the eigenvalues of a linearised matrix.</p>
+<p><strong>What it would add.</strong> A route to the same classification that does not require the couplings to be known as functions of the scale, only measured at one scale. The corpus's classification is the linearisation $\beta_i\approx\sum_jM_{ij}(g_j-g_j^*)$ with $M_{ij}=\partial\beta_i/\partial g_j$, and the eigenvalues' signs; the paper's is the observed growth of $\langle O_1\rangle$ and $\langle O_2\rangle$.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/asymptotic-freedom-and-the-running-of-the-strong-coupling.md</code>, whose subject is the same gauge coupling at one and two loops, and <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code> for the fixed-point classification. The corpus already has the two-loop coefficients $b_0$, $b_1$ and the threshold $N_f\le16$; the paper's (paper 2.12) is the same running written in a different variable.</p>
+<p><strong>What stands in the way.</strong> The one-point functions in (paper 2.8) and (paper 2.11) are known only to the order retained, with the mass correction truncated, and the authors say so. Moreover the correspondence (paper 1.8) is an assumption of one-to-one-ness that is not proved; if two couplings produce the same one-point functions the coordinates degenerate. The import would be an alternative computation of a number the corpus already has, at the cost of an unproved identification.</p>
+<p><em>Not absorbed:</em> the numerical orbits of Figs. 1 and 2 and the constant $K\simeq0.289432$; and the observation that the correspondence may be useful where the fixed point is only accessible non-perturbatively, which is a remark about method rather than a result.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BUSSTEPP lecture notes — Exact Wilsonian Renormalisation — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Alexandre - BUSSTEPP lecture notes - Exact Wilsonian Renormalisation - 1508.07763.pdf — a PDF in…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="busstepp-lecture-notes-exact-wilsonian-renormalisation"><strong>BUSSTEPP lecture notes — Exact Wilsonian Renormalisation</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1508.07763 [hep-th]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>J. Alexandre</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v7, 13 January 2018</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>BUSSTEPP lecture notes</td>
+</tr>
+<tr>
+<td>length</td>
+<td>25 pages (22 + solutions to exercises)</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Alexandre - BUSSTEPP lecture notes - Exact Wilsonian Renormalisation - 1508.07763-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Alexandre - BUSSTEPP lecture notes - Exact Wilsonian Renormalisation - 1508.07763.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Alexandre - BUSSTEPP lecture notes - Exact Wilsonian Renormalisation - 1508.07763.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Lecture notes that build exact Wilsonian renormalisation from spin blocks to the three standard flow equations, then apply it to asymptotic safety in quantum gravity. The value for a reader is that it separates things usually run together: the Wegner–Houghton equation for a sharp cutoff, Polchinski's equation for a smooth cutoff on the <em>bare</em> action, and Wetterich's average effective action for a smooth cutoff with the <em>bare</em> action held fixed. Along the way it gives the clearest short statement of what is actually wrong with a sharp cutoff — two problems, of which the gauge one is only the first, and neither is the one usually cited.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-sharp-cutoff-and-its-two-defects">The sharp cutoff, and its two defects</h3>
+<p>In the local potential approximation the running action is taken to be</p>
+<p>$$
+S_k[\varphi]=\int_x\left(\frac12\partial_\mu\varphi\partial^\mu\varphi+U_k(\varphi)\right) \qquad(\text{paper 17}),
+$$</p>
+<p>with only the non-derivative part allowed to evolve. Eliminating the modes in an infinitesimal shell $k-dk&lt;|p|\le k$ gives</p>
+<p>$$
+U_{k-dk}(\varphi_0)=U_k(\varphi_0)+\frac{\hbar}{2V}\mathrm{Tr}_{k-dk\le|p|\le k}\,\tilde\delta(p+q)\ln\left[p^2+U_k''(\varphi_0)\right]+O(dk/k)^2
+=\frac{\hbar\,2\pi^2k^3dk}{2(2\pi)^4}\ln\frac{k^2+U_k''(\varphi_0)}{k^2+U_k''(0)}+\cdots
+$$</p>
+<p>and in the limit</p>
+<p>$$
+k\partial_kU_k(\varphi_0)=-\frac{\hbar k^4}{16\pi^2}\ln\frac{k^2+U_k''(\varphi_0)}{k^2+U_k''(0)} \qquad(\text{paper 20}),
+$$</p>
+<p>the Wegner–Houghton equation, which is exact <em>within</em> the approximation (paper 17) and resums $\hbar$ partially — being a differential Schwinger–Dyson equation, with the running potential on both sides. Expanding $U_k$ in the polynomial form (paper 21) and truncating generates the coupled system (paper 22–24), whose first member is $k\partial_kg_2=-\hbar k^4g_4/[16\pi^2(k^2+g_2)]$: the mass is driven by the quartic coupling, the relevant direction appearing as the inhomogeneous term.</p>
+<p>The two defects of the sharp cutoff are then stated, and the second is the substantive one. First, one cannot impose a cutoff on the Fourier components of a gauge field, because a gauge transformation involves an arbitrary gauge function with non-vanishing modes above $\Lambda$. Second — and this is the part usually omitted — the sharp cutoff cannot predict the evolution of <em>derivative</em> terms. To get at them one must perturb the IR field, $\varphi=\varphi_0+\varphi_1\sin(p_\mu x^\mu)$ with $|p|&lt;k$ (paper 35), and parametrise the derivative expansion (paper 36). But the mode sum then ranges over a domain $D$ defined by</p>
+<p>$$
+k-dk\le|q|\le k\quad\text{and}\quad k-dk\le|q+p|\le k \qquad(\text{paper 39}),
+$$</p>
+<p>which can be satisfied for all $q$ only if $|p|\ll dk$. Taking $dk\to0$ therefore forces $p=0$, returning to the constant field and leaving only the potential. The sharp cutoff is thus not merely awkward for derivative terms: it cannot access them at all, and every sharp-cutoff flow is permanently confined to the LPA.</p>
+<h3 id="the-smooth-cutoff-and-three-different-objects">The smooth cutoff, and three different objects</h3>
+<p>A smooth cutoff avoids both problems. Polchinski's equation keeps the IR action fixed and flows the bare action; Wetterich's average effective action keeps the bare action fixed and flows a scale-dependent object, built by adding</p>
+<p>$$
+S_k[\varphi]=\frac12\int_p\varphi_pR_k(p^2)\varphi_{-p} \qquad(\text{paper 49})
+$$</p>
+<p>with (i) $R_k\to0$ as $k\to0$ so that the 1PI functional is recovered in the IR, (ii) $R_k(p^2)\to0$ quickly for $p^2&gt;k^2$ so that UV modes are undisturbed, and (iii) $R_k(p^2)\simeq k^2$ for $p^2\le k^2$, giving the IR modes an effective mass $k$. The Legendre transform must subtract the cutoff term, $\Gamma_k[\varphi_c]=W_k[j]-S_k[\varphi_c]-\int j\varphi_c$ (paper 51) — the notes compare this to the Gibbs free energy and the $U(S,V)\to G(T,P)$ change of variables, which is the right intuition for why the extra subtraction is needed.</p>
+<h3 id="asymptotic-safety">Asymptotic safety</h3>
+<p>Gravity is perturbatively non-renormalisable because $G$ has mass dimension $-2$, so each $n$-loop term carries $(G\Lambda^2)^n$:</p>
+<p>$$
+P=P_0+GP_1+G^2P_2+\cdots=P_0+G\Lambda^2p_1+(G\Lambda^2)^2p_2+\cdots \qquad(\text{paper 62, 63}),
+$$</p>
+<p>which diverges as $\Lambda\to\infty$. The asymptotic-safety programme is the conjecture that this series nevertheless resums, so that the $\Lambda\to\infty$ limit exists at a non-trivial UV fixed point. The notes report that flows for $f(R)$ gravity in a background-field decomposition do find such a fixed point.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-sharp-cutoff-cannot-see-derivative-terms-at-all">1. A sharp cutoff cannot see derivative terms at all</h3>
+<p><strong>The idea.</strong> The obstruction is a domain-deformation argument, not a symmetry argument. To extract the flow of a term with $2n+2$ derivatives one must probe with a field of momentum $p\neq0$, but the shell being integrated is an annulus of thickness $dk$ and the shifted annulus $|q+p|\in[k-dk,k]$; their intersection is non-empty for all $q$ only if $|p|\ll dk$. Since the flow equation is the $dk\to0$ limit, $p\to0$ and the derivative terms drop out. So a sharp cutoff does not merely break local invariance — it cannot even track the derivative expansion.</p>
+<p><strong>What it would add.</strong> A second and sharper reason for the corpus's suspicion of sharp cutoffs, and a <em>quantitative</em> one. The corpus's RG article says the sharp cutoff "cannot assign the sectors different scales, and it is a sharp cutoff, which breaks local invariance". That is the symmetry objection, and the Bilal paper in this folder shows the symmetry objection is subtler than it looks (the correlators stay invariant). This one is not subtle at all: the derivative terms are inaccessible, and the argument is geometric and checkable. It explains why the corpus's own computation, done with a sharp shell, produces a beta function for the marginal coupling but says nothing about the wave-function renormalisation — the very quantity that would tell it whether the two sectors flow differently.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, in the paragraph on the sharp cutoff and in the shell integration of the quartic beta function, where the derivative terms are silently absent. The corpus computes $Z$ nowhere; this note explains that with a sharp shell it could not have.</p>
+<p><strong>What stands in the way.</strong> The argument is made in the LPA for a scalar with a constant background; whether it applies verbatim to a cutoff imposed on an algebraic mode expansion is not obvious, since the "shell" there may not be an annulus in a momentum variable at all. The import is the warning, not the theorem.</p>
+<h3 id="2-three-functionals-three-flows-routinely-conflated">2. Three functionals, three flows, routinely conflated</h3>
+<p><strong>The idea.</strong> "The effective action" is at least three different objects: the Wilsonian action obtained by integrating out a shell (bare parameters run, IR action fixed), Polchinski's flowing bare action (IR action fixed, cutoff on propagators), and Wetterich's $\Gamma_k$ (bare action fixed, an average 1PI functional that runs and reduces to the ordinary 1PI action at $k=0$). They obey different equations, and a statement proved for one is not automatically a statement about another.</p>
+<p><strong>What it would add.</strong> A taxonomy the corpus lacks, and one that matters for its citations. The corpus's RG article speaks of "the effective action" as a single object whose cutoff dependence is the flow; the papers gathered in this folder divide roughly equally between the three definitions, and their claims about gauge invariance, convexity and the Ward identities are not interchangeable. The lecture notes also give the Legendre-transform bookkeeping ($\Gamma_k=W_k-S_k-\int j\varphi_c$) that makes the distinction operational.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, where the effective action is introduced, and the corpus's generating-functional article, where the Legendre transform of $W$ is set up without a cutoff term.</p>
+<p><strong>What stands in the way.</strong> The corpus's effective action is obtained by a single algebraic operation, not by a shell integration, so it does not obviously fall into any of the three classes. The import is a checklist: before citing a claim about "the effective action", ask which of the three it is about.</p>
+<h3 id="3-a-divergent-expansion-as-a-candidate-resummation">3. A divergent expansion as a candidate resummation</h3>
+<p><strong>The idea.</strong> The gravitational perturbation series diverges as $\Lambda\to\infty$ term by term, $P=\sum_n(G\Lambda^2)^np_n$, and asymptotic safety is the conjecture that the series nevertheless resums to a finite limit at a UV fixed point. A series that diverges at every order can still sum; what is needed is not convergence but a fixed point of the flow that generated it.</p>
+<p><strong>What it would add.</strong> A third position on the corpus's rule that the coupling expansion must terminate. The corpus holds that a series which does not terminate is not a prediction. Here divergence of the series is granted and the prediction is relocated to the existence of a fixed point — a statement about the flow rather than about the series. That is a coherent alternative, and it is the reason the asymptotic-safety literature exists.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the fixed point and its role.</p>
+<p><strong>What stands in the way.</strong> The evidence reported is a fixed point found in a truncation of $f(R)$ gravity, which is exactly the kind of truncation-dependence the corpus distrusts; and the corpus's rule is about a different object (an expansion in a coupling at fixed cutoff, not a resummation across cutoffs). The two positions are compatible if the corpus's rule is restricted to what it was designed for.</p>
+<p><em>Not absorbed:</em> the spin-block derivation, the Maxwell construction, the explicit $\varphi^6$ truncation, the exercise solutions and the detailed $f(R)$ computation, all of which are pedagogy or machinery.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

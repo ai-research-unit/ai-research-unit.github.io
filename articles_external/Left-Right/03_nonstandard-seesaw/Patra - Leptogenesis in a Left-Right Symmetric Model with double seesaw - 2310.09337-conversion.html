@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leptogenesis in a Left-Right Symmetric Model with Double Seesaw — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/03_nonstandard-seesaw/Patra - Leptogenesis in a Left-Right Symmetric Model with double seesaw -…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="leptogenesis-in-a-left-right-symmetric-model-with-double-seesaw"><strong>Leptogenesis in a Left-Right Symmetric Model with Double Seesaw</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2310.09337 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Utkarsh Patel, Pratik Adarsh, Sudhanwa Patra, Purushottam Sahu</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 15 February 2024</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>46 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/03_nonstandard-seesaw/Patra - Leptogenesis in a Left-Right Symmetric Model with double seesaw - 2310.09337-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/03_nonstandard-seesaw/Patra - Leptogenesis in a Left-Right Symmetric Model with double seesaw - 2310.09337.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/three-gaps-in-the-standard-model.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/03_nonstandard-seesaw/Patra - Leptogenesis in a Left-Right Symmetric Model with double seesaw - 2310.09337.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the third author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper connects the low-scale Dirac phase to high-scale leptogenesis in a model with a bidoublet and doublets, extends the fermion sector by one sterile neutrino per generation for a double see-saw applied as two successive type I steps, obtains the Dirac mass matrix in terms of the light and heavy masses and the mixing matrix including the phase by choosing charge conjugation as the left-right symmetry, solves the Boltzmann equations in the unflavoured regime, and shows that the Dirac phase alone suffices to produce the observed asymmetry.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-aim">The Aim</h3>
+<p>"We explore the connection between low-scale CP-violating Dirac phase ($\delta$) and high-scale leptogenesis in a Left-Right Symmetric Model (LRSM) with scalar bidoublet and doublets."</p>
+<h3 id="the-extension">The Extension</h3>
+<p>"The fermion sector of the model is extended with one sterile neutrino ($S_L$) per generation to implement a double seesaw mechanism in the neutral fermion mass matrix."</p>
+<h3 id="the-mechanism">The Mechanism</h3>
+<p>"The double seesaw is performed via the implementation of type-I seesaw twice. The first seesaw facilitates the generation of Majorana mass term for heavy right-handed (RH) neutrinos ($N_R$), and the light neutrino mass becomes linearly dependent on $S_L$ mass in the second."</p>
+<h3 id="the-symmetry">The Symmetry</h3>
+<p>"In our framework, we have taken charge conjugation (C) as the discrete left-right (LR) symmetry. This choice assists in deriving the Dirac neutrino mass matrix ($M_D$) in terms of the light and heavy RH neutrino masses and light neutrino mixing matrix $U_{PMNS}$ (containing $\delta$)."</p>
+<h3 id="the-result">The Result</h3>
+<p>"it is shown that with or without Majorana phases, the CP-violating Dirac phase is sufficient to produce the required asymmetry in the leptonic sector within this framework for a given choice of input parameters"</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-one-phase-two-scales">1. One phase, two scales</h3>
+<p><strong>the idea.</strong> <em>(a link.)</em> A quantity measured at low energy drives a process at high energy.</p>
+<p><strong>What it would add.</strong> The bridge the corpus keeps asking for.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-the-see-saw-applied-twice">2. The see-saw applied twice</h3>
+<p><strong>the idea.</strong> <em>(a technique.)</em> Iterating one mechanism produces another.</p>
+<p><strong>What it would add.</strong> Composition as a construction rule.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-conjugation-fixes-the-matrix">3. Conjugation fixes the matrix</h3>
+<p><strong>the idea.</strong> <em>(a choice.)</em> The discrete symmetry determines the Dirac matrix in closed form.</p>
+<p><strong>What it would add.</strong> A predictive use of the symmetry.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/su2l-times-su2r-two-sides-six-generators-one-group.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-boltzmann-equations-solved">4. Boltzmann equations solved</h3>
+<p><strong>the idea.</strong> <em>(a method.)</em> The asymmetry evolution is computed rather than estimated.</p>
+<p><strong>What it would add.</strong> A worked example of the kinetic treatment.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-thermal-circle-inverse-temperature-is-an-inverse-time.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

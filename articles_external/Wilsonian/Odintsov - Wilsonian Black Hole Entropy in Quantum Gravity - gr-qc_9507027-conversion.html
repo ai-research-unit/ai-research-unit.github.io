@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wilsonian Black Hole Entropy in Quantum Gravity — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Odintsov - Wilsonian Black Hole Entropy in Quantum Gravity - gr-qc_9507027.pdf — a PDF in a…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="wilsonian-black-hole-entropy-in-quantum-gravity"><strong>Wilsonian Black Hole Entropy in Quantum Gravity</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>gr-qc/9507027</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Sergei D. Odintsov, Yongsung Yoon</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 12 July 1995</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (preprint HYUPT-95/20)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>12 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Odintsov - Wilsonian Black Hole Entropy in Quantum Gravity - gr-qc_9507027-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Odintsov - Wilsonian Black Hole Entropy in Quantum Gravity - gr-qc_9507027.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/quantum-thermodynamics-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Odintsov - Wilsonian Black Hole Entropy in Quantum Gravity - gr-qc_9507027.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Computes the finite quantum corrections to black hole entropy by renormalisation-group improvement — the "Wilsonian" procedure applied to the entropy rather than to an action. The classical Bekenstein–Hawking formula is the leading term; the corrections come from running couplings, whose values at the horizon scale are obtained by solving their flow.</p>
+<p>The interesting structural point is the move itself: <strong>entropy is a derived quantity, so to improve it one improves its ingredients at the relevant scale and re-evaluates.</strong> That is the Wilsonian prescription applied to thermodynamics.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-programme">The programme</h3>
+<blockquote>
+<p>"Using Wilsonian procedure (renormalization group improvement) we discuss the finite quantum corrections to black hole entropy in renormalizable theories. In this way, the Wilsonian black hole entropy is found for GUTs (of asymptotically free form, in particularly) and for the effective theory of conformal factor aiming to describe quantum gravity in infrared region."</p>
+</blockquote>
+<h3 id="the-off-critical-regime">The off-critical regime</h3>
+<blockquote>
+<p>"The off-critical regime (where the coupling constants are running) for effective theory of conformal factor in quantum gravity (with or without torsion) is explicitly constructed. The correspondent renormalization group equations for the effective couplings are found using Schwinger-De Witt technique for the calculation of the divergences of fourth order operator."</p>
+</blockquote>
+<p>"Off-critical" means: away from the fixed point, where the couplings run. The classical entropy is the critical value; the corrections are the off-critical corrections. That is a clean decomposition — the leading term is what the fixed point predicts, the rest is the flow.</p>
+<h3 id="the-starting-point">The starting point</h3>
+<p>From the introduction: "Since the seminal papers by Bekenstein and Hawking the exact formula for intrinsic entropy in black hole solutions in Einstein theory (so-called Bekenstein-Hawking formula) is quite well-known. Moreover, as it was found recently, higher derivative invariants which [appear in the effective action...]"</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-rg-improving-a-derived-quantity-means-improving-its-ingredients-at-the-relevant-scale">1. RG-improving a derived quantity means improving its ingredients at the relevant scale</h3>
+<p><strong>The idea.</strong> Entropy is not a coupling; it is a functional of couplings and of geometry. To get its quantum corrections, replace the classical couplings in the classical formula by their running values evaluated at the scale the geometry selects — here the horizon scale — and expand. The result is the classical answer plus a correction controlled by the beta functions.</p>
+<p><strong>What it would add.</strong> A technique the corpus's thermodynamics article can use directly. Any thermodynamic quantity — free energy, entropy, pressure — computed from a classical expression can be RG improved by evaluating its ingredients at the appropriate scale. The subtlety is <em>which</em> scale, and the answer here is the one set by the geometry rather than by an external probe. That is the transferable part.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/quantum-thermodynamics-in-biquaternionic-form.md</code>, and <code>articles_physics/the-free-energy-functional-at-finite-temperature.md</code>.</p>
+<p><strong>What stands in the way.</strong> Requires a scale-setting geometry in the corpus; a thermal system has temperature, which serves.</p>
+<h3 id="2-the-classical-result-is-the-critical-value-the-corrections-are-the-off-critical-flow">2. The classical result is the critical value, the corrections are the off-critical flow</h3>
+<p><strong>The idea.</strong> Split any quantity into its value at the fixed point and the corrections that arise because the couplings are not there. The first is universal and classical-looking; the second is controlled by the beta functions and is what "quantum corrections" means in this language.</p>
+<p><strong>What it would add.</strong> A clean bookkeeping for the corpus's own results. When the corpus computes a quantity and finds it equals a classical expression plus corrections, this is the structure to state: the leading term is what the fixed point gives, the correction is the flow away from it. It also explains why classical-looking results appear in quantum calculations — the theory is near, or at, a fixed point.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code> and <code>articles_physics/quantum-thermodynamics-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Requires a fixed point to define the "critical" value against.</p>
+<h3 id="3-entropy-corrections-are-scheme-sensitive-in-a-specific-way">3. Entropy corrections are scheme sensitive in a specific way</h3>
+<p><strong>The idea.</strong> Renormalisation-group improvement of an entropy involves the same scheme choices as any flow, and the finite corrections inherit them. Whether a given correction is physical depends on whether it can be written in terms of scheme-independent quantities.</p>
+<p><strong>What it would add.</strong> A caution consistent with the Percacci review's principle in this folder: only dimensionless combinations can be universal. An entropy correction is dimensionful (entropy has dimensions), so a claim about its value must be attached to a scale — usually the horizon area — and phrased as a ratio or as a coefficient of a logarithm.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/quantum-thermodynamics-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<p><em>Not absorbed:</em> the explicit entropy formulae for asymptotically free GUTs, the conformal-factor effective theory with and without torsion, the Schwinger–DeWitt computation of fourth-order divergences, and the resulting beta functions.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

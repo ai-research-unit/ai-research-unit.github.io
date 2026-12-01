@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Left-Right Symmetric Model à la Connes-Lott — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/11_noncommutative-geometry/Iochum - A Left-Right Symmetric Model a la Connes-Lott -…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="a-left-right-symmetric-model-a-la-connes-lott"><strong>A Left-Right Symmetric Model à la Connes-Lott</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-th/9401048</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Bruno Iochum, Thomas Schücker</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 12 January 1994</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>16 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/11_noncommutative-geometry/Iochum - A Left-Right Symmetric Model a la Connes-Lott - hep-th_9401048-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/11_noncommutative-geometry/Iochum - A Left-Right Symmetric Model a la Connes-Lott - hep-th_9401048.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-higgs-mechanism-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/11_noncommutative-geometry/Iochum - A Left-Right Symmetric Model a la Connes-Lott - hep-th_9401048.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The title uses "à"; the file name renders it as "a".</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper presents a symmetric model with a product of two twofold unitary factors in the Connes-Lott noncommutative framework, and reports that its gauge symmetry is broken spontaneously while parity remains unbroken. The introduction defines a Yang-Mills-Higgs model by the choice of a group, of scalar and fermion representations and of a potential, from which the mass matrices of bosons, fermions and scalars are computed, and notes that in the Connes-Lott scheme the input is an involutive algebra containing the group, its representations and the fermion mass matrix, while the boson mass matrix and the whole scalar sector are output — and that so far few models have been computed in detail this way.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-model">The Model</h3>
+<p>"We present a left-right symmetric model with gauge group $U(2)_L\times U(2)_R$ in the Connes-Lott non-commutative frame work."</p>
+<h3 id="the-outcome">The Outcome</h3>
+<p>"Its gauge symmetry is broken spontaneously, parity remains unbroken."</p>
+<h3 id="the-scheme">The Scheme</h3>
+<p>"In the Connes-Lott scheme, the input consists of an involution algebra $\mathcal{A}$ (which contains the group $G$), of (algebra) representations $\psi_L$, $\psi_R$ and of the fermion mass matrix. The rest, that is the boson mass matrix and the complete Higgs sector, is output."</p>
+<h3 id="the-precedent">The Precedent</h3>
+<p>"So far only few models have been computed in detail with the Connes-Lott algorithm, the standard model $G=SU(3)\times SU(2)\times U(1)$, a 'chiral version' of electromagnetism"</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-parity-preserved-while-the-group-breaks">1. Parity preserved while the group breaks</h3>
+<p><strong>the idea.</strong> <em>(a possibility.)</em> The two outcomes can be separated.</p>
+<p><strong>What it would add.</strong> A case the corpus does not imagine.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-electroweak-pair-in-the-biquaternion-framework-the-quotient-and-the-parity-lock.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-a-twofold-unitary-factor">2. A twofold unitary factor</h3>
+<p><strong>the idea.</strong> <em>(a structure.)</em> The two sides are unitary rather than special unitary.</p>
+<p><strong>What it would add.</strong> An extra Abelian piece per side.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-electroweak-symmetry-group-and-the-hypercharge-assignment.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-output-versus-input">3. Output versus input</h3>
+<p><strong>the idea.</strong> <em>(a criterion.)</em> A framework is judged by what it predicts.</p>
+<p><strong>What it would add.</strong> A standard for the whole corpus.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-short-list-of-worked-models">4. A short list of worked models</h3>
+<p><strong>the idea.</strong> <em>(a state of the art.)</em> Few cases have been computed.</p>
+<p><strong>What it would add.</strong> A measure of maturity.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-higgs-mechanism-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

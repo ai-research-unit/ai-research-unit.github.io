@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quantum Field Theories with Symmetries in the Wilsonian Exact Renormalization Group — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Vian - Quantum Field Theories with Symmetries in the Wilsonian Exact Renormalization Group -…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="quantum-field-theories-with-symmetries-in-the-wilsonian-exact-renormalization-group"><strong>Quantum Field Theories with Symmetries in the Wilsonian Exact Renormalization Group</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-th/9905142</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Federica Vian</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 19 May 1999</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>Ph.D. thesis, Università degli Studi di Parma, 1998</td>
+</tr>
+<tr>
+<td>length</td>
+<td>111 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Vian - Quantum Field Theories with Symmetries in the Wilsonian Exact Renormalization Group - hep-th_9905142-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Vian - Quantum Field Theories with Symmetries in the Wilsonian Exact Renormalization Group - hep-th_9905142.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Vian - Quantum Field Theories with Symmetries in the Wilsonian Exact Renormalization Group - hep-th_9905142.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>A thesis-length treatment of how symmetries are handled in the exact Wilsonian flow: the quantum action principle, effective Slavnov–Taylor identities, the solution of $\Delta\Gamma=0$ at the UV scale $\Lambda_0$ versus fine tuning at $\Lambda=0$, the Callan–Symanzik equation as the breaking of dilatation invariance, $SU(N)$ Yang–Mills, chiral gauge theories and the ABJ anomaly, and the Wess–Zumino model.</p>
+<p>Its most quotable passage explains, better than anything else in the folder, <em>why</em> a momentum cutoff and a gauge symmetry cannot coexist — and why a global symmetry is a different matter entirely.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-distinction-that-matters">The distinction that matters</h3>
+<blockquote>
+<p>"We naturally expects the effective theory keeps track of the symmetries of the fundamental theory. Global symmetries, such as Lorentz invariance, isotopic spin invariance and so on, are automatically maintained in the RG method. It is certainly not so for gauge symmetries. In fact the division of momenta into large or small (according to some scale $\Lambda$) — which is fundamental in the RG approach — is not preserved by gauge transformations, since in the momentum space the field is mapped into a convolution with the element of the gauge group. We are forced to conclude that the symmetry of the fundamental theory is lost at the effective level."</p>
+</blockquote>
+<p>This is the reason, not a description. A momentum cutoff selects a region of momentum space. A <em>global</em> transformation acts on each Fourier component independently, so it maps the region to itself, and the cutoff is invariant. A <em>gauge</em> transformation mixes Fourier components by a convolution, so it maps the region outside itself, and the cutoff is not invariant. Hence global symmetries survive a momentum cutoff automatically, gauge symmetries cannot — a statement about locality in momentum space, which is exactly what separates the two.</p>
+<h3 id="what-survives-of-gauge-invariance">What survives of gauge invariance</h3>
+<blockquote>
+<p>"Nevertheless, a remainder of the original invariance survives in the form of an effective symmetry which constraints the flow of all the couplings of the theory at the scale $\Lambda$. Unfortunately, the task of solving the relations among the couplings coming from those constraints is impossible to carry out, due to non-linearity. Therefore one is left with two options: either work in non-perturbative field theory by means of an analytic approximation or solve equations in the perturbative regime. In the former case we have to face the unpleasant aspect that there is no known truncation consistent with gauge invariance and the best one can [do...]"</p>
+</blockquote>
+<p>The thesis is a study of the second option at the perturbative level, and its structure is: impose the identity at the UV scale, where it is a clean condition, and verify that it reproduces the fine tuning obtained at $\Lambda=0$.</p>
+<h3 id="the-two-places-to-impose-a-condition">The two places to impose a condition</h3>
+<p>The table of contents makes the architecture explicit: "Solution of $\Delta\Gamma=0$ at $\Lambda=\Lambda_0$", "Perturbative solution of $\Delta\Gamma=0$", then "Comparison with the fine-tuning at $\Lambda=0$". Two ways to the same answer — impose the symmetry where the regulator is clean, or fine tune where the physics is physical — and a check that they agree.</p>
+<h3 id="why-the-beta-function-is-an-anomaly">Why the beta function is an anomaly</h3>
+<blockquote>
+<p>"4 The breaking of dilatation invariance: the Callan-Symanzik equation" — "4.1 Dilatation invariance in the RG".</p>
+</blockquote>
+<p>The Callan–Symanzik equation is presented as what happens when the dilatation symmetry of the classical theory is broken by the introduction of the scale. That is the correct framing, and it makes the beta function an anomalous dimension of the scale transformation rather than a bookkeeping device.</p>
+<h3 id="the-classical-picture-of-effective-field-theory">The classical picture of effective field theory</h3>
+<blockquote>
+<p>"Only the relevant degrees of freedom, i.e. the states with $k\ll M$ are kept, whereas the heavier excitations with $k\gg M$ are integrated out from the action. The by-product of such integration is a bunch of non-renormalizable interactions among the light states, which can be expanded in powers of $E/M$, $E$ being the energy. Thus the information on the heavier degrees of freedom is stored in the couplings of the low-energy Lagrangian."</p>
+</blockquote>
+<p>And the standard reassurance: "Although an effective field theory contains an infinite number of interactions, renormalizability can be trusted since, at a given order in the expansion in $E/M$ ($\Lambda/\Lambda_0$ in the RG), the low-energy theory is specified by a finite number of couplings."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-momentum-cutoff-preserves-exactly-those-symmetries-that-act-pointwise-in-momentum-space">1. A momentum cutoff preserves exactly those symmetries that act pointwise in momentum space</h3>
+<p><strong>The idea.</strong> A global symmetry multiplies each Fourier component by a matrix depending only on that momentum; the region $|k|\le\Lambda$ maps to itself. A gauge symmetry multiplies Fourier components by a convolution over momenta, so it does not. Therefore: global symmetries are automatically safe under any momentum cutoff, gauge symmetries are automatically not.</p>
+<p><strong>What it would add.</strong> A criterion the corpus can apply directly, and one that corrects a common misstatement. If the corpus cuts off on a function of invariant momentum squared, Lorentz invariance is <em>preserved</em>, not broken — because the cutoff is a function of the invariant. The corpus's Lorentz breaking must therefore come from somewhere else: a frame-dependent cutoff, a preferred vector, or a compactification with boundaries. Identifying which is the actual source matters, because the repairs differ.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the regulator discussion — this is a correction to the article, not an addition.</p>
+<p><strong>What stands in the way.</strong> Nothing structural. This is the clearest diagnostic in the folder.</p>
+<h3 id="2-a-symmetry-condition-can-be-imposed-at-either-end-of-the-flow">2. A symmetry condition can be imposed at either end of the flow</h3>
+<p><strong>The idea.</strong> The same condition can be imposed at the UV scale (where it is a condition on the bare action, cleanly computable) or at $\Lambda=0$ (where it is a fine tuning, physically meaningful but contaminated by the regulator). Doing both and comparing is a check on the whole scheme.</p>
+<p><strong>What it would add.</strong> A verification strategy. Claims that a symmetry is preserved by a flow are cheap; the check is to impose it at both ends and see whether the two answers coincide. The corpus makes symmetry claims; this is how they would be tested.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Requires both ends to be computable.</p>
+<h3 id="3-the-callansymanzik-equation-is-the-anomaly-of-dilatation-invariance">3. The Callan–Symanzik equation is the anomaly of dilatation invariance</h3>
+<p><strong>The idea.</strong> Scale invariance is a symmetry of the classical theory with no dimensionful couplings. Introducing a scale breaks it, and the beta function is the measure of the breaking. So the CS equation is not a convention but an anomalous Ward identity for a symmetry the regulator spoiled.</p>
+<p><strong>What it would add.</strong> The right framing for the corpus's beta functions: they are anomalies, in the technical sense of an obstruction to a symmetry, and that is why they can be computed from a single insertion. It also aligns the CS equation with the conformal anomaly article, which treats the same phenomenon from the trace-anomaly side.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-conformal-anomaly-in-biquaternionic-form.md</code> and <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<p><em>Not absorbed:</em> the detailed construction of the regularised flow equation, the loop expansion and one-loop vertices, the explicit $SU(N)$ Yang–Mills and chiral computations, the ABJ anomaly analysis, and the Wess–Zumino model chapter.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

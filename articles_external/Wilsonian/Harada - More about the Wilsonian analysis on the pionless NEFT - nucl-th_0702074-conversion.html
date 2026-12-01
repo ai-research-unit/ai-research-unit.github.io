@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>More about the Wilsonian analysis on the pionless NEFT — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Harada - More about the Wilsonian analysis on the pionless NEFT - nucl-th_0702074.pdf — a PDF in…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="more-about-the-wilsonian-analysis-on-the-pionless-neft"><strong>More about the Wilsonian analysis on the pionless NEFT</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>nucl-th/0702074</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Koji Harada, Kenji Yoshioka</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v4, 30 July 2009</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>20 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Harada - More about the Wilsonian analysis on the pionless NEFT - nucl-th_0702074-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Harada - More about the Wilsonian analysis on the pionless NEFT - nucl-th_0702074.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Harada - More about the Wilsonian analysis on the pionless NEFT - nucl-th_0702074.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Extends the Wilsonian analysis of the pionless nuclear EFT in the two-nucleon sector in two directions: to higher order in the operator expansion (up to $O(p^4)$ in $S$ waves), and to higher partial waves ($P$ and $D$).</p>
+<p>The structural findings: marginal operators produce not only fixed points but <strong>fixed lines and a fixed surface</strong>; and the number of relevant directions grows with the partial wave — two in $P$ waves, three in $D$ waves at the nontrivial fixed point.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-two-extensions">The two extensions</h3>
+<blockquote>
+<p>"We extend our Wilsonian renormalization group (RG) analysis on the pionless nuclear effective theory (NEFT) in the two-nucleon sector in two ways; on the one hand, (1) we enlarge the space of operators up to including those of $O(p^4)$ in the $S$ waves, and, on the other hand, (2) we consider the RG flows in higher partial waves ($P$ and $D$ waves)."</p>
+</blockquote>
+<h3 id="fixed-lines-and-surfaces">Fixed lines and surfaces</h3>
+<blockquote>
+<p>"In the larger space calculations, we find, in addition to nontrivial fixed points, two 'fixed lines' and a 'fixed surface' which are related to marginal operators."</p>
+</blockquote>
+<p>This is important and easy to under-appreciate. A fixed point is the generic case; when a marginal operator is present, the fixed point is not isolated but sits in a family — a line or a surface of fixed points, all with the same physics up to a marginal coupling. So the "fixed point" language is a special case, and in a sufficiently large operator space the fixed set can be a continuum.</p>
+<h3 id="growing-number-of-relevant-directions">Growing number of relevant directions</h3>
+<blockquote>
+<p>"In the higher partial wave calculations, we find similar phase structures to that of the S waves, but there are two relevant directions in the P waves at the nontrivial fixed points and three in the D waves. We explain the physical meaning of the P-wave phase structure by explicitly calculating the low-energy scattering amplitude."</p>
+</blockquote>
+<h3 id="the-framing">The framing</h3>
+<blockquote>
+<p>"We also disc[uss ...]"</p>
+</blockquote>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-fixed-points-can-be-fixed-lines-and-fixed-surfaces">1. Fixed points can be fixed lines and fixed surfaces</h3>
+<p><strong>The idea.</strong> Marginal operators do not destroy the fixed point; they extend it into a family. The fixed set is then a continuum, and the physics is the same along it up to the marginal coupling's value.</p>
+<p><strong>What it would add.</strong> A correction to the corpus's likely picture. If the corpus has an exactly marginal direction — which a theory with a classical scale symmetry often does — then searching for "the fixed point" will fail or give a continuum, and the correct object is the fixed manifold. The practical consequence: the power counting is determined by the relevant directions <em>transverse</em> to the manifold, and the marginal directions along it require a separate analysis (they are where the interesting structure usually lives).</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code> — a structural correction.</p>
+<p><strong>What stands in the way.</strong> Requires identifying marginal operators.</p>
+<h3 id="2-the-number-of-relevant-directions-depends-on-the-sector">2. The number of relevant directions depends on the sector</h3>
+<p><strong>The idea.</strong> $S$ waves, $P$ waves, $D$ waves each have their own fixed point with their own count of relevant directions — two in $P$, three in $D$. The power counting is not a property of the theory alone; it is a property of the theory in a given channel.</p>
+<p><strong>What it would add.</strong> A qualification on "the power counting of the theory". Different sectors can require different truncations and different numbers of low-energy constants. For the corpus, this warns against a single global power counting if it has several sectors (spin, charge, chirality, or whatever its decomposition is) — each needs its own.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-the-phase-structure-of-a-sector-is-verified-by-computing-the-observable">3. The phase structure of a sector is verified by computing the observable</h3>
+<p><strong>The idea.</strong> The $P$-wave phase structure is given physical meaning by computing the low-energy scattering amplitude explicitly — the abstract phase diagram is checked against an amplitude.</p>
+<p><strong>What it would add.</strong> A standard for phase-structure claims: compute the observable in each phase and show it behaves differently. A phase diagram derived from a flow is a hypothesis until an observable distinguishes its regions. The corpus, if it draws a phase diagram, should identify the observable that changes across each line.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/quantum-thermodynamics-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<p><em>Not absorbed:</em> the $O(p^4)$ operator space in $S$ waves, the fixed-line and fixed-surface analysis, the $P$- and $D$-wave flow calculations, and the explicit $P$-wave scattering amplitude.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

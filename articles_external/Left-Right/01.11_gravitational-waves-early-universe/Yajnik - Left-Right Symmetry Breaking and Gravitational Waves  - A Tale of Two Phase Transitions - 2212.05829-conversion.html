@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Left-Right Symmetry Breaking and Gravitational Waves: A Tale of Two Phase Transitions — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.11_gravitational-waves-early-universe/Yajnik - Left-Right Symmetry Breaking and…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="left-right-symmetry-breaking-and-gravitational-waves-a-tale-of-two-phase-transitions"><strong>Left-Right Symmetry Breaking and Gravitational Waves: A Tale of Two Phase Transitions</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2212.05829 [astro-ph.CO]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Z. A. Borboruah, U. A. Yajnik</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v6, 11 August 2024</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>62 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.11_gravitational-waves-early-universe/Yajnik - Left-Right Symmetry Breaking and Gravitational Waves  - A Tale of Two Phase Transitions - 2212.05829-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.11_gravitational-waves-early-universe/Yajnik - Left-Right Symmetry Breaking and Gravitational Waves  - A Tale of Two Phase Transitions - 2212.05829.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/gravitational-waves-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.11_gravitational-waves-early-universe/Yajnik - Left-Right Symmetry Breaking and Gravitational Waves  - A Tale of Two Phase Transitions - 2212.05829.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the last author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper shows that in the second-order case two degenerate fields still make domain walls whose decay radiates, and in the first-order case bubbles give the usual signal plus a late wall structure that adds a second peak, so the first-order parameter range produces two distinct peaks, and it extends the argument to models where parity and gauge breaking are separate scales.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-setting">The Setting</h3>
+<p>"We study possible ways gravitational waves (GW) are sourced in a theory with minimal left-right symmetry breaking."</p>
+<h3 id="the-usual-expectation">The Usual Expectation</h3>
+<p>"Generically first order phase transitions (FOPT) lead to gravitational waves sourced by bubble dynamics, while second order phase transitions (SOPT) do not."</p>
+<h3 id="the-exception">The Exception</h3>
+<p>"However, due the presence of two degenerate fields, we obtain domain walls in the putative SOPT case, giving rise to GW via disintegrating domain walls, testable at experiments such as IPTA, DECIGO, and LISA."</p>
+<h3 id="the-first-order-case">The First-Order Case</h3>
+<p>"for the case of FOPT, we get the usual signal from spontaneously created bubbles, but there also arises a late forming domain wall structure separating the two types of vacua. The disintegration of these walls provides an additional source of GW."</p>
+<h3 id="the-signature">The Signature</h3>
+<p>"Thus the parameter range signalling FOPT case gives rise to two distinct peaks in the spectrum of GW."</p>
+<h3 id="the-reach">The Reach</h3>
+<p>"This is verifiable for the low symmetry breaking scales $10^4-10^6$ GeV, but a high scale such as $\sim10^{10}$ GeV remains beyond the reach of currently planned experiments."</p>
+<h3 id="the-extension">The Extension</h3>
+<p>"a version of the left-right symmetric model which separates the scale of parity breaking from that of gauge symmetry breaking is also subject to domain wall formation and amenable to GW observations."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-second-order-transition-that-still-radiates">1. A second-order transition that still radiates</h3>
+<p><strong>the idea.</strong> <em>(a correction.)</em> The textbook rule that second-order transitions give no gravitational waves fails when degenerate vacua exist.</p>
+<p><strong>What it would add.</strong> A counterexample to a standard statement.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/gravitational-waves-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-two-peaks-as-a-fingerprint">2. Two peaks as a fingerprint</h3>
+<p><strong>the idea.</strong> <em>(a signature.)</em> The first-order case yields two structures at once, which is harder to mimic.</p>
+<p><strong>What it would add.</strong> A distinguishing shape.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-discrete-lattice-and-the-thermal-circle.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-degeneracy-as-the-engine">3. Degeneracy as the engine</h3>
+<p><strong>the idea.</strong> <em>(a cause.)</em> Two fields with equal vacua are what make walls possible.</p>
+<p><strong>What it would add.</strong> A precise condition for defect formation.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-vacuum-state-and-the-casimir-effect-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-two-scales-that-can-be-separated">4. Two scales that can be separated</h3>
+<p><strong>the idea.</strong> <em>(a structure.)</em> Parity breaking and gauge breaking need not coincide, which changes the defect history.</p>
+<p><strong>What it would add.</strong> A finer account of the breaking chain.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-electroweak-pair-in-the-biquaternion-framework-the-quotient-and-the-parity-lock.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

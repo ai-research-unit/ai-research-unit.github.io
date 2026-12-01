@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Polarized Window for Left-Right Symmetry and a Right-Handed Neutrino at the Large Hadron-Electron Collider — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Rai - Polarized window for left-right symmetry and a…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="polarized-window-for-left-right-symmetry-and-a-right-handed-neutrino-at-the-large-hadron-electron-collider"><strong>Polarized Window for Left-Right Symmetry and a Right-Handed Neutrino at the Large Hadron-Electron Collider</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1510.08632 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Subhadeep Mondal, Santosh Kumar Rai</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v3, 29 January 2016</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>5 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.01_collider-probes-searches/Rai - Polarized window for left-right symmetry and a right-handed neutrino at the Large Hadron-Electron Collider - 1510.08632-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Rai - Polarized window for left-right symmetry and a right-handed neutrino at the Large Hadron-Electron Collider - 1510.08632.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Rai - Polarized window for left-right symmetry and a right-handed neutrino at the Large Hadron-Electron Collider - 1510.08632.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper proposes $e^-p\to N_Rj$ at the LHeC as the minimal process that requires a right-handed charged boson, since the $e$–$N_R$–$W_R$ vertex exists only in a left-right theory. It computes the cross-section for a $60$ GeV electron beam on a $7$ TeV proton, shows that a right-polarized electron enhances the rate and a left-polarized one suppresses it, and converts the rate into an event count at $100\ \mathrm{fb}^{-1}$. The result is a sensitivity estimate with no Standard Model background, extending the reach in $W_R$ mass beyond the LHC when the right-handed neutrino is light.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-model-and-the-two-boson-masses">The Model and the Two Boson Masses</h3>
+<p>The gauge group is $\mathrm{SU}(3)_c\otimes\mathrm{SU}(2)_L\otimes\mathrm{SU}(2)_R\otimes\mathrm{U}(1)_{B-L}$ with $Q_L\sim(3,2,1,1/3)$, $Q_R\sim(3,1,2,1/3)$, $\ell_L\sim(1,2,1,-1)$, $\ell_R\sim(1,1,2,-1)$ and the charge formula $Q=T_{3L}+T_{3R}+(B-L)/2$ (<strong>paper 2</strong>). Breaking is by the triplets $\Delta_L(3,1,2)$, $\Delta_R(1,3,2)$ and the bidoublet $\Phi(2,2,0)$, with</p>
+<p>$$
+\langle\Delta_L\rangle=0,\quad\langle\Delta_R\rangle=\begin{pmatrix}0&amp;0\\v_R&amp;0\end{pmatrix},\quad\langle\Phi\rangle=\begin{pmatrix}v_1&amp;0\\0&amp;v_2e^{i\alpha}\end{pmatrix} \qquad (\text{paper 3})
+$$</p>
+<p>where $v_{1,2},v_R$ are real and positive with $v_R\gg v_{1,2}$; $\Delta_L$ takes the induced value $\langle\Delta_L\rangle\propto v^2/v_R$ with $v^2=v_1^2+v_2^2$. The left $W$ mass is $M_W^2=g_L^2v^2$, and</p>
+<p>$$
+M_{W_R}^2\simeq g^2v_R^2,\qquad M_{Z_R}^2\simeq2\left(g^2+g_{B-L}^2\right)v_R^2 \qquad (\text{paper 4})
+$$</p>
+<p>with $1/g_Y^2=1/g_R^2+1/g_{B-L}^2$; for $g_L=g_R=g$ by parity this gives $M_{Z_R}\simeq1.7\,M_{W_R}$, so a $W_R$ discovery fixes the left-right scale.</p>
+<h3 id="the-charged-current-and-the-process">The Charged Current and the Process</h3>
+<p>The interaction is $\mathcal L_W=\frac{g}{\sqrt2}\bar f_LV_L^\dagger W\!\!\!/\,Lf_L'+\frac{g}{\sqrt2}\bar f_RV_R^\dagger W\!\!\!/\,Rf_R'+\mathrm{h.c.}$ (<strong>paper 5</strong>), with $V_{L,R}$ the quark mixings and the lepton mixings in the respective sectors. The process is $e^-p\to N_Rj$ with $j$ a light quark, mediated in the $t$-channel by $W_R$, giving the final state $e^-p\to e^+j+X$ through $N_R\to e^+W^-\to e^+jj$ with the hadronic $W$ branching of about $0.7$. The authors state that a sequential $W'$ with left-handed couplings could mimic the LHC signal, and that this process cannot: the right-handed $W$ produces a right-handed neutrino of electron type, which no left-handed coupling can do.</p>
+<h3 id="rates-polarization-and-reach">Rates, Polarization and Reach</h3>
+<p>Cross-sections are computed with CalcHEP using the minimal-model files, CTEQ6L1 distributions, $E_p=7$ TeV and $E_e=60$ GeV, with $p_T^j&gt;10$ GeV and $|\eta_j|&lt;4$, and a maximum electron polarization $P_e=0.8$. The rate rises with right polarization and all but vanishes at $P_e=-0.8$; an unpolarized beam at $E_e=110$ GeV gives about the same rate as $E_e=60$ GeV with $P_e=0.8$. At $M_{W_R}=6$ TeV with $P_e=0.8$, $\sigma(N_Rj)\sim0.08$ fb for $M_{N_R}=300$ GeV and $0.18$ fb for $100$ GeV, that is $8$ and $18$ events at $100\ \mathrm{fb}^{-1}$. The branching to $e^+W^-$ is about $30\%$ at $M_{N_R}=100$ GeV and $21\%$ at $300$ GeV, giving nearly $5A$ and $2A$ events with $A$ the acceptance, and the rate nearly doubles at $M_{W_R}=5$ TeV. The authors state there is no Standard Model background for this final state apart from jet–electron misidentification, so a few events are a signal, and that the signal disappears when the electron polarization is flipped.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-the-chirality-of-the-coupling-is-itself-the-measurement">1. The chirality of the coupling is itself the measurement</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> The process $e^-p\to N_Rj$ proceeds through a vertex that couples a right-handed electron to a right-handed neutrino; no left-handed coupling reproduces it. Flipping the electron polarization therefore tests which of the two the theory uses, and the rate vanishes for a purely left-handed beam.</p>
+<p><strong>What it would add.</strong> A reading of the corpus's central structural claim. The corpus's whole construction rests on a split between a material, anti-Hermitian sector and an informational, Hermitian one, and on the statement that the weak interaction uses one of them. This is the only place in the batch where the <em>sign</em> of a polarization is a direct measurement of which sector a coupling belongs to.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-connection-carrier-of-the-material-sector-why-the-action-is-one-sided.md</code>, which states the one-sidedness, and <code>articles_physics/the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.md</code> for the vertex the statement is about.</p>
+<p><strong>What stands in the way.</strong> The corpus's chirality is algebraic — a projection in the biquaternion module — and the paper's is a beam polarization with a percentage. Nothing in the corpus connects the projection to a measurable asymmetry, and the import cannot make that connection on its own.</p>
+<h3 id="2-a-visible-step-from-the-triplet-to-the-doublet-vacuum">2. A visible step from the triplet to the doublet vacuum</h3>
+<p><strong>The idea.</strong> <em>(a formula.)</em> $\langle\Delta_L\rangle\propto v^2/v_R$: the left triplet's vacuum expectation value is not a second free scale but the electroweak value squared over the right-handed one. The light neutrino mass through type II then carries $v^2/v_R$ and no independent parameter.</p>
+<p><strong>What it would add.</strong> A formula that removes a degree of freedom. The corpus's parameter-count article counts free parameters as the measure of its boundary; this is one fewer for a left-right model, with the reason named.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>, and <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>, where $v_L$ appears in the type-II mass and is left free.</p>
+<p><strong>What stands in the way.</strong> The proportionality constant is a quartic coupling of the potential, which the corpus does not have. And the corpus's scalar is a doublet, not a triplet: the object whose vacuum is being induced does not exist there, so the formula would arrive with its subject missing.</p>
+<h3 id="3-the-reach-that-a-clean-channel-buys">3. The reach that a clean channel buys</h3>
+<p><strong>The idea.</strong> <em>(a number, with its status as a projection.)</em> With $100\ \mathrm{fb}^{-1}$ at $60$ GeV on $7$ TeV and an $80\%$ right-polarized beam, a $6$ TeV $W_R$ gives $18$ events for $M_{N_R}=100$ GeV and a $5$ TeV one nearly double.</p>
+<p><strong>What it would add.</strong> A number in the corpus's ledger of scales, and its counterweight: the corpus's right-handed bosons sit at $M_C\gtrsim250$ TeV, so the reach is a factor of forty short.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.md</code> and <code>articles_physics/matching-at-m-c.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural. The number is a projection for a machine not built, and the corpus's scale is fixed by a flavour bound; the two are consistent and the import adds only the remark that the gap is forty.</p>
+<h3 id="4-polarisation-buys-reach-that-energy-does-not">4. Polarisation buys reach that energy does not</h3>
+<p><strong>The idea.</strong> <em>(a trade.)</em> A polarised electron beam selects the interference between the two currents: one chirality of the background is suppressed and the signal is enhanced. The paper's point is quantitative — the same mass reach arrives at a lower beam energy once the beam is polarised.</p>
+<p><strong>What it would add.</strong> A resource other than energy and luminosity. The corpus's collider discussions assume an unpolarised initial state; polarisation makes the initial state a designed object, which is closer to the corpus's habit of choosing a representation on purpose.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parton-model-and-deep-inelastic-scattering.md</code> and <code>articles_physics/the-w-and-z-bosons-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus has no spin-polarised cross sections; what transfers is the idea of an initial state chosen so that a term cancels.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

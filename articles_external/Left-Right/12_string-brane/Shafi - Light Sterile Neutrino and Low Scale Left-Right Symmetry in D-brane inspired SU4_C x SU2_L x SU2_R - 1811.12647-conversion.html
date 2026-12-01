@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Light Sterile Neutrino and Low Scale Left-Right Symmetry in D-Brane Inspired $SU(4)_C\times SU(2)_L\times SU(2)_R$ — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/12_string-brane/Shafi - Light Sterile Neutrino and Low Scale Left-Right Symmetry in D-brane…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="light-sterile-neutrino-and-low-scale-left-right-symmetry-in-d-brane-inspired-math10"><strong>Light Sterile Neutrino and Low Scale Left-Right Symmetry in D-Brane Inspired $SU(4)_C\times SU(2)_L\times SU(2)_R$</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1811.12647 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>George K. Leontaris, Qaisar Shafi</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 30 November 2018</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>12 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/12_string-brane/Shafi - Light Sterile Neutrino and Low Scale Left-Right Symmetry in D-brane inspired SU4_C x SU2_L x SU2_R - 1811.12647-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/12_string-brane/Shafi - Light Sterile Neutrino and Low Scale Left-Right Symmetry in D-brane inspired SU4_C x SU2_L x SU2_R - 1811.12647.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/12_string-brane/Shafi - Light Sterile Neutrino and Low Scale Left-Right Symmetry in D-brane inspired SU4_C x SU2_L x SU2_R - 1811.12647.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the second author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper explores the low-energy consequences of a brane-inspired four-two-two model motivated by the collider searches, with a scalar sector holding an adjoint of the fourfold colour group, a pair in the appropriate bifundamental representations and a bidoublet; with the adjoint the symmetry breaks to a symmetric four-factor model, then a missing-partner mechanism protects the right doublets which break the symmetry to the standard one at a few TeV, and an inverse see-saw generates the observed masses and yields a sterile state that can be the dark matter if its mass lies in the keV range. Proton decay and other implications are briefly discussed.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-motivation">The Motivation</h3>
+<p>"Motivated by the ongoing searches for new physics at the LHC, we explore the low energy consequences of a D-brane inspired $SU(4)_C\times SU(2)_L\times SU(2)_R$ (4-2-2) model."</p>
+<h3 id="the-content">The Content</h3>
+<p>"The Higgs sector consists of an $SU(4)$ adjoint, a pair $H+\bar{H}$ in $(4,1,2)+(\bar{4},1,2)$, and a bidoublet field in $h(1,2,2)$."</p>
+<h3 id="the-first-stage">The First Stage</h3>
+<p>"With the $SU(4)$ adjoint the symmetry breaks to a left-right symmetric $SU(3)_C\times U(1)_{B-L}\times SU(2)_L\times SU(2)_R$ model."</p>
+<h3 id="the-second-stage">The Second Stage</h3>
+<p>"A missing partner mechanism protects the $SU(2)_R$ Higgs doublets in $H,\bar{H}$, which subsequently break the symmetry to the Standard Model at a few TeV scale."</p>
+<h3 id="the-masses">The Masses</h3>
+<p>"An inverse seesaw mechanism generates masses for the observed neutrinos and also yields a sterile neutrino which can play the r\^ole of dark matter if its mass lies in the keV range."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-colour-unified-with-lepton-number">1. Colour unified with lepton number</h3>
+<p><strong>the idea.</strong> <em>(a structure.)</em> The fourfold colour group contains the difference.</p>
+<p><strong>What it would add.</strong> A unification the corpus treats separately.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/charge-quantisation-from-the-fourth-colour-one-trace-one-third.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-a-missing-partner">2. A missing partner</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> An absent state keeps a doublet light.</p>
+<p><strong>What it would add.</strong> A device absent from the corpus.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-scalar-content-one-matrix-and-ten-survivors.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-inverse-see-saw">3. Inverse see-saw</h3>
+<p><strong>the idea.</strong> <em>(a variant.)</em> The small mass comes from a different ordering.</p>
+<p><strong>What it would add.</strong> An alternative the corpus never contrasts.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-kev-sterile-state">4. A keV sterile state</h3>
+<p><strong>the idea.</strong> <em>(a number.)</em> The dark candidate sits at a tenth of an electron mass scale.</p>
+<p><strong>What it would add.</strong> A concrete window.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/three-gaps-in-the-standard-model.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Probing the Higgs Sector of the Minimal Left-Right Symmetric Model at Future Hadron Colliders — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Mohapatra - Probing the Higgs Sector of the Minimal Left-Right…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="probing-the-higgs-sector-of-the-minimal-left-right-symmetric-model-at-future-hadron-colliders"><strong>Probing the Higgs Sector of the Minimal Left-Right Symmetric Model at Future Hadron Colliders</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1602.05947 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>P. S. Bhupal Dev, Rabindra N. Mohapatra, Yongchao Zhang</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v3, 19 April 2016</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>prepared for JHEP (preprint UMD-PP-016-002, ULB-TH/16-03)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>51 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.01_collider-probes-searches/Mohapatra - Probing the Higgs Sector of the Minimal Left-Right Symmetric Model at Future Hadron Colliders - 1602.05947-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Mohapatra - Probing the Higgs Sector of the Minimal Left-Right Symmetric Model at Future Hadron Colliders - 1602.05947.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/charge-quantisation-from-the-fourth-colour-one-trace-one-third.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Mohapatra - Probing the Higgs Sector of the Minimal Left-Right Symmetric Model at Future Hadron Colliders - 1602.05947.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper works out the heavy Higgs sector of the minimal left-right model with high-scale parity breaking and TeV-scale $SU(2)_R$ breaking, and estimates the reach of a $100$ TeV collider. Along the way it derives a theoretical lower bound on $g_R/g_L$ from the charge formula alone, and lists what would distinguish this Higgs sector from a two-doublet model.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-charge-formula-is-a-sum-of-reciprocals">The Charge Formula Is a Sum of Reciprocals</h3>
+<p>"regardless of how symmetry breaking is implemented, there is a generic relation between the electric charge and the gauge couplings":</p>
+<p>$$
+\frac{1}{e^2}=\frac{1}{g_L^2}+\frac{1}{g_R^2}+\frac{1}{g_{BL}^2} \qquad (\text{paper 2.20})
+$$</p>
+<p>and with $g_R^2=g_{BL}^2\cot^2\varphi$ this becomes $g_R^2/e^2=g_R^2/g_L^2+1/\sin^2\varphi$ (<strong>paper 2.21</strong>). Positivity of the heavy gauge-boson masses then requires</p>
+<p>$$
+\frac{g_R}{g_L}\ge\tan\theta_w\simeq0.55 \qquad (\text{paper 2.19})
+$$</p>
+<p>and "When the ratio $g_R/g_L$ goes to this theoretical limit, $Z_R$ becomes infinitely heavy and decouples".</p>
+<h3 id="what-each-scalar-can-do">What Each Scalar Can Do</h3>
+<p>The bi-doublet states $H_1^0$, $A_1^0$, $H_1^\pm$ are produced and decay "mainly dictated by their Yukawa couplings to the third generation", with "$bb\to H_1^0/A_1^0\to bb$ and $bg\to H_1^\pm t\to ttb$" as the key channels, "up to a mass of $15$ TeV and for the singly-charged scalars up to a mass of $7$ TeV at the [$100$ TeV] collider ... independent of the other model parameters. Their prospects are not so promising at the LHC, mainly because of the FCNC constraints." The triplet states $H_3^0$ and $H_2^{\pm\pm}$ are "hadrophobic", produced "either through the Higgs portal (for $H_3^0$), the Drell-Yan channel (for $H_2^{\pm\pm}$), or the vector boson fusion (VBF) process mediated by RH gauge bosons", decaying "predominantly into two SM Higgs bosons ($H_3^0\to hh$) and pairs of same-sign leptons ($H_2^{\pm\pm}\to\ell^\pm\ell^\pm$)".</p>
+<h3 id="how-to-tell-it-from-a-two-doublet-model">How to Tell It From a Two-Doublet Model</h3>
+<p>"the second Higgs doublet, in the limit of $\kappa_0=0$, does not contribute to the SM fermion masses and therefore the decay properties are very different ... the $\tau^+\tau^-$ final state is suppressed by either the Dirac Yukawa coupling or the left-right mixing", whereas $\tau\tau$ "is one of the cleanest search channels for the MSSM heavy Higgs sector in the large $\tan\beta$ limit". Also "new modes which are very different from MSSM appear, e.g. $H_1^0\to W_R^+W^-$ and $H_1^+\to W_R^+Z$ ... These modes can lead to distinguishing signals in leptonic channels e.g. $\ell^\pm\ell^\pm jjjj$ with $\sim5\%$ branching ratio". And the doubly charged state is decisive: "A positive signal for any of the doubly-charged scalars discussed above will be a strong evidence for the LR model."</p>
+<p>The paper is candid about the size of its numbers: "all the lines in Figure 12 are based on the rather simple and conservative treatment of the SM backgrounds. Realistic and indicated analysis of the signals and backgrounds could improve largely the sensitivities."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-charge-as-a-harmonic-sum">1. Charge as a harmonic sum</h3>
+<p><strong>The idea.</strong> <em>(a formula.)</em> $1/e^2=1/g_L^2+1/g_R^2+1/g_{BL}^2$. The observed coupling is the parallel sum of three, so the smallest dominates and no single one can be inferred without the others; the identity holds "regardless of how symmetry breaking is implemented".</p>
+<p><strong>What it would add.</strong> A structural statement of exactly the kind the corpus prizes: an observed quantity that is an algebraic function of more fundamental ones, with the function's form fixed by the gauge group alone. It also yields a bound for free — positivity of a mass becomes $g_R/g_L\ge\tan\theta_w$ — which is the corpus's favourite sort of inference.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/charge-quantisation-from-the-fourth-colour-one-trace-one-third.md</code> and <code>articles_physics/grand-unification-in-the-biquaternion-framework-where-the-embedding-fails.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's charge formula is $Q=T_3+Y/2$ with a trace argument; the reciprocal-sum form is a different identity about couplings rather than about charges, and joining them requires care.</p>
+<h3 id="2-a-bound-from-the-existence-of-a-mass">2. A bound from the existence of a mass</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> The lower limit on $g_R/g_L$ is not experimental. It comes from requiring $M_{Z_R}^2&gt;0$: an imaginary mass is not a particle. A parameter is bounded by the mere consistency of the spectrum.</p>
+<p><strong>What it would add.</strong> A second kind of theoretical bound, distinct from the positivity of a potential the corpus already discusses: here the constraint is on a <em>coupling</em>, and it is read off a mass formula. The corpus's spectral articles would gain a case where an unphysical sign is the whole argument.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-spectrum-of-a-lorentz-rotor-what-two-eigenvalues-leave-undetermined.md</code> and <code>articles_physics/the-primordial-potential-one-symmetric-minimum-above-m-c.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural; it is a short, transferable argument.</p>
+<h3 id="3-hadrophobic-a-state-defined-by-what-it-does-not-couple-to">3. Hadrophobic: a state defined by what it does not couple to</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> $H_3^0$ and $H_2^{\pm\pm}$ do not couple to quarks, so their production must go through the Higgs portal, Drell-Yan or right-handed vector fusion, and their decays go to $hh$ or like-sign leptons. The absence of a coupling is a positive prediction about the search strategy.</p>
+<p><strong>What it would add.</strong> A clean example of a state characterised by a vanishing coupling. The corpus's articles define particles by their quantum numbers, which is what forbids the coupling — but do not follow the consequence into what the particle then <em>does</em>.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's Yukawa matrix has no zeros imposed by symmetry, so "hadrophobic" has no analogue.</p>
+<h3 id="4-distinguishing-by-a-suppressed-channel">4. Distinguishing by a suppressed channel</h3>
+<p><strong>The idea.</strong> <em>(a method.)</em> The left-right Higgs sector is told apart from the MSSM by what is <em>missing</em>: $\tau^+\tau^-$ is suppressed, and instead $\ell^\pm\ell^\pm jjjj$ appears at the few-percent level through $W_R$ exchange. The discriminating power lies in the pattern of suppressions.</p>
+<p><strong>What it would add.</strong> A worked instance of identification by exclusion, which the corpus's classification articles would recognise: two models with the same field content up to a label are separated by which decays are absent.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/classification-of-the-fermions-in-the-primordial-model-sixteen-weyl-fields-closed-under-c-and-cp.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus classifies by representation, not by decay pattern; the mapping from one to the other is the whole content of this paper and is absent from the corpus.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bosonic Preheating in Left-Right-Symmetric SUSY GUTs — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Schmidt - Bosonic Preheating in Left-Right-Symmetric SUSY GUTs -…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="bosonic-preheating-in-left-right-symmetric-susy-guts"><strong>Bosonic Preheating in Left-Right-Symmetric SUSY GUTs</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/9908228</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>R. Micha, M. G. Schmidt</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 3 August 1999</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (HD-THEP-99-25)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>14 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/02_supersymmetric/Schmidt - Bosonic Preheating in Left-Right-Symmetric SUSY GUTs - hep-ph_9908228-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Schmidt - Bosonic Preheating in Left-Right-Symmetric SUSY GUTs - hep-ph_9908228.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-thermal-circle-inverse-temperature-is-an-inverse-time.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Schmidt - Bosonic Preheating in Left-Right-Symmetric SUSY GUTs - hep-ph_9908228.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the second author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper examines whether bosonic preheating occurs in the simplest hybrid inflation model of the F-term type, where the end of inflation is a non-thermal transition that in left-right models lowers the rank of the group, and finds with a homogeneous classical field treatment that the parametric creation of bosons does not occur.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-question">The Question</h3>
+<p>"We investigate the possibility of a bosonic preheating in the simplest model of supersymmetric Hybrid inflation (F-term inflation), which was considered first by Dvali et al."</p>
+<h3 id="the-setting">The Setting</h3>
+<p>"Here the inflationary superpotential is of the O'Raifertaigh-Witten type. The end of inflation is related to a non-thermal phase transition, which in the context of left-right symmetric models lowers the rank of the gauge group."</p>
+<h3 id="the-method">The Method</h3>
+<p>"Using the homogeneous classical field ansatz for the appearing condensates"</p>
+<h3 id="the-result">The Result</h3>
+<p>"our results indicate that the parametric creation of bosonic particles does not occure in the model under consideration"</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-negative-result">1. A negative result</h3>
+<p><strong>the idea.</strong> <em>(an honest no.)</em> The expected resonance does not happen in this model.</p>
+<p><strong>What it would add.</strong> A case where a mechanism is absent.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-thermal-circle-inverse-temperature-is-an-inverse-time.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-inflation-ends-by-lowering-the-rank">2. Inflation ends by lowering the rank</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> The transition removes a factor from the group rather than breaking it to a diagonal.</p>
+<p><strong>What it would add.</strong> A type of transition the corpus does not describe.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-the-ansatz-decides">3. The ansatz decides</h3>
+<p><strong>the idea.</strong> <em>(a caveat.)</em> The homogeneous treatment may cause the null.</p>
+<p><strong>What it would add.</strong> A warning about method.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-specific-inflation">4. A specific inflation</h3>
+<p><strong>the idea.</strong> <em>(a model.)</em> The potential has the O'Raifeartaigh-Witten form.</p>
+<p><strong>What it would add.</strong> A definite construction.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-effective-potential-and-the-coleman-weinberg-mechanism-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

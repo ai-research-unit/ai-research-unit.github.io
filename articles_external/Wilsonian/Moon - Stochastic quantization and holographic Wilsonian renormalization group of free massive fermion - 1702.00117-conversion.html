@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stochastic quantization and holographic Wilsonian renormalization group of free massive fermion — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Moon - Stochastic quantization and holographic Wilsonian renormalization group of free massive…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="stochastic-quantization-and-holographic-wilsonian-renormalization-group-of-free-massive-fermion"><strong>Stochastic quantization and holographic Wilsonian renormalization group of free massive fermion</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1702.00117 [hep-th]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Se-jin Moon, Jae-Hyuk Oh</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>20 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Moon - Stochastic quantization and holographic Wilsonian renormalization group of free massive fermion - 1702.00117-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Moon - Stochastic quantization and holographic Wilsonian renormalization group of free massive fermion - 1702.00117.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Moon - Stochastic quantization and holographic Wilsonian renormalization group of free massive fermion - 1702.00117.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Tests the stochastic ↔ holographic-RG correspondence for <strong>massive</strong> fermions. The series had already confirmed it for scalars, $U(1)$ gauge fields and massless fermions. The massive fermion case is the exception that needed work: the action requires particular boundary terms for the boundary conditions to be satisfiable.</p>
+<p>The paper's content is therefore mostly about a technical obstruction and how it is removed — which is exactly the kind of thing worth recording, because it identifies where the correspondence is delicate.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-context">The context</h3>
+<blockquote>
+<p>"We examine a suggested relation between stochastic quantization and the Holographic Wilsonian Renormalization Group in the massive fermion case on Euclidean AdS space. The original suggestion about the general relation between the two theories is posted in arXiv:1209.2242."</p>
+</blockquote>
+<h3 id="the-list-of-confirmed-cases">The list of confirmed cases</h3>
+<blockquote>
+<p>"In the previous researches, It is already verified that scalar fields, U(1) gauge fields, and massless fermions are consistent with the relation. In this paper, we examine the relation in the massive fermion case."</p>
+</blockquote>
+<h3 id="why-massive-fermions-are-different">Why massive fermions are different</h3>
+<blockquote>
+<p>"Contrary to the other case, in the massive fermion case, the action needs particular boundary terms to satisfy boundary conditions. We finally confirm that the proposed suggestion is also valid in the massive [fermion case]"</p>
+</blockquote>
+<p>The obstruction: without particular boundary terms the boundary conditions cannot be satisfied, so the on-shell action — and hence the identification $S_E$ with (minus twice) it — is not well defined. Adding them restores the correspondence.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-boundary-terms-are-not-bookkeeping-they-decide-whether-the-correspondence-exists">1. Boundary terms are not bookkeeping — they decide whether the correspondence exists</h3>
+<p><strong>The idea.</strong> A boundary term is usually treated as a technicality: add the Gibbons–Hawking–York term and move on. Here, without the right boundary terms the boundary conditions are unsatisfiable, and the identification of the Euclidean action with the holographic on-shell action fails outright. So the boundary terms are part of the definition of the theory, not a correction to it.</p>
+<p><strong>What it would add.</strong> A sharper attitude to boundary terms in the corpus. Any statement of the form "the action is $S$" is incomplete without saying what is held fixed at the boundary, and the boundary term is what implements that. In a corpus built on an algebraic structure with a natural pairing, the analogous question is what the pairing holds fixed — and the answer determines which boundary terms are required.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-free-energy-functional-at-finite-temperature.md</code> and <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-the-correspondence-can-be-tested-case-by-case-and-the-pattern-of-failures-is-informative">2. The correspondence can be tested case by case, and the pattern of failures is informative</h3>
+<p><strong>The idea.</strong> Scalars: works. $U(1)$ vectors: works. Massless fermions: works. Massive fermions: needs extra boundary terms, then works. The series is building a map of where the correspondence is automatic and where it needs repair.</p>
+<p><strong>What it would add.</strong> A model of how to establish a general claim responsibly: enumerate the cases, record the failures, and characterise the repair. If the corpus claims a general correspondence, this is the standard of evidence — a table of cases, not one example.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, as a methodological note.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-mass-is-what-breaks-the-automatic-structure">3. Mass is what breaks the automatic structure</h3>
+<p><strong>The idea.</strong> Massless cases work without modification; the massive case needs boundary terms. Mass is the parameter that introduces a scale into the field's own dynamics, and that is what upsets the clean identification.</p>
+<p><strong>What it would add.</strong> A prediction about where the corpus should expect trouble: wherever a mass (or any dimensionful parameter) enters the field's own action rather than the deformation. The clean structural statements will hold in the massless limit and need repair with mass, and the repair will involve the boundary data.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code> and <code>articles_physics/the-hierarchy-problem-and-naturalness.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<p><em>Not absorbed:</em> the massive fermion action on Euclidean AdS, the specific boundary terms required, the verification of the correspondence, and the comparison with the massless case.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

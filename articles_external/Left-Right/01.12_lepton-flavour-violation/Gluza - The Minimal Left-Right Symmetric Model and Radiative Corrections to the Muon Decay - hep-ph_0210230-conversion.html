@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Minimal Left-Right Symmetric Model and Radiative Corrections to the Muon Decay — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.12_lepton-flavour-violation/Gluza - The Minimal Left-Right Symmetric Model and Radiative…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-minimal-left-right-symmetric-model-and-radiative-corrections-to-the-muon-decay"><strong>The Minimal Left-Right Symmetric Model and Radiative Corrections to the Muon Decay</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/0210230</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>M. Czakon, J. Gluza, J. Hejczyk</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 3 January 2003</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>5 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.12_lepton-flavour-violation/Gluza - The Minimal Left-Right Symmetric Model and Radiative Corrections to the Muon Decay - hep-ph_0210230-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.12_lepton-flavour-violation/Gluza - The Minimal Left-Right Symmetric Model and Radiative Corrections to the Muon Decay - hep-ph_0210230.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-effective-potential-and-the-coleman-weinberg-mechanism-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.12_lepton-flavour-violation/Gluza - The Minimal Left-Right Symmetric Model and Radiative Corrections to the Muon Decay - hep-ph_0210230.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the second author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The short companion to the previous paper argues that the constraints on the heavy sector differ once loops are included, that only the one-loop calculation gives useful bounds, and that even the standard-particle corrections take a different form inside the model, which warns against the usual fitting procedure.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-comparison">The Comparison</h3>
+<p>"A self-consistent version of the left-right (LR) symmetric model is used to examine tree- as well as one-loop level radiative corrections to the muon decay."</p>
+<h3 id="the-finding">The Finding</h3>
+<p>"It is shown that constraints on the heavy sector of the model parameters are different when going beyond tree-level physics. In fact, in our case, the only useful constraints on the model can be obtained from the one-loop level calculation."</p>
+<h3 id="the-warning">The Warning</h3>
+<p>"corrections coming from the subset of SM particles within the LR model have a different structure from their SM equivalent, e.g. the top quark leading term contribution to $\Delta\rho$ within the LR model is different from its SM counterpart."</p>
+<h3 id="the-moral">The Moral</h3>
+<p>"As a consequence, care must be taken in fitting procedures of models beyond the SM, where usually, only tree-level couplings modified by the SM radiative corrections are considered. This procedure is not always correct."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-only-loops-constrain-the-heavy-sector">1. Only loops constrain the heavy sector</h3>
+<p><strong>the idea.</strong> <em>(a result.)</em> The tree-level fit says nothing useful about the heavy particles.</p>
+<p><strong>What it would add.</strong> A reason precision matters more than new particles.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-effective-potential-and-the-coleman-weinberg-mechanism-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-the-same-diagram-a-different-answer">2. The same diagram, a different answer</h3>
+<p><strong>the idea.</strong> <em>(a subtlety.)</em> The top contribution to $\Delta\rho$ is not the standard one when embedded.</p>
+<p><strong>What it would add.</strong> A caution against reusing standard results.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-a-short-companion-paper">3. A short companion paper</h3>
+<p><strong>the idea.</strong> <em>(a form.)</em> The argument is condensed into five pages while the calculation lives elsewhere.</p>
+<p><strong>What it would add.</strong> A division of labour between papers.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-methodological-claim">4. A methodological claim</h3>
+<p><strong>the idea.</strong> <em>(a stance.)</em> The paper's real target is a habit of the field, not a number.</p>
+<p><strong>What it would add.</strong> A critique of practice.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

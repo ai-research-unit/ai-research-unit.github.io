@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Direct Detection of Mirror Matter in Twin Higgs Models — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Twin Higgs/Chacko - Direct Detection of Mirror Matter in Twin Higgs Models - 2104.02074.pdf — a PDF in a…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="direct-detection-of-mirror-matter-in-twin-higgs-models"><strong>Direct Detection of Mirror Matter in Twin Higgs Models</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2104.02074 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Zackaria Chacko, David Curtin, Michael Geller, Yuhsin Tsai</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 21 July 2021</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>51 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Twin Higgs/Chacko - Direct Detection of Mirror Matter in Twin Higgs Models - 2104.02074-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Twin Higgs/Chacko - Direct Detection of Mirror Matter in Twin Higgs Models - 2104.02074.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/three-gaps-in-the-standard-model.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Twin Higgs/Chacko - Direct Detection of Mirror Matter in Twin Higgs Models - 2104.02074.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper studies the mirror-matter component of dark matter in the mirror twin Higgs as it cools during galaxy formation, and works out the resulting direct-detection signals. The twin particles' masses and temperature are restricted by the twin Higgs solution of the hierarchy problem and by cosmology, so their cooling rates can be estimated, and the present distribution is found to lie near the boundary between a halo-like and a disk-like profile. Depending on whether the local mirror baryons are ionized or neutral, the signals in different detector types differ, and the pattern constitutes a fingerprint of the sector. The cooling estimates are order-of-magnitude; the detector rates are computed under stated assumptions about the local distribution and the photon mixing.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-object">The Object</h3>
+<p>"The MTH framework connects the solution of the Higgs hierarchy problem to striking cosmological signatures from the early universe. A crucial aspect of this scenario is the likely existence of an asymmetric mirror matter component that constitutes a subdominant but dynamically rich fraction of DM. In this work we have studied the behavior of these relic mirror particles during galaxy formation, and their resulting unique multi-component signatures in DM direct detection searches."</p>
+<h3 id="why-the-parameters-are-restricted">Why the Parameters Are Restricted</h3>
+<p>"In contrast to conventional mirror matter models, the requirement of solving the Higgs hierarchy problem and satisfying cosmological constraints places limits on the mass and temperature of the mirror particles." This is what makes the estimate possible.</p>
+<h3 id="the-method-and-its-limits">The Method and Its Limits</h3>
+<p>"Although detailed $N$-body simulations incorporating magnetohydrodynamic effects would be necessary to obtain a precise time evolution of the mirror plasma distribution, we can still use the known properties of twin particles to estimate their cooling rates and obtain a qualitative understanding the current distribution of this DM component. We find that the mirror matter distribution today is right near the threshold of being either halo- or disk-like, and we consider the possibility that local mirror baryons are either fully ionized or fully atomic due to unknown mirror astrophysics."</p>
+<h3 id="the-fingerprint">The Fingerprint</h3>
+<p>"These distinct possibilities for twin profiles today generate very distinct signals in different types of DM detectors, assuming the twin photon mixes with the SM photon at the levels expected from gravitational effects. Measurements at various experiments can then establish a unique fingerprint of the twin sector, allowing us to probe its multi-component nature, ionization, local distribution, and also MTH model parameters such as $\hat v/v$."</p>
+<h3 id="the-complementary-searches">The Complementary Searches</h3>
+<p>"Direct detection is especially sensitive in scenarios in which the mirror matter remains hot and distributed in the form of a halo down to the present day. This makes direct detection complementary to signals from white dwarf cooling and mirror stars. These astrophysical searches for mirror baryons are particularly sensitive in dark disk scenarios, since this leads to more accumulation of dark matter in SM stars." The overall claim is that "the relic MTH mirror particles in the universe can give rise to distinctive signatures that are sensitive to the detailed properties of the twin sector."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-dark-component-whose-profile-is-decided-by-its-own-cooling">1. A dark component whose profile is decided by its own cooling</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> Whether a dissipative dark component settles into a disk or stays in a halo depends on its cooling rate, which is a computable function of its mass and temperature.</p>
+<p><strong>What it would add.</strong> A dynamical criterion for the shape of a dark component, of the kind the corpus's cosmology lacks entirely.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/cosmology-in-the-biquaternion-framework-the-carried-metric-and-the-missing-source.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's cosmology has one pressureless component with no cooling and no dissipation.</p>
+<h3 id="2-an-ionization-state-as-an-observable">2. An ionization state as an observable</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> The same dark matter scatters differently off nuclei depending on whether it is atomic or ionized, so the ionization history of a dark sector is measurable.</p>
+<p><strong>What it would add.</strong> A second handle on a dark sector beyond its mass, which the corpus's dark matter gap cannot offer.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/three-gaps-in-the-standard-model.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus has no dark sector to ionize.</p>
+<h3 id="3-photon-mixing-fixed-by-gravity">3. Photon mixing fixed by gravity</h3>
+<p><strong>The idea.</strong> <em>(a formula.)</em> Kinetic mixing generated at the gravitational level sets the size of the direct-detection rate, so the rate is not a free parameter.</p>
+<p><strong>What it would add.</strong> A case where a portal coupling is predicted rather than fitted.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-photon-that-does-not-appear.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's photon has no second partner and no mixing.</p>
+<h3 id="4-three-searches-for-one-object">4. Three searches for one object</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> White-dwarf cooling, mirror stars and direct detection constrain the same mirror baryons from different directions.</p>
+<p><strong>What it would add.</strong> A worked case of convergence, which the corpus's empirical article asks for.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-empirical-status-of-the-biquaternion-framework.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

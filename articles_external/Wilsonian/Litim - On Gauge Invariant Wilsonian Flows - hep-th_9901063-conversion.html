@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>On Gauge Invariant Wilsonian Flows — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Litim - On Gauge Invariant Wilsonian Flows - hep-th_9901063.pdf — a PDF in a subfolder of…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="on-gauge-invariant-wilsonian-flows"><strong>On Gauge Invariant Wilsonian Flows</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-th/9901063 [hep-th]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Daniel F. Litim, Jan M. Pawlowski</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 15 January 1999</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>proceedings of the workshop on the Exact Renormalisation Group, Faro, September 1998</td>
+</tr>
+<tr>
+<td>length</td>
+<td>18 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Litim - On Gauge Invariant Wilsonian Flows - hep-th_9901063-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Litim - On Gauge Invariant Wilsonian Flows - hep-th_9901063.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-schwinger-dyson-equations-and-the-ward-takahashi-identities-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Litim - On Gauge Invariant Wilsonian Flows - hep-th_9901063.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Asks how close to a gauge-invariant flow one can get, given that a coarse-graining by a momentum cutoff seems incompatible with gauge invariance. The answer is a taxonomy with a verdict. For <strong>quantum</strong> fluctuations, full gauge invariance at every scale is possible only by giving something up — locality, the one-loop structure, or the field content — and each option is examined and priced. For <strong>thermal</strong> fluctuations, a fully gauge-invariant implementation exists, and it exists because the object being flowed is a <em>difference</em> rather than an action, which allows a momentum-independent regulator whose UV divergences cancel between the two terms.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-standard-resolution-and-its-cost">The standard resolution, and its cost</h3>
+<p>Adding a cutoff term $\Delta_k S=\tfrac12\mathrm{Tr}\,\varphi^*R_k[P_\varphi]\varphi$ (paper 2) breaks gauge invariance, but the regulated effective action $\Gamma_k$ satisfies a <strong>modified Ward identity</strong> which "commutes with the flow and approaches the usual Ward identity as $k\to0$":</p>
+<p>$$
+W_k[\varphi]=\delta^\alpha\Gamma_k[\varphi]-\mathrm{Tr}\left(L_\mu D_\mu\alpha\right)L_\nu A_\nu+\frac{g}{2}\mathrm{Tr}\left\{\alpha,R_k^\varphi+L^*\frac1\xi L\right\}G_k^{\varphi\varphi^*}=0 \qquad(\text{paper 10}),
+$$</p>
+<p>with the compatibility</p>
+<p>$$
+\partial_tW_k[\varphi]=-\tfrac12\mathrm{Tr}\,G_k^{\varphi^*_i\varphi_j}\partial_tR_k^{\varphi_j\varphi_l}\frac{\delta}{\delta\varphi^*_l}\frac{\delta}{\delta\varphi_i}W_k[\varphi] \qquad(\text{paper 11}).
+$$</p>
+<p>So the flow preserves the mWI, and gauge invariance of the full theory is inherited from the initial condition. Two consequences the paper draws out, both more useful than the equation itself. Perturbatively, an effective action solving the mWI to order $n$ stays a solution to order $n$ for all $k$ — the quantum action principle does the work.</p>
+<p>And non-perturbatively, there is a genuinely strong statement about truncation:</p>
+<blockquote>
+<p>"For perturbative truncations ... the mWI can be maintained ... The more important point is that the mWI can also be satisfied within non-perturbative truncations."</p>
+</blockquote>
+<p>The mWI constrains couplings: only a subset $\{\gamma_{\text{ind}}\}$ is independent, the rest $\{\gamma_{\text{dep}}\}$ follows, and "the splitting $\{\gamma\}=\{\gamma_{\text{ind}},\gamma_{\text{dep}}\}$ is not unique". Hence the punchline:</p>
+<blockquote>
+<p>"The truncation does not imply a breaking of gauge invariance but rather a neglecting of the back-reaction of the truncated couplings on the flow of the system."</p>
+</blockquote>
+<p>Plus a validity test that is actually usable: the system is overdetermined, so $\{\gamma_{\text{dep}}\}$ can be computed two ways, from the flow equation and from the mWI, and "the validity bound of a truncation is reached when these independently determined results ... no longer match".</p>
+<h3 id="the-three-routes-to-invariance-at-every-scale">The three routes to invariance at every scale</h3>
+<p>"If usual gauge invariance for any scale $k$ can only be achieved by relaxing at least one of the key assumptions leading to the flow equation itself. There are essentially three options available."</p>
+<p><strong>Change the regulator.</strong> Gauge invariance at every $k$ requires the commutator $\left[R_k^\varphi+L^*\frac1\xi L,\,G_k^{\varphi\varphi^*}\right]$ to vanish, whose "only solution ... is $R_k^\varphi\propto k^{d-2d_\varphi}$, thus introducing mass terms proportional to the cut-off scale". This satisfies the infrared condition on $R_k$ (paper 7 with $n=1$) but violates the ultraviolet one (paper 8): "the kernel of the trace in the flow equation is no longer peaked at momenta about $k$ ... the flow equation no longer describes a successive integrating-out of momentum modes, but rather a flow in the space of massive theories". And it is not a massive gauge theory, because the cutoff is inserted <em>after</em> gauge fixing, so the terms from $\int\mathcal Dg\,\exp(-k^2\mathrm{Tr}(A^g)^2)$ are missing — precisely the terms usually blamed for the non-renormalisability of massive gauge theories. Loss of locality, loss of numerical tractability, and a different theory.</p>
+<p><strong>Change the variables.</strong> Map to Wilson loops. Requires an extra UV renormalisation by hand (Pauli–Villars), a second gauge field, and a mass-like cutoff on one of the auxiliary fields — so "the same pitfalls concerning the applicability ... do finally apply here as well".</p>
+<p><strong>Use background fields.</strong> Put the background covariant derivative into $R_k$. Then $\hat\Gamma_k[\varphi]:=\Gamma_k[\varphi,\bar A=A]$ satisfies the ordinary Ward identity even at $k\neq0$ (paper 14), but the flow requires the full $G_k^{AA}$ and hence an extra equation for the $\bar A$ dependence, and "the usefulness for numerical implementations seems to be questionable".</p>
+<p>The verdict: "the price for gauge invariance during the flow is rather high for all these approaches, in particular in comparison to the standard approach using the mWI."</p>
+<h3 id="why-thermal-fluctuations-are-different">Why thermal fluctuations are different</h3>
+<p>Temperature is an infrared phenomenon: modes with momenta far above $T$ do not see the compactified direction, so the ultraviolet is untouched. The natural object is therefore the difference</p>
+<p>$$
+\Delta\Gamma_{k,T}[\varphi]=\Gamma_{k,T}[\varphi]-\Gamma_{k,0}[\varphi] \qquad(\text{paper 18}),
+$$</p>
+<p>and this changes what is possible. With a momentum-independent regulator $R_k=k^2$, the flow (paper 20) is well defined in the infrared <em>and</em> in the ultraviolet, the latter "because the remaining UV divergences, which are not eliminated by the mass-term regulator, are eliminated through the subtraction of the $T=0$ counter part". The suppression of large momenta, which $\partial_tR_k$ provided in the standard approach, is now provided by "the cancellation at high momentum between the two propagators".</p>
+<p>And then, with a momentum-independent regulator, $\left[\alpha,R_k^A\right]=0$, so the mWI collapses:</p>
+<p>$$
+\delta^\alpha\Delta\Gamma_{k,T}[A]=0 \qquad(\text{paper 23}).
+$$</p>
+<p>"We have established the following important result: The flow equation (20) is a) a well-defined flow in the Wilsonian sense and b) explicitly maintains gauge invariance for arbitrary scale $k$." The paper is careful about the loophole: the Ward identity constrains only the field-dependent part, and gauge independence of the field-independent part is guaranteed instead by the $\xi$-dependence of $\Delta\ln N_k$.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-truncation-is-not-symmetry-breaking-it-is-a-neglected-back-reaction">1. Truncation is not symmetry breaking, it is a neglected back-reaction</h3>
+<p><strong>The idea.</strong> When an effective action is truncated, the couplings that were dropped do not vanish — they feed back into the flow of the kept ones. With a modified Ward identity, the dropped couplings are <em>determined</em> by the kept ones, so keeping a finite set and solving the mWI is consistent: the truncation neglects back-reaction, and does not break the symmetry. The two are different errors and only one of them is fatal.</p>
+<p><strong>What it would add.</strong> A precise diagnosis of what the corpus's truncations actually cost. The corpus truncates its operator expansion and then asks whether the result respects the symmetries it started with; the answer here is that it does, provided the constrained couplings are solved for rather than set to zero, and that the residual error is a back-reaction that can be bounded by comparing two computations of the same coupling. That converts a vague worry into a test.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-schwinger-dyson-equations-and-the-ward-takahashi-identities-in-biquaternionic-form.md</code>, at the Ward identities, and <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code> for the truncation rule.</p>
+<p><strong>What stands in the way.</strong> The construction needs a regulator and a gauge symmetry, and the corpus has neither in the requisite form. The <em>logic</em>, however, transfers to any constrained system: if a symmetry relates the dropped couplings to the kept ones, dropping them consistently is possible and the error is a back-reaction. Whether the corpus's symmetries relate its coefficients in that way is checkable.</p>
+<h3 id="2-a-difference-of-two-flows-is-better-behaved-than-either">2. A difference of two flows is better behaved than either</h3>
+<p><strong>The idea.</strong> $\Delta\Gamma_{k,T}=\Gamma_{k,T}-\Gamma_{k,0}$ has a flow that is finite in the ultraviolet even with a regulator that would ruin either term alone, because the divergences cancel between the two propagators in the integrand — "similar to the one employed in the BPHZ-procedure". The subtraction is at the level of the integrand, not the regularised expression. And because the regulator can then be momentum-independent, the commutator that broke gauge invariance vanishes and the Ward identity holds exactly at every scale.</p>
+<p><strong>What it would add.</strong> A general technique the corpus does not have: when a single flow is badly regulated, flow the difference of two and let the bad parts cancel. It is the same move as taking a ratio of partition functions, or subtracting a reference theory, and it buys an exact symmetry that the individual flows cannot have. For the corpus's purposes it suggests that quantities defined <em>relative</em> to a reference may be better defined than the quantities themselves — which is the same lesson as the Rosaler invariance criterion, arrived at from the technical side.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, as a remark on regulators, and <code>articles_physics/the-free-energy-functional-at-finite-temperature.md</code> where the thermal difference is exactly this object.</p>
+<p><strong>What stands in the way.</strong> The gain in the ultraviolet is paid for in the initial condition: the flow of the difference "can no longer be a functional differential equation for $\Delta\Gamma_{k,T}$ only", because the right-hand side needs $\Gamma_{k,0}$. So the reference theory must be known — which is fine when it is free, and a problem otherwise.</p>
+<h3 id="3-gauge-invariance-at-every-scale-has-a-price-and-the-price-is-locality">3. Gauge invariance at every scale has a price, and the price is locality</h3>
+<p><strong>The idea.</strong> There is a trade-off with three named branches, and all three cost locality or tractability. Making the regulator gauge-covariant requires it to be momentum-independent, and a momentum-independent regulator means the flow is no longer peaked at a shell — so "the flow equation no longer describes a successive integrating-out of momentum modes, but rather a flow in the space of massive theories". One cannot have, simultaneously, a local shell-by-shell coarse graining and exact gauge invariance at every scale in a cutoff scheme.</p>
+<p><strong>What it would add.</strong> A clean statement of an impossibility the corpus runs into without naming. Wherever the corpus demands both a local cutoff and an exact gauge symmetry, it is asking for something this paper shows cannot be had; the resolution is either to accept a modified Ward identity or to abandon locality. Naming the trade-off stops the corpus from treating the difficulty as a technical nuisance to be worked around.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-schwinger-dyson-equations-and-the-ward-takahashi-identities-in-biquaternionic-form.md</code> and <code>articles_physics/one-obstruction-four-groups-the-gauge-mass-that-is-never-admitted.md</code>, where the gauge-mass obstruction is the same object seen from the other side.</p>
+<p><strong>What stands in the way.</strong> The trade-off is established for cutoff schemes; in dimensional regularisation there is no cutoff to be local about and the tension does not arise. The corpus should state which setting its claims belong to.</p>
+<p><em>Not absorbed:</em> the superfield derivation, the axial-gauge analysis, the explicit $O(n-1)F^2(\bar A)$ subtraction for non-mass-like regulators, and the comparison with the d'Attanasio–Pietroni real-time proposal.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

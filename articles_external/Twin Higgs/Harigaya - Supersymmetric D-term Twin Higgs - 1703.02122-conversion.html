@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Supersymmetric $D$-term Twin Higgs — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Twin Higgs/Harigaya - Supersymmetric D-term Twin Higgs - 1703.02122.pdf — a PDF in a subfolder of…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="supersymmetric-math10-term-twin-higgs"><strong>Supersymmetric $D$-term Twin Higgs</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1703.02122 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Marcin Badziak, Keisuke Harigaya</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 1 November 2017</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>25 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Twin Higgs/Harigaya - Supersymmetric D-term Twin Higgs - 1703.02122-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Twin Higgs/Harigaya - Supersymmetric D-term Twin Higgs - 1703.02122.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-higgs-self-pieces-two-couplings-and-one-quartic.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Twin Higgs/Harigaya - Supersymmetric D-term Twin Higgs - 1703.02122.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper proposes a supersymmetric twin Higgs in which the $SU(4)$-invariant quartic is supplied by the $D$-term potential of a new $U(1)$ gauge symmetry rather than by the superpotential. With this quartic the observed $125$ GeV Higgs mass is obtained for stops below $1$ TeV, and the tuning needed for the correct electroweak scale can be as low as $20\%$; a stop mass of about $2$ TeV is possible with tuning of order $10\%$. The potential, the stop masses and the tuning are computed.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-proposal">The Proposal</h3>
+<p>"We propose a new type of supersymmetric Twin Higgs model where the $SU(4)$ invariant quartic term is provided by a $D$-term potential of a new $U(1)$ gauge symmetry."</p>
+<h3 id="the-numbers">The Numbers</h3>
+<p>"In the model the $125$ GeV Higgs mass can be obtained for stop masses below $1$ TeV, and a tuning required to obtain the correct electroweak scale can be as low as $20\%$. A stop mass of about $2$ TeV is also possible with tuning of order $O(10\%)$."</p>
+<h3 id="why-a-math27">Why a $U(1)$</h3>
+<p>A $U(1)$ $D$-term gives a quartic proportional to the square of the gauge coupling and to the charges of the Higgs fields, so the quartic is a gauge quantity and the stop sector is free to be heavy without dragging the quartic down with it.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-the-quartic-as-a-gauge-quantity">1. The quartic as a gauge quantity</h3>
+<p><strong>The idea.</strong> <em>(a formula.)</em> With a $D$-term the quartic is $g^2$ times charge assignments, independent of the superpotential.</p>
+<p><strong>What it would add.</strong> A separation between the quartic and the mass terms that the corpus's potential does not allow.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-higgs-self-pieces-two-couplings-and-one-quartic.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's quartic and mass come from the same doublet.</p>
+<h3 id="2-one-number-for-the-higgs-mass-and-the-stop-mass">2. One number for the Higgs mass and the stop mass</h3>
+<p><strong>The idea.</strong> <em>(a number.)</em> $125$ GeV with stops below $1$ TeV, or $2$ TeV stops with $10\%$ tuning.</p>
+<p><strong>What it would add.</strong> A worked trade-off curve between the two masses.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-higgs-mass-and-its-consequences.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus has one Higgs mass and no superpartners.</p>
+<h3 id="3-a-new-abelian-group-as-a-structural-device">3. A new abelian group as a structural device</h3>
+<p><strong>The idea.</strong> <em>(a construction.)</em> An extra $U(1)$ is introduced only to generate the quartic, and its charges are chosen accordingly.</p>
+<p><strong>What it would add.</strong> An example of a gauge group added for a purpose rather than observed.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-gauge-group-of-the-standard-model.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's gauge group is the observed one.</p>
+<h3 id="4-tuning-stated-at-two-benchmark-points">4. Tuning stated at two benchmark points</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> Two points are given so the reader can see the shape of the trade-off.</p>
+<p><strong>What it would add.</strong> A presentation convention that makes a tuning claim checkable.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-empirical-status-of-the-biquaternion-framework.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

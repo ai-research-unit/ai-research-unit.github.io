@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Charged Dark Matter in Supersymmetric Twin Higgs models — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Twin Higgs/Harigaya - Charged Dark Matter in Supersymmetric Twin Higgs models - 2202.10488.pdf — a PDF in…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="charged-dark-matter-in-supersymmetric-twin-higgs-models"><strong>Charged Dark Matter in Supersymmetric Twin Higgs models</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2202.10488 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Marcin Badziak, Giovanni Grilli di Cortona, Keisuke Harigaya, Michał Łukawski</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 3 June 2022</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>30 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Twin Higgs/Harigaya - Charged Dark Matter in Supersymmetric Twin Higgs models - 2202.10488-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Twin Higgs/Harigaya - Charged Dark Matter in Supersymmetric Twin Higgs models - 2202.10488.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/three-gaps-in-the-standard-model.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Twin Higgs/Harigaya - Charged Dark Matter in Supersymmetric Twin Higgs models - 2202.10488.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper shows that if the lightest supersymmetric particle sits in the twin sector it can be the dark matter even when it is charged under twin gauge interactions. The twin stau is a viable candidate for charged dark matter with an unbroken twin electromagnetism, with a thermal relic abundance that matches the observed one, in a mass range of $300$–$500$ GeV; a wide parameter space satisfies the constraints including those on dark matter self-interactions. The state can be seen in future direct detection such as LUX-ZEPLIN, and in the minimal scenario its decay length is long enough to give a disappearing track or a long-lived-particle signature at the LHC.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-setting">The Setting</h3>
+<p>"Supersymmetric Twin Higgs models ameliorate the fine-tuning of the electroweak scale originating from the heavy scalar top partners required by the non-discovery of them at the Large Hadron Collider. If the Lightest Supersymmetric Particle resides in the twin sector, it may play the role of dark matter even if it is charged under twin gauge interactions."</p>
+<h3 id="the-candidate">The Candidate</h3>
+<p>"We show that the twin stau is a viable candidate for charged dark matter, even if the twin electromagnetic gauge symmetry is unbroken, with thermal relic abundance that naturally matches the observed dark matter abundance. A wide parameter space satisfies all the experimental constraints including those on dark matter self-interactions."</p>
+<h3 id="the-probes">The Probes</h3>
+<p>"Twin stau dark matter can be observed in future direct detection experiments such as LUX-ZEPLIN. The stau has a mass in the range of 300-500 GeV, and in the minimal scenario, has a decay length long enough to be observed as a disappearing track or a long-lived particle at the Large Hadron Collider."</p>
+<h3 id="why-charged-dark-matter-is-allowed">Why Charged Dark Matter Is Allowed</h3>
+<p>A twin-charged state is neutral under the visible gauge group, so it does not scatter through the visible photon; the twin charge is invisible to all visible probes except through the tiny mixing, which is what keeps the candidate consistent.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-charge-under-a-hidden-group-is-not-charge">1. Charge under a hidden group is not charge</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> A state charged under a second electromagnetic group is electrically neutral to us, so the usual charged-dark-matter constraints do not apply.</p>
+<p><strong>What it would add.</strong> A precise statement of what "neutral" means relative to a gauge group, which the corpus's charge assignment discussion would benefit from.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-gauge-group-of-the-standard-model.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus has one gauge group.</p>
+<h3 id="2-a-disappearing-track">2. A disappearing track</h3>
+<p><strong>The idea.</strong> <em>(a prediction.)</em> A long-lived charged particle that leaves a short track and then decays invisibly.</p>
+<p><strong>What it would add.</strong> A signature type not in the corpus's empirical inventory.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-kms-condition-and-the-biquaternion-framework.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural; the corpus has no long-lived charged state.</p>
+<h3 id="3-self-interaction-constraints-on-dark-matter">3. Self-interaction constraints on dark matter</h3>
+<p><strong>The idea.</strong> <em>(a bound.)</em> The dark matter's own scattering cross section is bounded by halo observations.</p>
+<p><strong>What it would add.</strong> A constraint on a dark sector's couplings from astrophysics.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/three-gaps-in-the-standard-model.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus has no dark sector coupling.</p>
+<h3 id="4-a-relic-abundance-fixed-by-twin-gauge-interactions">4. A relic abundance fixed by twin gauge interactions</h3>
+<p><strong>The idea.</strong> <em>(a number.)</em> $300$–$500$ GeV gives the observed abundance through thermal freeze-out.</p>
+<p><strong>What it would add.</strong> A candidate whose mass window is narrow because the annihilation is fixed.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-empirical-status-of-the-biquaternion-framework.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neutrino Mass in Left-Right Symmetry: From Majorana Signals to Dirac Predictions — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Tello - Neutrino Mass in Left-Right Symmetry - From Majorana…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="neutrino-mass-in-left-right-symmetry-from-majorana-signals-to-dirac-predictions"><strong>Neutrino Mass in Left-Right Symmetry: From Majorana Signals to Dirac Predictions</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2610.31658 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Vladimir Tello</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 22 October 2026</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>20 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.02_neutrino-masses-mixing/Tello - Neutrino Mass in Left-Right Symmetry  - From Majorana Signals to Dirac Predictions - 2610.31658-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Tello - Neutrino Mass in Left-Right Symmetry  - From Majorana Signals to Dirac Predictions - 2610.31658.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Tello - Neutrino Mass in Left-Right Symmetry  - From Majorana Signals to Dirac Predictions - 2610.31658.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>A review of neutrino mass as a probe of parity, which then derives a single CP-odd invariant that decides whether the two lepton Yukawa matrices can share a real parity basis, and connects that invariant to strong CP.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-two-realisations">The Two Realisations</h3>
+<p>"In the Majorana theory, lepton-number violation connects the seesaw mechanism to neutrinoless double beta decay, heavy-neutrino production and the Keung--Senjanović process. The Dirac alternative removes these characteristic signals while retaining a relation between left- and right-handed flavor." The review's framing is stated at the start: "Neutrino mass is often introduced as a small addition to the Standard Model. From the viewpoint of left-right symmetry, the logical order is reversed. The starting question is why the weak interaction distinguishes left from right so completely, and whether this maximal asymmetry may be the low-energy remnant of a parity-symmetric theory."</p>
+<h3 id="one-invariant-decides-compatibility">One Invariant Decides Compatibility</h3>
+<p>"Requiring the two lepton Yukawa matrices to admit a common real parity basis turns this reconstruction into a compatibility condition that determines the allowed Dirac phase on each branch. For three generations, this requirement reduces to a single rephasing-invariant CP-odd obstruction". The object is "a Jarlskog-type CP-odd invariant": for "generic, nondegenerate three-generation Yukawas, define</p>
+<p>$$
+I_Y\equiv\frac{1}{6i}\mathrm{Tr}\left[Y_1^\ell,Y_2^\ell\right]^3 \qquad (\text{paper 19})
+$$</p>
+<p>In a basis in which $Y_1^\ell=\mathrm{diag}(y_1,y_2,y_3)$, this becomes</p>
+<p>$$
+I_Y=(y_1-y_2)(y_2-y_3)(y_3-y_1)\,\Im\left[(Y_2^\ell)_{12}(Y_2^\ell)_{23}(Y_2^\ell)_{31}\right] \qquad (\text{paper 20})
+$$</p>
+<p>Two diagonal rephasings make two off-diagonal entries of $Y_2^\ell$ real. The remaining entry can be made real if and only if their closed product is real. Consequently, $P+\mathrm{CP}_\ell$ compatibility $\Longleftrightarrow I_Y=0$ for generic three-generation Yukawas. Degenerate spectra require the usual separate treatment because of their enhanced flavor freedom."</p>
+<h3 id="the-same-obstruction-in-the-mass-basis">The Same Obstruction in the Mass Basis</h3>
+<p>"Recall the mass-weighted neutrino mismatch $X=U_\nu m_\nu$, and define</p>
+<p>$$
+G\equiv V_LXV_L^\dagger=H+\frac{i\epsilon}{2}\hat m_\ell,\qquad H\equiv\frac12V_L(X+X^\dagger)V_L^\dagger \qquad (\text{paper 22})
+$$</p>
+<p>The matrix $H$ is Hermitian, while the anti-Hermitian part of $G$ is diagonal. Hence $G$ and $H$ have identical off-diagonal entries." The invariant "also governs the right--left modulus mismatch and the relative CP orientation".</p>
+<h3 id="small-math23-large-cp-and-strong-cp">Small $\epsilon$, Large CP, and Strong CP</h3>
+<p>"The physical strong-CP angle is $\bar\theta=\theta_{\rm QCD}+\arg\det(M_uM_d)$. Parity restricts the bare QCD angle to $0$ or $\pi$. We choose the parity branch with $\theta_{\rm QCD}=0$ ... On a matched quark parity branch $S=(S_u,S_d)$, the induced strong-CP phase is $\bar\theta_S=C_q^{(S)}\epsilon+O(\epsilon^2)$" with</p>
+<p>$$
+C_q^{(S)}=\frac12\sum_{i,j}s_{u_i}s_{d_j}|(V_{\rm CKM})_{ij}|^2\left(\frac{m_{u_i}}{m_{d_j}}-\frac{m_{d_j}}{m_{u_i}}\right) \qquad (\text{paper 47})
+$$</p>
+<p>"with the familiar scaling $\bar\theta\sim(m_t/2m_b)\epsilon$ corresponding to the dominant term on the conventional branch", and the leptonic deformation is bounded by the unitarity condition, $|\epsilon|_{\rm max}\sim m_{\rm lightest}/m_\tau$ up to mixing and branch factors, so "the absolute neutrino mass therefore controls both the existence of the reconstruction and the amount of parity breaking available to generate leptonic CP violation". Then "a deformation small enough to satisfy the strong-CP bound can still generate sizable, and on some branches maximal, leptonic CP violation", and "for compressed mixed-sign neutrino spectra, a tiny parity deformation can nevertheless generate large leptonic CP violation, despite stringent strong-CP constraints. The resulting branch-dependent correlations connect leptonic CP, the absolute neutrino mass and strong CP."</p>
+<h3 id="a-warning-about-limits">A Warning About Limits</h3>
+<p>"The inverse dependence on $\epsilon$ in Eq. (45) cannot be extrapolated to $\epsilon=0$. Between the controlled limits, the response can become large and must be obtained from the nonlinear compatibility condition."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-loop-of-three-phases-that-cannot-be-untwisted">1. A loop of three phases that cannot be untwisted</h3>
+<p><strong>The idea.</strong> <em>(a closure argument.)</em> Three off-diagonal entries of a matrix, multiplied around the cycle $1\to2\to3\to1$. Two of them can be made real by rephasing the flavours; the third can be made real only if the product is real. That is the whole content of "the matrices can share a real basis", and it is the same shape as the unitarity-triangle area.</p>
+<p><strong>What it would add.</strong> The corpus's CP material is built on the Jarlskog invariant; this gives the general form of such an obstruction and its geometric meaning — a product around a closed loop. It can be stated without any left-right input, which makes it broadly usable.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code> and <code>articles_physics/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural; the corpus has the commutator and the trace.</p>
+<h3 id="2-one-parameter-two-opposing-constraints">2. One parameter, two opposing constraints</h3>
+<p><strong>The idea.</strong> <em>(a tension.)</em> $\epsilon$ induces strong CP linearly, so it must be small; the same $\epsilon$ can generate maximal leptonic CP on compressed branches. The constraints pull in opposite directions and the resolution is the branch structure.</p>
+<p><strong>What it would add.</strong> A rich worked case for the corpus's recurring question of how a small parameter can have a large effect — and the answer that it does so only in a corner of the spectrum.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-theta-parameter-and-strong-cp-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's strong-CP article does not have a parity-induced contribution to $\bar\theta$; the formula (47) would need the quark signs.</p>
+<h3 id="3-a-review-that-commits-to-a-thesis">3. A review that commits to a thesis</h3>
+<p><strong>The idea.</strong> <em>(a presentation.)</em> The paper is a review, but it is organised around one claim — that neutrino mass belongs to parity, not to a small addition — and everything is ordered to support it.</p>
+<p><strong>What it would add.</strong> A model for how the corpus's own survey articles can avoid becoming lists: choose the order of explanation, then let the literature fill it.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-the-same-obstruction-appears-in-two-bases">4. The same obstruction appears in two bases</h3>
+<p><strong>The idea.</strong> <em>(a structural note.)</em> $I_Y$ in the Yukawa basis and the off-diagonal structure of $G$ in the mass basis are two views of one condition. A quantity that is basis-independent can be computed wherever it is convenient.</p>
+<p><strong>What it would add.</strong> A concrete demonstration of invariance as a working tool rather than a slogan: change basis, keep the number.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-algebraic-vocabulary-element-conjugations-six-subspaces-and-two-ledgers.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

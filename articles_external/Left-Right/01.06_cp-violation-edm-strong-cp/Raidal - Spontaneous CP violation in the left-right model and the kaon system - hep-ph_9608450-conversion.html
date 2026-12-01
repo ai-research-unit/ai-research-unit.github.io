@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spontaneous CP-Violation in the Left-Right Model and the Kaon System — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.06_cp-violation-edm-strong-cp/Raidal - Spontaneous CP violation in the left-right model and…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="spontaneous-cp-violation-in-the-left-right-model-and-the-kaon-system"><strong>Spontaneous CP-Violation in the Left-Right Model and the Kaon System</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/9608450</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>G. Barenboim, J. Bernabéu, M. Raidal</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 27 August 1996</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (FTUV/96-24, IFIC/96-26)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>22 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.06_cp-violation-edm-strong-cp/Raidal - Spontaneous CP violation in the left-right model and the kaon system - hep-ph_9608450-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.06_cp-violation-edm-strong-cp/Raidal - Spontaneous CP violation in the left-right model and the kaon system - hep-ph_9608450.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.06_cp-violation-edm-strong-cp/Raidal - Spontaneous CP violation in the left-right model and the kaon system - hep-ph_9608450.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the last author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper presents a left-right model with spontaneous CP breakdown, extracts bounds from $\epsilon$ in the kaon system, finds the right-handed boson mostly below 10 TeV, and shows that many sign combinations of quark masses are excluded while $\epsilon'/\epsilon$ comes out around $10^{-4}$.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-model">The Model</h3>
+<p>"A left-right model with spontaneous CP breakdown, consistent with the particle physics phenomenology, is presented."</p>
+<h3 id="the-constraints">The Constraints</h3>
+<p>"Constraints on free parameters of the model: mass of the new right handed gauge boson $M_2$ and ratio $r$ of the two vacuum expectation values of the bidoublet, are found from the measurement of $\epsilon$ in the kaon system."</p>
+<h3 id="the-bound">The Bound</h3>
+<p>"For most of the parameter space, $M_2$ is restricted to be below 10 TeV."</p>
+<h3 id="the-exception">The Exception</h3>
+<p>"Higher masses can be achieved only by fine tuning of Kobayashi-Maskawa matrix elements, quark masses, $r$ and the phase $\alpha$ which is the unique source of CP-violation in the model."</p>
+<h3 id="the-signs">The Signs</h3>
+<p>"Large number of combinations of signs of quark masses, which are observables of the model, are found to be not allowed since they contradict with data."</p>
+<h3 id="the-prediction">The Prediction</h3>
+<p>"The range of $\epsilon'/\epsilon$ the model predicts is around $10^{-4}$ in magnitude."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-signs-of-quark-masses-as-observables">1. Signs of quark masses as observables</h3>
+<p><strong>the idea.</strong> <em>(a subtlety.)</em> With right-handed currents, the sign of a quark mass can be rotated away in the Standard Model but not here, so it becomes measurable.</p>
+<p><strong>What it would add.</strong> A genuinely new observable that the corpus's mass discussion never contemplates.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-one-phase-for-everything">2. One phase for everything</h3>
+<p><strong>the idea.</strong> <em>(an economy.)</em> A single phase $\alpha$ is the only source of CP violation, so every observable is a function of one number.</p>
+<p><strong>What it would add.</strong> The strongest possible economy claim, which the corpus's parameter counting could test.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-fine-tuning-as-the-price-of-a-high-scale">3. Fine tuning as the price of a high scale</h3>
+<p><strong>the idea.</strong> <em>(a trade.)</em> Heavier bosons are reachable only by tuning several quantities against each other.</p>
+<p><strong>What it would add.</strong> A quantitative statement of the scale-naturalness trade-off.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-prediction-below-the-measurement">4. A prediction below the measurement</h3>
+<p><strong>the idea.</strong> <em>(a test.)</em> $\epsilon'/\epsilon$ at $10^{-4}$ is smaller than the observed value, which the paper records as a distinctive signature.</p>
+<p><strong>What it would add.</strong> An example where being too small is itself informative.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

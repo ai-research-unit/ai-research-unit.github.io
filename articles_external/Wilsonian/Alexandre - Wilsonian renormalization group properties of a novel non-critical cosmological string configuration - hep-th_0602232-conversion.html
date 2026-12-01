@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wilsonian renormalization group properties of a novel non-critical cosmological string configuration — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Alexandre - Wilsonian renormalization group properties of a novel non-critical cosmological…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="wilsonian-renormalization-group-properties-of-a-novel-non-critical-cosmological-string-configuration"><strong>Wilsonian renormalization group properties of a novel non-critical cosmological string configuration</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-th/0602232</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Jean Alexandre, Nick E. Mavromatos</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v3, 14 February 2007</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>conference talk (University of Southampton, September 2005)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>8 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Alexandre - Wilsonian renormalization group properties of a novel non-critical cosmological string configuration - hep-th_0602232-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Alexandre - Wilsonian renormalization group properties of a novel non-critical cosmological string configuration - hep-th_0602232.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/quantum-thermodynamics-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Alexandre - Wilsonian renormalization group properties of a novel non-critical cosmological string configuration - hep-th_0602232.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Shows that an exact non-critical-string cosmological configuration of dilaton and graviton backgrounds <strong>is an infrared-stable fixed point of an exact Wilsonian renormalization group equation</strong>.</p>
+<p>The claim is worth pausing on: a specific, time-dependent spacetime solution is identified with a fixed point of the flow. Not "the solution is approximately scale invariant" but "the solution <em>is</em> a fixed point".</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<blockquote>
+<p>"We show that an exact, non-critical-string cosmological configuration of dilaton and graviton backgrounds, found in [1], constitutes an infrared stable fixed point of an exact Wilsonian renormalization group equation."</p>
+<p>"A new non-perturbative time-dependent configuration of the bosonic string was found in [1], described by the action [...]"</p>
+</blockquote>
+<p>Two ingredients combined: a non-perturbative time-dependent configuration of the bosonic string (from earlier work), and an exact Wilsonian equation. The configuration turns out to be IR stable — perturbations flow <em>towards</em> it.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-spacetime-solution-can-be-a-fixed-point-of-the-rg">1. A spacetime solution can be a fixed point of the RG</h3>
+<p><strong>The idea.</strong> The cosmological configuration is not merely a solution of the field equations; it is a fixed point of the Wilsonian flow, and an IR-stable one. So the flow's asymptotics select the spacetime, and stability of the spacetime is the statement that the fixed point is attractive.</p>
+<p><strong>What it would add.</strong> A unification the corpus should be able to use: the criterion for a viable background is not just "solves the equations" but "is a stable fixed point of the flow". That is a stronger and more explanatory criterion, and it immediately gives a notion of stability (attractiveness) and a notion of naturalness (basin of attraction) for spacetimes. If the corpus has a preferred background, testing whether it is an IR fixed point is a well-defined programme.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/quantum-thermodynamics-in-biquaternionic-form.md</code> — a structural addition.</p>
+<p><strong>What stands in the way.</strong> Requires an exact flow equation in which the background appears, which is a strong requirement.</p>
+<h3 id="2-non-perturbative-configurations-can-be-exact-fixed-points">2. Non-perturbative configurations can be exact fixed points</h3>
+<p><strong>The idea.</strong> The configuration is non-perturbative and time-dependent, and still an exact fixed point of an exact equation — not a perturbative approximation.</p>
+<p><strong>What it would add.</strong> Reassurance that exact statements survive in non-perturbative, time-dependent settings. If the corpus's results are exact only in static or perturbative regimes, this is evidence that exactness is not confined there — and that time dependence and exactness are compatible.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/quantum-thermodynamics-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> The construction depends on string-specific structures.</p>
+<h3 id="3-ir-stability-as-the-selection-principle-among-solutions">3. IR stability as the selection principle among solutions</h3>
+<p><strong>The idea.</strong> Among configurations satisfying the equations, the ones that survive are the IR-stable fixed points: perturbations flow to them, not away.</p>
+<p><strong>What it would add.</strong> A selection principle that does not require fine-tuned initial conditions. In cosmology there are many solutions; the physically relevant ones should be attractors. This paper gives the RG version of that intuition, and it is a criterion the corpus can apply whenever it has more than one candidate background.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/quantum-thermodynamics-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Requires the stability analysis to be feasible.</p>
+<p><em>Not absorbed:</em> the dilaton–graviton configuration, the exact Wilsonian equation used, and the demonstration of infrared stability.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

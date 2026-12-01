@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Supersymmetry and Large Scale Left-Right Symmetry — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Senjanovic - Supersymmetry and Large Scale Left-Right Symmetry -…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="supersymmetry-and-large-scale-left-right-symmetry"><strong>Supersymmetry and Large Scale Left-Right Symmetry</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/9712551</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Charanjit S. Aulakh, Alejandra Melfo, Andrija Rašin, Goran Senjanović</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 18 February 1998</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>30 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/02_supersymmetric/Senjanovic - Supersymmetry and Large Scale Left-Right Symmetry - hep-ph_9712551-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Senjanovic - Supersymmetry and Large Scale Left-Right Symmetry - hep-ph_9712551.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-threshold-scales.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Senjanovic - Supersymmetry and Large Scale Left-Right Symmetry - hep-ph_9712551.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the fourth author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper shows the low-energy limit of the minimal models is the supersymmetric standard model with exact R parity, predicts light scalars and fermions well below the breaking scales, notes that the non-renormalisable version predicts light doubly charged supermultiplets that may be reachable while the renormalisable one leaves the parity scale undetermined and the non-renormalisable one requires it above $10^{10}$ to $10^{12}$ GeV, and observes that the see-saw differs between the two versions with consequences for neutrino masses.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-result">The Result</h3>
+<p>"We show that the low energy limit of the minimal supersymmetric Left-Right models is the supersymmetric standard model with an exact R-parity."</p>
+<h3 id="the-light-states">The Light States</h3>
+<p>"The theory predicts a number of light Higgs scalars and fermions with masses much below the $B-L$ and $SU(2)_R$ breaking scales."</p>
+<h3 id="the-sharp-prediction">The Sharp Prediction</h3>
+<p>"The non-renormalizable version of the theory has a striking prediction of light doubly charged supermultiplets which may be accessible to experiment."</p>
+<h3 id="the-scale">The Scale</h3>
+<p>"in the renormalizable case the scale of parity breaking is undetermined, in the nonrenormalizable one it must be bigger than about $10^{10}-10^{12}$ GeV"</p>
+<h3 id="the-neutrinos">The Neutrinos</h3>
+<p>"The precise nature of the see-saw mechanism differs in the two versions, and has important implications for neutrino masses."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-scale-that-only-higher-operators-fix">1. A scale that only higher operators fix</h3>
+<p><strong>the idea.</strong> <em>(a contrast.)</em> Without non-renormalisable terms the scale floats; with them it is bounded.</p>
+<p><strong>What it would add.</strong> A clean statement of what fixes a scale.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-threshold-scales.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-r-parity-from-a-gauge-principle">2. R parity from a gauge principle</h3>
+<p><strong>the idea.</strong> <em>(an argument.)</em> The discrete symmetry survives because gauge symmetries resist gravitational violation.</p>
+<p><strong>What it would add.</strong> A defence the corpus's supersymmetry article needs.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/supersymmetric-quantum-physics-in-the-biquaternion-framework.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-a-see-saw-that-depends-on-the-version">3. A see-saw that depends on the version</h3>
+<p><strong>the idea.</strong> <em>(a dependence.)</em> Two completions of one model give different neutrino physics.</p>
+<p><strong>What it would add.</strong> A warning that the low-energy theory underdetermines the mass mechanism.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-supermultiplets-not-single-states">4. Supermultiplets, not single states</h3>
+<p><strong>the idea.</strong> <em>(a content.)</em> Whole multiplets are predicted light together.</p>
+<p><strong>What it would add.</strong> The supersymmetric version of a scalar prediction.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-scalar-content-one-matrix-and-ten-survivors.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Are the New Physics Contributions from the Left-Right Symmetric Model Important for the Indirect CP Violation in the Neutral $B$ Mesons? — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.06_cp-violation-edm-strong-cp/Quimbay - Are the New Physics Contributions from the…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="are-the-new-physics-contributions-from-the-left-right-symmetric-model-important-for-the-indirect-cp-violation-in-the-neutral-math10-mesons"><strong>Are the New Physics Contributions from the Left-Right Symmetric Model Important for the Indirect CP Violation in the Neutral $B$ Mesons?</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/0301251</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Yeinzon Rodríguez, Carlos Quimbay</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v3, 8 June 2005</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>19 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.06_cp-violation-edm-strong-cp/Quimbay - Are the New Physics Contributions from the Left-Right Symmetric Model Important for the Indirect CP Violation in the Neutral B Mesons - hep-ph_0301251-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.06_cp-violation-edm-strong-cp/Quimbay - Are the New Physics Contributions from the Left-Right Symmetric Model Important for the Indirect CP Violation in the Neutral B Mesons - hep-ph_0301251.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.06_cp-violation-edm-strong-cp/Quimbay - Are the New Physics Contributions from the Left-Right Symmetric Model Important for the Indirect CP Violation in the Neutral B Mesons - hep-ph_0301251.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the second author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper argues that the interesting left-right deviations in neutral $B$ mixing require a right-handed scale near 1 TeV, and that with the conservative $v_R$ of at least $10^7$ GeV implied by neutrino masses, the indirect CP violation shows no observable deviation from the Standard Model.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-situation">The Situation</h3>
+<p>"Several works analyzing the new physics contributions from the Left-Right Symmetric Model to the CP violation phenomena in the neutral B mesons can be found in the literature. These works exhibit interesting and experimentally sensible deviations from the Standard Model predictions but at the expense of considering a low right scale $v_R$ around 1 TeV."</p>
+<h3 id="the-correction">The Correction</h3>
+<p>"However, when we stick to the more conservative estimates for $v_R$ which say that it must be at least $10^7$ GeV, no experimentally sensible deviations from the Standard Model appear for indirect CP violation."</p>
+<h3 id="the-origin-of-the-estimate">The Origin of the Estimate</h3>
+<p>"This estimate for $v_R$ arises when the generation of neutrino masses is considered."</p>
+<h3 id="the-honesty">The Honesty</h3>
+<p>"In spite of the fact that this scenario is much less interesting and says nothing new about both the CP violation phenomenon and the structure of the Left-Right Symmetric Model, this possibility must be taken into account for the sake of completeness and when considering the see-saw mechanism that provides masses to the neutrino sector."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-two-constraints-pull-in-opposite-directions">1. Two constraints pull in opposite directions</h3>
+<p><strong>the idea.</strong> <em>(a tension.)</em> Flavour anomalies want a low right scale, neutrino masses want a high one, and the two cannot both be satisfied.</p>
+<p><strong>What it would add.</strong> The central structural tension of the whole corpus, stated plainly.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-a-negative-answer-to-a-question-in-the-title">2. A negative answer to a question in the title</h3>
+<p><strong>the idea.</strong> <em>(a form.)</em> The title asks whether the contributions matter and the paper answers no, given the mass scale. A decisive negative is a result.</p>
+<p><strong>What it would add.</strong> A model of how to report a null finding.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-the-same-model-two-regimes">3. The same model, two regimes</h3>
+<p><strong>the idea.</strong> <em>(a lesson.)</em> Nothing in the Lagrangian changes between the two answers; only the value of the scale does.</p>
+<p><strong>What it would add.</strong> A clear demonstration that phenomenology is a function of the scale.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-vacuum-expectation-values-as-the-source-of-phases">4. Vacuum expectation values as the source of phases</h3>
+<p><strong>the idea.</strong> <em>(a remark.)</em> The model has one complex bidoublet vacuum for quarks and complex triplet vacuums for leptons, so each sector has its own phase.</p>
+<p><strong>What it would add.</strong> A precise map of where phases sit, useful to the corpus's vacuum articles.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-theta-vacuum-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>keV Sterile Neutrino as Dark Matter in a Doublet Left-Right Symmetric Model with $A_4$ Modular Symmetry — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.05_dark-matter/Das - keV sterile neutrino as dark matter in doublet left-right symmetric…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="kev-sterile-neutrino-as-dark-matter-in-a-doublet-left-right-symmetric-model-with-math10-modular-symmetry"><strong>keV Sterile Neutrino as Dark Matter in a Doublet Left-Right Symmetric Model with $A_4$ Modular Symmetry</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2502.18869 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Ankita Kakoti, Mrinal Kumar Das</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v3, 27 November 2025</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>accepted for publication in Progress of Theoretical and Experimental Physics</td>
+</tr>
+<tr>
+<td>length</td>
+<td>26 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.05_dark-matter/Das - keV sterile neutrino as dark matter in doublet left-right symmetric model with A_4 modular symmetry - 2502.18869-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.05_dark-matter/Das - keV sterile neutrino as dark matter in doublet left-right symmetric model with A_4 modular symmetry - 2502.18869.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-pmns-matrix-and-lepton-mixing.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.05_dark-matter/Das - keV sterile neutrino as dark matter in doublet left-right symmetric model with A_4 modular symmetry - 2502.18869.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the last author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper extends a doublet left-right model by one sterile fermion per generation, uses $A_4$ modular symmetry so that no extra flavons are needed, generates the light masses by a double seesaw, and takes the lightest sterile state as keV dark matter.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-extension">The Extension</h3>
+<p>"Left-Right Symmetric Model (LRSM) in this work is extended with a sterile fermion per generation, the lightest of the same is considered to be a suitable dark matter candidate for the study and analysis of the associated properties."</p>
+<h3 id="the-symmetry">The Symmetry</h3>
+<p>"The model has been realized using $A_4$ modular symmetry, the advantage being the non-requirement of the use of extra fields, hence keeping the model minimal."</p>
+<h3 id="the-mass-mechanism">The Mass Mechanism</h3>
+<p>"Because of the extension of LRSM with the sterile fermion, the neutrino mass in this work will be generated by the double seesaw mechanism."</p>
+<h3 id="the-phenomenology">The Phenomenology</h3>
+<p>"for phenomenological studies, we have considered neutrinoless double beta decay."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-modular-symmetry-replaces-flavons">1. Modular symmetry replaces flavons</h3>
+<p><strong>The idea.</strong> <em>(a device.)</em> If the symmetry acts on a modulus rather than on vacuum expectation values of new scalars, the same predictions come without extra fields.</p>
+<p><strong>What it would add.</strong> A modern alternative to the flavon constructions the corpus's flavour articles use, and a genuine reduction in field content.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-pmns-matrix-and-lepton-mixing.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-double-seesaw">2. Double seesaw</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> With a sterile singlet added, the light mass is suppressed twice: once by the right-handed scale and once by the singlet scale.</p>
+<p><strong>What it would add.</strong> A third mechanism for the corpus's seesaw article, which covers type I and II.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-kev-means-warm-not-cold">3. keV means warm, not cold</h3>
+<p><strong>The idea.</strong> <em>(a constraint.)</em> A keV mass gives a warm spectrum, which is disfavoured by structure formation unless the production is non-thermal or the abundance is diluted.</p>
+<p><strong>What it would add.</strong> A cosmological tension the corpus's dark matter discussion omits.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/cosmology-in-the-biquaternion-framework-the-carried-metric-and-the-missing-source.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-minimality-by-counting-fields">4. Minimality by counting fields</h3>
+<p><strong>The idea.</strong> <em>(a criterion.)</em> The claim to minimality is a claim about the number of new fields, stated exactly. It can be checked.</p>
+<p><strong>What it would add.</strong> A concrete use of the corpus's parameter-counting habit as a model-selection criterion.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

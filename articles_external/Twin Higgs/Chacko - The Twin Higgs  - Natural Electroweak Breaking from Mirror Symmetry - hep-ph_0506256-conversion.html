@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Twin Higgs: Natural Electroweak Breaking from Mirror Symmetry — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Twin Higgs/Chacko - The Twin Higgs - Natural Electroweak Breaking from Mirror Symmetry -…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-twin-higgs-natural-electroweak-breaking-from-mirror-symmetry"><strong>The Twin Higgs: Natural Electroweak Breaking from Mirror Symmetry</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/0506256</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Z. Chacko, Hock-Seng Goh, Roni Harnik</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 7 February 2015</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>Phys. Rev. Lett. 96, 231802 (2006)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>4 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Twin Higgs/Chacko - The Twin Higgs  - Natural Electroweak Breaking from Mirror Symmetry - hep-ph_0506256-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Twin Higgs/Chacko - The Twin Higgs  - Natural Electroweak Breaking from Mirror Symmetry - hep-ph_0506256.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-hierarchy-problem-and-naturalness.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Twin Higgs/Chacko - The Twin Higgs  - Natural Electroweak Breaking from Mirror Symmetry - hep-ph_0506256.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>This is the paper that introduces the twin Higgs. It proposes that every Standard Model particle has a partner charged under a mirror copy of the gauge group, with a discrete symmetry interchanging them, and that the Higgs sector respects an approximate global symmetry under which the Higgs is a pseudo-Goldstone boson. The discrete symmetry forces every quadratically divergent correction to the Goldstone potential into the symmetric form, so the weak scale is protected up to $5$–$10$ TeV while all the partners are neutral under the Standard Model. The mechanism is presented at the level of the scalar potential and its one-loop structure, with a concrete model and a discussion of precision electroweak constraints; no collider simulation is performed.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-proposal">The Proposal</h3>
+<p>"We present 'twin Higgs models', simple realizations of the Higgs as a pseudo-Goldstone boson that protect the weak scale from radiative corrections up to scales of order $5$–$10$ TeV. In the ultra-violet these theories have a discrete symmetry which interchanges each Standard Model particle with a corresponding particle which transforms under a twin or mirror Standard Model gauge group."</p>
+<h3 id="the-mechanism">The Mechanism</h3>
+<p>"In addition, the Higgs sector respects an approximate global symmetry. When this global symmetry is broken, the discrete symmetry tightly constrains the form of corrections to the pseudo-Goldstone Higgs potential, allowing natural electroweak symmetry breaking." The constraining works because the divergent part of the one-loop potential must be invariant under the interchange, hence under the global symmetry, so it cannot contribute a mass to the Goldstone.</p>
+<h3 id="the-consequence-for-searches">The Consequence for Searches</h3>
+<p>"Precision electroweak constraints are satisfied by construction." The claim of the letter is stated against the prevailing expectation: "These models demonstrate that, contrary to the conventional wisdom, stabilizing the weak scale does not require new light particles charged under the Standard Model gauge groups."</p>
+<h3 id="the-structure-of-the-sector">The Structure of the Sector</h3>
+<p>The mirror sector contains a copy of every Standard Model field with its own $SU(3)\times SU(2)\times U(1)$, so that the top partner, which is the source of the largest divergence, is a twin top that is colour-neutral in the visible sector. The global symmetry is broken spontaneously at a scale $f$, and the visible and twin vacuum expectation values are related by the discrete symmetry unless it is broken.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-neutral-naturalness">1. Neutral naturalness</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> The states that cancel the quadratic divergence need not carry Standard Model charge, because the cancellation is enforced by a discrete exchange symmetry rather than by gauge couplings.</p>
+<p><strong>What it would add.</strong> A third route to naturalness, alongside supersymmetry and compositeness, with the distinguishing feature that the partners are invisible to the Standard Model gauge bosons.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-hierarchy-problem-and-naturalness.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's naturalness article has no partner sector at all, charged or neutral.</p>
+<h3 id="2-a-discrete-symmetry-acting-on-the-divergent-part-only">2. A discrete symmetry acting on the divergent part only</h3>
+<p><strong>The idea.</strong> <em>(a formula.)</em> The interchange symmetry constrains the coefficient of the quadratic divergence, while the quartic terms are free to break it, so the symmetry need not be exact in the potential.</p>
+<p><strong>What it would add.</strong> A precise statement of how much of a potential a symmetry must control to protect a mass — the analytic core of the mechanism.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus computes its one-loop potential for one field; the argument here needs two fields related by a symmetry and a comparison of their divergent parts.</p>
+<h3 id="3-a-cutoff-raised-to-ten-tev-without-charged-states">3. A cutoff raised to ten TeV without charged states</h3>
+<p><strong>The idea.</strong> <em>(a bound.)</em> The mechanisms holds to $5$–$10$ TeV, which is where a composite or strongly coupled completion must appear.</p>
+<p><strong>What it would add.</strong> A number for how far the protection reaches.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-threshold-scales.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's scales are the Planck and electroweak ones; a third scale in between has no place in its ladder.</p>
+<h3 id="4-electroweak-precision-satisfied-by-construction">4. Electroweak precision satisfied by construction</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> Because the partners are neutral, the oblique parameters are unchanged at leading order, so the model escapes the constraints that exclude charged partners.</p>
+<p><strong>What it would add.</strong> An example of a constraint that is evaded structurally rather than numerically.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/electroweak-precision-observables.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's precision article constrains its own model; the argument here is about a sector that does not couple to the gauge bosons.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

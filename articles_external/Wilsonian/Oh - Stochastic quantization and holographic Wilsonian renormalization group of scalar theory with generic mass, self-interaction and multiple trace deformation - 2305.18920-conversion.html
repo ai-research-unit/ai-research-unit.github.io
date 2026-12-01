@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stochastic quantization and holographic Wilsonian renormalization group of scalar theory with generic mass, self-interaction and multiple trace deformation — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Oh - Stochastic quantization and holographic Wilsonian renormalization group of scalar theory…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="stochastic-quantization-and-holographic-wilsonian-renormalization-group-of-scalar-theory-with-generic-mass-self-interaction-and-multiple-trace-deformation"><strong>Stochastic quantization and holographic Wilsonian renormalization group of scalar theory with generic mass, self-interaction and multiple trace deformation</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2305.18920 [hep-th]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Gitae Kim, Ji-seong Chae, WooCheol Shin, Jae-Hyuk Oh</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v3, 26 June 2023</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>25 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Oh - Stochastic quantization and holographic Wilsonian renormalization group of scalar theory with generic mass, self-interaction and multiple trace deformation - 2305.18920-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Oh - Stochastic quantization and holographic Wilsonian renormalization group of scalar theory with generic mass, self-interaction and multiple trace deformation - 2305.18920.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Oh - Stochastic quantization and holographic Wilsonian renormalization group of scalar theory with generic mass, self-interaction and multiple trace deformation - 2305.18920.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The general statement of the series' dictionary: for a scalar of generic mass with self-interaction and $n$-multiple-trace deformation on a $d$-dimensional conformal boundary of AdS$_{d+1}$, the holographic Wilsonian RG data are reconstructed by a stochastic process once the Euclidean action is defined as $S_E\equiv-2S_B$, where $S_B=S_{ct}+S_{def}$.</p>
+<p>This is the paper in the cluster that states the identification cleanly enough to be quoted.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-dictionary">The dictionary</h3>
+<blockquote>
+<p>"We explore the mathematical relationship between holographic Wilsonian renormalization group(HWRG) and stochastic quantization(SQ) of scalar field theory with its generic mass, self-interaction and $n$-multiple-trace deformation on the $d$-dimensional conformal boundary defined in AdS$_{d+1}$ spacetime. We understand that once we define our Euclidean action, $S_E$ as $S_E\equiv-2S_B$, then the stochastic process will reconstruct the holographic Wilsonian renormalization group data via solving Langevin equation and computing stochastic correlation functions."</p>
+</blockquote>
+<h3 id="the-decomposition">The decomposition</h3>
+<blockquote>
+<p>"The $S_B$ is given by $S_B=S_{ct}+S_{def}$, where $S_{ct}$ is the boundary counter term and $S_{def}$ is the boundary deformation which gives a boundary condition. In our study, we choose the boundary condition adding (marginal) $n$-multiple trace deformation to the holographic dual field theory."</p>
+</blockquote>
+<p>So the boundary action has two parts with different roles: the counterterm makes the on-shell action finite, the deformation sets the boundary condition. Only the second enters as the "source" structure that the stochastic process reconstructs. That decomposition is the technical heart of why the map works.</p>
+<h3 id="the-general-ladder">The general ladder</h3>
+<blockquote>
+<p>"we establish maps between fictitious time, $t$ evolution of stochastic $n$-point, $(2n-2)$-point correlation functions and the (AdS) radial, $r$ evolution of $n$-multiple-trace and $(2n-2)$-multiple-trace deformations respectively once we take identi[fication $t=r$]"</p>
+</blockquote>
+<p>The pattern: an $n$-point stochastic correlator tracks an $n$-multiple-trace deformation, and a $(2n-2)$-point correlator tracks a $(2n-2)$-multiple-trace deformation. The shift from $n$ to $2n-2$ is the nontrivial part.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-split-the-boundary-action-into-counterterm-and-deformation-before-identifying-anything">1. Split the boundary action into counterterm and deformation before identifying anything</h3>
+<p><strong>The idea.</strong> $S_B=S_{ct}+S_{def}$: one part diverges and is there to be subtracted, the other is finite and encodes the boundary condition. The stochastic dictionary applies with $S_E=-2S_B$; getting the split right is what makes the map work.</p>
+<p><strong>What it would add.</strong> A structural instruction for any attempt to import this. The temptation is to take the whole boundary action; the correct move is to separate the part that renormalises from the part that deforms. In the corpus's own language, this is the difference between the divergent vacuum piece and the state-dependent piece — and conflating them is a common error.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, and <code>articles_physics/quantum-thermodynamics-in-biquaternionic-form.md</code> where the vacuum piece is the divergent one.</p>
+<p><strong>What stands in the way.</strong> Requires the counterterm/deformation split to be identified in the corpus.</p>
+<h3 id="2-the-correlator-to-deformation-index-shift">2. The correlator-to-deformation index shift</h3>
+<p><strong>The idea.</strong> The correspondence is not $n\leftrightarrow n$. An $n$-point stochastic correlator corresponds to an $n$-multiple-trace deformation <em>and</em> a $(2n-2)$-point correlator to a $(2n-2)$-multiple-trace deformation — two interlaced ladders with a shift.</p>
+<p><strong>What it would add.</strong> A warning against naive index matching. If the corpus tries to identify "the $n$-th moment of the flow" with "the $n$-th operator", the shift says the identification is off by a pairing. Understanding where the $2n-2$ comes from would be worth doing, because it is presumably a statement about how deformations pair into expectation values.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> The pattern is empirical within the series.</p>
+<h3 id="3-generic-mass-and-generic-deformation-the-dictionary-is-not-mass-specific">3. Generic mass and generic deformation: the dictionary is not mass-specific</h3>
+<p><strong>The idea.</strong> The map holds for a scalar of <em>generic</em> mass with generic $n$-multiple-trace deformation, not only for the conformal or massless cases treated earlier in the series.</p>
+<p><strong>What it would add.</strong> Confidence that the correspondence is structural. The earlier papers could have been accidents of conformal symmetry; this one removes mass and deformation from the list of special assumptions. For the corpus, whose fields have their own mass parameters, this is the version of the dictionary that would apply.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<p><em>Not absorbed:</em> the explicit Langevin equations for generic mass, the counterterm construction, the $n$-multiple-trace boundary conditions, and the worked reconstructions of stochastic correlation functions.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

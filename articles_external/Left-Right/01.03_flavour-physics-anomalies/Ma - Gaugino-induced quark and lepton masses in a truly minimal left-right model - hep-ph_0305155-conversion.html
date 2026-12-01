@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gaugino-Induced Quark and Lepton Masses in a Truly Minimal Left-Right Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Ma - Gaugino-induced quark and lepton masses in a truly minimal…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="gaugino-induced-quark-and-lepton-masses-in-a-truly-minimal-left-right-model"><strong>Gaugino-Induced Quark and Lepton Masses in a Truly Minimal Left-Right Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/0305155</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>J.-M. Frère, Ernest Ma</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 20 August 2003</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (UCRHEP-T354, ULB-TH/03-16, NSF-KITP-03-32)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>11 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.03_flavour-physics-anomalies/Ma - Gaugino-induced quark and lepton masses in a truly minimal left-right model - hep-ph_0305155-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Ma - Gaugino-induced quark and lepton masses in a truly minimal left-right model - hep-ph_0305155.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-chiral-condensate-and-dynamical-symmetry-breaking-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Ma - Gaugino-induced quark and lepton masses in a truly minimal left-right model - hep-ph_0305155.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper supersymmetrises the truly minimal left-right model and shows that chiral symmetry breaking then originates in the gaugino sector, with the dimension-five operators generated radiatively.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-starting-point">The Starting Point</h3>
+<p>"It has recently been proposed that all fundamental fermion masses (whether Dirac or Majorana) come from effective dimension-five operators in the context of a truly minimal left-right model."</p>
+<h3 id="the-result">The Result</h3>
+<p>"We show how a particularly economical scheme emerges in a supersymmetric framework, where chiral symmetry breaking originates in the gaugino sector."</p>
+<h3 id="the-setting">The Setting</h3>
+<p>The gauge group is $SU(3)_C\times SU(2)_L\times SU(2)_R\times U(1)_{B-L}$ with two scalar doublets only; in the supersymmetric version each doublet comes with its partner, and the gauginos supply the necessary chirality flip.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-breakdown-caused-by-the-superpartners">1. Breakdown caused by the superpartners</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> Chiral symmetry is broken by the gaugino mass, not by a scalar VEV. The order parameter belongs to the fermionic part of the multiplet.</p>
+<p><strong>What it would add.</strong> A case where the agent of a breaking is a fermion mass, which the corpus's condensate article does not consider — it treats breaking as a scalar or a condensate.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-chiral-condensate-and-dynamical-symmetry-breaking-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural for the idea; the framework needs supersymmetry.</p>
+<h3 id="2-an-economical-supersymmetric-completion">2. An economical supersymmetric completion</h3>
+<p><strong>The idea.</strong> <em>(a construction.)</em> Two doublets become two doublet pairs, and the operator that gives all masses is generated by the gaugino loop. Nothing else is added.</p>
+<p><strong>What it would add.</strong> A worked case of how much supersymmetry costs when the scalar sector is minimal to begin with.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-dimension-five-operators-do-not-need-a-heavy-scale">3. Dimension-five operators do not need a heavy scale</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> The operator's coefficient comes from a loop with gauginos and scalars of the same mass scale, not from integrating out a heavy field. The $1/M$ is a loop factor times a logarithm.</p>
+<p><strong>What it would add.</strong> A mechanism for a suppressed operator without a desert — directly relevant to the corpus's decoupling article, which assumes the suppression is a heavy mass.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-short-paper-that-answers-one-question">4. A short paper that answers one question</h3>
+<p><strong>The idea.</strong> <em>(a form.)</em> Eleven pages, one mechanism, no phenomenology. The paper exists to show that a previous construction can be made supersymmetric without new ingredients.</p>
+<p><strong>What it would add.</strong> A model for how a conversion should treat a paper whose result is a single existence statement — record the statement, then say what it does not do.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

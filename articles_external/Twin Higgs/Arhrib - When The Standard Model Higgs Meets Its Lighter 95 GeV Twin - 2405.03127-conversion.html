@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>When The Standard Model Higgs Meets Its Lighter 95 GeV Twin — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Twin Higgs/Arhrib - When The Standard Model Higgs Meets Its Lighter 95 GeV Twin - 2405.03127.pdf — a PDF…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="when-the-standard-model-higgs-meets-its-lighter-95-gev-twin"><strong>When The Standard Model Higgs Meets Its Lighter 95 GeV Twin</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2405.03127 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Abdesslam Arhrib, Khiem Hong Phan, Van Que Tran, Tzu-Chiang Yuan</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 1 July 2025</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>Nucl. Phys. B 1015 (2025) 116909</td>
+</tr>
+<tr>
+<td>length</td>
+<td>36 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Twin Higgs/Arhrib - When The Standard Model Higgs Meets Its Lighter 95 GeV Twin - 2405.03127-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Twin Higgs/Arhrib - When The Standard Model Higgs Meets Its Lighter 95 GeV Twin - 2405.03127.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-higgs-self-pieces-two-couplings-and-one-quartic.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Twin Higgs/Arhrib - When The Standard Model Higgs Meets Its Lighter 95 GeV Twin - 2405.03127.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper interprets two LHC excesses — a light scalar near 95 GeV and an excess in the rare decay $h\to Z\gamma$ of the 125 GeV Higgs — inside the minimal gauged two-Higgs-doublet model, which adds a dark sector with dark photons and a dark $Z$. It computes the decay rates of the 95 GeV scalar into Standard Model and dark particles, including charged-Higgs and hidden-fermion loops in $\gamma\gamma$ and $Z\gamma$, and scans the parameter space against theoretical and experimental constraints. The viable regions are computed by a parameter scan; the $h_{95}\to\tau^+\tau^-$ excess is found not to be reproduced.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-excesses">The Excesses</h3>
+<p>"CMS Collaboration has reported an excess in the light Higgs-boson search in the di-photon ($\gamma\gamma$) decay mode at about $95.4$ GeV based on the 8 TeV data and the full Run 2 data set at 13 TeV with the local significance of $2.9\sigma$", with signal strength</p>
+<p>$$\mu^{\mathrm{CMS}}_{\gamma\gamma}=\frac{\sigma^{\exp}(gg\to h\to\gamma\gamma)}{\sigma^{\mathrm{SM}}(gg\to H\to\gamma\gamma)}=0.33^{+0.19}_{-0.12}.$$</p>
+<p>ATLAS reports "an excess at the same mass value ... the local significance is $1.7\sigma$" with $\mu^{\mathrm{ATLAS}}_{\gamma\gamma}=0.18^{+0.1}_{-0.1}$, and "the combined local significance from ATLAS and CMS is $3.1\sigma$ and the signal strength is $\mu^{\mathrm{ATLAS+CMS}}_{\gamma\gamma}=0.24^{+0.09}_{-0.08}$". In the di-tau channel CMS reports "another local excess with a significance of $3.1\sigma$ ($2.6\sigma$) for light Higgs with mass $\sim 100$ GeV ($95$ GeV)", with $\mu^{\exp}_{\tau\tau}=1.2\pm0.5$. LEP had reported "a local significance excess of $2.3\sigma$ for the light scalar mass of" about 95 GeV.</p>
+<h3 id="the-model">The Model</h3>
+<p>The framework is "the minimal gauged two-Higgs-doublet model (G2HDM)", in which the 95 GeV scalar "$h_{95}$ can decay into particles within the dark sector via its major hidden component, including DM, dark photons, and dark $Z$ bosons, where kinematically feasible."</p>
+<h3 id="the-decays">The Decays</h3>
+<p>"The decay rate of $h_{95}$ to SM particles is significantly influenced by the mixing angle $\theta_1$, with a larger value of $|\cos(\theta_1)|$ correlating to higher decay rates. Notably, the $h_{95}\to b\bar b$ channel emerges as the predominant decay mode among SM particle final states." For the dark channels, "the decay rate of $h_{95}$ into dark sector particles strongly depends on the new gauge couplings and the masses of the final state particles", and "for a substantial gauge coupling and a low mass region of DM, the branching ratios of $h_{95}$ decaying into dark sector particles can dominate".</p>
+<h3 id="the-loops">The Loops</h3>
+<p>"In addition to the anticipated contributions from $W^\pm$ boson and SM fermions loops, our analysis found significant effects from charged Higgs loop, especially in low charged Higgs mass region. The impact of the hidden fermions loop remains negligible within our parameter range of interest." The authors add that "the signal strengths of $h_{95,125}\to\gamma\gamma$ and $Z\gamma$ can either be enhanced or suppressed depending on the constructive or destructive interference between these contributions."</p>
+<h3 id="the-outcome">The Outcome</h3>
+<p>"We found that the viable parameter space in the model can simultaneously address the excesses observed around 95 GeV in the $b\bar b$ final state channel at LEP and the di-photon final state channel at the LHC as well as the recent evidence for the 125 GeV Higgs boson decay into $Z\gamma$ at the LHC. On the other hand, the signal strength of $h_{95}\to\tau^+\tau^-$ is insufficient to account for the excess reported by CMS." Within that space, "we found a strong correlation between the signal strengths of $h_{125}\to\gamma\gamma$ and $h_{125}\to Z\gamma$, although this correlation doesn't extend to the lighter scalar $h_{95}$."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-second-scalar-degenerate-with-the-first">1. A second scalar degenerate with the first</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> Two mass eigenstates near 125 GeV, mixed by one angle, whose squared couplings add to the single-scalar value.</p>
+<p><strong>What it would add.</strong> The minimal extension of the corpus's one-doublet potential that leaves every measured single-Higgs rate intact.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's potential has one doublet and one vacuum expectation value; a second eigenstate needs a second doublet with its own vev and its own quartic.</p>
+<h3 id="2-a-scalar-below-the-electroweak-scale">2. A scalar below the electroweak scale</h3>
+<p><strong>The idea.</strong> <em>(a number.)</em> A scalar at $95.4$ GeV with a diphoton signal strength of $0.24^{+0.09}_{-0.08}$ relative to the 125 GeV state.</p>
+<p><strong>What it would add.</strong> A measured point below the scale at which the corpus's scalar sits.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-threshold-scales.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's scalar mass is fixed by its tadpole condition at the observed value; a second, lighter state requires a second potential.</p>
+<h3 id="3-dark-sector-channels-of-a-light-scalar">3. Dark-sector channels of a light scalar</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> A hidden component of the light state lets it decay invisibly, so the visible branching ratios fall without the production changing.</p>
+<p><strong>What it would add.</strong> A reason for a small signal strength that is not a small coupling.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/three-gaps-in-the-standard-model.md</code>, whose dark matter gap names the missing sector.</p>
+<p><strong>What stands in the way.</strong> The corpus has no dark sector and no gauge group beyond the Standard Model's; the dark $Z$ and the dark photon have no algebraic home.</p>
+<h3 id="4-a-charged-higgs-loop-in-math49-and-math50">4. A charged-Higgs loop in $\gamma\gamma$ and $Z\gamma$</h3>
+<p><strong>The idea.</strong> <em>(a formula.)</em> The diphoton and $Z\gamma$ amplitudes receive a charged-scalar contribution that can interfere either way with the $W$ loop.</p>
+<p><strong>What it would add.</strong> A worked example of constructive and destructive interference between two loop species.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-hvV-pieces-two-mass-term-normalisations-two-couplings-and-the-photon-that-does-not-appear.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's photon coupling is generated by the vector and fermion loops alone; a charged scalar loop needs a charged scalar.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

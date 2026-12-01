@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Radiative Origin of Fermion Mass Hierarchy in Left-Right Symmetric Theory — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Mohapatra - Radiative Origin of Fermion Mass Hierarchy in…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="radiative-origin-of-fermion-mass-hierarchy-in-left-right-symmetric-theory"><strong>Radiative Origin of Fermion Mass Hierarchy in Left-Right Symmetric Theory</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2409.04246 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Sudip Jana, Sophie Klett, Manfred Lindner, Rabindra N. Mohapatra</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 6 September 2024</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>36 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.02_neutrino-masses-mixing/Mohapatra - Radiative Origin of Fermion Mass Hierarchy in Left-Right Symmetric Theory - 2409.04246-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Mohapatra - Radiative Origin of Fermion Mass Hierarchy in Left-Right Symmetric Theory - 2409.04246.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Mohapatra - Radiative Origin of Fermion Mass Hierarchy in Left-Right Symmetric Theory - 2409.04246.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper explains the fermion mass hierarchy by the <em>rank</em> of the mass matrix: one generation per loop order, with no new scalar and no family symmetry.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-premise">The Premise</h3>
+<p>"It is well known that in the limit of zero Yukawa couplings, the standard model has a $U(3)_Q\times U(3)_\ell\times U(3)_{u_R}\times U(3)_{d_R}\times U(3)_{e_R}$ symmetry. It is generally believed that observed fermion mass hierarchy is related to the breaking of this symmetry."</p>
+<h3 id="the-rank-mechanism">The Rank Mechanism</h3>
+<p>"We use a framework where we exploit this feature and include heavy vector-like fermions in such a way that the above symmetry only holds for the usual quarks and leptons and not for the full Lagrangian. The symmetry is then partially broken at the tree-level by certain Yukawa couplings involving SM fermions with heavy vector like fermions. This gives mass only to the third generation fermions at the tree-level with the heavy vector-like fermion dynamics breaking the rest of the symmetry in higher orders, which then generates masses for the second and first generation fermions. We call this the rank mechanism and no flavons are needed."</p>
+<h3 id="rank-as-the-control-parameter">Rank as the Control Parameter</h3>
+<p>"Since $M$ has rank $2m$, the number of vector-like fermion generations provides control over the number of massive SM generations at the tree-level. We seek to find a model that realizes the fermion mass hierarchy due to successive loop suppression by using only the gauge and doublet scalar interactions and without adding any extra scalars beyond those that are necessary to implement gauge symmetry breaking. The inclusion of these loop effects should steadily increase the matrix rank until all fermions obtain" masses.</p>
+<h3 id="what-does-the-work">What Does the Work</h3>
+<p>"Unlike traditional left-right symmetric theories, where the masses of all charged fermions result from either a bidoublet Higgs field or a generalized seesaw mechanism at the tree-level, our proposal uses neither of them and relies exclusively on partial seesaw supplemented by dynamics of gauge interactions. New vector-like top and bottom-like quarks ($T$, $B$) and charged leptons ($E$) generate the masses of third-generation fermions at tree-level. The gauge interactions are, then, used to generate the masses of first and second-generation fermions at two-loop and one-loop levels, respectively, with loop factors providing the mass hierarchy."</p>
+<h3 id="the-claim-of-economy">The Claim of Economy</h3>
+<p>"Our work does not use any new scalars, which would have introduced more parameters into the model, and instead, it relies only on the gauge interactions of the left-right symmetric theory and the interactions of the Higgs field that are needed to break the gauge symmetry."</p>
+<h3 id="what-is-not-explained">What Is Not Explained</h3>
+<p>"The pattern of quark mixings, however, is not explained, although we give a fit to quark mixings using parameters of the theory." And "the neutrino sector in these models always needs a separate treatment, due to the huge mass gap between charged fermions and neutrinos."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-rank-as-a-generation-counter">1. Rank as a generation counter</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> A mass matrix of rank $r$ gives mass to $r$ states and leaves the rest massless. Loops raise the rank by one each time. So the number of massive generations <em>is</em> the loop order.</p>
+<p><strong>What it would add.</strong> A linear-algebraic reading of the hierarchy that the corpus can state cleanly: rank is an integer that counts generations, and perturbation theory increments it. Nothing about it depends on the left-right group.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-lsz-reduction-formula-in-biquaternionic-form.md</code> and <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-hierarchy-without-flavons">2. Hierarchy without flavons</h3>
+<p><strong>The idea.</strong> <em>(a comparison.)</em> The corpus's flavour articles use family symmetries and their breaking. Here the same pattern comes from loop order alone, so no symmetry, no flavon, no breaking sequence.</p>
+<p><strong>What it would add.</strong> A rival explanation to set beside the modular and discrete-symmetry papers that dominate this folder — and a testable difference: no new scalars at all.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/an-introduction-to-flavour.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-loop-order-substitutes-for-a-mass-ratio">3. Loop order substitutes for a mass ratio</h3>
+<p><strong>The idea.</strong> <em>(a quantitative rule.)</em> One loop gives $m_2/m_3$, two loops give $m_1/m_3$; the observed spread of roughly $10^{-2}$ per generation matches a typical loop factor.</p>
+<p><strong>What it would add.</strong> The cleanest statement available that a dimensionless loop factor can stand in for a hierarchy, with the ratio and the factor being the same order.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-effective-potential-and-the-coleman-weinberg-mechanism-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-the-inversion-of-first-generation-masses">4. The inversion of first-generation masses</h3>
+<p><strong>The idea.</strong> <em>(a small triumph.)</em> The mechanism also gets $m_u&lt;m_d$ while $m_t&gt;m_b$ — an inversion within one family that hierarchical schemes often get wrong.</p>
+<p><strong>What it would add.</strong> A reminder in the corpus that a hierarchy explanation must also reproduce the <em>ordering</em> anomalies, not just the size.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

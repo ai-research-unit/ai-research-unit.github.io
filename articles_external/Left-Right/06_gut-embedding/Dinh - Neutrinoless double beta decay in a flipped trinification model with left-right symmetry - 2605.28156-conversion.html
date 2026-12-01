@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neutrinoless Double Beta Decay in a Flipped Trinification Model with Left-Right Symmetry — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/06_gut-embedding/Dinh - Neutrinoless double beta decay in a flipped trinification model with…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="neutrinoless-double-beta-decay-in-a-flipped-trinification-model-with-left-right-symmetry"><strong>Neutrinoless Double Beta Decay in a Flipped Trinification Model with Left-Right Symmetry</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2605.28156 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>D. N. Dinh</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 27 May 2026</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>22 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/06_gut-embedding/Dinh - Neutrinoless double beta decay in a flipped trinification model with left-right symmetry - 2605.28156-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/06_gut-embedding/Dinh - Neutrinoless double beta decay in a flipped trinification model with left-right symmetry - 2605.28156.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-neutrino-and-majorana-fermions-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/06_gut-embedding/Dinh - Neutrinoless double beta decay in a flipped trinification model with left-right symmetry - 2605.28156.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper investigates the decay within the extended framework based on the threefold product of colour and two threefold factors with an extra Abelian group, commonly called the flipped trinification model, gives a concise overview of the theoretical structure, derives expressions for the effective Majorana mass and the half-life of the dominant channels, and carries out a numerical analysis with a discussion of the phenomenological implications.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-framework">The Framework</h3>
+<p>"We investigate neutrinoless double beta ($0\nu\beta\beta$) decay within an extended Standard Model framework based on the $SU(3)_C\otimes SU(3)_L\otimes SU(3)_R\otimes U(1)_X$ gauge symmetry, commonly referred to as the filliped trinification model."</p>
+<h3 id="the-derivation">The Derivation</h3>
+<p>"Following a concise overview of the theoretical structure, we derive expressions for the effective Majorana mass and half-life associated with the dominant decay channels."</p>
+<h3 id="the-analysis">The Analysis</h3>
+<p>"A comprehensive numerical analysis is then carried out, accompanied by a discussion of the phenomenological implications."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-threefold-groups-on-both-sides">1. Threefold groups on both sides</h3>
+<p><strong>the idea.</strong> <em>(a structure.)</em> Left and right carry the same threefold factor as colour.</p>
+<p><strong>What it would add.</strong> A symmetric content the corpus does not tabulate.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/su2l-times-su2r-two-sides-six-generators-one-group.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-a-flipped-assignment">2. A flipped assignment</h3>
+<p><strong>the idea.</strong> <em>(a variant.)</em> The Abelian charge is assigned unconventionally.</p>
+<p><strong>What it would add.</strong> A degree of freedom in building.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-effective-mass-and-half-life">3. Effective mass and half-life</h3>
+<p><strong>the idea.</strong> <em>(an output.)</em> Two numbers summarise the prediction.</p>
+<p><strong>What it would add.</strong> The standard pair for comparing with experiment.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-dominance-among-channels">4. Dominance among channels</h3>
+<p><strong>the idea.</strong> <em>(a hierarchy.)</em> One mediation outweighs the others.</p>
+<p><strong>What it would add.</strong> A reason a single term suffices.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

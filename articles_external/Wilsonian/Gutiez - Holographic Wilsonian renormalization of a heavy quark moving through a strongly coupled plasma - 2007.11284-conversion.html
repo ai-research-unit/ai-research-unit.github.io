@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Holographic Wilsonian renormalization of a heavy quark moving through a strongly coupled plasma — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Gutiez - Holographic Wilsonian renormalization of a heavy quark moving through a strongly…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="holographic-wilsonian-renormalization-of-a-heavy-quark-moving-through-a-strongly-coupled-plasma"><strong>Holographic Wilsonian renormalization of a heavy quark moving through a strongly coupled plasma</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2007.11284 [hep-th]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Daniel Gutiez, Carlos Hoyos</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>30 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Gutiez - Holographic Wilsonian renormalization of a heavy quark moving through a strongly coupled plasma - 2007.11284-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Gutiez - Holographic Wilsonian renormalization of a heavy quark moving through a strongly coupled plasma - 2007.11284.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/quantum-thermodynamics-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Gutiez - Holographic Wilsonian renormalization of a heavy quark moving through a strongly coupled plasma - 2007.11284.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>A heavy quark in a strongly coupled plasma is dual to a string in a black-brane geometry. Applying the holographic Wilsonian method to the string, the authors derive an effective string action that depends only on the geometry between the horizon and a radial cutoff — that is, only on the infrared part of the geometry.</p>
+<p>The payoff is a clean statement of Wilsonian logic in a case where the physical answer is a force: <strong>the force is independent of where the cutoff is placed, and all UV information sits in the integration constants of the flow.</strong></p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-setup">The setup</h3>
+<blockquote>
+<p>"A heavy quark moving through a strongly coupled deconfined plasma has a holographic dual description as a string moving in a black brane geometry. We apply the holographic Wilsonian renormalization method to derive a holographic effective string action dual to the heavy quark."</p>
+</blockquote>
+<h3 id="the-effective-action">The effective action</h3>
+<blockquote>
+<p>"The effective action only depends on the geometry between the black brane horizon and a cutoff localized in the radial direction, corresponding to the IR of the dual theory."</p>
+</blockquote>
+<p>Only the IR geometry. The region beyond the cutoff — the UV — has been integrated out, and its effect is entirely in the boundary data.</p>
+<h3 id="the-two-results">The two results</h3>
+<blockquote>
+<p>"We derive RG flow equations for the coefficients in the effective action and show that the force acting on the heavy quark is independent of the position of the cutoff. All the information about the UV is hidden in integration constants of the RG flo[w]"</p>
+</blockquote>
+<p>Two claims worth separating. First, the physical observable (the drag force) does not depend on the cutoff — that is what makes the computation legitimate. Second, the UV information is not lost: it is stored in integration constants. So the effective action depends on the UV <em>only through constants of integration</em>, which is the precise sense in which a Wilsonian description is complete.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-uv-information-is-carried-by-integration-constants">1. UV information is carried by integration constants</h3>
+<p><strong>The idea.</strong> Solve the flow from the IR up, and the solution has free constants. Those constants are the UV data. So the effective description is not "the IR only": it is "the IR plus a finite set of constants that encode the UV".</p>
+<p><strong>What it would add.</strong> A precise answer to "what does integrating out lose?" — nothing, provided you keep the integration constants. That is a much better answer than "the corrections are suppressed", and it explains why Wilsonian effective descriptions can be exact. For a corpus that must justify working at a finite cutoff, this is the justification: the lost information is a boundary value countably small in number, not a function.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, and <code>articles_physics/the-hierarchy-problem-and-naturalness.md</code> where what integrating out leaves behind is at issue.</p>
+<p><strong>What stands in the way.</strong> Requires the flow to be an ODE in the scale with a finite-dimensional solution space in the sector of interest.</p>
+<h3 id="2-cutoff-independence-of-an-observable-is-the-test-of-the-method">2. Cutoff independence of an observable is the test of the method</h3>
+<p><strong>The idea.</strong> The drag force does not depend on where you put the cutoff. That is not a bonus — it is the criterion that the truncation and the flow are correct.</p>
+<p><strong>What it would add.</strong> A test the corpus can apply to its own cutoff-dependent results. If a physical quantity depends on the cutoff, either the quantity is not physical as defined, or the truncation is inadequate. The clean case is the one where the dependence cancels and the residual is only in unphysical constants.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-a-dissipative-observable-computed-from-an-effective-action">3. A dissipative observable computed from an effective action</h3>
+<p><strong>The idea.</strong> The drag force is dissipative — it is friction on a moving quark. It is obtained from a Wilsonian effective action for the string, i.e. from an equilibrium-type construction. So dissipation can be extracted from an effective action without a real-time formalism.</p>
+<p><strong>What it would add.</strong> A technique relevant to the corpus's thermodynamic article, which must at some point confront dissipation. The holographic route is unavailable in general, but the structural lesson is not: the coefficient of a dissipative term can appear as a coefficient in an effective action whose flow you can compute, and the RG running of that coefficient is meaningful.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/quantum-thermodynamics-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Requires a dissipative coefficient to be identified in the corpus's effective action.</p>
+<p><em>Not absorbed:</em> the black-brane string setup, the derivation of the effective string action, the flow equations for its coefficients, and the explicit drag-force computation.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alternative Framework for the Left-Right Symmetric Model Including Vector-Like Fermions — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Bouzeraib - Alternative framework for the left-right symmetric…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="alternative-framework-for-the-left-right-symmetric-model-including-vector-like-fermions"><strong>Alternative Framework for the Left-Right Symmetric Model Including Vector-Like Fermions</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2603.07608 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Yassine Bouzeraib, Mohamed Sadek Zidi</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 8 March 2026</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>29 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.03_flavour-physics-anomalies/Bouzeraib - Alternative framework for the left-right symmetric model including vector-like fermions - 2603.07608-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Bouzeraib - Alternative framework for the left-right symmetric model including vector-like fermions - 2603.07608.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Bouzeraib - Alternative framework for the left-right symmetric model including vector-like fermions - 2603.07608.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper adds an $SU(2)_V$ group whose vector-like fermions mix with the chiral ones, so the third neutrino gets its mass from a new seesaw, and then bounds $W'$ from LHC Run II.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-extension">The Extension</h3>
+<p>"We extend the left-right symmetric model with an additional non-abelian $SU(2)$ gauge symmetry. The particle content is augmented by one generation of vector-like fermions transforming under the fundamental representation of this new gauge group. Consequently, new self-dual scalar fields have been introduced for the sake of breaking the symmetry and invoking the mixing of vector-like fermions with the chiral fermions."</p>
+<h3 id="the-split-seesaw">The Split Seesaw</h3>
+<p>"This model explains the smallness of the neutrinos masses, showing that the 1st and 2nd generation neutrinos masses are governed by the seesaw relation of the LRSM, while the 3rd generation neutrino mass is controlled by a new seesaw relation which involves the VLN."</p>
+<h3 id="the-self-duality-condition">The Self-Duality Condition</h3>
+<p>"Each of these fields satisfy the self-duality condition: $\tilde\Phi=\sigma_2\Phi^*\sigma_2=\Phi$, where $\sigma_2$ is the 2nd Pauli matrix." Two such bi-doublets, $\Phi_{VL}$ and $\Phi_{VR}$, are needed "to allow the VLFs (belonging to $SU(2)_V$) to mix" with the ordinary ones.</p>
+<h3 id="the-vacuum-choice">The Vacuum Choice</h3>
+<p>"the only consistent choice to solve eq. (33) is to set $v_L=0$ and $v_R\neq0$, where in this case, $v_R$ would be at the TeV scale." And: "we set $u_L=v_L=0$ and assume that $u_R$ and $v_R$ at the TeV scale."</p>
+<h3 id="the-search">The Search</h3>
+<p>"We investigated the production of a resonant extra charged gauge boson which decays into vector-like quarks in association with 3rd generation or into heavy Majorana neutrinos. We exploited the run II LHC data to set lower limits on the mass of $W'$, and consequentially on the $Z'$. We find that the most restrictive constraints come from the decay of the $W'$ to the 2nd generation heavy Majorana neutrinos."</p>
+<h3 id="the-numbers">The Numbers</h3>
+<p>Table 1 gives $m_{W'}$ limits for couplings $g_V=g,1,2,3$: from $2.90$ TeV (VLQ channel, $g_V=g$) to $3.80$ TeV ($N_2\mu$ channel, $g_V=3$), with the indirect $m_{Z'}$ limits in parentheses running to $6.49$ TeV. "The decay rate of the $W'$ into VLFs $EN$ is significant, on the order of 10 % ... while $W'$ decay is almost dominated by $jj$ and $tb$ channel, where both represent about 70 % of the decay rate."</p>
+<h3 id="the-width">The Width</h3>
+<p>"We have shown above that the total width-to-mass ratios of the $W'$ boson and the VLQs are relatively small ($\Gamma_{W'}/m_{W'}&lt;4\,\%$)".</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-seesaw-that-applies-to-one-generation-only">1. A seesaw that applies to one generation only</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> The first two neutrinos get the standard $v_R$ suppression; the third gets a different one, through the vector-like partner. The spectrum is built from two mechanisms, not one applied three times.</p>
+<p><strong>What it would add.</strong> A way to break the generation universality of the seesaw without breaking the gauge symmetry — which is what the observed near-degenerate heaviest neutrino and the two light ones suggest.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-self-dual-scalars-as-a-selection-rule">2. Self-dual scalars as a selection rule</h3>
+<p><strong>The idea.</strong> <em>(a construction.)</em> The condition $\tilde\Phi=\Phi$ halves the scalar content. Only self-dual bi-doublets are allowed, so the potential has fewer terms and the mixing with vector-like states is fixed.</p>
+<p><strong>What it would add.</strong> A constraint of a kind the corpus does not record: identity between a field and its conjugate as a model-building device, distinct from imposing a discrete symmetry.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-the-bound-comes-from-the-second-generation">3. The bound comes from the second generation</h3>
+<p><strong>The idea.</strong> <em>(a result.)</em> The strongest limit is not from the channel with the largest branching ratio but from $N_2\mu$; the reach depends on which heavy state the $W'$ can reach.</p>
+<p><strong>What it would add.</strong> A worked case of the corpus's point that a search's reach is set by kinematics and identification, not by coupling size.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-vector-like-quarks-as-a-decay-portal">4. Vector-like quarks as a decay portal</h3>
+<p><strong>The idea.</strong> <em>(a search strategy.)</em> Because the vector-like quark mixes with the third generation, the $W'$ acquires a decay into $tB$ at the 4 % level — small, but with a distinctive topology.</p>
+<p><strong>What it would add.</strong> A concrete rate for a channel the corpus's collider notes discuss only qualitatively.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

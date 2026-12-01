@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wilsonian effective field theory of 2D van Hove singularities — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Kapustin - Wilsonian effective field theory of 2D van Hove singularities - 1804.01713.pdf — a…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="wilsonian-effective-field-theory-of-2d-van-hove-singularities"><strong>Wilsonian effective field theory of 2D van Hove singularities</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1804.01713 [cond-mat.str-el]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Anton Kapustin, Ludwig Fidkowski, Abhishek Mishra</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>20 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Kapustin - Wilsonian effective field theory of 2D van Hove singularities - 1804.01713-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Kapustin - Wilsonian effective field theory of 2D van Hove singularities - 1804.01713.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Kapustin - Wilsonian effective field theory of 2D van Hove singularities - 1804.01713.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Constructs a Wilsonian effective field theory for 2D fermions with short-range interactions at a van Hove singularity. The construction requires subdividing the Fermi surface into regions defined by a <strong>factorisation scale</strong>, and it works: the theory is renormalisable with all counterterms well defined in the infrared.</p>
+<p>The theory has an unusual structural feature: the RG equation for the coupling has <strong>explicit dependence on the renormalisation scale</strong>, much as in theories of Wilson lines. And unlike a round Fermi surface, there are multiple marginal interactions with nontrivial flow.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-construction">The construction</h3>
+<blockquote>
+<p>"We study 2D fermions with a short-range interaction in the presence of a van Hove singularity. It is shown that this system can be consistently described by an effective field theory whose Fermi surface is subdivided into regions as defined by a factorization scale, and that the theory is renormalizable in the sense that all of the counterterms are well defined in the IR limit."</p>
+</blockquote>
+<p>The "factorisation scale" is a second scale, distinct from the RG scale: it divides the Fermi surface into patches within which the momentum dependence factorises. So the theory has two scales, and the effective description is defined with respect to both.</p>
+<h3 id="the-unusual-feature">The unusual feature</h3>
+<blockquote>
+<p>"The theory has the unusual feature that the renormalization group equation for the coupling has an explicit dependence on the renormalization scale, much as in theories of Wilson lines."</p>
+</blockquote>
+<p>An explicit scale dependence in the RG equation — not merely through the couplings but explicitly. This breaks the standard assumption that the $\beta$-function is a function of couplings alone. The comparison to Wilson lines is telling: there, the scale appears explicitly because the line's length is physical.</p>
+<h3 id="the-contrast">The contrast</h3>
+<blockquote>
+<p>"In contrast to the case of a round Fermi surface, there are multiple marginal interactions with nontrivial RG flow."</p>
+</blockquote>
+<p>Multiple marginal interactions, all flowing. A round Fermi surface has essentially one; the singular one has a family.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-an-rg-equation-can-depend-explicitly-on-the-scale">1. An RG equation can depend explicitly on the scale</h3>
+<p><strong>The idea.</strong> Usually $\beta=\beta(g)$: the flow at a point depends only on where you are, not on the scale itself. Here the equation has explicit scale dependence, so the flow is not autonomous — the vector field changes with the parameter along which you flow.</p>
+<p><strong>What it would add.</strong> A structurally important case the corpus may need. If its flow equation has explicit scale dependence, then the standard autonomous-dynamical-systems picture fails: there are no fixed points in the usual sense (a fixed point requires the vector field to vanish, but here it changes with scale), and the analysis must be rethought — for instance by treating the scale as an extra coordinate and looking for fixed <em>points in the extended space</em>. Recognising this situation early prevents a fruitless search for ordinary fixed points. The Wilson-line comparison suggests where such behaviour comes from: a physically extended object whose size is itself a scale.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code> — a structural qualification of the fixed-point analysis.</p>
+<p><strong>What stands in the way.</strong> Requires identifying whether the corpus's flow is autonomous.</p>
+<h3 id="2-two-scales-the-cutoff-and-a-factorisation-scale">2. Two scales: the cutoff and a factorisation scale</h3>
+<p><strong>The idea.</strong> The Fermi surface is subdivided by a factorisation scale that is <em>not</em> the RG cutoff. The effective description is defined with respect to both, and consistency requires the two to be handled separately.</p>
+<p><strong>What it would add.</strong> A precedent for multi-scale coarse-graining, with an explicit demonstration that it can be done renormalisably. If the corpus's description has more than one intrinsic scale (a thermal scale and a quantum scale, say), this is evidence that a two-scale effective theory is a viable object rather than a contradiction, and the "factorisation scale" is a template for how to introduce the second one.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-free-energy-functional-at-finite-temperature.md</code> and <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Requires two scales with different roles.</p>
+<h3 id="3-degeneracy-produces-families-of-marginal-operators">3. Degeneracy produces families of marginal operators</h3>
+<p><strong>The idea.</strong> A round Fermi surface has one marginal interaction; at a van Hove singularity the density of states diverges and a whole family of marginal interactions appears, each with nontrivial flow.</p>
+<p><strong>What it would add.</strong> A mechanism linking degeneracy to the richness of the flow: where the spectrum is degenerate (or singular), the marginal directions proliferate, and the flow becomes genuinely multi-dimensional. For the corpus, this suggests looking for its own degeneracies — points where the spectrum is singular — as the places where the interesting flow structure lives. Smooth regions give one coupling; singular regions give many.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Requires a singular or degenerate spectrum.</p>
+<p><em>Not absorbed:</em> the patch decomposition of the Fermi surface, the factorisation scale, the renormalisability proof, and the analysis of the marginal interactions.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

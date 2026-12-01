@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Predictions of the Top Mass in the Minimal Supersymmetric Left-Right Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Brahmachari - Predictions of the Top mass in Mininal Supersymmetric…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="predictions-of-the-top-mass-in-the-minimal-supersymmetric-left-right-model"><strong>Predictions of the Top Mass in the Minimal Supersymmetric Left-Right Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/9411357</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Biswajoy Brahmachari</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 13 May 1995</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>Physical Review D (rapid communication), per the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>9 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/02_supersymmetric/Brahmachari - Predictions of the Top mass in Mininal Supersymmetric Left-Right Model - hep-ph_9411357-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Brahmachari - Predictions of the Top mass in Mininal Supersymmetric Left-Right Model - hep-ph_9411357.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Brahmachari - Predictions of the Top mass in Mininal Supersymmetric Left-Right Model - hep-ph_9411357.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper runs the Yukawa couplings at one loop for right-breaking scales from 1 TeV to $10^{18}$ GeV with equal third-generation couplings at the Planck scale in the fixed-point regime, and derives a top mass between 177 and 184 GeV, a large $\tan\beta$, and a prediction for the right scale and the Majorana Yukawa coupling from the measured bottom-to-tau ratio.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-study">The Study</h3>
+<p>"The one-loop evolution of Yukawa couplings in the minimal supersymmetric left-right model (MSUSYLR) model with a wide variation of the right handed breaking scale $M_R$ from 1 TeV to $10^{18}$ GeV is studied assuming that all third generation Yukawa couplings are equal and in the fixed point domain of the top quark Yukawa coupling ($h_t$) at the Planck scale."</p>
+<h3 id="the-fixed-point">The Fixed Point</h3>
+<p>"The top quark Yukawa coupling $h_t$ displays a fixed point behaviour that is similar to that of the minimal supersymmetric standard model (MSSM)."</p>
+<h3 id="the-mass">The Mass</h3>
+<p>"The MSUSYLR model predicts a value of the top mass in the interval 177 to 184 GeV for $\alpha_s$ in the interval 0.11 to 0.12."</p>
+<h3 id="the-angle">The Angle</h3>
+<p>"A large value of $\tan\beta$ is required to reproduce the correct mass of the bottom quark and tau lepton."</p>
+<h3 id="the-inversion">The Inversion</h3>
+<p>"With the experimental value of the ratio $m_b(m_b)/m_\tau(m_\tau)$ as an input the range of the right handed symmetry breaking scale $M_R$ can be predicted."</p>
+<h3 id="the-coupling">The Coupling</h3>
+<p>"The numerical value of the Majorana Yukawa coupling $h_M$ can be calculated which is otherwise a completely free parameter."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-fixed-point-as-a-prediction">1. A fixed point as a prediction</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> The top coupling is attracted to a value, so the mass is insensitive to the initial condition.</p>
+<p><strong>What it would add.</strong> A reason a parameter need not be measured.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-a-ratio-used-as-input">2. A ratio used as input</h3>
+<p><strong>the idea.</strong> <em>(a method.)</em> The measured bottom-to-tau ratio fixes the heavy scale.</p>
+<p><strong>What it would add.</strong> An inversion from low-energy data.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-equality-at-the-top-of-the-range">3. Equality at the top of the range</h3>
+<p><strong>the idea.</strong> <em>(a premise.)</em> All third-generation couplings coincide at the Planck scale.</p>
+<p><strong>What it would add.</strong> A simple boundary condition the corpus lacks.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-scale-scanned-across-sixteen-decades">4. A scale scanned across sixteen decades</h3>
+<p><strong>the idea.</strong> <em>(a survey.)</em> The entire plausible range of the right scale is covered.</p>
+<p><strong>What it would add.</strong> A result valid across orders of magnitude.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-threshold-scales.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

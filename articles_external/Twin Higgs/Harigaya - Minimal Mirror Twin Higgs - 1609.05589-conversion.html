@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minimal Mirror Twin Higgs — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Twin Higgs/Harigaya - Minimal Mirror Twin Higgs - 1609.05589.pdf — a PDF in a subfolder of…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="minimal-mirror-twin-higgs"><strong>Minimal Mirror Twin Higgs</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1609.05589 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Riccardo Barbieri, Lawrence J. Hall, Keisuke Harigaya</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 22 November 2016</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>25 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Twin Higgs/Harigaya - Minimal Mirror Twin Higgs - 1609.05589-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Twin Higgs/Harigaya - Minimal Mirror Twin Higgs - 1609.05589.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-hierarchy-problem-and-naturalness.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Twin Higgs/Harigaya - Minimal Mirror Twin Higgs - 1609.05589.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper defines a minimal mirror twin Higgs: two copies of the Standard Model interchanged by a $\mathbb{Z}_2$ parity, with the parity broken only in the Yukawa couplings. It shows that this single source of breaking is enough to generate the parity breaking in the Higgs sector that the twin mechanism needs, and that the resulting effective field theory has correlated signals in Higgs decays, direct dark matter detection and dark radiation, over a region where the fine-tuning of the electroweak scale is 10–50%. Mirror neutrons and several self-interacting mirror atoms are considered as dark matter; neutrino masses and a possible additional breaking from $B-L$ vacuum expectation values are discussed. The signals are computed within the effective theory; the tuning is quoted as a range.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-framework">The Framework</h3>
+<p>"In a Mirror Twin World with a maximally symmetric Higgs sector the little hierarchy of the Standard Model can be significantly mitigated, perhaps displacing the cutoff scale above the LHC reach. We show that consistency with observations requires that the $\mathbb{Z}_2$ parity exchanging the Standard Model with its mirror be broken in the Yukawa couplings."</p>
+<h3 id="the-minimality">The Minimality</h3>
+<p>"A minimal such effective field theory, with this sole $\mathbb{Z}_2$ breaking, can generate the $\mathbb{Z}_2$ breaking in the Higgs sector necessary for the Twin Higgs mechanism." This is the paper's central claim: the breaking needed in the scalar potential is not put in by hand but follows from the breaking in the Yukawa sector.</p>
+<h3 id="the-signals">The Signals</h3>
+<p>"The theory has constrained and correlated signals in Higgs decays, direct Dark Matter Detection and Dark Radiation, all within reach of foreseen experiments, over a region of parameter space where the fine-tuning for the electroweak scale is 10-50%."</p>
+<h3 id="the-dark-matter">The Dark Matter</h3>
+<p>"For dark matter, both mirror neutrons and a variety of self-interacting mirror atoms are considered." The two options differ in their self-scattering and in their relic ionization, and the paper treats both because the mirror baryon spectrum depends on the mirror quark masses, which are not fixed.</p>
+<h3 id="the-extensions">The Extensions</h3>
+<p>"Neutrino mass signals and the effects of a possible additional $\mathbb{Z}_2$ breaking from the vacuum expectation values of $B-L$ breaking fields are also discussed." The $B-L$ breaking is a second, optional source of parity breaking, which the minimal construction does not need.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-one-breaking-that-generates-another">1. One breaking that generates another</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> Parity broken in the Yukawa couplings induces, radiatively, the parity breaking in the scalar potential that the mechanism requires, so only one breaking is an input.</p>
+<p><strong>What it would add.</strong> A worked case of a symmetry breaking propagating from one sector of the Lagrangian to another, with the direction fixed by the one-loop structure.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-fermion-connection-pieces-above-m-c-one-lorentz-structure-two-blocks-and-one-untouched-index.md</code> and <code>articles_physics/the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's Yukawa couplings do not feed the scalar potential at one loop in the way described, because it has no second sector to compare with.</p>
+<h3 id="2-tuning-between-ten-and-fifty-percent">2. Tuning between ten and fifty percent</h3>
+<p><strong>The idea.</strong> <em>(a number.)</em> The allowed region has a fine-tuning of $10$–$50\%$, which is the sense in which the model is natural.</p>
+<p><strong>What it would add.</strong> A quantitative definition of the target the mechanism must reach.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-hierarchy-problem-and-naturalness.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-three-signals-from-one-parameter-region">3. Three signals from one parameter region</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> Higgs decays, direct detection and dark radiation are correlated because they all follow from the same mirror spectrum.</p>
+<p><strong>What it would add.</strong> A case where three experiments test one point, which is the strongest form of a prediction the corpus can discuss.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-empirical-status-of-the-biquaternion-framework.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus has no mirror spectrum.</p>
+<h3 id="4-a-dark-matter-candidate-that-may-be-a-neutron-or-an-atom">4. A dark matter candidate that may be a neutron or an atom</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> Which mirror baryon is the dark matter depends on the mirror quark masses, and both options are viable in different regions.</p>
+<p><strong>What it would add.</strong> A dark matter candidate whose identity is decided by a spectrum rather than assumed.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/three-gaps-in-the-standard-model.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus has no dark baryon spectrum.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

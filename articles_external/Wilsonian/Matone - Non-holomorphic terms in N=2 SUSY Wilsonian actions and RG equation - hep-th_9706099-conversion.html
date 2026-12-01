@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Non-holomorphic terms in N=2 SUSY Wilsonian actions and RG equation — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Matone - Non-holomorphic terms in N=2 SUSY Wilsonian actions and RG equation -…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="non-holomorphic-terms-in-n2-susy-wilsonian-actions-and-rg-equation"><strong>Non-holomorphic terms in N=2 SUSY Wilsonian actions and RG equation</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-th/9706099</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>D. Bellisai, F. Fucito, M. Matone, G. Travaglini</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 12 June 1997</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (preprints ROM2F–97–26, DFPD 97/TH/26)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>30 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Matone - Non-holomorphic terms in N=2 SUSY Wilsonian actions and RG equation - hep-th_9706099-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Matone - Non-holomorphic terms in N=2 SUSY Wilsonian actions and RG equation - hep-th_9706099.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Matone - Non-holomorphic terms in N=2 SUSY Wilsonian actions and RG equation - hep-th_9706099.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The long companion to the letter in this folder. It develops the framework for the <strong>non-holomorphic</strong> part of the Wilsonian action of $N=2$ gauge theories: the four-derivative/eight-fermion term $K(\Psi,\bar\Psi)$ and beyond. Three contributions:</p>
+<ol>
+<li>A group-theoretic argument that if one modular generator acts trivially, so does the other.</li>
+<li>An RG equation for $K$, described as a "fully non-perturbative non-chiral superconformal Ward identity".</li>
+<li>An instanton computation at winding number $k=1,2$ which, as a by-product, checks a non-renormalisation theorem for $N_F=4$.</li>
+</ol>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-argument-from-group-theory">The argument from group theory</h3>
+<blockquote>
+<p>"In [14], it was shown that $\hat S[\Psi,\bar\Psi]$ does not transform under the action of $T$ while, under duality, $F(\Psi)\to F_D(\Psi_D)=F(\Psi)+\Psi_D\Psi$. Now if the action of $T$ on $\hat S[\Psi,\bar\Psi]$ is trivial and the group has only two generators, the action of $S$ must be trivial too, since $\hat S[\Psi,\bar\Psi]=(ST)^3\circ\hat S[\Psi,\bar\Psi]=S^3\circ\hat S[\Psi,\bar\Psi]=S\circ\hat S[\Psi,\bar\Psi]$."</p>
+</blockquote>
+<p>Two lines, and the conclusion is that the whole non-holomorphic part of the Wilsonian action is modular invariant. The relation $(ST)^3=1$ does the work: three applications of $ST$ return the identity, and if two of the six factors act trivially, the rest must too.</p>
+<p>Followed immediately by an honest caveat:</p>
+<blockquote>
+<p>"However, we observe that the above modular invariance is considered with respect to the $S$ and $T$ action defined in [14] whereas, strictly speaking, a function $G(\Psi,\bar\Psi)$ is said to be modular invariant if $G(\gamma(\Psi),\gamma(\bar\Psi))=G(\Psi,\bar\Psi)$, $\gamma\in SL(2,\mathbb Z)$."</p>
+</blockquote>
+<p>So the argument is valid for the action as defined, and whether that is the right definition is a separate question — a distinction the paper declines to blur.</p>
+<h3 id="what-math29-must-do">What $K$ must do</h3>
+<blockquote>
+<p>"one of the present authors was able to write a modular invariant function which satisfies the constraints imposed by perturbative and instanton calculations and which has no other singularities but the one at weak coupling. This function satisfies the physical requirements of the theory, for example it vanishes at those points of the moduli space where monopoles or dyons become massless: we consider it to be a candidate for the expression of $K(\Psi,\bar\Psi)$. Its actual form will be reviewed in section 3 of this work, where we also write it in terms of the $\beta$–function of the theory, and find the renormalisation group equation satisfied by $K$. This function also [satisfies] an equation which should be viewed as a fully non–perturbative 'non–chiral superconformal Ward identity'."</p>
+</blockquote>
+<p>Three conditions on one function: modular invariance, singularity structure, and vanishing on the massless-monopole locus. Plus an RG equation and a Ward identity. That is a heavy over-determination, which is what makes the candidate credible.</p>
+<h3 id="the-honest-report-on-checking-it">The honest report on checking it</h3>
+<blockquote>
+<p>"As we will discuss in section 4, the situation is more involved than in the case of the holomorphic part of the effective Lagrangian, and we cannot provide here a check for the expression of $K(\Psi,\bar\Psi)$. We plan to come back on this point in a future publication."</p>
+</blockquote>
+<p>The holomorphic part can be checked against instantons directly; the non-holomorphic part cannot be, at least not at this order. Worth recording that the asymmetry is real.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-group-relation-can-do-the-work-of-a-calculation">1. A group relation can do the work of a calculation</h3>
+<p><strong>The idea.</strong> If a symmetry group is presented by two generators with a relation between them, then showing that one generator acts trivially can force the other to act trivially. No dynamics, no loop computation — just the group presentation.</p>
+<p><strong>What it would add.</strong> A very cheap technique. Whenever the corpus has a discrete or finite group with a presentation and wants to know whether an object is invariant, examining the presentation may settle it in a line. This is the sort of argument that is easy to overlook because it looks too simple, and it is valid whenever the relations are.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, as a method note near the duality discussion.</p>
+<p><strong>What stands in the way.</strong> Requires knowing the group presentation and that the object transforms trivially under one generator. The caveat above — that "invariance under the generators as defined" may not be invariance in the strict sense — is the place to be careful.</p>
+<h3 id="2-non-holomorphic-corrections-need-their-own-rg-equation-and-their-own-ward-identity">2. Non-holomorphic corrections need their own RG equation and their own Ward identity</h3>
+<p><strong>The idea.</strong> The holomorphic prepotential is non-renormalised and satisfies a simple scaling relation. The non-holomorphic $K$ runs, and its running is governed by an equation that is itself a non-perturbative Ward identity. So "the Wilsonian action of an $N=2$ theory" is not one protected object plus corrections; it is two towers with separate governing equations.</p>
+<p><strong>What it would add.</strong> A structural fact about where running lives. In a theory with maximal protection, the running has not disappeared — it has moved into the non-holomorphic sector, and it is described by an identity rather than by a perturbative beta function. If the corpus's theory shows partial protection, this says where to look for the rest.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, and <code>articles_physics/the-conformal-anomaly-in-biquaternionic-form.md</code> since a superconformal Ward identity is an anomaly statement.</p>
+<p><strong>What stands in the way.</strong> Requires the superconformal structure.</p>
+<h3 id="3-over-determination-is-the-evidence">3. Over-determination is the evidence</h3>
+<p><strong>The idea.</strong> A candidate function is accepted because it simultaneously satisfies modular invariance, the perturbative and instanton constraints, the correct singularity structure, and vanishing on the massless-monopole locus. Any one of these is easy to satisfy; all of them together is not.</p>
+<p><strong>What it would add.</strong> A criterion for when a conjectured exact result should be believed in the absence of a proof. The corpus may face the same situation: an exact expression that cannot be derived but can be constrained in several independent ways. The standard here — several independent constraints, each individually non-trivial — is a good one to state and use.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, as a remark on methodology.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<p><em>Not absorbed:</em> the review of the Seiberg–Witten solution and the Pauli–Villars scale matching, the explicit form of the modular invariant candidate, the $N_F$ hypermultiplet extension, the instanton computations at $k=1,2$, and the non-renormalisation check for $N_F=4$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

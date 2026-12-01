@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wilsonian exact renormalization group flow in QED with the Pauli term — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Suzuki - Wilsonian exact renormalization group flow in QED with the Pauli term - 2611.19778.pdf…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="wilsonian-exact-renormalization-group-flow-in-qed-with-the-pauli-term"><strong>Wilsonian exact renormalization group flow in QED with the Pauli term</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2611.19778 [hep-th]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Sorato Nagao, Hiroshi Suzuki</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 25 November 2026</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (preprint KYUSHU-HET-387)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>28 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Suzuki - Wilsonian exact renormalization group flow in QED with the Pauli term - 2611.19778-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Suzuki - Wilsonian exact renormalization group flow in QED with the Pauli term - 2611.19778.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Suzuki - Wilsonian exact renormalization group flow in QED with the Pauli term - 2611.19778.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Studies the flow of the Pauli coupling $\kappa_\tau\bar\psi\sigma_{\mu\nu}F^{\mu\nu}\psi$ using the <strong>gradient flow exact renormalisation group</strong> (GFERG). This is a fourth way to keep gauge invariance at a cutoff, and it is the most elegant of the four in this folder: because the flow is generated by a gradient flow that is itself gauge covariant, the Ward–Takahashi identity takes its conventional form and holds <em>exactly</em> — no modified identities, no field-dependent cutoff, no cancellation.</p>
+<p>The consequence is structural and strong: the gauge coupling flows only through the photon anomalous dimension, and at any fixed point with vanishing charge the gauge coupling's eigenvalue is exactly $-\gamma_A$.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-setup">The setup</h3>
+<blockquote>
+<p>"We study the renormalization group (RG) flow of quantum electrodynamics (QED) with a Pauli term, $\kappa_\tau\bar\psi\sigma_{\mu\nu}F^{\mu\nu}\psi$, by using the gradient flow exact renormalization group (GFERG). In the GFERG, the gauge Ward–Takahashi (WT) identity takes the conventional form and is exactly preserved, and the gauge coupling flows only through the photon anomalous dimension $\gamma_A$."</p>
+</blockquote>
+<h3 id="why-the-identity-survives">Why the identity survives</h3>
+<blockquote>
+<p>"Since the Pauli term written in terms of the $-1$ variables is gauge invariant by itself, the structure of the flow implied by the gauge WT identity is unchanged, and the gauge coupling flows only through $\gamma_A$ according to Eq. (2.3)."</p>
+</blockquote>
+<h3 id="the-exact-eigenvalue-statement">The exact eigenvalue statement</h3>
+<blockquote>
+<p>"A direct consequence of the exact WT identity is that, at any fixed point with $e^*=0$, the eigenvalue in the direction of the gauge coupling is $\lambda_e=-\gamma_A^*$. The gauge coupling is relevant at such a fixed point if and only if the vacuum polarization makes $\gamma_A^*$ negative, and the fermion anomalous dimension, however large, does not contribute. This statement does not depend on the truncation of the fermion sector."</p>
+</blockquote>
+<p>This is the kind of result worth having: a relation between an eigenvalue and an anomalous dimension that holds independently of how the fermion sector is truncated. It converts a truncation-dependent question into a one-loop computation of $\gamma_A$.</p>
+<h3 id="an-exactly-closed-subspace">An exactly closed subspace</h3>
+<blockquote>
+<p>"Since all the two- and three-loop terms of the GFERG equation are proportional to the gauge coupling, the subspace $e_\tau=0$, in which the fixed points of Refs. [9–11] are located, is described by one-loop terms alone, without truncation of the loop expansion, for any $N_f$."</p>
+</blockquote>
+<p>A subspace where the loop expansion terminates exactly. That is unusual and useful: within it, a "one-loop" computation is not an approximation.</p>
+<h3 id="what-happens-in-the-large-math22-model">What happens in the large-$N_f$ model</h3>
+<blockquote>
+<p>"In the leading large-$N_f$ approximation, the vacuum polarization induced by the Pauli coupling gives a fixed point with $e^*=0$, $\gamma_A^*=-1$, and three relevant directions, including the gauge coupling. Every trajectory with $\tilde\kappa\neq0$ in the $(\tilde e,\tilde\kappa)$ plane emanates from this fixed point, and those on one side of a separatrix approach the Gaussian fixed point in the IR."</p>
+</blockquote>
+<p>And in lower dimensions: "in $D=3$, the Pauli coupling is irrelevant at both the Gaussian and the IR fixed points ... and in $D=2$, it is marginally irrelevant at the Gaussian fixed point".</p>
+<h3 id="the-correction-to-earlier-work">The correction to earlier work</h3>
+<blockquote>
+<p>"For $N_f=1$, the search over the whole $(\kappa,m)$ plane in the subspace $e_\tau=0$ finds a single fixed point, at strong Pauli coupling and a finite mass parameter ... It resembles the fixed point B of the asymptotically safe QED of Ref. [9] ... the fermion anomalous dimension is large and negative, and there are two relevant directions. Our conclusion, however, differs from that of Ref. [9] in an essential point. At our fixed point, $\gamma_A^*&gt;0$, so that the gauge coupling is irrelevant, and the two relevant directions are those of the Pauli coupling and the mass."</p>
+</blockquote>
+<p>Same fixed point, opposite conclusion about which directions are relevant — decided by the sign of $\gamma_A^*$, which is exactly the quantity the exact WT identity makes decisive.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-gauge-covariant-flow-preserves-the-ward-identity-in-its-conventional-form">1. A gauge-covariant flow preserves the Ward identity in its conventional form</h3>
+<p><strong>The idea.</strong> If the flow equation itself is gauge covariant — as it is when the flow is a gradient flow — then the Ward–Takahashi identity is not modified by the cutoff, it is preserved exactly, with its usual form. No modified Slavnov–Taylor identities, no field-dependent regulator, no anomaly cancellation. Gauge invariance is simply not broken.</p>
+<p><strong>What it would add.</strong> A fourth option for the corpus's taxonomy (alongside cutting off on invariants, making the cutoff a field, and accepting the breaking), and the strongest one where it applies. The cost is that the flow must be a gradient flow rather than a sharp momentum shell, which changes the interpretation of the cutoff and requires a different computational technology.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the regulator discussion, and <code>articles_physics/the-schwinger-dyson-equations-and-the-ward-takahashi-identities-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Requires the corpus's flow to be expressible as a gradient flow with a covariant kernel. Whether an algebraic regulator can be, is not obvious.</p>
+<h3 id="2-with-an-exact-identity-the-couplings-eigenvalue-is-an-anomalous-dimension">2. With an exact identity, the coupling's eigenvalue is an anomalous dimension</h3>
+<p><strong>The idea.</strong> If the WT identity holds in its conventional form, the beta function of the gauge coupling is fixed by the photon anomalous dimension: the coupling runs only because the field is renormalised. Then the eigenvalue at a fixed point with zero charge is exactly $-\gamma_A$, with no truncation dependence.</p>
+<p><strong>What it would add.</strong> A way to get exact scaling information from a one-loop quantity. If the corpus can establish an identity of this form, it gets the gauge coupling's relevance for free — and relevance is precisely what determines predictivity, per the Percacci review in this folder.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the fixed-point eigenvalue analysis.</p>
+<p><strong>What stands in the way.</strong> Requires the conventional-form identity, which requires the covariant flow.</p>
+<h3 id="3-a-subspace-where-the-loop-expansion-terminates">3. A subspace where the loop expansion terminates</h3>
+<p><strong>The idea.</strong> If every term beyond one loop is proportional to a coupling that vanishes on a subspace, then on that subspace the loop expansion is exact at one loop — not an approximation, an identity. Fixed points lying in such a subspace can be studied exactly.</p>
+<p><strong>What it would add.</strong> A search strategy: look for subspaces on which higher orders vanish, and look for fixed points there. The corpus's perturbative expansions are truncations; identifying an exactly closed subspace would remove the truncation error entirely for that sector. This is a much stronger position than "the series seems to converge".</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Such subspaces are special; one may not exist.</p>
+<p><em>Not absorbed:</em> the GFERG formalism and the source-inversion numerical method, the three-loop evaluation of the Pauli-coupling flow, the $N_f$-dependence analysis, and the comparison with asymptotically safe QED in $D=4$, $3$ and $2$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

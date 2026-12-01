@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Top Quark Pair Production and Asymmetry at the Tevatron and LHC in Left-Right Models — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Frank - Top Quark Pair Production and Asymmetry at the Tevatron…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="top-quark-pair-production-and-asymmetry-at-the-tevatron-and-lhc-in-left-right-models"><strong>Top Quark Pair Production and Asymmetry at the Tevatron and LHC in Left-Right Models</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1108.0998 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Mariana Frank, Alper Hayreter, Ismail Turan</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 16 November 2011</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (preprint CUMQ/HEP 163)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>30 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.01_collider-probes-searches/Frank - Top Quark Pair Production and Asymmetry at the Tevatron and LHC in Left-Right Models - 1108.0998-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Frank - Top Quark Pair Production and Asymmetry at the Tevatron and LHC in Left-Right Models - 1108.0998.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-theta-parameter-and-strong-cp-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Frank - Top Quark Pair Production and Asymmetry at the Tevatron and LHC in Left-Right Models - 1108.0998.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper tests whether the left-right model can explain the Tevatron's top forward-backward asymmetry, using a general version in which $g_R\ne g_L$ and the two quark mixing matrices differ. It answers no under the low-energy constraints, and predicts a negligible charge asymmetry at the LHC — a null result that is made informative by the size of the parameter space it covers.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-asymmetry-and-the-tension">The Asymmetry and the Tension</h3>
+<p>$$
+A_{FB}=\frac{N(\Delta y&gt;0)-N(\Delta y&lt;0)}{N(\Delta y&gt;0)+N(\Delta y&lt;0)},\qquad \Delta y=y_t-y_{\bar t} \qquad (\text{paper 3.3})
+$$</p>
+<p>measured in the $t\bar t$ rest frame. The CDF values at $5.3\ \mathrm{fb}^{-1}$ are $A(|{\Delta y}|&lt;1)=0.026\pm0.118$, $A(|{\Delta y}|\ge1)=0.611\pm0.256$, $A(M_{t\bar t}&lt;450\ \mathrm{GeV})=-0.116\pm0.153$ and $A(M_{t\bar t}\ge450\ \mathrm{GeV})=0.475\pm0.114$ (<strong>paper 1.1</strong>), against NLO Standard Model predictions $0.039\pm0.006$, $0.123\pm0.008$, $0.040\pm0.006$ and $0.088\pm0.013$ (<strong>paper 1.2</strong>). The measured asymmetries "deviate from the NLO SM calculation, by as much as $50\%$ in the large $M_{t\bar t}$ invariant mass bin", and "It is the challenge of any new BSM to generate the asymmetry without disturbing the cross section".</p>
+<h3 id="why-the-model-should-have-worked">Why the Model Should Have Worked</h3>
+<p>"The LR model has the features desired for a resolution: a $W_R$ in the $t$-channel which can be responsible for the asymmetry, and a heavier $Z_R$ in the $s$-channel, which may affect the observed cross section." The two channels do different jobs, and the paper lets both couplings and both mixing matrices float, subject only to $K^0$–$\bar K^0$, $B_d$–$\bar B_d$, $B_s$–$\bar B_s$ mixing, $b\to s\gamma$ and the $W_R$ collider limits.</p>
+<h3 id="why-it-fails">Why It Fails</h3>
+<p>"Our analysis shows that, if the cross section agrees with the SM model one, as confirmed by the CDF data, the model is not able to generate sufficient asymmetry at the Tevatron to explain the observed discrepancy ... this result survives variations in coupling constants, boson masses and right-handed CKM mass mixing parameters in the allowed parameter space determined by low-energy data." Relaxing the constraints does produce the asymmetry, "as the Unconstrained version of LR models shows", but that version is already excluded. At the LHC "the left-right models predict a negligible charge asymmetry ... at both $\sqrt s=7$ and $14$ TeV", and "The forward and central charge asymmetry have opposite signs. The arbitrariness in sign is unfortunate as it was shown that a definite positive (central-value) charge asymmetry at the LHC would strengthen the Tevatron results, while a definite negative (central-value) asymmetry would be unexpected".</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-one-model-two-channels-and-the-division-of-labour-between-them">1. One model, two channels, and the division of labour between them</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> The $t$-channel vector makes the asymmetry, the $s$-channel one makes the rate. A model that supplies both must satisfy two measurements at once, and this is what makes the null result strong rather than merely disappointing.</p>
+<p><strong>What it would add.</strong> The corpus's field-strength and propagator articles treat $s$- and $t$-channel exchange as algebra; here the two are <em>different observables</em> — a rate and an angular asymmetry — and the model is tested by requiring consistency between them. That is the closest the corpus gets to the closure test in a collider setting.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-feynman-propagator-in-biquaternionic-form.md</code> and <code>articles_physics/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's propagator is one object evaluated at two arguments; the physical distinction between the channels (rate versus asymmetry) needs cross sections the corpus does not compute.</p>
+<h3 id="2-an-asymmetry-is-a-ratio-of-differences-so-it-is-robust-to-rate-errors">2. An asymmetry is a ratio of differences, so it is robust to rate errors</h3>
+<p><strong>The idea.</strong> <em>(a formula.)</em> $A_{FB}$ is a normalised difference, so a common multiplicative error on the cross section cancels. That is why an asymmetry can be measured precisely in a channel whose rate is poorly known, and why it can contradict a rate prediction without either being wrong.</p>
+<p><strong>What it would add.</strong> A precise statement of why asymmetries and rates are independent handles on a model, which the corpus uses implicitly (branching ratios, forward-backward in meson decays) but never analyses. The cancellation is the whole reason the tension is interesting.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's asymmetries are CP asymmetries in mixing, where the normalisation argument differs. The point is transferable as a remark about which observables are robust.</p>
+<h3 id="3-a-null-result-that-is-informative-because-of-its-coverage">3. A null result that is informative because of its coverage</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> The paper's conclusion is not "we did not find it" but "no point of the constrained parameter space produces it". The exclusion is over couplings, masses and mixing angles simultaneously, and it is the <em>size of the region</em> that gives the negative result its weight.</p>
+<p><strong>What it would add.</strong> A model for how to state a negative result, which the corpus's data-boundary article wants: a null is a statement about a set, and the set must be described. The contrast with the unconstrained version — which does fit — is what makes the boundary visible.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus does not report experimental results, so the convention would be borrowed rather than used.</p>
+<h3 id="4-a-sign-that-is-not-predicted">4. A sign that is not predicted</h3>
+<p><strong>The idea.</strong> <em>(a caution.)</em> The LHC charge asymmetry comes out with either sign depending on parameters, and "the arbitrariness in sign is unfortunate". A prediction that fixes only a magnitude is weaker than one that fixes a sign, and the paper says so.</p>
+<p><strong>What it would add.</strong> A small, honest point about what counts as a prediction. The corpus's articles often produce a sign (of a mass, of an energy) as a matter of course; here the sign is a diagnostic that the model cannot supply.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural, but the point is a remark rather than a section.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

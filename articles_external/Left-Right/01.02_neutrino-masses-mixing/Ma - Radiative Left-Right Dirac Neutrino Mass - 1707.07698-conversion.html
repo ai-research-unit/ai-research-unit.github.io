@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Radiative Left-Right Dirac Neutrino Mass — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Ma - Radiative Left-Right Dirac Neutrino Mass - 1707.07698.pdf — a…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="radiative-left-right-dirac-neutrino-mass"><strong>Radiative Left-Right Dirac Neutrino Mass</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1707.07698 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Ernest Ma, Utpal Sarkar</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 6 August 2017</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (preprint UCRHEP-T582)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>11 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.02_neutrino-masses-mixing/Ma - Radiative Left-Right Dirac Neutrino Mass - 1707.07698-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Ma - Radiative Left-Right Dirac Neutrino Mass - 1707.07698.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Ma - Radiative Left-Right Dirac Neutrino Mass - 1707.07698.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper removes the bidoublet, enumerates the four ways a single loop can connect $\nu_L$ to $\nu_R$, and finds that two of them are new.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-enumeration-is-complete">The Enumeration Is Complete</h3>
+<p>"There are four and only four generic structures which realize Eq. (2), in exact analogy to how Eq. (1) is realized in Ref. [2]. The idea is very simple. To connect $\nu_L$ with $\nu_R$ in one loop, we need an internal fermion line and an internal scalar line. There are thus only four ways to do this.</p>
+<ul>
+<li>(A) Attach both $\phi_L$ and $\phi_R$ to the fermion line.</li>
+<li>(B) Attach both $\phi_L$ and $\phi_R$ to the scalar line.</li>
+<li>(C) Attach $\phi_L$ to the fermion line and $\phi_R$ to the scalar line.</li>
+<li>(D) Attach $\phi_L$ to the scalar line and $\phi_R$ to the fermion line."</li>
+</ul>
+<h3 id="the-precedent">The Precedent</h3>
+<p>"In 1998, it was shown how this operator may be realized in three and only three ways at tree level (establishing thus the nomenclature of Types I, II, and III seesaw), as well as in one loop, assuming only fermions and scalars in the loop." The same style of argument — count the topologies, get a finite list — is applied one loop further.</p>
+<h3 id="what-is-new">What Is New</h3>
+<p>"We consider the conventional left-right gauge extension of the standard model of quarks and leptons without a scalar bidoublet. We study systematically how one-loop radiative Dirac neutrino masses may be obtained. In addition to two well-known cases from almost 30 years ago, we find two new scenarios with verifiable predictions."</p>
+<h3 id="the-new-scalars">The New Scalars</h3>
+<p>"We focus on one of the two new scenarios, with a new charged singlet scalar $\chi^-$ and an exotic $SU(2)_R$ scalar doublet $(\zeta_R^{++},\zeta_R^+)$. We show how $\zeta_R^{++}$ differs from the well-known doubly charged scalar in the Higgs triplet model of neutrino mass, and discuss its distinctive decay signature at the LHC. We also point out that there could be a scalar leptoquark variant of this radiative mechanism using the exotic doublet $(\zeta_R^{4/3},\zeta_R^{1/3})$."</p>
+<h3 id="the-signature">The Signature</h3>
+<p>"The decay of $\zeta_R^{++}$ is possible through the allowed coupling $\zeta_R^{++}l_{iR}E_{jR}$ and the conversion of $E_R$ to $l_R$ through the $6\times6$ mass matrix ... This is thus a two-body decay with final state $l_{iR}l_{jR}$, analogous to the Higgs triplet case for neutrino mass but with the opposite chirality."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-count-the-topologies-get-a-finite-list">1. Count the topologies, get a finite list</h3>
+<p><strong>The idea.</strong> <em>(a method.)</em> A loop must connect an external left doublet to an external right doublet. Insert two scalars either on the fermion line or on the scalar line — four arrangements, no more. The list is exhaustive by construction.</p>
+<p><strong>What it would add.</strong> The same argument that produced the names "type I, II, III" applied one order higher, and a template the corpus can reuse: enumerate by topology, then discard what is already known.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code> and <code>articles_physics/the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural; both articles exist.</p>
+<h3 id="2-same-final-state-opposite-chirality">2. Same final state, opposite chirality</h3>
+<p><strong>The idea.</strong> <em>(a signature.)</em> The doubly charged scalar of the new scenario decays to $l_Rl_R$, where the triplet scalar gives $l_Ll_L$. The two are distinguishable by the polarization of the leptons.</p>
+<p><strong>What it would add.</strong> A worked example of how a model's new state is told apart from the state it imitates: not by mass or charge but by a chirality label.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/chiral-fermions-in-the-biquaternion-framework.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-no-bidoublet-at-all">3. No bidoublet at all</h3>
+<p><strong>The idea.</strong> <em>(a minimality statement.)</em> The conventional left-right model uses a bidoublet to give both up- and down-type masses. Dropping it makes the tree-level neutrino mass impossible, which is the point: the smallness is then structural.</p>
+<p><strong>What it would add.</strong> A minimality argument of a different kind from the degree-of-freedom counting: here a field is <em>removed</em> and the theory becomes more predictive, not less.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-leptoquark-variant-mentioned-in-passing">4. A leptoquark variant, mentioned in passing</h3>
+<p><strong>The idea.</strong> <em>(an aside.)</em> Replace the exotic doublet's quantum numbers and the same loop generates neutrino mass <em>and</em> charged-lepton mass through leptoquark exchange.</p>
+<p><strong>What it would add.</strong> A note for the corpus that these radiative constructions form families related by charge assignment, so a "new scenario" can spawn others without new dynamics.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vainshtein in the UV and a Wilsonian analysis of derivatively coupled scalars — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Padilla - Vainshtein in the UV and a Wilsonian analysis of derivatively coupled scalars -…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="vainshtein-in-the-uv-and-a-wilsonian-analysis-of-derivatively-coupled-scalars"><strong>Vainshtein in the UV and a Wilsonian analysis of derivatively coupled scalars</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1712.04019 [hep-th]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Antonio Padilla, Ippocratis D. Saltas</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 19 June 2018</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>21 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Padilla - Vainshtein in the UV and a Wilsonian analysis of derivatively coupled scalars - 1712.04019-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Padilla - Vainshtein in the UV and a Wilsonian analysis of derivatively coupled scalars - 1712.04019.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Padilla - Vainshtein in the UV and a Wilsonian analysis of derivatively coupled scalars - 1712.04019.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Two things at once. First, an assessment of what Vainshtein screening implies for the ultraviolet: because screening is a strongly coupled phenomenon at <em>observable</em> scales, the UV sector of the theory is pushed out to macroscopic distances. Second, a non-perturbative Wilsonian analysis of derivatively coupled scalars, which finds no non-Gaussian fixed point but does find that <strong>the rate of running depends on the background</strong> — on a weakly coupled background the theory runs to the Gaussian infrared fixed point; on a strongly coupled background the running is suppressed.</p>
+<p>The second result is the one to keep. It says the flow's <em>speed</em>, not just its destination, is a functional of the configuration.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-inversion">The inversion</h3>
+<blockquote>
+<p>"By its very nature, Vainshtein screening probes strongly-coupled dynamics of the underlying theory on observable scales. This inevitably pushes the UV sector of theory out to macroscopic scales, rendering an understanding of the UV properties is essential if we are to make any trustworthy predictions."</p>
+</blockquote>
+<p>Strong coupling at long distances means the short-distance description is not the relevant one — the UV questions become questions about macroscopic scales. This is unusual enough to be worth stating: normally UV physics is short-distance physics, and here the two come apart.</p>
+<h3 id="the-three-options">The three options</h3>
+<blockquote>
+<p>"The least radical scenario would be one in which new degrees of freedom help preserve perturbative unitarity, yet do not spoil the effects of screening. This would correspond to a UV-complete theory of Vainshtein screening, in which the heavy sector plays a crucial role and cannot be ignored. In the absence of new degrees of freedom, one is faced with two further possibilities."</p>
+</blockquote>
+<p>Namely asymptotic safety, or classicalisation. The paper tests the first and finds:</p>
+<blockquote>
+<p>"We find no evidence for a non-gaussian fixed point consistent with asymptotic safety."</p>
+</blockquote>
+<h3 id="the-two-running-regimes">The two running regimes</h3>
+<blockquote>
+<p>"Staying within a conventional Wilsonian framework, where the derivatively coupled scalar theory is treated as an effective field theory valid up to some cut-off, we studied the corresponding RG flow showing how on a weakly-coupled perturbative background the theory runs towards the (trivial) gaussian fixed point in the infra-red. This means that the interactions in the low-energy theory are suppressed by larger scales than their UV counterpart, in accordance with their irrelevant nature. On a strongly-coupled background, we find that running is suppressed."</p>
+</blockquote>
+<p>The weakly coupled case is the textbook one, and the stated consequence — irrelevant operators have coefficients suppressed by a <em>larger</em> scale in the IR than in the UV — is a precise way to say the irrelevant couplings shrink. The strongly coupled case is not textbook: the running is suppressed altogether.</p>
+<h3 id="the-interpretation">The interpretation</h3>
+<blockquote>
+<p>"we argue that this can be understood as a scale-invariant UV fixed point exhibiting classical behaviour. To properly understand its quantum deformations we need an appropriate perturbative treatment, possibly adopting the dual formalisms proposed in [100, 101]."</p>
+</blockquote>
+<p>So the "no running" regime is read as a fixed point at infinite coupling, where the theory is classical. And the footnote: "Deformations about the infinitely strongly-coupled fixed point are classified using the scaling dimension of the field which, as we have seen, differs from its engineering dimension."</p>
+<h3 id="the-phenomenological-warning">The phenomenological warning</h3>
+<blockquote>
+<p>"Although classicalisation may be an interesting way to UV-complete this type of theory, we have argued that its application to large-scale modified gravity scenarios is potentially problematic for collider experiments because the classicalisation scale is so low."</p>
+</blockquote>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-the-rate-of-running-depends-on-the-background">1. The rate of running depends on the background</h3>
+<p><strong>The idea.</strong> The flow is generated by fluctuations about a background. If the background is weakly coupled, fluctuations propagate and the flow runs at its usual rate. If the background is strongly coupled, the fluctuations are effectively heavy or non-propagating and the running is suppressed. So the RG "speed" is a functional of the configuration, not a constant.</p>
+<p><strong>What it would add.</strong> A genuinely new ingredient for the corpus. The corpus, like most treatments, computes a flow in one background — usually the trivial one — and reads off beta functions as if they were universal. This paper shows they are not: a different background can freeze the flow. If the corpus's vacua are non-trivial algebraic configurations, this is directly relevant, because the flow computed at the identity may not be the flow that governs the physics in the vacuum that is actually selected.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the derivation of the flow, and <code>articles_physics/quantum-thermodynamics-in-biquaternionic-form.md</code> if the vacuum structure is a background.</p>
+<p><strong>What stands in the way.</strong> The mechanism is specific to derivatively coupled scalars with a shift symmetry. Whether the corpus has an analogous background dependence is a computation.</p>
+<h3 id="2-strong-coupling-at-long-distances-inverts-the-usual-uvir-association">2. Strong coupling at long distances inverts the usual UV/IR association</h3>
+<p><strong>The idea.</strong> If the theory becomes strongly coupled at macroscopic scales, then "the ultraviolet" — the regime where the description breaks down — is at long distances, not short ones. The questions normally asked about high energies become questions about large scales.</p>
+<p><strong>What it would add.</strong> A caution about what "UV completion" means for the corpus. The corpus's cutoff is normally a short-distance cutoff; if any part of it becomes strongly coupled at long distances, the ordering of scales is not the one assumed, and a flow from short distances will not be the relevant one. This is worth a sentence somewhere, because the assumption is so natural that it is never examined.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the discussion of scales.</p>
+<p><strong>What stands in the way.</strong> Requires a strong-coupling scale to be identified.</p>
+<h3 id="3-a-fixed-point-at-infinite-coupling-looks-like-classical-behaviour">3. A fixed point at infinite coupling looks like classical behaviour</h3>
+<p><strong>The idea.</strong> When the running is suppressed on a strongly coupled background, the natural reading is a fixed point at infinite coupling where quantum corrections have switched off — the theory behaves classically despite being strongly interacting. Perturbing about it requires the field's scaling dimension to be used rather than its engineering dimension, since the two differ.</p>
+<p><strong>What it would add.</strong> An interpretation of "no running" that is not "no dynamics". If the corpus finds a regime where the flow stops, the two readings are: a trivial fixed point (free theory), or an interacting fixed point in a classical-looking guise. Distinguishing them requires the scaling dimension of the field, not its engineering dimension — a useful technical instruction.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> The argument is for a specific scalar theory; the interpretation is general.</p>
+<p><em>Not absorbed:</em> the explicit ERG equation for $P(X)$ theories, the proof of the absence of a non-Gaussian fixed point in Appendix A, the discussion of classicalisation and the classicalisation conjecture, and the collider-scale constraints.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

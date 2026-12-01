@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Universal Seesaw and Neutrinoless Double Beta Decay in a New 3331 Left-Right Symmetric Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/09_331-su4-bilepton/Patra - Universal Seesaw and 0 in new 3331 left-right symmetric model -…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="universal-seesaw-and-neutrinoless-double-beta-decay-in-a-new-3331-left-right-symmetric-model"><strong>Universal Seesaw and Neutrinoless Double Beta Decay in a New 3331 Left-Right Symmetric Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1701.08675 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Debasish Borah, Sudhanwa Patra</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 13 February 2017</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>9 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/09_331-su4-bilepton/Patra - Universal Seesaw and 0 in new 3331 left-right symmetric model - 1701.08675-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/09_331-su4-bilepton/Patra - Universal Seesaw and 0 in new 3331 left-right symmetric model - 1701.08675.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/09_331-su4-bilepton/Patra - Universal Seesaw and 0 in new 3331 left-right symmetric model - 1701.08675.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the second author. The title uses $0\nu\beta\beta$; the file name renders it as <code>0</code>.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper considers a class of models with the three-three-three-one group without a scalar bitriplet, notes that in its absence no Dirac mass term exists for the usual quarks and leptons, introduces new isosinglet vector-like fermions so that all fermions get masses through a universal see-saw, extends the discussion to the neutral masses and to the decay, shows that for TeV-scale right bosons the heavy-light mixing dominates the decay at a level observable now, and comments on possible breaking patterns.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-setting">The Setting</h3>
+<p>"We consider a class of left-right symmetric model with enlarged gauge group $SU(3)_c\times SU(3)_L\times SU(3)_R\times U(1)_X$ without having scalar bitriplet."</p>
+<h3 id="the-problem">The Problem</h3>
+<p>"In the absence of scalar bitriplet, there is no Dirac mass term for fermions including usual quarks and leptons."</p>
+<h3 id="the-mechanism">The Mechanism</h3>
+<p>"We introduce new isosinglet vector-like fermions so that all the fermions get their masses through a universal seesaw mechanism."</p>
+<h3 id="the-signal">The Signal</h3>
+<p>"We show that for TeV scale $SU(3)_R$ gauge bosons, the heavy-light neutrino mixing contributes dominantly to $0\nu\beta\beta$ that can be observed at ongoing experiments."</p>
+<h3 id="the-patterns">The Patterns</h3>
+<p>"Towards the end we also comment on different possible symmetry breaking patterns of this enlarged gauge symmetry to that of the standard model."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-no-scalar-no-mass">1. No scalar, no mass</h3>
+<p><strong>the idea.</strong> <em>(a consequence.)</em> Removing one multiplet removes all Dirac terms.</p>
+<p><strong>What it would add.</strong> A sharp dependence of the mass sector on the scalar content.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-scalar-content-one-matrix-and-ten-survivors.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-mass-for-everyone-from-one-mechanism">2. Mass for everyone from one mechanism</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> Quarks and leptons share the same see-saw.</p>
+<p><strong>What it would add.</strong> A unification of the mass origin.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-heavy-light-mixing-as-the-signal">3. Heavy-light mixing as the signal</h3>
+<p><strong>the idea.</strong> <em>(a channel.)</em> The decay runs through the mixing.</p>
+<p><strong>What it would add.</strong> A measurable consequence.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-neutrino-and-majorana-fermions-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-several-breaking-routes">4. Several breaking routes</h3>
+<p><strong>the idea.</strong> <em>(an enumeration.)</em> The same group descends by different paths.</p>
+<p><strong>What it would add.</strong> A case of non-uniqueness.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-threshold-scales.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

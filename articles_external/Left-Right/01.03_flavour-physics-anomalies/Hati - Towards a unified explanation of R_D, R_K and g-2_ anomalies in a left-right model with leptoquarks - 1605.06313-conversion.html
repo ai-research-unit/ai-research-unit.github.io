@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Towards a Unified Explanation of $R_{D^{(*)}}$, $R_K$ and $(g-2)_\mu$ Anomalies in a Left-Right Model with Leptoquarks — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Hati - Towards a unified explanation of R_D, R_K and g-2_…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="towards-a-unified-explanation-of-math10-math11-and-math12-anomalies-in-a-left-right-model-with-leptoquarks"><strong>Towards a Unified Explanation of $R_{D^{(*)}}$, $R_K$ and $(g-2)_\mu$ Anomalies in a Left-Right Model with Leptoquarks</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1605.06313 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Diganta Das, Chandan Hati, Girish Kumar, Namit Mahajan</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v3, 1 November 2016</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>6 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.03_flavour-physics-anomalies/Hati - Towards a unified explanation of R_D, R_K and g-2_ anomalies in a left-right model with leptoquarks - 1605.06313-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Hati - Towards a unified explanation of R_D, R_K and g-2_ anomalies in a left-right model with leptoquarks - 1605.06313.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Hati - Towards a unified explanation of R_D, R_K and g-2_ anomalies in a left-right model with leptoquarks - 1605.06313.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper embeds leptoquarks in a left-right group reached from $E_6$, and shows that one scalar leptoquark explains $R_D$, $R_{D^*}$ at tree level, $R_K$ at one loop and the muon moment at one loop.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-claim">The Claim</h3>
+<p>"We present a unified explanation for the $B$-decay anomalies in $R_{D^{(*)}}$ and $R_K$ together with the anomalous muon magnetic moment, consistent with the constraints from the current measurements of leptonic decay rates and $D^0-\bar D^0$, $B_s^0-\bar B_s^0$ mixings, within the framework of a minimal left-right symmetric gauge theory motivated by one of the low-energy subgroups of $E_6$ naturally accommodating leptoquarks."</p>
+<h3 id="the-group">The Group</h3>
+<p>"the choice where $(h^c,d^c)_L$ is the residual $SU(2)_R$ isodoublet ... Interestingly, this choice results in a unique situation where the residual $SU(2)_R$ does not contribute to the electric charge, and hence, we call this model 'neutral' left-right symmetric model (NLRSM). We will denote the residual $SU(2)_R$ as $SU(2)_N$. The corresponding charge equation is given by $Q=Y_{3L}+\frac12Y_L+\frac12Y_N$."</p>
+<h3 id="what-does-what">What Does What</h3>
+<p>"both $R_D$ and $R_{D^*}$ anomalies can be explained via the exchange of scalar leptoquarks at tree level, while the $R_K$ data can be explained simultaneously using one loop diagrams induced by leptoquarks. The anomalous muon magnetic moment can also be addressed in this model without utilizing a nonzero right-handed coupling of leptoquark."</p>
+<h3 id="the-mass-chosen">The Mass Chosen</h3>
+<p>"from single production search, the current lower limit on the first generation scalar leptoquark is 304 GeV. We have chosen the benchmark LQ mass as an average of the most stringent limits from CMS and ATLAS; nevertheless, for a higher leptoquark mass, all the conclusions remain equally valid."</p>
+<h3 id="the-consistency-check">The Consistency Check</h3>
+<p>"the existence of heavy neutral gauge bosons and new exotic fermions can induce shifts to the electroweak precision observables. However, a sufficiently" heavy spectrum keeps them inside the bounds.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-tree-for-one-anomaly-loop-for-the-next">1. Tree for one anomaly, loop for the next</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> The same leptoquark gives $R_D$ at tree level and $R_K$ at one loop. The pattern of which anomaly is tree and which is loop is what makes one particle do two jobs.</p>
+<p><strong>What it would add.</strong> A concrete instance of a distinction the corpus's leptoquark article does not use: the order at which a state contributes decides which observables it can address.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-a-residual-group-that-carries-no-charge">2. A residual group that carries no charge</h3>
+<p><strong>The idea.</strong> <em>(a construction.)</em> $SU(2)_N$ contributes nothing to $Q$, because the doublet charges cancel in the sum. The new group is invisible to the electric charge by design.</p>
+<p><strong>What it would add.</strong> A clean example of a non-abelian factor that leaves the charge formula untouched — relevant to the corpus's account of how $Q$ is assembled from the group factors.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-the-muon-moment-without-a-right-handed-coupling">3. The muon moment without a right-handed coupling</h3>
+<p><strong>The idea.</strong> <em>(an economy.)</em> The $(g-2)_\mu$ shift is obtained with the left-handed coupling alone, so no new parity-violating parameter is needed.</p>
+<p><strong>What it would add.</strong> A case where an anomaly is explained without enlarging the parameter set — the corpus's magnetic-moment article does not record which couplings are necessary.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-anomalous-magnetic-moment-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-mixing-bounds-that-survive-a-heavier-state">4. Mixing bounds that survive a heavier state</h3>
+<p><strong>The idea.</strong> <em>(a robustness claim.)</em> The conclusions hold for any leptoquark mass above the benchmark, because the fit depends on ratios. The bound is on couplings, not on the mass.</p>
+<p><strong>What it would add.</strong> A model for how to state a result whose validity does not depend on the benchmark chosen — the corpus's data article asks for exactly this.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Naturally Light Dirac and Pseudo-Dirac Neutrinos from Left-Right Symmetry — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/He - Naturally Light Dirac and Pseudo-Dirac Neutrinos from…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="naturally-light-dirac-and-pseudo-dirac-neutrinos-from-left-right-symmetry"><strong>Naturally Light Dirac and Pseudo-Dirac Neutrinos from Left-Right Symmetry</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2205.09127 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>K. S. Babu, Xiao-Gang He, Mingxian Su, Anil Thapa</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 18 May 2022</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>22 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.02_neutrino-masses-mixing/He - Naturally Light Dirac and Pseudo-Dirac Neutrinos from Left-Right Symmetry - 2205.09127-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/He - Naturally Light Dirac and Pseudo-Dirac Neutrinos from Left-Right Symmetry - 2205.09127.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-neutrino-and-majorana-fermions-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/He - Naturally Light Dirac and Pseudo-Dirac Neutrinos from Left-Right Symmetry - 2205.09127.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper builds left-right models in which every charged fermion gets its mass by mixing with a vector-like partner but the neutrino has no partner, so it stays massless at tree level and becomes Dirac at two loops.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-reason-the-neutrino-is-special">The Reason the Neutrino Is Special</h3>
+<p>"The charged fermion masses arise in this framework via their mixing with vector-like quarks and leptons, while the neutrino has no partner to mix with and thus remains massless at the tree-level. Quantum corrections induce small Dirac masses for the neutrinos." And: "Interestingly, with the minimal fermionic content, the seesaw mechanism is not effective in the neutrino sector, and the neutrinos remain as Dirac fermions with their small masses generated via two-loop radiative corrections."</p>
+<h3 id="what-the-model-is">What the Model Is</h3>
+<p>"We develop a class of left-right symmetric theories based on the gauge group $SU(3)_c\times SU(2)_L\times SU(2)_R\times U(1)$ with a generalized seesaw mechanism for generating the charged fermion masses." The scalar sector: "The Higgs sector of the model is very simple, consisting of an $SU(2)_L$ doublet and an $SU(2)_R$ doublet." And "parity is a spontaneously broken symmetry in this framework, unlike in the SM."</p>
+<h3 id="the-fits">The Fits</h3>
+<p>"We evaluate these two-loop diagrams exactly and analyze the flavor structure of the lepton sector. We find excellent fits to neutrino oscillation data, independent of the right-handed gauge symmetry breaking scale." Both orderings work: "Both normal and inverted ordering of neutrino masses can be realized and the CP violating phase in neutrino oscillations is arbitrary."</p>
+<h3 id="pseudo-dirac-from-planck-corrections">Pseudo-Dirac From Planck Corrections</h3>
+<p>"We have shown how to preserve lepton number as a good symmetry in the neutrino mass matrix by gauging $(B-L)$ symmetry that is already anomaly free within the framework. Upon spontaneous symmetry breaking, a discrete $Z_N$ subgroup of $(B-L)$ persists that prevents any $\Delta L=2$ Planck-induced higher dimensional operators. For certain values of $N$ of the discrete subgroup $Z_N$, the neutrino may be a pseudo-Dirac particle. The amount of mass splitting between the active and sterile components of the neutrino is controlled by the scale of $(B-L)$ symmetry breaking."</p>
+<h3 id="a-prediction-for-cosmology">A Prediction for Cosmology</h3>
+<p>"These models can be tested in the near future with precision cosmological measurements of $\Delta N_{\rm eff}$ in CMB which is predicted to be $\simeq0.14$."</p>
+<h3 id="and-strong-cp">And Strong CP</h3>
+<p>"This class of models allows for a solution to the strong CP problem via parity symmetry without the need for an axion", because "the structure of the quark mass matrices in this framework is such that it provides a solution to the strong CP problem based on parity symmetry".</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-masslessness-at-tree-level-because-there-is-nothing-to-mix-with">1. Masslessness at tree level because there is nothing to mix with</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> Universal seesaw gives every fermion a heavy partner; the neutrino has none, so the mechanism simply does not apply and the mass must come from a loop. The absence of a partner is the reason for the suppression.</p>
+<p><strong>What it would add.</strong> A structural explanation the corpus lacks: whether a state is light can be decided by the representation content alone, before any coupling is written. Compare with the Brdar paper's small $\mu$; here the suppression is combinatorial.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-a-residual-discrete-symmetry-from-a-made-local-math24">2. A residual discrete symmetry from a made local $U(1)$</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> Gauging $B-L$ leaves a $Z_N$ after breaking; that subgroup forbids the dimension-five operator that would split the Dirac pair. Which $N$ you get decides whether the neutrino is Dirac or pseudo-Dirac.</p>
+<p><strong>What it would add.</strong> A precise example of the corpus's general claim that breaking a continuous symmetry leaves a discrete remnant, with the remnant doing physical work: it protects lepton number from gravity.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/anomalies-and-anomaly-cancellation.md</code> and <code>articles_physics/p-t-and-the-representation-labels.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-math28-is-a-number-to-aim-at">3. $\Delta N_{\rm eff}\simeq0.14$ is a number to aim at</h3>
+<p><strong>The idea.</strong> <em>(a prediction.)</em> A Dirac neutrino with its sterile partner in equilibrium gives a definite shift in the relativistic energy density, not a bound. The number is large enough for a future CMB survey.</p>
+<p><strong>What it would add.</strong> A second, independent occurrence in this folder of the same cosmological signature (compare the Borah paper), now as a target value rather than a limit.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-thermal-circle-inverse-temperature-is-an-inverse-time.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-strong-cp-solved-without-an-axion-twice">4. Strong CP solved without an axion, twice</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> Parity makes the quark mass matrices have real determinants, so $\bar\theta$ vanishes without a Peccei-Quinn symmetry. The same parity that makes the model left-right does the job.</p>
+<p><strong>What it would add.</strong> A concrete alternative to the axion, and a reason the left-right structure is doing more than doubling the gauge group. The corpus's strong-CP article has the theta term; this supplies the mechanism.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-theta-parameter-and-strong-cp-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

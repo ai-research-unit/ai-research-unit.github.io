@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wilsonian renormalization group approach to the lower dimensional nonlinear sigma models — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Higashijima - Wilsonian renormalization group approach to the lower dimensional nonlinear sigma…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="wilsonian-renormalization-group-approach-to-the-lower-dimensional-nonlinear-sigma-models"><strong>Wilsonian renormalization group approach to the lower dimensional nonlinear sigma models</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-th/0511300 [hep-th]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Kiyoshi Higashijima, Etsuko Itou</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>conference proceedings (not printed in the PDF)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>6 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Higashijima - Wilsonian renormalization group approach to the lower dimensional nonlinear sigma models - hep-th_0511300-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Higashijima - Wilsonian renormalization group approach to the lower dimensional nonlinear sigma models - hep-th_0511300.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Higashijima - Wilsonian renormalization group approach to the lower dimensional nonlinear sigma models - hep-th_0511300.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Studies three-dimensional nonlinear sigma models with two nonperturbative methods — the Wilsonian RG equation and the large-$N$ expansion — and reaches a conclusion that matters beyond the models: <strong>some of these models have a nontrivial UV fixed point and are renormalisable nonperturbatively.</strong></p>
+<p>It also maps the phase structure of the $\mathbb{CP}^{N-1}$ and $Q^{N-2}$ models (two and three phases respectively), and constructs the conformal field theories sitting at the fixed points of the nonperturbative $\beta$ function.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-renormalisability-claim">The renormalisability claim</h3>
+<blockquote>
+<p>"First, we investigate the renormalizability of some NL$\sigma$Ms using WRG equation. We find that some models have a nontrivial UV fixed point and are renormalizable within nonperturbative method."</p>
+</blockquote>
+<p>Perturbatively these models are non-renormalisable in $d=3$ — the coupling has negative mass dimension. Nonperturbatively they have a UV fixed point, and a UV fixed point is as good as renormalisability: the theory can be taken to arbitrarily short distances.</p>
+<h3 id="the-phase-structure">The phase structure</h3>
+<blockquote>
+<p>"Second, we study the phase structure of $\mathbb{CP}^{N-1}$ and $Q^{N-2}$ models using large-$N$ expansion. These two models have two and three phases respectively."</p>
+</blockquote>
+<h3 id="the-cfts">The CFTs</h3>
+<blockquote>
+<p>"At last, we construct the conformal field theories at the fixed point of the nonperturbative WRG $\beta$ function."</p>
+</blockquote>
+<p>At the fixed point the theory is a CFT, and it can be constructed explicitly — the fixed point is not just located but realised.</p>
+<h3 id="the-framing">The framing</h3>
+<blockquote>
+<p>"The Wilsonian Renormalization Group (WRG) equation is a exact equation. That describes the variation [of the effective action with scale]"</p>
+</blockquote>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-nonperturbative-renormalisability-a-uv-fixed-point-substitutes-for-a-small-coupling">1. Nonperturbative renormalisability: a UV fixed point substitutes for a small coupling</h3>
+<p><strong>The idea.</strong> A theory whose coupling has negative mass dimension is perturbatively non-renormalisable, and the standard conclusion is that it is only an effective theory. But if the nonperturbative flow has a UV fixed point, the theory extends to arbitrarily short distances — the fixed point does the work that a dimensionless coupling would have done.</p>
+<p><strong>What it would add.</strong> An escape route from the corpus's possible non-renormalisability. If the corpus's expansion is non-renormalisable, the question to ask is not "how do we cancel the divergences" but "is there a UV fixed point". That is a different question, with a different answer, and this paper shows cases where the answer is yes. The same logic underlies asymptotic safety in gravity (Percacci, in this folder).</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code> and <code>articles_physics/the-hierarchy-problem-and-naturalness.md</code>.</p>
+<p><strong>What stands in the way.</strong> The fixed point must actually be found; nonperturbative searches are hard and can be inconclusive.</p>
+<h3 id="2-a-fixed-point-is-not-just-located-it-is-a-cft-you-can-construct">2. A fixed point is not just located, it is a CFT you can construct</h3>
+<p><strong>The idea.</strong> At the fixed point of the $\beta$ function the theory is conformally invariant, and the paper constructs those CFTs explicitly.</p>
+<p><strong>What it would add.</strong> A constructive attitude to fixed points. Finding a fixed point is a numerical exercise; constructing the CFT there is a physical result — it gives the spectrum, the central charge, and the operator content. The corpus, if it finds a fixed point, should ask what theory lives there, and constructing it is the way to answer.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-conformal-anomaly-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Requires the fixed-point theory to be tractable.</p>
+<h3 id="3-two-methods-cross-checked">3. Two methods, cross-checked</h3>
+<p><strong>The idea.</strong> The renormalisability question is settled by the WRG equation; the phase structure by the large-$N$ expansion. Each method is used where it is strong, and the conclusions of one are not assumed by the other.</p>
+<p><strong>What it would add.</strong> A pattern for combining nonperturbative methods. A single nonperturbative method's result is hard to trust because there is no small parameter to control the error. Two methods agreeing on overlapping questions is the best available check, and this paper demonstrates the division of labour.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, as a methodological note.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<p><em>Not absorbed:</em> the WRG equation for NL$\sigma$Ms, the renormalisability analysis, the large-$N$ phase diagrams of the $\mathbb{CP}^{N-1}$ and $Q^{N-2}$ models, and the construction of the fixed-point CFTs.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

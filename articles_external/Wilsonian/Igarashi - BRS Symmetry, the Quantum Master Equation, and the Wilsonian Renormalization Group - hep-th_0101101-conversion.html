@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BRS Symmetry, the Quantum Master Equation, and the Wilsonian Renormalization Group — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Igarashi - BRS Symmetry, the Quantum Master Equation, and the Wilsonian Renormalization Group -…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="brs-symmetry-the-quantum-master-equation-and-the-wilsonian-renormalization-group"><strong>BRS Symmetry, the Quantum Master Equation, and the Wilsonian Renormalization Group</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-th/0101101</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Yuji Igarashi, Katsumi Itoh, Hiroto Sō</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 16 January 2001</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (preprint NIIG-DP-00-5)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>19 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Igarashi - BRS Symmetry, the Quantum Master Equation, and the Wilsonian Renormalization Group - hep-th_0101101-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Igarashi - BRS Symmetry, the Quantum Master Equation, and the Wilsonian Renormalization Group - hep-th_0101101.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Igarashi - BRS Symmetry, the Quantum Master Equation, and the Wilsonian Renormalization Group - hep-th_0101101.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Settles a question that has shadowed the exact RG since its beginning: a momentum cutoff is not gauge invariant, so what happens to the gauge symmetry? The answer given here — and it is the cleanest statement of it in the literature — is that <strong>the symmetry is not broken, it is deformed</strong>, and the deformation is a property of the field transformation, not of the action. Working in the Batalin–Vilkovisky antifield formalism, the authors show the Wilsonian average action satisfies the quantum master equation (QME) if the UV action does, that the flow is generated by canonical transformations in field–antifield space, and that the QME for the average action is equivalent to the modified Ward–Takahashi identity for the Legendre action.</p>
+<p>The result that makes it worth converting: the "symmetry breaking terms" that appear in every modified Ward identity in the literature are <strong>the Jacobian of the field redefinition</strong>, that is, measure effects — not a breakdown of symmetry.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-thesis">The thesis</h3>
+<blockquote>
+<p>"We have shown here that symmetries are not violated but only deformed by regularizations. This point of view emerges from a careful study of the WT identities for the effective theory."</p>
+</blockquote>
+<p>And the mechanism:</p>
+<blockquote>
+<p>"Because of generic interactions among the UV fields, neither the IR action nor the functional measure of the IR fields can remain BRS invariant. The QME ensures the cancellation between these contributions. We have used the relation between the average and the Legendre effective action to show that the QME for the former is equivalent to the 'modified WT or ST identity' for the latter. This leads to the identification of the 'symmetry breaking terms' with the jacobian factor mentioned above."</p>
+<p>"it does not necessarily mean breakdown of the symmetry: one should take account not only of the transformation of the action but also of the jacobian factor associated with a change of the functional measure."</p>
+</blockquote>
+<p>So the "modified" identity is not a broken identity — it is the ordinary identity written with respect to a transformation that acts on the coarse-grained fields, and whose Jacobian is not one.</p>
+<h3 id="the-lattice-precedent">The lattice precedent</h3>
+<blockquote>
+<p>"The attempts in the last decade suggest the possibility that there exists a cutoff-dependent effective gauge symmetry despite suffering from a deformation due to a regularization. This expectation has been enhanced by the recent breakthrough for the realization of a chiral symmetry on the lattice: Lüscher constructed an exact chiral symmetry transformation for lattice fermions, relying on the Ginsparg-Wilson relation. The transformation depends on the Dirac operator as well as a lattice spacing."</p>
+<p>"Therefore, one might ask if the QME and the renormalized transformation formulated for the chiral symmetry actually produce the continuum counterparts of the Ginsparg-Wilson relation and the Lüscher's chiral transformation. We showed in [20] that this is indeed the case."</p>
+</blockquote>
+<p>This is the important analogy: Ginsparg–Wilson says a lattice theory can have an exact chiral symmetry if the symmetry transformation is allowed to depend on the Dirac operator (and hence on the lattice spacing). The QME result is the continuum, arbitrary-cutoff version of the same statement.</p>
+<h3 id="the-flow-as-canonical-transformation">The flow as canonical transformation</h3>
+<blockquote>
+<p>"First, we may define the quantum BRS transformation for the symmetry. It is nilpotent, while it does not obey the Leibniz rule. Second, any two average actions on the RG flow are shown to be connected via a canonical transformation."</p>
+</blockquote>
+<p>And a refinement:</p>
+<blockquote>
+<p>"It has been known that a change in the Wilsonian effective action along the RG flow can be interpreted as a reparametrization of the fields. The antifield formalism provides its natural extension. We note that the jacobian factor of the canonical transformation should be added to the action. The action with the correction then satisfies the QME again."</p>
+</blockquote>
+<p>So an RG step is a field reparametrisation (canonical transformation) plus a Jacobian, and the corrected action satisfies the QME again — self-consistently.</p>
+<h3 id="the-unification">The unification</h3>
+<blockquote>
+<p>"We conclude therefore that the QME for the average action remains intact, and becomes equivalent to the Zinn-Justin equation for the Legendre effective action in the limit where the regulator is removed by taking $k\to0$, $\Lambda\to\infty$."</p>
+</blockquote>
+<p>Three identities usually treated separately — the QME for the Wilsonian action, the modified ST identity of Ellwanger, and the Zinn-Justin equation — are one identity at three stages of a limit.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-cutoff-deforms-symmetry-rather-than-breaking-it-and-the-deformation-lives-in-the-transformation">1. A cutoff deforms symmetry rather than breaking it, and the deformation lives in the transformation</h3>
+<p><strong>The idea.</strong> If a regulator is not invariant under a symmetry, the symmetry does not disappear. It survives as an exact symmetry of the regulated theory, provided the transformation itself is allowed to depend on the regulator. The price is that the transformation is no longer the naive one, is nilpotent but does not satisfy Leibniz, and its Jacobian is not one. The action plus the measure Jacobian together are invariant.</p>
+<p><strong>What it would add.</strong> A way out of what looks like a fatal obstruction. The corpus's regulator — a compactified direction, a preferred frame — is not Lorentz invariant, and the corpus has to live with that. The standard reading is that Lorentz invariance is "broken by the regulator and restored in the continuum limit". This paper says something stronger and more useful: the regulated theory has an <em>exact</em> deformed Lorentz symmetry, and one can compute with it. The deformed transformation is the object to look for, not a continuum limit to hope for. Ginsparg–Wilson is the existence proof that this works in a case where naive reasoning said it was impossible.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the discussion of the regulator, and <code>articles_physics/the-conformal-anomaly-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> The construction is for BRS/gauge symmetry in the antifield formalism; a global Lorentz symmetry has a simpler but different structure, and the deformed transformation would have to be constructed for the corpus's specific regulator. Nothing here does that — it establishes that it can be done.</p>
+<h3 id="2-symmetry-breaking-terms-in-modified-ward-identities-are-jacobians">2. "Symmetry breaking terms" in modified Ward identities are Jacobians</h3>
+<p><strong>The idea.</strong> Every modified Ward identity in the literature has terms on the right-hand side that are called symmetry-breaking. They are not. They are the Jacobian of the change of variables from UV to IR fields. The action's variation and the measure's variation cancel in the QME; the leftover terms are the measure's share.</p>
+<p><strong>What it would add.</strong> A precise diagnosis for a class of apparent anomalies. Whenever the corpus computes a Ward identity at a finite cutoff and finds a remainder, the first question should be whether the remainder is a Jacobian — in which case it is not an anomaly and not a breaking, and there exists a deformed transformation under which the identity is exact.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-schwinger-dyson-equations-and-the-ward-takahashi-identities-in-biquaternionic-form.md</code>, and <code>articles_physics/the-conformal-anomaly-in-biquaternionic-form.md</code> where the distinction between genuine anomaly and regulator artefact is at issue.</p>
+<p><strong>What stands in the way.</strong> Identifying the Jacobian requires the full field–antifield machinery for the symmetry in question. The corpus can note the diagnosis without performing it.</p>
+<h3 id="3-an-rg-step-is-a-canonical-transformation-with-a-jacobian">3. An RG step is a canonical transformation with a Jacobian</h3>
+<p><strong>The idea.</strong> Flowing the Wilsonian action by one step is, formally, a reparametrisation of the fields. In the antifield formalism this becomes a canonical transformation on the field–antifield space, and the transformation has a Jacobian which must be added to the action for the QME to survive.</p>
+<p><strong>What it would add.</strong> A structural reading of what "flow" means: not the action changing while the fields stay fixed, but the fields being redefined while the physics is fixed. That is a perspective the corpus could adopt — the flow is a change of coordinates on field space, and the beta functions are the infinitesimal generators of that change. It also explains, structurally, why beta functions and anomalous dimensions are not separately meaningful: they are components of one canonical transformation.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the definition of the flow.</p>
+<p><strong>What stands in the way.</strong> The canonical-transformation statement is in the antifield formalism, and its classical content (field reparametrisation) is weaker than the quantum statement. The corpus can use the classical part directly and note the quantum extension.</p>
+<p><em>Not absorbed:</em> the BV antifield construction itself, the nilpotent non-Leibniz quantum BRS operator, the treatment of open and reducible gauge algebras, the subtracted average action, and the detailed equivalence proof with Ellwanger's modified ST identity.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

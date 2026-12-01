@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Triple Higgs Coupling as a Probe of the Twin-Peak Scenario — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Twin Higgs/Arhrib - Triple Higgs Coupling as a Probe of the Twin-Peak Scenario - 1407.5283.pdf — a PDF in…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="triple-higgs-coupling-as-a-probe-of-the-twin-peak-scenario"><strong>Triple Higgs Coupling as a Probe of the Twin-Peak Scenario</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1407.5283 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Amine Ahriche, Abdesslam Arhrib, Salah Nasri</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 6 March 2015</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>Phys. Lett. B 743, 279 (2015)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>6 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Twin Higgs/Arhrib - Triple Higgs Coupling as a Probe of the Twin-Peak Scenario - 1407.5283-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Twin Higgs/Arhrib - Triple Higgs Coupling as a Probe of the Twin-Peak Scenario - 1407.5283.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-higgs-self-pieces-two-couplings-and-one-quartic.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Twin Higgs/Arhrib - Triple Higgs Coupling as a Probe of the Twin-Peak Scenario - 1407.5283.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper asks whether two nearly degenerate scalars at the observed 125 GeV resonance can be told apart from one, using double-Higgs production at the LHC and at an $e^+e^-$ linear collider. It shows that single-Higgs rates cannot separate the two cases, because a sum rule on the squared couplings makes the two event samples add up to the single-scalar one, and that the triple Higgs couplings enter the di-Higgs rates and do differ. It proposes a criterion whose violation excludes the twin-peak scenario. The di-Higgs cross sections and invariant-mass distributions are computed for benchmark points; the comparison with data is left to future measurements.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-scenario">The Scenario</h3>
+<p>"In the twin peak scenario (TPS); it is assumed that there are two scalars $h_{1,2}$ with almost degenerate masses around 125 GeV." The couplings "are simply scaled with respect to SM rate by $\cos\theta$ (for $h_1$) and $\sin\theta$ (for $h_2$)", where $\theta$ is a mixing angle.</p>
+<h3 id="the-sum-rule">The Sum Rule</h3>
+<p>The authors write the approximate sum rules (paper 1)</p>
+<p>$$g_{h_1 f\bar f}^2+g_{h_2 f\bar f}^2\simeq g_{h_{\mathrm{SM}} f\bar f}^2,\qquad g_{h_1 VV}^2+g_{h_2 VV}^2\simeq g_{h_{\mathrm{SM}} VV}^2,$$</p>
+<p>with $f$ any Standard Model fermion and $V=W,Z$, and conclude that "the summation of event numbers (both for production and decay) of the two possible cases will be identical to SM case since $\cos^2\theta+\sin^2\theta=1$." The branching ratios stay Standard-Model-like "only if the Higgs invisible is very suppressed or kinematically forbidden".</p>
+<h3 id="why-di-higgs-differs">Why Di-Higgs Differs</h3>
+<p>"However, for processes with di-Higgs final states ($pp(e^-e^+)\to hh+X$), the triple Higgs couplings may play an important role, and therefore these processes can be useful to distinguish between the cases of one scalar or two degenerate ones around the observed 125 GeV resonance." The channels named are $hh\to b\bar b\gamma\gamma$, $hh\to b\bar b\tau^+\tau^-$ and $hh\to b\bar b W^+W^-$ at the high-luminosity LHC, and $e^+e^-\to hh+E_{\mathrm{miss}}$ at the linear collider.</p>
+<h3 id="the-criterion">The Criterion</h3>
+<p>The authors "introduce a criterion whose violation excludes the TPS scenario, otherwise this scenario can be surely distinguished from the SM and SM extended by massive fields in case of non-maximal mixing". They add that "if the measurement of di-Higgs processes at LHC and/or $e^+e^-$ LC turn out to be consistent with SM predictions, then it will be very challenging to distinguish the TPS scenario."</p>
+<h3 id="the-models-that-realise-it">The Models That Realise It</h3>
+<p>"This scenario could be realized within SM +(real/complex) singlet scalar, or any larger scalar field content", including charged or neutral scalars of any multiplet, provided "two degenerate scalar eigenstates $h_{1,2}$ at 125 GeV, do couple to the SM gauge fields and fermions by more than $\sim 90\%$, i.e., the sum rule (1) is fulfilled."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-sum-rule-that-hides-a-second-state-from-single-higgs-data">1. A sum rule that hides a second state from single-Higgs data</h3>
+<p><strong>The idea.</strong> <em>(a formula.)</em> Squared couplings that add up to the single-scalar value leave every single-Higgs rate unchanged, so a two-state spectrum is invisible until a process quadratic in the coupling is measured.</p>
+<p><strong>What it would add.</strong> A quantitative statement of when a degeneracy cannot be seen, which the corpus's coupling articles do not make.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-hvV-pieces-two-mass-term-normalisations-two-couplings-and-the-photon-that-does-not-appear.md</code> and <code>articles_physics/the-higgs-self-pieces-two-couplings-and-one-quartic.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus has one scalar; the sum rule presupposes a second doublet or singlet with its own vacuum expectation value.</p>
+<h3 id="2-the-triple-coupling-as-the-discriminating-observable">2. The triple coupling as the discriminating observable</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> The cubic term is the lowest-order coupling that separates one scalar from two, because the sum rule does not constrain it.</p>
+<p><strong>What it would add.</strong> A reason internal to the potential why the cubic coefficient identifies the scalar sector.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-higgs-kinetic-and-mass-pieces-and-the-tadpole-condition-that-fixes-v.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus fixes the quartic and states the cubic only as a coefficient; it has no second scalar to compare against.</p>
+<h3 id="3-one-angle-scaling-every-coupling">3. One angle scaling every coupling</h3>
+<p><strong>The idea.</strong> <em>(a formula.)</em> A single mixing angle multiplies all the couplings of the lighter state and its complement those of the heavier.</p>
+<p><strong>What it would add.</strong> A one-parameter family interpolating between the Standard Model and a decoupled second scalar.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's potential is diagonal in one doublet; a rotation mixing two scalars has no second eigenvalue to mix with.</p>
+<h3 id="4-a-criterion-from-a-null-measurement">4. A criterion from a null measurement</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> Agreement of di-Higgs data with the single-scalar prediction, stated as a condition on the triple couplings, excludes the scenario rather than constraining it.</p>
+<p><strong>What it would add.</strong> A way to use a measurement that finds nothing.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-empirical-status-of-the-biquaternion-framework.md</code>, which asks what would count as a test.</p>
+<p><strong>What stands in the way.</strong> The corpus's empirical article tests an algebra, not a scalar sector; the criterion is about a model the corpus does not contain.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

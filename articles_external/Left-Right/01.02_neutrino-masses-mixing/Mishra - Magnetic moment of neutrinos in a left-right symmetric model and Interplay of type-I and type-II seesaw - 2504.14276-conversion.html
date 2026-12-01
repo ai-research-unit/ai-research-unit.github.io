@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Magnetic Moment of Neutrinos in a Left-Right Symmetric Model and the Interplay of Type-I and Type-II Seesaw — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Mishra - Magnetic moment of neutrinos in a left-right symmetric…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="magnetic-moment-of-neutrinos-in-a-left-right-symmetric-model-and-the-interplay-of-type-i-and-type-ii-seesaw"><strong>Magnetic Moment of Neutrinos in a Left-Right Symmetric Model and the Interplay of Type-I and Type-II Seesaw</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2504.14276 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Vivek Banerjee, Sasmita Mishra</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 19 April 2025</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>34 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.02_neutrino-masses-mixing/Mishra - Magnetic moment of neutrinos in a left-right symmetric model and Interplay of type-I and type-II seesaw - 2504.14276-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Mishra - Magnetic moment of neutrinos in a left-right symmetric model and Interplay of type-I and type-II seesaw - 2504.14276.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-anomalous-magnetic-moment-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Mishra - Magnetic moment of neutrinos in a left-right symmetric model and Interplay of type-I and type-II seesaw - 2504.14276.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper writes the seesaw equation as a quadratic for the Majorana coupling, finds eight solutions from choosing dominance generation by generation, and tests each against the muon $g-2$ and $0\nu\beta\beta$.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="where-the-eight-come-from">Where the Eight Come From</h3>
+<p>"Considering both contributions comparable, the authors of Ref. [16] show that the seesaw equation in LRSM has eight sets of solutions for the eigenvalues of the Majorana coupling matrix, $f$. In LRSM, the eigenvalues of the mass matrix of the right-handed neutrinos, $M_R=v_Rf$, hence allow eight solutions." The construction: "in the limit $4\lambda\rho\ll t_i^2$ the solutions are $z_i^+\simeq\frac{t_i}{\lambda}$, $z_i^-\simeq\frac{-\rho}{t_i}$. We can get the eight solutions for $f$ in the form, for example, $(+,+,+)$ by using $(z_1^+,z_2^+,z_3^+)$ and $(-,+,-)$ by using $(z_1^-,z_2^+,z_3^-)$ and so on. The $z_i^+$ and $z_i^-$ signify the type-II and type-I dominance respectively."</p>
+<h3 id="the-observable-used">The Observable Used</h3>
+<p>"RHNs being Majorana in nature can posses transition magnetic moment (TMM). Neutrino magnetic moments are inherently related to neutrino masses as neutrino masses imply neutrino magnetic moments. We study, along with small neutrino TMM, the heavy RHN transition magnetic moment contributions to muon $g-2$, $(g-2)_\mu$ anomaly for all eight solutions of $f$."</p>
+<h3 id="the-filter">The Filter</h3>
+<p>"We find, of the eight solutions, only two solutions of $f$ matrix only contribute to the $(g-2)_\mu$ in the experimental predicted range. The range of $v_R$ in these cases is found to be $3.4\times10^3$–$1.5\times10^4$ GeV."</p>
+<h3 id="the-cross-check-that-fails">The Cross-Check That Fails</h3>
+<p>"For a complementary check, we also study TMM induced neutrinoless double beta decay ($0\nu\beta\beta$), for the same set of choice of parameters. While certain parameter choices allow RHNs to explain the $(g-2)_\mu$ anomaly, the same configurations lead to an extremely long half-life for $0\nu\beta\beta$ decay, well beyond experimental reach. Even under extreme magnetic field enhancements, the half-life decreases only marginally, reinforcing the dominance of weak interaction vertices over TMM contributions in $0\nu\beta\beta$ decay."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-eight-solutions-labeled-by-dominance">1. Eight solutions, labeled by dominance</h3>
+<p><strong>The idea.</strong> <em>(a counting.)</em> The seesaw equation is quadratic in the coupling. Three generations, two roots each, so $2^3=8$ branches, and each branch is named by which mechanism dominates in each generation.</p>
+<p><strong>What it would add.</strong> An enumeration in which the labels carry physical meaning, and a case where solving one equation with three unknowns produces a discrete family rather than a unique answer. The corpus's counting articles enumerate patterns; this enumerates <em>solutions</em>.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-one-anomaly-kept-the-other-observation-lost">2. One anomaly kept, the other observation lost</h3>
+<p><strong>The idea.</strong> <em>(a tension.)</em> The branches that explain the muon $g-2$ predict a $0\nu\beta\beta$ half-life far beyond reach. An explanation of one discrepancy can remove the chance of confirming the framework elsewhere.</p>
+<p><strong>What it would add.</strong> A concrete case of a model buying one success at the price of a lost test — worth recording next to the papers that claim both.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-a-magnetic-moment-cannot-carry-math39">3. A magnetic moment cannot carry $0\nu\beta\beta$</h3>
+<p><strong>The idea.</strong> <em>(a result.)</em> Even with large transition moments, the $0\nu\beta\beta$ rate stays dominated by the weak vertices: the magnetic coupling enters with an extra photon propagator, so it cannot compete.</p>
+<p><strong>What it would add.</strong> A quantitative statement supporting the corpus's assumption that $0\nu\beta\beta$ measures the Majorana mass and not the moment — an assumption normally left implicit.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-neutrino-and-majorana-fermions-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-the-branch-structure-is-a-probe-of-the-high-scale">4. The branch structure is a probe of the high scale</h3>
+<p><strong>The idea.</strong> <em>(a corollary.)</em> Since each branch fixes $v_R$ differently, the measurement that selects a branch also measures the parity-breaking scale: $3.4\times10^3$ to $1.5\times10^4$ GeV here.</p>
+<p><strong>What it would add.</strong> A neat logical inversion for the corpus: a low-energy observable, through a discrete branch choice, returns a high-energy parameter.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

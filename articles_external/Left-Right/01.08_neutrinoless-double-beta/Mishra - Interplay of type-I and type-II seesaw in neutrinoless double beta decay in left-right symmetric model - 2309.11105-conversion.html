@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interplay of Type-I and Type-II Seesaw in Neutrinoless Double Beta Decay in the Left-Right Symmetric Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.08_neutrinoless-double-beta/Mishra - Interplay of type-I and type-II seesaw in neutrinoless…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="interplay-of-type-i-and-type-ii-seesaw-in-neutrinoless-double-beta-decay-in-the-left-right-symmetric-model"><strong>Interplay of Type-I and Type-II Seesaw in Neutrinoless Double Beta Decay in the Left-Right Symmetric Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2309.11105 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Vivek Banerjee, Sasmita Mishra</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 16 July 2024</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>19 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.08_neutrinoless-double-beta/Mishra - Interplay of type-I and type-II seesaw in neutrinoless double beta decay in left-right symmetric model - 2309.11105-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.08_neutrinoless-double-beta/Mishra - Interplay of type-I and type-II seesaw in neutrinoless double beta decay in left-right symmetric model - 2309.11105.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.08_neutrinoless-double-beta/Mishra - Interplay of type-I and type-II seesaw in neutrinoless double beta decay in left-right symmetric model - 2309.11105.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the last author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper expresses the Majorana coupling of the mixed see-saw in terms of oscillation data and vacuum expectation values, enumerates the eight solutions that follow from which term dominates, and studies their consequences for the decay, finding the inverted hierarchy disfavoured and a possible saturation at a right-triplet scale near ten TeV.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-setup">The Setup</h3>
+<p>"Assuming a particular form of Dirac-type coupling, the Majorana-type coupling present in the seesaw mass formula can be expressed in terms of low-energy neutrino oscillation observables and vacuum expectation values (vevs) of the scalar fields present in the model."</p>
+<h3 id="the-enumeration">The Enumeration</h3>
+<p>"The Majorana-type coupling thus admits eight different solutions by considering whether the type-I and type-II terms dominate the light neutrino mass. We study the role of all eight solutions in the lepton number violating neutrinoless double beta decay ($0\nu\beta\beta$) process."</p>
+<h3 id="the-mediators">The Mediators</h3>
+<p>"In LRSM, the right-handed neutrinos, triplet scalars, and gauge bosons of the left and right sectors act as mediators of new contributions to the $0\nu\beta\beta$ process."</p>
+<h3 id="the-scale">The Scale</h3>
+<p>"The energy scale, $v_R$ can be considered as the new physics scale which allows exploring physics beyond the Standard Model."</p>
+<h3 id="the-finding">The Finding</h3>
+<p>"In our study, the inverted hierarchy of light neutrino masses is disfavored for all solutions keeping future sensitivity of effective mass in the picture, if the lightest mass of active neutrinos is below 0.001 eV."</p>
+<h3 id="the-saturation">The Saturation</h3>
+<p>"our study shows a possibility of new physics contributions saturating the experimental bound on effective mass for $v_R$ in the range of 10 TeV for two particular solutions of the Majorana coupling matrix"</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-eight-solutions-from-one-formula">1. Eight solutions from one formula</h3>
+<p><strong>the idea.</strong> <em>(a count.)</em> The dominance pattern of two see-saw terms gives a finite list of cases, so the analysis is complete rather than exemplary.</p>
+<p><strong>What it would add.</strong> A completeness argument the corpus's see-saw articles never make.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-an-observable-written-in-terms-of-vevs">2. An observable written in terms of vevs</h3>
+<p><strong>the idea.</strong> <em>(a method.)</em> The decay parameter becomes a function of the symmetry-breaking scale, so the rate measures that scale.</p>
+<p><strong>What it would add.</strong> A direct link from a rare decay to the scale of new physics.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-a-hierarchy-ruled-out">3. A hierarchy ruled out</h3>
+<p><strong>the idea.</strong> <em>(a result.)</em> One mass ordering is disfavoured for every solution, which is a statement about nature, not about a choice of parameters.</p>
+<p><strong>What it would add.</strong> A robust exclusion the corpus rarely achieves.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-pmns-matrix-and-lepton-mixing.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-two-solutions-do-the-work">4. Two solutions do the work</h3>
+<p><strong>the idea.</strong> <em>(a narrowing.)</em> Only two of the eight cases can saturate the bound at ten TeV, so the space collapses.</p>
+<p><strong>What it would add.</strong> A demonstration of how a list becomes a prediction.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

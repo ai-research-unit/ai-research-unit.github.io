@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Large-N Wilsonian beta function in SU(N) Yang-Mills theory by localization on the fixed points of a semigroup contracting the functional measure — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Bochicchio - Large-N Wilsonian beta function in SUN Yang-Mills theory by localization on the…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="large-n-wilsonian-beta-function-in-sun-yang-mills-theory-by-localization-on-the-fixed-points-of-a-semigroup-contracting-the-functional-measure"><strong>Large-N Wilsonian beta function in SU(N) Yang-Mills theory by localization on the fixed points of a semigroup contracting the functional measure</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1011.1707 [hep-th]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Marco Bochicchio</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v4, 21 February 2011</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>PoS Lattice 2010 (conference proceedings, Lattice2010, Villasimius)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>7 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Bochicchio - Large-N Wilsonian beta function in SUN Yang-Mills theory by localization on the fixed points of a semigroup contracting the functional measure - 1011.1707-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Bochicchio - Large-N Wilsonian beta function in SUN Yang-Mills theory by localization on the fixed points of a semigroup contracting the functional measure - 1011.1707.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Bochicchio - Large-N Wilsonian beta function in SUN Yang-Mills theory by localization on the fixed points of a semigroup contracting the functional measure - 1011.1707.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>A conference talk with one claim: in large-$N$ pure Yang–Mills there is a localization argument that does not use supersymmetry, and it makes the <strong>Wilsonian</strong> beta function in anti-self-dual variables one-loop exact. The mechanism is a semigroup that rescales a parameter $\lambda$ in the definition of certain ("twistor") Wilson loops and simultaneously contracts the support of the functional measure, which has been resolved into anti-self-dual orbits by a non-supersymmetric Nicolai map; the loops localize on the fixed points, which are a lattice of $\mathbb Z_N$ magnetic vortices. The author presents this as the pure-YM analogue of Nekrasov's localization of the $\mathcal N=2$ partition function on the fixed points of a torus action.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-localization">The localization</h3>
+<p>Duistermaat–Heckman localization computes an integral of $e^{\text{Hamiltonian}}$ over a compact symplectic manifold exactly as a sum over the fixed points of the torus action; Witten localization extends this to supersymmetric functional integrals viewed as cohomology classes with a twisted supercharge as differential, and Nekrasov localizes the $\mathcal N=2$ partition function — "the cohomology of 1" — onto the instanton moduli space, with a $U(1)^{N-1}\times U(1)\times U(1)$ action whose fixed points give the Seiberg–Witten prepotential. Pure YM has no natural cohomology, so there is no supercharge to twist. The author's proposal is that a different localization holds, tied to the large-$N$ limit, and necessarily for special observables only.</p>
+<p>The observables are twistor Wilson loops on $\mathbb R^2\times\mathbb R^2_\theta$ with non-commutative parameter $\theta$, $[\partial_u,\partial_{\bar u}]=\theta^{-1}\mathbf 1$, in complex coordinates $z=x^0+ix^1$, $u=x^2+ix^3$. Their v.e.v. is invariant under deformations that are vanishing boundaries in homology (backtracking arcs), so they are trivial in the "homology of 1" in the large-$N$ limit. The holomorphic loop equation for these loops localizes by homology, and the talk gives the simpler functional-integral reading of that localization: a semigroup acts on $\lambda$ by rescaling and on the measure by contracting the support, the twistor loops are left invariant, and consequently they localize on the semigroup's fixed points. Under the non-supersymmetric Nicolai map — the one worked out by De Alfaro, Fubini, Furlan and Veneziano — there is a hyper-Kähler reduction on the gauge orbits of connections with regular singularities, dense in function space in the distributional sense near the fixed points; the fixed points of the dense reduction are a lattice of surface operators with holonomy in $\mathbb Z_N$, i.e. $\mathbb Z_N$ magnetic vortices.</p>
+<h3 id="the-beta-function">The beta function</h3>
+<p>The consequence is stated by analogy with the supersymmetric case: as Nekrasov localization makes the $\mathcal N=2$ Wilsonian beta function one-loop exact, the pure-YM localization makes the large-$N$ Wilsonian beta function in the anti-self-dual variables one-loop exact. The talk records the one-loop piece explicitly, $\sim\frac{4}{(4\pi)^2}g_W^3\log\mu$ in the ASD variables, together with a second term from the zero modes that depends on the relative normalisation of the classical action in the reduced Eguchi–Kawai theory, $\frac{2(2\pi)^2}{g_W^2}k(N-k)+\text{c.c.}$, against the real dimension $2k(N-k)$ of the adjoint orbit near a surface operator with $\mathbb Z_N$ holonomy.</p>
+<p>The relation between the two couplings is given in the regularisation scheme of the holomorphic loop equation by rescaling fields to canonical form:</p>
+<p>$$
+\frac{1}{2g_W^2}=\frac{1}{2g_c^2}+\frac{4}{(4\pi)^2}\log g_c+\frac{1}{(4\pi)^2}\log Z \qquad(\text{paper 2.13}),
+$$</p>
+<p>and differentiating gives the canonical beta function</p>
+<p>$$
+\frac{\partial g_c}{\partial\log\Lambda}=\frac{-\beta_0g_c^3+\frac{1}{(4\pi)^2}g_c^3\frac{\partial}{\partial\log\Lambda}\log Z}{1-\frac{1}{(4\pi)^2}g_c^2} \qquad(\text{paper 2.14}),
+$$</p>
+<p>of NSVZ type, which reproduces the first two universal perturbative coefficients. The author is explicit that Wilsonian and canonical couplings have different beta functions in general, citing Arkani-Hamed and Murayama.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-the-wilsonian-and-the-canonical-coupling-are-two-different-beta-functions">1. The Wilsonian and the canonical coupling are two different beta functions</h3>
+<p><strong>The idea.</strong> A "coupling" can be defined either in the Wilsonian normalisation, where it multiplies the interaction in the action, or in the canonical normalisation, where the kinetic term is rescaled so that the coupling drops out of it. These are different functions of the scale and their beta functions differ. The relation between them here is (paper 2.13), a one-loop shift plus a $\log Z$ term, and the canonical beta function (paper 2.14) is a fractional-linear transform of the Wilsonian one — which is why one can be one-loop exact while the other is not.</p>
+<p><strong>What it would add.</strong> A named distinction that the corpus's RG article does not draw, and a formula for the conversion. The corpus defines the beta function as $\beta_i=\mu\,dg_i/d\mu$ for "the couplings" in the Lagrangian, as though there were one coupling per vertex. The paper's point is that the same physics carries two normalisations with different flows, and that a statement of one-loop exactness is a statement about a <em>chosen</em> normalisation. That is a sharper version of the corpus's own remark that the classification is scheme-dependent.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the definition of the beta function and in the paragraph on scheme dependence. The corpus's quartic computation fixes a normalisation without saying that this is a choice among several with different flows.</p>
+<p><strong>What stands in the way.</strong> The relation (paper 2.13) is specific to the ASD variables, the non-commutative background and the holomorphic-loop-equation scheme; it is not a general formula one can transplant. And the corpus has no distinction between a kinetic normalisation and an interaction normalisation, because its quadratic form is fixed by the algebra rather than rescaled by a coupling.</p>
+<h3 id="2-localization-does-not-require-supersymmetry">2. Localization does not require supersymmetry</h3>
+<p><strong>The idea.</strong> Exact evaluation of a functional integral as a sum over fixed points is normally tied to a supercharge and a cohomology. Here the same conclusion follows from a <strong>semigroup</strong> of contractions acting on the parameter of a special observable while contracting the support of the measure, with no fermionic symmetry anywhere. The price is that it works only for the special observables (twistor Wilson loops) and only at large $N$.</p>
+<p><strong>What it would add.</strong> A statement about what localization actually needs: not supersymmetry but (i) an observable invariant under the deforming flow and (ii) a flow that contracts the measure onto a lower-dimensional set. This is a structural criterion the corpus's articles on exact evaluations — the Gaussian and determinant computations — do not articulate; they get exactness from the quadratic form being Gaussian, which is a different mechanism.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-functional-integral-in-biquaternionic-form.md</code>, where exactness comes from Gaussianity, and the corpus's supersymmetry article, where the superalgebra is the structure invoked.</p>
+<p><strong>What stands in the way.</strong> The argument is a talk-length summary of a longer paper, the fixed points are identified through a non-commutative deformation and a Nicolai map, and the large-$N$ limit is essential. Nothing in the corpus plays the role of the contracting semigroup, and importing "localization" here would be importing a technique whose hypotheses cannot be checked in the corpus.</p>
+<p><em>Not absorbed:</em> the detailed construction of twistor Wilson loops, the hyper-Kähler reduction, the vortex lattice, and the second (zero-mode) term in the Wilsonian one-loop coefficient, all of which are machinery for a computation the corpus does not perform.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

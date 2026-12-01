@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gauged Flavor Group with Left-Right Symmetry — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Mohapatra - Gauged Flavor Group with Left-Right Symmetry -…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="gauged-flavor-group-with-left-right-symmetry"><strong>Gauged Flavor Group with Left-Right Symmetry</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1103.4170 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Diego Guadagnoli, Rabindra N. Mohapatra, Ilmo Sung</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v3, 20 April 2011</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (LPT Orsay 11-22, UM-DOE/ER/40762-493)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>24 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.03_flavour-physics-anomalies/Mohapatra - Gauged Flavor Group with Left-Right Symmetry - 1103.4170-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Mohapatra - Gauged Flavor Group with Left-Right Symmetry - 1103.4170.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/an-introduction-to-flavour.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Mohapatra - Gauged Flavor Group with Left-Right Symmetry - 1103.4170.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper gauges the largest flavour group that a left-right model allows, cancels its anomalies with vectorlike fermions, and finds that $K$–$\bar K$ mixing driven by $W_R$ boxes sets the real scale — 5 and 10 TeV for the new states.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-construction">The Construction</h3>
+<p>"We construct an anomaly-free extension of the left-right symmetric model, where the maximal flavor group is gauged and anomaly cancellation is guaranteed by adding new vectorlike fermion states."</p>
+<h3 id="the-question">The Question</h3>
+<p>"We address the question of the lowest allowed flavor symmetry scale consistent with data."</p>
+<h3 id="what-does-not-constrain">What Does Not Constrain</h3>
+<p>"Because of the mechanism recently pointed out by Grinstein et al. tree-level flavor changing neutral currents turn out to play a very weak constraining role. The same occurs, in our model, for electroweak precision observables."</p>
+<h3 id="what-does">What Does</h3>
+<p>"The main constraint turns out to come from $W_R$-mediated flavor changing neutral current box diagrams, primarily $K-\bar K$ mixing. In the case where discrete parity symmetry is present at the TeV scale, this constraint implies lower bounds on the mass of vectorlike fermions and flavor bosons of 5 and 10 TeV respectively."</p>
+<h3 id="the-loophole">The Loophole</h3>
+<p>"these limits are weakened under the condition that only $SU(2)_R\times U(1)_{B-L}$ is restored at the TeV scale, but not parity. For example, assuming the $SU(2)$ gauge couplings in the ratio $g_R/g_L\approx0.7$ allows the above limits to go down by half for both vectorlike fermions and flavor bosons."</p>
+<h3 id="the-by-products">The By-products</h3>
+<p>"Our model provides a framework for accommodating neutrino masses and, in the parity symmetric case, provides a solution to the strong CP problem. The bound on the lepton flavor gauging scale is somewhat stronger, because of Big Bang Nucleosynthesis constraints. We argue, however, that the applicability of these constraints depends on the mechanism at work for the generation of neutrino masses."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-making-local-a-symmetry-strengthens-a-bound">1. Making Local a symmetry strengthens a bound</h3>
+<p><strong>The idea.</strong> <em>(a consequence.)</em> A global flavour symmetry has no gauge bosons, so it cannot be produced. Once gauged, the flavour bosons exist, mediate box diagrams, and the $K$–$\bar K$ constraint becomes a mass bound.</p>
+<p><strong>What it would add.</strong> The sharpest available contrast between a global and a gauged symmetry in terms of what experiments can say — the corpus's articles treat the two as interchangeable bookkeeping.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/an-introduction-to-flavour.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-suppressed-at-tree-unsuppressed-at-loop">2. Suppressed at tree, unsuppressed at loop</h3>
+<p><strong>The idea.</strong> <em>(a pattern.)</em> The Grinstein mechanism removes the tree-level flavour-changing neutral currents, so the bound moves to the box diagram. Suppression at one order relocates the constraint rather than removing it.</p>
+<p><strong>What it would add.</strong> A case where the loop is the leading constraint — relevant to the corpus's claim that one-loop matching can dominate a bound.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-parity-broken-symmetry-group-kept">3. Parity broken, symmetry group kept</h3>
+<p><strong>The idea.</strong> <em>(a distinction.)</em> Restoring $SU(2)_R\times U(1)_{B-L}$ without parity halves the bounds. The two assumptions — the group and the discrete symmetry — do different work and can be separated.</p>
+<p><strong>What it would add.</strong> A case where a bound tests a discrete symmetry, not the gauge group. The corpus tends to speak of "the left-right scale" as one thing.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-cosmological-bound-that-may-not-apply">4. A cosmological bound that may not apply</h3>
+<p><strong>The idea.</strong> <em>(a caveat.)</em> Big Bang nucleosynthesis constrains the lepton flavour scale most strongly, but only if the neutrino masses come from a particular mechanism. The authors say so rather than quoting the number.</p>
+<p><strong>What it would add.</strong> A model for how to record a bound with a stated precondition — a form the corpus's data article asks for and rarely shows.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

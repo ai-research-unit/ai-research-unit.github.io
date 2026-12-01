@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dark Left-Right Model: CDMS, LHC, etc. — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/10_dark-scotino/Ma - Dark Left-Right Model - CDMS, LHC, etc - 1006.3804.pdf — a PDF in a…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="dark-left-right-model-cdms-lhc-etc"><strong>Dark Left-Right Model: CDMS, LHC, etc.</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1006.3804 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Ernest Ma</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 29 June 2010</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>7 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/10_dark-scotino/Ma - Dark Left-Right Model  - CDMS, LHC, etc - 1006.3804-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/10_dark-scotino/Ma - Dark Left-Right Model  - CDMS, LHC, etc - 1006.3804.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/three-gaps-in-the-standard-model.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/10_dark-scotino/Ma - Dark Left-Right Model  - CDMS, LHC, etc - 1006.3804.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The double space before the dash in the file name is kept.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper extends the standard content with fermion doublets of the right group whose neutral member is a Dirac dark fermion with odd parity, shows on the basis of recent direct-detection data that this second version of the dark model favours a new neutral boson at around one or two TeV, hence observable at the collider, and notes that the new right charged bosons may also contribute significantly to flavour-changing processes such as the radiative muon decay and the conversion in a nucleus or a muonic atom.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-extension">The Extension</h3>
+<p>"The Standard Model of particle interactions is extended to include fermion doublets $(n,e)_R$ transforming under the gauge group $SU(2)_R$ such that $n$ is a Dirac scotino (dark-matter fermion), with odd $R$ parity."</p>
+<h3 id="the-favourite-mass">The Favourite Mass</h3>
+<p>"Based on recent CDMS data, it is shown how this new dark left-right model (DLRM2) favors a $Z'$ gauge boson at around 1 or 2 TeV and be observable at the LHC."</p>
+<h3 id="the-flavour-effects">The Flavour Effects</h3>
+<p>"The new $W_R^\pm$ gauge bosons may also contribute significantly to lepton-flavor-changing processes such as $\mu\to e\gamma$ and $\mu-e$ conversion in a nucleus or muonic atom."</p>
+<h3 id="the-assignment">The Assignment</h3>
+<p>"then the conventional assignment of $(\nu,l)_L\sim(1,2,1,-1/2)$, $(u,d)_L\sim(3,2,1,1/6)$, $(\nu,l)_R\sim(1,1,2,-1/2)$, $(u,d)_R\sim(3,1,2,1/6)$ implies the well-known result that $X=(B-L)/2$ and $Y=T_{3R}+(B-L)/2$."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-mass-from-a-detection">1. A mass from a detection</h3>
+<p><strong>the idea.</strong> <em>(an inference.)</em> A scattering result fixes a boson mass range.</p>
+<p><strong>What it would add.</strong> A link between two kinds of experiment.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-a-dirac-dark-fermion">2. A Dirac dark fermion</h3>
+<p><strong>the idea.</strong> <em>(a content.)</em> The dark state is not its own antiparticle.</p>
+<p><strong>What it would add.</strong> A distinction with consequences for annihilation.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-neutrino-and-majorana-fermions-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-conversion-in-a-muonic-atom">3. Conversion in a muonic atom</h3>
+<p><strong>the idea.</strong> <em>(a process.)</em> The right boson mediates a charged-lepton change.</p>
+<p><strong>What it would add.</strong> A channel the corpus never lists.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/lepton-flavour-in-the-primordial-model.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-hypercharge-as-a-sum">4. Hypercharge as a sum</h3>
+<p><strong>the idea.</strong> <em>(a formula.)</em> The Abelian charge of the standard model is rebuilt from two pieces.</p>
+<p><strong>What it would add.</strong> A derivation the corpus states only as a fact.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-quantum-numbers-below-the-breaking-colour-b-l-weak-isospin-and-the-electric-charge.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

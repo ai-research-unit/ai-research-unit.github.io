@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comparison of the Full Matrix Element Calculation with the Simplified Calculation of the $W_R$ Production at the LHC — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Bednik - Comparison of the full matrix element calculation with…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="comparison-of-the-full-matrix-element-calculation-with-the-simplified-calculation-of-the-math14-production-at-the-lhc"><strong>Comparison of the Full Matrix Element Calculation with the Simplified Calculation of the $W_R$ Production at the LHC</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1111.6582 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>G. Bednik, M. Kirsanov</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 30 November 2011</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>7 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.01_collider-probes-searches/Bednik - Comparison of the full matrix element calculation with the simplified calculation of the W_R production at the LHC left-right symmetric model - 1111.6582-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Bednik - Comparison of the full matrix element calculation with the simplified calculation of the W_R production at the LHC left-right symmetric model - 1111.6582.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-third-polarization-and-the-self-dual-split-of-the-massive-field-strength.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Bednik - Comparison of the full matrix element calculation with the simplified calculation of the W_R production at the LHC left-right symmetric model - 1111.6582.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper computes the four-body process $d\bar u\to L_1L_2ud$ through a $W_R^-$ and a heavy neutrino from the full matrix element, then repeats it as a decay chain of real intermediate states, the way general-purpose event generators do. It finds the two simulations differ by $2.7\%$ in the fraction of events with a lepton-to-jet distance above one, which is its estimate of the systematic error of the approximation, and that Dirac and Majorana heavy neutrinos differ by less than $1\%$.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-two-amplitudes">The Two Amplitudes</h3>
+<p>For a Dirac neutrino the amplitude is a chain of three propagators,</p>
+<p>$$
+\mathcal M=v(p_2)\frac{ig}{\sqrt2}\gamma^\mu\frac{1+\gamma^5}{2}u(p_1)\frac{-i}{(p_1+p_2)^2-M_W^2}\left(g_{\mu\nu}-\frac{(p_1+p_2)_\mu(p_1+p_2)_\nu}{M_W^2}\right)\bar u(k_1)\frac{ig}{\sqrt2}\gamma^\nu\frac{i(\hat p_1+\hat p_2-\hat k_1)+m_\nu}{(p_1+p_2-k_1)^2-m_\nu^2}\frac{ig}{\sqrt2}\gamma^\lambda\frac{1+\gamma^5}{2}v(k_2)\frac{-i}{(q_1+q_2)^2-M_W^2}\left(g_{\lambda\rho}-\frac{(q_1+q_2)_\lambda(q_1+q_2)_\rho}{M_W^2}\right)\frac{ig}{\sqrt2}\bar u(q_1)\gamma^\rho\frac{1+\gamma^5}{2}v(q_2) \quad (\text{paper 3})
+$$</p>
+<p>and its square, obtained with FeynCalc, is</p>
+<p>$$
+|\mathcal M|^2=\frac{4g^8(k_1p_2)(q_2k_2)\left[(k_1p_2)(p_1q_1)+(p_1(k_1-p_2))(q_1(k_1-p_2))\right]}{((p_1+p_2)^2-M_W^2)^2((q_1+q_2)^2-M_W^2)((p_1+p_2-k_1)^2-m_\nu^2)} \quad (\text{paper 4})
+$$</p>
+<p>For a Majorana neutrino a second diagram exists with the same initial state and the same final state, with the two leptons' roles exchanged, and the neutrino line turned into the charge-conjugate structure. Its square is</p>
+<p>$$
+|\mathcal M|^2=\frac{8g^8(k_1p_2)(p_1q_1)(q_2k_2)}{((p_1+p_2)^2-M_W^2)^2((q_1+q_2)^2-M_W^2)((p_1+p_2-k_1)^2-m_\nu^2)} \quad (\text{paper 8})
+$$</p>
+<p>— a factor of two in front and a much simpler numerator. The widths are inserted by hand, each propagator denominator squared gaining $+M^2\Gamma^2$, and the phase space is reduced by integrating the momentum delta function, the polar angle taken relative to $\vec k_1+\vec k_2-\vec p_1-\vec p_2$.</p>
+<h3 id="the-simplified-chain">The Simplified Chain</h3>
+<p>The alternative treats the process as production of a real $W_R^-$, its decay into $L_1$ and a real $N$, and the decay of $N$ through a virtual $W^-$: one amplitude for each step, $|\mathcal M|^2=2g^4(Lq_1)(k_2q_2)/(((q_1+q_2)^2-M_W^2)^2+M_W^2\Gamma_W^2)$ (<strong>paper 11</strong>), with the neutrino's momentum fixed. The intermediate particles are then on shell and their polarizations are summed incoherently: as the authors put it, "the information about the polarization of intermediate particles is lost".</p>
+<h3 id="the-comparison">The Comparison</h3>
+<p>Both programs are von Neumann Monte Carlo simulations of the same process, with $m_{W_R}=1000$ GeV, $m_N=500$ GeV, and the initial quark pair given equal and opposite momenta so that the $W_R$ is produced at rest (<strong>paper 14</strong>). For the Majorana case the two diagrams are each assigned a probability of half. The distributions compared are of the minimum distance in the $\eta$–$\phi$ plane between a final-state lepton and a final-state quark, because reconstruction degrades below $0.5$. The shapes differ; the ratio of the counts with $R&gt;1$ to the total differs by $2.7\%$, quoted as the systematic error of the simplified simulation, and the Dirac and Majorana cases differ by less than $1\%$.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-going-on-shell-discards-the-polarization-and-the-loss-has-a-measured-size">1. Going on shell discards the polarization, and the loss has a measured size</h3>
+<p><strong>The idea.</strong> <em>(a reading, with a number.)</em> Replacing a propagator by a real intermediate state sums its polarizations incoherently. The polarizations are exactly what the numerator $g_{\mu\nu}-q_\mu q_\nu/M^2$ carries, so the approximation throws away the longitudinal part — the Goldstone piece — and the price here is $2.7\%$ on one distribution ratio.</p>
+<p><strong>What it would add.</strong> A number attached to a step the corpus takes without comment. The corpus derives the massive vector's three polarizations and their split into transverse and longitudinal; this says that keeping only the transverse ones changes an angular distribution at the percent level. It gives the corpus's "third polarization" a cost.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-third-polarization-and-the-self-dual-split-of-the-massive-field-strength.md</code> and <code>articles_physics/fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem.md</code>.</p>
+<p><strong>What stands in the way.</strong> The $2.7\%$ belongs to a four-body phase space with jets and to one particular ratio of counts; it is not a property of the polarization sum. The corpus would have to compute the same ratio to own the number, and it has no parton-level Monte Carlo.</p>
+<h3 id="2-majorana-costs-one-more-diagram-and-returns-a-simpler-square">2. Majorana costs one more diagram and returns a simpler square</h3>
+<p><strong>The idea.</strong> <em>(a formula pair.)</em> The second diagram adds a term to the amplitude but its square has a <em>simpler</em> numerator — one product of three scalar products instead of a sum of two terms — because the charge-conjugate neutrino line contracts the two vertices into each other.</p>
+<p><strong>What it would add.</strong> A concrete instance of the corpus's claim that the Majorana condition is a <em>contraction</em>, not an extra field. The corpus's Majorana articles write the condition as a reality property of the spinor; here the same condition appears as a Wick contraction that joins two vertices and shortens the answer.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-majorana-equation-in-biquaternionic-form.md</code> and <code>articles_physics/the-neutrino-and-majorana-fermions-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> The simplification is visible only after a trace calculation with FeynCalc, and the corpus does no traces of this kind. Its Majorana condition is algebraic; the paper's is a contraction rule. The correspondence is exact in intent and needs a bridge the corpus has not built.</p>
+<h3 id="3-dirac-and-majorana-are-indistinguishable-here-at-the-percent-level">3. Dirac and Majorana are indistinguishable here at the percent level</h3>
+<p><strong>The idea.</strong> <em>(a number.)</em> In this process, with these masses, the two neutrino types give distributions differing by less than $1\%$ — below the $2.7\%$ error of the approximation itself.</p>
+<p><strong>What it would add.</strong> A caution about what collider data can decide. The corpus treats the Majorana nature as a structural fact with a signature (neutrinoless double beta decay); this says that in one of the most direct production channels the two cases look the same once the approximation's own error is included.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>, §on how the nature would be seen, and <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> The $1\%$ is for one distribution at one mass point with a rest-frame $W_R$; the paper says so. It is a statement about a toy configuration, and generalising it would overstate it.</p>
+<h3 id="4-the-error-measured-here-belongs-to-the-tool-and-it-outlives-the-model">4. The error measured here belongs to the tool, and it outlives the model</h3>
+<p><strong>The idea.</strong> <em>(a genre.)</em> The subject is not a model but a method. General-purpose generators factorise production from decay and so discard the interference between them; the paper prices that factorisation at $2.7\%$. A number attached to an instrument stays valid whatever happens to the theory the instrument was used on.</p>
+<p><strong>What it would add.</strong> A kind of knowledge the corpus does not produce: knowledge about the instrument rather than about nature. The corpus derives, compares and constrains; it never costs out its own approximations.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/jets-the-qcd-cross-section-and-the-infrared-structure.md</code> and <code>articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus has no simulation chain, so there is nothing here for the error to be subtracted from.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

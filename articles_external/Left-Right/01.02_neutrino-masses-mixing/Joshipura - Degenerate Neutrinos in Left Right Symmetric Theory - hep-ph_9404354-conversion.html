@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Degenerate Neutrinos in Left-Right Symmetric Theory — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Joshipura - Degenerate Neutrinos in Left Right Symmetric Theory -…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="degenerate-neutrinos-in-left-right-symmetric-theory"><strong>Degenerate Neutrinos in Left-Right Symmetric Theory</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/9404354</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Anjan S. Joshipura</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 29 April 1994</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (preprint PRL-TH-94/08)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>11 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.02_neutrino-masses-mixing/Joshipura - Degenerate Neutrinos in Left Right Symmetric Theory - hep-ph_9404354-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Joshipura - Degenerate Neutrinos in Left Right Symmetric Theory - hep-ph_9404354.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Joshipura - Degenerate Neutrinos in Left Right Symmetric Theory - hep-ph_9404354.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper explains near-degenerate neutrino masses and large lepton mixing in a left-right model with a horizontal $SU(2)_H$, without requiring large mixing in the quark or charged-lepton sectors.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-inference-from-the-hints">The Inference From the Hints</h3>
+<p>"Various hints on the neutrino masses namely, (i) the solar neutrino deficit (ii) the atmospheric neutrino deficit (iii) the need for the dark matter and/or (iv) the non-zero neutrinoless double beta decay collectively imply that all the three neutrinos must be nearly degenerate. This feature can be understood in the left right symmetric theory." And the contrast with the charged sector: "The near degeneracy of the neutrino masses is very different from the hierarchy" found among quarks and charged leptons.</p>
+<h3 id="degeneracy-from-the-triplet-splittings-from-the-seesaw">Degeneracy From the Triplet, Splittings From the Seesaw</h3>
+<p>"Because of this symmetry, the breakdown of the $SU(2)_R$ at a high scale naturally induces a small vacuum expectation value (vev) for the left handed triplet Higgs field and thus leads to a non-vanishing contribution to the Majorana masses of the left handed neutrinos. These dominate over the conventional seesaw contribution for natural values of parameters. Hence, if some horizontal symmetry makes these masses identical, the physical neutrino masses would be almost degenerate. The conventional seesaw contribution then would lead to departures from this degeneracy."</p>
+<h3 id="a-model-and-what-it-avoids">A Model, and What It Avoids</h3>
+<p>"We present a model based on the group $SU(2)_L\times SU(2)_R\times U(1)_{B-L}\times SU(2)_H$ which can explain the required departures from degeneracy in neutrino masses and large mixing among them without assuming any of the mixing in the quark or charged lepton sector to be large as would be expected in a typical SO(10) model." The paper notes that earlier attempts "require the presence of a complicated underlying structure specifically in the Higgs sector" and that "a candidate model was first proposed in ref. [3] which used the horizontal $SU(2)$ symmetry."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-degeneracy-as-the-leading-term-splittings-as-the-correction">1. Degeneracy as the leading term, splittings as the correction</h3>
+<p><strong>The idea.</strong> <em>(a construction.)</em> One mechanism sets a common mass for all three neutrinos; a second, smaller one produces the differences that oscillations measure. The near-degeneracy is not an accident but the zeroth-order structure.</p>
+<p><strong>What it would add.</strong> An important alternative to the corpus's habit of building a hierarchy and then asking about mixing. Here the masses are equal by symmetry and the physics is in the departures — which is also why the mixing can be large while the masses stay close.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code> and <code>articles_physics/the-spectrum-of-a-lorentz-rotor-what-two-eigenvalues-leave-undetermined.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-large-mixing-without-large-mixing-anywhere-else">2. Large mixing without large mixing anywhere else</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> The quark and charged-lepton mixings stay small, yet the lepton mixing is large, because the neutrino mass matrix is built from a different symmetry. The usual expectation that mixings are inherited from the charged sector is circumvented.</p>
+<p><strong>What it would add.</strong> A concrete answer to the corpus's question of why lepton mixing differs from quark mixing, given before oscillation data settled it — and one that does not appeal to a large unknown angle.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-pmns-matrix-and-lepton-mixing.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-a-horizontal-symmetry-as-a-second-group-factor">3. A horizontal symmetry as a second group factor</h3>
+<p><strong>The idea.</strong> <em>(a construction.)</em> $SU(2)_H$ acts on generations, not on spin. Adding it fixes the pattern of the triplet masses, so the degeneracy becomes a consequence of a gauge symmetry rather than a fine-tuning.</p>
+<p><strong>What it would add.</strong> The corpus's generation articles treat the number of families as a puzzle; this shows a symmetry that acts <em>on</em> that number. It is a different use of a gauge group than anything in the corpus's gauge articles.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-number-of-generations-and-the-biquaternion-algebra.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-old-data-read-as-a-conjunction">4. Old data read as a conjunction</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> Four independent hints are combined into one statement about the spectrum. No single hint would require degeneracy.</p>
+<p><strong>What it would add.</strong> A model of how the corpus should read pre-decisive data: state the conjunction, and be explicit that its parts are individually weak.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

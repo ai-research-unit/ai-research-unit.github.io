@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Degenerate states in the scalar boson spectrum: Is the Higgs Boson a Twin? — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Twin Higgs/Stech - Degenerate states in the scalar boson spectrum. Is the Higgs Boson a T - 1303.6931.pdf…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="degenerate-states-in-the-scalar-boson-spectrum-is-the-higgs-boson-a-twin"><strong>Degenerate states in the scalar boson spectrum: Is the Higgs Boson a Twin?</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1303.6931 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Berthold Stech</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 27 March 2013</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>10 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Twin Higgs/Stech - Degenerate states in the scalar boson spectrum - 1303.6931-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Twin Higgs/Stech - Degenerate states in the scalar boson spectrum. Is the Higgs Boson a T - 1303.6931.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-higgs-mass-and-its-consequences.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Twin Higgs/Stech - Degenerate states in the scalar boson spectrum. Is the Higgs Boson a T - 1303.6931.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper extends the Standard Model to $SU(3)_L\times SU(3)_R\times SU(3)_C$ and shows that spontaneous symmetry breaking requires two $(3^*,3,1)$ Higgs multiplets with a strongly hierarchical vacuum expectation value structure, for which an invariant potential is constructed. The potential gives masses to all scalars except the fifteen Goldstone bosons, and when the two multiplets' vacuum expectation values correspond one-to-one the spectrum contains degenerate eigenstates. The lowest eigenstate has mass near $123$ GeV, close to the observed Higgs-like particle, and in one class of solutions it is a nearly degenerate twin state, each member an equal superposition of fields from both multiplets — a "non identical twin", since the two combinations differ in their fermion couplings.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-model">The Model</h3>
+<p>"The extension of the standard model to $SU(3)_L\times SU(3)_R\times SU(3)_C$ is considered. Spontaneous symmetry breaking requires two $(3^*,3,1)$ Higgs field multiplets with a strong hierarchical structure of their vacuum expectation values."</p>
+<h3 id="the-spectrum">The Spectrum</h3>
+<p>"An invariant potential is constructed to provide for these vacuum expectation values. This potential gives masses to all scalar fields apart from the 15 Goldstone bosons."</p>
+<h3 id="the-degeneracy">The Degeneracy</h3>
+<p>"In case there exists a one-to-one correspondence between the vacuum expectation values of the two field multiplets, the scalar boson spectrum contains degenerate eigenstates. The lowest eigenstate has a mass near $123$ GeV close to the Higgs-like particle discovered at the LHC."</p>
+<h3 id="the-twins">The Twins</h3>
+<p>"In one class of solutions this lowest state is a nearly degenerate twin state. Each member is a superposition of fields from both multiplets with about equal strength. The twins are non identical twins, namely different combinations of a conventional Higgs and a Higgs field which is not coupled to fermions."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-degeneracy-from-a-one-to-one-correspondence">1. Degeneracy from a one-to-one correspondence</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> When the two multiplets' vacuum expectation values line up, the mass matrix has a symmetry that forces pairs of degenerate eigenvalues.</p>
+<p><strong>What it would add.</strong> A mechanism for degeneracy that does not require an exact symmetry of the Lagrangian, only of the vacuum.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's mass eigenstates are non-degenerate by construction.</p>
+<h3 id="2-a-state-that-is-half-of-each-multiplet">2. A state that is half of each multiplet</h3>
+<p><strong>The idea.</strong> <em>(a formula.)</em> The physical states are equal superpositions, so their couplings are averages of the two multiplets' couplings.</p>
+<p><strong>What it would add.</strong> A concrete mixing pattern with a measurable consequence: both states couple to fermions, but differently.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-higgs-self-pieces-two-couplings-and-one-quartic.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus has a single doublet.</p>
+<h3 id="3-a-math16-gev-prediction">3. A $123$ GeV prediction</h3>
+<p><strong>The idea.</strong> <em>(a number.)</em> The lowest eigenstate comes out near $123$ GeV, close to the observed value, from the potential alone.</p>
+<p><strong>What it would add.</strong> A mass prediction that matches the measurement, which makes the construction worth comparing with the corpus's own mass derivation.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-higgs-mass-and-its-consequences.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's mass is fixed by its own parameters.</p>
+<h3 id="4-non-identical-twins">4. Non-identical twins</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> The word twin is used for a degeneracy without an exact exchange symmetry, which is a weaker notion than the twin Higgs uses.</p>
+<p><strong>What it would add.</strong> A distinction between a degeneracy and a symmetry, which the corpus's terminology should keep clear.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-empirical-status-of-the-biquaternion-framework.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Disentangling Seesaw in the Minimal Left-Right Symmetric Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Senjanovic - Disentangling Seesaw in the Minimal Left-Right…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="disentangling-seesaw-in-the-minimal-left-right-symmetric-model"><strong>Disentangling Seesaw in the Minimal Left-Right Symmetric Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1812.03790 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Goran Senjanović, Vladimir Tello</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 27 November 2019</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>13 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.02_neutrino-masses-mixing/Senjanovic - Disentangling Seesaw in the Minimal Left-Right Symmetric Model - 1812.03790-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Senjanovic - Disentangling Seesaw in the Minimal Left-Right Symmetric Model - 1812.03790.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Senjanovic - Disentangling Seesaw in the Minimal Left-Right Symmetric Model - 1812.03790.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper turns the seesaw relation around: instead of taking the Dirac mass as free, it solves for it from the light and heavy spectra. With parity conserved the solution is unique; with parity broken only the Hermitian half survives as independent, which halves the number of unknowns to be measured.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-objection-to-the-usual-story">The Objection to the Usual Story</h3>
+<p>"The arbitrariness of $M_D$ in (2) provides a blow to the program of probing the seesaw origin of the neutrino mass. Ironically, the same arbitrariness is often used to make $M_D$ artificially large so that $N$ could be produced at the colliders (when $M_D$ vanishes $N$ are decoupled) but that is against the spirit of the seesaw as a way of obtaining small neutrino mass naturally." And the paper is careful about what it is claiming: "When we speak here of the origin of neutrino mass, we mean the physical Higgs mechanism origin, as in the case of charged fermions and gauge bosons."</p>
+<h3 id="one-relation-half-the-unknowns">One Relation, Half the Unknowns</h3>
+<p>"We managed to solve analytically for $M_D$ ... we show that only the Hermitian part of $M_D$ is independent". The mechanism is visible in the parametrisation: "Notice the fact that $U_eU_e^\dagger=1$ reduces by half the number of independent elements of $M_D$, implying that the anti-Hermitian part $M_D^A=\frac12(M_D-M_D^\dagger)$ becomes a function of the Hermitian part $M_D^H=\frac12(M_D+M_D^\dagger)$. This can be shown from (26)", and the expansion used is</p>
+<p>$$
+\sqrt{m^2+iA^2}=m_i\delta_{ij}+i\frac{A_{ij}}{m_i+m_j}+O(\epsilon^2) \qquad (\text{paper 58})
+$$</p>
+<p>The consistency conditions that make this possible are</p>
+<p>$$
+\mathrm{Im}\,\mathrm{Tr}\left(M_N^{-1}M_\nu^*\right)=0,\qquad \mathrm{Im}\,\det\left(M_N^{-1}M_\nu^*\right)=0 \qquad (\text{paper 53})
+$$</p>
+<p>with eigenvalues given in closed form,</p>
+<p>$$
+s_\pm=\tfrac12\mathrm{Tr}\,M_N^{-1}M_\nu^*\pm\sqrt{\tfrac14\left(\mathrm{Tr}\,M_N^{-1}M_\nu^*\right)^2-\det\left(M_N^{-1}M_\nu^*\right)} \qquad (\text{paper 54})
+$$</p>
+<p>"which shows explicitly that $s_\pm$ are either both real or form a complex conjugate pair."</p>
+<h3 id="with-parity-nothing-is-free">With Parity, Nothing Is Free</h3>
+<p>"We also carefully analyze the physically appealing possibility of parity conserving Yukawa sector showing that the neutrino Dirac mass matrix can be analytically expressed as a function of light and heavy neutrino masses and mixing, without resorting to any additional discrete symmetries, a context in which the seesaw mechanism can be disentangled completely." Then: "we managed to solve analytically the parity conserving case $M_D=M_D^\dagger$".</p>
+<h3 id="some-discoveries-would-refute-the-model">Some Discoveries Would Refute the Model</h3>
+<p>Asking that the perturbative cutoff be "not below $10\,M_{W_R}$, for $M_{W_R}=6$ TeV one gets $m_{\Delta_L}\ge9$ TeV, far from the LHC reach. For a $W_R$ at the LHC energies, seeing the $\Delta_L$ multiplet would invalidate the MLRSM." The same applies to the right-handed triplet: "the perturbativity bound becomes huge for a $W_R$ at the LHC and in this case $m_{\delta^{++}}\ge12$ TeV".</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-matrix-equation-halves-the-unknowns">1. A matrix equation halves the unknowns</h3>
+<p><strong>The idea.</strong> <em>(a counting argument.)</em> The seesaw is one relation between three matrices. Once two are measured, the third is determined; and because the relation involves $M_DM_D^T$, only the Hermitian part is free, the anti-Hermitian part being fixed by it. The count of independent parameters drops by half.</p>
+<p><strong>What it would add.</strong> The corpus's seesaw article presents $m_\nu\propto M_D^2/M_N$ as a formula for a mass. This is the same formula read as a <em>constraint</em>, and the difference matters: a formula with a free input is untestable, a constraint is a prediction. It is the single most useful thing in this batch for the corpus.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code> and <code>articles_physics/the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural, but the corpus would need the notion of a matrix square root and the expansion in Eq. (58), which is standard linear algebra.</p>
+<h3 id="2-parity-makes-the-dirac-mass-a-function-of-the-spectrum">2. Parity makes the Dirac mass a function of the spectrum</h3>
+<p><strong>The idea.</strong> <em>(a prediction.)</em> With $M_D=M_D^\dagger$ and the light and heavy masses and mixings known, $M_D$ has no freedom left. The Yukawa sector becomes a function of observables.</p>
+<p><strong>What it would add.</strong> The strongest form of the determinism theme in this folder: a symmetry that raises the parameter count of the Lagrangian while lowering the count of the predictions' inputs. The corpus's discrete-symmetry articles can use it as the payoff of imposing a symmetry on the Yukawa sector.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/p-t-and-the-representation-labels.md</code> and <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's $P$ is an operation on fields; here it is a condition that makes a matrix Hermitian.</p>
+<h3 id="3-a-discovery-that-would-kill-the-model">3. A discovery that would kill the model</h3>
+<p><strong>The idea.</strong> <em>(a caution.)</em> Perturbativity forces $m_{\Delta_L}\gtrsim9$ TeV and $m_{\delta_R^{++}}\gtrsim12$ TeV once $M_{W_R}\sim6$ TeV. So finding these states at the LHC would not confirm the model — it would rule it out.</p>
+<p><strong>What it would add.</strong> A rare and valuable pattern: a consistency requirement that turns an expected signal into a refutation. The corpus's articles treat new states as confirmations; this shows the opposite relation between a discovery and a theory.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus has no perturbativity bounds; the argument needs a cutoff and a coupling.</p>
+<h3 id="4-large-math43-is-a-betrayal-of-the-mechanism">4. Large $M_D$ is a betrayal of the mechanism</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> Making the Dirac mass big enough to produce the heavy neutrinos at a collider defeats the reason the seesaw was introduced. A model can be made discoverable only by giving up what it was for.</p>
+<p><strong>What it would add.</strong> A crisp statement of a tension the corpus's phenomenological articles live with but rarely name: the parameter region where an experiment works is often the region where the theory is least motivated.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

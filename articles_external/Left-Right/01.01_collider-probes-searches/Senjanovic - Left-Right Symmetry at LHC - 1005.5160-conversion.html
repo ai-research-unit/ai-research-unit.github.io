@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Left-Right Symmetry at LHC — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Senjanovic - Left-Right Symmetry at LHC - 1005.5160.pdf — a PDF…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="left-right-symmetry-at-lhc"><strong>Left-Right Symmetry at LHC</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1005.5160 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Alessio Maiezza, Miha Nemevšek, Fabrizio Nesti, Goran Senjanović</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 2010</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>32 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.01_collider-probes-searches/Senjanovic - Left-Right Symmetry at LHC - 1005.5160-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Senjanovic - Left-Right Symmetry at LHC - 1005.5160.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/parras-four-options-of-the-dirac-equation-and-the-discrete-symmetries.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Senjanovic - Left-Right Symmetry at LHC - 1005.5160.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper asks what the lower bound on the left-right scale really is when the discrete symmetry is parity rather than charge conjugation. It shows that the two choices give different relations between the left and right mixing matrices, so different bounds: parity forces near equality and a limit near $2.5$–$3.1$ TeV including CP violation, while charge conjugation leaves five free phases, removes the CP bounds, and can even explain a $2.8\sigma$ tension in the $B$ system for $M_{W_R}=0.7$–$2$ TeV.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="parity-or-charge-conjugation">Parity or Charge Conjugation</h3>
+<p>The two symmetries exchanging the left and right sectors while preserving the kinetic terms are</p>
+<p>$$
+P:\ Q_L\leftrightarrow Q_R,\ \Phi\to\Phi^\dagger;\qquad C:\ Q_L\leftrightarrow(Q_R)^c,\ \Phi\to\Phi^T \qquad (\text{paper 16})
+$$</p>
+<p>and each restricts the Yukawa matrices: $P:\ Y=Y^\dagger$, $C:\ Y=Y^T$ (<strong>paper 17</strong>). Because $(Q_R)^c$ has left chirality, "C ... can be gauged", and in $\mathrm{SO}(10)$ it is a finite gauge transformation; parity was used first "probably for historical reasons". With $\Phi=\begin{pmatrix}\varphi_1^0&amp;\varphi_2^+\\\varphi_1^-&amp;\varphi_2^0\end{pmatrix}$, $M_u=v(Yc+\tilde Yse^{-i\alpha})$ and $M_d=v(Yse^{i\alpha}+\tilde Yc)$ (<strong>paper 9</strong>), the mixing matrices obey</p>
+<p>$$
+P:\ V_R\simeq S_uV_LS_d,\qquad C:\ V_R=K_uV_L^*K_d \qquad (\text{papers 18–19})
+$$</p>
+<p>with $S$ diagonal signs and $K$ diagonal phases $K_u=\mathrm{diag}(e^{i\theta_u},e^{i\theta_c},e^{i\theta_t})$, $K_d=\mathrm{diag}(e^{i\theta_d},e^{i\theta_s},e^{i\theta_b})$ (<strong>paper 13</strong>). Under $P$ the full numerical study finds the angles differ by at most $20\%$ and the phase differences are below $0.01$, since a large $v_2/v_1$ would force $\alpha$ small to keep the quark masses right; under $C$ the angles are equal and five phases are free, the "pseudo-manifest" case. The electric charge is $Q_{\mathrm{em}}=I_{3L}+I_{3R}+\frac{B-L}{2}$ (<strong>paper 2</strong>), $M_{W_R}^2\simeq g^2v_R^2$, $M_{Z_R}^2\simeq\frac{2g^2}{g^2-g_Y^2}M_{W_R}^2\simeq3M_{W_R}^2$ so $M_{Z_R}\simeq1.7M_{W_R}$, using $g_Y^{-2}=g^{-2}+g_{B-L}^{-2}$ (<strong>papers 6–7</strong>).</p>
+<h3 id="the-bounds-and-the-new-result">The Bounds and the New Result</h3>
+<p>The $\Delta F=2$ hamiltonians are $H_{LL}$, $H_{LR}$ and $H_{RR}$ with $S_{LR}(x_i,x_j,\beta)=\sqrt{x_ix_j}(4+x_ix_j\beta)I_1-(1+\beta)I_2$ (<strong>papers 20–23</strong>). For $P$ the bound from the $K$ mass difference is $M_{W_R}&gt;2.5$ TeV, lowered by $10$–$20\%$ at best by the right-angle uncertainties, and the CP-violating bound, which earlier work put beyond the LHC's reach, is lowered to about $M_{W_R}\gtrsim3.1$ TeV once the electric-dipole limit is dropped. For $C$ "the remarkable result is ... in the limit of these phases vanishing, the LR box diagrams become manifestly real": the CP bounds disappear and only the CP-conserving $M_{W_R}\gtrsim2.5$ TeV survives. The phases can then be used positively: with $r_d\simeq-e^{i(\theta_d-\theta_b+\phi)}$ and $r_s\simeq-e^{i(\theta_s-\theta_b)}$, $\phi\simeq2\beta\simeq44^\circ$ (<strong>paper 48</strong>), the LR contribution reduces the $B_d$–$B_s$ discrepancy from $2.8\sigma$ to $2\sigma$ for $M_{W_R}=0.7$–$2$ TeV, or below $1.5\sigma$ in a smaller window, and the heavy Higgs covers $9$–$18$ TeV.</p>
+<h3 id="the-heavy-doublet">The Heavy Doublet</h3>
+<p>The heavy bidoublet component couples as</p>
+<p>$$
+\mathcal L_H=\bar Q_L\frac{M_d-2cse^{-i\alpha}M_u}{\sqrt2v(c^2-s^2)}Hu_R+\bar Q_L\frac{M_u-2cse^{i\alpha}M_d}{\sqrt2v(c^2-s^2)}\tilde Hd_R+\mathrm{h.c.} \qquad (\text{paper 14})
+$$</p>
+<p>so "the dangerous FCNC coupling for 'down' quarks stem from the mass matrix of the 'up' quarks, and vice-versa", in the mass basis $\mathcal L_H^{\mathrm{FCNC}}\simeq\frac{g}{2M_{W_L}}\left(\bar u_LV_L^\dagger m_dV_Ru_RH^0+\bar d_LV_L^\dagger m_uV_Rd_RH^0\right)$ (<strong>paper 15</strong>), with $m_H^2=\lambda_Hv_R^2$ and $M_H&lt;10M_{W_R}$ for perturbativity.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-transposition-and-conjugation-are-two-different-left-right-symmetries">1. Transposition and conjugation are two different left-right symmetries</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> $P$ acts on the bidoublet as $\Phi\to\Phi^\dagger$ and makes the Yukawa matrix hermitian; $C$ acts as $\Phi\to\Phi^T$ and makes it symmetric. The two differ by complex conjugation alone, and the consequences differ completely: one leaves phases of $0$ and $\pi$, the other five free phases and a relation $V_R=K_uV_L^*K_d$ between the mixing matrices.</p>
+<p><strong>What it would add.</strong> The corpus's division-ring articles distinguish conjugation from transposition at the level of the algebra; here the same distinction decides a physical prediction. It is the clearest instance in the corpus's reading list of an algebraic choice — dagger or transpose — being the difference between two models.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/parras-four-options-of-the-dirac-equation-and-the-discrete-symmetries.md</code> and <code>articles_physics/the-pauli-pair-and-the-gamma-frame-which-statements-survive-conjugation.md</code>.</p>
+<p><strong>What stands in the way.</strong> The paper's $P$ and $C$ are symmetries of a <em>gauge</em> model with two $\mathrm{SU}(2)$s, not of a spinor equation; the bidoublet is a $2\times2$ matrix of scalars. The corpus's dagger and transpose act on a $2\times2$ matrix too, so the analogy is close, but the vacuum values and the family indices have no counterpart.</p>
+<h3 id="2-charge-as-two-isospins-plus-half-a-difference-and-a-coupling-that-adds-in-reciprocal">2. Charge as two isospins plus half a difference, and a coupling that adds in reciprocal</h3>
+<p><strong>The idea.</strong> <em>(two formulas.)</em> $Q_{\mathrm{em}}=I_{3L}+I_{3R}+\frac{B-L}{2}$ and $g_Y^{-2}=g^{-2}+g_{B-L}^{-2}$: the charge is the sum of both third components plus half the difference of baryon and lepton number, and the hypercharge coupling is the harmonic sum of two.</p>
+<p><strong>What it would add.</strong> A second and third appearance of the same pattern: the corpus's charge-formation article writes charge as a trace with a one-third, and its coupling article gets one coupling from a reciprocal sum. Two independent groups here (this paper and 2307.04169 in the same folder) use the reciprocal-sum form, which suggests it is a rule rather than a coincidence.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/charge-quantisation-from-the-fourth-colour-one-trace-one-third.md</code> and <code>articles_physics/the-one-coupling-that-returns-the-standard-model.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's charge formula has one isospin and one hypercharge; here there are two of each. Whether the corpus's trace form reduces to this sum is a computation the corpus has not done.</p>
+<h3 id="3-the-heavy-doublets-coupling-to-down-quarks-is-the-up-quark-mass-matrix">3. The heavy doublet's coupling to down quarks is the up-quark mass matrix</h3>
+<p><strong>The idea.</strong> <em>(a formula.)</em> $\frac{M_d-2cse^{-i\alpha}M_u}{\sqrt2v(c^2-s^2)}$: the second doublet of the bidoublet multiplies the <em>other</em> mass matrix, so the flavour-changing coupling of a down quark is governed by up-type masses — the same statement that appears independently in 2307.04169 in this folder, with the top Yukawa setting the $b\bar b$ coupling.</p>
+<p><strong>What it would add.</strong> A repeated structural fact, from a different model, about the second doublet of a bidoublet. Two independent papers state it, which is the kind of corroboration the corpus's Yukawa article needs, and it explains why the heavy scalar's flavour problem is stated in terms of the <em>other</em> sector's masses.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.md</code> and <code>articles_physics/the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.md</code>.</p>
+<p><strong>What stands in the way.</strong> The formula needs $M_u$, $M_d$ and the vacuum ratio as matrices; the corpus has one matrix and one vacuum. The statement "the second doublet carries the transpose" is transferable, the numerics are not, and the corpus's single-doublet content has no second doublet to attach it to.</p>
+<h3 id="4-dropping-an-assumption-moves-a-bound-by-a-calculable-amount">4. Dropping an assumption moves a bound by a calculable amount</h3>
+<p><strong>The idea.</strong> <em>(a correction.)</em> The familiar $M_{W_R}&gt;2.5$ TeV from the kaon mass difference assumes a relation between the left and right mixing angles. Solving the mass matrices numerically without that assumption leaves a small reduction, traceable to the difference between the two Cabibbo angles.</p>
+<p><strong>What it would add.</strong> A bound that is audited rather than quoted, with a size attached to the audit. The corpus's bounds arrive finished; here one of them is shown to rest on a choice of vacuum ratio and to move when the choice is removed.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> The reduction is small and specific to the kaon system; the lesson transfers and the number does not.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

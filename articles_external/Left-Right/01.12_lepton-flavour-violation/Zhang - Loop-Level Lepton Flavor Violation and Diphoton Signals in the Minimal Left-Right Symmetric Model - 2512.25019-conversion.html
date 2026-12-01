@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loop-Level Lepton Flavor Violation and Diphoton Signals in the Minimal Left-Right Symmetric Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.12_lepton-flavour-violation/Zhang - Loop-Level Lepton Flavor Violation and Diphoton Signals…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="loop-level-lepton-flavor-violation-and-diphoton-signals-in-the-minimal-left-right-symmetric-model"><strong>Loop-Level Lepton Flavor Violation and Diphoton Signals in the Minimal Left-Right Symmetric Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2512.25019 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Shufang Qiang, Peiwen Wu, Yongchao Zhang</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 30 May 2026</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>18 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.12_lepton-flavour-violation/Zhang - Loop-Level Lepton Flavor Violation and Diphoton Signals in the Minimal Left-Right Symmetric Model - 2512.25019-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.12_lepton-flavour-violation/Zhang - Loop-Level Lepton Flavor Violation and Diphoton Signals in the Minimal Left-Right Symmetric Model - 2512.25019.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-anomalous-magnetic-moment-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.12_lepton-flavour-violation/Zhang - Loop-Level Lepton Flavor Violation and Diphoton Signals in the Minimal Left-Right Symmetric Model - 2512.25019.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the last author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper shows the right-breaking scalar generates flavour violation at one loop through heavy neutrino mixing, so a light scalar below a GeV gives visible lepton decays and supernova signatures, and combining that with its diphoton coupling excludes the right scale up to $2\times10^9$ GeV today and probes further in future muon and supernova data.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-setup">The Setup</h3>
+<p>"The $SU(2)_R$-breaking scalar $H_3$ can induce lepton flavor violating (LFV) effects in the minimal version of LRSM at the 1-loop order, originating from the mixing of heavy right-handed neutrinos (RHNs)."</p>
+<h3 id="the-light-case">The Light Case</h3>
+<p>"If $H_3$ is light, say below the GeV scale, it will lead to rich signals, e.g. the LFV muon and tauon decays $l_\beta\to l_\alpha+X$ ($X$ being either visible or invisible final states) and the anomalous supernova signatures."</p>
+<h3 id="the-bound">The Bound</h3>
+<p>"Combined with the diphoton coupling of $H_3$, and recasting the existing constraints onto the light $H_3$ scenario, the right-handed scale $v_R$ is excluded up to $2\times10^9$ GeV."</p>
+<h3 id="the-prospect">The Prospect</h3>
+<p>"the $v_R$ scale can be probed up to $5\times10^9$ GeV in high-precision muon experiments, if the Yukawa couplings for RHN masses are of order one and the RHN mixing is maximal, and further up to $6\times10^{11}$ GeV by supernova observations, reaching the non-resonant leptogenesis scale in the LRSM."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-gev-scale-scalar-from-a-tev-model">1. A GeV-scale scalar from a TeV model</h3>
+<p><strong>the idea.</strong> <em>(a possibility.)</em> Nothing in the structure forbids the right scalar from being very light, which changes the phenomenology completely.</p>
+<p><strong>What it would add.</strong> A light window the corpus's heavy-spectrum assumption closes.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-scalar-content-one-matrix-and-ten-survivors.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-supernovae-as-a-particle-detector">2. Supernovae as a particle detector</h3>
+<p><strong>the idea.</strong> <em>(a method.)</em> A stellar explosion bounds the coupling of a light scalar.</p>
+<p><strong>What it would add.</strong> An astrophysical constraint the corpus ignores.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-two-photons-and-a-lepton">3. Two photons and a lepton</h3>
+<p><strong>the idea.</strong> <em>(a signature.)</em> The same scalar couples to photons, so two search channels constrain one particle.</p>
+<p><strong>What it would add.</strong> A convergence of signatures.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-multipole-expansion-and-the-quadrupole-interaction-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-reaching-the-leptogenesis-scale">4. Reaching the leptogenesis scale</h3>
+<p><strong>the idea.</strong> <em>(a prospect.)</em> The supernova reach approaches the scale where the asymmetry is made, so two problems meet.</p>
+<p><strong>What it would add.</strong> A link between this folder and the leptogenesis one.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

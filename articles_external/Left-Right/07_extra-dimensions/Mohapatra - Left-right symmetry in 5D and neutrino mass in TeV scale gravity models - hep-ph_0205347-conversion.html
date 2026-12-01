@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Left-Right Symmetry in 5-D and Neutrino Mass in TeV-Scale Gravity Models — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/07_extra-dimensions/Mohapatra - Left-right symmetry in 5D and neutrino mass in TeV scale…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="left-right-symmetry-in-5-d-and-neutrino-mass-in-tev-scale-gravity-models"><strong>Left-Right Symmetry in 5-D and Neutrino Mass in TeV-Scale Gravity Models</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/0205347</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>R. N. Mohapatra, A. Pérez-Lorenzana</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 14 June 2002</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>20 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/07_extra-dimensions/Mohapatra - Left-right symmetry in 5D and neutrino mass in TeV scale gravity models - hep-ph_0205347-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/07_extra-dimensions/Mohapatra - Left-right symmetry in 5D and neutrino mass in TeV scale gravity models - hep-ph_0205347.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-neutrino-and-majorana-fermions-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/07_extra-dimensions/Mohapatra - Left-right symmetry in 5D and neutrino mass in TeV scale gravity models - hep-ph_0205347.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the first author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper constructs a symmetric model with the twofold left and right factors plus the Abelian difference in five dimensions where both bosons and fermions live in all five, uses the orbifold boundary conditions not only to break the group down to the hypercharge factors but also to project the right neutrino out of the zero-mode spectrum, which gives a new way to understand the small masses without adding singlet bulk neutrinos, and notes two further features: most existing bounds on the right boson scale are evaded, allowing masses under a TeV, and a stable lepton appears with mass of the order of the inverse radius.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-construction">The Construction</h3>
+<p>"We construct a left-right symmetric model based on the gauge group $SU(2)_L\times SU(2)_R\times U(1)_{B-L}$ in five dimensions where both the gauge bosons and fermions reside in all five dimensions."</p>
+<h3 id="the-projection">The Projection</h3>
+<p>"The orbifold boundary conditions are used not only to break the gauge symmetry down to $SU(2)_L\times U(1)_Y\times U(1)_{Y'}$ but also to 'project' the right handed neutrino out of the zero mode part of the spectrum, providing a new way to understand the small neutrino masses without adding (singlet) bulk neutrinos."</p>
+<h3 id="the-first-consequence">The First Consequence</h3>
+<p>"it avoids most existing phenomenological bounds on the scale of the right handed $W_R$ boson allowing for the possibility that the right handed gauge bosons could have masses under a TeV"</p>
+<h3 id="the-second-consequence">The Second Consequence</h3>
+<p>"it predicts a stable lepton with mass of order of the inverse radius of the fifth dimension"</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-removing-a-state-by-boundary-conditions">1. Removing a state by boundary conditions</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> A field can be made absent from the light spectrum.</p>
+<p><strong>What it would add.</strong> A third route to small masses.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-neutrino-and-majorana-fermions-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-right-bosons-below-a-tev">2. Right bosons below a TeV</h3>
+<p><strong>the idea.</strong> <em>(a possibility.)</em> The usual bounds can be dodged.</p>
+<p><strong>What it would add.</strong> A challenge to the standard search target.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-w-and-z-bosons-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-a-stable-charged-lepton">3. A stable charged lepton</h3>
+<p><strong>the idea.</strong> <em>(a content.)</em> The construction leaves a long-lived charged state.</p>
+<p><strong>What it would add.</strong> A new kind of signature.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/lepton-flavour-in-the-primordial-model.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-mass-from-a-radius">4. A mass from a radius</h3>
+<p><strong>the idea.</strong> <em>(a scale.)</em> A particle mass is set by geometry.</p>
+<p><strong>What it would add.</strong> A different origin for a scale.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-threshold-scales.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

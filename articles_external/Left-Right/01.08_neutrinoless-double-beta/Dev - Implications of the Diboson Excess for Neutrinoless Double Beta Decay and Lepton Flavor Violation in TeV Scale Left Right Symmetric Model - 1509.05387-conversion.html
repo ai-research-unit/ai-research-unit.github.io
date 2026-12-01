@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Implications of the Diboson Excess for Neutrinoless Double Beta Decay and Lepton Flavor Violation in the TeV Scale Left-Right Symmetric Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.08_neutrinoless-double-beta/Dev - Implications of the Diboson Excess for Neutrinoless Double…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="implications-of-the-diboson-excess-for-neutrinoless-double-beta-decay-and-lepton-flavor-violation-in-the-tev-scale-left-right-symmetric-model"><strong>Implications of the Diboson Excess for Neutrinoless Double Beta Decay and Lepton Flavor Violation in the TeV Scale Left-Right Symmetric Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1509.05387 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Ram Lal Awasthi, P. S. Bhupal Dev, Manimala Mitra</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 17 September 2015</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (TUM-HEP-1014/15)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>5 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.08_neutrinoless-double-beta/Dev - Implications of the Diboson Excess for Neutrinoless Double Beta Decay and Lepton Flavor Violation in TeV Scale Left Right Symmetric Model - 1509.05387-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.08_neutrinoless-double-beta/Dev - Implications of the Diboson Excess for Neutrinoless Double Beta Decay and Lepton Flavor Violation in TeV Scale Left Right Symmetric Model - 1509.05387.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-neutrino-and-majorana-fermions-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.08_neutrinoless-double-beta/Dev - Implications of the Diboson Excess for Neutrinoless Double Beta Decay and Lepton Flavor Violation in TeV Scale Left Right Symmetric Model - 1509.05387.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the second author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper takes the boson mass and coupling that would explain the LHC diboson excess, assumes a type-II see-saw, and shows that the resulting right-handed contribution to neutrinoless double beta decay is already excluded for right-handed neutrinos between an MeV and a GeV, with future ton-scale experiments covering most of the rest.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-motivation">The Motivation</h3>
+<p>"Inspired by the recent diboson excess observed at the LHC and possible interpretation within a TeV-scale Left-Right symmetric framework, we explore its implications for low-energy experiments searching for lepton number and flavor violation."</p>
+<h3 id="the-assumption">The Assumption</h3>
+<p>"Assuming a simple Type-II seesaw mechanism for neutrino masses, we show that for the right-handed (RH) gauge boson mass and coupling values required to explain the LHC anomalies, the RH contribution to the lepton number violating process of neutrinoless double beta decay ($0\nu\beta\beta$) is already constrained by current experiments for relatively low-mass (MeV-GeV) RH neutrinos."</p>
+<h3 id="the-reach">The Reach</h3>
+<p>"The future ton-scale $0\nu\beta\beta$ experiments could probe most of the remaining parameter space, irrespective of the neutrino mass hierarchy and uncertainties in the"</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-one-anomaly-constrains-another-sector">1. One anomaly constrains another sector</h3>
+<p><strong>the idea.</strong> <em>(a link.)</em> A collider excess fixes a mass and coupling, and those numbers immediately bound a nuclear decay.</p>
+<p><strong>What it would add.</strong> A cross-domain implication the corpus's separate articles never draw.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> The excess was not confirmed, so the bound dissolved with it.</p>
+<h3 id="2-a-mass-window-closed">2. A mass window closed</h3>
+<p><strong>the idea.</strong> <em>(a result.)</em> Right-handed neutrinos between an MeV and a GeV are excluded in this scenario, leaving a gap in the allowed range.</p>
+<p><strong>What it would add.</strong> A concrete exclusion band, the kind of statement the corpus's parameter discussions lack.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-future-experiments-cover-the-remainder">3. Future experiments cover the remainder</h3>
+<p><strong>the idea.</strong> <em>(a projection.)</em> A ton-scale experiment would probe nearly all of what is left, so the question is decidable.</p>
+<p><strong>What it would add.</strong> A closing statement of an experimental programme.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-hierarchy-independence">4. Hierarchy independence</h3>
+<p><strong>idea.</strong> <em>(a robustness.)</em> The conclusion does not depend on which neutrino mass ordering holds, so it survives an open question.</p>
+<p><strong>What it would add.</strong> A criterion of robustness the corpus rarely states explicitly.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-pmns-matrix-and-lepton-mixing.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Geometrical effective action and Wilsonian flows — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Pawlowski - Geometrical effective action and Wilsonian flows - hep-th_0310018.pdf — a PDF in a…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="geometrical-effective-action-and-wilsonian-flows"><strong>Geometrical effective action and Wilsonian flows</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-th/0310018</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Jan M. Pawlowski</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 2 October 2003</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (preprint FAU-TP3-03-10)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>14 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Pawlowski - Geometrical effective action and Wilsonian flows - hep-th_0310018-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Pawlowski - Geometrical effective action and Wilsonian flows - hep-th_0310018.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Pawlowski - Geometrical effective action and Wilsonian flows - hep-th_0310018.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>A <strong>third</strong> way to reconcile a momentum cutoff with gauge invariance, distinct from the two the folder already contains. Ellwanger makes the cutoff local in a field. Bilal accepts the breaking and recovers gauge invariance through cancellations in supersymmetric theories. Pawlowski puts the cutoff on <strong>gauge-invariant field variables</strong>, using the Vilkovisky–DeWitt geometrical effective action, so the flow is gauge invariant and gauge independent by construction.</p>
+<p>The price is different again, and it is the interesting part: gauge symmetry is realised non-trivially in <strong>modified Nielsen identities</strong>, which act as constraints on which truncations are admissible. A truncation that ignores them is not computing a gauge theory.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-construction">The construction</h3>
+<blockquote>
+<p>"A gauge invariant flow equation is derived by applying a Wilsonian momentum cut-off to gauge invariant field variables. The construction makes use of the geometrical effective action for gauge theories in the Vilkovisky-DeWitt framework. The approach leads to modified Nielsen identities that pose non-trivial constraints on consistent truncations."</p>
+</blockquote>
+<h3 id="the-properties">The properties</h3>
+<blockquote>
+<p>"The flow (19) is gauge invariant, gauge independent and allows for general cut-off functions. The latter is important for practical applications, where the optimisation of the flow relies on the possibility of freely varying the regulator. The present construction is genuinely non-local, both in momentum as well as in field space. This makes the generality of the regulator even more desirable, as the cut-off has to be sufficiently smooth."</p>
+</blockquote>
+<p>Three claims worth separating:</p>
+<ol>
+<li><strong>Gauge invariant and gauge independent.</strong> Neither the flow nor its solutions depend on a gauge choice, because the variables are invariants. This is stronger than "gauge invariance is recovered in the limit".</li>
+<li><strong>Any regulator.</strong> Unlike the Elitzur-trivial constructions where the cutoff function must respect the symmetry structure, here the cutoff can be varied freely — which is what allows optimisation.</li>
+<li><strong>Non-local in field space.</strong> The price of using gauge-invariant variables: the effective action is a functional on a non-linear space (the space of orbits), and the construction is non-local in both momentum and field.</li>
+</ol>
+<h3 id="how-the-symmetry-survives">How the symmetry survives</h3>
+<blockquote>
+<p>"It has been shown that gauge symmetry is realised rather non-trivially in the modified Nielsen identities (31), despite gauge invariance of the construction. These constraints are closely linked to the modified Slavnov-Taylor identities. Their solution guarantees the absence of pathological infra-red singularities. In given truncations they can be simplified by using the freedom in the regulator. In contradistinction to the background field approach we have full access to the symmetry constraints in gauge invariant truncations. This allows for a self-contained systematic approach. In comparison to general gauge fixed formulations we gain gauge invariance leading to a direct access to observables."</p>
+</blockquote>
+<p>The important sentence for anyone who truncates: "the modified Nielsen identities ... pose non-trivial constraints on consistent truncations", and they are what guarantee the absence of infrared pathologies. So the constraints are not decoration — they are what makes the truncation a truncation of the right theory.</p>
+<h3 id="relation-to-the-other-approaches">Relation to the other approaches</h3>
+<blockquote>
+<p>"In short, the results here back-up the standard truncations already used in the gauge fixed approach as well as providing a new, promising avenue to go beyond."</p>
+</blockquote>
+<p>So the existing practice is validated, and the new formalism agrees with it where both apply. That makes the paper a <em>justification</em> of the standard truncations rather than a competitor to them, which is the useful position for a paper that introduces a more elaborate construction.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-put-the-cutoff-on-invariants-and-the-symmetry-is-exact">1. Put the cutoff on invariants, and the symmetry is exact</h3>
+<p><strong>The idea.</strong> A cutoff breaks a symmetry only if it distinguishes between field configurations that the symmetry relates. If the cutoff is imposed on symmetry-invariant combinations — momentum invariants, or gauge-invariant field variables — it cannot break the symmetry, because it is constant on orbits. The construction is then invariant by construction, at the cost of being non-local in field space.</p>
+<p><strong>What it would add.</strong> A design principle for the corpus's regulator. The corpus's compactification distinguishes a frame, hence breaks Lorentz. The principle here says: cut off on invariants. If the corpus can express its cutoff in terms of Lorentz-invariant quantities, the symmetry is exact and there is no breaking to repair. This is the cleanest of the three routes in this folder, and the one that does not require a cancellation or a deformed transformation.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the choice of regulator.</p>
+<p><strong>What stands in the way.</strong> The corpus's regulator may not be expressible in invariant terms — a preferred direction is by definition not a Lorentz invariant, and if the physics selects one, no reformulation will make the cutoff invariant. The question is whether the direction is a property of the regulator or of the state; only in the first case is this paper's route open.</p>
+<h3 id="2-symmetry-constraints-become-conditions-on-truncations">2. Symmetry constraints become conditions on truncations</h3>
+<p><strong>The idea.</strong> In a gauge-invariant formulation the symmetry does not disappear from the flow — it moves into modified Nielsen (and Slavnov–Taylor) identities, which are constraints that any truncation must satisfy. Satisfying them is what guarantees the absence of infrared pathologies. So "gauge invariance of the flow" does not mean "nothing to check"; it means "check these identities instead".</p>
+<p><strong>What it would add.</strong> A concrete consistency requirement for the corpus's truncations, and an explanation of what goes wrong when it is violated — pathological infrared behaviour, not merely a wrong number. That is a much more useful failure mode to know about than "the truncation is inaccurate".</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the truncation rule, and <code>articles_physics/the-schwinger-dyson-equations-and-the-ward-takahashi-identities-in-biquaternionic-form.md</code>, since the modified identities are the same family as the Ward–Takahashi identities treated there.</p>
+<p><strong>What stands in the way.</strong> The Nielsen identities are specific to gauge theories with a background-field or geometrical construction. The corpus would need its own version, which is a research problem rather than a transfer.</p>
+<h3 id="3-three-routes-to-a-symmetry-preserving-cutoff-with-different-costs">3. Three routes to a symmetry-preserving cutoff, with different costs</h3>
+<p><strong>The idea.</strong> There are at least three: (i) put the cutoff on invariants — exact symmetry, non-local construction; (ii) make the cutoff a field so that it transforms — gauge invariance recovered, derivative structure deformed; (iii) accept breaking and rely on multiplet cancellations — exact Lorentz and supersymmetry, gauge invariance only after cancellation. Each preserves something and pays somewhere else.</p>
+<p><strong>What it would add.</strong> A taxonomy, and hence a justification for the corpus's choice rather than a bare assertion. The corpus breaks Lorentz by construction; the defence is that route (i) is unavailable because the direction is physical, route (ii) does not apply because there is no field to make the cutoff out of, and route (iii) requires a multiplet structure the corpus may or may not have. Stating that is an argument.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, cross-referenced to the Bilal and Ellwanger conversions in this folder.</p>
+<p><strong>What stands in the way.</strong> Nothing structural; this is organisation rather than computation.</p>
+<p><em>Not absorbed:</em> the explicit form of the flow equation for the geometrical effective action, the derivation of the modified Nielsen identities, the comparison with Lorentz–Landau gauge computations, and the outline of a 2PI extension.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

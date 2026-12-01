@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Three Dimensional Nonlinear Sigma Models in the Wilsonian Renormalization Method — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Higashijima - Three Dimensional Nonlinear Sigma Models in the Wilsonian Renormalization Method -…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="three-dimensional-nonlinear-sigma-models-in-the-wilsonian-renormalization-method"><strong>Three Dimensional Nonlinear Sigma Models in the Wilsonian Renormalization Method</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-th/0304194</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Kiyoshi Higashijima, Etsuko Itou</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 18 August 2003</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (preprint OU-HET 439)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>17 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Higashijima - Three Dimensional Nonlinear Sigma Models in the Wilsonian Renormalization Method - hep-th_0304194-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Higashijima - Three Dimensional Nonlinear Sigma Models in the Wilsonian Renormalization Method - hep-th_0304194.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Higashijima - Three Dimensional Nonlinear Sigma Models in the Wilsonian Renormalization Method - hep-th_0304194.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>A three-dimensional non-linear sigma model is non-renormalisable in perturbation theory. Working with the Wilsonian equation, the authors find that some of them are nevertheless renormalisable, because they possess a non-trivial UV fixed point at which a continuum limit can be defined by tuning one bare coupling.</p>
+<p>The criterion is geometric and stark: <strong>the sign of the target space's scalar curvature decides.</strong> Positive curvature gives a non-trivial UV fixed point and a continuum limit; negative curvature gives only the Gaussian infrared fixed point and no continuum limit at all.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="positive-curvature">Positive curvature</h3>
+<blockquote>
+<p>"We have shown that the theories whose target spaces are compact Einstein-Kähler manifolds with positive scalar curvature have two fixed points. One of them is the Gaussian IR fixed point and the other is the nontrivial UV fixed point. We can define the continuum limit at this UV fixed point by the fine-tuning of the bare coupling constant. In this sense, NLσMs on Einstein-Kähler manifolds with positive scalar curvature are renormalizable in three dimensions. At this point, the scaling dimension of all superfields is zero, as in the two dimensional theories."</p>
+</blockquote>
+<p>Three things in that paragraph. Renormalisability recovered non-perturbatively. The mechanism is a UV fixed point, i.e. asymptotic safety. And at the fixed point all superfields are scale invariant — the theory at the fixed point is a conformal field theory with no anomalous dimensions, which is a very rigid statement.</p>
+<h3 id="negative-curvature">Negative curvature</h3>
+<blockquote>
+<p>"On the other hand, the theories whose target spaces are Einstein-Kähler manifolds with negative scalar curvature (for example $\mathbb{D}^2$ with the Poincaré metric) have only an Gaussian IR fixed point, and cannot have a continuum limit."</p>
+</blockquote>
+<p>So the same construction fails, and it fails for a geometric reason — no second fixed point exists to define the limit at. Renormalisability is not a property of the model's field content but of its target geometry.</p>
+<h3 id="a-richer-phase-structure">A richer phase structure</h3>
+<blockquote>
+<p>"we studied a new model with two parameters, whose target space is not an Einstein-Kähler manifold. This theory has two nontrivial fixed points, corresponding to the UV fixed points of the $\mathbb{CP}^N$ and $\mathbb{Q}^N$ models. In the theory spaces of this model, there are a critical surface and two renormalized trajectories, and the theory has four phases. We have also shown that the model possesses strong-weak duality for $N=2$."</p>
+</blockquote>
+<p>Four phases, two renormalised trajectories, one critical surface, and a strong-weak duality between the two fixed points.</p>
+<h3 id="a-conformal-family">A conformal family</h3>
+<blockquote>
+<p>"Finally, we constructed a class of the $SU(N)$ symmetric conformal field theory using the WRG equation. This class has one free parameter, $g^2$, corresponding to the anomalous dimension of the scalar fields. If we choose a specific value of this parameter, we recover the conformal field theory defined at the UV fixed point of the $\mathbb{CP}^N$ model and the symmetry is enhanced to $SU(N+1)$."</p>
+</blockquote>
+<p>A <em>line</em> of conformal field theories parametrised by an anomalous dimension, with the symmetric point at one end. That is a fixed line, and the enhancement of symmetry at one point on it.</p>
+<h3 id="the-generalisation">The generalisation</h3>
+<blockquote>
+<p>"We argued that a certain class of $N=2$ supersymmetric NLσMs are renormalizable in three dimensions. A similar argument may also be valid for $N=1$ supersymmetric NLσMs and NLσMs without supersymmetry. Especially, NLσMs for Einstein manifolds with positive scalar curvature might be renormalizable, as long as we use Riemann normal coordinates."</p>
+</blockquote>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-renormalisability-can-be-decided-by-the-sign-of-a-curvature">1. Renormalisability can be decided by the sign of a curvature</h3>
+<p><strong>The idea.</strong> The same model in the same dimension is renormalisable or not according to whether the target space has positive or negative scalar curvature — not according to the dimension of any operator. Positive curvature supplies a UV fixed point at which a continuum limit can be taken; negative curvature supplies none.</p>
+<p><strong>What it would add.</strong> A criterion of a kind the corpus does not currently possess: a geometric sign that decides a power-counting question. Power counting says a three-dimensional sigma model is non-renormalisable; the target geometry overrides it. If the corpus has a notion of curvature on its own structure — and an algebraic structure with a metric-like pairing would — then this is the question to ask: is there a UV fixed point, and does its existence correlate with a sign?</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the discussion of renormalisability and power counting.</p>
+<p><strong>What stands in the way.</strong> The corpus has no sigma-model structure, so "curvature of the target" has no direct analogue. The transferable content is the existence of a geometric criterion at all.</p>
+<h3 id="2-asymptotic-safety-stated-plainly-as-fine-tuning-at-a-uv-fixed-point">2. Asymptotic safety, stated plainly as fine tuning at a UV fixed point</h3>
+<p><strong>The idea.</strong> A theory that is non-renormalisable in perturbation theory becomes renormalisable if its flow has a non-trivial ultraviolet fixed point, and the continuum limit is taken by tuning the bare coupling onto the trajectory that ends there. Fine tuning is not a defect of this procedure; it is the procedure.</p>
+<p><strong>What it would add.</strong> A clean statement of what asymptotic safety is and what it costs, in a case where it works. The corpus may want to claim renormalisability of a theory that is perturbatively marginal or worse; this is the pattern to follow, and the price — one tuned bare coupling per relevant direction — is stated honestly.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, and <code>articles_physics/the-hierarchy-problem-and-naturalness.md</code> for what the fine tuning implies.</p>
+<p><strong>What stands in the way.</strong> Requires an actual non-trivial UV fixed point to exist, which in the corpus is unknown.</p>
+<h3 id="3-a-fixed-line-parametrised-by-an-anomalous-dimension">3. A fixed line parametrised by an anomalous dimension</h3>
+<p><strong>The idea.</strong> Not just a fixed point but a one-parameter family of conformal theories, the parameter being the scalar anomalous dimension; one member has an enhanced symmetry and is the fixed point of a particular model. So "the" fixed point is a point on a line, and the line is the more fundamental object.</p>
+<p><strong>What it would add.</strong> A structural option between "there is a fixed point" and "there is not". If the corpus finds one symmetric fixed point, the question this raises is whether it is isolated or sits on a line — and if on a line, the symmetry is accidental and the line is physical. That is a different and better answer than either alternative.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the fixed-point classification.</p>
+<p><strong>What stands in the way.</strong> The construction uses the specific $SU(N)$-symmetric ansatz; the corpus would need its own.</p>
+<p><em>Not absorbed:</em> the WRG equation for the three-dimensional sigma model, the explicit fixed-point values, the four-phase structure of the two-parameter model, and the strong-weak duality discussion.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>$B_s$ Decays: CP Asymmetries in Left-Right Models with Spontaneous CP Violation — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.06_cp-violation-edm-strong-cp/Matias - Bs decays - CP asymmetries in left-right models with…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="math10-decays-cp-asymmetries-in-left-right-models-with-spontaneous-cp-violation"><strong>$B_s$ Decays: CP Asymmetries in Left-Right Models with Spontaneous CP Violation</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/9905363</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Joaquim Matias</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 17 May 1999</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>talk at XXXIVth Rencontres de Moriond (not printed as such in the PDF); CERN-TH/99-127</td>
+</tr>
+<tr>
+<td>length</td>
+<td>6 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.06_cp-violation-edm-strong-cp/Matias - Bs decays  - CP asymmetries in left-right models with spontaneous CP violation - hep-ph_9905363-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.06_cp-violation-edm-strong-cp/Matias - Bs decays  - CP asymmetries in left-right models with spontaneous CP violation - hep-ph_9905363.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.06_cp-violation-edm-strong-cp/Matias - Bs decays  - CP asymmetries in left-right models with spontaneous CP violation - hep-ph_9905363.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The filename contains a doubled space before the dash.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper reports how new CP phases from spontaneous violation enter the asymmetries of two-body neutral $B_s$ decays, covering mixing, the width difference and the decays, and shows that electroweak-penguin determinations of the angle $\gamma$ can shift substantially.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-content">The Content</h3>
+<p>"We present the contributions of new CP phases in CP asymmetries of twobody neutral $B_s$ decays coming from a left–right model with spontaneous CP violation."</p>
+<h3 id="the-claim">The Claim</h3>
+<p>"Large deviations from the Standard Model predictions can be accommodated in a natural way by this type of models."</p>
+<h3 id="the-coverage">The Coverage</h3>
+<p>"The new physics effects on the mixing, width difference and decays are analysed."</p>
+<h3 id="the-particular">The Particular</h3>
+<p>"In particular, we show how the measurement of the angle $\gamma$ in electroweak penguin-dominated processes can be largely affected."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-the-width-difference-is-an-observable">1. The width difference is an observable</h3>
+<p><strong>the idea.</strong> <em>(a variable.)</em> Two neutral meson mass eigenstates decay at different rates, and the difference carries CP information independent of the asymmetry.</p>
+<p><strong>What it would add.</strong> A third oscillation observable the corpus's mixing article omits.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-penguin-processes-are-phase-sensitive">2. Penguin processes are phase-sensitive</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> In electroweak penguin decays the new phases enter differently from the tree decays, so the extracted angle moves.</p>
+<p><strong>What it would add.</strong> A reason why angle determinations are model dependent, which the corpus treats as clean.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-naturalness-of-large-deviations">3. Naturalness of large deviations</h3>
+<p><strong>the idea.</strong> <em>(a claim.)</em> The model gives large effects without tuning, because the phases live in the vacuum.</p>
+<p><strong>What it would add.</strong> A contrast with models where a large effect needs a small denominator.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-talk-as-a-citable-unit">4. A talk as a citable unit</h3>
+<p><strong>the idea.</strong> <em>(a form.)</em> Six pages summarizing a longer analysis; the conference record carries the conclusion, not the derivation.</p>
+<p><strong>What it would add.</strong> A note on how to cite talks in the corpus.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Testing the Scalar Sector of the Twin Higgs Model at Colliders — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Twin Higgs/Chacko - Testing the Scalar Sector of the Twin Higgs Model at Colliders - 1711.05300.pdf — a…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="testing-the-scalar-sector-of-the-twin-higgs-model-at-colliders"><strong>Testing the Scalar Sector of the Twin Higgs Model at Colliders</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1711.05300 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Zackaria Chacko, Can Kilic, Saereh Najjari, Christopher B. Verhaaren</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 23 March 2018</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>Phys. Rev. D 97, 055031 (2018)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>28 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Twin Higgs/Chacko - Testing the Scalar Sector of the Twin Higgs Model at Colliders - 1711.05300-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Twin Higgs/Chacko - Testing the Scalar Sector of the Twin Higgs Model at Colliders - 1711.05300.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-higgs-self-pieces-two-couplings-and-one-quartic.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Twin Higgs/Chacko - Testing the Scalar Sector of the Twin Higgs Model at Colliders - 1711.05300.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper studies twin Higgs models in which the global symmetry is realised linearly, so that the radial mode of the scalar potential is a physical state and acts as a second portal between the twin and Standard Model sectors. It shows that measuring the properties of that radial mode together with precision measurements of the light Higgs overdetermines the scalar potential, and hence tests whether the potential really has the enhanced global symmetry the twin mechanism requires. The collider reach is computed; the conclusion is that the LHC is limited and a future linear collider covers a significant part of the preferred parameter space.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-setting">The Setting</h3>
+<p>"We consider Mirror Twin Higgs models in which the breaking of the global symmetry is realized linearly. In this scenario, the radial mode in the Higgs potential is present in the spectrum, and constitutes a second portal between the twin and SM sectors."</p>
+<h3 id="the-test">The Test</h3>
+<p>"We show that a study of the properties of this particle at colliders, when combined with precision measurements of the light Higgs, can be used to overdetermine the form of the scalar potential, thereby confirming that it possesses an enhanced global symmetry as dictated by the Twin Higgs mechanism."</p>
+<h3 id="the-reach">The Reach</h3>
+<p>"We find that, although the reach of the LHC for this state is limited, future linear colliders will be able to explore a significant part of the preferred parameter space, allowing the possibility of directly testing the Twin Higgs framework."</p>
+<h3 id="why-it-matters">Why It Matters</h3>
+<p>The twin Higgs mechanism rests on the potential having a global symmetry that the gauge and Yukawa couplings break only in a controlled way. Measuring the couplings of the radial mode and of the light Higgs gives more independent numbers than the potential has parameters, so the symmetry is a testable hypothesis rather than a bookkeeping device. This is the paper's structural claim: the scalar sector alone, with no coloured states, can confirm or exclude the mechanism.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-the-radial-mode-as-a-second-portal">1. The radial mode as a second portal</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> In a linear realisation, the modulus of the scalar that breaks the global symmetry is a particle, and its mixing with the light Higgs is a second channel between the sectors.</p>
+<p><strong>What it would add.</strong> A heavy scalar that exists because a symmetry is broken linearly, which the corpus's effective action does not contain.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-higgs-self-pieces-two-couplings-and-one-quartic.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's scalar is a doublet with a fixed modulus; the radial mode implies a larger multiplet and a second mass eigenstate.</p>
+<h3 id="2-overdetermination-as-a-test-of-a-symmetry">2. Overdetermination as a test of a symmetry</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> More observables than parameters, arranged so that the symmetry's predictions are checked rather than assumed.</p>
+<p><strong>What it would add.</strong> A worked example of how a symmetry becomes falsifiable, which the corpus's empirical article asks for in the abstract.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-empirical-status-of-the-biquaternion-framework.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural; the corpus has no second scalar to measure.</p>
+<h3 id="3-a-linear-versus-a-non-linear-realisation-of-the-same-symmetry">3. A linear versus a non-linear realisation of the same symmetry</h3>
+<p><strong>The idea.</strong> <em>(a formula.)</em> Whether the Goldstone multiplet is accompanied by a radial mode is a choice, and the choice changes the collider spectrum.</p>
+<p><strong>What it would add.</strong> A distinction the corpus never has to make, because it writes the potential rather than the sigma model.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-lagrangian-and-the-goldstone-effective-action.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's Goldstone treatment is the effective one, with the radial mode integrated out.</p>
+<h3 id="4-a-collider-whose-reach-is-the-argument">4. A collider whose reach is the argument</h3>
+<p><strong>The idea.</strong> <em>(a prediction.)</em> The LHC cannot see the state, a linear collider can, so the test is deferred rather than negative.</p>
+<p><strong>What it would add.</strong> A case where the reach of an experiment, not its result, carries the argument.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-empirical-status-of-the-biquaternion-framework.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

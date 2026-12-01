@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Non-Fermi liquid fixed point in a Wilsonian theory of quantum critical metals — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Fitzpatrick - Non-Fermi liquid fixed point in a Wilsonian theory of quantum critical metals -…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="non-fermi-liquid-fixed-point-in-a-wilsonian-theory-of-quantum-critical-metals"><strong>Non-Fermi liquid fixed point in a Wilsonian theory of quantum critical metals</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1307.0004 [cond-mat.str-el]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>A. Liam Fitzpatrick, Shamit Kachru, Jared Kaplan, S. Raghu</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v3, 10 September 2013</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>14 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Fitzpatrick - Non-Fermi liquid fixed point in a Wilsonian theory of quantum critical metals - 1307.0004-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Fitzpatrick - Non-Fermi liquid fixed point in a Wilsonian theory of quantum critical metals - 1307.0004.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Fitzpatrick - Non-Fermi liquid fixed point in a Wilsonian theory of quantum critical metals - 1307.0004.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>All prior descriptions of non-Fermi liquids are built from <strong>non-analytic</strong> effective actions, and they have to be: the standard procedure integrates out the gapless fermions on the Fermi surface, which generates singularities. The authors ask a different question — can a non-Fermi liquid fixed point arise in a <em>Wilsonian</em> effective field theory, one that integrates out only high-energy modes and therefore produces only local, analytic corrections? They answer yes by explicit construction, below the upper critical dimension $d=3$: the bosons sit at a Wilson–Fisher fixed point coupled to a non-Fermi liquid, and in a large-$N$ limit the fixed point is stable against superconductivity. They are also explicit about the price: the fixed point describes an intermediate range of scales, with Landau damping setting in at a parametrically lower scale.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="fermi-liquid-as-a-fixed-point-and-why-the-standard-route-is-non-wilsonian">Fermi liquid as a fixed point, and why the standard route is non-Wilsonian</h3>
+<p>Landau Fermi liquid theory works because a Fermi liquid <em>is</em> an RG fixed point at which most interactions are irrelevant, the irrelevance coming from kinematic constraints imposed by the Fermi surface. The only instability in a clean Fermi liquid is attractive interaction → superconductivity. To destabilise it one needs extra gapless degrees of freedom — critical bosons, unscreened gauge fields — that act as a dissipation source.</p>
+<p>The standard paradigm integrates out all fermionic excitations, <em>including</em> those on the Fermi surface, and this is stated to be dangerous: "integrating out gapless modes on the Fermi surface will give rise to non-analytic, and even singular effective interactions among the bosons". Every existing description of a non-Fermi liquid "involves effective theories based on non-analytic actions of one form or another; they can only be obtained by integrating out gapless modes". So the question is whether the fixed point survives when one refuses to do that.</p>
+<h3 id="the-construction">The construction</h3>
+<p>The model is a Pomeranchuk instability: fermions with short-range repulsion, decoupled by an auxiliary boson $\varphi$ representing a fermion bilinear, with</p>
+<p>$$
+S=S_\psi+S_\varphi+S_{\psi\varphi},\qquad
+\mathcal L_\psi=\bar\psi_\sigma\left[\partial_\tau+\mu-(i\nabla)\right]\psi_\sigma+\lambda_\psi\bar\psi_\sigma\bar\psi_{\sigma'}\psi_{\sigma'}\psi_\sigma,
+$$</p>
+<p>plus the bosonic kinetic and quartic terms and a Yukawa coupling. The boson is initially non-dynamical and massive; integrating out high-energy modes induces its dynamics. Crucially, "in a Wilsonian theory, the dynamics are encapsulated only in local, analytic corrections to the bare action", and the elimination stops at $\Lambda\ll E_F$, where the quasiparticle kinetic energy is linearised and $\varphi$ can be treated as an independent emergent field.</p>
+<p>The technical heart is the scaling of the four-fermion and Yukawa couplings, where the momentum-conserving delta plays the decisive role: writing $k=(k_0,\hat k_F+\vec\ell)$ and expanding $\delta^{(d)}(k_0-k-q)=\delta^{(d)}(k_{F0}-k_F+\ell_0-\ell-q)$, one has to distinguish two cases, $\ell,\ell_0\ll|k_{F0}-k_F|$ and $k_F\approx k_{F0}$ (paper A.4, A.5), and <em>"the momentum δ-function scales only in the second case and has scaling dimension $-1$, not $-d$"</em>. That $|-1\rangle$ versus $|-d\rangle$ is what makes the Fermi surface a fixed point at all, and getting it wrong would misclassify every coupling.</p>
+<p>The results: below the upper critical dimension $d=3$ there are new fixed points with the bosons at Wilson–Fisher and the fermions non-Fermi-liquid; the flow of four-fermion interactions has subtleties that are surmountable in a large-$N$ limit, where $\beta=\mathcal O(N^{-1})$ for the attractive channel, so the fixed point at $\lambda_\psi=0$ is stable against superconductivity. For small $N$ there are infrared singularities from Landau damping and BCS-channel interactions, so the fixed point is an <strong>intermediate</strong> asymptotic regime — valid above the scale $\Lambda_{LD}\sim gE_F/\sqrt N$ where Landau damping sets in, and silent below it.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-wilsonian-action-is-analytic-and-non-analyticity-is-a-diagnostic">1. A Wilsonian action is analytic, and non-analyticity is a diagnostic</h3>
+<p><strong>The idea.</strong> If one integrates out only high-energy modes, every correction to the action is local and analytic. Non-analytic terms — $|\omega|/k$, $\log$, fractional powers — cannot arise this way; they arise only when gapless modes are integrated out. So a non-analytic term in an effective action is a <em>signal</em> that the procedure was not Wilsonian, and the question of whether a fixed point is a legitimate Wilsonian fixed point is the question of whether the couplings flow analytically.</p>
+<p><strong>What it would add.</strong> A sharp criterion separating two things the corpus treats alike. The corpus's effective actions contain non-analytic structures (branch points, $\log$s) and its RG article takes them at face value. The criterion says: those can only be the result of having discarded gapless degrees of freedom, and a Wilsonian treatment would keep them as explicit fields instead. That is a structural test of any claimed effective action the corpus writes down.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, where the effective action and its expansion are discussed, and any corpus article in which a non-analytic effective action appears.</p>
+<p><strong>What stands in the way.</strong> The corpus's non-analyticities are typically exact features of explicit functions (a square root of a polynomial, a logarithm of a modulus), not the result of having integrated anything out. So the criterion does not condemn them; it says they cannot have come from coarse graining. Whether they came from somewhere legitimate is a separate question.</p>
+<h3 id="2-the-fermi-surface-a-fixed-point-whose-existence-is-a-phase-space-fact">2. The Fermi surface: a fixed point whose existence is a phase-space fact</h3>
+<p><strong>The idea.</strong> The Fermi liquid is stable because interactions are irrelevant, and they are irrelevant because of kinematics: when two fermions near a Fermi surface scatter, the momentum-conserving delta function scales as $|\ell|^{-1}$ rather than as a $d$-dimensional delta, since only the radial direction is free. This changes every coupling's dimension and is the entire content of "Fermi liquid = fixed point".</p>
+<p><strong>What it would add.</strong> A worked case where the scaling dimensions are set by a constraint rather than by the action — by the shape of the region in momentum space that the delta function admits. The corpus's dimensional analysis counts powers of a scale in a term; here a distribution's dimension depends on the geometry of the surface it lives on, and the naive count is wrong by $d-1$.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, in the discussion of scaling dimensions and the classification of operators.</p>
+<p><strong>What stands in the way.</strong> The corpus has no Fermi surface, no momentum-space region and no distribution whose dimension could be anomalous in this way. The import is the general lesson that a constraint can dominate dimensional analysis, which the corpus could look for in its own algebra (does any product constraint change the naive dimension of a term?), but the Fermi-surface case itself does not transfer.</p>
+<h3 id="3-a-fixed-point-with-a-finite-range-of-validity">3. A fixed point with a finite range of validity</h3>
+<p><strong>The idea.</strong> The fixed point is not asymptotic. Above $\Lambda_{LD}$ the flow is attracted to it; below, Landau damping becomes strong, infrared singularities appear for small $N$, and the description fails. The authors present the fixed point as governing an <em>intermediate</em> regime and say plainly that the physics below $\Lambda_{LD}$ "remains to be understood".</p>
+<p><strong>What it would add.</strong> A third category alongside "UV fixed point" and "IR fixed point": a fixed point that controls a window. The corpus's classification of directions assumes a fixed point controls the flow toward it indefinitely; here the window is bounded below by a scale generated by the flow itself, $\Lambda_{LD}\sim gE_F/\sqrt N$, so the theory predicts the limit of its own validity.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the fixed point and the notion of a basin.</p>
+<p><strong>What stands in the way.</strong> The window's lower end is estimated, not computed, and the small-$N$ behaviour is unknown even to the authors. Importing "intermediate fixed point" would introduce a category whose defining property (a dynamically generated lower scale) the corpus has no mechanism to produce.</p>
+<p><em>Not absorbed:</em> the Pomeranchuk model details, the large-$N$ saddle computation, the appendix scaling analysis of the Yukawa function, and the discussion of superconductivity in related large-$N$ models.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

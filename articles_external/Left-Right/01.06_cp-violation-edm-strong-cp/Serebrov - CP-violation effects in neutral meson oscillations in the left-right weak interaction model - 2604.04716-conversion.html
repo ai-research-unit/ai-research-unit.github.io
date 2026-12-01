@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CP-Violation Effects in Neutral Meson Oscillations in the Left-Right Weak Interaction Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.06_cp-violation-edm-strong-cp/Serebrov - CP-violation effects in neutral meson oscillations…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="cp-violation-effects-in-neutral-meson-oscillations-in-the-left-right-weak-interaction-model"><strong>CP-Violation Effects in Neutral Meson Oscillations in the Left-Right Weak Interaction Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2604.04716</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>A. P. Serebrov, O. M. Zherebtsov, A. K. Fomin, R. M. Samoilov, N. S. Budanov</td>
+</tr>
+<tr>
+<td>version</td>
+<td>no version line printed in the extracted text</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>11 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.06_cp-violation-edm-strong-cp/Serebrov - CP-violation effects in neutral meson oscillations in the left-right weak interaction model - 2604.04716-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.06_cp-violation-edm-strong-cp/Serebrov - CP-violation effects in neutral meson oscillations in the left-right weak interaction model - 2604.04716.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.06_cp-violation-edm-strong-cp/Serebrov - CP-violation effects in neutral meson oscillations in the left-right weak interaction model - 2604.04716.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper takes a right-boson admixture inferred from neutron decay, with a mixing angle and a mass-squared ratio, and shows that the same two parameters reproduce the CP violation seen in $K^0$, $D^0$, $B^0$ and $B_s^0$ oscillations.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-input">The Input</h3>
+<p>"An analysis of the latest, most accurate experimental data on neutron decay indicates the need to expand the Standard Model by introducing an admixture of the right vector boson $W_R$ with a mixing angle of $\zeta = -0.039 \pm 0.014$ with the left vector boson $W_L$ and a ratio of the squares of the masses of $W_1$ and $W_2$ equal to $\delta = 0.070 \pm 0.010$."</p>
+<h3 id="the-question">The Question</h3>
+<p>"In this regard, the possibility of describing CP-violation effects in neutral meson oscillations within the framework of the left-right weak interaction model with parameters $\delta$ and $\zeta$ was investigated."</p>
+<h3 id="the-result">The Result</h3>
+<p>"It was shown that within this model, CP violation effects in the decays of $K^0$-mesons, $D^0$-mesons, $B^0$ mesons, and $B_s^0$-mesons can be successfully described."</p>
+<h3 id="the-conclusion">The Conclusion</h3>
+<p>"The results of calculations within the extended left-right model with parameters $\delta$ and $\zeta$ are confirmed by experimental results. Thus, the nature of CP violation is related to the presence of a right-handed vector boson admixture."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-one-mixing-angle-explains-several-systems">1. One mixing angle explains several systems</h3>
+<p><strong>the idea.</strong> <em>(a claim.)</em> Two numbers fitted to neutron decay are reused for four meson systems without new parameters.</p>
+<p><strong>What it would add.</strong> A claim of universality across sectors that the corpus's articles never attempt.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> The neutron-decay anomaly it rests on is disputed.</p>
+<h3 id="2-cp-violation-from-mixing-alone">2. CP violation from mixing alone</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> No new phase is introduced; the asymmetry comes from the interference of two gauge contributions with different masses.</p>
+<p><strong>What it would add.</strong> A source of CP violation distinct from the corpus's phase-in-the-vacuum and phase-in-the-Yukawa options.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-a-disputed-input">3. A disputed input</h3>
+<p><strong>the idea.</strong> <em>(a caution.)</em> The whole construction depends on a deviation in neutron decay that other analyses do not confirm.</p>
+<p><strong>What it would add.</strong> A case study for how a single measurement propagates.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-charm-oscillations-included">4. Charm oscillations included</h3>
+<p><strong>the idea.</strong> <em>(a scope.)</em> $D^0$ mixing is included, which the corpus's mixing article treats as negligible.</p>
+<p><strong>What it would add.</strong> A wider set of systems to compare against.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/an-introduction-to-flavour.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Higher Dimensional Operators and Low Energy Left-Right Symmetry — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Sarkar - Higher Dimensional Operators and Low Energy Left-Right…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="higher-dimensional-operators-and-low-energy-left-right-symmetry"><strong>Higher Dimensional Operators and Low Energy Left-Right Symmetry</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/9306257</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Alakabha Datta, Sandip Pakvasa, Utpal Sarkar</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 11 June 1993</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>6 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.03_flavour-physics-anomalies/Sarkar - Higher Dimensional Operators and Low Energy Left-Right Symmetry - hep-ph_9306257-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Sarkar - Higher Dimensional Operators and Low Energy Left-Right Symmetry - hep-ph_9306257.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/grand-unification-in-the-biquaternion-framework-where-the-embedding-fails.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Sarkar - Higher Dimensional Operators and Low Energy Left-Right Symmetry - hep-ph_9306257.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper shows that operators of dimension higher than four, induced by gravity or by compactification, change the unification boundary conditions enough to let left-right symmetry survive down to a few TeV.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-operators">The Operators</h3>
+<p>"We consider higher dimensional operators due to quantum gravity or spontaneous compactification of extra dimensions in Kaluza-Klein type theory and their effect in the $SO(10)$ Lagrangian. These operators change the" boundary conditions at unification.</p>
+<h3 id="the-consequence">The Consequence</h3>
+<p>"As a result one can allow left-right symmetry to survive till very low energy (as low as $\sim$ TeV) for a wide range of values for the coupling of these higher dimensional operators and still make the theory compatible with the latest values of $\sin^2\theta_W$ and $\alpha_s$ derived from LEP."</p>
+<h3 id="the-cases-covered">The Cases Covered</h3>
+<p>"We consider both non-supersymmetric and supersymmetric cases with standard higgses. Proton lifetime is very large in these theories."</p>
+<h3 id="the-data-used">The Data Used</h3>
+<p>The inputs are $\sin^2\theta_W=0.2333\pm0.0008$ and $\alpha_s=0.113\pm0.005$, with $\alpha_{em}(M_Z)=1/127.9$.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-boundary-conditions-are-adjustable">1. Boundary conditions are adjustable</h3>
+<p><strong>The idea.</strong> <em>(a loophole.)</em> The running between the TeV scale and unification fixes the low-energy couplings only once the boundary values are fixed. Non-renormalizable operators shift those values, so a low left-right scale is not excluded.</p>
+<p><strong>What it would add.</strong> A mechanism that changes a prediction by changing an assumption rather than a coupling — the corpus's unification article treats the boundary conditions as fixed by the group.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/grand-unification-in-the-biquaternion-framework-where-the-embedding-fails.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural, but the effect depends on an unknown coefficient.</p>
+<h3 id="2-a-low-scale-with-no-proton-decay">2. A low scale with no proton decay</h3>
+<p><strong>The idea.</strong> <em>(a consequence.)</em> Because the unification is deformed, the proton lifetime stays large even with new states at the TeV scale. The usual tension between low-scale new physics and proton stability is removed.</p>
+<p><strong>What it would add.</strong> A case where two constraints that usually compete are decoupled by one assumption.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/grand-unification-in-the-biquaternion-framework-where-the-embedding-fails.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-a-wide-range-not-a-prediction">3. A wide range, not a prediction</h3>
+<p><strong>The idea.</strong> <em>(a caveat.)</em> The result holds "for a wide range" of the operator coefficient, which means the paper shows a possibility, not a value.</p>
+<p><strong>What it would add.</strong> An honest instance of the distinction the corpus's data article needs: a demonstration that something is allowed is weaker than a prediction.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-gravity-as-a-source-of-operators">4. Gravity as a source of operators</h3>
+<p><strong>The idea.</strong> <em>(a premise.)</em> Planck-suppressed operators are expected in any theory with gravity, so the modification is not optional. Ignoring them is the assumption that needs justifying.</p>
+<p><strong>What it would add.</strong> A general argument the corpus's framework articles could use: the default is that all operators allowed by symmetry are present.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

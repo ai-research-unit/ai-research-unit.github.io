@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search for a Heavy Neutral Higgs Boson in a Left-Right Model with an Inverse Seesaw Mechanism at the LHC — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/03_nonstandard-seesaw/Khalil - Search for a heavy neutral Higgs boson in a left-right model…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="search-for-a-heavy-neutral-higgs-boson-in-a-left-right-model-with-an-inverse-seesaw-mechanism-at-the-lhc"><strong>Search for a Heavy Neutral Higgs Boson in a Left-Right Model with an Inverse Seesaw Mechanism at the LHC</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2101.08255 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>M. Ashry, K. Ezzat, S. Khalil</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v3, 8 July 2021</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>20 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/03_nonstandard-seesaw/Khalil - Search for a heavy neutral Higgs boson in a left-right model with an inverse seesaw mechanism at the LHC - 2101.08255-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/03_nonstandard-seesaw/Khalil - Search for a heavy neutral Higgs boson in a left-right model with an inverse seesaw mechanism at the LHC - 2101.08255.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-scalar-content-one-matrix-and-ten-survivors.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/03_nonstandard-seesaw/Khalil - Search for a heavy neutral Higgs boson in a left-right model with an inverse seesaw mechanism at the LHC - 2101.08255.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the third author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper develops a low-scale model on the group extended by a twofold parity with one bidoublet and one right doublet, generates the small masses by the inverse scheme, shows tree-level flavour-changing neutral currents can be strongly suppressed in agreement with data, shows the standard-like scalar and the next lightest one both come from the bidoublet with the latter possibly a few hundred GeV, and analyses the detection of that state in the di-Higgs and four-lepton channels at 14 TeV.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-model">The Model</h3>
+<p>"We develop a low scale left-right symmetric model based on $SU(3)_C\times SU(2)_L\times SU(2)_R\times U(1)_{B-L}\times Z_2$ with a simplified Higgs sector consisting of only one bidoublet and one $SU(2)_R$ doublet."</p>
+<h3 id="the-masses">The Masses</h3>
+<p>"In this model, the tiny values of light neutrino masses are generated through an inverse-seesaw mechanism."</p>
+<h3 id="the-suppression">The Suppression</h3>
+<p>"in this setup, the tree-level flavor changing neutral current can be strongly suppressed, consistent with the current experimental constraints"</p>
+<h3 id="the-spectrum">The Spectrum</h3>
+<p>"We show that the lightest CP-even Higgs boson, which is like the standard model Higgs boson, and the next lightest Higgs boson, $h'$, are generated from the neutral components of the bidoublet. We show that the mass of the next lightest Higgs boson can be of an order a few hundred GeVs."</p>
+<h3 id="the-search">The Search</h3>
+<p>"We analyze the detection of $h'$ at the Large Hadron Collider (LHC) for a center-of-mass energy $\sqrt s=14$ TeV and integrated luminosity $L_{int}=300$ fb$^{-1}$ via di-Higgs channel: $h'\to hh\to b\bar b\gamma\gamma$ and also in the $ZZ$ channel: $h'\to ZZ\to4\ell$"</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-an-extra-discrete-factor">1. An extra discrete factor</h3>
+<p><strong>the idea.</strong> <em>(a content.)</em> A twofold symmetry is imposed on top of the gauge group.</p>
+<p><strong>What it would add.</strong> A stabilising or forbidding device at little cost.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-grading-fermion-parity-and-the-two-sectors-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-both-scalars-from-one-field">2. Both scalars from one field</h3>
+<p><strong>the idea.</strong> <em>(a structure.)</em> Two physical neutral states come from the same bidoublet components.</p>
+<p><strong>What it would add.</strong> A prediction of degeneracy without extra fields.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-scalar-content-one-matrix-and-ten-survivors.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-suppression-by-content-not-by-symmetry">3. Suppression by content, not by symmetry</h3>
+<p><strong>the idea.</strong> <em>(a result.)</em> The small scalar sector itself keeps the neutral currents small.</p>
+<p><strong>What it would add.</strong> A reason that needs no new mechanism.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-two-channels-for-one-search">4. Two channels for one search</h3>
+<p><strong>the idea.</strong> <em>(a method.)</em> Di-Higgs and four-lepton are combined.</p>
+<p><strong>What it would add.</strong> A standard practice stated plainly.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

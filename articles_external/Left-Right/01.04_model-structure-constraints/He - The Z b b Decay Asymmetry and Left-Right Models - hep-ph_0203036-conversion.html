@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The $Z\to b\bar b$ Decay Asymmetry and Left-Right Models — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.04_model-structure-constraints/He - The Z b b Decay Asymmetry and Left-Right Models -…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-math10-decay-asymmetry-and-left-right-models"><strong>The $Z\to b\bar b$ Decay Asymmetry and Left-Right Models</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/0203036</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Xiao-Gang He, G. Valencia</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 6 June 2002</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>18 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.04_model-structure-constraints/He - The Z b b Decay Asymmetry and Left-Right Models - hep-ph_0203036-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.04_model-structure-constraints/He - The Z b b Decay Asymmetry and Left-Right Models - hep-ph_0203036.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/electroweak-precision-observables-the-oblique-parameters-s-t-u.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.04_model-structure-constraints/He - The Z b b Decay Asymmetry and Left-Right Models - hep-ph_0203036.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper takes the three-sigma deviation in the $b$ forward–backward asymmetry and shows that a left-right model singling out the third generation can supply the right-handed $b$ coupling it suggests.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-anomaly">The Anomaly</h3>
+<p>"It has been pointed out recently by Chanowitz that the $Z\to b\bar b$ decay asymmetry poses a problem for the standard model whether it is genuine or not."</p>
+<h3 id="the-reading">The Reading</h3>
+<p>"If this conflict is interpreted as new physics in the $b$-quark couplings, it suggests a rather large right handed coupling of the $b$-quark to the $Z$-boson."</p>
+<h3 id="the-proposal">The Proposal</h3>
+<p>"We show that it is possible to accommodate this result in left-right models that single out the third generation."</p>
+<h3 id="the-size-of-the-tension">The Size of the Tension</h3>
+<p>"The precision measurements at the $Z$ resonance continue to exhibit a deviation from the standard model in the observable $A_b^{FB}$ by about three standard deviations."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-an-anomaly-with-a-natural-home">1. An anomaly with a natural home</h3>
+<p><strong>The idea.</strong> <em>(a fit.)</em> A right-handed $b$ coupling is exactly what a left-right model supplies, so an anomaly that is awkward for the Standard Model is ordinary here.</p>
+<p><strong>What it would add.</strong> A case where the corpus's framework is favoured by data — its articles mostly treat left-right models as unconfirmed.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/electroweak-precision-observables-the-oblique-parameters-s-t-u.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural; the anomaly has since weakened.</p>
+<h3 id="2-singling-out-a-generation">2. Singling out a generation</h3>
+<p><strong>The idea.</strong> <em>(a structure.)</em> The model works only if the third generation is treated differently from the first two, which is an extra assumption and a loss of symmetry.</p>
+<p><strong>What it would add.</strong> A concrete instance of the trade the corpus's parameter-count article describes: a better fit bought with a less symmetric assignment.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-asymmetry-rather-than-rate">3. Asymmetry rather than rate</h3>
+<p><strong>The idea.</strong> <em>(a distinction.)</em> $A_b^{FB}$ is sensitive to the product of the two chiral couplings, while the total rate is sensitive to their sum. The asymmetry is the sharper probe of a right-handed piece.</p>
+<p><strong>What it would add.</strong> A reason to prefer angular observables over rates, which the corpus's precision article does not give.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-claim-that-depends-on-one-experiment">4. A claim that depends on one experiment</h3>
+<p><strong>The idea.</strong> <em>(a caveat.)</em> The whole argument rests on a single measurement at three sigma, and the authors say so: "whether it is genuine or not".</p>
+<p><strong>What it would add.</strong> A model for how to hedge a claim tied to an unconfirmed anomaly.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

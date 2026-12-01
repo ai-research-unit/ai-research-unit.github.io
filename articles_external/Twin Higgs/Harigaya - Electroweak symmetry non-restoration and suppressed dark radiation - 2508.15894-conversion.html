@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Electroweak symmetry non-restoration and suppressed dark radiation — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Twin Higgs/Harigaya - Electroweak symmetry non-restoration and suppressed dark radiation - 2508.15894.pdf…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="electroweak-symmetry-non-restoration-and-suppressed-dark-radiation"><strong>Electroweak symmetry non-restoration and suppressed dark radiation</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2508.15894 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Marcin Badziak, Keisuke Harigaya, Ignacy Nałęcz</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 21 August 2025</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>30 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Twin Higgs/Harigaya - Electroweak symmetry non-restoration and suppressed dark radiation - 2508.15894-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Twin Higgs/Harigaya - Electroweak symmetry non-restoration and suppressed dark radiation - 2508.15894.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-free-energy-functional-at-finite-temperature.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Twin Higgs/Harigaya - Electroweak symmetry non-restoration and suppressed dark radiation - 2508.15894.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper studies electroweak symmetry non-restoration below the twin electroweak scale in supersymmetric twin Higgs models with light sfermions, where the non-restoration is driven by mirror symmetry breaking in the Yukawa couplings. The light scalars stabilise the electroweak scale, extend the non-restoration into new parameter regions and allow a first-order phase transition. Adding right-handed neutrinos with unbroken $B'-L'$ in the twin sector reduces the dark relativistic degrees of freedom to a level consistent with CMB data, and the framework can be combined with minimal axiogenesis to explain the baryon asymmetry, the dark matter and the strong CP problem at once. The thermal potential is computed; the cosmological constraints are applied.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-phenomenon">The Phenomenon</h3>
+<p>"We investigate a possibility of electroweak symmetry non-restoration (SNR) below the Twin electroweak scale ($\sim$TeV) within the Twin Higgs model. We focus on supersymmetric extensions with light sfermions where SNR is driven by mirror symmetry breaking in the Yukawa couplings."</p>
+<h3 id="what-the-light-scalars-do">What the Light Scalars Do</h3>
+<p>"The inclusion of light scalars not only stabilizes the electroweak scale, but also extends SNR into new regions of the parameter space and enables a first-order phase transition."</p>
+<h3 id="the-dark-radiation">The Dark Radiation</h3>
+<p>"When this model is augmented with right-handed neutrinos with unbroken $B'-L'$ in the twin sector, the number of dark relativistic degrees of freedom can be reduced to the level consistent with the constraints from CMB data."</p>
+<h3 id="the-extension">The Extension</h3>
+<p>"The SNR in the supersymmetric Twin Higgs framework can naturally be integrated with minimal axiogenesis, offering a simultaneous explanation for the origin of baryon asymmetry and dark matter and the resolution of the strong CP problem that is consistent with astrophysical constraints."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-symmetry-that-does-not-come-back">1. Symmetry that does not come back</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> A broken symmetry need not be restored at high temperature if the thermal masses of the fields that break it are ordered favourably, so the early universe can sit in the broken phase.</p>
+<p><strong>What it would add.</strong> A counterexample to the standard "symmetry restored at high temperature" statement, which the corpus's finite-temperature article assumes.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-free-energy-functional-at-finite-temperature.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's thermal functional is written for the case where the symmetric phase wins at high temperature.</p>
+<h3 id="2-a-breaking-in-the-yukawa-couplings-as-the-driver">2. A breaking in the Yukawa couplings as the driver</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> Mirror symmetry breaking in the Yukawa sector generates the thermal mass difference that makes non-restoration possible.</p>
+<p><strong>What it would add.</strong> A case where a fermion coupling, not a scalar potential, decides the phase structure.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-fermion-connection-pieces-above-m-c-one-lorentz-structure-two-blocks-and-one-untouched-index.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's Yukawas are fixed by the observed masses.</p>
+<h3 id="3-reducing-dark-degrees-of-freedom-by-adding-states">3. Reducing dark degrees of freedom by adding states</h3>
+<p><strong>The idea.</strong> <em>(a formula.)</em> Right-handed neutrinos with an unbroken $B'-L'$ change the decoupling history so that the dark radiation falls.</p>
+<p><strong>What it would add.</strong> A case where adding matter reduces an observable, which is the opposite of the usual intuition.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/cosmology-in-the-biquaternion-framework-the-carried-metric-and-the-missing-source.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus has no dark sector.</p>
+<h3 id="4-one-framework-for-four-problems">4. One framework for four problems</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> Baryon asymmetry, dark matter, dark radiation and strong CP are addressed together.</p>
+<p><strong>What it would add.</strong> An example of a unification of problems rather than of forces, which the corpus's empirical article could contrast with its own ambitions.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/three-gaps-in-the-standard-model.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

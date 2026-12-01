@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Predestined Dark Matter Varieties in the Simplest Left-Right Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.05_dark-matter/Ma - Predestined Dark Matter Varieties in the Simplest Left-Right Model -…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="predestined-dark-matter-varieties-in-the-simplest-left-right-model"><strong>Predestined Dark Matter Varieties in the Simplest Left-Right Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2111.13044 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Talal Ahmed Chowdhury, Shaaban Khalil, Ernest Ma</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 10 December 2021</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (UCRHEP-T618)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>12 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.05_dark-matter/Ma - Predestined Dark Matter Varieties in the Simplest Left-Right Model - 2111.13044-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.05_dark-matter/Ma - Predestined Dark Matter Varieties in the Simplest Left-Right Model - 2111.13044.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/three-gaps-in-the-standard-model.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.05_dark-matter/Ma - Predestined Dark Matter Varieties in the Simplest Left-Right Model - 2111.13044.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the last author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper notes that in the simplest left-right model with one bidoublet and one right-handed triplet, adding various fermion and scalar multiplets makes them automatically stable, and studies how the ensemble shares the relic density and faces direct searches.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-setting">The Setting</h3>
+<p>"In the simplest left-right extension of the Standard Model of particle interactions with one scalar bidoublet and one $SU(2)_R$ triplet for seesaw Majorana neutrino masses,"</p>
+<h3 id="the-observation">The Observation</h3>
+<p>"the addition of a variety of fermion and scalar multiplets automatically makes them stable (predestined) dark matter candidates."</p>
+<h3 id="the-study">The Study</h3>
+<p>"We discuss the interplay of this dark ensemble in relic abundance and direct searches."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-predestination-not-design">1. Predestination, not design</h3>
+<p><strong>The idea.</strong> <em>(a term.)</em> The multiplets are stable because of the group structure, before anyone asks for dark matter. The word "predestined" names the attitude.</p>
+<p><strong>What it would add.</strong> A vocabulary for accidental stability the corpus lacks.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-grading-fermion-parity-and-the-two-sectors-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-an-ensemble-rather-than-a-candidate">2. An ensemble rather than a candidate</h3>
+<p><strong>The idea.</strong> <em>(a structure.)</em> Several stable species coexist and share the relic density, so each is lighter than a single candidate would be.</p>
+<p><strong>What it would add.</strong> A counterpart to the corpus's one-candidate framing, and a reason direct detection weakens.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-scalar-content-one-matrix-and-ten-survivors.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-the-minimal-scalar-content-suffices">3. The minimal scalar content suffices</h3>
+<p><strong>the idea.</strong> <em>(an economy.)</em> One bidoublet and one triplet, the standard seesaw set, already contain the stable candidates. Nothing is added for dark matter.</p>
+<p><strong>What it would add.</strong> A strong minimality claim the corpus's counting article can use.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-interplay-in-direct-searches">4. Interplay in direct searches</h3>
+<p><strong>The idea.</strong> <em>(a computation.)</em> With several species, the scattering rate is a sum weighted by abundances, so the limit on each depends on the others.</p>
+<p><strong>What it would add.</strong> A many-component bookkeeping the corpus's data article does not consider.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

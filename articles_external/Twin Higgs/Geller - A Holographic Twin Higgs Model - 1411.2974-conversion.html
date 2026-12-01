@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Holographic Twin Higgs Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Twin Higgs/Geller - A Holographic Twin Higgs Model - 1411.2974.pdf — a PDF in a subfolder of…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="a-holographic-twin-higgs-model"><strong>A Holographic Twin Higgs Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1411.2974 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Michael Geller, Ofri Telem</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 11 November 2014</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>Phys. Rev. Lett. 114, 191801 (2015)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>5 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Twin Higgs/Geller - A Holographic Twin Higgs Model - 1411.2974-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Twin Higgs/Geller - A Holographic Twin Higgs Model - 1411.2974.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-hierarchy-problem-and-naturalness.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Twin Higgs/Geller - A Holographic Twin Higgs Model - 1411.2974.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper gives a five-dimensional holographic completion of the twin Higgs. The bulk symmetry is $SU(7)\times SO(8)$, broken on the infrared brane to $SU(7)\times SO(7)$ and on the ultraviolet brane to the Standard Model group times its mirror times $\mathbb{Z}_2$. The Standard Model fields live on the ultraviolet brane together with a mirror sector, and the interchange symmetry relates them. A $\mathbb{Z}_2$-breaking term is generated holographically to reproduce the observed Higgs mass and vacuum expectation value with a mild $O(10\%)$ tuning. The model has no LHC signature but can be probed by precision Higgs measurements at future lepton colliders and by Kaluza-Klein searches at a 100 TeV collider.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-construction">The Construction</h3>
+<p>"We present a UV completion of the twin Higgs idea in the framework of holographic composite Higgs. The SM contribution to the Higgs potential is effectively cut off by the SM-singlet mirror partners at the sigma-model scale $f$, naturally allowing for $m_{KK}$ beyond the LHC reach."</p>
+<h3 id="the-symmetries">The Symmetries</h3>
+<p>"The bulk symmetry is $SU(7)\times SO(8)$, broken on the IR brane into $SU(7)\times SO(7)$ and on the UV brane into $(SU(3)\times SU(2)\times U(1))_{SM}\times(SU(3)\times SU(2)\times U(1))_{mirror}\times\mathbb{Z}_2$. The field content on the UV brane is the SM, extended by a sector transforming under the mirror gauge group, with the $\mathbb{Z}_2$ exchanging the two sectors."</p>
+<h3 id="the-breaking">The Breaking</h3>
+<p>"An additional $\mathbb{Z}_2$ breaking term is generated holographically to reproduce the Higgs mass and VEV, with a mild $O(10\%)$ tuning."</p>
+<h3 id="the-signals">The Signals</h3>
+<p>"This model has no trace at the LHC, but can by probed by precision Higgs measurements at future lepton colliders, and by direct searches for KK excitations at a 100 TeV collider."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-symmetry-broken-differently-on-two-boundaries">1. A symmetry broken differently on two boundaries</h3>
+<p><strong>The idea.</strong> <em>(a formula.)</em> One bulk group with two different unbroken subgroups on the two ends of an interval encodes a breaking pattern without a potential.</p>
+<p><strong>What it would add.</strong> A geometric origin for a symmetry breaking pattern, which the corpus's breaking is always by a potential.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-lagrangian-and-the-goldstone-effective-action.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus has no extra dimension and no boundary conditions.</p>
+<h3 id="2-a-cutoff-set-by-a-mirror-sector">2. A cutoff set by a mirror sector</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> The mirror partners cut off the Standard Model contribution at the sigma-model scale, so the Kaluza-Klein scale can be above the LHC reach.</p>
+<p><strong>What it would add.</strong> A concrete relation between the scale of new physics and the size of the sector that cancels the divergence.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-threshold-scales.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus has no second sector to set a cutoff.</p>
+<h3 id="3-a-breaking-term-generated-holographically">3. A breaking term generated holographically</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> The small breaking needed for the vacuum is not inserted by hand but follows from the bulk geometry.</p>
+<p><strong>What it would add.</strong> A case where a small parameter is explained rather than assumed.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-hierarchy-problem-and-naturalness.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-ten-percent-tuning">4. Ten percent tuning</h3>
+<p><strong>The idea.</strong> <em>(a number.)</em> An $O(10\%)$ tuning reproduces the observed Higgs mass and vacuum expectation value.</p>
+<p><strong>What it would add.</strong> A tuning figure attached to a specific construction rather than to a class.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-hierarchy-problem-and-naturalness.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Left-Right Symmetry: From Majorana to Dirac — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Senjanovic - Left-Right Symmetry - from Majorana to Dirac -…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="left-right-symmetry-from-majorana-to-dirac"><strong>Left-Right Symmetry: From Majorana to Dirac</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1211.2837 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Miha Nemevšek, Goran Senjanović, Vladimir Tello</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 26 February 2013</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>6 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.02_neutrino-masses-mixing/Senjanovic - Left-Right Symmetry  - from Majorana to Dirac - 1211.2837-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Senjanovic - Left-Right Symmetry  - from Majorana to Dirac - 1211.2837.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Senjanovic - Left-Right Symmetry  - from Majorana to Dirac - 1211.2837.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The letter states the program: in the minimal left-right model the Dirac Yukawa of the neutrinos is computable from the light and heavy masses and mixings, so the neutrino sector becomes predictable in the same way the charged-fermion sector is.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-higgs-analogy">The Higgs Analogy</h3>
+<p>"In the SM all particles get their masses from the vacuum. This profound mechanism can be verified through the decays of the Higgs-Weinberg boson. In particular, to every charged fermion of mass $m_f$ corresponds a unique (Dirac) Yukawa coupling, which implies the following branching ratio $\Gamma(h\to f\bar f)\propto m_f^2$." The paper's claim is that the same holds here: "In the SM the knowledge of charged fermion masses uniquely predicts Higgs decay branching ratios. As shown here, exactly the same happens in the LRSM for the masses of light and heavy neutrinos. The reason behind this is the LR symmetry itself which allows one to compute the Dirac Yukawa couplings in the context of the seesaw mechanism."</p>
+<h3 id="nothing-extra-is-assumed">Nothing Extra Is Assumed</h3>
+<p>"This result was achieved at no expense of imposing additional ad hoc symmetries but by the structure of the theory itself. The bottom line is that one can predict and measure the Dirac neutrino Yukawa couplings in complete analogy with SM situation for charged fermions." The main result is compressed into Eq. (7) of the letter.</p>
+<h3 id="a-wrong-chirality-decay-as-the-handle">A Wrong-Chirality Decay as the Handle</h3>
+<p>"The crucial thing is that $N$, besides decaying through virtual $W_R$ as discussed above, decays also into the left-handed charged lepton through $M_D/M_N$. In a physically interesting case when $N$ is heavier than $W_L$ ... the decay into left-handed leptons proceeds through the on-shell production of $W_L$." The ratio is</p>
+<p>$$
+\frac{\Gamma_{N\to\ell_Ljj}}{\Gamma_{N\to\ell_Rjj}}\simeq10^3\,\frac{M_{W_R}^4}{M_{W_L}^4}\frac{v_L^2}{m_N^2}\frac{m_\nu}{m_N} \qquad (\text{paper 14})
+$$</p>
+<p>"which is about a permil for naturally small $v_L$."</p>
+<h3 id="dipole-moments-need-a-phase-in-math21">Dipole Moments Need a Phase in $M_D$</h3>
+<p>"In the SM this contribution arises at four loops and is around eleven orders of magnitude below the current experimental limit $d_e&lt;10^{-27}\,e$ cm. In the LRSM this process is significantly enhanced due to the mixing $\xi_{LR}$ of left and right gauge bosons. The leading amplitude is present at one loop"</p>
+<p>$$
+d_e=\frac{eG_F}{4\sqrt2\pi^2}\,\mathrm{Im}\left[\xi_{LR}V_RF(t)V_R^\dagger M_D\right]_{ee},\qquad F(t)=\frac{t^2-11t+4}{2(t-1)^2}+\frac{3t^2\log t}{(t-1)^3},\quad t=\frac{m_N^2}{M_{W_L}^2} \qquad (\text{paper 15--16})
+$$</p>
+<p>with $\xi_{LR}$ bounded by "$\frac{\alpha}{4\pi}\frac{m_tm_b}{M_{W_R}^2}\,|\xi_{LR}|\lesssim\frac{M_{W_L}^2}{M_{W_R}^2}$".</p>
+<h3 id="also-neutrinoless-double-beta-decay">Also Neutrinoless Double Beta Decay</h3>
+<p>"Although the main source of this process in LRSM is due to the exchange of the heavy neutrinos, there is an additional contribution proportional to the Dirac mass matrix. We express it in the usual form of an effective mass term."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-the-neutrino-yukawa-is-not-a-free-parameter">1. The neutrino Yukawa is not a free parameter</h3>
+<p><strong>The idea.</strong> <em>(a claim.)</em> A symmetry plus the measured light masses plus a heavy spectrum fixes the coupling that multiplies the Higgs. The neutrino sector becomes like the charged sector: one mass, one Yukawa, one branching ratio.</p>
+<p><strong>What it would add.</strong> The single most valuable statement for the corpus's Yukawa article: the "one matrix and its diagonalisation" story has, in this model, a second matrix that is not free but derived. It closes the loop the corpus leaves open between masses and couplings.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.md</code> and <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> The derivation depends on the discrete left-right symmetry acting on the Yukawas; without that, as later papers in this folder show, half the matrix stays free.</p>
+<h3 id="2-the-same-particle-two-decay-doors-one-permil-apart">2. The same particle, two decay doors, one permil apart</h3>
+<p><strong>The idea.</strong> <em>(a number.)</em> $N$ decays to a right-handed lepton through $W_R$ and to a left-handed one through $W_L$ with a rate suppressed by $10^{-3}$. The suppressed door is the one that carries the Dirac mass.</p>
+<p><strong>What it would add.</strong> A quantitative sense of how small a "measurable" branching ratio can be, and why the tiny channel is the informative one. It reinforces the corpus's theme that the rare decay is the diagnostic.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-the-sms-four-loop-edm-becomes-one-loop">3. The SM's four-loop EDM becomes one loop</h3>
+<p><strong>The idea.</strong> <em>(a comparison.)</em> The electron EDM is $10^{-11}$ of the experimental limit in the Standard Model, and appears at one loop once $W$–$W_R$ mixing exists. A quantity too small to matter becomes a constraint.</p>
+<p><strong>What it would add.</strong> A clean case of a left-right effect that promotes an unobservable quantity by many orders of magnitude. The corpus's EDM article can use the contrast as a measure of what the extended gauge sector does.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-theta-parameter-and-strong-cp-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus computes the EDM as a CP-odd quantity without the loop machinery; the one-loop $W$–$W_R$ diagram would be new.</p>
+<h3 id="4-a-program-stated-as-an-analogy">4. A program stated as an analogy</h3>
+<p><strong>The idea.</strong> <em>(a presentation.)</em> The paper is organised around one comparison — Higgs decays to charged fermions versus Higgs decays to neutrinos — and every result is placed against it.</p>
+<p><strong>What it would add.</strong> A model of how to introduce a new result to a sceptical reader: name the familiar case, show the same structure, then list the differences.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

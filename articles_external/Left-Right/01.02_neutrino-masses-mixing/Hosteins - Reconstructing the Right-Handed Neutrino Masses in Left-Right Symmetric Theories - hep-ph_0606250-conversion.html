@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reconstructing the Right-Handed Neutrino Masses in Left-Right Symmetric Theories — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Hosteins - Reconstructing the Right-Handed Neutrino Masses in…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="reconstructing-the-right-handed-neutrino-masses-in-left-right-symmetric-theories"><strong>Reconstructing the Right-Handed Neutrino Masses in Left-Right Symmetric Theories</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/0606250</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>P. Hosteins</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 23 June 2006</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (conference proceedings)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>4 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.02_neutrino-masses-mixing/Hosteins - Reconstructing the Right-Handed Neutrino Masses in Left-Right Symmetric Theories - hep-ph_0606250-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Hosteins - Reconstructing the Right-Handed Neutrino Masses in Left-Right Symmetric Theories - hep-ph_0606250.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Hosteins - Reconstructing the Right-Handed Neutrino Masses in Left-Right Symmetric Theories - hep-ph_0606250.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper keeps both seesaw terms, uses the left-right relation between them to write the light mass as a quadratic equation for one matrix, and solves it eigenvalue by eigenvalue, finding eight branches with different heavy spectra and different leptogenesis outcomes.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="both-terms-at-once">Both Terms at Once</h3>
+<p>"The general formula for the light neutrino masses we are considering is $m_\nu=v_Lf_L-v^2Y_\nu^TM_R^{-1}Y_\nu$ ... The theories which will allow us to solve for $M_R$ are theories which contain a left-right symmetry ... We have consequently $M_R=v_Rf_R$, with $\langle\Delta^0\rangle=v_R\gg v$, and the LR symmetry gives $f_L=f_R=f$ and $Y_\nu$ symmetric: $m_\nu=v_Lf-\frac{v^2}{v_R}Y_\nu^Tf^{-1}Y_\nu=\alpha f-\beta Y_\nu^Tf^{-1}Y_\nu$."</p>
+<h3 id="a-quadratic-matrix-equation">A Quadratic Matrix Equation</h3>
+<p>"Assuming $Y_\nu$ is known and we fix the neutrino low energy parameters, we can use $Z=Y_\nu^{-1/2}m_\nu(Y_\nu^{-1/2})^T$ and $X=Y_\nu^{-1/2}f(Y_\nu^{-1/2})^T$ to rewrite the above formula: $Z=\alpha X-\beta X^{-1}$, $Z$ and $X$ symmetric. We can then use a mathematical trick to find the matrix $X$ (hence $f$) as a function of $Z$, namely we diagonalise both sides with a complex orthogonal transformation $OZ=OX$." Each eigenvalue then obeys a quadratic:</p>
+<p>$$
+x_i^\pm=\frac{z_i\pm\sqrt{4\alpha\beta+z_i^2}}{2\alpha} \qquad (\text{paper 6})
+$$</p>
+<p>"There are $2$ solutions for each eigenvalue, which means a total of $8$ solutions for $f$, in agreement with [1]. We label the solutions by the sign chosen for each $x_i$." A footnote warns: "This transformation is not a physical diagonalisation and is not always well defined, so one should use it with caution."</p>
+<h3 id="the-eight-spectra-differ-qualitatively">The Eight Spectra Differ Qualitatively</h3>
+<p>"$4$ solutions have a very small $M_1\sim10^5$ GeV, just like in the pure type I SO(10) seesaw, $2$ have a quite stable $M_1\sim10^{9-10}$ GeV and the last $2$ have a quite heavy spectrum", and "the dotted part signals a tuning between the types I and II finer than $10\%$."</p>
+<h3 id="leptogenesis-then-chooses">Leptogenesis Then Chooses</h3>
+<p>"The asymmetry created by the lightest is driven by the quantity $\varepsilon_{CP}\simeq\frac{3}{8\pi}\frac{\Im[Ym_\nu^*Y^T]_{11}}{(YY^\dagger)_{11}}\frac{M_1}{v^2}$. To find a good baryon asymmetry we must have $\varepsilon_{CP}&gt;10^{-6}$." Because $\varepsilon_{CP}$ is proportional to $M_1$, "some solutions are unable to reproduce a correct asymmetry, in connection with the smallness of $M_1$ ... From the 4 remaining solutions, 2 of them can accomodate a good asymmetry for any value of the phases but they tend to favor heavy $M_1$ ($&gt;10^{10}$ GeV) which is in tension with constraints from gravitino production."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-the-seesaw-is-a-quadratic-equation-not-an-inverse">1. The seesaw is a quadratic equation, not an inverse</h3>
+<p><strong>The idea.</strong> <em>(a formula.)</em> With both contributions present, the light mass is $\alpha f-\beta f^{-1}$ in the singlet matrix. Solving for $f$ is solving $Z=\alpha X-\beta X^{-1}$ — a matrix Riccati equation, whose scalar version has two roots per eigenvalue.</p>
+<p><strong>What it would add.</strong> A much sharper picture than "invert the seesaw". The corpus's seesaw article writes the mass as a product; this says that undoing it requires a quadratic, and that the discriminant $4\alpha\beta+z_i^2$ decides whether the roots are real.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural; the scalar quadratic is elementary, the matrix step needs simultaneous diagonalisation.</p>
+<h3 id="2-math49-branches-and-they-are-physically-different">2. $2^3$ branches, and they are physically different</h3>
+<p><strong>The idea.</strong> <em>(a counting.)</em> Three eigenvalues, two signs each, eight matrices. The branches do not differ by a convention; they give heavy spectra at $10^5$, $10^{9}$ and higher GeV, so they decide leptogenesis.</p>
+<p><strong>What it would add.</strong> The clearest counting statement in this folder: the number of solutions is $2^{N}$ and each is a separate theory. It ties to the branch discussions in the other papers of this folder and gives them a number.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-spectrum-of-a-lorentz-rotor-what-two-eigenvalues-leave-undetermined.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-a-diagonalisation-that-is-not-a-diagonalisation">3. A diagonalisation that is not a diagonalisation</h3>
+<p><strong>The idea.</strong> <em>(a caveat.)</em> The trick uses a complex orthogonal transformation, which is not unitary and not always defined. The solution is algebraic, not physical: the "eigenvalues" of a symmetric matrix under a complex orthogonal group can be complex.</p>
+<p><strong>What it would add.</strong> A precise warning for the corpus's matrix methods: which similarity is legitimate depends on what one wants to preserve, and a complex orthogonal one preserves symmetry but not positivity or reality.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-algebraic-vocabulary-element-conjugations-six-subspaces-and-two-ledgers.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-three-constraints-that-cannot-all-be-met">4. Three constraints that cannot all be met</h3>
+<p><strong>The idea.</strong> <em>(a tension.)</em> Neutrino masses fix $M_1$ low on most branches; leptogenesis needs $\varepsilon_{CP}\propto M_1$ large; gravitino limits cap $M_1$. Only two branches survive, and they sit against the gravitino bound.</p>
+<p><strong>What it would add.</strong> A worked example of a squeeze between three independent constraints, each with a different origin — laboratory, cosmology, and early-universe cosmology. The corpus's data-boundary article can use the shape of it.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

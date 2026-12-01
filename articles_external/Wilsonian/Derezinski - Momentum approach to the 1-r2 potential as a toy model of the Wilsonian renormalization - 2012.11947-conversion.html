@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Momentum approach to the 1/r² potential as a toy model of the Wilsonian renormalization — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Derezinski - Momentum approach to the 1-r2 potential as a toy model of the Wilsonian…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="momentum-approach-to-the-1r2-potential-as-a-toy-model-of-the-wilsonian-renormalization"><strong>Momentum approach to the 1/r² potential as a toy model of the Wilsonian renormalization</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2012.11947 [math-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Jan Dereziński, Oskar Grocholski</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v3, 25 October 2021</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>26 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Derezinski - Momentum approach to the 1-r2 potential as a toy model of the Wilsonian renormalization - 2012.11947-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Derezinski - Momentum approach to the 1-r2 potential as a toy model of the Wilsonian renormalization - 2012.11947.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Derezinski - Momentum approach to the 1-r2 potential as a toy model of the Wilsonian renormalization - 2012.11947.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper studies the Bessel operator $L_\alpha=-\frac{d^2}{dx^2}+(\alpha-\frac14)\frac{1}{x^2}$ on the half-line in the <strong>momentum</strong> representation, and shows that the whole Wilsonian apparatus — cutoff, counterterm, running coupling, fixed points, limit cycles — appears in this one-particle problem exactly as in a field theory, with every quantity computable. The two representations are compared. In position space the operator is homogeneous of degree $-2$ and the renormalisation group acts on the <em>self-adjoint extension</em>, that is on the boundary condition at the origin, not on a coefficient; the resulting flow has three phases: no flow at all for $\alpha\ge1$, two fixed points for $0&lt;\alpha&lt;1$, one for $\alpha=0$, and a cyclic flow for $\alpha&lt;0$. In momentum space the naive operator is a divergent integral operator and the flow appears as the running of a counterterm coefficient, obeying an ordinary differential equation in the cutoff that is solved in closed form. The main theorem states that the momentum-space cutoff operator, with the counterterm, converges in the strong resolvent sense to a self-adjoint realisation — so the four steps of the Wilsonian procedure are shown to work, and to be necessary, in a context where the answer is known independently.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-operator-and-its-scaling">The Operator and Its Scaling</h3>
+<p>$L_\alpha$ is Hermitian on $C_c^\infty(\mathbb R_+)$ and essentially self-adjoint only for $\alpha\ge1$; for $\alpha&lt;1$ there is a one-parameter family of self-adjoint realisations, with $0$ a limit circle. For $\alpha\ne0$ the realisations are specified by mixing $x^{\frac12+m}$ and $x^{\frac12-m}$ at zero with $m:=\sqrt\alpha$, with the logarithmic case at $\alpha=0$ and a "phase transition" there: $m$ is real for $\alpha\ge0$ and imaginary for $\alpha&lt;0$, all realisations are bounded below for $\alpha\ge0$ and unbounded below for $\alpha&lt;0$. In $d$ dimensions the inverse-square Schrödinger operator reduces to $L_\alpha$ on spherical harmonics of degree $l$ with</p>
+<p>$$
+\alpha=\frac{d}{2}-1+l \qquad(\text{paper 1.3}).
+$$</p>
+<p>The operator is homogeneous of degree $-2$: with $(U_\tau f)(x)=e^{\tau/2}f(e^\tau x)$ (paper 2.11),</p>
+<p>$$
+U_\tau L_\alpha U_\tau^{-1}=e^{-2\tau}L_\alpha \qquad(\text{paper 1.4}),
+$$</p>
+<p>which suggests the group action</p>
+<p>$$
+R_\tau(B):=e^{2\tau}U_\tau BU_\tau^{-1} \qquad(\text{paper 1.5}),
+$$</p>
+<p>a representation of $\mathbb R$ preserving the set of self-adjoint realisations. On the realisations $H_{m,\kappa}$ and $H_{0\nu}$ this acts as</p>
+<p>$$
+U_\tau H_{m,\kappa}U_{-\tau}=e^{-2\tau}H_{m,e^{-2m\tau}\kappa},\qquad U_\tau H_{0\nu}U_{-\tau}=e^{-2\tau}H_{0\nu+\tau} \qquad(\text{paper 2.12}),
+$$</p>
+<p>so the <strong>flow is in the boundary condition</strong>: $\kappa$ or $\nu$ is the coordinate that runs, and the coefficient $\alpha$ is fixed. The classification is:</p>
+<ul>
+<li>for $\alpha\ge1$ the set of realisations is a single point, so there is nothing to flow;</li>
+<li>for $0&lt;\alpha&lt;1$ there are two fixed points, the Friedrichs extension $H_{m,0}$ (attractive) and the Krein extension $H_{m,\infty}$ (repulsive);</li>
+<li>for $\alpha=0$ there is one fixed point, $H_{0\infty}$;</li>
+<li>for $\alpha&lt;0$ there are no fixed points and the flow is <strong>cyclic</strong>.</li>
+</ul>
+<p>The authors nickname the phases gas, liquid and solid, and justify the last by the breaking of continuous scaling to a discrete subgroup.</p>
+<h3 id="the-momentum-side">The Momentum Side</h3>
+<p>The obstacle is that $x^{-2}$ is not a regular distribution. There is a one-parameter family of even distributions agreeing with $x^{-2}$ away from zero, with Fourier transforms $-\pi|p|+a$ (paper 1.9); choosing $a=0$, the sine and cosine transforms of the formal operator give</p>
+<p>$$
+\tilde L_{\alpha,D}\psi(p)=p^2\psi(p)+\left(\alpha-\frac14\right)\int_0^\infty\left[\theta(p-q)q+\theta(q-p)p\right]\psi(q)\,dq \qquad(\text{paper 1.12}),
+$$</p>
+<p>$$
+\tilde L_{\alpha,N}\psi(p)=p^2\psi(p)-\left(\alpha-\frac14\right)\int_0^\infty\left[\theta(p-q)p+\theta(q-p)q\right]\psi(q)\,dq \qquad(\text{paper 1.13}),
+$$</p>
+<p>— the sine transform being the natural one for the three-dimensional s-wave — both divergent at large momentum, since the kernel grows like $\max(p,q)$. The "mathematicians' style" construction then proceeds by minimal and maximal operators: the maximal domain is obtained by adjoining two-dimensional subspaces spanned by vectors behaving as $p^{-\frac32+m}$ and $p^{-\frac32-m}$ at large $p$, with the case $\alpha=\frac14$ separate.</p>
+<p>The "physicists' style" construction is the Wilsonian one: cut off at $|p|&lt;\Lambda$, add a counterterm built from the unbounded operators</p>
+<p>$$
+K_D\psi(p):=p\int_0^\infty q\psi(q)\,dq,\qquad K_N\psi(p):=\int_0^\infty\psi(q)\,dq \qquad(\text{paper 1.14, 1.15}),
+$$</p>
+<p>with coefficients $f_\Lambda$, $g_\Lambda$ solving</p>
+<p>$$
+\Lambda\frac{d}{d\Lambda}f_\Lambda=f_\Lambda+\frac14+\alpha-\alpha^2,\qquad
+\Lambda\frac{d}{d\Lambda}g_\Lambda=-g_\Lambda+\frac14+\alpha+\alpha^2 \qquad(\text{paper 1.16, 1.17}),
+$$</p>
+<p>so that the cutoff operators are</p>
+<p>$$
+\theta(\Lambda-p)\tilde L_{\alpha,D}+\frac{f_\Lambda}{\Lambda}K_D\,\theta(\Lambda-p),\qquad
+\theta(\Lambda-p)\tilde L_{\alpha,N}+\Lambda g_\Lambda K_N\,\theta(\Lambda-p) \qquad(\text{paper 1.18, 1.19}),
+$$</p>
+<p>which are bounded and self-adjoint. The theorem is that for $\alpha&lt;1$ these converge in the strong resolvent sense to self-adjoint realisations of the Bessel operator. The solutions are given explicitly in the three regimes:</p>
+<p>$$
+f_\Lambda=m_I\tan\left[\arctan\frac{f_{\Lambda_0}-m_I^2+\frac14}{m_I}+m_I\log\frac{\Lambda}{\Lambda_0}\right]+m_I^2-\frac14,\qquad \alpha&lt;0,\ m_I:=-\alpha \qquad(\text{paper 3.14}),
+$$</p>
+<p>$$
+f_\Lambda=\frac{f_{\Lambda_0}+\frac14}{1-\left(f_{\Lambda_0}+\frac14\right)\log\frac{\Lambda}{\Lambda_0}}-\frac14,\qquad \alpha=0 \qquad(\text{paper 3.15}),
+$$</p>
+<p>$$
+f_\Lambda=-m\tanh\left[-\mathrm{artanh}\frac{f_{\Lambda_0}+m^2+\frac14}{m}+m\log\frac{\Lambda}{\Lambda_0}\right]-m^2-\frac14,\qquad \alpha&gt;0,\ m:=\sqrt\alpha \qquad(\text{paper 3.16}),
+$$</p>
+<p>with fixed points at $f^\pm_{\Lambda_0}=-m^2\pm\frac12$ (attractive $+$, repulsive $-$) for $\alpha&gt;0$ and at $f_{\Lambda_0}=-\frac14$ for $\alpha=0$. For $\alpha&lt;0$ the tangent makes the flow periodic: for every $n\in\mathbb Z$, $H(\Lambda,f_\Lambda)$ and $H(\Lambda e^{\pi n/m_I},f_\Lambda)$ are unitarily equivalent — a discrete scaling symmetry, hence a limit cycle.</p>
+<p>Two remarks close the argument. Equations (paper 1.16, 1.17) have a one-parameter family of solutions for every $\alpha\in\mathbb R$, but self-adjoint realisations (nontrivial renormalised theories) exist only for $\alpha&lt;1$; for $\alpha\ge1$ the cutoff operators have no limit in $L^2$ beyond the unique realisation, and, in Wilson's phrase, one can never remove the cutoff completely in a nontrivial theory. And $\alpha=1$ is the radial part of the four-dimensional Laplacian, a coincidence the authors decline to call a coincidence.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-renormalisation-group-that-flows-the-boundary-condition-not-the-coupling">1. A renormalisation group that flows the boundary condition, not the coupling</h3>
+<p><strong>The idea.</strong> In this model the coupling $\alpha$ does not run at all. The operator's coefficient is exactly marginal and fixed; what flows is the <em>boundary condition at the origin</em>, that is, which self-adjoint extension of the same formal differential expression one chooses. The RG is a one-parameter group acting on the space of extensions, with fixed points where the extension is scale invariant and a cycle where it is invariant only under a discrete subgroup — and every trajectory is computed in closed form.</p>
+<p><strong>What it would add.</strong> A worked case of the corpus's central structural claim, and the sharpest available statement of it. The corpus says the action is not physical and that the split into $\mathcal L_2$ and $\mathcal L_{\ge3}$ "moves under field redefinitions"; the effective-theory article adds that only the sum is invariant. What this paper shows is a setting in which the <em>operator is fixed and entirely uninteresting</em> and the physics — the whole flow, its fixed points, its phases — resides in a boundary condition on the domain. That is the domain-vs-coefficients distinction the corpus gestures at, in a case where both sides are computable.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the definition of the flow and of the fixed point (its line 54), which is stated entirely in terms of $\beta_i(g)$ for couplings $g$ in a Lagrangian. The paper's flow has no $\beta$ function in that sense: $\alpha$ is a number in the operator, and the running coordinate is $\kappa$ or $\nu$, a parameter of a boundary condition. The corpus's framework, which builds its dynamics from a quadratic form plus a domain, is closer to the paper's structure than to the coupling-based one it transcribes — which makes this the most transferable idea in the paper.</p>
+<p><strong>What stands in the way.</strong> A boundary condition at a point needs a singular point: the flow here exists because $x=0$ is a limit circle. The corpus's operators act on an algebra, not on functions of a radial variable, and it has no singularity whose deficiency indices would be non-trivial. The import is a template — "ask what the domain does, not what the coefficients do" — and applying it requires finding the corpus's limit-circle case, which nobody has looked for.</p>
+<h3 id="2-a-marginal-coupling-whose-flow-is-a-limit-cycle">2. A marginal coupling whose flow is a limit cycle</h3>
+<p><strong>The idea.</strong> $\alpha$ is dimensionless, hence marginal in the counting of the corpus's classification, and for $\alpha&lt;0$ the flow of the boundary parameter is periodic: the coupling returns to itself after a discrete scale step, $H(\Lambda,f)\sim H(\Lambda e^{\pi n/m_I},f)$. That is a limit cycle, and it means the linearisation about a fixed point — the whole of the corpus's classification of directions — has nothing to say: there is no fixed point to linearise about, and the physics is invariant under a discrete group rather than a continuous one.</p>
+<p><strong>What it would add.</strong> A counterexample to the completeness of the corpus's fixed-point taxonomy. The corpus's sentence "the fixed points and their stability, not the trajectories, are the scheme-independent content of the RG" is falsified as a universal claim by this model: the content is the <em>cycle</em>, a closed trajectory, and the discrete scale invariance that goes with it. The corpus also has no example in which a marginal direction does anything other than stay marginal.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, line 54, where relevance, irrelevance and marginality are defined by the eigenvalues of $M_{ij}=\partial\beta_i/\partial g_j$. A marginal direction is there the degenerate case, an eigenvalue zero; the paper shows that a degenerate direction can host a flow of a different character altogether, and that the object to study in that case is the group action rather than the matrix.</p>
+<p><strong>What stands in the way.</strong> The cycle exists only for $\alpha&lt;0$, where the operator is unbounded below and the family of realisations has no ground state — a regime with no counterpart in a corpus whose quadratic form is required to be positive. And a limit cycle in a boundary parameter is not obviously the same phenomenon as the QFT limit cycles of the Efimov type that the paper's references discuss, so importing "limit cycle" here would be importing a mathematical object under a name borrowed from physics.</p>
+<h3 id="3-the-four-wilsonian-steps-as-a-theorem-in-a-one-body-problem">3. The four Wilsonian steps as a theorem in a one-body problem</h3>
+<p><strong>The idea.</strong> Cutoff, counterterm with a running coefficient, the differential equation for that coefficient, and the limit — the four steps — are proved to converge to the correct self-adjoint operator, in a problem where the answer is known independently. The steps are therefore not artefacts of the difficulty of field theory; they are what the momentum representation requires whenever the formal operator is singular.</p>
+<p><strong>What it would add.</strong> A demonstration that the procedure is forced rather than chosen. The corpus treats the cutoff and the counterterms as things one does to a theory to make loops finite, and its RG article says the procedure "is a choice of scheme". Here the same steps are the only route from the formal momentum-space expression to a well-defined operator, and the theorem is a convergence statement in the strong resolvent sense — the strongest form of "the limit exists".</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, and the corpus's functional-integral article, where the measure and the determinant are the objects that must be made finite.</p>
+<p><strong>What stands in the way.</strong> The convergence is proved for the resolvent of a one-particle operator, with no loops and no field; the corpus's divergences are loop divergences, and a one-body theorem says nothing about whether a given truncation of a field theory converges. The import is the <em>shape</em> of the argument — a regulator, a running counterterm, a limit theorem — not the theorem.</p>
+<p><em>Not absorbed:</em> the detailed sine-versus-cosine construction, the $\alpha=\frac14$ exceptional case, and the mathematicians'-style minimal/maximal operator analysis, which is the rigorous skeleton of a construction the corpus does not attempt.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

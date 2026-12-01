@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Non-Lagrangian phases of matter from Wilsonian renormalization of 3D Wess-Zumino-Witten theory on Stiefel manifolds — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Ray - Non-Lagrangian phases of matter from Wilsonian renormalization of 3D Wess-Zumino-Witten…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="non-lagrangian-phases-of-matter-from-wilsonian-renormalization-of-3d-wess-zumino-witten-theory-on-stiefel-manifolds"><strong>Non-Lagrangian phases of matter from Wilsonian renormalization of 3D Wess-Zumino-Witten theory on Stiefel manifolds</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2509.18966 [hep-th]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Shouryya Ray</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 23 September 2025</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>12 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Ray - Non-Lagrangian phases of matter from Wilsonian renormalization of 3D Wess-Zumino-Witten theory on Stiefel manifolds - 2509.18966-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Ray - Non-Lagrangian phases of matter from Wilsonian renormalization of 3D Wess-Zumino-Witten theory on Stiefel manifolds - 2509.18966.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-conformal-anomaly-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Ray - Non-Lagrangian phases of matter from Wilsonian renormalization of 3D Wess-Zumino-Witten theory on Stiefel manifolds - 2509.18966.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Studies $D$-dimensional level-$k$ Wess–Zumino–Witten theory with target space the Stiefel manifold $\mathrm{St}_{N,N-D-1}\cong O(N)/SO(D+1)$, focusing on $D=3$, and asks whether it admits <strong>IR-stable fixed points</strong> of the RG flow.</p>
+<p>The motivation is the point of the paper: such fixed points have been proposed to describe <strong>conformal phases of matter that have no known dual (super-)renormalisable Lagrangian</strong> for $N\ge7$ in $D=3$.</p>
+<p>Results: in $D=2$ a stable fixed point exists, generalising the $SU(2)_k$ WZW conformal field theory; it annihilates in $D=2+\epsilon$ with an unstable fixed point that splits off from the Gaussian one for $\epsilon&gt;0$.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-object">The object</h3>
+<blockquote>
+<p>"I study the renormalization of $D$-dimensional level-$k$ Wess-Zumino-Witten theory with Stiefel-manifold target space $\mathrm{St}_{N,N-D-1}\cong O(N)/SO(D+1)$, with a particular focus on $D=3$."</p>
+</blockquote>
+<h3 id="the-question-and-why-it-matters">The question and why it matters</h3>
+<blockquote>
+<p>"I investigate in particular whether such a theory admits IR-stable fixed points of the renormalization group flow. Such fixed points have been suggested to describe conformal phases of matter that do not have a known dual (super-)renormalizable Lagrangian for $N\ge7$ in $D=3$. They are hence of interest both from the point of view of quantum phases of matter as well as pure field theory."</p>
+</blockquote>
+<h3 id="the-method-and-the-math26-result">The method and the $D=2$ result</h3>
+<blockquote>
+<p>"The $D$-dimensional expressions enable the computation, by analytic computation, of beta functions in $D=2+\epsilon$, at least to first non-trivial order. In $D=2$, a stable fixed point is found, serving a generalization of the famed $SU(2)_k$ Wess-Zumino-Witten conformal field theory"</p>
+</blockquote>
+<h3 id="the-math31-structure">The $D=2+\epsilon$ structure</h3>
+<blockquote>
+<p>"it annihilates in $D=2+\epsilon$ with an unstable fixed point which splits off from the Gaussian one for $\epsilon&gt;0$. Although the story is thus qualitatively similar to that of $SO(5)$ deconfined (pseudo-)critic[ality ...]"</p>
+</blockquote>
+<p>A stable fixed point becoming unstable and annihilating with another as the dimension is changed — a pair creation/annihilation of fixed points, which is the standard mechanism for the disappearance of a critical point.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-phase-of-matter-can-be-defined-by-its-fixed-point-with-no-lagrangian-available">1. A phase of matter can be defined by its fixed point with no Lagrangian available</h3>
+<p><strong>The idea.</strong> For $N\ge7$ in $D=3$ there is no known (super-)renormalisable Lagrangian dual to the proposed conformal phase. The fixed point is the definition; the Lagrangian is not available.</p>
+<p><strong>What it would add.</strong> A genuinely different foundation for a theory, and one that matters for a corpus whose entire approach is to write a Lagrangian or an action. If the fixed-point data — the spectrum of scaling dimensions, the operator content — can define a theory on their own, then the corpus's action is one description among possible others, and not necessarily one that exists for every phase. This is the strongest available argument that the action is not the fundamental object. It also opens a concrete programme: compute the fixed-point data and see whether an action can be reconstructed, or whether the corpus's action corresponds to only part of the phase diagram.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-conformal-anomaly-in-biquaternionic-form.md</code> and <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code> — a foundational point for both.</p>
+<p><strong>What stands in the way.</strong> Requires the fixed point to be found and its operator spectrum computed.</p>
+<h3 id="2-fixed-points-are-created-and-annihilated-in-pairs-as-parameters-vary">2. Fixed points are created and annihilated in pairs as parameters vary</h3>
+<p><strong>The idea.</strong> As $\epsilon$ moves away from zero, a stable fixed point becomes unstable and annihilates with another (an unstable one splitting off from the Gaussian). Fixed points are not permanent features of a theory's parameter space; they appear and disappear.</p>
+<p><strong>What it would add.</strong> A concrete phenomenology for parameter dependence. If the corpus's fixed point exists only for certain parameter values, the boundary of that region is where pairs annihilate, and the critical exponents diverge there. Knowing the mechanism tells you what to look for — a merger — rather than concluding that the fixed point "does not exist".</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Requires a parameter to vary the dimension of the fixed-point set.</p>
+<h3 id="3-the-dimension-itself-can-be-the-continuation-parameter">3. The dimension itself can be the continuation parameter</h3>
+<p><strong>The idea.</strong> The beta functions are computed in $D$-dimensional form and then expanded in $D=2+\epsilon$. The expansion parameter is the dimension itself, which is what makes the annihilation mechanism visible: at $\epsilon=0$ the two fixed points coincide, and $\epsilon&gt;0$ separates them.</p>
+<p><strong>What it would add.</strong> An alternative continuation variable when no coupling is naturally small. If the corpus has no small parameter to expand in, the dimension is always available — and unlike an expansion in a coupling, it can move a fixed point in and out of existence, which is the behaviour one wants to track. The technique is standard; the paper's use of it to follow a <em>non-Lagrangian</em> fixed point is a good example of it doing real work rather than merely estimating exponents.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural; the question is only whether the corpus's dimensionality is adjustable in the same sense.</p>
+<p><em>Not absorbed:</em> the $D$-dimensional WZW computation, the beta functions to first nontrivial order in $\epsilon$, the Stiefel-manifold structure, and the comparison with $SO(5)$ deconfined criticality.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

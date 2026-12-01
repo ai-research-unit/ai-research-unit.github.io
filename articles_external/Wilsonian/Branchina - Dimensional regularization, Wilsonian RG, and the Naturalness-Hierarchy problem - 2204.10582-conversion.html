@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dimensional regularization, Wilsonian RG, and the Naturalness/Hierarchy problem — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Branchina - Dimensional regularization, Wilsonian RG, and the Naturalness-Hierarchy problem -…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="dimensional-regularization-wilsonian-rg-and-the-naturalnesshierarchy-problem"><strong>Dimensional regularization, Wilsonian RG, and the Naturalness/Hierarchy problem</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2204.10582 [hep-th]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Carlo Branchina, Vincenzo Branchina, Filippo Contino, Neda Darvishi</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 29 April 2022</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>29 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Branchina - Dimensional regularization, Wilsonian RG, and the Naturalness-Hierarchy problem - 2204.10582-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Branchina - Dimensional regularization, Wilsonian RG, and the Naturalness-Hierarchy problem - 2204.10582.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Branchina - Dimensional regularization, Wilsonian RG, and the Naturalness-Hierarchy problem - 2204.10582.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>A recent literature holds that dimensional regularisation (DR) is not merely a technique but carries physical content — specifically, that it explains why the Higgs mass is not dragged to the highest scale, solving the naturalness/hierarchy problem. The paper compares DR with a direct Wilsonian calculation of the same one-loop effective potential in $\varphi^4$ and concludes the opposite: DR has a definite physical meaning, but that meaning includes a <strong>hidden fine-tuning</strong>. DR computes the fluctuation integral and the tuning toward the critical surface in one step, so the tuning becomes invisible. The paper then shows that several popular RG-based proposals do the same thing under another name, and that "finite formulations" of QFT (BPHZ, Callan–Symanzik) are also implementations of subtraction.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-comparison">The comparison</h3>
+<p>The object is the one-loop effective potential of $\varphi^4$ in $d=4-\epsilon$,</p>
+<p>$$
+V_{1l}(\varphi)=\Omega_0+\frac{m_0^2}{2}\varphi^2+\frac{\lambda_0}{4!}\varphi^4+\frac12\int\frac{d^dk}{(2\pi)^d}\ln\left(1+\frac{m^2+\frac12\mu^{4-d}\lambda\varphi^2}{k^2}\right) \qquad(\text{paper 7}),
+$$</p>
+<p>with $M^2(\varphi)\equiv m^2+\frac12\mu^{4-d}\lambda\varphi^2$ (paper 8). In DR the integral is continued to complex $d$, where it converges for $\mathrm{Re}\,d&lt;2$, and the continuation</p>
+<p>$$
+\frac12\int\frac{d^dk}{(2\pi)^d}\ln\left(1+\frac{M^2(\varphi)}{k^2}\right)\to-\frac{\mu^d}{2(4\pi)^{d/2}}\frac{[M^2(\varphi)]^{d/2}}{\mu^d}\Gamma\left(-\frac d2\right) \qquad(\text{paper 11})
+$$</p>
+<p>is expanded about $d=4$ to give the pole $2/\epsilon$ plus $\gamma$ and $\ln(M^2/4\pi\mu^2)-\frac32$ (paper 12), cancelled by $\delta\Omega=m^4\mu^{-\epsilon}/32\pi^2\epsilon$, $\delta m^2=\lambda m^2/16\pi^2\epsilon$, $\delta\lambda=3\lambda^2/16\pi^2\epsilon$ (paper 13), leaving the standard</p>
+<p>$$
+V_{1l}(\varphi)=\frac12m^2\varphi^2+\frac{\lambda}{4!}\varphi^4+\frac{1}{64\pi^2}\left(m^2+\frac{\lambda}{2}\varphi^2\right)^2\left[\ln\frac{m^2+\frac{\lambda}{2}\varphi^2}{\mu^2}-\frac32\right] \qquad(\text{paper 14}).
+$$</p>
+<p>With a sharp momentum cutoff the same integral gives</p>
+<p>$$
+\delta V(\varphi)=\frac{1}{64\pi^2}\left[\Lambda^4\ln\left(1+\frac{M^2(\varphi)}{\Lambda^2}\right)+\Lambda^2M^2(\varphi)-M^2(\varphi)^2\ln\frac{\Lambda^2+M^2(\varphi)}{M^2(\varphi)}\right] \qquad(\text{paper 15}),
+$$</p>
+<p>which for $\Lambda\gg\varphi,m$ contains $\Lambda^2M^2/32\pi^2$ — a quadratic divergence in the mass, needing $\delta m^2=-\lambda\Lambda^2/32\pi^2+\frac{\lambda m^2}{32\pi^2}\ln(\Lambda^2/\mu^2-1)$ and $\delta\Omega=-\Lambda^2m^2/32\pi^2+\frac{m^4}{64\pi^2}\ln(\Lambda^2/\mu^2-1)$ (paper 17). After these, the cutoff result <strong>equals</strong> the DR result (paper 14). That equality is the paper's hinge: the two methods agree, and what separates them is only whether the quadratic piece is visible.</p>
+<h3 id="what-dr-hides">What DR hides</h3>
+<p>DR never produces a $\Lambda^2$ term, because no dimensionful cutoff ever appears; the quartic-only classical Lagrangian generates no dimension-two operator. It is therefore tempting to conclude that the scalar mass is protected. But the tuning is still there, relocated: the DR subtraction $\delta m^2\propto\lambda m^2/\epsilon$ is the shadow of the $\Lambda^2$ subtraction, and the mass must still be chosen so that the renormalised value sits far below the scale where the theory is valid. The paper's formulation is that DR performs, at once, both steps of the Wilsonian EFT calculation — integrating out the fluctuation modes and tuning to the critical surface — and that the second step is thereby hidden. The naturalness problem is precisely the need to sit near that critical surface, and DR's silence about $\Lambda^2$ is not an absence of tuning but an absence of the bookkeeping that would display it.</p>
+<p>The same diagnosis is applied to the RG-based proposals. If the UV completion supplies $m_H^2(\Lambda)\ll\Lambda^2$, the small anomalous dimension $\gamma_m\ll1$ propagates the smallness; if instead one wants $m_H^2(\mu_F)\ll m_H^2(\Lambda)\sim\Lambda^2$ one needs $\gamma_m\gtrsim2$; in both cases the RG equation already contains the tuning, because it was derived by subtraction. Classically scale-invariant extensions that remain scale invariant quantum-mechanically through DR are the sharpest case: no dimension-two operator can ever be generated, and the authors show the fine-tuning is nevertheless secretly realised, and that the vev picks up tadpole corrections of order $\Lambda^2$ that reintroduce it. Their verdict on BPHZ and on the Callan–Symanzik "finite" formulations is the same: both are subtraction, the Hadamard finite part in one case and a Pauli–Villars-type modification in the other.</p>
+<p>The paper also derives the Wilsonian flow in the local potential approximation,</p>
+<p>$$
+k\frac{\partial}{\partial k}U_k(\varphi)=-\frac{k^4}{16\pi^2}\ln\frac{k^2+U_k''(\varphi)}{k^2} \qquad(\text{paper 61}),
+$$</p>
+<p>and, expanding $U_k=\Omega_k+\frac12m_k^2\varphi^2+\frac{\lambda_k}{4!}\varphi^4+\cdots$ (paper 62), obtains the coupled system (paper 64–67), showing that in the UV regime $k^2\gg m_k^2$ these reduce to the bare flow equations (paper 58–60) obtained from cutoff-independence of the bare potential. It notes where the two depart: at $k_{cr}^2+m_{k_{cr}}^2=0$, the onset of spontaneous symmetry breaking, the non-perturbative character shows, the flow equation must be replaced by one realising the Maxwell construction, and the perturbative comparison ceases to hold.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-dimensional-regularisation-hides-the-tuning-it-also-performs">1. Dimensional regularisation hides the tuning it also performs</h3>
+<p><strong>The idea.</strong> DR and the sharp cutoff give the same renormalised potential. They differ in what they display: the cutoff produces $\Lambda^2M^2$ and forces a $\delta m^2\propto\Lambda^2$ to cancel it, while DR produces no such term at all. So DR is not free of the tuning, it is free of the <em>sight</em> of it — the subtraction of a quadratic divergence is still being made, in the guise of a pole subtraction with a coefficient proportional to $m^2$. A regulator that cannot see power divergences cannot report a fine-tuning problem, and silence is not protection.</p>
+<p><strong>What it would add.</strong> A correction to a sentence the corpus states as a harmless limitation. The corpus's RG article says of DR that it "does not preserve supersymmetry and does not regulate power divergences; neither limitation matters for the couplings computed below". For the marginal quartic coupling that is right — the paper's own $\delta\lambda$ is logarithmic and matches. For the mass it is exactly wrong, and the paper's whole point is that the invisibility of the power divergence is what makes DR look like a solution to naturalness. The corpus needs the qualification: DR's blindness to $\Lambda^2$ is harmless for marginal couplings and decisive for relevant ones.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, line 117, where DR is introduced and its limitations are dismissed. The corpus's quartic computation there is the case where the dismissal is justified; the mass is the case where it is not, and the paper supplies the explicit comparison of the two regulators on the same integral.</p>
+<p><strong>What stands in the way.</strong> Nothing structural: this is a statement about regulators, and the corpus uses regulators. What it requires is that the corpus's own masses be treated as relevant couplings with a quadratic sensitivity, which the corpus's RG article does not do — its flow is written for $\lambda$ alone, with the mass appearing only as the invariant $m_0^2=4\pi^2\nu_m^2$ inside the logarithm. Whether the corpus has a naturalness problem at all is a separate question the paper cannot answer.</p>
+<h3 id="2-the-critical-surface-and-the-naturalness-problem-as-proximity-to-it">2. The critical surface, and the naturalness problem as proximity to it</h3>
+<p><strong>The idea.</strong> The set of couplings for which the renormalised mass vanishes is a surface in coupling space. The quadratic divergence is what <em>locates</em> that surface: the $\Lambda^2$ coefficient vanishes exactly on it. The naturalness problem is then not "why is the mass small" but "why is the theory near this surface", and any procedure that subtracts the quadratic term by hand has assumed the answer rather than found it. The paper uses this to separate genuine dynamical mechanisms from bookkeeping: a true self-organised criticality would drive the system to the surface with no subtraction; every proposal it examines performs the subtraction.</p>
+<p><strong>What it would add.</strong> A geometric object the corpus's fixed-point language does not contain. The corpus has fixed points of the flow, with relevant, irrelevant and marginal directions; the critical surface is a different object — a codimension-one locus in coupling space singled out by a cancellation, not by a vanishing beta function, and the flow crosses it rather than stopping on it. The distinction is worth having because the corpus's "relevant direction" and the paper's "critical surface" are routinely conflated: a relevant coupling is one that grows away from a fixed point, whereas the critical surface is where a particular coefficient is tuned to zero.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the fixed-point classification (line 54), and <code>articles_physics/the-hierarchy-problem-and-naturalness.md</code>, where the problem is stated and where the paper's critical-surface reading belongs.</p>
+<p><strong>What stands in the way.</strong> The critical surface is defined with reference to a cutoff and a bare mass, and the paper itself stresses that bare couplings and the critical surface are not universal — which is why the subtraction cannot be justified by universality. A non-universal object is a poor import for a corpus that has been careful to separate scheme-independent from scheme-dependent statements, and it would have to be introduced as such.</p>
+<h3 id="3-the-local-potential-approximation-and-where-the-perturbative-comparison-fails">3. The local potential approximation, and where the perturbative comparison fails</h3>
+<p><strong>The idea.</strong> The Wilsonian flow for the potential (paper 61) is exact in the LPA, and truncating the expansion of $U_k$ to $\Omega_k,m_k^2,\lambda_k$ reproduces the perturbative flow in the UV. But the agreement is conditional on $k^2+m_k^2&gt;0$ over the whole range; at $k_{cr}^2+m_{k_{cr}}^2=0$ the equation stops being valid, must be replaced by one implementing the Maxwell construction, and the non-perturbative behaviour appears. A truncation is thus not uniformly trustworthy: it agrees with perturbation theory exactly where perturbation theory is valid anyway.</p>
+<p><strong>What it would add.</strong> A worked boundary of validity for the derivative expansion, with the failure mode identified as a specific denominator vanishing rather than as "higher orders are missing". The corpus's RG article computes the one-loop beta function from a shell integration and does not discuss truncation at all; the paper shows that the LPA truncation's range of validity is set by the sign of $k^2+m_k^2$ and that inside the spinodal region a different equation (with the Maxwell construction) is required.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, as a caveat on the derivative expansion, and <code>articles_physics/the-hierarchy-problem-and-naturalness.md</code> for the tuning itself and <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code> for the flow.</p>
+<p><strong>What stands in the way.</strong> The corpus's truncation is not a derivative expansion of a potential but a truncation of the algebra's product; the mechanism by which the LPA fails — a propagator denominator crossing zero — has no direct analogue. The import is the <em>shape</em> of the warning: a truncated flow is trustworthy where its own expansion parameter is small, and the failure announces itself at a specific scale.</p>
+<p><em>Not absorbed:</em> the detailed counterterm bookkeeping in both schemes, the review of the BSM literature, and the discussion of BPHZ and Callan–Symanzik, which are arguments about other authors' claims rather than results the corpus can use.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

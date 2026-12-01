@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Associated Production of the $Z$ Boson with a Pair of Top Quarks in the Left-Right Twin Higgs Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/05_twin-higgs/Yang - Associated production of the Z boson with a pair of top quarks in the…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="associated-production-of-the-math10-boson-with-a-pair-of-top-quarks-in-the-left-right-twin-higgs-model"><strong>Associated Production of the $Z$ Boson with a Pair of Top Quarks in the Left-Right Twin Higgs Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1401.3594 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Jinzhong Han, Bingfang Yang, Xiantu Zhang</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 13 February 2014</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>11 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/05_twin-higgs/Yang - Associated production of the Z boson with a pair of top quarks in the left-right twin Higgs model - 1401.3594-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/05_twin-higgs/Yang - Associated production of the Z boson with a pair of top quarks in the left-right twin Higgs model - 1401.3594.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-fermionic-fock-space-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/05_twin-higgs/Yang - Associated production of the Z boson with a pair of top quarks in the left-right twin Higgs model - 1401.3594.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the second author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper examines the effects on associated production of the neutral boson with a top pair at a linear electron collider and at the LHC, finds the cross sections can deviate significantly from the standard predictions and thus provide a good probe, estimates the new channel where one top is replaced by its partner at the LHC, finds that channel sizable when the scale is not too high, and argues that with the dominant partner decay into three bottom-type quarks the new channel has less background and may be observable.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-first-step">The First Step</h3>
+<p>"In the context of the left-right twin Higgs (LRTH) model, we first examine the effects on the $Zt\bar t$ production at the ILC and LHC."</p>
+<h3 id="the-deviation">The Deviation</h3>
+<p>"Our results show that the cross-sections can be significantly deviated from the standard model predictions and thus provide a good probe for the LRTH model."</p>
+<h3 id="the-new-channel">The New Channel</h3>
+<p>"We also estimate the new production channel, $Zt\bar T$ or $Z\bar tT$ production, at the LHC. Compared with $Zt\bar t$ production, we find that the $Zt\bar T$ production can have a sizable production rate when the scale $f$ is not too high."</p>
+<h3 id="the-background">The Background</h3>
+<p>"Considering the dominant decay mode $T\to\phi^+b\to tb\bar b$, we find that $Zt\bar T$ final state has less background than $Zt\bar t$ production and may likely be observable at the LHC."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-replacing-a-top-by-its-partner">1. Replacing a top by its partner</h3>
+<p><strong>the idea.</strong> <em>(a channel.)</em> The same final state with one heavy substitute.</p>
+<p><strong>What it would add.</strong> A direct way to see the partner.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-fermionic-fock-space-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-deviation-as-a-probe">2. Deviation as a probe</h3>
+<p><strong>the idea.</strong> <em>(a strategy.)</em> A measured excess or deficit identifies the model.</p>
+<p><strong>What it would add.</strong> A reading rule.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-background-as-the-real-obstacle">3. Background as the real obstacle</h3>
+<p><strong>the idea.</strong> <em>(a practical point.)</em> Whether a channel works depends on the noise.</p>
+<p><strong>What it would add.</strong> The experimental half of the argument.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-scale-condition">4. A scale condition</h3>
+<p><strong>the idea.</strong> <em>(a caveat.)</em> The new channel is sizable only for low scale.</p>
+<p><strong>What it would add.</strong> A bound on applicability.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-threshold-scales.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

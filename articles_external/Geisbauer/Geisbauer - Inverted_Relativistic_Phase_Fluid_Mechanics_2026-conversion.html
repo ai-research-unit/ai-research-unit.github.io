@@ -62,6 +62,7 @@
       <li><a href="../../index.html">Index</a></li>
       <li><a href="../../maths.html">Maths</a></li>
       <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
       <li><a href="../../disclaimer.html">Disclaimer</a></li>
       <li><a href="../../contact.html">Contact</a></li>
     </ul>
@@ -142,23 +143,30 @@ $$g_{\mu\nu}\to d\tau\to\phi\to p_\mu\to T_{\mu\nu}\to g_{\mu\nu}$$
 <h3 id="the-limits-the-paper-states">The limits the paper states</h3>
 <p>"The construction ... is not, by itself, a completed quantum theory of gravity. If the metric is kept classical, the framework is a classical or semiclassical Einstein-matter model." The listed defects are irrotationality, the absence of spin, and the absence of gauge couplings; a "defensive claim" section and a "canonical equation set" close the paper.</p>
 <h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p><strong>None.</strong> The three candidates below were checked against the corpus one by one, and each is already there, in a form that says more than the paper says. The section records where, so that the paper is not re-imported later.</p>
 <h3 id="1-priority-phase-first-amplitude-second">1. Priority: phase first, amplitude second</h3>
-<p><strong>The idea.</strong> The corpus's polar-variable Klein–Gordon article separates a continuity equation for $\rho_{\rm num}=\varrho^2$ and a Hamilton–Jacobi equation with a quantum potential $Q$; the wave function comes first and the fluid variables are read off it. This paper reverses the order: $\phi$ is given, $p_\mu=\hbar\nabla_\mu\phi$ <em>defines</em> the momentum, and the amplitude term is an optional addition that restores Madelung. That is a <strong>reading</strong> of the same equations with a different direction of dependence.</p>
-<p><strong>What it would add.</strong> A way to say what the corpus's polar decomposition would mean if read backwards, which matters because the corpus's phase is the central scalar imaginary and its amplitude is a norm — two objects of different status, and this paper is the only one in the batch that treats the phase as the primary field.</p>
-<p><strong>Where it lands.</strong> <code>articles_physics/the-klein-gordon-equation-in-biquaternionic-polar-variables.md</code>.</p>
-<p><strong>What stands in the way.</strong> In the corpus the decomposition is exact and reversible only on the central class, so reversing the priority changes nothing algebraically; the import is interpretive, and it would have to be argued, not computed.</p>
+<p><strong>The idea.</strong> The paper gives $\phi$ first, defines $p_\mu=\hbar\nabla_\mu\phi$ from it, and adds the amplitude only to recover Madelung. The corpus's polar-variable Klein–Gordon article runs the other way: the field comes first and the fluid variables are read off it.</p>
+<p><strong>Where it already is.</strong> <code>articles_physics/the-relativistic-quantum-space-as-a-fluid.md</code> states the reading in the terms the paper needs. The scalar case takes its velocity from the phase, $\tilde V_\Phi=\tilde P_\Phi/m$ with $\tilde P_\Phi=\tilde\nabla_\Phi S$, so the current reads the density and the phase; the spinor case takes it from the boost, because there the boost is not the identity. The corpus therefore has the inversion and has the case split that the paper does not make. <code>articles_physics/the-spin-zero-fluid.md</code> carries the scalar case out.</p>
+<p><strong>Verdict: retired.</strong> The reading is in, more sharply, and the paper computes nothing from its priority claim.</p>
 <h3 id="2-the-relativistic-quantum-pressure">2. The relativistic quantum pressure</h3>
-<p><strong>The idea.</strong> $Q_{\rm rel}=-\hbar^2\Box\sqrt n/\sqrt n$ is the covariant version of the Bohm potential, and the paper gives it with the sign and the d'Alembertian in place. That is a <strong>formula</strong>.</p>
-<p><strong>What it would add.</strong> The covariant form of a term the corpus writes only in the non-relativistic limit, where it appears as $\nabla^2\sqrt\rho/\sqrt\rho$ inside $p_{\rm qnt}$.</p>
-<p><strong>Where it lands.</strong> <code>articles_physics/the-equation-of-state-in-biquaternion-form.md</code>, whose $p_{\rm qnt}$ is the gradient correction.</p>
-<p><strong>What stands in the way.</strong> $\Box$ needs the connection, and the corpus's $p_{\rm qnt}$ is written with a flat gradient; the covariant version would have to be checked against the corpus's curved-sector conventions before it could replace it.</p>
-<h3 id="3-the-closed-loop-math35">3. The closed loop $g\to\tau\to\phi\to p\to T\to g$</h3>
-<p><strong>The idea.</strong> A single directed cycle in which every object is produced by the one before it, with the Einstein equation as the closing condition. This is a <strong>mechanism</strong> for coupling matter to curvature without a separate postulate.</p>
-<p><strong>What it would add.</strong> A compact statement of the corpus's own Einstein-field-equation gap, which that article describes as a non-linear gap between a linearised dictionary and a full equation.</p>
-<p><strong>Where it lands.</strong> <code>articles_physics/the-einstein-field-equations-in-the-biquaternion-framework-the-linearised-dictionary-and-the-non-linear-gap.md</code>.</p>
-<p><strong>What stands in the way.</strong> The loop is a diagram, not a theorem: closing it needs the full non-linear Einstein equation, which is precisely what the paper defers to its "Stage C" and what the corpus records it cannot write.</p>
-<p>The rank is a judgement: the quantum pressure first, because it is a formula with a definite sign; the priority claim second, because it is a reading the corpus can host; the loop third, because it is a picture of a gap.</p>
-<p>This is a ten-page paper; the dictionary, the action, both variations, the stress-energy tensor, the de Broglie section, the gravity section, the non-relativistic limit, the three-stage numerical plan and the limitations are its content.</p>
+<p><strong>The idea.</strong> $Q_{\rm rel}=-\hbar^2\Box\sqrt n/\sqrt n$ as the covariant quantum potential, with the sign and the d'Alembertian in place.</p>
+<p><strong>Where it already is.</strong> <code>articles_physics/the-equation-of-state-in-biquaternion-form.md</code> writes</p>
+<p>$$Q_{\rm qnt}=-\frac{hc}{8\pi^2\nu_m}\frac{\Box_\Phi\lVert\tilde\Xi\rVert}{\lVert\tilde\Xi\rVert},\qquad \nu_m=\frac{mc}{h},$$</p>
+<p>and <code>articles_physics/the-spin-zero-fluid.md</code> puts it in the mass shell as</p>
+<p>$$\frac{E^2}{c^2}-\lvert\vec p\rvert^2=m^2c^2+2mQ_{\rm qnt}.$$</p>
+<p>The two displays are the paper's, with the $2m$ carried out: $hc/(8\pi^2\nu_m)=\hbar^2/(2m)$, so $Q_{\rm rel}=2mQ_{\rm qnt}$. The corpus writes $Q_{\rm qnt}$ as a potential, so that the shift of the shell reads as an energy.</p>
+<p><strong>What the corpus has beyond it.</strong> The sign of $Q_{\rm qnt}$; its crossover at $r^2=2\sigma^2$ in one dimension and $6\sigma^2$ in three; the identity that rewrites $p_{\rm qnt}=\rho_{\rm num}Q_{\rm qnt}$ in the density alone; the gradient counting; the table of $p_{\rm qnt}(0)/w_{\rm fl}$ against $\nu_m\sigma$; and the statement that the quantum force is not a pressure gradient.</p>
+<p><strong>Verdict: retired.</strong> The formula is in, with a normalisation that the paper leaves implicit.</p>
+<h3 id="3-the-closed-loop-math46">3. The closed loop $g\to\tau\to\phi\to p\to T\to g$</h3>
+<p><strong>The idea.</strong> One directed cycle with the Einstein equation as its closing condition: the metric gives the proper time, the proper time the phase, the phase gradient the momentum, the momentum the stress, the stress the metric.</p>
+<p><strong>Where it already is.</strong> As a statement of the open item, in <code>articles_physics/the-einstein-field-equations-in-the-biquaternion-framework-the-linearised-dictionary-and-the-non-linear-gap.md</code>, which records the non-linear equation as not reached; the proper-time half is in <code>articles_physics/four-vectors-and-the-interval.md</code>. The last arrow of the cycle is the Einstein equation, and that arrow is the item the corpus calls open.</p>
+<p><strong>Why it is not imported.</strong> The loop is a diagram, not a computation, and its closing arrow is the equation the paper defers to its Stage C. Importing the diagram would also bury the one result the corpus holds on the subject: <code>articles_physics/cosmology-in-the-biquaternion-framework-the-carried-metric-and-the-missing-source.md</code> proves that the algebra's packaging of a symmetric rank-two tensor collapses to its trace, $\sum_{\imath\jmath}T_{\imath\jmath}\varepsilon_{\imath}\bar\varepsilon_{\jmath}=(\sum_{\imath}T_{\imath\imath})e_t$, so that a radiation source with $p=\rho/3$ is packaged as zero.</p>
+<p><strong>Verdict: retired.</strong></p>
+<h3 id="verdict-on-the-paper">Verdict on the Paper</h3>
+<p><strong>Nothing enters the internal corpus.</strong> The two formulas, the reading and the diagram are in place, each in a form that carries more than the paper carries, and the paper's one open item is the Einstein equation, which it transcribes rather than derives.</p>
+<p><strong>The correspondence a later writer must carry.</strong> The paper's $n$ is not the corpus's $\rho_{\rm num}$. The paper fixes $n$ by requiring that $np_\mu p_\nu$ carry stress-energy dimensions; with $p_\mu=mu_\mu$ that makes $n$ the number density divided by the mass, $n=\rho_{\rm num}/m$, where $\rho_{\rm num}$ is the corpus's number density, the quantity whose $mc^2$ multiple is an energy density. The paper says the same in its own words: $n$ "need not be interpreted as a number density without additional normalization conventions".</p>
+<p><strong>The one subject the paper names and the corpus lacks.</strong> The self-gravitating scalar: the Schrödinger–Poisson and Gross–Pitaevskii–Poisson systems, boson stars, and wave dark matter. That is a subject for a new article in the gravity series if the author wants one, not an import from this paper, and the reason is the collapse cited above: the source cannot be formed from within the algebra.</p>
+<p>This is a fourteen-page paper; the dictionary, the action, both variations, the stress-energy tensor, the de Broglie section, the gravity section, the non-relativistic limit, the three-stage numerical plan and the limitations are its content.</p>
       </div>
     </main>
   </div>

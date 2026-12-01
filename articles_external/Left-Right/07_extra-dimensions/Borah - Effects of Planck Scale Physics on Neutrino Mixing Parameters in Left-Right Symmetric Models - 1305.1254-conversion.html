@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Effects of Planck Scale Physics on Neutrino Mixing Parameters in Left-Right Symmetric Models — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/07_extra-dimensions/Borah - Effects of Planck Scale Physics on Neutrino Mixing Parameters in…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="effects-of-planck-scale-physics-on-neutrino-mixing-parameters-in-left-right-symmetric-models"><strong>Effects of Planck Scale Physics on Neutrino Mixing Parameters in Left-Right Symmetric Models</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1305.1254 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Debasish Borah</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 6 May 2013</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>15 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/07_extra-dimensions/Borah - Effects of Planck Scale Physics on Neutrino Mixing Parameters in Left-Right Symmetric Models - 1305.1254-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/07_extra-dimensions/Borah - Effects of Planck Scale Physics on Neutrino Mixing Parameters in Left-Right Symmetric Models - 1305.1254.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-pmns-matrix-and-lepton-mixing.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/07_extra-dimensions/Borah - Effects of Planck Scale Physics on Neutrino Mixing Parameters in Left-Right Symmetric Models - 1305.1254.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper recalls that the model includes right fermions as doublets which guarantee a natural see-saw origin of the masses and that it has a built-in discrete symmetry making the two gauge couplings equal, argues that since global symmetries are expected to be broken explicitly by quantum gravity one should study the effect of gravity-suppressed higher-dimensional operators that break that discrete symmetry, notes that such operators have dimension at least six generically but that dimension five can arise with extra scalars within unified multiplets, and shows the corrections change the predicted mixing significantly if the breaking scale is below $10^{14}$ GeV.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-setting">The Setting</h3>
+<p>"Left right symmetric models (LRSM) are extensions of the standard model by an enlarged gauge group $SU(2)_L\times SU(2)_R\times U(1)_{B-L}$ where automatic inclusion of right handed fermions as $SU(2)_R$ doublets guarantees a natural seesaw origin of neutrino masses."</p>
+<h3 id="the-symmetry">The Symmetry</h3>
+<p>"Apart from the extended gauge symmetry, LRSM also has an in-built global discrete symmetry, called D-parity which ensures equal gauge couplings for left and right sectors."</p>
+<h3 id="the-motivation">The Motivation</h3>
+<p>"Motivated by the fact that global symmetries are expected to be explicitly broken by theories of quantum gravity, here we study the effects of such gravity or Planck scale physics on neutrino masses and mixings by introducing explict D-parity breaking Planck scale suppressed higher dimensional operators."</p>
+<h3 id="the-operators">The Operators</h3>
+<p>"Although such Planck scale suppressd operators have dimension at least six in generic LRSM, dimension five operators can also arise in the presence of additional scalar fields which can be naturally accommodated within SO(10) grand unified theory (GUT) multiplets."</p>
+<h3 id="the-result">The Result</h3>
+<p>"We show that, such corrections can give rise to significant changes in the predictions for neutrino mixing parameters from the ones predicted by tree level seesaw formula if the left right symmetry breaking scale is lower than $10^{14}$ GeV."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-discrete-symmetry-that-gravity-breaks">1. A discrete symmetry that gravity breaks</h3>
+<p><strong>the idea.</strong> <em>(a generic tension.)</em> No global symmetry survives quantum gravity.</p>
+<p><strong>What it would add.</strong> A principle the corpus never states.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-grading-fermion-parity-and-the-two-sectors-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-dimension-six-against-dimension-five">2. Dimension six against dimension five</h3>
+<p><strong>the idea.</strong> <em>(a count.)</em> The generic operator is higher than the one that matters.</p>
+<p><strong>What it would add.</strong> A counting argument that changes the answer.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-a-threshold-at-math14-gev">3. A threshold at $10^{14}$ GeV</h3>
+<p><strong>the idea.</strong> <em>(a number.)</em> Below it the corrections matter.</p>
+<p><strong>What it would add.</strong> A boundary for the tree-level result.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-threshold-scales.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-mixing-as-the-observable">4. Mixing as the observable</h3>
+<p><strong>the idea.</strong> <em>(a target.)</em> The mixing angles carry the imprint.</p>
+<p><strong>What it would add.</strong> A reason to measure them precisely.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-pmns-matrix-and-lepton-mixing.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

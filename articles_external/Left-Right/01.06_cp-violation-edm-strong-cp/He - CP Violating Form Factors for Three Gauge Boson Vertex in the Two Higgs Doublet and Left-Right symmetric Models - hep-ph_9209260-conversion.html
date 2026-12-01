@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CP Violating Form Factors for Three Gauge Boson Vertex in the Two Higgs Doublet and Left-Right Symmetric Models — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.06_cp-violation-edm-strong-cp/He - CP Violating Form Factors for Three Gauge Boson Vertex in…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="cp-violating-form-factors-for-three-gauge-boson-vertex-in-the-two-higgs-doublet-and-left-right-symmetric-models"><strong>CP Violating Form Factors for Three Gauge Boson Vertex in the Two Higgs Doublet and Left-Right Symmetric Models</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/9209260</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>X. G. He, J. P. Ma, B. H. J. McKellar</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 21 September 1992</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (UM-P-92/75, OZ-92/26)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>9 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.06_cp-violation-edm-strong-cp/He - CP Violating Form Factors for Three Gauge Boson Vertex in the Two Higgs Doublet and Left-Right symmetric Models - hep-ph_9209260-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.06_cp-violation-edm-strong-cp/He - CP Violating Form Factors for Three Gauge Boson Vertex in the Two Higgs Doublet and Left-Right symmetric Models - hep-ph_9209260.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-w-and-z-bosons-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.06_cp-violation-edm-strong-cp/He - CP Violating Form Factors for Three Gauge Boson Vertex in the Two Higgs Doublet and Left-Right symmetric Models - hep-ph_9209260.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper computes the one-loop CP-violating three-gauge-boson couplings in the two-Higgs-doublet and left-right models, finding a size of order $10^{-3}$ in the former and only small couplings in the latter because of the $W_L$–$W_R$ mixing constraints.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-calculation">The Calculation</h3>
+<p>"In this paper we calculate the one loop contributions to the CP violating three gauge boson couplings in two-Higgs doublet and Left-Right symmetric models."</p>
+<h3 id="the-doublet-case">The Doublet Case</h3>
+<p>"In the two-Higgs doublet model only a P conserving and CP violating coupling is generated, and it can be large as $10^{-3}$."</p>
+<h3 id="the-left-right-case">The Left-Right Case</h3>
+<p>"In the Left-Right symmetric model both P conserving and violating couplings are generated. Due to constraints on the $W_L$–$W_R$ mixing, these couplings are small."</p>
+<h3 id="the-setting">The Setting</h3>
+<p>"At $e^+e^-$ colliders with enough energy W pairs can be produced. Such facilities can be used to detect the three gauge boson couplings and provide tests for the Standard Model (SM)."</p>
+<h3 id="the-advantage">The Advantage</h3>
+<p>"An important feature of $e^+e^-$ colliders is that they give very nice opportunities to look for CP violation because the initial state is CP eigenstate."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-cp-eigenstate-initial-state">1. A CP eigenstate initial state</h3>
+<p><strong>the idea.</strong> <em>(an advantage.)</em> When the colliding state has definite CP, an asymmetry directly measures CP violation, with no need to compare two processes.</p>
+<p><strong>What it would add.</strong> The reason lepton colliders are natural CP laboratories — absent from the corpus.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-s-matrix-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-mixing-suppresses-the-anomaly">2. Mixing suppresses the anomaly</h3>
+<p><strong>the idea.</strong> <em>(a result.)</em> The $W_L$–$W_R$ mixing that the low-energy data allow is too small for the couplings to be visible.</p>
+<p><strong>What it would add.</strong> A worked case where a bound on one quantity weakens a prediction for another.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-electroweak-pair-in-the-biquaternion-framework-the-quotient-and-the-parity-lock.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-two-types-of-coupling">3. Two types of coupling</h3>
+<p><strong>the idea.</strong> <em>(a classification.)</em> There are parity-conserving and parity-violating CP-odd form factors, and a model may generate one without the other.</p>
+<p><strong>What it would add.</strong> A classification the corpus's vertex article does not make.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-loops-are-the-only-source">4. Loops are the only source</h3>
+<p><strong>the idea.</strong> <em>(a theorem.)</em> At tree level the three-gauge vertex conserves CP; only loops with complex couplings break it.</p>
+<p><strong>What it would add.</strong> A structural reason why CP violation in the gauge sector is small.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

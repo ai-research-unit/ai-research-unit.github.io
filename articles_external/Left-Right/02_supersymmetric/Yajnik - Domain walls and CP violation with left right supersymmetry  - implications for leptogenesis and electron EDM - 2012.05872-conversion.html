@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Domain Walls and CP Violation with Left-Right Supersymmetry: Implications for Leptogenesis and Electron EDM — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Yajnik - Domain walls and CP violation with left right supersymmetry -…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="domain-walls-and-cp-violation-with-left-right-supersymmetry-implications-for-leptogenesis-and-electron-edm"><strong>Domain Walls and CP Violation with Left-Right Supersymmetry: Implications for Leptogenesis and Electron EDM</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2012.05872 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Piyali Banerjee, Urjit A. Yajnik</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 18 January 2021</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>32 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/02_supersymmetric/Yajnik - Domain walls and CP violation with left right supersymmetry  - implications for leptogenesis and electron EDM - 2012.05872-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Yajnik - Domain walls and CP violation with left right supersymmetry  - implications for leptogenesis and electron EDM - 2012.05872.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Yajnik - Domain walls and CP violation with left right supersymmetry  - implications for leptogenesis and electron EDM - 2012.05872.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the second author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper argues that the parameters of a transient CP-violating phase in low-scale leptogenesis can in principle be tied to those read off from the electron electric dipole moment, works this out in the left-right supersymmetric model, finds the baryon asymmetry requires the $B-L$ breaking scale above $10^{4.5}$ GeV, and finds the right-group scale tightly constrained to a narrow band well below the ratio of the two scales squared over the electroweak scale.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-problem">The Problem</h3>
+<p>"Low scale leptogenesis scenarios are difficult to verify due to our inability to relate the parameters involved in the early universe processes with the low energy or collider observables."</p>
+<h3 id="the-claim">The Claim</h3>
+<p>"we show that one can in principle relate the parameters giving rise to the transient CP violating phase involved in leptogenesis with those that can be deduced from the observation of electric dipole moment (EDM) of the electron"</p>
+<h3 id="the-setting">The Setting</h3>
+<p>"We work out the details of this in the context of the left right symmetric supersymmetric model (LRSUSY) which provides a strong connection between such parameters."</p>
+<h3 id="the-bounds">The Bounds</h3>
+<p>"baryon asymmetry requirements imply the scale $M_{B-L}$ of $U(1)_{B-L}$ symmetry breaking to be larger than $10^{4.5}$ GeV. Moreover the scale $M_R$ of $SU(2)_R$ symmetry breaking is tightly constrained to lie in a narrow band significantly below $M_{B-L}^2/M_{EW}$."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-early-universe-meets-the-laboratory">1. Early universe meets the laboratory</h3>
+<p><strong>the idea.</strong> <em>(a link.)</em> A parameter of leptogenesis is measurable as a dipole moment.</p>
+<p><strong>What it would add.</strong> A way to test a cosmological process.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/three-gaps-in-the-standard-model.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-a-transient-phase-as-the-source">2. A transient phase as the source</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> CP violation exists only while the wall passes.</p>
+<p><strong>What it would add.</strong> A spacetime-local source of asymmetry.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-a-narrow-band-for-the-right-scale">3. A narrow band for the right scale</h3>
+<p><strong>the idea.</strong> <em>(a constraint.)</em> The window is much tighter than the usual bounds.</p>
+<p><strong>What it would add.</strong> A sharp target for searches.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-threshold-scales.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-walls-again">4. Walls again</h3>
+<p><strong>the idea.</strong> <em>(a return.)</em> The domain walls of the earlier cosmology are the carriers here.</p>
+<p><strong>What it would add.</strong> Continuity with the same programme.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-vacuum-state-and-the-casimir-effect-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

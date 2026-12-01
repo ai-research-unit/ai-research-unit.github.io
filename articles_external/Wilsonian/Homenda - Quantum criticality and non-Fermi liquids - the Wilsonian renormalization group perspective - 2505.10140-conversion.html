@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quantum criticality and non-Fermi liquids: the Wilsonian renormalization group perspective — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Homenda - Quantum criticality and non-Fermi liquids - the Wilsonian renormalization group…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="quantum-criticality-and-non-fermi-liquids-the-wilsonian-renormalization-group-perspective"><strong>Quantum criticality and non-Fermi liquids: the Wilsonian renormalization group perspective</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2505.10140 [cond-mat.str-el]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Mateusz Homenda, Paweł Jakubczyk, Hiroyuki Yamase</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 31 July 2026</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>25 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Homenda - Quantum criticality and non-Fermi liquids - the Wilsonian renormalization group perspective - 2505.10140-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Homenda - Quantum criticality and non-Fermi liquids - the Wilsonian renormalization group perspective - 2505.10140.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-free-energy-functional-at-finite-temperature.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Homenda - Quantum criticality and non-Fermi liquids - the Wilsonian renormalization group perspective - 2505.10140.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Builds a nonperturbative framework — the Wetterich (one-particle-irreducible) flow — for coupled fermionic and order-parameter fluctuations at metallic quantum critical points with ordering wavevector $\vec{Q}=\vec{0}$.</p>
+<p>The key move is that <strong>Landau damping of the bosonic mode and the non-Fermi-liquid scaling of the fermions emerge dynamically as the cutoff is lowered</strong>. They are not put in; they are produced by the flow. And the loop integrals involve only fluctuations <em>above</em> the cutoff, which protects the system from developing singular bosonic interactions.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-framework">The framework</h3>
+<blockquote>
+<p>"We develop a theoretical framework based on the nonperturvative renormalization group (RG) in the one-particle-irreducible (Wetterich) formulation to tackle the interplay of coupled fermionic and order-parameter fluctuations at metallic quantum critical points (QCPs) with ordering wavevector $\vec{Q}=\vec{0}$."</p>
+</blockquote>
+<h3 id="what-emerges">What emerges</h3>
+<blockquote>
+<p>"We consistently treat the dynamical emergence of the Landau damping of the bosonic mode and non-Fermi liquid scaling of fermions upon lowering the cutoff scale."</p>
+</blockquote>
+<p>Two phenomena usually assumed as inputs — the boson's damping rate and the fermion's anomalous scaling — both come out of the flow.</p>
+<h3 id="why-the-scheme-is-safe">Why the scheme is safe</h3>
+<blockquote>
+<p>"The loop integrals of the present theory involve only contributions from fluctuations above the cutoff scale, which protects the system from developing singular bosonic interactions."</p>
+</blockquote>
+<p>A technical but important point. In some formulations the loop integrals run over all momenta and infrared singularities accumulate; here they are restricted to the shell being integrated out, and the singularities cannot develop. The scheme choice is what makes the calculation well defined, not merely convergent.</p>
+<h3 id="the-emphasis">The emphasis</h3>
+<blockquote>
+<p>"We emphasize the importance of the nont[rivial ...]"</p>
+</blockquote>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-damping-and-anomalous-scaling-emerge-from-the-flow-rather-than-being-assumed">1. Damping and anomalous scaling emerge from the flow rather than being assumed</h3>
+<p><strong>The idea.</strong> Landau damping — the boson acquiring a dissipative self-energy from the fermions — is normally inserted by hand from a one-loop computation before the RG is run. Here the flow produces it. Likewise the fermion's anomalous dimension.</p>
+<p><strong>What it would add.</strong> A demonstration that a two-sector system's <em>qualitative</em> features can be outputs of the flow. For the corpus, this is the argument that a Wilsonian treatment is not merely a way to compute corrections: it is a way to derive the form of the effective theory. If the corpus has assumed a damping term, an anomalous dimension, or a dressed propagator, this shows the assumption can be replaced by a derivation — and the derived version may differ.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-free-energy-functional-at-finite-temperature.md</code> and <code>articles_physics/quantum-thermodynamics-in-biquaternionic-form.md</code> — damping is exactly a dissipative effect.</p>
+<p><strong>What stands in the way.</strong> Requires two coupled sectors with a flow that can be solved at least approximately.</p>
+<h3 id="2-restricting-loop-integrals-to-the-shell-avoids-infrared-singularities">2. Restricting loop integrals to the shell avoids infrared singularities</h3>
+<p><strong>The idea.</strong> In the 1PI (Wetterich) formulation, the integrals run only over fluctuations above the cutoff — the shell being removed. That structural restriction is what prevents singular bosonic interactions from developing as the flow proceeds.</p>
+<p><strong>What it would add.</strong> A criterion for choosing between flow formulations. If the corpus's flow develops singularities, the choice of scheme (1PI versus Wilson–Polchinski, above-cutoff versus full-range integrals) is a lever. The difference is not cosmetic: it decides whether the calculation is well posed.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the choice of flow equation.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-quantum-criticality-with-coupled-sectors-is-not-a-single-sector-problem">3. Quantum criticality with coupled sectors is not a single-sector problem</h3>
+<p><strong>The idea.</strong> The critical behaviour comes from the interplay of fermionic and bosonic fluctuations; neither sector alone produces the non-Fermi-liquid scaling. The order parameter and the fermions must be flowed together.</p>
+<p><strong>What it would add.</strong> A warning against sector-by-sector analysis near a critical point. If the corpus has more than one fluctuating sector, flowing them separately and combining the results will miss precisely the interplay that determines the exponents.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-free-energy-functional-at-finite-temperature.md</code>.</p>
+<p><strong>What stands in the way.</strong> Requires multiple sectors.</p>
+<p><em>Not absorbed:</em> the Wetterich formulation for coupled fermion–boson systems, the treatment of the $\vec{Q}=\vec{0}$ quantum critical point, the emergence of Landau damping, and the non-Fermi-liquid scaling results.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

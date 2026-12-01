@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Integrating out geometry: Holographic Wilsonian RG and the membrane paradigm — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Faulkner - Integrating out geometry - Holographic Wilsonian RG and the membrane paradigm -…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="integrating-out-geometry-holographic-wilsonian-rg-and-the-membrane-paradigm"><strong>Integrating out geometry: Holographic Wilsonian RG and the membrane paradigm</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1010.4036 [hep-th]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Thomas Faulkner, Hong Liu, Mukund Rangamani</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 5 April 2011</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (preprints MIT-CTP/4185, DCPT-10/47)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>22 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Faulkner - Integrating out geometry - Holographic Wilsonian RG and the membrane paradigm - 1010.4036-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Faulkner - Integrating out geometry - Holographic Wilsonian RG and the membrane paradigm - 1010.4036.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Faulkner - Integrating out geometry - Holographic Wilsonian RG and the membrane paradigm - 1010.4036.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper gives a genuine Wilsonian formulation of holographic RG. Previous attempts wrote a flow equation for the bulk action in the region $z&gt;0$ — the whole asymptotic region — which necessarily refers to the geometry <em>inside</em> the cutoff surface and is therefore not Wilsonian. Here the flow is written for a boundary action $S_B$ at the cutoff surface which depends only on the part of the geometry being integrated out. Physical observables are required to be independent of where the surface sits, and that requirement <em>is</em> the flow equation: a Hamilton–Jacobi equation whose generator is the bulk Hamiltonian in the radial direction. Pushing the surface to the horizon reproduces the black-hole membrane paradigm, and the construction derives semi-holography.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-setup">The setup</h3>
+<p>A boundary theory at cutoff $\Lambda$ has $Z=\int_{\Lambda}\mathcal D\Phi\,e^{iI_{\mathrm{eff}}[\Phi,\Lambda]}$ (paper 2.1) with</p>
+<p>$$
+I_{\mathrm{eff}}[\Phi,\Lambda]=I_0[\Phi]+I_{UV}[\Phi,\Lambda] \qquad(\text{paper 2.2}),
+$$</p>
+<p>and $Z$ independent of $\Lambda$ requires $I_{UV}$ to satisfy a flow. The proposal is to identify the boundary theory on a cutoff surface with the bulk theory in the region $z&gt;\epsilon$, and integrating out boundary degrees of freedom from $\Lambda_0$ to $\Lambda$ with integrating out bulk degrees of freedom from $z=0$ to $z=\epsilon$. The action $S_B[\varphi,\epsilon]$ is a boundary action at $z=\epsilon$ which "provides boundary conditions for bulk modes in the region $z&gt;\epsilon$ and can be considered as specifying a boundary state"; it is identified with $I_{UV}$, with the single-trace and multiple-trace operators of the boundary theory corresponding to the powers of $\varphi$ in the expansion of $S_B$.</p>
+<p>The identification is stated with its caveat, and the caveat is the interesting part: $I_{UV}$ "has a well-defined expansion in terms of local operators. But this is not necessarily the case for $S_B$". Gapless modes can live in the <em>UV</em> region being integrated out — near a holographic Fermi surface, Goldstone modes in a broken phase, order parameters near a transition — and integrating them out induces non-local terms. Such modes must be isolated and retained in the low-energy theory.</p>
+<h3 id="the-flow-equation">The flow equation</h3>
+<p>Varying the cutoff surface and demanding that the on-shell action and the solution not change gives</p>
+<p>$$
+0=-\int_{z=\epsilon}d^dx\sqrt{-g}\,\mathcal L+\partial_\epsilon S_B[\varphi,\epsilon]+\int_{z=\epsilon}d^dx\frac{\delta S_B}{\delta\varphi(x)}\partial_z\varphi(x) \qquad(\text{paper 2.8}),
+$$</p>
+<p>which with the canonical momentum $\Pi=\delta S_B/\delta\varphi=-\sqrt{-g}\,g^{zz}\partial_z\varphi$ (paper 2.7) becomes</p>
+<p>$$
+\partial_\epsilon S_B[\varphi,\epsilon]=-\int_{z=\epsilon}d^dx\,\mathcal H \qquad(\text{paper 2.9}),
+$$</p>
+<p>"the flow is generated by the Hamiltonian and is governed by the Hamilton–Jacobi equation" (paper 2.10). This is the structural result: the holographic RG equation is the radial Hamilton–Jacobi equation, and the "beta functions" are the flow of boundary couplings under it.</p>
+<h3 id="what-it-buys">What it buys</h3>
+<p>Pushing the surface into the bulk to the near-horizon region of a black hole turns the construction into a refined membrane paradigm: the low-energy dynamics, including hydrodynamics, is captured by the stretched horizon coupled to $S_B$ from the rest of the geometry. The authors are explicit that this improves on the older statement that the stretched horizon alone suffices, which was known to fail; here the rest of the spacetime is represented by $S_B$. For vectors the flow plus the infalling boundary condition gives the Ohmic relation $\Pi=\sigma F_{ti}$ (paper 4.54) and hence diffusive dispersion,</p>
+<p>$$
+\omega=-iDk^2,\qquad D=\sigma Q_t \qquad(\text{paper 4.56}),
+$$</p>
+<p>and the authors stress that "one would not be able to find the diffusion mode using the horizon boundary condition alone" — the effective action is essential. For extremal charged black holes the near-horizon AdS$_2$ throat makes the cutoff surface sit at its boundary, and gapless UV modes coupled to a strongly interacting CFT$_1$ give a derivation of the semi-holographic picture.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-flow-equation-is-the-statement-that-a-boundary-term-is-independent-of-where-the-boundary-is">1. A flow equation is the statement that a boundary term is independent of where the boundary is</h3>
+<p><strong>The idea.</strong> One does not postulate a flow. One writes the action as a bulk integral up to a surface plus a surface term, and demands that the surface term compensate the change in the bulk integral when the surface moves. What is left is a Hamilton–Jacobi equation for the surface term, and that equation is the RG flow. The "couplings" are the coefficients in the surface term's expansion; the "beta functions" are their derivatives with respect to the position of the surface.</p>
+<p><strong>What it would add.</strong> A derivation-template for flow equations that is not a shell integration. The corpus's RG article obtains its beta function by integrating a shell and reading off coefficients — a procedure that presupposes a mode decomposition. The paper's template needs only a split of an action into "inside" and "surface" pieces plus the requirement that the total not depend on the split, and it produces a first-order equation in the surface position with a Hamiltonian generator. Any framework in which an action can be written as a volume term plus a boundary term admits it.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the derivation of the flow, as an alternative route to the same object.</p>
+<p><strong>What stands in the way.</strong> The construction needs a direction in which to move the surface — a radial coordinate — and the generator is a Hamiltonian with respect to that direction. The corpus has no such direction; its "scale" is a parameter, not a coordinate. The template could be applied formally by inventing a direction, but the result would be an identity rather than a flow, since there is nothing on the other side to compensate.</p>
+<h3 id="2-gapless-modes-in-the-region-being-integrated-out">2. Gapless modes in the region being integrated out</h3>
+<p><strong>The idea.</strong> The identification of a boundary effective action with the result of integrating out a region assumes that the region contains no gapless modes. When it does, the result is non-local, cannot be expanded in local operators, and must be treated by isolating the gapless modes and coupling them to the rest. This is not a technicality: holographic Fermi surfaces, Goldstone modes, and order parameters near a transition are all cases where it happens, and the semi-holographic description is what the correct treatment looks like.</p>
+<p><strong>What it would add.</strong> A named failure mode of "integrate out and expand", which is the corpus's standard move. The corpus's effective descriptions truncate an expansion in local operators; the paper says when that truncation is illegitimate — precisely when the discarded region is critical or symmetry-broken — and what to do instead (keep the gapless sector as an explicit degree of freedom). The Aoki paper in this folder is the same phenomenon in a different language: chiral symmetry breaking was invisible in a local expansion of the potential and appeared as non-analyticity.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code> and the corpus's effective-field-theory article, wherever a local expansion of the effective action is assumed.</p>
+<p><strong>What stands in the way.</strong> The criterion "does the region being integrated out contain gapless modes" requires a notion of gaplessness and a region; the corpus has a discrete spectrum and no region. The import is the warning, and the corpus's analogue would have to be posed as: does the sector being discarded have a vanishing gap? — a question its algebra could answer.</p>
+<h3 id="3-the-rg-as-a-change-of-variables-made-literal">3. The RG as a change of variables, made literal</h3>
+<p><strong>The idea.</strong> The bulk direction $z$ is not a physical dimension but the RG scale, and moving the cutoff surface is literally moving in that direction. The Hamiltonian that generates the motion is the generator of the flow. The IR/UV connection — lower boundary energies correspond to deeper bulk — is the statement that $g_{tt}$ decreases monotonically in $z$.</p>
+<p><strong>What it would add.</strong> A geometric realization in which "scale" is a coordinate, which is the sharpest available answer to the corpus's implicit question of what the renormalisation scale <em>is</em>. In the corpus $\mu$ is a bookkeeping parameter introduced to keep couplings dimensionless; here it is a position, and the flow is a translation.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the introduction of $\mu$.</p>
+<p><strong>What stands in the way.</strong> This is the holographic dictionary, and it presupposes a gravity dual, a large-$N$ limit and a classical bulk. Nothing in the corpus supplies any of those, and importing a fifth dimension to house the scale would be a structural addition rather than a clarification.</p>
+<p><em>Not absorbed:</em> the explicit scalar and vector flow solutions, the double-trace deformation analysis, the extremal black hole and semi-holography computations, and the momentum-space conductivities.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

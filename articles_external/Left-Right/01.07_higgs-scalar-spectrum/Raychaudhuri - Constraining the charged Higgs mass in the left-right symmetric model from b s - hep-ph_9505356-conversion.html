@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Constraining the Charged Higgs Mass in the Left-Right Symmetric Model from $b\to s\gamma$ — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.07_higgs-scalar-spectrum/Raychaudhuri - Constraining the charged Higgs mass in the…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="constraining-the-charged-higgs-mass-in-the-left-right-symmetric-model-from-math10"><strong>Constraining the Charged Higgs Mass in the Left-Right Symmetric Model from $b\to s\gamma$</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/9505356</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Gautam Bhattacharyya, Amitava Raychaudhuri</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 28 November 1995</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>Physics Letters B 357 (1995) 119 (as printed in the PDF); CERN-TH/95-118, CUPP-95/2</td>
+</tr>
+<tr>
+<td>length</td>
+<td>12 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.07_higgs-scalar-spectrum/Raychaudhuri - Constraining the charged Higgs mass in the left-right symmetric model from b s - hep-ph_9505356-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.07_higgs-scalar-spectrum/Raychaudhuri - Constraining the charged Higgs mass in the left-right symmetric model from b s - hep-ph_9505356.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.07_higgs-scalar-spectrum/Raychaudhuri - Constraining the charged Higgs mass in the left-right symmetric model from b s - hep-ph_9505356.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the last author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper computes $b\to s\gamma$ in the left-right model including the left-right gauge mixing and, for the first time, the Yukawa couplings of the charged and flavour-changing neutral scalars, and shows that the CLEO measurement together with the top mass squeezes the parameter space.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-contributions">The Contributions</h3>
+<p>"In the context of the left–right symmetric model, the decay $b\to s\gamma$ receives contributions from the gauge interactions mediated mainly by the $W_L$, through $W_L$–$W_R$ mixing and also from the Yukawa interactions of the charged and the neutral (flavour-changing) scalars"</p>
+<h3 id="the-novelty">The Novelty</h3>
+<p>"(the latter type of Yukawa interaction has been overlooked in the previous literature)"</p>
+<h3 id="the-conclusion">The Conclusion</h3>
+<p>"Following the recent CLEO measurement of the inclusive $b\to s\gamma$ process and the measurement of the top-quark mass by the CDF and D0 collaborations, the parameter space of the left–right symmetric model is more squeezed than before."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-overlooked-contributions-matter">1. Overlooked contributions matter</h3>
+<p><strong>the idea.</strong> <em>(a caution.)</em> A class of diagrams omitted by earlier work turns out to change the bound, so a "known" constraint can rest on an incomplete calculation.</p>
+<p><strong>What it would add.</strong> A reminder the corpus's review-style claims need.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-mixing-between-gauge-eigenstates">2. Mixing between gauge eigenstates</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> The physical $W$ is a mixture, so its couplings are not those of either group alone.</p>
+<p><strong>What it would add.</strong> A concrete mixing calculation for the corpus's mass-matrix article.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-mass-matrix-of-the-fifteen-connections.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-three-exchanges-one-amplitude">3. Three exchanges, one amplitude</h3>
+<p><strong>the idea.</strong> <em>(a structure.)</em> Gauge, charged scalar and neutral scalar each contribute, and the bound depends on their sum.</p>
+<p><strong>What it would add.</strong> A worked example of cancellation and reinforcement.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-an-old-measurement-still-binding">4. An old measurement still binding</h3>
+<p><strong>the idea.</strong> <em>(a history.)</em> The 1995 CLEO result set bounds that shaped the model for a decade.</p>
+<p><strong>What it would add.</strong> A dated anchor for the corpus's flavour history.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/an-introduction-to-flavour.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

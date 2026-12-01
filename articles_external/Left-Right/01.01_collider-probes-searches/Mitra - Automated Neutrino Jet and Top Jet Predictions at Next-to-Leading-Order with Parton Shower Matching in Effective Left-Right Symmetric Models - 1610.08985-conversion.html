@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Automated Neutrino Jet and Top Jet Predictions at Next-to-Leading Order with Parton Shower Matching in Effective Left-Right Symmetric Models — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Mitra - Automated Neutrino Jet and Top Jet Predictions at…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="automated-neutrino-jet-and-top-jet-predictions-at-next-to-leading-order-with-parton-shower-matching-in-effective-left-right-symmetric-models"><strong>Automated Neutrino Jet and Top Jet Predictions at Next-to-Leading Order with Parton Shower Matching in Effective Left-Right Symmetric Models</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1610.08985 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Olivier Mattelaer, Manimala Mitra, Richard Ruiz</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 27 October 2016</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (preprint IPPP-16-102, CP3-16-51)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>28 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.01_collider-probes-searches/Mitra - Automated Neutrino Jet and Top Jet Predictions at Next-to-Leading-Order with Parton Shower Matching in Effective Left-Right Symmetric Models - 1610.08985-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Mitra - Automated Neutrino Jet and Top Jet Predictions at Next-to-Leading-Order with Parton Shower Matching in Effective Left-Right Symmetric Models - 1610.08985.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/jets-the-qcd-cross-section-and-the-infrared-structure.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Mitra - Automated Neutrino Jet and Top Jet Predictions at Next-to-Leading-Order with Parton Shower Matching in Effective Left-Right Symmetric Models - 1610.08985.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper automates NLO plus parton-shower predictions for $W_R$, $Z_R$ and $N$ in an effective left-right model, then uses the machinery to compare two kinds of boosted jet at the same mass: one from a colour-triplet top quark and one from a colour-singlet heavy neutrino. The comparison isolates the effect of colour on how much a jet survives QCD radiation.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="two-jets-at-the-same-mass-one-difference">Two Jets at the Same Mass, One Difference</h3>
+<p>"we investigate at NLO+PS accuracy the properties of heavy neutrino (color-singlet) jets and top quark (color-triplet) jets from decays of high-mass $W_R$ bosons at the LHC. Contrary to top jets, we find that the kinematic properties of heavy neutrinos jets, and in particular jet mass, are resilient against the effects of parton showers and hard QCD radiation." The mechanism is stated plainly: "The result follows from the color-singlet nature of the $pp\to W_R^\pm\to Ne^\pm$ process ... Since $N$ and $e$ are color neutral, they do not" emit the hard wide-angle radiation that shifts a coloured jet's mass. "Most striking is the upward shift in the top jet mass compared to the neutrino jet mass. The shift is caused, in part, by the production of an off-shell top that then emits a (semi-)collinear radiation and is brought on-shell."</p>
+<h3 id="the-consequence-for-a-search">The Consequence for a Search</h3>
+<p>"This suggests that in searches for neutrino jets, aggressive selection cuts that would otherwise be inappropriate for top jets can be imposed with minimal signal loss." A cut of $|m_{j_1}-m_t|&lt;25$ GeV that would bias a top-jet analysis is safe for a neutrino jet, and the numbers show the trade: "$\sigma^{\rm NLOPS}:14.0\ (36.7)\ [76.3]$ fb for the $N\ (t)\ [q]$ channel" becoming "$8.39\ (9.69)\ [9.16]$ fb" after the cut — "the $m_j$ (accidentally) brings the individual rates to a very comparable level". The word <em>accidentally</em> is the paper's own.</p>
+<h3 id="automation-as-a-statement-about-a-model">Automation as a Statement About a Model</h3>
+<p>"Publicly available universal model files require remarkably fewer user inputs for predicting benchmark collider processes than leading order LRSM constructions ... Remarkably fewer input parameters are required in comparison to LO LRSM implementations", and the "NLO in QCD corrections and residual scale uncertainty for inclusive $pp\to W_R,Z_R$ production at the $13$ TeV LHC and $100$ TeV VLHC are in agreement with other findings". A model's parameter count is visible in the size of the file that implements it.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-representation-measured-through-stability">1. A representation measured through stability</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> Two objects with the same mass, the same boost and the same decay topology give different jets, and the difference is the colour representation. The triplet's mass peak migrates upward under radiation; the singlet's does not. Colour is not inferred from a coupling but from how <em>fragile</em> an observable is.</p>
+<p><strong>What it would add.</strong> A genuinely new diagnostic for the corpus, whose charge and colour assignments are algebraic labels: here a label is shown to have a measurable consequence in the <em>shape</em> of a distribution. That is stronger than assigning quantum numbers — it is verifying them.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/charge-quantisation-from-the-fourth-colour-one-trace-one-third.md</code> and <code>articles_physics/jets-the-qcd-cross-section-and-the-infrared-structure.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus has no QCD radiation, no jets, no running of a shower; the observation is about the strong interaction's soft sector, which the corpus barely treats.</p>
+<h3 id="2-cuts-that-are-safe-for-one-object-and-fatal-for-another">2. Cuts that are safe for one object and fatal for another</h3>
+<p><strong>The idea.</strong> <em>(a method.)</em> A selection is not neutral: the same cut that keeps a colour-singlet jet intact distorts a coloured one. Which cuts are legitimate depends on what is being selected.</p>
+<p><strong>What it would add.</strong> A precise form of a bias the corpus's data-boundary article should name: a selection criterion can move the quantity it selects for. The corpus's measurements are of numbers from a Lagrangian; here the number is read off a distribution the analyst has already shaped.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus has no selection and no distribution, so the point would be imported.</p>
+<h3 id="3-the-parameter-count-of-a-model-is-visible-in-its-implementation">3. The parameter count of a model is visible in its implementation</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> "Remarkably fewer input parameters are required in comparison to LO LRSM implementations." A model with fewer arbitrary choices is easier to code, and ease of coding is a rough measure of predictivity.</p>
+<p><strong>What it would add.</strong> A practical criterion the corpus could use when comparing its own constructions: count the numbers a user must supply before a prediction can be made. It turns "predictive" from a compliment into a count.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-lagrangian-and-the-sixteen-kinetic-term-and-yukawa-coupling.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus compares models by structure, not by implementation cost, and a count of inputs can be gamed by convention.</p>
+<h3 id="4-an-accident-that-makes-a-comparison-possible">4. An accident that makes a comparison possible</h3>
+<p><strong>The idea.</strong> <em>(a caution.)</em> The mass cut brings three very different rates ($14.0$, $36.7$, $76.3$ fb) to nearly the same value ($8.39$, $9.69$, $9.16$ fb), and the paper says so with the word "accidentally". A comparison made possible by a coincidence must be labelled as one.</p>
+<p><strong>What it would add.</strong> A small but real lesson in honesty: when a choice of cut creates the similarity that the analysis exploits, the similarity is a property of the cut. The corpus's habit of quoting ratios as if they were intrinsic could use the warning.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural, but it is a remark about practice rather than about physics.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

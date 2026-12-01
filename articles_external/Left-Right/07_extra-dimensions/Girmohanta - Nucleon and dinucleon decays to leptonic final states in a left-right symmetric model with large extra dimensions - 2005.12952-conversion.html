@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nucleon and Dinucleon Decays to Leptonic Final States in a Left-Right Symmetric Model with Large Extra Dimensions — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/07_extra-dimensions/Girmohanta - Nucleon and dinucleon decays to leptonic final states in a…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="nucleon-and-dinucleon-decays-to-leptonic-final-states-in-a-left-right-symmetric-model-with-large-extra-dimensions"><strong>Nucleon and Dinucleon Decays to Leptonic Final States in a Left-Right Symmetric Model with Large Extra Dimensions</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2005.12952 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Sudhakantha Girmohanta</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 26 May 2020</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>24 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/07_extra-dimensions/Girmohanta - Nucleon and dinucleon decays to leptonic final states in a left-right symmetric model with large extra dimensions - 2005.12952-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/07_extra-dimensions/Girmohanta - Nucleon and dinucleon decays to leptonic final states in a left-right symmetric model with large extra dimensions - 2005.12952.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/three-gaps-in-the-standard-model.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/07_extra-dimensions/Girmohanta - Nucleon and dinucleon decays to leptonic final states in a left-right symmetric model with large extra dimensions - 2005.12952.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper considers processes violating baryon number in which a nucleon decays into three leptons with changes of minus one and minus three, and in which two nucleons decay into two leptons with changes of minus two and minus two, in the model with large extra dimensions, notes that the difference of baryon and lepton number is gauged and broken spontaneously by a vacuum value characterising the scale of the violation, and shows that together with the lower bound on that value from the oscillation limits, the constraints from other decay searches imply sufficient suppression for these modes to agree with experiment.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-setting">The Setting</h3>
+<p>"We consider baryon-number-violating nucleon and dinucleon decays to leptonic final states in the context of a left-right symmetric (LRS) model with large extra dimensions."</p>
+<h3 id="the-modes">The Modes</h3>
+<p>"we study (a) nucleon to trilepton decays with $\Delta B=-1$ and $\Delta L=-3$, and (b) dinucleon to dilepton decays with $\Delta B=-2$ and $\Delta L=-2$"</p>
+<h3 id="the-breaking">The Breaking</h3>
+<p>"In the LRS model, $B-L$ is gauged and is spontaneously broken by a Higgs vacuum expectation value $v_R$, which characterizes the scale at which processes violating $B-L$ occur."</p>
+<h3 id="the-conclusion">The Conclusion</h3>
+<p>"We show that together with the lower bound on $v_R$ from experimental limits on $n$-$\bar n$ oscillations, constraints from searches for other nucleon decay modes imply sufficient suppression of these nucleon to trilepton and dinucleon to dilepton decay modes in this model to agree with experimental bounds."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-gauged-difference">1. A gauged difference</h3>
+<p><strong>the idea.</strong> <em>(a structure.)</em> The difference of the two numbers is a gauge charge here.</p>
+<p><strong>What it would add.</strong> The sharpest statement of what the Abelian factor does.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-quantum-numbers-below-the-breaking-colour-b-l-weak-isospin-and-the-electric-charge.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-two-nucleons-at-once">2. Two nucleons at once</h3>
+<p><strong>the idea.</strong> <em>(a process.)</em> The decay takes a pair, not one.</p>
+<p><strong>What it would add.</strong> A channel the corpus does not record.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/three-diagrams-of-the-primordial-model-the-kaon-the-proton-chain-and-a-gluon-exchange.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-one-bound-serving-another">3. One bound serving another</h3>
+<p><strong>the idea.</strong> <em>(an inference.)</em> The oscillation limit does the work for the decays.</p>
+<p><strong>What it would add.</strong> An economy in the constraints.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-three-leptons-out">4. Three leptons out</h3>
+<p><strong>the idea.</strong> <em>(a signature.)</em> The final state is purely leptonic.</p>
+<p><strong>What it would add.</strong> A clean signal shape.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/lepton-flavour-in-the-primordial-model.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

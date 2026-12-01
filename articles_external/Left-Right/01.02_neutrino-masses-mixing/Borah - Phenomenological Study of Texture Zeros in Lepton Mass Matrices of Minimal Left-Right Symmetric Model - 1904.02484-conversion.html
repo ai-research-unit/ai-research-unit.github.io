@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phenomenological Study of Texture Zeros in Lepton Mass Matrices of Minimal Left-Right Symmetric Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Borah - Phenomenological Study of Texture Zeros in Lepton Mass…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="phenomenological-study-of-texture-zeros-in-lepton-mass-matrices-of-minimal-left-right-symmetric-model"><strong>Phenomenological Study of Texture Zeros in Lepton Mass Matrices of Minimal Left-Right Symmetric Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1904.02484 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Happy Borgohain, Mrinal Kumar Das, Debasish Borah</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 24 May 2019</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>49 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.02_neutrino-masses-mixing/Borah - Phenomenological Study of Texture Zeros in Lepton Mass Matrices of Minimal Left-Right Symmetric Model - 1904.02484-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Borah - Phenomenological Study of Texture Zeros in Lepton Mass Matrices of Minimal Left-Right Symmetric Model - 1904.02484.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-pmns-matrix-and-lepton-mixing.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Borah - Phenomenological Study of Texture Zeros in Lepton Mass Matrices of Minimal Left-Right Symmetric Model - 1904.02484.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper enumerates all texture zeros in the three mass matrices of the minimal left-right model, keeps the ones with a nonzero determinant, and finds that rare decays remove most of the survivors.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-inventory-problem">The Inventory Problem</h3>
+<p>"We consider the possibility of texture zeros in lepton mass matrices of the minimal left-right symmetric model (LRSM) where light neutrino mass arises from a combination of type I and type II seesaw mechanisms. Based on the allowed texture zeros in light neutrino mass matrix from neutrino and cosmology data, we make a list of all possible allowed and disallowed texture zeros in Dirac and heavy neutrino mass matrices which appear in type I and type II seesaw terms of LRSM."</p>
+<h3 id="why-zeros-are-worth-counting">Why Zeros Are Worth Counting</h3>
+<p>"The possibility of maximum zeros reduces the free parameters of the model making it more predictive." And the counting is constrained by the type-II link: "a type II seesaw term $M_{LL}\propto M_{RR}$, the requirement of having allowed number of zeros in the light neutrino mass matrix can constrain the texture zeros in $M_D$, $M_{RR}$ in an interesting way."</p>
+<h3 id="the-combinatorics">The Combinatorics</h3>
+<p>"Although $M_\nu$ can have at most six zeros (only 6 out of 15 allowed), we can have more texture zero possibilities in $M_D$, $M_{RR}$. Since $M_D$ is not necessarily Hermitian, we can have nine independent elements so that $n$ texture zeros can have ${}_9C_n$ possibilities. On the other hand, $M_{RR}$, being complex symmetric can have six independent elements will have ${}_6C_n$ possibilities for $n$ texture zeros. While finding texture zeros in $M_{RR}$ we, however, make sure that the determinant is non-zero so that the type I seesaw formula can be applied."</p>
+<h3 id="the-surviving-list">The Surviving List</h3>
+<p>"It is seen that out of all the cases considered with 5-0 $M_D$ and $4-0$ $M_{RR}$, only A1 (NO), B1 (NO/IO), B2 (NO), B3 (NO/IO), B4 (NO) are allowed from both NDBD and CLFV constraints while the others are disallowed by at least one of the constraints."</p>
+<h3 id="rare-decays-do-the-filtering">Rare Decays Do the Filtering</h3>
+<p>"We then compute the new physics contributions to rare decay processes like neutrinoless double beta decay, charged lepton flavour violation. We find that even for a conservative lower limit on left-right symmetry scale corresponding to heavy charged gauge boson mass $4.5$ TeV, in agreement with collider bounds, for right-handed neutrino masses above $1$ GeV, the new physics contributions to these rare decay processes can saturate the corresponding experimental bound." So "even for the most conservative lower bound on left-right symmetry scale that is $M_{W_R}=4.5$ TeV from collider experiment, the complementary bounds from rare decay experiments can rule out several texture possibilities while keeping the allowed ones sensitive to upcoming experiments."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-count-the-textures-with-the-constraint-that-the-answer-exists">1. Count the textures with the constraint that the answer exists</h3>
+<p><strong>The idea.</strong> <em>(a counting.)</em> A zero is only a texture if the matrix can still be inverted; the determinant must stay nonzero. That single requirement deletes many patterns and, because $M_{RR}$ is complex symmetric while $M_D$ is not, the two matrices have different counts.</p>
+<p><strong>What it would add.</strong> A very explicit case of counting with a functional constraint attached — ${}_6C_n$ versus ${}_9C_n$, cut down by rank. The corpus's symmetry-counting articles would gain a worked example where the count is arithmetic.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-zeros-in-one-matrix-constrain-zeros-in-another">2. Zeros in one matrix constrain zeros in another</h3>
+<p><strong>The idea.</strong> <em>(a structural claim.)</em> Because the type-II term is proportional to $M_{RR}$, a zero in the light matrix is a statement about the heavy one. The three matrices cannot be textured independently.</p>
+<p><strong>What it would add.</strong> A good illustration of the corpus's point that a seesaw relates sectors: the relation is not only in values but in the <em>pattern</em> of zeros.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-a-rare-decay-can-be-at-its-bound-while-the-model-survives">3. A rare decay can be at its bound while the model survives</h3>
+<p><strong>The idea.</strong> <em>(a tension.)</em> At $M_{W_R}=4.5$ TeV the new-physics contributions "saturate" $\mu\to e\gamma$, $\mu\to3e$ and $0\nu\beta\beta$. Saturation is not exclusion: the model sits exactly at the edge, and the next experiment decides.</p>
+<p><strong>What it would add.</strong> A precise notion for the corpus's data-boundary article: a model can be <em>maximally</em> tested without being tested. This is different from a prediction in a range.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-two-masses-enter-one-rate">4. Two masses enter one rate</h3>
+<p><strong>The idea.</strong> <em>(a formula.)</em> The $W_R$ mass and the heavy neutrino mass both appear in the $0\nu\beta\beta$ amplitude, and the paper holds one at its collider bound while varying the other above $1$ GeV. The allowed region is a curve in the plane, not an interval.</p>
+<p><strong>What it would add.</strong> A concrete example of a two-parameter exclusion, which the corpus's heavy-sector article describes abstractly.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

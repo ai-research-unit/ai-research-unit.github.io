@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Predictive Nuclear Effective Field Theory from Wilsonian Renormalization Group Principles I: Medium-mass nuclei and nuclear matter — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Wang - A Predictive Nuclear Effective Field Theory from Wilsonian Renormalization Group…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="a-predictive-nuclear-effective-field-theory-from-wilsonian-renormalization-group-principles-i-medium-mass-nuclei-and-nuclear-matter"><strong>A Predictive Nuclear Effective Field Theory from Wilsonian Renormalization Group Principles I: Medium-mass nuclei and nuclear matter</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2611.22960 [nucl-th]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Chen-Can Wang, Jia-Ai Shi, Bing-Nan Lu</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 17 November 2026</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>15 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Wang - A Predictive Nuclear Effective Field Theory from Wilsonian Renormalization Group Principles I - Medium-mass nuclei and nuclear matter - 2611.22960-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Wang - A Predictive Nuclear Effective Field Theory from Wilsonian Renormalization Group Principles I - Medium-mass nuclei and nuclear matter - 2611.22960.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-hierarchy-problem-and-naturalness.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Wang - A Predictive Nuclear Effective Field Theory from Wilsonian Renormalization Group Principles I - Medium-mass nuclei and nuclear matter - 2611.22960.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Addresses the practical obstacle to Wilsonian RG in nuclear EFT: momentum-shell RG requires regulating <strong>single-particle</strong> momentum modes, which breaks Galilean invariance. The paper's argument is that the breaking is <em>controlled</em>: RG scaling analysis shows it is encoded in <strong>irrelevant</strong> operators, whose effects can be included explicitly or absorbed into higher-body interactions.</p>
+<p>With that, the authors build a regularisation scheme for chiral EFT contact interactions and predict binding energies of nuclei up to $^{40}$Ca using interactions calibrated only to $A\le3$ systems. The predictions vary at the percent level and agree with experiment for $300\le\Lambda\le450$ MeV, and the scheme reduces the overbinding of symmetric nuclear matter obtained with conventional regulators.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-obstacle">The obstacle</h3>
+<blockquote>
+<p>"The predictive power of nuclear effective field theory (EFT) from few- to many-body systems is substantially restricted by regulator dependence. Wilsonian momentum-shell renormalization group (RG) offers a natural framework for cutoff-independent predictions, but its many-body implementation requires regulating single-particle momentum modes, which breaks Galilean invariance."</p>
+</blockquote>
+<p>A real dilemma: the method is the right one, but implementing it breaks a symmetry the physics has.</p>
+<h3 id="the-resolution">The resolution</h3>
+<blockquote>
+<p>"RG scaling analysis shows that this symmetry breaking is encoded in irrelevant operators whose effects can be included explicitly or absorbed into higher-body interactions."</p>
+</blockquote>
+<p>The breaking is in irrelevant operators. That means: (i) it is suppressed at low energy, systematically; (ii) its residual effect can be <em>absorbed</em> by adjusting higher-body terms. So the symmetry breaking is not an error to be minimised but a controlled effect with a known home.</p>
+<h3 id="the-result">The result</h3>
+<blockquote>
+<p>"Guided by Wilsonian RG, we construct a regularization scheme for chiral EFT contact interactions and predict binding energies of nuclei up to $^{40}$Ca using interactions calibrated only to $A\le3$ systems. The predicted energies vary at the percent level and agree with experiment for $300\le\Lambda\le450$ MeV."</p>
+<p>"The same scheme reduces the overbinding of symmetric nuclear matter obtained with conventional relative-momentum regulators. Our results sug[gest ...]"</p>
+</blockquote>
+<p>Predictions for nuclei with forty nucleons, from a fit to systems with at most three. That is a genuine extrapolation, and it is the payoff of a controlled scheme.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-symmetry-breaking-by-the-regulator-confined-to-irrelevant-operators-is-controllable">1. Symmetry breaking by the regulator, confined to irrelevant operators, is controllable</h3>
+<p><strong>The idea.</strong> The regulator breaks Galilean invariance — a symmetry the physics has. But the breaking sits in operators that are irrelevant, so it dies at low energy; and its residual effect can be absorbed into higher-body couplings. Net: a symmetry-breaking regulator with a controlled, quantifiable, absorbable error.</p>
+<p><strong>What it would add.</strong> The most practical of the folder's answers to "what if the cutoff breaks the symmetry?" — and it is the one that actually produces numbers. The other answers are: cut off on invariants (no breaking), use a field-dependent cutoff (no breaking), accept and track (Kawai), use covariant flow (Aslam). This one says: break it, prove the breaking is irrelevant, and absorb the remainder. If the corpus's regulator cannot preserve its symmetry, this is the recipe that has been shown to work in a forty-body calculation.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-schwinger-dyson-equations-and-the-ward-takahashi-identities-in-biquaternionic-form.md</code> and <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Requires the breaking to be irrelevant — that is a scaling statement to be checked, not assumed.</p>
+<h3 id="2-absorb-the-artefact-into-a-coefficient-you-are-already-fitting">2. Absorb the artefact into a coefficient you are already fitting</h3>
+<p><strong>The idea.</strong> The symmetry-breaking effect can be "absorbed into higher-body interactions". The scheme's artefact and a genuine physical coupling live in the same place, and fitting the latter absorbs the former.</p>
+<p><strong>What it would add.</strong> A pragmatic principle with a precise justification: put the artefact where the fit can absorb it. The danger, which the paper's language implies, is that this is only legitimate if the artefact is small and irrelevant — otherwise one is fitting away real physics, or hiding a large error. Stated properly, this is a criterion for when a fit is honest: the absorbed term must be suppressed by the expansion parameter.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-hierarchy-problem-and-naturalness.md</code> — where "absorbing into a counterterm" is exactly the disputed move — and <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Requires the artefact to be demonstrably irrelevant.</p>
+<h3 id="3-extrapolation-across-two-orders-of-magnitude-in-particle-number-as-the-test">3. Extrapolation across two orders of magnitude in particle number as the test</h3>
+<p><strong>The idea.</strong> Calibrate on $A\le3$, predict $A$ up to 40. That is an extrapolation of more than an order of magnitude in the number of constituents, and it works at the percent level.</p>
+<p><strong>What it would add.</strong> A benchmark for what "predictive" should mean. If the corpus's theory has a small-system calibration and a large-system prediction, this is the standard: one should state the extrapolation range and the achieved accuracy. "Percent level over two orders of magnitude" is a concrete target, and much more convincing than "agrees with experiment".</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-hierarchy-problem-and-naturalness.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<p><em>Not absorbed:</em> the chiral EFT contact interactions, the single-particle momentum regulator, the calibration procedure, and the binding-energy and nuclear-matter results.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

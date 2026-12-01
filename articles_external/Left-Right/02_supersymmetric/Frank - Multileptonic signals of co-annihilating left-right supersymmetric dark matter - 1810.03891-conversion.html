@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multileptonic Signals of Co-Annihilating Left-Right Supersymmetric Dark Matter — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Frank - Multileptonic signals of co-annihilating left-right supersymmetric…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="multileptonic-signals-of-co-annihilating-left-right-supersymmetric-dark-matter"><strong>Multileptonic Signals of Co-Annihilating Left-Right Supersymmetric Dark Matter</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1810.03891 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Arindam Chatterjee, Mariana Frank, Benjamin Fuks, Katri Huitu, Subhadeep Mondal, Santosh Kumar Rai, Harri Waltari</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 31 January 2019</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>20 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/02_supersymmetric/Frank - Multileptonic signals of co-annihilating left-right supersymmetric dark matter - 1810.03891-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Frank - Multileptonic signals of co-annihilating left-right supersymmetric dark matter - 1810.03891.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/three-gaps-in-the-standard-model.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/02_supersymmetric/Frank - Multileptonic signals of co-annihilating left-right supersymmetric dark matter - 1810.03891.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the second author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper performs a dark matter analysis of supersymmetric left-right scenarios including direct and indirect detection, focuses on candidates unlike those of minimal supersymmetry, works out all co-annihilation channels for nearly degenerate light states, gives benchmark points satisfying every constraint, and shows the LHC signals include multileptonic final states with the right-handed boson.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-scope">The Scope</h3>
+<p>"We perform a comprehensive dark matter analysis of left-right supersymmetric scenarios that includes constraints from dark matter direct and indirect detection experiments and that presents distinctive features from those available in minimal supersymmetry."</p>
+<h3 id="the-focus">The Focus</h3>
+<p>"We concentrate on dark matter candidates which, while satisfying all constraints, are different from those of the minimal supersymmetric standard model."</p>
+<h3 id="the-channels">The Channels</h3>
+<p>"We consider in our analysis all possible co-annihilation channels relevant for setups in which several states are light and nearly degenerate, and devise a set of representative benchmark points, requiring co-annihilations, which satisfy all restrictions."</p>
+<h3 id="the-signature">The Signature</h3>
+<p>"We then study their consequent LHC signals, which exhibit promising new multileptonic signatures involving $W_R$, that if observed, would provide a strong support for left-right supersymmetry."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-degeneracy-drives-annihilation">1. Degeneracy drives annihilation</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> When several states are nearly equal in mass the relic density is set by their mutual annihilation.</p>
+<p><strong>What it would add.</strong> A process with no single-particle analogue.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/three-gaps-in-the-standard-model.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-dark-matter-plus-a-heavy-boson">2. Dark matter plus a heavy boson</h3>
+<p><strong>the idea.</strong> <em>(a signature.)</em> The final states contain the right-handed mediator, which names the model.</p>
+<p><strong>What it would add.</strong> A smoking-gun channel.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-w-and-z-bosons-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-benchmarks-that-need-co-annihilation">3. Benchmarks that need co-annihilation</h3>
+<p><strong>the idea.</strong> <em>(a selection.)</em> Points are accepted only if the mechanism is actually used.</p>
+<p><strong>What it would add.</strong> A targeted sampling.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-r-parity-from-the-symmetry-group">4. R parity from the symmetry group</h3>
+<p><strong>the idea.</strong> <em>(a structural remark.)</em> R parity cannot be violated here without breaking the $B-L$ factor.</p>
+<p><strong>What it would add.</strong> A protection the corpus's supersymmetry article treats as optional.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/supersymmetric-quantum-physics-in-the-biquaternion-framework.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

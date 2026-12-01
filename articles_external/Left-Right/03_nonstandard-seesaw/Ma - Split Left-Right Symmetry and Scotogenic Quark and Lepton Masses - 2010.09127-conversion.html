@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Split Left-Right Symmetry and Scotogenic Quark and Lepton Masses — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/03_nonstandard-seesaw/Ma - Split Left-Right Symmetry and Scotogenic Quark and Lepton Masses -…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="split-left-right-symmetry-and-scotogenic-quark-and-lepton-masses"><strong>Split Left-Right Symmetry and Scotogenic Quark and Lepton Masses</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2010.09127 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Ernest Ma</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 18 October 2020</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (UCRHEP-T602)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>11 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/03_nonstandard-seesaw/Ma - Split Left-Right Symmetry and Scotogenic Quark and Lepton Masses - 2010.09127-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/03_nonstandard-seesaw/Ma - Split Left-Right Symmetry and Scotogenic Quark and Lepton Masses - 2010.09127.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/03_nonstandard-seesaw/Ma - Split Left-Right Symmetry and Scotogenic Quark and Lepton Masses - 2010.09127.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper proposes that only the first family transforms under the right group while the heavier two do not, keeps a scalar sector of one doublet of each type, leaves the light quarks and the electron and the neutrinos massless at tree level, and makes them massive radiatively through a dark sector, with consequences for the extra neutral boson, the scalar couplings, the mixing and rare decays.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-proposal">The Proposal</h3>
+<p>"A model of split left-right symmetry is proposed, where the first family of quarks and leptons transforms under $SU(2)_R$ but the heavier two families do not."</p>
+<h3 id="the-content">The Content</h3>
+<p>"The Higgs scalar sector consists only of an $SU(2)_L$ doublet and an $SU(2)_R$ doublet."</p>
+<h3 id="the-masses">The Masses</h3>
+<p>"The u, d quarks and the electron, as well as the neutrinos, are massless at tree level, but become massive radiatively through their interactions with a simple dark sector."</p>
+<h3 id="the-tests">The Tests</h3>
+<p>"Verifiable consequences include $Z'$ and Higgs properties, neutrino mixing and rare decays, etc."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-symmetry-that-acts-on-one-family">1. A symmetry that acts on one family</h3>
+<p><strong>the idea.</strong> <em>(a structure.)</em> The two-sided group distinguishes generations, not just chiralities.</p>
+<p><strong>What it would add.</strong> A use of the group the corpus does not consider.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/su2l-times-su2r-two-sides-six-generators-one-group.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-zero-at-tree-level-by-design">2. Zero at tree level by design</h3>
+<p><strong>the idea.</strong> <em>(a choice.)</em> The massless states are the ones the model wants light.</p>
+<p><strong>What it would add.</strong> A reason for the hierarchy rather than an accident.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-a-dark-sector-that-gives-mass">3. A dark sector that gives mass</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> The same particles that make up the dark matter generate the masses.</p>
+<p><strong>What it would add.</strong> A double duty for the invisible sector.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/three-gaps-in-the-standard-model.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-two-doublets-only">4. Two doublets only</h3>
+<p><strong>the idea.</strong> <em>(a minimal content.)</em> No bidoublet and no triplet are needed.</p>
+<p><strong>What it would add.</strong> The smallest scalar list so far.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-scalar-content-one-matrix-and-ten-survivors.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

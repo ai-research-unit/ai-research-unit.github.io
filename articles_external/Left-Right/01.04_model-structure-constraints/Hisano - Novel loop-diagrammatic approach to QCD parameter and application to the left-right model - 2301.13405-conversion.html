@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Novel Loop-Diagrammatic Approach to the QCD $\theta$ Parameter and Application to the Left-Right Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.04_model-structure-constraints/Hisano - Novel loop-diagrammatic approach to QCD parameter…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="novel-loop-diagrammatic-approach-to-the-qcd-math10-parameter-and-application-to-the-left-right-model"><strong>Novel Loop-Diagrammatic Approach to the QCD $\theta$ Parameter and Application to the Left-Right Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2301.13405 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Junji Hisano, Teppei Kitahara, Naohiro Osamura, Atsuyuki Yamada</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 17 March 2023</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (IPMU23-0002, KEK-TH-2494)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>33 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.04_model-structure-constraints/Hisano - Novel loop-diagrammatic approach to QCD parameter and application to the left-right model - 2301.13405-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.04_model-structure-constraints/Hisano - Novel loop-diagrammatic approach to QCD parameter and application to the left-right model - 2301.13405.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-theta-parameter-and-strong-cp-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.04_model-structure-constraints/Hisano - Novel loop-diagrammatic approach to QCD parameter and application to the left-right model - 2301.13405.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper replaces the chiral-rotation method for computing radiative corrections to $\bar\theta$ with a direct diagrammatic calculation, shows that the standard method misses heavy-quark contributions, and applies the new method to the minimal left-right model, where the two-loop result vanishes and the three-loop neutron dipole moment is near the experimental bound.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="why-the-left-right-model">Why the Left-Right Model</h3>
+<p>Parity "can be explained by an additional mechanism, e.g., the left-right symmetry. Even though tree-level QCD $\bar\theta$ parameter is restricted by the mechanism, radiative corrections to $\bar\theta$ are mostly generated, which leads to a dangerous neutron electric dipole moment (EDM)."</p>
+<h3 id="the-problem-with-the-standard-method">The Problem with the Standard Method</h3>
+<p>"The ordinary method for calculating the radiative $\bar\theta$ utilizes an equation $\bar\theta=-\arg\det m_q^{\rm loop}$ based on the chiral rotations of complex quark masses. In this paper, we point out that when full theory includes extra heavy quarks, the ordinary method is unsettled for the extra quark contributions and does not contain its full radiative corrections."</p>
+<h3 id="the-new-method">The New Method</h3>
+<p>"We formulate a novel method to calculate the radiative corrections to $\bar\theta$ through a direct loop-diagrammatic approach, which should be more robust than the ordinary one."</p>
+<h3 id="the-confirmation">The Confirmation</h3>
+<p>"We first confirm a seminal result that two-loop level radiative $\bar\theta$ completely vanishes (corresponding to one-loop corrections to the quark mass matrices)."</p>
+<h3 id="the-estimate">The Estimate</h3>
+<p>"We estimate the size of a non-vanishing radiative $\bar\theta$ at three-loop level. It is found that the resultant induced neutron EDM is comparable to the current experimental bound, and the expected size is restricted by the perturbative unitarity bound in the minimal left-right model."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-formula-can-be-wrong-for-new-content">1. A formula can be wrong for new content</h3>
+<p><strong>The idea.</strong> <em>(a caution.)</em> The identity $\bar\theta=-\arg\det m_q$ assumes the quark content of the Standard Model. Add heavy quarks and it silently omits their contribution.</p>
+<p><strong>What it would add.</strong> A precise warning for the corpus's $\theta$ article, which uses the determinant formula as if it were general.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-theta-parameter-and-strong-cp-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-parity-solves-it-at-tree-level-only">2. Parity solves it at tree level only</h3>
+<p><strong>The idea.</strong> <em>(a distinction.)</em> The symmetry sets $\bar\theta=0$ classically, and loops regenerate it. The solution is exact only in the classical theory.</p>
+<p><strong>What it would add.</strong> The quantum correction to a "solution" of the strong CP problem — the corpus's axion article treats the solution as complete.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-axion-and-the-peccei-quinn-mechanism-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-a-vanishing-two-loop-result">3. A vanishing two-loop result</h3>
+<p><strong>The idea.</strong> <em>(a structural result.)</em> The two-loop contribution cancels exactly, because at that order the only effect is a correction to the quark mass matrix, which can be rotated away.</p>
+<p><strong>What it would add.</strong> An example of an accidental cancellation with a reason — worth recording next to the corpus's discussion of $\theta$ rephasing.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-theta-vacuum-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-unitarity-caps-the-effect">4. Unitarity caps the effect</h3>
+<p><strong>The idea.</strong> <em>(a bound.)</em> The three-loop $\bar\theta$ is comparable to the observed bound, and it cannot be made larger without violating perturbative unitarity. The model sits close to the edge.</p>
+<p><strong>What it would add.</strong> A case where a theoretical consistency bound and an experimental bound nearly coincide.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-landau-pole-triviality-and-vacuum-stability.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

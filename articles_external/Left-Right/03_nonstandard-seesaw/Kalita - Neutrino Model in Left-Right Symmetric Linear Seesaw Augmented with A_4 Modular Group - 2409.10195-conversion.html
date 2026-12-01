@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neutrino Model in Left-Right Symmetric Linear Seesaw Augmented with $A_4$ Modular Group — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/03_nonstandard-seesaw/Kalita - Neutrino Model in Left-Right Symmetric Linear Seesaw Augmented…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="neutrino-model-in-left-right-symmetric-linear-seesaw-augmented-with-math10-modular-group"><strong>Neutrino Model in Left-Right Symmetric Linear Seesaw Augmented with $A_4$ Modular Group</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2409.10195 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Raktima Kalita, Mahadev Patgiri</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 18 September 2024</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>29 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/03_nonstandard-seesaw/Kalita - Neutrino Model in Left-Right Symmetric Linear Seesaw Augmented with A_4 Modular Group - 2409.10195-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/03_nonstandard-seesaw/Kalita - Neutrino Model in Left-Right Symmetric Linear Seesaw Augmented with A_4 Modular Group - 2409.10195.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-pmns-matrix-and-lepton-mixing.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/03_nonstandard-seesaw/Kalita - Neutrino Model in Left-Right Symmetric Linear Seesaw Augmented with A_4 Modular Group - 2409.10195.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the first author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper applies a modular flavour symmetry to the linear see-saw model, notes the symmetry limits the number of extra flavon fields and so improves predictiveness, takes a content of quarks, leptons and one sterile fermion per generation with doublets and bidoublets in the scalar sector, fits the couplings and the mixing parameters to within three sigma of current data, and studies non-unitarity, lepton flavour violation and the evolution of the asymmetry.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-step">The Step</h3>
+<p>"In this work, we have implemented $A_4$ modular symmetry in the left-right symmetric linear seesaw model."</p>
+<h3 id="the-gain">The Gain</h3>
+<p>"Interestingly, such modular symmetry restricts the proliferation of flavon fields, and as a result, the predictibility of the model is enhanced."</p>
+<h3 id="the-content">The Content</h3>
+<p>"The fermion sector of the model comprises of quarks, leptons and a sterile fermion in each generation, while the scalar sector consists of Higgs doublets and bidoublets."</p>
+<h3 id="the-fit">The Fit</h3>
+<p>"We investigate numerically various Yukawa coupling co-efficients, the neutrino masses and mixing parameters in our intended model and predictions become consistent with $3\sigma$ range of current neutrino oscillation data."</p>
+<h3 id="the-consequences">The Consequences</h3>
+<p>"We also studied the non-unitarity, effects on lepton flavor violation in our model and evolution of lepton asymmetry to explain the current baryon asymmetry of the universe."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-fewer-fields-more-predictions">1. Fewer fields, more predictions</h3>
+<p><strong>the idea.</strong> <em>(a trade.)</em> Restricting the number of auxiliary scalars raises the predictive power.</p>
+<p><strong>What it would add.</strong> A measure of what counts as an advance.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-doublets-and-bidoublets-together">2. Doublets and bidoublets together</h3>
+<p><strong>the idea.</strong> <em>(a content.)</em> Both scalar types are present in one model.</p>
+<p><strong>What it would add.</strong> A combination the corpus treats as alternatives.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-scalar-content-one-matrix-and-ten-survivors.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-a-relation-rather-than-a-value">3. A relation rather than a value</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> The mass entry is proportional to one vacuum value times a Yukawa.</p>
+<p><strong>What it would add.</strong> The defining feature of the linear scheme.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-non-unitarity-as-a-by-product">4. Non-unitarity as a by-product</h3>
+<p><strong>the idea.</strong> <em>(a signature.)</em> Mixing with heavy states leaves a measurable defect.</p>
+<p><strong>What it would add.</strong> A deviation with a size the model predicts.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

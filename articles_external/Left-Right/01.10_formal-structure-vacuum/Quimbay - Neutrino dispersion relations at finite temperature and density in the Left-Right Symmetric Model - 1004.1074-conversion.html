@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neutrino Dispersion Relations at Finite Temperature and Density in the Left-Right Symmetric Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.10_formal-structure-vacuum/Quimbay - Neutrino dispersion relations at finite temperature and…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="neutrino-dispersion-relations-at-finite-temperature-and-density-in-the-left-right-symmetric-model"><strong>Neutrino Dispersion Relations at Finite Temperature and Density in the Left-Right Symmetric Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1004.1074 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>F. D. Villalba-Pardo, C. J. Quimbay</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v3, 1 April 2014</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>13 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.10_formal-structure-vacuum/Quimbay - Neutrino dispersion relations at finite temperature and density in the Left-Right Symmetric Model - 1004.1074-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.10_formal-structure-vacuum/Quimbay - Neutrino dispersion relations at finite temperature and density in the Left-Right Symmetric Model - 1004.1074.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-matsubara-thermal-formalism-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.10_formal-structure-vacuum/Quimbay - Neutrino dispersion relations at finite temperature and density in the Left-Right Symmetric Model - 1004.1074.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the last author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper computes the one-loop thermal self-energy of a left-handed neutrino with the Mellin summation in the real-time formalism, allows a lepton excess, obtains a general effective mass depending on masses, chemical potential and temperature, and evaluates it in the unbroken, parity-broken and fully broken phases of the model.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-calculation">The Calculation</h3>
+<p>"we calculate the most general left-handed neutrino thermal self-energy at one-loop order in perturbation theory using the Mellin summation technique"</p>
+<h3 id="the-framework">The Framework</h3>
+<p>"We perform this calculation in the real-time formalism of quantum field theory at finite temperature and density assuming that there exists an excess of leptons over antileptons in the medium."</p>
+<h3 id="the-result">The Result</h3>
+<p>"we obtain a novel general expression for the left-handed neutrino effective thermal mass which depends on lepton masses, boson masses, leptonic chemical potential and temperature"</p>
+<h3 id="the-application">The Application</h3>
+<p>"As an application of these results into the context of the Left-Right Symmetric Model, we calculate the left-handed neutrino dispersion relations and we obtain the corresponding effective thermal masses for the unbroken, parity-broken and fully-broken symmetry phases."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-an-effective-mass-that-depends-on-the-medium">1. An effective mass that depends on the medium</h3>
+<p><strong>the idea.</strong> <em>(a result.)</em> The neutrino's dispersion relation changes with temperature and chemical potential, so the particle is different in a plasma.</p>
+<p><strong>What it would add.</strong> A many-body effect the corpus's thermal articles treat only formally.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-local-thermal-state-of-a-fluid.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-one-formula-three-phases">2. One formula, three phases</h3>
+<p><strong>the idea.</strong> <em>(a comparison.)</em> The same calculation is evaluated before, during and after symmetry breaking.</p>
+<p><strong>What it would add.</strong> A phase-by-phase treatment.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-discrete-lattice-and-the-thermal-circle.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-mellin-summation-as-the-tool">3. Mellin summation as the tool</h3>
+<p><strong>the idea.</strong> <em>(a method.)</em> The sums over Matsubara modes are done analytically, so the result is closed form.</p>
+<p><strong>What it would add.</strong> A technique the corpus's thermal article names but never uses.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-matsubara-thermal-formalism-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-lepton-excess-in-the-medium">4. A lepton excess in the medium</h3>
+<p><strong>the idea.</strong> <em>(an assumption.)</em> The chemical potential is kept nonzero, which is what makes the result relevant to an asymmetric universe.</p>
+<p><strong>What it would add.</strong> A physical setting rather than equilibrium.</p>
+<p><strong>Where it lands.</strong> <code>three-gaps-in-the-standard-model.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

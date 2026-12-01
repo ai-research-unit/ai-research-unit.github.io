@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wilsonian Matching of Effective Field Theory with Underlying QCD — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Harada - Wilsonian Matching of Effective Field Theory with Underlying QCD - hep-ph_0009163.pdf —…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="wilsonian-matching-of-effective-field-theory-with-underlying-qcd"><strong>Wilsonian Matching of Effective Field Theory with Underlying QCD</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/0009163</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Masayasu Harada, Koichi Yamawaki</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v3, 9 May 2001</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (preprint DPNU-00-29)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>5 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Harada - Wilsonian Matching of Effective Field Theory with Underlying QCD - hep-ph_0009163-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Harada - Wilsonian Matching of Effective Field Theory with Underlying QCD - hep-ph_0009163.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Harada - Wilsonian Matching of Effective Field Theory with Underlying QCD - hep-ph_0009163.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Proposes matching an effective theory to its underlying theory <strong>in the Wilsonian sense</strong>: not by equating amplitudes at a point, but by requiring that the <em>current correlators at a cutoff scale</em> agree between the operator product expansion of QCD and the effective (hidden-local-symmetry) model.</p>
+<p>The payoff is that the bare parameters of the effective theory at the cutoff are fixed by QCD data with little ambiguity, and the $\pi$–$\rho$ system then follows from the Wilsonian RGE — in remarkable agreement with experiment.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-proposal">The proposal</h3>
+<blockquote>
+<p>"We propose a novel way of matching effective field theory with the underlying QCD in the sense of a Wilsonian renormalization group equation (RGE). We derive Wilsonian matching conditions between current correlators obtained by the operator product expansion in QCD and those by the hidden local symmetry (HLS) model."</p>
+</blockquote>
+<p>Matches correlators, not amplitudes, and at a scale, not at a point.</p>
+<h3 id="the-payoff">The payoff</h3>
+<blockquote>
+<p>"This determines without much ambiguity the bare parameters of the HLS at the cutoff scale in terms of the QCD parameters. Physical quantities for the $\pi$ and $\rho$ system are calculated by the Wilsonian RGE's from the bare parameters in remarkable agreement with experiment."</p>
+</blockquote>
+<p>Notice the direction of the logic: the parameters are fixed at the <em>cutoff</em>, then run <em>down</em> with the RGE to the physical scale, and the results match experiment. This is the Wilsonian logic used as a predictive tool, not as a bookkeeping device.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-match-at-the-cutoff-in-correlators-and-then-run-down">1. Match at the cutoff, in correlators, and then run down</h3>
+<p><strong>The idea.</strong> The matching is done between correlators at the cutoff scale, where the underlying theory's OPE is reliable. The effective parameters are therefore fixed <em>at the cutoff</em>, and physical quantities are obtained by running them down with the Wilsonian equation. This is the opposite of the textbook "match at low energy, run up" procedure, and it is what makes the matching unambiguous.</p>
+<p><strong>What it would add.</strong> A concrete procedure for the corpus's boundary conditions. The usual difficulty with a Wilsonian setup is: what are the initial conditions? The answer here is: derive them from the underlying theory <em>at the cutoff</em>, in the variables that the underlying theory computes well (correlators), and make no assumption about the low-energy regime. That is a prescription, and it is testable — the paper's agreement with experiment is the test.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the boundary conditions of the flow.</p>
+<p><strong>What stands in the way.</strong> Requires an underlying theory with a reliable short-distance expansion. Whether the corpus has one is the question; if the corpus <em>is</em> the underlying theory, then this is about matching to something else.</p>
+<h3 id="2-wilsonian-matching-fixes-parameters-that-ordinary-matching-leaves-ambiguous">2. Wilsonian matching fixes parameters that ordinary matching leaves ambiguous</h3>
+<p><strong>The idea.</strong> Ordinary matching at a point can leave parameters undetermined or ambiguous because a single amplitude constrains only a combination. Matching the correlators at a scale — i.e. matching functions, not numbers — overdetermines the parameters, and consistency of the overdetermination is itself a check.</p>
+<p><strong>What it would add.</strong> A way to fix parameters without fitting, and a consistency test: if the Wilsonian matching conditions cannot all be satisfied, the effective theory is wrong, not merely imprecise. That is a stronger statement than "the fit is poor".</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Requires correlators on both sides.</p>
+<h3 id="3-running-down-from-the-cutoff-reproduces-data">3. Running down from the cutoff reproduces data</h3>
+<p><strong>The idea.</strong> The parameters are set at the cutoff from first principles, run down, and the low-energy predictions match experiment. The flow is doing real work: without it, the cutoff-scale parameters would be useless.</p>
+<p><strong>What it would add.</strong> A demonstration that a Wilsonian flow has predictive content — the flow is not merely a reformulation, it is what converts short-distance data into long-distance predictions. For a corpus that must justify its computational apparatus, this is the argument: the flow is what makes the predictions possible.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<p><em>Not absorbed:</em> the OPE computation in QCD, the hidden-local-symmetry model, the explicit matching conditions, and the numerical $\pi$–$\rho$ results.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

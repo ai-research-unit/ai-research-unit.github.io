@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Production of the Charged Higgs Bosons at the CERN Large Hadron Collider in the Left-Right Symmetric Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Jung - Production of the charged Higgs bosons at the CERN Large…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="production-of-the-charged-higgs-bosons-at-the-cern-large-hadron-collider-in-the-left-right-symmetric-model"><strong>Production of the Charged Higgs Bosons at the CERN Large Hadron Collider in the Left-Right Symmetric Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>0802.1572 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Dong-Won Jung, Kang Young Lee</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v3, 30 June 2008</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>8 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.01_collider-probes-searches/Jung - Production of the charged Higgs bosons at the CERN Large Hadron Collider in the left-right symmetric model - 0802.1572-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Jung - Production of the charged Higgs bosons at the CERN Large Hadron Collider in the left-right symmetric model - 0802.1572.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Jung - Production of the charged Higgs bosons at the CERN Large Hadron Collider in the left-right symmetric model - 0802.1572.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper computes charged Higgs production at the LHC in the left-right model, through $t\to bH^\pm$ for a light scalar and $gb\to tH^\pm$ for a heavy one. It shows the cross-section has a lower bound as the vacuum ratio $\xi=k_2/k_1$ varies, because the Yukawa couplings saturate, and that this floor lies above the two-Higgs-doublet model's rate unless $\tan\beta$ is large: the ratio is about $2$ for $\tan\beta\lesssim50$. The charged Higgs mass is an independent parameter, fixed by one quartic coupling.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-scalar-sector">The Scalar Sector</h3>
+<p>The bidoublet is $\phi=\begin{pmatrix}\phi_1^0&amp;\phi_1^+\\\phi_2^-&amp;\phi_2^0\end{pmatrix}$ (<strong>paper 1</strong>), the triplets are $\Delta_{L,R}=\frac{1}{\sqrt2}\begin{pmatrix}\delta^+&amp;\sqrt2\delta^{++}\\\sqrt2\delta^0&amp;-\delta^+\end{pmatrix}_{L,R}$ (<strong>paper 2</strong>), and the covariant derivatives are $D_\mu\phi=\partial_\mu\phi-i\frac g2W^a_{L\mu}\tau^a\phi+i\phi\frac g2W^a_{R\mu}\tau^a$ and $D_\mu\Delta_{L,R}=\partial_\mu\Delta_{L,R}-i\frac g2W^a_{L,R\mu}\tau^a\Delta_{L,R}-ig'B_\mu\Delta_{L,R}$ (<strong>papers 3–4</strong>). The vacua are $\langle\phi\rangle=\frac{1}{\sqrt2}\begin{pmatrix}k_1&amp;0\\0&amp;k_2\end{pmatrix}$ and $\langle\Delta_{L,R}\rangle=\frac{1}{\sqrt2}\begin{pmatrix}0&amp;0\\v_{L,R}&amp;0\end{pmatrix}$ (<strong>paper 5</strong>).</p>
+<p>Two abbreviations carry the paper: $\xi=k_2/k_1$, the analogue of $\tan\beta$, and $\epsilon=k_1/v_R\ll1$. The authors state that the seesaw relation $m_\nu\sim M_{LL}+M_{LR}^2/M_{RR}$ usually puts $v_R$ near $10^{11}$ GeV, which would put the heavy bosons out of reach; they assume instead $v_R\sim$ TeV, with the quartic couplings of the $\phi\phi\Delta_L\Delta_R$ type set to zero, a limit warranted by an approximate horizontal $\mathrm{U}(1)$ symmetry, and state that the Higgs masses are unaffected by it. In the basis $(\phi_1^+,\phi_2^+,\delta_R^+,\delta_L^+)$ the charged mass matrix is</p>
+<p>$$
+M_+^2=\begin{pmatrix}m_+^2&amp;m_+^2\xi&amp;m_+^2\epsilon(1-\xi^2)/\sqrt2&amp;0\\ m_+^2\xi&amp;m_+^2\xi^2&amp;m_+^2\epsilon\xi(1-\xi^2)/\sqrt2&amp;0\\ m_+^2\epsilon(1-\xi^2)/\sqrt2&amp;m_+^2\epsilon\xi(1-\xi^2)/\sqrt2&amp;m_+^2\epsilon^2(1-\xi^2)^2/2&amp;0\\0&amp;0&amp;0&amp;m_{\rho_3}^{(+)2}\end{pmatrix} \qquad (\text{paper 6})
+$$</p>
+<p>with $m_+^2=\alpha_3v_R^2/2(1-\xi^2)$, and after diagonalisation the lightest mass is</p>
+<p>$$
+m_{H^\pm}^2=m_+^2\left(1+\xi^2\right)\left[1+\frac{\epsilon^2(1-\xi^2)^2}{2\left(1+\xi^2\right)}\right] \qquad (\text{paper 7})
+$$</p>
+<p>The $\delta_L^+$ decouples. Since $m_{H^\pm}$ depends on $\alpha_3$, it is an independent observable, and the phenomenology needs only $\xi$ and $m_{H^\pm}$ — the $W_R$ mass does not appear.</p>
+<h3 id="couplings-fixed-by-masses">Couplings Fixed by Masses</h3>
+<p>The Yukawa sector is $\mathcal L=\bar\Psi_{iL}\left(F_{ij}\phi+G_{ij}\tilde\phi\right)\Psi_{jR}+\mathrm{h.c.}$ (<strong>paper 8</strong>), and the matrices are not free: with $V_L^{\text{CKM}}=V_R^{\text{CKM}}$,</p>
+<p>$$
+F=\frac{\sqrt2}{k_-^2}\left(k_1V_L^{U\dagger}M_UV_R^U-k_2V_L^{D\dagger}M_DV_R^D\right),\qquad G=\frac{\sqrt2}{k_-^2}\left(-k_2V_L^{U\dagger}M_UV_R^U+k_1V_L^{D\dagger}M_DV_R^D\right) \qquad (\text{paper 9})
+$$</p>
+<p>with $k_-^2=|k_1|^2-|k_2|^2$; the case $\xi=1$ must be treated separately. The $tbH^\pm$ vertex is $-\mathcal L=V_{tb}^*\bar b(g_LP_L+g_RP_R)tH^-+\mathrm{h.c.}$ (<strong>paper 10</strong>) with</p>
+<p>$$
+g_L=\sqrt{2\sqrt2G_F}\left[m_U\frac{1+\xi^2}{|1-\xi^2|}-m_D\frac{2\xi}{|1-\xi^2|}\right]\left[1-\tfrac14\epsilon^2(1+\xi^2)\right],\qquad g_R=\sqrt{2\sqrt2G_F}\left[m_U\frac{2\xi}{|1-\xi^2|}-m_D\frac{1+\xi^2}{|1-\xi^2|}\right]\left[1-\tfrac14\epsilon^2(1+\xi^2)\right] \qquad (\text{paper 11})
+$$</p>
+<p>The mixing factors are $O(1)$ or larger, whereas the two-doublet model's are $\tan\beta$ and $\cot\beta$.</p>
+<h3 id="rates">Rates</h3>
+<p>For $m_{H^\pm}&lt;m_t-m_b$ the production is $pp\to t\bar t\to\bar tbH^+$, with $\sigma(pp\to t\bar t)=833$ pb at NLO+NLL, so $10^8$ top pairs at $100\ \mathrm{fb}^{-1}$; the Tevatron constrains $\mathrm{Br}(t\to Wb)=0.94^{+0.31}_{-0.24}$ and the curves are plotted in $\sigma\times\mathrm{Br}$ over $100$–$180$ GeV, the lower envelope is the $\xi=0.01$ curve, which matches the two-doublet model at $\tan\beta\approx35$, and the conservative bound is $m_{H^\pm}&gt;145$ GeV. For a heavier scalar the channel is $gb\to tH^\pm$, with $\hat\sigma=(1/32\pi\hat s)\sqrt{(\hat s-m_t^2-m_H^2)^2-4m_H^2m_t^2}\,|\bar{\mathcal M}|^2/(\hat s-m_b^2)$ (<strong>paper 13</strong>) and the hadronic convolution over CTEQ6 gluon and bottom densities (<strong>paper 14</strong>), with model-independent NNLO $K$-factors; running masses $m_t\approx170$ GeV and $m_b\approx2.9$ GeV are used at $m_{H^\pm}=200$ GeV. The floor here corresponds to the two-doublet model at $\tan\beta\approx57$, and</p>
+<p>$$
+\frac{\left(g_L^2+g_R^2\right)_{LR}}{\left(g_L^2+g_R^2\right)_{2HD}}\approx\frac{m_t^2(1+\xi^2)^2/(1-\xi^2)^2+4\xi^2/(1-\xi^2)^2}{m_b^2\tan^2\beta+m_t^2\cot^2\beta}\gtrsim2 \qquad (\text{paper 15})
+$$</p>
+<p>for $\tan\beta\lesssim50$. The decay ratio is $\frac{\Gamma(H^+\to\bar\tau\nu)}{\Gamma(H^+\to t\bar b)}=\frac{1}{3|V_{tb}|^2}\left(1-m_t^2/m_{H^\pm}^2\right)^2\frac{m_\tau^2}{m_t^2}\frac{4\xi^2}{1+6\xi^2+\xi^4}$ (<strong>paper 16</strong>).</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-one-bidoublet-carries-a-two-doublet-spectrum-with-different-couplings">1. One bidoublet carries a two-doublet spectrum, with different couplings</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> A complex $2\times2$ bidoublet gives $h^0$, $H^0$, $A^0$ and $H^\pm$ — the same state count as two doublets — but the Yukawa structure is different, because one matrix multiplies the right-handed doublet on the right rather than a second doublet being introduced.</p>
+<p><strong>What it would add.</strong> A way to read the corpus's single doublet as half of a larger object. The corpus's electroweak article builds one doublet with two components and three eaten states; this says the next two components come for free in a left-right embedding, and that their couplings are constrained rather than free.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.md</code> and <code>articles_physics/the-higgs-mechanism-in-biquaternionic-form.md</code>, where the doublet is a quarter of the algebra's content.</p>
+<p><strong>What stands in the way.</strong> A bidoublet is a matrix-valued scalar, and the corpus's scalar is a column. To carry one, the corpus would need to say which product of its algebra a matrix-valued field occupies — a statement it makes for gauge fields and not for scalars.</p>
+<h3 id="2-in-a-left-right-model-the-scalars-couplings-are-computable">2. In a left-right model the scalar's couplings are computable</h3>
+<p><strong>The idea.</strong> <em>(formulas 9 and 11.)</em> $F$ and $G$ are determined by the quark masses, the mixings and the two vacuum values: there are no free Yukawa parameters, only $\xi$. The charged Higgs couplings to $t$ and $b$ then follow in closed form.</p>
+<p><strong>What it would add.</strong> A prediction where the corpus has an input. Its Yukawa article carries one matrix and diagonalises it, treating the entries as measured; here the entries are <em>solved for</em> in terms of masses and mixings, so the scalar sector predicts its own couplings.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.md</code> and <code>articles_physics/the-one-coupling-that-returns-the-standard-model.md</code>.</p>
+<p><strong>What stands in the way.</strong> The solution needs two vacuum values and a second mixing matrix; the corpus's Yukawa matrix is square of fixed dimension with one vacuum. And the solution fails at $\xi=1$, where the paper says a separate treatment is needed — a singularity that would appear in the corpus's own version as a division by zero.</p>
+<h3 id="3-a-rate-with-a-floor-and-what-a-null-result-then-means">3. A rate with a floor, and what a null result then means</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> Because the couplings saturate as $\xi\to0$, the production cross-section has a minimum over the whole two-parameter family. A non-observation then excludes every member, not only the point tested.</p>
+<p><strong>What it would add.</strong> A precise form of the statement "the model is excluded". The corpus quotes bounds as numbers on one axis; here the bound is a floor over a surface, and the floor is what makes the exclusion total.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code> and <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> The floor's value is a number from a partonic calculation with parton densities; the corpus has neither. The logical form transfers, the value does not.</p>
+<h3 id="4-the-scalar-mass-is-one-quartic-away-from-being-predicted">4. The scalar mass is one quartic away from being predicted</h3>
+<p><strong>The idea.</strong> <em>(a number.)</em> $m_{H^\pm}$ depends on $\alpha_3$ through $m_+^2=\alpha_3v_R^2/2(1-\xi^2)$, so the mass is not predicted by the symmetry — it is an independent observable, and the phenomenology runs on $(\xi,m_{H^\pm})$ with no reference to $M_{W_R}$.</p>
+<p><strong>What it would add.</strong> A clean statement of what the left-right structure does and does not fix: it fixes the <em>pattern</em> of the scalar spectrum and leaves one overall scale to a quartic. The corpus's threshold article asks what would fix its scales; this is an example of a scale that only a coupling can fix.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-threshold-scales.md</code> and <code>articles_physics/the-lagrangian-and-the-higgs-field.md</code>, where the quartic is written.</p>
+<p><strong>What stands in the way.</strong> Nothing structural for the statement; the number $\alpha_3$ has no counterpart in the corpus's potential, whose quartic is already fixed by the measured Higgs mass.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

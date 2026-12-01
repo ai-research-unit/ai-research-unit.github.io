@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Double Seesaw Mechanism in a Left-Right Symmetric Model with TeV Neutrinos — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/03_nonstandard-seesaw/Simoes - Double seesaw mechanism in a left-right symmetric model with TeV…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="double-seesaw-mechanism-in-a-left-right-symmetric-model-with-tev-neutrinos"><strong>Double Seesaw Mechanism in a Left-Right Symmetric Model with TeV Neutrinos</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1001.2162 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>F. M. L. de Almeida Jr., Y. A. Coutinho, J. A. Martins Simões, A. J. Ramalho, L. Ribeiro Pinto, S. Wulck, M. A. B. do Vale</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 8 February 2010</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>18 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/03_nonstandard-seesaw/Simoes - Double seesaw mechanism in a left-right symmetric model with TeV neutrinos - 1001.2162-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/03_nonstandard-seesaw/Simoes - Double seesaw mechanism in a left-right symmetric model with TeV neutrinos - 1001.2162.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/03_nonstandard-seesaw/Simoes - Double seesaw mechanism in a left-right symmetric model with TeV neutrinos - 1001.2162.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the third author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper discusses a model with new mirror fermions and a scalar sector of two doublets and neutral singlets, generalises the see-saw to cover charged fermion masses as well as neutrino masses, notes the heavy neutrino spectrum forms a second see-saw matrix with masses naturally near a TeV, shows clear signatures for the new neutral bosons, and treats two model classes in which the mirror neutrinos are either very light, giving a large invisible branching fraction, or naturally at a TeV and produced in pairs from the extra boson.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-model">The Model</h3>
+<p>"A left-right symmetric model is discussed with new mirror fermions and a Higgs sector with two doublets and neutral scalar singlets."</p>
+<h3 id="the-generalisation">The Generalisation</h3>
+<p>"The seesaw mechanism is generalized, including not only neutrino masses but also charged fermion masses."</p>
+<h3 id="the-spectrum">The Spectrum</h3>
+<p>"The spectrum of heavy neutrinos presents a second seesaw mass matrix and has neutrinos masses naturally in the TeV region."</p>
+<h3 id="the-signature">The Signature</h3>
+<p>"The model has very clear signatures for the new neutral vector gauge bosons. Two classes of models are discussed."</p>
+<h3 id="the-two-cases">The Two Cases</h3>
+<p>"New mirror neutrinos can be very light and a new $Z'$ can be discriminated from other models by a very high invisible branching fraction. The other possibility is that mirror neutrinos can have masses naturally in the TeV region and can be produced through $Z'$ decays into heavy neutrino pairs."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-see-saw-for-charged-fermions-too">1. See-saw for charged fermions too</h3>
+<p><strong>the idea.</strong> <em>(a generalisation.)</em> The mechanism is not reserved for neutral states.</p>
+<p><strong>What it would add.</strong> A wider use of the same device.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-mirror-partners">2. Mirror partners</h3>
+<p><strong>the idea.</strong> <em>(a content.)</em> A mirrored set of fermions is added.</p>
+<p><strong>What it would add.</strong> A doubling the corpus does not discuss.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-fermionic-fock-space-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-an-invisible-width-as-a-label">3. An invisible width as a label</h3>
+<p><strong>the idea.</strong> <em>(a signature.)</em> A large unseen branching fraction distinguishes this boson from others.</p>
+<p><strong>What it would add.</strong> A way to identify a particle by what it does not show.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-w-and-z-bosons-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-two-regimes-of-one-model">4. Two regimes of one model</h3>
+<p><strong>the idea.</strong> <em>(a study.)</em> Light and heavy variants are compared side by side.</p>
+<p><strong>What it would add.</strong> A sense of what the parameters allow.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

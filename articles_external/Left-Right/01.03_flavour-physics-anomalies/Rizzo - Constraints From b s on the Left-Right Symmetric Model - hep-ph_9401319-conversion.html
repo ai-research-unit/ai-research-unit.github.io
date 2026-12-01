@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Constraints from $b\to s\gamma$ on the Left-Right Symmetric Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Rizzo - Constraints From b s on the Left-Right Symmetric Model…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="constraints-from-math10-on-the-left-right-symmetric-model"><strong>Constraints from $b\to s\gamma$ on the Left-Right Symmetric Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/9401319</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Thomas G. Rizzo</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 25 January 1994</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>submitted to Physical Review D (SLAC-PUB-6427)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>25 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.03_flavour-physics-anomalies/Rizzo - Constraints From b s on the Left-Right Symmetric Model - hep-ph_9401319-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Rizzo - Constraints From b s on the Left-Right Symmetric Model - hep-ph_9401319.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.03_flavour-physics-anomalies/Rizzo - Constraints From b s on the Left-Right Symmetric Model - hep-ph_9401319.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper uses the first CLEO radiative $B$ results to bound the $W_L$–$W_R$ mixing in two versions of the model: one where the two CKM matrices coincide, and one where $b$ decays only through right-handed currents.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-inputs">The Inputs</h3>
+<p>"Recent results from the CLEO Collaboration on both inclusive and exclusive radiative $B$ decays are used to constrain the parameter space of two versions of the Left-Right Symmetric Model."</p>
+<h3 id="the-first-scenario">The First Scenario</h3>
+<p>"In the first scenario, when the left- and right-handed Cabibbo-Kobayashi-Maskawa mixing matrices are equal, $V_L=V_R$, the radiative $B$ decay data is shown to lead to strong bounds on the $W_L-W_R$ mixing angle that are quite insensitive to either the top quark or $W_R$ mass."</p>
+<h3 id="the-second-scenario">The Second Scenario</h3>
+<p>"The second scenario examined is that of Gronau and Wakaizumi wherein $b$-quark decays proceed only via right-handed currents and $V_L$ and $V_R$ are quite distinct."</p>
+<h3 id="the-result-there">The Result There</h3>
+<p>"For this model, the combined constraints from Tevatron $W_R$ searches, the $B$ lifetime, and radiative $B$ decays lead to a very highly restricted allowed range for the $W_L-W_R$ mixing angle."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-bound-that-ignores-the-unknowns">1. A bound that ignores the unknowns</h3>
+<p><strong>The idea.</strong> <em>(a result.)</em> In the $V_L=V_R$ case the mixing-angle bound barely moves when the top mass or the $W_R$ mass changes. The bound is robust because the dependence cancels.</p>
+<p><strong>What it would add.</strong> A model for what a good bound looks like: one that does not need the parameters it is supposed to constrain.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-two-models-one-data-set-different-powers">2. Two models, one data set, different powers</h3>
+<p><strong>The idea.</strong> <em>(a comparison.)</em> The same measurement gives a clean constraint in one version of the model and a narrow window in the other, because the second version has fewer free parameters.</p>
+<p><strong>What it would add.</strong> A demonstration that the strength of a bound is a property of the model's parameter count as much as of the data — the corpus's parameter-count article's claim, made concrete.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-math29-decays-only-right-handed">3. $b$ decays only right-handed</h3>
+<p><strong>The idea.</strong> <em>(a hypothesis.)</em> The Gronau–Wakaizumi scenario inverts the usual assumption: the observed $b$ decay is not left-handed at all.</p>
+<p><strong>What it would add.</strong> A reminder that the chirality of the $b$ current is inferred, not measured — a gap the corpus's helicity article could note.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/helicity-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> The hypothesis is now excluded by later data.</p>
+<h3 id="4-combining-three-constraints-at-once">4. Combining three constraints at once</h3>
+<p><strong>The idea.</strong> <em>(a method.)</em> The Tevatron $W_R$ search, the $B$ lifetime and the radiative rate are applied together, and it is the intersection that is narrow.</p>
+<p><strong>What it would add.</strong> A worked intersection of collider and flavour bounds — the corpus's data article argues for such combinations without an example.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

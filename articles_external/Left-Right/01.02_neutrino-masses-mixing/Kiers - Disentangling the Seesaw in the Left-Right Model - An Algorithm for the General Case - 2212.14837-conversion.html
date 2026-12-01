@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Disentangling the Seesaw in the Left-Right Model: An Algorithm for the General Case — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Kiers - Disentangling the Seesaw in the Left-Right Model - An…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="disentangling-the-seesaw-in-the-left-right-model-an-algorithm-for-the-general-case"><strong>Disentangling the Seesaw in the Left-Right Model: An Algorithm for the General Case</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2212.14837 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Joshua Kiers, Ken Kiers, Alejandro Szynkman, Tatiana Tarutina</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 10 April 2023</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>35 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.02_neutrino-masses-mixing/Kiers - Disentangling the Seesaw in the Left-Right Model - An Algorithm for the General Case - 2212.14837-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Kiers - Disentangling the Seesaw in the Left-Right Model - An Algorithm for the General Case - 2212.14837.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Kiers - Disentangling the Seesaw in the Left-Right Model - An Algorithm for the General Case - 2212.14837.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper takes the reconstruction of the Dirac mass matrix from the light and heavy spectra and solves it numerically for the case where parity is broken in the Yukawa sector, where no closed form exists.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="what-breaks">What Breaks</h3>
+<p>"Senjanović and Tello have analyzed how one could determine the neutrino Dirac mass matrix in the minimal left-right model, assuming that the mass matrices for the light and heavy neutrinos could be taken as inputs. They have provided an analytical solution ... in the case that the left-right symmetry is implemented via a generalized parity symmetry and that this symmetry remains unbroken in the Dirac Yukawa sector. We extend the work ... to the case in which the generalized parity symmetry is broken in the Dirac Yukawa sector. In this case the elegant method ... breaks down and we need to adopt a numerical approach." Concretely: "When $s_a t_{2\beta}\neq0$, the analytical method devised in Ref. [6] breaks down, since $M_D$ is no longer sign Hermitian."</p>
+<h3 id="iterations-that-work-sometimes">Iterations That Work Sometimes</h3>
+<p>"Several iterative approaches are described; these are found to work in some cases but to be highly unstable in others. A stable, prescriptive numerical algorithm is described that works in all but a vanishingly small number of cases."</p>
+<h3 id="a-minimisation-that-falls-into-the-wrong-basin">A Minimisation That Falls Into the Wrong Basin</h3>
+<p>"The least squares minimization approach to our problem attempts to minimize a particular sum of squares while traversing a 36-dimensional space of unknowns. This approach depends on the initial values chosen for the various unknowns ... These are reasonable starting points, since the actual $U_e$ matrices for the parity-violating data sets are still somewhat well approximated by parity-conserving ones with a particular choice of signs. We found that this method does not converge when an incorrect combination of signs in $\mathrm{diag}(\pm1,\pm1,\pm1)$ is used. In general ... while it was possible to achieve a solution for all of the data sets using some of the above-mentioned strategies, none of these strategies worked for the entire collection of data sets."</p>
+<h3 id="convergence-of-the-chosen-method">Convergence of the Chosen Method</h3>
+<p>"We have analyzed the convergence of the method for all of the parity-violating data sets", and "the convergence is extremely fast, precise and stable for both" $U_e$ and $M_D$. The starting matrix of the iteration is built from "the matrix $M$ as in Ref. [6]: $M=M_D+e^{-ia}t_\beta m_eU_e^\dagger$."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-when-the-closed-form-dies-the-algorithm-becomes-the-result">1. When the closed form dies, the algorithm becomes the result</h3>
+<p><strong>The idea.</strong> <em>(a method.)</em> The reconstruction has an analytic solution only in the symmetric case; otherwise the answer is defined by a procedure. The paper's contribution is not a formula but a prescription that is stable across data sets.</p>
+<p><strong>What it would add.</strong> A case where "we can compute this" means "here is an algorithm that converges", and where the naive alternatives are documented as failures. The corpus's numerical articles usually present an approximation; this presents an inverse problem.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code> and <code>articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural, but the corpus would have to admit computational prescriptions as results.</p>
+<h3 id="2-a-minimisation-over-36-unknowns-lands-in-a-basin-chosen-by-signs">2. A minimisation over 36 unknowns lands in a basin chosen by signs</h3>
+<p><strong>The idea.</strong> <em>(a caution.)</em> Least squares converges only if the initial signs are the right ones. The landscape has several basins, one per discrete branch, and a local method cannot cross between them.</p>
+<p><strong>What it would add.</strong> A quantitative picture of the branch problem the Tello paper raises: the branches are not a nuisance to be averaged over, they are separate solutions. Anyone doing such a fit in the corpus should know that the initial guess chooses the physics.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-spectrum-of-a-lorentz-rotor-what-two-eigenvalues-leave-undetermined.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-sign-hermiticity-as-a-condition-on-a-matrix">3. Sign Hermiticity as a condition on a matrix</h3>
+<p><strong>The idea.</strong> <em>(a definition.)</em> $M_D$ is "sign Hermitian" when the analytic solution exists. The condition is a Hermiticity up to signs, exactly the structure that appears whenever a matrix square root is taken.</p>
+<p><strong>What it would add.</strong> A named property the corpus can use: Hermiticity is not the only useful reality condition; conjugating by a signature gives a family. The corpus's conjugation articles already handle signs; this attaches a physical consequence.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/antilinear-structure-and-the-two-kinds-of-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-reproducibility-as-a-claim">4. Reproducibility as a claim</h3>
+<p><strong>The idea.</strong> <em>(a practice.)</em> The paper reports which methods failed and on which data sets, then states the scope of its own success — "all but a vanishingly small number of cases". The negative results are part of the result.</p>
+<p><strong>What it would add.</strong> A model of reporting for the corpus's computational material: say what failed, and how often.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

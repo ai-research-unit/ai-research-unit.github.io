@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sub-GeV Right-Handed Neutrino as a Probe of Neutrino Mass Generation in the Minimal Left-Right Symmetric Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Li - Sub-GeV Right-Handed Neutrino as a Probe of Neutrino Mass…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="sub-gev-right-handed-neutrino-as-a-probe-of-neutrino-mass-generation-in-the-minimal-left-right-symmetric-model"><strong>Sub-GeV Right-Handed Neutrino as a Probe of Neutrino Mass Generation in the Minimal Left-Right Symmetric Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2508.15609 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Gang Li, Ying-Ying Li, Sida Lu, Ye-Ling Zhou</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 4 October 2025</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>14 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.02_neutrino-masses-mixing/Li - Sub-GeV Right-Handed Neutrino as a Probe of Neutrino Mass Generation in the Minimal Left-Right Symmetric Model - 2508.15609-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Li - Sub-GeV Right-Handed Neutrino as a Probe of Neutrino Mass Generation in the Minimal Left-Right Symmetric Model - 2508.15609.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-data-boundary.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.02_neutrino-masses-mixing/Li - Sub-GeV Right-Handed Neutrino as a Probe of Neutrino Mass Generation in the Minimal Left-Right Symmetric Model - 2508.15609.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper collects every existing bound on a sub-GeV right-handed neutrino in the pure type-II version of the minimal left-right model and finds one surviving window, reachable only by future tonne-scale $0\nu\beta\beta$ searches.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-setting">The Setting</h3>
+<p>"We examine the constraints on the sub-GeV right-handed (RH) neutrino in the type-II seesaw scenario of the mLRSM without left-right mixing, taking limits from collider searches, meson decays, supernovae, neutrinoless double beta ($0\nu\beta\beta$) decay and cosmology."</p>
+<h3 id="what-is-new-here">What Is New Here</h3>
+<p>"we derive the $0\nu\beta\beta$ decay constraints using the advanced effective field theory approach and up-to-date nuclear matrix element calculations. Besides, we update the SN1987A cooling bound with the state-of-the-art simulations, provide new constraints from the energy deposition in the supernova ejecta, and incorporate the stringent RH neutrino lifetime upper limit $\tau\lesssim0.023$ s from the big bang nucleosynthesis."</p>
+<h3 id="where-the-survivor-sits">Where the Survivor Sits</h3>
+<p>"Our results identify the parameter region compatible with all current experimental and observational constraints, where the RH neutrino mass lies between $700$ MeV and $1$ GeV and the RH $W$ boson mass is slightly below $20$ TeV. This region is exclusively probed by the future tonne-scale $0\nu\beta\beta$ decay experiments, providing a unique window to test the mLRSM and the possible origin of neutrino masses."</p>
+<h3 id="why-colliders-cannot-do-it">Why Colliders Cannot Do It</h3>
+<p>"the sensitivity to $M_{W_R}$ does not improve much at the high-luminosity LHC, as the production cross section decreases significantly with the increase of $M_{W_R}$. Instead, in certain parameter region, more stringent constraints are provided by other experiments and observations."</p>
+<h3 id="the-bbn-argument-in-detail">The BBN Argument in Detail</h3>
+<p>"Due to the relatively large interaction rate, the $\nu_4$ in the mLRSM will inevitably thermalize during the early universe and then freeze out ... For $m_{\nu_4}&gt;m_\pi$ where the hadronic decay of $\nu_4$ is available, the most stringent constraint is obtained from the injected pions' shifting the $p\leftrightarrow n$ conversion equilibrium, requiring the lifetime of $\nu_4$ to be $\tau_{\nu_4}\lesssim0.023$ s."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-window-not-a-bound">1. A window, not a bound</h3>
+<p><strong>The idea.</strong> <em>(a result.)</em> Five kinds of observation each cut a region; what remains is a rectangle $700\ \mathrm{MeV}&lt;m_{\nu_4}&lt;1\ \mathrm{GeV}$, $M_{W_R}\lesssim20$ TeV. The corpus's data articles record single bounds; here the object is the intersection.</p>
+<p><strong>What it would add.</strong> The sharpest example in the folder of constraints combining into a <em>prediction</em> — a small region with a named future experiment able to reach it.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-cross-sections-fall-where-sensitivity-is-wanted">2. Cross sections fall where sensitivity is wanted</h3>
+<p><strong>The idea.</strong> <em>(a methodological note.)</em> The heavy $W$ is produced by a Drell-Yan-like coupling that scales as $1/M^2$, so pushing the mass up costs signal faster than luminosity buys it back. Colliders therefore lose reach exactly where the model becomes hard to exclude.</p>
+<p><strong>What it would add.</strong> A concrete statement of why rare decays and cosmology take over from colliders at high mass — a division of labour the corpus's collider article asserts but does not quantify here.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-a-lifetime-bound-from-nuclear-statistics">3. A lifetime bound from nuclear statistics</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> A long-lived right-handed neutrino decays during nucleosynthesis and injects pions, which shift the neutron-proton balance. The resulting $\tau\lesssim0.023$ s is a bound on a lifetime, which converts to a bound on a mass and a coupling.</p>
+<p><strong>What it would add.</strong> A worked conversion from an astrophysical observation to a particle parameter, the kind of chain the corpus's thermal articles describe abstractly.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-thermal-circle-inverse-temperature-is-an-inverse-time.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-nuclear-matrix-elements-move-the-answer">4. Nuclear matrix elements move the answer</h3>
+<p><strong>The idea.</strong> <em>(a caveat.)</em> The $0\nu\beta\beta$ bound depends on the nuclear matrix element, so "up-to-date calculations" changes the excluded region. A bound is only as firm as its least certain ingredient.</p>
+<p><strong>What it would add.</strong> A reminder for the corpus's data-boundary article that some published bounds carry a theory error larger than the experimental one.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

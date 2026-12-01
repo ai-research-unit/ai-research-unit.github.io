@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Constraints on the Doublet Left-Right Symmetric Model from Higgs Data — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.07_higgs-scalar-spectrum/Sankar - Constraints on the Doublet Left-Right Symmetric Model from…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="constraints-on-the-doublet-left-right-symmetric-model-from-higgs-data"><strong>Constraints on the Doublet Left-Right Symmetric Model from Higgs Data</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2211.08445 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Siddhartha Karmakar, Jai More, Akhila Kumar Pradhan, S. Uma Sankar</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 24 March 2023</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>33 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.07_higgs-scalar-spectrum/Sankar - Constraints on the Doublet Left-Right Symmetric Model from Higgs data - 2211.08445-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.07_higgs-scalar-spectrum/Sankar - Constraints on the Doublet Left-Right Symmetric Model from Higgs data - 2211.08445.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-higgs-mechanism-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.07_higgs-scalar-spectrum/Sankar - Constraints on the Doublet Left-Right Symmetric Model from Higgs data - 2211.08445.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the last author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper drops the usual assumption that the vacuum ratios $r$ and $w$ are tiny, computes the most general scalar potential and the couplings of the lightest CP-even state, and finds no lower bound on either ratio, an upper limit $w&lt;6.7$ from the 125 GeV mass, and perturbativity bounds $r&lt;0.8$, $w&lt;3.5$.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-assumption-tested">The Assumption Tested</h3>
+<p>"Most studies of this model assume that the ratios $r=\kappa_2/\kappa_1$ and $w=v_L/\kappa_1$ are very small. In this work, we study the constraints imposed on $r$ and $w$ by the Higgs data from LHC."</p>
+<h3 id="the-calculation">The Calculation</h3>
+<p>"We consider the most general scalar potential and calculate the masses of the CP-even scalars and the couplings of the lightest of these scalars to itself, to W and Z gauge bosons and to the third generation quarks."</p>
+<h3 id="the-result">The Result</h3>
+<p>"We find that there is no lower bound on either $r$ or $w$. Equating the mass of the lightest CP-even scalar to 125 GeV leads to an upper limit $w&lt;6.7$."</p>
+<h3 id="perturbativity">Perturbativity</h3>
+<p>"The requirement that the Yukawa coupling of the quarks to the Higgs bidoublet of the model should be perturbative yields the upper bounds $r&lt;0.8$ and $w&lt;3.5$."</p>
+<h3 id="the-preference">The Preference</h3>
+<p>"The Yukawa coupling of the bottom quark to the lightest CP-even scalar strongly disfavours value of $r,w&lt;0.1$ and shows a marked preference for values of $w\sim O(1)$."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-standard-assumption-turns-out-false">1. A standard assumption turns out false</h3>
+<p><strong>the idea.</strong> <em>(a correction.)</em> Nearly all studies set the vacuum ratios to zero, and the data prefer order one.</p>
+<p><strong>What it would add.</strong> A case where convenience, not evidence, fixed a convention.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-mass-plus-coupling-fixes-a-ratio">2. Mass plus coupling fixes a ratio</h3>
+<p><strong>the idea.</strong> <em>(a method.)</em> Setting the lightest mass to 125 GeV and requiring perturbative Yukawas brackets a vacuum ratio from both sides.</p>
+<p><strong>What it would add.</strong> A worked example of bounding a parameter without a direct measurement.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-higgs-mechanism-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-bottom-yukawa-as-the-discriminator">3. Bottom Yukawa as the discriminator</h3>
+<p><strong>the idea.</strong> <em>(an observable.)</em> The coupling of the light scalar to the bottom quark is what rules out the small-ratio corner.</p>
+<p><strong>What it would add.</strong> A specific measurement that does the work.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-the-lightest-scalar-as-the-only-handle">4. The lightest scalar as the only handle</h3>
+<p><strong>the idea.</strong> <em>(a limit.)</em> Since only one scalar is observed, all constraints go through its self-coupling and its gauge and fermion couplings.</p>
+<p><strong>What it would add.</strong> A statement of what a single discovery can and cannot tell.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-scalar-content-one-matrix-and-ten-survivors.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Holographic Wilsonian RG Flow and Sliding Membrane Paradigm — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Sin - Holographic Wilsonian RG Flow and Sliding Membrane Paradigm - 1102.4477.pdf — a PDF in a…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="holographic-wilsonian-rg-flow-and-sliding-membrane-paradigm"><strong>Holographic Wilsonian RG Flow and Sliding Membrane Paradigm</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1102.4477 [hep-th]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Sang-Jin Sin, Yang Zhou</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 8 May 2011</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>20 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Sin - Holographic Wilsonian RG Flow and Sliding Membrane Paradigm - 1102.4477-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Sin - Holographic Wilsonian RG Flow and Sliding Membrane Paradigm - 1102.4477.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Sin - Holographic Wilsonian RG Flow and Sliding Membrane Paradigm - 1102.4477.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>There are two ways to get a flow in holographic RG: evolve the classical equations of motion radially, or derive a flow equation from the requirement of cutoff independence. They look different. This paper proves they are the same, and identifies what makes them the same: <strong>momentum continuity</strong> across the sliding membrane.</p>
+<p>The result is a statement of the form "conservation law + scheme independence ⟹ equation of motion for the boundary data." That shape is more transferable than the holographic setting.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-two-flows">The two flows</h3>
+<blockquote>
+<p>"We study the relations between two different approaches to the holographic Renormalization Group (RG) flow at the dual gravity level: One is the radial evolution of the classical equation of motion and the other is the flow equation given by the holographic Wilsonian RG coming from the cut off independence. Apparently, the two flows look different."</p>
+</blockquote>
+<h3 id="the-claim">The claim</h3>
+<blockquote>
+<p>"We give general proofs that the two flows are actually equivalent."</p>
+</blockquote>
+<h3 id="what-does-the-work">What does the work</h3>
+<blockquote>
+<p>"The role of the momentum continuity (MC) is essential. We show that MC together with cutoff independence gives the evolution equation of the boundary values."</p>
+</blockquote>
+<p>So: the radial evolution knows about the bulk; the cutoff-independence flow knows about the boundary; momentum continuity is the bridge, and it is a conservation law. Two flows, one conservation law, therefore one flow.</p>
+<h3 id="the-check">The check</h3>
+<blockquote>
+<p>"Equivalence of conductivity flows in two paradigm has been shown as an explicit example. We also get the connecting formula of Green functions and AC conductivity at arbitrary s[cale]"</p>
+</blockquote>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-two-apparently-different-flows-are-identified-by-a-conservation-law">1. Two apparently different flows are identified by a conservation law</h3>
+<p><strong>The idea.</strong> One flow is "evolve the equations of motion"; the other is "demand that physics not depend on where you cut". A conservation law (here momentum continuity across the cut) plus the independence requirement is enough to show they coincide, and to derive the evolution of the boundary data from the bulk equations.</p>
+<p><strong>What it would add.</strong> A structural argument the corpus can copy. If the corpus has a flow derived from scheme independence and also a "dynamical" evolution of the same quantities, the statement to prove is not that they are equal by computation but that they are equal by conservation: a conserved current across the interface makes the two descriptions the same. That is a much stronger and more explanatory result than a numerical agreement.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the derivation of the flow; the structure is formal and independent of holography.</p>
+<p><strong>What stands in the way.</strong> Requires identifying what plays the role of the conserved momentum.</p>
+<h3 id="2-cutoff-independence-plus-a-continuity-equation-determine-the-boundary-evolution">2. Cutoff independence plus a continuity equation determine the boundary evolution</h3>
+<p><strong>The idea.</strong> You do not need to guess the flow equation. Requiring that the boundary data not depend on the cutoff, together with a continuity equation across the cutoff surface, <em>gives</em> the equation the boundary data must satisfy.</p>
+<p><strong>What it would add.</strong> A derivation strategy: instead of positing a flow and checking consistency, derive it from two physical requirements. That is a much better position to be in when defending the corpus's flow equation, and it makes the equation a consequence rather than an ansatz.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Requires a continuity equation with the right content.</p>
+<h3 id="3-green-functions-and-transport-coefficients-at-arbitrary-scale">3. Green functions and transport coefficients at arbitrary scale</h3>
+<p><strong>The idea.</strong> The construction yields a connecting formula between Green functions and AC conductivity at any intermediate scale — not only in the IR limit.</p>
+<p><strong>What it would add.</strong> A template for scale-dependent observables. The corpus may compute correlation functions at one scale and transport-like quantities at another; a formula relating them at every scale would remove the need for separate computations. The holographic version of this is a solved problem, so the recipe exists.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code> and, if a transport coefficient is at issue, <code>articles_physics/quantum-thermodynamics-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Requires a bulk dual, which the corpus does not have; only the structure transfers.</p>
+<p><em>Not absorbed:</em> the sliding-membrane setup, the general proofs of equivalence, the conductivity flow comparison, and the Green-function/conductivity connecting formula.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

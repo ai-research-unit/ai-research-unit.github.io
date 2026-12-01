@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Decays of the Standard Model-Like Higgs $h\to\gamma\gamma$, $Z\gamma$ in a Minimal Left-Right Symmetric Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.07_higgs-scalar-spectrum/Nha - Decays of Standard Model like Higgs boson h, Z in a minimal…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="decays-of-the-standard-model-like-higgs-math10-math11-in-a-minimal-left-right-symmetric-model"><strong>Decays of the Standard Model-Like Higgs $h\to\gamma\gamma$, $Z\gamma$ in a Minimal Left-Right Symmetric Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2312.11045 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>T. T. Hong, V. K. Le, L. T. T. Phuong, N. C. Hoi, N. T. K. Ngan, N. H. T. Nha</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 12 March 2024</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>23 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.07_higgs-scalar-spectrum/Nha - Decays of Standard Model like Higgs boson h, Z in a minimal left-right symmetric model - 2312.11045-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.07_higgs-scalar-spectrum/Nha - Decays of Standard Model like Higgs boson h, Z in a minimal left-right symmetric model - 2312.11045.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-higgs-mechanism-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.07_higgs-scalar-spectrum/Nha - Decays of Standard Model like Higgs boson h, Z in a minimal left-right symmetric model - 2312.11045.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the last author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper computes one-loop contributions that change the $h\to Z\gamma$ amplitude without changing $h\to\gamma\gamma$, and finds that the measured diphoton signal strength restricts the $Z\gamma$ deviation to below 46 percent, while future sensitivity would still leave room for a 23 percent effect.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-scope">The Scope</h3>
+<p>"Two decay channels $h\to\gamma\gamma$, $Z\gamma$ of the Standard Model-like Higgs in a left-right symmetry model are investigated under recent experimental data."</p>
+<h3 id="the-distinction">The Distinction</h3>
+<p>"We will show there exist one-loop contributions that affect the $h\to Z\gamma$ amplitude, but not the $h\to\gamma\gamma$ amplitude."</p>
+<h3 id="the-present-bound">The Present Bound</h3>
+<p>"From numerical investigations, we show that the signal strength $\mu_{Z\gamma}$ of the decay $h\to Z\gamma$ is still constrained strictly by that of $h\to\gamma\gamma$, namely $|\Delta\mu_{\gamma\gamma}| &lt; 38\%$ results in max $|\Delta\mu_{Z\gamma}| &lt; 46\%$."</p>
+<h3 id="the-future-reach">The Future Reach</h3>
+<p>"On the other hand, the future experimental sensitivity $|\Delta\mu_{\gamma\gamma}| = 4\%$ still allows $|\Delta\mu_{Z\gamma}|$ reaches to values larger than the expected sensitivity $|\Delta\mu_{Z\gamma}| = 23\%$."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-one-loop-one-channel">1. One loop, one channel</h3>
+<p><strong>the idea.</strong> <em>(a structure.)</em> Some new particles contribute to $Z\gamma$ but not to $\gamma\gamma$, so the two rates are not proportional.</p>
+<p><strong>What it would add.</strong> A way to separate contributions that the corpus's single diphoton discussion conflates.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-bounds-propagate-between-channels">2. Bounds propagate between channels</h3>
+<p><strong>the idea.</strong> <em>(a method.)</em> A limit on one deviation implies a limit on another through the shared parameters.</p>
+<p><strong>What it would add.</strong> A derived bound the corpus's data article would find useful.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-present-and-future-sensitivity-side-by-side">3. Present and future sensitivity side by side</h3>
+<p><strong>the idea.</strong> <em>(a projection.)</em> The paper reports what today's data allow and what tomorrow's would allow, so the reader sees the gain.</p>
+<p><strong>What it would add.</strong> A clear format for prospective statements.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-place-where-the-model-can-still-hide">4. A place where the model can still hide</h3>
+<p><strong>the idea.</strong> <em>(an opportunity.)</em> A $Z\gamma$ deviation of 23 percent would be invisible today and visible soon, so the channel is a target.</p>
+<p><strong>What it would add.</strong> A concrete near-term test.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-higgs-mechanism-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neutrino Mass and Charged Lepton Flavor Violation in an Extended Left-Right Symmetric Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.12_lepton-flavour-violation/Yajnik - Neutrino mass and charged lepton flavor violation in an…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="neutrino-mass-and-charged-lepton-flavor-violation-in-an-extended-left-right-symmetric-model"><strong>Neutrino Mass and Charged Lepton Flavor Violation in an Extended Left-Right Symmetric Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2207.13026 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Chayan Majumdar, Supriya Senapati, S. Uma Sankar, Urjit A. Yajnik</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 28 October 2022</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>21 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.12_lepton-flavour-violation/Yajnik - Neutrino mass and charged lepton flavor violation in an extended left-right symmetric model - 2207.13026-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.12_lepton-flavour-violation/Yajnik - Neutrino mass and charged lepton flavor violation in an extended left-right symmetric model - 2207.13026.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-anomalous-magnetic-moment-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.12_lepton-flavour-violation/Yajnik - Neutrino mass and charged lepton flavor violation in an extended left-right symmetric model - 2207.13026.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the last author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper extends the gauge group by a muon-minus-tauon symmetry, generates neutrino masses inversely, explains the muon moment through the new gauge boson, shows the symmetry forces a two-zero texture in the mass matrix which limits the lightest mass, and predicts flavour violation in the muon-tauon sector.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-content">The Content</h3>
+<p>"We consider a $U(1)_{L_\mu-L_\tau}$ extended left-right symmetric gauge theory where the neutrino masses are generated through inverse seesaw mechanism."</p>
+<h3 id="the-moment">The Moment</h3>
+<p>"In this model the muon $(g-2)$ anomaly is accounted for by the mediation of $Z_{\mu\tau}$, the gauge boson of $U(1)_{L_\mu-L_\tau}$ symmetry."</p>
+<h3 id="the-texture">The Texture</h3>
+<p>"The symmetries of the model require the light neutrino mass matrix to have a particular two-zero texture, which leads to non-trivial constraints in the minimum neutrino mass."</p>
+<h3 id="the-prediction">The Prediction</h3>
+<p>"the model predicts observable charged lepton flavor violation in $\mu-\tau$ sector"</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-symmetry-forcing-a-texture">1. Symmetry forcing a texture</h3>
+<p><strong>the idea.</strong> <em>(a consequence.)</em> The gauge symmetry forbids most mass matrix entries, so the pattern is a prediction.</p>
+<p><strong>What it would add.</strong> A structural origin for a texture the corpus takes as data.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-pmns-matrix-and-lepton-mixing.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-a-new-boson-for-one-anomaly">2. A new boson for one anomaly</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> The muon moment is explained by a gauge boson of a lepton-specific symmetry.</p>
+<p><strong>What it would add.</strong> A concrete mediator rather than a loop of new scalars.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-anomalous-magnetic-moment-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-an-inverse-cascade">3. An inverse cascade</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> The mass scale is squeezed by two nearly degenerate heavy states.</p>
+<p><strong>What it would add.</strong> An alternative to the standard see-saw bookkeeping.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-bound-on-the-lightest-mass">4. A bound on the lightest mass</h3>
+<p><strong>the idea.</strong> <em>(a result.)</em> The texture and the symmetry together exclude the massless case.</p>
+<p><strong>What it would add.</strong> A testable statement the corpus's mass articles lack.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-neutrino-and-majorana-fermions-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

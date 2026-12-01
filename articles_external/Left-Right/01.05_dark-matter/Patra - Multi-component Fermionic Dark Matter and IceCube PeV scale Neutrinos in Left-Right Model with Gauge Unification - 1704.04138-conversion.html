@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multi-Component Fermionic Dark Matter and IceCube PeV Scale Neutrinos in a Left-Right Model with Gauge Unification — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.05_dark-matter/Patra - Multi-component Fermionic Dark Matter and IceCube PeV scale Neutrinos…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="multi-component-fermionic-dark-matter-and-icecube-pev-scale-neutrinos-in-a-left-right-model-with-gauge-unification"><strong>Multi-Component Fermionic Dark Matter and IceCube PeV Scale Neutrinos in a Left-Right Model with Gauge Unification</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1704.04138 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Debasish Borah, Arnab Dasgupta, Ujjal Kumar Dey, Sudhanwa Patra, Gaurav Tomar</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 6 September 2017</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>prepared for JHEP</td>
+</tr>
+<tr>
+<td>length</td>
+<td>33 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.05_dark-matter/Patra - Multi-component Fermionic Dark Matter and IceCube PeV scale Neutrinos in Left-Right Model with Gauge Unification - 1704.04138-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.05_dark-matter/Patra - Multi-component Fermionic Dark Matter and IceCube PeV scale Neutrinos in Left-Right Model with Gauge Unification - 1704.04138.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/cosmology-in-the-biquaternion-framework-the-carried-metric-and-the-missing-source.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.05_dark-matter/Patra - Multi-component Fermionic Dark Matter and IceCube PeV scale Neutrinos in Left-Right Model with Gauge Unification - 1704.04138.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper explains the IceCube PeV events with a two-component dark sector, dilutes the overproduced PeV abundance by the late decay of real scalar triplets, and invokes an approximate global $U(1)_X$ to account for the tiny couplings that make the decaying states long lived.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-aim">The Aim</h3>
+<p>"We consider a simple extension of the minimal left-right symmetric model (LRSM) in order to explain the PeV neutrino events seen at the IceCube experiment from a heavy decaying dark matter."</p>
+<h3 id="the-sector">The Sector</h3>
+<p>"The dark matter sector is composed of two fermions: one at PeV scale and the other at TeV scale such that the heavier one can decay into the lighter one and two neutrinos."</p>
+<h3 id="the-problem">The Problem</h3>
+<p>"The gauge annihilation cross sections of PeV dark matter are not large enough to generate its relic abundance within the observed limit."</p>
+<h3 id="the-fix">The Fix</h3>
+<p>"We include a pair of real scalar triplets $\Omega_{L,R}$ which can bring the thermally overproduced PeV dark matter abundance into the observed range through late time decay and consequent entropy release thereby providing a consistent way to obtain the correct relic abundance without violating the unitarity bound on dark matter mass."</p>
+<h3 id="the-assistant-field">The Assistant Field</h3>
+<p>"Another scalar field, a bitriplet under left-right gauge group is added to assist the heavier dark matter decay."</p>
+<h3 id="the-couplings">The Couplings</h3>
+<p>"The presence of an approximate global $U(1)_X$ symmetry can naturally explain the origin of tiny couplings required for long-lived nature of these decaying particles."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-an-approximate-global-symmetry-explains-small-numbers">1. An approximate global symmetry explains small numbers</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> Tiny couplings are not chosen; they arise from the breaking of a global symmetry. Smallness becomes a ratio of scales.</p>
+<p><strong>What it would add.</strong> A mechanism the corpus's parameter discussions lack, and the same logic behind axion constructions.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-chiral-condensate-and-dynamical-symmetry-breaking-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-unitarity-caps-the-dark-matter-mass">2. Unitarity caps the dark matter mass</h3>
+<p><strong>the idea.</strong> <em>(a bound.)</em> Above a few hundred TeV the annihilation required for the observed density violates unitarity, so heavy candidates need dilution instead.</p>
+<p><strong>What it would add.</strong> A theoretical bound that shapes the allowed mass range — the corpus's unitarity article does not apply it this way.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-two-scales-in-one-sector">3. Two scales in one sector</h3>
+<p><strong>the idea.</strong> <em>(a structure.)</em> PeV and TeV fermions with a decay between them gives a signal at one scale and a parent at another.</p>
+<p><strong>What it would add.</strong> A concrete hierarchy inside the dark sector, richer than single-scale proposals.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-scalar-triplets-as-diluters">4. Scalar triplets as diluters</h3>
+<p><strong>the idea.</strong> <em>(a role.)</em> The triplets already present for the see-saw do the entropy release, so no new field is needed for it.</p>
+<p><strong>What it would add.</strong> A second job for the same scalar content, in the corpus's scalar article's terms.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-scalar-content-one-matrix-and-ten-survivors.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

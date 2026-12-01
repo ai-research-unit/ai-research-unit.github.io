@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unifiable Supersymmetric Dark Left-Right Gauge Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/10_dark-scotino/Ma - Unifiable Supersymmetric Dark Left-Right Gauge Model - 1003.3410.pdf — a…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="unifiable-supersymmetric-dark-left-right-gauge-model"><strong>Unifiable Supersymmetric Dark Left-Right Gauge Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1003.3410 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Ernest Ma</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 17 March 2010</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>9 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/10_dark-scotino/Ma - Unifiable Supersymmetric Dark Left-Right Gauge Model - 1003.3410-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/10_dark-scotino/Ma - Unifiable Supersymmetric Dark Left-Right Gauge Model - 1003.3410.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/supersymmetric-quantum-physics-in-the-biquaternion-framework.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/10_dark-scotino/Ma - Unifiable Supersymmetric Dark Left-Right Gauge Model - 1003.3410.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper shows that the dark model with the neutral and charged right bosons at the TeV scale has a simple supersymmetric extension which is unifiable, demonstrates that its one-loop renormalisation group equations have identical solutions to those of the minimal supersymmetric standard model, and notes that it has a rich dark sector with at least three stable particles. The introduction stresses that the usual pairing of the two lepton doublets through a bidoublet is not compulsory, and that a symmetry may exist under which the right neutral state is not the partner but a separate dark fermion.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-result">The Result</h3>
+<p>"The recently proposed dark left-right gauge model, with $Z'$ and $W_R^\pm$ bosons at the TeV scale, is shown to have a simple supersymmetric extension which is unifiable."</p>
+<h3 id="the-running">The Running</h3>
+<p>"Its one-loop gauge-coupling renormalization-group equations are shown to have identical solutions to those of the minimal supersymmetric standard model."</p>
+<h3 id="the-dark-sector">The Dark Sector</h3>
+<p>"It also has a rich dark sector, with at least three stable particles."</p>
+<h3 id="the-optional-pairing">The Optional Pairing</h3>
+<p>"Remarkably, this situation is not compulsory. It is in fact possible to have a symmetry such that $\nu_R$ is not the Dirac mass partner of $\nu_L$."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-identical-running">1. Identical running</h3>
+<p><strong>the idea.</strong> <em>(a coincidence.)</em> A new model reproduces the known equations exactly.</p>
+<p><strong>What it would add.</strong> A criterion of compatibility.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-threshold-scales.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-three-stable-states">2. Three stable states</h3>
+<p><strong>the idea.</strong> <em>(a content.)</em> The dark sector is not minimal.</p>
+<p><strong>What it would add.</strong> A multiplicity worth noting.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/three-gaps-in-the-standard-model.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-pairing-is-not-compulsory">3. Pairing is not compulsory</h3>
+<p><strong>the idea.</strong> <em>(a freedom.)</em> The bidoublet can connect some components and not others.</p>
+<p><strong>What it would add.</strong> The structural move behind the whole folder.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-tev-and-supersymmetric-together">4. TeV and supersymmetric together</h3>
+<p><strong>the idea.</strong> <em>(a combination.)</em> Low-scale breaking with supersymmetry.</p>
+<p><strong>What it would add.</strong> A pairing the corpus treats as difficult.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/supersymmetric-quantum-physics-in-the-biquaternion-framework.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

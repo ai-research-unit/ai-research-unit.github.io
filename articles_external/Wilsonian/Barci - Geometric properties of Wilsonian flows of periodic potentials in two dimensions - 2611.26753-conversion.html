@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Geometric properties of Wilsonian flows of periodic potentials in two dimensions — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Barci - Geometric properties of Wilsonian flows of periodic potentials in two dimensions -…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="geometric-properties-of-wilsonian-flows-of-periodic-potentials-in-two-dimensions"><strong>Geometric properties of Wilsonian flows of periodic potentials in two dimensions</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>2611.26753 [cond-mat.stat-mech]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Daniel G. Barci, Nathan O. Silvano</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 19 November 2026</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>15 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Barci - Geometric properties of Wilsonian flows of periodic potentials in two dimensions - 2611.26753-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Barci - Geometric properties of Wilsonian flows of periodic potentials in two dimensions - 2611.26753.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Barci - Geometric properties of Wilsonian flows of periodic potentials in two dimensions - 2611.26753.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Studies the Wilsonian flow of a <em>periodic</em> potential in two dimensions — a potential with many competing minima and barriers — and follows the flow of its <strong>geometry</strong> rather than of its Fourier coefficients: where the minima sit, how high the barriers are, how the shape deforms.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<blockquote>
+<p>"Periodic interactions can possess multiple competing minima and barriers, whose evolution under coarse-graining offers a geometric perspective complementary to the scaling of Fourier harmonics."</p>
+</blockquote>
+<p>That single sentence is the whole idea, and it is a good one. The standard description of a flowing potential is harmonic: each Fourier coefficient has a scaling dimension and evolves independently at leading order. That description is exact at quadratic order and loses the global shape. The geometric description tracks the features — minima, barriers, periodicity — which are not linear functionals of the coefficients.</p>
+<p>"Complementary" is the right word: neither description subsumes the other. Harmonics are linear and complete but non-geometric; features are geometric and interpretable but nonlinear.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-follow-the-geometry-of-a-potential-not-its-harmonic-coefficients">1. Follow the geometry of a potential, not its harmonic coefficients</h3>
+<p><strong>The idea.</strong> A potential with many minima has structure that the Fourier decomposition does not exhibit: which minima are degenerate, which barriers dominate, whether the periodicity survives. Tracking the positions and heights under coarse-graining gives a flow of shapes.</p>
+<p><strong>What it would add.</strong> A second, geometric coordinate system on the space of theories — one in which the corpus's vacuum structure is manifest. If the corpus's potential has multiple minima (and a thermodynamic corpus usually does), the harmonic description will not tell you which vacuum survives coarse-graining, while the geometric one will. The two descriptions should be used for different questions, and the paper's framing makes clear which is which.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/quantum-thermodynamics-in-biquaternionic-form.md</code> and <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code> — a genuine addition to how the vacuum structure is discussed.</p>
+<p><strong>What stands in the way.</strong> Requires a periodic or multi-minimum structure and a way to track features.</p>
+<h3 id="2-linear-and-geometric-descriptions-are-complementary-not-competing">2. Linear and geometric descriptions are complementary, not competing</h3>
+<p><strong>The idea.</strong> Harmonics are linear, complete, and blind to shape; features are geometric, interpretable, and nonlinear. Neither is the "right" description.</p>
+<p><strong>What it would add.</strong> A methodological stance the corpus can apply elsewhere: when a linear decomposition loses the structure of interest, look for a geometric description of the same flow, and use both. This is a general strategy — it is what the corpus might need if its eigenequation analysis is complete but uninformative about, say, which configuration dominates.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-periodicity-as-a-structure-that-can-persist-or-break-under-flow">3. Periodicity as a structure that can persist or break under flow</h3>
+<p><strong>The idea.</strong> A periodic potential has a discrete symmetry (translation by the period). Coarse-graining can preserve it, deform it, or break it — and tracking the period is tracking the symmetry.</p>
+<p><strong>What it would add.</strong> A concrete setting in which to ask whether a discrete structure survives coarse-graining. If the corpus's algebra has a discrete or lattice-like substructure, this is the model question: does the period survive the flow, and at what scale does it stop being visible?</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Requires a discrete structure with a scale.</p>
+<p><em>Not absorbed:</em> the two-dimensional periodic-potential setup, the geometric flow equations for minima and barriers, and the comparison with harmonic scaling.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

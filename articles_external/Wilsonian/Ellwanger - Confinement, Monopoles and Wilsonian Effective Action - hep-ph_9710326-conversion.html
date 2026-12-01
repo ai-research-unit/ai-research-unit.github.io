@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Confinement, Monopoles and Wilsonian Effective Action — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Wilsonian/Ellwanger - Confinement, Monopoles and Wilsonian Effective Action - hep-ph_9710326.pdf — a PDF…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="confinement-monopoles-and-wilsonian-effective-action"><strong>Confinement, Monopoles and Wilsonian Effective Action</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/9710326</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Ulrich Ellwanger</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 13 October 1997</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (preprint LPTHE Orsay 97-44)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>25 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Wilsonian/Ellwanger - Confinement, Monopoles and Wilsonian Effective Action - hep-ph_9710326-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Wilsonian/Ellwanger - Confinement, Monopoles and Wilsonian Effective Action - hep-ph_9710326.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/confinement-and-the-loss-of-partonic-information-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Wilsonian/Ellwanger - Confinement, Monopoles and Wilsonian Effective Action - hep-ph_9710326.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>Two things at once. First, an effective low-energy action for $SU(N)$ Yang–Mills built by introducing an antisymmetric tensor $H^a_{\mu\nu}$ as an auxiliary field for the composite $F^a_{\mu\nu}$; for a particular relation among three of its six parameters the gluon propagator is $1/p^4$ at $p^2\to0$ in Landau gauge — confinement in the sense of a singular infrared propagator. Second, the Wilsonian flow of those parameters, in which the confining relation is shown to be an <strong>infrared attractive quasi-fixed point</strong>. Along the way the abelian subsector admits a duality transformation in which $H_{\mu\nu}$ becomes a Goldstone boson of monopole condensation.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-construction">The construction</h3>
+<p>The Mandelstam–'t Hooft picture — monopole condensation confining colour — is easy to state and hard to formulate in a local quantum field theory: a Lagrangian with both electric and magnetic charges must break Poincaré invariance (a fixed $n_\mu$), or be non-local, or need a second potential. The way around it is a dual field: for a magnetically charged scalar the dual is an antisymmetric tensor $H_{\mu\nu}$, in terms of which the Lagrangian is local and Poincaré invariant. The same device is used here for the field strength itself: $H^a_{\mu\nu}$ is introduced as an auxiliary field for the composite local operator $F^a_{\mu\nu}$.</p>
+<p>Three consequences follow. For a particular relation among three of the six parameters (the paper's equation 2.20), the gluon propagator behaves as $1/p^4$ for $p^2\to0$ in Landau gauge, which is taken as the signal of confinement. The abelian subsector admits a duality transformation whose dual action contains a Goldstone boson $\phi$ that is the dual of $H_{\mu\nu}$ — an abelian Higgs model in the broken phase with frozen radial excitations, i.e. monopole condensation. And, the author notes, "from the point of view of the original action, the confining behaviour of the gluon propagator is not directly related to a non-trivial vacuum" — the $1/p^4$ appears without any condensate being put in, though it is speculated that a vanishing $Z_{\text{eff}}$ may be a necessary condition for a gluon condensate to form.</p>
+<h3 id="the-flow">The flow</h3>
+<p>The Wilsonian ERGEs are written including auxiliary fields, and the parameters $Z,n,m^2,h,\beta,Z_g$ are evolved, neglecting the backreaction of higher-dimensional and non-BRST-invariant terms. Within that approximation the relation (2.20) "constitutes indeed an infrared attractive quasi-fixed point". The author is scrupulous about the limitations: imposing the relation at a finite $k_c^2$, and the Landau singularity of the running coupling, are artefacts of the approximation, and "we have certainly not yet solved the problem of finding approximations to the system of ERGEs which allow to obtain numerically reliable results in the infrared".</p>
+<p>The closing speculation is the most transferable part. The dual theory (an abelian Higgs model in the broken phase) has <strong>trivial</strong> infrared fixed points in the Wilsonian sense, "since it contains no massless physical fields which could contribute to the ERGE flow in the limit $k^2\sim p^2\to0$". If a full non-abelian duality transformation also produced a dual action with no massless physical fields, the flow in the dual variables would be trivially controllable in the infrared; one would then translate back. That the dual description is non-local and non-polynomial is not an obstruction, "since all these features are already present in Wilsonian effective actions in general".</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-confinement-as-an-infrared-fixed-relation">1. Confinement as an infrared fixed relation</h3>
+<p><strong>The idea.</strong> Confinement is not asserted as a property of one action; it is the statement that a <em>relation among running parameters</em> is an infrared attractor. Trajectories that start anywhere in a neighbourhood end on the relation, and on that relation the propagator is $1/p^4$. So the criterion for confinement is dynamical — a fixed point in the space of relations — and the confining propagator is what the fixed point looks like.</p>
+<p><strong>What it would add.</strong> A formulation of a qualitative phenomenon as a flow statement, which is the only kind of statement the corpus can test. The corpus's confinement article argues for confinement by a loss of partonic information; here the criterion is the existence and attractiveness of a relation among coefficients, which is exactly the kind of object the corpus computes. It also gives a meaning to "confinement is generic": generic initial conditions flow to it.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/confinement-and-the-loss-of-partonic-information-in-biquaternionic-form.md</code>, as a second and complementary criterion, and <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code> for the fixed point machinery.</p>
+<p><strong>What stands in the way.</strong> The fixed point is "quasi" — the relation is imposed at a finite scale and the coupling hits a Landau pole — so what is demonstrated is a transient attraction, not an attractor in the strict sense. And the corpus has no gluon propagator with a $1/p^4$ to identify, since its propagators are fixed algebraic inverses.</p>
+<h3 id="2-a-confining-propagator-without-a-condensate">2. A confining propagator without a condensate</h3>
+<p><strong>The idea.</strong> The $1/p^4$ behaviour is obtained from a relation among parameters of a local action, with no vacuum expectation value anywhere. Symmetry breaking, in the usual sense of a non-trivial vacuum, is not what produces the singularity. The author flags this as "amazing and conceptually important" and is careful to say only that a vanishing $Z_{\text{eff}}$ might be a precondition for a condensate, not that a condensate is present.</p>
+<p><strong>What it would add.</strong> A separation the corpus does not make: a singular infrared behaviour can arise from a degeneracy among parameters rather than from a broken symmetry. The corpus's instinct, visible in the confinement article, is to explain infrared pathologies by vacuum structure. Here the pathology is a property of the Gaussian-type kinetic operator becoming degenerate, which is an algebraic condition and not a statement about the ground state. That is a much weaker and therefore more attainable condition.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/confinement-and-the-loss-of-partonic-information-in-biquaternionic-form.md</code> and <code>articles_physics/the-yang-mills-equation-in-biquaternionic-form.md</code>, where the kinetic operator is written.</p>
+<p><strong>What stands in the way.</strong> The relation among parameters is imposed at a finite scale and flows only quasi; and whether a degenerate kinetic operator in the corpus's algebra would give a $1/p^4$ rather than something else depends on the transform, which the corpus does not take.</p>
+<h3 id="3-the-infrared-limit-is-unreliable-precisely-where-massless-fields-are">3. The infrared limit is unreliable precisely where massless fields are</h3>
+<p><strong>The idea.</strong> A Wilsonian flow can be integrated to $k\to0$ only if there is a gap; massless physical fields contribute to the flow at all scales down to zero, and the truncation stops being controllable. The dual description is useful because it has no massless physical fields — the Goldstone boson is eaten in the broken phase — so the dual flow has trivial infrared fixed points and is numerically trustworthy. Compute in whichever description has a gap, then translate.</p>
+<p><strong>What it would add.</strong> A criterion for when a flow result can be trusted in the infrared, stated in terms of the field content rather than the truncation order. The corpus's flows run to a fixed point and stop; here the question "is there anything still propagating at the scale where I stopped?" is asked first. It also supplies the general remark that non-locality and non-polynomiality are not objections to an effective action, since Wilsonian actions have them anyway — a permission the corpus might need if it ever writes one down.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code>, at the infrared end of the flow, and the confinement article for the dual-description strategy.</p>
+<p><strong>What stands in the way.</strong> The statement is a speculation in the paper itself, marked as such, and the non-abelian duality it would require is not constructed. Importing it would mean importing an open programme rather than a result.</p>
+<p><em>Not absorbed:</em> the explicit parameter counts, the duality transformation of the abelian subsector, the truncated ERGE system, and the numerical integration.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

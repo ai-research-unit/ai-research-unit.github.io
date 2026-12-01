@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>General CP Violation in the Minimal Left-Right Symmetric Model and Constraints on the Right-Handed Scale — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.06_cp-violation-edm-strong-cp/Mohapatra - General CP Violation in Minimal Left-Right…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="general-cp-violation-in-the-minimal-left-right-symmetric-model-and-constraints-on-the-right-handed-scale"><strong>General CP Violation in the Minimal Left-Right Symmetric Model and Constraints on the Right-Handed Scale</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>0712.4218 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Yue Zhang, Haipeng An, Xiangdong Ji, Rabindra N. Mohapatra</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 27 December 2007</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>35 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.06_cp-violation-edm-strong-cp/Mohapatra - General CP Violation in Minimal Left-Right Symmetric Model and Constraints on the Right-Handed Scale - 0712.4218-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.06_cp-violation-edm-strong-cp/Mohapatra - General CP Violation in Minimal Left-Right Symmetric Model and Constraints on the Right-Handed Scale - 0712.4218.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.06_cp-violation-edm-strong-cp/Mohapatra - General CP Violation in Minimal Left-Right Symmetric Model and Constraints on the Right-Handed Scale - 0712.4218.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the last author; the first is Zhang.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper notes that parity invariance allows exactly one phase in the Higgs potential and one in the Yukawa couplings, solves the right-handed quark mixing matrix analytically, and extracts bounds on the right-handed boson and the flavour-changing Higgs from mixing, kaon parameters and the neutron EDM.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-counting">The Counting</h3>
+<p>"In minimal left-right symmetric theories, the requirement of parity invariance allows only one complex phase in the Higgs potential and one in the Yukawa couplings, leading to a two-phase theory with both spontaneous and explicit CP violations."</p>
+<h3 id="the-solution">The Solution</h3>
+<p>"We present a systematic way to solve the right-handed quark mixing matrix analytically in this model and find that the leading order solution has the same hierarchical structure as the left-handed CKM matrix with one more CP-violating phase coming from the complex Higgs vev."</p>
+<h3 id="the-programme">The Programme</h3>
+<p>"Armed with this explicit right-handed mixing matrix, we explore its implications for flavor changing and conserving processes in detail, low-energy CP-violating observables in particular."</p>
+<h3 id="the-bounds">The Bounds</h3>
+<p>"We report an improved lower bound on the $W_R$ mass of 2.5 TeV from $\Delta M_K$ and $\Delta M_B$, and a somewhat higher bound (4 TeV) from kaon decay parameters $\epsilon$, $\epsilon'$, and neutron electric dipole moment."</p>
+<h3 id="the-higgs-bound">The Higgs Bound</h3>
+<p>"The new bound on the flavor-changing neutral Higgs mass is 25 TeV."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-parity-fixes-the-number-of-phases">1. Parity fixes the number of phases</h3>
+<p><strong>the idea.</strong> <em>(a counting result.)</em> A symmetry that relates left and right removes most complex parameters, leaving two phases. The phase count is a consequence of parity, not a choice.</p>
+<p><strong>What it would add.</strong> A structural explanation for economy the corpus's counting article can use.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-the-right-handed-mixing-can-be-solved">2. The right-handed mixing can be solved</h3>
+<p><strong>the idea.</strong> <em>(a method.)</em> Rather than treating the right-handed matrix as unknown, the paper derives it from the same Yukawa structure that gives the left one.</p>
+<p><strong>What it would add.</strong> A predictive step the corpus's flavour article does not take.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/an-introduction-to-flavour.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-bounds-stack-by-observable">3. Bounds stack by observable</h3>
+<p><strong>the idea.</strong> <em>(a hierarchy.)</em> Mixing gives the weakest bound, kaon parameters and the EDM the stronger, and the scalars the strongest.</p>
+<p><strong>What it would add.</strong> A map of which measurement constrains what, absent from the corpus.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-one-phase-from-the-vacuum">4. One phase from the vacuum</h3>
+<p><strong>the idea.</strong> <em>(a source.)</em> The extra CP phase comes from the complex vacuum expectation value, so spontaneous and explicit violation coexist in one theory.</p>
+<p><strong>What it would add.</strong> A blended case the corpus's dichotomy does not cover.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-theta-vacuum-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Double Beta Decay in Left-Right Symmetric Models — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.08_neutrinoless-double-beta/Hirsch - Double beta decay in left-right symmetric models -…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="double-beta-decay-in-left-right-symmetric-models"><strong>Double Beta Decay in Left-Right Symmetric Models</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/9602306</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>M. Hirsch, H. V. Klapdor-Kleingrothaus, O. Panella</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 14 February 1996</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>13 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.08_neutrinoless-double-beta/Hirsch - Double beta decay in left-right symmetric models - hep-ph_9602306-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.08_neutrinoless-double-beta/Hirsch - Double beta decay in left-right symmetric models - hep-ph_9602306.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-neutrino-and-majorana-fermions-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.08_neutrinoless-double-beta/Hirsch - Double beta decay in left-right symmetric models - hep-ph_9602306.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper points out that earlier analyses assumed all neutrinos light even though the model naturally contains heavy right-handed ones, includes them, and turns the absence of $^{76}$Ge decay into limits $m_{W_R}\ge 1.1$ TeV and $\tan\zeta\le 4.7\times 10^{-3}$.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-gap">The Gap</h3>
+<p>"In the analysis of $0\nu\beta\beta$ decay in left-right symmetric models, however, it is usually assumed that all neutrinos are light. On the other hand, heavy right-handed neutrinos appear quite naturally in left-right symmetric models and should therefore not be neglected."</p>
+<h3 id="the-limits">The Limits</h3>
+<p>"Assuming the existence of at least one right-handed heavy neutrino, absence of $0\nu\beta\beta$ decay of $^{76}$Ge currently provides the following limits on the mass and mixing angle of right-handed W-bosons: $m_{W_R}\ge 1.1$ TeV and $\tan(\zeta)\le 4.7\times 10^{-3}$ for a particular value of the effective right-handed neutrino mass, $\langle m_N\rangle=1$ TeV, and in the limit of infinitly massive doubly charged"</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-an-omission-repeated-in-the-literature">1. An omission repeated in the literature</h3>
+<p><strong>the idea.</strong> <em>(a correction.)</em> A natural particle was dropped from the analysis for years because the template assumed it away.</p>
+<p><strong>What it would add.</strong> A case history of how a convention hides a contribution.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-a-bound-quoted-with-its-assumptions">2. A bound quoted with its assumptions</h3>
+<p><strong>the idea.</strong> <em>(a practice.)</em> The limits are stated for a specific assumed heavy mass, so they are not unconditional.</p>
+<p><strong>What it would add.</strong> A model of honest reporting that the corpus's quoted numbers rarely follow.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-two-limits-from-one-null-result">3. Two limits from one null result</h3>
+<p><strong>the idea.</strong> <em>(a structure.)</em> A single experiment with no signal bounds both a mass and a mixing angle.</p>
+<p><strong>What it would add.</strong> An example of a null result doing real work.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-the-doubly-charged-scalar-in-the-limit">4. The doubly charged scalar in the limit</h3>
+<p><strong>the idea.</strong> <em>(a corner.)</em> The result is stated as the doubly charged scalar becomes infinitely heavy, so the scalar sector is removed by hand.</p>
+<p><strong>What it would add.</strong> A decoupling assumption made explicit.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neutrinoless Double Beta Decay: Low Left-Right Symmetry Scale? — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.08_neutrinoless-double-beta/Senjanovic - Neutrinoless Double Beta Decay - Low Left-Right…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="neutrinoless-double-beta-decay-low-left-right-symmetry-scale"><strong>Neutrinoless Double Beta Decay: Low Left-Right Symmetry Scale?</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1112.3061 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Miha Nemevšek, Fabrizio Nesti, Goran Senjanović, Vladimir Tello</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 20 December 2011</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>5 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.08_neutrinoless-double-beta/Senjanovic - Neutrinoless Double Beta Decay  - Low Left-Right Symmetry Scale - 1112.3061-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.08_neutrinoless-double-beta/Senjanovic - Neutrinoless Double Beta Decay  - Low Left-Right Symmetry Scale - 1112.3061.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-neutrino-and-majorana-fermions-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.08_neutrinoless-double-beta/Senjanovic - Neutrinoless Double Beta Decay  - Low Left-Right Symmetry Scale - 1112.3061.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the third author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper takes a possible conflict between a nonzero decay rate and the cosmological bound on neutrino masses, proposes the left-right theory as the natural resolution, and shows that without cancellation among large Dirac Yukawa couplings the breaking scale must lie below about 10 TeV, near LHC reach.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-conflict">The Conflict</h3>
+<p>"Experiments in progress may confirm a nonzero neutrinoless double beta decay rate in conflict with the cosmological upper limit on neutrino masses and thus require new physics beyond the Standard Model."</p>
+<h3 id="the-candidate">The Candidate</h3>
+<p>"A natural candidate is the Left-Right symmetric theory, which led originally to neutrino mass and the seesaw mechanism."</p>
+<h3 id="the-bound">The Bound</h3>
+<p>"In the absence of cancelations of large Dirac Yukawa couplings, we show how such a scenario would require a low scale of Left-Right symmetry breaking roughly below 10 TeV, tantalizingly close to the LHC reach."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-two-measurements-that-cannot-both-hold">1. Two measurements that cannot both hold</h3>
+<p><strong>the idea.</strong> <em>(a tension.)</em> A decay rate and a cosmological mass sum pull in opposite directions, and the conflict itself is informative.</p>
+<p><strong>What it would add.</strong> A use of inconsistency as evidence, which the corpus's data article does not develop.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-an-upper-bound-on-a-new-scale">2. An upper bound on a new scale</h3>
+<p><strong>the idea.</strong> <em>(a result.)</em> The reasoning gives a ceiling near 10 TeV, not a floor, so the new physics must be reachable.</p>
+<p><strong>What it would add.</strong> A rare upper bound in a field of lower bounds.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-cancellation-as-the-loophole">3. Cancellation as the loophole</h3>
+<p><strong>the idea.</strong> <em>(a caveat.)</em> The bound holds only if large Yukawa couplings do not cancel, and that exception is stated.</p>
+<p><strong>What it would add.</strong> A named loophole, the kind of honesty the corpus's claims lack.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-the-theory-that-started-the-see-saw">4. The theory that started the see-saw</h3>
+<p><strong>the idea.</strong> <em>(a history.)</em> The left-right model is where neutrino mass and the see-saw first appeared, so a low scale would return to the origin.</p>
+<p><strong>What it would add.</strong> A historical anchor for the corpus's see-saw article.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Composite Twin Higgs Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Twin Higgs/Chacko - A Composite Twin Higgs Model - 0811.0394.pdf — a PDF in a subfolder of…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="a-composite-twin-higgs-model"><strong>A Composite Twin Higgs Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>0811.0394 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Puneet Batra, Z. Chacko</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 3 November 2008</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>Phys. Rev. D 79, 095012 (2009)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>6 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Twin Higgs/Chacko - A Composite Twin Higgs Model - 0811.0394-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Twin Higgs/Chacko - A Composite Twin Higgs Model - 0811.0394.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-hierarchy-problem-and-naturalness.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Twin Higgs/Chacko - A Composite Twin Higgs Model - 0811.0394.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper constructs composite twin Higgs models from QCD-like confining dynamics, replacing the non-linear sigma model by a strongly coupled sector. The obstacle is custodial isospin: the usual $SU(4)\to SU(3)$ pattern of the twin Higgs does not admit a custodial $SU(2)$, while the $O(8)\to O(7)$ pattern does but is hard to realise dynamically. The authors identify an alternative pattern, a scalar in the fundamental of a global $Sp(4)$ with a $U(1)$, broken to $SU(2)\times U(1)$, which contains custodial isospin, and gauge an $SU(2)_L\times SU(2)_R\times U(1)_{B-L}$ subgroup so that the model is left-right symmetric. The symmetry breaking pattern and the Goldstone content are computed; the strong sector is specified by analogy with QCD, and the resonance spectrum is estimated rather than calculated.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-problem-with-the-existing-patterns">The Problem With the Existing Patterns</h3>
+<p>"A significant challenge in dynamically realizing a composite twin Higgs is to ensure that the strong dynamics respects a custodial $SU(2)$ symmetry. For this to happen, the custodial symmetry must be contained in the nonlinearly realized global symmetry of the Higgs sector. In the twin Higgs models currently in the literature this global symmetry is either $SU(4)$, which is spontaneously broken to $SU(3)$, or $O(8)$, spontaneously broken to $O(7)$. While the breaking of $SU(4)$ to $SU(3)$ is fairly straightforward to realize through QCD-like strong dynamics, this pattern does not admit a custodial $SU(2)$. On the other hand, while the $O(8)\to O(7)$ pattern does preserve a custodial symmetry, this pattern is significantly more complicated to realize through strong dynamics."</p>
+<h3 id="the-alternative-pattern">The Alternative Pattern</h3>
+<p>"Consider a scalar field $H$ which transforms as a fundamental under an $Sp(4)$ global symmetry, and which is also charged under a global $U(1)$. If $H$ acquires a VEV such that $\langle H\rangle = (0,0,0,f)$, the $Sp(4)\times U(1)$ global symmetry is spontaneously broken to $SU(2)\times U(1)$, and there are 7 Goldstone bosons. We now break the global $Sp(4)$ explicitly by gauging an $SU(2)_L\times SU(2)_R$ subgroup. The overall $U(1)$, which is to be identified with $U(1)_{B-L}$, is also gauged."</p>
+<h3 id="the-goldstone-content">The Goldstone Content</h3>
+<p>"Of the 7 Goldstone bosons, 3 are eaten. The remaining 4 Goldstone bosons, which are contained in $H_L$, are to be identified with the SM Higgs. If the discrete parity symmetry, which interchanges $SU(2)_L$ and $SU(2)_R$, is exact, $H_L$ is protected against quadratic divergences by the twin Higgs mechanism. The key observation is that the discrete symmetry ensures that any quadratically divergent contribution to the scalar potential has an $Sp(4)$ invariant form, and therefore cannot contribute to the mass of the Goldstones."</p>
+<h3 id="the-two-sector-version">The Two-Sector Version</h3>
+<p>With "a second $Sp(4)$" and its gauged subgroups, "the unbroken gauge symmetry is then $SU(2)\times U(1)$, which is identified with the electroweak gauge group of the SM. Of the original 10 Goldstone bosons, 6 are eaten. The remaining 4 pseudo-Goldstone bosons are identified with the SM Higgs", with generators given explicitly in the paper's equation (3).</p>
+<h3 id="the-prediction">The Prediction</h3>
+<p>"These theories naturally incorporate a custodial isospin symmetry and predict a rich spectrum of particles with masses of order a TeV that will be accessible at the LHC." The known bound on the compositeness scale, "above 5 TeV", and the twin Higgs protection "up to scales of order 5 TeV" set the range in which the construction is meant to work.</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-a-symmetry-breaking-pattern-chosen-to-contain-custodial-isospin">1. A symmetry breaking pattern chosen to contain custodial isospin</h3>
+<p><strong>The idea.</strong> <em>(a formula.)</em> $Sp(4)\times U(1)\to SU(2)\times U(1)$ gives seven Goldstones and contains the custodial $SU(2)$ that $SU(4)\to SU(3)$ lacks.</p>
+<p><strong>What it would add.</strong> A criterion for choosing a breaking pattern — not only the Goldstone count but which subgroup survives — at the level of the corpus's own effective action.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-lagrangian-and-the-goldstone-effective-action.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's breaking is fixed; an alternative pattern would give a different count and a different low-energy spectrum.</p>
+<h3 id="2-a-discrete-symmetry-that-protects-a-mass-without-a-partner-of-the-same-gauge-charge">2. A discrete symmetry that protects a mass without a partner of the same gauge charge</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> The parity interchanging two gauge groups forces every quadratically divergent contribution into the invariant form, so the Goldstone mass is protected although the partners are neutral under the Standard Model.</p>
+<p><strong>What it would add.</strong> The neutral-naturalness statement in its purest form, with the cancellation written as a property of the divergent part alone.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-hierarchy-problem-and-naturalness.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus's naturalness article states the divergence and does not have a discrete exchange symmetry to cancel it.</p>
+<h3 id="3-compositeness-above-five-tev">3. Compositeness above five TeV</h3>
+<p><strong>The idea.</strong> <em>(a bound.)</em> Precision electroweak measurements put the compositeness scale above 5 TeV, and the twin mechanism holds to about the same scale.</p>
+<p><strong>What it would add.</strong> A measured lower bound on the scale at which a composite sector must sit.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-threshold-scales.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus has no composite sector and no scale of that kind.</p>
+<h3 id="4-a-tev-resonance-spectrum-as-a-prediction">4. A TeV resonance spectrum as a prediction</h3>
+<p><strong>The idea.</strong> <em>(a prediction.)</em> A rich set of resonances at the TeV scale, in reach of the LHC.</p>
+<p><strong>What it would add.</strong> A target for a collider search that follows from the pattern of breaking.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-empirical-status-of-the-biquaternion-framework.md</code>.</p>
+<p><strong>What stands in the way.</strong> The resonance masses are estimated by scaling from QCD, not computed; the corpus would need a strong sector to compute them in.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

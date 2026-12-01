@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Constraints on $Z_1$–$Z_2$ Mixing from the Decay $Z_1\to e^-e^+$ in the Left-Right Symmetric Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.04_model-structure-constraints/Maya - Constraints on Z1-Z2 Mixing from the Decay Z1 e-e in…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="constraints-on-math10math11-mixing-from-the-decay-math12-in-the-left-right-symmetric-model"><strong>Constraints on $Z_1$–$Z_2$ Mixing from the Decay $Z_1\to e^-e^+$ in the Left-Right Symmetric Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/9503231</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>M. Maya, O. G. Miranda</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 3 March 1995</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (CINVESTAV-FIS-02/95)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>14 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.04_model-structure-constraints/Maya - Constraints on Z1-Z2 Mixing from the Decay Z1 e-e in the left-right Symmetric Model - hep-ph_9503231-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.04_model-structure-constraints/Maya - Constraints on Z1-Z2 Mixing from the Decay Z1 e-e in the left-right Symmetric Model - hep-ph_9503231.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-w-and-z-bosons-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.04_model-structure-constraints/Maya - Constraints on Z1-Z2 Mixing from the Decay Z1 e-e in the left-right Symmetric Model - hep-ph_9503231.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper uses LEP data on the $Z_1$ partial width into electrons to bound the mixing between the two neutral bosons, noting that the mass of the heavy $Z_2$ drops out near the resonance.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-observable">The Observable</h3>
+<p>"We examine the decay of $Z_1$ in electrons with recent data from LEP. The partial width $\Gamma(Z_1\to e^-e^+)$ is studied in the framework of a left-right symmetric model with standard electroweak corrections."</p>
+<h3 id="why-the-math17-pole">Why the $Z$-pole</h3>
+<p>"Processes measured near the resonance has served to measure the neutral coupling constants very precisely, which is useful to set bounds on the parameters of the model."</p>
+<h3 id="the-simplification">The Simplification</h3>
+<p>"This partial decay occurs in the resonance zone. As a consecuence the process is independent of the mass of the additional $Z_2$ heavy gauge boson which appears in this kind of models and so we have the mixing angle $\varphi$ between the left and the right bosons as the only additional parameter."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-at-the-pole-the-heavy-mass-drops-out">1. At the pole the heavy mass drops out</h3>
+<p><strong>The idea.</strong> <em>(a simplification.)</em> On resonance the $Z_1$ width depends on the mixing angle but not on $M_{Z_2}$, so one measurement fixes one parameter without scanning a plane.</p>
+<p><strong>What it would add.</strong> A clean case of an experimental condition removing a parameter, which the corpus's precision article does not use.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-w-and-z-bosons-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-mixing-enters-squared">2. Mixing enters squared</h3>
+<p><strong>The idea.</strong> <em>(a dependence.)</em> The correction to the coupling is of order $\varphi$, so the width shifts at second order in the mixing and the bound is on $|\varphi|$.</p>
+<p><strong>What it would add.</strong> A reminder that a mixing bound is one-sided in magnitude — the corpus quotes signed parameters.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-weinberg-angle-and-the-three-neutral-states.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-a-left-right-asymmetry-in-the-electron-coupling">3. A left-right asymmetry in the electron coupling</h3>
+<p><strong>The idea.</strong> <em>(a mechanism.)</em> The right-handed $Z_2$ couples to a different combination of chiralities, so mixing shifts the effective $g_V$ and $g_A$ differently.</p>
+<p><strong>What it would add.</strong> The precise structure of how a second neutral boson changes a measured asymmetry.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/electroweak-precision-observables-the-oblique-parameters-s-t-u.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-one-number-many-models">4. One number, many models</h3>
+<p><strong>The idea.</strong> <em>(a comparison.)</em> Any model with an extra neutral boson mixing with the $Z$ gets the same kind of bound. The result is transferable.</p>
+<p><strong>What it would add.</strong> A reusable constraint the corpus can apply outside the left-right framework.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

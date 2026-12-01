@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Left-Right Symmetry and Lepton Number Violation at the Large Hadron Electron Collider — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Rodejohann - Left-Right Symmetry and Lepton Number Violation at…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="left-right-symmetry-and-lepton-number-violation-at-the-large-hadron-electron-collider"><strong>Left-Right Symmetry and Lepton Number Violation at the Large Hadron Electron Collider</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1604.08596 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Manfred Lindner, Farinaldo S. Queiroz, Werner Rodejohann, Carlos E. Yaguna</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 2 November 2016</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>prepared for JHEP</td>
+</tr>
+<tr>
+<td>length</td>
+<td>22 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.01_collider-probes-searches/Rodejohann - Left-Right Symmetry and Lepton Number Violation at the Large Hadron Electron Collider - 1604.08596-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Rodejohann - Left-Right Symmetry and Lepton Number Violation at the Large Hadron Electron Collider - 1604.08596.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/helicity-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.01_collider-probes-searches/Rodejohann - Left-Right Symmetry and Lepton Number Violation at the Large Hadron Electron Collider - 1604.08596.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper studies $e^-p\to e^+jjj$ at a future electron-proton collider as a test of lepton number violation, across four machine configurations, and shows that polarising the electron beam both enhances the signal and suppresses the background — so that the handedness of an observed resonance can be settled by turning a knob.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-signal-differs-from-the-background-by-one-sign">The Signal Differs From the Background by One Sign</h3>
+<p>"The collider signal we investigate is $e^-p\to e^+jjj$, and its observation at the LHeC would not only hint at the left-right symmetric model but also establish lepton number violation." The dominant Standard Model process is the same with the electron keeping its charge: "A critical quantity in this regard turns out to be the charge-flip misidentification rate (MID), which determines the contribution of the main SM background, namely $e^-p\to e^-jjj$." Signal and background are separated by a single sign, so the analysis is limited by how often the detector gets that sign wrong, and "our results consist of the regions, for each LHeC configuration and for three different values of the MID".</p>
+<h3 id="polarization-does-both-jobs">Polarization Does Both Jobs</h3>
+<p>"the left-right model predicts that if the initial electron is chosen to be mostly right-handed the signal should get enhanced whereas the SM background must get reduced. In other words, if a signal is seen at the LHC consistent with a new charged gauge boson, the LHeC could undoubtedly confirm whether or not such signal has a right-handed nature by tuning the polarization." The paper also states the limit of this: "it is not yet clear what their maximum polarization, if any, will eventually be", so it considers $0\%$ and $80\%$ and notes "The result for $60\%$ polarization will be just slightly weaker than that for $80\%$."</p>
+<h3 id="what-the-reach-is">What the Reach Is</h3>
+<p>"Our results indicate that this collider might probe, via the $\Delta L=2$ signal $e^-p\to e^+jjj$, Majorana neutrino masses up to $1$ TeV and $W_R$ masses up to $\sim6.5$ TeV", and "this possibility is particularly likely for right-handed neutrino masses around $100-400$ GeV". The comparison with other probes: "part of this parameter space is beyond the expected reach of the LHC and of future neutrinoless double beta decay experiments", so "one can consider the LHeC and neutrinoless double beta decay experiments as complementary ways to search for $\Delta L=2$ processes".</p>
+<h3 id="the-four-configurations">The Four Configurations</h3>
+<p>"Configuration 1: 60 GeV electron beam non-polarized; Configuration 2: 60 GeV electron beam 80% polarized; Configuration 3: 140 GeV electron beam non-polarized" and the fourth with $140$ GeV and $80\%$. The parameter space is scanned in "Majorana neutrino mass vs. $W_R$ mass ... at 95% C.L. after one, five, or ten years of data".</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-handedness-measured-by-changing-the-beam">1. Handedness measured by changing the beam</h3>
+<p><strong>The idea.</strong> <em>(a method.)</em> The model says the signal uses right-handed electrons. So prepare right-handed electrons: the signal grows, the background shrinks, and a single comparison settles the chirality of whatever was seen. This is not a measurement of a distribution but of a <em>response to a controlled change</em>.</p>
+<p><strong>What it would add.</strong> The cleanest case in this batch of an experiment designed to test a symmetry rather than a rate. The corpus's helicity article defines chirality algebraically; here it becomes an experimental switch, and the sign of the response is the observable.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/helicity-in-biquaternionic-form.md</code> and <code>articles_physics/chiral-fermions-in-the-biquaternion-framework.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus has no beams or polarizations; the idea is about experimental design, and the corpus's helicity is a property of a solution, not a knob.</p>
+<h3 id="2-signal-and-background-separated-by-one-sign">2. Signal and background separated by one sign</h3>
+<p><strong>The idea.</strong> <em>(a caution.)</em> $e^+$ versus $e^-$: the physics difference is total, the detector difference is a misidentification rate. The reach depends on a number that is not in the Lagrangian, and the paper quotes three values for it because it cannot be predicted.</p>
+<p><strong>What it would add.</strong> A vivid case of an analysis whose sensitivity is set by an instrumental error rather than by statistics. The corpus's data-boundary article asks what an article may print as measured; here the answer would change by a factor in mass depending on a detector parameter.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural; the lesson is general, the setting is specialised.</p>
+<h3 id="3-two-experiments-one-process">3. Two experiments, one process</h3>
+<p><strong>The idea.</strong> <em>(a reading.)</em> $\Delta L=2$ can be seen in a collider or in a nucleus. The two are sensitive to different combinations of the same couplings, so their regions overlap without coinciding, and neither subsumes the other.</p>
+<p><strong>What it would add.</strong> A concrete instance of complementarity that the corpus's $0\nu\beta\beta$ articles assert in general terms: the same operator, two environments, two different weightings. It also shows the honest statement — "part of this parameter space is beyond both".</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> The corpus discusses $0\nu\beta\beta$ as a single process; the comparison needs the collider side, which it lacks.</p>
+<h3 id="4-four-configurations-one-paper">4. Four configurations, one paper</h3>
+<p><strong>The idea.</strong> <em>(a presentation.)</em> The same physics is reported four times, for two energies and two polarizations, because the machine is not yet decided. The result is a table of reaches rather than a number.</p>
+<p><strong>What it would add.</strong> A pattern for presenting a prediction whose experiment is unspecified: state the dependence, not the value. The corpus's published-strength article is about how to report a number; this is about reporting a function of a design choice.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural; it is a matter of how results are organised.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

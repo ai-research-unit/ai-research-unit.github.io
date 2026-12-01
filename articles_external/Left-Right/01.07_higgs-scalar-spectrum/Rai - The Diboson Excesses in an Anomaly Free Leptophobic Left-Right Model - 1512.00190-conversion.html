@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Diboson Excesses in an Anomaly Free Leptophobic Left-Right Model — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/01.07_higgs-scalar-spectrum/Rai - The Diboson Excesses in an Anomaly Free Leptophobic…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-diboson-excesses-in-an-anomaly-free-leptophobic-left-right-model"><strong>The Diboson Excesses in an Anomaly Free Leptophobic Left-Right Model</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>1512.00190 [hep-ph]</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Kasinath Das, Tianjun Li, S. Nandi, Santosh Kumar Rai</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v1, 1 December 2015</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF (HRI-RECAPP-2015-019, OSU-HEP-15-07)</td>
+</tr>
+<tr>
+<td>length</td>
+<td>17 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/01.07_higgs-scalar-spectrum/Rai - The Diboson Excesses in an Anomaly Free Leptophobic Left-Right Model - 1512.00190-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/01.07_higgs-scalar-spectrum/Rai - The Diboson Excesses in an Anomaly Free Leptophobic Left-Right Model - 1512.00190.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/the-w-and-z-bosons-in-biquaternionic-form.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/01.07_higgs-scalar-spectrum/Rai - The Diboson Excesses in an Anomaly Free Leptophobic Left-Right Model - 1512.00190.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the last author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper explains the 2 TeV diboson excess with a leptophobic right-handed group, cancels the resulting anomalies with vector-like quarks, keeps the $Z'$ above 2.5 TeV to avoid the dilepton bound, and uses quark mixing to bring the $W'\to WZ$ channel into agreement with the dijet limit.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-explanation">The Explanation</h3>
+<p>"The resonant excesses around 2 TeV reported by the ATLAS Collaboration can be explained in the left-right model, and the tight constraints from lepton plus missing energy searches can be evaded if the $SU(2)_R$ gauge symmetry is leptophobic."</p>
+<h3 id="the-construction">The Construction</h3>
+<p>"We for the first time propose an anomaly free leptophobic left-right model with gauge symmetry $SU(3)_C\times SU(2)_L\times SU(2)_R\times U(1)_X$ where the SM leptons are singlets under $SU(2)_R$. The gauge anomalies are cancelled by introducing extra vector-like quarks."</p>
+<h3 id="the-avoidance">The Avoidance</h3>
+<p>"The mass of $Z'$ gauge boson, which cannot be leptophobic, is assumed to be around or above 2.5 TeV so that the constraint on dilepton final state can be avoided."</p>
+<h3 id="the-tension-and-its-resolution">The Tension and Its Resolution</h3>
+<p>"we find that the $W'\to WZ$ channel cannot explain the ATLAS diboson excess due to the tension with the constraint on $W'\to jj$ decay mode. We solve this problem by considering the mixings between the SM quarks and vector-like quarks."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-leptophobia-as-a-switch">1. Leptophobia as a switch</h3>
+<p><strong>the idea.</strong> <em>(a device.)</em> Assigning leptons as singlets of the right group removes the leptonic decays that would have excluded the boson.</p>
+<p><strong>What it would add.</strong> A repurposing of the same gauge structure with different charges, which the corpus's charge articles could catalogue.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-electroweak-symmetry-group-and-the-hypercharge-assignment.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-anomalies-paid-for-by-new-quarks">2. Anomalies paid for by new quarks</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> Dropping the leptons from the right group breaks anomaly cancellation, which vector-like quarks restore.</p>
+<p><strong>What it would add.</strong> A worked trade between charge assignment and particle content.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-colours-in-su3-a-coordinate-label-on-the-eight-not-a-charge.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-two-bounds-pulling-opposite-ways">3. Two bounds pulling opposite ways</h3>
+<p><strong>the idea.</strong> <em>(a tension.)</em> Explaining the diboson excess needs a large coupling to quarks, which the dijet search forbids unless mixing reduces it.</p>
+<p><strong>What it would add.</strong> A case where a single measurement cannot be fitted alone.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-data-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> The excess has since disappeared.</p>
+<h3 id="4-mixing-as-the-escape">4. Mixing as the escape</h3>
+<p><strong>the idea.</strong> <em>(a technique.)</em> Small mixing with vector-like quarks changes the effective coupling to the observed states without changing the Lagrangian coupling.</p>
+<p><strong>What it would add.</strong> A distinction between Lagrangian and physical couplings the corpus blurs.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

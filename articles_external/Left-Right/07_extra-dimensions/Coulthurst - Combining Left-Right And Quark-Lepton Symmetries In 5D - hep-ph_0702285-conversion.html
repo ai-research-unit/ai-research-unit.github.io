@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Combining Left-Right and Quark-Lepton Symmetries in 5D — Biquaternion Universe</title>
+  <meta name="description" content="The original is /home/hp/Documents/Material/_Do/Left-Right/07_extra-dimensions/Coulthurst - Combining Left-Right And Quark-Lepton Symmetries In 5D -…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="combining-left-right-and-quark-lepton-symmetries-in-5d"><strong>Combining Left-Right and Quark-Lepton Symmetries in 5D</strong></h1>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>arXiv</td>
+<td>hep-ph/0702285</td>
+</tr>
+<tr>
+<td>authors</td>
+<td>Andrew Coulthurst, Jason Doukas, Kristian L. McDonald</td>
+</tr>
+<tr>
+<td>version</td>
+<td>v2, 14 November 2007</td>
+</tr>
+<tr>
+<td>journal</td>
+<td>not printed in the PDF</td>
+</tr>
+<tr>
+<td>length</td>
+<td>17 pages</td>
+</tr>
+<tr>
+<td>conversion</td>
+<td><code>articles_external/Left-Right/07_extra-dimensions/Coulthurst - Combining Left-Right And Quark-Lepton Symmetries In 5D - hep-ph_0702285-conversion.md</code></td>
+</tr>
+<tr>
+<td>source</td>
+<td><code>/home/hp/Documents/Material/_Do/Left-Right/07_extra-dimensions/Coulthurst - Combining Left-Right And Quark-Lepton Symmetries In 5D - hep-ph_0702285.pdf</code></td>
+</tr>
+<tr>
+<td>corpus anchor</td>
+<td><code>articles_physics/charge-quantisation-from-the-fourth-colour-one-trace-one-third.md</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The original is <code>/home/hp/Documents/Material/_Do/Left-Right/07_extra-dimensions/Coulthurst - Combining Left-Right And Quark-Lepton Symmetries In 5D - hep-ph_0702285.pdf</code> — a PDF in a subfolder of <code>/home/hp/Documents/Material/</code>, readable with <code>pdftotext</code> if the full text is needed. The file is named for the first author.</p>
+<h2 id="what-the-paper-does">What the Paper Does</h2>
+<p>The paper constructs a five-dimensional model holding both the left-right and the quark-lepton symmetries, with the group broken by a combination of compactification on an orbifold and the usual mechanism, analyses the gauge and scalar sectors and shows the higher-dimensional model admits a simpler scalar sector, obtains bounds on the relevant breaking scales which reveal that two neutral bosons may appear in the TeV range, and uses split fermions to remove the mass relations implied by quark-lepton symmetry, with the needed localisation achieved by bulk scalars carrying kink profiles, noting that the Yukawa structure severely constrains realistic scenarios unless hierarchies are allowed.</p>
+<h2 id="summary-in-the-authors-words">Summary in the Authors' Words</h2>
+<h3 id="the-construction">The Construction</h3>
+<p>"A five dimensional model containing both left-right and quark-lepton symmetries is constructed, with the gauge group broken by a combination of orbifold compactification and the Higgs mechanism."</p>
+<h3 id="the-simplification">The Simplification</h3>
+<p>"An analysis of the gauge and scalar sectors is performed and it is shown that the 5d model admits a simpler scalar sector."</p>
+<h3 id="the-bounds">The Bounds</h3>
+<p>"Bounds on the relevant symmetry breaking scales are obtained and reveal that two neutral gauge bosons may appear in the TeV energy range to be explored by the LHC."</p>
+<h3 id="the-split-fermions">The Split Fermions</h3>
+<p>"Split fermions are employed to remove the mass relations implied by the quark-lepton symmetry and the necessary fermion localisation is achieved by introducing bulk scalars with kink vacuum profiles."</p>
+<h3 id="the-constraint">The Constraint</h3>
+<p>"The symmetries of the model constrain the Yukawa sector, which in turn severely constrains the extent to which realistic split fermion scenarios may be realized in the absence of Yukawa coupling hierarchies."</p>
+<h3 id="the-two-constructs">The Two Constructs</h3>
+<p>"One of these provides a rationale for $m_t&gt;m_b,m_\tau$ and $m_\nu\ll m_t$ with Yukawa parameters which vary by only a factor of five. The other also suppresses the proton decay rate by spatially separating quarks and leptons but requires a Yukawa parameter hierarchy of order $10^2$."</p>
+<h2 id="ideas-not-yet-in-the-corpus">Ideas Not Yet in the Corpus</h2>
+<p>The rank below is a judgement, ordered by how directly the corpus needs the object.</p>
+<h3 id="1-two-symmetries-at-once">1. Two symmetries at once</h3>
+<p><strong>the idea.</strong> <em>(a structure.)</em> Lepton number as a fourth colour and the left-right duplication together.</p>
+<p><strong>What it would add.</strong> The combined content.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/charge-quantisation-from-the-fourth-colour-one-trace-one-third.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="2-breaking-by-geometry">2. Breaking by geometry</h3>
+<p><strong>the idea.</strong> <em>(a mechanism.)</em> Compactification removes part of the group.</p>
+<p><strong>What it would add.</strong> A non-scalar route to breaking.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/quantum-chromodynamics-as-the-residual-of-su4.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="3-position-as-a-coupling">3. Position as a coupling</h3>
+<p><strong>the idea.</strong> <em>(a technique.)</em> Where a fermion sits sets its Yukawa.</p>
+<p><strong>What it would add.</strong> A geometric origin for hierarchies.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+<h3 id="4-a-factor-of-five">4. A factor of five</h3>
+<p><strong>the idea.</strong> <em>(a number.)</em> All the mass ratios come from a narrow spread of couplings.</p>
+<p><strong>What it would add.</strong> A naturalness measure.</p>
+<p><strong>Where it lands.</strong> <code>articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md</code>.</p>
+<p><strong>What stands in the way.</strong> Nothing structural.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
