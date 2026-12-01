@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Generating Functional of the Standard Model: Sources, Fixing, the Ghosts and the Angle — Biquaternion Universe</title>
+  <meta name="description" content="The question. The broken phase has forty-nine rows and nineteen parameters. What is its generating functional, and which of the four things the density…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-generating-functional-of-the-standard-model-sources-fixing-the-ghosts-and-the-angle"><strong>The Generating Functional of the Standard Model: Sources, Fixing, the Ghosts and the Angle</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-generating-functional-of-the-standard-model-sources-fixing-the-ghosts-and-the-angle_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The broken phase has forty-nine rows and nineteen parameters. What is its generating functional, and which of the four things the density carries — sources, a fixing, ghosts, an angle — is a choice and which is forced?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;Z[\tilde J]=\int\mathcal{D}A\,\mathcal{D}H\,\mathcal{D}\psi\,\mathcal{D}\bar\psi\,\mathcal{D}c\,\mathcal{D}\bar c\;
+\exp\Bigl(i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}+i\theta_{\mathrm{QCD}}\Bigr),
+\qquad \theta_{\mathrm{act}}=\frac{2\pi\,\mathrm{Re}\,S}{h},\qquad
+\theta_{\mathrm{QCD}}=\theta\,n;\;}
+$$</p>
+<p>one integral, four carriers, and a source on each; a fixing with one parameter or four; twelve ghost fields; and one angle that multiplies no row.</p>
+<p><strong>Three statements, and the third is the one a reader forgets.</strong> The roster is the broken phase's content and not a list of convenience: twelve gauge fields, one real scalar, twelve species in twenty-four chiral slots, and the ghosts that the fixing forces. The fixing is where the model makes a choice — unitary gauge against $R_{\xi}$, one parameter against four — and the choice changes the determinants and not the physics. And the angle enters as a phase per winding and not as a term in the measure, so it is a parameter of $Z$ that no source can probe.</p>
+<p><strong>The scope.</strong> Below $M_{\mathrm{VR}}$, at $\langle H\rangle=v/\sqrt2$ with $v=246\ \mathrm{GeV}$, over the forty-nine rows of the density, at the order of the density and one loop only where a determinant is quoted.</p>
+<p><strong>Position.</strong> The first article of the chain that follows <em>The Complete Action of the Standard Model</em>, and the model's instantiation of step 6. The general statements are <a href="the-generating-functional-the-source-the-vacuum-subtraction-and-the-taylor-expansion.html">The Generating Functional</a>'s; the fixing is <a href="fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem.html">Fixing the Representative</a>'s; the chiral measure is <a href="anomalies-and-anomaly-cancellation.html">Anomalies and Anomaly Cancellation</a>'s. What is kept here is the roster over this model's rows, the two gauges read against each other, and the one sentence that separates the expansion point from a gauge choice.</p>
+<h2 id="the-roster-over-forty-nine-rows">The Roster over Forty-Nine Rows</h2>
+<p><strong>A source per carrier, and the carriers are the content's.</strong> The broken phase's content is twelve gauge fields, one real scalar, twelve species in twenty-four chiral slots; the fixing adds twelve ghosts. The roster follows.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>source</th>
+<th>multiplies</th>
+<th>statistics</th>
+<th style="text-align: right;">real slots</th>
+<th>what its derivative gives</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$J_{A}$</td>
+<td>the twelve gauge fields</td>
+<td>even</td>
+<td style="text-align: right;">$12\times4=48$ components</td>
+<td>$\langle A\rangle_{\tilde J}$</td>
+</tr>
+<tr>
+<td>$J_{H}$</td>
+<td>the scalar doublet $H$</td>
+<td>even</td>
+<td style="text-align: right;">$4$ real components</td>
+<td>$\langle H\rangle_{\tilde J}$, the order parameter’s response, and the Goldstones’</td>
+</tr>
+<tr>
+<td>$J_{\psi},\bar J_{\bar\psi}$</td>
+<td>the twenty-four chiral slots</td>
+<td>odd</td>
+<td style="text-align: right;">$24$ species slots</td>
+<td>the fermion bilinears and the chiral correlators</td>
+</tr>
+<tr>
+<td>$J_{c},\bar J_{\bar c}$</td>
+<td>the twelve ghosts</td>
+<td>odd</td>
+<td style="text-align: right;">$12$ pairs</td>
+<td>the ghost correlators, and no shift of the vacuum</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Four real components and not one, because the integral is written in $R_\xi$.</strong> The density’s unitary-gauge form has one real scalar; the covariant form the integral uses has the doublet’s four — the physical $H$ and the three Goldstones that the fixing keeps and that the longitudinal vectors absorb only in the unitary limit. A roster written with one scalar slot would lose the three fields that carry the $\zeta$-dependence, and with them the Ward identity the rest of the article uses. The gauge fields are counted at four components for the same reason: in unitary gauge they would be twelve vectors of three components plus the eaten Goldstones, which is the same content counted twice.</p>
+<p><strong>Why the fermion sources are chiral and this is not a detail.</strong> The broken phase's fermions are chiral: the twenty-four slots split into twelve species with definite handedness under the surviving group, and a source on a left-handed slot is independent of a source on a right-handed one. A vector-like source would generate only the sum of the two and would lose exactly the correlators the anomaly is about. The general article's rule — an odd field takes an odd source — is satisfied, and the chiral split is the model's addition to it.</p>
+<p><strong>Why the ghost count is twelve and not one.</strong> The fixing is imposed on the group the density is written on, $\mathrm{SU}(3)\times\mathrm{SU}(2)\times\mathrm{U}(1)$: eight generators from the colour octet and four from the electroweak factor, three for $\mathrm{SU}(2)$ and one for the hypercharge. Twelve is the dimension of that group. The fixing is written <em>before</em> the breaking, which is why the electroweak part contributes four pairs and not the two that the broken group $\mathrm{SU}(3)_{c}\times\mathrm{U}(1)_{\mathrm{em}}$ would give — a ghost count taken after the breaking would be ten, and the two eaten Goldstones would be missing from exactly the place their cancellation is needed.</p>
+<p><strong>The forty-nine rows are not the roster.</strong> The rows are the invariants of the density; the roster is the carriers they are built from. Four carriers give four sources, and the forty-nine rows are what those carriers' derivatives generate. A count that adds the two numbers is a count of two different things, which is the trap the census's three confirmations exist to avoid: $47+2=49$ rows, $47+6=53$ vertices, $47-11-8-8=20$ blocks.</p>
+<h2 id="the-fixing-unitary-against-math26">The Fixing: Unitary against $R_{\xi}$</h2>
+<p><strong>What a fixing has to do.</strong> The quadratic part of the broken phase's Lagrangian is not invertible: it is flat along the gauge orbits, because a pure gauge configuration has $F=0$ and the density is quadratic in $F$. A fixing functional makes it invertible, and the functional chosen here is a Gaussian in a gauge condition $G_{a}$ with one weight $\zeta$.</p>
+<p><strong>Two gauges, one formula.</strong> The electroweak fixing carries one functional per generator,</p>
+<p>$$
+G_{a}=\sum_{\imath}\frac{\partial W_{a,\imath}}{\partial R_{\imath}}-\zeta M_{W}\xi_{a},
+\qquad
+G^{Z}=\sum_{\imath}\frac{\partial Z_{\imath}}{\partial R_{\imath}}-\zeta M_{Z}\xi_{0},
+$$</p>
+<p>with the neutral entries written in $(W_{1},W_{2},W_{3},B)$ as $\partial\cdot W_{3}-\zeta M_{W}\xi_{3}$ and $\partial\cdot B+\zeta M_{Y}\xi_{3}$. At $\zeta\to0$ the condition is the Landau-type one and the Goldstones are massless, their poles sitting on top of the transverse ones; at $\zeta\to\infty$ the Goldstones are frozen at their mass $\zeta M$ and the gauge is the unitary one. The interpolation is not a family of theories: it is one theory written with one parameter whose value cancels on shell.</p>
+<p><strong>What the two gauges do to the determinants.</strong></p>
+<ul>
+<li><strong>Unitary gauge</strong> removes the Goldstone and ghost determinants entirely, at the price of a propagator that grows like $p^{2}/M^{2}$ at high momentum — which makes a loop integral at this rung non-renormalisable by power counting and forces the computation into a different gauge.</li>
+<li><strong>$R_{\xi}$</strong> keeps the Goldstones and the ghosts, keeps every propagator falling like $1/\Pi$, and moves the $\zeta$-dependence into a pole at $\Pi=\zeta M^{2}$ shared by the Goldstone and the ghost. At $\zeta=1$ that pole coincides with the physical one, and the cancellation of the $\zeta$-dependence is a cancellation of residues.</li>
+</ul>
+<p><strong>The choice, stated as a choice.</strong> Unitary gauge is a statement about external states and $R_{\xi}$ is a statement about loops; a computation that mixes them without saying so is computing in one gauge and reading in another. The corpus's fixing article makes the choice explicit, and this article inherits it: the integral is written in $R_{\xi}$ with one common $\zeta$, and the four parameters $\zeta_{W},\zeta_{Z},\zeta_{A},\zeta_{g}$ are available where a computation needs them separately.</p>
+<p><strong>The QCD fixing is the ordinary one.</strong> Three colours give eight generators and eight ghosts, the Lorenz condition with one parameter, and no Goldstone because $\mathrm{SU}(3)_{c}$ is unbroken. The two fixings are independent, which is why the ghost sector is a sum of two parts and why the $\zeta$-dependence of the electroweak part cannot be cancelled by the QCD part.</p>
+<h2 id="the-ghosts-and-what-they-are-for">The Ghosts, and What They Are For</h2>
+<p><strong>They are the Jacobian, written as a field.</strong> The Faddeev–Popov identity inserts unity as $\mathcal{J}_{\mathrm{FP}}[A]\int\mathcal{D}U\,\delta(G[A^{U}])=1$, and the $\delta$-functional is traded for a Gaussian weight, leaving the determinant of the operator $\partial G/\partial\alpha$. Writing that determinant as an integral over Grassmann fields is what puts twelve ghosts in the action.</p>
+<p><strong>Three statements about them, each a check.</strong></p>
+<ul>
+<li><strong>Their number is the group's dimension.</strong> Twelve: eight for $\mathrm{SU}(3)_{c}$ and four for the electroweak factor at the unbroken level. A fourth-generation-like counting error would show up here first.</li>
+<li><strong>Their masses are $\zeta$-dependent.</strong> The ghost's mass term is proportional to $\zeta M^{2}$, the same $\zeta M^{2}$ as the Goldstone's, and the coincidence is not an accident: the two are the two halves of one Jacobian.</li>
+<li><strong>They cancel nothing by themselves.</strong> The ghost's contribution to a loop is a determinant raised to $-1$, and it cancels the unphysical part of the vector's determinant. A computation that drops the ghosts does not get a gauge-invariant answer; it gets a $\zeta$-dependent one.</li>
+</ul>
+<p><strong>What they do to $Z$.</strong> The ghost integral is a determinant, the determinant is field-dependent at a general background, and at the broken vacuum it is field-independent in the same sense as the primordial connection's: the masses come from $v$ and not from the fluctuation. That is why the one-loop results of this phase can be quoted as determinants of the matter sector with the gauge sector's silent — and why they are silent only at the vacuum.</p>
+<h2 id="math62-the-angle-as-a-phase">$\theta_{\mathrm{QCD}}$: The Angle as a Phase</h2>
+<p><strong>The angle multiplies no row, and that is the nineteenth parameter's whole story.</strong> Eighteen constants carry the forty-seven rows; the nineteenth multiplies none of them, and its integral is the winding number:</p>
+<p>$$
+\theta_{\mathrm{QCD}}\;=\;\theta\,n,
+\qquad
+n=\frac{g_{s}^{2}}{32\pi^{2}}\int d^{4}x\,F^{a}_{\mu\nu}\tilde F^{a\mu\nu}\in\mathbb Z .
+$$</p>
+<p>So in $Z$ the angle is a phase $e^{i\theta n}$ multiplying each topological sector, and it is not a term in the measure, not a source and not a coupling.</p>
+<p><strong>Three consequences.</strong></p>
+<ul>
+<li><strong>The phase is periodic in $\theta$ with period $2\pi$</strong>, because $n$ is an integer. A shift $\theta\to\theta+2\pi$ is a relabelling of the sectors and not a change of theory.</li>
+<li><strong>It is $CP$-odd.</strong> $\theta\to-\theta$ is $CP$, so a nonzero $\theta$ breaks $CP$ in the strong sector, and the corpus's measured bound on the neutron's electric dipole moment is what makes $\theta$ small in the world.</li>
+<li><strong>It has a susceptibility.</strong> $\chi_{t}=\partial^{2}E/\partial\theta^{2}\big|_{\theta=0}$ is the second derivative of the vacuum energy, and it is the quantity a lattice computation reports; the corpus's lattice category has the object and not the number.</li>
+</ul>
+<p><strong>Why it is not removable here.</strong> Above $M_{\mathrm{VR}}$ the analogous angle is removed by a chiral rotation of the sixteen, because the rotation is a symmetry of the measure and the phase is a total derivative. Below $M_{\mathrm{VR}}$ the rotation that would remove $\theta$ is the axial $\mathrm{U}(1)_{A}$, and it is anomalous: the rotation moves $\theta$ and simultaneously changes the measure, so the angle cannot be rotated away without moving something else. The failure of the removal at this rung is the axial anomaly, read as a statement about a parameter rather than about a triangle.</p>
+<h2 id="the-angles-arithmetic-the-winding-and-why-a-rotation-moves-it">The Angle's Arithmetic: The Winding, and Why a Rotation Moves It</h2>
+<p><strong>The density is a total derivative, and that is what makes the angle a parameter.</strong> In four dimensions the pseudoscalar density is the divergence of a Chern–Simons current,</p>
+<p>$$
+F^{a}_{\mu\nu}\tilde F^{a\mu\nu}=\partial_{\mu}K^{\mu},
+\qquad
+K^{\mu}=2\epsilon^{\mu\nu\rho\sigma}\Bigl(A^{a}_{\nu}\partial_{\rho}A^{a}_{\sigma}+\tfrac{2}{3}g_{s}f^{abc}A^{a}_{\nu}A^{b}_{\rho}A^{c}_{\sigma}\Bigr),
+$$</p>
+<p>so its integral over a closed manifold is zero and its integral over $\mathbb R^{4}$ is a surface term at infinity. Two consequences follow and they are the whole section: the operator adds no local dynamics, and its integral depends only on the behaviour at the boundary.</p>
+<p><strong>The quantisation.</strong> For the surface term to be a property of the field and not of the gauge, it must be invariant under a large gauge transformation, and the invariance forces the integral to be an integer multiple of $32\pi^{2}/g_{s}^{2}$:</p>
+<p>$$
+n=\frac{g_{s}^{2}}{32\pi^{2}}\int d^{4}x\,F\tilde F\in\mathbb Z .
+$$</p>
+<p>The argument is the one the corpus states for the analogous primordial object: a large gauge transformation with unit winding changes $K$'s surface integral by $32\pi^{2}/g_{s}^{2}$, and a phase $e^{i\theta n}$ is well defined only if the change is absorbed by $2\pi$. So $\theta$ is an angle in the literal sense — a coordinate on a circle — and the period is $2\pi$ and not a convention.</p>
+<p><strong>Why a chiral rotation moves it, and what it cannot move.</strong> The axial rotation of the quarks is anomalous, and the anomaly is exactly this density: rotating the quark fields by $\alpha$ shifts</p>
+<p>$$
+\theta\;\longrightarrow\;\theta+2\,\mathrm{Tr}\,\alpha ,
+$$</p>
+<p>and simultaneously rotates the mass matrix, so the combination</p>
+<p>$$
+\bar\theta=\theta+\arg\det M_{q}
+$$</p>
+<p>is invariant. That is the physical angle: the strong $CP$ parameter is not $\theta$ alone, and a computation that quotes $\theta$ without the mass matrix's phase is quoting a gauge-dependent half of one number. In this phase with real Yukawas, $\arg\det M_{q}=0$ or $\pi$, so $\bar\theta$ and $\theta$ differ by a discrete amount and the distinction is invisible in practice — which is exactly why it must be stated, because a reader who later introduces a phase will need it.</p>
+<p><strong>Why the parameter cannot be removed here, stated as arithmetic.</strong> Above $M_{\mathrm{VR}}$ the analogous rotation is a symmetry of the sixteen and it moves the measure by nothing, so the primordial $\theta_{4}$ is rotated away to zero in one step. Below, the rotation that would remove $\theta$ is the same axial rotation, and it moves the measure by the anomaly; so the removal moves the angle into the mass matrix's phase and back. The angle is unremovable for the reason a coordinate is unremovable from a circle: a rotation is a change of coordinate, and the invariant is the point, not the coordinate.</p>
+<p><strong>Three checks the arithmetic offers.</strong></p>
+<ul>
+<li><strong>The period is $2\pi$ and the density's integral is an integer</strong>, so $\theta$ and $\theta+2\pi$ are the same theory and a physical quantity must be periodic. The topological susceptibility $\chi_{t}=\partial^{2}E/\partial\theta^{2}$ is the curvature of that circle's energy, and it is what a lattice computation reports.</li>
+<li><strong>The operator's dimension is four and its coefficient is dimensionless</strong>, so $\theta$ does not run: a change of scale cannot move a coordinate on a circle, which is <a href="the-subtraction-and-the-nineteen-parameters-what-the-counterterms-do-not-add.html">the subtraction article</a>'s statement read as arithmetic rather than as topology.</li>
+<li><strong>The angle is $CP$-odd and the observable is an electric dipole moment.</strong> $\theta\to-\theta$ under $CP$, so a nonzero $\bar\theta$ induces a neutron electric dipole moment linear in $\bar\theta$; the measured bound is what makes the parameter small in the world, and the corpus quotes the bound and not a derivation of its smallness.</li>
+</ul>
+<p><strong>What the section adds to the roster.</strong> One item: the angle is the only entry in this phase's parameter list whose value is fixed by a measurement of $CP$ violation rather than by a cross section, and the only one whose smallness the theory does not explain. That is a statement about the list, and it is the one place where the nineteen are not nineteen of a kind.</p>
+<h2 id="the-chiral-measure-and-the-four-conditions">The Chiral Measure and the Four Conditions</h2>
+<p><strong>The measure of a chiral fermion is not invariant, and the anomaly is what the non-invariance is.</strong> The chiral measure's phase changes under a rotation of the fields by the index of the Dirac operator, and the change is the triangle coefficient $\mathrm{Tr}_{R}[T_{a}\{T_{b},T_{c}\}]$. For $Z$ to be a functional of the gauge field alone, the coefficients must vanish for every triple of generators the theory gauges, and that is a condition on the spectrum.</p>
+<p><strong>The four conditions, verified and transcribed.</strong> $\sum Y=0$, $\sum Y^{3}=0$, $\sum YT_{3}^{2}=0$, and the sum over the triplet index: four conditions on the hypercharges and the multiplicities, verified generation by generation in <a href="anomalies-and-anomaly-cancellation.html">the anomaly article</a> and <strong>transcribed</strong> rather than derived. The framework has no chiral symmetry group of its own — the central phase is vector-like — so it cannot derive the spectrum from which the conditions are read, and the article says so in as many words.</p>
+<p><strong>What the conditions do to $Z$.</strong> They make the measure's phase cancel between the twelve species, so $Z$'s dependence on the gauge field is through the action and not through a phase. Without them the integral would be a section of a line bundle rather than a function, and every statement about a correlator would need a choice of trivialisation.</p>
+<p><strong>What they do not do.</strong> They do not fix the hypercharges uniquely, they do not explain why the spectrum is what it is, and they do not make the theory anomaly-free at every order: the four conditions are the triangle's, and the higher-order consistency conditions are separate and are not checked here.</p>
+<h2 id="math123-as-the-expansion-point-and-why-it-is-not-a-gauge-choice">$\langle H\rangle=v/\sqrt2$ as the Expansion Point, and Why It Is Not a Gauge Choice</h2>
+<p><strong>The distinction, in one paragraph.</strong> A gauge choice says which representative of an orbit is written; an expansion point says which field configuration the perturbation series is organised about. The vacuum expectation value is the second and not the first: $\langle H\rangle=v/\sqrt2$ with $v=246\ \mathrm{GeV}$ is a statement about the minimum of the potential, invariant under the gauge group in the sense that every gauge copy of it is also a minimum. The fixing then chooses one copy, and the two operations are independent — which is why the theory has both a Higgs mechanism and a gauge parameter, and why neither implies the other.</p>
+<p><strong>Three consequences for the roster.</strong></p>
+<ul>
+<li><strong>The scalar's source probes a nonzero background.</strong> $\langle H\rangle_{\tilde J}$ at $\tilde J=0$ is $v/\sqrt2$ and not zero, so the one-point function of the scalar is a number the model supplies rather than a number the calculation returns. That is the difference from the primordial rung, where the same object is zero.</li>
+<li><strong>The fermion and vector masses are $v$'s.</strong> $M_{W}=gv/2$, $M_{Z}=\sqrt{g^{2}+g'^{2}}\,v/2$, $m_{f}=y_{f}v/\sqrt2$: three relations, one parameter, and the reason the phase has nineteen parameters and not twenty-two.</li>
+<li><strong>The Goldstones are the fluctuation's.</strong> Three of the four scalar components are the Goldstones of the broken generators, and they are in the roster as part of $H$; their coupling to the sources is what makes the equivalence theorem a statement about $Z$ rather than about an amplitude.</li>
+</ul>
+<p><strong>The one sentence that keeps this article honest.</strong> The expansion point is a property of the potential; the gauge is a property of the integral; and a computation that confuses them will attribute a gauge dependence to the vacuum or an invariance to the fixing.</p>
+<h2 id="the-measure-written-out">The Measure, Written Out</h2>
+<p><strong>Four measures, and three of them are ordinary.</strong> The gauge measure is the translation-invariant one on the affine space of connections, one factor per simple or Abelian piece; the scalar's is the flat measure on one real component; the ghost's is Berezin on twelve fields. None of the three carries a phase, and none of them is where the theory's subtleties live.</p>
+<p><strong>The fermion's does.</strong> The twenty-four chiral slots are not a vector-like set: left-handed and right-handed slots transform in conjugate representations, and the measure that is invariant under one rotation is not invariant under the other. The invariant object is the product of the two measures with a phase, and the phase is the Jacobian of the rotation:</p>
+<p>$$
+\mathcal{D}\psi\,\mathcal{D}\bar\psi\;\longrightarrow\;
+\mathcal{D}\psi\,\mathcal{D}\bar\psi\;\exp\Bigl(i\frac{2\pi}{h}\,\mathcal{A}[\alpha,A]\Bigr),
+\qquad
+\mathcal{A}[\alpha,A]=\frac{h}{2\pi}\cdot\frac{1}{16\pi^{2}}\int\alpha\,\mathrm{Tr}\bigl[F\tilde F\bigr]+\cdots,
+$$</p>
+<p>where the coefficient is the triangle's. The statement is worth separating from the action's: the density is invariant under the chiral rotation, and the measure is not. That difference <em>is</em> the anomaly, and everything the corpus says about anomaly cancellation is a statement about this line.</p>
+<p><strong>Why the measure's phase must cancel between species.</strong> The phase is a functional of the rotation's parameter and of the gauge field. For $Z$ to be a functional of the gauge field alone — that is, for the theory to be a theory of one field and not a section of a bundle — the phases of the twelve species must sum to zero for every parameter and every gauge field. That is exactly the four conditions, read as a statement about the measure rather than about a triangle diagram, and it is why the conditions are called cancellation conditions and not consistency conditions: something is being cancelled, and it is this phase.</p>
+<p><strong>The sign conventions, and the two that matter.</strong> A closed fermion loop carries a minus, and a closed ghost loop carries a minus; the two minus signs come from the Berezin measure and from the determinant's exponent, and they are the reason the beta functions' signs are what they are. A computation that treats a ghost loop as a bosonic one gets the sign of the asymptotic freedom wrong, which is the largest error this section can prevent.</p>
+<p><strong>What the measure does not do.</strong> It does not fix the normalisation of $Z$: an overall constant multiplies every correlator and cancels in every ratio, which is why the corpus never quotes it. It does not depend on $\zeta$: the fixing changes the action and not the measure, and that asymmetry is the reason the $\zeta$-dependence cancels in amplitudes and not in $\Gamma$.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>The roster closes.</strong> $48+1+24+12=85$ source slots; the content is $12\times4+1+24=73$ field slots and the ghosts add $12$, and the difference is the gauge redundancy the fixing removes from the field count and not from the sources. $\checkmark$</li>
+<li><strong>The ghost count is the group's dimension.</strong> Eight for $\mathrm{SU}(3)_{c}$ and four for the electroweak factor, twelve in all; a thirteenth would be a generator the group does not have. $\checkmark$</li>
+<li><strong>The angle is a phase.</strong> $\theta_{\mathrm{QCD}}=\theta n$ with $n\in\mathbb Z$, periodic in $\theta$ with period $2\pi$, and absent from the row list: $18+1=19$. $\checkmark$</li>
+<li><strong>The four conditions are the triangle's.</strong> $\sum Y$, $\sum Y^{3}$, $\sum YT_{3}^{2}$ and the triplet sum; each vanishes generation by generation. $\checkmark$</li>
+<li><strong>The masses come from one number.</strong> $M_{W}$, $M_{Z}$ and $m_{f}$ are $v$ times a coupling or a Yukawa, so the three are not three parameters. $\checkmark$</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The Standard Model's generating functional is one integral over four carriers, with a source on each and a fixing that forces twelve ghosts into the roster. The fixing is where the model chooses — unitary gauge or $R_{\xi}$, one parameter or four — and the choice moves the determinants and not the physics. The angle is the nineteenth parameter and it is a phase per winding sector, not removable here because the rotation that would remove it is anomalous. The chiral measure is where the four cancellation conditions live, and they are transcribed and not derived. And the expansion point is $v/\sqrt2$, a property of the potential and not of the gauge.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$J_{A},J_{H},J_{\psi},J_{c}$</td>
+<td>the four sources, on the gauge fields, the scalar, the chiral slots and the ghosts</td>
+</tr>
+<tr>
+<td>$\zeta$ (or $\zeta_{W},\zeta_{Z},\zeta_{A},\zeta_{g}$)</td>
+<td>the gauge parameter or parameters of the fixing</td>
+</tr>
+<tr>
+<td>$\theta$</td>
+<td>the strong $CP$ angle, the nineteenth parameter</td>
+</tr>
+<tr>
+<td>$n$</td>
+<td>the winding number, $\frac{g_{s}^{2}}{32\pi^{2}}\int F\tilde F$</td>
+</tr>
+<tr>
+<td>$\chi_{t}$</td>
+<td>the topological susceptibility, $\partial^{2}E/\partial\theta^{2}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-generating-functional-the-source-the-vacuum-subtraction-and-the-taylor-expansion.html">The Generating Functional: The Source, the Vacuum Subtraction and the Taylor Expansion</a>, the general statement.</li>
+<li><a href="fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem.html">Fixing the Representative in the Electroweak Theory</a>, for $R_{\xi}$, the ghosts and the equivalence theorem.</li>
+<li><a href="anomalies-and-anomaly-cancellation.html">Anomalies and Anomaly Cancellation</a>, for the chiral measure and the four conditions.</li>
+<li><a href="the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html">The Complete Lagrangian Density of the Standard Model</a>, for the rows and the parameter count.</li>
+<li><a href="electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html">Electroweak Symmetry Breaking</a>, for $v$ and the three mass relations.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

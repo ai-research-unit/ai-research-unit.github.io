@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Nielsen Identity and the Gauge Dependence of the Effective Action of the Standard Model (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. is gauge-dependent because the fixing is, and here the dependence has four parameters. The Nielsen identity confines it to the equation of motion…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-nielsen-identity-and-the-gauge-dependence-of-the-effective-action-of-the-standard-model-simplified"><strong>The Nielsen Identity and the Gauge Dependence of the Effective Action of the Standard Model (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-nielsen-identity-and-the-gauge-dependence-of-the-effective-action-of-the-standard-model.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> $\Gamma$ is gauge-dependent because the fixing is, and here the dependence has four parameters. The Nielsen identity confines it to the equation of motion, so the potential's value at its minimum is invariant while the location and the curvature move; the physical parameters escape the dependence because they are read from poles and cross sections, and the cost is that the potential's value is its only gauge-invariant reading.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-identity">1. The identity</h3>
+<p>$$
+\zeta\frac{\partial\Gamma}{\partial\zeta}=\mathcal{F}[\phi_{c}]\,\frac{\delta\Gamma}{\delta\phi_{c}} .
+$$</p>
+<p>The right side is the equation of motion, so the gauge dependence lives only where the action is not stationary. At a stationary point it vanishes, and the potential's depth is gauge-independent. It is a Ward identity — the derivative of the Slavnov–Taylor one with respect to the gauge parameter — and it fails for a truncated $\Gamma$ at the truncation order.</p>
+<p>Why it holds at all: the fixing is not gauge-invariant, the fixed action is not either, and the parameter's derivative of the resulting $\Gamma$ is a variation of the fixing functional — so the identity is the Slavnov–Taylor identity differentiated with respect to that parameter, not a new theorem. What it does not say is as important: $\Gamma$ is not gauge-independent, the location is not, and a truncation that drops a term not proportional to the equation of motion breaks the identity at its own order.</p>
+<h3 id="2-value-against-location">2. Value against location</h3>
+<p>$$
+\frac{d}{d\zeta}V_{\mathrm{eff}}\bigl(\phi_{*}(\zeta);\zeta\bigr)
+=\underbrace{\frac{\partial V_{\mathrm{eff}}}{\partial\zeta}\Big|_{\phi_{*}}}_{0\ \text{by the identity}}
++\underbrace{\frac{\partial V_{\mathrm{eff}}}{\partial\phi_{c}}\Big|_{\phi_{*}}}_{0\ \text{by stationarity}}\frac{d\phi_{*}}{d\zeta}=0 .
+$$</p>
+<p>The value is invariant, the location is not, and the curvature inherits the location's dependence. So the vacuum energy is physical, $v$ and $m_{h}^{2}$ computed from a truncated potential are not — and the $\zeta$-variation is the truncation's error bar.</p>
+<p>The pair is not a paradox, and one line shows it: $V(\phi;\zeta)=\tfrac12(\phi-\zeta)^{2}$ has value zero at every $\zeta$ and location $\zeta$. The gauge-dependent potential is that example with a physical reading attached to the value and none to the location. Three consequences follow in the order a computation meets them: the vacuum energy is physical and so is a gauge-independent number in this phase; $v$ is not, so a truncated computation of $v$ must report the $\zeta$ it used and the size of the variation; and $m_{h}^{2}=V_{\mathrm{eff}}''$ inherits the location's dependence, while the pole mass — read from the propagator — does not.</p>
+<h3 id="3-why-there-are-four-parameters">3. Why there are four parameters</h3>
+<p>One per factor of the group, with the neutral sector able to carry its own; the corpus's one common $\zeta$ is the diagonal of a four-dimensional space, and the identity holds in each direction. The strong sector's parameter is independent of the electroweak ones.</p>
+<p>The count is one per simple or Abelian factor, with the neutral sector able to carry its own: three for the electroweak factor and one for the strong sector, or a single common $\zeta$ which is the diagonal of that four-dimensional space. The identity holds in each direction, and the directions do not commute in their effect on $\Gamma$ — which is why varying a common $\zeta$ is a statement about the diagonal and not about the space.</p>
+<h3 id="4-the-mechanism-at-one-loop">4. The mechanism at one loop</h3>
+<p>Only three masses move with $\zeta$: the Goldstone's and the ghost's ($\zeta M^{2}$) and the vector's longitudinal part. The $\zeta$-derivative of $V_{1}$ is a sum over those three, and the logarithms cancel only after the sum is written as $\partial V_{1}/\partial h$ times a coefficient — because each $m_{i}^{2}\propto h^{2}$.</p>
+<p>At a truncation the cancellation is only up to the truncation's error, and that is why the $\zeta$-variation is an error bar. <strong>The identity names which three fields to differentiate.</strong></p>
+<p>The arithmetic is worth keeping: $\partial m_{\xi}^{2}/\partial\zeta=\partial m_{c}^{2}/\partial\zeta=M^{2}$, the ghost's loop enters with a minus from the Berezin measure, and the vector's longitudinal part enters with the coefficient that makes the three combine. The three masses are not equal — the Goldstone's and the ghost's are $\zeta M^{2}$, the transverse vector's is $M^{2}$ — so the logarithms do not cancel term by term; they cancel because each $m_{i}^{2}\propto h^{2}$, so the sum is $\partial V_{1}/\partial h$ times a coefficient.</p>
+<h3 id="5-why-the-nineteen-parameters-escape">5. Why the nineteen parameters escape</h3>
+<p>They are not read from the potential's coefficients. Couplings come from cross sections, masses from poles, angles from asymmetries — and the $\zeta$-dependence cancels in the amplitude between the longitudinal vector, the Goldstone and the ghost. The cost: the potential's coefficients are bookkeeping at a truncation order, and the only gauge-invariant reading of the potential is its value at the minimum.</p>
+<p>Three readings follow and they are the section's point. Couplings come from cross sections, masses from poles, angles from asymmetries — none of them from a coefficient of $V_{\mathrm{eff}}$ at a truncation order. The $\zeta$-dependence cancels in an amplitude between the longitudinal vector, the Goldstone and the ghost. And what does not cancel is a diagnostic rather than an error: a quantity that moves with $\zeta$ by more than the truncation error is a quantity the truncation does not support.</p>
+<h3 id="6-the-background-field-trade">6. The background-field trade</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>ordinary $\Gamma$</th>
+<th>background-field $\Gamma$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge dependence</td>
+<td>controlled by Nielsen</td>
+<td>absent by construction</td>
+</tr>
+<tr>
+<td>good for</td>
+<td>the vacuum's depth, the tower</td>
+<td>beta functions, anomalous dimensions</td>
+</tr>
+<tr>
+<td>identity</td>
+<td>Nielsen</td>
+<td>$Z_{g}=Z_{B}^{-1/2}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The mistake the article prevents: using one and quoting the other's invariance.</p>
+<h2 id="what-to-remember">What to Remember</h2>
+<p>$\zeta\,\partial_{\zeta}\Gamma\propto\delta\Gamma/\delta\phi_{c}$; the depth is invariant, the location is not; observables are invariant, coefficients are not; and the background field buys invariance by changing which object is being computed.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

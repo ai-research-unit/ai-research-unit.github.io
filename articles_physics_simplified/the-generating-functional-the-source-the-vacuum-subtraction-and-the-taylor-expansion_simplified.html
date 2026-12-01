@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Generating Functional: The Source, the Vacuum Subtraction and the Taylor Expansion (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The generating functional is the field integral with an external, non-dynamical source; its derivative is the only definition of a correlator that…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-generating-functional-the-source-the-vacuum-subtraction-and-the-taylor-expansion-simplified"><strong>The Generating Functional: The Source, the Vacuum Subtraction and the Taylor Expansion (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-generating-functional-the-source-the-vacuum-subtraction-and-the-taylor-expansion.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The generating functional $Z[\tilde J_{\Phi}]$ is the field integral with an external, non-dynamical source; its derivative is the only definition of a correlator that survives the first interaction; $Z[0]$ is the vacuum's third level, beside the algebraic idempotent and the Fock vector; the division by $Z[0]$ removes exactly the diagrams with a component carrying no external point, while the logarithm removes the products of components — two different removals that the corpus's phrasing conflates.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-a-source-is-a-probe-not-a-field">1. A source is a probe, not a field</h3>
+<p>The term $\langle\tilde J_{\Phi},\tilde\Xi\rangle$ is added to the exponent and nothing is added to the measure, so $\tilde J_{\Phi}$ does not fluctuate: it changes the <em>question</em>, not the theory. The first derivative of $Z$ is the field's response to a tilt, and that is the only definition of a correlator that does not presuppose the answer — which is why the second rung of the chain is $Z$ and not $G_n$. One derivative brings down $i\frac{2\pi}{h}\tilde\Xi$, so</p>
+<p>$$
+\theta_{\mathrm{act}}:=\frac{2\pi\,\mathrm{Re}\,S}{h},\qquad
+\theta_{\mathrm{src}}:=\frac{2\pi\langle\tilde J_{\Phi},\tilde\Xi\rangle}{h},\qquad
+Z[\tilde J_{\Phi}]=\int\mathcal{D}\tilde\Xi\;\exp\big(i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}\big),
+$$</p>
+<p>both angles real and both over the same $h$. There is no $\hbar$ in any display of the chain.</p>
+<h3 id="2-math12-is-the-vacuum-at-its-third-level">2. $Z[0]$ is the vacuum at its third level</h3>
+<p>The corpus calls three things <em>the vacuum</em>: the minimal idempotent of $\mathbb{B}_{\Psi}$ (the algebra's level), the Fock vector it represents (the promotion's level), and $Z[0]$ (the integral's level). They are one object read at three levels, not three objects. $Z[0]$ is <strong>not one</strong> — setting it to one is a convention that must be declared — and <strong>not zero</strong>: it is the amplitude for the field to return to the vacuum, and it is $\big(\det W_{\mathrm{kinetic}}\big)^{-1/2}$ on the eight real dimensions, the per-mode power $W_{\mathrm{kinetic}}^{-4}$. The configuration that extremises $\Gamma$ is not a fourth level; it is the chart in which the three are written.</p>
+<h3 id="3-the-division-removes-closed-pieces-only">3. The division removes closed pieces only</h3>
+<p>$$
+G_n(\tilde J_{\Phi};x_1,\dots,x_n)=\Big(-i\frac{h}{2\pi}\Big)^{n}\frac{1}{Z[0]}\,\frac{\delta^{n}Z[\tilde J_{\Phi}]}{\delta\tilde J_{\Phi}(x_1)\cdots\delta\tilde J_{\Phi}(x_n)},
+$$</p>
+<p>a section of $\tilde\Xi^{\otimes n}$. The sum over diagrams splits into closed pieces and open ones, and the closed ones factor as $Z[0]$; the division is therefore a combinatorial identity, not a normalisation convention. <strong>But it removes only the pieces with no external point.</strong> A diagram in which every component carries at least one leg survives the division and is still disconnected.</p>
+<h3 id="4-two-symmetry-factors-one-rule">4. Two symmetry factors, one rule</h3>
+<p>For a $\frac{\lambda}{4!}\phi^{4}$ vertex: as a closed diagram (figure-eight) the count is $3$ pairings in $4!$, symmetry factor $\frac18$; as a two-point diagram (tadpole on a line) the count is $12$ contractions in $4!$, symmetry factor $\frac12$. The ratio is four, and four is what the marks bring: of the closed diagram's two pairs, either may be cut open, and the two marks sit on the exposed legs in either order. The rule: <strong>a symmetry factor belongs to the diagram with its external points held fixed and labelled</strong>; the external points are not divided by $n!$, the internal lines are divided by their exchanges.</p>
+<h3 id="5-an-exact-table-because-it-can-be-done">5. An exact table, because it can be done</h3>
+<p>For the one-point theory with $\langle\phi^{2m}\rangle_0=(2m-1)!!/K^{m}$, to first order in $\lambda$:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>value</th>
+<th>reading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\langle\phi^{2}\rangle$</td>
+<td>$\frac{1}{K}-\frac{\lambda}{2K^{3}}$</td>
+<td>propagator plus one tadpole, factor $\frac12$</td>
+</tr>
+<tr>
+<td>$\langle\phi^{4}\rangle$</td>
+<td>$\frac{3}{K^{2}}-\frac{4\lambda}{K^{4}}$</td>
+<td>full, disconnected included</td>
+</tr>
+<tr>
+<td>$\langle\phi^{4}\rangle_c$</td>
+<td>$-\frac{\lambda}{K^{4}}$</td>
+<td>one vertex, four legs, factor $1$</td>
+</tr>
+<tr>
+<td>$3\langle\phi^{2}\rangle^{2}$</td>
+<td>$\frac{3}{K^{2}}-\frac{3\lambda}{K^{4}}$</td>
+<td>the disconnected product</td>
+</tr>
+</tbody>
+</table></div>
+<p>and $-\frac{\lambda}{K^{4}}+\frac{3}{K^{2}}-\frac{3\lambda}{K^{4}}=\frac{3}{K^{2}}-\frac{4\lambda}{K^{4}}$. These are already divided by $Z[0]$, and the disconnected piece is still there — the counter-example to reading $Z^{-1}\delta^{n}Z$ as a connected correlator.</p>
+<h3 id="6-the-logarithm-is-a-second-different-removal">6. The logarithm is a second, different removal</h3>
+<p>$$
+W[\tilde J_{\Phi}]=-i\frac{h}{2\pi}\log Z[\tilde J_{\Phi}],\qquad Z=\exp\Big(\frac{2\pi i}{h}W\Big),
+$$</p>
+<p>and $W$'s coefficients are the connected correlators: the division removes components with no external point, the logarithm removes products of components that each have one. On the $3\times3$ instance with $K=\begin{pmatrix}2&amp;0.3&amp;0\\0.3&amp;1.4&amp;0.2\\0&amp;0.2&amp;1.1\end{pmatrix}$ and $J=(0.5,-0.4,0.9)$: $\xi=K^{-1}J=(0.322647,-0.484316,0.906239)$, $W=\frac12J^{\mathsf T}K^{-1}J=0.58533264$, the second derivative of $\log Z$ is $K^{-1}$, and the second derivative of $Z$ over $Z$ is $K^{-1}+\xi\xi^{\mathsf T}$. <strong>At $J=0$ they coincide and the correlator is the propagator; at $J\ne0$ they differ by exactly the disconnected product.</strong> The Legendre identity then gives $W+\Gamma=1.17066529=J^{\mathsf T}\xi$.</p>
+<h3 id="7-the-sector-split-with-its-condition">7. The sector split, with its condition</h3>
+<p>For the free theory the central kinetic operator factorises everything: $Z_0=Z_-Z_+$, $W=W_-+W_+$, $\Gamma=\Gamma_-+\Gamma_+$. For the interacting theory this holds <strong>exactly when the interaction is a sum of one term per sector</strong>; when the density couples a $\mathbb{B}_{\Phi}$ leg to a $\mathbb{B}_{\Psi}$ leg, only the quadratic part factorises. The fault the corpus is most exposed to is quoting the conclusion without the condition.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not derive the measure, the Gaussian or the Grassmann source; all three are cited from the articles that own them.</li>
+<li>It does not claim $Z[0]=1$; where that is used it is declared as a convention.</li>
+<li>It does not claim the split is unconditional at the interacting rungs.</li>
+<li>It does not develop $\Gamma$; it hands the object to the effective-action article.</li>
+<li>It does not claim a fourth sense of <em>vacuum</em>.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The generating functional is the field integral with an external source, and its derivative is the only definition of a correlator that survives interaction.</li>
+<li>$Z[0]$ is the vacuum's third level — the amplitude, beside the idempotent and the Fock vector — and it is neither one nor zero.</li>
+<li>The division by $Z[0]$ removes exactly the closed pieces, a combinatorial identity and not a convention.</li>
+<li>The logarithm removes a second kind of disconnectedness, and the two removals must not be confused: the exact table shows a divided correlator that is not connected.</li>
+<li>The sector split factorises every functional rung, unconditionally for the quadratic part and conditionally for the interaction.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The generating functional is the object whose derivatives are the correlators, whose value at zero is the vacuum's third level, and whose division and logarithm perform two different removals — the closed pieces and the disconnected products — that the chain's later rungs presuppose.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The derivation of the source-derivative definition against the naive inverse-operator definition.</li>
+<li>The two-vertex count's arithmetic, and the general symmetry-factor rule at its full length.</li>
+<li>The discussion of the closed-time-path exception, where the doubling is of histories and not of sources.</li>
+<li>The summary-of-notation table and the further reading.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

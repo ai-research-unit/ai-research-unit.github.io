@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Chain After the Action: From the Integral to the Cross Section (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Eight rungs carry the promoted field to a number a detector reads — — and each rung is one removal: the integral removes the configuration, the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-chain-after-the-action-from-the-integral-to-the-cross-section-simplified"><strong>The Chain After the Action: From the Integral to the Cross Section (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-chain-after-the-action-from-the-integral-to-the-cross-section.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Eight rungs carry the promoted field to a number a detector reads — $S\to Z[J]\to W[J]\to\Gamma[\Xi_{\mathrm{cl}}]\to\{1\text{PI}\}\to\{\text{amputated}\}\to S_{\mathrm{matrix}}\to\sigma$ — and each rung is one removal: the integral removes the configuration, the logarithm the disconnected part, the Legendre transform the source, amputation the external leg, the mass shell the off-shellness, the square the phase. Two rows of the table are the corpus's own: one factor of $\frac{h}{2\pi}$ in every exponent and never two, and a sector split that factorises every functional rung but dies at the amplitude.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-rungs-not-sections">1. Rungs, not sections</h3>
+<p>A section is a place an article is read; a rung is a step an object passes through. The category's second half was cut along the rungs, but not cleanly enough to be read as one column: the coefficient that records a residue sits two sections after the subtraction that made it, and the cross section — the only rung an experiment sees — has no section at all, because a cross section belongs to a process and not to a chain.</p>
+<h3 id="2-the-eight-rungs-and-what-each-discards">2. The eight rungs and what each discards</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>rung</th>
+<th>functional of</th>
+<th>discarded below</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>$S[\tilde\Xi]$</td>
+<td>the field configuration</td>
+<td>the configuration itself — the integral sums over all</td>
+</tr>
+<tr>
+<td>2</td>
+<td>$Z[\tilde J_{\Phi}]$</td>
+<td>the source</td>
+<td>the disconnected part — $Z[0]$-division leaves one insertion</td>
+</tr>
+<tr>
+<td>3</td>
+<td>$W[\tilde J_{\Phi}]$</td>
+<td>the source</td>
+<td>the source dependence — the transform inverts it</td>
+</tr>
+<tr>
+<td>4</td>
+<td>$\Gamma[\tilde\Xi_{\mathrm{cl}}]$</td>
+<td>the classical field</td>
+<td>the reducible part — a derivative of $\Gamma$ is 1PI</td>
+</tr>
+<tr>
+<td>5</td>
+<td>$\{\Gamma^{(n)}\}$</td>
+<td>the field about the stationary point</td>
+<td>the field dependence — what remains is vertices</td>
+</tr>
+<tr>
+<td>6</td>
+<td>$\{\mathcal M\}$</td>
+<td>the momenta</td>
+<td>the off-shellness — amputation drops the leg</td>
+</tr>
+<tr>
+<td>7</td>
+<td>$S_{\mathrm{matrix}}$</td>
+<td>on-shell momenta and spins</td>
+<td>the phase — the modulus squared is blind to it</td>
+</tr>
+<tr>
+<td>8</td>
+<td>$\sigma$</td>
+<td>the beam and the detector</td>
+<td>nothing; it is the last rung</td>
+</tr>
+</tbody>
+</table></div>
+<p>The discard column is the useful one: it says what each rung <em>cannot</em> tell you, and therefore which rung answers which question a reader brings.</p>
+<h3 id="3-four-functionals-three-operations">3. Four functionals, three operations</h3>
+<p>Integration, logarithm, Legendre transform — that is the whole of rungs 1 to 4, and each operation is stated once and used everywhere. After rung 4 the chain leaves the functionals: the 1PI set is the Taylor coefficients of $\Gamma$, the amputated set divides out the external propagators, the $S$-matrix evaluates them on shell, the cross section squares them. The passage from a functional to a number is not one step but four.</p>
+<h3 id="4-one-factor-of-math14-in-the-exponent-and-never-twice">4. One factor of $\frac{h}{2\pi}$, in the exponent and never twice</h3>
+<p>$\theta_{\mathrm{act}}:=2\pi\,\mathrm{Re}\,S/h$ and $\theta_{\mathrm{src}}:=2\pi\langle\tilde J_{\Phi},\tilde\Xi\rangle/h$, so</p>
+<p>$$
+Z[\tilde J_{\Phi}]=\int\mathcal{D}\tilde\Xi\;\exp\big(i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}\big),\qquad
+W[\tilde J_{\Phi}]=-i\frac{h}{2\pi}\log Z[\tilde J_{\Phi}],
+$$</p>
+<p>and the loop expansion at rung 4 is in powers of $\frac{h}{2\pi}$. The failure the row prevents is a <strong>second symbol</strong>: $e^{iS/\hbar}$ written beside $e^{2\pi iS/h}$ is two symbols for one constant and puts a spurious $2\pi$ into a result. The chain has exactly one place where the quantum enters — the exponent at rung 2 — and the promotion's bracket writes the same constant in another chart.</p>
+<h3 id="5-the-sector-split-factorises-five-rungs-and-not-the-last-three">5. The sector split factorises five rungs and not the last three</h3>
+<p>A central kinetic operator preserves each sector and the sectors are orthogonal under the real form, so</p>
+<p>$$
+Z_0=Z_-Z_+ ,\qquad W=W_-+W_+ ,\qquad \Gamma=\Gamma_-+\Gamma_+ ,
+$$</p>
+<p>and the 1PI set inherits it coefficient by coefficient. The amplitude does not: an external state is labelled by its spin, the spin label is not a sector label, and an amplitude couples a leg of one sector to a leg of the other. The product structure is a property of the functionals and is destroyed the moment a leg is put on shell.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not derive any rung. Every object is an article's, and the table's last column says whose.</li>
+<li>It does not repeat the quantisation hub's sixteen rows, which are the promotion and the state space and not the chain.</li>
+<li>It does not claim the chain is complete: a lattice, a bound state and a non-perturbative statement are all outside it, and the article says so.</li>
+<li>It does not claim the section boundaries are wrong. It claims a reader who wants the chain rather than the shelf needs the eight in one column.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Eight rungs carry the promoted field to a measurable number, in an order that is forced rather than chosen.</li>
+<li>Each rung is a removal — configuration, disconnected part, source, reducible part, field dependence, off-shellness, phase — and no removal is performed twice.</li>
+<li>Four functionals and three operations come first; four sets of numbers and four subtractions come after.</li>
+<li>The corpus's own contribution is one factor of $\frac{h}{2\pi}$ in every exponent and never two, which is what stops a spurious $2\pi$ entering a result.</li>
+<li>Its second is that the sector split factorises every functional rung and dies at the amplitude, which is why the scattering articles are not written twice.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The second half of <em>Biquaternion Universe Action</em> is one chain of eight rungs from the action to the cross section, each rung a stated removal, indexed here in one column with an address for every row.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The argument, rung by rung, that the order cannot be permuted.</li>
+<li>The discussion of why two of the eight addresses sit outside the category.</li>
+<li>The three sections on what the chain does not do, at their full length.</li>
+<li>The summary-of-notation table and the further reading.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

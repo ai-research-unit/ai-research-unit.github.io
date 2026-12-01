@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Regulator and the Subtraction: What a Divergence Is and What Removing It Costs (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A divergence is a property of the counting and not of a term — every factor is finite and their number is not, so the excess has a degree…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-regulator-and-the-subtraction-what-a-divergence-is-and-what-removing-it-costs-simplified"><strong>The Regulator and the Subtraction: What a Divergence Is and What Removing It Costs (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-regulator-and-the-subtraction-what-a-divergence-is-and-what-removing-it-costs.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> A divergence is a property of the counting and not of a term — every factor is finite and their number is not, so the excess has a degree (dimensions) and a locality (the large-momentum region). No regulator preserves every symmetry, and that empty intersection is why anomalies are theorems. The counterterm is a local density of the Lagrangian's own form, and <strong>the closure of the term list is what gives the subtraction a finite place to go</strong> — which is what makes a theory renormalisable, not the smallness of any divergence. And $b_0$ buys the running and only the running.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-divergence-is-in-the-count">1. The divergence is in the count</h3>
+<p>$\Gamma_1=\frac{h}{4\pi}\mathrm{Tr}\log S^{(2)}$, and $\mathrm{Tr}\log S^{(2)}$ is a sum over a continuum of modes of a logarithm of a polynomial. Each summand is finite; the number of summands is not. Two features fix the shape:</p>
+<ul>
+<li><strong>the degree</strong> is the term's dimension minus the spacetime's — it is a property of term and measure together;</li>
+<li><strong>the locality</strong> is that the divergence comes from the region where every loop momentum is large, and there the external dependence is polynomial — that is, <em>local</em>.</li>
+</ul>
+<p>Its address is the Seeley–DeWitt coefficient $a_{d/2}$ of the heat kernel; in $d=4$ that is $a_2$, a local curvature polynomial. The article uses this and does not derive it.</p>
+<h3 id="2-four-regulators-and-the-diagonal-statement">2. Four regulators, and the diagonal statement</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>regulator</th>
+<th>preserves</th>
+<th>costs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>sharp cutoff</td>
+<td>unitarity, causality</td>
+<td>Lorentz and gauge invariance; it makes power divergences visible</td>
+</tr>
+<tr>
+<td>Pauli–Villars</td>
+<td>Lorentz, gauge at one loop</td>
+<td>unitarity (indefinite metric), chiral symmetry</td>
+</tr>
+<tr>
+<td>dimensional</td>
+<td>Lorentz, gauge, chiral at one loop</td>
+<td>supersymmetry, $\gamma_5$ beyond one loop, the $\epsilon$ tensor; power divergences vanish by construction</td>
+</tr>
+<tr>
+<td>zeta function</td>
+<td>diffeomorphism and gauge invariance, the spectral geometry</td>
+<td>power divergences; the mass shell; the finite part is a scheme constant</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>No regulator preserves all of them.</strong> If a classical symmetry $G$ cannot be preserved by any regulator that preserves the rest, every computation breaks $G$ by a term that survives the regulator's removal — and its coefficient is the <em>same</em> in every such regulator, which is why the anomaly is physical. The trace and conformal anomalies are the two faces of this.</p>
+<h3 id="3-the-algebras-regulator-central-therefore-sector-blind">3. The algebra's regulator: central, therefore sector-blind</h3>
+<p>The corpus's cutoff is a condition on the biquaternion norm,
+$$
+\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}\le\Lambda^{2},
+$$
+and the norm is <strong>central</strong>, so the bound is frame-independent <em>and</em> the regulator commutes with the sector projections: it cuts the same shell from $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$. A regulator imposed on one sector's components does not, and that asymmetry survives. <strong>A regulator must be stated centrally if the split is to be preserved.</strong> The RG article's Hermitian-form version gives the same cutoff with no Euclidean rotation — which is what a Lorentzian statement needs.</p>
+<h3 id="4-the-counterterm-is-local-and-the-term-list-is-why">4. The counterterm is local, and the term list is why</h3>
+<p>A counterterm must satisfy the density article's four declarations: same carrier roster, same group and representations, same field content and reality type — and its coefficient is the one that is neither forced, nor required, nor declared but <strong>computed</strong>, since it is the residue. The load-bearing consequence:</p>
+<blockquote>
+<p>Because the term list is finite and closed, the set of possible counterterms is finite and closed. The subtraction has a place to go, and only finitely many places. That is what makes renormalisation a procedure rather than an infinite regress.</p>
+</blockquote>
+<p>A theory whose list does not close needs a new counterterm at every order, and loses predictivity — that, not the size of anything, is what "non-renormalisable" means. A counterterm also never restores a symmetry the regulator broke; that is the anomaly's separate problem.</p>
+<h3 id="5-subtraction-point-scheme-running">5. Subtraction point, scheme, running</h3>
+<p>$$
+\Gamma^{(2)}(p)\big|_{p^2=\mu^2}=\text{tree value},\qquad
+\beta_g=\mu\frac{dg}{d\mu},\qquad
+\Big(\mu\frac{\partial}{\partial\mu}+\beta_g\frac{\partial}{\partial g}+n\gamma\Big)G_n^{\mathrm{ren}}=0 .
+$$</p>
+<p>The point $\mu$ is a choice; the scheme says what is subtracted where (momentum subtraction, MS, $\overline{\mathrm{MS}}$); a change of scheme is a reparametrisation with no dimensionful parameter. <strong>The physics does not run; the description does.</strong> $b_0$ and $b_1$ are scheme-independent, $b_2$ is not.</p>
+<h3 id="6-the-renormalised-correlator">6. The renormalised correlator</h3>
+<p>$$
+G_n^{\mathrm{ren}}=Z_{\phi}^{-n/2}G_n^{\mathrm{bare}}\Big|_{\text{+ counterterm}},
+$$</p>
+<p>finite by construction, non-unique in its finite part, and — the identification the article contributes — <strong>the $Z_{\phi}$ the subtraction fixes and the $\mathcal Z$ LSZ divides out are one constant</strong>, which is why the amplitude is scheme-independent. For the central scalar the trace runs over eight real dimensions, so the residue carries the module's dimension.</p>
+<h3 id="7-what-math22-buys-and-what-it-does-not">7. What $b_0$ buys, and what it does not</h3>
+<p>$$
+\alpha(\mu)=\frac{\alpha(\mu_0)}{1+\frac{b_0}{2\pi}\alpha(\mu_0)\log\frac{\mu}{\mu_0}} .
+$$</p>
+<p>The equation has one free constant, $\alpha(\mu_0)$ — one measurement. So $b_0$ gives the <strong>direction</strong> (its sign, and thus asymptotic freedom or a Landau pole), the <strong>existence and location of a fixed point</strong> (with $b_1$), and <strong>the size of the truncation</strong> — but not the value at any scale, not the range of validity, and nothing about a mass, a mixing angle or a cross section. A $b_0$ without a measurement is a direction, and a direction is not a prediction of a number.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not compute a divergent integral; each computation stays in the article that owns it.</li>
+<li>It does not derive the zeta function, the heat-kernel expansion, the shell integration or $b_0$.</li>
+<li>It does not claim renormalisation is free: the cost is a finite number of measurements, a scale, and the symmetries no regulator could keep.</li>
+<li>It does not claim a renormalisable theory keeps its symmetries.</li>
+<li>It does not claim "finite" means convergent: it means finite order by order in the loop expansion.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A divergence is the counting exceeding the geometry: finite terms, infinite number, a degree from dimensions and a locality from the large-momentum region.</li>
+<li>No regulator keeps every symmetry, and the residue of that failure is the anomaly — physical because it is regulator-independent.</li>
+<li>The corpus's cutoff is a bound on a central scalar, so it preserves the sector split; a non-central regulator does not.</li>
+<li>The counterterm is local and of the density's own form, and the closure of the term list is what gives it a finite place to go — that closure is what "renormalisable" means.</li>
+<li>The subtraction point is a choice and the physics is not, so $b_0$ gives the running and only the running: a direction, not a position.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>A divergence is a counting excess with a local shape, its removal is legitimate because the closed term list gives it finitely many places to go, and the price is one measurement per coefficient plus a scale plus the symmetries no regulator can keep.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The derivation of the degree and locality statements from the heat-kernel expansion.</li>
+<li>The argument that the anomaly's coefficient is regulator-independent, at its full length.</li>
+<li>The three-step argument that the counterterm is not a fudge.</li>
+<li>The scheme table and the discussion of the three schemes the corpus uses without naming.</li>
+<li>The summary-of-notation table and the further reading.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

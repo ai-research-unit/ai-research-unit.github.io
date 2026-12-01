@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Wightman Axioms: Fields as Distributions, the Spectrum Condition and the Reconstruction (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The corpus states its axioms on the Euclidean side only. The Lorentzian axioms — the Wightman axioms — are five conditions on the unordered vacuum…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-wightman-axioms-fields-as-distributions-the-spectrum-condition-and-the-reconstruction-simplified"><strong>The Wightman Axioms: Fields as Distributions, the Spectrum Condition and the Reconstruction (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-wightman-axioms-fields-as-distributions-the-spectrum-condition-and-the-reconstruction.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The corpus states its axioms on the Euclidean side only. The Lorentzian axioms — the Wightman axioms — are five conditions on the unordered vacuum expectations, and only the last has content: positivity is what makes a Hilbert space, and the reconstruction is the quotient by the null space that positivity permits. On the Euclidean side the same five become the Osterwalder–Schrader five, with the pair (spectrum, positivity) collapsing into one inequality — reflection positivity.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-five-axioms">1. The five axioms</h3>
+<p>$W_n(x_1,\dots,x_n)=\langle 0|\hat{\tilde\Xi}(x_1)\cdots\hat{\tilde\Xi}(x_n)|0\rangle$, <strong>unordered</strong> (the time-ordered one is $G_n$, and substituting it makes the locality axiom fail).</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>axiom</th>
+<th>statement</th>
+<th>what it buys</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>W0</strong> temperedness</td>
+<td>$W_n$ is a tempered distribution; fields are smeared, never valued at a point</td>
+<td>a domain</td>
+</tr>
+<tr>
+<td><strong>W1</strong> covariance</td>
+<td>unitary $U$ of the <strong>covering</strong> of the rotor group, vacuum invariant</td>
+<td>kinematics</td>
+</tr>
+<tr>
+<td><strong>W2</strong> spectrum</td>
+<td>$\mathrm{supp}\,\widehat{W_n}\subseteq\bar V^+$: future-directed, non-spacelike momenta; energy bounded below</td>
+<td>particles</td>
+</tr>
+<tr>
+<td><strong>W3</strong> locality</td>
+<td>$W_n$ symmetric in spacelike-separated arguments, minus for odd fields</td>
+<td>microcausality</td>
+</tr>
+<tr>
+<td><strong>W4</strong> positivity</td>
+<td>$\sum_{i,j}\langle f_i,W_{n_i+n_j}f_j\rangle\ge0$</td>
+<td>a Hilbert space</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two chart-specific remarks: the <strong>double cover</strong> is where the spin–statistics minus sign lives (an odd field returns with $-1$ under $2\pi$), and W3 is exactly the propagator articles' statement that the Pauli–Jordan function vanishes outside the light cone.</p>
+<h3 id="2-positivity-is-the-whole-content">2. Positivity is the whole content</h3>
+<p>W0–W3 are smoothness, symmetry and support. W4 is the only inequality, and it is what makes the reconstruction work:</p>
+<ol>
+<li><strong>the pre-Hilbert space</strong>: symbols $\Phi(f_1,\dots,f_n)|0\rangle$ with the form defined by $W_{m+n}$;</li>
+<li><strong>W4</strong>: the form is positive semidefinite;</li>
+<li><strong>the quotient by the null space and completion</strong>: the Hilbert space.</li>
+</ol>
+<blockquote>
+<p>Without positivity the null space is not a subspace, the quotient does not exist, and the construction stops at step two.</p>
+</blockquote>
+<p>Three things fail W4 and pass the rest: a wrong-sign commutator, a formal perturbation series, and a gauge theory without ghosts. <strong>The corpus's ghost sector is the third fix under another name.</strong></p>
+<h3 id="3-the-correspondence-with-osterwalderschrader">3. The correspondence with Osterwalder–Schrader</h3>
+<p>$$
+S_n(\tilde R_{H,1},\dots)=W_n\big((ir'_{t,1},\vec r_1),\dots\big).
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Lorentzian</th>
+<th>Euclidean</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>W0 temperedness</td>
+<td>E0 regularity</td>
+</tr>
+<tr>
+<td>W1 covariance</td>
+<td>E2 invariance</td>
+</tr>
+<tr>
+<td>analyticity of the tube (<em>consequence</em>)</td>
+<td>E1 analyticity (<em>axiom</em>)</td>
+</tr>
+<tr>
+<td><strong>W2 + W4</strong></td>
+<td><strong>E3 reflection positivity</strong></td>
+</tr>
+<tr>
+<td>clustering</td>
+<td>E4 clustering</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The fourth row is the theorem's surprise</strong>: one Euclidean inequality carries both a form and a spectrum, because a positive transfer matrix <em>is</em> a Hamiltonian bounded below. Analyticity moves the other way: a consequence of W2+W4 on the Lorentzian side, an axiom on the Euclidean side because there is no spectrum condition there to derive it from.</p>
+<h3 id="4-one-operation-two-faces-the-corpuss-paragraph">4. One operation, two faces — the corpus's paragraph</h3>
+<p>$$
+\flat\tilde Q=\tilde Q\ \text{on }\mathbb{B}_{\Phi},
+\qquad
+\flat\tilde Q=-\tilde Q\ \text{on }\mathbb{B}_{\Psi}.
+$$</p>
+<p>In the <strong>Euclidean</strong> chart $\flat$ is the reflection's value-map, and its sign on $\mathbb{B}_{\Psi}$ is the sign the reflected field acquires. In the <strong>Lorentzian</strong> chart the same $\flat$ is the conjugation whose fixed and anti-fixed loci <em>are</em> the two sectors, and the sector on which it carries a sign is the one on which the biquaternion norm is indefinite.</p>
+<blockquote>
+<p>Reflection positivity and the Lorentzian positivity axiom are two readings of one operation, because $\flat$ is one map appearing in both — and the sign is the same sign in both readings.</p>
+</blockquote>
+<p>What it is worth: a treatment without the algebra would have two unrelated statements (a reflection's sign, a form's definiteness) and no reason to expect them to coincide. What it is not: a proof of either axiom set — whether $\flat$'s form is <em>positive</em> is still an inequality.</p>
+<h3 id="5-where-the-corpuss-positivity-actually-lives">5. Where the corpus's positivity actually lives</h3>
+<p>W4 needs a form whose null space is a subspace, so it is satisfied by the <strong>real form</strong> $\langle\tilde Q,\tilde Q_1\rangle=2\,\mathrm{Re}\,\mathrm{Sc}(\tilde Q^*\tilde Q_1)$, not by the <strong>biquaternion norm</strong> $\langle\cdot\rangle_\natural$, which is indefinite on $\mathbb{B}_{\Psi}$. The norm's indefiniteness is therefore not a failure of W4; it is a statement about a different object. <strong>Keep the three forms apart</strong>: plain bracket = scalar pairing, subscripted real form = the axiom's, norm = the one with the sign. A display that writes $\langle\tilde\Xi,\tilde\Xi\rangle&lt;0$ and calls it a violation has used the norm where the axiom used the form.</p>
+<h2 id="what-the-axioms-do-not-do">What the Axioms Do Not Do</h2>
+<ul>
+<li><strong>No four-dimensional interacting example</strong> — no axiom set has one, on either side.</li>
+<li><strong>No certification of perturbation theory</strong>: the perturbative $W_n$ satisfy W0–W3 and fail W4; the chain converges (if at all) to something the axioms describe, and the axioms say nothing about the series.</li>
+<li><strong>No dynamics</strong>: the $W_n$ are the theory; the equation of motion is the Schwinger–Dyson property they have.</li>
+<li><strong>No unique vacuum</strong>: clustering is separate, and its failure is what the phase articles study.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Five conditions on the unordered vacuum expectations: temperedness, covariance, spectrum, locality, positivity — and only positivity has content.</li>
+<li>Positivity is what lets the reconstruction quotient by a null space, and the quotient is the Hilbert space.</li>
+<li>On the Euclidean side analyticity becomes an axiom and the pair (spectrum, positivity) becomes one inequality, reflection positivity, which is why a lattice can check it.</li>
+<li>The map behind both positivity statements is the real structure $\flat$, whose sector sign is simultaneously the reflected field's sign and the norm's indefiniteness.</li>
+<li>The corpus's W4 holds for the real form and not for the norm, which is the sentence that keeps its theory from appearing to fail its own axiom.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Five Lorentzian conditions, four of them smoothness and one of them positivity, reconstruct a theory from its vacuum expectations; the same five rotate into the Euclidean ones with the pair (spectrum, positivity) collapsing into reflection positivity, and the map behind both is the real structure $\flat$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The reconstruction's step-by-step uniqueness argument.</li>
+<li>The full statement of the Osterwalder–Schrader theorem and its proof's structure (the companion owns it).</li>
+<li>The analyticity of the tube, derived rather than asserted.</li>
+<li>The relation to the continuum-Yang–Mills assessment's use of the reconstruction.</li>
+<li>The summary-of-notation table and the further reading.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

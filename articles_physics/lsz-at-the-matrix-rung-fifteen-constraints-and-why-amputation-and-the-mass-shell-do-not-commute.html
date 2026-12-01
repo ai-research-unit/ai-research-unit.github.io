@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LSZ at the Matrix Rung: Fifteen Constraints and Why Amputation and the Mass Shell Do Not Commute — Biquaternion Universe</title>
+  <meta name="description" content="The question. The reduction formula is general and the scalar rung is worked. What happens to it at the matrix rung, where the field is a connection and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="lsz-at-the-matrix-rung-fifteen-constraints-and-why-amputation-and-the-mass-shell-do-not-commute"><strong>LSZ at the Matrix Rung: Fifteen Constraints and Why Amputation and the Mass Shell Do Not Commute</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/lsz-at-the-matrix-rung-fifteen-constraints-and-why-amputation-and-the-mass-shell-do-not-commute_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The reduction formula is general and the scalar rung is worked. What happens to it at the matrix rung, where the field is a connection and fifteen first-class constraints stand between the field and its physical states?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{amputate-then-constrain}\neq\text{constrain-then-amputate},
+\qquad
+\Pi_{\mathrm T}K\neq K\,\Pi_{\mathrm T}\ \text{off shell},
+\qquad
+\text{so the residue is taken after the projection and not before.}\;}
+$$</p>
+<p><strong>Three statements.</strong> The fifteen Gauss laws are first-class constraints, each removing one canonical pair, so a connection's sixty components carry thirty physical modes and an external leg at this rung is a transverse mode of two polarisations — fifteen generators against two each. The amputation operator is the quadratic kernel, which is singular along the gauge orbit, so amputation in the unconstrained space is not defined and amputation in the fixed space is gauge-dependent. And the projection onto the constraint surface does not commute with the kernel off shell, so the two orders differ by terms that vanish only at the pole; the reduction is well defined, but only in one order, and the order is the article's subject.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\Xi=0$, at the matrix rung — the fifteen connections of $\mathrm{SU}(4)$ — with the tree-level apparatus and one loop where the residue needs it. The scalar and spin reductions are <a href="the-lsz-reduction-formula-in-biquaternionic-form.html">the general article's</a> and are not repeated.</p>
+<p><strong>Position.</strong> The fourth and last article of the pack, and the one the pack exists for. <a href="the-lsz-reduction-formula-in-biquaternionic-form.html">The LSZ article</a> states the gap in one sentence — <em>the vector and matrix rungs' reductions are not written, and at the matrix rung the reason is structural</em> — and this article is that sentence developed. It sits in the pack and not in the general case because the obstruction is a model's: the broken phase's constraints are eaten.</p>
+<h2 id="the-gap-quoted-and-located">The Gap, Quoted and Located</h2>
+<p>The general article's own sentence is the specification: the four operations — transform each leg, amputate it by the wave operator, put every external momentum on the mass shell, divide by $\sqrt Z$ per leg — act on whatever the rung's field is, and the residue is a matrix in the internal space as soon as the field carries an index. It then says what it does not do: <em>the vector and matrix rungs' reductions are not written, and at the matrix rung the reason is structural: the fifteen Gauss laws mean that not every external leg is a physical state, so the amputation and the on-shell condition do not commute with the constraint.</em></p>
+<p><strong>Why the sentence is a specification and not an apology.</strong> Every clause names an object this article must produce. <em>The fifteen Gauss laws</em>: the temporal component of the Yang–Mills equation, which carries no second time derivative and therefore constrains the canonical data. <em>Not every external leg is a physical state</em>: the counting, sixty components against thirty modes. <em>Amputation and the on-shell condition do not commute with the constraint</em>: an ordering statement, which is the only part of the sentence that needs an argument rather than a count.</p>
+<h2 id="the-counting-sixty-fifteen-thirty-two">The Counting: Sixty, Fifteen, Thirty, Two</h2>
+<p><strong>The count, in one ladder.</strong> A connection carries four components per generator, so $4\times15=60$. Each of the fifteen Gauss laws is first class — it generates one gauge transformation — and each first-class constraint removes one canonical pair, so the constraints remove $2\times15=30$ and leave $30$. Thirty modes over fifteen generators is two per generator, and the two are the transverse polarisations.</p>
+<p>$$
+60\ \text{components}\;\xrightarrow{\;15\ \text{first-class constraints},\;1\ \text{pair each}\;}\;30\ \text{modes}\;=\;15\times2 .
+$$</p>
+<p><strong>What the count is and is not.</strong> It is not a statement about asymptotic states: above $M_{\mathrm{VR}}$ nothing confines, and a coloured state is as asymptotic as a colourless one. It is a statement about the <em>external leg</em> of a reduction: the leg is the field's residue at the pole, and the residue lives on the constraint surface because the constraint is an identity of the theory and not a property of a particular process. A leg that is not transverse is not a leg.</p>
+<p><strong>The second constraint, which only this rung has.</strong> The Gauss law is $\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath t}=g_{4}j_{a,t}$, and its right side is nonzero when there are sources. In an $n$-point amplitude the external legs <em>are</em> the sources, so the constraint must be imposed with the external charges included: the fifteen equations relate the external colour to the field's longitudinal part. At the Abelian rung this is one equation and it decouples; here the fifteen are coupled through the covariant derivative, and the constraint on a multi-leg amplitude is not fifteen copies of one condition.</p>
+<p><strong>The third thing the count does not say.</strong> It does not say that the amplitude is a number. The residue is a matrix in the internal space — the little group's two polarisations times the colour index — and the matrix is the object the reduction returns. A reader who expects a scalar function of the Mandelstam variables at this rung is expecting the scalar rung's answer.</p>
+<h2 id="why-the-two-orders-differ">Why the Two Orders Differ</h2>
+<p><strong>The kernel is singular, and that is the first obstruction.</strong> The amputation operator is the quadratic kernel $K$, whose inverse is the propagator. On the full sixty-dimensional space $K$ has a kernel: the gauge directions, along which the quadratic form vanishes identically, because a pure gauge configuration has $F=0$ and the density is quadratic in $F$. So $K^{-1}$ does not exist on the full space, and "amputate by the wave operator" is undefined until a gauge is fixed.</p>
+<p><strong>The fixing makes it defined and gauge-dependent.</strong> With the fixing, $K_{\zeta}$ is invertible, its inverse is the propagator with the longitudinal part $\zeta$-dependent, and the residue of that inverse at a pole carries $\zeta$. On the transverse subspace the $\zeta$-dependence cancels against the ghost; off it, the longitudinal pole sits at $p^{2}=\zeta M^{2}$, and at $M=0$ — this phase — every pole coincides with the transverse one, so the cancellation is not visible as a separation of poles but only as a cancellation of residues.</p>
+<p><strong>The projection does not commute with the kernel.</strong> Write $\Pi_{\mathrm T}$ for the projector onto the transverse subspace. Off shell,</p>
+<p>$$
+\Pi_{\mathrm T}K\neq K\,\Pi_{\mathrm T},
+$$</p>
+<p>because $K$ carries the background connection and the mass terms, and neither preserves the transverse subspace at a generic momentum. The two orders therefore differ by a term proportional to the longitudinal projector, and that term is finite off shell and vanishes on shell — which is exactly the sense in which the operations <em>do not commute with the constraint</em>: the difference is a contact term supported at the pole.</p>
+<p><strong>The consequence, stated as a prescription.</strong> The reduction at this rung is</p>
+<ol>
+<li><strong>fix</strong> — one parameter $\zeta$, the Faddeev–Popov insertion, the ghosts carried;</li>
+<li><strong>amputate</strong> — with the fixed inverse, leg by leg, in the fixed space;</li>
+<li><strong>project</strong> — onto the constraint surface, with the external charges included in the Gauss law;</li>
+<li><strong>residue</strong> — at the physical pole, on the projected object, and divide by $\sqrt Z$ per leg.</li>
+</ol>
+<p>Step 2 followed by step 3 is not the same as step 3 followed by step 2, and the difference is a term that survives step 4 only if the projection is taken first. That is why the order is a prescription and not a convention.</p>
+<p><strong>Why the scalar rung never sees this.</strong> A scalar has no constraint: $K$ is invertible, $\Pi_{\mathrm T}$ is the identity, and the two orders coincide trivially. The obstruction is created by the constraint and by nothing else, which is why it does not appear in the worked reduction and why it is not a defect of the general formula.</p>
+<h2 id="what-an-amplitude-at-this-rung-can-be">What an Amplitude at This Rung Can Be</h2>
+<p><strong>A matrix, on thirty modes, with the constraint satisfied by the external charges.</strong> The reduction returns $\mathcal{M}_{a_{1}\cdots a_{n}}^{\;\;\,\lambda_{1}\cdots\lambda_{n}}(p_{1},\dots,p_{n})$ — one colour index and one polarisation index per leg — contracted with the external polarisation vectors, and defined only for external data that satisfy the fifteen Gauss laws with the external charges included.</p>
+<p><strong>Four things it can be.</strong></p>
+<ul>
+<li><strong>A tree amplitude from the seven vertex types.</strong> The three-connection, four-connection, fermion–connection, the two scalar–connection vertices, the scalar self-coupling and the Yukawa: the reduction's output is a sum of diagrams built from these, and the seven are <a href="the-tree-level-quantum-apparatus-above-m-vr-seven-vertices-sixteen-scalar-propagators-and-no-loop-to-use-them-in.html">the apparatus article's</a>.</li>
+<li><strong>A colour-ordered object.</strong> The fifteen generators' algebra lets the amplitude be decomposed in a basis of traces, and the decomposition is exact at tree level; the coefficient of each trace is the kinematic part, and it is the kinematic part that the reduction produces most directly.</li>
+<li><strong>A gauge-invariant object on the transverse data.</strong> The $\zeta$-dependence cancels in the projected residue, so the amplitude is a function of the transverse polarisations and of the momenta and of nothing else.</li>
+<li><strong>A one-loop object with the same structure.</strong> The loop corrections change the residue's value and not its index structure, and the divergences are absorbed by the eleven rows — <a href="the-effective-action-of-the-primordial-model-1pi-the-one-loop-potential-and-the-derivative-expansion.html">the counterterm section</a> says why no twelfth structure appears.</li>
+</ul>
+<p><strong>Three things it cannot be.</strong></p>
+<ul>
+<li><strong>A single scalar function.</strong> The residue is a matrix; a scalar answer exists only after contraction with specified external polarisations, and the contraction is part of the process and not of the reduction.</li>
+<li><strong>Defined without the constraint.</strong> An amplitude with a longitudinal external leg is not a gauge-invariant object; it is a gauge artifact whose value depends on $\zeta$, and no choice of $\zeta$ makes it physical.</li>
+<li><strong>A limit of the scalar answer.</strong> Setting the colour indices to a singlet does not reduce this reduction to the scalar one: the constraint survives the singlet projection, because the Gauss law is an equation for the field and not for the colour of the state.</li>
+</ul>
+<h2 id="why-the-obstruction-is-this-models">Why the Obstruction Is This Model's</h2>
+<p><strong>The broken phase eats its constraints.</strong> Below $M_{\mathrm{VR}}$ the electroweak group is broken, three of the four generators' would-be Goldstones are eaten, and the corresponding constraints are solved by the longitudinal components of the $W$ and $Z$. An external leg there is a massive vector with three polarisations and no constraint to satisfy, so the reduction is the scalar reduction with a different little group.</p>
+<p><strong>Above $M_{\mathrm{VR}}$ nothing is eaten.</strong> The group is unbroken, the fifteen connections are massless, and all fifteen constraints stand. There is no Higgs mechanism to convert a constraint into a longitudinal mode, which is why the matrix rung is the corpus's only unbroken non-Abelian rung and why its reduction is the one that has to be written rather than quoted.</p>
+<p><strong>The consequence for the corpus's numbers.</strong> Every amplitude quoted in this phase is quoted as a matrix element between transverse states, and the corpus's cross sections are read from those. The reduction is what makes the reading legitimate; without it the amplitudes are formal expressions whose gauge invariance is assumed rather than shown.</p>
+<h2 id="the-residues-matrix-structure">The Residue's Matrix Structure</h2>
+<p><strong>What the reduction returns, index by index.</strong> With $n$ external legs the residue carries, per leg, one polarisation index and one colour index. The polarisation index runs over the two transverse states, so it is a little-group index; the colour index runs over the fifteen, so it is an adjoint index. The object is therefore a tensor in $\bigl(\mathbb C^{2}\bigr)^{\otimes n}\otimes(\mathrm{adj})^{\otimes n}$, and everything the reduction says is stated about that tensor.</p>
+<p><strong>The polarisation sum is where the constraint is felt.</strong> A cross section contracts the residue with the external polarisation vectors and sums over the two transverse states per leg. The sum is $\sum_{\lambda}\epsilon_{\lambda}\epsilon^{*}_{\lambda}=-\eta+P_{\mathrm T}$ in the appropriate signature, and the projection $P_{\mathrm T}$ is the same projector that the constrained amputation uses. That identity is the reason the prescription is consistent: the amplitude is defined on the projected data, and the cross section sums over exactly that data.</p>
+<p><strong>The colour decomposition, and why it is exact at tree level.</strong> A tree amplitude with $n$ external connections decomposes into a basis of single-trace and multi-trace structures with kinematic coefficients, and the decomposition is exact because the only colour structures a tree diagram can produce are the ones the generators' algebra generates. At one loop the double-trace structures appear and the basis grows; the statement of exactness then applies to the basis and not to the number of coefficients.</p>
+<p><strong>What the matrix structure forbids.</strong> A "squared amplitude" that sums over colours without a colour average, a cross section that contracts a longitudinal polarisation, and a symmetry factor read from the scalar rung: three errors, each of which produces a finite and wrong number. The first two are the projection's, and the third is the residue's: the external legs' automorphism is not the internal diagram's.</p>
+<p><strong>The one thing the residue's structure does not say.</strong> It does not say that the amplitude factorises into a colour part times a kinematic part. That factorisation holds for the leading trace at tree level and fails at subleading colour, where the kinematic coefficients of different traces are related by the Ward identity and not by a product. The distinction is the one the corpus's S-matrix article draws between the ordered and the full amplitude.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>The count closes.</strong> $60$ components, $15$ first-class constraints, $30$ removed, $30$ left, $15\times2$ transverse modes. $\checkmark$</li>
+<li><strong>The kernel is singular precisely along the gauge orbit.</strong> $K$ vanishes on pure gauge because $F=0$ there; the fixing makes it invertible and the inverse's longitudinal part is $\zeta$-dependent. $\checkmark$</li>
+<li><strong>The commutator is nonzero off shell and zero on shell.</strong> $\Pi_{\mathrm T}K-K\Pi_{\mathrm T}$ is longitudinal and finite at generic momentum, vanishes at the pole. $\checkmark$</li>
+<li><strong>The scalar rung is the degenerate case.</strong> $\Pi_{\mathrm T}=\mathbb 1$ and $K$ invertible, so the two orders coincide; the obstruction disappears with the constraint. $\checkmark$</li>
+<li><strong>The broken phase has no such obstruction.</strong> Three constraints eaten, three longitudinal modes, no first-class constraint left at the $W$ and $Z$ legs. $\checkmark$</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>At the matrix rung the fifteen Gauss laws are first-class constraints, and they turn the reduction into a constrained operation. The amputation operator is singular along the gauge orbit and needs a fixing; the projection onto the constraint surface does not commute with it off shell; and the two orders differ by a term that survives the residue only if the projection is taken first. What the reduction returns is a matrix on thirty transverse modes, a colour-ordered object, gauge-invariant on the projected data — and never a scalar function, never defined without the constraint, never a limit of the scalar answer. The obstruction is this model's, because the broken phase eats its constraints and this phase has nothing to eat them.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Pi_{\mathrm T}$</td>
+<td>projector onto the transverse (physical) subspace</td>
+</tr>
+<tr>
+<td>$K$, $K_{\zeta}$</td>
+<td>the quadratic kernel, and its fixed version</td>
+</tr>
+<tr>
+<td>$a_{1}\cdots a_{n}$</td>
+<td>the colour indices of the external legs</td>
+</tr>
+<tr>
+<td>$\lambda_{1}\cdots\lambda_{n}$</td>
+<td>the polarisation indices of the external legs</td>
+</tr>
+<tr>
+<td>$\mathcal{M}$</td>
+<td>the reduced amplitude, a matrix on the external data</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-lsz-reduction-formula-in-biquaternionic-form.html">The LSZ Reduction Formula in Biquaternionic Form</a>, for the four operations and the sentence this article develops.</li>
+<li><a href="the-s-matrix-in-biquaternionic-form.html">The S-Matrix in Biquaternionic Form</a>, for the operator whose matrix element the reduction returns.</li>
+<li><a href="the-tree-level-field-equations-above-m-c-one-sourced-system-and-four-families-that-are-exact.html">The Tree-Level Field Equations Above $M_{\mathrm{VR}}$</a>, for the Gauss law and the fifteen first-class constraints.</li>
+<li><a href="the-tree-level-quantum-apparatus-above-m-vr-seven-vertices-sixteen-scalar-propagators-and-no-loop-to-use-them-in.html">The Tree-Level Quantum Apparatus Above $M_{\mathrm{VR}}$</a>, for the seven vertex types the amplitudes are built from.</li>
+<li><a href="the-effective-action-of-the-primordial-model-1pi-the-one-loop-potential-and-the-derivative-expansion.html">The Effective Action of the Primordial Model</a>, for the counterterm that does not add a row.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

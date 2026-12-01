@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Subtraction and the Nineteen Parameters: What the Counterterms Do Not Add — Biquaternion Universe</title>
+  <meta name="description" content="The question. A reader who has followed the chain to the effective action will look for a twentieth parameter once the loops are counted. Where would it…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-subtraction-and-the-nineteen-parameters-what-the-counterterms-do-not-add"><strong>The Subtraction and the Nineteen Parameters: What the Counterterms Do Not Add</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-subtraction-and-the-nineteen-parameters-what-the-counterterms-do-not-add_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> A reader who has followed the chain to the effective action will look for a twentieth parameter once the loops are counted. Where would it be, and why is it not there?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\delta\mathcal{L}=\sum_{i=1}^{49}Z_{i}\,\mathcal{O}_{i}-\mathcal{L},
+\qquad
+\text{nineteen at every scale, and no twentieth structure — the divergence is absorbed, not added.}\;}
+$$</p>
+<p><strong>Three statements.</strong> The counterterm is an element of the same forty-nine-row span as the density: each divergence multiplies a row that is already written, or a Proca row already counted outside it, and never a structure the list does not have. The nineteen parameters become scale-dependent and their count does not move, because a subtraction changes values and not the list. And the one quantity that does not run at all is the coefficient of the $\theta$ term, for a reason that is topological and not dynamical.</p>
+<p><strong>The scope.</strong> Below $M_{\mathrm{VR}}$, over the forty-nine rows, to one and two loops where a coefficient is quoted, with the tower truncated and the subtraction point at $M_{Z}$ unless stated.</p>
+<p><strong>Position.</strong> The fourth article of the chain, after <a href="the-effective-action-of-the-standard-model-1pi-the-smeft-tower-and-the-quantum-equation-of-motion.html">the effective action</a>. The general statement of what a subtraction is is <a href="the-regulator-and-the-subtraction-what-a-divergence-is-and-what-removing-it-costs.html">The Regulator and the Subtraction</a>'s; the closure of the term list is <em>What May Be an Integrand</em>'s; the scheme-independence of the one-loop coefficient is <a href="the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html">The Second Coefficient</a>'s.</p>
+<h2 id="the-counterterm-is-a-row-not-a-new-row">The Counterterm Is a Row, Not a New Row</h2>
+<p><strong>The closure argument, applied to the quantum theory.</strong> A divergence is a local polynomial in the fields of dimension four or less, because it comes from the short-distance behaviour of a local theory. The admissible local polynomials are exactly the census's rows — the same rule, applied at the same dimension, with the same group. So the divergent part of the one-loop effective action is a linear combination of the rows, and the counterterm that removes it is that combination with coefficients that diverge.</p>
+<p><strong>What "the same span" means concretely.</strong> Eighteen constants carry the forty-seven rows of the density and the nineteenth multiplies none of them; the counterterm's coefficients are the same eighteen, each with a divergent part, plus wavefunction renormalisations that are absorbed into the fields. There is no nineteenth coefficient that a loop produces and the classical list lacks, and there cannot be one without the census's rule being wrong.</p>
+<p><strong>The two rows outside the list.</strong> The Proca rows 48 and 49 are outside the forty-seven and are counted in the forty-nine. Their counterterms are the same story: a mass term for a massive vector is a row the broken phase already writes, and the divergence it needs is its own coefficient, not a new structure.</p>
+<p><strong>Why the argument is not circular.</strong> It does not assume that the theory is renormalisable; it shows that <em>if</em> the divergences are local of dimension four or less, <em>then</em> they lie in the span. The hypothesis is what power counting gives when no constant in the density has negative mass dimension, and none here has: the eighteen constants are dimensionless except the masses, whose dimension one makes them relevant deformations — they move coefficients and introduce no new class of divergence. A constant of negative dimension would fail the hypothesis, produce a divergence outside the span at every order, and that failure is what an effective field theory is.</p>
+<p><strong>What the counterterm is not.</strong> It is not a correction to the physics. It is the statement that the parameters in the Lagrangian are not the measured ones: the measured ones are the sums of the Lagrangian's and the counterterm's, and the split between them is the subtraction point's choice and not the theory's.</p>
+<h2 id="nineteen-at-every-scale">Nineteen at Every Scale</h2>
+<p><strong>The count, restated with its rungs.</strong> Forty-seven rows inside the list, forty-nine numbered, fifty-three vertices, twenty blocks, eighteen constants and nineteen parameters of which one multiplies no row. The arithmetic closes as $4+8+17+18=47$, $47+2=49$, $47+6=53$, $47-11-8-8=20$, $18+1=19$. None of these numbers is affected by a loop: a loop is not a row, and a counterterm is a row's coefficient.</p>
+<p><strong>What does move.</strong> Every one of the eighteen constants acquires a scale dependence, and the fields acquire anomalous dimensions. The gauge couplings run with their $b_{0}$'s — $b_{0}=7$ for $\mathrm{SU}(3)$ at six flavours, $11-\tfrac23\times6$ — the quartic and the Yukawas run with their own coefficients, and the masses run with the mass anomalous dimension, which is not the field's.</p>
+<p><strong>The three statements a reader should be able to keep apart.</strong></p>
+<ul>
+<li><strong>A coefficient's value is scale-dependent.</strong> The number written at $M_{Z}$ is not the number written at $1\ \mathrm{TeV}$, and both are correct.</li>
+<li><strong>The list of coefficients is scale-independent.</strong> Eighteen and one at every scale, because the divergence of a coefficient is a coefficient and not a structure.</li>
+<li><strong>The measured value is a combination.</strong> The measured coupling is the Lagrangian's plus the counterterm's, and neither alone is measurable; what is measurable is the cross section, and the scheme dependence cancels in it.</li>
+</ul>
+<p><strong>The one coefficient that does not run.</strong> The $\theta$ term's is fixed by topology: $\theta$ is the coefficient of $\frac{g_{s}^{2}}{32\pi^{2}}F\tilde F$, whose integral is an integer, so a change of scale cannot change it continuously. It is not renormalised at any order, and the reason is not a cancellation between diagrams — it is that the operator's integral counts a winding and a winding is not a number that runs. The corpus's anomaly article states this in one sentence and it is the only place in this phase where a coefficient is exactly fixed.</p>
+<p><strong>What the statement costs.</strong> Nothing in the count of parameters, and one thing in the interpretation: $\theta$ is not a coupling in the same sense as the others, and a reader who puts it in the running's list will find that its beta function is zero for a reason the list does not have.</p>
+<h2 id="the-anomalous-dimensions">The Anomalous Dimensions</h2>
+<p><strong>Where they enter.</strong> A subtraction that changes the fields' normalisation changes every correlator, and the statement that physics is scale-independent becomes a relation among the coefficient's running, the fields' rescaling and the explicit scale dependence. That relation is the Callan–Symanzik equation, and the anomalous dimensions are its coefficients.</p>
+<p><strong>Three statements about them.</strong></p>
+<ul>
+<li><strong>They are not new parameters.</strong> A $\gamma$ is a function of the couplings, computed from the same divergences, and it carries no independent measurement. A theory with $n$ couplings has $n$ beta functions and as many anomalous dimensions as fields, and the second list is not a second parameter count.</li>
+<li><strong>They can be scheme-dependent, and the beta functions' leading terms are not.</strong> The one-loop coefficient of a beta function is the same in every mass-independent scheme, which is <a href="the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html">The Second Coefficient</a>'s statement; the anomalous dimensions' leading terms share the property, and the next orders do not.</li>
+<li><strong>They carry the mass's running, which is not the field's.</strong> The mass anomalous dimension of a fermion is not the fermion's field anomalous dimension, and the difference is the reason a mass ratio can run even when the masses are defined at one scale.</li>
+</ul>
+<p><strong>What they do to the nineteen.</strong> They make the count a count of functions and not of numbers: nineteen coefficients at a scale is nineteen functions of the scale, fixed by nineteen numbers at one scale plus the beta functions. The count is still nineteen; what has changed is that "the parameters" now means a trajectory and not a point.</p>
+<h2 id="what-the-tower-adds-and-why-it-is-not-a-renormalisation">What the Tower Adds, and Why It Is Not a Renormalisation</h2>
+<p><strong>The distinction, in one line.</strong> A counterterm absorbs a divergence into a structure the list already has; a tower coefficient is a finite number that multiplies a structure the list does not have at dimension four.</p>
+<p><strong>Three differences, each worth a paragraph.</strong></p>
+<ul>
+<li><strong>The coefficient is finite.</strong> A tower coefficient $C_{i}/\Lambda^{2}$ is a matching datum — a number computed from the heavy theory or measured — and it is not divergent. It is the residue of a heavy field's exchange, not the subtraction of a short-distance divergence.</li>
+<li><strong>The structure is new.</strong> A dimension-six operator is a structure the census's rule excluded by dimension, and its counterterm, if any, is a dimension-six counterterm. The tower renormalises itself: the divergences of a dimension-six operator are absorbed by dimension-six operators, and the flow mixes the tower's members among themselves and with the dimension-four rows.</li>
+<li><strong>The flow is a mixing, not a diagonal running.</strong> A dimension-six operator's coefficient runs with a beta function that receives contributions from dimension-four couplings and from other dimension-six coefficients, so the tower's flow is a matrix and not a list of numbers. That matrix is the anomalous-dimension matrix of the tower, and it is the reason a truncation at dimension six is a truncation of a system and not of a scalar.</li>
+</ul>
+<p><strong>What the tower does to the count of parameters.</strong> It adds coefficients and it does not add parameters of the Standard Model. The distinction is the article's: the Standard Model's nineteen are the coefficients of the dimension-four rows at a scale; the tower's coefficients are the parameters of the <em>effective</em> theory, and every one of them is either measured, matched to a heavy theory, or set to zero by a truncation. A count that puts the tower's coefficients into the Standard Model's list is a count of a different theory.</p>
+<p><strong>Why this answers the reader's question.</strong> The twentieth parameter a reader looks for after the loops is either a counterterm — and then it is one of the nineteen's divergent parts, not a twentieth — or a tower coefficient — and then it is not a Standard Model parameter. There is no third possibility, because the closure argument leaves no structure for one.</p>
+<h2 id="the-subtraction-point-and-what-the-scheme-does-not-touch">The Subtraction Point, and What the Scheme Does Not Touch</h2>
+<p><strong>The choice.</strong> The subtraction point is where the renormalised constants are defined, and the scheme is how the finite parts are fixed. Three schemes are in play in the corpus: the modified minimal subtraction of the gauge sector, the on-shell definition of the masses, and the $\overline{\mathrm{MS}}$ of the running couplings. The three are not rival theories; they are three readings of the same trajectory.</p>
+<p><strong>What is scheme-independent.</strong> The one-loop coefficients of the beta functions, the ratios of masses at a common scale in the limit where the masses' anomalous dimensions coincide, and every cross section. The pole of a propagator and the residue at it are physical and are scheme-independent; the mass parameter that appears in the Lagrangian is not.</p>
+<p><strong>What is not.</strong> The values of the nineteen at a fixed scale, the position of the minimum of $V_{\mathrm{eff}}$ when read off a truncated potential, and the finite part of any counterterm. A comparison of two computations in two schemes is a comparison of two conventions, and the difference is the finite part's.</p>
+<p><strong>The one place the choice bites in this corpus.</strong> The matching at $M_{\mathrm{VR}}$: above it the running is the primordial one with $b_{0}=\frac{34}{3}$, below it the Standard Model's, and the matching condition is what makes the two trajectories one trajectory. A number carried across the boundary without the condition is a number in the wrong scheme at the wrong scale, which is the most common error this chain can make and the one the primordial article's matching section exists to prevent.</p>
+<h2 id="the-mass-parameter-and-the-pole-one-parameter-two-numbers">The Mass Parameter and the Pole: One Parameter, Two Numbers</h2>
+<p><strong>The distinction the count turns on.</strong> The nineteen include the masses, and a mass is one parameter — but it has two customary values, the Lagrangian's $\overline{\mathrm{MS}}$ mass $m(\mu)$ and the pole mass $M_{\rm pole}$. They are related by a finite conversion,</p>
+<p>$$
+M_{\rm pole}=m(\mu)\Bigl[1+\frac{4}{3}\frac{\alpha_{s}(\mu)}{\pi}+\frac{\alpha_{s}(\mu)}{\pi}\ln\frac{\mu^{2}}{m^{2}}+\cdots\Bigr],
+\qquad\text{and at }\mu=m\ \text{the logarithm vanishes,}
+$$</p>
+<p>so the conversion at the mass's own scale is the single number $\tfrac43\alpha_{s}/\pi$ plus corrections. The relation introduces no parameter. That is the point of the section: a reader who sees two numbers for the top quark may conclude there are two parameters, and there is one.</p>
+<p><strong>Why the conversion is finite and the divergence is not its business.</strong> The pole is a physical singularity of the propagator; the $\overline{\mathrm{MS}}$ mass is a coefficient at a scale. The difference between them is a finite part of a self-energy, computed at the same order as the propagator's residue, and it is scheme-dependent while the pole is not. The divergence that renormalises the mass is a different object: it is absorbed into $Z_{m}$, and the residual finite difference is the conversion.</p>
+<p><strong>Three consequences for the count.</strong></p>
+<ul>
+<li><strong>The conversion is not a matching.</strong> A matching relates two theories at a scale; a conversion relates two definitions inside one theory. Confusing them produces a spurious parameter and a spurious scale.</li>
+<li><strong>The conversion's size is a truncation diagnostic.</strong> The $\alpha_{s}/\pi$ term is about four per cent at the top's mass, and the next order is smaller by another $\alpha_{s}/\pi$; a conversion quoted to more digits than that is quoting the scheme's constants, not the physics.</li>
+<li><strong>The Yukawa is the same story one step removed.</strong> $y_{t}$ is defined at a scale and $m_{t}$ is $y_{t}v/\sqrt2$, so the top's mass conversion and the Yukawa's running are one chain of two finite steps, and neither adds an entry to the list.</li>
+</ul>
+<p><strong>What the section forecloses.</strong> The count of twenty that a reader reaches by adding the pole masses to the $\overline{\mathrm{MS}}$ masses. The nineteen are coefficients at one scale; the poles are observables; and an observable is a function of the coefficients and not a coefficient. The corpus's own count is the coefficients', and the reason it is stated as a count of rows is that rows are what a Lagrangian has.</p>
+<h2 id="two-loops-and-what-the-second-coefficient-does">Two Loops, and What the Second Coefficient Does</h2>
+<p><strong>The statement being checked.</strong> The first beta coefficient is scheme-independent, and the second is not unless the scheme is specified. <a href="the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html">The Second Coefficient</a> states the general result; what the model adds is which coefficients are in play and what the second one changes.</p>
+<p><strong>The numbers, at this rung.</strong> $b_{0}=7$ for $\mathrm{SU}(3)$ at six flavours; the two-loop coefficient adds a term proportional to $b_{1}$, and the solution of the two-loop equation is implicit rather than logarithmic — the coupling is not a function of $\ln\mu$ alone but of a function of $\alpha_{s}$ times $\ln\mu$. Three consequences:</p>
+<ul>
+<li><strong>The one-loop result is the leading term of an expansion in $\alpha_{s}$.</strong> At $\alpha_{s}\sim0.1$ the second term is ten per cent of the first, which is the size the corpus's error bars are built to hold.</li>
+<li><strong>The scheme's specification matters at two loops and not at one.</strong> The $\overline{\mathrm{MS}}$ coefficient is the one the corpus quotes, and a conversion to another scheme requires the one-loop matching of the coupling — a finite shift, not a divergence.</li>
+<li><strong>The two-loop coefficient does not add a parameter.</strong> It is a function of the same couplings, computed from the same divergences at the next order, and the list of nineteen is unchanged.</li>
+</ul>
+<p><strong>Why the second coefficient is worth an article and a section.</strong> Because the statement "the coupling runs" is a one-loop statement, and the statement "the coupling's running is scheme-independent" is a one-loop statement too. At two loops both become conditional, and a reader who carries a two-loop number from one scheme to another without the conversion carries a wrong number that looks right. The corpus's convention — quote the scheme with the number — is the whole content of the section.</p>
+<p><strong>The electroweak sector's version.</strong> The quartic's and the Yukawas' two-loop coefficients are larger relative corrections than the gauge couplings', because the top Yukawa enters the quartic's running at one loop already. That is the reason a stability computation at large field needs two loops while a coupling's running at $M_{Z}$ does not.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>The span closes.</strong> The divergent part of the one-loop effective action is a local polynomial of dimension four or less, hence a linear combination of the forty-nine numbered rows. $\checkmark$</li>
+<li><strong>The counts are unchanged by loops.</strong> $47,49,53,20,18,19$ as in the density; a loop is not a row and a counterterm is a row's coefficient. $\checkmark$</li>
+<li><strong>$\theta$ does not run.</strong> Its operator's integral is an integer; no continuous change of scale can move it. $\checkmark$</li>
+<li><strong>The tower's coefficients are finite and new.</strong> $C_{i}/\Lambda^{2}$ from matching, dimension-six operators renormalising among themselves, a matrix flow. $\checkmark$</li>
+<li><strong>The scheme cancels in observables.</strong> Pole, residue and cross section are scheme-independent; the Lagrangian's constants are not. $\checkmark$</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The counterterm is an element of the same span as the density, so a subtraction changes the values of the nineteen and adds no structure: eighteen constants carry the rows, the nineteenth multiplies none, and no loop produces a twentieth. The parameters become functions of the scale, the anomalous dimensions carry the fields' rescaling, and the count stays nineteen. $\theta$'s coefficient is the one thing that does not run, for a topological reason. The tower adds finite coefficients of new structures and is not a renormalisation; its flow is a mixing matrix. And the subtraction point is a convention whose finite parts cancel in every observable — with the matching at $M_{\mathrm{VR}}$ the one place where the convention must be stated.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\delta\mathcal{L}$</td>
+<td>the counterterm, a combination of the rows</td>
+</tr>
+<tr>
+<td>$Z_{i}$</td>
+<td>the renormalisation constant of row $i$</td>
+</tr>
+<tr>
+<td>$\gamma$</td>
+<td>the anomalous dimension of a field</td>
+</tr>
+<tr>
+<td>$C_{i}/\Lambda^{2}$</td>
+<td>a tower coefficient, finite and new</td>
+</tr>
+<tr>
+<td>$\mu$</td>
+<td>the subtraction point</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-effective-action-of-the-standard-model-1pi-the-smeft-tower-and-the-quantum-equation-of-motion.html">The Effective Action of the Standard Model</a>, for the two series.</li>
+<li><a href="the-regulator-and-the-subtraction-what-a-divergence-is-and-what-removing-it-costs.html">The Regulator and the Subtraction</a>, for what a divergence is and what removing it costs.</li>
+<li><a href="the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html">The Second Coefficient</a>, for the scheme independence at one and two loops.</li>
+<li><a href="the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html">The Complete Lagrangian Density of the Standard Model</a>, for the counts.</li>
+<li><a href="anomalies-and-anomaly-cancellation.html">Anomalies and Anomaly Cancellation</a>, for the $\theta$ term and its topological immunity.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

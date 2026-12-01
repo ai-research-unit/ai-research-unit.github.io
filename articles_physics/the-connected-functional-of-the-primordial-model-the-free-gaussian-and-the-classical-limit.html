@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Connected Functional of the Primordial Model: The Free Gaussian and the Classical Limit — Biquaternion Universe</title>
+  <meta name="description" content="The question. The model&#x27;s is one integral. What is its logarithm, and what does the tree-level part of it say?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-connected-functional-of-the-primordial-model-the-free-gaussian-and-the-classical-limit"><strong>The Connected Functional of the Primordial Model: The Free Gaussian and the Classical Limit</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-connected-functional-of-the-primordial-model-the-free-gaussian-and-the-classical-limit_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The model's $Z$ is one integral. What is its logarithm, and what does the tree-level part of it say?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;W[\tilde J]=\tfrac12\bigl\langle J,\;K^{-1}J\bigr\rangle+\mathcal{O}\bigl(y,\lambda\bigr),
+\qquad
+K=\mathrm{diag}\bigl(K_{A},\,K_{\xi},\,K_{\Xi}\bigr),
+\qquad
+W_{\mathrm{tree}}=S[\Xi_{\mathrm{cl}}]+\langle J,\Xi_{\mathrm{cl}}\rangle;\;}
+$$</p>
+<p>three kernels, no mixing between them, and the tree-level connected functional is the sourced classical action read at the solution of the sourced field equations.</p>
+<p><strong>Two statements.</strong> The Gaussian factorises over the three carriers because the quadratic part of the primordial density does not mix a connection with a fermion or a scalar with a connection at two points — the content's quantum numbers forbid it and the census says so. And the classical limit of $W$ is not a separate computation: it is the Legendre transform of the classical action, which is what makes the tree-level field equations of this phase the stationary conditions of the connected functional.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\Xi=0$, at loop order zero for the second half of the article and at one loop only where the determinants are quoted. The propagators are cited and not recounted.</p>
+<p><strong>Position.</strong> The second article of the pack, after <a href="the-generating-functional-of-the-primordial-model-sources-for-the-quartet-the-eight-and-the-fifteen.html">the generating functional</a>. The general statements are <a href="the-generating-functional-the-source-the-vacuum-subtraction-and-the-taylor-expansion.html">the general article</a>'s — the logarithm, the connected correlators, the exponential formula — and the convexity is <a href="the-generating-functional-and-the-effective-action-in-biquaternionic-form.html">the effective action</a>'s condition read on this potential.</p>
+<h2 id="the-gaussian-about-math5">The Gaussian About $\Xi=0$</h2>
+<p><strong>One integral, three blocks.</strong> The quadratic part of the primordial density is a sum of three terms, one per carrier, and no term pairs two carriers:</p>
+<p>$$
+\mathcal{L}^{(2)}=\tfrac12 A_{a}\bigl(\Box\,\delta_{ab}\bigr)A_{b}+\bar\xi_{\alpha}\bigl(i\slashed\partial\bigr)_{\alpha\beta}\xi_{\beta}-\mu_{\Xi}\operatorname{tr}\Xi^{2}-\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)^{2}.
+$$</p>
+<p>The first term is the connection's, with the fifteen generators' Killing form in the trace normalisation the machinery fixes; the second is the eight Weyl fields', one first-order operator each; the third is the scalar's, with two coefficients and not one.</p>
+<p><strong>Why no mixing is a statement and not a convenience.</strong> A two-point term pairing $A$ with $\Xi$ would have to be a Lorentz scalar, invariant under $\mathrm{SU}(4)$, built from one connection and two scalars — that is, a term of the form $A_{\imath}\operatorname{tr}(\Xi D_{\imath}\Xi)$, which carries a derivative and is a three-point structure, not a two-point one. The census's row list is the proof: no admissible row pairs a connection with one scalar without a derivative, and a derivative at two points is a momentum factor and not a mass mixing. The same argument forbids a $\bar\xi\xi A$ mass term and a $\bar\xi\xi\Xi$ term at two points beyond the Yukawa, which is a three-point vertex.</p>
+<p><strong>So the kernel is block diagonal and the Gaussian is three Gaussians.</strong> Writing $K$ for the quadratic operator and $K^{-1}$ for its inverse on each block,</p>
+<p>$$
+W[\tilde J]=\tfrac12\bigl\langle J_{\Xi},K_{\Xi}^{-1}J_{\Xi}\bigr\rangle+\tfrac12\bigl\langle J_{A},K_{A}^{-1}J_{A}\bigr\rangle+\bigl\langle \bar J_{\bar\xi},K_{\xi}^{-1}J_{\xi}\bigr\rangle+\mathcal{O}\bigl(y,\lambda_{1},\dots,\lambda_{4}\bigr),
+$$</p>
+<p>with the fermionic term carrying the Berezin pairing and the sign that goes with it. The $\mathcal{O}$ is not small in the model — the quartics are not parametrically weak — it is the loop order, and it is the expansion in $\frac{h}{2\pi}$ and not in a coupling.</p>
+<p><strong>The inverse kernels are the propagators, and they are the band's.</strong> Fifteen massless connections, eight massless Weyl fields, sixteen scalars: fifteen at $m^{2}=\mu_{\Xi}$ and the trace direction at $m^{2}=\mu_{\Xi}+4\mu_{s}$. The list is <a href="the-tree-level-quantum-apparatus-above-m-vr-seven-vertices-sixteen-scalar-propagators-and-no-loop-to-use-them-in.html">the tree-level apparatus</a>'s, and this article cites it rather than writing sixteen propagators again: what the connected functional adds is the statement that these sixteen masses are the eigenvalues of one block, and that the block's two values are the two masses of <a href="the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third.html">the mass article</a>.</p>
+<p><strong>The four is $\operatorname{tr}\mathbb 1$.</strong> The trace direction is one real field, and its mass differs from the fifteen by $4\mu_{s}$ because $\operatorname{tr}\Xi^{2}$ and $(\operatorname{tr}\Xi)^{2}$ separate on the identity: along $\Xi=c\,\mathbb 1$, $\operatorname{tr}\Xi^{2}=4c^{2}$ and $(\operatorname{tr}\Xi)^{2}=16c^{2}$, so the coefficient along the trace is $\mu_{\Xi}+4\mu_{s}$ and the $4$ is the dimension of the defining representation. That is the only numerical statement the Gaussian makes that a reader cannot read off the density.</p>
+<h2 id="the-classical-limit">The Classical Limit</h2>
+<p><strong>$W$ at tree level is a Legendre transform, and the transform of the action is the action.</strong> At order zero in $\frac{h}{2\pi}$ the integral is its saddle,</p>
+<p>$$
+Z[\tilde J]\;\longrightarrow\;\exp\Bigl(i\frac{2\pi}{h}\bigl(S[\Xi_{\mathrm{cl}}]+\langle J,\Xi_{\mathrm{cl}}\rangle\bigr)\Bigr),
+\qquad
+W_{\mathrm{tree}}[\tilde J]=S[\Xi_{\mathrm{cl}}]+\langle J,\Xi_{\mathrm{cl}}\rangle,
+$$</p>
+<p>where $\Xi_{\mathrm{cl}}$ solves $\delta S+\langle J,\delta\Xi\rangle=0$. The two statements to keep apart are that $S[\Xi_{\mathrm{cl}}]$ is the action evaluated at the sourced solution, and that $\Gamma_{\mathrm{tree}}$ — the Legendre transform of $W_{\mathrm{tree}}$ — is $S$ itself. The first is a number for each source; the second is the statement that the effective action's tree part is the classical action, which is why the loop expansion of $\Gamma$ begins at one loop and not at zero.</p>
+<p><strong>The stationary conditions are the model's field equations.</strong> $\delta S+\langle J,\delta\Xi\rangle=0$ is the sourced system of <a href="the-tree-level-field-equations-above-m-c-one-sourced-system-and-four-families-that-are-exact.html">The Tree-Level Field Equations Above $M_{\mathrm{VR}}$</a>: one sourced Yang–Mills equation, one covariant matrix wave equation, sixteen first-order Weyl systems. The identification is line by line and not by analogy — the connection's equation carries the current built from the fermions and from the scalar's covariant derivative, and that same current is what a derivative of $W$ with respect to $J_{A}$ returns.</p>
+<p><strong>Three consequences, each worth a line.</strong></p>
+<ul>
+<li><strong>The classical limit does not linearise the model.</strong> The Yang–Mills equation is sourced, nonlinear and coupled, so $W_{\mathrm{tree}}$ is not a Gaussian in the sources even though its quadratic part is. The Gaussian of the previous section is the $J^{2}$ term; the rest of $W_{\mathrm{tree}}$ is the interaction, resummed into the solution.</li>
+<li><strong>The four exact families survive the transform.</strong> The trace direction, the constant background, the force-free limit and the eikonal corner are exact solutions of the sourced system, so at those configurations $W_{\mathrm{tree}}$ is exact and not a truncation. That is the sentence that makes the classical limit of this model more than a definition.</li>
+<li><strong>The source is what makes the saddle unique.</strong> Without a source the saddle is a family — the gauge orbit of $\Xi=0$ — and the Legendre transform is not defined. With an external source in each of the four carriers the saddle is unique modulo the gauge, and the transform is taken after the fixing, which is why the fixing sits in $Z$ and not in $W$ alone.</li>
+</ul>
+<h2 id="the-second-derivative-and-the-legendre-pair">The Second Derivative, and the Legendre Pair</h2>
+<p><strong>The check that ties $W$ to $\Gamma$ without a loop.</strong> In the Gaussian the Legendre transform is computable in closed form, and it is worth doing once because the result is the statement every later rung uses:</p>
+<p>$$
+W[J]=\tfrac12\langle J,K^{-1}J\rangle
+\quad\Longrightarrow\quad
+\phi_{\mathrm{cl}}=K^{-1}J,\qquad
+\Gamma[\phi_{\mathrm{cl}}]=\langle J,\phi_{\mathrm{cl}}\rangle-\tfrac12\langle J,K^{-1}J\rangle=\tfrac12\langle \phi_{\mathrm{cl}},K\phi_{\mathrm{cl}}\rangle .
+$$</p>
+<p>The transform is a difference of two bilinears and returns one half of the first: the two functionals are one quadratic form read in two variables, and the second derivatives are $\Gamma^{(2)}=K$ and $W^{(2)}=K^{-1}$, which is the involution stated in derivatives. This is the exact content of the sentence $\Gamma_{\mathrm{tree}}=S$, at the order where the action <em>is</em> its quadratic part.</p>
+<p><strong>Where the two differ off the Gaussian, and by how much.</strong> Beyond the quadratic term the transform is implicit: $\phi_{\mathrm{cl}}$ solves $\phi+\partial V/\partial\phi=J$ rather than $\phi=K^{-1}J$, and the transform's value is no longer one half of a bilinear. The difference is the interaction's, and it is not small in this model — $\lambda_{1}$ is not a perturbation parameter — which is why the corpus writes the classical limit as a saddle and not as a series.</p>
+<p><strong>Three readings of the pair, each used later in the pack.</strong></p>
+<ul>
+<li><strong>The kernel is the mass matrix.</strong> $W^{(2)}$'s poles are the particles, so the propagator table is a statement about the second derivative of the connected functional and not an independent object.</li>
+<li><strong>The inverse is taken block by block.</strong> Because no two-point row pairs two carriers, $K^{-1}$ is the direct sum of three inverses, and $\Gamma$'s quadratic part is the sum of three terms. A mixing would make the transform a matrix inversion of a coupled system; the census's silence on cross-carrier two-point rows is what makes it three.</li>
+<li><strong>The sign of the quadratic form is the stability.</strong> $W$ is concave and $\Gamma$ convex in the same variable, and the eigenvalues' signs are the same statement read twice. That is the next section's condition, and it is a property of $K$ and not of the potential's shape at large field.</li>
+</ul>
+<p><strong>What the pair does not do at this rung.</strong> It does not renormalise. The Gaussian's $K^{-1}$ is the bare propagator, and its loop integrals diverge in four dimensions; the subtraction is <a href="the-effective-action-of-the-primordial-model-1pi-the-one-loop-potential-and-the-derivative-expansion.html">the third article</a>'s, and the divergence is why the second derivative is a distribution rather than a function at coincidence.</p>
+<h2 id="stability-as-convexity">Stability as Convexity</h2>
+<p><strong>The condition is positivity of a Hessian, and the Hessian is the mass matrix.</strong> $\Gamma^{(2)}$ at $\Xi=0$ is the quadratic operator of the density, whose scalar block is</p>
+<p>$$
+\bigl(K_{\Xi}\bigr)_{ij,kl}=\mu_{\Xi}\bigl(\delta_{il}\delta_{jk}-\tfrac14\delta_{ij}\delta_{kl}\bigr)+\bigl(\mu_{\Xi}+4\mu_{s}\bigr)\tfrac14\delta_{ij}\delta_{kl},
+$$</p>
+<p>in the basis that separates the traceless part from the trace. Its eigenvalues are $\mu_{\Xi}$ on the fifteen and $\mu_{\Xi}+4\mu_{s}$ on the one, so</p>
+<p>$$
+\Gamma\text{ convex at }\Xi=0\iff \mu_{\Xi}&gt;0\ \text{and}\ \mu_{\Xi}+4\mu_{s}&gt;0,
+$$</p>
+<p>and the corpus's stronger pair $\mu_{\Xi}&gt;0$, $\mu_{s}&gt;0$ is sufficient and is what the potential's own article assumes.</p>
+<p><strong>Convexity is convexity in the real form.</strong> The comparison of two module elements is made through $\langle\cdot,\cdot\rangle$, the positive-definite Hilbert–Schmidt form, and on the sixteen real components this is ordinary convexity of a function of sixteen variables. The sector signs belong to the indefinite form and not to this one; a reader who confuses the two will conclude that a positive Hessian is not positive, which is the one error this section exists to prevent.</p>
+<p><strong>What convexity does and does not buy.</strong> It buys a unique saddle for each source, hence a well-defined Legendre transform, hence $W$ and $\Gamma$ as functions rather than as correspondences. It does not buy stability of the <em>broken</em> phase, does not survive to a background where the potential's minimum moves, and says nothing about the region where the one-loop term overtakes the tree term — at $\rho\gtrsim9\mu$ at $\lambda_{1}=1$, where the logarithm is already larger than the quartic and the expansion is not an expansion.</p>
+<p><strong>The physical reading, in one sentence.</strong> $\mu_{\Xi}&gt;0$ and $\mu_{\Xi}+4\mu_{s}&gt;0$ say that the symmetric point is a minimum of the primordial potential, which is <a href="the-primordial-potential-one-symmetric-minimum-above-m-c.html">The Primordial Potential</a>'s statement, read here as a property of the connected functional rather than of the potential alone.</p>
+<h2 id="what-this-article-does-not-do">What This Article Does Not Do</h2>
+<p><strong>It does not compute the interacting $W$.</strong> Every statement above the Gaussian is either exact (the Legendre transform, the stationary conditions, the four families) or one loop (the determinants quoted in the previous article). There is no resummation, no large-$N$ limit and no mean-field approximation here; the mean-field series is a truncation of the effective action and its place is <a href="the-effective-action-of-the-primordial-model-1pi-the-one-loop-potential-and-the-derivative-expansion.html">the third article</a>.</p>
+<p><strong>It does not re-derive a propagator.</strong> The sixteen scalar propagators, the fifteen massless connections and the eight massless Weyl fields are the apparatus article's, and their masses are the mass article's. This article's contribution is the block structure and the identification of the tree-level connected functional with the sourced solution.</p>
+<p><strong>It does not cross $M_{\mathrm{VR}}$.</strong> Below the restructuring the expansion point is the broken vacuum, the kernel has five types of propagator and not three, and the two masses are not $\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}$. The boundary is <a href="the-generating-functional-of-the-primordial-model-sources-for-the-quartet-the-eight-and-the-fifteen.html">the previous article</a>'s sentence, and it holds here too.</p>
+<h2 id="the-four-families-read-on-the-connected-functional">The Four Families, Read on the Connected Functional</h2>
+<p><strong>Why the families matter here and not only in the field-equation article.</strong> A tree-level $W$ is exact when the sourced solution is exact. The field-equation article names four families of exact solutions; each of them is therefore a configuration at which $W_{\mathrm{tree}}$ is the whole of $W$ and not a truncation, and each says something different about the functional.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>family</th>
+<th>what is exact</th>
+<th>what it says about $W$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the trace direction, $\Xi=c\,\mathbb 1$</td>
+<td>every commutator with $A$ vanishes</td>
+<td>$W$ reduces to a function of one real source, $J_{\mathrm{tr}}$</td>
+</tr>
+<tr>
+<td>the constant background</td>
+<td>the covariant derivative acts as a constant matrix</td>
+<td>$W$ is a polynomial in the sources at uniform $J$</td>
+</tr>
+<tr>
+<td>the force-free limit, $g_{4}=0$</td>
+<td>the system decouples into fifteen copies of one</td>
+<td>$W$ factorises over the algebra, one factor per generator</td>
+</tr>
+<tr>
+<td>the eikonal corner</td>
+<td>the phase is the line integral of the potential</td>
+<td>$W$'s leading term is one integral along the path</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The trace direction is the one that is exact for a structural reason.</strong> Every commutator with the identity vanishes, so the covariant derivative flattens, the transport term in the Yang–Mills equation disappears, and the sixteen scalars separate into the fifteen traceless directions and the trace. A source along the trace therefore probes a sector that is exactly linear in the connection, which is why $W$'s dependence on $J_{\mathrm{tr}}$ is the Gaussian's plus nothing: the interactions along the trace are the potential's and not the connection's.</p>
+<p><strong>The constant background is exact and is not a solution of the interacting theory.</strong> At constant $\Xi$ and constant $A$ the field strengths vanish but the potential's gradient does not, so the configuration solves the equations only where the potential is stationary. What is exact is the <em>derivative</em> structure: $W$ at uniform sources is a polynomial of finite degree in the sources, with the degree set by the potential's quartic. That is the statement the one-loop potential uses when it treats the background as constant.</p>
+<p><strong>The force-free limit is the check that the functional factorises.</strong> At $g_{4}=0$ the fifteen connections decouple, and $W$ becomes fifteen copies of one Abelian functional times the scalar's and the fermions'. A computation at $g_{4}\neq0$ that does not reduce to this limit is wrong, and the limit is the cheapest check the pack offers.</p>
+<p><strong>The eikonal corner is where $W$'s nonlocality is visible.</strong> In the corner the phase is the line integral of the potential along the path, and $W$'s leading term is a functional of the path and not of a field. That is the one place in this article where $W$ is written as an integral rather than as a solution, and it is the corner the corpus's WKB article computes.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>The blocks close.</strong> $30+16+16=62$ degrees of freedom, the same sixty-two the census fixes and <a href="the-generating-functional-of-the-primordial-model-sources-for-the-quartet-the-eight-and-the-fifteen.html">the first article</a> counts, and the kernel is block diagonal in the carrier index: no two-point row of the census pairs two different carriers. $\checkmark$</li>
+<li><strong>The two masses are the two eigenvalues.</strong> On the traceless part the coefficient is $\mu_{\Xi}$; on the trace it is $\mu_{\Xi}+4\mu_{s}$; the $4=\operatorname{tr}\mathbb 1$ and there is no third eigenvalue. $\checkmark$</li>
+<li><strong>The tree identity.</strong> $\Gamma_{\mathrm{tree}}=S$ and $W_{\mathrm{tree}}=S[\Xi_{\mathrm{cl}}]+\langle J,\Xi_{\mathrm{cl}}\rangle$ satisfy $W+\Gamma=\langle J,\Xi_{\mathrm{cl}}\rangle$ identically. $\checkmark$</li>
+<li><strong>The stationarity is the equation.</strong> $\delta W/\delta J=\Xi_{\mathrm{cl}}$ at the saddle reproduces the sourced system's three equations, one per carrier. $\checkmark$</li>
+<li><strong>The convexity is the mass condition.</strong> $\mu_{\Xi}&gt;0$ and $\mu_{\Xi}+4\mu_{s}&gt;0$ are the leading principal minors of the scalar block's two eigenvalues. $\checkmark$</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The connected functional of the primordial phase is three Gaussians and one interaction. The kernel is block diagonal because no admissible two-point row pairs two carriers; its inverses are the fifteen massless connections, the eight massless Weyl fields and the sixteen scalars at $\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}$. At tree level $W$ is the sourced classical action at the solution of the model's own field equations, and the Legendre transform of that is the classical action itself, which is why the loop expansion of the effective action starts at one loop. Stability is convexity, convexity is positivity of the two masses, and both are the potential's symmetric minimum read as a property of $W$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$K_{A},K_{\xi},K_{\Xi}$</td>
+<td>the three blocks of the quadratic kernel</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi}$</td>
+<td>the common mass of the fifteen traceless scalar directions</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi}+4\mu_{s}$</td>
+<td>the mass of the trace direction</td>
+</tr>
+<tr>
+<td>$W_{\mathrm{tree}}$</td>
+<td>$S[\Xi_{\mathrm{cl}}]+\langle J,\Xi_{\mathrm{cl}}\rangle$</td>
+</tr>
+<tr>
+<td>$\Gamma_{\mathrm{tree}}$</td>
+<td>$S$, the classical action</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-generating-functional-of-the-primordial-model-sources-for-the-quartet-the-eight-and-the-fifteen.html">The Generating Functional of the Primordial Model</a>, for the roster and the measure.</li>
+<li><a href="the-tree-level-quantum-apparatus-above-m-vr-seven-vertices-sixteen-scalar-propagators-and-no-loop-to-use-them-in.html">The Tree-Level Quantum Apparatus Above $M_{\mathrm{VR}}$</a>, for the sixteen scalar propagators and the seven vertex types.</li>
+<li><a href="the-tree-level-field-equations-above-m-c-one-sourced-system-and-four-families-that-are-exact.html">The Tree-Level Field Equations Above $M_{\mathrm{VR}}$</a>, for the sourced system and the four exact families.</li>
+<li><a href="the-primordial-potential-one-symmetric-minimum-above-m-c.html">The Primordial Potential</a>, for the minimum whose positivity this article reads as convexity.</li>
+<li><a href="the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third.html">The Two Masses Above $M_{\mathrm{VR}}$</a>, for the eigenvalues.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

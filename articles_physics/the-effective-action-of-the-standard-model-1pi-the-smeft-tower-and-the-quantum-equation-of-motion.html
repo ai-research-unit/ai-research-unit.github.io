@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Effective Action of the Standard Model: 1PI, the SMEFT Tower and the Quantum Equation of Motion — Biquaternion Universe</title>
+  <meta name="description" content="The question. The broken phase has a density, a generating functional and a connected functional. What is its effective action, and where does the SMEFT…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-effective-action-of-the-standard-model-1pi-the-smeft-tower-and-the-quantum-equation-of-motion"><strong>The Effective Action of the Standard Model: 1PI, the SMEFT Tower and the Quantum Equation of Motion</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-effective-action-of-the-standard-model-1pi-the-smeft-tower-and-the-quantum-equation-of-motion_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The broken phase has a density, a generating functional and a connected functional. What is its effective action, and where does the SMEFT tower sit in it?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\Gamma[h_{c}]=S^{(4)}[h_{c}]+S^{(6)}[h_{c}]+\cdots+\frac{h}{2\pi}\Gamma_{1}[h_{c}]+\cdots,
+\qquad
+\text{the tower is the derivative series, the loop series is the other one, and both are }\Gamma;\;}
+$$</p>
+<p>and the quantum equation of motion is $\delta\Gamma/\delta h_{c}=0$ — the statement that the vacuum of the quantum theory is where the effective action is stationary, which is a different equation from the classical one and agrees with it at tree level.</p>
+<p><strong>Three statements, and the first is the article's closure.</strong> The SMEFT tower and the loop expansion are two expansions of one object in two independent parameters — $1/\Lambda$ and $\frac{h}{2\pi}$ — and neither orders the other; a dimension-six operator can be tree-level, and a one-loop term can be dimension four. The effective potential is $\Gamma$ at constant field, and stability, metastability and the position of the vacuum are its properties and not the classical potential's. And the nineteen parameters are $\Gamma$'s inputs at a scale, not constants: the flow of $\Gamma$ under a change of scale is the renormalisation group, and the number stays nineteen while the numbers change.</p>
+<p><strong>The scope.</strong> Below $M_{\mathrm{VR}}$, at the broken vacuum, to one loop and to the first terms of the derivative expansion, with the tower truncated at dimension six where an example is needed.</p>
+<p><strong>Position.</strong> The third article of the chain, after <a href="the-connected-functional-of-the-standard-model-the-propagator-table-and-the-tree-level-amplitude.html">the connected functional</a>. The general object is <a href="the-generating-functional-and-the-effective-action-in-biquaternionic-form.html">The Effective Action</a>'s, the potential is <a href="the-effective-potential-and-the-coleman-weinberg-mechanism-in-biquaternionic-form.html">The Effective Potential and the Coleman–Weinberg Mechanism</a>'s, and the tower is <a href="a-particular-case-of-the-smeft-lagrangian-dimension-four-the-coupling-blind-tower-and-why-the-truncation-comes-first.html">the SMEFT particular case</a>'s.</p>
+<h2 id="what-math8-adds-to-the-density">What $\Gamma$ Adds to the Density</h2>
+<p><strong>The Legendre transform, and the three objects it produces.</strong> $\Gamma[h_{c}]=W[\tilde J]-\langle\tilde J,h_{c}\rangle$ at $\tilde J$ the source for which the classical field is $h_{c}$. Its derivatives are the 1PI correlators: $\Gamma^{(2)}$ the inverse propagator, $\Gamma^{(3)}$ the one-particle-irreducible three-point function, and so on. The three objects a reader needs from it are the effective potential, the anomalous dimensions and the equation of motion, and the first is the article's subject and the third is its closing section.</p>
+<p><strong>Why the transform is taken at fixed source and not at fixed field.</strong> The two are the same statement read in two directions, and the direction matters at a broken vacuum: the source is what makes the classical field unique, the Legendre transform is what makes $\Gamma$ a function of the field, and the quantum equation of motion is the statement that $\Gamma$'s stationary point is the vacuum <em>in the presence of a source that is then removed</em>. A transform taken at fixed field without removing the source describes a constrained system and not the vacuum.</p>
+<p><strong>The convexity, and what it means here.</strong> $\Gamma$ is convex in the real form, which at this rung means convex in the four real components of the doublet. The classical potential is not convex everywhere — its quartic grows but the quadratic can be negative at the origin — and the difference is the one-loop term's. A reader who tests convexity against the classical potential is testing the wrong object.</p>
+<p><strong>What $\Gamma$ does not change.</strong> It does not change the content, the group, the fixing or the ghosts. It is a functional of the same fields, computed with the same measure, and its additional structure is the dependence on the classical field at every scale.</p>
+<h2 id="the-tower-and-the-loop-series-two-expansions-one-object">The Tower and the Loop Series: Two Expansions, One Object</h2>
+<p><strong>The identity, stated once and used three times.</strong></p>
+<p>$$
+\Gamma=\underbrace{\sum_{d\ge4}S^{(d)}}_{\text{derivative expansion, }1/\Lambda}
++\underbrace{\frac{h}{2\pi}\Gamma_{1}+\Bigl(\frac{h}{2\pi}\Bigr)^{2}\Gamma_{2}+\cdots}_{\text{loop expansion}} .
+$$</p>
+<p>The two sums are over independent parameters. A term of the derivative series is a local operator of dimension $d$ with a coefficient of dimension $4-d$; a term of the loop series is a nonlocal functional at fixed dimension. Neither sum orders the other, and the corpus's counts keep them apart: eleven rows and seven vertex types for the density, one loop order for the determinants, and the tower's coefficients for the corrections.</p>
+<p><strong>Three consequences, each a place the corpus can be misread.</strong></p>
+<ul>
+<li><strong>The dimension-four truncation is not the classical limit.</strong> Truncating the tower is a statement about $1/\Lambda$; truncating the loop series is a statement about $\frac{h}{2\pi}$. The density is the leading term of the first and the zeroth term of the second, so "the classical theory" is a point in a two-dimensional grid and not a line.</li>
+<li><strong>A dimension-six operator is not evidence of new physics at low energy.</strong> It is the first term of an expansion whose coefficients are the heavy fields' effects; a tree-level dimension-six operator and a one-loop dimension-four operator can be of the same size at a scale where $\frac{h}{2\pi}\,g^{2}\sim v^{2}/\Lambda^{2}$, and that coincidence is the reason the two expansions are made separately.</li>
+<li><strong>The tower is coupling-blind.</strong> <a href="a-particular-case-of-the-smeft-lagrangian-dimension-four-the-coupling-blind-tower-and-why-the-truncation-comes-first.html">The SMEFT particular case</a> shows that the tower's member list does not depend on the couplings; it depends on the fields and the symmetries, which is why it is a statement about $\Gamma$ and not about a model's parameter values.</li>
+</ul>
+<p><strong>Where the two series meet in a number.</strong> The one-loop coefficient of a dimension-four term's running is the same object as the leading term of the loop series; the coefficient of a dimension-six operator's running is a two-loop statement. That pairing is the reason the corpus writes the beta functions and the anomalous dimensions in one article and the tower in another: they are different sums over the same object.</p>
+<h2 id="the-effective-potential-and-the-vacuum">The Effective Potential, and the Vacuum</h2>
+<p><strong>The reduction.</strong> At constant classical field the derivative series collapses to the first term, and $\Gamma$ becomes $-\int d^{4}x\,V_{\mathrm{eff}}(h_{c})$ — a function of the field's value and not of its derivatives. The classical part is the potential of the density; the one-loop part is</p>
+<p>$$
+V_{1}=\frac{1}{64\pi^{2}}\operatorname{STr}\Bigl[M^{4}\bigl(\ln\frac{M^{2}}{\mu^{2}}-\frac{3}{2}\bigr)\Bigr],
+$$</p>
+<p>with one factor of $1/64\pi^{2}$ per real bosonic degree of freedom and minus one per fermionic one, exactly as at the primordial rung. The coefficient of the logarithm is the scheme-independent part; the constant and the $-\tfrac32$ are absorbed into $\mu$.</p>
+<p><strong>What circulates in the loop at this rung.</strong> The five propagator types of the previous article contribute: the massive vectors with three polarisations each, the photon with two, the Goldstones, the ghosts with a minus sign, and the physical scalar. The doublet's coefficient is the standard $3\lambda^{2}/16\pi^{2}$ at leading order in the quartics, and the top quark's contribution is the large one in practice — the reason the electroweak vacuum's stability is a question about $y_{t}$ and $\lambda$ and not about the gauge couplings.</p>
+<p><strong>Stability, metastability and the vacuum's position are $V_{\mathrm{eff}}$'s.</strong> The classical potential's minimum is at $v/\sqrt2$ by construction; the quantum vacuum is where $V_{\mathrm{eff}}$ is stationary, and the two differ. Three statements follow:</p>
+<ul>
+<li><strong>The position moves.</strong> $\delta\Gamma/\delta h_{c}=0$ is not $\partial V/\partial h=0$; the difference is the one-loop term's derivative, which is nonzero wherever the masses depend on the field.</li>
+<li><strong>Stability is a statement about the potential's shape at the minimum</strong>, and it can fail at large field even when it holds at $v$ — the top quark's negative contribution grows like $y_{t}^{4}$ and the scalar's positive one like $\lambda^{2}$, so the sign of the coefficient can change with the scale.</li>
+<li><strong>Metastability is the statement that the minimum is a local one</strong> and that the tunnelling rate to the deeper minimum is small against the age of the universe. It is a statement about $V_{\mathrm{eff}}$ over a range of field values, and hence about the tower as well, because the range is where the truncation must hold.</li>
+</ul>
+<p><strong>What the potential is not.</strong> It is not a function of the gauge parameter. $\Gamma$ is gauge-dependent unless the background-field method is used, and the potential's value at its minimum is the one gauge-invariant reading — the subject of <a href="the-nielsen-identity-and-the-gauge-dependence-of-the-effective-action-of-the-standard-model.html">the last article</a> of this chain.</p>
+<h2 id="the-quantum-equation-of-motion">The Quantum Equation of Motion</h2>
+<p><strong>The equation, and the difference from the classical one.</strong></p>
+<p>$$
+\frac{\delta\Gamma}{\delta h_{c}}=0
+\qquad\text{against}\qquad
+\frac{\delta S}{\delta h}=0 .
+$$</p>
+<p>The first includes every loop and every tower term; the second is its leading term. At the classical level the two coincide, and the coincidence is the statement $\Gamma_{\mathrm{tree}}=S$. Beyond it, the quantum equation of motion is the statement that the vacuum expectation value is where the <em>quantum</em> action is stationary — and it is the equation that a computation of $v$ from the parameters must solve, rather than the classical equation with the parameters' measured values inserted.</p>
+<p><strong>Three consequences.</strong></p>
+<ul>
+<li><strong>The vacuum expectation value is an output.</strong> $v$ is measured at $173\ \mathrm{GeV}$ per component; in $\Gamma$'s language it is the solution of $\delta\Gamma/\delta h_{c}=0$, and a computation that inserts $v$ into the classical potential and calls the result the vacuum energy is inserting an output as an input.</li>
+<li><strong>The curvature at the solution is the mass.</strong> $\Gamma^{(2)}$ at the stationary point is the inverse propagator, so the physical scalar's mass is the second derivative of $V_{\mathrm{eff}}$ at the minimum and not the coefficient of $h^{2}$ in $V$. The difference is the one-loop correction to the mass, and it is the reason the measured mass is a check on the loop expansion.</li>
+<li><strong>The tower enters the equation.</strong> A dimension-six operator contributes to $\delta\Gamma/\delta h_{c}$ with a coefficient $C/\Lambda^{2}$, so the vacuum's position carries a $v^{2}/\Lambda^{2}$ correction — a statement about the tower that no dimension-four computation can make.</li>
+</ul>
+<h2 id="the-flow-of-math59-the-nineteen-parameters-at-a-scale">The Flow of $\Gamma$: The Nineteen Parameters at a Scale</h2>
+<p><strong>The statement.</strong> $\Gamma$ depends on a scale $\mu$, and the dependence is not a pathology: it is the statement that the parameters are the values of the coefficients at $\mu$, and that a change of $\mu$ moves them while leaving the physics alone. The nineteen parameters of the density are $\Gamma$'s inputs at $M_{Z}$ or at any other scale, and the flow is the renormalisation group's.</p>
+<p><strong>What flows, and what does not.</strong></p>
+<ul>
+<li><strong>The couplings flow.</strong> Three gauge couplings, the quartic and the Yukawa couplings: each has a beta function, and the gauge couplings' are the coefficients $b_{0}$ of the groups.</li>
+<li><strong>The fields' normalisations flow.</strong> The anomalous dimensions $\gamma$ rescale the fields, and the statement is that $\Gamma$'s dependence on $\mu$ is a sum of the coefficients' running and the fields' rescaling — that sum is the Callan–Symanzik equation.</li>
+<li><strong>The count does not flow.</strong> Nineteen at one scale is nineteen at another: the anomalous dimensions change the values and not the list, which is the content of <a href="the-subtraction-and-the-nineteen-parameters-what-the-counterterms-do-not-add.html">the subtraction article</a>. The one number that does not flow at all is the coefficient of the $\theta$ term, and the reason is that $\theta$ is a phase and not a coupling.</li>
+</ul>
+<p><strong>The trace anomaly, read here.</strong> The trace of the stress is the variation of $\Gamma$ under a scale change, and it is nonzero at one loop with a coefficient fixed by the beta functions. In this phase the coefficient is the Standard Model's — the same $b_{0}$'s that the running has — and the corpus's conformal-anomaly article states it in the framework's terms. The statement worth carrying is that the anomaly is not an extra term in $\Gamma$; it is $\Gamma$'s response to a change of scale, and it vanishes only if every beta function does.</p>
+<h2 id="what-this-article-does-not-do">What This Article Does Not Do</h2>
+<p><strong>It does not compute the electroweak vacuum's stability.</strong> The two-loop and three-loop terms matter for the top quark's contribution at large field, and this article's loop series stops at one loop. The statement it makes is structural: the question is a question about $V_{\mathrm{eff}}$, and $V_{\mathrm{eff}}$ is $\Gamma$ at constant field.</p>
+<p><strong>It does not derive the tower's coefficients.</strong> A coefficient is a matching computation against a heavy field, and the corpus's matching article is the place for it; here the tower is the derivative series and the coefficients are its parameters.</p>
+<p><strong>It does not resolve the gauge dependence.</strong> $\Gamma$ at a general gauge depends on $\zeta$; the resolution is the Nielsen identity and the background-field route, and it is <a href="the-nielsen-identity-and-the-gauge-dependence-of-the-effective-action-of-the-standard-model.html">the last article</a>'s subject.</p>
+<h2 id="the-potentials-two-regimes-and-where-the-instability-lives">The Potential's Two Regimes, and Where the Instability Lives</h2>
+<p><strong>The one-loop potential, written as a function of the field and the scale.</strong> At constant background $h_{c}$ the masses are $M_{W}(h)=gh/2$, $M_{Z}(h)=\sqrt{g^{2}+g'^{2}}\,h/2$, $m_{t}(h)=y_{t}h/\sqrt2$, $m_{h}^{2}(h)=\mu^{2}+3\lambda h^{2}$, and the potential is</p>
+<p>$$
+V(h)=\frac{\mu^{2}}{2}h^{2}+\frac{\lambda}{4}h^{4}
++\frac{1}{64\pi^{2}}\Bigl[\sum_{i} n_{i}\,m_{i}^{4}(h)\Bigl(\ln\frac{m_{i}^{2}(h)}{\mu_{*}^{2}}-c_{i}\Bigr)\Bigr],
+$$</p>
+<p>with $n_{i}$ the degrees of freedom — six for the $W$ pair, three for the $Z$, twelve for the top's colour and spin, one for the scalar — and $c_{i}$ a scheme-dependent constant whose value is not the statement: the coefficient of the logarithm is scheme-independent, the constant is not, and the two are separated for that reason. The two regimes are the two signs of the bracket: <strong>at small $h$ the top's $-12\,m_{t}^{4}$ dominates and the potential is pushed down, at large $h$ the scalar's $+m_{h}^{4}$ and the logarithm dominate and it is pushed up, and in between it can do either</strong> depending on the running couplings.</p>
+<p><strong>Why the top dominates at small field and the scalar at large field.</strong> The top's contribution is negative and grows like $h^{4}\ln h$; the scalar's is positive and grows the same way, but the top's coefficient goes like $y_{t}^{4}$ while the scalar's goes like $\lambda^{2}$, so the crossing is at the field where $\lambda$ has fallen to the order of $y_{t}^{2}$ — and the running makes $\lambda$ fall as $h$ rises, because $y_{t}$'s contribution to $\beta_{\lambda}$ is negative. That is the whole mechanism of the instability: not a large correction, but a coefficient that changes sign along the flow.</p>
+<p><strong>The instability scale, as a definition and not a number.</strong> $\mu_{*}$ is where $\lambda(\mu_{*})=0$. Below it the origin is unstable and the vacuum sits at $v$; at it the quartic vanishes and the potential's shape is set by the one-loop term alone; above it the potential decreases and the electroweak vacuum is metastable rather than stable. The three statements are about $V_{\mathrm{eff}}$'s shape and not about $V$'s, and the scale is a property of the running and not of the potential at one field value.</p>
+<p><strong>The one-loop beta function, in the form that makes the sign visible.</strong></p>
+<p>$$
+16\pi^{2}\beta_{\lambda}=24\lambda^{2}-6y_{t}^{4}+\tfrac{3}{8}\bigl(2g^{4}+(g^{2}+g'^{2})^{2}\bigr)+\cdots,
+$$</p>
+<p>with the top's term the negative one and the gauge terms positive but smaller. The competition is between $24\lambda^{2}$ and $6y_{t}^{4}$, and at the measured values $y_{t}\approx0.94$ and $\lambda\approx0.13$ the second wins at every scale above the top's mass — which is why the statement "the vacuum is metastable" is a statement about measured parameters and not about the theory's structure.</p>
+<p><strong>What the section does not do.</strong> It does not compute $\mu_{*}$, because that needs the two-loop running of three couplings and the three-loop top mass relation, and it does not claim that the metastability is a problem: a metastable vacuum with a lifetime long against the age of the universe is a consistent world, and the corpus's position is that the question is empirical.</p>
+<h2 id="the-matching-at-math115">The Matching at $M_{\mathrm{VR}}$</h2>
+<p><strong>Why this article and not the subtraction's.</strong> The matching is a statement about $\Gamma$ and not about a subtraction constant: it is the condition that the same physics computed on the two sides of the boundary gives the same $\Gamma$, order by order. A subtraction absorbs a divergence at a fixed scale; a matching imposes an equality between two theories' $\Gamma$'s at the scale where both are valid.</p>
+<p><strong>The condition, in one line.</strong> At $\mu=M_{\mathrm{VR}}$,</p>
+<p>$$
+\Gamma_{\mathrm{PMEFT}}[\phi;\mu]=\Gamma_{\mathrm{SM}}[\phi;\mu]\Big|_{\phi=\phi(\Xi)},
+$$</p>
+<p>with $\phi(\Xi)$ the map from the primordial sixteen to the broken phase's fields. The equality is not an identity — the two sides are functionals of different fields — and it is imposed on the physical amplitudes, which is the only place the two functionals can be compared.</p>
+<p><strong>What is matched, and what is not.</strong></p>
+<ul>
+<li><strong>The couplings are matched.</strong> The $\mathrm{SU}(3)$ coupling below is the primordial $g_{4}$ evaluated at the boundary, up to a finite threshold correction; the electromagnetic coupling is a combination of $g_{4}$ and the mixing the breaking introduces.</li>
+<li><strong>The masses are matched.</strong> The $W$ and $Z$ masses are $v$ times the broken-phase couplings, and $v$ is not a primordial parameter: it is generated by the restructuring and is therefore an output of the boundary condition, not an input to it.</li>
+<li><strong>The tower's coefficients are matched.</strong> A dimension-six coefficient is the residue of a heavy primordial field's exchange, so the tower's data are the primordial spectrum's. That is the sense in which the tower is coupling-blind and still carries the ultraviolet's information.</li>
+</ul>
+<p><strong>What the matching does to the count.</strong> It does not change the nineteen. The nineteen are the broken phase's coefficients at a scale; the matching fixes their values at one scale and the running carries them to another. A matching that appeared to add a twentieth would be a coefficient of a structure the broken phase's list lacks, which is <a href="the-subtraction-and-the-nineteen-parameters-what-the-counterterms-do-not-add.html">the subtraction article</a>'s closure argument applied across the boundary.</p>
+<p><strong>Why the two chains are one chain and not two.</strong> The primordial pack's effective action and this one are the same functional evaluated on two sides of one energy, and the matching is the seam. A reader who reads only one side sees a theory with a boundary condition unexplained; a reader who reads both sees one theory with a phase transition in the middle and a matching condition at it.</p>
+<p><strong>The error the matching prevents.</strong> Carrying a number across $M_{\mathrm{VR}}$ without the condition — a coupling, a mass, a $b_{0}$ — is the commonest error available to a reader of the two categories, and it is invisible in either category alone. The primordial article's matching section and this one are the same warning stated from two sides.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>The two series are independent.</strong> $d$ and the loop order are separate labels; $\Gamma_{\mathrm{tree}}=S$ identifies the leading term of each and orders nothing else. $\checkmark$</li>
+<li><strong>The potential's coefficient is the doublet's.</strong> $3\lambda^{2}/16\pi^{2}$ at leading order in the quartics, with the top quark's $y_{t}^{4}$ the large correction. $\checkmark$</li>
+<li><strong>The equation of motion is $\Gamma$'s.</strong> $\delta\Gamma/\delta h_{c}=0$ reduces to $\delta S/\delta h=0$ at tree level and differs at one loop by the determinant's derivative. $\checkmark$</li>
+<li><strong>The mass is the curvature.</strong> $\Gamma^{(2)}$ at the stationary point is the inverse propagator, so $m_{h}^{2}=V_{\mathrm{eff}}''$ and not the coefficient of $h^{2}$ in $V$. $\checkmark$</li>
+<li><strong>The count does not flow.</strong> Nineteen coefficients at every scale; the anomalous dimensions change values, and $\theta$ does not flow at all. $\checkmark$</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The Standard Model's effective action is the density plus two independent series, the derivative one and the loop one, and the SMEFT tower is the first. At constant field it becomes the effective potential, and the vacuum — its position, its curvature and its stability — is $V_{\mathrm{eff}}$'s and not the classical potential's. The quantum equation of motion $\delta\Gamma/\delta h_{c}=0$ is the equation the vacuum expectation value solves, so $v$ is an output and the scalar's mass is a curvature. And the nineteen parameters are $\Gamma$'s inputs at a scale: they flow, the count does not, and the trace anomaly is $\Gamma$'s response to the scale rather than a term added to it.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Gamma_{1}$</td>
+<td>the one-loop term, $\tfrac12\operatorname{STr}\ln K$</td>
+</tr>
+<tr>
+<td>$S^{(d)}$</td>
+<td>the dimension-$d$ term of the derivative series</td>
+</tr>
+<tr>
+<td>$V_{\mathrm{eff}}$</td>
+<td>$\Gamma$ at constant field, per unit volume</td>
+</tr>
+<tr>
+<td>$\Lambda$</td>
+<td>the tower's scale</td>
+</tr>
+<tr>
+<td>$\gamma$</td>
+<td>the anomalous dimension of a field</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-connected-functional-of-the-standard-model-the-propagator-table-and-the-tree-level-amplitude.html">The Connected Functional of the Standard Model</a>, for the five propagators the loop runs on.</li>
+<li><a href="the-effective-potential-and-the-coleman-weinberg-mechanism-in-biquaternionic-form.html">The Effective Potential and the Coleman–Weinberg Mechanism</a>, for the potential and the radiative minimum.</li>
+<li><a href="a-particular-case-of-the-smeft-lagrangian-dimension-four-the-coupling-blind-tower-and-why-the-truncation-comes-first.html">A Particular Case of the SMEFT Lagrangian</a>, for the tower as the derivative series.</li>
+<li><a href="the-generating-functional-and-the-effective-action-in-biquaternionic-form.html">The Effective Action</a>, for the Legendre transform and the 1PI set.</li>
+<li><a href="the-conformal-anomaly-in-biquaternionic-form.html">The Conformal Anomaly</a>, for the trace of the stress as $\Gamma$'s scale response.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

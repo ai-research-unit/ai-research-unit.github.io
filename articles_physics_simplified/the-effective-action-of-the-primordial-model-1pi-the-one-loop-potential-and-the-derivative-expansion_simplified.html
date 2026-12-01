@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Effective Action of the Primordial Model: 1PI, the One-Loop Potential and the Derivative Expansion (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The effective action of the primordial phase is the classical density plus two independent series — the loop series in and the derivative series in…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-effective-action-of-the-primordial-model-1pi-the-one-loop-potential-and-the-derivative-expansion-simplified"><strong>The Effective Action of the Primordial Model: 1PI, the One-Loop Potential and the Derivative Expansion (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-effective-action-of-the-primordial-model-1pi-the-one-loop-potential-and-the-derivative-expansion.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The effective action of the primordial phase is the classical density plus two independent series — the loop series in $\frac{h}{2\pi}$ and the derivative series in $\partial$ — and the second is what joins this category's two halves: the eleven rows are $\Gamma$'s leading term and the tower above dimension four is the rest of $\Gamma$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-1pi-set-and-the-normalisation-that-carries-a-four">1. The 1PI set and the normalisation that carries a four</h3>
+<p>$\Gamma$'s derivatives at a fixed background are the one-particle-irreducible correlators; $\Gamma_{1}=\tfrac12\operatorname{STr}\ln K$ uses the machinery's cyclic trace, with $\operatorname{tr}(t_{a}t_{b})=2\delta_{ab}$ canonical and the printed basis one rotation away from it. Every scalar trace then carries $\operatorname{tr}\mathbb 1=4$. A reader who treats the scalar as a multiplet rather than a $4\times4$ matrix loses a factor of four and the error looks like a normalisation detail; it is the difference between a matrix field and four fields.</p>
+<p>What the 1PI set is, said once: the derivatives of $\Gamma$ at a fixed background with the external legs amputated and the diagrams that fall apart at a single line removed. So it is not $W$'s set — that is the connected correlators — and it is not gauge-invariant at a general background; the invariance belongs to the background field, which is the next article's trade.</p>
+<h3 id="2-the-factor-of-four-is-a-closed-loop-not-a-leg">2. The factor of four is a closed loop, not a leg</h3>
+<p>The rule is <strong>the factor of four counts closed index loops</strong>. For the scalar the trace in $\Gamma_{1}=\tfrac12\operatorname{STr}\ln K$ runs over a $4\times4$ matrix's row and column, so every closed scalar index loop carries $\operatorname{tr}\mathbb 1=4$ and every open index line carries nothing. The quadratic block closes one loop per leg-pair; a tree vertex closes none.</p>
+<p>That is why the three cubics do not repeat the quadratic arithmetic: $\operatorname{tr}\Xi^{3}$ carries a trace of <em>fields</em> and not of the <em>identity</em>, and a trace of fields is not a factor of four. The distinction is invisible at the quadratic order, where the two traces coincide — which is exactly the trap. And the middle cubic is where the census's tie lives, $y'=\tfrac14y$, whose cost is a row and two parameters; the tie is a statement about a three-point structure, so three points is the first order at which it can be checked at all.</p>
+<h3 id="3-the-one-loop-potential-is-math16-and-is-a-ceiling">3. The one-loop potential is $0.0570\lambda_{1}^{2}$ and is a ceiling</h3>
+<p>$$
+V_{1}\supset\frac{9}{16\pi^{2}}\lambda_{1}^{2}\rho^{4}\ln\frac{\rho^{2}}{\mu^{2}},
+$$</p>
+<p>three times a doublet's $3\lambda^{2}/16\pi^{2}$ at equal coupling. The fermion determinant subtracts, so the total is $\bigl(9\lambda_{1}^{2}-\tfrac14y^{4}\bigr)/16\pi^{2}$ and the sign flips at $y=2.449\sqrt{\lambda_{1}}$. The gauge sector is silent only because $\Xi_{0}\propto\mathbb 1$ commutes with every generator; at any other background the connection and ghost determinants contribute.</p>
+<p>Two things the number is not. It is not a minimum and not a mass: it is the coefficient of $\rho^{4}\ln\rho^{2}$, the one part of a one-loop potential that survives a change of scheme. And the region where the logarithm overtakes the quartic — $\rho\gtrsim9\mu$ at $\lambda_{1}=1$ — is the region where a one-loop calculation about that background is not a calculation, so the ceiling is also a statement about where it may be read.</p>
+<h3 id="4-mean-field-is-a-truncation-of-math25-not-a-rival">4. Mean field is a truncation of $\Gamma$, not a rival</h3>
+<p>The mean-field series keeps the terms of $\Gamma$ that dominate at large $N$ and drops the multi-directional quartics. Two routes to $0.0570$ agreeing is what makes it a number; the two cuts — in components and in $\frac{h}{2\pi}$ — are different cuts and neither orders the other.</p>
+<p>Three things the comparison settles. The $0.0570$ is not a mean-field artefact, because two routes agree on it. A result can be exact in one cut and leading in the other. And where the two disagree is exactly the multi-directional quartics that the mean field replaces by one invariant — which is the eleven-row structure and not a detail of the approximation.</p>
+<h3 id="5-the-derivative-expansion-is-the-tower">5. The derivative expansion is the tower</h3>
+<p>$$
+\Gamma=\int\bigl(\mathcal{L}^{(4)}+\mathcal{L}^{(6)}+\mathcal{L}^{(8)}+\cdots\bigr).
+$$</p>
+<p>A dimension-six operator is not a row the census missed; it is a term of $\Gamma$ that the density's dimension-four truncation drops. And dimension does not fix loop order: a dimension-six term can be tree-level or one-loop, so the two counts stay apart.</p>
+<p>The tower's classes at this rung are short, and the shortness is the content's: scalar multiplicity like $(\operatorname{tr}\Xi^{2})^{3}$, the field-strength class like $\operatorname{tr}(F F F)$, four-fermion terms, and the mixed ones. There is no generation index and no Yukawa matrix, so there is no flavour-changing class — a shorter list than a Standard-Model reader expects, because the model is smaller and not because the expansion is.</p>
+<p>The truncation is a rule and not a preference: a dimension-six coefficient of order $g_{4}^{2}M_{X}^{2}/\Lambda^{2}$ competes with the one-loop correction when $\Lambda\sim M_{X}$, which is the same statement as $\alpha_{4}/\pi=1.85\%$. The two expansions meet at one scale and not at two.</p>
+<h3 id="6-the-anomaly-and-the-counterterm-that-adds-no-row">6. The anomaly, and the counterterm that adds no row</h3>
+<p>$b_{0}=\frac{34}{3}$ with $g_{4}^{2}(M_{X})=0.730$ gives $b_{0}g_{4}^{2}/8\pi^{2}=0.1048$ in the gauge density. And the subtraction at this rung adds no structure: every divergent coefficient multiplies a row already in the eleven, or a tower term at its own dimension, which is <em>why</em> renormalisation is possible at all. $b_{0}$ is scheme-independent because it is fixed by group and content; the fifteen constants are not, because their values depend on the subtraction point. The matching scale is $M_{\mathrm{VR}}$.</p>
+<p>Three statements carry the section. There is no twelfth structure: a counterterm outside the span would need the census's rule to be wrong. $b_{0}=\frac{34}{3}$ is scheme-independent because it is $\frac{11}{3}\times4$ minus the matter terms, fixed by group and content; the fifteen constants are not, because their values sit at a subtraction point. And a number carried across $M_{\mathrm{VR}}$ without a matching condition is a number in the wrong scheme at the wrong scale.</p>
+<h2 id="what-to-remember">What to Remember</h2>
+<p>Two series, one object. The matrix's factor of four, the ceiling, the tower as the rest of $\Gamma$, the anomaly at $0.1048$, and a subtraction that changes values and never adds a row.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

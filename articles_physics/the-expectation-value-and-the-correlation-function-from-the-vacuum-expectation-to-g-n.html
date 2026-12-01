@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Expectation Value and the Correlation Function: From the Vacuum Expectation to $G_n$ — Biquaternion Universe</title>
+  <meta name="description" content="The two objects. The one-point function and the -point function are used by every rung of the chain after the generating functional and are introduced by…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-expectation-value-and-the-correlation-function-from-the-vacuum-expectation-to-math0"><strong>The Expectation Value and the Correlation Function: From the Vacuum Expectation to $G_n$</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-expectation-value-and-the-correlation-function-from-the-vacuum-expectation-to-g-n_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The two objects.</strong> The one-point function $\langle\tilde\Xi(x)\rangle$ and the $n$-point function $G_n(x_1,\ldots,x_n)$ are used by every rung of the chain after the generating functional and are introduced by none of the articles that use them. $G_n$ appears in the observables ladder of <a href="the-leading-order-tree-diagrams-as-the-stationary-phase-of-the-path-integral.html">The Leading-Order Tree Diagrams</a> and is never defined; $\langle\tilde\Xi\rangle$ appears in no article's display at all. This article writes the definitions, the two results that follow from the algebra, and the one identification that is trivial here and nowhere else.</p>
+<p><strong>The four statements</strong>, in the order the article argues them.</p>
+<ul>
+<li><strong>The one-point function vanishes at the expansion point, and the reason is the term list and not a frame.</strong> For the even carriers the density admits no linear term, because the only linear term a density could carry is a source; for the odd carriers the vanishing is parity's, since an odd number of odd elements has no scalar part. Both statements are about the density, and the second is the grading's.</li>
+<li><strong>$G_n$ is the time-ordered product, and the ordering is a property of the contour and not of the algebra.</strong> The corpus's finding on the $i\epsilon$ — that the algebra names the axis and not the orientation — is the whole of what can be said here, and it is inherited verbatim.</li>
+<li><strong>The two-point function is the propagator</strong>, exactly, and this is the only rung at which the identification is trivial. Stated here so that every later rung can cite it instead of re-deriving it.</li>
+<li><strong>$G_n$ is module-valued</strong>, a section of the $n$-fold tensor power, and the sector split factorises the two-point for a central kernel. The reduction from $G_n$ to the amputated amplitude is stated and not performed: that is LSZ's.</li>
+</ul>
+<p><strong>What the article is not.</strong> It is not the generating-functional article's. <a href="the-generating-functional-the-source-the-vacuum-subtraction-and-the-taylor-expansion.html">The Generating Functional</a> defines $G_n$ as a source-derivative and checks the definition; this article says what the object <em>is</em> independently of how it is obtained, which operators it orders, which module it lives in, and where its two-point case coincides with an object the corpus already has. The two articles are the same rung read from the two sides — the functional's and the operator's — and the equality of the two readings is the subject of §<em>The Time-Ordered Product and the Contour</em>.</p>
+<h2 id="the-one-point-function-and-the-two-reasons-it-vanishes">The One-Point Function, and the Two Reasons It Vanishes</h2>
+<p><strong>The question.</strong> $\langle\tilde\Xi(x)\rangle$ is the vacuum expectation of a single field. It is the simplest correlator and the one whose value decides the shape of everything after it, because a nonzero value shifts the expansion point of the whole chain.</p>
+<p><strong>The field is even, and the grading is silent on it.</strong> $\mathbb{B}\cong\mathrm{Cl}^{+}_{1,3}$ is the even part of the ambient algebra, so every element of $\mathbb{B}$ is even and the parity $\varepsilon_x=(-1)^{\lvert x\rvert}$ is $+1$ on the whole algebra — <a href="the-grading-fermion-parity-and-the-two-sectors-in-biquaternionic-form.html">The Grading, Fermion Parity and the Two Sectors</a> states this as its second fact and it is worth repeating here for a reason: <strong>the grading does not force a biquaternion field's one-point function to vanish.</strong> The parity is invisible on $\mathbb{B}$ precisely because every element is even. An argument that vanishes $\langle\tilde\Xi\rangle$ "by fermion parity" is therefore an argument about the wrong slot, and the corpus's own statement that the parity is a scalar sign and never a factor of the operator is what forbids it.</p>
+<p><strong>The first reason: no linear term.</strong> The field is expanded about a point, and a density is a polynomial in the field about that point. A term linear in the field has one form only,
+$$
+S\supset\int d^{4}r\;\big\langle\tilde C,\tilde\Xi\big\rangle_{\mathbb{R}},
+$$
+and this is not a term of a density at all — it is the source term, the second angle of <a href="the-generating-functional-the-source-the-vacuum-subtraction-and-the-taylor-expansion.html">The Generating Functional</a>'s exponent. The corpus's term list is closed at dimension four by <a href="the-closure-of-the-term-list-dimension-locality-and-the-count-that-ends-the-search.html">The Closure of the Term List</a>, and the closure is over <em>density</em> terms; the linear term is not among them because a density with a fixed module element in it is a theory with an external probe built in, which is the source and not the theory. <strong>Hence the density about the expansion point has no linear term, and a functional with no linear term has a stationary point at zero</strong>, so
+$$
+\Big\langle\tilde\Xi(x)\Big\rangle_{\tilde J_{\Phi}=0}=0
+$$
+exactly, for every even carrier, and not as an approximation or a choice of frame. The statement is about the term list, and the term list is the section's first three articles.</p>
+<p><strong>The second reason: parity, for the odd carriers.</strong> For a carrier in the odd slot — a Grassmann-valued field, the ghosts of a gauge fixing, the odd generators of the superalgebra reading — an odd number of odd elements is an odd element of the Grassmann algebra, and an odd element has no scalar part and integrates to zero. So
+$$
+\Big\langle\xi(x)\Big\rangle=0
+$$
+for odd $\xi$ identically, by the grading, and the reason here really is the parity. The two mechanisms coincide: the density admits no linear term for the even carriers because a linear term is a source, and for the odd carriers because a linear term would be odd and the scalar part of an odd element is zero. <strong>Both are statements about the density and neither is a statement about the frame</strong>, which is the point the introduction promised.</p>
+<p><strong>Why this is worth an article.</strong> The vanishing is used everywhere and derived nowhere, and the two wrong reasons for believing it are both available. It is <em>not</em> a consequence of a $\tilde\Xi\to-\tilde\Xi$ symmetry imposed by hand: imposing such a symmetry would be a second assumption, and the corpus does not impose it. It is <em>not</em> a consequence of the fermion parity acting on the biquaternion field: the field is even and the parity is invisible. What makes it true is the closure of the term list, which is a result of the category's first three articles, and stating it here is what connects the closure to the perturbation theory that never needs a tadpole.</p>
+<p><strong>The expansion point, and what happens off it.</strong> The vanishing is at the point about which the density is expanded, and that point is a choice of chart and not a result about the theory. A model whose potential has its minimum away from zero — the Standard Model's $\langle H\rangle=v/\sqrt{2}$, the primordial model's $\tilde\Xi=0$ above $M_{\mathrm{VR}}$ — either shifts the field so that the new variable has no linear term, in which case the statement above applies to the shifted variable, or keeps the unshifted one and has a nonzero one-point function that is the vacuum's coordinate rather than a correlation. <strong>Both are legitimate and they must not be mixed</strong>: a display that writes $\langle\tilde\Xi\rangle=0$ while expanding about a nonzero vacuum is wrong, and a display that writes the one-point function as a number while the expansion point has not been stated is incomplete. The general article fixes the expansion point at the stationary point of the density, which is where the vanishing holds; the packs fix it at each model's vacuum, which is where the shift is performed.</p>
+<p><strong>The consequence for the chain.</strong> Because the one-point function vanishes at $\tilde J_{\Phi}=0$, the classical field is <em>not</em> a vacuum expectation in the ordinary sense: it is
+$$
+\tilde\Xi_{\mathrm{cl}}(x)=\frac{\delta W}{\delta\tilde J_{\Phi}(x)}=\Big\langle\tilde\Xi(x)\Big\rangle_{\tilde J_{\Phi}},
+$$
+the expectation <em>in the presence of the source</em>, and its value at zero source is zero. The object that is nonzero at zero source and carries the vacuum's information is not a one-point function at all — it is the stationary point of $\Gamma$, which is the vacuum configuration and not a correlator. Keeping the two apart is what stops the article's fourth rung and its vacuum discussion from contradicting each other.</p>
+<h2 id="the-time-ordered-product-and-the-contour">The Time-Ordered Product and the Contour</h2>
+<p><strong>The definition, operator side.</strong> With the field promoted to an operator-valued field by the six canonical quantisations, the $n$-point function is the vacuum expectation of the time-ordered product,
+$$
+G_n(x_1,\ldots,x_n)=\Big\langle 0\,\Big|\,T\big\{\hat{\tilde\Xi}(x_1)\cdots\hat{\tilde\Xi}(x_n)\big\}\,\Big|\,0\Big\rangle ,
+$$
+where $T$ orders the factors by the material time $r'_t$ and supplies, for each exchange of two odd factors, the sign the grading dictates. This is the object the $S$-matrix's Dyson series contracts; its contraction into propagators is <a href="the-wick-theorem-in-biquaternionic-form.html">The Wick Theorem</a>'s.</p>
+<p><strong>The definition, functional side.</strong> The same object is the source-derivative of the generating functional,
+$$
+G_n(x_1,\ldots,x_n)=\Big(-i\frac{h}{2\pi}\Big)^{n}\frac{1}{Z[0]}\,
+\frac{\delta^{n}Z[\tilde J_{\Phi}]}{\delta\tilde J_{\Phi}(x_1)\cdots\delta\tilde J_{\Phi}(x_n)}\Bigg|_{\tilde J_{\Phi}=0},
+$$
+which is <a href="the-generating-functional-the-source-the-vacuum-subtraction-and-the-taylor-expansion.html">The Generating Functional</a>'s definition. <strong>The equality of the two is the content of the functional-integral representation</strong>, and the corpus does not derive it: it is the standard equivalence of the operator and the sum-over-histories formulations, transcribed. What the corpus does contribute is the statement that both sides live on the same module, so the equality is an equality of module-valued sections and not of scalar functions.</p>
+<p><strong>The ordering is the contour's.</strong> $T$ is not defined by the algebra. It is defined by an ordering along a direction of the material time, and the direction carries the $i\epsilon$: the deformed mass shell $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+m^{2}c^{4}-i\epsilon$ places the deformation along the $i r'_t$ axis of $\mathbb{B}_{\Phi}$, and it is that placement which makes the ordered product a distribution rather than a formal symbol. <strong>The algebra supplies the complex plane and the axis; it does not supply the orientation</strong>, which is the finding of <a href="the-feynman-propagator-in-biquaternionic-form.html">The Feynman Propagator</a> and of <a href="the-s-matrix-in-biquaternionic-form.html">The S-Matrix</a> and is inherited here without change. Three orderings differ only in their boundary conditions — Feynman, retarded, advanced — and no algebraic property of $\mathbb{B}$ selects among them.</p>
+<p><strong>The sign for odd factors.</strong> The exchange of two odd factors multiplies the ordered product by the parity sign, and the parity sign is a scalar by the grading. The corpus records that the graded <em>Koszul</em> sign of the general theory is not the sign it uses — <a href="the-superalgebra-reading-and-the-odd-extension-in-biquaternionic-form.html">The Superalgebra Reading and the Odd Extension</a> says so — and the time-ordering sign is imported with the canonical quantisation rather than derived from the algebra. The article states the import because a reader who expects the algebra to produce the fermionic minus sign will not find it, and the absence is a stated limit and not an oversight.</p>
+<p><strong>What follows for the later rungs.</strong> Because the ordering is a boundary condition, every object built from it inherits the choice: the propagator is a distribution with a prescription, the Dyson series is an ordered exponential with a deformation, and the amplitude is a boundary value of an analytic function. The chain's rungs 6 to 8 are therefore not algebra's but analysis's, and the algebra's share in them is the numerator of each propagator — the sum of two-sided multipliers — and not the prescription.</p>
+<h2 id="the-two-point-function-is-the-propagator">The Two-Point Function Is the Propagator</h2>
+<p><strong>The identification.</strong> At $\tilde J_{\Phi}=0$ the second derivative of $\log Z$ is the inverse of the quadratic part, so
+$$
+G_2(x,y)=\frac{\delta^{2}W}{\delta\tilde J_{\Phi}(x)\,\delta\tilde J_{\Phi}(y)}\Bigg|_{\tilde J_{\Phi}=0}=W_{\mathrm{kinetic}}^{-1}(x,y),
+$$
+which is the propagator. The identification is exact for the free theory and trivial at this rung, because there is nothing between the second derivative and the inverse. It stops being trivial at the first interaction, where $G_2$ is the <em>full</em> propagator — the free one with the self-energy inserted to all orders — and the inverse of the quadratic part is only its first term. <strong>The article states both</strong>: $G_2$ is the propagator, and after the first interaction it is the dressed propagator and not the free one.</p>
+<p><strong>The finite-dimensional check.</strong> On the $3\times3$ instance of <a href="the-generating-functional-the-source-the-vacuum-subtraction-and-the-taylor-expansion.html">The Generating Functional</a>, with
+$$
+K=\begin{pmatrix}2&amp;0.3&amp;0\\0.3&amp;1.4&amp;0.2\\0&amp;0.2&amp;1.1\end{pmatrix},
+$$
+the two-point function is $K^{-1}$, whose entries are
+$$
+K^{-1}=\begin{pmatrix}0.517063&amp;-0.113754&amp;0.020683\\-0.113754&amp;0.758359&amp;-0.137883\\0.020683&amp;-0.137883&amp;0.934161\end{pmatrix},
+$$
+symmetric, with eigenvalues $2.13018$, $1.39023$, $0.979593$ — all positive, which is the same positivity that makes $W$ convex and the Legendre transform finite. The diagonal is the propagator of one component and the off-diagonal entries are the mixing a non-diagonal kinetic matrix produces; a central kinetic operator would make the matrix diagonal, and that is the sector statement of the next section in finite dimension.</p>
+<p><strong>Why it is worth stating separately.</strong> Three later rungs cite the identification and would otherwise have to re-derive it: the diagram expansion substitutes $G_2$ for every internal line, the LSZ reduction divides the external lines by it, and the effective action's one-loop term is a logarithm of its inverse. Each of the three needs the <em>same</em> object under a different operation, and the identification is what guarantees that the object is one.</p>
+<h2 id="the-module-valued-correlator">The Module-Valued Correlator</h2>
+<p><strong>The type.</strong> $G_n$ is not a function of $n$ points; it is a section of the $n$-fold tensor power of the module,
+$$
+G_n(x_1,\ldots,x_n)\in\tilde\Xi^{\otimes n},
+$$
+because each source-derivative brings down one module element and the derivatives do not commute with the module structure. For the central scalar column, whose module has eight real dimensions, $G_n$ has $8^{n}$ real components at each $n$-tuple of points; the scalar part, $\mathrm{Sc}\,G_n$, is the number a detector's formula uses, and the other components are the ones that carry the algebra's content.</p>
+<p><strong>The sector split of the two-point.</strong> For a central kinetic operator the propagator is block-diagonal in the sectors,
+$$
+G_2=G_{2,-}\oplus G_{2,+},
+$$
+with the cross-sector entries zero by the orthogonality of the sectors under the real form — the same orthogonality that factorises the free functional. The statement is the two-point case of <a href="the-generating-functional-the-source-the-vacuum-subtraction-and-the-taylor-expansion.html">The Generating Functional</a>'s §<em>The Sector Split</em>, and it carries the same condition: for an interaction that couples a leg of one sector to a leg of the other, the <em>free</em> two-point is block-diagonal and the dressed one is not.</p>
+<p><strong>The higher correlators.</strong> $G_3$ and above do not factorise even in the free theory in the naive sense: a free $G_4$ is a sum of products of two-point functions, one term for each pairing, and a pairing that joins a $\mathbb{B}_{\Phi}$ leg to a $\mathbb{B}_{\Psi}$ leg is zero by orthogonality. So the factorisation of the free correlators is the statement that the nonzero pairings are the sector-preserving ones, and the count of pairings reduces accordingly. This is Wick's theorem read through the split, and it is the reason the free theory's combinatorial content is smaller than the module's dimension suggests.</p>
+<p><strong>The reduction, stated and not performed.</strong> $G_n$ is not the amplitude. The amplitude is obtained from it by amputating the external legs and putting them on the mass shell, and the two operations do not commute at every rung. <strong>The article states the reduction and stops</strong>, because the reduction is <a href="the-lsz-reduction-formula-in-biquaternionic-form.html">The LSZ Reduction Formula</a>'s and the non-commutation at the matrix rung is the primordial pack's. Stating it here is what makes the boundary between the two articles explicit: this one produces $G_n$, and LSZ consumes it.</p>
+<h2 id="consistency-the-schwingerdyson-recursion-at-math72">Consistency: the Schwinger–Dyson Recursion at $n=1$</h2>
+<p><strong>The identity.</strong> <a href="the-schwinger-dyson-equations-and-the-ward-takahashi-identities-in-biquaternionic-form.html">The Schwinger–Dyson Equations and the Ward–Takahashi Identities</a> states the recursion that the correlators satisfy, and its first member is the one that ties this article to the two beside it. In the source language it reads
+$$
+\Big\langle\frac{\delta S}{\delta\tilde\Xi(x)}\Big\rangle_{\tilde J_{\Phi}}=\tilde J_{\Phi}(x),
+$$
+and in the effective-action language it is
+$$
+\frac{\delta\Gamma}{\delta\tilde\Xi_{\mathrm{cl}}(x)}=\tilde J_{\Phi}(x),
+$$
+which is the Legendre relation of <a href="the-generating-functional-and-the-effective-action-in-biquaternionic-form.html">The Generating Functional and the Effective Action</a>. <strong>The two are one equation</strong>: the $n=1$ Schwinger–Dyson identity is the statement that the classical field satisfies the sourced equation of motion, and the Legendre relation is the same statement written as a derivative of $\Gamma$.</p>
+<p><strong>The check.</strong> On the finite-dimensional instance the sourced equation of motion is $K\xi=J$, and its solution is the classical field $\xi=K^{-1}J=(0.322647,-0.484316,0.906239)$ of <a href="the-generating-functional-the-source-the-vacuum-subtraction-and-the-taylor-expansion.html">The Generating Functional</a>. The residual $K\xi-J$ is zero to machine precision in exact arithmetic, which is what the identity says it must be: the one-point function in the presence of the source is the solution of the sourced equation, and at zero source it is the solution of the unsourced one, which is zero by §<em>The One-Point Function</em> and by the invertibility of $K$. <strong>The two facts are one fact</strong>, and the check is what makes the article's first and third sections consistent rather than merely adjacent.</p>
+<h2 id="three-objects-it-is-not">Three Objects It Is Not</h2>
+<p><strong>It is not the classical field.</strong> The classical field is a functional of the source and is defined only once a source is present; $G_n$ is a correlator at a stated value of the source, and at zero source it is a property of the theory rather than of a probe. The two coincide at $n=1$, where the one-point function in the presence of the source <em>is</em> the classical field — that coincidence is §<em>Consistency</em>'s content — and they separate at $n=2$ and above, where the classical field has no counterpart at all.</p>
+<p><strong>It is not the amplitude.</strong> An amplitude is a boundary value of $G_n$'s Fourier transform after amputation, on the mass shell, with the external states labelled by spin. Every one of those four qualifications is an operation $G_n$ does not include, and the chain's rows 6 to 8 are exactly the operations. A reader who treats $G_4$ as "the four-point amplitude" has skipped three rungs, and the error is not formal: $G_4$ is off shell, unamputated, and a module element rather than a number.</p>
+<p><strong>It is not the wavefunction renormalisation.</strong> The residue of $G_2$'s pole at the physical mass is the field's normalisation, $\sqrt{\mathcal Z}$ per leg, and it is what LSZ divides out. The residue is a property of $G_2$'s analytic structure and not of $G_2$ itself; the article states it because the subtraction of §<em>The Regulator and the Subtraction</em> changes it and the amplitude does not depend on it.</p>
+<p><strong>Where the corpus already used it.</strong> <a href="the-leading-order-tree-diagrams-as-the-stationary-phase-of-the-path-integral.html">The Leading-Order Tree Diagrams</a> writes the observables ladder in terms of $G_n$ without defining it, and the ladder's entries are the tree-level values of the objects above: $G_2$ contracted into lines, $G_n$'s amputated boundary values, the residue at the pole. The definitions of this article are what the ladder silently assumes, and the three qualifications above are what makes the ladder's "tree-level" a statement about the order in $rac{h}{2\pi}$ and not about the objects.</p>
+<h2 id="what-is-established-and-what-is-interpretation">What Is Established and What Is Interpretation</h2>
+<p><strong>Established.</strong> The vanishing of the one-point function at the expansion point, with its two reasons; the identification of the two-point function with the propagator at zero source and with the dressed propagator otherwise; the block-diagonal form of the free two-point for a central kernel and the count of nonzero pairings; the equality of the $n=1$ Schwinger–Dyson identity with the Legendre relation, checked exactly.</p>
+<p><strong>Standard, transcribed.</strong> The operator definition of $G_n$ as a time-ordered expectation, its equality with the source-derivative definition, the reduction of $G_4$ to pairings, and the amputation that LSZ performs. The corpus imports all four and says so.</p>
+<p><strong>Interpretation.</strong> The reading of the one-point function's vanishing as "the vacuum has no preferred direction", and the reading of the module-valued correlator's non-scalar components as the ones carrying the algebra's content. Both are readings of results, not results.</p>
+<h2 id="summary">Summary</h2>
+<p>The one-point function vanishes at the expansion point for two reasons that are both about the density: no linear term survives the closure of the term list, and for the odd carriers the parity removes the scalar part of an odd product. The consequence is that the classical field is a source-dependent object and that the vacuum's information sits in $\Gamma$'s stationary point and not in a correlator. $G_n$ is the time-ordered product on the operator side and the source-derivative on the functional side, and the equality is imported; the ordering is a property of the contour, the algebra naming the axis and not the orientation. The two-point function is the propagator — exactly, and trivially, which is why every later rung cites it here. And $G_n$ is module-valued, block-diagonal in the sectors for a central kernel, with the amputation that turns it into an amplitude stated here and performed in the article that owns it.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\langle\tilde\Xi(x)\rangle$</td>
+<td>the one-point function; zero at the expansion point</td>
+</tr>
+<tr>
+<td>$G_n$</td>
+<td>the $n$-point function, a section of $\tilde\Xi^{\otimes n}$</td>
+</tr>
+<tr>
+<td>$T\{\cdot\}$</td>
+<td>time ordering along the material time, with the $i\epsilon$ on the $i r'_t$ axis</td>
+</tr>
+<tr>
+<td>$G_2$</td>
+<td>the propagator at zero source; the dressed propagator otherwise</td>
+</tr>
+<tr>
+<td>$\tilde\Xi_{\mathrm{cl}}$</td>
+<td>the one-point function in the presence of the source</td>
+</tr>
+<tr>
+<td>$\mathrm{Sc}$</td>
+<td>the scalar part, the component a detector's formula uses</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-generating-functional-the-source-the-vacuum-subtraction-and-the-taylor-expansion.html">The Generating Functional: The Source, the Vacuum Subtraction and the Taylor Expansion</a>, for the functional side of the same rung.</li>
+<li><a href="the-wick-theorem-in-biquaternionic-form.html">The Wick Theorem in Biquaternionic Form</a>, for the contraction of $G_n$ into propagators.</li>
+<li><a href="the-lsz-reduction-formula-in-biquaternionic-form.html">The LSZ Reduction Formula in Biquaternionic Form</a>, for the amputation this article states and does not perform.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

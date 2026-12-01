@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crossing: One Amplitude, Four Processes and the Continuation That Relates Them (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. One amplitude is one analytic function of the Mandelstam variables; the antiparticle is the mode expansion&#x27;s negative-energy leg; and crossing is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="crossing-one-amplitude-four-processes-and-the-continuation-that-relates-them-simplified"><strong>Crossing: One Amplitude, Four Processes and the Continuation That Relates Them (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/crossing-one-amplitude-four-processes-and-the-continuation-that-relates-them.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> One amplitude is one analytic function of the Mandelstam variables $s,t,u$; the antiparticle is the mode expansion's negative-energy leg; and crossing is the continuation that moves a leg from the initial to the final state, reversing its momentum. The corpus's three scattering articles are therefore not three functions: they are one object in three regions — Møller and Bhabha differing by $s\leftrightarrow u$, Compton crossing to pair annihilation — so the section holds <strong>two amplitudes and four processes</strong>.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-three-variables-so-that-the-symmetry-is-a-permutation">1. Three variables, so that the symmetry is a permutation</h3>
+<p>$$
+s=(p_1+p_2)^2,\qquad t=(p_1-p_3)^2,\qquad u=(p_1-p_4)^2,\qquad s+t+u=\sum_i m_i^2 .
+$$</p>
+<p>Two invariants suffice for $2\to2$, and three are used because with two the relabelling of the legs is invisible and with three it is a permutation group — and crossing is a member of that group. The three cannot all be positive; each process's kinematics picks a region, and <strong>the regions are disjoint, which is what makes them boundaries of one function</strong> rather than three answers.</p>
+<h3 id="2-the-antiparticle-is-the-negative-energy-leg">2. The antiparticle is the negative-energy leg</h3>
+<p>The mode expansion has two halves and the second half is the conjugate carrier. An external leg is one mode with four combinations of energy sign and leg direction, so moving a particle to the outgoing side and calling it an antiparticle is a <strong>relabelling with a reversed four-momentum</strong> — nothing else about the leg changes. <a href="../articles_physics/moller-scattering-in-biquaternionic-form.html">Møller</a> identifies the operation with the charge-conjugation real structure $\mathcal C$ on $S\oplus\bar S$: the analytic continuation is "the momentum-space face of the same relabelling". That is the algebra's whole share; the analyticity is the amplitude's, not the module's.</p>
+<p>Caution: this is a statement about external, asymptotic legs. An internal line's momentum runs over both signs and the propagator's prescription — not the mode expansion — decides what it means.</p>
+<h3 id="3-four-processes-two-amplitudes">3. Four processes, two amplitudes</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>process</th>
+<th>channels</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$e^-e^-\to e^-e^-$ (Møller)</td>
+<td>$t$, $u$</td>
+</tr>
+<tr>
+<td>$e^+e^-\to e^+e^-$ (Bhabha)</td>
+<td>$s$, $t$</td>
+</tr>
+<tr>
+<td>$e^-\gamma\to e^-\gamma$ (Compton)</td>
+<td>$s$, $u$</td>
+</tr>
+<tr>
+<td>$\gamma\gamma\to e^+e^-$ (annihilation)</td>
+<td>the same function as Compton, crossed</td>
+</tr>
+</tbody>
+</table></div>
+<p>In the massless limit the spin-averaged squares differ by $s\leftrightarrow u$:
+$$
+\overline{\lvert\mathcal M\rvert^2}_{\text{Møller}}=\frac{s^2+u^2}{t^2}+\frac{s^2+t^2}{u^2}+\frac{2s^2}{tu},
+\qquad
+\overline{\lvert\mathcal M\rvert^2}_{\text{Bhabha}}=\frac{s^2+u^2}{t^2}+\frac{t^2+u^2}{s^2}+\frac{2u^2}{st},
+$$
+and the corpus's own check is exact: at $(4,-1,-3)$ both brackets give $25+\frac{10}{16}-\frac{18}{4}=\frac{169}{8}$, the Bhabha one directly and the Møller one at the permuted triple $(-3,-1,4)$. <strong>A coincidence of formulas would not satisfy an identity term by term</strong>: the corpus has already demonstrated crossing and described it as arithmetic.</p>
+<p>Crossing relates each pair and not the two pairs: two amplitudes, each in two channels.</p>
+<h3 id="4-what-crossing-does-not-say">4. What crossing does not say</h3>
+<ul>
+<li><strong>Not that a second process exists</strong> — only that one amplitude continues.</li>
+<li><strong>It fails for a channel truncation</strong>: a one-channel approximation is not a function of $(s,t,u)$ and its "crossed partner" is a different approximation.</li>
+<li><strong>It fails for a non-analytic regulator</strong>: a sharp cutoff breaks Lorentz invariance, and crossing is a Lorentz-invariance statement.</li>
+<li><strong>It fails across a bound state</strong>: the residue is a function of quantum numbers, not of the invariants.</li>
+<li><strong>It does not make cross sections equal</strong>: flux, phase space and spin averaging differ between regions, so four cross sections follow from one matrix element.</li>
+</ul>
+<h3 id="5-the-sheet-is-the-dynamics">5. The sheet is the dynamics</h3>
+<p>The amplitude has cuts where a channel goes on shell, and the physical value is a boundary value. Which side is fixed by the $i\epsilon$ — the one element that <a href="../articles_physics/the-feynman-propagator-in-biquaternionic-form.html">The Feynman Propagator</a> and <a href="../articles_physics/the-s-matrix-in-biquaternionic-form.html">The S-Matrix</a> show the algebra <em>names</em> and does not <em>choose</em>. Crossing inherits that gap, and it shows most sharply here because crossing's entire content is analytic. The unity of the amplitude is the unity of the prescription: the same sheet in every region.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not recompute any of the three amplitudes; each stays in its process article.</li>
+<li>It does not derive analyticity in the Mandelstam variables.</li>
+<li>It does not claim crossing relates the electron–electron family to the electron–photon family.</li>
+<li>It does not claim the algebra selects the sheet.</li>
+<li>It does not claim crossing spares the computation — it replaces four by one, given analyticity.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>One amplitude is one analytic function of $s,t,u$, continued into each process's physical region.</li>
+<li>The antiparticle is the negative-energy leg, so crossing is a relabelling with a reversed momentum, and the algebra's name for it is the real structure $\mathcal C$.</li>
+<li>The corpus's Møller, Bhabha and Compton amplitudes are one function in three channels — verified exactly at $\frac{169}{8}$ — plus the annihilation process they cross to.</li>
+<li>Crossing fails for a channel truncation, a non-analytic regulator and a bound state, and it does not make cross sections equal.</li>
+<li>Which sheet the continuation uses is the $i\epsilon$ prescription's, which the algebra names but does not choose.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>One analytic function of the Mandelstam variables is four processes, related by a continuation that the charge-conjugation real structure names and the $i\epsilon$ prescription makes well defined.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The kinematics of the physical regions at its full length.</li>
+<li>The derivation of the Møller and Bhabha closed forms and of the interference term.</li>
+<li>The Compton polarization algebra, which the corpus's own article owns.</li>
+<li>The discussion of the thresholds and of what a treatment of them would require.</li>
+<li>The summary-of-notation table and the further reading.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

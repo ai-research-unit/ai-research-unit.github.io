@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Regulator and the Subtraction: What a Divergence Is and What Removing It Costs — Biquaternion Universe</title>
+  <meta name="description" content="The two steps. The chain of The Chain After the Action has, after the amplitude, two operations that make a computed number finite and one that records…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-regulator-and-the-subtraction-what-a-divergence-is-and-what-removing-it-costs"><strong>The Regulator and the Subtraction: What a Divergence Is and What Removing It Costs</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-regulator-and-the-subtraction-what-a-divergence-is-and-what-removing-it-costs_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The two steps.</strong> The chain of <a href="the-chain-after-the-action-from-the-integral-to-the-cross-section.html">The Chain After the Action</a> has, after the amplitude, two operations that make a computed number finite and one that records the residue: the <strong>regulator</strong>, which gives a divergent expression a provisional meaning, and the <strong>subtraction</strong>, which removes the divergent part and leaves a finite remainder that depends on a scale. The corpus performs both, in sections of other articles, and names neither. The regularization is a section of <a href="the-functional-determinant-in-biquaternionic-form.html">The Functional Determinant</a>; the shell is a section of <a href="the-renormalization-group-in-biquaternionic-form.html">The Renormalization Group</a>; the counterterm is a section of <a href="the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html">The Beta Function as the Residue</a>; the coefficient that the residue produces is twelve articles in <a href="../physics.html">The One-Loop Coefficient</a>. A reader who wants to know what a divergence <em>is</em>, why its removal is legitimate rather than a trick, and what the removal costs, has four articles to assemble and no article that assembles them.</p>
+<p><strong>The five statements</strong>, in the order the article argues them.</p>
+<ul>
+<li><strong>A divergence is a property of the counting and not of a term.</strong> The determinant is an infinite product of finite factors; the integral is a sum over infinitely many modes; every factor and every summand is finite and their number is not. This is why a divergence is not evidence that the theory is wrong, and it is also why the divergence has a shape — it is the shape of the counting.</li>
+<li><strong>No regulator preserves every symmetry, and the anomaly exists because of it.</strong> Four regulators are tabulated by what each preserves and what each costs, and the table's diagonal statement is that the intersection of the preserved sets is empty. A symmetry that no regulator can preserve is a symmetry the quantum theory cannot keep, and that is a theorem about regulators rather than a nuisance about a computation.</li>
+<li><strong>The counterterm is a local density of the Lagrangian's own form, and the closure of the term list is what makes the subtraction possible.</strong> This is the article's load-bearing sentence. <a href="the-closure-of-the-term-list-dimension-locality-and-the-count-that-ends-the-search.html">What May Be an Integrand</a> closed the term list at dimension four; a subtraction needs a place to go; the closure is the place, and it is finite.</li>
+<li><strong>The subtraction point is a choice and the physics is not.</strong> The scheme is the choice of what is subtracted where; the running is the statement that the point can be moved without moving any observable; the renormalization group equation is the bookkeeping of that statement.</li>
+<li><strong>The renormalised correlator is the bare one times a wavefunction constant and plus a counterterm, and what the coefficient buys without the subtraction is the running and only the running.</strong> This is the one sentence the corpus has never written, and §<em>What $b_0$ Buys Without the Subtraction</em> is its argument.</li>
+</ul>
+<p><strong>What the article is not.</strong> It does not compute a divergent integral; every such computation in the corpus is an article's and each is cited. It does not derive the Seeley–DeWitt expansion, the zeta function's definition, the shell integration, or $b_0$; the four are named, used, and left where they are. It does not claim that renormalisation is a procedure without cost, and the last section says what the cost is.</p>
+<h2 id="the-divergence-is-in-the-counting">The Divergence Is in the Counting</h2>
+<p><strong>The one-loop term, and where its infinity sits.</strong> The first quantum correction to the effective action is <a href="the-generating-functional-and-the-effective-action-in-biquaternionic-form.html">The Generating Functional and the Effective Action</a>'s
+$$
+\Gamma_1[\tilde\Xi_{\mathrm{cl}}]=\frac{h}{4\pi}\,\mathrm{Tr}\log S^{(2)}[\tilde\Xi_{\mathrm{cl}}],
+$$
+and $\mathrm{Tr}\log S^{(2)}$ is a sum over the operator's spectrum. For the free scalar column the spectrum is labelled by the momentum, and a momentum is continuous: the sum is an integral over $\mathbb{R}^{4}$, of a logarithm of a polynomial in the momentum, and the integral diverges at large momentum. Each term of the sum is finite. The number of terms is not.</p>
+<p><strong>The shape of the counting.</strong> Two features of the counting fix the shape of the divergence, and both are structural.</p>
+<p><em>The degree.</em> A term at momentum $k$ contributes $\log(k^{2})$ in four dimensions, and the four-dimensional measure contributes $k^{3}dk$, so the integral behaves as $\int^{\Lambda}k^{3}\log k^{2}\,dk$. The degree of the divergence is read off the powers: it is the operator's mass dimension minus the dimension of the spacetime, and it is a property of the <em>term</em> and of the <em>measure</em> together. A divergence's degree is therefore the amount by which the counting exceeds the geometry, and it is not a property of the integrand alone.</p>
+<p><em>The locality.</em> The divergence is not spread over the momentum: it comes from the region where every loop momentum is large simultaneously, and in that region the integrand's dependence on the external momenta is a polynomial. A polynomial in the external momenta is a <em>local</em> functional of the field, and this is the fact that makes the whole of renormalisation work. It is the statement that the infinite part of a quantum correction is a term of the classical action's own type, and §<em>The Counterterm Is Local</em> is its consequence.</p>
+<p><strong>The carrier of the divergence.</strong> The precise object is a coefficient of the heat kernel, and the corpus already has it: the small-proper-time expansion
+$$
+G_{\mathrm{prop}}(r'_t)=\mathrm{Tr}\,\exp(-r'_tS^{(2)})\sim(4\pi r'_t)^{-d/2}\sum_{n}a_{n}{r'_{t}}^{n}
+$$
+of <a href="the-functional-determinant-in-biquaternionic-form.html">The Functional Determinant</a>, whose coefficients $a_n$ are local curvature polynomials of the operator. The divergence in $d=4$ is carried by $a_{2}$, and the statement that the one-loop divergence is local is the statement that $a_{2}$ is a polynomial in the field's derivatives and not a functional of the field's global shape. <strong>The article uses this and does not derive it</strong>: what it adds is the reading — $a_{d/2}$ is the <em>address</em> of the divergence in the term list, and §<em>The Counterterm Is Local</em> is the statement that this address is always occupied.</p>
+<p><strong>Two consequences, stated once.</strong> First, a divergence's degree is a <em>power counting</em> statement and not an analytic one: it counts dimensions and says nothing about whether the coefficient is zero. A theory may have a divergence of a given degree and a zero coefficient for it, and the corpus's own gauge coefficient has exactly that structure — the quadratic divergence the naive counting permits is absent, and its absence is a symmetry's statement, not a regulator's. Second, the divergence's locality is what distinguishes a <em>renormalisable</em> divergence from a non-renormalisable one: a local divergence can be absorbed into a term of the action and a non-local one cannot. Every divergence in a theory whose term list closes is local, and that is not a coincidence; it is the same closure read from the other side.</p>
+<p><strong>Why this is worth stating first.</strong> The alternative reading — that a divergence means the theory has failed — is available and is wrong, and the corpus's own texts invite it by apologising for the infinity. The infinity is the count of the modes exceeding the count the geometry allows, and the count's excess is finite in degree and local in form. Both properties are positive: they say that the unmanageable part of the calculation is small, in the precise sense of being spanned by finitely many terms of a list the theory already had.</p>
+<h2 id="four-regulators-and-what-each-preserves">Four Regulators and What Each Preserves</h2>
+<p><strong>What a regulator is.</strong> A regulator is a rule that replaces the infinite count by a finite one and is removed at the end. It is not a physical object and it is not unique; the physical statements are those that survive its removal, and a statement that depends on which regulator was used is a statement about the regulator.</p>
+<p><strong>The table.</strong> Four regulators are in use in the corpus and in the literature it transcribes. The entries are the standard ones and the article states them because they are the input to the diagonal statement below.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>regulator</th>
+<th>what it does</th>
+<th>preserves</th>
+<th>costs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>sharp cutoff</strong></td>
+<td>restricts the loop momentum to $\lvert k\rvert&lt;\Lambda$, or a shell $\Lambda/b&lt;\lvert k\rvert&lt;\Lambda$</td>
+<td>unitarity, causality, the operator's reality</td>
+<td>Lorentz invariance (the bound is not a scalar unless imposed on a scalar), gauge invariance in a gauge theory, and it generates power divergences that a dimensional scheme hides</td>
+</tr>
+<tr>
+<td><strong>Pauli–Villars</strong></td>
+<td>adds heavy regulator fields whose loops cancel the divergent ones</td>
+<td>Lorentz invariance, gauge invariance at one loop, and the shift symmetry of the measure</td>
+<td>unitarity, if the regulator fields carry the wrong-sign kinetic term or an indefinite metric; chiral symmetry, if the regulator mass is a Dirac mass; and the cancellation is a fine-tuning of the regulator's masses</td>
+</tr>
+<tr>
+<td><strong>dimensional</strong></td>
+<td>continues the loop integral to $d=4-2\epsilon$ and keeps the pole $\frac{1}{\epsilon}$</td>
+<td>Lorentz invariance, gauge invariance, and — with the 't Hooft–Veltman or Breitenlohner–Maison prescription — chiral invariance at one loop</td>
+<td>supersymmetry, in general; the definition of $\gamma_{5}$ beyond one loop; the four-dimensional $\epsilon$ tensor; and power divergences are set to zero by construction, so a quadratic divergence is invisible rather than absent</td>
+</tr>
+<tr>
+<td><strong>zeta function</strong></td>
+<td>defines the product through the analytic continuation of $\zeta_{S^{(2)}}(s)$, as <a href="the-functional-determinant-in-biquaternionic-form.html">The Functional Determinant</a> states</td>
+<td>diffeomorphism invariance, gauge invariance, and the operator's spectral geometry</td>
+<td>power divergences, again invisible; the notion of a mass shell, since the definition is spectral and not on shell; and the finite part is a scheme constant that must be fixed by hand</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The diagonal statement.</strong> Read the <em>preserves</em> column: no regulator preserves all of Lorentz invariance, gauge invariance, unitarity, chiral symmetry and supersymmetry at once. Read the <em>costs</em> column: each preserves what the others cost, and the costs are not commensurable — a broken gauge invariance is not a technical inconvenience, it is a theory that cannot be quantised, and a broken unitarity is a theory whose probabilities do not add to one. <strong>The intersection of the preserved sets is empty</strong>, and this is a fact about the four rules and not about the theories they regulate.</p>
+<p><strong>Why that is a theorem and not a complaint.</strong> Suppose a classical symmetry $G$ is such that no regulator preserving the rest can also preserve $G$. Then every regulated computation breaks $G$ by a term proportional to the regulator's parameter, and the term does not vanish as the regulator is removed — because if it did, the regulator could have been chosen to preserve $G$ after all. The surviving term is the <strong>anomaly</strong>, and its coefficient is physical precisely because it is the <em>same</em> in every regulator that breaks $G$. The corpus's two anomalies — the trace anomaly of <a href="the-trace-anomaly-the-same-coefficient-read-as-a-quantum-trace.html">The Trace Anomaly</a> and the conformal anomaly of <a href="the-conformal-anomaly-in-biquaternionic-form.html">The Conformal Anomaly</a> — are the two faces of this argument, and the reason they are coefficients rather than ambiguities is that the breaking's residue is regulator-independent even though the breaking is not.</p>
+<p><strong>The consequence for reading the corpus.</strong> An article that computes a divergent quantity must say which regulator it used, and the corpus's articles do, unevenly. The zeta function appears in the determinant article; the sharp shell appears in the RG article; dimensional regularisation appears wherever a $\frac{1}{\bar\epsilon}$ is written, which is most of <a href="../physics.html">The One-Loop Coefficient</a>; and Pauli–Villars appears where a chiral symmetry is being preserved at one loop. <strong>The article's rule is that a number is quoted with its regulator's name attached</strong>, because a number without one is a number whose scheme dependence is unknown, and §<em>The Subtraction Point and the Scheme</em> is the reason that matters.</p>
+<h2 id="the-two-regulators-the-algebra-can-state">The Two Regulators the Algebra Can State</h2>
+<p><strong>What the algebra contributes.</strong> The four regulators above are standard and none of them is the algebra's. Two of them, however, admit a statement in the corpus's own objects, and the statement is sharper than "the cutoff is a scalar".</p>
+<p><strong>The biquaternion-norm cutoff is central.</strong> The sharp cutoff is usually written as a condition on a Lorentz scalar, and the corpus has one: the biquaternion norm $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}$, which <a href="the-renormalization-group-in-biquaternionic-form.html">The Renormalization Group</a> states is a <strong>central</strong> element — the product of a biquaternion with its conjugate is a complex scalar times $e_t$ and therefore commutes with everything. A cutoff is then the algebraic condition
+$$
+\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}\le\Lambda^{2},
+$$
+and its centrality is what makes it a <em>condition</em> rather than a frame-dependent inequality: a bound on a central scalar is the same bound in every frame of the algebra.</p>
+<p><strong>It preserves the sector split, and the four standard regulators do not necessarily.</strong> This is the algebra's one contribution to the article, and it is checkable. A regulator that is a condition on a central scalar commutes with the sector projections, so it acts on $\mathbb{B}_{\Phi}$ and on $\mathbb{B}_{\Psi}$ in the same way and cuts the same shell from each. A regulator imposed as a condition on one sector's components — a cutoff on the material momentum alone, or a Pauli–Villars field assigned to one sector — does not, and the asymmetry it introduces is a breaking of the split that no symmetry forbids and that therefore survives. <strong>The rule is that a regulator must be stated centrally if the split is to be preserved</strong>, and the corpus's own cutoff is, which is why the RG article's shell computation can factorise over the sectors at all.</p>
+<p><strong>The Hermitian form's version of the same cutoff.</strong> The second statement is that the cutoff need not pass through the Euclidean rotation. <a href="the-renormalization-group-in-biquaternionic-form.html">The Renormalization Group</a> shows that the material wave biquaternion's Hermitian form is positive on the shell and gives the same bound without the continuation $\mathbb{B}_{\Phi}\to\mathbb{B}_{H}$. This matters for the article's subject in one way only: <strong>a regulator that requires the Wick rotation in order to be defined is a regulator that does not exist for a Lorentzian theory</strong>, and the Hermitian-form version is the same cutoff without that dependence. The corpus's Euclidean articles are therefore not the only place the cutoff can be written, and the distinction is worth keeping because the axioms of <a href="the-wightman-axioms-fields-as-distributions-the-spectrum-condition-and-the-reconstruction.html">The Wightman Axioms</a> are stated on the Lorentzian side.</p>
+<p><strong>The zeta function's version.</strong> The second regulator the corpus states algebraically is the zeta function of a module operator, and its algebraic content is the one <a href="the-functional-determinant-in-biquaternionic-form.html">The Functional Determinant</a> records: the determinant on the module is a determinant on eight real dimensions, and the zeta function's value is a <em>number</em> only after the operator's spectrum is fixed, which for a module operator means after the carrier's rung is fixed. The regulator is therefore rung-relative, exactly as the trace is, and an article that writes a zeta-regularised number without saying which rung produced it has written a number without a subject.</p>
+<h2 id="the-counterterm-is-local-and-the-term-list-is-why">The Counterterm Is Local, and the Term List Is Why</h2>
+<p><strong>The load-bearing sentence.</strong> The subtraction removes the divergent part of a correction by adding to the action a term that cancels it, and the term must be <strong>local</strong> and of the <strong>density's own form</strong>. Both adjectives are consequences of §<em>The Divergence Is in the Counting</em>: the divergence is local because it comes from the large-momentum region where the external dependence is polynomial, and it is of the density's form because a polynomial in the fields and their derivatives is what a density is.</p>
+<p><strong>The four declarations, and which one the counterterm must satisfy.</strong> <a href="the-lagrangian-of-a-model-four-declarations-fix-one-density.html">The Lagrangian of a Model: Four Declarations</a> fixes a density by four declarations — the carrier roster, the group and its representations, the field content and its reality type, the coefficients — and three filters: invariance, the closure count, and the residue. A counterterm is a density and must satisfy the same four declarations:</p>
+<ul>
+<li><strong>the carrier roster</strong>, unchanged: a counterterm introduces no new carrier, because it is built from the fields the model already has;</li>
+<li><strong>the group and its representations</strong>, unchanged: a counterterm that broke the gauge group would not cancel a divergence of a gauge-invariant theory, since the divergence itself is invariant;</li>
+<li><strong>the field content and its reality type</strong>, unchanged: the counterterm is Hermitian because the action is and the divergence is real, and it carries each field in the slot the model gave it;</li>
+<li><strong>the coefficients</strong>, and here it differs: the coefficient is neither forced, nor required, nor declared — it is <em>computed</em>. It is the residue of the divergence, and it is the one coefficient in a model that the theory computes rather than choosing.</li>
+</ul>
+<p><strong>The closure is what makes this possible.</strong> <a href="the-closure-of-the-term-list-dimension-locality-and-the-count-that-ends-the-search.html">The Closure of the Term List</a> ends the search for density terms at dimension four, and its argument is dimension, locality and count. The consequence for the counterterm is immediate and is the reason the article exists:</p>
+<blockquote>
+<p>Because the term list is finite and closed, the set of possible counterterms is finite and closed. The subtraction therefore has <em>a place to go</em>, and it has only finitely many places. That is what makes renormalisation a procedure rather than an infinite regress.</p>
+</blockquote>
+<p><strong>What the alternative looks like.</strong> A theory whose term list does not close needs a new counterterm at every order — a term of dimension six at one loop, eight at two, and so on — and each new counterterm carries a coefficient that must be measured. The theory then makes no prediction beyond the order at which its coefficients have been measured, and the failure is not that it is divergent but that its divergence has nowhere finite to go. This is the precise sense in which gravity and the four-fermion interaction are non-renormalisable and the Standard Model is not, and it is a statement about the closure of a list and not about the size of a divergence.</p>
+<p><strong>The counterterm is not a fudge, and the article says why in three steps.</strong> (i) The divergent part is local and the term list is closed, so the counterterm is a term the model could have written from the beginning; (ii) the coefficient is the residue, so the counterterm is determined and not chosen; (iii) the <em>finite</em> part of the correction is not removed, and it is the finite part that carries the physics. A subtraction that removed the finite part as well would be a subtraction that removed the prediction, and no scheme does that — which is the statement §<em>The Subtraction Point and the Scheme</em> makes precise.</p>
+<p><strong>One thing the counterterm cannot do.</strong> It cannot restore a symmetry that the regulator broke and that the divergence broke with it. If the regulator breaks a chiral symmetry, the divergence contains a term that violates it, the counterterm that cancels the divergence violates it too, and the coefficient of the violation is the anomaly. <strong>A counterterm restores a divergence's cancellation and never a symmetry's preservation</strong> — the two are different problems, and the corpus's anomaly articles are about the second. Keeping them apart is what stops "the theory is renormalisable, so its symmetries survive" from being read off §<em>The Counterterm Is Local</em>; the inference is invalid and the anomaly is the counter-example.</p>
+<h2 id="the-subtraction-point-and-the-scheme">The Subtraction Point and the Scheme</h2>
+<p><strong>The subtraction point.</strong> The counterterm is fixed by a condition at a scale. The simplest statement is that a correlation function at a chosen momentum configuration takes its tree-level value there,
+$$
+\Gamma^{(2)}(p)\Big|_{p^{2}=\mu^{2}}=\text{the tree value},
+$$
+and the scale $\mu$ is the <strong>subtraction point</strong>. The condition is a choice: nothing in the theory picks $\mu$, and the theory must therefore be independent of it. That independence is the content of the next paragraph.</p>
+<p><strong>The scheme.</strong> A <strong>scheme</strong> is the rule that says what is subtracted where. The corpus uses three without always naming them: <em>momentum subtraction</em>, which is the condition above; <em>minimal subtraction</em>, which removes the pole $\frac{1}{\epsilon}$ and nothing else; and <em>modified minimal subtraction</em>, which removes the pole together with the constant $\log4\pi-\gamma_{E}$ that always accompanies it in dimensional regularisation. The three differ by a finite local term, and the difference is a reparametrisation of the coupling: a coupling in one scheme is a power series in the coupling of another, with no dimensionful parameter, which is the relation <a href="the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html">The Second Coefficient</a> uses in its four-line argument.</p>
+<p><strong>The running.</strong> Because the subtraction point is a choice, a change of $\mu$ must be compensated by a change of the coupling, and the compensation defines the beta function:
+$$
+\beta_{g}=\mu\frac{dg}{d\mu}.
+$$
+The statement is not that the coupling depends on the scale — a coupling is a parameter and parameters do not run — but that the <em>parametrisation</em> of a fixed physics by a scale-dependent number is the only way to keep the counterterm's finite part at zero. <strong>The physics does not run; the description does</strong>, and the article says so because the opposite reading is common and it makes the running look like a physical process.</p>
+<p><strong>What the scheme fixes and what it cannot.</strong> The scheme fixes the finite part of every counterterm, and therefore the value of every renormalised coupling at every scale in that scheme. It cannot fix the <em>residue</em>: the first two coefficients of the beta function are the same in every mass-independent scheme, as <a href="the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html">The Second Coefficient</a> proves in four lines, and the third is not. So a scheme-dependent statement is a statement about a coefficient's value, and a scheme-independent one is a statement about the first two residues — and <strong>the article's rule is that a claim which survives only in one scheme is quoted as such</strong>, which is the same rule as §<em>Four Regulators</em>'s, applied one level up.</p>
+<p><strong>The equation.</strong> The independence of the physics from $\mu$ is the <strong>renormalization group equation</strong>, and it is an equation rather than a slogan:
+$$
+\Big(\mu\frac{\partial}{\partial\mu}+\beta_{g}\frac{\partial}{\partial g}+n\gamma\Big)G_n^{\mathrm{ren}}(p;g,\mu)=0,
+$$
+with $\gamma$ the field's anomalous dimension — the residue of the wavefunction counterterm. The equation is the statement that $G_n$ as a function of $(p;g,\mu)$ is constant along a curve in the $(g,\mu)$ plane, and the curve is the running. <strong>The article does not solve it</strong>: <a href="the-renormalization-group-in-biquaternionic-form.html">The Renormalization Group</a> does, and §<em>What $b_0$ Buys</em> is about what the solution means.</p>
+<p><strong>One statement about the algebra.</strong> The equation factorises over the sectors exactly when the counterterms do, which is exactly when the regulator is central — §<em>The Two Regulators the Algebra Can State</em>'s condition, one level up. A non-central regulator introduces a sector-mixing counterterm, and the factorised equation is then an approximation whose error is the mixing. <strong>The corpus's chain is therefore consistent only if its regulator is central</strong>, and this is the one place in the second half where the sector split constrains a computational choice rather than a structural one.</p>
+<h2 id="the-renormalised-correlator">The Renormalised Correlator</h2>
+<p><strong>The definition.</strong> The renormalised correlator is the bare one, computed with the regulator, with the wavefunction constants divided out of each leg and the counterterm added:
+$$
+G_n^{\mathrm{ren}}(x_1,\ldots,x_n;g,\mu)=Z_{\phi}^{-n/2}\,G_n^{\mathrm{bare}}(x_1,\ldots,x_n;g_{0};\Lambda)\Big|_{\text{+ counterterm}},
+$$
+and the finite limit as $\Lambda\to\infty$ (or $\epsilon\to0$) exists by construction, because the counterterm was chosen to cancel the divergence exactly. Three statements about this definition matter and the article states them in order.</p>
+<p><em>It is finite.</em> The limit exists for every $n$ at every order in the loop expansion, provided the term list closes. The proof is the induction: the one-loop divergence is local and closed (that is $a_{2}$ and the closure), so one subtraction makes the one-loop correlators finite; the two-loop divergence is then local in the <em>renormalised</em> theory, so the same argument applies; and the induction terminates because the term list does.</p>
+<p><em>It is not unique.</em> A different scheme is a different finite part of the same counterterm, and therefore a different $G_n^{\mathrm{ren}}$ at the same $(g,\mu)$. The difference is a local term multiplied by a power of the coupling, and it vanishes at the order at which the scheme's first difference appears. <strong>The non-uniqueness is a statement about the finite part and not about the divergence</strong>, which remains the same object in every scheme once the regulator is fixed.</p>
+<p><em>It is the object the amplitude was already using.</em> The chain's rung 6 amputation divides out the external propagators, and those propagators are $G_2^{\mathrm{ren}}$: the wavefunction constant $Z_{\phi}$ is exactly what amputation's residue removes, which is why <a href="the-expectation-value-and-the-correlation-function-from-the-vacuum-expectation-to-g-n.html">The Expectation Value and the Correlation Function</a> records that the residue at the pole is $\sqrt{\mathcal Z}$ per leg and that the amplitude does not depend on it. <strong>The article's contribution here is the identification: the $\mathcal Z$ that LSZ divides out and the $Z_{\phi}$ that the subtraction fixes are one constant</strong>, and the amplitude's independence of the scheme is the statement that the two cancel.</p>
+<p><strong>What "finite" does not mean.</strong> A finite correlator is finite at each order in the loop expansion and at each order in the momentum. It is not finite as a function of momentum — it has poles and cuts, and the poles are the particles — and it is not finite uniformly in $n$, since the loop expansion is asymptotic. The corpus's articles use "finite" in the first sense, and the article says which sense is meant because the three are routinely confused. <strong>A renormalised theory is a theory whose perturbative coefficients are finite</strong>, and the statement says nothing about the convergence of the series they form.</p>
+<p><strong>The one place the count shows.</strong> For the central scalar column the trace in $\Gamma_1$ is over eight real dimensions, so the per-mode contribution to $\mathrm{Tr}\log S^{(2)}$ carries the factor that <a href="the-functional-determinant-in-biquaternionic-form.html">The Functional Determinant</a> computes, and the divergence inherits it. <strong>The counterterm's coefficient therefore carries the module's dimension</strong>, and a computation that quotes a residue without it has silently used a different column. This is the same warning as the trace rule of <a href="the-chain-after-the-action-from-the-integral-to-the-cross-section.html">The Chain After the Action</a>'s conventions, applied to the subtraction rather than to the action.</p>
+<h2 id="what-math63-buys-without-the-subtraction">What $b_0$ Buys Without the Subtraction</h2>
+<p><strong>The question.</strong> <a href="the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html">The Second Coefficient</a> shows that $b_0$ and $b_1$ are the same in every mass-independent scheme, and the corpus quotes $b_0$ in a dozen places. The question the article has to answer is what a number that survives every scheme actually tells you, given that the subtraction has not been performed.</p>
+<p><strong>The answer, in one sentence.</strong> $b_0$ gives the <em>running</em> and only the running: it fixes how the coupling varies with the scale, and it does not fix the value of the coupling at any scale. The first is a scheme-independent statement and the second is a measurement.</p>
+<p><strong>The running, exactly.</strong> At one loop the equation integrates to
+$$
+\frac{1}{g^{2}(\mu)}=\frac{1}{g^{2}(\mu_0)}+\frac{b_0}{8\pi^{2}}\log\frac{\mu}{\mu_0},
+$$
+or, in the form the corpus quotes, with $\alpha=g^{2}/4\pi$,
+$$
+\alpha(\mu)=\frac{\alpha(\mu_0)}{1+\frac{b_0}{2\pi}\alpha(\mu_0)\log\frac{\mu}{\mu_0}} .
+$$
+The equation has one free constant, and the constant is $\alpha(\mu_0)$ — one number, measured once, at one scale. Everything the equation says about <em>other</em> scales follows from $b_0$ and from that one number, and nothing else does. <strong>$b_0$ is the coefficient of the approach and $\alpha(\mu_0)$ is the starting point</strong>; a theory with $b_0$ and no measurement has a direction and no position.</p>
+<p><strong>Why this is the sentence the corpus has never written.</strong> The corpus's running articles state $b_0$, integrate, and quote the resulting line — correctly. What they do not say, in one place, is that the line's <em>slope</em> is a prediction and its <em>intercept</em> is not, so that a reader can come away believing the one-loop line predicts the coupling. <a href="one-measurement-one-line-the-running-from-a-single-imported-coupling.html">One Measurement, One Line</a> is the article that says the measurement is imported; this section says the same thing from the coefficient's side, and the two statements are one.</p>
+<p><strong>What $b_0$ does buy, itemised.</strong> Three things, and they are all statements about structure.</p>
+<ul>
+<li><strong>The sign, and therefore the direction.</strong> $b_0&gt;0$ is asymptotic freedom and $b_0&lt;0$ is a Landau pole, and the sign is scheme-independent, so the statement "this coupling weakens at short distance" is a prediction of the coefficient alone. <a href="the-direction-of-the-running-what-the-sign-of-b-zero-says-and-what-it-does-not.html">The Direction of the Running</a> states it and its limits.</li>
+<li><strong>The existence and location of a fixed point</strong>, when $b_0$ vanishes and $b_1$'s sign decides; the two-loop fixed point is read from $b_1$, which is also scheme-independent, and the corpus's conformal articles use it that way.</li>
+<li><strong>The size of the truncation.</strong> A one-loop line differs from a two-loop line by a term of relative order $b_1\alpha/b_0$, which is the "two per cent" that <a href="the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html">The Second Coefficient</a> explains is an estimate and not a computation. The estimate is a statement about the expansion's first neglected term and is therefore available without the subtraction — but it is an estimate and is labelled one.</li>
+</ul>
+<p><strong>What it does not buy.</strong> The value, at any scale, including the one at which it was defined; the number of decades over which the one-loop line is accurate, which requires the estimate above and a tolerance; and any statement at all about a quantity that is not the coupling — a mass, a mixing angle, a cross section — since those run with their own anomalous dimensions and are not governed by $b_0$. <strong>The article's rule: a $b_0$ without a measurement is a direction, and a direction is not a prediction of a number.</strong></p>
+<h2 id="what-is-established-and-what-is-interpretation">What Is Established and What Is Interpretation</h2>
+<p><strong>Established.</strong> The reading of a divergence as a property of the counting, with its degree and its locality; the Seeley–DeWitt coefficient $a_{d/2}$ as the divergence's address in the term list; the emptiness of the intersection of the regulators' preserved sets, and the anomaly as its residue; the centrality of the corpus's cutoff and its preservation of the sector split; the counterterm's satisfaction of the four declarations with a computed coefficient; the finiteness of the renormalised correlator and its non-uniqueness in the finite part; the identification of LSZ's $\mathcal Z$ with the subtraction's $Z_{\phi}$; and the one-loop integrated running, with $b_0$'s three purchases and its one non-purchase.</p>
+<p><strong>Standard, transcribed.</strong> The four regulators and their properties; the Seeley–DeWitt expansion; the zeta function's definition; the Callan–Symanzik equation; the scheme-independence of the first two coefficients; and the induction that makes the renormalised correlators finite. The corpus imports all six and the article names them as imports.</p>
+<p><strong>Interpretation.</strong> The reading of the running as a statement about a description rather than about a physical process, and the reading of the counterterm as "a term the model could have written from the beginning". Both are readings: the mathematics needs a scale-dependent parametrisation and a local subtraction, and the physical language is what the article adds.</p>
+<p><strong>The cost, stated plainly.</strong> Renormalisation costs three things and the article ends by naming them, because a section that removed a divergence without saying what it cost would be the kind of article this one exists to replace. It costs <strong>a finite number of measurements</strong> — one per coefficient of the closed term list, which is the theory's whole predictive budget; it costs <strong>a scale</strong>, which is a choice and must be carried through every prediction; and it costs <strong>the symmetries the regulator could not keep</strong>, which appear as anomalies and are not removable. The first is the price of predictivity, the second the price of a scheme, and the third the price of quantising a classical symmetry at all.</p>
+<h2 id="summary">Summary</h2>
+<p>A divergence is the count of modes exceeding the count the geometry allows: each term is finite, their number is not, the excess has a degree read off the dimensions and a locality read off the large-momentum region. No regulator preserves every symmetry — the four tabulated here each preserve what the others cost — and the empty intersection is why an anomaly is a theorem rather than a nuisance. The corpus's own cutoff is a condition on a central scalar, which is what makes it preserve the sector split, and its Hermitian-form version needs no Euclidean rotation. The counterterm is local and of the density's own form, and it is the closure of the term list that gives the subtraction a finite place to go; that closure, and not the smallness of any divergence, is what makes a theory renormalisable. The subtraction point is a choice, the scheme is what is subtracted where, and the physics is independent of both — which is the renormalization group equation. The renormalised correlator is finite, scheme-dependent in its finite part, and the same object LSZ already divides by. And what $b_0$ buys without the subtraction is the running and only the running: a direction, not a position.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Lambda$</td>
+<td>the regulator's scale; $\Lambda/b$ the inner edge of a shell</td>
+</tr>
+<tr>
+<td>$a_{n}$</td>
+<td>the Seeley–DeWitt coefficients of $S^{(2)}$; $a_{d/2}$ carries the $d=4$ divergence</td>
+</tr>
+<tr>
+<td>$\mu$</td>
+<td>the subtraction point</td>
+</tr>
+<tr>
+<td>$Z_{\phi}$, $\mathcal Z$</td>
+<td>the wavefunction constant of the subtraction, and the residue LSZ divides out — one constant</td>
+</tr>
+<tr>
+<td>$\beta_{g}$</td>
+<td>$\mu\,dg/d\mu$, the beta function</td>
+</tr>
+<tr>
+<td>$\gamma$</td>
+<td>the anomalous dimension, the residue of $Z_{\phi}$</td>
+</tr>
+<tr>
+<td>$b_0,b_1$</td>
+<td>the first two beta-function coefficients, scheme-independent</td>
+</tr>
+<tr>
+<td>$G_n^{\mathrm{ren}}$</td>
+<td>the renormalised correlator</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-functional-determinant-in-biquaternionic-form.html">The Functional Determinant in Biquaternionic Form</a>, for the zeta function and the heat-kernel coefficients used here.</li>
+<li><a href="the-renormalization-group-in-biquaternionic-form.html">The Renormalization Group in Biquaternionic Form</a>, for the shell, the integration of a mode, and the solution of the equation.</li>
+<li><a href="the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html">The Second Coefficient: Why $b_0$ and $b_1$ Are Scheme-Independent</a>, for the four-line argument and the "two per cent".</li>
+<li><a href="the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html">The Beta Function as the Residue of a Counterterm</a>, for the residue and the running in the corpus's chart.</li>
+<li><a href="the-chain-after-the-action-from-the-integral-to-the-cross-section.html">The Chain After the Action: From the Integral to the Cross Section</a>, for where these two rungs sit.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

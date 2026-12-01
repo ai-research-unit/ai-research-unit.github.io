@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Expectation Value and the Correlation Function: From the Vacuum Expectation to $G_n$ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The one-point function vanishes at the expansion point for two reasons that are both about the density — no linear term survives the closure of the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-expectation-value-and-the-correlation-function-from-the-vacuum-expectation-to-math0-simplified"><strong>The Expectation Value and the Correlation Function: From the Vacuum Expectation to $G_n$ (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-expectation-value-and-the-correlation-function-from-the-vacuum-expectation-to-g-n.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The one-point function vanishes at the expansion point for two reasons that are both about the density — no linear term survives the closure of the term list, and for odd carriers the parity removes an odd product's scalar part — so the classical field is a source-dependent object and the vacuum's information sits in $\Gamma$'s stationary point, not in a correlator. $G_n$ is the time-ordered product, the ordering is a property of the contour, and the two-point case is exactly the propagator.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-field-is-even-so-the-grading-is-silent-on-it">1. The field is even, so the grading is silent on it</h3>
+<p>$\mathbb{B}\cong\mathrm{Cl}^{+}_{1,3}$ is the even part of the ambient algebra, so every element of $\mathbb{B}$ is even and the parity $\varepsilon_x=(-1)^{\lvert x\rvert}$ is $+1$ on the whole algebra. <strong>The grading cannot force a biquaternion field's one-point function to vanish</strong>, because it is invisible on $\mathbb{B}$. An argument that vanishes $\langle\tilde\Xi\rangle$ "by fermion parity" is about the wrong slot.</p>
+<h3 id="2-the-two-real-reasons">2. The two real reasons</h3>
+<p><strong>The even carriers.</strong> A term linear in the field has one form, $\int d^4r\,\langle\tilde C,\tilde\Xi\rangle_{\mathbb{R}}$, and that is the <em>source</em> term, not a density term. The term list is closed at dimension four over density terms, so the density about the expansion point has no linear term, and a functional with no linear term is stationary at zero:</p>
+<p>$$
+\langle\tilde\Xi(x)\rangle_{\tilde J_{\Phi}=0}=0 .
+$$</p>
+<p><strong>The odd carriers.</strong> An odd number of odd elements is odd, an odd element has no scalar part, and an odd element integrates to zero: $\langle\xi\rangle=0$ by the grading. The two mechanisms coincide, and both are about the density and not about a frame.</p>
+<h3 id="3-the-expansion-point-is-a-chart-and-must-be-declared">3. The expansion point is a chart, and must be declared</h3>
+<p>The vanishing is at the point about which the density is expanded. A model whose minimum is elsewhere — $\langle H\rangle=v/\sqrt2$ in the Standard Model — either shifts the field, and the statement applies to the shifted variable, or keeps the unshifted one and has a nonzero one-point function that is the vacuum's coordinate. A display that writes $\langle\tilde\Xi\rangle=0$ while expanding about a nonzero vacuum is wrong; one that writes a number without stating the expansion point is incomplete.</p>
+<h3 id="4-the-ordering-belongs-to-the-contour">4. The ordering belongs to the contour</h3>
+<p>$$
+G_n(x_1,\dots,x_n)=\Big\langle 0\,\Big|\,T\{\hat{\tilde\Xi}(x_1)\cdots\hat{\tilde\Xi}(x_n)\}\,\Big|\,0\Big\rangle
+=\Big(-i\frac{h}{2\pi}\Big)^{n}\frac{1}{Z[0]}\,\frac{\delta^{n}Z}{\delta\tilde J_{\Phi}^{\,n}}\Big|_{\tilde J_{\Phi}=0}.
+$$</p>
+<p>The equality of the two sides is imported, not derived. The ordering is not the algebra's: $T$ orders along the material time, and the deformation sits on the $i r'_t$ axis of $\mathbb{B}_{\Phi}$ — the algebra supplies the complex plane and the axis, <strong>not the orientation</strong>. Feynman, retarded and advanced differ only in a boundary condition, and no algebraic property selects among them. The sign for exchanging two odd factors is imported with the canonical quantisation; the graded Koszul sign is not the one the corpus uses.</p>
+<h3 id="5-the-two-point-function-is-the-propagator-and-then-it-is-not">5. The two-point function is the propagator, and then it is not</h3>
+<p>At zero source, $G_2=\delta^2W/\delta J^2=W_{\mathrm{kinetic}}^{-1}$: the propagator, exactly and for trivial reasons. After the first interaction $G_2$ is the <em>dressed</em> propagator and the inverse of the quadratic part is only its first term. Three later rungs cite the identification — the diagram's internal lines, LSZ's division, the one-loop logarithm — and all three need the same object.</p>
+<p>On the $3\times3$ instance $K^{-1}$ is symmetric with eigenvalues $2.13018$, $1.39023$, $0.979593$, all positive.</p>
+<h3 id="6-module-valued-block-diagonal-and-not-the-amplitude">6. Module-valued, block-diagonal, and not the amplitude</h3>
+<p>$G_n\in\tilde\Xi^{\otimes n}$: for the central scalar, $8^{n}$ real components per $n$-tuple, whose scalar part is the number a detector's formula uses. For a central kernel the free two-point is block-diagonal, $G_2=G_{2,-}\oplus G_{2,+}$, with the cross-sector entries zero by orthogonality; the dressed one is not, once an interaction couples the sectors. The free $G_4$ is a sum over pairings, and only the sector-preserving pairings survive. <strong>$G_n$ is not the amplitude</strong>: amputation, the mass shell and the spin labels are three operations it does not include, and they are the chain's next three rows.</p>
+<h3 id="7-the-math31-schwingerdyson-identity-is-the-legendre-relation">7. The $n=1$ Schwinger–Dyson identity is the Legendre relation</h3>
+<p>$$
+\Big\langle\frac{\delta S}{\delta\tilde\Xi(x)}\Big\rangle_{\tilde J_{\Phi}}=\tilde J_{\Phi}(x)
+\qquad\Longleftrightarrow\qquad
+\frac{\delta\Gamma}{\delta\tilde\Xi_{\mathrm{cl}}(x)}=\tilde J_{\Phi}(x).
+$$</p>
+<p>On the finite-dimensional instance this is $K\xi=J$, whose solution is $\xi=K^{-1}J=(0.322647,-0.484316,0.906239)$, with residual zero in exact arithmetic. The one-point function in the presence of the source is the solution of the sourced equation, and at zero source it is zero because $K$ is invertible — the first and fifth sections of this article are one statement.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not impose a $\tilde\Xi\to-\tilde\Xi$ symmetry; the vanishing follows from the term list.</li>
+<li>It does not claim the grading vanishes the biquaternion field's one-point function; the field is even.</li>
+<li>It does not derive the operator–functional equality or the $i\epsilon$ orientation.</li>
+<li>It does not perform the amputation; that is LSZ's.</li>
+<li>It does not claim $G_n$ is the amplitude, the classical field, or the wavefunction renormalisation.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The one-point function vanishes at the expansion point because the density has no linear term and because odd carriers have no scalar part — two reasons about the density, neither about a frame.</li>
+<li>The classical field is therefore the one-point function <em>with</em> a source, and the vacuum's information is in $\Gamma$'s stationary point rather than in a correlator.</li>
+<li>$G_n$ is the time-ordered product on one side and the source-derivative on the other, and the ordering is the contour's, not the algebra's.</li>
+<li>The two-point function is the propagator exactly and trivially — until the first interaction, after which it is the dressed propagator.</li>
+<li>The correlator is module-valued and block-diagonal in the sectors for a central kernel, and it becomes an amplitude only after amputation, the mass shell and the spin labels, which are three later rungs.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The one-point function vanishes because the density admits no linear term, the two-point function is the propagator, and every higher correlator is a module-valued time-ordered product whose ordering the algebra names but does not choose.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The treatment of the expansion point away from zero, at its full length.</li>
+<li>The discussion of the graded Koszul sign and of what the superalgebra reading does and does not supply.</li>
+<li>The count of nonzero pairings in the free four-point function.</li>
+<li>The section distinguishing the correlator from the classical field, the amplitude and the wavefunction renormalisation.</li>
+<li>The summary-of-notation table and the further reading.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
