@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Lagrangian and the Sixteen: The Kinetic Term and the Yukawa Coupling — Biquaternion Universe</title>
-  <meta name="description" content="The question. What do the sixteen Weyl fields contribute to the action, and what does the scalar couple to them through?">
+  <title>The Lagrangian and the Eight: The Kinetic Term and the Yukawa Coupling — Biquaternion Universe</title>
+  <meta name="description" content="The question. What do the eight Weyl fields contribute to the action, and what does the scalar couple to them through?">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -70,23 +70,23 @@
   <div class="page-wrap">
     <main class="article">
       <div class="article-body">
-        <h1 id="the-lagrangian-and-the-sixteen-the-kinetic-term-and-the-yukawa-coupling"><strong>The Lagrangian and the Sixteen: The Kinetic Term and the Yukawa Coupling</strong></h1>
+        <h1 id="the-lagrangian-and-the-eight-the-kinetic-term-and-the-yukawa-coupling"><strong>The Lagrangian and the Eight: The Kinetic Term and the Yukawa Coupling</strong></h1>
 <p>----&gt; <a href="../articles_physics_simplified/the-lagrangian-and-the-sixteen-kinetic-term-and-yukawa-coupling_simplified.html">Simplified version of this article</a></p>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 <h2 id="introduction">Introduction</h2>
-<p><strong>The question.</strong> What do the sixteen Weyl fields contribute to the $\mathrm{SU}(4)$ action, and what does the scalar couple to them through?</p>
-<p><strong>The answer.</strong> Two pieces and two matrices.</p>
+<p><strong>The question.</strong> What do the eight Weyl fields contribute to the $\mathrm{SU}(4)$ action, and what does the scalar couple to them through?</p>
+<p><strong>The answer.</strong> Two pieces and two coefficients, three numbers.</p>
 <p>$$
-\boxed{\;\mathcal{L}_{\xi}=\sum_{f=1}^{16}\bar\xi_{f}\,i\gamma_{\imath}D_{\imath}\,\xi_{f},
+\boxed{\;\mathcal{L}_{\xi}=\sum_{f=1}^{8}\bar\xi_{f}\,i\gamma_{\imath}D_{\imath}\,\xi_{f},
 \qquad
-\mathcal{L}_{\mathrm{Yuk}}=\sum_{\alpha,\beta}y_{\alpha\beta}\,\bar\xi_{\alpha}Ξ\,\xi_{\beta}+\text{h.c.}\;}
+\mathcal{L}_{\mathrm{Yuk}}=y\,\bar\xi\,Ξ_{0}\,\xi+y'\,\bar\xi\,\tfrac14(\operatorname{tr}Ξ)\,\xi+\text{h.c.}\;}
 $$</p>
-<p>One covariant derivative with fifteen matrices of each kind, and one Yukawa matrix on the copy index. The kinetic term is fixed by the representation and carries no free number; the Yukawa term is one $2\times2$ complex matrix and carries two real numbers.</p>
-<p><strong>What this article does.</strong> It writes both pieces, counts the states and the vertices, derives why the Yukawa operator needs the matrix index, extracts the mass matrix after the condensate, and computes the one ratio the sector predicts — the ratio that falsifies it.</p>
+<p>One covariant derivative with fifteen matrices of each kind, and one complex coefficient per Yukawa structure. The kinetic term is fixed by the representation and carries no free number; the Yukawa block carries three real numbers, and they are phases and moduli rather than singular values.</p>
+<p><strong>What this article does.</strong> It writes both pieces, counts the states and the vertices, derives why the Yukawa operator is a trace, extracts the mass matrix after the condensate, and computes the one ratio the sector predicts — the ratio that falsifies it.</p>
 <p>What it does not do. It does not diagonalise the Yukawa matrix or run the masses; that is <a href="the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html">The Yukawa Sector</a>'s, and this article stops where that one begins. Nor does it repeat the masslessness argument, which is <a href="the-sixteen-weyl-fields-above-m-c.html">The Sixteen Weyl Fields Above $M_{\mathrm{VR}}$</a>'s.</p>
 <h2 id="the-kinetic-term">The Kinetic Term</h2>
-<p>Sixteen Weyl fields, two representations, one derivative.</p>
+<p>Eight Weyl fields, two representations, one derivative.</p>
 <p>$$
 D_{\imath}\xi_{i}=\partial_{\imath}\xi_{i}-ig_4A_{a,\imath}\sum_{j}\bigl(t_{a}\bigr)_{ij}\xi_{j},
 \qquad
@@ -107,28 +107,28 @@ $$</p>
 <tbody>
 <tr>
 <td>$\mathbf4$</td>
-<td>$2$ per copy value</td>
-<td>$2\times2\times2=8$</td>
+<td>$4$</td>
+<td>$8$</td>
 <td>$t_{a}$, $4\times4$</td>
 </tr>
 <tr>
 <td>$\bar{\mathbf4}$</td>
-<td>$2$ per copy value</td>
+<td>$4$</td>
 <td>$8$</td>
 <td>$-t_{a}^{T}$, $4\times4$</td>
 </tr>
 <tr>
 <td>total</td>
-<td>$16$</td>
-<td>$\mathbf{32}$</td>
+<td>$8$</td>
+<td>$\mathbf{16}$</td>
 <td></td>
 </tr>
 </tbody>
 </table></div>
-<p>Thirty-two states, sixteen fields, and the pair is what makes a mass possible. A Dirac mass needs a left-handed and a right-handed field of the same charge, and the content supplies them in conjugate pairs — which is why the corpus's choice not to write a bare mass is a choice and not a prohibition. <a href="the-sixteen-weyl-fields-above-m-c.html">The Sixteen Weyl Fields Above $M_{\mathrm{VR}}$</a> states what that choice costs.</p>
+<p>Sixteen states, eight fields, and the pair is what makes a mass possible. A Dirac mass needs a left-handed and a right-handed field of the same charge, and the content supplies them in conjugate pairs — which is why the corpus's choice not to write a bare mass is a choice and not a prohibition. <a href="the-sixteen-weyl-fields-above-m-c.html">The Sixteen Weyl Fields Above $M_{\mathrm{VR}}$</a> states what that choice costs.</p>
 <p>The current the kinetic term produces.</p>
 <p>$$
-j_{\xi,a,\imath}=\sum_{f=1}^{16}\bar\xi_{f}\gamma_{\imath}t_{a}\xi_{f},
+j_{\xi,a,\imath}=\sum_{f=1}^{8}\bar\xi_{f}\gamma_{\imath}t_{a}\xi_{f},
 $$</p>
 <p>a vector current, bilinear in the fields, and the only source of the connection above $M_{\mathrm{VR}}$ apart from the scalar's. Its ordinary divergence is not zero; its covariant divergence is. So no symmetry charge exists in this phase, and the corpus's conserved charges are properties of the residual group below $M_{\mathrm{VR}}$.</p>
 <p><strong>The vertices, counted.</strong> Each of the fifteen generators gives one vertex per Weyl field it acts on, and the count is read off the representation:</p>
@@ -144,7 +144,7 @@ $$</p>
 <tr>
 <td>$\bar\xi A\xi$ for $\xi\in\mathbf4$</td>
 <td>$15$</td>
-<td>one per generator, per field, summed over the eight</td>
+<td>one per generator, per field, summed over the four</td>
 </tr>
 <tr>
 <td>$\bar\xi A\xi$ for $\xi\in\bar{\mathbf4}$</td>
@@ -160,23 +160,24 @@ $$</p>
 </table></div>
 <p>At dimension four there is no Pauli term and no dipole coupling, because $\bar\xi\sigma_{\imath\jmath}F_{\imath\jmath}\xi$ has dimension five. The kinetic term is therefore minimal and the connection vertex is fixed by the representation alone, with no free coefficient to adjust.</p>
 <h2 id="the-yukawa-operator">The Yukawa Operator</h2>
-<p>The operator is forced to be a trace, and the trace is what needs the matrix index.</p>
+<p>The operator is forced to be a trace, and the trace fixes its form.</p>
 <p>$$
-\bar\xi_{\alpha}\,Ξ\,\xi_{\beta}\to\mathbf1
+\bar\xi\,Ξ\,\xi\to\mathbf1
 \quad\Longleftrightarrow\quad
 \bar{\mathbf4}\otimes\bigl(\mathbf{15}\oplus\mathbf1\bigr)\otimes\mathbf4\supset\mathbf1 .
 $$</p>
-<p>The singlet exists for the whole matrix, and what is unique is the pairing. $\bar{\mathbf4}\otimes\mathbf4=\mathbf{15}\oplus\mathbf1$ is exactly the space $Ξ$ occupies, so $\bar\xi_{\alpha}\Xi\xi_{\beta}$ is invariant for all sixteen components — the trace and the fifteen traceless ones alike, the traceless ones being the part the condensate uses, since $\operatorname{tr}D=0$ and the mass matrix below is $y\,v_C D$. One $\bar\xi$ and one $\xi$ admit one contraction, so the operator carries no index beyond the copy pair, and the Yukawa matrix is $2\times2$ rather than a matrix per block. What the group does not do is tie the two pieces together: written in terms of $\Xi_{0}=\Xi-\tfrac14(\operatorname{tr}\Xi)\mathbb 1$, the term $y\,\bar\xi\Xi\xi$ is the pair $y\,\bar\xi\Xi_{0}\xi+\tfrac14y(\operatorname{tr}\Xi)\bar\xi\xi$, and an independent coefficient on the second piece is invariant. This article writes one, which is the choice $y'=\tfrac14y$, and <a href="the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html">the census above $M_{\mathrm{VR}}$</a> counts the two structures separately so that the choice is visible.</p>
-<p>The quartet would have given nothing at all. $\bar{\mathbf4}\otimes\mathbf4\otimes\mathbf4$ has no singlet because $\mathbf4\otimes\mathbf4=\mathbf6\oplus\mathbf{10}$, and neither summand is $\bar{\mathbf4}$. A scalar in the fundamental has no Yukawa coupling to these sixteen fermions, so the operator's existence is an argument for the matrix index and not a convention about it.</p>
-<p>The copy index is what the matrix $y$ acts on. $\alpha,\beta$ run over the two values, and the sector is blind to them: no vertex in the kinetic term carries $\alpha$. So the Yukawa matrix is the only place where the two copies mix, and its diagonalisation is a change of basis that no connection interaction can see.</p>
-<p>Two real parameters, and their count. A $2\times2$ complex matrix has eight real entries. The copy index carries no gauge quantum number — every generator acts as $X\otimes\mathbb 1_2$ — so a global $\mathrm{U}(2)$ acts on $\xi_{\alpha}$ and an independent one on $\bar\xi_{\alpha}$, and the redefinition group is $\mathrm{U}(2)\times\mathrm{U}(2)$ with eight real parameters. A generic $y$ is fixed by two of those eight (the diagonal phases that leave it alone), so six are removed and <strong>$8-6=2$ survive: the two singular values.</strong> That is the singular-value decomposition, and it exists for every $2\times2$ matrix. The count must not be made with phases alone: rephasing removes four and stopping there leaves four, which double-counts, because the copy basis itself is unobservable. <a href="the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html">The Yukawa Sector</a> tabulates the same derivation step by step.</p>
+<p>The singlet exists for the whole matrix, and what is unique is the pairing. $\bar{\mathbf4}\otimes\mathbf4=\mathbf{15}\oplus\mathbf1$ is exactly the space $Ξ$ occupies, so $\bar\xi\Xi\xi$ is invariant for all sixteen components — the trace and the fifteen traceless ones alike, the traceless ones being the part the condensate uses, since $\operatorname{tr}D=0$ and the mass matrix below is $y\,v_C D$. One $\bar\xi$ and one $\xi$ and one $Ξ$, and the contraction is complete.</p>
+<p>The quartet would have given nothing at all. $\bar{\mathbf4}\otimes\mathbf4\otimes\mathbf4$ has no singlet because $\mathbf4\otimes\mathbf4=\mathbf6\oplus\mathbf{10}$, and neither summand is $\bar{\mathbf4}$. A scalar in the fundamental has no Yukawa coupling to these eight fermions, so the operator's existence is an argument for the trace and not a convention about it.</p>
+<p><strong>One coefficient per structure, and no index to carry.</strong> The matter is $\mathbf4\oplus\bar{\mathbf4}$ and nothing else, so $y$ and $y'$ are complex numbers and not matrices: there is no label for a coefficient to act on. That is not a restriction imposed here but a consequence of the content, and it is why the count below is a count of phases and not of singular values.</p>
+<p><strong>The count.</strong> Two complex coefficients are four real numbers. The Dirac pair rephased by one axial phase — $\xi\to e^{i\alpha}\xi$ and $\bar\xi\to e^{i\alpha}\bar\xi$ — multiplies both structures by $e^{2i\alpha}$, so one rotation removes one number and three remain: $\lvert y\rvert$, $\lvert y'\rvert$ and $\arg(y'/y)$. The relative phase is where a $CP$ question would live if the phase had a second mass term to interfere with; with one quartet and one condensate it does not, and <a href="the-yukawa-block-above-m-c-two-matrices-eight-numbers-and-no-phase.html">The Yukawa Block</a> shows the invariant count in full.</p>
+<p><strong>Where the eight numbers are.</strong> They are one rung down. At the restructuring the condensate is a $(\mathbf4,\mathbf1,\mathbf2)$, the two-dimensional internal space is announced, and each structure becomes a $2\times2$ matrix: $8-8+2=2$ per matrix and $16-8=8$ for the pair. <a href="rank-five-from-three-the-weak-factors-as-a-condensate-index.html">Rank Five From Three</a> proves why the doubling is real, and the eight are counted there and not here.</p>
 <h2 id="the-mass-matrix-after-the-condensate">The Mass Matrix After the Condensate</h2>
 <p>Substitute $Ξ=Ξ_{0}+\delta Ξ$ with $Ξ_{0}=v_{C}D$ and the Yukawa term becomes a mass term plus a coupling.</p>
 <p>$$
-\mathcal{L}_{\mathrm{Yuk}}\supset \sum_{\alpha,\beta}y_{\alpha\beta}\,\bar\xi_{\alpha}\bigl(v_{C}D\bigr)\xi_{\beta}+\text{h.c.}
-=y_{\alpha\beta}\,v_{C}\,\bar\xi_{\alpha,i}D_{ij}\xi_{\beta,j}+\text{h.c.}
+\mathcal{L}_{\mathrm{Yuk}}\supset y\,\bar\xi\,\bigl(v_{C}D\bigr)\,\xi+\text{h.c.}
+=y\,v_{C}\,\bar\xi_{i}D_{ij}\xi_{j}+\text{h.c.}
 $$</p>
-<p>The condensate enters as a diagonal matrix with entries $(-3,1,1,1)$, so a fermion on the lepton line gets $-3v_{C}$ times its Yukawa entry and a fermion on a spatial line gets $+v_{C}$ times its own.</p>
+<p>The condensate enters as a diagonal matrix with entries $(-3,1,1,1)$, so a fermion on the lepton line gets $-3v_{C}$ times the Yukawa coefficient and a fermion on a spatial line gets $+v_{C}$ times its own.</p>
 <p>The ratio is three, and it is the sector's only prediction.</p>
 <div class="table-scroll"><table>
 <thead>
@@ -199,8 +200,8 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>So a lepton and a down-type quark with the same Yukawa entry have masses in the ratio $3:1$, which is the statement $m_{e}=3m_{d}$ once the two entries are identified.</p>
-<p>The identification is the weak point and it is stated. $y$ is one matrix on the copy index, so the lepton and the down quark receive the <em>same</em> $y$ only if they sit in the same copy — and the copy index is precisely what becomes the right-handed weak index at the restructuring. <strong>The corpus makes that identification explicitly</strong>, and the whole content of the prediction is that it is made.</p>
+<p>So a lepton and a down-type quark have masses in the ratio $3:1$, which is the statement $m_{e}=3m_{d}$ <strong>with no identification to make</strong>: one coefficient multiplies all four lines, the lepton line and the spatial lines are entries of one quartet, and the ratio is the ratio of two diagonal entries of $D$. There is no second copy in which the two could sit differently, and the phase has no second coefficient for them to differ through.</p>
+<p>That is a stronger statement than the one the corpus used to make here, and it is worth naming the difference. An earlier reading put the lepton and the down quark in the same copy of a doubled content and <em>identified</em> them; the identification was a weak point. With the content at $\mathbf4\oplus\bar{\mathbf4}$ there is no copy, so the identification is not needed and the prediction is forced.</p>
 <p><strong>The number.</strong> With $m_{d}=4.67\ \mathrm{MeV}$ and $m_{e}=0.511\ \mathrm{MeV}$ at the scales where they are quoted,</p>
 <p>$$
 \frac{3m_{d}}{m_{e}}=\frac{3\times4.67}{0.511}=27.4 .
@@ -215,7 +216,7 @@ M_X^{2}=16\,g_4^{2}v_{C}^{2} .
 $$</p>
 <p>So the condensate is sixty-eight TeV, and a fermion with $y=1$ has a mass of order $v_{C}$. Every fermion in the model that is not protected is therefore at the restructuring scale, and the corpus's light fermions are light because their Yukawa entries are small and not because their scale is.</p>
 <p>The check is the inverse. $16(0.730)(6.818\times10^{4})^{2}=5.43\times10^{10}\ \mathrm{GeV}^{2}$, whose square root is $2.33\times10^{5}\ \mathrm{GeV}$ — the matching scale the coupling article uses. The two numbers are the same number twice, and that is what a matching relation is.</p>
-<p>What the Yukawa sector does not fix. $v_{C}$ is fixed by the matching and not by the Yukawa; $y$'s four numbers are free; and the light fermion masses come from small entries and not from a hierarchy mechanism. The model has a hierarchy problem and this article does not solve it: it states that the ratio $m_e/m_d$ is a group prediction and that the smallness of all the masses is not.</p>
+<p>What the Yukawa sector does not fix. $v_{C}$ is fixed by the matching and not by the Yukawa; $y$'s three numbers are free; and the light fermion masses come from small entries and not from a hierarchy mechanism. The model has a hierarchy problem and this article does not solve it: it states that the ratio $m_e/m_d$ is a group prediction and that the smallness of all the masses is not.</p>
 <h2 id="the-checks">The Checks</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -228,13 +229,13 @@ $$</p>
 <tbody>
 <tr>
 <td>the Weyl count</td>
-<td>$2\cdot\mathbf4\oplus2\cdot\bar{\mathbf4}$</td>
-<td>$16$</td>
+<td>$\mathbf4\oplus\bar{\mathbf4}$</td>
+<td>$8$</td>
 </tr>
 <tr>
 <td>the state count</td>
 <td>$2$ per Weyl</td>
-<td>$32$</td>
+<td>$16$</td>
 </tr>
 <tr>
 <td>the connection vertices per representation</td>
@@ -258,8 +259,8 @@ $$</p>
 </tr>
 <tr>
 <td>the Yukawa parameters</td>
-<td>$8$ real minus $3$ rephasings minus $1$ overall</td>
-<td>$4$</td>
+<td>$4$ real minus $1$ axial rotation</td>
+<td>$3$</td>
 </tr>
 <tr>
 <td>the mass ratio from the condensate</td>
@@ -279,10 +280,11 @@ $$</p>
 </tbody>
 </table></div>
 <h2 id="summary">Summary</h2>
-<p>The kinetic term is minimal and fixed: sixteen Weyl fields, two representations, fifteen matrices of each kind, thirty-two states, one vertex per generator per field, and no free coefficient at dimension four.</p>
-<p>The Yukawa operator exists only for the matrix index. $\bar{\mathbf4}\otimes(\mathbf{15}\oplus\mathbf1)\otimes\mathbf4$ has one singlet and $\bar{\mathbf4}\otimes\mathbf4\otimes\mathbf4$ has none, so the quartet reading would leave the sixteen with no mass operator anywhere in the theory.</p>
-<p>The condensate's entries $(-3,1,1,1)$ give a $3:1$ mass ratio, and identifying the two copy entries gives $m_{e}=3m_{d}$, which is wrong by a factor $27.4$. That number is the sector's whole output and it is a refutation, not a fit.</p>
-<p>And the scale is not a prediction. $v_{C}=68\ \mathrm{TeV}$ comes from the matching, the four Yukawa numbers are free, and the lightness of the observed fermions is an input the model reproduces by small entries and does not explain.</p>
+<p>The kinetic term is minimal and fixed: eight Weyl fields, two representations, fifteen matrices of each kind, sixteen states, one vertex per generator per field, and no free coefficient at dimension four.</p>
+<p>The Yukawa operator exists only for the trace. $\bar{\mathbf4}\otimes(\mathbf{15}\oplus\mathbf1)\otimes\mathbf4$ has one singlet and $\bar{\mathbf4}\otimes\mathbf4\otimes\mathbf4$ has none, so the quartet reading would leave the fermions with no mass operator anywhere in the theory.</p>
+<p>The matter carries no second index, so the two coefficients are numbers: four real parameters less one axial rotation is three, and the eight that the literature quotes are the doubling's, written at the rung where the index exists.</p>
+<p>The condensate's entries $(-3,1,1,1)$ give a $3:1$ mass ratio with no identification to make, so $m_{e}=3m_{d}$ is forced and wrong by a factor $27.4$. That number is the sector's whole output and it is a refutation, not a fit.</p>
+<p>And the scale is not a prediction. $v_{C}=68\ \mathrm{TeV}$ comes from the matching, the three Yukawa numbers are free, and the lightness of the observed fermions is an input the model reproduces by small entries and does not explain.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -294,15 +296,15 @@ $$</p>
 <tbody>
 <tr>
 <td>$\xi_{f}$, $\bar\xi_{f}$</td>
-<td>the sixteen Weyl fields, $f=1,\dots,16$, of $2\cdot\mathbf4\oplus2\cdot\bar{\mathbf4}$</td>
+<td>the eight Weyl fields, $f=1,\dots,8$, of $\mathbf4\oplus\bar{\mathbf4}$</td>
 </tr>
 <tr>
 <td>$t_{a}$</td>
 <td>the fifteen generators in the $\mathbf4$; $-t_{a}^{T}$ in the $\bar{\mathbf4}$</td>
 </tr>
 <tr>
-<td>$y_{\alpha\beta}$</td>
-<td>the $2\times2$ Yukawa matrix on the copy index, two physical parameters</td>
+<td>$y$, $y'$</td>
+<td>the two Yukawa coefficients, one per singlet structure; three real parameters together</td>
 </tr>
 <tr>
 <td>$D$</td>
@@ -321,7 +323,7 @@ $$</p>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
 <li><a href="the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html">The Yukawa Sector of the Primordial Model</a>. The diagonalisation this article stops short of, and the falsification in full.</li>
-<li><a href="the-sixteen-weyl-fields-above-m-c.html">The Sixteen Weyl Fields Above $M_{\mathrm{VR}}$</a>. Why the content is massless above the restructuring, and what the vector-like pairing costs.</li>
+<li><a href="the-sixteen-weyl-fields-above-m-c.html">The Eight Weyl Fields Above $M_{\mathrm{VR}}$</a>. Why the content is massless above the restructuring, and what the vector-like pairing costs.</li>
 <li><a href="the-lagrangian-and-the-primordial-model.html">The Lagrangian and the Primordial Model</a>. Both pieces inside the full display.</li>
 <li><a href="the-primordial-coupling.html">The Primordial Coupling</a>. $g_4$ at $M_X$, from which $v_{C}$ is computed here.</li>
 </ul>

@@ -80,7 +80,7 @@
 <p>The pieces of the action exist in the corpus as fragments. <em>The Feynman Rules of the Model</em> writes one covariant derivative and four pieces and then reads rules off them; the scalar census counts sixteen real components and says in as many words that it establishes no potential; the Yukawa sector diagonalises one matrix. No article writes them in one display and derives from them. This one does, and it is the article the block exists for: every other force block of the corpus carries its Lagrangian article, and the primordial force carried none.</p>
 <p>The parent is <em>The Lagrangian and the Non-Abelian Connections</em>, which writes $-\tfrac12\operatorname{tr}(\sum_{\imath,\jmath}\mathbb{F}_{\imath\jmath}\mathbb{F}_{\imath\jmath})$ for $\mathrm{SU}(2)$ and proves that the trace which makes the density invariant is the matrix trace and not the corpus's informational reduction $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$. <strong>That step does not change here.</strong> What changes is the size of the matrix and the status of the result, and the status is the harder half.</p>
 <p>Three things are established.</p>
-<p><em>First, the display.</em> With $Ξ$ the scalar and $\xi_f$ the sixteen Weyl fields,</p>
+<p><em>First, the display.</em> With $Ξ$ the scalar and $\xi_f$ the eight Weyl fields,</p>
 <p>$$
 \mathcal{L}
 =-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}
@@ -105,7 +105,7 @@ n_{15}=\operatorname{tr}\bigl(D^{2}\bigr)=12\ \text{(the vacuum direction, not o
 $$</p>
 <p>So the coefficients are not the same numbers, and the difference is two things rather than one: the $i$, which is the Hermiticity of $t_{a}$ against the anti-Hermiticity of $G_{a}$, and the trace norm $n_{a}$, which is the normalisation. Two instances, both checkable from the table. For three planes $n_{c}/2n_{a}n_{b}=\tfrac14$: $[A_{tx},A_{ty}]=-A_{xy}$ has $f=-1$ and $F=-\tfrac12$. For the vacuum direction in and a plane out, $n_{c}/2n_{a}n_{b}=2/48=\tfrac{1}{24}$: $[iD,A_{tx}]=-4iS_{tx}$ has $f=-4$ and $F=-4/\sqrt{24}=-0.8165$. The two numbers differ because the vacuum direction's norm is six times a plane's, and the rescaling is not a relabelling: a vertex read off an $f$ is wrong by that factor. The $i$ decides the sign structure of every vertex that touches the scalar (§<em>The Scalar Piece</em>); the rescaling is what turns the same vertex into a number. The coefficients are real and antisymmetric in $a$ and $b$, read off the commutation table: of the $105$ independent pairs, $80$ brackets are nonzero, and the number of distinct index triples is $31$ in the printed basis and $29$ once the two spatial diagonals are rotated to the orthonormal pair. They are not totally antisymmetric in all three indices as they stand, because $d_{2}$ and $d_{3}$ are not orthogonal: total antisymmetry belongs to the lowered $f_{abc}$ and holds only in the orthonormal basis.</p>
 <p><strong>The traces.</strong> $\operatorname{tr}$ is the matrix trace on $\mathbb{B}\cong M_2(\mathbb{C})$ enlarged to the $4\times4$ matrices that represent $\mathfrak{su}(4)$; $\mathrm{Sc}$ is the coefficient of $e_t$ in an element of $\mathbb{B}$. The two are different functionals and only the first is used in the action, for the reason §<em>The Trace and Not the Reduction</em> gives.</p>
-<p><strong>The fields.</strong> $A_{a,\imath}$ is the connection of generator $a$, real; $F_{a,\imath\jmath}$ its field strength; $\xi_{f}$, $f=1,\dots,16$, the Weyl fields of $2\cdot\mathbf{4}\oplus2\cdot\bar{\mathbf{4}}$; $Ξ$ the scalar, a $4\times4$ Hermitian matrix in the indices and carrying no copy index, so $15+1=16$ real parameters; $\gamma_{\imath}$ the Dirac matrices, written low.</p>
+<p><strong>The fields.</strong> $A_{a,\imath}$ is the connection of generator $a$, real; $F_{a,\imath\jmath}$ its field strength; $\xi_{\alpha}$, $\alpha\in\{t,r,g,b\}$, the Weyl fields of $\mathbf{4}\oplus\bar{\mathbf{4}}$; $\bar\xi_{\alpha}$ their conjugates, eight fields in all; $Ξ$ the scalar, a $4\times4$ Hermitian matrix in the quartet index, so $15+1=16$ real parameters; $\gamma_{\imath}$ the Dirac matrices, written low.</p>
 <h2 id="the-display">The Display</h2>
 <p>The pieces and what each one is for.</p>
 <div class="table-scroll"><table>
@@ -124,7 +124,7 @@ $$</p>
 </tr>
 <tr>
 <td>fermion kinetic</td>
-<td>the sixteen</td>
+<td>the eight</td>
 <td>the fermion–connection vertex, one matrix per generator</td>
 </tr>
 <tr>
@@ -145,7 +145,7 @@ $$</p>
 <tr>
 <td>$\mathcal{L}_{\mathrm{Yuk}}$</td>
 <td>fermions and $Ξ$</td>
-<td>one matrix in the family index</td>
+<td>one number</td>
 </tr>
 </tbody>
 </table></div>
@@ -160,10 +160,10 @@ $$</p>
 <p>$$
 \mathcal{L}_{\xi}=\sum_{f}\bar\xi_{f}\Bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\Bigr)\xi_{f},
 \qquad
-D_{\imath}\xi_{f}=\partial_{\imath}\xi_{f}-ig_4\sum_{a}A_{a,\imath}\,\begin{pmatrix}t_{a}\otimes\mathbb{1}_{2}&amp;0\\0&amp;-t_{a}^{T}\otimes\mathbb{1}_{2}\end{pmatrix}\xi_{f},
+D_{\imath}\xi_{f}=\partial_{\imath}\xi_{f}-ig_4\sum_{a}A_{a,\imath}\,\begin{pmatrix}t_{a}&amp;0\\0&amp;-t_{a}^{T}\end{pmatrix}\xi_{f},
 $$</p>
-<p>The two blocks are the quartet half and the conjugate half. The $8\times8$ matrix is block-diagonal on the index and tensored with $\mathbb 1_{2}$ on the copy index, so each of the fifteen acts on the sixteen components as one sign on the $\mathbf4$ and the other on the $\bar{\mathbf4}$. The $\varepsilon_{\imath}$ on the Dirac contraction is the weight the corpus prints everywhere else, and it is what makes this a Minkowski Dirac operator and not a Euclidean one. The minus in the lower block is not a convention: the conjugate of a $\mathbf4$ transforms with $-t_{a}^{T}$, and <em>The Fermion–Connection vertex in the Quartet Basis</em> prints the $-t_{a}^{T}$ on its conjugate half for this reason. That minus is also what makes the anomaly cancel: the $\mathrm{SU}(4)^3$ index is $+1$ on each quartet and $-1$ on each antiquartet, and a vertex that forgot the sign would make the index $+4$ instead of $0$.</p>
-<p>The copy index is untouched by every generator. That is the one structural statement the fermion piece makes: the sixteen are $\xi_{\alpha,i}$ with the quartet index slow and the copy index fast, so each array acts as $X\otimes\mathbb{1}_{2}$ on the quartet half and $-X^{T}\otimes\mathbb{1}_{2}$ on the conjugate half, and the two-index rule of <em>The Fermion–Connection vertex in the Quartet Basis</em> is <em>recovered</em> here rather than assumed. The piece contains no mass and no chirality projection; both would need a second structure and the group supplies neither.</p>
+<p>The two blocks are the quartet half and the conjugate half. The $8\times8$ matrix is block-diagonal on the quartet index, so each of the fifteen acts on the eight components as one sign on the $\mathbf4$ and the other on the $\bar{\mathbf4}$. The $\varepsilon_{\imath}$ on the Dirac contraction is the weight the corpus prints everywhere else, and it is what makes this a Minkowski Dirac operator and not a Euclidean one. The minus in the lower block is not a convention: the conjugate of a $\mathbf4$ transforms with $-t_{a}^{T}$, and <em>The Fermion–Connection vertex in the Quartet Basis</em> prints the $-t_{a}^{T}$ on its conjugate half for this reason. That minus is also what makes the anomaly cancel: the $\mathrm{SU}(4)^3$ index is $+1$ on each quartet and $-1$ on each antiquartet, and a vertex that forgot the sign would make the index $+4$ instead of $0$.</p>
+<p>There is one index and every generator acts on it. That is the one structural statement the fermion piece makes: the eight are $\xi_{\alpha}$ and $\bar\xi_{\alpha}$ with the quartet index, so each array acts as $X$ on the quartet half and $-X^{T}$ on the conjugate half, and the sign rule of <em>The Fermion–Connection vertex in the Quartet Basis</em> is <em>recovered</em> here rather than assumed. The piece contains no mass and no chirality projection; both would need a second structure and the group supplies neither.</p>
 <p><strong>The scalar piece.</strong> With $Ξ$ a Hermitian $4\times4$ transforming as $Ξ\mapsto UΞ U^{\dagger}$,</p>
 <p>$$
 \mathcal{L}_{\Phi}=\operatorname{tr}\bigl(D_{\imath}Ξ\bigr)^{\dagger}\bigl(D_{\imath}Ξ\bigr)-V(Ξ),
@@ -234,9 +234,9 @@ $$</p>
 <p>What the second term of that pair buys. It is what allows a minimum whose direction is not decided by the quadratic term alone, so the vacuum's <em>shape</em> — in particular whether the traceless part of $Ξ$ is a rank-one projector and not a multiple of the identity — is a dynamical question rather than a declared one. <strong>The corpus's vacuum is that shape</strong>, $Ξ\propto D$ with $D=\operatorname{diag}(-3,1,1,1)$, which is $-4$ times the traceless part of the rank-one projector $\operatorname{diag}(1,0,0,0)$. The matrix is not itself rank one — it is invertible, with four nonzero eigenvalues — and it is the traceless part alone that the two quartics see.</p>
 <p><strong>What it costs.</strong> Six free numbers in a block whose virtue is that it has one coupling. The sector has one parameter and the scalar sector has six, and the asymmetry is not a defect of the writing: it is the number of invariants a matrix admits once no condition is put on it.</p>
 <p>The fixing the representative and ghost pieces. $\mathcal{L}_{\mathrm{gf}}=-\tfrac{1}{2\zeta}\sum_{a}\bigl(\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}A_{a,\imath}\bigr)^{2}$ with one parameter $\zeta$ for the whole group, and $\mathcal{L}_{\mathrm{gh}}=\sum_{a}\bar c_{a}\bigl(-\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}D_{\imath}\bigr)c_{a}$ with fifteen ghosts in the adjoint. <strong>One parameter and not four</strong>, which is the difference between this block and the electroweak one: there the four factors each carried a parameter and the mixing made them unequal.</p>
-<p>The Yukawa piece, named and not written. One contraction of the matrix and one matrix in the copy index,</p>
+<p>The Yukawa piece, named and not written. One contraction of the matrix and one number,</p>
 <p>$$
-\mathcal{L}_{\mathrm{Yuk}}=\sum_{\alpha,\beta}y_{\alpha\beta}\,\bar\xi_{\alpha}Ξ\,\xi_{\beta}+\text{h.c.},
+\mathcal{L}_{\mathrm{Yuk}}=y\,\bar\xi_{\alpha}Ξ_{\alpha\beta}\,\xi_{\beta}+\text{h.c.},
 $$</p>
 <p>and <em>The Yukawa Sector</em> owns its invariance, its diagonalisation and the mass relation that follows. This article states only that the operator exists here and could not exist under the quartet reading.</p>
 <h3 id="the-operator-the-matrix-index-makes-possible">The Operator the Matrix Index Makes Possible</h3>
@@ -246,7 +246,7 @@ $$</p>
 \qquad
 \bar{\mathbf4}\otimes(\mathbf{15}\oplus\mathbf1)\otimes\mathbf4\supset\mathbf1 .
 $$</p>
-<p>There is exactly one invariant contraction, and it uses all sixteen components. Write it as $\bar\xi_{\alpha}\,Ξ\,\xi_{\beta}$ with $\alpha,\beta$ the copy index. The matrix $Ξ$ is not irreducible — it is $\mathbf{15}\oplus\mathbf1$ — so the same contraction can be read in two channels,</p>
+<p>There is exactly one invariant contraction, and it uses all eight components. Write it as $y\,\bar\xi_{\alpha}\,Ξ_{\alpha\beta}\,\xi_{\beta}$ with $\alpha,\beta$ the quartet index. The matrix $Ξ$ is not irreducible — it is $\mathbf{15}\oplus\mathbf1$ — so the same contraction can be read in two channels,</p>
 <p>$$
 \bar\xi\,Ξ\,\xi=\bar\xi\,Ξ_{15}\,\xi+\bar\xi\,Ξ_{1}\,\xi,
 \qquad
@@ -265,7 +265,7 @@ M_{\imath\jmath}=y\,v\,D_{\imath}\delta_{\imath\jmath},
 $$</p>
 <p>which is the matrix <em>The Yukawa Sector</em> diagonalises, and which gives $m_\ell=3m_q$ within a copy. A reader who takes "only the trace part contributes" literally gets $\operatorname{tr}D=0$ and therefore massless fermions, which is the one reading of this section that the arithmetic forbids.</p>
 <p>What a quartet would have given. Nothing: $\mathbf4\otimes\mathbf4=\mathbf6\oplus\mathbf{10}$, and neither term contains a $\bar{\mathbf4}$, so the product $\bar{\mathbf4}\otimes\mathbf4\otimes\mathbf4$ has no singlet. The table in §<em>The Scalar Content</em> is the whole argument, and it is the reason the matrix reading is the model's.</p>
-<p>What the fermion copy index adds. $y_{\alpha\beta}$ is a $2\times2$ matrix on the two Weyl fields that share a index, so the pair is mixed by the Yukawa and not by the sector. Two eigenvalues, one diagonalisation, and the condensate's two entries $(-3v_C,+v_C)$ multiplying them, which is the arithmetic of the mass relation and belongs to the article that computes it.</p>
+<p>What the one number adds. $y$ multiplies the contraction and nothing else, so the Yukawa does not mix the four lines and the sector's whole content is the modulus $|y|$. One number, and the diagonal entries $(-3v,+v,+v,+v)$ multiplying it, which is the arithmetic of the mass relation and belongs to the article that computes it.</p>
 <h2 id="the-normalisation-and-why-the-frame-is-sheared">The Normalisation, and Why the Frame Is Sheared</h2>
 <p>The printed arrays are anti-Hermitian, and in the symmetric frame every one of the fifteen has the same trace norm.</p>
 <div class="table-scroll"><table>
@@ -336,7 +336,7 @@ $$</p>
 <p>One $g_4$ and one sign, and the sign is plus. Both terms come from the same variation of the same action, so both carry one power of $g_4$ and the same sign; factoring the $g_4$ out, $\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=+g_4\,j_{a,\jmath}$ with $j$ the bracket, is the same equation and the form the strong sector prints. The plus is what the weighted variation gives: $\delta S_g/\delta A_{a,\nu}=\varepsilon_{\nu}\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\nu}$ and $\delta S_\Phi/\delta A_{a,\nu}=-2ig_4\varepsilon_{\nu}\operatorname{tr}((D_{\nu}Ξ)[t_{a},Ξ])$, so the two $\varepsilon_{\nu}$ cancel, the minus stays on the matter side, and moving it across the equation is where the plus comes from. A display that keeps a minus on the right has let one of the two $\varepsilon_{\nu}$ go. The sibling article on the scalar matrix writes the same equation with $g_4$ inside $j$, $\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,t\imath}=-2ig_4\operatorname{tr}((D_{t}Ξ)[t_{a},Ξ])$, and the two agree because $F_{t\imath}=-F_{\imath t}$: moving the index order across the equation flips the left side and the current together, so neither version is a different theory and a reader who compares the two without the index order will find a sign that is not there.</p>
 <p><strong>One $\varepsilon$ per contraction.</strong> The $\varepsilon_{\jmath}$ on the left is the weight of the contracted derivative; the current carries a lower index and no $\varepsilon$ of its own. The fermion bilinear is therefore $\sum_{f}\bar\xi_{f}\gamma_{\jmath}t_{a}\xi_{f}$ and not $\sum_{f}\bar\xi_{f}\varepsilon_{\jmath}\gamma_{\jmath}t_{a}\xi_{f}$, and the two differ by a sign on the three spatial components while agreeing on the temporal one — which is why a stray $\varepsilon$ there survives every check of the Gauss law and shows up only in the current's spatial part.</p>
 <p>The factor two is the commutator's two orderings. The scalar term is $\partial\mathcal{L}_{\Phi}/\partial A_{a,\jmath}=-2ig_4\operatorname{tr}((D_{\jmath}Ξ)[t_{a},Ξ])$: the $2$ is $\{D_{\jmath}Ξ,[t_{a},Ξ]\}$ against the trace, and the $i$ is what makes the two orderings add rather than cancel (§<em>The Scalar Piece</em>). Deleting either is not a normalisation choice; the factor multiplies the three-point vertex, so a cross section moves by four.</p>
-<p>The copy index is not summed. $t_{a}$ acts on the index alone, so the fermion bilinear carries one $t_{a}$ and no trace over the copy index; an index that appears nowhere cannot be summed, and a $\sum_{\alpha=1}^{2}$ in front of a trace over the spatial block is an index that appears nowhere.</p>
+<p>The quartet index is not summed. $t_{a}$ acts on that index alone, so the fermion bilinear carries one $t_{a}$ and no further trace; an index that appears nowhere cannot be summed, and a $\sum_{f}$ in front of a trace over the spatial block is an index that appears nowhere.</p>
 <p>The scalar current is quadratic above $M_{\mathrm{VR}}$ and linear below it, and that shift is the whole mechanism of the mass: with $Ξ=v+\delta Ξ$ the current splits into a piece in the fluctuation $\delta Ξ$ and a piece in $\delta Ξ\,\delta Ξ$, and the first is the $A$–$\delta Ξ$ mixing that a mass term is. Above the restructuring only the second piece is present, so no one-scalar emission exists and every direction stays massless — which is why the unbroken phase has no mass term and needs none.</p>
 <p>The current is covariantly conserved. Local invariance of the matter action makes $\sum_{\imath}\varepsilon_{\imath}D_{\imath}j_{\imath}$ vanish once the matter fields are on shell, so the conservation is a consequence of the invariance and not a further condition. The ordinary divergence $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}j_{\imath}$ is not zero, because it carries the $[A_{\imath},j_{\imath}]$ term. <strong>So no symmetry charge exists</strong>, exactly as in the strong sector: the charge is defined only for the residual $\mathrm{SU}(3)\times\mathrm{U}(1)$ below $M_{\mathrm{VR}}$, and above it there is a current and no charge.</p>
 <p>The temporal component of the equation is not an equation of motion but a constraint. $\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath t}=+g_{4}j_{a,t}$ contains no second time derivative of $A_{a,t}$, so it fixes $A_{a,t}$ in terms of the other fields: a Gauss law per generator, fifteen in all. Each is first class, so each removes two degrees of freedom from a four-component field, and the count is</p>
@@ -360,9 +360,9 @@ $$</p>
 <td>$30$</td>
 </tr>
 <tr>
-<td>the sixteen $\xi_{f}$</td>
-<td>$4\times16=64$ real (two complex components each)</td>
-<td>$32$ states</td>
+<td>the eight $\xi_{f}$</td>
+<td>$4\times8=32$ real (two complex components each)</td>
+<td>$16$ states</td>
 </tr>
 <tr>
 <td>$Ξ$</td>
@@ -378,7 +378,7 @@ $$</p>
 </table></div>
 <p>The ghosts are not asymptotic states, and counting them again subtracts the vectors twice. The ghosts restore unitarity in loops and contribute nothing on shell, exactly as in the strong sector; a row that reads $-2\times15$ against the already-reduced $30$ leaves no vector state at all. The on-shell total of this phase is therefore</p>
 <p>$$
-30+32+16=78 ,
+30+16+16=62 ,
 $$</p>
 <p>and the count is a statement about this phase only.</p>
 <p>The scalar's sixteen are all physical in this phase, because no direction has been eaten: the eating is the restructuring's and it leaves ten. That is the arithmetic the two articles divide between them — this one counts the phase, <em>The Scalar Content</em> counts what the restructuring removes.</p>
@@ -534,7 +534,7 @@ $$</p>
 </tr>
 <tr>
 <td>$\xi_{f}$, $\bar\xi_{f}$</td>
-<td>The sixteen Weyl fields, $f=1,\dots,16$</td>
+<td>The eight Weyl fields, $f=1,\dots,8$</td>
 </tr>
 <tr>
 <td>$Ξ$</td>
@@ -586,12 +586,12 @@ $$</p>
 <ul>
 <li><a href="the-yang-mills-equation-in-biquaternionic-form.html">The Yang–Mills Equation in Biquaternionic Form</a>. The parent: the $\mathrm{SU}(2)$ action, the trace-versus-reduction proof, and the ceiling in its original form.</li>
 <li><a href="the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html">The Feynman Rules of the Model: The Vertices of the Fifteen and the Sixteen</a>. The rules this action produces, and the normalisation stated once more before any rule.</li>
-<li><a href="the-primordial-model-four-lines-fifteen-generators-one-declaration.html">The Primordial Model: Four Lines, Fifteen Generators, One Declaration of Rank Three</a>. The content, the anomaly count and the one covariant derivative that this article writes an action for.</li>
+<li><a href="the-primordial-model-four-lines-fifteen-generators-one-declaration.html">The Primordial Model: Four Lines, Fifteen Generators, One Declaration</a>. The content, the anomaly count and the one covariant derivative that this article writes an action for.</li>
 <li><a href="classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy.html">Classification of the Bosons: Nine Massless and Six Heavy</a>. The grid, the cell names, and which of the fifteen is which.</li>
 <li><a href="the-15-axf-matrices-of-the-bosons-in-detail.html">The Fifteen AXF Matrices of the Bosons in Detail</a>. The printed entries from which the trace norms of §<em>The Normalisation</em> were recomputed.</li>
 <li><a href="the-commutation-table-of-the-fifteen-generators-225-entries-105-independent-80-nonzero-and-five-rules.html">The Commutation Table of the Fifteen Generators</a>. The $105$ pairs, the $80$ nonzero brackets and the triples they fall into.</li>
 <li><a href="the-scalar-content-one-matrix-and-ten-survivors.html">The Scalar Content</a>. The census that counts the sixteen and refuses the potential this article writes.</li>
-<li><a href="the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.html">The Fermion–Connection Vertex in the Quartet Basis</a>. The two-index rule that §<em>The Display</em> recovers from the copy index.</li>
+<li><a href="the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.html">The Fermion–Connection Vertex in the Quartet Basis</a>. The block rule that §<em>The Display</em> recovers from the algebra.</li>
 <li><a href="the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html">The Restructuring of the Primordial Model and the Mass of the Six Leptoquarks</a>. The other sign of $\mu_{\Xi}$, where the potential's minimum moves off the origin.</li>
 <li><a href="the-compact-sector-of-the-biquaternions-is-u2.html">The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$</a>. The dimension bound that makes §<em>The Ceiling</em> a statement about the algebra.</li>
 <li><a href="the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules.html">The Lagrangian and the Quantum Chromodynamics: The Triplet, the Octet and the Feynman Rules</a>. The same construction for three lines, transcribed as this one is, with the $R$ ratio and the group factors that the primordial block has no analogue of.</li>

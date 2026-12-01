@@ -108,6 +108,59 @@ with $g_3$ the coupling. The <em>count</em> is $\dim\mathfrak{su}(3)=8$.</p>
 <p><em>Proof.</em> $\mathrm{SU}(3)=\mathrm{Stab}_{\mathrm{SU}(4)}(\mathbb{C}e_t)$, of dimension $15-7=8$; the seven removed are the six that move the fixed line into one of the other three plus the phase of the line, and the eight that remain are exactly the root-and-Cartan system of $\mathfrak{su}(3)$ acting on the three lines orthogonal to the fixed one. Verified by the dimension count and by matching the surviving directions to the $3\times3$ block.</p>
 <p>Remark (the two lines of the claim). Layer A: no strong-generator is an element of $\mathbb{B}$. Layer B: each generator is a sum of two or three Conway words and so is an endomorphism of $\mathbb{B}$ on the formal copy. The group therefore <em>has an address</em> — it acts on a copy of the carrier — and the algebra is not entered. Both statements are true and they are true in different layers; a reader who keeps one meaning of <em>reached</em> will find "the strong group is a residual" contradictory when it is not.</p>
 <p>Remark (why eight equals eight is a coincidence of counting). Both $\mathbb{B}$ and $\mathfrak{su}(3)$ are eight real dimensional, and the equality is not an embedding. $\mathbb{B}$'s compact part is $\mathrm{U}(2)$, of dimension four, and its natural module is two-dimensional, whereas $\mathfrak{su}(3)$ needs a complex three-dimensional fundamental. Equality of dimensions is a coincidence of counting, not a containment, and the corpus states it as such.</p>
+<h2 id="the-eight-is-a-degeneration-not-a-piece">The Eight Is a Degeneration, Not a Piece</h2>
+<p>The word <em>rank</em> in this section is the linear rank of the three diagonal vectors taken as a set, not the rank of the group, which is two throughout. The claim is that the eight is not a piece of $\mathfrak{su}(4)$ prised off by a decomposition. It is the algebra of a line that has been fixed, and fixing a line degenerates the diagonal frame that carries the fifteen.</p>
+<p><strong>One. No factor exists.</strong> $\mathfrak{su}(4)$ is simple: close any single generator under brackets with the whole algebra and the closure is all fifteen.</p>
+<p>$$
+\dim\overline{\langle X\rangle}_{\text{Lie}}=15\qquad\text{for each of the fifteen }X .
+$$</p>
+<p>So there is no proper ideal, no invariant subspace and no splitting to split along. A decomposition into an octet beside an abelian direction is therefore not a statement about $\mathfrak{su}(4)$. The eight is a stabiliser — a subgroup that leaves one chosen line alone — and a stabiliser is a choice of the observer, not a subspace the algebra itself preserves.</p>
+<p><strong>Two. The diagonal frame is a family, and the eight is its degenerate member.</strong> Take a traceless diagonal with one odd entry on a vector line and equal entries on the other two,</p>
+<p>$$
+v=(v_t,\alpha,\beta,\beta),\qquad v_t+\alpha+2\beta=0 .
+$$</p>
+<p>Its orbit under the spatial $S_3$ — the permutation of $x,y,z$ that fixes $t$ — has size three, and the inner product of two members of the orbit is</p>
+<p>$$
+\langle v_x,v_y\rangle=v_t^{2}+2\alpha\beta+\beta^{2}
+=v_t^{2}-2\beta v_t-3\beta^{2}=(v_t-3\beta)(v_t+\beta).
+$$</p>
+<p>For $\beta\neq0$ the rank of the triple is three everywhere except at one value of $v_t$:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$v_t$</th>
+<th>orbit</th>
+<th>rank</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$3\beta$</td>
+<td>$(3,-5,1,1)$ and permutations</td>
+<td>$3$</td>
+</tr>
+<tr>
+<td>$-\beta$</td>
+<td>$(-1,-1,1,1)$ and permutations</td>
+<td>$3$</td>
+</tr>
+<tr>
+<td>$0$</td>
+<td>$(0,-2,1,1)$ and permutations</td>
+<td>$\mathbf 2$</td>
+</tr>
+</tbody>
+</table></div>
+<p>At $v_t=0$ the three vectors become dependent and their sum vanishes. That is a degeneration, in the strict sense: the rank drops, and the frame stops being a frame. And the degenerate orbit is exactly the democratic triple of $\mathfrak{su}(3)$, $\operatorname{diag}(0,-2,1,1)$ and its two images, spanning a two-dimensional space.</p>
+<p><strong>Three. So the eight is what remains when a line is deleted.</strong> Set $v_t=0$ and the seven directions that touch $t$ — the six that move the fixed line into another line, and the phase of the line — have nowhere to live. The eight is the residue of deleting a line, and deleting a line is a degeneration of the frame and not a decomposition of the algebra. In group terms it is the stabiliser statement above read on the frame: $15-7=8$.</p>
+<p><strong>Four. The permutation arithmetic says the same thing, and says why the eight cannot carry the frame.</strong> Under the spatial $S_3$ the two spaces decompose with different multiplicities of the trivial representation:</p>
+<p>$$
+\mathbf{15}=4\cdot\mathbf 1\oplus\mathbf 1'\oplus 5\cdot\mathbf 2,
+\qquad
+\mathbf 8=\mathbf 1\oplus\mathbf 1'\oplus 3\cdot\mathbf 2 .
+$$</p>
+<p>Four invariant directions against one. The fifteen carry four $S_3$-invariant directions and the eight carry one; the three that are lost are exactly the directions along $t$. A frame permuted by $S_3$ needs a line outside the permutation to absorb the trace, and the eight has no such line. <a href="the-symmetric-diagonal-frame-of-the-fifteen.html">The Symmetric Diagonal Frame of the Fifteen</a> proves this in two independent ways and is the reference for the whole section.</p>
+<p><strong>Five. What this means for the split of the nine.</strong> Partitioning $\mathfrak{u}(3)$ into an octet and an abelian direction names a <strong>degeneration</strong>, at one value of $v_t$, and writing the partition as though it were a structure writes the limit as though it were one. Above $M_{\mathrm{VR}}$ there is no $v_t$ to set and no line to delete, so there is no eight: the fifteen are one adjoint, twelve planes and three diagonals. Below $M_{\mathrm{VR}}$ the vacuum itself picks the degenerate value, and that is where the word <em>eight</em> earns its place.</p>
 <h2 id="what-the-group-acts-on">What the Group Acts On</h2>
 <p>The colour triplet and the octet. The quarks sit in the complex three-dimensional fundamental $\mathbf{3}$ and the gluons in the eight-dimensional adjoint. The three colour lines are a coordinate label on the eight and not a charge: a sentence that names a line is physics only if it survives a relabelling of the three.</p>
 <p><strong>Proposition (the ninth slot).</strong> What the breaking of the rung above supplies is $\mathfrak{u}(3)$ and not $\mathfrak{su}(3)$, so the strong sector arrives with one abelian direction beside it, $B-L$.</p>
@@ -128,7 +181,7 @@ with $g_3$ the coupling. The <em>count</em> is $\dim\mathfrak{su}(3)=8$.</p>
 <p>$$
 \boxed{\ \mathrm{Sym}=\mathrm{SU}(3),\quad \dim=8=2+6,\quad \operatorname{rank}=2,\quad \mathrm{SU}(3)=\mathrm{Stab}_{\mathrm{SU}(4)}(\mathbb{C}e_t)\ }
 $$</p>
-<p>The eight are two Cartan differences and six roots; the two are the nonzero differences of the three diagonal frame. The group is the stabiliser of a line in the rung above, so the descent from fifteen to eight removes seven directions and is a containment and not an analogy. It is reached on a formal copy of the carrier: its generators are endomorphisms of $\mathbb{B}$, each a sum of two or three Conway words, and no generator is an element of $\mathbb{B}$ — the group has an address, and the algebra is not entered. The breaking that produces it supplies $\mathfrak{u}(3)$ rather than $\mathfrak{su}(3)$, the ninth direction being $B-L$, and the rank stays at three. What the block imports rather than derives — three colour lines, the beta coefficient, the parton densities — is stated as imported, and confinement is read as information loss rather than derived as a mechanism.</p>
+<p>The eight are two Cartan differences and six roots; the two are the nonzero differences of the three diagonal frame. The group is the stabiliser of a line in the rung above, so the descent from fifteen to eight removes seven directions and is a containment and not an analogy. It is a degeneration of the frame and not a piece of the fifteen: $\mathfrak{su}(4)$ is simple, no subalgebra of it is invariant, and the octet is the algebra of a deleted line rather than a factor of the adjoint. It is reached on a formal copy of the carrier: its generators are endomorphisms of $\mathbb{B}$, each a sum of two or three Conway words, and no generator is an element of $\mathbb{B}$ — the group has an address, and the algebra is not entered. The breaking that produces it supplies $\mathfrak{u}(3)$ rather than $\mathfrak{su}(3)$, the ninth direction being $B-L$, and the rank stays at three. What the block imports rather than derives — three colour lines, the beta coefficient, the parton densities — is stated as imported, and confinement is read as information loss rather than derived as a mechanism.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -182,6 +235,8 @@ $$</p>
 <li><a href="asymptotic-freedom-and-the-running-of-the-strong-coupling.html"><em>Asymptotic Freedom and the Running of the Strong Coupling</em></a>, for the imported beta coefficient.</li>
 <li><a href="confinement-and-the-loss-of-partonic-information-in-biquaternionic-form.html"><em>Confinement and the Loss of Partonic Information</em></a>, for confinement as an information channel.</li>
 <li><a href="the-symmetry-group-su4-of-the-primordial-model.html"><em>The Symmetry Group SU(4) of the Primordial Model</em></a>, for the rung above.</li>
+<li><a href="the-symmetric-diagonal-frame-of-the-fifteen.html"><em>The Symmetric Diagonal Frame of the Fifteen</em></a>, for the frame whose degeneration the octet is, and the two independent proofs that it cannot carry eight.</li>
+<li><a href="the-primordial-model-four-lines-fifteen-generators-one-declaration.html"><em>The Primordial Model: Four Lines, Fifteen Generators, One Declaration</em></a>, for the simple adjoint of which the eight is a degeneration.</li>
 <li><a href="the-symmetry-group-su2l-times-u1y-of-the-electroweak-force.html"><em>The Symmetry Group SU(2)_L × U(1)_Y of the Electroweak Force</em></a>, <a href="the-symmetry-group-su1-of-the-force-free-case.html"><em>The Symmetry Group SU(1) of the Force-Free Case</em></a>, for the rungs below.</li>
 </ul>
       </div>

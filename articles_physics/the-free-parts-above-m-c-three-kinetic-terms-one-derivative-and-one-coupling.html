@@ -79,7 +79,7 @@
 <p><strong>The answer.</strong></p>
 <p>$$
 \boxed{\;-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}\;\equiv\;-\tfrac12\operatorname{tr}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath,\jmath} F_{\imath,\jmath},\qquad
-+\sum_{f=1}^{16}\bar\xi_{f}\bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi_{f},\qquad
++\sum_{f=1}^{8}\bar\xi_{f}\bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi_{f},\qquad
 +\sum_{\imath}\varepsilon_{\imath}\operatorname{tr}\bigl(D_{\imath}\Xi\bigr)^{\dagger}\bigl(D_{\imath}\Xi\bigr).\;}
 $$</p>
 <p>Three coefficients, $\tfrac14$, $1$ and $1$, and none of them is a choice. Each is fixed by the demand that one real component of one field propagate canonically, and the three numbers differ because the three fields carry different multiplicities of the trace: the curvature carries two generators, the fermion carries none, and the scalar carries one index of each kind.</p>
@@ -108,8 +108,8 @@ $$</p>
 <td>$2$</td>
 <td>$+\sum_f\bar\xi\bigl(-i\sum\varepsilon\gamma D\bigr)\xi$</td>
 <td>$1$</td>
-<td>sixteen Weyl fields</td>
-<td>$32$</td>
+<td>eight Weyl fields</td>
+<td>$16$</td>
 </tr>
 <tr>
 <td>$3$</td>
@@ -143,13 +143,13 @@ $$</p>
 <h2 id="row-2-the-fermion-and-why-there-is-no-half">Row 2: The Fermion, and Why There Is No Half</h2>
 <p>A fermion has no $\tfrac12$ because it has no real component to halve. A real scalar needs $\tfrac12(\partial\xi_{\mathrm{scl}})^{2}$ so that its conjugate momentum is $\dot\xi_{\mathrm{scl}}$; a Grassmann field's kinetic term already carries the right coefficient at $1$, and the two-component form makes the point in one line:</p>
 <p>$$
--\sum_{f=1}^{16}\xi_{f}^{\dagger}\,i\bar\sum_{\imath}\varepsilon_{\imath}\sigma_{\imath} D_{\imath}\,\xi_{f},
+-\sum_{f=1}^{8}\xi_{f}^{\dagger}\,i\bar\sum_{\imath}\varepsilon_{\imath}\sigma_{\imath} D_{\imath}\,\xi_{f},
 \qquad
-D_{\imath}\xi_{f}=\partial_{\imath}\xi_{f}-ig_{4}A_{a,\imath}\bigl(t_{a}\otimes\mathbb 1_{2}\bigr)\xi_{f}.
+D_{\imath}\xi_{f}=\partial_{\imath}\xi_{f}-ig_{4}A_{a,\imath}\,t_{a}\xi_{f}.
 $$</p>
 <p>The coefficient is one and the field is complex, and the two facts belong together: a complex field has two real components and a first-order equation, so the $\tfrac12$ that a real second-order field needs has nowhere to go.</p>
 <p>The $-i$ and the weight are not decoration. They are <a href="index-and-notation-conventions.html">the Dirac operator</a> written with its sum out, $-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\partial_{\imath}$, and the same operator stands in <a href="the-lagrangian-and-the-primordial-model.html">the primordial action</a> and in the strong sector. The overall sign is a convention and not a second theory: the other sign is reached by $\xi\mapsto\gamma_{5}\xi$ together with $g_{4}\mapsto-g_{4}$, and the free spectrum is $\pm\sqrt{k^{2}}$ under both. But the sign fixes the printed sign of the $\bar\xi A\xi$ vertex and of the fermion's term in $j_{a}$, so this block prints the one sign and no reader should flip it alone.</p>
-<p>The sixteen are $2\cdot\mathbf4\oplus2\cdot\bar{\mathbf4}$, and the covariant derivative is block-diagonal on that split. The quartet half carries $t_{a}\otimes\mathbb 1_{2}$ and the conjugate half carries $-t_{a}^{T}\otimes\mathbb 1_{2}$; <strong>the minus is not a convention</strong> — a $\bar{\mathbf4}$ transforms with the transpose-inverse, and a vertex that forgot it would give the $\mathrm{SU}(4)^{3}$ index $+4$ instead of $0$. The copy index is untouched by every generator, which is the one structural statement the row makes: the algebra acts on the quartet index alone, and the commutant of that action is where the family lives.</p>
+<p>The eight are $\mathbf4\oplus\bar{\mathbf4}$, and the covariant derivative is block-diagonal on that split. The quartet half carries $t_{a}$ and the conjugate half carries $-t_{a}^{T}$; <strong>the minus is not a convention</strong> — a $\bar{\mathbf4}$ transforms with the transpose-inverse, and a vertex that forgot it would give the $\mathrm{SU}(4)^{3}$ index $+4$ instead of $0$. The algebra acts on the quartet index and on nothing else, and that is the one structural statement the row makes.</p>
 <p>What the row does not carry. No mass, no chirality projection, no second structure of any kind. A mass is $m\bar\xi\xi$, it is invariant because the content is vector-like, and it is row $12$ with a zero coefficient — <a href="the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four.html">the boundary</a> prices the decline. A kinetic term is not allowed to supply what a mass supplies, and a reader who expects the free parts to fix the fermion masses will find them in the Yukawa block instead, one scale later.</p>
 <h2 id="row-3-the-scalar-and-the-half-the-trace-supplies">Row 3: The Scalar, and the Half the Trace Supplies</h2>
 <p>The coefficient is $1$ and the fifteen components are canonical because the trace supplies the $\tfrac12$. Writing $\Xi=\chi_{a}t_{a}+\tfrac14 s\,\mathbb 1$ with $s\equiv\operatorname{tr}\Xi$,</p>
@@ -167,7 +167,7 @@ $$</p>
 <p>A second kinetic term exists and is not written. $c\,(\partial\operatorname{tr}\Xi)^{2}$ is invariant, dimension four, and admissible; the census counts it at the rung below and <a href="the-canonical-basis-above-m-c-one-rescaling-three-costs-and-the-numbers-that-are-not-invariants.html">the canonical basis</a> removes it with one rescaling of the trace mode. The coefficient $1$ in row $3$ is therefore a choice of basis and not a group-theoretic fact: it is the basis in which $c=0$, and the price is that four potential coefficients and one Yukawa matrix move when the basis changes.</p>
 <p>What the row does not carry. No mass, no quartic, no derivative of $s$ alone. <strong>And no potential</strong>: rows $4$–$9$ are affine in $V(\Xi)$ and carry no derivative at all, which is why they produce masses and vertices and never a propagator's momentum dependence.</p>
 <h2 id="what-the-free-parts-do-not-carry">What the Free Parts Do Not Carry</h2>
-<p>No mass, for any field. The fifteen vectors cannot have one and the sixteen fermions decline one; the scalar's two masses are rows $4$ and $5$, and they are potential terms.</p>
+<p>No mass, for any field. The fifteen vectors cannot have one and the eight fermions decline one; the scalar's two masses are rows $4$ and $5$, and they are potential terms.</p>
 <p>No ghost kinetic term among the eleven. $-\partial\bar c Dc$ exists and is the ghost's, and it belongs to the gauge-fixing row that <a href="the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html">the complete Lagrangian density</a> prints on its last line. A free part is a row of the eleven, and the ghost is not one.</p>
 <p>No $\tfrac12$ that is not a trace, and no $2$ that is not a $\mathrm{U}(1)$. The three coefficients are $\tfrac14$, $1$, $1$; a display with $\tfrac12$ on the fermion, or with $\tfrac12$ on the scalar's trace mode, has moved a normalisation into a coefficient, and the count of parameters will not show it.</p>
 <h2 id="the-three-propagators">The Three Propagators</h2>
@@ -203,7 +203,7 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>Four propagators from three rows, and the fourth is the trace mode that row $3$ contains without naming it. The scalar counts as sixteen real fields and not as fifteen, which is the same count the census makes when it says the content is fifteen connections, sixteen Weyl fields and one Hermitian scalar.</p>
+<p>Four propagators from three rows, and the fourth is the trace mode that row $3$ contains without naming it. The scalar counts as sixteen real fields and not as fifteen, which is the same count the census makes when it says the content is fifteen connections, eight Weyl fields and one Hermitian scalar.</p>
 <h2 id="summary">Summary</h2>
 <p>Three rows, three coefficients, one coupling, and no parameter of their own. $\tfrac14$ on the component sum is $\tfrac12$ on the trace and is fixed by the canonical normalisation of fifteen real vectors; $1$ on the fermion is fixed by the Grassmann field being complex; $1$ on the scalar is fixed by $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$, which supplies the $\tfrac12$ for the fifteen and leaves the trace mode a $\sqrt2$ short of canonical.</p>
 <p>Two facts about these rows are choices and the rest are not. The coefficient $1$ in row $3$ is the basis in which the second kinetic term $(\partial\operatorname{tr}\Xi)^{2}$ is absent, and that basis is <a href="the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html">the census</a>'s rung. <strong>Everything else is a trace norm.</strong></p>
@@ -238,7 +238,7 @@ $$</p>
 </tr>
 <tr>
 <td>$\xi_{f}$</td>
-<td>the sixteen Weyl fields, quartet index slow and copy index fast</td>
+<td>the eight Weyl fields: four in the quartet, four in the conjugate</td>
 </tr>
 <tr>
 <td>$\zeta$</td>
