@@ -6,7 +6,7 @@
 **Claim.** At $\lambda_2=0$ one loop adds
 
 $$
-V_1\supset\frac{9}{4\pi^2}\,\lambda_1^2\,\rho^4\ln\frac{\rho^2}{\mu^2}\qquad\text{against the doublet's}\qquad \frac{3\lambda^2}{16\pi^2}\,\rho^4\ln\frac{\rho^2}{\mu^2},
+V_1\supset\frac{9}{16\pi^2}\,\lambda_1^2\,\rho^4\ln\frac{\rho^2}{\mu^2}\qquad\text{against the doublet's}\qquad \frac{3\lambda^2}{16\pi^2}\,\rho^4\ln\frac{\rho^2}{\mu^2},
 $$
 
 so the matrix's coefficient is $0.0570\,\lambda_1^2$, three times a doublet's at equal coupling, and it comes from a Hessian computed here and diagonalised exactly, because the identity background has enough symmetry for the blocks to separate.

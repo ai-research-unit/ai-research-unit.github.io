@@ -207,7 +207,7 @@ a=\frac{1}{90}\bigl(n_s+11n_f+62n_v\bigr),
 c=\frac{1}{120}\bigl(n_s+6n_f+12n_v\bigr),
 $$
 
-for $n_s$ real scalars, $n_f$ Dirac fermions and $n_v$ vector fields. Both are additive over decoupled fields, and both are independent of the renormalised coupling.
+for $n_s$ real scalars, $n_f$ Dirac fermions and $n_v$ vector fields. Both are additive over decoupled fields, and both are independent of the renormalised coupling. **The normalisation, once, because it is the corpus's one imported number that does not travel.** With the minus on $E_4$ as written, $a$ here carries $\frac{1}{90}$ where Duff's review carries $\frac{1}{360}$, so every $a$ quoted in the corpus is four times the review's and the ratio $a/c$ is untouched; $c$'s $\frac{1}{120}$ is the review's own. An article that imports an absolute $a$ from the literature divides by four and leaves $c$ alone.
 
 ### The Weights
 

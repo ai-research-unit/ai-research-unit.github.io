@@ -10,7 +10,7 @@
 The answer, in one line at $\lambda_{2}=0$.
 
 $$
-V_{1}\supset\frac{9}{4\pi^{2}}\,\lambda_{1}^{2}\,\rho^{4}\ln\frac{\rho^{2}}{\mu^{2}}
+V_{1}\supset\frac{9}{16\pi^{2}}\,\lambda_{1}^{2}\,\rho^{4}\ln\frac{\rho^{2}}{\mu^{2}}
 \qquad\text{against the doublet's}\qquad
 \frac{3\lambda^{2}}{16\pi^{2}}\,\rho^{4}\ln\frac{\rho^{2}}{\mu^{2}},
 $$

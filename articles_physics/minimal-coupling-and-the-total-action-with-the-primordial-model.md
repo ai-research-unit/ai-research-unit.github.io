@@ -76,7 +76,7 @@ What blindness does not mean. It does not mean the three sectors look alike. The
 
 ## The Three Entries, Sector by Sector
 
-*Matter Into the Frame* separates the three ways a frame enters an action. Applied to this content, the table is the same table as the Standard Model's, with one row changed.
+*Matter Into the Frame* separates the three ways a frame enters an action. Applied to this content, the table is the same table as the Standard Model's, with one row changed. The measure itself — the one factor $\sqrt{|g|}$, its neutrality, and the boundary term it forces — is [The Action From the Density on a Frame: The Measure, the Boundary and the Dimension](the-action-from-the-density-on-a-frame-the-measure-the-boundary-and-the-dimension.html), and the table's first column is that article's display read per sector.
 
 | sector | measure | inverse Gram | intrinsic legs | why |
 | --- | --- | --- | --- | --- |

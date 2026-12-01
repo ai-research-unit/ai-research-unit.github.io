@@ -48,7 +48,7 @@ Canonical normalisation is therefore carried as a separate filter here, and it i
 
 Three bounds close the candidate set. Locality bounds the derivatives, dimension bounds the total degree, and the carrier bounds the contractions. They are [the closure of the term list](the-closure-of-the-term-list-dimension-locality-and-the-count-that-ends-the-search.html)'s three bounds.
 
-The content is three fields. Fifteen connections, eight Weyl fields, one Hermitian $4\times4$ matrix in sixteen real components. No second scalar, no second fermion, no second connection — and the count is finite for that reason and for no other.
+The content is three fields. Fifteen connections, eight Weyl fields, one Hermitian $4\times4$ matrix in sixteen real components. No second scalar, no second fermion, no second connection — and the count is finite for that reason and for no other. **One counting convention, because three numbers quote the same content:** eight Weyl fields are four Dirac; the $n_f$ of the anomaly coefficients counts Dirac and so reads four here; and the sixteen real components of the scalar are the $n_s$ of the same formulas, written sixteen and not one.
 
 ## The Content
 

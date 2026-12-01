@@ -89,7 +89,7 @@ a=\frac{1}{90}\bigl(n_{s}+11n_{f}+62n_{v}\bigr),\qquad
 c=\frac{1}{120}\bigl(n_{s}+6n_{f}+12n_{v}\bigr),
 $$
 
-both additive over decoupled fields and independent of the renormalised coupling. The per-field values:
+both additive over decoupled fields and independent of the renormalised coupling. **The normalisation:** $a$'s $\frac{1}{90}$ is four times Duff's review's $\frac{1}{360}$, so corpus $a$'s are four times the review's and $a/c$ is untouched; $c$'s $\frac{1}{120}$ is the review's own. The per-field values:
 
 | field | $n_{s}$ | $n_{f}$ | $n_{v}$ | $a$ | $c$ |
 |---|---|---|---|---|---|

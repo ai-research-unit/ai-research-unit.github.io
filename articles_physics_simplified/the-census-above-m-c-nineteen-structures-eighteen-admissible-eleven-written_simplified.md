@@ -40,7 +40,7 @@ because the cross terms vanish — $\operatorname{tr}(D_{\imath}\Xi_0)^{\dagger}
 
 ### 3. The content, the two mass rows and the absent vector mass
 
-The content is three fields — fifteen connections, eight Weyl fields, one Hermitian $4\times4$ matrix in sixteen real components — and no second scalar, no second fermion, no second connection; the count is finite for that reason and no other. Rows $4$ and $5$ are the only masses carried, and they are the trace decomposition of one quadratic form:
+The content is three fields — fifteen connections, eight Weyl fields, one Hermitian $4\times4$ matrix in sixteen real components — and no second scalar, no second fermion, no second connection; the count is finite for that reason and no other. **One counting convention for the same content:** eight Weyl fields are four Dirac, $n_f$ counts Dirac, and $n_s$ counts the scalar's sixteen real components. Rows $4$ and $5$ are the only masses carried, and they are the trace decomposition of one quadratic form:
 
 $$
 -\mu_{\Xi}\operatorname{tr}\Xi^2-\mu_s\bigl(\operatorname{tr}\Xi\bigr)^2\quad\Longrightarrow\quad m^2_{ab}=\mu_{\Xi}\ (15\ \text{traceless}),\qquad m^2_{\mathrm{tr}}=\mu_{\Xi}+4\mu_s\ (\text{the trace}),

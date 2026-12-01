@@ -105,7 +105,7 @@ The scalar carries no spin connection. $\vec\Gamma_{\imath}$ is the curvature of
 
 The Yukawa term needs no derivative and therefore no entry. It is a pointwise product of three fields, so it enters $\Theta$ only through the measure. That is why the fermion masses, and not only the gauge couplings, are invisible to the internal structure of the coupling: every mass in the theory is either a Yukawa point-coupling or a scalar potential term, and neither sees a derivative.
 
-The measure is one and not many. $\sqrt{|g|}$ multiplies the whole bracket; the fermion's vierbein determinant is not a second factor, because $\det E=\sqrt{|g|}$ for a frame whose Gram matrix is $g$. One measure per action is the framework's bookkeeping, and it is the bookkeeping the standard construction buys with the tetrad postulate.
+The measure is one and not many. $\sqrt{|g|}$ multiplies the whole bracket; the fermion's vierbein determinant is not a second factor, because $\det E=\sqrt{|g|}$ for a frame whose Gram matrix is $g$. One measure per action is the framework's bookkeeping, and it is the bookkeeping the standard construction buys with the tetrad postulate. The general statement of the measure — why $\sqrt{|g|}$ is dimensionless, what it does to the dimension of every coefficient, and the boundary it makes compulsory — is [The Action From the Density on a Frame: The Measure, the Boundary and the Dimension](the-action-from-the-density-on-a-frame-the-measure-the-boundary-and-the-dimension.html); this article uses it and does not re-derive it.
 
 ## The Source, Assembled
 
