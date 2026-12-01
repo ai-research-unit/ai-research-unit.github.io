@@ -88,7 +88,7 @@ The neutrino is a Dirac fermion here and its mass is tied to the up quark's: the
 
 ## One-Sentence Version
 
-One complex number gives two masses and the ratio $m_\ell=3m_q$, conserves $CP$ exactly, and is falsified by $m_e/m_d$, which the model puts at $3$ against a measured $0.109$ — wrong by $27.4$.
+One complex number gives two masses and the ratio $m_\ell=3m_q$ at the traceless point, conserves $CP$ exactly, and misses $m_e/m_d$, which the model puts at $3$ against a measured $0.109$ — wrong by $27.4$. The traceless point is not forced, and letting the trace move does not rescue the ratio: $\kappa=(\tau-3)/(\tau+1)$ exactly, and the data need $\tau>2.2$ and the vacuum has $\tau<0$, so $\lvert m_{\ell}/m_{q}\rvert\ge2.1$ with the lepton entry of the opposite sign to the quark entries.
 
 ## What This Simplification Omits
 

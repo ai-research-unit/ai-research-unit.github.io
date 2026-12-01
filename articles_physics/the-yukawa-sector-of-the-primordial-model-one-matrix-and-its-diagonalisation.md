@@ -14,7 +14,7 @@ What it fixes and what it cannot.
 - It cannot produce a mixing angle or a phase. One number, and no connection vertex that could rotate anything.
 - It cannot produce a hierarchy among the three generations, because the model has no generation index. The three generations are not in this model.
 
-The honest verdict, stated first. $m_{e}=3m_{d}$ is wrong by a factor $27$, so the model's Yukawa sector is its sharpest falsifiable statement and it is falsified. That is not an arithmetic error: it is the boundary of the model.
+The honest verdict, stated first. $m_{e}=3m_{d}$ is wrong by a factor $27$, so the model's Yukawa sector is its sharpest falsifiable statement — and the statement, taken as a prediction, is falsified. The qualifier matters and is not a rescue: $3{:}1$ is the ratio of $D$'s entries, so it is the ratio *at a traceless condensate*, and [The Trace Direction](the-trace-direction-of-the-condensate-above-m-vr-kappa-and-why-the-factor-three-is-not-exact.html) shows that the potential reaches the traceless point only for $\lambda_{5}=-\lambda_{1}$ and that its stable region otherwise contains the measured ratio, at a tuning of about three percent in $\mu_{s}$. So the sector predicts nothing about the ratio: it can match it, by tuning, and it cannot derive it. That is not an arithmetic error either — it is the boundary of the model, drawn one step later than it looked.
 
 ## Why No Bare Mass Term Is Written
 
@@ -103,7 +103,9 @@ The sector makes exactly one ratio prediction, and the measurement rejects it.
 
 The first row is the one to quote. $m_{e}=0.511$ MeV and $m_{d}\simeq4.7$ MeV at $2$ GeV give $0.109$; the model gives $3$; the ratio of the two is $27.4$. The arithmetic is three lines and the conclusion is not negotiable.
 
-The reason is structural and cannot be repaired inside the model. The factor three is the ratio of the condensate's entries, $-3$ against $+1$, and it is the same number that makes the leptoquark heavy. A model whose lepton and quark masses differ by a fixed factor has no freedom left to fix them, and that is the definition of the boundary this sector hits.
+The reason is structural and cannot be repaired inside the model. The factor three is the ratio of the condensate's entries, $-3$ against $+1$, and it is the same number that makes the leptoquark heavy.
+
+**Correction: the factor is conditional.** The ratio $-3$ is the traceless point $\kappa=\ell/q=-3$ of the condensate, and the vacuum is traceless only for the quartic relation $\lambda_{5}=-\lambda_{1}$; with the corpus's own $\lambda_{5}=0$ the vacuum sits at a $\tau<0$, so $\kappa=(\tau-3)/(\tau+1)<-3$: further from the data, not closer. The factor three is therefore the value a declared coefficient produces, not a consequence of the trace mass. [The Trace Direction](the-trace-direction-of-the-condensate-above-m-vr-kappa-and-why-the-factor-three-is-not-exact.html) states it. The falsification stands either way, and the sign of the correction makes it worse. A model whose lepton and quark masses differ by a fixed factor has no freedom left to fix them, and that is the definition of the boundary this sector hits.
 
 What a remedy would have to add, stated as a requirement and not as a promise. A second condensate, so that the lepton line and the spatial lines can receive different factors; a second Yukawa number, so that a phase can survive; and a generation index, so that a hierarchy can exist. None of the three is in this model, and the article's claim is only that the three are necessary.
 

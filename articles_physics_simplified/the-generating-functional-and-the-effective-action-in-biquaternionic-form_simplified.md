@@ -99,9 +99,14 @@ $$
 
 whose integrand is the one-loop heat kernel $K(s)$ on the module with small-$s$ expansion $K(s)\sim(4\pi s)^{-d/2}\sum_{n\ge0}a_{n}s^{n}$; the coefficient $a_{d/2}$ controls the ultraviolet divergence and its trace part is anomalous in the conformal-anomaly article, the framework's contribution being that the kernel is taken on the module and its coefficients carry the module's dimension.
 
+### 7. The two Legendre transforms
+
+The transform is the mechanical one one level up. With $p=\partial\mathrm{Lag}/\partial(dq/dt)$ and $H=p\,dq/dt-\mathrm{Lag}$ on the one side, and $\tilde\Xi_{\mathrm{cl}}=\delta W/\delta\tilde J_{\Phi}$ and $\Gamma=\langle\tilde J_{\Phi},\tilde\Xi_{\mathrm{cl}}\rangle-W$ on the other, the correspondence is $\mathrm{Lag}\leftrightarrow W$ and $H\leftrightarrow\Gamma$. It is not $S\leftrightarrow\mathrm{Lag}$: $S$ is the tree term of $\Gamma$ and the transform of $W$'s tree term, so it is the skeleton beneath both and a member of neither. The analogy holds in what it says about what is manifest — energy and phase space in $H$, 1PI correlators, the quantum equation of motion, the true vacuum and the anomaly in $\Gamma$ — and it stops in three places. Both quantum objects carry $\frac{h}{2\pi}$ and both classical ones do not, the step that inserts it being the functional integral. The loop terms of $\Gamma$ are non-local through the inverse of $S^{(2)}$, while $H$ is local. And the anomaly, the failure of a symmetry of $S$ in the regulated determinant, has no classical-mechanical analogue, because $\mathrm{Lag}$ and $H$ share their symmetries. One row of the standard table does not carry over: the Hamiltonian is where $\{q,p\}=1$ becomes a commutator, and no pair inside $\mathbb{B}$ has a nonzero central commutator, so the effective action supplies no canonical algebra.
+
 ## What the Article Does Not Claim
 
 - It does not rebuild the loop expansion, the 1PI identification, the loop integral, or the renormalization: these are standard and transcribed.
+- It does not claim the mechanical analogy is a new computation: it compares two structures and reads which classical symbol is the counterpart of which quantum one.
 - It does not claim the effective action factorizes in general: any non-sector-diagonal term breaks it, and the factorization is a property of a central kinetic operator.
 - It does not claim the two sectors are independent fields: they are related by the central $i$, so the factorized one-loop sum is a component count.
 - It does not claim the one-loop effective potential is convex everywhere: where the tree potential is non-convex the Maxwell construction is required.
@@ -122,4 +127,6 @@ Because the source, the classical field and the fluctuations all live in the sam
 
 - The introduction's summary of findings, the extended remark on why no privileged matrix basis is needed, the section separating established results from interpretation, the summary, the summary of notation, and the further reading.
 
-Kept: both angles in the exponent and $W$'s definition; the free quadratic forms with the sign convention for $\mathcal{M}$ and $W_{\mathrm{kinetic}}$; the classical field, the Legendre transform, the convexity definition, and both identities; the numerical check ($0.322647$, $-0.484316$, $0.906239$, $0.58533264$, $1.17066529$); the loop expansion with $\Gamma_{1}$, the $4\,\mathrm{Sc}$ trace count and the Euclidean form; the factorization with the three breaking terms; the effective potential with the tree form, the one-mode vacuum reading, the Coleman–Weinberg form and the curvature values $1.3$, $1.825$, $4.324$; and the proper-time heat kernel with $a_{d/2}$.
+Kept: both angles in the exponent and $W$'s definition; the free quadratic forms with the sign convention for $\mathcal{M}$ and $W_{\mathrm{kinetic}}$; the classical field, the Legendre transform, the convexity definition, and both identities; the numerical check ($0.322647$, $-0.484316$, $0.906239$, $0.58533264$, $1.17066529$); the loop expansion with $\Gamma_{1}$, the $4\,\mathrm{Sc}$ trace count and the Euclidean form; the factorization with the three breaking terms; the effective potential with the tree form, the one-mode vacuum reading, the Coleman–Weinberg form and the curvature values $1.3$, $1.825$, $4.324$; the proper-time heat kernel with $a_{d/2}$; and the comparison of the two Legendre transforms with the correspondence $\mathrm{Lag}\leftrightarrow W$, $H\leftrightarrow\Gamma$.
+
+Added here: §7, which is new to the article and not a simplification of an earlier passage.

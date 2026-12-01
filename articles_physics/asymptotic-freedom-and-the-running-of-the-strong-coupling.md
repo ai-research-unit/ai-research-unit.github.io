@@ -100,6 +100,8 @@ $$
 
 against $b_0/2\pi=7.667/6.283=1.220$. The agreement is not a coincidence and not a check of QCD; it is a check that the table was computed from the equation it claims. The straight line is the whole of the one-loop content, and everything else in this article is an evaluation of it.
 
+**Two beta functions carry the name, and this article quotes one of them.** The equation solved above is the Gell-Mann–Low beta function: it is defined with the renormalised field held at a fixed normalisation, so that the whole scale dependence sits in $g_s$. The Wilsonian beta function is defined from the cutoff dependence of an effective action whose field is held fixed in a different sense, and the two differ from two loops onward by a term that involves the field's anomalous dimension. In a supersymmetric theory the difference is sharpest and best known: the holomorphic coupling's beta function is one-loop exact while the physical one is not, and the two are related by a rescaling of the field. This article quotes the Gell-Mann–Low form throughout, every number in it is a one-loop number, and at one loop the two definitions coincide — so no figure here is affected. A reader comparing a number on this page with a Wilsonian computation should know which of the two is on the page, which is the rule [the scheme-dependence article](scheme-dependence-as-a-field-redefinition-which-running-couplings-survive.html) states in general.
+
 ## The Strength at Every Scale
 
 A mass in this article is written in kilograms; a scale, a cutoff and $\Lambda$ stay in joules, because those are energies.
@@ -171,7 +173,7 @@ $$
 
 so the uncertainty $\delta\alpha_s(M_Z)=0.0009$ becomes $\delta\Lambda/\Lambda=5.3$ per cent, about $\pm8.0\times10^{-13}\ \mathrm{J}$ on $87$. A one per cent error in the coupling at the $Z$ pole is a five per cent error in the only scale of the strong interaction, and that amplification is the reason $\alpha_s(M_Z)$ is measured as hard as it is.
 
-**It is not the vacuum energy, though it sits in the same place.** The natural size of the QCD vacuum energy density is $\Lambda_3^4\approx8\times10^{33}$ J m$^{-3}$ for $\Lambda_3=2.28\times10^{-11}\ \mathrm{J}$, and a factor of seven smaller if $\Lambda_5$ is used instead — the estimate is an order of magnitude, but it needs a subscript like every other $\Lambda$ in this article. That is $1.6\times10^{43}$ times the observed dark-energy density of $4.0\times10^{-57}\ \mathrm{J}$$^4$. The two numbers are computed from the same theory and differ by forty-three orders of magnitude; the discrepancy is the cosmological constant problem, and this article names it and does not solve it.
+**It is not the vacuum energy, though it sits in the same place.** The natural size of the QCD vacuum energy density is $\Lambda_3^4\approx8\times10^{33}$ J m$^{-3}$ for $\Lambda_3=2.28\times10^{-11}\ \mathrm{J}$, and a factor of seven smaller if $\Lambda_5$ is used instead — the estimate is an order of magnitude, but it needs a subscript like every other $\Lambda$ in this article. That is $1.6\times10^{43}$ times the observed dark-energy density of $4.0\times10^{-57}\ \mathrm{J}^{4}$. The two numbers are computed from the same theory and differ by forty-three orders of magnitude; the discrepancy is the cosmological constant problem, and this article names it and does not solve it.
 
 ## Where Perturbation Theory Dies
 

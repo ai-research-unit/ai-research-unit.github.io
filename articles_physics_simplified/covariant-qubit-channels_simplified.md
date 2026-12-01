@@ -33,7 +33,11 @@ The physical segment is the last row, and it is forced rather than chosen: a mix
 
 For a unital channel the Bloch radius cannot grow, so $r'=\lvert M\vec s_\Psi+\vec t\rvert\le r$ implies $N'\ge N$, purity non-increasing and entropy non-decreasing; verified over four hundred random unital channels, each an average of Haar conjugations, with the largest change in radius $r'-r=-1.8\times10^{-4}$ and never positive. The centre is the only state every unital channel fixes: fixed by each conjugation and hence by every average, to $1.6\times10^{-16}$ over two hundred draws. The sign of the escape is the physics: a non-unital channel can lower $N$, which is refrigeration rather than failure — damping with Kraus weight $g=0.447$ takes $r$ from $0.2000$ to $0.8400$ and $N$ from $0.240000$ to $0.073600$.
 
-### 5. The staircase of Choi ranks, and the two ceilings
+### 5. Unitality and the direction of the scale
+
+The arrow of item 4 is bought with unitality, and the renormalization group does not pay that price: a shell step is a partial reduction followed by a unitary, hence trace preserving and **not** unital, because the reduction multiplies the identity by the discarded dimension. So the arrow does not point along the scale, and entropy is not monotone as the cutoff is lowered in either direction. What survives is relative entropy, by the data-processing inequality, which holds for every channel and costs only the naming of a reference state. The identification is worth recording because the corpus's vocabulary invites the wrong inference — toward the infrared is a forgetting, a forgetting loses information, so entropy should rise — every clause true and the inference failing at exactly one point, unitality.
+
+### 6. The staircase of Choi ranks, and the two ceilings
 
 The Choi rank is the minimal number of Kraus operators and, by Stinespring, the minimal environment dimension in a dilation.
 
@@ -54,7 +58,7 @@ The value of $\digamma_{\mathrm{mix}}$ is not derived, and neither is the identi
 1. Simplicity of $\mathbb{B}$ makes every multiplicative channel inner, so no channel with an environment lives inside the algebra.
 2. Covariance under all unit rotors collapses the affine data to the mixture family with one weight.
 3. Complete positivity, positivity and the mixture reading cut three different ranges of that weight, the last being the physical one.
-4. Unitality gives the arrow: radius cannot grow, purity cannot rise, and only the centre is universally fixed.
+4. Unitality gives the arrow: radius cannot grow, purity cannot rise, and only the centre is universally fixed — and the arrow does not point along the scale, because a Wilsonian step is a non-unital reduction and only relative entropy survives there.
 5. Choi rank jumps from $1$ to $4$ and never interpolates, so the mixture needs a larger dilation than dephasing or damping.
 
 ## One-Sentence Version
@@ -65,4 +69,4 @@ Covariance leaves only the mixture family, unitality makes it contract, and its 
 
 - The discussion of "admission" as a non-goal; the detailed twirl computation; the comparison of the two ceilings with the compact-sector article; the open questions; the notation table and further reading.
 
-Kept: the claim; the symbol list; simplicity and the verified identities; the covariance twirl and the family; the three-boundary table with all ranges; the arrow of time with all four verifications and the damping numbers; the rank table with dimensions and the non-interpolation; the two ceilings; all disclaimers.
+Kept: the claim; the symbol list; simplicity and the verified identities; the covariance twirl and the family; the three-boundary table with all ranges; the arrow of time with all four verifications and the damping numbers; the scope of that arrow and the relative entropy that replaces it along the scale; the rank table with dimensions and the non-interpolation; the two ceilings; all disclaimers.

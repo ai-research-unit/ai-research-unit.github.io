@@ -44,7 +44,7 @@ With $\Xi=\Xi_0+\delta\Xi$ and $\Xi_0=v_CD$, the Yukawa term becomes a mass term
 | lepton | $-3$ | $3\lvert y\rvert v_C$ |
 | spatial, each of three | $+1$ | $\lvert y\rvert v_C$ |
 
-So a lepton and a down-type quark have masses in the ratio $3:1$, which is $m_e=3m_d$ **with no identification to make**: one coefficient multiplies all four lines and the ratio is the ratio of two diagonal entries of $D$. An earlier reading needed the lepton and the down quark to sit in the same copy of a doubled content; at $\mathbf4\oplus\bar{\mathbf4}$ there is no copy, so the prediction is forced.
+So a lepton and a down-type quark have masses in the ratio $3:1$, which is $m_e=3m_d$ **with no identification to make**: one coefficient multiplies all four lines and the ratio is the ratio of two diagonal entries of $D$. The one condition is a traceless condensate, which the potential supplies only for $\lambda_{5}=-\lambda_{1}$; otherwise the ratio is a one-parameter function of the trace. An earlier reading needed the lepton and the down quark to sit in the same copy of a doubled content; at $\mathbf4\oplus\bar{\mathbf4}$ there is no copy, so the prediction is forced.
 
 The number: with $m_d=4.67\ \mathrm{MeV}$ and $m_e=0.511\ \mathrm{MeV}$ at the scales where they are quoted,
 
@@ -65,7 +65,7 @@ And the scale is not a prediction. $v_C=68\ \mathrm{TeV}$ comes from the matchin
 1. The kinetic term is fixed by the representation: eight Weyl fields, two representations, fifteen matrices of each kind, sixteen states, and no free coefficient at dimension four.
 2. The Yukawa operator exists only as a trace, because $\bar{\mathbf4}\otimes(\mathbf{15}\oplus\mathbf1)\otimes\mathbf4$ has one singlet and $\bar{\mathbf4}\otimes\mathbf4\otimes\mathbf4$ has none.
 3. The matter carries one index, so the block is two complex coefficients, four real numbers and one axial rotation: three.
-4. The condensate's entries $(-3,1,1,1)$ give $3:1$ with no identification to make, so $m_e=3m_d$ is forced and wrong by $27.4$.
+4. The condensate's entries $(-3,1,1,1)$ give $3:1$ with no identification to make, so $m_e=3m_d$ is forced at the traceless point and wrong by $27.4$.
 5. The scale is not predicted: $v_C=68\ \mathrm{TeV}$ is matched, the three Yukawa numbers are free, and the lightness of fermions is an input.
 
 ## One-Sentence Version

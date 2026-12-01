@@ -77,7 +77,11 @@ $$
 
 the entropy of the classical record, depending on the retained component alone.
 
-### 5. Monotonicity: the contraction plus the monotone radius
+### 5. A partial trace is not a conditional expectation
+
+The map of item 4 is one of two kinds of coarse-graining. The second forgets a tensor factor: on a chain of $N$ modes, $\tilde{Ϛ}_{<m}=\mathrm{Tr}_{>m}\tilde{Ϛ}$ with $\mathrm{Tr}_{>m}(\mathrm{I}^{\otimes N})=2^{N-m}\mathrm{I}^{\otimes m}$. It differs in three of the four conditions — not idempotent, since the second application reduces a different factor; not unital, since the identity is multiplied by the discarded dimension; and not commutative in its image, which is a full matrix algebra rather than a commutative one. The consequence is a scoping of the second law, whose first step is the Kadison–Schwarz inequality and therefore needs $\Xi(e_t)=e_t$: no monotonicity follows for a reduction in either direction. The singlet goes from $\mathcal{S}=0$ to $\log 2=0.6931$; $\lvert0\rangle\langle0\rvert\otimes\tfrac12\mathrm{I}$ goes from $\log 2$ to $0$. A reduction discards the ledger along with the system, which is why a non-unital map that lowers entropy is called *refrigeration*, and why the Wilsonian step needs a second law of its own, in relative entropy.
+
+### 6. Monotonicity: the contraction plus the monotone radius
 
 Coarse-graining cannot decrease the entropy, and the proof has two standard steps. First, a unital completely positive map preserving the scalar part is a contraction of the Bloch ball — the Kadison–Schwarz inequality $\Xi(\tilde Q)^{2}\le\Xi(\tilde Q^{2})$ gives, on taking twice the scalar part and using the preservation,
 
@@ -103,7 +107,7 @@ $$
 
 supported by the instantaneous transverse component — the initial component alone overstates the rate at every $r'_t>0$. The decisive check uses $\vec s_{\Psi}=(0.3,0.4,0.5)$, $\vec u=\vec e_z$, $\Gamma=0.7$, so $s_\parallel=0.5$, $s_\perp(0)=0.5$: at $r'_t=1$ the finite-difference derivative is $0.0487233141$, matching $\Gamma s_\perp(r'_t)^{2}\mathrm{artanh}\,s(r'_t)/s(r'_t)=0.0487233141$, whereas using $s_\perp(0)$ gives $0.1975827817$. On the earlier superposition with $\vec u=\vec e_z$ the axial part vanishes, $s_\perp=s$, and at $r'_t=0$ the rate is $\Gamma r\,\mathrm{artanh}\,r=0.4362576681$ — that case cannot separate the two interpretations, which is why the state with $s_\parallel\neq0$ is decisive. The rate vanishes when the transverse component vanishes and at the maximally mixed state, and diverges on the boundary sphere off the pointer axis — where $\mathrm{artanh}\,s$ blows up while the transverse component stays positive: a nearly pure state nearly orthogonal to the axis has the most information left to lose and loses it fastest, so the rate is unbounded above over the ball with no finite maximum.
 
-### 6. Fine and coarse: Liouville, and why the pair is needed
+### 7. Fine and coarse: Liouville, and why the pair is needed
 
 Reversible flow preserves the fine-grained entropy. A reversible evolution is a rotor conjugation $\tilde{Ϛ}_{\Psi}(r'_t)=\tilde Q(r'_t)\tilde{Ϛ}_{\Psi}(0)\tilde Q(r'_t)^{*}$ with $\tilde Q\tilde Q^{*}=e_t$; it rotates the Bloch vector without changing its length, so $\mathcal{S}$ and the biquaternion norm are invariant — the biquaternion form of Liouville's theorem, the fine-grained description carrying a constant amount of information that the flow merely permutes.
 
@@ -124,7 +128,7 @@ Why the fine-grained value is the right reference: for a preparation $\tilde{Ϛ}
 1. The states of $\mathbb{B}_{\Psi}$ are the Bloch ball, and the biquaternion norm $\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})e_t$ measures depth inside its future cone, vanishing exactly on the zero divisors.
 2. The entropy functional $-2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi})$ equals $h(\lvert\vec s_{\Psi}\rvert)$, the binary entropy of the two pointer probabilities, exists only in the ball's interior and is singular exactly at purity.
 3. It is a function of the biquaternion norm and nothing else, so zero entropy and the zero-divisor cone coincide and the entropy increases strictly with depth.
-4. A coarse-graining is a conditional expectation — the dephasing map retaining one classical bit, binary because a commutative subalgebra of $\mathbb{B}$ is at most two-dimensional — and its entropy $h(\lvert\vec u\cdot\vec s_{\Psi}\rvert)$ never falls below the state's.
+4. A coarse-graining is a conditional expectation — the dephasing map retaining one classical bit, binary because a commutative subalgebra of $\mathbb{B}$ is at most two-dimensional — and its entropy $h(\lvert\vec u\cdot\vec s_{\Psi}\rvert)$ never falls below the state's, while a partial trace over a tensor factor is the other kind of forgetting, not unital and therefore covered by no such law: it takes the singlet from $0$ to $\log 2$ and $\lvert0\rangle\langle0\rvert\otimes\tfrac12\mathrm{I}$ from $\log 2$ to $0$.
 5. Reversible flow conserves the fine-grained entropy while a family of contractions along it produces the monotone increase, with rate $\Gamma s_\perp^{2}\mathrm{artanh}\,s/s$ and total production $h(\lvert\vec u\cdot\vec s_{\Psi}(0)\rvert)-h(\lvert\vec s_{\Psi}(0)\rvert)$.
 
 ## One-Sentence Version
@@ -135,4 +139,4 @@ The biquaternion entropy functional is a monotone reparametrisation of the state
 
 - The introduction's conventions and its warnings about quantum entropy, the derivation of the spectral logarithm's branch, the detailed contraction-in-trace-distance argument, the full preparations section beyond its theorem and check, and the summary, notation table and further reading.
 
-Kept: the state space and norm identity; the logarithm's domain and the purity singularity; the spectral evaluation with its $0.4164955307$ check and the range, symmetry and concavity with the $0.5623351$/$0.6931472$ comparison; the central identity and its three consequences; the four conditions, the dephasing map and the binary limitation; the Kadison–Schwarz contraction, the dephasing rate with all its numbers, and its divergence; the Liouville stricture and the pair-needed-for-the-second-law point; the minimum-ensemble theorem with both ensemble checks; and every "not supplied" qualification.
+Kept: the state space and norm identity; the logarithm's domain and the purity singularity; the spectral evaluation with its $0.4164955307$ check and the range, symmetry and concavity with the $0.5623351$/$0.6931472$ comparison; the central identity and its three consequences; the four conditions, the dephasing map and the binary limitation; the reduction against the conditional expectation with its two counterexamples and the unitality premise of the second law; the Kadison–Schwarz contraction, the dephasing rate with all its numbers, and its divergence; the Liouville stricture and the pair-needed-for-the-second-law point; the minimum-ensemble theorem with both ensemble checks; and every "not supplied" qualification.

@@ -60,11 +60,25 @@ $$
 
 The window is narrow: $\delta m_H^{2}=m_H^{2}/10$ needs $\Lambda=5.05\times10^{-8}$ J (uncomfortably close to $m_H$); $\delta m_H^{2}=10\,m_H^{2}$ needs $5.05\times10^{-7}$ J (one part in ten tuning); $\delta m_H^{2}=100\,m_H^{2}$ needs $1.60\times10^{-6}$ J. So new physics should lie within a factor of four of the weak scale, and a $10\%$ tuning allows at most a factor of thirteen. The window sits above LEP's exclusion of new physics below $1.60\times10^{-8}$ J (by the $Z$ width) and below the few $10^{-6}$ J the LHC reaches. The LHC found the Higgs and nothing else: the natural window is now closed in the sense that no new state couples to the Higgs above about $1$–$3.2\times10^{-7}$ J — the precise form of the hierarchy problem as it stands in 2026. States with small Higgs couplings (a hidden sector, a heavy singlet, a coupling suppressed by a symmetry) shift the mass less than the estimate and are not excluded: this is a real loophole, which is why the problem is a tension rather than a refutation.
 
-### 3. Why only the scalar
+### 3. The tuning is a derivative, and naturalness is not the hierarchy problem
+
+Naturalness is a property of a matching condition inside one theory; the hierarchy problem is what a natural theory acquires when heavy states are added. They are independent, and the responses differ accordingly: supersymmetry and compositeness address the hierarchy, the landscape addresses the tuning.
+
+The tuning itself is a logarithmic derivative and not a comparison of magnitudes,
+
+$$
+\mathrm{FT}=\frac{\partial\ln m_H^{2}}{\partial\ln M^{2}}=\frac{c}{16\pi^{2}}\frac{M^{2}}{m_H^{2}}=\frac{\delta m_H^{2}}{m_H^{2}},
+$$
+
+so every row of the table in item 2 is that derivative at the corresponding scale: $4.03$ at $1.6\times10^{-7}$ J, $101$ at $1.6\times10^{-6}$ J, $1.50\times10^{32}$ at $M_{\mathrm{Pl}}$. A derivative of a matching function is invariant under a reparametrisation of the high-scale coupling, which is what makes it a fact rather than a bookkeeping artefact.
+
+Two cautions. Dimensional regularisation does not remove the tuning: it performs it at the matching step and leaves it uncomputed, since a purely dimensional scheme never compares a mass across a threshold. And no reading escapes the dilemma — if a Wilsonian action has no quadratic sensitivity, either the regulator is not unitary, so the two-point function must oscillate, or the theory contains fields beyond those written down.
+
+### 4. Why only the scalar
 
 A symmetry that forbids a mass term also forbids its radiative correction, because the correction must respect the symmetry of the Lagrangian. A fermion mass $m\bar\Xi_{\mathrm{wfn}}\Xi_{\mathrm{wfn}}$ is forbidden by chiral symmetry for a massless fermion, so its correction is $\delta m\propto m\ln\Lambda$ — proportional to the mass, and *technically natural*: setting it to zero is stable under renormalisation. A connection mass $\tfrac12 m^{2}\sum_{\imath}\varepsilon_{\imath}A_{\imath}A_{\imath}$ is forbidden by local symmetry while massless, hence natural in the same sense. The scalar term $m^{2}\xi_{\mathrm{pot}}^{\dagger}\xi_{\mathrm{pot}}$ is a singlet under every Standard Model symmetry, so nothing forbids it and nothing can forbid its correction: $\delta m^{2}\propto\Lambda^{2}$. This is the whole content of the hierarchy problem — a statement about the absence of a symmetry, exact in that form. The framework exhibits the asymmetry (the fermion mass is a chiral mixing, the vector mass a metric parameter, the scalar mass a potential parameter, and a potential is the one object with no derivational origin in the algebra) but does not explain it.
 
-### 4. Three responses, and a fourth that failed
+### 5. Three responses, and a fourth that failed
 
 Supersymmetry pairs every state with a superpartner of opposite statistics, so the scalar's quadratic shift from a fermion loop is cancelled by the scalar loop: $\delta m_H^{2}\propto(m_B^{2}-m_F^{2})$, vanishing exactly when supersymmetry is unbroken and leaving $\delta m_H^{2}\sim\frac{c}{16\pi^{2}}(M_{\mathrm{SUSY}}^{2}-m_{\mathrm{SM}}^{2})$ when broken at $M_{\mathrm{SUSY}}$ — the tuning becomes a tuning on superpartner masses. Stops below about $1.6\times10^{-7}$ J would keep the tuning under $10\%$, and the LHC has not found them.
 
@@ -74,7 +88,7 @@ The landscape makes the smallness a selection effect: many vacua with different 
 
 The Veltman condition — the sum of quadratic-divergence coefficients vanishing — fails arithmetically: the sum is $2.489$, and satisfying it would need $3y_t^{2}=0.239+0.774=1.013$, hence $m_t=2.549\times10^{-25}$ kg against the measured $3.079\times10^{-25}$ kg, a failure of $20\%$ in the mass and $45\%$ in the squared coupling. So no hidden cancellation is already present, and this is the cleanest case of a naturalness proposal refuted arithmetically rather than merely unfound.
 
-### 5. What the algebra says, and the one real contribution
+### 6. What the algebra says, and the one real contribution
 
 The framework's silence has three parts. There is no measure: the path integral over $\mathbb{B}$-valued fields is a formal object, the fermionic measure is not an algebraic operation, and a cutoff is imposed from outside, so the loop integrals are undefined and the quadratic term cannot be computed. There is no second strong sector: compositeness needs a new confining dynamics at $f\sim1.6\times10^{-7}$ J, and the framework has exactly one strong sector — the imported $SU(3)$ — because no compact algebra of dimension above four exists. There is no vacuum selection: a landscape needs a space of vacua with a measure, and the algebra has one vacuum, the identity of the field algebra.
 
@@ -87,7 +101,7 @@ Naturalness is a heuristic, not a theorem, not a symmetry, and it does not follo
 ## Five-Sentence Summary
 
 1. The Higgs mass is the only dimensionful parameter with no symmetry to protect it, so heavy states shift it by $\frac{c}{16\pi^{2}}\Lambda^{2}$ with coefficients $0.239$ from connections, $1.476$ from the top and $0.774$ from the quartic, summing to $2.489$.
-2. The quadratic divergence is a convention — dimensional regularisation gives no quadratic term at all — but the sensitivity is not, and it produces the tuning: $1.6\times10^{-7}$ J costs nothing, $1.6\times10^{-6}$ J costs one part in a hundred, and $M_{\mathrm{Pl}}$ costs one part in $3.0\times10^{32}$.
+2. The quadratic divergence is a convention — dimensional regularisation gives no quadratic term at all — but the sensitivity is not, and the tuning it produces is the logarithmic derivative of the matching condition, $\partial\ln m_H^{2}/\partial\ln M^{2}=\delta m_H^{2}/m_H^{2}$, so the table reads: $1.6\times10^{-7}$ J costs nothing, $1.6\times10^{-6}$ J costs one part in a hundred, and $M_{\mathrm{Pl}}$ costs one part in $3.0\times10^{32}$.
 3. Radiative stability requires new physics within $8.0$ Higgs masses, that is $1.60\times10^{-7}$ J or $4.05\,v$, and the LHC's null results have closed that window for Standard-Model-like couplings.
 4. Supersymmetry, compositeness, the landscape and the Veltman condition have each been weighed, and only the last is arithmetically refuted, while the framework supplies no cutoff, no second confining sector and no family of vacua.
 5. The framework's one real contribution is the contrast: QCD generates $\Lambda_{\mathrm{QCD}}=3.12\times10^{-11}$ J by dimensional transmutation, while the electroweak scale $v=3.94\times10^{-8}$ J is a tuned parameter of a potential with no generating mechanism — which is a sharper statement of the problem than the divergence.

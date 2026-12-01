@@ -102,7 +102,7 @@ The ratio is three, and it is the sector's only prediction.
 | lepton | $-3$ | $3\lvert y\rvert v_{C}$ |
 | spatial, each of three | $+1$ | $\lvert y\rvert v_{C}$ |
 
-So a lepton and a down-type quark have masses in the ratio $3:1$, which is the statement $m_{e}=3m_{d}$ **with no identification to make**: one coefficient multiplies all four lines, the lepton line and the spatial lines are entries of one quartet, and the ratio is the ratio of two diagonal entries of $D$. There is no second copy in which the two could sit differently, and the phase has no second coefficient for them to differ through.
+So a lepton and a down-type quark have masses in the ratio $3:1$, which is the statement $m_{e}=3m_{d}$ **with no identification to make**: one coefficient multiplies all four lines, the lepton line and the spatial lines are entries of one quartet, and the ratio is the ratio of two diagonal entries of $D$. The one qualifier is the vacuum: the entries $(-3,1,1,1)$ are the traceless direction, which the potential reaches only for $\lambda_{5}=-\lambda_{1}$ ([the trace direction](the-trace-direction-of-the-condensate-above-m-vr-kappa-and-why-the-factor-three-is-not-exact.html)), so the ratio is forced *given* a traceless condensate and is a one-parameter function otherwise. There is no second copy in which the two could sit differently, and the phase has no second coefficient for them to differ through.
 
 That is a stronger statement than the one the corpus used to make here, and it is worth naming the difference. An earlier reading put the lepton and the down quark in the same copy of a doubled content and *identified* them; the identification was a weak point. With the content at $\mathbf4\oplus\bar{\mathbf4}$ there is no copy, so the identification is not needed and the prediction is forced.
 
@@ -112,7 +112,7 @@ $$
 \frac{3m_{d}}{m_{e}}=\frac{3\times4.67}{0.511}=27.4 .
 $$
 
-The model says $1$ and the world says $27.4$, so the sector is falsified by a factor of twenty-seven and the falsification is not an arithmetic slip. The article that owns this comparison says the same number and treats it as the model's sharpest failure; this article's contribution is to show that the factor comes from the condensate's entries and from nowhere else.
+The model says $1$ and the world says $27.4$, so the traceless reading misses by a factor of twenty-seven and the miss is not an arithmetic slip. It is the model's, and the trace direction does not remove it: the traceless point needs $\lambda_{5}=-\lambda_{1}$, and freeing that coefficient moves $\kappa=(\tau-3)/(\tau+1)$ by less than a factor, to $-2.1$ at the boundedness edge, while the measured ratios need a positive $\kappa$. The article that owns this comparison says the same number and treats it as the model's sharpest failure; this article's contribution is to show that the factor comes from the condensate's entries and from nowhere else.
 
 
 ## The Scale the Yukawa Sector Sits At
@@ -154,9 +154,9 @@ The Yukawa operator exists only for the trace. $\bar{\mathbf4}\otimes(\mathbf{15
 
 The matter carries no second index, so the two coefficients are numbers: four real parameters less one axial rotation is three, and the eight that the literature quotes are the doubling's, written at the rung where the index exists.
 
-The condensate's entries $(-3,1,1,1)$ give a $3:1$ mass ratio with no identification to make, so $m_{e}=3m_{d}$ is forced and wrong by a factor $27.4$. That number is the sector's whole output and it is a refutation, not a fit.
+The condensate's entries $(-3,1,1,1)$ give a $3:1$ mass ratio with no identification to make, so $m_{e}=3m_{d}$ is forced at the traceless point and wrong by a factor $27.4$. That number is the sector's whole output and it is a refutation, not a fit.
 
-And the scale is not a prediction. $v_{C}=68\ \mathrm{TeV}$ comes from the matching, the three Yukawa numbers are free, and the lightness of the observed fermions is an input the model reproduces by small entries and does not explain.
+And the scale is not a prediction, but it is not free either. $v_{C}$ is not fixed by the model — [Matching at $M_{\mathrm{VR}}$](matching-at-m-c.html) says so, and this article earlier quoted $68\ \mathrm{TeV}$ as if it were, which that article contradicts. What fixes $v_{C}$ is the kaon channel, through the leptoquark mass $M_{X}^{2}=2(\kappa-1)^{2}v_{C}^{2}$: the bound $M_{X}\gtrsim250\ \mathrm{TeV}$ becomes $v_{C}\gtrsim250/(\sqrt2\lvert\kappa-1\rvert)\ \mathrm{TeV}$, which is $44\ \mathrm{TeV}$ at $\kappa=-3$ and $198\ \mathrm{TeV}$ at the measured ratio — a factor $4.5$ in the scale, for a ratio the vacuum does not actually reach ([the trace direction](the-trace-direction-of-the-condensate-above-m-vr-kappa-and-why-the-factor-three-is-not-exact.html)). The three Yukawa numbers are free, and the lightness of the observed fermions is an input the model reproduces by small entries and does not explain.
 
 
 ## Summary of Notation

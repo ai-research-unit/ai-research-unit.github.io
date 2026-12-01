@@ -101,6 +101,16 @@ The sign of the escape is the physics. A non-unital channel can lower $N$, and t
 
 The semigroup law is inherited, not reproved. $\mathcal E_{k_1}\circ\mathcal E_{k_2}=\mathcal E_{k_1+k_2-k_1k_2}$ because $(1-\digamma_{\mathrm{mix},1})(1-\digamma_{\mathrm{mix},2})=1-(\digamma_{\mathrm{mix},1}+\digamma_{\mathrm{mix},2}-\digamma_{\mathrm{mix},1}\digamma_{\mathrm{mix},2})$, and the companion computes the residual as exactly zero. So the family is a semigroup, unital throughout, with the centre as its unique common fixed point and $N$ monotone along it.
 
+## Unitality and the Direction of the Scale
+
+**The arrow proved in the previous section has a premise, and the renormalization group does not satisfy it.** The contraction of the ball follows from unitality, and the maps of this article are unital because covariance and the mixture reading select unital members of the family. An RG step is not one of them. Integrating out a shell of modes is a partial reduction followed by a unitary, and the reduction multiplies the identity by the dimension of what it discards, so the step is trace preserving and **not** unital.
+
+**The consequence is that the arrow does not point along the scale.** No statement of the form "entropy is non-decreasing as the cutoff is lowered" follows, and none is true: the reduction can raise the entropy of what it retains — a pure entangled state reduces to a mixed one — and it can lower it, because the discarded modes may be the ones carrying the mixedness. The corpus's law and this article's arrow are statements about *unital* forgetting, and the renormalization group performs the non-unital kind.
+
+**What does point along the scale is the relative entropy.** The data-processing inequality holds for every completely positive trace-preserving map, unital or not, so the monotone statement survives the change of premise at the price of needing a reference state. [The Wilsonian-step article](the-wilsonian-step-as-a-quantum-channel-fixed-points-are-isometries.html) states that law and the two one-line counterexamples that make the failure of the entropy version unavoidable; [the coarse-graining article](coarse-graining-and-the-biquaternion-entropy-functional.html) already contains the vocabulary, calling a non-unital map that lowers the entropy of a state *refrigeration* and refusing to call it a coarse-graining.
+
+**The reason the distinction belongs in this article and not only in those.** Unitality was identified above as the arrow, and an arrow is a statement about the direction of time. The temptation, which the corpus's vocabulary invites, is to read that arrow as the direction of the scale: the flow toward the infrared is a forgetting, a forgetting loses information, so entropy should rise as the scale falls. Each clause of that argument is true except the inference, and the inference fails at exactly one point — unitality. Naming the point is the content of this section.
+
 ## The Staircase of Choi Ranks
 
 The price of abandoning multiplicativity is counted by the Choi rank, and the count is the size of the environment. The Choi rank is the minimal number of Kraus operators, and by Stinespring it is also the minimal environment dimension in a dilation $\mathcal E(\tilde{Ϛ})=\operatorname{tr}_E\bigl(\tilde W(\tilde{Ϛ}\otimes\tilde\Pi_{\mathrm{id},0})\tilde W^{*}\bigr)$.

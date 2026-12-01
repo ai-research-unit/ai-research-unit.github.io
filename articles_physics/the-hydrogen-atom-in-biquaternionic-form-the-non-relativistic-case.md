@@ -326,7 +326,7 @@ The framework's contribution is therefore structural, not spectral. It identifie
 | $\tilde p^{\,2}=-p^{\,2}e_t$, $\tilde p\tilde p^{\natural}=p^{\,2}e_t$ | Quaternion square and biquaternion norm of the momentum |
 | $T=-\tilde p^{\,2}/(2m)$ | Kinetic energy |
 | $H=h_t\,e_t$, $h_t=-\frac{hc}{8\pi^{2}\nu_m}\Delta_\Phi-\frac{\kappa}{r}$ | Coulomb Hamiltonian, central, in $\mathbb{B}_{\Psi}$ |
-| $-\frac{2\pi i\,H}{h\,\in\,\mathbb{B}}_{\Phi}$ | Time-translation generator, $H$ read through $i$ |
+| $-\frac{2\pi i\,H}{h\,c} \in \mathbb{B}_{\Phi}$ | Time-translation generator, $H$ read through $i$ |
 | $\kappa=Ze^2/(4\pi\epsilon_0)$ | Coulomb coupling |
 | $a_0=\frac{h^{2}}{(2\pi)^{2} m\,\kappa}$ | Bohr radius |
 | $L_{\mathrm{orb},k} e_t$, $L^2e_t$ | Orbital operators, scalar slot |

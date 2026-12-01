@@ -59,6 +59,8 @@ $$
 
 with no $\Lambda^2$ term at all. The reason is structural: the only invariant operator of dimension two that can renormalise the Higgs mass is $\xi_{\mathrm{pot}}^{\dagger}\xi_{\mathrm{pot}}$ itself, so the divergence must be proportional to $\mu^2$ and not to a cutoff. In a cutoff scheme the quadratic term appears; in dim reg it does not; and the two schemes describe the same physics.
 
+**That last clause needs care, because it is true and it does not say what it appears to say.** Dimensional regularisation does not remove the tuning; it performs it at the step where the high-scale theory is matched onto the low-scale one, and the tuning is invisible there only because a purely dimensional scheme never compares a quantity across a threshold. A scheme in which the quadratic term is absent is a scheme in which the cancellation has been done in advance, silently, and the number that measures it is the derivative of the matching condition. §*Naturalness and Hierarchy Are Two Problems, and the Tuning Is a Derivative* below makes that statement exact and shows that the table of this article already contains the number.
+
 So what is the problem? Two things, and neither is the divergence.
 
 - Sensitivity. If a heavy particle of mass $M$ couples to the Higgs with coupling $c$, the physical Higgs mass is $m_H^2=m_{H,0}^2+\frac{c}{16\pi^2}M^2+\dots$, and the heavy scale must cancel against the bare parameter. This statement is scheme-independent: it is about the *derivative* of the Higgs mass with respect to a heavy mass, and that derivative is legitimately large.
@@ -103,6 +105,41 @@ The first row is the statement that new physics at $1.6\times10^{-7}\ \mathrm{J}
 The tuning is not a probability. A small $\mathcal{T}_{\mathrm{tune}}$ does not mean the value is unlikely; it means that a small change in the input produces a large change in the output, and that a theory which produces $m_H$ from a cancellation is one whose parameters must be tuned. The distinction matters for the landscape discussion below, where the same number is read as a selection effect.
 
 The comparison with the cosmological constant takes one line: it requires $10^{120}$, where this requires $10^{32}$. Both are "fine tunings", and the two are recorded as different problems with different orders of magnitude rather than as one problem, because the mechanisms proposed for them are not the same.
+
+## Naturalness and Hierarchy Are Two Problems, and the Tuning Is a Derivative
+
+**The two words name two different defects, and this article has used them interchangeably.** That is worth repairing here rather than in a footnote, because the responses below are addressed to one of the two and not to both.
+
+- **Naturalness** is a property of a matching condition inside one theory. A coupling of the low-energy theory is a function of the couplings of the high-energy theory, and naturalness is the statement that this function is not violently sensitive: that a small fractional change in the high-scale input does not produce a large fractional change in the low-scale output.
+- **The hierarchy problem** is the statement that a theory which is natural on its own *acquires* a naturalness problem as soon as states much heavier than the electroweak scale are added to it.
+
+The two are independent. A theory can be natural and still have a hierarchy problem, because the problem is created by the embedding and not by the theory. A theory can have a tuning and no hierarchy problem, if nothing heavier couples to it. And a theory can have neither. The distinction matters because the responses below are of different kinds: supersymmetry and compositeness are responses to the *hierarchy* problem, since they add states at the electroweak scale so that the heavy states that would be added later couple weakly; the landscape is a response to the *tuning*, since it changes what the number is a statement about. Asking whether either "solves naturalness" is asking a question with no single answer.
+
+**The tuning is the derivative of the matching condition, and it is already in the table above.** Write the low-scale mass as a function of the high-scale mass, $m_H^2(M)=m_{H,0}^2+\frac{c}{16\pi^2}M^2$. The sensitivity is not a comparison of magnitudes but a logarithmic derivative,
+
+$$
+\mathrm{FT}=\frac{\partial\ln m_H^2}{\partial\ln M^2}=\frac{c}{16\pi^2}\,\frac{M^2}{m_H^2}=\frac{\delta m_H^2}{m_H^2},
+$$
+
+and the last equality holds when the heavy scale is the cutoff, $\Lambda=M$. **Every row of the table of §*The Fine Tuning, Stated Exactly* is therefore the value of this derivative at the corresponding scale**, and the column headed $\delta m_H^2/m_H^2$ has been the naturalness measure all along: it is $4.03$ at $1.6\times10^{-7}\ \mathrm{J}$, $101$ at $1.6\times10^{-6}\ \mathrm{J}$, and $1.50\times10^{32}$ at $M_{\mathrm{Pl}}$. The number the article calls a tuning is a derivative, and that is a better thing to call it.
+
+**Why a derivative is the right kind of object, and what it answers.** A ratio of magnitudes depends on what one thinks a coupling "should" be, and a judgement of that kind has no place in a computation. A derivative of a matching function does not: it is a property of the relation between the two theories, it is computable before any measurement, and it is invariant under a reparametrisation of the high-scale coupling in the usual way, because a logarithmic derivative of a function is unchanged when the function is reparametrised. That is the precise sense in which the tuning is a fact and not a convention.
+
+**The deflationary reading, and its limit.** One may go further and say that a Wilsonian effective theory is a one-parameter family of parametrisations of the same physics, that every point on the trajectory predicts identically, and that asking which point is the fundamental one is asking which coordinate system is true. On that reading "the bare mass is tuned to one part in $10^{32}$" describes a relation between coordinates and says nothing about the world. The reading is coherent, and this article records it as a reading and not as a result, for a reason that is worth stating: it is a statement about correlation functions, and the corpus's objects are states and operators. Nothing in the argument reaches a state. It is also a statement about a family of schemes, and a theory described in one scheme has no such family; in a single scheme every quantity is trivially invariant and the argument has nothing to bite on. **The derivative survives that objection; the deflationary reading does not.**
+
+**What dimensional regularisation did to the number.** The paragraph of §*The Divergence Is a Convention* that says the two schemes describe the same physics is correct, and it does not follow that the tuning is an artefact of the cutoff scheme. In dimensional regularisation there is no threshold to cross and no comparison of a high-scale and a low-scale mass, so the derivative above is never evaluated. The tuning has not been removed; it has been moved into the matching step and left uncomputed. A scheme that never asks the question cannot report the answer, and a calculation that reports no tuning is not evidence that there is none.
+
+**What no reading of the number can escape.** If a Wilsonian action is presented as having no quadratic sensitivity, then one of two things is true: the regulator is not unitary, in which case the two-point function must oscillate, or the theory contains fields beyond those written down. There is no third option. This is the sharpest constraint available on any proposal to dissolve the tuning by choosing a better regularisation, and it is worth stating in the form that makes it a dilemma rather than an opinion: **the tuning can be moved, and if it is moved out of the mass it reappears either in the unitarity of the regulator or in the field content.**
+
+**Three readings, then, and they answer three different questions.**
+
+| reading | the number is | answers |
+|---|---|---|
+| performed | the residue of a matching step that dimensional regularisation hides | why dim reg appears to remove the problem |
+| coordinate | a relation between two parametrisations of one trajectory | whether any parametrisation is privileged |
+| constrained | a fact that can be relocated only at the price of unitarity or of new fields | whether a cleverer regulator can dissolve it |
+
+The article's own numbers are unchanged by any of the three. What changes is what they are numbers *of*.
 
 ## The Radiative Stability Criterion
 

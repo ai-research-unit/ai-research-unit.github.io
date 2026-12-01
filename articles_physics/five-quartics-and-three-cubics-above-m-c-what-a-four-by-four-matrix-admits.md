@@ -45,20 +45,24 @@ The linear term is forced to zero and not declared. A symmetric vacuum at $\Xi=0
 
 ## Why the Cubics Are Declared Zero
 
-Three cubics and one fifth quartic, and the reason is evenness.
+Three cubics, and the reason is evenness.
 
 $$
 \Xi\to-\Xi:\qquad
 \operatorname{tr}\Xi^{3}\to-\operatorname{tr}\Xi^{3},
 \qquad
-\operatorname{tr}\Xi^{3}\operatorname{tr}\Xi\to-\operatorname{tr}\Xi^{3}\operatorname{tr}\Xi .
+\operatorname{tr}\Xi^{2}\operatorname{tr}\Xi\to-\operatorname{tr}\Xi^{2}\operatorname{tr}\Xi,
+\qquad
+(\operatorname{tr}\Xi)^{3}\to-(\operatorname{tr}\Xi)^{3}.
 $$
 
-A potential even under $\Xi\to-\Xi$ excludes all three cubics and the fifth quartic at once, and the reason is not aesthetic: a $\mathbb Z_{2}$ on the scalar is what keeps the symmetric point a minimum with no cubic instability, and it is the same discrete symmetry that makes the model's scalar sector renormalisable in the sense of having no cubic counterterm.
+A potential even under $\Xi\to-\Xi$ excludes all three cubics, and the reason is not aesthetic: a $\mathbb Z_{2}$ on the scalar is what keeps the symmetric point a minimum with no cubic instability, and it is the same discrete symmetry that makes the model's scalar sector renormalisable in the sense of having no cubic counterterm.
 
-"A potential with only quartics" is therefore a potential with a discrete symmetry, and the census says so rather than presenting the zeros as a minimality principle.
+"A potential with only quartics" is therefore a potential with a discrete symmetry **and** the separate declaration $\lambda_{5}=0$, and the two are different statements.
 
-The fifth quartic is a separate declaration. Evenness does not remove $\operatorname{tr}\Xi^{3}\operatorname{tr}\Xi$ at leading order in the same way — it is odd under $\Xi\to-\Xi$ because $\operatorname{tr}\Xi^{3}$ is, so it is removed — but the corpus declares it zero separately, because a reader might restore the even symmetry and keep it.
+**Correction to the fifth quartic.** Evenness does not remove $\operatorname{tr}\Xi^{3}\operatorname{tr}\Xi$. That monomial has degree four, and its two factors are odd and odd, so it is **even** under $\Xi\to-\Xi$; all five quartics are even, and $\mathbb Z_{2}$ removes no quartic at all. The earlier reading of this article, which put $\operatorname{tr}\Xi^{3}\operatorname{tr}\Xi$ among the odd monomials, is corrected here. The free coefficients under the declared symmetry are therefore **seven** — two quadratics and five quartics — and not six.
+
+The consequence is not bookkeeping. The fifth quartic is the term that decides whether the vacuum stays on the traceless hyperplane: on $\Xi=t\mathbb 1+vD$ it contributes $-96tv^{3}$, the same coefficient $\operatorname{tr}\Xi^{4}$ contributes, so $t=0$ is stationary only for $\lambda_{5}=-\lambda_{1}$. [The Trace Direction](the-trace-direction-of-the-condensate-above-m-vr-kappa-and-why-the-factor-three-is-not-exact.html) carries the computation and the consequence for $m_{\ell}/m_{q}$.
 
 ## What a Doublet Admits and This Does Not
 
@@ -92,7 +96,7 @@ Boundedness is not a condition on admissibility. A structure is admissible wheth
 1. The partition count. $1,2,3,5$ at degrees $1$–$4$, so $11$.
 2. The written quartics. Four, with the fifth declared zero.
 3. The forced linear term. $\partial_{\Xi}\operatorname{tr}\Xi=\mathbb1\neq0$, so $c=0$ at a symmetric vacuum.
-4. The evenness. $\Xi\to-\Xi$ removes three cubics and the fifth quartic.
+4. The evenness. $\Xi\to-\Xi$ removes the three cubics and no quartic; the fifth quartic is a separate declaration and is even, so $\lambda_{5}=0$ has no symmetry behind it.
 5. The doublet comparison. Two monomials against eleven.
 6. The boundedness. $\lambda_{1}+\lambda_{2}\ge0$ and $\lambda_{1}+4\lambda_{2}\ge0$.
 7. The matrix split. $\operatorname{tr}\Xi^{2}=\operatorname{tr}\Xi_{0}^{2}+\tfrac14s^{2}$.
@@ -103,7 +107,7 @@ Eleven monomials because a Hermitian $4\times4$ has the invariant-ring counts $1
 
 A doublet admits two monomials and this matrix admits eleven, which is why the unbroken phase's census is not shorter than the broken phase's despite having one force instead of four.
 
-Evenness under $\Xi\to-\Xi$ is the reason the cubics are absent, and the article says so rather than presenting minimality as a principle.
+Evenness under $\Xi\to-\Xi$ is the reason the cubics are absent, and the article says so rather than presenting minimality as a principle. The fifth quartic is not among them: it is even, its zero is a declaration, and it is the term that decides whether the vacuum is traceless.
 
 ## Summary of Notation
 

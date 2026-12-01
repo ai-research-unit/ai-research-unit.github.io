@@ -62,7 +62,7 @@ A flavour-changing channel needs two matrices that disagree, and this phase has 
 
 The Yukawa sector is one number $y$, and the mass matrix is $y\,vD_{\imath}\delta_{\imath\jmath}$ — a multiple of one diagonal in the quartet index. Two sectors would need two matrices; one number is aligned with itself by construction, so the mixing is the identity and the phase is absent ([the Yukawa article](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html)).
 
-The prediction that follows is falsified, and that is the honest end of the argument. $m_{\ell}=3m_{q}$ with no identification needed, against a measured $m_{e}/m_{d}=0.109$: **wrong by a factor $27$.** So the model's one matrix cannot be the whole story, and a second one is needed below $M_{\mathrm{VR}}$. The corpus does not write that second matrix, and an article that pretends otherwise is inventing a coefficient.
+The ratio that follows is wrong at the traceless point, and only there. $m_{\ell}=3m_{q}$ with no identification needed, given $\lambda_{5}=-\lambda_{1}$ ([the trace direction](the-trace-direction-of-the-condensate-above-m-vr-kappa-and-why-the-factor-three-is-not-exact.html)), against a measured $m_{e}/m_{d}=0.109$: **wrong by a factor $27$.** The same article shows what the trace direction does when the coefficient is not zero: the ratio is $\kappa=(\tau-3)/(\tau+1)$ exactly, the data need $\tau>2.2$, and no minimum of the potential has a $\tau$ there — the vacuum gives $\tau<0$ and $\lvert\kappa\rvert\ge2.1$ for every admissible coupling, with the lepton entry of the **opposite sign** to the quark entries. A metastable branch reaches the measured magnitude at $\mu_{s}\approx0.007\,\mu_{\Xi}$, but it lies $2.1\,\mu_{\Xi}^{2}$ above the vacuum. So the verdict is a falsification in sign as well as in size, and the sign is what makes it robust. So the model's one matrix cannot be the whole story, and a second one is needed below $M_{\mathrm{VR}}$. The corpus does not write that second matrix, and an article that pretends otherwise is inventing a coefficient.
 
 What can be said without inventing anything.
 
@@ -122,7 +122,7 @@ The absence of a lepton–lepton vertex. No operator built from the fifteen join
 | the measured limit | experiment | $4.7\times10^{-12}$ |
 | $K_S$ suppression | $|\epsilon_K|^{2}$ | $\sim10^{-20}$ |
 | the model's own mixing | one matrix, aligned with itself | $\mathbb 1$ |
-| the model's own mass ratio | $m_{\ell}=3m_{q}$ | falsified by $27$ |
+| the model's own mass ratio, traceless vacuum | $m_{\ell}=3m_{q}$ | falsified by $27$ |
 
 ## Summary
 

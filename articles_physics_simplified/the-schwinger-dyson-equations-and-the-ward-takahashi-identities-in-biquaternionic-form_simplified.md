@@ -84,6 +84,10 @@ $$
 
 the second term being the topological density; the axial current is not conserved even at $m=0$, because the fermionic measure is not invariant under the chirality rotation — exactly the failure of the measure premise, computed from the Jacobian of the rotation on the module, the algebra's part being the module's chirality structure and the trace that defines the Jacobian. The algebra does not produce the anomaly's coefficient; it locates the object whose Jacobian carries it. For Yang–Mills the identities are the Slavnov–Taylor family of the BRST symmetry, one per external leg, expressing parameter independence and the decoupling of longitudinal modes; the framework's contribution is exactly its contribution to BRST — the algebra realized by the commutator, the Jacobi identity inherited from associativity, and hence the nilpotency $s^{2}=0$ that makes the identities close — while the identities themselves, their renormalisation and the four-dimensional consistency conditions are standard and transcribed.
 
+### 6. The identities at a finite cutoff, and why the remainder is a Jacobian
+
+The identities of items 4 and 5 are statements about a measure, and every regulator replaces the measure by a limit, so a regulated theory obeys a deformed identity. The four regulators deform it in four ways — a modified Slavnov–Taylor identity with a cutoff term, a cutoff on invariants with the gauge dependence moved into Nielsen identities, a deformed symmetry exact for a nilpotent non-derivation, and the gradient flow, where the ordinary identity survives because the diffusion is gauge covariant. The first three share one diagnosis: the remainder is not symmetry breaking but the **Jacobian** of the change of variables from ultraviolet to infrared fields. It vanishes when the regulator is removed, which is exactly what an anomaly does not do, and that gives the rule which is this section's practical yield: a non-vanishing remainder at finite cutoff is checked for being a Jacobian before it is called an anomaly.
+
 ## What the Article Does Not Claim
 
 - It does not claim the identities hold unconditionally: every one rests on the translation invariance (or symmetry invariance) of the measure, which the algebra cannot formulate, and the condition is stated rather than closed.
@@ -97,7 +101,7 @@ the second term being the topological density; the axial current is not conserve
 2. Setting the inserted functional to one and then to a product of fields gives the quantum equation of motion and the hierarchy with its contact terms.
 3. The central kinetic operator supplies the scalar equation, the chirality-off-diagonal mass supplies the mixing in the fermionic hierarchy, and the connection supplies the Yang–Mills statement.
 4. The algebra's canonical symmetry is the central phase, whose generator is $i$ and whose conserved current lies in $\mathbb{B}_{\Phi}$, with the abelian Ward identity $Z_{1}=Z_{2}$ as its standard face.
-5. The axial identity acquires the topological anomaly because the fermionic measure is not invariant, and the non-abelian family closes because BRST is nilpotent.
+5. The axial identity acquires the topological anomaly because the fermionic measure is not invariant, and the non-abelian family closes because BRST is nilpotent — and at a finite cutoff every such identity is deformed, with the remainder a Jacobian of a change of variables and not a symmetry breaking.
 
 ## One-Sentence Version
 
@@ -107,4 +111,4 @@ Both the Schwinger–Dyson equations and the Ward–Takahashi identities are the
 
 - The introduction's inventory of fragments already in the corpus, the open questions on an algebraic measure and on contact terms and the sector split, the summary, the summary of notation, and the further reading.
 
-Kept: the working identity with its three terms and the premise discussion; the quantum equation of motion and the full contact-term hierarchy; the master equation with the sign remark and the finite-dimensional check ($0.322647$, $-0.484316$, $0.906239$); the scalar, Yang–Mills and fermionic specialisations with both chirality relations; the general Ward derivation with the local form and the angle; the central phase with the generator, the current, the Noether identity and the Ward identity; the abelian $Z_{1}=Z_{2}$; the axial identity with $g^{2}/16\pi^{2}\langle F\tilde F\rangle$; and the Slavnov–Taylor family with $s^{2}=0$.
+Kept: the working identity with its three terms and the premise discussion; the quantum equation of motion and the full contact-term hierarchy; the master equation with the sign remark and the finite-dimensional check ($0.322647$, $-0.484316$, $0.906239$); the scalar, Yang–Mills and fermionic specialisations with both chirality relations; the general Ward derivation with the local form and the angle; the central phase with the generator, the current, the Noether identity and the Ward identity; the abelian $Z_{1}=Z_{2}$; the axial identity with $g^{2}/16\pi^{2}\langle F\tilde F\rangle$; the Slavnov–Taylor family with $s^{2}=0$; and the deformed identities at a finite cutoff with the Jacobian rule.

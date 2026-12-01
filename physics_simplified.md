@@ -996,6 +996,9 @@
 <a href="articles_physics_simplified/the-renormalization-group-in-biquaternionic-form_simplified.html">The Renormalization Group in Biquaternionic Form (simplified)</a>
 <!-- the scale dependence of the effective action; the regulator and the shell; integrating out a shell and the scalar quartic coupling; the non-abelian connection coupling; fixed points and the flow equation; whether the regulator respects the two sectors. -->
 
+<a href="articles_physics_simplified/the-wilsonian-step-as-a-quantum-channel-fixed-points-are-isometries_simplified.html">Wilsonian Blocking as a Quantum Channel: Fixed Points Are Isometries and Entropy Is Not Monotone in Scale (simplified)</a>
+<!-- the RG step read as a map on states: the partial trace over the modes above the cut followed by the unitary rescaling, completely positive and trace preserving with Choi rank equal to the dimension of what it discards; neither idempotent nor unital, and therefore outside the conditional-expectation second law; the two counterexamples, the singlet reducing to log 2 and a pure factor against the maximally mixed one reducing to nothing; refrigeration as the corpus's word for it; relative entropy as the monotone that survives, by the data-processing inequality, with the corpus's second law as the unital special case; the fixed-point theorem, purity preservation implying an isometry and the inter-scale entanglement of a fixed-point vacuum vanishing; the diagnostic that non-zero inter-scale entanglement is what a non-trivial flow looks like from the state's side, logically independent of the beta functions; the type III obstruction, where the reduction stops and why only the relative-entropy half survives the continuum; and the thermal failure, a KMS state not being pure, with the modular Hamiltonian as the open question. -->
+
 <a href="articles_physics_simplified/the-regulator-and-the-subtraction-what-a-divergence-is-and-what-removing-it-costs_simplified.html">The Regulator and the Subtraction: What a Divergence Is and What Removing It Costs (simplified)</a>
 <!-- the section's general article, assembling what the three below it each do in a section of their own: the divergence
      as a property of the counting — finite terms, infinite number, a degree from the dimensions and a locality from the
@@ -1007,6 +1010,9 @@
      what *renormalisable* means; the subtraction point, the scheme and the equation; the renormalised correlator, with
      the subtraction's $Z$ identified with the residue LSZ divides out; and the sentence the corpus has never written,
      that $b_0$ buys the running and only the running. -->
+
+<a href="articles_physics_simplified/scheme-dependence-as-a-field-redefinition-which-running-couplings-survive_simplified.html">Scheme Dependence as a Field Redefinition: Which Running Couplings Survive a Change of Regulator (simplified)</a>
+<!-- a scheme as a choice of variables: the scale-dependent field redefinition, the equivalence of actions related by it, and the invariance criterion that follows; the four-step test, choose the number, write the most general redefinition, apply it, read the answer; one scheme enough for the test and two needed for a check, the corpus's sharp shell and 1/epsilon pole agreeing on 1/(8 pi^2) as its only such comparison; the verdicts tabulated, residues, b_0, b_1, the signs of the beta functions and the existence of fixed points surviving, while the value of the Wilsonian action at a scale, fixed-order derivative-expansion coefficients and the numerical cutoff do not; why the cutoff becomes physical only where a state sits; truncation and the two non-commuting limits; and the state's filter, a field redefinition not touching the channel structure nor the monotonicity of relative entropy. -->
 
 ### The One-Loop Coefficient
 
@@ -1663,6 +1669,9 @@
 <a href="articles_physics_simplified/classification-of-the-fermions-in-the-primordial-model-eight-weyl-fields-closed-under-c-and-cp_simplified.html">Classification of the Fermions in the Primordial Model: Eight Weyl Fields, Four Dirac Fermions, Closed Under $C$ and $CP$ (simplified)</a>
 <!-- the fermion side of the classification: the content $2\cdot4+2\cdot\bar4=16$ Weyl fields as a product over the quartet index and a copy index, thirty-two states, the sum of $B-L$ zero and the $\mathrm{SU}(4)^{3}$ anomaly cancelled by counting $2(+1)+2(-1)$; charge conjugation as a permutation of the sixteen with $C^{2}=1$, so the model is closed under $C$ and under $CP$ where the old chiral pair was closed under $CP$ only; $B-L$ fixed and $Q$ not fixed, because the copy index carries no $T_3$; eleven checks. -->
 
+<a href="articles_physics_simplified/fermion-masslessness-above-m-vr-one-coefficient-set-to-zero-four-dirac-masses-and-one-ratio-preserved_simplified.html">Fermion Masslessness Above $M_{\mathrm{VR}}$: One Coefficient Set to Zero, Four Dirac Masses, and One Ratio Preserved (simplified)</a>
+<!-- why the phase's fermions are massless, asked as a question about the ledger and not about a symmetry: the mass term exists, $\mathbf4\otimes\bar{\mathbf4}=\mathbf{15}\oplus\mathbf1$ having one singlet, the invariant $\delta^{\alpha}{}_{\beta}$, so the mass is proportional to the identity in the quartet index and is one number, the same on the four lines, with no adjoint component, while $\mathbf4\otimes\mathbf4=\mathbf{10}\oplus\mathbf6$ has no singlet and no Majorana mass is available; the term is invariant, so nothing in $\mathrm{SU}(4)$ forbids it, the content being vector-like where a chiral theory would have forbidden it outright, and the contrast with the connection's forbidden zero is that a fermion transforms homogeneously and has no shift to contribute a linear term; the coefficient is set to zero for three reasons of three strengths, the observed spectrum nine orders below the phase's scale at the one-sided bound, the Yukawa inert at $\langle\Xi\rangle=0$ so that mass has one downstream source, and the ratio $m_\ell/m_q=\lvert(3yv-m)/(yv+m)\rvert$, which is $3$ only at $m=0$ and $2.33$ at $m=0.2\,yv$; the zero stays zero without a symmetry, $\bar\xi\xi$ being the only dimension-three bilinear, so the mass renormalises multiplicatively and $m=0$ is a fixed point, while the Yukawa cannot generate one without a scalar tadpole and the even minimum supplies none, weaker than forbidden and stronger than unprotected; what the zero buys — one exact ratio and one parameter — against a phase with no chiral symmetry, parity-symmetric with or without $m$; and the boundary, the zero not being inherited, since below $M_{\mathrm{VR}}$ the same coupling makes four masses in the ratio $3:1:1:1$ that the measurement rejects by a factor of about $27$, with the Pati–Salam comparison, whose bare bilinear the two weak factors forbid and whose three matrices leave the ratios fitted. -->
+
 ### Spin 0
 
 #### The content
@@ -1852,6 +1861,10 @@ $\mu_{\Xi}=0$. -->
 
 <a href="articles_physics_simplified/the-yukawa-block-above-m-c-two-matrices-eight-numbers-and-no-phase_simplified.html">The Yukawa Block Above $M_{\mathrm{VR}}$: Two Structures, Three Numbers and No Phase (simplified)</a>
 
+<a href="articles_physics_simplified/the-trace-direction-of-the-condensate-above-m-vr-kappa-and-why-the-factor-three-is-not-exact_simplified.html">The Trace Direction of the Condensate Above $M_{\mathrm{VR}}$: $\kappa$, and Why the Factor Three Is Not Exact (simplified)</a>
+
+<!-- the plane, the one ratio $\kappa=\ell/q$, the tadpole $-96(\lambda_{1}+\lambda_{5})v^{3}$ that makes the traceless vacuum conditional, the evenness correction to the fifth quartic, the stability floor $\mu_{s}\ge\mu_{\Xi}T$ and the band of $\mu_{s}$ that reaches the measured ratio. -->
+
 <!-- to write: *The Copy Index as a Commutant: Why No Generator Sees It*, which states the inertness
 lemma $[X\otimes\mathbb1_2,\mathbb1_4\otimes M]=0$, draws its three consequences, and locates the whole of
 flavour in the one matrix. -->
@@ -2003,29 +2016,6 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      each stated as what the phase would have to acquire, and the test that separates them from cases: no value of
      any constant reaches a $W$, an octet, a second Yukawa matrix or a scale. And **the ledger of cases**, six
      rows, two of them marked not worth taking because $\zeta$ is a gauge choice and $\theta_{4}$ an exact form. -->
-
-<a href="articles_physics_simplified/the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation_simplified.html">The Particular Case With No Force: $g_{4}\to0$ Above VR, Ten Constants to Nine and No Proca Equation (simplified)</a>
-<!-- the special case itself, standing beside the placement argument that produced it: **the complete Lagrangian**
-     of the phase with the one coupling set to zero, written in full and then collapsed to four terms —
-     $\mathcal{L}=15\,\mathcal{L}_{\mathrm{conn}}+16\,\mathcal{L}_{\mathrm{Weyl}}+\mathcal{L}_{\Xi}+\mathcal{L}_{Y}$,
-     because with the commutators gone nothing distinguishes the fifteen connections or the eight Weyl fields,
-     so an enumeration becomes a multiplicity. **The substitution** $F\to\mathrm{d}A$ and $D\to\partial$ in rows
-     $1$, $2$ and $3$, with a row-by-row table against the parent expression and eleven rows in, eleven out.
-     **What simplifies**: every commutator gone, every vertex momentum-independent, and the parameter content
-     concentrated into two blocks — six constants in $\mathcal{L}_{\Xi}$, eight in $\mathcal{L}_{Y}$, none in the
-     gauge and fermion blocks, so thirty-one of the thirty-two fields are copies of two free prototypes. **The
-     path integral factorises** into a scalar-sector integral times constants, so no ghost loop, no Ward identity,
-     no gauge-fixing dependence and no gauge-coupling running. **Why it is a point and not a ray**: above VR
-     $\mu_{\Xi}$, $\mu_{s}$, the four quartics and the eight Yukawa numbers are independent and no mass
-     is built from a coupling, so nothing has to be held while $g_{4}\to0$. **What the value does to the algebra**:
-     the structure constants leave the curvature, the local symmetry becomes fifteen commuting phase rotations,
-     and global $\mathrm{SU}(4)$ survives and keeps the quartet index contracting in rows $2$, $3$, $10$, $11$.
-     **The five types that die and the two that survive**, $\Xi\Xi\Xi\Xi$ and $\bar\xi\xi\Xi$, which are the two
-     the covariant derivative never fed — so the case is force-free and not free. **The four two-point structures**
-     that remain, with their counts and masses, the $M^{2}\operatorname{tr}AA$ objection answered by the census
-     having been taken before the move, and the refusal of the three below-VR equation names, since the photon,
-     the electron and the Higgs do not exist above VR. And **the counts** $11\to4$ terms, $7\to2$, $15\to14$,
-     $4\to3$, with the union check $2+4+8=14$. -->
 
 <a href="articles_physics_simplified/tree-level-above-m-c-eleven-rows-at-loop-order-zero-and-the-error-alpha-four-over-pi_simplified.html">Tree Level Above $M_{\mathrm{VR}}$: Eleven Rows at Loop Order Zero, and the Error $\alpha_4/\pi$ Between $0.43\%$ and $1.85\%$ (simplified)</a>
 <!-- **the classical corner above VR, and it deletes nothing.** A loop is not a row, so the loop cut is the identity on the
@@ -4415,6 +4405,8 @@ and the tower above dimension four, which changes the value of the action and no
 
 <a href="articles_physics_simplified/the-electron-in-biquaternionic-form_simplified.html">The Electron in Biquaternionic Form (simplified)</a>
 <!-- the electron as a biquaternion field; mass, a term the framework needs but cannot supply; charge, a coupling constant in the gradient; spin derived as a representation and normalised by hand; the Dirac description; the gyromagnetic ratio; zitterbewegung; the two chiralities; derived, represented, outside. -->
+
+<a href="articles_physics_simplified/the-relativistic-particle-in-an-external-field-in-biquaternionic-form_simplified.html">The Relativistic Particle in an External Field, in Biquaternionic Form (simplified)</a>
 
 <a href="articles_physics_simplified/the-hydrogen-atom-in-biquaternionic-form-the-relativistic-case_simplified.html">The Hydrogen Atom in Biquaternionic Form: The Relativistic Case (simplified)</a>
 <!-- the Dirac–Coulomb problem; the Hamiltonian leaves the scalar slot; total angular momentum and the good quantum numbers; the exact spectrum; minimal coupling and the massive sector; the finite basis and the balance of the two components, kinetic and magnetic balance with the phase of the basis; what the framework supplies and what it does not. -->

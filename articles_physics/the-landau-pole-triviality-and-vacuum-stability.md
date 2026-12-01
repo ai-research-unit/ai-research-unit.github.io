@@ -107,6 +107,14 @@ Why the pole is nevertheless worth printing. Because it is the only place in the
 
 What the framework says about it, stated here so it is not repeated. The framework's minimal coupling produces a *central* abelian factor — this is the ceiling's constructive half, recorded in [the symmetry group article](the-electroweak-symmetry-group-and-the-hypercharge-assignment.html) — and a central factor has no self-interaction by definition. So the positive $b_1$ is not a choice the framework could have made differently. That is a real structural statement and it is the strongest thing this article has to say on the subject.
 
+**A word used three ways.** "The Landau pole" is three statements, and the number $2.884\times10^{31}$ J is the position of the first only.
+
+- **The one-loop zero.** In the one-loop solution $1/\alpha$ reaches zero at a finite scale, and that is where the number comes from. Its position moves when the next order is added, so the position is a property of the truncation and not of the theory; only the sign of the approach is robust.
+- **The triviality statement.** If a cutoff is removed at fixed renormalised coupling, the coupling goes to zero, so the theory is trivial. This is the statement that survives the truncation, and it is what the phrase means when it is used as an argument rather than as a number.
+- **The Wilsonian statement.** With all operators allowed there need not be a divergence at all: higher-dimension operators absorb the growth, and what happens instead is that the flow runs to the Gaussian fixed point. The theory is then trivial for a different reason, and a ultraviolet completion still requires new states.
+
+The three agree that $\mathrm{U}(1)_Y$ alone cannot be complete, and they disagree about what fails. This article uses the first for the number and the second for the conclusion.
+
 ## Why Abelian Is Different
 
 The diagrammatic reason. The $\beta$ function's sign is decided by the screening-versus-antiscreening competition:

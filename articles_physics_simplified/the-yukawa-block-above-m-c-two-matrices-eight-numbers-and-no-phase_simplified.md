@@ -59,7 +59,7 @@ $$
 m_{\ell}=3m_{q},
 $$
 
-and **no identification is needed** — the lepton and the spatial lines are entries of one quartet, so the ratio is the ratio of two diagonal entries. It is wrong by a factor $27$ against $m_{e}/m_{d}$, and that falsification is the reason the count is trustworthy.
+and **no identification is needed** — the lepton and the spatial lines are entries of one quartet, so the ratio is the ratio of two diagonal entries — at the traceless point, i.e. for $\lambda_{5}=-\lambda_{1}$. It is wrong by a factor $27$ against $m_{e}/m_{d}$, and that falsification is the reason the count is trustworthy.
 
 ## Five-Sentence Summary
 

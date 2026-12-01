@@ -238,6 +238,35 @@ annihilating the component transverse to the axis and retaining the component al
 
 It must be said plainly that a coarse-graining of a single qubit is **binary**. The reason is algebraic and not a shortcoming of the treatment: $\mathbb{B}_{\Psi}$ has only two orthogonal idempotents at a time, so a commutative subalgebra of $\mathbb{B}$ is at most two-dimensional, and a conditional expectation can retain at most one classical bit. A partition of the state space into three or more basis operators is not a conditional expectation of $\mathbb{B}$ and has no image in the sector; it requires the tensor product $\mathbb{B}^{\otimes n}$, whose states are treated in the sibling quantum category. What the single-qubit framework supplies is the *mechanism* of coarse-graining — the conditional expectation, its idempotency, its contraction of the ball — and the mechanism is what the entropy functional needs. The many-basis operator case is a matter of enlarging the algebra, not of changing the argument.
 
+### A Partial Trace Is Not a Conditional Expectation
+
+The map of the previous subsection is one of two kinds of coarse-graining, and the second must be named here because the rest of the corpus uses it. A **reduction** forgets a factor of a tensor product. On a chain of $N$ modes the algebra is $\mathbb{B}^{\otimes N}\cong M_{2^N}(\mathbb{C})$, and a state is reduced over the modes above $m$ by the partial trace
+
+$$
+\tilde{Ϛ}_{<m} = \mathrm{Tr}_{>m}\,\tilde{Ϛ},
+\qquad
+\mathrm{Tr}_{>m}\big(\mathrm{I}^{\otimes N}\big) = 2^{N-m}\,\mathrm{I}^{\otimes m},
+$$
+
+normalised so that $\mathrm{Tr}$ is $2\,\mathrm{Sc}$ on one factor. This is the map of [the area-law article](the-area-law-of-entanglement-entropy-in-biquaternionic-form.html) and of [the entanglement exercise](exercise-entanglement-entropy-and-the-partial-trace.html), and it is not a conditional expectation.
+
+Four properties separate the two, and the reduction fails three of them.
+
+- **Not idempotent.** Applying $\mathrm{Tr}_{>m}$ twice reduces two different sets of modes, and there is no image to which the second application could return. Forgetting is not a projection.
+- **Not unital.** It multiplies the identity by the dimension of what it discards, $2^{N-m}$, so the maximally mixed state of the whole is not sent to the maximally mixed state of the part. Only a reduction over a factor of dimension one would be unital, and no mode has dimension one.
+- **Not commutative in its image.** The image of a reduction is again a full matrix algebra, $M_{2^m}(\mathbb{C})$, with all of its non-commuting structure intact. A conditional expectation destroys that structure by construction, and destroying it is what makes the image classical.
+
+**The consequence is a scoping, not a defect.** The second law proved below is a statement about unital maps: its first step is the Kadison–Schwarz inequality, which needs $Ξ(e_t) = e_t$. A reduction does not satisfy the premise, so **no monotonicity follows for it in either direction**. Writing $\mathcal{S}(\tilde{Ϛ}) = -\mathrm{Tr}(\tilde{Ϛ}\log\tilde{Ϛ})$ for the entropy of a state on the whole chain, a reduction can raise the entropy of what it keeps and it can lower it:
+
+| state | $\mathcal{S}$ of the whole | state after the reduction | $\mathcal{S}$ of the part |
+|---|---:|---|---:|
+| the singlet $(\lvert00\rangle-\lvert11\rangle)/\sqrt2$ | $0$ | $\tfrac12\mathrm{I}$ | $\log 2 = 0.6931$ |
+| $\lvert0\rangle\langle0\rvert\otimes\tfrac12\mathrm{I}$ | $\log 2 = 0.6931$ | $\lvert0\rangle\langle0\rvert$ | $0$ |
+
+The two rows are the same number read in opposite directions, and together they are the whole of the matter: a reduction is not an operation that can only lose information, because what it discards may itself be carrying the information.
+
+The distinction is therefore not pedantic. Everything proved in this article concerns keeping a *description* and discarding a distinction within it. The reduction of a tensor factor discards a *system*, together with the ledger of where the entropy went — which is why a non-unital map that lowers entropy is called refrigeration above, and why the Wilsonian step, which is a reduction, needs a second law of its own. That law is stated in [the companion article](the-wilsonian-step-as-a-quantum-channel-fixed-points-are-isometries.html), in relative entropy rather than in entropy, and the reason it must be is the unitality condition named in this subsection.
+
 ### The Coarse-Grained Entropy
 
 With the coarse-graining fixed, the **coarse-grained entropy** is the entropy functional evaluated on the image,

@@ -67,6 +67,14 @@ $$
 
 one complex number times a fixed real matrix, and the axial rotation that makes that number real is the same one already spent. There is nothing left over to be odd under conjugation.
 
+**Correction: $y'$ is inert only at $t=0$.** The step $\tfrac14y'v\operatorname{tr}D=0$ uses $\operatorname{tr}D=0$, which holds for the traceless direction and not for the vacuum. With the corpus's own $\lambda_{5}=0$ the condensate carries a trace, $\Xi=t\mathbb 1+vD$, and then
+
+$$
+m_{\ell}=y(t-3v)+y't,\qquad m_{q}=y(t+v)+y't,
+$$
+
+so the second structure enters both lines by the same *additive* amount. It is not inert, and it does not scale the ratio either: it shifts numerator and denominator together, so $m_{\ell}/m_{q}$ departs from $-3$ in a direction fixed by the sign of $y't$. The $CP$ count below is unaffected — one Dirac pair still supplies one mass term — but the statement that row $11$ drops out of the mass matrix is a statement about the traceless point and not about the vacuum. [The Trace Direction](the-trace-direction-of-the-condensate-above-m-vr-kappa-and-why-the-factor-three-is-not-exact.html) fixes $t$.
+
 Two statements follow, and they are the same statement in two vocabularies. With one generation there is no mixing matrix, so there is no home for a phase of the CKM kind. And with one index there is no second mass term, so a relative phase between two Yukawa structures has nothing to interfere with.
 
 This is a prediction and a limitation. The model's $CP$ conservation is falsifiable in the same way its mass ratio is — by being exact where the world is not.
@@ -97,7 +105,7 @@ $$
 
 a factor of three from the lepton line against the spatial lines. With one coefficient multiplying all four lines the ratio needs **no identification** — the lepton and the spatial components are entries of one quartet, so one $y$ and one diagonal give $3:1$ and there is no second copy in which the two could differ. That ratio is the sector's whole quantitative content, and [the Yukawa sector's article](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html) shows it to be wrong by a factor of twenty-seven against the electron and the down quark.
 
-So the sector is falsified and says so. That is not a defect of the counting; **it is the counting's consequence**, and the model's honesty about it is the reason the census is worth writing.
+So the sector's one quantitative statement misses the world, and says so. That is not a defect of the counting; **it is the counting's consequence**. The statement is the ratio at a traceless condensate, and relaxing the trace does not repair it: the ratio is $\kappa=(\tau-3)/(\tau+1)$, the data need $\tau>2.2$, and the potential's vacuum has $\tau<0$, so $\lvert m_{\ell}/m_{q}\rvert\ge2.1$ and the lepton entry carries the opposite sign. The census is worth writing because it says which single coefficient the data would have to fix, and how far off that coefficient is.
 
 ## What the Block Does Not Contain
 
@@ -128,7 +136,7 @@ No phase survives, and that is a count: one Dirac pair gives one mass term, one 
 
 The eight numbers belong to the broken phase, where the condensation doubles the index and the structures become $2\times2$; the doubling adds five, and fifteen in all is ten here and eight there.
 
-The sector's one quantitative statement is $m_{\ell}=3m_{q}$, forced by one coefficient on one quartet, and it is wrong by twenty-seven. The model is falsified here, and the falsification is the reason the count is trustworthy.
+The sector's one quantitative statement is $m_{\ell}=3m_{q}$, forced by one coefficient on one quartet at a traceless vacuum, and it is wrong by twenty-seven there. The traceless point costs $\lambda_{5}=-\lambda_{1}$, but freeing that coefficient does not make the ratio a free input: boundedness confines $\lambda_{5}$ to $[0,0.775]$ and the best attainable $\kappa$ inside that window is $-2.1$, so the ratio stays of the wrong sign at every admissible coupling.
 
 ## Summary of Notation
 

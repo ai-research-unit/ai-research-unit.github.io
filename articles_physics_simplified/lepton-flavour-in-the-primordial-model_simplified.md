@@ -58,7 +58,7 @@ There is no second index to help: the algebra is simple, so the only matrix comm
 
 A flavour-changing channel needs two matrices that disagree, and this phase has one coefficient and no index for a matrix: the Yukawa sector is one number $y$, and the mass matrix is $y\,vD_{\imath}\delta_{\imath\jmath}$ — a multiple of one diagonal in the quartet index. Two sectors would need two matrices; one number is aligned with itself by construction, so the mixing is the identity and the phase is absent.
 
-The prediction that follows is falsified, and that is the honest end of the argument: $m_\ell=3m_q$ within a copy, against a measured $m_e/m_d=0.109$ — wrong by a factor $27$ — so the model's one matrix cannot be the whole story and a second one is needed below $M_{\mathrm{VR}}$; the corpus does not write that second matrix, and an article that pretends otherwise is inventing a coefficient.
+The ratio that follows is wrong at the traceless point, and the honest statement is narrower than *falsified*: $m_\ell=3m_q$ there, against a measured $m_e/m_d=0.109$ — wrong by a factor $27$ — and the sign is wrong, not merely the size: $\kappa=(\tau-3)/(\tau+1)$ exactly, the data need $\tau>2.2$, and every minimum of the potential has $\tau<0$, so $\lvert m_{\ell}/m_{q}\rvert\ge2.1$ with the lepton entry of opposite sign — a metastable branch reaches the measured magnitude only by sitting $2.1\,\mu_{\Xi}^{2}$ above the vacuum — so a second matrix below $M_{\mathrm{VR}}$ is what would be needed; the corpus does not write that second matrix, and an article that pretends otherwise is inventing a coefficient.
 
 | statement | status |
 | --- | --- |

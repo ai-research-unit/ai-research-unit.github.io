@@ -29,7 +29,7 @@ A general channel is a sum of conjugations with $\sum_l\tilde M_{\mathrm{kraus},
 | Form | $\tilde Q\tilde Ϛ_\Psi\tilde Q^{*}$, $\tilde Q\tilde Q^{*}=e_t$ | $\sum_l\tilde M_{\mathrm{kraus},l}\tilde Ϛ_\Psi\tilde M_{\mathrm{kraus},l}^{*}$ |
 | Purity | preserved | generally lost |
 | Bloch map | rotation $M\in SO(3)$, $\vec t=0$ | $M\vec s_\Psi+\vec t$ inside the ball |
-| Generator | derivation $-\frac{2\pi i}{hc}[H,\cdot]$ | plus jump terms |
+| Generator | derivation $-\frac{2\pi i}{hc}[\tilde H_\Psi,\cdot]$ | plus jump terms |
 
 States and observables live in $\mathbb{B}_\Psi$; reversible processes are the inner automorphisms by $\mathrm{U}(2)$ elements, exactly the Kraus-rank-one channels, preserving purity; irreversible ones are the remaining channels, whose Kraus operators are arbitrary elements of $\mathbb{B}=\mathbb{B}_\Psi\oplus\mathbb{B}_\Phi$. So the dichotomy is a dichotomy within the set of maps on $\mathbb{B}$, and the two subspaces appear asymmetrically: $\mathbb{B}_\Psi$ is the arena holding states and observables, while reversibility is generated from $\mathbb{B}_\Phi$.
 
