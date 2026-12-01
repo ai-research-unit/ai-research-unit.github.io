@@ -15,7 +15,7 @@ $$
 
 The corner offers a fluid exactly one variable and it is the helicity. Self-duality makes the vorticity equal to its own dual, which in fluid language is the state of maximal linkage; its integral is quantised, so an instanton is a unit of helicity and the gas is a gas of those units. Everything else a fluid needs — a velocity, a density, a stratification — is absent.
 
-**The article's thesis.** The strong-field corner's fluid content is **a quantised helicity and nothing else**, and the quantisation is the reason: a variable whose values are integers cannot support a continuous flow. So the corner's emptiness is not a failure of imagination; it is a consequence of the sector's topology.
+**The article's thesis.** The large-coupling corner's fluid content is **a quantised helicity and nothing else**, and the quantisation is the reason: a variable whose values are integers cannot support a continuous flow. So the corner's emptiness is not a failure of imagination; it is a consequence of the sector's topology.
 
 What the gas's stress is, stated before it is derived. A self-dual configuration has vanishing stress identically, so the sector's classical trace is zero and its classical energy density is zero configuration by configuration. What a gas of them contributes is a volume-averaged energy that the corpus does not compute, and the article separates the two statements.
 
@@ -47,7 +47,7 @@ $$
 
 so the helicity's values are integers times $8\pi^{2}$ and not a continuum. The integral is not gauge-invariant as a number, but it shifts by an integer multiple of $8\pi^{2}$ under a large gauge transformation, so the *class* is a genuine invariant.
 
-That is the article's sharpest statement about the fluid. A fluid variable whose values are integers has no gradient, no transport equation and no sound speed; it has a counting law and nothing else. So the strong-field corner's fluid content is **a linkage number**, and the parent chart's helicity section — where $\theta_{4}$ is the coefficient of the flow's helicity — is the same object seen from the action's side.
+That is the article's sharpest statement about the fluid. A fluid variable whose values are integers has no gradient, no transport equation and no sound speed; it has a counting law and nothing else. So the large-coupling corner's fluid content is **a linkage number**, and the parent chart's helicity section — where $\theta_{4}$ is the coefficient of the flow's helicity — is the same object seen from the action's side.
 
 The identification is worth making explicit. [The fluid article](su4-fluid-equations-from-the-primordial-action.html) says $\theta_{4}$ is the coefficient of the flow's helicity and that its integral is quantised; this article says what the quanta are: one instanton is one unit, and the topological charge is the helicity in units of $8\pi^{2}$.
 
@@ -85,7 +85,7 @@ The three fluid objects, and the reason each is absent.
 
 Two rows deserve a sentence. The vorticity is present and it is *not* a dynamical variable here: a self-dual field has its vorticity fixed by its own duality, so there is no transport equation to write. And the stratification's zero is the same zero as [the tree-level fluid](the-tree-level-fluid-above-m-c-vorticity-without-velocity-two-pressures-and-the-exchange-that-stays.html)'s, **for the same reason** — the phase's vacuum has no condensate.
 
-The comparison with the two other corners is the article's answer to "why is this corner empty". The adiabatic corner has a velocity and no vorticity; the tree-level fluid has a vorticity and no velocity; the strong-field corner has neither, and only a quantised helicity. The three corners divide the fluid's objects between them, and this one gets the topological invariant.
+The comparison with the two other corners is the article's answer to "why is this corner empty". The adiabatic corner has a velocity and no vorticity; the tree-level fluid has a vorticity and no velocity; the large-coupling corner has neither, and only a quantised helicity. The three corners divide the fluid's objects between them, and this one gets the topological invariant.
 
 **The objection.** *A gas of instantons does exert a pressure, so the claim that there is no pressure is wrong.* The gas exerts a pressure and the configuration does not, and the distinction is the previous paragraph's: $p=\partial V/\partial\rho_{k}$ needs a label, and the ensemble's pressure is a thermodynamic derivative and not a fluid one. The article's claim is about the fluid chart and not about thermodynamics.
 
@@ -126,7 +126,7 @@ What would make the trace nonzero. The anomaly, which is a loop, and the fermion
 
 ## Summary
 
-The strong-field corner offers a fluid one variable, the helicity, and it offers it quantised. Self-duality makes the vorticity its own dual, the Chern–Simons integral takes values in $8\pi^{2}\mathbb{Z}$, and a variable with integer values supports a counting law and no flow.
+The large-coupling corner offers a fluid one variable, the helicity, and it offers it quantised. Self-duality makes the vorticity its own dual, the Chern–Simons integral takes values in $8\pi^{2}\mathbb{Z}$, and a variable with integer values supports a counting law and no flow.
 
 So there is no condensate, no velocity, no density and no stratification, and the gas that remains is dilute — with a diluteness parameter that is $10^{-31}$ at $M_X$ — and interacting only through the sixteen-fermion vertex and the dipole force.
 
@@ -146,8 +146,8 @@ The trace stays zero because the stress of a self-dual configuration vanishes id
 ## Further Reading
 
 - [The Self-Dual Field Equations Above $M_{\mathrm{VR}}$](the-self-dual-field-equations-above-m-c-the-bpst-transcription-and-the-sixteen-collective-coordinates.html). The solution this gas is made of.
-- [The Strong-Field Action Above $M_{\mathrm{VR}}$](the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html). The weight and the prefactor.
-- [Strong Field Above $M_{\mathrm{VR}}$](strong-field-above-m-c-an-empty-corner-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-one-sixty-five.html). The corner and its three absences.
+- [The Large-Coupling Action Above $M_{\mathrm{VR}}$](the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html). The weight and the prefactor.
+- [The Large-Coupling Corner Above $M_{\mathrm{VR}}$](strong-field-above-m-c-an-empty-corner-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-one-sixty-five.html). The corner and its three absences.
 - [The $\mathrm{SU}(4)$ Fluid Equations](su4-fluid-equations-from-the-primordial-action.html). Where $\theta_{4}$ is the helicity's coefficient.
 - [The Tree-Level Fluid Above $M_{\mathrm{VR}}$](the-tree-level-fluid-above-m-c-vorticity-without-velocity-two-pressures-and-the-exchange-that-stays.html). The other corner's zero stratification.
 - [The Primordial Vacuum](the-primordial-vacuum-zero-classical-trace-zero-stress-and-a-purely-quantum-source.html). The trace's classical zero and its quantum source.

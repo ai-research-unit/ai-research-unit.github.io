@@ -1,4 +1,4 @@
-# __Strong Field Above $M_{\mathrm{VR}}$: An Empty Corner, the Removable Angle, and the Weight Between $10^{-47}$ and $10^{-202}$ (simplified)__
+# __The Large-Coupling Corner Above $M_{\mathrm{VR}}$: An Empty Corner, the Removable Angle, and the Weight Between $10^{-47}$ and $10^{-202}$ (simplified)__
 
 ----> <a href="../articles_physics/strong-field-above-m-c-an-empty-corner-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-one-sixty-five.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
@@ -13,7 +13,9 @@ And empty is the interesting answer: a non-perturbative corner is worth taking w
 
 ## The Load-Bearing Ideas
 
-### 1. Three ingredients of a strong-field corner, and the phase has none
+**No strong force, only a size.** *Large coupling* is a size of the one gauge coupling the phase has — the primordial $\mathrm{SU}(4)$ one — and not a sector: $\mathrm{SU}(3)_c$ is a stabiliser of the vacuum that forms at $M_{\mathrm{VR}}$ and exists below it, not above. That is why the corner is empty rather than strong.
+
+### 1. Three ingredients of a large-coupling corner, and the phase has none
 
 A coupling that grows with distance — the phase has $\alpha_4$ falling, with $b_0=\tfrac{34}{3}>0$: asymptotic freedom means the phase is weakly coupled at short distance and more weakly coupled at long distance, so there is no scale at which $g_4$ becomes large, and the phase has no dynamical scale of the kind $\Lambda_{\mathrm{QCD}}$ is. A condensate to compute — but with $\mu_{\Xi}>0$ the minimum is at zero, so $\langle\Xi\rangle=0$ and every non-perturbative question about a condensate is a question about VR. And a confining group — but $\mathrm{SU}(4)$ above VR is the unbroken group of the high-energy phase, and a confining phase is what a group does when it is the low-energy group and the coupling is large; neither condition holds here.
 
@@ -46,9 +48,9 @@ shifts $\theta_4$ by the anomaly and leaves the Lagrangian invariant, because ev
 
 No confinement: the group is unbroken and its coupling small, and a linear potential between a pair of test charges is not something this phase can produce. No chiral condensate: a condensate needs a coupling that grows and a fermion bilinear that can form, while here the coupling shrinks and the fermions are massless, so no $\langle\bar\xi\xi\rangle$ appears. No $\eta'$: the corpus's below-VR handle on the instanton density is the $\eta'$ mass through the Witten–Veneziano relation, and that relation needs a condensate and a mass gap, which the phase has neither of — so the one quantitative handle the broken phase has on its own instanton sector is unavailable. And no soliton: the rank-two biquaternion norm supplies no algebra invariant, so the non-abelian topological density cannot be written in the algebra's own terms and the transcription is a transcription — the corner's topological objects are imported, and the honest sentence is transcription and not derivation.
 
-### 5. Where a strong field actually appears
+### 5. Where a large coupling actually appears
 
-One place, and it is outside the phase's claim: the running hits a pole at $17\ \mathrm{GeV}$, four decades below the restructuring, which is where $\alpha_4$ would become large and where the perturbative description ends. It lies below $M_{\mathrm{VR}}$, so it lies where the phase has already been replaced, and the corpus says so rather than quoting a strong-coupling phenomenon as a prediction. So the strong-field corner is empty in both directions: above, the coupling is too small; below, the phase is not the description.
+One place, and it is outside the phase's claim: the running hits a pole at $17\ \mathrm{GeV}$, four decades below the restructuring, which is where $\alpha_4$ would become large and where the perturbative description ends. It lies below $M_{\mathrm{VR}}$, so it lies where the phase has already been replaced, and the corpus says so rather than quoting a strong-coupling phenomenon as a prediction. So the large-coupling corner is empty in both directions: above, the coupling is too small; below, the phase is not the description.
 
 ## Five-Sentence Summary
 
@@ -56,11 +58,11 @@ One place, and it is outside the phase's claim: the running hits a pole at $17\ 
 2. The instanton weight is $e^{-2\pi/\alpha_4}$, $9.0\times10^{-48}$ at $M_X$ and $7.4\times10^{-203}$ at $M_P$, twenty-four and a hundred and forty-two orders below QCD's $7.5\times10^{-24}$ at the $Z$ mass.
 3. The winding sectors exist because $\pi_3(\mathrm{SU}(4))=\mathbb{Z}$, but no instanton is a configuration the phase can have at any density.
 4. $\theta_4$ is removed by the fourth condition and is additionally redundant because massless fermions make the chiral rotation exact, so the phase has no $CP$ violation at all rather than a suppressed one.
-5. The corner refuses confinement, a chiral condensate, an $\eta'$ and a soliton, and its one real strong field sits at the pole at $17\ \mathrm{GeV}$, below the phase's own range.
+5. The corner refuses confinement, a chiral condensate, an $\eta'$ and a soliton, and its one genuinely strong coupling sits at the pole at $17\ \mathrm{GeV}$, below the phase's own range.
 
 ## One-Sentence Version
 
-Asymptotic freedom empties the strong-field corner, leaving a computable weight of $9.0\times10^{-48}$ at $M_X$ and $7.4\times10^{-203}$ at $M_P$, a $\theta_4$ that a chiral rotation removes outright, and no confinement, condensate, $\eta'$ or soliton to find.
+Asymptotic freedom empties the large-coupling corner, leaving a computable weight of $9.0\times10^{-48}$ at $M_X$ and $7.4\times10^{-203}$ at $M_P$, a $\theta_4$ that a chiral rotation removes outright, and no confinement, condensate, $\eta'$ or soliton to find.
 
 ## What This Simplification Omits
 

@@ -322,4 +322,4 @@ Two senses of residual, and only one applies. The strong group is a residual in 
 - [Curved Spacetime and the Biquaternion Framework](curved-spacetime-and-the-biquaternion-framework.html). Curvature outside the algebra, and the frame route.
 - [Linearized Gravity in Biquaternionic Form](linearized-gravity-in-biquaternionic-form.html). The counting $16=10+6$ and the single-element obstruction.
 - [The Lagrangian and Linearised Gravity](the-lagrangian-and-linearised-gravity.html). The quadratic action and its gaps.
-- [No Confinement Above $M_{\mathrm{VR}}$: Eleven E-Folds of Perturbative Coupling](no-confinement-above-m-c.html). The weakly coupled phase and the two mechanisms kept apart.
+- [No Confinement Above $M_{\mathrm{VR}}$: Nine E-Folds of Perturbative Coupling](no-confinement-above-m-c.html). The weakly coupled phase and the two mechanisms kept apart.

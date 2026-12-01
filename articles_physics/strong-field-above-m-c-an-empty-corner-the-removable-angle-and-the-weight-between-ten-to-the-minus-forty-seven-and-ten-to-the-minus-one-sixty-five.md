@@ -1,4 +1,4 @@
-# __Strong Field Above $M_{\mathrm{VR}}$: An Empty Corner, the Removable Angle, and the Weight Between $10^{-47}$ and $10^{-202}$__
+# __The Large-Coupling Corner Above $M_{\mathrm{VR}}$: An Empty Corner, the Removable Angle, and the Weight Between $10^{-47}$ and $10^{-202}$__
 
 ----> <a href="../articles_physics_simplified/strong-field-above-m-c-an-empty-corner-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-one-sixty-five_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -17,7 +17,9 @@ Why empty is the interesting answer. A non-perturbative corner is worth taking w
 
 **The scope.** Above $M_{\mathrm{VR}}$ only: $\mathrm{SU}(4)$, $\Xi=0$, one coupling at $0.058$ and $0.0135$, no condensate, eight massless Weyl fields. Every statement about confinement, chiral condensation and the $\eta'$ below is made in order to be refused.
 
-## What a Strong-Field Corner Needs
+**There is no strong force here, and the name says so only about a size.** A reader may take *strong* for the strong force. Above $M_{\mathrm{VR}}$ there is none: the phase has exactly one gauge force, the primordial $\mathrm{SU}(4)$ one, and *large coupling* names the limit in which its $\alpha_4$ is of order one — a size, not a sector. $\mathrm{SU}(3)_c$ is a stabiliser of the vacuum that forms *at* $M_{\mathrm{VR}}$ and therefore exists below that scale and not above it. This is also why the corner's answer is *empty* and not *strong*: the limit is a coordinate of the approximation lattice, and the phase never reaches it.
+
+## What a Large-Coupling Corner Needs
 
 Three ingredients, and the phase has none of them.
 
@@ -78,13 +80,13 @@ Four refusals, each a broken-phase object that a reader will look for.
 
 **No soliton.** [The instanton article](the-su4-instanton-a-matrix-transcription-outside-the-algebra.html) shows that the rank-two biquaternion norm supplies no algebra invariant, so the non-abelian topological density cannot be written in the algebra's own terms and the transcription is a transcription. The corner's topological objects are therefore imported, and the honest sentence is the article's: transcription and not derivation.
 
-## Where a Strong Field Actually Appears
+## Where a Large Coupling Actually Appears
 
 One place, and it is outside the phase's claim.
 
 The running hits a pole at $17\ \mathrm{GeV}$, four decades below the restructuring, as [the coupling article](the-primordial-coupling.html) computes. That is where $\alpha_4$ would become large, and it is where the perturbative description ends. It lies below $M_{\mathrm{VR}}$, so it lies where the phase has already been replaced, and the coupling article says so rather than quoting a strong-coupling phenomenon as a prediction.
 
-So the phase's strong-field corner is empty in both directions. Above, the coupling is too small; below, the phase is not the description.
+So the phase's large-coupling corner is empty in both directions. Above, the coupling is too small; below, the phase is not the description.
 
 ## Checks
 
@@ -120,7 +122,7 @@ What the corner refuses is the whole broken-phase list: confinement, a chiral co
 
 ## Further Reading
 
-- [Strong Field: The Non-Perturbative Corner and What It Refuses](strong-field-the-non-perturbative-corner.html). The same corner below $M_{\mathrm{VR}}$, where it is large and uncontrolled.
+- [The Large-Coupling Corner: The Non-Perturbative Limit and What It Refuses](strong-field-the-non-perturbative-corner.html). The same corner below $M_{\mathrm{VR}}$, where it is large and uncontrolled.
 - [The Primordial Coupling](the-primordial-coupling.html). $b_0=\tfrac{34}{3}$, the running and the pole at $17\ \mathrm{GeV}$.
 - [The $\mathrm{SU}(4)$ Instanton](the-su4-instanton-a-matrix-transcription-outside-the-algebra.html). The sectors, the moduli and the missing algebra invariant.
 - [The Eight Weyl Fields Above $M_{\mathrm{VR}}$](the-sixteen-weyl-fields-above-m-c.html). Massless by assumption, which is why the angle rotates away.

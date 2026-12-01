@@ -80,7 +80,7 @@ The chain says something the two-parents picture does not: the category is the *
 
 The category reproduces $g=2$, the Dirac and Proca dispersions and the classical field equations at Case 2; the fine and hyperfine structure, the Lamb shift and $a_e$ at Case 4; the Bohr spectrum at Case 3; the fluid equations at Case 7; and the eikonal and optical metric at Case 5 — six of the eight cases. It refuses the $W$ and $Z$ resonances (rows 3, 4, 27–29 absent), the running of $\alpha$ above $2m_e$ (one species), the Lamb shift's hadronic part (row 25 absent), the muon moment (rows 20 and 37 absent), $\theta_W$, $V_{\mathrm{CKM}}$ and $\theta_{\mathrm{QCD}}$ (carriers gone), any hadron or confined object (rows 1 and 25 absent), and gravitation (no spin-2 carrier).
 
-Cases 6 and 8 are refused because they are the non-abelian cases — the derivative cut into the Fermi theory needs rows 27–29 and the strong-field corner needs row 1 and the $\theta$ term — and every other refusal is a species or a generation and not a case. The subtlest refusal is a scope rather than a case: "cannot reproduce the muon moment" should be read as "the muon is not in this theory", and "cannot reproduce the running above $2m_e$" as "there is no second species to run past".
+Cases 6 and 8 are refused because they are the non-abelian cases — the derivative cut into the Fermi theory needs rows 27–29 and the large-coupling corner needs row 1 and the $\theta$ term — and every other refusal is a species or a generation and not a case. The subtlest refusal is a scope rather than a case: "cannot reproduce the muon moment" should be read as "the muon is not in this theory", and "cannot reproduce the running above $2m_e$" as "there is no second species to run past".
 
 ## Five-Sentence Summary
 

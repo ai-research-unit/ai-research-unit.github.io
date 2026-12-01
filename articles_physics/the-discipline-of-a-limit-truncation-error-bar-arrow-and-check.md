@@ -85,7 +85,7 @@ Each corner has a result it must reproduce, and reproducing it validates the arr
 | 5 | WKB and eikonal | Bohr–Sommerfeld quantisation; the Born amplitude from the eikonal phase | the stationary-phase approximation has the right leading term |
 | 6 | local and low energy | the muon lifetime from $G_F$; $\beta$ decay | the matching at the $W$ threshold is correct |
 | 7 | mean field | the Euler equation and the continuity equation of a perfect fluid; quantised circulation $h/m$ | the hydrodynamic variables are the right ones |
-| 8 | strong field | the instanton action $8\pi^2/g^2$; the $\mathrm{U}(1)$ anomaly | the non-perturbative sector is being described at all |
+| 8 | large coupling | the instanton action $8\pi^2/g^2$; the $\mathrm{U}(1)$ anomaly | the non-perturbative sector is being described at all |
 
 The check is independent or it is nothing. Reproducing a result that was used to construct the corner proves only consistency. The Thomas factor is a genuine check because it is measured, not assumed; the muon lifetime is a genuine check because $G_F$ is measured at low energy and the lifetime follows; the instanton action is a genuine check because the exponential is not visible in any order of perturbation theory.
 
@@ -105,7 +105,7 @@ Case 6 cannot produce the $W$'s own width. The $W$ has been integrated out, so i
 
 Case 7 has no quantum potential. The mean-field corner drops the term $\frac{h^{2}}{4\pi^{2}}\nabla^2\sqrt\rho/\sqrt\rho$, which is exactly the term that produces interference between separated packets. It reproduces the Euler equation and the quantised circulation and it cannot reproduce the double slit.
 
-Case 8 has no error bar. This is the honest failure of the non-perturbative corner: in general there is no expansion parameter, and a number computed there is either exact by a symmetry, controlled by a lattice spacing, or uncontrolled. [Strong Field: The Non-Perturbative Corner](strong-field-the-non-perturbative-corner.html) states the three exceptions.
+Case 8 has no error bar. This is the honest failure of the non-perturbative corner: in general there is no expansion parameter, and a number computed there is either exact by a symmetry, controlled by a lattice spacing, or uncontrolled. [The Large-Coupling Corner](strong-field-the-non-perturbative-corner.html) states the three exceptions.
 
 ## The Failure Ledger
 
@@ -160,4 +160,4 @@ The named failure is the requirement most often omitted and most useful when pre
 - [The Eight Corners in One Table](the-eight-corners-in-one-table.html). Every corner with its error and its failure, on one page.
 - [Classical Relativity: The Corner with No Quanta](classical-relativity-the-corner-with-no-quanta.html). Requirement three, worked in full.
 - [Quantum Non-Relativistic: $v/c\to0$ Alone](quantum-non-relativistic-velocity-alone-and-the-terms-that-survive.html). The corner where the failure ledger is shortest.
-- [Strong Field: The Non-Perturbative Corner](strong-field-the-non-perturbative-corner.html). The corner with no error bar.
+- [The Large-Coupling Corner](strong-field-the-non-perturbative-corner.html). The corner with no error bar.

@@ -70,6 +70,6 @@ Written as one table, the eight corners show that accuracy is not monotone, that
 
 ## What This Simplification Omits
 
-- The summary, notation table, further reading, the checks section, the eight printed modified Lagrangians, the per-corner reproductions column in table form, and the cross-references to the lattice, Case 1, mean-field and strong-field articles.
+- The summary, notation table, further reading, the checks section, the eight printed modified Lagrangians, the per-corner reproductions column in table form, and the cross-references to the lattice, Case 1, mean-field and large-coupling articles.
 
 Kept: the claim with the boxed count; the not-for-reference-alone statement; the eight-row lookup table with every error entry; the reproduce/refuse list for all seven nontrivial cases; the Case 1 restriction remark; all three structural lessons including the shared-column violence; the full hydrogen assembly with $13.6\ \mathrm{eV}$, $10.969\ \mathrm{GHz}$, $1057.845\ \mathrm{MHz}$, $1420.405751\ \mathrm{MHz}$, $0.84\ \mathrm{fm}$, $202.37\ \mathrm{meV}$ and the $4\%$ input; the generalisation about hidden inputs; the full $a_\mu$ assembly with $1.16\times10^{-3}$, $1.5\times10^{-9}$, $6.9\times10^{-8}$, $9\times10^{-10}$, $116592059(22)\times10^{-11}$, $116591810(43)\times10^{-11}$, $5.2\sigma$, $249$, $48$ and the $\sim1\sigma$ lattice shift; and the eight-entry scoreboard with the non-monotonicity claim.

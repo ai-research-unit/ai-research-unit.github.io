@@ -19,7 +19,7 @@ $$
 
 the implication being the Bianchi identity's: the covariant divergence of $F$ vanishes identically when contracted with the cyclic sum, and for a self-dual field the divergence is proportional to that same cyclic sum, so the equation of motion follows. The converse does not hold: every solution of the second-order equation is a sum of a self-dual and an anti-self-dual piece, and only the pure cases saturate the bound.
 
-So self-duality is a stronger equation and a smaller solution space, and its virtue is that it is first order — a first-order equation for the connection is a gradient flow, and its solutions are the minima of the action in their sector, which is why the strong-field bound is attained exactly here. A self-dual configuration is not a small fluctuation: it is a solution whose action is $8\pi^2/g^2$ and whose topological charge is one, and no expansion in $g_4$ produces it — which is why the strong-field corner is a corner and not a term in a series.
+So self-duality is a stronger equation and a smaller solution space, and its virtue is that it is first order — a first-order equation for the connection is a gradient flow, and its solutions are the minima of the action in their sector, which is why the large-coupling bound is attained exactly here. A self-dual configuration is not a small fluctuation: it is a solution whose action is $8\pi^2/g^2$ and whose topological charge is one, and no expansion in $g_4$ produces it — which is why the large-coupling corner is a corner and not a term in a series.
 
 ### 2. The BPST solution, transcribed
 
@@ -49,7 +49,7 @@ $$
 n_0=16 .
 $$
 
-The vertex is the product of all sixteen zero modes, the only fermion operator the sector generates; its coefficient is $e^{-2\pi/\alpha_4}$ times the strong-field prefactor, and it carries sixteen external fermion legs. And it cannot generate a mass: a mass term needs a $\bar\xi\xi$ insertion, i.e. two legs contracted with a mass, while the vertex has sixteen legs, all external, and nothing to contract them with — so the sector's contribution is a sixteen-fermion interaction and not a mass.
+The vertex is the product of all sixteen zero modes, the only fermion operator the sector generates; its coefficient is $e^{-2\pi/\alpha_4}$ times the large-coupling prefactor, and it carries sixteen external fermion legs. And it cannot generate a mass: a mass term needs a $\bar\xi\xi$ insertion, i.e. two legs contracted with a mass, while the vertex has sixteen legs, all external, and nothing to contract them with — so the sector's contribution is a sixteen-fermion interaction and not a mass.
 
 This is the sharpest consequence of the phase being above $M_{\mathrm{VR}}$: in a theory with a condensate the instanton vertex is dressed by expectation values and becomes a mass term, and here there is none, so the vertex is a contact interaction that does nothing to the spectrum. A sixteen-fermion operator with coefficient $10^{-48}$ is unobservable at any accessible energy, but its existence is the statement that the sector is not empty — the distinction between small and absent.
 
@@ -57,7 +57,7 @@ This is the sharpest consequence of the phase being above $M_{\mathrm{VR}}$: in 
 
 They are not an expectation value: a modulus is a parameter of a solution and a condensate a property of the vacuum, so the moduli space is integrated over and the integral is what gives the sector its weight — no field takes a value. They are not a collective mode of the vacuum: the solution is a saddle of the Euclidean action and not a state, and its Minkowski continuation is a tunnelling event and not a background. They are not sixteen independent fields: the sixteen are coordinates on one solution's moduli space, and a reader who promotes them to fields has written a different theory. And they are not all of the same kind: four are translations and one is a scale — the scale being the one that runs, since a large instanton probes small momenta — while the other eleven are orientations.
 
-The consequence for the vocabulary is one sentence: the strong-field corner has a sector, not a phase, its content being a weight per winding number and not a background — which is why the corner's fluid article finds no fluid.
+The consequence for the vocabulary is one sentence: the large-coupling corner has a sector, not a phase, its content being a weight per winding number and not a background — which is why the corner's fluid article finds no fluid.
 
 ## Five-Sentence Summary
 

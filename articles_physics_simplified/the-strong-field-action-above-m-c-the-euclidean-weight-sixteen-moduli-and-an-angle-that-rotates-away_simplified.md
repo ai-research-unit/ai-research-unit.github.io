@@ -1,9 +1,9 @@
-# __The Strong-Field Action Above $M_{\mathrm{VR}}$: The Euclidean Weight, Sixteen Moduli and an Angle That Rotates Away (simplified)__
+# __The Large-Coupling Action Above $M_{\mathrm{VR}}$: The Euclidean Weight, Sixteen Moduli and an Angle That Rotates Away (simplified)__
 
 ----> <a href="../articles_physics/the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The strong-field corner's action is the phase's action continued to Euclidean signature and restricted to a topological sector, whose weight spans a hundred and fifty-five orders of magnitude across the phase's window; but the sector's contribution is not the small exponential alone, because the one-instanton measure carries a large power $(2\pi/\alpha_4)^8$; and the angle $\theta_4$ carries no physics, because the eight Weyl fields are massless and a chiral rotation removes it.
+**Claim.** The large-coupling corner's action is the phase's action continued to Euclidean signature and restricted to a topological sector, whose weight spans a hundred and fifty-five orders of magnitude across the phase's window; but the sector's contribution is not the small exponential alone, because the one-instanton measure carries a large power $(2\pi/\alpha_4)^8$; and the angle $\theta_4$ carries no physics, because the eight Weyl fields are massless and a chiral rotation removes it.
 
 $$
 S_E=\frac{8\pi^2}{g_4^2}|n|=\frac{2\pi}{\alpha_4}|n|,\qquad n\in\mathbb{Z},\qquad e^{-2\pi/\alpha_4}=\begin{cases}9.0\times10^{-48}, & \alpha_4=0.058\\ 3.7\times10^{-203}, & \alpha_4=0.0135\end{cases},\qquad \theta_4\ \text{rotates away}
@@ -70,7 +70,7 @@ So the angle can be set to zero by choosing $\alpha$ and carries no physics: the
 
 ## One-Sentence Version
 
-The strong-field sector weighs $e^{-2\pi/\alpha_4}$ times $(2\pi/\alpha_4)^8$, spans a hundred and fifty-five orders between $M_X$ and $M_P$, sits on sixteen moduli, and carries an angle that a massless chiral rotation removes.
+The large-coupling sector weighs $e^{-2\pi/\alpha_4}$ times $(2\pi/\alpha_4)^8$, spans a hundred and fifty-five orders between $M_X$ and $M_P$, sits on sixteen moduli, and carries an angle that a massless chiral rotation removes.
 
 ## What This Simplification Omits
 

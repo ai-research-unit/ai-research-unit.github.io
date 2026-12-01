@@ -292,21 +292,19 @@ The same commutator is why the vacuum's trace costs nothing in the sector: a shi
 The fermion determinant does not drop out, and the reason is the operator the block exists to have.
 
 
-With the Yukawa $\mathcal{L}_{\mathrm{Yuk}}=y_{\alpha\beta}\bar\xi_{\alpha}\Xi\xi_{\beta}$ and the identity background, each of the eight Weyl fields acquires a mass, and the $2\times2$ matrix $y_{\alpha\beta}$ gives two eigenvalues $y_{1}$, $y_{2}$, each carried by four copies:
+With the Yukawa $\mathcal{L}_{\mathrm{Yuk}}=y\,\bar\xi_{\alpha}\Xi_{\alpha\beta}\xi_{\beta}$ — one complex number, which is the sector's whole content, its phase invisible to every vertex — and the identity background, every fermion acquires one mass, and the mass is the same for all four Dirac fields:
 
 
 $$
 
-m_{i}=\frac{y_{i}\rho}{2},
+m=\frac{y\rho}{2},
 
-\qquad i=1,2,
-
-\qquad \text{eight Dirac fields in all.}
+\qquad \text{one mass, carried by the four Dirac fields.}
 
 $$
 
 
-So the "no other field has a background" argument does not reach the fermions: no fermion condenses, but every fermion is massive once $\Xi_{0}\neq0$, and its mass is proportional to $\rho$. That is the phase's own mechanism read backwards: the same coupling that gives the leptoquarks their masses in the broken phase gives the sixteen their masses in the symmetric one.
+So the "no other field has a background" argument does not reach the fermions: no fermion condenses, but every fermion is massive once $\Xi_{0}\neq0$, and its mass is proportional to $\rho$. That is the phase's own mechanism read backwards: the same coupling that gives the leptoquarks their masses in the broken phase gives the four their masses in the symmetric one.
 
 
 The contribution follows from the master formula with the fermionic sign and the four states of a Dirac field.
@@ -314,14 +312,14 @@ The contribution follows from the master formula with the fermionic sign and the
 
 $$
 
-V_{1}^{f}=-\frac{4}{64\pi^{2}}\sum_{i=1}^{2}4\,m_{i}^{4}\ln\frac{m_{i}^{2}}{\mu^{2}}
+V_{1}^{f}=-\frac{4}{64\pi^{2}}\,4\,m^{4}\ln\frac{m^{2}}{\mu^{2}}
 
-=-\frac{\rho^{4}}{64\pi^{2}}\bigl(y_{1}^{4}+y_{2}^{4}\bigr)\ln\frac{\rho^{2}}{\mu^{2}},
+=-\frac{\rho^{4}}{64\pi^{2}}\,y^{4}\ln\frac{\rho^{2}}{\mu^{2}},
 
 $$
 
 
-the $4$ inside from the Dirac trace and the $4$ outside from the copies, and the two $4$'s and the $16$ in $m^{4}$ leaving one. With $y_{1}=y_{2}=y$ the coefficient is $-\dfrac{y^{4}}{32\pi^{2}}$.
+the $4$ inside from the Dirac trace and the $4$ outside from the four fields, and the $16$ in $m^{4}=y^{4}\rho^{4}/16$ cancelling the $4\times4$.
 
 
 The total coefficient is the difference of the two, and the sign is not settled by the scalar sector.
@@ -329,15 +327,15 @@ The total coefficient is the difference of the two, and the sign is not settled 
 
 $$
 
-\mathcal{C}_{\mathrm{tot}}=\frac{1}{16\pi^{2}}\Bigl(9\lambda_{1}^{2}-\frac{y^{4}}{2}\Bigr),
+\mathcal{C}_{\mathrm{tot}}=\frac{1}{16\pi^{2}}\Bigl(9\lambda_{1}^{2}-\frac{y^{4}}{4}\Bigr),
 
 \qquad
 
-\mathcal{C}_{\mathrm{tot}}>0\iff y^{4}<18\lambda_{1}^{2},
+\mathcal{C}_{\mathrm{tot}}>0\iff y^{4}<36\lambda_{1}^{2},
 
 \qquad
 
-y_{\mathrm{crit}}=1.456\,\sqrt{\lambda_{1}} .
+y_{\mathrm{crit}}=2.449\,\sqrt{\lambda_{1}} .
 
 $$
 
@@ -399,7 +397,7 @@ So the machinery is not the weak part of the block. The transcribed objects are 
 
 | the fermion coefficient, $y_{1}=y_{2}=y$ | $-\frac{4\cdot4}{64\pi^{2}}\cdot\frac{y^{4}}{16}$ | $-\frac{y^{4}}{32\pi^{2}}$ |
 
-| the sign condition | $9\lambda_{1}^{2}$ against $\tfrac12y^{4}$ | $y<1.456\sqrt{\lambda_{1}}$ |
+| the sign condition | $9\lambda_{1}^{2}$ against $\tfrac14y^{4}$ | $y<2.449\sqrt{\lambda_{1}}$ |
 
 
 One methodological note, because it bit this article first. A white-noise test field breaks the product rule on a grid, since products of Nyquist modes alias, and a commutator check run on white noise reports errors of order the field. The test fields here are bandlimited to three modes, which is what makes the errors above of order $10^{-14}$ and not of order one.
@@ -417,7 +415,7 @@ The trace is a trace on $\mathbb{C}^{4}$ and not the algebra's scalar part, for 
 The connection and ghost determinants drop out at the identity background because the identity commutes with every generator, so no vector mass depends on $\rho$; that is a consequence and not an assumption.
 
 
-The fermion determinant does not drop out, because the Yukawa gives the sixteen masses $y_{i}\rho/2$, and its coefficient $-\frac{1}{64\pi^{2}}(y_{1}^{4}+y_{2}^{4})$ can make the total one-loop coefficient negative. The scalar-only coefficient is a ceiling, and the sign condition is $y^{4}<18\lambda_{1}^{2}$.
+The fermion determinant does not drop out, because the Yukawa gives one mass $y\rho/2$ to each of the four Dirac fields, and its coefficient $-\frac{y^{4}}{64\pi^{2}}$ can make the total one-loop coefficient negative. The scalar-only coefficient is a ceiling, and the sign condition is $y^{4}<36\lambda_{1}^{2}$.
 
 
 ## Summary of Notation

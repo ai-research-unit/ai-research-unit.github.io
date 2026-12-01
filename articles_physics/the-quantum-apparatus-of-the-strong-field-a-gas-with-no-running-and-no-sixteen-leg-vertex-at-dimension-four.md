@@ -1,11 +1,11 @@
-# __The Quantum Apparatus of the Strong Field: A Gas With No Running and No Sixteen-Leg Vertex at Dimension Four__
+# __The Quantum Apparatus of the Large-Coupling Corner: A Gas With No Running and No Sixteen-Leg Vertex at Dimension Four__
 
 ----> <a href="../articles_physics_simplified/the-quantum-apparatus-of-the-strong-field-a-gas-with-no-running-and-no-sixteen-leg-vertex-at-dimension-four_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction
 
-**The question.** The strong-field corner is the non-perturbative coordinate, and it is empty. What apparatus would a gas of instantons need, and why does the band not have it?
+**The question.** The large-coupling corner is the non-perturbative coordinate, and it is empty. What apparatus would a gas of instantons need, and why does the band not have it?
 
 **The answer.**
 
@@ -17,7 +17,7 @@ $$
 
 **The scope.** Above $M_{\mathrm{VR}}$, at the non-perturbative corner, with $\pi_3(\mathrm{SU}(4))=\mathbb{Z}$, the Euclidean weight $e^{-2\pi/\alpha_4}$ and sixteen collective coordinates. **The coupling falls**, $b_0=26/3>0$, so the corner is not one where a strong-coupling expansion can start.
 
-**Position.** The apparatus article of *Biquaternion Universe Primordial Model Strong Field*. The weight, the self-dual equation and the dilute gas are the three companion articles'; this one states why the apparatus slot is empty and what would fill it.
+**Position.** The apparatus article of *Biquaternion Universe Primordial Model Large-Coupling Corner*. The weight, the self-dual equation and the dilute gas are the three companion articles'; this one states why the apparatus slot is empty and what would fill it.
 
 ## The Weight and the Moduli
 
@@ -54,7 +54,7 @@ The second reason is dimensional. There is no vertex with sixteen legs at dimens
 
 The BPST configuration sits in an $\mathrm{SU}(2)$ subgroup. It reaches the fifteen through that subgroup, with $S_E=8\pi^{2}/g_4^{2}$ and sixteen zero modes; **but the embedding is imported**, and the biquaternion norm has rank two, so there is no algebra-invariant cubic form and no winding number inside the algebra. The sector is imported, and the article says exactly which step is imported.
 
-No dimension-four vertex, no diagram. A dimension-four Feynman rule is a local vertex with a definite number of legs; the instanton is a configuration, not a vertex, and the sixteen-leg 't Hooft vertex it generates is dimension twenty-four. The apparatus of the strong field would therefore be a measure and a sum, not a set of rules, and the band does not have the measure.
+No dimension-four vertex, no diagram. A dimension-four Feynman rule is a local vertex with a definite number of legs; the instanton is a configuration, not a vertex, and the sixteen-leg 't Hooft vertex it generates is dimension twenty-four. The apparatus of the large-coupling corner would therefore be a measure and a sum, not a set of rules, and the band does not have the measure.
 
 ## What the Corner Does Supply
 
@@ -77,7 +77,7 @@ No confinement, condensate, $\eta'$ or soliton. An application would need one of
 
 ## Summary
 
-The strong-field apparatus is empty for two reasons: the measure needs the running at $1/\rho$, and there is no sixteen-leg vertex at dimension four. The corner supplies a weight, sixteen moduli and an angle that rotates away, and none of them is a Feynman rule. A gas of instantons is a sum over sectors, not a set of diagrams, and the band does not have the measure that would make the sum.
+The large-coupling apparatus is empty for two reasons: the measure needs the running at $1/\rho$, and there is no sixteen-leg vertex at dimension four. The corner supplies a weight, sixteen moduli and an angle that rotates away, and none of them is a Feynman rule. A gas of instantons is a sum over sectors, not a set of diagrams, and the band does not have the measure that would make the sum.
 
 ## Summary of Notation
 
@@ -91,7 +91,7 @@ The strong-field apparatus is empty for two reasons: the measure needs the runni
 
 ## Further Reading
 
-- [The Strong-Field Action Above $M_{\mathrm{VR}}$](the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html). The weight and the moduli.
+- [The Large-Coupling Action Above $M_{\mathrm{VR}}$](the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html). The weight and the moduli.
 - [The Self-Dual Field Equations Above $M_{\mathrm{VR}}$](the-self-dual-field-equations-above-m-c-the-bpst-transcription-and-the-sixteen-collective-coordinates.html). The BPST transcription and the imported step.
 - [The Dilute Instanton Gas Above $M_{\mathrm{VR}}$](the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html). The diluteness parameter.
-- [Biquaternion Universe Primordial Model Strong Field](../physics.html). The category.
+- [Biquaternion Universe Primordial Model Large-Coupling Corner](../physics.html). The category.

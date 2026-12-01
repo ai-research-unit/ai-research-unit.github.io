@@ -3,6 +3,60 @@
 ----> <a href="../articles_physics_simplified/the-primordial-coupling_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+## The One-Page Version
+
+*This section is for a reader who wants the result before the conventions. Nothing here is used later; everything later restates it with the arithmetic attached.*
+
+**One sentence.** Above the restructuring scale the model has a single gauge force, and this article computes how its strength changes with energy: it *falls*, from $\alpha_4=0.058$ at $2.3\times10^{5}\ \mathrm{GeV}$ to $0.0135$ at the Planck scale, because the coefficient that governs the fall is positive. The starting strength is borrowed from measured QCD; the fall is computed at one loop. That is the whole claim, and it is a consistency calculation inside a speculative model, not a derivation of the model.
+
+**What a running coupling is, for a reader meeting the idea once.** In quantum field theory the strength of a force is not a constant. It is a function of the energy at which the force is probed, because the vacuum screens or antiscreens it: virtual particle pairs polarise the medium between two charges, and how much they polarise depends on the resolution of the probe. QCD's strong force is the standard example — weak at short distances, strong at long ones — and that behaviour is called *asymptotic freedom*. The rate of change is set by a single number, the one-loop coefficient $b_0$: **if $b_0>0$ the force weakens as the energy rises, and if $b_0<0$ it strengthens.** The article computes $b_0$ for the model's high-energy phase and finds $b_0=\tfrac{34}{3}=11.33>0$.
+
+**What the model assumes above $M_{\mathrm{VR}}$.** One group, one coupling, three kinds of field:
+
+- the group is $\mathrm{SU}(4)$, so there are **fifteen gauge bosons** and one coupling $g_4$ multiplying all of them;
+- **eight Weyl fields**, which pair into **four Dirac fermions**, all in the $\mathbf4$ of the group;
+- **one Hermitian scalar** in the $\mathbf{15}\oplus\mathbf1$, which is **sixteen real** scalar components.
+
+**There is no strong force above $M_{\mathrm{VR}}$.** The single force there is this one — the primordial force — and it is called *strong* nowhere in this article except in the phrase *strong coupling*, which is a statement about the size of $\alpha_4$ and not the name of a sector. $\mathrm{SU}(3)$ does not exist above the restructuring: it is a stabiliser of the vacuum that forms *at* $M_{\mathrm{VR}}$, so below. The only reason the number $\alpha_4(M_X)$ is fixed from a *strong* measurement is that the two theories are matched to each other at the scale where one becomes the other.
+
+**What the article computes.** Three terms, each with a physical reading:
+
+$$
+b_0=\underbrace{\frac{11}{3}C_{A}}_{\text{bosons antiscreen}}-\underbrace{\frac{4}{3}T_{R}N_{f}}_{\text{fermions screen}}-\underbrace{\frac{1}{6}T_{S}n_{s}}_{\text{scalars screen}} .
+$$
+
+The gauge bosons *antiscreen* — they make the force weaker at high energy — and that is what asymptotic freedom is. Fermions and scalars *screen* — they make it stronger — and they are the reason the coefficient is not as large as the boson term alone. With $C_A=4$, $N_f=4$ and $T_Sn_s=4$, the three terms are $14.667$, $-2.667$ and $-0.667$, and the sum is $11.333$.
+
+**The numbers, in one table.**
+
+| step | quantity | value |
+|---|---|---|
+| the import | $\alpha_4$ at $M_X=2.3\times10^{5}\ \mathrm{GeV}$, from measured $\alpha_s$ | $0.0581$ |
+| the slope | $b_0/2\pi$ | $1.804$ |
+| the far end | $\alpha_4$ at the Planck scale, $1.22\times10^{19}\ \mathrm{GeV}$ | $0.0135$ |
+
+The force is weak where it is used — $\alpha_4/\pi\approx0.018$, so one loop is good to a few per cent — and weaker still as the energy rises.
+
+**The $17\ \mathrm{GeV}$ pole, in one paragraph.** The formula is a straight line in $1/\alpha_4$, and a straight line continued *downward* crosses zero: at $17\ \mathrm{GeV}$ the coupling would become infinite. That is arithmetic and not a prediction. Below $M_{\mathrm{VR}}\approx2.5\times10^{5}\ \mathrm{GeV}$ the group is not $\mathrm{SU}(4)$, the coefficient is the Standard Model's, and the line this article draws is not the line the theory follows; the crossing lies four decades below the scale at which the description was abandoned. It is the same kind of object as a Landau pole: a zero of a one-loop approximation, quoted so that no reader mistakes it for new physics.
+
+**What is imported and what is computed.** One number is imported — $\alpha_4$ at $M_X$, from measured data. Everything else is computed from it: the coefficient from the content and the group, the running from the coefficient, the Planck-scale value from the running, and the pole from the same line. The article does not derive the coupling, and says so.
+
+**The jargon, translated.** The article is written in the corpus's vocabulary, and these are its words:
+
+| the corpus says | it means |
+|---|---|
+| *connection* | gauge boson / gauge field; fifteen of them are the adjoint of $\mathrm{SU}(4)$ |
+| *the primordial phase*, *above $M_{\mathrm{VR}}$* | the hypothetical $\mathrm{SU}(4)$ regime at high energy |
+| *the restructuring* | the transition down to the Standard Model at $M_{\mathrm{VR}}$ |
+| *the content* | the list of fields and their representations |
+| *Weyl field* | one two-component chiral fermion; two of them make one Dirac fermion |
+| *Hermitian scalar*, *$\mathbf{15}\oplus\mathbf1$* | a real $4\times4$ matrix-valued scalar, sixteen real components |
+| *Dynkin index* | the group-theory number that weighs how much a representation screens |
+| *the matching scale $M_X$* | the scale at which the model's coupling is set equal to the measured strong coupling |
+| *sign convention for $b_0$* | positive means the coupling falls as the energy rises |
+
+Read with that table, the rest of the article is the arithmetic behind the five lines above.
+
 ## Introduction
 
 **What this article is, for a reader arriving from the previous article.** The corpus's model gauges one group above the restructuring scale $M_{\mathrm{VR}}$, and one only. Above that scale the group is $\mathrm{SU}(4)$ and the content is fixed — fifteen gauge bosons, eight Weyl fields and one Hermitian scalar — so the theory has a single connection and a single coupling $g_4$, with no ratio between couplings to adjust. Below $M_{\mathrm{VR}}$ the group breaks and the Standard Model's three couplings are derived from $g_4$ by matching. This article asks the one question that regime leaves open: what does the single coupling do as the scale rises? It answers with the one-loop coefficient, the direction of the running, and the numbers that follow.
@@ -157,7 +211,7 @@ Four statements, and each is a number rather than a slogan.
 - *The phase is weakly coupled at the matching scale, and a fortiori at $M_{\mathrm{VR}}$.* $\alpha_4(M_X)=0.058$, so $\alpha_4/\pi=0.018$ and the one-loop expansion is good to a few per cent; because the coupling falls upward and $M_X<M_{\mathrm{VR}}$, $\alpha_4(M_{\mathrm{VR}})\approx0.0577$ is slightly smaller still. An order-of-magnitude estimate puts the two-loop term at about two per cent of the change: one loop misses two by ten per cent at $\alpha_s\approx0.3$, the relative size scales as $\alpha$, and $10\%\times0.058/0.3\approx2\%$. This is a size expectation and not a computation, since the two-loop coefficient is not evaluated here. It is what makes the tree-level rates of the Feynman-rules article legitimate, and it is the reason no resummation appears anywhere in the primordial block.
 - *The phase is asymptotically free.* $b_0=\tfrac{34}{3}>0$, so $\alpha_4\to0$ as $\mu\to\infty$. The primordial force does not grow at short distances, and no Landau-pole cosmology is available to it: an asymptotically free sector cannot be strongly coupled in the early universe, so it cannot drive a confining restructuring from its own connection interactions. Asymptotic freedom alone does not forbid a relic abundance — a weakly coupled sector is, if anything, the natural setting for freeze-in — so no claim is made here either way about thermal relics.
 - *The coupling is weakest at the highest scale.* Antiscreening wins because the adjoint's $\tfrac{44}{3}$ exceeds the matter's $\tfrac{10}{3}$, and the coupling at $M_P$ is under a quarter of its value at $M_X$. A unified description at a high scale would therefore be a weakly coupled one, which is the opposite of the strong-coupling picture a GUT without asymptotic freedom would need.
-- *Nothing confines, and the coefficient is why.* A confining phase needs the coupling to grow at long distances; here it grows downward only, and the phase ends at $M_{\mathrm{VR}}$ before the growth matters. This is the quantitative half of *No Confinement Above $M_{\mathrm{VR}}$: Eleven E-Folds of Perturbative Coupling*, which supplies the mechanism and cites this article for the number.
+- *Nothing confines, and the coefficient is why.* A confining phase needs the coupling to grow at long distances; here it grows downward only, and the phase ends at $M_{\mathrm{VR}}$ before the growth matters. This is the quantitative half of *No Confinement Above $M_{\mathrm{VR}}$: Nine E-Folds of Perturbative Coupling*, which supplies the mechanism and cites this article for the number.
 
 What the running does not say. It does not say that the three Standard Model couplings meet. They do not, and the meeting is not a goal of the model: $g_4$ is one number and the three below $M_{\mathrm{VR}}$ are derived from it by the matching relations, so a "unification" statement would be a statement about the matching and not about a crossing of lines. The corpus's coupling article draws the same distinction from the other side.
 
@@ -250,7 +304,7 @@ The Landau pole at $17\ \mathrm{GeV}$ is arithmetic and not physics. It lies fou
 - [The Primordial Model: Four Lines, Fifteen Generators, One Declaration](the-primordial-model-four-lines-fifteen-generators-one-declaration.html). The content whose Dynkin indices the coefficient counts.
 - [The Lagrangian and the Primordial Model](the-lagrangian-and-the-primordial-model.html). The action the coupling multiplies, and the normalisation $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ this article assumes.
 - [Asymptotic Freedom and the Running of the Strong Force](asymptotic-freedom-and-the-running-of-the-strong-coupling.html). The same line for $\mathrm{SU}(3)$, whose coefficient $11-\tfrac23N_f$ this article's $b_0=\tfrac{34}{3}$ is set beside, and the QED Landau pole this article's pole is compared to.
-- [No Confinement Above $M_{\mathrm{VR}}$: Eleven E-Folds of Perturbative Coupling](no-confinement-above-m-c.html). The mechanism, which cites this article for the number.
+- [No Confinement Above $M_{\mathrm{VR}}$: Nine E-Folds of Perturbative Coupling](no-confinement-above-m-c.html). The mechanism, which cites this article for the number.
 - [The Scalar Content](the-scalar-content-one-matrix-and-ten-survivors.html). The census that fixes the scalar content the coefficient counts, and the article that establishes the multiplet is one Hermitian matrix and not a complex one.
 - [The Custodial Symmetry and the $\rho$ Parameter](custodial-symmetry-and-the-rho-parameter.html). What $\rho=1$ does and does not rest on here, which is a statement about the scalar sector and not about $g_4$.
 - [The Threshold Scales: $M_{\mathrm{VR}}$, $M_W$ and What Would Fix Them](the-threshold-scales.html). The free scale this article takes from the leptoquark bound.

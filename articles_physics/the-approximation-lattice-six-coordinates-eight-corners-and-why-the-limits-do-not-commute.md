@@ -35,7 +35,7 @@ $$
 \end{aligned}
 $$
 
-What a corner does to it is subtraction. Each is written $\mathcal L_{\mathrm{corner}}=\mathcal L^{(4)}-\mathcal L_{\text{discarded}}$, with $\mathcal L_{\text{discarded}}$ a named set of terms, and each of the eight articles prints its own $\mathcal L_{\mathrm{corner}}$. Two rows need a sentence that their own articles supply: the strong-field corner makes the $\theta$ line visible where unitary gauge had hidden it, and the mean-field corner must supply an equation of state that no row of the display contains.
+What a corner does to it is subtraction. Each is written $\mathcal L_{\mathrm{corner}}=\mathcal L^{(4)}-\mathcal L_{\text{discarded}}$, with $\mathcal L_{\text{discarded}}$ a named set of terms, and each of the eight articles prints its own $\mathcal L_{\mathrm{corner}}$. Two rows need a sentence that their own articles supply: the large-coupling corner makes the $\theta$ line visible where unitary gauge had hidden it, and the mean-field corner must supply an equation of state that no row of the display contains.
 
 One case leaves the display untouched, and that is a result. For $h\to0$ nothing is deleted from the expression, because a loop is a correction to a coefficient and not a term of $\mathcal L$: the corner is $\mathcal L^{(4)}$ evaluated at tree level. The distinction between deleting a term and dropping a correction is the one [de-gauging](the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html) turns into the difference between an expansion and a specialisation.
 

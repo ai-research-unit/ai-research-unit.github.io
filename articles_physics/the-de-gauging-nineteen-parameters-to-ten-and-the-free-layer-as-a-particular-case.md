@@ -301,4 +301,4 @@ The layer is a particular case of the general display and not a corner beside it
 - [The Coefficients the List Carries](the-coefficients-the-list-carries-eighteen-constants-and-the-one-that-multiplies-no-piece.html). The trichotomy $10+1+8$ that the ray acts on.
 - [The Symmetry Group $\mathrm{SU}(1)$ of the Force-Free Case](the-symmetry-group-su1-of-the-force-free-case.html). The rung the layer occupies, and why the triviality is a position.
 - [The Discipline of a Limit](the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html). The four requirements, and what a case does when it cannot meet the first.
-- [Strong Field: The Non-Perturbative Corner](strong-field-the-non-perturbative-corner.html). The other case with no error bar, and the opposite reason.
+- [The Large-Coupling Corner](strong-field-the-non-perturbative-corner.html). The other case with no error bar, and the opposite reason.

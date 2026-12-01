@@ -90,7 +90,7 @@ $$
 
 **Two checks on $36$.** It is $15\cdot\tfrac94+1\cdot\tfrac94$, that is fifteen traceless modes and one trace mode, **all at the same mass** $\tfrac32\lambda_{1}\rho^{2}$ when $\lambda_{2}=0$. And $36=16\cdot\tfrac94$, so the coefficient is $9/(16\pi^{2})$ per the canonical $\frac{1}{64\pi^{2}}\times 36$.
 
-The sign is positive for the scalar sector, and the scalar sector is not the whole of one loop. $\mathcal{C}>0$ for $\lambda_{1}>0$, so the scalar modes raise the potential at large field and cannot destabilise it from above; the only place they act against the tree term is where $\ln(\rho^{2}/\mu^{2})<0$, that is $\rho<\mu$. **The fermion loop subtracts**, $-\frac{1}{64\pi^{2}}(y_{1}^{4}+y_{2}^{4})\rho^{4}\ln(\rho^{2}/\mu^{2})$, so at $y_{1}=y_{2}=y$ the total coefficient is $\frac{1}{16\pi^{2}}\bigl(9\lambda_{1}^{2}-\tfrac12y^{4}\bigr)$ and it is positive only for $y^{4}<18\lambda_{1}^{2}$. The positivity below is the scalar sector's, and the condition that carries it to the potential is the fermion's.
+The sign is positive for the scalar sector, and the scalar sector is not the whole of one loop. $\mathcal{C}>0$ for $\lambda_{1}>0$, so the scalar modes raise the potential at large field and cannot destabilise it from above; the only place they act against the tree term is where $\ln(\rho^{2}/\mu^{2})<0$, that is $\rho<\mu$. **The fermion loop subtracts**, $-\frac{y^{4}}{64\pi^{2}}\rho^{4}\ln(\rho^{2}/\mu^{2})$ for the four Dirac fields at the one Yukawa $y$, so the total coefficient is $\frac{1}{16\pi^{2}}\bigl(9\lambda_{1}^{2}-\tfrac14y^{4}\bigr)$ and it is positive only for $y^{4}<36\lambda_{1}^{2}$. The positivity below is the scalar sector's, and the condition that carries it to the potential is the fermion's.
 
 ## Comparison With the Doublet
 
@@ -160,7 +160,7 @@ Four omissions, each with its consequence.
 
 The coefficient of $\rho^{4}\ln(\rho^{2}/\mu^{2})$ for the Hermitian scalar matrix at $\lambda_{2}=0$ is $\frac{9\lambda_{1}^{2}}{16\pi^{2}}=0.0570\lambda_{1}^{2}$, which is three times a doublet's at equal coupling. It comes from an exactly diagonalised Hessian: fifteen traceless Hermitian modes and one trace mode, all at $\tfrac32\lambda_{1}\rho^{2}$ when the second quartic vanishes.
 
-The scalar sign is positive, so the scalar modes cannot destabilise the symmetric minimum from above, and the region where they compete with the tree term is $\rho\lesssim9\mu$ at $\lambda_{1}=1$ — which is the region where a one-loop calculation is legitimate anyway. The fermion loop is what can flip that sign, and it does so for $y^{4}>18\lambda_{1}^{2}$.
+The scalar sign is positive, so the scalar modes cannot destabilise the symmetric minimum from above, and the region where they compete with the tree term is $\rho\lesssim9\mu$ at $\lambda_{1}=1$ — which is the region where a one-loop calculation is legitimate anyway. The fermion loop is what can flip that sign, and it does so for $y^{4}>36\lambda_{1}^{2}$.
 
 The comparison with the doublet is the article's useful output. A claim that the matrix sector is "bigger" becomes a number: three, from sixteen components instead of four and mass ratios of three halves against three and one.
 

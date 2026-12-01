@@ -63,19 +63,19 @@ one factor of $1/64\pi^2$ per real bosonic degree of freedom and minus one per f
 
 The connection and ghost determinants drop out, and the reason is one commutator: $M^2_{ab}\propto\operatorname{tr}([\Xi_0,t_a][\Xi_0,t_b])=(\tfrac{\rho}{2})^2\operatorname{tr}([\mathbb{1},t_a][\mathbb{1},t_b])=0$ for $\Xi_0=\tfrac{\rho}{2}\mathbb{1}$, because the identity commutes with every generator — so no vector acquires a $\rho$-dependent mass, the Faddeev–Popov determinant is a field-independent constant, and the ghost determinant is too, through the same commutator. The one-loop article's assumption is therefore a consequence of the background it chooses, and it fails at any background not proportional to the identity. The same commutator is why a shift $\Xi_0\mapsto\Xi_0+c\mathbb{1}$ costs nothing in the sector.
 
-The fermion determinant does not drop out: with the Yukawa $\mathcal{L}_{\mathrm{Yuk}}=y_{\alpha\beta}\bar\xi_\alpha\Xi\xi_\beta$ and the identity background, each of the eight Weyl fields acquires a mass $m_i=y_i\rho/2$ for the two eigenvalues of the $2\times2$ matrix $y_{\alpha\beta}$, each carried by four copies — eight Dirac fields in all — so no fermion condenses, but every fermion is massive once $\Xi_0\ne0$, and the same coupling that gives the leptoquarks their masses in the broken phase gives the sixteen theirs in the symmetric one.
+The fermion determinant does not drop out: with the Yukawa $\mathcal{L}_{\mathrm{Yuk}}=y\,\bar\xi_\alpha\Xi_{\alpha\beta}\xi_\beta$ — one complex number, whose phase no vertex can see — and the identity background, every fermion acquires the one mass $m=y\rho/2$, shared by the four Dirac fields, so no fermion condenses but every fermion is massive once $\Xi_0\ne0$, and the same coupling that gives the leptoquarks their masses in the broken phase gives the four theirs in the symmetric one.
 
 $$
-V_1^f=-\frac{4}{64\pi^2}\sum_{i=1}^2 4m_i^4\ln\frac{m_i^2}{\mu^2}=-\frac{\rho^4}{64\pi^2}\bigl(y_1^4+y_2^4\bigr)\ln\frac{\rho^2}{\mu^2},
+V_1^f=-\frac{4}{64\pi^2}\,4m^4\ln\frac{m^2}{\mu^2}=-\frac{\rho^4}{64\pi^2}\,y^4\ln\frac{\rho^2}{\mu^2},
 $$
 
-the $4$ inside from the Dirac trace and the $4$ outside from the copies, and with $y_1=y_2=y$ the coefficient is $-y^4/32\pi^2$.
+the $4$ inside from the Dirac trace and the $4$ outside from the four fields, and the $16$ in $m^4=y^4\rho^4/16$ cancelling the $4\times4$.
 
 $$
-\mathcal{C}_{\mathrm{tot}}=\frac{1}{16\pi^2}\Bigl(9\lambda_1^2-\frac{y^4}{2}\Bigr),\qquad \mathcal{C}_{\mathrm{tot}}>0\iff y^4<18\lambda_1^2,\qquad y_{\mathrm{crit}}=1.456\sqrt{\lambda_1}.
+\mathcal{C}_{\mathrm{tot}}=\frac{1}{16\pi^2}\Bigl(9\lambda_1^2-\frac{y^4}{4}\Bigr),\qquad \mathcal{C}_{\mathrm{tot}}>0\iff y^4<36\lambda_1^2,\qquad y_{\mathrm{crit}}=2.449\sqrt{\lambda_1}.
 $$
 
-So the scalar-only $\dfrac{9\lambda_1^2}{16\pi^2}$ is a ceiling and not the number: the fermion loop subtracts, and for $y\gtrsim1.5\sqrt{\lambda_1}$ the total turns negative, reversing the stability conclusion drawn from the scalar sector alone — the condition is stated here so that the conclusion carries its warrant. What the negative sign does not mean: at large $\rho$ a negative $\rho^4\ln\rho^2$ drives the potential down without bound, but the logarithm already exceeds the tree term there, at $\rho\gtrsim9\mu$ at $\lambda_1=1$ — so the region where the sign matters is the region where the one-loop potential is not a potential; the statement is about the neighbourhood of $\mu$, and about a sign and not a minimum.
+So the scalar-only $\dfrac{9\lambda_1^2}{16\pi^2}$ is a ceiling and not the number: the fermion loop subtracts, and for $y\gtrsim2.4\sqrt{\lambda_1}$ the total turns negative, reversing the stability conclusion drawn from the scalar sector alone — the condition is stated here so that the conclusion carries its warrant. What the negative sign does not mean: at large $\rho$ a negative $\rho^4\ln\rho^2$ drives the potential down without bound, but the logarithm already exceeds the tree term there, at $\rho\gtrsim9\mu$ at $\lambda_1=1$ — so the region where the sign matters is the region where the one-loop potential is not a potential; the statement is about the neighbourhood of $\mu$, and about a sign and not a minimum.
 
 ### 5. The ceiling, restated for the machinery
 
@@ -87,13 +87,13 @@ So the machinery is not the weak part of the block: the transcribed objects are 
 
 1. The density is a cyclic trace, real and positive because the curvature is Hermitian, normalised so that $\operatorname{tr}(t_at_b)=\tfrac12\delta_{ab}$, which forces the $\tfrac14$ in front of $\sum_aF_aF_a$ and makes the printed arrays wrong by $\sqrt6$ on the corner if used directly.
 2. The covariant derivative is covariant by construction, its commutator is $-ig_4\mathbb{F}$, and Bianchi is Jacobi; the $\imath=t$ equation is fifteen first-class Gauss constraints, so sixty components give thirty on shell, and no single $\mathbb{F}$ component is a number.
-3. One gauge-fixing parameter suffices because the group is simple, and fifteen Grassmann ghosts subtract two per generator in loops and nothing on shell, giving the phase count $78=30+32+16$.
-4. At the identity background the connection and ghost determinants vanish by $[\mathbb{1},t_a]=0$, while the fermion determinant does not: each Weyl field gets $m_i=y_i\rho/2$, the total coefficient is $(9\lambda_1^2-y^4/2)/16\pi^2$, positive only for $y<1.456\sqrt{\lambda_1}$.
+3. One gauge-fixing parameter suffices because the group is simple, and fifteen Grassmann ghosts subtract two per generator in loops and nothing on shell, giving the phase count $62=30+16+16$.
+4. At the identity background the connection and ghost determinants vanish by $[\mathbb{1},t_a]=0$, while the fermion determinant does not: every Dirac field gets $m=y\rho/2$, the total coefficient is $(9\lambda_1^2-y^4/4)/16\pi^2$, positive only for $y<2.449\sqrt{\lambda_1}$.
 5. Only the trace inherits the ceiling, the curvature identities, ghosts and one-loop formula being ordinary field theory, so the block's arithmetic is checkable from the arrays alone.
 
 ## One-Sentence Version
 
-The block's four pieces of machinery are all derived in its own notation — a cyclic trace forced to $\tfrac14$, $[D,D]=-ig_4\mathbb{F}$ with Bianchi and fifteen Gauss laws, one gauge-fixing parameter with fifteen ghosts giving the count $62$, and a one-loop determinant in which only the fermions survive the identity background and can flip the stability sign at $y=1.456\sqrt{\lambda_1}$ — and only the trace's pairing is transcribed.
+The block's four pieces of machinery are all derived in its own notation — a cyclic trace forced to $\tfrac14$, $[D,D]=-ig_4\mathbb{F}$ with Bianchi and fifteen Gauss laws, one gauge-fixing parameter with fifteen ghosts giving the count $62$, and a one-loop determinant in which only the fermions survive the identity background and can flip the stability sign at $y=2.449\sqrt{\lambda_1}$ — and only the trace's pairing is transcribed.
 
 ## What This Simplification Omits
 

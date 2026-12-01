@@ -47,7 +47,7 @@ Three corrections and one sum, and each is computed elsewhere and none is a term
 | correction | its size | where it is computed |
 |---|---|---|
 | the running of $g_{4}$, coefficient $b_{0}=\tfrac{34}{3}$ | $\Delta(1/\alpha_{4})=1.804\ln(\mu/M_X)$, which is $57.0$ from $M_X$ to $M_{P}$ | [the coupling](the-primordial-coupling.html) |
-| the one-loop potential | $(9\lambda_{1}^{2}-\tfrac12y^{4})/(16\pi^{2})$ on $\rho^{4}\ln\rho^{2}$ | [the one-loop potential](the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components.html) |
+| the one-loop potential | $(9\lambda_{1}^{2}-\tfrac14y^{4})/(16\pi^{2})$ on $\rho^{4}\ln\rho^{2}$ | [the one-loop potential](the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components.html) |
 | the trace anomaly | proportional to $F_{\imath\jmath}F_{\imath\jmath}$ | [the primordial vacuum](the-primordial-vacuum-zero-classical-trace-zero-stress-and-a-purely-quantum-source.html) |
 | the zero-point sum | the sum over $62$ degrees of freedom, bosons plus and fermions minus | open; the corpus does not compute it |
 

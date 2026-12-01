@@ -1,4 +1,4 @@
-# __The Strong-Field Thermodynamics Above $M_{\mathrm{VR}}$: A Dust of Units, and Why the Pressure Is Zero and Not Negative (simplified)__
+# __The Large-Coupling Thermodynamics Above $M_{\mathrm{VR}}$: A Dust of Units, and Why the Pressure Is Zero and Not Negative (simplified)__
 
 ----> <a href="../articles_physics/the-strong-field-thermodynamics-above-m-c-a-dust-of-units-and-why-the-pressure-is-zero-and-not-negative.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

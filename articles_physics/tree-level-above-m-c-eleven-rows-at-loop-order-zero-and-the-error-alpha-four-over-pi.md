@@ -26,7 +26,7 @@ What the phase does hold, at one loop, is three numbers and they are worth namin
 | correction | where it is computed | what the corner deletes |
 |---|---|---|
 | the running of $g_4$, coefficient $b_0=\tfrac{34}{3}$ | [the coupling](the-primordial-coupling.html) | the whole change of $\alpha_4$ with scale |
-| the one-loop potential, coefficient $(9\lambda_{1}^{2}-\tfrac12y^{4})/(16\pi^{2})$ | [the one-loop effective potential](the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components.html) | the $\rho^{4}\ln\rho^{2}$ term of both sectors |
+| the one-loop potential, coefficient $(9\lambda_{1}^{2}-\tfrac14y^{4})/(16\pi^{2})$ | [the one-loop effective potential](the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components.html) | the $\rho^{4}\ln\rho^{2}$ term of both sectors |
 | the trace anomaly, proportional to $F_{\imath\jmath}F_{\imath\jmath}$ | [the primordial vacuum](the-primordial-vacuum-zero-classical-trace-zero-stress-and-a-purely-quantum-source.html) | the whole quantum source of the vacuum |
 
 The identity of the display with its tree value is the sharpest structural difference between the two phases. Below $M_{\mathrm{VR}}$, the corner that moves nothing and the classical corner are different theories: one has the anomalous moment and the running, the other has $g=2$ exactly and a frozen coupling. Above $M_{\mathrm{VR}}$ they are the same eleven rows read at two orders, and the difference is a set of computed numbers rather than a set of terms.
@@ -51,7 +51,7 @@ The neglected correction is one power of $\alpha_4$, and the number is small bec
 |---|---|---|
 | the leading loop correction | $\alpha_4/\pi=1.85\%$ at $M_X$, $0.43\%$ at $M_{P}$ | the corner's own error bar |
 | the running the corner deletes | $\Delta(1/\alpha_4)=1.804\ln(\mu/M_X)$, which is $57.0$ from $M_X$ to $M_{P}$ | the largest single correction |
-| the one-loop potential | $(9\lambda_{1}^{2}-\tfrac12y^{4})/(16\pi^{2})$ on $\rho^{4}\ln\rho^{2}$ | the scalar sector's, with the fermion's subtracted |
+| the one-loop potential | $(9\lambda_{1}^{2}-\tfrac14y^{4})/(16\pi^{2})$ on $\rho^{4}\ln\rho^{2}$ | the scalar sector's, with the fermion's subtracted |
 | the two-loop term | about $2\%$ of the change | [the coupling](the-primordial-coupling.html)'s own estimate |
 
 The corner gets better as the energy rises, and that is the opposite of the broken phase's classical corner. There $\alpha_{s}$ grows downward from $m_Z$ and the tree theory is worst at low energy. Here $b_0=\tfrac{34}{3}>0$, so $\alpha_4$ falls with the scale and the tree theory is best at the top of its range. A reader who carries the broken phase's intuition about classical limits into this phase gets the direction of the error backwards.

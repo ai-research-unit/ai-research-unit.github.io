@@ -1,9 +1,9 @@
-# __The Quantum Apparatus of the Strong Field: A Gas With No Running and No Sixteen-Leg Vertex at Dimension Four (simplified)__
+# __The Quantum Apparatus of the Large-Coupling Corner: A Gas With No Running and No Sixteen-Leg Vertex at Dimension Four (simplified)__
 
 ----> <a href="../articles_physics/the-quantum-apparatus-of-the-strong-field-a-gas-with-no-running-and-no-sixteen-leg-vertex-at-dimension-four.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** A gas of instantons would need two things the band does not have — a measure $\int d\rho/\rho^5$ with the running coupling evaluated at the instanton size $1/\rho$, and a vertex with sixteen legs at dimension four — and the strong-field corner supplies neither, which is why its apparatus slot is empty.
+**Claim.** A gas of instantons would need two things the band does not have — a measure $\int d\rho/\rho^5$ with the running coupling evaluated at the instanton size $1/\rho$, and a vertex with sixteen legs at dimension four — and the large-coupling corner supplies neither, which is why its apparatus slot is empty.
 
 $$
 \text{a measure }\int d\rho/\rho^5\text{ with the running coupling at }1/\rho,\text{ and a vertex with sixteen legs at dimension four. Neither exists here.}
@@ -39,7 +39,7 @@ The second reason is dimensional: there is no vertex with sixteen legs at dimens
 
 The BPST configuration sits in an $\mathrm{SU}(2)$ subgroup and reaches the fifteen through it, with $S_E=8\pi^2/g_4^2$ and sixteen zero modes — but the embedding is imported, and the biquaternion norm has rank two, so there is no algebra-invariant cubic form and no winding number inside the algebra: the sector is imported, and exactly which step is imported is stated.
 
-No dimension-four vertex, no diagram: a dimension-four Feynman rule is a local vertex with a definite number of legs, whereas the instanton is a configuration and not a vertex, and the sixteen-leg 't Hooft vertex it generates is dimension twenty-four — so the apparatus of the strong field would be a measure and a sum, not a set of rules.
+No dimension-four vertex, no diagram: a dimension-four Feynman rule is a local vertex with a definite number of legs, whereas the instanton is a configuration and not a vertex, and the sixteen-leg 't Hooft vertex it generates is dimension twenty-four — so the apparatus of the large-coupling corner would be a measure and a sum, not a set of rules.
 
 ### 4. What the corner does supply
 
@@ -57,7 +57,7 @@ The corner's emptiness is a statement about the coupling: $\alpha_4$ falls, so t
 
 ## One-Sentence Version
 
-The strong-field apparatus is empty twice over — its measure needs a running coupling the loop cut refuses, and its instanton vertex has sixteen legs at dimension twenty-four — so the corner supplies a weight, sixteen moduli and a removable angle and no Feynman rule at all.
+The large-coupling apparatus is empty twice over — its measure needs a running coupling the loop cut refuses, and its instanton vertex has sixteen legs at dimension twenty-four — so the corner supplies a weight, sixteen moduli and a removable angle and no Feynman rule at all.
 
 ## What This Simplification Omits
 

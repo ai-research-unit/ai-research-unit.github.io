@@ -1,11 +1,11 @@
-# __The Strong-Field Action Above $M_{\mathrm{VR}}$: The Euclidean Weight, Sixteen Moduli and an Angle That Rotates Away__
+# __The Large-Coupling Action Above $M_{\mathrm{VR}}$: The Euclidean Weight, Sixteen Moduli and an Angle That Rotates Away__
 
 ----> <a href="../articles_physics_simplified/the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction
 
-**The question.** [The strong-field corner](strong-field-above-m-c-an-empty-corner-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-one-sixty-five.html) names an angle, a weight and a vanishing. Which action is being continued to Euclidean signature, what is the weight's arithmetic, and why does the angle carry no physics?
+**The question.** [The large-coupling corner](strong-field-above-m-c-an-empty-corner-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-one-sixty-five.html) names an angle, a weight and a vanishing. Which action is being continued to Euclidean signature, what is the weight's arithmetic, and why does the angle carry no physics?
 
 **The answer.**
 
@@ -15,7 +15,7 @@ $$
 
 Three statements, and the third is the corner's subject. The **weight** is fixed arithmetic and it spans a hundred and fifty-five orders of magnitude across the phase's window. The **moduli** number sixteen for $\mathrm{SU}(4)$, and they are what the weight multiplies. **The angle does not survive**, because the eight Weyl fields are massless and a chiral rotation therefore removes it.
 
-**The article's thesis.** The strong-field corner's action is the phase's action continued to Euclidean signature and restricted to a topological sector, and the sector's contribution is not small because the exponential is small: the one-instanton measure carries $(2\pi/\alpha_{4})^{2N}=(2\pi/\alpha_{4})^{8}$, and that prefactor lifts the weight by about sixteen orders of magnitude. A reader who quotes only the exponential has quoted the wrong power of the number.
+**The article's thesis.** The large-coupling corner's action is the phase's action continued to Euclidean signature and restricted to a topological sector, and the sector's contribution is not small because the exponential is small: the one-instanton measure carries $(2\pi/\alpha_{4})^{2N}=(2\pi/\alpha_{4})^{8}$, and that prefactor lifts the weight by about sixteen orders of magnitude. A reader who quotes only the exponential has quoted the wrong power of the number.
 
 **The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, fifteen connections, eight massless Weyl fields. **Nothing below $M_{\mathrm{VR}}$ is used**, and the corner's own refusal — that no condensate supplies the mass insertions a vertex would need — is stated where it belongs, in the field-equations article.
 
@@ -23,7 +23,7 @@ Three statements, and the third is the corner's subject. The **weight** is fixed
 
 ## The Euclidean Action and the Topological Term
 
-The continuation, and the two terms that matter at strong field.
+The continuation, and the two terms that matter at large coupling.
 
 $$
 S_{E}=\int d^{4}x_{E}\Bigl[\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}+\tfrac14\sum_{a,\imath,\jmath}\tilde F_{a,\imath\jmath}F_{a,\imath\jmath}\,\theta_{4}\Bigr],
@@ -119,7 +119,7 @@ This is the corner's "removable angle" and its content is a scope statement. A r
 
 ## Summary
 
-The strong-field action is the phase's action in Euclidean signature, restricted to a winding sector, with $S_{E}\ge(2\pi/\alpha_{4})|n|$ and equality on self-dual fields.
+The large-coupling action is the phase's action in Euclidean signature, restricted to a winding sector, with $S_{E}\ge(2\pi/\alpha_{4})|n|$ and equality on self-dual fields.
 
 The weight is $e^{-2\pi/\alpha_{4}}$ and it is only the exponential: the one-instanton measure carries $(2\pi/\alpha_{4})^{2N}=(2\pi/\alpha_{4})^{8}$, which lifts the exponential by sixteen orders of magnitude at $M_X$ and twenty-one at $M_{P}$: the contributions are $1.7\times10^{-31}$ and $8.3\times10^{-182}$. The corner's range is the exponential's range and should be labelled so.
 
@@ -138,7 +138,7 @@ The moduli number sixteen, four translations, one scale and eleven orientations,
 
 ## Further Reading
 
-- [Strong Field Above $M_{\mathrm{VR}}$](strong-field-above-m-c-an-empty-corner-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-one-sixty-five.html). The corner and its three ingredients.
+- [The Large-Coupling Corner Above $M_{\mathrm{VR}}$](strong-field-above-m-c-an-empty-corner-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-one-sixty-five.html). The corner and its three ingredients.
 - [The Self-Dual Field Equations Above $M_{\mathrm{VR}}$](the-self-dual-field-equations-above-m-c-the-bpst-transcription-and-the-sixteen-collective-coordinates.html). The configuration that saturates the bound.
 - [The Dilute Instanton Gas Above $M_{\mathrm{VR}}$](the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html). What the sector offers a fluid.
 - [The $\mathrm{SU}(4)$ Instanton](the-su4-instanton-a-matrix-transcription-outside-the-algebra.html). The matrix transcription and the norm's obstruction.

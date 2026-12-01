@@ -59,7 +59,7 @@ $$
 
 Two checks on $36$: it is $15\cdot\tfrac94+1\cdot\tfrac94$, fifteen traceless modes and one trace mode all at the same mass $\tfrac32\lambda_1\rho^2$ when $\lambda_2=0$; and $36=16\cdot\tfrac94$, so the coefficient is $9/(16\pi^2)$ per the canonical $\frac{1}{64\pi^2}\times36$.
 
-The sign is positive for the scalar sector, and the scalar sector is not the whole of one loop: $\mathcal{C}>0$ for $\lambda_1>0$, so the scalar modes raise the potential at large field and cannot destabilise it from above, acting against the tree term only where $\ln(\rho^2/\mu^2)<0$, that is $\rho<\mu$. The fermion loop subtracts, $-\frac{1}{64\pi^2}(y_1^4+y_2^4)\rho^4\ln(\rho^2/\mu^2)$, so at $y_1=y_2=y$ the total coefficient is $\frac{1}{16\pi^2}\bigl(9\lambda_1^2-\tfrac12y^4\bigr)$, positive only for $y^4<18\lambda_1^2$ — the positivity below is the scalar sector's, and the condition that carries it to the potential is the fermion's.
+The sign is positive for the scalar sector, and the scalar sector is not the whole of one loop: $\mathcal{C}>0$ for $\lambda_1>0$, so the scalar modes raise the potential at large field and cannot destabilise it from above, acting against the tree term only where $\ln(\rho^2/\mu^2)<0$, that is $\rho<\mu$. The fermion loop subtracts, $-\frac{1}{64\pi^2}(y_1^4+y_2^4)\rho^4\ln(\rho^2/\mu^2)$, so at $y_1=y_2=y$ the total coefficient is $\frac{1}{16\pi^2}\bigl(9\lambda_1^2-\tfrac12y^4\bigr)$, positive only for $y^4<36\lambda_1^2$ — the positivity below is the scalar sector's, and the condition that carries it to the potential is the fermion's.
 
 ### 5. The doublet, computed the same way
 
@@ -88,7 +88,7 @@ Four omissions: other directions of the background, since at $\Xi_0\propto D$ th
 
 1. The one-loop coefficient of $\rho^4\ln\rho^2$ is the one scheme-independent number, and it follows from a Hessian exactly diagonalised at the identity background.
 2. The Hessian splits into fifteen traceless modes and one trace mode, all at $\tfrac32\lambda_1\rho^2$ when $\lambda_2=0$, with the trace channel switched off because it makes the identity non-stationary.
-3. The coefficient is $36\lambda_1^2/64\pi^2=0.0570\lambda_1^2$, positive for $\lambda_1>0$, but the fermion loop subtracts and leaves positivity only for $y^4<18\lambda_1^2$.
+3. The coefficient is $36\lambda_1^2/64\pi^2=0.0570\lambda_1^2$, positive for $\lambda_1>0$, but the fermion loop subtracts and leaves positivity only for $y^4<36\lambda_1^2$.
 4. The doublet's $12\lambda^2/64\pi^2$ makes the ratio three and not four, because the matrix's sixteen modes are half as heavy in $m^2$ as the doublet's radial mode.
 5. The one-loop term overtakes the tree term only beyond $\rho=8.96\mu$, so the coefficient fixes the sign and size and does not predict $v_C$.
 
@@ -100,4 +100,4 @@ A Hessian of fifteen equal-mass traceless modes and one trace mode gives the sch
 
 - The phase-direction remark's full argument, the checks table, the summary, the notation table and further reading.
 
-Kept: both displays of the claim; the scheme-independence argument; the $V_{\mathrm{eff}}$ formula and the $\tfrac{1}{64\pi^2}$; all three assumptions including the fermion determinant; the $15+1$ table with both masses; the slice restriction with the linear term; the $4\lambda_2\rho^2$ explanation; the coefficient formula and the $36$ checks; the sign discussion with the fermion subtraction and $y^4<18\lambda_1^2$; the doublet table with $12\lambda^2$, $0.0190$ and the ratio three; the $\sum m^4$ comparison; the $4.386$ and $8.96\mu$ values; the extrapolation warning; and all four omissions.
+Kept: both displays of the claim; the scheme-independence argument; the $V_{\mathrm{eff}}$ formula and the $\tfrac{1}{64\pi^2}$; all three assumptions including the fermion determinant; the $15+1$ table with both masses; the slice restriction with the linear term; the $4\lambda_2\rho^2$ explanation; the coefficient formula and the $36$ checks; the sign discussion with the fermion subtraction and $y^4<36\lambda_1^2$; the doublet table with $12\lambda^2$, $0.0190$ and the ratio three; the $\sum m^4$ comparison; the $4.386$ and $8.96\mu$ values; the extrapolation warning; and all four omissions.

@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The strong-field corner offers a fluid exactly one variable — the helicity — because self-duality makes the vorticity equal its own dual, which is the state of maximal linkage; its integral is quantised, so an instanton is a unit of helicity; and everything else a fluid needs is absent, while the stress of a single instanton vanishes identically.
+**Claim.** The large-coupling corner offers a fluid exactly one variable — the helicity — because self-duality makes the vorticity equal its own dual, which is the state of maximal linkage; its integral is quantised, so an instanton is a unit of helicity; and everything else a fluid needs is absent, while the stress of a single instanton vanishes identically.
 
 $$
 F=\tilde{F}\ \Longrightarrow\ \text{maximal helicity},\quad \int\mathrm{CS}\in8\pi^2\mathbb{Z},\quad T_{\imath\jmath}=0,\quad \varepsilon\sim e^{-2\pi/\alpha_4},\quad \text{no condensate}
@@ -49,7 +49,7 @@ The interactions are the sixteen-fermion vertex and the long-range dipole forces
 
 Two rows deserve a sentence: the vorticity is present and is not a dynamical variable here, since a self-dual field has its vorticity fixed by its own duality, so there is no transport equation to write; and the stratification's zero is the same zero as the tree-level fluid's, for the same reason — the phase's vacuum has no condensate.
 
-The comparison with the other corners answers "why is this corner empty": the adiabatic corner has a velocity and no vorticity, the tree-level fluid has a vorticity and no velocity, and the strong-field corner has neither, only a quantised helicity — the three corners divide the fluid's objects between them, and this one gets the topological invariant. The objection that a gas of instantons does exert a pressure is answered by the distinction between the gas and the configuration: $p=\partial V/\partial\rho_k$ needs a label, and the ensemble's pressure is a thermodynamic derivative and not a fluid one.
+The comparison with the other corners answers "why is this corner empty": the adiabatic corner has a velocity and no vorticity, the tree-level fluid has a vorticity and no velocity, and the large-coupling corner has neither, only a quantised helicity — the three corners divide the fluid's objects between them, and this one gets the topological invariant. The objection that a gas of instantons does exert a pressure is answered by the distinction between the gas and the configuration: $p=\partial V/\partial\rho_k$ needs a label, and the ensemble's pressure is a thermodynamic derivative and not a fluid one.
 
 ### 4. The trace stays zero
 

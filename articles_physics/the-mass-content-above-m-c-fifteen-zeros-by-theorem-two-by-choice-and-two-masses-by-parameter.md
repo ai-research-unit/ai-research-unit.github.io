@@ -29,7 +29,7 @@ $$
 \underbrace{15\times2}_{\text{connections}}+\underbrace{8\times2}_{\text{Weyl fields}}+\underbrace{16}_{\text{scalars}}=62 .
 $$
 
-The three rows of the table in the introduction are three different objects and not three copies of one. The connection is one field in the adjoint, so its fifteen is fifteen components of one object with one coupling. The eight Weyl fields are two copies of $\mathbf4\oplus\bar{\mathbf4}$. The scalar is one Hermitian matrix, and its sixteen is the algebra's count, $\mathbf{15}\oplus\mathbf1$.
+The three rows of the table in the introduction are three different objects and not three copies of one. The connection is one field in the adjoint, so its fifteen is fifteen components of one object with one coupling. The eight Weyl fields are four copies of $\mathbf{4}\oplus\bar{\mathbf{4}}$ as Weyl multiplets — four in the $\mathbf4$ and four in the $\bar{\mathbf4}$ — which pair into four Dirac fields. The scalar is one Hermitian matrix, and its sixteen is the algebra's count, $\mathbf{15}\oplus\mathbf1$.
 
 A mass is a quadratic term in one of the three kinetic structures, and each sector answers the same question differently. Write the three candidate terms:
 
