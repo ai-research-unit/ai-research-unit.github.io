@@ -71,7 +71,7 @@ Because the measure is neutral, the frame's two divergent loop integrals have no
 
 ### 10. What each of the four instances takes from this article
 
-The Standard Model tree article takes the measure, the one-factor rule and the weight-one test — its three rules are the fourth missing, which is $\theta$'s exception stated here. The primordial tree article takes the same three and adds nothing: its nine-row ledger is the integrand's growth. The Standard Model one-loop article takes the dimension table, because the quartic divergence is absorbed by $\Lambda$ and the quadratic one by $1/G$. The primordial one-loop article takes the zero-of-the-action section, because its vacuum energy is the coefficient flat space cannot see.
+The primordial tree article takes the measure, the one-factor rule and the weight-one test, and adds nothing: its nine-row ledger is the integrand's growth. The Standard Model tree article takes the same three — its three rules are the fourth missing, which is $\theta$'s exception stated here. The primordial one-loop article takes the zero-of-the-action section, because its vacuum energy is the coefficient flat space cannot see, and the Standard Model one-loop article takes the dimension table, because the quartic divergence is absorbed by $\Lambda$ and the quadratic one by $1/G$.
 
 ## What This Article Does Not Do
 

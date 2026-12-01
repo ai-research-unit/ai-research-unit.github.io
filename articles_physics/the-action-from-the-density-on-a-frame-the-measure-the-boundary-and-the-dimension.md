@@ -85,12 +85,12 @@ The exponent of $L$ closes as $-1+4-1=2$, the exponent of $T$ as $-2+1=-1$, and 
 
 | operator | dimension | why | coefficient's dimension |
 | --- | --- | --- | --- |
-| $\sqrt{|g|}$ | $1$ | $\det$ of a dimensionless array | — |
+| $\sqrt{|g|}$ | $L^{0}$ | a determinant of a dimensionless array | — |
 | $R$ | $L^{-2}$ | $\Gamma$ carries $L^{-1}$, so $\partial\Gamma$ and $\Gamma^{2}$ do | $c^{4}/16\pi G$, i.e. $MLT^{-2}$ |
 | $\Lambda$ | — | the constant itself | $ML^{-1}T^{-2}$, an energy density |
-| $R\operatorname{tr}\Xi^{2}$ | $L^{-2}$ | $R$ times a field | $\xi_{1}$, dimensionless |
-| $R\operatorname{tr}\Xi$ | $L^{-2}$ | $R$ times a field | $\xi_{R}$, dimension one |
-| $RF^{2}$ | $L^{-6}$ | $R$ times three derivatives squared | suppressed by $(E/M_{\mathrm{VR}})^{2}$ |
+| $R\operatorname{tr}\Xi^{2}$ | $L^{-4}$ | $R$ (two derivatives) times $\operatorname{tr}\Xi^{2}$ (two) | $\xi_{1}$, dimensionless |
+| $R\operatorname{tr}\Xi$ | $L^{-3}$ | $R$ times $\operatorname{tr}\Xi$ (one derivative) | $\xi_{R}$, of dimension one |
+| $RF^{2}$ | $L^{-6}$ | $R$ times $F^{2}$ (four derivatives) | suppressed by $(E/M_{\mathrm{VR}})^{2}$ |
 
 The second row is the one worth checking, because the Einstein–Hilbert normalisation is the corpus's one place where a dimension is easy to get wrong by four. $[G]=M^{-1}L^{3}T^{-2}$, so
 
@@ -98,9 +98,9 @@ $$
 \left[\frac{c^{4}}{G}\right]=\frac{L^{4}T^{-4}}{M^{-1}L^{3}T^{-2}}=MLT^{-2},
 $$
 
-and $MLT^{-2}\cdot L^{-2}=ML^{-1}T^{-2}$, an energy density, which is what multiplying $\mathcal L$ requires. The Einstein equation inherits the check: $[\mathcal G]=L^{-2}$ and $[8\pi G/c^{4}]=M^{-1}L^{-1}T^{2}$, so $[8\pi G\Theta/c^{4}]=L^{-2}$ for $\Theta$ of dimension energy density, exactly.
+and $MLT^{-2}\cdot L^{-2}=ML^{-1}T^{-2}$, an energy density, which is what multiplying $\mathcal L$ requires. The Einstein equation inherits the check: $[\mathcal G]=L^{-2}$ and $[8\pi G/c^{4}]=M^{-1}L^{-1}T^{2}$, so $[8\pi G\Theta/c^{4}]=L^{-2}$ for $\Theta$ of dimension energy density, exactly. One convention is worth naming here, because the corpus writes the same coefficient twice. [The Exact Gravitational Action](the-exact-gravitational-action-the-functional-the-boundary-term-and-the-variation.html) writes the bulk as $\frac{1}{16\pi G}\int d^{4}x\sqrt{|g|}R$ and its boundary term as $\frac{c^{4}}{8\pi G}\int d^{3}x\sqrt{|\det h|}K$; the two differ by $c^{4}$, and the term that carries it is the bulk's, since only $c^{4}/16\pi G$ has the dimension this display requires. With $1/c$ in front as *The Complete Action* writes it, the bulk term is $\frac{1}{c}\int d^{4}r_{\Phi}\sqrt{|g|}\,\frac{c^{4}}{16\pi G}R$, which is the same statement and the one this article uses.
 
-**What the check says about the ledger.** The companion articles' table of nine additions on a frame is a table of dimensions and not a list of options: $\Lambda$ is dimension zero in the power-counting sense and one in the parameter count; $R$ is two; $\xi_{R}R\operatorname{tr}\Xi$ is three, and it is the only relevant one; the two $\xi R\operatorname{tr}\Xi^{2}$ channels are four; $R\bar\xi\xi$ is five; $RF^{2}$ is six; the two curvature squares are four. Each dimension follows from $[R]=L^{-2}$ and from nothing else, and the statement that $\xi_{R}$ is the *only* relevant matter–curvature coupling is the statement that it is the only one whose dimension is below four. That is a fact about the measure's neutrality: if $\sqrt{|g|}$ carried a dimension, all nine would shift together and the "only relevant one" would be an accident of the shift.
+**What the check says about the ledger.** The companion articles' table of nine additions on a frame is a table of dimensions and not a list of options, and its integers are this table's powers at two derivatives to the $L^{-2}$: $\Lambda$ is dimension zero in the power-counting sense and one in the parameter count; $R$ is two; $\xi_{R}R\operatorname{tr}\Xi$ is three, and it is the only relevant one; the two $\xi R\operatorname{tr}\Xi^{2}$ channels are four; $R\bar\xi\xi$ is five; $RF^{2}$ is six; the two curvature squares are four. Each dimension follows from $[R]=L^{-2}$ and from nothing else, and the statement that $\xi_{R}$ is the *only* relevant matter–curvature coupling is the statement that it is the only one whose dimension is below four. That is a fact about the measure's neutrality: if $\sqrt{|g|}$ carried a dimension, all nine would shift together and the "only relevant one" would be an accident of the shift.
 
 **The gauge kinetic term, unchanged.** $\sum_{\imath m}G_{\imath m}G_{\jmath n}F_{a,\imath\jmath}F_{a,mn}$ has the dimension of $\mathcal L$'s gauge row with no factor from the measure, which is why the gauge coupling $g_{4}$ is dimensionless above $M_{\mathrm{VR}}$ and why the running is logarithmic. On a frame the $G$'s are dimensionless and the antisymmetrised derivative needs no Christoffel symbol, so nothing moves.
 
@@ -201,13 +201,13 @@ and the "constant" is the cosmological term. The two statements are one statemen
 
 **The four instances.** This article is the general case of four, and each takes one thing from it.
 
-[Minimal Coupling and the Total Action with the Standard Model](minimal-coupling-and-the-total-action-with-the-standard-model.html) takes the measure, the one-factor rule and the weight-one test that the $\theta$ term passes and the rest do not; and it is where the substitution is written as three rules because it needs no fourth — the fourth is the $\theta$ term's exception and it is stated here.
+[Minimal Coupling and the Total Action with the Primordial Model](minimal-coupling-and-the-total-action-with-the-primordial-model.html) takes the measure, the one-factor rule and the weight-one test, and adds nothing to them: the primordial content's measure is the same measure, and the article's nine-row ledger is the integrand's growth, not the integral's.
 
-[Minimal Coupling and the Total Action with the Primordial Model](minimal-coupling-and-the-total-action-with-the-primordial-model.html) takes the same three, and adds nothing to them: the primordial content's measure is the same measure, and the article's nine-row ledger is the integrand's growth, not the integral's.
-
-[Minimal Coupling at One Loop: The Standard Model on a Frame](minimal-coupling-at-one-loop-the-standard-model-on-a-frame-the-running-vacuum-and-the-trace.html) takes the dimension table, because the one-loop determinant's divergences are local counterterms of the terms this article dimensions, and $\Lambda$'s dimension is what decides that the quartic divergence is absorbed by $\Lambda$ and the quadratic one by $1/G$.
+[Minimal Coupling and the Total Action with the Standard Model](minimal-coupling-and-the-total-action-with-the-standard-model.html) takes the same three, and it is where the substitution is written as three rules because it needs no fourth — the fourth is the $\theta$ term's exception and it is stated here.
 
 [Minimal Coupling at One Loop: The Primordial Model on a Frame](minimal-coupling-at-one-loop-the-primordial-model-on-a-frame-the-curvature-potential-and-the-vacuum-energy.html) takes the zero-of-the-action section, because its vacuum-energy result is the statement that the one coefficient flat space cannot see is the one the phase fixes at zero classically and therefore measures entirely at one loop.
+
+[Minimal Coupling at One Loop: The Standard Model on a Frame](minimal-coupling-at-one-loop-the-standard-model-on-a-frame-the-running-vacuum-and-the-trace.html) takes the dimension table, because the one-loop determinant's divergences are local counterterms of the terms this article dimensions, and $\Lambda$'s dimension is what decides that the quartic divergence is absorbed by $\Lambda$ and the quadratic one by $1/G$.
 
 **What the article does not do.** It does not vary the frame: it writes the integral that a variation acts on and states the boundary the variation needs, and the functional whose frame variation is $\mathcal G_{\imath\jmath}$ is still absent, as *The Exact Gravitational Action* records. It does not choose a model, and it does not quantise: the path integral is named only where the phase is. It does not derive the GHY term's sign convention beyond the statement that the variation must vanish, and it does not treat a boundary with corners, where the GHY term acquires a joint contribution the corpus nowhere needs.
 

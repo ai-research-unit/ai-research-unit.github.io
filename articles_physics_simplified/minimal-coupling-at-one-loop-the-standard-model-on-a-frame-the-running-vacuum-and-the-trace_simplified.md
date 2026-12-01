@@ -19,7 +19,7 @@ Every mass is proportional to $v$, so $m_h^{2}/M_W^{2}=8\lambda/g^{2}$, $m_f/m_{
 
 ### 3. The shift has a critical value, and the two ends are both unusable
 
-$v^{2}(R)$ vanishes at $R_c=\lambda v^{2}/\xi=-\mu^{2}/\xi$: electroweak symmetry restored by curvature, in a de Sitter frame for $\xi>0$ and an anti-de Sitter one for $\xi<0$. Today's $R\sim H_0^{2}$ makes the relative shift $10^{-80}$; inflation's $R\sim H^{2}$ with $\xi\sim10^{4}$ makes it $10^{28}$ and puts the linearised relation outside its domain. The result is exact in the middle and meaningless at both ends, and the article says so rather than quoting the middle.
+$v^{2}(R)$ vanishes at $R_c=\lambda v^{2}/\xi=-\mu^{2}/\xi$: electroweak symmetry restored by curvature, in a de Sitter frame for $\xi>0$ and an anti-de Sitter one for $\xi<0$. Today's $R\sim H_0^{2}$ makes the relative shift $10^{-88}$; inflation's $R\sim H^{2}$ with $\xi\sim10^{4}$ makes it $10^{28}$ and puts the linearised relation outside its domain. The result is exact in the middle and meaningless at both ends, and the article says so rather than quoting the middle.
 
 ### 4. The structure survives the frame; only the masses move
 

@@ -39,7 +39,7 @@ At $\Xi=0$ and $F=0$ only the geometric term survives, so the vacuum's trace is 
 
 ### 6. The vacuum energy is a number with nothing to cancel it
 
-At the symmetric point only the scalars are massive, so $\rho_\Lambda^{(1)}=\frac{1}{64\pi^{2}}[15\mu_\Xi^{4}(\ln\frac{\mu_\Xi^{2}}{\mu^{2}}-\frac32)+(\mu_\Xi+4\mu_s)^{4}(\ln\frac{(\mu_\Xi+4\mu_s)^{2}}{\mu^{2}}-\frac32)]$, which at $\mu_\Xi^{1/2}\sim M_{\mathrm{VR}}\gtrsim250\ \mathrm{TeV}$ is $\approx\frac{1}{64\pi^{2}}M_{\mathrm{VR}}^{4}\approx6\times10^{18}\ \mathrm{GeV^{4}}$, or $2.5\times10^{65}$ times the measured density. The quartic divergence is absorbed by $\Lambda$ and the quadratic one by $1/G$, so the problem is not divergence but the finite remainder; and above VR the classical energy is exactly zero, so there is no classical term to cancel it against.
+At the symmetric point only the scalars are massive, so $\rho_\Lambda^{(1)}=\frac{1}{64\pi^{2}}[15\mu_\Xi^{2}(\ln\frac{\mu_\Xi}{\mu^{2}}-\frac32)+(\mu_\Xi+4\mu_s)^{2}(\ln\frac{\mu_\Xi+4\mu_s}{\mu^{2}}-\frac32)]$, which at $\mu_\Xi^{1/2}\sim M_{\mathrm{VR}}\gtrsim250\ \mathrm{TeV}$ is $\approx\frac{1}{64\pi^{2}}M_{\mathrm{VR}}^{4}\approx6\times10^{18}\ \mathrm{GeV^{4}}$, or $2.5\times10^{65}$ times the measured density. The quartic divergence is absorbed by $\Lambda$ and the quadratic one by $1/G$, so the problem is not divergence but the finite remainder; and above VR the classical energy is exactly zero, so there is no classical term to cancel it against.
 
 ### 7. The four gravitational coefficients are free in value and fixed in flow
 

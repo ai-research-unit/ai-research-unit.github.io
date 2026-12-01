@@ -118,7 +118,7 @@ $$
 \langle\operatorname{tr}\Xi\rangle=-\frac{2\xi_{R}R}{m_{1}^{2}(R)},
 $$
 
-which agrees with the tree result at $R=0$ and diverges as $R\to R_{c}$ from the other side, where the singlet's mass vanishes. The two one-loop effects therefore meet at the same place: the curvature that ends the phase is also the curvature at which the tree-level displacement stops being linear, and the linearisation's failure is the same failure the companion article records at $R\sim M_{\mathrm{VR}}^{2}$, in a sharper form.
+which agrees with the tree result at $R=0$ and diverges at the singlet's own zero, $R_{s}=-(\mu_{\Xi}+4\mu_{s})/(\xi_{1}+4\xi_{2})$, where $m_{1}^{2}(R)$ vanishes. That is **not** the same curvature as $R_{c}$: the fifteen traceless directions go massless at $-\mu_{\Xi}/\xi_{1}$ and the trace at $-(\mu_{\Xi}+4\mu_{s})/(\xi_{1}+4\xi_{2})$, and the two coincide only on the line $\mu_{s}\xi_{1}=\mu_{\Xi}\xi_{2}$ — a relation the content is free to break and generically does. So the phase has two boundaries and not one, the direction that ends the phase is decided by which arrives first, and the tree-level displacement's linearisation fails at $R_{s}$ regardless of where $R_{c}$ sits. That failure is the sharper form of the one the companion article records at $R\sim M_{\mathrm{VR}}^{2}$: the displacement's denominator becomes a function of the curvature before the curvature becomes large.
 
 ## The Running of the Three Coefficients
 
@@ -184,7 +184,7 @@ which is the sharpest form of the companion article's "the whole of the cosmolog
 **The number.** At the symmetric point the fifteen vectors and the four Dirac fields are massless, so the zero-point sum is the scalar sector's alone:
 
 $$
-\rho_{\Lambda}^{(1)}=\frac{1}{64\pi^{2}}\left[15\,\mu_{\Xi}^{4}\left(\ln\frac{\mu_{\Xi}^{2}}{\mu^{2}}-\frac32\right)+\left(\mu_{\Xi}+4\mu_{s}\right)^{4}\left(\ln\frac{\left(\mu_{\Xi}+4\mu_{s}\right)^{2}}{\mu^{2}}-\frac32\right)\right],
+\rho_{\Lambda}^{(1)}=\frac{1}{64\pi^{2}}\left[15\,\mu_{\Xi}^{2}\left(\ln\frac{\mu_{\Xi}}{\mu^{2}}-\frac32\right)+\left(\mu_{\Xi}+4\mu_{s}\right)^{2}\left(\ln\frac{\mu_{\Xi}+4\mu_{s}}{\mu^{2}}-\frac32\right)\right],
 $$
 
 and with the masses at the phase scale, $\mu_{\Xi}^{1/2}\sim M_{\mathrm{VR}}\gtrsim250\ \mathrm{TeV}=2.5\times10^{5}\ \mathrm{GeV}$ and the logarithms of order one, it is
@@ -240,7 +240,7 @@ The pattern in the table is the pattern of the whole migration: the *structural*
 3. **$a=11$**: $16+4\times11+15\times62=990$ and $990/90=11$, exact — in the corpus's $\frac{1}{90}$ normalisation, four times Duff's $\frac{1}{360}$, so the literature's value is $\frac{11}{4}$ and $a/c$ is unchanged. $\checkmark$
 4. **$c=\frac{11}{6}$**: $16+6\times4+12\times15=220$ and $220/120=\frac{11}{6}$, exact. $\checkmark$
 5. **The beta functions vanish at the conformal point**: each is proportional to $\xi-\frac16$, so $\beta_{\xi}(1/6)=0$ and $\beta_{\xi_{R}}(0)=0$. $\checkmark$
-6. **The critical curvature**: $m_{15}^{2}(R_{c})=0$ at $R_{c}=-\mu_{\Xi}/\xi_{1}$, and the singlet's mass there is $4\mu_{s}+\xi_{\mathrm{eff}}R_{c}$, which is not zero — so the breaking is along the traceless directions and not the singlet. $\checkmark$
+6. **The critical curvature**: $m_{15}^{2}(R_{c})=0$ at $R_{c}=-\mu_{\Xi}/\xi_{1}$, and the singlet's mass there is $m_{1}^{2}(R_{c})=4\mu_{s}+4\xi_{2}R_{c}$, not $4\mu_{s}+\xi_{\mathrm{eff}}R_{c}$: the displacement of $\mu_{\Xi}$ by $-\xi_{1}R_{c}$ cancels the $\xi_{1}R_{c}$ inside $\xi_{\mathrm{eff}}R_{c}$, and what survives is the $\xi_{2}$ part. It is not zero in general, so the breaking is along the traceless directions and not the singlet, and the singlet's own zero $R_{s}=-(\mu_{\Xi}+4\mu_{s})/(\xi_{1}+4\xi_{2})$ is a second boundary. $\checkmark$
 7. **The vacuum-energy ratio**: $\frac{1}{64\pi^{2}}\left(2.5\times10^{5}\right)^{4}=6.2\times10^{18}\ \mathrm{GeV^{4}}$, and $6.2\times10^{18}/2.5\times10^{-47}=2.5\times10^{65}$. $\checkmark$
 8. **Blindness survives quantisation**: the trace in $\operatorname{STr}$ is over the fibre's sixteen dimensions and the frame's four labels are contracted before the determinant is taken, so no frame index enters the multiplicity. $\checkmark$
 

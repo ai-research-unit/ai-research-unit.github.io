@@ -13,7 +13,7 @@ The hypothesis is that there are no elementary particles, only fields and their 
 
 The ontology is not new. Quantum field theory already holds that a particle is a pole of a propagator, that fields are primary, and that no object has a measured radius. What is new is only the second clause, that the flavours are rungs of a single tower, so that rung $n+1$ is built from the same medium as rung $n$. Everything below tests that clause and nothing else.
 
-The verdict can be given first. The ladder fails if its rungs are counted in mass. It works if they are counted in the square root of the mass: the steps then grow by a constant factor, and three rungs follow from two numbers. That is a reading of the spacings and no derivation of them, and the two are kept apart throughout.
+The verdict can be given first. The ladder fails if its rungs are counted in mass. It works if they are counted in the square root of the mass — but only as a coordinate: the two steps are then comparable and stand in a fixed ratio, three rungs follow from two numbers, and the ratio proves to be the phase of Koide's own parametrisation rather than a law of its own. That is a reading of the spacings and no derivation of them, and the two are kept apart throughout.
 
 ## Flavour Is a Level, Not a Charge
 
@@ -52,7 +52,7 @@ The naive form of the theory is therefore excluded, and it is worth saying so in
 
 The corpus's own algebra gives an independent warning. The biquaternion algebra is a field-first framework with a module and spin structures, and it has no dispersion relation. It cannot produce a ladder in any variable, because a ladder is dynamics and the algebra is kinematics. That is the same reason the corpus cannot count generations, recorded as a negative result in [The Number of Generations and the Biquaternion Algebra](the-number-of-generations-and-the-biquaternion-algebra.html).
 
-## The Ladder Works in the Square Root
+## The Ladder Works in the Square Root, and Only as a Coordinate
 
 Take the square root of the mass ratios, with rung 1 as the unit. Writing
 
@@ -76,7 +76,7 @@ $$
 \frac{44.589}{13.379}=3.3326 .
 $$
 
-The consecutive mass ratios fall by $12.3$; the steps in the square root grow by $3.3326$, which is $10/3$ to $0.02$ per cent. The second is the statement in which the two steps are comparable in size.
+The consecutive mass ratios fall by $12.3$; the steps in the square root grow by $3.3326$, which is $10/3$ to $0.02$ per cent. That nearness is not a second law, and the paragraph after the table shows what it is.
 
 | variable | first value | second value | the change |
 |---|---|---|---|
@@ -85,6 +85,14 @@ The consecutive mass ratios fall by $12.3$; the steps in the square root grow by
 | $\Delta\ln(m_i/m_1)$ | $5.332$ | $2.822$ | shrinks by $1.889$ |
 
 No column is constant, so the ladder is not an equal-spacing tower in any of these variables. That is the honest reading, and it moves the question from the spacing to the count.
+
+**What $3.3326$ is, and is not.** It is the phase, and not a second success. Writing the roots as $r_i=\mu+R\cos\left(\delta+2\pi i/3\right)$, the two steps are $\sqrt3R\sin\delta$ and $\sqrt3R\sin\left(\delta+120^{\circ}\right)$, so their ratio is
+
+$$
+\frac{r_3-r_2}{r_2-r_1}=\frac{\sqrt3}{2}\cot\delta-\frac12 ,
+$$
+
+with $R$ cancelled — blind to the spread of the rungs, and therefore to everything Koide's relation measures. Setting it to $10/3$ says $\delta=12.7305^{\circ}$; the measured phase is $12.7328^{\circ}$; the same phase read as the fraction $2/9$ is $12.7324^{\circ}$. One coordinate, three times, and the $2/9$ reading is five times closer. Nor can constancy be tested here: two intervals give one ratio, so "the steps grow by a constant factor" is true of every triple and excludes nothing. What is testable is equal steps, which requires $r_3=2r_2-r_1=27.76$ against the measured $58.97$, a factor $2.1$ out. **The ladder is a coordinate; what the theory adds is the count.**
 
 **The square root has a name in the coupling sector.** The mass of a fermion is its Yukawa coupling to the vacuum value, $y_f=\sqrt2\,m_f/v$, and the ratios above are the ratios of couplings, $\rho_i=y_i/y_1$, whose roots $\sqrt{\rho_i}$ are the rungs; a mass ratio is dimensionless, so its root is a number and not a half power of a unit. No wave equation enters their definition. The variable is chosen because the two steps are then in a constant ratio; that is a property of the measured spectrum and not a derivation.
 
@@ -126,11 +134,13 @@ with $\mu$ the mean of the three $\sqrt{\rho_i}$ and $\sigma$ their standard dev
 
 **Why it is not evidence for the ladder.** The ladder sets an interval between neighbouring rungs and places no condition on a combination of the three masses, so Koide's relation is neither derived here nor used here. It is a measured arithmetic on three numbers, and the corpus records it as one. The numeral $\tfrac23$ also appears in the model as a trace ratio of one to three, in [Charge Quantisation from the Fourth Line](charge-quantisation-from-the-fourth-line-one-trace-one-third.html), and the two are not the same statement: one is a dimension of a representation and the other a ratio of masses. That they coincide in value is recorded and not explained.
 
+**What it is, precisely.** It is the one measured statement that lets three rungs be described by two numbers, so the theory needs it and cannot derive it — that is the sense in which it is an input and not evidence for the ladder's dynamics. What it does not do is fix the phase: the closure constrains the *amplitude* of the triple, and the phase $\delta$ is the coordinate in which the spacing claim lives. A relation on the amplitude says nothing about whether the rungs are equally spaced.
+
 ## No Exact Closure
 
 **The square-root ladder fixes spacings and predicts no sum, so this article claims no exact numerical closure.** A ladder sets the interval between neighbouring rungs. It places no condition on a combination of three masses. Koide's relation, stated above, is the sharpest case of such a combination: two measured ratios land near a simple fraction, the ladder neither derives it nor uses it, and it is not counted here as evidence.
 
-**What the ladder gives is the growth of the steps and the count.** The two steps in the square root are $13.379$ and $44.589$, a growth of $3.3326$, and that growth is a property of the two spacings and of nothing else. *The Count Is Three* takes the count as measured. Those are the two things this article offers, and it stops there.
+**What the ladder gives is the growth of the steps and the count.** The two steps in the square root are $13.379$ and $44.589$, a growth of $3.3326$, and that growth is the phase of the triple — the coordinate Koide's parametrisation calls $\delta$ — and not a spacing law. *The Count Is Three* takes the count as measured. Those are the two things this article offers, and it stops there.
 
 No mass and no scale is predicted. The arithmetic on the spacings and the fits that fix the count for the charged leptons are kept in [Flavour Research: The Ladder Arithmetic](../articles_internal/flavour-research.html), so that this article carries the idea and not its calculus.
 
@@ -138,7 +148,7 @@ No mass and no scale is predicted. The arithmetic on the spacings and the fits t
 
 The ladder has three rungs, and the theory takes the count from the data. This is where the name comes from, and where the theory is most exposed.
 
-A count costs no parameter: a tower of three rungs is described by two numbers, a scale and a starting phase, so the three rungs contain one prediction, and nothing is fitted.
+**A count costs no parameter only if the closure is granted.** A triple of masses is three numbers; a tower described by a scale $\mu$, an amplitude and a phase carries three parameters, so the ladder by itself fixes nothing and predicts nothing. What reduces three numbers to two is the closure $\sigma=\mu$ — the amplitude tied to the scale, which is Koide's relation — and the data supply it to nine parts in a million while the ladder does not derive it. Grant the closure and three rungs follow from $\mu$ and the phase $\delta$ with no further fitting; withhold it and the tower is a reparametrisation of the three masses. That is the sharpest statement of what this theory owns, and it is why *Koide's Relation, Stated* is placed before it.
 
 Three is what the data answer. Three rungs reproduce the three measured masses, and every shorter count fails outright. No fourth rung can be added, because a closed ladder does not grow upward: extra rungs are squeezed between the ones already present, so a fourth rung would have to sit in a region already searched and already empty.
 
@@ -186,7 +196,7 @@ One thing temperature cannot do is change the count. At every temperature above 
 
 Three debts remain, and the theory is incomplete until they are paid.
 
-The first is a dispersion relation. A medium has $\omega(k)$, and a tower is the eigenvalue problem of that relation; without one the spectrum is undefined and the rung count is not a well-posed question. The second is a composition rule that produces the constant step from its own structure and explains why the rungs are equally spaced in phase. The third is a width rule: *Flavour Is a Level, Not a Charge* settles rung 1 by conservation, and the theory must also say why rungs 2 and 3 have the widths they have, which for the charged leptons is the fifth-power law of [An Introduction to Flavour](an-introduction-to-flavour.html).
+The first is a dispersion relation. A medium has $\omega(k)$, and a tower is the eigenvalue problem of that relation; without one the spectrum is undefined and the rung count is not a well-posed question. The second is a composition rule: something in the dynamics that fixes the phase $\delta$, and, if the closure is to be more than an input, that makes $\sigma=\mu$ an attractor rather than a coincidence. A constant step is not the thing to derive, because with three rungs there is one step ratio and every triple has one. The third is a width rule: *Flavour Is a Level, Not a Charge* settles rung 1 by conservation, and the theory must also say why rungs 2 and 3 have the widths they have, which for the charged leptons is the fifth-power law of [An Introduction to Flavour](an-introduction-to-flavour.html).
 
 The corpus supplies exactly the ontology this theory wants, and none of the dynamics. The biquaternion algebra is field-first: a module, spin structures, no points. It has no dispersion relation, because it is kinematics. The first debt is therefore one the corpus cannot pay, and claiming otherwise would be the one unrecoverable error available here.
 
@@ -199,16 +209,16 @@ What the theory does not owe is a derivation of three. Three is what the charged
 | why flavour is not a charge | explained by the model's structure, *Flavour Is a Level, Not a Charge* |
 | why rung 1 is stable | explained by conservation, *Flavour Is a Level, Not a Charge* |
 | why the naive mass ladder fails | quantified, *The Ladder Fails in Mass* |
-| the square-root variable | chosen because the two steps are then in the ratio $10/3$; not derived, *The Ladder Works in the Square Root* |
-| an exact numerical closure | none claimed, *No Exact Closure* |
+| the square-root variable | chosen because the two steps are then in the ratio $10/3$, which is the phase $\delta$ and not a second measurement; not derived, *The Ladder Works in the Square Root* |
+| an exact numerical closure | measured and used as the input that buys the count; not derived, *Koide's Relation, Stated* |
 | Koide's relation | stated, measured, not derived, *Koide's Relation, Stated* |
 | why this tower counts three | measured, not derived, *The Count Is Three* |
 | why no fourth rung is added | the ladder is closed, *The Count Is Three* |
-| a derivation of the square-root step | absent |
-| a derivation of the scale and phase | absent |
+| a derivation of the phase $\delta$ | absent; the step ratio $10/3$ is that phase |
+| a derivation of the scale $\mu$ | absent |
 | a derivation of any quark mass | absent |
 
-The square-root ladder reproduces the spacings of one tower and derives nothing further. What the theory adds is the count: rungs of one tower, spaced in the square root of the mass ratio, with the count fixed by measurement and not by principle.
+The square-root ladder reproduces the spacings of one tower and derives nothing further, and it is a coordinate rather than a tower: the step ratio is the phase $\delta$ of the triple, so the ladder is the phase reading of Koide's own parametrisation. What the theory adds is the count: rungs of one tower, spaced in the square root of the mass ratio, with the count fixed by measurement and not by principle.
 
 The scope is equally plain. The quantum numbers of one generation are derived, in the classification article. The three copies and every flavour-breaking parameter are input, here. The theory adds a reading of the second and not a derivation of it.
 
@@ -238,6 +248,8 @@ Every number below was recomputed from the measured masses before it was written
 | the ladder against integer quanta | $2$ and $3$ | off by $207$ and $3477$ |
 | the gaps in the square root | $14.379-1$, $58.968-14.379$ | $13.379$, $44.589$ |
 | the step ratio in the square root | $44.589/13.379$ | $3.3326$, against $10/3$ by $0.02\%$ |
+| the step ratio as a phase | $\frac{\sqrt3}{2}\cot\delta-\frac12$ at the fitted $\delta$ | $3.332\,62$; $10/3$ needs $\delta=12.7305^{\circ}$ |
+| equal steps, if the ladder were an equal-spacing tower | $2\sqrt{\rho_2}-\sqrt{\rho_1}$ against $\sqrt{\rho_3}$ | $27.76$ against $58.97$ |
 | the logarithmic steps | $\ln 206.77$, $\ln 16.82$ | $5.332$, $2.823$ |
 | the thermal ratio at $1.76\times10^{12}$ K | $e^{-(m_\mu-m_e)c^2/k_BT}$ | $0.501$ |
 | the thermal ratio at $2.97\times10^{13}$ K | $e^{-(m_\tau-m_e)c^2/k_BT}$ | $0.500$ |
