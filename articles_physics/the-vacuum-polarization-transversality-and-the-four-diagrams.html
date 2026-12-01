@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Vacuum Polarization: Transversality and the Four Diagrams — Biquaternion Universe</title>
+  <meta name="description" content="The claim. The one-loop correction to the gauge field&#x27;s two-point function looks like a tensor with every structure the momenta and the metric allow…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-vacuum-polarization-transversality-and-the-four-diagrams"><strong>The Vacuum Polarization: Transversality and the Four Diagrams</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-vacuum-polarization-transversality-and-the-four-diagrams_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> The one-loop correction to the gauge field's two-point function looks like a tensor with every structure the momenta and the metric allow; gauge invariance reduces it to one number, and the number is what the coefficient is made of. This article states the reduction, lists the four diagrams that produce the number, computes the gauge and ghost sectors, and shows that the ghost's sign is the one place a reader is likely to lose the $\frac{11}{3}$.</p>
+<p><strong>The standing.</strong> Standard theory in the corpus's notation. The only framework content is the notation itself and the statement that this computation, being a dimensional-regularisation computation, is not an object of the algebra — <a href="the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html">the counterterm article</a>'s scheme paragraph applies here without change.</p>
+<p><strong>What is computed and what is quoted.</strong> The transversality theorem is derived. The gauge-plus-ghost coefficient is computed in the Feynman gauge and quoted as one number, $-\frac53C_A$ in the normalisation $\Pi^{\mu\nu}=\frac{g^{2}}{16\pi^{2}}\delta_{ab}(q^{2}g^{\mu\nu}-q^{\mu}q^{\nu})\pi/\bar\epsilon$. The matter diagrams are <a href="the-fermion-and-scalar-loops-weyl-dirac-majorana-and-the-count-of-states.html">the next article</a>'s, and the assembly is <a href="assembling-the-coefficient-a-check-ladder-that-is-not-self-certifying.html">the one after</a>'s. What this article refuses to do is attribute a definite fraction of the $\frac{11}{3}$ to the three-gluon loop, a definite fraction to the seagull, and a definite fraction to the ghost: those attributions move under a change of gauge and under a change of intermediate bookkeeping, and only the sum is invariant.</p>
+<h2 id="the-object">The Object</h2>
+<p><strong>The two-point function.</strong> Write the gauge field's one-loop self-energy as $\Pi^{\mu\nu}_{ab}(q)$, the sum of the one-particle-irreducible diagrams with two external gauge legs, external momentum $q$, and colour indices $a,b$. The full propagator is the inverse of the tree-level operator plus this correction, so the correction's divergent part is what a field-strength counterterm must cancel.</p>
+<p><strong>The structures available.</strong> Lorentz invariance and the conservation of the external current allow only two tensors built from $q$ and the metric, $q^{\mu}q^{\nu}$ and $q^{2}g^{\mu\nu}$; colour invariance allows only $\delta_{ab}$ for a simple group, since the only invariant two-index tensor is the Killing form. Hence</p>
+<p>$$
+\Pi^{\mu\nu}_{ab}(q)=\delta_{ab}\left[\left(q^{2}g^{\mu\nu}-q^{\mu}q^{\nu}\right)\Pi(q^{2})+q^{\mu}q^{\nu}\,\Pi_{\mathrm{long}}(q^{2})\right],
+$$</p>
+<p>with two scalar functions, not eleven.</p>
+<p><strong>Gauge invariance fixes the second.</strong> The Slavnov–Taylor identity — the Ward identity of the gauge symmetry, in the form that survives the gauge fixing — states</p>
+<p>$$
+q_{\mu}\Pi^{\mu\nu}_{ab}(q)=0 ,
+$$</p>
+<p>and applying $q_\mu$ to the decomposition gives $q^{\nu}q^{2}\Pi_{\mathrm{long}}=0$, so $\Pi_{\mathrm{long}}=0$ for $q^{2}\neq0$. The whole one-loop self-energy is therefore one function of one variable:</p>
+<p>$$
+\boxed{\;\Pi^{\mu\nu}_{ab}(q)=\delta_{ab}\left(q^{2}g^{\mu\nu}-q^{\mu}q^{\nu}\right)\Pi(q^{2})\;}
+$$</p>
+<p><strong>What transversality means physically.</strong> A term proportional to $q^{\mu}q^{\nu}$ in the self-energy is, after the propagator is resummed, a shift of the gauge field's mass: the gauge field would acquire a mass term of the form $\frac12m^{2}A^{2}$ with $m^{2}\propto\Pi_{\mathrm{long}}(0)$. Transversality is the statement that the mass stays zero, and it is not automatic: it is a consequence of the symmetry, and a regulator that breaks the symmetry breaks it. That is the sharpest reason <a href="the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html">the counterterm article</a> uses dimensional regularisation, and the sharpest reason a cutoff computation of this diagram has to restore the identity by hand before it can quote a coefficient.</p>
+<p><strong>Why the divergence does not depend on the external momentum.</strong> The pole is a property of the loop integral's ultraviolet region, where $k\gg q$; in that region the integrand is the same for every $q$, so the residue is $q$-independent and multiplies the transverse tensor. That is why one number, and not a function, is what a counterterm needs.</p>
+<h2 id="the-four-diagrams">The Four Diagrams</h2>
+<p><strong>The list.</strong> At one loop the gauge two-point function is the sum of four diagrams, grouped by what runs in the loop:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>diagram</th>
+<th>loop content</th>
+<th>group weight</th>
+<th>computed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>three-gluon</td>
+<td>one gauge field, two three-point vertices</td>
+<td>$C_A$</td>
+<td>here, as part of a sum</td>
+</tr>
+<tr>
+<td>seagull</td>
+<td>one gauge field, one four-point vertex</td>
+<td>$C_A$</td>
+<td>here, as part of a sum</td>
+</tr>
+<tr>
+<td>ghost</td>
+<td>the Faddeev–Popov field, two ghost–gauge vertices</td>
+<td>$C_A$</td>
+<td>here, as part of a sum</td>
+</tr>
+<tr>
+<td>matter</td>
+<td>fermion or scalar, two gauge vertices</td>
+<td>$T_R$</td>
+<td><a href="the-fermion-and-scalar-loops-weyl-dirac-majorana-and-the-count-of-states.html">the next article</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>Three carry $C_A$ and one carries the matter index. That split is the origin of the formula's shape: the gauge sector's contribution is proportional to the adjoint's Casimir, the matter sector's to the index of whatever it is that runs.</p>
+<p><strong>Why a four-point vertex appears in a two-point function.</strong> The seagull has one vertex and one loop: both external legs and both loop legs meet at a single point. It exists because the gauge field's self-interaction includes a four-point term, and it is <em>required</em>: the Ward identity that makes the sum transverse is an identity between the three-point vertex, the propagator and the four-point vertex, and dropping the seagull breaks it. A computation that keeps only the three-gluon loop gets a non-transverse result and, if it projects naively, a wrong coefficient.</p>
+<p><strong>What the seagull is in dimensional regularisation.</strong> The seagull's loop integral is $\propto\int d^{d}k/k^{2}$ with no mass and no external momentum in the denominator: a scaleless integral, which dimensional regularisation sets to zero. Its contribution is therefore <em>zero</em> in this scheme, and the transversality of the remaining sum is automatic. This is a feature of the scheme and not of the physics: in a cutoff the same diagram is nonzero, its value is proportional to the cutoff squared, and it cancels a non-transverse piece of the three-gluon loop proportional to the same power. A reader who takes the vanishing as evidence that the diagram does not matter will be surprised by every cutoff computation in the literature.</p>
+<p><strong>The three-gluon loop, in one paragraph.</strong> Its numerator is built from two three-gluon vertices, each a sum of three momentum-and-index terms; the Dirac-like algebra is replaced by the colour algebra $\propto C_A\delta_{ab}$; and the integral reduces, after Feynman parametrisation and the $d$-dimensional momentum shift, to the standard scalar integrals $\int d^{d}k/(k^{2})^{n}((k+q)^{2})^{m}$. Only the $n=m=1$ integral diverges at $d=4$, and its pole is $\frac{1}{\bar\epsilon}$ times a rational number. The rational number is what the computation produces; the pole is what survives.</p>
+<p><strong>The ghost loop, and the one sign that matters.</strong> The Faddeev–Popov field is a complex scalar in the adjoint — two real components per generator, thirty real components at $\mathrm{SU}(4)$ — but it is <em>anticommuting</em>. Two facts about its loop therefore have to be kept apart:</p>
+<ul>
+<li><strong>complex</strong>: a complex scalar's loop is the loop of two real scalars, so a complex adjoint scalar contributes $-\frac13C_A$ to the coefficient, twice the $-\frac16C_A$ of a real adjoint;</li>
+<li><strong>anticommuting</strong>: a closed loop of a fermionic field carries an extra minus relative to a bosonic one, the same minus that makes a fermion loop screen;</li>
+<li><strong>one momentum</strong>: the ghost-gluon vertex is $gf^{abc}k^{\mu}$ — <em>one</em> power of momentum, where a scalar's $ig(2k+q)^{\mu}$ carries the sum of the two momenta at the vertex — and the projected coefficient is therefore half a scalar's.</li>
+</ul>
+<p>The product of the three is $(+2)\times(-1)\times(\frac12)=-1$: the ghost contributes $+\frac16C_A$ where a <em>real</em> adjoint scalar contributes $-\frac16C_A$, and $+\frac16$ against a complex adjoint scalar's $-\frac13$. It therefore adds to the antiscreening instead of screening, at half a scalar's rate. In the coefficient this is the statement that the ghost enters with the gluon's sign and half a scalar's size: an attribution that gives the ghost $+\frac16C_A$ and the gauge side the remaining $\frac{21}{6}C_A$ — of which $\frac32$ is the three-gluon loop and $2$ the vertex and field strength — is the conventional one, and like every other split of the $\frac{11}{3}$ it is a bookkeeping choice rather than a measurement. The sign and the total are the physics; the split is not. A reader who drops the ghost's minus and keeps its size — "a scalar, so it screens, at half strength" — obtains $\frac{10}{3}C_A$ in place of $\frac{11}{3}C_A$, and pure Yang–Mills fails its own check at $\mathrm{SU}(3)$: $10$ in place of $11$. A reader who also forgets the half, treating the ghost as a full complex adjoint scalar, obtains $\frac{19}{6}C_A$ and $9.5$.</p>
+<p><strong>The general rule behind the two facts.</strong> A closed loop contributes $(-1)^{2s}$ times the trace over the field's components, where $s$ is the spin: $+1$ for a scalar, $+1$ for a vector after the physical polarisations are counted, and $-1$ for a spinor. The ghost is a scalar with spinor statistics — the Faddeev–Popov determinant is a determinant, which is a fermionic object — and that mismatch is exactly what the two bullets above record. It is also why the corpus's census does not count the ghost at all: the thirty of the connections are the gauge field's two polarisations per generator, and the ghost's thirty real components are a bookkeeping device that leaves no on-shell state. <a href="the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html">The content article</a> states the same exclusion from the census's side.</p>
+<h2 id="the-gauge-sectors-number">The Gauge Sector's Number</h2>
+<p><strong>The result.</strong> In the Feynman gauge, with $\pi$ defined by $Z_{3}=1-\pi a$ and $a=\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}$,</p>
+<p>$$
+\pi_{\text{gauge+ghost}}=-\frac{5}{3}C_{A} .
+$$</p>
+<p>The sign is the physics: a negative $\pi$ means the gauge sector makes the coupling fall, which is antiscreening. The magnitude is what three diagrams and a symmetry produce between them.</p>
+<p><strong>Where the $-\frac53$ sits relative to the coefficient.</strong> <a href="the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html">The counterterm article</a> derived $b_{0}=2C_{A}-\pi$, so the gauge sector's contribution to the coefficient is</p>
+<p>$$
+2C_{A}-\left(-\frac{5}{3}C_{A}\right)=\frac{11}{3}C_{A} ,
+$$</p>
+<p>which is the gauge row of <a href="the-one-loop-coefficient-one-formula-four-inputs-and-the-groups-it-serves.html">the hub's table</a>. The $2C_A$ is not part of the self-energy: it is the vertex's and the field strength's share, and this article's number is deliberately the smaller one.</p>
+<p><strong>Why the split inside $-\frac53$ is not quoted.</strong> Write $\pi_{\text{gauge+ghost}}=\pi_{3g}+\pi_{\text{seagull}}+\pi_{\text{ghost}}$. In dimensional regularisation $\pi_{\text{seagull}}=0$; in a cutoff it is nonzero and cancels against $\pi_{3g}$'s non-transverse part; in the background-field gauge the attribution changes again, because there the external leg's wavefunction is renormalised by a different combination. Three schemes, three splits, one sum. A numerical split would therefore be a statement about a scheme presented as a statement about the theory, and this article does not make it.</p>
+<p><strong>The gauge parameter.</strong> $Z_{3}$ depends on the gauge parameter $\xi$: the transverse self-energy in a general $R_\xi$ gauge carries a $\xi$-dependent piece. The beta function does not, because the vertex and ghost constants carry the opposite dependence and $b_{0}=2C_{A}-\pi$ is a sum of two $\xi$-dependent quantities whose dependence cancels. This is the reason the corpus quotes $b_0$ and never a self-energy: the first is a physical number, the second is a scheme's intermediate.</p>
+<h2 id="what-the-reduction-buys">What the Reduction Buys</h2>
+<p><strong>One number instead of many.</strong> Four Lorentz structures, each with its own momentum dependence, would be four functions of $q^{2}$; transversality and simplicity leave one. The reduction is the reason a one-loop coefficient can be computed, quoted and reused rather than recomputed for each model.</p>
+<p><strong>One check that costs nothing.</strong> Because the transverse projection is the identity's consequence, any candidate coefficient can be tested by asking whether the associated self-energy is transverse. A computation that fails transversality has made an algebra error or dropped the seagull, and the test catches it without a second diagram.</p>
+<p><strong>One warning that matters for the corpus.</strong> The number this article quotes is $-\frac53C_A$ and the number the corpus's coefficient needs is $+\frac{11}{3}C_A$; both are right, and a reader who conflates them will think the corpus's $\frac{34}{3}$ is off by a factor. The next two articles are the ones that put them together.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>The tensor count.</strong> Two Lorentz structures, one colour structure, and transversality kills one Lorentz structure: one function.</li>
+<li><strong>The Ward identity.</strong> $q_{\mu}(q^{2}g^{\mu\nu}-q^{\mu}q^{\nu})=q^{\nu}q^{2}-q^{2}q^{\nu}=0$: the transverse tensor is annihilated identically, so the surviving term is the one the identity permits.</li>
+<li><strong>The ghost's sign.</strong> A complex anticommuting loop has one minus; it adds to antiscreening, and giving it a scalar's sign instead gives $3C_A$ — $9$ at $\mathrm{SU}(3)$ — in place of $\frac{11}{3}C_A$ — $11$: a check that fails loudly.</li>
+<li><strong>The gauge coefficient.</strong> $\pi_{\text{gauge+ghost}}=-\frac53C_A$; $b_{0}=2C_A-\pi=\frac{11}{3}C_A$ at $C_A=3$ gives $11$.</li>
+<li><strong>The seagull.</strong> Scaleless in dimensional regularisation, nonzero in a cutoff, required by the Ward identity in both: the three statements are consistent and the article states them separately.</li>
+<li><strong>The matter's absence.</strong> $\pi$ as quoted contains no $T_R$: the matter diagrams are the next article's, and the corpus's check that they are missing is that the QED limit of this article's number is zero.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The gauge field's one-loop self-energy is one function of one variable, because gauge invariance forbids the longitudinal part and simplicity forbids a second colour structure. The function is a sum of four diagrams; three carry $C_A$ and one carries the matter index; and the gauge-plus-ghost sum is $-\frac53C_A$ in the Feynman gauge, with the ghost's anticommuting sign making it add rather than subtract.</p>
+<p>The self-energy's $-\frac53C_A$ and the coefficient's $+\frac{11}{3}C_A$ differ by $2C_A$, which the vertex and the field strength supply. That difference is the article's most useful sentence: it is why a self-energy is not a beta function, why QED's is, and why the corpus's $\frac{34}{3}$ is not off by a factor of two.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Pi^{\mu\nu}_{ab}(q)$</td>
+<td>the one-loop gauge self-energy</td>
+</tr>
+<tr>
+<td>$\Pi(q^{2})$</td>
+<td>its single transverse function</td>
+</tr>
+<tr>
+<td>$\pi$</td>
+<td>the coefficient of $1/\bar\epsilon$ in $\Pi$, in units of $\frac{g^{2}}{16\pi^{2}}$; $Z_3=1-\pi a$</td>
+</tr>
+<tr>
+<td>$\pi_{3g},\pi_{\text{seagull}},\pi_{\text{ghost}}$</td>
+<td>the three gauge-sector pieces, scheme-dependent individually</td>
+</tr>
+<tr>
+<td>$\xi$</td>
+<td>the gauge parameter of $R_\xi$; $\xi=1$ is Feynman gauge</td>
+</tr>
+<tr>
+<td>$C_A$</td>
+<td>the adjoint Casimir, the weight of all three gauge-sector diagrams</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html">The Beta Function as the Residue of a Counterterm</a>. $b_0=-2c$ and $b_0=2C_A-\pi$.</li>
+<li><a href="the-fermion-and-scalar-loops-weyl-dirac-majorana-and-the-count-of-states.html">The Fermion and Scalar Loops</a>. The fourth diagram.</li>
+<li><a href="assembling-the-coefficient-a-check-ladder-that-is-not-self-certifying.html">Assembling the Coefficient</a>. The sum, and the checks it must pass.</li>
+<li><a href="the-yang-mills-path-integral-and-the-faddeev-popov-procedure-in-biquaternionic-form.html">The Yang–Mills Path Integral and the Faddeev–Popov Procedure</a>. Where the ghost field comes from.</li>
+<li><a href="the-schwinger-dyson-equations-and-the-ward-takahashi-identities-in-biquaternionic-form.html">The Schwinger–Dyson Equations and the Ward–Takahashi Identities</a>. The identity used here, in general form.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

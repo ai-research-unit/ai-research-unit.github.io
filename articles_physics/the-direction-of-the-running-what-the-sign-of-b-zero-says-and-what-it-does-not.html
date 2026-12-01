@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Direction of the Running: What the Sign of $b_0$ Says, and What It Does Not — Biquaternion Universe</title>
+  <meta name="description" content="The claim. The sign of fixes the direction of the running and nothing else. Positive means falls as the scale rises — asymptotic freedom — and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-direction-of-the-running-what-the-sign-of-math0-says-and-what-it-does-not"><strong>The Direction of the Running: What the Sign of $b_0$ Says, and What It Does Not</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-direction-of-the-running-what-the-sign-of-b-zero-says-and-what-it-does-not_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> The sign of $b_0$ fixes the <em>direction</em> of the running and nothing else. Positive $b_0$ means $g$ falls as the scale rises — asymptotic freedom — and equivalently that it grows as the scale falls. Negative $b_0$ means the opposite. Neither sign says whether the theory confines, where the coupling becomes strong, or what the spectrum is. This article states the direction, works out why the sign comes out as it does from the competition between the gauge sector and the matter, and then draws the boundary of the inference sharply, because the boundary is where the corpus's most quoted sentence lives.</p>
+<p><strong>Why the article exists.</strong> "Asymptotically free, therefore not confining" and its converse appear in several articles, and the inference is not one step. <a href="the-primordial-coupling.html">The primordial coupling</a> asserts the first for $\mathrm{SU}(4)$; <a href="asymptotic-freedom-and-the-running-of-the-strong-coupling.html">the asymptotic-freedom article</a> works the $\mathrm{SU}(3)$ case where the same sign produces confinement. A reader is entitled to see the two reconciled rather than asserted, and to see which of them follows from $b_0$ alone.</p>
+<p><strong>The standing.</strong> A sign, three coefficients, and one inequality. Nothing here is beyond the one-loop formula; the limits of the inference are the article's real content.</p>
+<h2 id="the-sign-from-the-formula">The Sign, From the Formula</h2>
+<p><strong>The one-line statement.</strong> With $\mu\,dg/d\mu=dg/d\ln\mu=-\frac{g^{3}}{16\pi^{2}}b_0$,</p>
+<p>$$
+b_0&gt;0\iff\frac{dg}{d\ln\mu}&lt;0\iff\frac{dg^{2}}{d\ln\mu}&lt;0,
+$$</p>
+<p>and the reverse for $b_0&lt;0$. The first line is asymptotic freedom; the second is the behaviour the older literature calls infrared slavery, meaning the coupling grows toward long distances. Written for $g^{2}$ directly, the ladder is</p>
+<p>$$
+\mu\frac{dg^{2}}{d\mu}=2g\,\mu\frac{dg}{d\mu}=-\frac{b_{0}}{8\pi^{2}}g^{4},
+$$</p>
+<p>the same statement with the loop factor $1/8\pi^{2}=0.01266$ made explicit.</p>
+<p><strong>Where the sign comes from.</strong> $b_0=\frac{11}{3}C_A-\frac43T_RN_f-\frac16T_Sn_s$ is a ledger with one positive entry and two negative ones. The positive entry is the gauge sector's antiscreening: the gluon's own loop and the ghost's make the vacuum <em>magnify</em> the charge seen from far away, so the effective coupling grows at long distance. The negative entries are the matter's screening: a fermion or scalar loop polarises the charge away, as in electrodynamics.</p>
+<p><strong>Who wins.</strong> The gauge term is proportional to $C_A$ — the adjoint Casimir, $N$ at $\mathrm{SU}(N)$ — and does not care how much matter there is. The matter terms grow with the content. A group with large $C_A$ and little matter is asymptotically free; enough matter turns the sign around. The edge is</p>
+<p>$$
+N_f&lt;\frac{11}{2}C_A-\frac14T_Sn_s ,
+$$</p>
+<p>derived in <a href="assembling-the-coefficient-a-check-ladder-that-is-not-self-certifying.html">the assembly article</a>. The number depends on the scalar content, and the corpus's two cases differ: $21$ Dirac flavours at $\mathrm{SU}(4)$ with the Hermitian $\mathbf{15}\oplus\mathbf{1}$ ($T_Sn_s=4$), $22$ at $\mathrm{SU}(4)$ with no scalars, and $16.5$ at $\mathrm{SU}(3)$ with none -- the last being the textbook value, and the one that is not comparable to the first two without the parenthetical.</p>
+<p><strong>The five cases the corpus uses.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>theory</th>
+<th>content</th>
+<th>$b_0$</th>
+<th>direction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>primordial $\mathrm{SU}(4)$</td>
+<td>4 Dirac, one Hermitian $\mathbf{15}\oplus\mathbf{1}$</td>
+<td>$+\frac{34}{3}$</td>
+<td>asymptotically free</td>
+</tr>
+<tr>
+<td>$\mathrm{SU}(3)$, 6 Dirac</td>
+<td>quarks</td>
+<td>$+7$</td>
+<td>asymptotically free</td>
+</tr>
+<tr>
+<td>$\mathrm{SU}(2)_L$</td>
+<td>6 Dirac doublets, one complex doublet</td>
+<td>$+\frac{19}{6}$</td>
+<td>asymptotically free</td>
+</tr>
+<tr>
+<td>$\mathrm{U}(1)_Y$</td>
+<td>hypercharge-weighted, GUT normalisation</td>
+<td>$-\frac{41}{10}$</td>
+<td>not asymptotically free</td>
+</tr>
+<tr>
+<td>$\mathrm{U}(1)_{\mathrm{em}}$</td>
+<td>one Dirac</td>
+<td>$-\frac43$</td>
+<td>not asymptotically free</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-the-sign-buys">What the Sign Buys</h2>
+<p><strong>One: the direction, and with it the end of the line where the pole sits.</strong> Integrating the one-loop equation gives</p>
+<p>$$
+\frac{1}{g^{2}(\mu)}=\frac{1}{g^{2}(\mu_0)}+\frac{b_0}{8\pi^{2}}\ln\frac{\mu}{\mu_0},
+$$</p>
+<p>so for $b_0&gt;0$ the reciprocal $1/g^{2}$ decreases as $\mu$ <em>decreases</em> and the line crosses zero somewhere below $\mu_0$: the coupling diverges in the infrared extrapolation. For $b_0&lt;0$ the same line crosses zero above $\mu_0$: the Landau pole is in the ultraviolet. The sign of $b_0$ therefore decides not only which way the coupling goes but which end of the line is a boundary. <a href="the-pole-at-seventeen-gev-and-why-the-phase-does-not-confine.html">The pole article</a> computes both ends for the corpus's numbers.</p>
+<p><strong>Two: the existence of a perturbative window at high energy.</strong> Positive $b_0$ means that at sufficiently high scales the coupling is small and the loop expansion improves with energy. That is what makes a computation at $M_X$ or $M_P$ legitimate while one at the phase boundary is only barely so. The corpus uses this in the opposite direction from the usual worry: its least trustworthy scale is the <em>lowest</em> one.</p>
+<p><strong>Three: a one-line answer to "does the force get stronger or weaker?"</strong> — which is what "asymptotically free" is for, and all it is for.</p>
+<h2 id="what-the-sign-does-not-buy">What the Sign Does Not Buy</h2>
+<p><strong>One: confinement.</strong> This is the inference to refuse. $b_0&lt;0$ does not imply confinement — electrodynamics has $b_0=-\frac43$ and does not confine — and $b_0&gt;0$ does not forbid it: $\mathrm{SU}(3)$ has $b_0=7$ and confines. Confinement is a statement about the spectrum and the potential between static charges at long distance; it requires the coupling to become strong <em>and</em> the dynamics to do something at strong coupling. The coefficient says only that the coupling grows in the infrared; what it grows into is not in the coefficient.</p>
+<p>The confusion is easy to see once stated: $\mathrm{SU}(3)$ is asymptotically free <em>and</em> confining because the same sign does both jobs at the two ends of the line. So "asymptotically free" cannot be the reason a theory fails to confine, and it cannot be the reason it confines either — it is a statement about the ultraviolet end only.</p>
+<p><strong>Two: the scale at which the coupling becomes strong.</strong> The line's slope is $b_0/8\pi^{2}$ and its intercept is a measurement. The sign fixes the slope's sign; the intercept fixes where the line hits a given value. Neither alone gives a scale. That is why the corpus's $17\ \mathrm{GeV}$ pole is a computation from an imported $g_4^{2}(M_X)$ and not a consequence of $b_0&gt;0$.</p>
+<p><strong>Three: the absence of a fixed point at two loops.</strong> $b_0&gt;0$ says the one-loop line runs to zero; a two-loop term can produce a fixed point at $g^{*2}=-16\pi^{2}b_0/b_1$ if $b_1$ has the opposite sign, and <a href="the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html">the second-coefficient article</a> computes where those sit in the corpus's groups. The one-loop sign is not the whole flow.</p>
+<p><strong>Four: anything about the mass spectrum, the phase structure, or the potential.</strong> $b_0$ is a property of the gauge sector's vacuum polarisation. The corpus's phase ends at $M_{\mathrm{VR}}$ because a scalar potential's minimum moves, which is a fact about $V(\Xi)$, not about the running.</p>
+<h2 id="the-corpuss-two-sentences-reconciled">The Corpus's Two Sentences, Reconciled</h2>
+<p><strong>"Asymptotically free, therefore no confinement above $M_{\mathrm{VR}}$."</strong> The inference is valid here, but not because asymptotic freedom forbids confinement. It is valid because the phase <em>ends</em> — at $M_{\mathrm{VR}}$ the group and the content change, so the $\mathrm{SU}(4)$ line is not the theory's line below that scale — and because at the boundary the coupling is small: $g_4^{2}=0.730$, so $g_4^{2}/16\pi^{2}=0.0046$ and one-loop perturbation theory is good to a few per cent. Two facts, neither of them the sign alone: the boundary exists, and the coupling is small there. <a href="the-pole-at-seventeen-gev-and-why-the-phase-does-not-confine.html">The pole article</a> makes the second quantitative.</p>
+<p><strong>"$\mathrm{SU}(3)$ confines."</strong> True, and it is a statement about the low-energy theory, not about $b_0=7$. The corpus quotes it as the contrast case: the same arithmetic, a different fate, because the theory exists at the scale where the coupling is strong.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>The sign.</strong> $b_0&gt;0\Rightarrow dg/d\ln\mu&lt;0$ and $dg^{2}/d\ln\mu&lt;0$ ✓.</li>
+<li><strong>The $g^{2}$ form.</strong> $\mu\,dg^{2}/d\mu=2g\,\mu\,dg/d\mu=-b_0g^{4}/8\pi^{2}$ ✓.</li>
+<li><strong>The ledger.</strong> $\frac{11}{3}C_A$ against $\frac43T_RN_f+\frac16T_Sn_s$, with $C_A=N$ at $\mathrm{SU}(N)$ ✓.</li>
+<li><strong>The edge.</strong> $N_f=\frac{11}{2}C_A-\frac14T_Sn_s$: $16.5$ at $\mathrm{SU}(3)$ with no scalars, $22$ at $\mathrm{SU}(4)$ with none, $21$ at $\mathrm{SU}(4)$ with $T_Sn_s=4$ ✓.</li>
+<li><strong>Electrodynamics.</strong> $b_0=-\frac43$, $g^{2}$ rises with energy: $e^{2}$ from $0.0917$ at zero momentum to $0.0975$ at $M_Z$ ✓.</li>
+<li><strong>$\mathrm{SU}(3)$.</strong> $b_0=7$, $g_s^{2}$ falls from $5.91$ at $1\ \mathrm{GeV}$ to $1.48$ at $M_Z$ ✓.</li>
+<li><strong>The counterexample pair.</strong> $\mathrm{U}(1)_{\mathrm{em}}$: $b_0&lt;0$, no confinement. $\mathrm{SU}(3)$: $b_0&gt;0$, confinement. Neither sign implies the other property ✓.</li>
+<li><strong>The primordial.</strong> $b_0=\frac{34}{3}&gt;0$; $g_4^{2}$ falls from $0.730$ at $M_X$ to $0.169$ at $M_P$ ✓.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The sign of $b_0$ fixes the direction of the running and the end of the line at which the coupling diverges; it fixes nothing else. Positive $b_0$ is asymptotic freedom, and it is also the statement that the coupling grows toward the infrared — the same fact read at the other end. Negative $b_0$ is the electrodynamic behaviour, with the divergence in the ultraviolet.</p>
+<p>The inference the corpus must not make, and does not make once the two sentences are separated, is from the sign of $b_0$ to confinement or its absence. Electromagnetism and $\mathrm{SU}(3)$ are the two counterexamples and they point in opposite directions; confinement is a statement about strong coupling, and the coefficient only says whether strong coupling is reached.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$b_0&gt;0$</td>
+<td>asymptotic freedom; $g$ falls as $\mu$ rises</td>
+</tr>
+<tr>
+<td>$b_0&lt;0$</td>
+<td>$g$ rises as $\mu$ rises; Landau pole in the ultraviolet</td>
+</tr>
+<tr>
+<td>$\frac{11}{2}C_A-\frac14T_Sn_s$</td>
+<td>the flavour edge at which $b_0=0$</td>
+</tr>
+<tr>
+<td>$g^{*2}=-16\pi^{2}b_0/b_1$</td>
+<td>the two-loop fixed point, when it exists</td>
+</tr>
+<tr>
+<td>infrared slavery</td>
+<td>the older name for a coupling that grows at long distance; not a synonym for confinement</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-symbols-in-the-running-g-mu-g-zero-and-where-the-four-pi-comes-from.html">The Symbols in the Running</a>. What $g$, $\mu$ and the loop factor are, and the bare coupling underneath.</li>
+<li><a href="the-one-loop-coefficient-one-formula-four-inputs-and-the-groups-it-serves.html">The One-Loop Coefficient</a>. The three terms whose competition is the sign.</li>
+<li><a href="assembling-the-coefficient-a-check-ladder-that-is-not-self-certifying.html">Assembling the Coefficient</a>. The flavour edge, at seven contents.</li>
+<li><a href="the-pole-at-seventeen-gev-and-why-the-phase-does-not-confine.html">The Pole at Seventeen GeV</a>. Where the divergence sits, and why it is not a scale of the theory.</li>
+<li><a href="asymptotic-freedom-and-the-running-of-the-strong-coupling.html">Asymptotic Freedom and the Running of the Strong Force</a>. The $\mathrm{SU}(3)$ case, where the same sign confines.</li>
+</ul>
+<h2 id="a-remark-on-math130-and-math131">A Remark on $\beta$ and $\alpha$</h2>
+<p>This article never used the letter $\beta$. The derivative is written out — $dg/d\ln\mu$ — because the object that appears in the corpus's sentences is the sign of $b_0$, and the sign of a derivative needs no name. The literature's $\beta(g)\equiv\mu\,dg/d\mu$ is that derivative with a letter attached; every statement above translates by substitution, and the letter is deferred here as $\alpha$ is.</p>
+<p>Written with $\alpha=g^{2}/4\pi$ instead of $g$, the same equation becomes $\mu\,d\alpha/d\mu=-\frac{b_0}{2\pi}\alpha^{2}$ and its slope $b_0/2\pi=1.804$ rather than $b_0/8\pi^{2}=0.1435$. The five $b_0$ values in the table are unchanged, since $b_0$ belongs to the coefficient and not to the variable; and the two measured comparisons become $1/137.036\to1/128.9$ for electromagnetism and $0.47\to0.118$ for $\mathrm{SU}(3)$. Nothing in the argument depends on which variable is used.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

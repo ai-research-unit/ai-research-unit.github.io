@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Direction of the Running: What the Sign of $b_0$ Says (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The sign of fixes the direction of the running and which end of the line the coupling diverges at, and nothing else. means falls as the scale rises…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-direction-of-the-running-what-the-sign-of-math0-says-simplified"><strong>The Direction of the Running: What the Sign of $b_0$ Says (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-direction-of-the-running-what-the-sign-of-b-zero-says-and-what-it-does-not.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The sign of $b_0$ fixes the direction of the running and which end of the line the coupling diverges at, and nothing else. $b_0&gt;0$ means $g$ falls as the scale rises — asymptotic freedom — and equivalently that it grows toward the infrared. Neither sign says whether the theory confines: $\mathrm{U}(1)_{\mathrm{em}}$ has $b_0=-\frac43$ and does not confine, $\mathrm{SU}(3)$ has $b_0=7$ and does.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-one-sign-read-in-three-ways">1. One sign, read in three ways</h3>
+<p>$b_0&gt;0\iff dg/d\ln\mu&lt;0$, and since $\mu\,dg^{2}/d\mu=2g\,\mu\,dg/d\mu=-b_0g^{4}/8\pi^{2}$, also $dg^{2}/d\ln\mu&lt;0$. The first line is asymptotic freedom; the same fact at the other end is what the older literature called infrared slavery.</p>
+<h3 id="2-why-the-sign-comes-out-as-it-does">2. Why the sign comes out as it does</h3>
+<p>One positive term against two negative ones: $\frac{11}{3}C_A$ (gluon and ghost, antiscreening, proportional to $C_A=N$ and blind to the content) against $\frac43T_RN_f$ and $\frac16T_Sn_s$ (matter screening). Enough matter flips it, at the edge $N_f&lt;\frac{11}{2}C_A-\frac14T_Sn_s$: $16.5$ at $\mathrm{SU}(3)$ and $22$ at $\mathrm{SU}(4)$ with no scalars, $21$ at $\mathrm{SU}(4)$ with the Hermitian $\mathbf{15}\oplus\mathbf{1}$ — the scalar content is half of the number.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>theory</th>
+<th>$b_0$</th>
+<th>direction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>primordial $\mathrm{SU}(4)$</td>
+<td>$+\frac{34}{3}$</td>
+<td>asymptotically free</td>
+</tr>
+<tr>
+<td>$\mathrm{SU}(3)$, 6 Dirac</td>
+<td>$+7$</td>
+<td>asymptotically free</td>
+</tr>
+<tr>
+<td>$\mathrm{SU}(2)_L$</td>
+<td>$+\frac{19}{6}$</td>
+<td>asymptotically free</td>
+</tr>
+<tr>
+<td>$\mathrm{U}(1)_Y$</td>
+<td>$-\frac{41}{10}$</td>
+<td>not</td>
+</tr>
+<tr>
+<td>$\mathrm{U}(1)_{\mathrm{em}}$</td>
+<td>$-\frac43$</td>
+<td>not</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="3-what-the-sign-buys">3. What the sign buys</h3>
+<p>The direction, and with it the <em>end</em> of the line where the pole sits: $1/g^{2}=1/g^{2}(\mu_0)+\frac{b_0}{8\pi^{2}}\ln(\mu/\mu_0)$ crosses zero below $\mu_0$ for $b_0&gt;0$ and above it for $b_0&lt;0$. A perturbative window at high energy. And a one-line answer to "stronger or weaker?" — which is all "asymptotically free" means.</p>
+<h3 id="4-what-it-does-not-buy">4. What it does not buy</h3>
+<p>Confinement, in either direction; the scale at which the coupling becomes strong (that needs the intercept, i.e. a measurement); the absence of a two-loop fixed point at $g^{*2}=-16\pi^{2}b_0/b_1$; and anything about the spectrum or the phase structure.</p>
+<p>The confusion is visible once stated: $\mathrm{SU}(3)$ is asymptotically free <em>and</em> confining, so the sign cannot be the reason for either.</p>
+<h3 id="5-the-corpuss-two-sentences-reconciled">5. The corpus's two sentences, reconciled</h3>
+<p>The primordial phase does not confine, but not because it is asymptotically free. It does not confine because the phase <em>ends</em> at $M_{\mathrm{VR}}$ — different group, different content, so the line has no referent below — and because the coupling there is weak: $g_4^{2}=0.730$, i.e. $g_4^{2}/16\pi^{2}=0.0046$. Two facts, neither of them the sign alone.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The sign of $b_0$ is the direction of the running and the end at which the pole sits; it is not a statement about confinement.</li>
+<li>The sign comes from one antiscreening term in $C_A$ against two screening terms in the matter, with the edge at $N_f=\frac{11}{2}C_A-\frac14T_Sn_s$.</li>
+<li>It buys the direction, the perturbative window at high energy, and the answer to "stronger or weaker".</li>
+<li>It does not buy confinement — $\mathrm{U}(1)_{\mathrm{em}}$ and $\mathrm{SU}(3)$ are counterexamples in opposite directions — nor the strong-coupling scale, nor the absence of a fixed point.</li>
+<li>The primordial phase does not confine because it ends at $M_{\mathrm{VR}}$ with $g_4^{2}=0.730$, not because $b_0&gt;0$.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The sign of $b_0$ says which way the coupling runs and where the line crosses zero — and says nothing about confinement.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full reconciliation of the corpus's two sentences and the four-item list of what the sign does not buy, each with its number.</li>
+<li>The check list is folded into the five ideas.</li>
+</ul>
+<p>Kept: the three-way equivalence with the $g^{2}$ form; the ledger and the edge; the five-theory table; the pole's direction rule; the counterexample pair; the $0.730$ at the boundary.</p>
+<h2 id="a-remark-on-math54-and-math55">A Remark on $\beta$ and $\alpha$</h2>
+<p>The body writes the derivative out as $dg/d\ln\mu$ and never as a $\beta$: the sign of a derivative needs no name, and the corpus's earlier articles' $\beta$ is that same derivative with a letter on it.</p>
+<p>In $\alpha=g^{2}/4\pi$ the same equivalence reads $b_0&gt;0\iff d\alpha/d\ln\mu&lt;0$, and the two measured comparisons are $1/137.036\to1/128.9$ for electromagnetism against $0.47\to0.118$ for $\mathrm{SU}(3)$. The five $b_0$ values are unchanged: the coefficient belongs to the group and the content, not to the variable.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

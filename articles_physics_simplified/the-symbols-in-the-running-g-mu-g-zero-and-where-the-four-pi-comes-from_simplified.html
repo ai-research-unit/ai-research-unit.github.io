@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Symbols in the Running: $g$, $\mu$, $g_0$ and the $4\pi$ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. has three parts: (dimensionless in four dimensions, the whole of the force&#x27;s strength), (the subtraction point, an energy, not an observable), and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-symbols-in-the-running-math0-math1-math2-and-the-math3-simplified"><strong>The Symbols in the Running: $g$, $\mu$, $g_0$ and the $4\pi$ (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-symbols-in-the-running-g-mu-g-zero-and-where-the-four-pi-comes-from.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> $\mu\,dg/d\mu=dg/d\ln\mu=-\frac{g^{3}}{16\pi^{2}}b_0$ has three parts: $g$ (dimensionless in four dimensions, the whole of the force's strength), $\mu$ (the subtraction point, an energy, not an observable), and $16\pi^{2}=1/(4\pi)^{2}$ per loop from the momentum measure. The left side is a derivative — a rate, odd in $g$ — not a fourth quantity; the literature's name for it is demoted to the closing remark. What is physical is $g(\mu)$ and the bare $g_0$, which does not run at all.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-math11-is-a-parameter-math12-is-a-function">1. $g$ is a parameter; $g(\mu)$ is a function</h3>
+<p>The coupling multiplies every vertex through $D_\mu=\partial_\mu-igA^{a}_{\mu}T^{a}$. In four dimensions it is dimensionless, which is why no Standard Model gauge coupling carries a mass. In $d=4-2\epsilon$, with the kinetic term $\frac14F^{2}$, it carries dimension $\epsilon$ — and that $\epsilon$ is what makes it run.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>coupling</th>
+<th>value</th>
+<th>where</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$g_4$</td>
+<td>$0.854$</td>
+<td>primordial at $M_X$</td>
+</tr>
+<tr>
+<td>$g_s$</td>
+<td>$2.43$</td>
+<td>$\mathrm{SU}(3)$ at $1\ \mathrm{GeV}$</td>
+</tr>
+<tr>
+<td>$e$</td>
+<td>$0.303$</td>
+<td>$\mathrm{U}(1)_{\mathrm{em}}$</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="2-math28-is-not-physics">2. $\mu$ is not physics</h3>
+<p>A cross section to all orders is $\mu$-independent; at finite order it is not, and the residual dependence is the truncation error. $\mu$ is also not a scheme: $\overline{\mathrm{MS}}$ and momentum subtraction differ at the same $\mu$.</p>
+<h3 id="3-the-rate-the-sign-once">3. The rate: the sign, once</h3>
+<p>$dg/d\ln\mu=-\frac{g^{3}}{16\pi^{2}}b_0$: positive $b_0$ means the coupling falls as the scale rises. Half the literature writes the opposite sign into $b_0$; the corpus uses one convention throughout, so its $b_0$ values — $\frac{34}{3}$, $7$, $-\frac43$, $\frac{19}{6}$, $-\frac{41}{10}$ — are all in it. The rate is odd in $g$ ($g^{3}$ at one loop, $g^{5}$ at two) because only $g^{2}$ enters the action.</p>
+<h3 id="4-where-math46-comes-from">4. Where $16\pi^{2}$ comes from</h3>
+<p>A loop carries $\int d^{d}k/(2\pi)^{d}$; the angular and radial measures leave $1/(4\pi)^{2}=1/16\pi^{2}$ behind in every logarithm. So the normalisation of the right-hand side is the statement <em>one loop</em>, not a group-theory fact. The lone $4\pi$ appears in two places only: in the loop-expansion parameter $g^{2}/16\pi^{2}$, which is $0.0046$ at $M_X$ and $0.0011$ at $M_P$, and as the strong-coupling boundary $g^{2}\sim4\pi$.</p>
+<h3 id="5-math56-constant-per-force-not-measurable">5. $g_0$: constant, per force, not measurable</h3>
+<p>$g_0=\mu^{\epsilon}Z_gg(\mu)$ with $\mu\,dg_0/d\mu=0$. That constancy is what <em>produces</em> the running: $g_0$ is the constant, $g(\mu)$ the function, and the derivative above is what $\mu\,dg_0/d\mu=0$ forces on it. Four forces, four bare couplings — $g_{s,0}$, $g_{2,0}$, $g_{1,0}$, $g_{4,0}$ — each with its own $b_0$. "Constant" means constant in $\mu$ only: $g_0$ changes with the scheme and is never measured.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>$\mu\,dg/d\mu=dg/d\ln\mu=-\frac{g^{3}}{16\pi^{2}}b_0$: $g$ is the force's whole parameter, $\mu$ the scale at which it is defined, and the $16\pi^{2}$ is one loop.</li>
+<li>The derivative is odd in $g$ because only $g^{2}$ enters the action, so a one-loop truncation is one term of an odd series.</li>
+<li>$1/(4\pi)^{2}$ per loop is the momentum measure's, which is why the coefficient's companion is $16\pi^{2}$ and not $\pi$.</li>
+<li>$g_0$ is constant in $\mu$, one per force, scheme-dependent, and never measured; its constancy is what makes $g(\mu)$ run, and $g(\mu)$ at a named scale is the one a measurement returns.</li>
+<li>The slope $b_0/8\pi^{2}=0.1435$ and the expansion parameter $g_4^{2}/16\pi^{2}=0.0046$ are the two numbers a reader needs to check any line in this section.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Three symbols and a loop factor: a dimensionless strength, a bookkeeping scale, $1/(4\pi)^{2}$ — and an odd derivative joining them, with a bare coupling that never runs underneath.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The derivation of the one-loop form from the counterterm, and the demonstration that $g_0$'s constancy yields the running.</li>
+<li>The check list is folded into the five ideas.</li>
+</ul>
+<p>Kept: $g$'s dimensions in $4$ and $4-2\epsilon$; $\mu$ as non-observable and non-scheme; the sign convention with all five $b_0$ values; the origin of $16\pi^{2}$ and of the lone $4\pi$; $g_0$'s three qualifications with the four-force table, and the point that only $g(\mu)$ is measurable.</p>
+<h2 id="a-remark-on-math95-and-math96">A Remark on $\beta$ and $\alpha$</h2>
+<p>Two symbols of the literature are absent from the body, and neither is a quantity.</p>
+<p>$\beta(g)\equiv\mu\,dg/d\mu$ is a name for the derivative. The literature's $\beta(g)=-\frac{g^{3}}{16\pi^{2}}b_0$ is the same line as the body's $dg/d\ln\mu=-\frac{g^{3}}{16\pi^{2}}b_0$, and the name is worth having only where the derivative is itself the object of study, as in the corpus's earlier articles. It is not needed to state a running, and it invites the misreading that a theory has a beta function the way it has a mass.</p>
+<p>$\alpha\equiv g^{2}/4\pi$ is a rescaling: every equation above has an $\alpha$ twin with the $4\pi$ moved — $dg/d\ln\mu=-b_0g^{3}/16\pi^{2}$ becomes $\mu\,d\alpha/d\mu=-b_0\alpha^{2}/2\pi$ — and the slope $0.1435$ becomes $1.804$. The earlier articles use it out of convention: $g_4^{2}=0.730$ reads as $\alpha_4=0.058$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Pure SU(4) Model: Four Lines, Fifteen Generators, and the Coefficient $34/3$ — Biquaternion Universe</title>
+  <meta name="description" content="Status of this note. The case of the comparison, and the one the corpus actually uses above. It is written here as pure: one carrier, one group, one…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="a-pure-su4-model-four-lines-fifteen-generators-and-the-coefficient-math0">A Pure SU(4) Model: Four Lines, Fifteen Generators, and the Coefficient $34/3$</h1>
+<p><em>Status of this note.</em> The $\mathrm{SU}(4)$ case of the comparison, and the one the corpus actually uses above $M_{\mathrm{VR}}$. It is written here as <strong>pure $\mathrm{SU}(4)$</strong>: one carrier, one group, one coupling, no second factor and no ungauged copy index promoted to a factor. The fermion number is not derived from the group — $\mathrm{SU}(4)$ admits any number of $\mathbf4\oplus\bar{\mathbf4}$ pairs — so the note separates what the group fixes from what the model declares, and it is explicit about which row is which.</p>
+<h2 id="what-the-model-is">What the Model Is</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>element</th>
+<th>content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>carrier</td>
+<td>$\mathbb C^4$, four lines</td>
+</tr>
+<tr>
+<td>group</td>
+<td>$\mathrm{SU}(4)$, the unitary group of the carrier</td>
+</tr>
+<tr>
+<td>algebra</td>
+<td>$\mathfrak{su}(4)$, fifteen real dimensions, rank $3$</td>
+</tr>
+<tr>
+<td>gauge fields</td>
+<td>fifteen, the adjoint</td>
+</tr>
+<tr>
+<td>coupling</td>
+<td>one, $g_4$</td>
+</tr>
+<tr>
+<td>fermions</td>
+<td>four Dirac, i.e. eight Weyl in $4(\mathbf4\oplus\bar{\mathbf4})$</td>
+</tr>
+<tr>
+<td>scalars</td>
+<td>one Hermitian $4\times4$, i.e. $N^2=16$ real entries</td>
+</tr>
+<tr>
+<td>factors</td>
+<td>none</td>
+</tr>
+</tbody>
+</table></div>
+<p>The carrier is four lines and the group is its full unitary group. There is no second factor, and nothing in the construction needs one: the weak structure of the corpus is supplied by a two-valued label carried <em>by</em> the quartet, not by a product group. That is what "pure" means here — one simple group — and it is worth separating from "pure Yang–Mills", which would mean no matter at all.</p>
+<h2 id="the-fifteen-and-where-they-come-from">The Fifteen, and Where They Come From</h2>
+<p>$$
+\mathfrak{su}(4)=\{K\in M_4(\mathbb C):K^{*}=-K,\ \operatorname{tr}K=0\},
+\qquad \dim_{\mathbb R}=16-1=15 .
+$$</p>
+<p>Fifteen generators, rank three, so three simultaneously diagonal directions and a Cartan subalgebra of dimension three. The adjoint is the antisymmetric part of the tensor square modulo the trace, $\mathbf{15}=\mathbf4\wedge\bar{\mathbf4}$, so the gauge fields and the matter are built from the same module — but the identification is not the $\mathrm{SU}(2)$ accident, where the adjoint <em>is</em> the symmetric square of the fundamental.</p>
+<p><strong>Two index facts used everywhere below.</strong></p>
+<p>$$
+T(\mathbf4)=\tfrac12,\qquad T(\mathbf{15})=C_A=4,\qquad T(\mathbf1)=0 .
+$$</p>
+<p>The Dynkin index of the adjoint equals the Casimir, which is why the scalar's index is a group constant and the fermion's is not.</p>
+<h2 id="what-the-group-acts-on">What the Group Acts On</h2>
+<p><strong>The fundamental is complex, so the conjugate is a second module.</strong> $\mathbf4\not\cong\bar{\mathbf4}$, and a single $\mathbf4$ is anomalous: the cubic index is $+1$ while the conjugate carries $-1$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>condition</th>
+<th>status in $\mathrm{SU}(4)$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>cubic anomaly $\sum T^{abc}$</td>
+<td>cancels only for equal $\mathbf4$ and $\bar{\mathbf4}$ counts</td>
+</tr>
+<tr>
+<td>$\mathrm{SU}(4)^{3}$ with one $(\mathbf4\oplus\bar{\mathbf4})$</td>
+<td>$1(+1)+1(-1)=0$</td>
+</tr>
+<tr>
+<td>global anomaly $\pi_4(\mathrm{SU}(4))$</td>
+<td>$0$: nothing beyond the cubic trace</td>
+</tr>
+<tr>
+<td>mixed $\mathrm{U}(1)$</td>
+<td>absent: one factor, nothing to mix with</td>
+</tr>
+</tbody>
+</table></div>
+<p>So the minimal legal content is one $\mathbf4\oplus\bar{\mathbf4}$, which is two Weyl fields — one Dirac field. <strong>Four Dirac fields is four times the minimum</strong>, and that factor is a declaration, not a group result. It is what makes the primordial phase what it is, and the honest statement of it is: $\mathbf4\oplus\bar{\mathbf4}$ per Dirac field, taken four times.</p>
+<p><strong>The count, both ways of writing it.</strong></p>
+<p>$$
+8\ \text{Weyl}\times 2\ \text{states}=16\ \text{states}
+=4\ \text{Dirac}\times 4\ \text{states},
+$$</p>
+<p>and the colour is not multiplied in a second time: it is carried by $N_f=4$ in the coefficient. Multiplying it in gives $8\times2\times4=64$ states.</p>
+<p>Off shell each Weyl field is two complex, four real, components, so the eight fields are $8\times4=32$ real fermionic components, and the Dirac equation halves them to the sixteen states above. Multiplying the colour index in as well would give $64$ off shell and $32$ on shell, which is the convention these notes do not use.</p>
+<h2 id="the-scalar-sector">The Scalar Sector</h2>
+<p>One Hermitian $4\times4$ matrix is $\mathbf{15}\oplus\mathbf1$ under the group: the traceless part is the adjoint, the trace is the singlet. Sixteen real entries, and the index is</p>
+<p>$$
+T_Sn_s\equiv\sum_{i\ \text{real scalars}}T(R_i)=T(\mathbf{15})+T(\mathbf1)=4+0=4 .
+$$</p>
+<p>The singlet contributes nothing, so the whole scalar weight is the adjoint's. This matters for the coefficient and for nothing else: the singlet is what carries the mass parameter and the vacuum, and it is invisible to the beta function.</p>
+<h2 id="the-beta-function">The Beta Function</h2>
+<p>With the content fixed, the one-loop coefficient is a sum of three terms in the standard convention,</p>
+<p>$$
+b_0=\frac{11}{3}C_A-\frac{4}{3}T_RN_f-\frac16T_Sn_s ,
+\qquad C_A=4,\quad T_R=\tfrac12,\quad N_f=4,\quad T_Sn_s=4 ,
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>contribution</th>
+<th>what counts</th>
+<th>the number</th>
+<th>its term</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the fifteen connections</td>
+<td>$C_A=4$, one adjoint</td>
+<td>$+1$ adjoint</td>
+<td>$+\tfrac{11}{3}\cdot4=+\tfrac{44}{3}=+14.667$</td>
+</tr>
+<tr>
+<td>the eight Weyl fields</td>
+<td>$N_f=4$ Dirac, $T_R=\tfrac12$</td>
+<td>four $\mathbf4$, four $\bar{\mathbf4}$</td>
+<td>$-\tfrac43\cdot\tfrac12\cdot4=-\tfrac83=-2.667$</td>
+</tr>
+<tr>
+<td>the scalar</td>
+<td>$T_Sn_s=4+0$</td>
+<td>$\mathbf{15}\oplus\mathbf1$</td>
+<td>$-\tfrac16\cdot4=-\tfrac23=-0.667$</td>
+</tr>
+<tr>
+<td>total</td>
+<td></td>
+<td></td>
+<td>$\mathbf{\tfrac{34}{3}=11.333}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The check that the arithmetic is not self-certifying.</strong> Three numbers bracket the answer, and they must not be confused:</p>
+<p>$$
+\text{pure Yang--Mills } \tfrac{44}{3}=14.667
+\;\longrightarrow\; \text{with fermions } 12
+\;\longrightarrow\; \text{with the scalar } \tfrac{34}{3}=11.333 .
+$$</p>
+<p>The first is the gauge sector alone. The second is what the eight Weyl fields remove. The third is the model. Only the third is the model, and the two intermediate numbers are components of it, never answers to it.</p>
+<p><strong>Why it is positive, and what that buys.</strong> Every term is fixed and the adjoint's is the largest, so $b_0&gt;0$: the phase is asymptotically free and the coupling is weakest at the highest scale. This is a statement about the sign and it survives every refinement; the numerical value does not, because it is one loop.</p>
+<h2 id="the-ledger-row">The Ledger Row</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>lines $n$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>generators $n^2-1$</td>
+<td>$15$</td>
+</tr>
+<tr>
+<td>rank $n-1$</td>
+<td>$3$</td>
+</tr>
+<tr>
+<td>fundamental self-conjugate?</td>
+<td>no; $\mathbf4\not\cong\bar{\mathbf4}$</td>
+</tr>
+<tr>
+<td>minimal legal content</td>
+<td>$\mathbf4\oplus\bar{\mathbf4}=2$ Weyl</td>
+</tr>
+<tr>
+<td>content used</td>
+<td>$4(\mathbf4\oplus\bar{\mathbf4})=8$ Weyl</td>
+</tr>
+<tr>
+<td>Weyl fields</td>
+<td>$8$</td>
+</tr>
+<tr>
+<td>Dirac fermions</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>real scalars</td>
+<td>$16$</td>
+</tr>
+<tr>
+<td>on-shell degrees of freedom</td>
+<td>$30+16+16=62$</td>
+</tr>
+<tr>
+<td>thermal weight $g_*$</td>
+<td>$30+16+\tfrac78\cdot16=60$</td>
+</tr>
+<tr>
+<td>$b_0$</td>
+<td>$\tfrac{44}{3}-\tfrac83-\tfrac23=\tfrac{34}{3}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-is-derived-and-what-is-declared">What Is Derived and What Is Declared</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th>where it comes from</th>
+<th>status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathrm{SU}(4)$</td>
+<td>the unitary group of a four-dimensional carrier</td>
+<td>derived, given the carrier</td>
+</tr>
+<tr>
+<td>the fifteen</td>
+<td>$4\times4$ cells minus the trace</td>
+<td>derived</td>
+</tr>
+<tr>
+<td>the rank three</td>
+<td>the maximal torus of $\mathfrak{su}(4)$</td>
+<td>derived</td>
+</tr>
+<tr>
+<td>$\mathbf4\not\cong\bar{\mathbf4}$</td>
+<td>complexity of the fundamental</td>
+<td>derived</td>
+</tr>
+<tr>
+<td>anomaly cancellation</td>
+<td>equal $\mathbf4$ and $\bar{\mathbf4}$</td>
+<td>derived, given a vector-like pair</td>
+</tr>
+<tr>
+<td>the sixteen scalars</td>
+<td>one Hermitian $4\times4$ matrix</td>
+<td>derived, given one scalar</td>
+</tr>
+<tr>
+<td><strong>four Dirac fermions</strong></td>
+<td>—</td>
+<td><strong>declared</strong></td>
+</tr>
+<tr>
+<td>$b_0=\tfrac{34}{3}$</td>
+<td>the three terms above</td>
+<td>derived from the declared content</td>
+</tr>
+<tr>
+<td>the coupling's measured value</td>
+<td>—</td>
+<td>imported</td>
+</tr>
+</tbody>
+</table></div>
+<p>The single declaration is the multiplicity four. Everything else in the table follows from the carrier, the group, and the statement that the scalar is one Hermitian matrix.</p>
+<h2 id="the-checks">The Checks</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>claim</th>
+<th>check</th>
+<th>result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the dimension</td>
+<td>$16$ cells less the trace</td>
+<td>$15$</td>
+</tr>
+<tr>
+<td>the rank</td>
+<td>maximal torus</td>
+<td>$3$</td>
+</tr>
+<tr>
+<td>the algebra is simple</td>
+<td>no proper ideal; Lie closure of one generator</td>
+<td>$15$ of $15$</td>
+</tr>
+<tr>
+<td>the cubic anomaly</td>
+<td>$1(+1)+1(-1)$ per pair</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>the minimal content</td>
+<td>one $\mathbf4\oplus\bar{\mathbf4}$</td>
+<td>$2$ Weyl</td>
+</tr>
+<tr>
+<td>$T(\mathbf4)$</td>
+<td>$\tfrac12$</td>
+<td>$\tfrac12$</td>
+</tr>
+<tr>
+<td>$T(\mathbf{15})$</td>
+<td>$C_A$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>the scalar weight</td>
+<td>$4+0$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>the fermion term</td>
+<td>$-\tfrac43\cdot\tfrac12\cdot4$</td>
+<td>$-\tfrac83$</td>
+</tr>
+<tr>
+<td>the scalar term</td>
+<td>$-\tfrac16\cdot4$</td>
+<td>$-\tfrac23$</td>
+</tr>
+<tr>
+<td>the coefficient</td>
+<td>$\tfrac{44}{3}-\tfrac83-\tfrac23$</td>
+<td>$\tfrac{34}{3}$</td>
+</tr>
+<tr>
+<td>the degrees of freedom</td>
+<td>$30+16+16$</td>
+<td>$62$</td>
+</tr>
+<tr>
+<td>the thermal weight</td>
+<td>$30+16+\tfrac78\cdot16$</td>
+<td>$60$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="distinctions-that-are-easy-to-lose">Distinctions That Are Easy to Lose</h2>
+<p><strong>Pure $\mathrm{SU}(4)$ is not pure Yang–Mills.</strong> The first says one group; the second says no matter. This model is the first and not the second. Its $b_0$ is $34/3$ precisely because the matter is present.</p>
+<p><strong>Four is a declaration.</strong> The group permits one Dirac field. Nothing in $\mathfrak{su}(4)$ selects four. A note that presents $N_f=4$ as a group fact has moved a model choice into the algebra.</p>
+<p><strong>One helicity per Weyl field.</strong> A Weyl field has a single helicity; a Dirac field has two, which is why four Dirac and eight Weyl are the same count. Multiplying a Weyl field by two is the error that turns $32$ into $64$.</p>
+<p><strong>The scalar is one matrix, not two fields.</strong> $\mathbf{15}\oplus\mathbf1$ is the traceless part and the trace of a single Hermitian matrix. Counting the adjoint and the singlet as separate declarations double-counts the declaration, not the field.</p>
+<p><strong>A positive coefficient is not a small coupling.</strong> Asymptotic freedom says the coupling falls; it does not say it has fallen to anything in particular at any given scale. The value at a scale needs a measured starting point.</p>
+<h2 id="summary">Summary</h2>
+<p><strong>One group.</strong> $\mathrm{SU}(4)$, fifteen real dimensions, rank three, one coupling, four lines. No product, no factor, no copy index promoted to a factor.</p>
+<p>The gauge sector is the adjoint: sixteen cells less the trace. The matter is four Dirac fields — eight Weyl in $4(\mathbf4\oplus\bar{\mathbf4})$ — and one Hermitian $4\times4$ scalar, sixteen real entries.</p>
+<p>The coefficient is $\tfrac{44}{3}$ from the connections, $-\tfrac83$ from the fermions, $-\tfrac23$ from the scalar, total $\tfrac{34}{3}$. The intermediate numbers $44/3$ and $12$ are components and are not the model.</p>
+<p><strong>The row in the ledger.</strong> Fifteen gauge fields, eight Weyl fields, sixteen scalars, sixty-two on-shell degrees of freedom, thermal weight sixty, and $b_0=34/3$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$G=\mathrm{SU}(4)$</td>
+<td>the group, acting on the four-dimensional complex carrier</td>
+</tr>
+<tr>
+<td>$\mathbf4$, $\bar{\mathbf4}$</td>
+<td>the fundamental and its conjugate; inequivalent</td>
+</tr>
+<tr>
+<td>$\mathbf{15}\oplus\mathbf1$</td>
+<td>the traceless part and the trace of a Hermitian $4\times4$</td>
+</tr>
+<tr>
+<td>$g_4$</td>
+<td>the one coupling</td>
+</tr>
+<tr>
+<td>$N_f$</td>
+<td>the number of Dirac fermions, $4$ by declaration</td>
+</tr>
+<tr>
+<td>$T_Sn_s$</td>
+<td>the total Dynkin index of the real scalars, $4+0$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="su-comparison.html">The Model Comparison</a>. The same construction at $n=1,2,3,4,5,6,10$, with the count tables and the $17n/6$ row.</li>
+<li><a href="su3.html">A Pure SU(3) Model</a>. Three lines: the same coefficient, one step down.</li>
+<li><a href="../../articles_physics/the-primordial-coupling.html">The Primordial Coupling</a>. What this coefficient does to $\alpha_4$ between $M_{\mathrm{VR}}$ and $M_P$.</li>
+<li><a href="../../articles_physics/the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html">The Content Above $M_C$</a>. The same count, in the corpus's own numbering.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

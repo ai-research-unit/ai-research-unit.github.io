@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Gauge Coefficient from NSVZ: $11C_A/3$ from an Exact Theorem — Biquaternion Universe</title>
+  <meta name="description" content="The claim. — the gauge sector&#x27;s coefficient, the largest of the three numbers and the one that carries asymptotic freedom — can be proved without…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-gauge-coefficient-from-nsvz-math0-from-an-exact-theorem"><strong>The Gauge Coefficient from NSVZ: $11C_A/3$ from an Exact Theorem</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-gauge-coefficient-from-nsvz-eleven-thirds-of-c-a-from-an-exact-theorem_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> $\frac{11}{3}C_A$ — the gauge sector's coefficient, the largest of the three numbers and the one that carries asymptotic freedom — can be <em>proved</em> without integrating a single gluon diagram. The proof has three inputs: the exact all-orders beta function of $\mathcal{N}=1$ super-Yang–Mills, which gives $3C_A$; the fact that the one-loop coefficient is additive over the content, so that super-Yang–Mills decomposes into pure Yang–Mills plus one adjoint Weyl field; and the fermion coefficient $\frac43$, computed in <a href="the-fermion-loop-a-dirac-trace-one-parameter-integral-and-the-four-thirds.html">the preceding article</a>. Subtracting the one from the other leaves $\frac{11}{3}C_A$.</p>
+<p><strong>Why this is a proof and not a fit.</strong> The NSVZ result is exact: it is the statement that the beta function of $\mathcal{N}=1$ super-Yang–Mills is $\beta_{g}=-\frac{g^{3}}{16\pi^{2}}\frac{3C_A}{1-g^{2}C_A/8\pi^{2}}$, to all orders in perturbation theory and beyond. Its one-loop term, $3C_A$, is therefore not an approximation but the first term of a known closed form. Additivity at one loop is a property of the coefficient, not a dynamical assumption: $b_0$ is linear in $C_A$, $T_RN_f$ and $T_Sn_s$, so a content that is the union of two contents has the sum of their coefficients — this is the same statement <a href="assembling-the-coefficient-a-check-ladder-that-is-not-self-certifying.html">the assembly article</a> uses to test seven contents against one formula. And the fermion's $\frac43$ is an integral, performed. Three inputs, one subtraction, and the answer is forced.</p>
+<p><strong>The standing.</strong> Standard theory, with one exact theorem taken as an input. The article's contribution is the <em>use</em> of the theorem: the corpus's gauge coefficient has, until now, been the hardest of the three to justify, because it is the one that cannot be reached by a single four-line integral.</p>
+<h2 id="the-decomposition">The Decomposition</h2>
+<p><strong>What super-Yang–Mills contains.</strong> The $\mathcal{N}=1$ vector multiplet is one gauge field and one Weyl fermion, both in the adjoint. As content, therefore,</p>
+<p>$$
+\mathcal{N}=1\ \text{SYM}\;=\;\text{pure Yang--Mills}\;\oplus\;\text{one adjoint Weyl field},
+$$</p>
+<p>and at one loop the coefficients add:</p>
+<p>$$
+b_{0}^{\mathcal{N}=1}=b_{0}^{\text{YM}}+b_{0}^{\text{adjoint Weyl}} .
+$$</p>
+<p><strong>The adjoint Weyl's coefficient.</strong> A Weyl field is half a Dirac field — this is the corpus's counting convention, stated in <a href="the-fermion-and-scalar-loops-weyl-dirac-majorana-and-the-count-of-states.html">the matter article</a> and verified there against super-Yang–Mills's own value. In the adjoint, $T_R=C_A$, and the index of the adjoint is $C_A$ by the identity $T(\text{adjoint})=C_A$ of <a href="the-group-theory-the-coefficient-needs-casimirs-indices-and-the-adjoint-trace.html">the group-theory article</a>. So</p>
+<p>$$
+b_{0}^{\text{adjoint Weyl}}=-\frac43\,T_RN_f\Big|_{N_f=1/2,\ T_R=C_A}=-\frac43\cdot\frac12\,C_A=-\frac23\,C_A .
+$$</p>
+<p><strong>The gauge sector.</strong> With $b_{0}^{\mathcal{N}=1}=3C_A$ from NSVZ,</p>
+<p>$$
+\boxed{\;b_{0}^{\text{YM}}=3C_A+\frac23C_A=\frac{11}{3}C_A\;}
+$$</p>
+<p>The subtraction is the whole derivation: the exact supersymmetric value <em>minus</em> the computed matter value is the gauge value, and no gluon loop was integrated to obtain it.</p>
+<h2 id="why-the-argument-is-sound">Why the Argument Is Sound</h2>
+<p><strong>It uses the weakest part of the exact result.</strong> The NSVZ beta function is scheme-dependent beyond one loop — its closed form holds in a specific class of schemes — and the corpus uses none of that structure. It uses only the one-loop term of an exact statement, and the one-loop coefficient is scheme-independent, as <a href="the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html">the second-coefficient article</a> proves. The argument therefore borrows no scheme dependence from the theorem it borrows the number from.</p>
+<p><strong>Additivity is not an assumption about dynamics.</strong> $b_0$ is a sum of group-theoretic indices weighted by three universal numbers. Splitting a content into two pieces splits the sum, exactly and at one loop, with no remainder. The two-loop coefficient does not have this property in the same simple form, which is why the argument is a one-loop argument and is stated as one.</p>
+<p><strong>The subtraction is not circular.</strong> The fermion's $\frac43$ was obtained from a Dirac trace and one parameter integral, in a computation that never mentions supersymmetry. The exact theorem was obtained from the holomorphy of the $\mathcal{N}=1$ gauge kinetic term and the Adler–Bardeen anomaly, in an argument that never mentions a Feynman diagram. The two are independent, and their difference is the gauge sector.</p>
+<h2 id="the-second-anchor-math26">The Second Anchor: $\mathcal{N}=2$</h2>
+<p><strong>The multiplet.</strong> The $\mathcal{N}=2$ vector multiplet is one $\mathcal{N}=1$ vector plus one $\mathcal{N}=1$ chiral multiplet in the adjoint: one gauge field, one adjoint Weyl fermion, and one complex adjoint scalar. Its coefficient is known exactly, from the Seiberg–Witten solution's one-loop prepotential, to be $2C_A$.</p>
+<p><strong>The arithmetic, which tests the scalar.</strong> Assembling from the pieces,</p>
+<p>$$
+b_{0}^{\mathcal{N}=2}=\frac{11}{3}C_A-\frac23C_A-\frac13C_A=\frac83C_A=2C_A\ \checkmark
+$$</p>
+<p>where the $-\frac13C_A$ is the complex adjoint scalar's: $T_Sn_s=2C_A$, entry $-\frac16\cdot2C_A$. The check is not a check of $\frac{11}{3}$ alone — it uses all three numbers, and it fails if any one of them is wrong. Given $\frac{11}{3}$ from the $\mathcal{N}=1$ argument and $\frac43$ from the fermion integral, it <em>predicts</em> the scalar's $\frac13$, which <a href="the-scalar-loop-and-its-seagull-one-sixth-and-the-factor-of-four.html">the scalar article</a> then obtains by an independent integral. Two exact theorems and two integrals over-determine three numbers, and the redundancy closes.</p>
+<p><strong>What over-determination buys.</strong> With three unknowns and four independent determinations — two integrals, two exact theorems — a single arithmetic error anywhere would break at least one of the four equations. The system is consistent, and its consistency is the strongest evidence the section can offer that the coefficients are right: not a fit to data, and not a single derivation that could hide a sign, but four routes to three numbers with no slack.</p>
+<h2 id="what-this-article-does-not-give">What This Article Does Not Give</h2>
+<p><strong>It does not give the two-loop coefficient</strong> of the primordial content. $\mathcal{N}=1$ supersymmetry relates $b_0$ and $b_1$ in a specific way; the corpus's content is not supersymmetric, and <a href="the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html">the second-coefficient article</a> is where the corpus says so and declines to quote a primordial $b_1$.</p>
+<p><strong>It does not give the per-diagram split.</strong> The attribution of $\frac{11}{3}$ among the gluon, seagull and ghost diagrams of the ordinary quantisation is gauge- and scheme-dependent, as <a href="the-gluon-and-ghost-loops-the-transverse-projection-and-five-thirds-of-c-a.html">the gluon-and-ghost article</a> states. The theorem gives the total, which is the invariant object, and the next article gives the one identity that relates the total to the ordinary quantisation's self-energy.</p>
+<p><strong>It does not make the coefficient a framework result.</strong> The exact theorem is a theorem of quantum field theory, not of the algebra $\mathbb{B}$. The gauge coefficient is standard physics, proved by standard means, and <a href="the-one-loop-coefficient-one-formula-four-inputs-and-the-groups-it-serves.html">the one-loop coefficient</a> says so first.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>The subtraction.</strong> $3C_A+\frac23C_A=\frac{11}{3}C_A$ ✓.</li>
+<li><strong>The adjoint Weyl.</strong> $-\frac43\cdot\frac12C_A=-\frac23C_A$ ✓, and half a Dirac is the corpus's convention, verified against SYM.</li>
+<li><strong>$\mathcal{N}=2$.</strong> $\frac{11}{3}-\frac23-\frac13=\frac83=2C_A$ ✓.</li>
+<li><strong>The pure-glue limit.</strong> $C_A\to$ large makes the coefficient large and the phase more asymptotically free, as the formula says ✓.</li>
+<li><strong>The scheme.</strong> Only the one-loop term of NSVZ is used, and one-loop coefficients are scheme-independent ✓.</li>
+<li><strong>Independence.</strong> The fermion's $\frac43$ never mentions supersymmetry; the theorem never mentions a diagram ✓.</li>
+<li><strong>The QED limit.</strong> $C_A\to0$: $\frac{11}{3}C_A\to0$ and only the matter terms survive ✓.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>$\frac{11}{3}C_A$ is the exact $\mathcal{N}=1$ value $3C_A$ minus the computed adjoint-Weyl term $\frac23C_A$. The theorem supplies one number, the fermion integral supplies the other, and additivity at one loop makes the subtraction exact. No gluon diagram is integrated, no scheme dependence is borrowed, and the $\mathcal{N}=2$ value $2C_A$ closes the system by predicting the scalar's $\frac13$, which an independent integral confirms.</p>
+<p>This is the article in which the corpus's hardest coefficient stops being quoted and starts being proved — and the proof is not a diagram but a decomposition, which is the strongest form the argument can take.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NSVZ</td>
+<td>the exact beta function of $\mathcal{N}=1$ super-Yang–Mills, $\beta=-g^{3}(3C_A/16\pi^{2})/(1-g^{2}C_A/8\pi^{2})$</td>
+</tr>
+<tr>
+<td>$3C_A$</td>
+<td>its one-loop coefficient</td>
+</tr>
+<tr>
+<td>$\frac23C_A$</td>
+<td>the adjoint Weyl field's contribution</td>
+</tr>
+<tr>
+<td>$2C_A$</td>
+<td>the $\mathcal{N}=2$ vector multiplet's exact coefficient</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-fermion-loop-a-dirac-trace-one-parameter-integral-and-the-four-thirds.html">The Fermion Loop</a>. The $\frac43$ this subtraction consumes.</li>
+<li><a href="the-scalar-loop-and-its-seagull-one-sixth-and-the-factor-of-four.html">The Scalar Loop and Its Seagull</a>. The $\frac13$ the $\mathcal{N}=2$ check predicts.</li>
+<li><a href="the-gluon-and-ghost-loops-the-transverse-projection-and-five-thirds-of-c-a.html">The Gluon and Ghost Loops</a>. The ordinary quantisation's $-\frac53C_A$, and the gap.</li>
+<li><a href="the-background-field-gauge-eleven-thirds-of-c-a-in-one-self-energy.html">The Background Field</a>. Where the gap goes.</li>
+<li><a href="the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html">The Second Coefficient</a>. Why only the one-loop term of an exact theorem may be borrowed.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

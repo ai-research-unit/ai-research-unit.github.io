@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Background-Field Gauge: $11C_A/3$ in One Self-Energy (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. In the background-field method, so one self-energy gives the whole coefficient —, gauge-parameter independent, no vertex constant. In the ordinary…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-background-field-gauge-math0-in-one-self-energy-simplified"><strong>The Background-Field Gauge: $11C_A/3$ in One Self-Energy (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-background-field-gauge-eleven-thirds-of-c-a-in-one-self-energy.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> In the background-field method $Z_g=Z_B^{-1/2}$, so one self-energy gives the whole coefficient — $\frac{11}{3}C_A$, gauge-parameter independent, no vertex constant. In the ordinary quantisation the same coefficient is $Z_1Z_3^{-3/2}$, the self-energy alone gives $-\frac53C_A$, and the difference is exactly the $2C_A$ the vertex supplies.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-identity">1. The identity</h3>
+<p>Split $A_\mu=B_\mu+a_\mu$ and fix the gauge of the fluctuation with a term covariant in $B$: the background gauge symmetry survives, $\Gamma[B]$ is invariant, and</p>
+<p>$$
+Z_g=Z_B^{-1/2}.
+$$</p>
+<p>No separate vertex constant exists, because the vertex is fixed by the same invariance.</p>
+<h3 id="2-the-number-from-one-diagram">2. The number, from one diagram</h3>
+<p>$$
+\Pi^{BB}\Big|_{\text{pole}}=\frac{11}{3}C_A\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}
+\quad\Longrightarrow\quad
+Z_B=1-\frac{11}{3}C_A\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon},
+\qquad b_0=\frac{11}{3}C_A .
+$$</p>
+<p>The ghost's share is $\frac16C_A$ and the rest $\frac{21}{6}C_A$; the split is bookkeeping, the total is not.</p>
+<h3 id="3-the-reconciliation">3. The reconciliation</h3>
+<p>$$
+\text{ordinary: } b_0=2C_A-\pi,\ \pi=-\frac53C_A;\qquad
+\text{background: } b_0=\frac{11}{3}C_A;\qquad
+\frac{11}{3}-\frac53=2\ \text{in units of } C_A .
+$$</p>
+<p>The $2C_A$ is the vertex plus the field strength: in the ordinary quantisation the gluon's two-point function is not gauge invariant, so a self-energy cannot be the coefficient; in the background field the <em>background</em> two-point function is, so it is.</p>
+<h3 id="4-why-it-is-not-a-paradox">4. Why it is not a paradox</h3>
+<p>One number, two routes, differing only in where the vertex is put: explicitly added, or built into the gauge fixing. The corpus uses the ordinary quantisation for the algebra (the ghost's sign lives in $\frac53$) and the background one for the interpretation ($\frac{11}{3}$ is manifest).</p>
+<h3 id="5-the-third-route">5. The third route</h3>
+<p>$\frac53+2=\frac{11}{3}$ ✓ and NSVZ gives $\frac{11}{3}$ ✓: three routes, one number.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Background gauge invariance gives $Z_g=Z_B^{-1/2}$, so one self-energy determines the coefficient.</li>
+<li>That self-energy is $\frac{11}{3}C_A$, independent of the gauge parameter, with no vertex constant.</li>
+<li>The ordinary quantisation assembles $Z_1Z_3^{-3/2}$ and its self-energy alone is $-\frac53C_A$.</li>
+<li>The gap is exactly $2C_A$, the vertex's and field strength's share, and it is bookkeeping rather than physics.</li>
+<li>$\frac53+2=\frac{11}{3}$ and NSVZ agrees: three routes to one number.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>One background self-energy, $\frac{11}{3}C_A$, and the $2C_A$ that the ordinary quantisation must add is the vertex, not a term.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The DeWitt–'t Hooft construction's details, the gauge-fixing term's covariance argument, and the notation table.</li>
+<li>The check list is folded into the five ideas.</li>
+</ul>
+<p>Kept: the identity and why no vertex constant survives; the boxed number with the background attribution; the reconciliation equation with the $2C_A$ identified; the gauge-invariance reason the two quantisations differ; and the third route through NSVZ.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Scalar Loop and Its Seagull: $T_Sn_s/6$, and the Factor of Four Against a Fermion — Biquaternion Universe</title>
+  <meta name="description" content="The claim. One complex scalar in a representation contributes to the coefficient, and one real scalar. The integrals give and not something else because…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-scalar-loop-and-its-seagull-math0-and-the-factor-of-four-against-a-fermion"><strong>The Scalar Loop and Its Seagull: $T_Sn_s/6$, and the Factor of Four Against a Fermion</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-scalar-loop-and-its-seagull-one-sixth-and-the-factor-of-four_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> One complex scalar in a representation $R$ contributes $-\frac13T_R$ to the coefficient, and one real scalar $-\frac16T_R$. The integrals give $\frac13$ and not something else because the numerator $(2k+q)^{\mu}(2k+q)^{\nu}$ produces a $\frac1d\ell^{2}g^{\mu\nu}$ with coefficient $4$ — no Dirac trace, no $g^{\mu\nu}k^{2}$ subtraction — and the projection's $(d-1)$ cancels against the same $(d-1)$ as in the fermion loop. The scalar therefore screens a quarter as much as a Dirac fermion at equal index, and the factor $\frac14$ is the whole of the difference between the two loops.</p>
+<p><strong>Why the article exists.</strong> $\frac16$ is the smallest of the three coefficients and the one most often got wrong, because the scalar's two diagrams — the loop and the seagull — look like one diagram and a correction. They are not: the seagull is required by gauge invariance, it vanishes as a scaleless integral in dimensional regularisation, and it is what makes the loop's longitudinal piece cancel in a cutoff. A reader who computes only the loop in a cutoff obtains a gauge-dependent answer and concludes that the coefficient depends on the gauge. <a href="the-fermion-and-scalar-loops-weyl-dirac-majorana-and-the-count-of-states.html">The matter article</a> states $\frac16$ and the three failure signatures; this article produces it.</p>
+<p><strong>The standing.</strong> Standard quantum field theory. The computation is the scalar-QED vacuum polarization, twice (once per real component), with the corpus's index convention $T_Sn_s=\sum_{\text{real }i}T(R_i)$.</p>
+<h2 id="the-two-diagrams">The Two Diagrams</h2>
+<p><strong>The rules.</strong> For a complex scalar with $D_{\mu}=\partial_{\mu}-igA_{\mu}^{a}t^{a}$: the three-point vertex is $ig(2k+q)^{\mu}t^{a}$, the four-point (seagull) vertex is $2ig^{2}g^{\mu\nu}t^{a}t^{b}$, the propagator is $i/k^{2}$, and a closed scalar loop carries no minus sign. The index trace is $\operatorname{tr}(t^{a}t^{b})=T_R\delta^{ab}$.</p>
+<p><strong>The amplitude, both diagrams.</strong></p>
+<p>$$
+i\Pi^{\mu\nu}_{ab}(q)=\underbrace{\int\frac{d^{d}k}{(2\pi)^{d}}\frac{\left[ig(2k+q)^{\mu}t^{a}\right]\left[ig(2k+q)^{\nu}t^{b}\right]}{k^{2}(k+q)^{2}}}_{\text{loop}}
++\underbrace{\int\frac{d^{d}k}{(2\pi)^{d}}\frac{2ig^{2}g^{\mu\nu}\,T_R\delta^{ab}}{k^{2}}}_{\text{seagull}} .
+$$</p>
+<p>The loop's two vertices give $(ig)^{2}=-g^{2}$ and there is no loop minus to cancel it, so the loop enters with $-g^{2}T_R$ — the same prefactor as the fermion's, which is the reason the two coefficients differ only by the numerator.</p>
+<p><strong>The seagull is zero, and must be kept anyway.</strong> $\int d^{d}k/k^{2}=0$ in dimensional regularisation: the integral has no scale, so it vanishes. It is not zero in a cutoff, where it is quadratic in the cutoff and cancels the longitudinal part of the loop. Keeping it costs nothing in $\overline{\mathrm{MS}}$ and is the reason the computation is gauge invariant there; dropping it from a cutoff computation gives a result that depends on $\xi$. This is the same statement <a href="the-vacuum-polarization-transversality-and-the-four-diagrams.html">the vacuum-polarization article</a> makes for the gluon's seagull, and the two are the same diagram with different colour factors.</p>
+<h2 id="the-numerator">The Numerator</h2>
+<p><strong>Expanding.</strong> With $\ell=k+xq$, so that $(2k+q)^{\mu}=\left(2\ell+(1-2x)q\right)^{\mu}$,</p>
+<p>$$
+(2k+q)^{\mu}(2k+q)^{\nu}\;\longrightarrow\;\frac{4}{d}\ell^{2}g^{\mu\nu}+(1-2x)^{2}q^{\mu}q^{\nu},
+$$</p>
+<p>where the cross terms vanish under the symmetric $\ell$-integral and the $q^{\mu}q^{\nu}$ coefficient is $(1-2x)^{2}$ — which vanishes at $x=\frac12$ and is the signature of the two-momentum vertex. Projecting with $P_{\mu\nu}$, the $q^{\mu}q^{\nu}$ term contributes nothing ($P_{\mu\nu}q^{\mu}q^{\nu}=0$) and the $\ell^{2}$ term contributes</p>
+<p>$$
+P_{\mu\nu}\left[\frac{4}{d}\ell^{2}g^{\mu\nu}\right]=\frac{4}{d}\ell^{2}q^{2}(d-1)\;\longrightarrow\;-8x(1-x)q^{4}\,\frac{d-1}{d},
+$$</p>
+<p>the last step using $\ell^{2}\to-2\Delta=-2x(1-x)q^{2}$ at the pole.</p>
+<p><strong>Compare the fermion, term by term.</strong> The fermion's numerator had the extra $-\ell^{2}g^{\mu\nu}$ from $-g^{\mu\nu}(k^{2}+k\cdot q)$ and the extra $+x(1-x)q^{2}g^{\mu\nu}$ from the same subtraction, and those two conspired to give the bracket $\frac{3d-4}{d}$. Here there is no subtraction: the bracket is $1$, the coefficient is $\frac{4}{d}$ rather than $\frac{2(3d-4)}{d}$, and at $d=4$ the ratio is $\frac{1}{3}$ to $\frac{4}{3}$.</p>
+<h2 id="the-result">The Result</h2>
+<p><strong>Dividing by the projection.</strong> $P_{\mu\nu}i\Pi^{\mu\nu}=i\Pi(d-1)q^{4}$ again, so</p>
+<p>$$
+\Pi(q^{2})\Big|_{\text{pole}}=-\frac{1}{(d-1)q^{4}}\cdot g^{2}T_R\int_{0}^{1}dx\left(-8x(1-x)q^{4}\frac{d-1}{d}\right)\frac{i}{16\pi^{2}}\frac{1}{\bar\epsilon}
+=\frac{4}{3d}\,T_R\,\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon},
+$$</p>
+<p>and at $d=4$</p>
+<p>$$
+\boxed{\;\Pi^{\text{complex scalar}}\Big|_{\text{pole}}=+\frac{1}{3}\,T_R\,\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}
+\qquad\text{that is}\qquad
+\frac{1}{6}\ \text{per real scalar}\;}
+$$</p>
+<p><strong>The factor of four, exactly.</strong> $\frac{1/3}{4/3}=\frac14$: a complex scalar screens a quarter as much as a Dirac fermion of the same index. The four is not a parameter — it is $\frac{4}{d}$ against $\frac{2(3d-4)}{d}$, i.e. $\frac{4}{2\cdot2}$ at $d=4$ — and it is the number that makes a scalar-heavy phase stay asymptotically free where a fermion-heavy one would not.</p>
+<p><strong>Real against complex.</strong> A real scalar is half a complex one, because a complex field is two real fields and the loop is additive over the components. Hence $T_Sn_s=\sum_{\text{real}}T(R_i)$ and the entry $+\frac16T_Sn_s$ in $\pi$, $-\frac16T_Sn_s$ in $b_0$. The corpus's Hermitian $4\times4$ is $\mathbf{15}\oplus\mathbf{1}$ with $T_Sn_s=4+0=4$, giving $-\frac23$; the trap is to use the sixteen real components as though the index were the dimension, which would give $-\frac{16}{6}=-\frac83$ and $b_0=\frac{28}{3}$.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>The parameter integral.</strong> $\int_0^1x(1-x)\,dx=\frac16$ — the same sixth as the fermion's, which is why the two coefficients differ only by the numerator's factor.</li>
+<li><strong>The projection.</strong> $\frac{4}{d}\ell^{2}q^{2}(d-1)\big/(d-1)q^{4}$ at $\ell^{2}=-2\Delta$ is $-\frac{8}{d}x(1-x)$; the loop's prefactor $-g^{2}$ makes it $+\frac{8}{6d}=\frac{4}{3d}$ ✓.</li>
+<li><strong>The value at $d=4$.</strong> $\frac{4}{12}=\frac13$ ✓.</li>
+<li><strong>The ratio.</strong> $\frac{1/3}{4/3}=\frac14$ ✓, and this ratio is what the Standard Model's $\frac{19}{6}$ tests: $C_A=2$, twelve Weyl doublets ($N_f=6$), one complex Higgs doublet ($T_Sn_s=1$): $\frac{22}{3}-4-\frac16=\frac{19}{6}$ ✓.</li>
+<li><strong>Scalar QED.</strong> One complex scalar of unit charge: $b_0=-\frac13$, the standard result for scalar electrodynamics, and a quarter of QED's $-\frac43$ with one Dirac ✓.</li>
+<li><strong>The seagull.</strong> Zero in $\overline{\mathrm{MS}}$, quadratic in a cutoff, and required in both: omitting it in a cutoff leaves a $\xi$-dependent coefficient, which is the observable signature of the error.</li>
+<li><strong>The composition.</strong> A complex adjoint scalar of $\mathrm{SU}(N)$: $T_Sn_s=2C_A$, entry $-\frac13C_A$, which is the value used in <a href="the-gauge-coefficient-from-nsvz-eleven-thirds-of-c-a-from-an-exact-theorem.html">the NSVZ article</a>'s $\mathcal{N}=2$ check.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The scalar loop's transverse pole is $+\frac13T_R$ per complex scalar times $g^{2}/16\pi^{2}\bar\epsilon$ — a sixth per real component — and every ingredient is the fermion's except one: there is no Dirac trace and no $g^{\mu\nu}k^{2}$ subtraction, so the numerator's $\ell^{2}$ coefficient is $+4$ rather than $\frac{2-d}{d}$-weighted, and the bracket is $1$ rather than $\frac{3d-4}{d}$. The projection's $(d-1)$ cancels as before.</p>
+<p>The seagull is the article's other content. It vanishes in dimensional regularisation, it is required by gauge invariance in every scheme, and it is the reason the two-diagram computation is the one to trust rather than the one-diagram approximation that a cutoff makes tempting.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$T_Sn_s$</td>
+<td>$\sum_{\text{real scalars }i}T(R_i)$, the summed index over real components</td>
+</tr>
+<tr>
+<td>$(2k+q)^{\mu}$</td>
+<td>the scalar-gauge three-point vertex, $ig(2k+q)^{\mu}t^{a}$</td>
+</tr>
+<tr>
+<td>$2ig^{2}g^{\mu\nu}t^{a}t^{b}$</td>
+<td>the seagull vertex</td>
+</tr>
+<tr>
+<td>$\frac13$, $\frac16$</td>
+<td>the per-complex and per-real coefficients</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-fermion-loop-a-dirac-trace-one-parameter-integral-and-the-four-thirds.html">The Fermion Loop</a>. The same three steps at spin one half, and the $\frac43$ this number is a quarter of.</li>
+<li><a href="the-fermion-and-scalar-loops-weyl-dirac-majorana-and-the-count-of-states.html">The Fermion and Scalar Loops</a>. The result in use, with the failure signatures.</li>
+<li><a href="the-group-theory-the-coefficient-needs-casimirs-indices-and-the-adjoint-trace.html">The Group Theory the Coefficient Needs</a>. Why the adjoint scalar's index is $C_A$ and not the dimension.</li>
+<li><a href="the-vacuum-polarization-transversality-and-the-four-diagrams.html">The Vacuum Polarization</a>. The seagull's vanishing, stated for the gluon.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

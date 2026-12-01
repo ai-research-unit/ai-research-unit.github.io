@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assembling the Coefficient: A Check Ladder That Is Not Self-Certifying — Biquaternion Universe</title>
+  <meta name="description" content="The claim. The three terms are added, and then the sum is confronted with seven contents whose coefficients are known from outside this section. The…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="assembling-the-coefficient-a-check-ladder-that-is-not-self-certifying"><strong>Assembling the Coefficient: A Check Ladder That Is Not Self-Certifying</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/assembling-the-coefficient-a-check-ladder-that-is-not-self-certifying_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> The three terms are added, and then the sum is confronted with seven contents whose coefficients are known from outside this section. The ladder is the article: a formula that reproduces seven independent answers has passed seven tests, and a reader can locate any disagreement in one row.</p>
+<p><strong>Why a ladder and not a proof.</strong> No finite list of checks proves a formula. What the list does is make each <em>kind</em> of error visible: a wrong sign fails the QED row, a wrong gauge coefficient or ghost sign fails the pure-Yang–Mills row, a wrong factor of two fails the super-Yang–Mills row, a wrong scalar convention fails the Standard Model row, a wrong normalisation fails the abelian row, and a wrong adjoint index fails the primordial row. Six independent failure modes, seven rows, and each row is a different combination of inputs.</p>
+<p><strong>The standing.</strong> Standard theory, assembled and checked. Every row's target value is either measured (QED's $-\frac43$), exact (super-Yang–Mills's $3C_A$), or textbook (QCD's $7$ at six flavours, the Standard Model's $\frac{19}{6}$ and $-\frac{41}{10}$). None is derived from this corpus, which is the point: the checks would be worthless if they were.</p>
+<h2 id="the-assembly">The Assembly</h2>
+<p><strong>The three terms, with the primordial content.</strong> With $C_A=4$, four Dirac fermions in the quartet, and one Hermitian $4\times4$ scalar of index $4$:</p>
+<p>$$
+b_{0}=\frac{11}{3}\cdot4-\frac{4}{3}\cdot\frac{1}{2}\cdot4-\frac{1}{6}\cdot4
+=\frac{44}{3}-\frac{8}{3}-\frac{2}{3}
+=\frac{34}{3}=11.333 .
+$$</p>
+<p><strong>The same sum in decimals, and why the decimal form is untrustworthy.</strong> $14.667-2.667-0.667=11.333$. The three decimal terms are individually rounded, so a reader who adds them gets $11.333$ or $11.334$ depending on the order; the exact form $\frac{34}{3}$ is the answer and the decimal is a display. Every table in this section quotes both, and the exact form is the one to compare.</p>
+<p><strong>The bracket the answer sits in.</strong> Pure Yang–Mills at $\mathrm{SU}(4)$ gives $\frac{44}{3}=14.667$; adding the fermions gives $\frac{44}{3}-\frac83=12$; adding the scalar gives $\frac{34}{3}=11.333$. The two intermediate values are components, not candidates: a note that quotes $12$ has forgotten the scalar, and a note that quotes $14.667$ has forgotten the matter.</p>
+<p><strong>The sign, once more, because it is the result.</strong> $b_0&gt;0$: the phase is asymptotically free. The margin is the ratio $\frac{44}{3}/(\frac{8}{3}+\frac{2}{3})=\frac{44}{10}=4.4$: the gauge term exceeds the matter terms by a factor four and a half.</p>
+<h2 id="the-seven-checks">The Seven Checks</h2>
+<p><strong>Each row is a different combination.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>content</th>
+<th>$C_A$</th>
+<th>fermions</th>
+<th>scalars</th>
+<th>$b_0$</th>
+<th>source of the target</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>pure Yang–Mills, $\mathrm{SU}(3)$</td>
+<td>$3$</td>
+<td>none</td>
+<td>none</td>
+<td>$11$</td>
+<td>known exactly; lattice and two-loop agreement</td>
+</tr>
+<tr>
+<td>QCD, $N_f=6$</td>
+<td>$3$</td>
+<td>$6$ Dirac, $T_R=\frac12$</td>
+<td>none</td>
+<td>$7$</td>
+<td>textbook; the $N_f=5$ form, $\frac{23}{3}$, is the measured running at $M_Z$</td>
+</tr>
+<tr>
+<td>QED, one Dirac</td>
+<td>$0$</td>
+<td>$1$ Dirac, $T_R=1$</td>
+<td>none</td>
+<td>$-\frac43$</td>
+<td>measured vacuum polarisation</td>
+</tr>
+<tr>
+<td>Standard Model $\mathrm{SU}(2)$</td>
+<td>$2$</td>
+<td>$6$ Dirac doublets</td>
+<td>one complex doublet</td>
+<td>$\frac{19}{6}$</td>
+<td>textbook</td>
+</tr>
+<tr>
+<td>Standard Model $\mathrm{U}(1)_Y$, $\frac35$ normalisation</td>
+<td>$0$</td>
+<td>the fifteen Weyl per generation</td>
+<td>one doublet</td>
+<td>$-\frac{41}{10}$</td>
+<td>textbook</td>
+</tr>
+<tr>
+<td>super-Yang–Mills</td>
+<td>$N$</td>
+<td>one adjoint Weyl</td>
+<td>none</td>
+<td>$3C_A$</td>
+<td>exact (NSVZ)</td>
+</tr>
+<tr>
+<td>the primordial phase, $\mathrm{SU}(4)$</td>
+<td>$4$</td>
+<td>$4$ Dirac in the quartet</td>
+<td>one Hermitian $4\times4$</td>
+<td>$\frac{34}{3}$</td>
+<td>from the six rows above</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What each row would catch.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>row</th>
+<th>if it fails, the error is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>pure Yang–Mills</td>
+<td>the gauge coefficient, or the ghost's sign</td>
+</tr>
+<tr>
+<td>QCD</td>
+<td>the fermion coefficient, or the $N_f$ counting</td>
+</tr>
+<tr>
+<td>QED</td>
+<td>the overall sign of the matter term</td>
+</tr>
+<tr>
+<td>Standard Model $\mathrm{SU}(2)$</td>
+<td>the complex-scalar convention $T_Sn_s=1$</td>
+</tr>
+<tr>
+<td>Standard Model $\mathrm{U}(1)$</td>
+<td>the normalisation of an abelian charge</td>
+</tr>
+<tr>
+<td>super-Yang–Mills</td>
+<td>the half-Dirac value of one Weyl field</td>
+</tr>
+<tr>
+<td>the primordial phase</td>
+<td>the adjoint index $T=C_A$ rather than the dimension</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The QCD row in numbers.</strong> $\frac{11}{3}\cdot3-\frac43\cdot\frac12\cdot6=11-4=7$. The zero of this line is at $N_f=\frac{11C_A}{4T_R}=16.5$, which is the textbook edge of asymptotic freedom for three colours; a reader who obtains $11-\frac23N_f$ has the same answer written with $T_R$ absorbed, and the two forms are the two normalisations of the same arithmetic.</p>
+<p><strong>The Standard Model's two rows in numbers.</strong> $\mathrm{SU}(2)$: $\frac{22}{3}-4-\frac16=\frac{19}{6}=3.1667$. $\mathrm{U}(1)$ with the grand-unified normalisation: $\frac35\left[-\frac23\cdot10-\frac16\cdot1\right]=\frac35\cdot\left(-\frac{41}{6}\right)=-\frac{41}{10}=-4.1$, where $10=\sum_{\text{Weyl}}Y^{2}$ over three generations and $1=\sum_{\text{real}}Y^{2}$ for the Higgs. The same content in the ordinary normalisation gives $-\frac{41}{6}$; the ratio $\frac35$ is the normalisation and nothing else.</p>
+<p><strong>The super-Yang–Mills row in numbers.</strong> $C_A$ for the gauge sector, one adjoint Weyl fermion: $\frac{11}{3}C_A-\frac43\cdot C_A\cdot\frac12=\frac{11}{3}C_A-\frac23C_A=3C_A$. The exact NSVZ beta function has this as its one-loop term, which makes this row the only one whose target is known to all orders in the same theory.</p>
+<p><strong>The primordial row, both routes.</strong> $-\frac43\cdot\frac12\cdot4=-\frac83$ counting Dirac fields; $-\frac23\cdot8\cdot\frac12=-\frac83$ counting Weyl fields. The scalar: $-\frac16\cdot4=-\frac23$. Total $\frac{44}{3}-\frac83-\frac23=\frac{34}{3}$.</p>
+<h2 id="what-the-ladder-does-not-establish">What the Ladder Does Not Establish</h2>
+<p><strong>It does not test two loops.</strong> A coefficient can pass all seven rows and be wrong at the next order, because the two-loop coefficient is a different function of the same inputs. <a href="the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html">The second-coefficient article</a> is where that is treated; the one-loop ladder says nothing about it.</p>
+<p><strong>It does not test the truncation.</strong> $b_0$ is the first term of a series whose next term is suppressed by one power of $\alpha$ — a suppression that weakens as $\ln\mu$ grows, so a line stretched over many decades is not the truncation the matching value was quoted at. A reader who uses the one-loop line over fourteen decades has used a truncation, and <a href="the-primordial-coupling.html">the primordial coupling article</a> states the cost of that use in as many words.</p>
+<p><strong>It does not test the content.</strong> Every row takes its content as given. Whether the phase has four Dirac fermions is a declaration; whether the coefficient of four Dirac fermions is right is what the ladder tests. The two questions are separate and <a href="the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html">the census articles</a> carry the first.</p>
+<p><strong>It does not survive a change of content silently.</strong> $N_f$ changes at a threshold, so the coefficient is piecewise: above the top quark's mass $N_f=6$, below it $N_f=5$, and so on. A single $b_0$ is a statement about one interval, and a running that crosses a threshold must change its coefficient there. <a href="the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.html">The heavy-sector article</a> treats the matching; this article's contribution is the warning that each row is a coefficient for one interval, and that a row's content is not a statement about every scale.</p>
+<p><strong>It does not license running a group below its own boundary.</strong> The primordial coefficient is the coefficient of $\mathrm{SU}(4)$ <em>above</em> $M_{\mathrm{VR}}$; below that scale the operative group is the Standard Model's, and continuing the $\mathrm{SU}(4)$ line downward is counterfactual. <a href="the-primordial-coupling.html">The primordial coupling article</a> uses the line that way deliberately, to locate an artefact, and says so; a reader who takes the extrapolation for physics has misread the article and not the formula.</p>
+<h2 id="the-edge-of-asymptotic-freedom-at-every-rank">The Edge of Asymptotic Freedom, at Every Rank</h2>
+<p><strong>The condition.</strong> $b_0&gt;0$ reads, for $T_R=\frac12$,</p>
+<p>$$
+N_{f}&lt;\frac{11}{2}C_{A}-\frac{1}{4}T_{S}n_{s} .
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>group</th>
+<th>$C_A$</th>
+<th>$T_Sn_s$ of one adjoint</th>
+<th>edge in $N_f$ (Dirac)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathrm{SU}(2)$</td>
+<td>$2$</td>
+<td>$2$</td>
+<td>$10.5$</td>
+</tr>
+<tr>
+<td>$\mathrm{SU}(3)$</td>
+<td>$3$</td>
+<td>$3$</td>
+<td>$15.75$</td>
+</tr>
+<tr>
+<td>$\mathrm{SU}(4)$</td>
+<td>$4$</td>
+<td>$4$</td>
+<td>$21$</td>
+</tr>
+<tr>
+<td>$\mathrm{SU}(5)$</td>
+<td>$5$</td>
+<td>$5$</td>
+<td>$26.25$</td>
+</tr>
+<tr>
+<td>$\mathrm{SU}(6)$</td>
+<td>$6$</td>
+<td>$6$</td>
+<td>$31.5$</td>
+</tr>
+<tr>
+<td>$\mathrm{SU}(10)$</td>
+<td>$10$</td>
+<td>$10$</td>
+<td>$52.5$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The corpus's row in the table.</strong> $\mathrm{SU}(4)$ with one adjoint scalar tolerates $N_f&lt;21$ Dirac fermions; the phase has four. The margin is a factor of five, which is the quantitative form of the qualitative statement that the phase is comfortably asymptotically free.</p>
+<p><strong>The scalar's effect on the edge.</strong> Each unit of $T_Sn_s$ lowers the edge by $0.25$ Dirac fermions. A single adjoint scalar therefore costs a quarter of a flavour — small, and exactly the kind of statement that a table makes checkable and a sentence does not.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>The assembly.</strong> $\frac{44}{3}-\frac83-\frac23=\frac{34}{3}$; the decimals $14.667-2.667-0.667=11.333$ agree to the digits quoted.</li>
+<li><strong>The seven rows</strong> of the ladder, each recomputed from its own content and compared with a target that does not come from this section.</li>
+<li><strong>The QCD edge.</strong> $N_f=16.5$ at $C_A=3$, $T_R=\frac12$: the zero of $11-\frac23N_f$ and the textbook value.</li>
+<li><strong>The Standard Model's pair.</strong> $\frac{19}{6}$ and $-\frac{41}{10}$, with $-\frac{41}{6}$ in the ordinary normalisation and the $\frac35$ as the only difference.</li>
+<li><strong>Super-Yang–Mills.</strong> $3C_A$ against the NSVZ exact coefficient.</li>
+<li><strong>The edge table.</strong> $21$ at $\mathrm{SU}(4)$ with the adjoint scalar; the formula and the row agree.</li>
+<li><strong>The two routes to $-\frac83$</strong> and the two routes to $\frac{34}{3}$.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The coefficient of the corpus's phase is $\frac{34}{3}$, and it is not the interesting part of the article: the interesting part is that the same three-term formula reproduces eleven, seven, $-\frac43$, $\frac{19}{6}$, $-\frac{41}{10}$, $3C_A$ and $\frac{34}{3}$ from seven contents, each check constraining a different input.</p>
+<p>The ladder has three limits, and they are the article's honest boundary: it says nothing about two loops, nothing about the truncation, and nothing about whether the content is the right content. It also has two warnings that matter more than the rest — $b_0$ is piecewise, so a running that crosses a threshold must change it, and no line may be continued below the group it belongs to.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the ladder</td>
+<td>the seven contents whose coefficients are independently known</td>
+</tr>
+<tr>
+<td>$N_f^{\text{edge}}$</td>
+<td>$\frac{11}{2}C_A-\frac14T_Sn_s$ at $T_R=\frac12$</td>
+</tr>
+<tr>
+<td>NSVZ</td>
+<td>the exact all-orders beta function of super-Yang–Mills</td>
+</tr>
+<tr>
+<td>$-\frac{41}{6}$, $-\frac{41}{10}$</td>
+<td>the hypercharge coefficient in ordinary and grand-unified normalisation</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-one-loop-coefficient-one-formula-four-inputs-and-the-groups-it-serves.html">The One-Loop Coefficient</a>. The formula being assembled.</li>
+<li><a href="the-fermion-and-scalar-loops-weyl-dirac-majorana-and-the-count-of-states.html">The Fermion and Scalar Loops</a>. The two matter terms and the four failure signatures.</li>
+<li><a href="the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html">The Second Coefficient</a>. What the ladder cannot test.</li>
+<li><a href="the-coefficient-across-su-n-a-table-at-seven-group-ranks.html">The Coefficient Across $\mathrm{SU}(n)$</a>. Seven ranks of the same assembly.</li>
+<li><a href="the-primordial-coupling.html">The Primordial Coupling</a>. What $\frac{34}{3}$ does, and the artefact it produces.</li>
+<li><a href="the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.html">The Heavy Sector Below Its Threshold</a>. Why $b_0$ is piecewise.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

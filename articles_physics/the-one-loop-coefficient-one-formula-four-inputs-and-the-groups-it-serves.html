@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The One-Loop Coefficient: One Formula, Four Inputs, and the Groups It Serves — Biquaternion Universe</title>
+  <meta name="description" content="The standing of this article. Everything below is standard quantum field theory, written in the corpus&#x27;s notation. The framework is imported: the algebra…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-one-loop-coefficient-one-formula-four-inputs-and-the-groups-it-serves"><strong>The One-Loop Coefficient: One Formula, Four Inputs, and the Groups It Serves</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-one-loop-coefficient-one-formula-four-inputs-and-the-groups-it-serves_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The standing of this article.</strong> Everything below is standard quantum field theory, written in the corpus's notation. The <em>framework</em> is imported: the algebra $\mathbb{B}$ supplies the symbols and the central-scalar regulator that <a href="the-renormalization-group-in-biquaternionic-form.html">the renormalization-group article</a> already fixed, and it supplies nothing else. The <em>coefficients</em> are not imported, and that distinction is the section's whole structure — five of its fourteen articles are the derivation, and this one states the result they reach. This is the same standing <a href="the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules.html">the QCD article</a> claims for its Lagrangian and <a href="asymptotic-freedom-and-the-running-of-the-strong-coupling.html">the asymptotic-freedom article</a> claims for its data, and it is stated first so that no later number can be mistaken for a framework result.</p>
+<p><strong>Why the section exists.</strong> Three articles point at the same hole and none of them fills it. <a href="the-renormalization-group-in-biquaternionic-form.html">The renormalization-group article</a> derives the <em>sign</em> of the beta function from a Wilsonian shell and states in as many words that the scheme which makes the coefficient group-theoretic — dimensional regularisation in $\overline{\mathrm{MS}}$ — is not an object of the algebra. <a href="the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules.html">The QCD article</a> hands over $C_A=3$ and $T_R=\tfrac12$ and names the split of $b_0$ into a gluon–ghost part and a matter part without computing either. <a href="asymptotic-freedom-and-the-running-of-the-strong-coupling.html">The asymptotic-freedom article</a> opens by saying that the coefficient "is the formula of the renormalization-group article, and it is not re-derived here". This section is that re-derivation, once, for a general group.</p>
+<p><strong>The formula, and what it is a formula about.</strong> With $b_0$ defined by</p>
+<p>$$
+\beta_{g}\equiv\mu\frac{d g}{d\mu}=-\frac{g^{3}}{16\pi^{2}}\,b_{0},
+$$</p>
+<p>the one-loop coefficient of a non-Abelian gauge theory is</p>
+<p>$$
+\boxed{\;b_{0}=\frac{11}{3}C_{A}-\frac{4}{3}T_{R}N_{f}-\frac{1}{6}T_{S}n_{s}\;}
+\qquad
+T_{S}n_{s}\equiv\sum_{\text{real scalars }i}T(R_{i}).
+$$</p>
+<p>It is not specific to $\mathrm{SU}(4)$, and that is the reason this section stands where it does. The formula holds for any non-Abelian gauge theory in dimensional regularisation with $\overline{\mathrm{MS}}$ subtraction, with the group-theory factors evaluated in that group. The only inputs are $C_A$, $T_R$, $N_f$ and $T_Sn_s$: the adjoint Casimir, the matter index, the number of Dirac fermions, and the summed index of the real scalars. Change the group and the four inputs change; change the content and three of them change; the three coefficients $\frac{11}{3}$, $-\frac43$, $-\frac16$ never do.</p>
+<p><strong>What the formula owes, and where each debt is paid.</strong> A formula with three unexplained numbers in it is a quotation, and a section that quotes is not a section that computes. The three coefficients are therefore not left as imports: the arc that follows derives each one, and the derivation is of three different kinds, which is worth stating before it is read.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>number</th>
+<th>how the section obtains it</th>
+<th>where</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\frac43$</td>
+<td>an integral: the Dirac trace's $4$, the projector's $2$, $\int_0^1x(1-x)dx=\frac16$</td>
+<td><a href="the-fermion-loop-a-dirac-trace-one-parameter-integral-and-the-four-thirds.html">the fermion loop</a></td>
+</tr>
+<tr>
+<td>$\frac16$</td>
+<td>an integral: the numerator's $\frac4d$, the same projector, the same sixth, and the seagull's vanishing</td>
+<td><a href="the-scalar-loop-and-its-seagull-one-sixth-and-the-factor-of-four.html">the scalar loop</a></td>
+</tr>
+<tr>
+<td>$\frac{11}{3}$</td>
+<td>a subtraction: the exact $\mathcal{N}=1$ value $3C_A$ less the computed adjoint-Weyl $\frac23C_A$</td>
+<td><a href="the-gauge-coefficient-from-nsvz-eleven-thirds-of-c-a-from-an-exact-theorem.html">the NSVZ article</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>Each of the three is obtained twice. The matter coefficients come from explicit Feynman-parameter integrals <em>and</em> from the calibration rows that a measured or textbook number fixes — QED's $-\frac43$ and the Standard Model's $\frac{19}{6}$. The gauge coefficient comes from the exact supersymmetric theorem <em>and</em> from the ordinary and background-field self-energies, which give $-\frac53C_A$ and $\frac{11}{3}C_A$ and differ by the vertex's $2C_A$. Three unknowns, six determinations, no slack: that over-determination is the sense in which the formula is <em>established</em> here rather than quoted, and it is the section's answer to a reader who asks why a formula should be believed because four articles restate it.</p>
+<p><strong>What the article claims.</strong> Three sentences, and the rest of the section is their support.</p>
+<ul>
+<li><strong>One formula, four inputs.</strong> A group enters the coefficient only through $C_A$ and through the index of whatever matter sits in it. Nothing about the dynamics, the spectrum at low energy, or the representation's dimension enters except through those four numbers.</li>
+<li><strong>Three universal coefficients.</strong> The numbers $\frac{11}{3}$, $-\frac{4}{3}$ and $-\frac16$ are properties of the <em>spins</em> $1$, $\frac12$ and $0$ in a gauge theory, in this normalisation. They are the same in every group, and each is derived in this section rather than quoted: two from written-out integrals, one from an exact theorem. That is why one line covers QCD, the Standard Model, super-Yang–Mills, and the primordial phase.</li>
+<li><strong>The primordial phase is one row.</strong> $b_0=\frac{34}{3}$ follows from $C_A=4$, four Dirac fermions in the quartet, and one Hermitian $4\times4$ scalar. <a href="the-primordial-coupling.html">The primordial coupling article</a> evaluates the formula; it does not derive it, and the number it quotes is a number this formula produces.</li>
+</ul>
+<p><strong>How the section is built.</strong> Fourteen articles, and the shape is a proof followed by a check. The first four set up the object: <a href="the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html">the counterterm and the scale</a> defines it — a pole in $d=4-2\epsilon$ and a $\mu$-independence that turns it into a derivative, with $b_0=-2c$; <a href="the-group-theory-the-coefficient-needs-casimirs-indices-and-the-adjoint-trace.html">the group theory</a> supplies the four inputs and the one identity, $T(\text{adjoint})=C_A$, on which the scalar term rests; <a href="the-vacuum-polarization-transversality-and-the-four-diagrams.html">the vacuum polarization</a> establishes that the gauge sector has one function of one variable and four diagrams to produce it; <a href="the-fermion-and-scalar-loops-weyl-dirac-majorana-and-the-count-of-states.html">the fermion and scalar loops</a> states what the matter terms are and fixes the counting of states once, for the whole corpus.</p>
+<p>The next five are the derivation, coefficient by coefficient. <a href="the-gluon-and-ghost-loops-the-transverse-projection-and-five-thirds-of-c-a.html">The gluon and ghost loops</a> performs the transverse projection and computes the ghost's $\frac16C_A$. <a href="the-fermion-loop-a-dirac-trace-one-parameter-integral-and-the-four-thirds.html">The fermion loop</a> and <a href="the-scalar-loop-and-its-seagull-one-sixth-and-the-factor-of-four.html">the scalar loop</a> are the two integrals, written out: the trace, the shift, the projector, the two pole integrals, and the number. <a href="the-gauge-coefficient-from-nsvz-eleven-thirds-of-c-a-from-an-exact-theorem.html">The gauge coefficient from NSVZ</a> obtains $\frac{11}{3}C_A$ from the exact $\mathcal{N}=1$ offset, and <a href="the-background-field-gauge-eleven-thirds-of-c-a-in-one-self-energy.html">the background field</a> explains why the same coefficient is one self-energy there and a self-energy plus a vertex here.</p>
+<p>Then the checks. <a href="assembling-the-coefficient-a-check-ladder-that-is-not-self-certifying.html">Assembling the coefficient</a> adds the three terms and tests the sum against seven contents whose answers are known independently. <a href="the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html">The second coefficient</a> says what survives at two loops and what the corpus's two-loop remark rests on. <a href="several-factors-one-coefficient-per-group-and-no-mixing-at-one-loop.html">Several factors</a> states the edge of "any non-Abelian group": one coefficient per simple factor and none between. <a href="the-coefficient-across-su-n-a-table-at-seven-group-ranks.html">The coefficient across $\mathrm{SU}(n)$</a> is the particular-cases page, with the seven ranks of the corpus's own family.</p>
+<p><strong>What the section does not do.</strong> It does not derive the formula from $\mathbb{B}$: no step below uses a biquaternion identity, and the honest statement is that dimensional regularisation is a four-dimensional-limit construction the algebra does not host. It does not compute two-loop coefficients beyond the one that matters for scheme independence. It does not treat a product group in the body: that is one article, near the end, and the corpus's phase is one simple factor, so nothing in the model depends on it. And it does not replace <a href="the-renormalization-group-in-biquaternionic-form.html">the renormalization-group article</a>, which treats the <em>flow</em> — fixed points, the Wilsonian shell, the two-sector question — while this section treats the <em>coefficient</em> of that flow.</p>
+<h2 id="the-four-inputs">The Four Inputs</h2>
+<p><strong>What a group can contribute.</strong> A gauge theory built on a group $G$ with matter in representations $R_i$ contributes to $b_0$ through exactly four numbers:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>input</th>
+<th>definition</th>
+<th>what it counts</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$C_A$</td>
+<td>$f_{acd}f_{bcd}=C_A\delta_{ab}$</td>
+<td>the gauge field's own charge: the adjoint Casimir</td>
+</tr>
+<tr>
+<td>$T_R$</td>
+<td>$\operatorname{tr}(t_at_b)=T_R\delta_{ab}$</td>
+<td>the index of one matter multiplet, in the normalisation the generators are written in</td>
+</tr>
+<tr>
+<td>$N_f$</td>
+<td>counted</td>
+<td>how many Dirac fermions carry that index</td>
+</tr>
+<tr>
+<td>$T_Sn_s$</td>
+<td>$\sum_{\text{real scalars}}T(R_i)$</td>
+<td>the same index, summed over the real scalar fields</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The normalisation is a convention and the coefficient is not.</strong> $T_R$ depends on how the generators are normalised: rescaling $t_a\to\lambda t_a$ rescales $T_R$ and $C_A$ by $\lambda^{2}$ and changes the <em>numbers</em> while leaving $\beta_g$ unchanged, because $g$ rescales oppositely. The corpus's convention is the standard one, $\operatorname{tr}(t_at_b)=\tfrac12\delta_{ab}$ for the fundamental of $\mathrm{SU}(N)$, and under it</p>
+<p>$$
+C_A=N,\qquad T_R=\tfrac12,\qquad C_F=\frac{N^{2}-1}{2N},\qquad T(\text{adjoint})=C_A=N .
+$$</p>
+<p>The last of these four is not an independent fact and is the reason the scalar term is a Casimir in disguise; <a href="the-group-theory-the-coefficient-needs-casimirs-indices-and-the-adjoint-trace.html">the group-theory article</a> derives it.</p>
+<p><strong>Two ways of writing the same fermion term.</strong> A Dirac fermion is two Weyl fields, so</p>
+<p>$$
+\frac{4}{3}T_{R}N_{f}=\frac{2}{3}\sum_{\text{Weyl fields}}T(R),
+$$</p>
+<p>and the second form is the one that survives every content: it counts Weyl fields, which is what a model actually lists. The two agree at $N_f$ Dirac fields by construction, and they disagree by a factor of two the moment a reader forgets that a Weyl field is half a Dirac field. <a href="the-fermion-and-scalar-loops-weyl-dirac-majorana-and-the-count-of-states.html">The fermion and scalar loop article</a> is where the factor is fixed once and used everywhere after.</p>
+<p><strong>What a dimension contributes, which is nothing.</strong> The dimension of a representation enters $b_0$ only through the index-dimension identity $T(R)\dim(\text{adjoint})=C_2(R)\dim R$, and never on its own. A fifteen-dimensional adjoint of $\mathrm{SU}(4)$ contributes $T=C_A=4$, not fifteen; a three-dimensional adjoint of $\mathrm{SU}(2)$ contributes $2$, not three. This is the single most common error in a first pass at the formula, and it is the error the corpus's own counting convention was corrected for: the dimension counts degrees of freedom, the index counts the coefficient, and the two numbers are different numbers.</p>
+<h2 id="the-three-contributions-named-and-not-yet-computed">The Three Contributions, Named and Not Yet Computed</h2>
+<p><strong>The coefficient is a sum of three terms, one per spin.</strong> Written as a table,</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>spin content</th>
+<th>contribution to $b_0$</th>
+<th>in units of</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge and ghost</td>
+<td>one vector and one complex adjoint scalar of an anticommuting field</td>
+<td>$+\dfrac{11}{3}$</td>
+<td>$C_A$</td>
+</tr>
+<tr>
+<td>fermion</td>
+<td>$\tfrac12$</td>
+<td>$-\dfrac{4}{3}$</td>
+<td>$T_RN_f$</td>
+</tr>
+<tr>
+<td>scalar</td>
+<td>$0$, real</td>
+<td>$-\dfrac{1}{6}$</td>
+<td>$T_Sn_s$</td>
+</tr>
+</tbody>
+</table></div>
+<p>That is the whole of the one-loop coefficient, and every table in the literature is a rearrangement of these three rows.</p>
+<p><strong>Why the gauge row is not the gluon's row alone.</strong> The ghost is a complex adjoint scalar built from an anticommuting field, and it contributes with the sign of <em>neither</em> a scalar nor a fermion but the sign of the product of the two minus signs: it adds to the gluon's antiscreening instead of screening. A reader who omits the ghost, or who includes it with a scalar's sign, does not get a slightly different $\frac{11}{3}$ — the value is wrong and the sign of the answer can be wrong with it. <a href="the-vacuum-polarization-transversality-and-the-four-diagrams.html">The vacuum-polarization article</a> does the sign explicitly.</p>
+<p><strong>How the row is split inside itself is not physics.</strong> The three rows above are the physical decomposition, because they follow the spins. The finer split — how much of the $\frac{11}{3}C_A$ belongs to the three-gluon loop, to the four-gluon seagull, and to the ghost — is gauge- and bookkeeping-dependent: different intermediate reorganisations of the same diagrams attribute different amounts, and only the sum is invariant. The same is true of the transverse self-energy, whose Feynman-gauge coefficient is $\frac53C_A$ for the gauge-plus-ghost sector against the $\frac{11}{3}C_A$ of the coefficient; the difference $2C_A$ is supplied by the vertex and the field strength, as <a href="the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html">the counterterm article</a> derives. Nothing below uses a finer split as evidence, and every check in <a href="assembling-the-coefficient-a-check-ladder-that-is-not-self-certifying.html">the assembly article</a> tests a sum.</p>
+<p><strong>Why these three coefficients and not others.</strong> Each is fixed by the spin and by gauge invariance, in the following sense: the divergent part of a one-loop diagram with an external gauge field is constrained by the Ward–Slavnov–Taylor identity to be transverse, so only the coefficient of $(p^{2}g^{\mu\nu}-p^{\mu}p^{\nu})$ survives, and that coefficient is a pure number times the index. There is no freedom left in it. A reader who wants the derivation of the numbers rather than their names reads the next four articles; a reader who wants the physics of the sign reads the next section.</p>
+<h2 id="the-scheme-and-why-this-one">The Scheme, and Why This One</h2>
+<p><strong>The scheme is not a detail.</strong> The coefficients $\frac{11}{3}$, $-\frac43$, $-\frac16$ are the values in dimensional regularisation with modified minimal subtraction. In a cutoff scheme the same physics appears with different finite parts, different coefficients at two loops, and the same $b_0$ — but the <em>intermediate</em> steps differ, and a computation that mixes schemes produces a number that is neither.</p>
+<p><strong>Why dimensional regularisation and not a cutoff.</strong> Three reasons, in order of weight.</p>
+<ol>
+<li><strong>It preserves the gauge symmetry.</strong> A sharp momentum cutoff breaks the symmetry that makes the Ward–Slavnov–Taylor identity true, and the identity is what makes the transverse projection — and therefore the coefficient — well defined. A cutoff scheme reproduces $b_0$ only after a finite redefinition that restores the identity, which is a step the calculation then has to do explicitly.</li>
+<li><strong>It makes the pole the whole answer.</strong> In $d=4-2\epsilon$ the divergence is a single pole $\frac{1}{\bar\epsilon}=\frac{1}{\epsilon}-\gamma_{E}+\ln4\pi$, and the coefficient of the pole is the coefficient of the beta function with no admixture of finite terms. The $\overline{\mathrm{MS}}$ subtraction removes the $\gamma_E$ and $\ln4\pi$ with the pole, so that the surviving constants are the same in every theory.</li>
+<li><strong>It keeps the massless limit meaningful.</strong> A cutoff makes a massless theory's divergences depend on the ratio of the cutoff to the external momentum in a way that a massive theory's do not; dimensional regularisation sets scaleless integrals to zero and removes that dependence.</li>
+</ol>
+<p><strong>The price, stated plainly.</strong> Dimensional regularisation is not a four-dimensional object. It continues the dimension of the loop momentum, and the algebra $\mathbb{B}$ is four-dimensional with a fixed frame; the regulator is therefore outside the framework, exactly as <a href="the-renormalization-group-in-biquaternionic-form.html">the renormalization-group article</a> says. This section uses it because the alternative is not a scheme but a different set of coefficients, and the corpus's readers are owed the numbers the literature quotes.</p>
+<p><strong>What $\overline{\mathrm{MS}}$ does and does not fix.</strong> It fixes the finite constants that accompany the pole. It does not fix the definition of the coupling at a scale, which is why a matching value must always be imported: $b_0$ tells you how $\alpha$ moves, never where it starts. <a href="the-primordial-coupling.html">The primordial coupling article</a> is the corpus's worked instance of that division of labour, and it is the reason every running article in the corpus carries one imported number.</p>
+<h2 id="the-sign-which-is-the-physics">The Sign, Which Is the Physics</h2>
+<p><strong>Positive $b_0$ is asymptotic freedom.</strong> The solution of the one-loop equation is</p>
+<p>$$
+\frac{1}{\alpha(\mu)}=\frac{1}{\alpha(\mu_{0})}+\frac{b_{0}}{2\pi}\ln\frac{\mu}{\mu_{0}},
+$$</p>
+<p>so $b_0&gt;0$ makes the coupling fall as the scale rises and $b_0&lt;0$ makes it grow. That is the whole content of asymptotic freedom at this order: a sign, and a line.</p>
+<p><strong>What the sign is made of.</strong> The gauge term $\frac{11}{3}C_A$ is positive and grows with the size of the adjoint; the matter terms are negative and grow with the amount of matter. A theory is asymptotically free when</p>
+<p>$$
+\frac{11}{3}C_{A}&gt;\frac{4}{3}T_{R}N_{f}+\frac{1}{6}T_{S}n_{s},
+$$</p>
+<p>which for $\mathrm{SU}(N)$ with $N_f$ fundamentals and one adjoint scalar reads $N_f&lt;15.75$ at $N=3$ and $N_f&lt;21$ at $N=4$. The corpus's phase has four at $N=4$: a margin of five.</p>
+<p><strong>Why the gauge term wins, in one sentence.</strong> A gauge field couples to itself with strength $C_A$ while matter couples to it with the index $T_R$, and the adjoint index exceeds the fundamental's by the factor $2N$; the antiscreening therefore beats the screening unless the matter content is enormous.</p>
+<p><strong>The failure mode, stated.</strong> $b_0&lt;0$ is not a breakdown of the formula, it is the formula reporting a Landau pole: the coupling grows, the one-loop line crosses infinity at a finite scale, and the truncation has already failed before that scale is reached. <a href="asymptotic-freedom-and-the-running-of-the-strong-coupling.html">The asymptotic-freedom article</a> treats the case where the line is used below its own pole.</p>
+<h2 id="what-the-formula-decides-and-what-it-does-not">What the Formula Decides and What It Does Not</h2>
+<p><strong>Decides.</strong> The sign of the running, given the content. The slope of $1/\alpha$ against $\ln\mu$, given the content and the normalisation. The existence and location of a one-loop Landau pole, given a starting value. The number of flavours at which asymptotic freedom is lost in a given group.</p>
+<p><strong>Does not decide.</strong> Where the coupling starts: that is a measurement or a matching condition, and in this corpus it is an import. What happens at two loops: the coefficient $b_1$ is the next article's subject, and it is scheme-independent too, but the truncation error is not. Whether the theory confines: confinement is a statement about the infrared, and $b_0&gt;0$ is a statement about the ultraviolet; <a href="confinement-and-the-loss-of-partonic-information-in-biquaternionic-form.html">the confinement articles</a> are where that gap is treated. Whether the coupling is small at a given scale: $b_0&gt;0$ says it falls, not that it has fallen far enough to justify the truncation, and the two statements are different.</p>
+<p><strong>The one-line summary of the section.</strong> A gauge theory's one-loop coefficient is four inputs and three universal coefficients; the corpus's $\frac{34}{3}$ is those seven numbers multiplied out.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>The formula's shape.</strong> Three terms: one per spin, each a coefficient times an index. No term depends on the representation's dimension, on the rank, or on the group's name.</li>
+<li><strong>The gauge term's normalisation.</strong> For $\mathrm{SU}(N)$ with no matter, $b_0=\frac{11}{3}N$: $22/3$ at $N=2$, $11$ at $N=3$, $44/3$ at $N=4$.</li>
+<li><strong>The fermion term's factor.</strong> Four Dirac in the quartet give $-\frac43\cdot\frac12\cdot4=-\frac83$, and eight Weyl fields give $-\frac23\cdot8\cdot\frac12=-\frac83$: the same number by both routes.</li>
+<li><strong>The scalar term's identity.</strong> $T(\text{adjoint})=C_A=4$ at $\mathrm{SU}(4)$, so one Hermitian $4\times4$ gives $-\frac16\cdot4=-\frac23$ and not $-\frac16\cdot16$.</li>
+<li><strong>The sum at the corpus's content.</strong> $\frac{44}{3}-\frac83-\frac23=\frac{34}{3}=11.333$, positive, and the coupling falls.</li>
+<li><strong>One line across four theories.</strong> QCD's $11-\frac23N_f$ is the $\mathrm{SU}(3)$ row, the Standard Model's $\frac{19}{6}$ is the $\mathrm{SU}(2)$ row with its Higgs, super-Yang–Mills's $3C_A$ is the adjoint-fermion row, and the primordial $\frac{34}{3}$ is the $\mathrm{SU}(4)$ row: four theories, one formula, seven checks in <a href="assembling-the-coefficient-a-check-ladder-that-is-not-self-certifying.html">the assembly article</a>.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The one-loop coefficient of any non-Abelian gauge theory is $b_0=\frac{11}{3}C_A-\frac43T_RN_f-\frac16T_Sn_s$ in dimensional regularisation with $\overline{\mathrm{MS}}$. The three coefficients are properties of the three spins; the four inputs are properties of the group and its content; nothing else enters.</p>
+<p>The framework is imported and the coefficients are not. Dimensional regularisation with $\overline{\mathrm{MS}}$ is a construction the algebra $\mathbb{B}$ does not host, and the group theory is standard; the section says both before it says anything else. What the section adds is the derivation: $\frac43$ and $\frac16$ from two written-out integrals, $\frac{11}{3}$ from an exact theorem minus a computed term, all three cross-checked against $\frac53C_A$ in the ordinary quantisation and $\frac{11}{3}C_A$ in the background field. Fourteen articles, three numbers, six independent determinations.</p>
+<p>The arc, in one sentence: the object and its residue; the four inputs; the gauge sector's one function; the matter sector's counting; then the five derivation articles — the projection, the two integrals, the exact theorem, the background field — and then the four checks, ending with the table at seven ranks in which the corpus's $\frac{34}{3}$ is one spacing of a family.</p>
+<p><strong>What the number is for.</strong> The section that follows, <em>What the Coefficient Is For</em>, takes the coefficient as established and reads it at six jobs: the symbols in the formula, the sign and the limits of what it licenses, the integrated line and its single measurement, the trace anomaly, the pole and the phase's non-confinement, and the content meter beside the truncation. None of them re-derives $b_0$; all of them use it.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$b_0$</td>
+<td>the one-loop coefficient, $\beta_g=-g^3b_0/16\pi^2$</td>
+</tr>
+<tr>
+<td>$C_A$</td>
+<td>the adjoint Casimir, $f_{acd}f_{bcd}=C_A\delta_{ab}$; equals $N$ at $\mathrm{SU}(N)$</td>
+</tr>
+<tr>
+<td>$T_R$</td>
+<td>the matter index, $\operatorname{tr}(t_at_b)=T_R\delta_{ab}$; $\tfrac12$ for the fundamental</td>
+</tr>
+<tr>
+<td>$N_f$</td>
+<td>the number of Dirac fermions carrying $T_R$</td>
+</tr>
+<tr>
+<td>$T_Sn_s$</td>
+<td>$\sum_{\text{real scalars}}T(R_i)$</td>
+</tr>
+<tr>
+<td>$\bar\epsilon$</td>
+<td>$\epsilon^{-1}-\gamma_E+\ln4\pi$, the $\overline{\mathrm{MS}}$ pole</td>
+</tr>
+<tr>
+<td>$\mu$</td>
+<td>the renormalisation scale</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html">The Beta Function as the Residue of a Counterterm</a>. What a beta function is, and why the pole is the whole answer.</li>
+<li><a href="the-group-theory-the-coefficient-needs-casimirs-indices-and-the-adjoint-trace.html">The Group Theory the Coefficient Needs</a>. The four inputs, the one identity, and the values at seven ranks.</li>
+<li><a href="the-vacuum-polarization-transversality-and-the-four-diagrams.html">The Vacuum Polarization</a>. Transversality, and the gauge and ghost loops.</li>
+<li><a href="the-fermion-and-scalar-loops-weyl-dirac-majorana-and-the-count-of-states.html">The Fermion and Scalar Loops</a>. Weyl, Dirac, Majorana, and the counting of states.</li>
+<li><a href="the-gluon-and-ghost-loops-the-transverse-projection-and-five-thirds-of-c-a.html">The Gluon and Ghost Loops</a>. The transverse projection, and the ghost's $\frac16C_A$ computed.</li>
+<li><a href="the-fermion-loop-a-dirac-trace-one-parameter-integral-and-the-four-thirds.html">The Fermion Loop</a>. The $\frac43$ written out: trace, projector, parameter integral.</li>
+<li><a href="the-scalar-loop-and-its-seagull-one-sixth-and-the-factor-of-four.html">The Scalar Loop and Its Seagull</a>. The $\frac16$ written out, and the quarter against a fermion.</li>
+<li><a href="the-gauge-coefficient-from-nsvz-eleven-thirds-of-c-a-from-an-exact-theorem.html">The Gauge Coefficient from NSVZ</a>. The $\frac{11}{3}$ from an exact theorem, and the $\mathcal{N}=2$ check.</li>
+<li><a href="the-background-field-gauge-eleven-thirds-of-c-a-in-one-self-energy.html">The Background Field</a>. Why one self-energy suffices there, and what the $2C_A$ gap is.</li>
+<li><a href="assembling-the-coefficient-a-check-ladder-that-is-not-self-certifying.html">Assembling the Coefficient</a>. The sum, and seven contents whose answers are known.</li>
+<li><a href="several-factors-one-coefficient-per-group-and-no-mixing-at-one-loop.html">Several Factors</a>. One coefficient per group, and none between.</li>
+<li><a href="the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html">The Second Coefficient</a>. What survives at two loops.</li>
+<li><a href="the-coefficient-across-su-n-a-table-at-seven-group-ranks.html">The Coefficient Across $\mathrm{SU}(n)$</a>. The table at seven ranks.</li>
+<li><a href="the-symbols-in-the-running-g-mu-g-zero-and-where-the-four-pi-comes-from.html">The Symbols in the Running</a>. What $g$ and $\mu$ are, where $16\pi^{2}$ comes from, and the bare coupling that never runs.</li>
+<li><a href="the-primordial-coupling.html">The Primordial Coupling</a>. The evaluation at the corpus's own content.</li>
+<li><a href="the-renormalization-group-in-biquaternionic-form.html">The Renormalization Group in Biquaternionic Form</a>. The flow this coefficient belongs to.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

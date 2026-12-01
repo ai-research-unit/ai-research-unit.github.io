@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Trace Anomaly: The Same Coefficient Read as a Quantum Trace — Biquaternion Universe</title>
+  <meta name="description" content="The claim. The energy-momentum trace of a gauge theory is not zero in the quantum theory even when it is zero classically. It is proportional to the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-trace-anomaly-the-same-coefficient-read-as-a-quantum-trace"><strong>The Trace Anomaly: The Same Coefficient Read as a Quantum Trace</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-trace-anomaly-the-same-coefficient-read-as-a-quantum-trace_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> The energy-momentum trace of a gauge theory is not zero in the quantum theory even when it is zero classically. It is proportional to the logarithmic derivative of the coupling:</p>
+<p>$$
+\Theta^{\mu}{}_{\mu}\supset\frac12\frac{d\ln g}{d\ln\mu}\,F^{a}_{\mu\nu}F^{a\mu\nu}
+=-\frac{b_0g^{2}}{32\pi^{2}}F^{a}_{\mu\nu}F^{a\mu\nu},
+$$</p>
+<p>so the <em>same</em> $b_0$ that fixes the direction of the running fixes the size of the conformal anomaly. The object multiplying $F^{2}$ is half the derivative of $\ln g$ — the running rate itself, scaled — and no new coefficient is introduced by the anomaly. Read in units of the gauge Lagrangian density $-\frac14F^{2}$ the coefficient is $+\frac{b_0g^{2}}{8\pi^{2}}$ — which is also $d\ln g^{-2}/d\ln\mu$, the logarithmic rate at which the inverse coupling runs. Two names — asymptotic freedom and the trace anomaly — for one number, evaluated at one coupling.</p>
+<p><strong>Why the article exists.</strong> <a href="minimal-coupling-and-the-total-action-with-the-primordial-model.html">Minimal coupling and the total action</a> uses this identity in one sentence — "the same number that makes the primordial force asymptotically free makes it trace-anomalous" — as the reason the primordial phase gravitates differently from the broken one. That sentence is doing real work and deserves its own derivation, its normalisation stated, and its numerical size fixed: $0.105$ for the primordial content at $M_X$, against $0.67$ for $\mathrm{SU}(3)$ at a GeV. The vacuum ledger the anomaly sits in belongs to <a href="the-primordial-vacuum-zero-classical-trace-zero-stress-and-a-purely-quantum-source.html">The Primordial Vacuum</a> and is not repeated here; what this article adds is the identity with the running rate, the arithmetic of the normalisation, and the flavour correction that moves QCD's comparison number from $0.56$ to $0.67$.</p>
+<p><strong>The standing.</strong> The anomaly's existence is a theorem; its coefficient is $b_0$ by that theorem. The article's contributions are the normalisation ledger, the numbers in the corpus's two phases, and the boundary of what the number says.</p>
+<h2 id="the-relation-and-the-normalisation">The Relation and the Normalisation</h2>
+<p><strong>The theorem.</strong> A classical theory with no dimensionful parameter has a traceless energy-momentum tensor. The quantum theory does not: the renormalisation that makes the coupling finite introduces a scale, and the trace acquires</p>
+<p>$$
+\Theta^{\mu}{}_{\mu}=\frac12\frac{d\ln g}{d\ln\mu}F^{a}_{\mu\nu}F^{a\mu\nu}+\sum_{f}m_f\bar q_fq_f ,
+$$</p>
+<p>the first term the gauge anomaly and the second the explicit breaking by masses. In the primordial phase the fermions are massless above $M_{\mathrm{VR}}$, so the second term is absent. That does not make the trace the anomaly alone: the scalar sector contributes a classical trace of its own, and <a href="minimal-coupling-and-the-total-action-with-the-primordial-model.html">the minimal-coupling article</a> shows it to be the whole of the classical trace above $M_{\mathrm{VR}}$, the fifteen gauge fields and the eight Weyl fields each contributing nothing because they are massless. At the conformal point — $\xi_{1}=\frac16$, $\xi_{2}=0$, potential quartic — that classical scalar trace vanishes on shell, and the anomaly is what remains at nonzero field strength. That is the precise form of the two phases' "different gravitating objects".</p>
+<p><strong>The algebra, with the $4\pi$ made explicit.</strong> With $dg/d\ln\mu=-\frac{g^{3}}{16\pi^{2}}b_0$ and $\frac12\frac{d\ln g}{d\ln\mu}=\frac{1}{2g}\frac{dg}{d\ln\mu}$,</p>
+<p>$$
+\frac{1}{2g}\frac{dg}{d\ln\mu}=-\frac{b_0g^{2}}{32\pi^{2}},
+$$</p>
+<p>so</p>
+<p>$$
+\Theta^{\mu}{}_{\mu}=-\frac{b_0g^{2}}{32\pi^{2}}F^{2}
+=\left(\frac{b_0g^{2}}{8\pi^{2}}\right)\left(-\frac14F^{2}\right)
+=\frac{b_0g^{2}}{8\pi^{2}}\,\mathcal L_{\text{gauge}} .
+$$</p>
+<p>The factor four is the one between $F^{a}_{\mu\nu}F^{a\mu\nu}$ and its Lagrangian density. Every author who writes $\Theta\supset cF^{2}$ and every author who writes $\Theta\supset c'\mathcal L$ is quoting the same physics; the corpus quotes the coefficient of the <em>density</em>, $\frac{b_0g^{2}}{8\pi^{2}}$, because that is the normalisation-independent statement and because it also equals a running quantity:</p>
+<p>$$
+\frac{b_0g^{2}}{8\pi^{2}}=g^{2}\frac{d}{d\ln\mu}\frac{1}{g^{2}}=\frac{d\ln g^{-2}}{d\ln\mu}.
+$$</p>
+<p>A reader with the $\frac{1}{32\pi^{2}}$ convention who wants the corpus's number multiplies by four; the physics is unaffected and the arithmetic is one line.</p>
+<p><strong>The sign, read physically.</strong> For $b_0&gt;0$ and $F^{2}&gt;0$ the coefficient of $F^{2}$ is negative, so the anomaly <em>lowers</em> the trace by $\frac{b_0g^{2}}{8\pi^{2}}$ of the classical field trace $-\frac14F^{2}$. Split as a vacuum piece — the only split in which a trace fixes an energy density, since a vacuum has $p=-\rho$ and therefore $\Theta=4\rho$ — the anomaly's contribution to the vacuum energy is $\rho_{\mathrm{anom}}=\frac14\Theta&lt;0$. It lowers the vacuum energy, by $\frac{b_0g^{2}}{8\pi^{2}}$ of the classical magnitude, and that is the sign the $\mathrm{SU}(3)$ vacuum has: its energy density is negative, which is the statement that its bag constant is positive. A strongly coupled gauge field deepens the vacuum; a weakly coupled one barely moves it.</p>
+<h2 id="the-numbers-in-the-corpuss-two-theories">The Numbers, in the Corpus's Two Theories</h2>
+<p><strong>At the primordial matching scale.</strong> $b_0=\frac{34}{3}$ and $g_4^{2}(M_X)=0.730$:</p>
+<p>$$
+\frac{b_0g_4^{2}}{8\pi^{2}}=\frac{11.3333\times0.730}{78.957}=0.1048 ,
+$$</p>
+<p>and the coefficient of $F^{2}$ is $-\frac{0.1048}{4}=-0.0262$.</p>
+<p><strong>At the $\mathrm{SU}(3)$ scale.</strong> Here the flavour count must match the scale, and this is where a factor of two in the literature comes from. At $1\ \mathrm{GeV}$ only three flavours are active, so $b_0=11-\frac23\times3=9$, and with $g_s^{2}(1\ \mathrm{GeV})\approx5.91$,</p>
+<p>$$
+\frac{b_0g_s^{2}}{8\pi^{2}}=\frac{9\times5.906}{78.957}=0.673 .
+$$</p>
+<p>At $M_Z$ with five flavours, $b_0=\frac{23}{3}$ and $g_s^{2}=1.483$, giving $0.144$. The often-quoted $0.56$ is $b_0=7$ — six flavours — evaluated with the $1\ \mathrm{GeV}$ coupling, and it mixes two scales' content; the correct three-flavour value at that scale is $0.67$. The comparison the corpus needs is unaffected in direction and affected by about $20\%$ in size.</p>
+<p><strong>Electrodynamics, for scale.</strong> $b_0=-\frac43$ and $e^{2}=0.0917$: $\left|b_0g^{2}/8\pi^{2}\right|=1.5\times10^{-3}$. The anomaly exists there and is seventy times smaller than the primordial one, which is why nobody quotes it.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>theory</th>
+<th>$b_0$</th>
+<th>$g^{2}$</th>
+<th>$\frac{b_0g^{2}}{8\pi^{2}}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>primordial $\mathrm{SU}(4)$ at $M_X$</td>
+<td>$\frac{34}{3}$</td>
+<td>$0.730$</td>
+<td>$0.105$</td>
+</tr>
+<tr>
+<td>$\mathrm{SU}(3)$ at $1\ \mathrm{GeV}$, 3 flavours</td>
+<td>$9$</td>
+<td>$5.91$</td>
+<td>$0.673$</td>
+</tr>
+<tr>
+<td>$\mathrm{SU}(3)$ at $M_Z$, 5 flavours</td>
+<td>$\frac{23}{3}$</td>
+<td>$1.483$</td>
+<td>$0.144$</td>
+</tr>
+<tr>
+<td>$\mathrm{U}(1)_{\mathrm{em}}$ at low energy</td>
+<td>$-\frac43$</td>
+<td>$0.0917$</td>
+<td>$1.5\times10^{-3}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-the-number-says-and-what-it-does-not">What the Number Says, and What It Does Not</h2>
+<p><strong>Says: the phase is trace-anomalous in proportion to how strongly it runs.</strong> The anomaly is the quantum violation of scale invariance, and its coefficient is the running coefficient. In the primordial phase that coefficient is $0.105$ — small, but nonzero, and it is the <em>whole</em> of the quantum trace, in the sense that nothing else quantum survives at nonzero field strength: the fermions are massless and the scalar's classical trace vanishes at the conformal point. The quantum trace is therefore present above $M_{\mathrm{VR}}$, and it is small by the same factor that makes the phase perturbative — which is a different statement from saying that the phase's trace is zero. It is zero at the vacuum, where $V(0)=0$ and $F=0$; it is not zero in a configuration with a field strength.</p>
+<p><strong>Says: the anomaly is scheme-independent, because $b_0$ is.</strong> <a href="the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html">The second-coefficient article</a> proves that $b_0$ and $b_1$ do not depend on the renormalisation scheme; the anomaly's coefficient therefore does not either, even though the trace operator itself mixes under renormalisation.</p>
+<p><strong>Does not say: that the vacuum has a source.</strong> At the perturbative vacuum $F=0$, so the anomaly vanishes there. <a href="the-broken-vacuum-the-matrix-direction-id-the-negative-minimum-and-the-classical-source.html">The broken-vacuum article</a> makes this the centre of its ledger: the anomaly is not a vacuum energy, and the phase distinction is the vacuum stress, not the trace. A reader who takes "the anomaly is where mass comes from" as a statement about the vacuum has moved one step past what the formula says.</p>
+<p><strong>Does not say: where the mass comes from, by itself.</strong> In $\mathrm{SU}(3)$ the anomaly's contribution to the nucleon mass is $\frac{1}{2g}\frac{dg}{d\ln\mu}\langle G^{2}\rangle$ with the Euclidean sign convention for $\langle G^{2}\rangle$, and the numerical statement involves a matrix element — <a href="hadron-structure-from-qcd-the-bound-state-problem.html">the hadron-structure article</a> carries that ledger. The coefficient $0.67$ is the size of the running's contribution per unit field strength, not a mass fraction.</p>
+<p><strong>Does not say: there is a mass gap.</strong> An anomaly is an operator statement about a trace; a gap is a spectral statement. They are related in $\mathrm{SU}(3)$ by dynamics, not by the formula.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>The algebra.</strong> $\frac{1}{2g}\frac{dg}{d\ln\mu}=-\frac{b_0g^{2}}{32\pi^{2}}$ ✓, since $\frac{d\ln g}{d\ln\mu}=-\frac{b_0g^{2}}{16\pi^{2}}$.</li>
+<li><strong>The factor of four.</strong> $-\frac{b_0g^{2}}{32\pi^{2}}F^{2}=\frac{b_0g^{2}}{8\pi^{2}}\left(-\frac14F^{2}\right)$ ✓.</li>
+<li><strong>The identity.</strong> $\frac{d\ln g^{-2}}{d\ln\mu}=g^{2}\frac{d(g^{-2})}{d\ln\mu}=g^{2}\frac{b_0}{8\pi^{2}}$ ✓ — the same expression ✓.</li>
+<li><strong>The primordial number.</strong> $11.3333\times0.730/78.957=0.1048$ ✓.</li>
+<li><strong>$\mathrm{SU}(3)$ at a GeV.</strong> $b_0=9$, $9\times5.906/78.957=0.673$ ✓; the five-flavour value at $M_Z$ is $0.144$ ✓.</li>
+<li><strong>Electrodynamics.</strong> $\frac43\times0.0917/78.957=1.5\times10^{-3}$ ✓.</li>
+<li><strong>The sign.</strong> $b_0&gt;0$ gives a positive coefficient of the Lagrangian density, the bag-constant sign for a positive field energy ✓.</li>
+<li><strong>The scheme.</strong> $b_0$ is scheme-independent; hence the anomaly's coefficient is ✓.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The trace anomaly is $\Theta^{\mu}{}_{\mu}\supset\frac{1}{2g}\frac{dg}{d\ln\mu}F^{2}=-\frac{b_0g^{2}}{32\pi^{2}}F^{2}$, which in units of the gauge Lagrangian density is $\frac{b_0g^{2}}{8\pi^{2}}$ — the same number as $d\ln g^{-2}/d\ln\mu$. The primordial phase's value is $0.105$ at $M_X$; $\mathrm{SU}(3)$'s is $0.673$ at a GeV with the three flavours that are active there; electromagnetism's is $1.5\times10^{-3}$.</p>
+<p>The anomaly is the quantum breaking of scale invariance, its coefficient is the running coefficient, and it is scheme-independent because that coefficient is. What it is not is a vacuum source — it vanishes at $F=0$ — nor a mass fraction, nor a mass gap. The one coefficient is read twice, and both readings are the same number at the same coupling.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Theta^{\mu}{}_{\mu}$</td>
+<td>the trace of the energy-momentum tensor</td>
+</tr>
+<tr>
+<td>$\frac{1}{2g}\frac{dg}{d\ln\mu}$</td>
+<td>the anomaly's coefficient; $-\frac{b_0g^{2}}{32\pi^{2}}$</td>
+</tr>
+<tr>
+<td>$\frac{b_0g^{2}}{8\pi^{2}}$</td>
+<td>the coefficient in units of $-\frac14F^{2}$; equals $d\ln g^{-2}/d\ln\mu$</td>
+</tr>
+<tr>
+<td>$0.105$, $0.673$, $0.144$</td>
+<td>primordial at $M_X$; $\mathrm{SU}(3)$ at a GeV (3 flavours); $\mathrm{SU}(3)$ at $M_Z$ (5 flavours)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="minimal-coupling-and-the-total-action-with-the-primordial-model.html">Minimal Coupling and the Total Action</a>. The phase distinction the anomaly sits inside.</li>
+<li><a href="the-broken-vacuum-the-matrix-direction-id-the-negative-minimum-and-the-classical-source.html">The Broken Vacuum</a>. Why the anomaly is not a vacuum source.</li>
+<li><a href="the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html">The Second Coefficient</a>. The scheme-independence inherited by the anomaly.</li>
+<li><a href="the-symbols-in-the-running-g-mu-g-zero-and-where-the-four-pi-comes-from.html">The Symbols in the Running</a>. $g$, $\mu$, the loop factor, and the bare coupling.</li>
+<li><a href="hadron-structure-from-qcd-the-bound-state-problem.html">Hadron Structure from QCD</a>. The anomaly's matrix element, and the mass fraction.</li>
+</ul>
+<h2 id="a-remark-on-math134-and-math135">A Remark on $\beta$ and $\alpha$</h2>
+<p>The anomaly's coefficient is written above as $\frac{1}{2g}\frac{dg}{d\ln\mu}$, which is the running rate divided by $g$ — the derivative itself, not a name for it. The literature usually writes the same object as $\frac{\beta(g)}{2g}$ and calls it the anomaly's beta-function coefficient; that is the same expression with one letter substituted, and the corpus's earlier articles use it. The article's point stands in either notation: the anomaly is the same $b_0$ that sets the direction of the running, read as a trace rather than as a flow.</p>
+<p>With $\alpha=g^{2}/4\pi$ the coefficient reads $\frac{b_0\alpha}{2\pi}$ — the form the corpus and the QCD literature usually quote — and the coefficient of $F^{2}$ reads $-\frac{b_0\alpha}{8\pi}$. The numbers are unchanged, because $\Theta$ is: $0.105$ at $M_X$, $0.67$ at a GeV, $0.144$ at $M_Z$. That is the point of the rescaling — it moves factors of $4\pi$ between the coupling and its normalisation, and leaves every physical coefficient where it was.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

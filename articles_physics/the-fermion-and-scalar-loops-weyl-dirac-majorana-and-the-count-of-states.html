@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fermion and Scalar Loops: Weyl, Dirac, Majorana and the Count of States — Biquaternion Universe</title>
+  <meta name="description" content="The claim. The matter half of the coefficient is two numbers, and, and both are fixed by the same arithmetic: a closed loop&#x27;s minus sign, a trace over…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fermion-and-scalar-loops-weyl-dirac-majorana-and-the-count-of-states"><strong>The Fermion and Scalar Loops: Weyl, Dirac, Majorana and the Count of States</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-fermion-and-scalar-loops-weyl-dirac-majorana-and-the-count-of-states_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> The matter half of the coefficient is two numbers, $+\frac43T_RN_f$ and $+\frac16T_Sn_s$, and both are fixed by the same arithmetic: a closed loop's minus sign, a trace over components, and a factor of two that distinguishes a real from a complex field. This article computes them, and then fixes the counting of states that the arithmetic consumes — Weyl against Dirac against Majorana, colour multiplied or not — because that counting is where a factor of two enters silently and where an earlier draft of this corpus's census was wrong by sixteen.</p>
+<p><strong>The standing.</strong> Standard theory. The fermion loop's $-\frac43$ is QED's vacuum polarisation, the best-measured loop in physics; nothing here is new except the bookkeeping, and the bookkeeping is the point.</p>
+<p><strong>Why the article is one article and not two.</strong> The fermion and the scalar loops differ by one constant and by one sign, and they share the same counting question: how many states, in what representation, counted how many times. Treating them apart is how a reader ends up with a consistent fermion count and an inconsistent scalar one, which is exactly the state this corpus was in.</p>
+<h2 id="the-fermion-loop">The Fermion Loop</h2>
+<p><strong>The diagram.</strong> A fermion circling a loop with two external gauge legs. Its value is</p>
+<p>$$
+i\Pi^{\mu\nu}_{ab}(q)=-\int\frac{d^{d}k}{(2\pi)^{d}}\operatorname{tr}\left[(-ig\gamma^{\mu}t_{a})\frac{i(\not k+m)}{k^{2}-m^{2}}(-ig\gamma^{\nu}t_{b})\frac{i(\not k+\not q+m)}{(k+q)^{2}-m^{2}}\right],
+$$</p>
+<p>and the three factors in it are the whole computation:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>factor</th>
+<th>what it is</th>
+<th>what it gives</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the overall minus</td>
+<td>a closed loop of an anticommuting field</td>
+<td>screening, not antiscreening</td>
+</tr>
+<tr>
+<td>$\operatorname{tr}(t_at_b)=T_R\delta_{ab}$</td>
+<td>the colour trace, one per fermion</td>
+<td>the weight $T_R$</td>
+</tr>
+<tr>
+<td>the Dirac trace</td>
+<td>$4$ at $d=4$, from $\operatorname{tr}\mathbb 1=4$</td>
+<td>the factor $4$ in $\frac43$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The result.</strong> Transverse projection, Feynman parametrisation and the pole give</p>
+<p>$$
+\pi_{\text{fermion}}=+\frac{4}{3}\,T_{R}N_{f},
+$$</p>
+<p>in the normalisation of <a href="the-vacuum-polarization-transversality-and-the-four-diagrams.html">the vacuum-polarization article</a>: $\pi$ is the coefficient of $1/\bar\epsilon$ in $Z_{3}=1-\pi a$, and a positive $\pi$ <em>screens</em>, because $b_{0}=2C_{A}-\pi$ subtracts it.</p>
+<p><strong>Where the numbers in $\frac43$ come from.</strong> Three ingredients, and no more. The numerator's Dirac trace produces $2k^{\mu}k^{\nu}-g^{\mu\nu}k^{2}$ times $4$. The $d$-dimensional tensor integral replaces $k^{\mu}k^{\nu}$ by $\frac{1}{d}g^{\mu\nu}k^{2}$, so the trace's $4$ meets the integral's $1/d=\frac14$ and the momentum dependence collapses onto $g^{\mu\nu}$:</p>
+<p>$$
+\int\frac{d^{d}k}{(2\pi)^{d}}\frac{k^{\mu}k^{\nu}}{\left(k^{2}-\Delta\right)^{2}}
+=\frac{i}{(4\pi)^{2}}\frac{g^{\mu\nu}}{4}\left(\frac{2}{\bar\epsilon}+\ldots\right).
+$$</p>
+<p>The remaining dependence is on the Feynman parameter, through $\int_{0}^{1}dx\,x(1-x)=\frac16$, and the transverse projection supplies the last factor. The net is $\frac43$, and the reader who wants it term by term will find that every published derivation of QED's vacuum polarisation is this computation with $T_R=1$ and $C_A=0$.</p>
+<p><strong>The same number per Weyl field.</strong> A Dirac field is two Weyl fields, so</p>
+<p>$$
+\frac{4}{3}T_{R}N_{f}=\frac{2}{3}\sum_{\text{Weyl}}T(R),
+$$</p>
+<p>and the per-Weyl coefficient is $\frac23$. This is the single most useful identity in the article, because every model in this corpus lists Weyl fields and computes coefficients: $8$ Weyl in the quartet give $-\frac23\cdot8\cdot\frac12=-\frac83$, which is $-\frac43\cdot\frac12\cdot4$ with $N_f=4$ — the same number by both routes, and the two routes are what <a href="assembling-the-coefficient-a-check-ladder-that-is-not-self-certifying.html">the assembly article</a> uses as a cross-check.</p>
+<h2 id="weyl-dirac-majorana-and-the-states">Weyl, Dirac, Majorana, and the States</h2>
+<p><strong>The four counts.</strong> One Weyl field carries two on-shell states: its helicity and the conjugate helicity of its antiparticle. From that one fact:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>Weyl fields</th>
+<th>on-shell states</th>
+<th>when it exists</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Weyl</td>
+<td>$1$</td>
+<td>$2$</td>
+<td>always</td>
+</tr>
+<tr>
+<td>Dirac</td>
+<td>$2$</td>
+<td>$4$</td>
+<td>the representation admits a mass term, or the fermion is massless and the pairing is a choice</td>
+</tr>
+<tr>
+<td>Majorana</td>
+<td>$1$</td>
+<td>$2$</td>
+<td>the representation is real or pseudo-real</td>
+</tr>
+<tr>
+<td>Dirac in a real rep</td>
+<td>$2$</td>
+<td>$4$</td>
+<td>equivalently, two Majorana</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the coefficient counts.</strong> $N_f$ counts Dirac fields, so a Majorana field is worth $\frac12$ and a Weyl field is worth $\frac12$: the formula's $N_f$ and the census's state count are two different numbers and the relation between them is the factor of two above. Any model that lists Weyl fields must halve them before they enter $N_f$, and any model that lists states must quarter them.</p>
+<p><strong>The corpus's convention, stated once.</strong> In this corpus the representation index is carried by $T_R$ and $N_f$, and <strong>not</strong> multiplied into the state count a second time. Eight Weyl fields in the quartet therefore contribute sixteen on-shell states and a fermion term $-\frac83$: sixteen states from eight fields at two each, and the quartet's colour already inside $T_R=\frac12$. Multiplying the colour into the state count would give $64$ states and a fermion term $-\frac{32}{3}$, and $b_0=\frac{44}{3}-\frac{32}{3}-\frac{2}{3}=\frac{10}{3}$ in place of $\frac{34}{3}$.</p>
+<p><strong>The failure signatures, tabulated.</strong> Because the errors are all factors of two, each has a distinct signature in $b_0$, and a reader who obtains one of these numbers knows which mistake was made:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>error</th>
+<th>fermion term</th>
+<th>scalar term</th>
+<th>$b_0$</th>
+<th>correct</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>none</td>
+<td>$-\frac83$</td>
+<td>$-\frac23$</td>
+<td>$\frac{34}{3}=11.333$</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>a Weyl counted as a Dirac ($N_f$ doubled)</td>
+<td>$-\frac{16}{3}$</td>
+<td>$-\frac23$</td>
+<td>$\frac{26}{3}=8.667$</td>
+<td>✗</td>
+</tr>
+<tr>
+<td>a Dirac counted as a Weyl (the factor of two dropped)</td>
+<td>$-\frac43$</td>
+<td>$-\frac23$</td>
+<td>$\frac{38}{3}=12.667$</td>
+<td>✗</td>
+</tr>
+<tr>
+<td>colour multiplied into the states</td>
+<td>$-\frac{32}{3}$</td>
+<td>$-\frac23$</td>
+<td>$\frac{10}{3}=3.333$</td>
+<td>✗</td>
+</tr>
+<tr>
+<td>the scalar's dimension used for its index</td>
+<td>$-\frac83$</td>
+<td>$-\frac83$</td>
+<td>$\frac{28}{3}=9.333$</td>
+<td>✗</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why this table is in a physics article.</strong> Because two of these four rows were this section's own answer in earlier drafts — a state count with the colour multiplied in, and a scalar term taken from sixteen components — and a reader who has the table can place any future disagreement in one line rather than in a review.</p>
+<h2 id="the-scalar-loop">The Scalar Loop</h2>
+<p><strong>The diagram and the result.</strong> A scalar circling the loop, with the quartic seagull's partner diagram included (the scalar-gauge four-point vertex that gauge invariance requires, exactly as in <a href="the-vacuum-polarization-transversality-and-the-four-diagrams.html">the gauge sector</a>), gives</p>
+<p>$$
+\pi_{\text{scalar}}=+\frac{1}{6}\,T_{S}n_{s},
+\qquad
+T_{S}n_{s}\equiv\sum_{\text{real scalars}}T(R_{i}).
+$$</p>
+<p><strong>The three factors.</strong> The trace over a real scalar's components gives $1$ and not $4$ — a scalar has no spinor index — the loop's minus sign is absent (boson), and the parametric integral gives $\frac16$: hence $\frac16$ per real scalar, $\frac13$ per complex scalar, and $\frac16T_Sn_s$ for a collection.</p>
+<p><strong>The three worked contents.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>content</th>
+<th>$T_Sn_s$</th>
+<th>$\pi$</th>
+<th>to $b_0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hermitian $4\times4$ of $\mathrm{SU}(4)$, $\mathbf{15}\oplus\mathbf1$</td>
+<td>$4$</td>
+<td>$+\frac23$</td>
+<td>$-\frac23$</td>
+</tr>
+<tr>
+<td>complex doublet of $\mathrm{SU}(2)$</td>
+<td>$1$</td>
+<td>$+\frac16$</td>
+<td>$-\frac16$</td>
+</tr>
+<tr>
+<td>real adjoint of $\mathrm{SU}(2)$, $\mathbf3$</td>
+<td>$2$</td>
+<td>$+\frac13$</td>
+<td>$-\frac13$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The complex doublet, carefully.</strong> Four real components, which for a pseudo-real fundamental form two real doublets of real dimension two and index $T=\frac12$ each: $T_Sn_s=2\cdot\frac12=1$. It is neither $2$ (four real components, each taken to carry index $\frac12$) nor $\frac12$ (the complex doublet taken as one real field). The check is the Standard Model's $\mathrm{SU}(2)$ coefficient below, which comes out at $\frac{19}{6}$ only with $T_Sn_s=1$.</p>
+<p><strong>Scalars screen, and by less than fermions.</strong> A complex scalar contributes $-\frac13T$ where a Dirac contributes $-\frac43T$: the ratio is $4$. That ratio is why the corpus's sixteen-component scalar moves $b_0$ by only $\frac23$ while eight Weyl fields move it by $\frac83$, and it is the reason a scalar-heavy phase can remain asymptotically free where a fermion-heavy one cannot.</p>
+<h2 id="three-controls">Three Controls</h2>
+<p><strong>QED.</strong> $C_A=0$, one Dirac of unit charge ($T_R=1$ in the abelian normalisation): $\pi=+\frac43$, $b_{0}=-\frac43$. The coupling grows; the measured running agrees; this is the loop that fixes the sign conventions of the whole section.</p>
+<p><strong>The Standard Model's $\mathrm{SU}(2)$.</strong> $C_A=2$, twelve Weyl doublets ($N_f=6$ Dirac, $T_R=\frac12$) and one complex Higgs doublet ($T_Sn_s=1$):</p>
+<p>$$
+b_{0}=\frac{11}{3}\cdot2-\frac{4}{3}\cdot\frac{1}{2}\cdot6-\frac{1}{6}\cdot1=\frac{22}{3}-4-\frac{1}{6}=\frac{19}{6}=3.1667 ,
+$$</p>
+<p>which is the textbook value. The three inputs are the group's, the twelve doublets are the spectrum's, and the $1$ is the article's convention for a complex doublet.</p>
+<p><strong>Super-Yang–Mills.</strong> $C_A$ for the gauge sector and one adjoint fermion, which is a single Weyl field: $N_f=\frac12$ with $T_R=C_A$, so the fermion term is $-\frac43\cdot C_A\cdot\frac12=-\frac23C_A$ and</p>
+<p>$$
+b_{0}=\frac{11}{3}C_{A}-\frac{2}{3}C_{A}=3C_{A} .
+$$</p>
+<p>This is the case where the exact answer is known to all orders (the NSVZ beta function), and its one-loop term agreeing at $3C_A$ is the strongest single check available for the matter bookkeeping: a Weyl field counted as a Dirac would give $\frac{11}{3}-\frac43=\frac73C_A$, which is off by a third of the whole answer.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>The per-Weyl coefficient.</strong> $\frac43T_RN_f$ with $N_f=2$ per Dirac equals $\frac23\sum_{\text{Weyl}}T$ at $T=T_R$: both give $\frac43T_R$ for one Dirac.</li>
+<li><strong>The corpus's fermion term.</strong> $-\frac83$ by both routes: $-\frac43\cdot\frac12\cdot4$ and $-\frac23\cdot8\cdot\frac12$.</li>
+<li><strong>The corpus's scalar term.</strong> $-\frac16\cdot4=-\frac23$, and the identity $T(\text{adjoint})=C_A$ is what makes it $4$ and not $16$.</li>
+<li><strong>The corpus's total.</strong> $\frac{44}{3}-\frac83-\frac23=\frac{34}{3}=11.333$.</li>
+<li><strong>QED.</strong> $-\frac43$, the observed sign and magnitude.</li>
+<li><strong>The Standard Model.</strong> $\frac{19}{6}=3.1667$.</li>
+<li><strong>Super-Yang–Mills.</strong> $3C_A$, against the exact NSVZ coefficient.</li>
+<li><strong>The error signatures.</strong> $\frac{26}{3}$, $\frac{38}{3}$, $\frac{10}{3}$, $\frac{28}{3}$ for the four factor-of-two errors, each distinct and each identifiable.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The matter half of the coefficient is a closed-loop sign, a trace over components, and a parametric integral: $+\frac43T_RN_f$ for fermions and $+\frac16T_Sn_s$ for scalars, in the $\pi$ normalisation where both screen.</p>
+<p>The counting that the arithmetic consumes is stated once: a Weyl field has two states, a Dirac four, a Majorana two, and $N_f$ counts Dirac fields. The colour is carried by $T_R$ and $N_f$ and not multiplied into the states, which is the convention that gives sixteen fermion states and a fermion term $-\frac83$ for the corpus's phase.</p>
+<p>Three controls — QED, the Standard Model's $\mathrm{SU}(2)$, and super-Yang–Mills — fix the signs, the complex-scalar convention, and the half-Dirac value of a Weyl field. The four factor-of-two errors have four distinct signatures in $b_0$, and the table of them is the article's most reusable object.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\pi_{\text{fermion}}$, $\pi_{\text{scalar}}$</td>
+<td>the matter contributions to the transverse coefficient</td>
+</tr>
+<tr>
+<td>$N_f$</td>
+<td>the number of Dirac fields; a Weyl or Majorana field is $\frac12$</td>
+</tr>
+<tr>
+<td>$T_R$</td>
+<td>the index of the fermion's representation</td>
+</tr>
+<tr>
+<td>$T_Sn_s$</td>
+<td>$\sum_{\text{real scalars}}T(R_i)$</td>
+</tr>
+<tr>
+<td>$\mathbf{15}\oplus\mathbf1$</td>
+<td>the corpus's Hermitian $4\times4$ scalar, index $4$</td>
+</tr>
+<tr>
+<td>NSVZ</td>
+<td>the exact all-orders beta function of super-Yang–Mills, used as a control</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-vacuum-polarization-transversality-and-the-four-diagrams.html">The Vacuum Polarization</a>. The gauge and ghost loops, and the $\pi$ normalisation used here.</li>
+<li><a href="the-group-theory-the-coefficient-needs-casimirs-indices-and-the-adjoint-trace.html">The Group Theory the Coefficient Needs</a>. The index, and why the adjoint's is its Casimir.</li>
+<li><a href="the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html">The Content Above $M_{\mathrm{VR}}$</a>. The corpus's own counting, and the convention this article states.</li>
+<li><a href="the-eight-weyl-fields-above-m-c.html">The Eight Weyl Fields Above $M_{\mathrm{VR}}$</a>. Why the phase's fermions are eight and not sixty-four states.</li>
+<li><a href="assembling-the-coefficient-a-check-ladder-that-is-not-self-certifying.html">Assembling the Coefficient</a>. The sum and the seven contents.</li>
+<li><a href="asymptotic-freedom-and-the-running-of-the-strong-coupling.html">Asymptotic Freedom and the Running of the Strong Coupling</a>. The same matter bookkeeping at $N=3$, with measured numbers.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

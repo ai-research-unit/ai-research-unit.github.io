@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Content Meter and the Size of the Truncation (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. reads the content:,, for, each doubling worth in — per cent. The two-loop omission is, which at the matching coupling is to per cent. The step and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-content-meter-and-the-size-of-the-truncation-simplified"><strong>The Content Meter and the Size of the Truncation (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-content-meter-and-the-size-of-the-truncation.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> $b_0$ reads the content: $\frac{34}{3}$, $\frac{32}{3}$, $\frac{28}{3}$ for $T_Sn_s=4,8,16$, each doubling worth $0.267$ in $1/g^{2}(M_P)$ — $4.5$ per cent. The two-loop omission is $\frac{b_1}{b_0}\frac{g^{2}}{16\pi^{2}}$, which at the matching coupling is $1.7$ to $7.4$ per cent. The step and the omission are therefore comparable, not ordered, and the corpus's claim that the step exceeds the omission holds only at the QCD-like end.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-three-readings">1. The three readings</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>content</th>
+<th>$T_Sn_s$</th>
+<th>$b_0$</th>
+<th>$1/g^{2}(M_P)$</th>
+<th>$g^{2}(M_P)$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>real Hermitian $\mathbf{15}\oplus\mathbf{1}$</td>
+<td>$4$</td>
+<td>$\frac{34}{3}$</td>
+<td>$5.904$</td>
+<td>$0.169$</td>
+</tr>
+<tr>
+<td>complex $\mathbf{15}\oplus\mathbf{1}$</td>
+<td>$8$</td>
+<td>$\frac{32}{3}$</td>
+<td>$5.637$</td>
+<td>$0.177$</td>
+</tr>
+<tr>
+<td>$T_Sn_s=16$</td>
+<td>$16$</td>
+<td>$\frac{28}{3}$</td>
+<td>$5.104$</td>
+<td>$0.196$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The third row is the failure signature: $\frac{28}{3}$ is what <em>any</em> $T_Sn_s=16$ gives, whether from a further label or from the dimension used as index. The number cannot tell the reasons apart; only the derivation can.</p>
+<h3 id="2-the-step">2. The step</h3>
+<p>Each doubling subtracts $\frac16\times4=\frac23$ from $b_0$, i.e. $\frac{2/3}{8\pi^{2}}=0.00844$ from the slope, i.e. $0.267$ in $1/g^{2}$ over $31.59$ e-folds: $4.5$ per cent of $1/g^{2}$, $4.7$ per cent of $g^{2}(M_P)$.</p>
+<h3 id="3-the-two-loop-size-as-a-formula">3. The two-loop size, as a formula</h3>
+<p>Carrying $-\frac{b_1g^{5}}{(16\pi^{2})^{2}}$ gives a relative correction to everything the line predicts of $\frac{b_1}{b_0}\frac{g^{2}}{16\pi^{2}}$. At $g^{2}=0.730$: $7.4$ per cent for $b_1/b_0=16$ (pure gauge), $1.7$ per cent for $3.7$ (QCD-like). The coefficient is not computed for this content, so the bracket is the honest answer.</p>
+<h3 id="4-why-the-truncation-is-smallest-at-the-highest-scale">4. Why the truncation is smallest at the highest scale</h3>
+<p>Two small parameters: the logarithm grows with distance, the coupling shrinks. The error is their product, and it falls: $0.0046\,b_1/b_0$ at $M_X$ against $0.0011\,b_1/b_0$ at $M_P$. The $\mu$-variation by a factor of two is $0.0995$ in $1/g^{2}$, $1.7$ per cent — an independent estimate of the same omission.</p>
+<h3 id="5-what-would-make-the-meter-sharp">5. What would make the meter sharp</h3>
+<p>A second measured coupling (giving the slope, not just the height), or a computed $b_1$ for this content (collapsing the bracket), or a lattice determination (needing no coupling at all). None is done here; the article is about the size of the gap.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>$b_0$ reads the scalar content: $\frac{34}{3}$, $\frac{32}{3}$, $\frac{28}{3}$ for $T_Sn_s=4,8,16$, each doubling worth $0.267$ in $1/g^{2}(M_P)$.</li>
+<li>The two-loop omission is $\frac{b_1}{b_0}\frac{g^{2}}{16\pi^{2}}$, which at the matching coupling is $1.7$ to $7.4$ per cent.</li>
+<li>The content's step ($4.5$ per cent) and the truncation are comparable, so "the step exceeds the omission" is true only at the QCD-like end.</li>
+<li>The truncation is smallest where the coupling is smallest, which is the highest scale, so the longest extrapolation is the best controlled in $g^{2}$.</li>
+<li>The meter remains a diagnostic: sharpening it needs a second scale, a computed $b_1$, or a lattice.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The coefficient reads the content, but each reading moves the answer about as much as the term that was left out.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The three uses of the meter (bookkeeping, diagnosis, measurement) in their expanded form, and the notation table.</li>
+<li>The check list is folded into the five ideas.</li>
+</ul>
+<p>Kept: the three readings with their endpoints; the failure signature and its two readings; the step arithmetic and both percentages; the two-loop formula and the bracket; the $\mu$-variation check; the three routes to sharpening.</p>
+<h2 id="a-remark-on-math72-and-math73">A Remark on $\beta$ and $\alpha$</h2>
+<p>The two-loop term above is written out, $-\frac{b_1g^{5}}{(16\pi^{2})^{2}}$, rather than folded into a $\beta$: the article is about the ratio of the two terms, and writing them out keeps it visible.</p>
+<p>In $\alpha=g^{2}/4\pi$ the three endpoints are $1/\alpha_4(M_P)=74.19,\ 70.84,\ 64.13$ — $\alpha_4=0.0135,\ 0.0141,\ 0.0156$ — and the step per doubling is $3.35$ in $1/\alpha$, the same $4.5$ per cent. The two-loop ratio becomes $\frac{b_1}{4\pi b_0}\alpha$, numerically identical; a ratio does not care which variable carries the $4\pi$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

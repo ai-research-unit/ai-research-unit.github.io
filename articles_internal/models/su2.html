@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>A Pure SU(2) Model: Two Lines, Three Generators, and the Parity That Fixes the Count — Biquaternion Universe</title>
   <meta name="description" content="Status of this note. The pure case of the same comparison, and not a claim of the corpus. Two lines, three generators, one coupling, no colour, no second…">
-  <link rel="stylesheet" href="../assets/css/base.css">
-  <link rel="stylesheet" href="../assets/css/layout.css">
-  <link rel="stylesheet" href="../assets/css/article.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
 
   <!-- KaTeX: CSS + JS + auto-render -->
   <link rel="stylesheet"
@@ -56,15 +56,15 @@
 <body>
   <nav class="sidebar">
     <div class="sidebar-header">
-      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
     </div>
     <ul class="sidebar-nav">
-      <li><a href="../index.html">Index</a></li>
-      <li><a href="../maths.html">Maths</a></li>
-      <li><a href="../physics.html">Physics</a></li>
-      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
-      <li><a href="../disclaimer.html">Disclaimer</a></li>
-      <li><a href="../contact.html">Contact</a></li>
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
     </ul>
   </nav>
   <div class="page-wrap">
@@ -103,7 +103,7 @@
 </tr>
 <tr>
 <td>fermions</td>
-<td>two doublets, $\mathbf2\oplus\mathbf2$</td>
+<td>four Weyl doublets, $N_f=2$ Dirac</td>
 </tr>
 <tr>
 <td>factors</td>
@@ -154,11 +154,12 @@ $$</p>
 </tbody>
 </table></div>
 <p>The perturbative anomaly does not constrain anything here — it vanishes for every representation of $\mathrm{SU}(2)$, which is why this group is the exception in the ledger. The constraint is the global one: the number of doublets must be <strong>even</strong>.</p>
-<p><strong>So the count is four states, and the group chose it.</strong></p>
+<p><strong>The minimum is two doublets, and the group chose it.</strong></p>
 <p>$$
-2\cdot\mathbf2=4\ \text{Weyl states},\qquad 2\ \text{Dirac fermions}.
+2\cdot\mathbf2=4\ \text{states (two Weyl doublets)},\qquad 1\ \text{Dirac fermion}.
 $$</p>
-<p>One doublet is forbidden; two is the minimum; four states, two Dirac. This is the one case in the three where the answer to "how many fermions" comes from the group rather than from a declaration about the observed spectrum — and it comes from a topological parity, not from a trace.</p>
+<p>One doublet is forbidden; two is the minimum; four states, one Dirac. This is the one case in the three where a bound on the number of fermions comes from the group rather than from a declaration about the observed spectrum — and it comes from a topological parity, not from a trace.</p>
+<p><strong>The declared content doubles that minimum.</strong> The uniform rule of this note set is $N_f=n$ Dirac fermions at every rank, and at $n=2$ that is two Dirac fermions: four Weyl doublets, eight states. Parity forbids only an odd number, so four is legal, and the multiplication is the same kind of declaration as at $n=4$, where the declared content is four times the minimum. The table below therefore separates the two rows: the <strong>minimum</strong> the group allows, and the <strong>content this note uses</strong>.</p>
 <p><strong>The two that are gauged and the two that are not.</strong> These must not be confused:</p>
 <ul>
 <li>the index <em>inside</em> the doublet is the group's own: it is gauged, and a rotation of it is a gauge transformation;</li>
@@ -267,10 +268,10 @@ $$</p>
 <td>$\mathbf4\oplus\bar{\mathbf4}=8$</td>
 </tr>
 <tr>
-<td>Weyl states</td>
-<td>$4$</td>
-<td>$6$</td>
-<td>$8$</td>
+<td>declared content, $N_f=n$ Dirac</td>
+<td>$2$ Dirac $=4$ Weyl $=8$ states</td>
+<td>$3$ Dirac $=6$ Weyl $=12$ states</td>
+<td>$4$ Dirac $=8$ Weyl $=16$ states</td>
 </tr>
 <tr>
 <td>Dirac fermions</td>
@@ -290,9 +291,72 @@ $$</p>
 <td>$4$</td>
 <td>$6$</td>
 </tr>
+<tr>
+<td>real scalars, one Hermitian $n\times n$</td>
+<td>$4$</td>
+<td>$9$</td>
+<td>$16$</td>
+</tr>
+<tr>
+<td>on-shell degrees of freedom</td>
+<td>$18$</td>
+<td>$37$</td>
+<td>$62$</td>
+</tr>
+<tr>
+<td>thermal weight $g_{*}$</td>
+<td>$17$</td>
+<td>$35.5$</td>
+<td>$60$</td>
+</tr>
+<tr>
+<td>$b_{0}$</td>
+<td>$\tfrac{17}{3}$</td>
+<td>$\tfrac{17}{2}$</td>
+<td>$\tfrac{34}{3}$</td>
+</tr>
 </tbody>
 </table></div>
-<p>Read the two rows that differ. In $\mathrm{SU}(3)$ and $\mathrm{SU}(4)$ the count of fermions is set by pairing a module with its conjugate, and the minimum is $2n$ states. In $\mathrm{SU}(2)$ the conjugate <em>is</em> the module, so pairing gives nothing, and the count is set instead by the parity of the number of multiplets — still $2n=4$ states, by a different route. The number of Dirac fermions is $n$ in all three cases: two, three, four.</p>
+<p>Read the two rows that differ. In $\mathrm{SU}(3)$ and $\mathrm{SU}(4)$ the count of fermions is set by pairing a module with its conjugate, and the minimum is one $\mathbf n\oplus\bar{\mathbf n}$ pair. In $\mathrm{SU}(2)$ the conjugate <em>is</em> the module, so pairing gives nothing, and the count is set instead by the parity of the number of multiplets — still $2n=4$ states, by a different route. The number of Dirac fermions is $n$ in all three cases: two, three, four.</p>
+<h2 id="the-coefficient-at-two-lines">The Coefficient at Two Lines</h2>
+<p>The same three terms as at every $n\ge2$, with the content of this note — two Dirac doublets, one real adjoint scalar, one real singlet:</p>
+<p>$$
+b_0=\frac{11}{3}C_A-\frac{4}{3}T_RN_f-\frac16T_Sn_s ,
+\qquad C_A=2,\quad T_R=\tfrac12,\quad N_f=2,\quad T_Sn_s=2+0=2 .
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>contribution</th>
+<th>the number</th>
+<th>its term</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the three connections</td>
+<td>$C_A=2$</td>
+<td>$+\tfrac{11}{3}\cdot2=+\tfrac{22}{3}=+7.333$</td>
+</tr>
+<tr>
+<td>the four Weyl doublets</td>
+<td>$N_f=2$ Dirac</td>
+<td>$-\tfrac43\cdot\tfrac12\cdot2=-\tfrac43=-1.333$</td>
+</tr>
+<tr>
+<td>the scalar, $\mathbf3\oplus\mathbf1$</td>
+<td>$T_Sn_s=2+0$</td>
+<td>$-\tfrac16\cdot2=-\tfrac13=-0.333$</td>
+</tr>
+<tr>
+<td>total</td>
+<td></td>
+<td>$\mathbf{\tfrac{17}{3}=5.667}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Parity fixed a floor, not the count.</strong> Witten parity forbids an odd number of doublets, so the smallest legal content is two doublets — four states, one Dirac. The coefficient uses $N_f=2$ Dirac, which is four doublets and eight states: the group's floor doubled by the same declaration that at $n=4$ multiplies the minimum by four. What parity fixes is the parity of the count; what the note fixes is the count.</p>
+<p><strong>Index and dimension are different numbers.</strong> The adjoint of $\mathrm{SU}(2)$ is three-dimensional, but its Dynkin index is $T(\mathbf3)=C_A=2$, so $T_Sn_s=2+0=2$ and the scalar term is $-\tfrac13$. The dimension three enters the count of degrees of freedom — three polarisation pairs — and never the coefficient.</p>
 <h2 id="what-is-derived-and-what-is-declared">What Is Derived and What Is Declared</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -379,7 +443,17 @@ $$</p>
 <tr>
 <td>the minimal content</td>
 <td>even number of doublets</td>
-<td>$2\cdot\mathbf2=4$</td>
+<td>$2\cdot\mathbf2=4$; the declared content is $4\cdot\mathbf2=8$</td>
+</tr>
+<tr>
+<td>the counted degrees of freedom</td>
+<td>$2\cdot3$ gauge $+8$ fermion $+4$ scalar</td>
+<td>$18$</td>
+</tr>
+<tr>
+<td>the thermal weight</td>
+<td>$6+4+\tfrac78\cdot8$</td>
+<td>$17$</td>
 </tr>
 <tr>
 <td>the adjoint</td>
@@ -416,7 +490,7 @@ $$</p>
 <h2 id="summary">Summary</h2>
 <p><strong>One group.</strong> $\mathrm{SU}(2)$, three real dimensions, rank one, one coupling, two lines. No product, no factor.</p>
 <p>The three are the whole gauge sector: four cells less the trace. The algebra is simple and the adjoint is the symmetric square of the fundamental, so gauge fields and matter come from one module.</p>
-<p>The matter is two doublets: four Weyl states, two Dirac fermions. One doublet is illegal because $\pi_4(\mathrm{SU}(2))=\mathbb Z_2$, and the local anomaly vanishes identically, so the count is fixed by a global parity and not by a trace. This is the only one of the three pure models whose fermion number the group decides.</p>
+<p>The matter is four Weyl doublets: eight fermion states, two Dirac fermions (the group's minimum is two doublets, and the content doubles it). One doublet is illegal because $\pi_4(\mathrm{SU}(2))=\mathbb Z_2$, and the local anomaly vanishes identically, so the count is fixed by a global parity and not by a trace. This is the only one of the three pure models whose fermion number the group decides.</p>
 <p>The conjugate collapses: $\mathbf2\cong\bar{\mathbf2}$, so particles and antiparticles share a multiplet and the index inside the doublet is the group's own index, while the label between doublets is a multiplicity.</p>
 <p>There is no diagonal frame — the traceless diagonal space is one-dimensional — and breaking by a line leaves one massless direction, the Cartan, and two at $8v^{2}$.</p>
 <p><strong>The row in the ledger.</strong> Two Dirac fermions, three gauge fields, rank one, and a count the group fixes.</p>
@@ -453,10 +527,12 @@ $$</p>
 </table></div>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
-<li><a href="a-pure-su3-model-three-lines-eight-generators.html">A Pure SU(3) Model: Three Lines, Eight Generators</a>. The $n=3$ row, where the pairing does the work.</li>
-<li><a href="../articles_physics/the-primordial-model-four-lines-fifteen-generators-one-declaration.html">The Primordial Model: Four Lines, Fifteen Generators, One Declaration</a>. The $n=4$ row, where the count is declared and not derived.</li>
-<li><a href="../articles_physics/the-sixteen-weyl-fields-above-m-c.html">The Sixteen Weyl Fields Above $M_C$</a>. The content question at four lines, with the anomaly bookkeeping this note's ledger compares against.</li>
-<li><a href="internal-note-on-the-strong-interaction-in-the-corpus.html">Internal Note: The Strong Interaction in the Biquaternion Corpus</a>. On what the algebra reaches and what it does not.</li>
+<li><a href="su3.html">A Pure SU(3) Model: Three Lines, Eight Generators</a>. The $n=3$ row, where the pairing does the work.</li>
+<li><a href="../../articles_physics/the-primordial-model-four-lines-fifteen-generators-one-declaration.html">The Primordial Model: Four Lines, Fifteen Generators, One Declaration</a>. The $n=4$ row, where the count is declared and not derived.</li>
+<li><a href="../../articles_physics/the-eight-weyl-fields-above-m-c.html">The Eight Weyl Fields Above $M_C$</a>. The content question at four lines, with the anomaly bookkeeping this note's ledger compares against.</li>
+<li><a href="su-comparison.html">The Model Comparison</a>. All seven rows of the same construction, with the count tables.</li>
+<li><a href="su4.html">A Pure SU(4) Model</a>. The $n=4$ row, where the count is declared and not derived.</li>
+<li><a href="../internal-note-on-the-strong-interaction-in-the-corpus.html">Internal Note: The Strong Interaction in the Biquaternion Corpus</a>. On what the algebra reaches and what it does not.</li>
 </ul>
       </div>
     </main>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Coefficient Across $\mathrm{SU}(n)$: A Table at Seven Group Ranks (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Declare one content at every rank — Dirac fermions in the fundamental and one real adjoint scalar of — and: a constant step of per rank, with the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-coefficient-across-math0-a-table-at-seven-group-ranks-simplified"><strong>The Coefficient Across $\mathrm{SU}(n)$: A Table at Seven Group Ranks (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-coefficient-across-su-n-a-table-at-seven-group-ranks.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Declare one content at every rank — $n$ Dirac fermions in the fundamental and one real adjoint scalar of $\mathrm{SU}(n)$ — and $b_0=\frac{17}{6}n$: a constant step of $2.8333$ per rank, with the corpus's $\frac{34}{3}$ at $n=4$ and a zero at $n=1$ that the formula's own value does not give.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-uniform-arithmetic">1. The uniform arithmetic</h3>
+<p>With $C_A=n$, $T_RN_f=\frac n2$, $T_Sn_s=n$:</p>
+<p>$$
+b_0=\frac{11}{3}n-\frac{4}{3}\cdot\frac n2-\frac16\cdot n
+=\left(\frac{11}{3}-\frac23-\frac16\right)n=\frac{17}{6}n .
+$$</p>
+<h3 id="2-the-table">2. The table</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$n$</th>
+<th>$2$</th>
+<th>$3$</th>
+<th>$4$</th>
+<th>$5$</th>
+<th>$6$</th>
+<th>$10$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$b_0$</td>
+<td>$\frac{17}{3}$</td>
+<td>$\frac{17}{2}$</td>
+<td>$\frac{34}{3}$</td>
+<td>$\frac{85}{6}$</td>
+<td>$17$</td>
+<td>$\frac{85}{3}$</td>
+</tr>
+<tr>
+<td>decimal</td>
+<td>$5.667$</td>
+<td>$8.5$</td>
+<td>$11.333$</td>
+<td>$14.167$</td>
+<td>$17$</td>
+<td>$28.333$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Each consecutive pair differs by $\frac{17}{6}$; the gap from $6$ to $10$ is four steps and lands at $\frac{85}{3}$.</p>
+<h3 id="3-the-one-row-that-is-not-a-coefficient">3. The one row that is not a coefficient</h3>
+<p>At $\mathrm{SU}(1)$ there are no generators: $C_A=0$, the adjoint is empty, the "fundamental" is the singlet, and $b_0=0$. The formula's formal $\frac{17}{6}$ at $n=1$ belongs to a content the group cannot carry, so the table's first row is $0$ and the discrepancy is the table's most instructive entry.</p>
+<h3 id="4-the-counting-grows-differently">4. The counting grows differently</h3>
+<p>$$
+\text{d.o.f.}=3n^{2}+4n-2,\qquad g_*=3n^{2}+\tfrac72 n-2,
+$$</p>
+<p>giving $62$ and $60$ at $n=4$. The coefficient is <em>linear</em> and the count is <em>quadratic</em>: a bigger group has quadratically more gauge fields and only linearly more coefficient, because the coefficient is built from indices and the count from dimensions.</p>
+<h3 id="5-the-math46-caveats">5. The $\mathrm{SU}(2)$ caveats</h3>
+<p>The doublet is pseudo-real, so a single Weyl doublet is a Majorana doublet and Witten's anomaly forbids an odd number of them: the minimal legal content is two Weyl doublets — one Dirac, four states. The declared content, $N_f=2$ Dirac (four Weyl, eight states), is twice that, as $n=4$ is four times its own minimum. Colour lives in $T_R$ and is never multiplied into the state count.</p>
+<h3 id="6-the-linearity-is-a-one-loop-accident">6. The linearity is a one-loop accident</h3>
+<p>$b_1\propto n^{2}$ with an $n$-independent $+1$ from $C_F$, and the scalar's two-loop term is not computed anywhere in this section. The frame is a diagnostic, not a law: change $N_f=n$ to a fixed $N_f$, or the adjoint scalar to a fundamental one, and the step changes.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>One content at every rank gives $b_0=\frac{17}{6}n$, because all three inputs are proportional to $n$.</li>
+<li>The table reads $5.667$, $8.5$, $11.333$, $14.167$, $17$, $28.333$, a constant step of $\frac{17}{6}$.</li>
+<li>$\mathrm{SU}(1)$ is the exception: no generators, no content, $b_0=0$, against the formula's referentless $\frac{17}{6}$.</li>
+<li>The same content counts $3n^{2}+4n-2$ degrees of freedom — $62$ at $n=4$ — so the coefficient and the count grow at different powers.</li>
+<li>The linearity ends at two loops, where $b_1$ is quadratic, and it would end at one loop if the content were declared differently.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>$\frac{17}{6}n$ at seven ranks, a constant step as a check on arithmetic, and a first row that is zero because the formula's value there describes a content $\mathrm{SU}(1)$ cannot carry.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The "why this article is not redundant" argument, the per-term decomposition of the step, the $g_*$ derivation's details, the "what the table does not say" section, and the notation table.</li>
+<li>The check list is folded into the six ideas.</li>
+</ul>
+<p>Kept: the uniform arithmetic with the bracket $\frac{17}{6}$; the six-row table with both exact and decimal forms and the step check; the degenerate rank; both counting formulas with the $62$/$60$ pair and the linear-versus-quadratic contrast; the $\mathrm{SU}(2)$ pseudo-real caveat and the colour rule; and the one-loop-only status of the linearity with the scalar's missing two-loop term named.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>A Pure SU(3) Model: Three Lines, Eight Generators, No Second Index — Biquaternion Universe</title>
   <meta name="description" content="Status of this note. This is the pure case of a comparison, not a claim of the corpus. The corpus&#x27;s primordial model is on four lines; this note asks what…">
-  <link rel="stylesheet" href="../assets/css/base.css">
-  <link rel="stylesheet" href="../assets/css/layout.css">
-  <link rel="stylesheet" href="../assets/css/article.css">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
 
   <!-- KaTeX: CSS + JS + auto-render -->
   <link rel="stylesheet"
@@ -56,15 +56,15 @@
 <body>
   <nav class="sidebar">
     <div class="sidebar-header">
-      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
     </div>
     <ul class="sidebar-nav">
-      <li><a href="../index.html">Index</a></li>
-      <li><a href="../maths.html">Maths</a></li>
-      <li><a href="../physics.html">Physics</a></li>
-      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
-      <li><a href="../disclaimer.html">Disclaimer</a></li>
-      <li><a href="../contact.html">Contact</a></li>
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
     </ul>
   </nav>
   <div class="page-wrap">
@@ -123,7 +123,7 @@ $$</p>
 <p>Six off-diagonal planes and two diagonal directions. The diagonal directions are the Cartan subalgebra, of dimension two, and two is the rank. There is no cell left over and nothing to set aside: the eight are exactly the traceless anti-Hermitian arrays on three lines.</p>
 <p><strong>The adjoint has no pieces.</strong> $\mathfrak{su}(3)$ is simple. Close any single generator under brackets with the whole algebra and the closure is all eight; there is no proper ideal, no invariant subspace, and no splitting to split along. A decomposition of the eight into smaller groups is therefore not a statement about $\mathfrak{su}(3)$.</p>
 <h2 id="what-the-group-acts-on">What the Group Acts On</h2>
-<p><strong>Six states, three Dirac fermions, and no doubling beyond the conjugate.</strong></p>
+<p><strong>Six Weyl fields, three Dirac fermions, and no doubling beyond the conjugate.</strong></p>
 <p>$$
 \mathbf3\oplus\bar{\mathbf3},\qquad 3+3=6 .
 $$</p>
@@ -233,10 +233,10 @@ $$</p>
 <td>$\mathbf4\oplus\bar{\mathbf4}=8$</td>
 </tr>
 <tr>
-<td>Weyl states</td>
-<td>$4$</td>
-<td>$6$</td>
-<td>$8$</td>
+<td>Weyl fields (states)</td>
+<td>$4$ ($8$)</td>
+<td>$6$ ($12$)</td>
+<td>$8$ ($16$)</td>
 </tr>
 <tr>
 <td>Dirac fermions</td>
@@ -256,9 +256,71 @@ $$</p>
 <td>$4$</td>
 <td>$6$</td>
 </tr>
+<tr>
+<td>real scalars, one Hermitian $n\times n$</td>
+<td>$4$</td>
+<td>$9$</td>
+<td>$16$</td>
+</tr>
+<tr>
+<td>on-shell degrees of freedom</td>
+<td>$18$</td>
+<td>$37$</td>
+<td>$62$</td>
+</tr>
+<tr>
+<td>thermal weight $g_{*}$</td>
+<td>$17$</td>
+<td>$35.5$</td>
+<td>$60$</td>
+</tr>
+<tr>
+<td>$b_{0}$</td>
+<td>$\tfrac{17}{3}$</td>
+<td>$\tfrac{17}{2}$</td>
+<td>$\tfrac{34}{3}$</td>
+</tr>
 </tbody>
 </table></div>
 <p>Three regularities hold in all three cases: the number of Dirac fermions is $n$, the rank is $n-1$, and a broken line leaves $(n-1)^{2}$ massless directions. The $\mathrm{SU}(3)$ column is the middle one, and six states with three Dirac fermions is its content.</p>
+<h2 id="the-coefficient-at-three-lines">The Coefficient at Three Lines</h2>
+<p>$$
+b_0=\frac{11}{3}C_A-\frac{4}{3}T_RN_f-\frac16T_Sn_s ,
+\qquad C_A=3,\quad T_R=\tfrac12,\quad N_f=3,\quad T_Sn_s=3+0=3 .
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>contribution</th>
+<th>the number</th>
+<th>its term</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the eight connections</td>
+<td>$C_A=3$</td>
+<td>$+\tfrac{11}{3}\cdot3=+11$</td>
+</tr>
+<tr>
+<td>the six Weyl fields</td>
+<td>$N_f=3$ Dirac</td>
+<td>$-\tfrac43\cdot\tfrac12\cdot3=-2$</td>
+</tr>
+<tr>
+<td>the scalar, $\mathbf8\oplus\mathbf1$</td>
+<td>$T_Sn_s=3+0$</td>
+<td>$-\tfrac16\cdot3=-\tfrac12$</td>
+</tr>
+<tr>
+<td>total</td>
+<td></td>
+<td>$\mathbf{\tfrac{17}{2}=8.5}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Below QCD's seven.</strong> Six flavours of quark give $b_0=11-\tfrac23\cdot6=7$; this row has $N_f=3$ and an extra adjoint scalar, and lands at $8.5$. The two changes pull in opposite directions and the scalar wins.</p>
+<p><strong>The pattern in $n$.</strong> Every term is linear in $n$ — $C_A=n$, $T_Sn_s=n$, and the rule $N_f=n$ — so $b_0=17n/6$, and at $n=3$ that is $17/2$.</p>
 <h2 id="what-is-derived-and-what-is-declared">What Is Derived and What Is Declared</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -377,7 +439,7 @@ $$</p>
 <h2 id="summary">Summary</h2>
 <p><strong>One group.</strong> $\mathrm{SU}(3)$, eight real dimensions, rank two, one coupling, three lines. No product, no second factor, no second index.</p>
 <p>The eight are six planes and two diagonals: nine cells less the trace. The algebra is simple, so the adjoint has no invariant subspace and the eight cannot be assembled from smaller groups.</p>
-<p>The matter is $\mathbf3\oplus\bar{\mathbf3}$: six Weyl states, three Dirac fermions. The pair is forced because a single triplet is anomalous, and the antiparticles are the conjugate module. That is the group's entire constraint on the count, and six is the minimum.</p>
+<p>The matter is $\mathbf3\oplus\bar{\mathbf3}$ taken three times: six Weyl fields, twelve states, three Dirac fermions. The pair is forced because a single triplet is anomalous, and the antiparticles are the conjugate module. That is the group's entire constraint on the count, and six is the minimum.</p>
 <p>The diagonal frame is three arrays summing to zero, of rank two at every point: a frame of rank three does not exist in $\mathrm{SU}(3)$, because the traceless diagonal space is two-dimensional.</p>
 <p>Breaking by a line leaves four massless directions — $\mathfrak{su}(2)\oplus\mathfrak u(1)$ — and four at $18v^{2}$. The massless set is exactly the stabiliser, and nothing has to be added to complete it.</p>
 <p><strong>The row in the ledger.</strong> Of the three pure models, this is the one with three Dirac fermions, eight gauge fields, and a rank-two algebra. It contains no colour, no copy index, and no factor; the only declaration is which line is the lepton.</p>
@@ -418,10 +480,12 @@ $$</p>
 </table></div>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
-<li><a href="../articles_physics/the-primordial-model-four-lines-fifteen-generators-one-declaration.html">The Primordial Model: Four Lines, Fifteen Generators, One Declaration</a>. The four-line case, whose ledger this note takes the $n=3$ row of.</li>
-<li><a href="../articles_physics/the-symmetry-group-su3-of-the-strong-force.html">The Symmetry Group SU(3) of the Strong Force</a>. The eight and their construction, from the other direction.</li>
-<li><a href="a-pure-su2-model-two-lines-three-generators.html">A Pure SU(2) Model: Two Lines, Three Generators</a>. The $n=2$ row, where the group does fix the count.</li>
-<li><a href="internal-note-on-the-strong-interaction-in-the-corpus.html">Internal Note: The Strong Interaction in the Biquaternion Corpus</a>. Why the corpus reaches $\mathrm{SU}(2)$ and not $\mathrm{SU}(3)$, and what that boundary costs.</li>
+<li><a href="../../articles_physics/the-primordial-model-four-lines-fifteen-generators-one-declaration.html">The Primordial Model: Four Lines, Fifteen Generators, One Declaration</a>. The four-line case, whose ledger this note takes the $n=3$ row of.</li>
+<li><a href="../../articles_physics/the-symmetry-group-su3-of-the-strong-force.html">The Symmetry Group SU(3) of the Strong Force</a>. The eight and their construction, from the other direction.</li>
+<li><a href="su2.html">A Pure SU(2) Model: Two Lines, Three Generators</a>. The $n=2$ row, where the group does fix the count.</li>
+<li><a href="su-comparison.html">The Model Comparison</a>. All seven rows, with the count tables and the $17n/6$ column.</li>
+<li><a href="su4.html">A Pure SU(4) Model</a>. The next step, where the count is declared.</li>
+<li><a href="../internal-note-on-the-strong-interaction-in-the-corpus.html">Internal Note: The Strong Interaction in the Biquaternion Corpus</a>. Why the corpus reaches $\mathrm{SU}(2)$ and not $\mathrm{SU}(3)$, and what that boundary costs.</li>
 </ul>
       </div>
     </main>

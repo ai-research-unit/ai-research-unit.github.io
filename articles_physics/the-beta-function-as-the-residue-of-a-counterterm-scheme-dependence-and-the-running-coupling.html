@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Beta Function as the Residue of a Counterterm: Scheme Dependence and the Running Coupling — Biquaternion Universe</title>
+  <meta name="description" content="The claim. A beta function is not a separate object computed beside a theory; it is the statement that the bare coupling is scale-independent. One line of…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling"><strong>The Beta Function as the Residue of a Counterterm: Scheme Dependence and the Running Coupling</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> A beta function is not a separate object computed beside a theory; it is the statement that the bare coupling is scale-independent. One line of algebra turns that statement into a derivative, and the derivative is fixed by a single residue — the coefficient of a pole in $d=4-2\epsilon$. This article performs that line, states what the residue is, and derives the two relations the rest of the section uses: $b_0=-2c$ between the beta function and the coupling's counterterm, and $b_0=2C_A-\pi$ between the beta function and the transverse vacuum polarisation.</p>
+<p><strong>The standing.</strong> Standard field theory in the corpus's notation; dimensional regularisation with $\overline{\mathrm{MS}}$. Nothing here is a framework result, and nothing here is new. It is written out because the corpus's running articles quote the line and never show where the line comes from.</p>
+<p><strong>Why the pole and nothing else.</strong> The renormalised coupling is defined by subtracting a divergence, and the divergence in $d=4-2\epsilon$ is a simple pole. The finite part of the two-point function depends on masses, on external momenta, and on the subtraction convention, and none of those may enter a statement about the scale. The residue does not: it is a pure number times the group's index. That is the whole reason a beta function is computable once and reused everywhere.</p>
+<h2 id="the-bare-coupling-and-the-one-identity">The Bare Coupling and the One Identity</h2>
+<p><strong>The definitions.</strong> In $d=4-2\epsilon$ the gauge coupling carries engineering dimension $\epsilon$, so the bare and renormalised couplings are related by a factor of the scale:</p>
+<p>$$
+g_{0}=\mu^{\epsilon}Z_{g}\,g,
+\qquad
+Z_{g}=1+c\,\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}+O(g^{4}),
+\qquad
+\frac{1}{\bar\epsilon}\equiv\frac{1}{\epsilon}-\gamma_{E}+\ln4\pi .
+$$</p>
+<p>The constant $c$ is what a one-loop computation produces; everything in this article is the map from $c$ to $b_0$ and from a loop diagram to $c$.</p>
+<p><strong>The identity.</strong> The bare coupling does not know about $\mu$, so</p>
+<p>$$
+0=\mu\frac{d}{d\mu}g_{0}=\mu^{\epsilon}\left[\epsilon Z_{g}g+\beta_{g}\left(Z_{g}+g\,\partial_{g}Z_{g}\right)\right],
+\qquad
+\beta_{g}\equiv\mu\frac{dg}{d\mu},
+$$</p>
+<p>and therefore</p>
+<p>$$
+\beta_{g}=-\epsilon g\,\frac{Z_{g}}{Z_{g}+g\,\partial_{g}Z_{g}} .
+$$</p>
+<p><strong>The expansion, done once.</strong> With $Z_{g}=1+ca$ and $a\equiv\frac{g^{2}}{16\pi^{2}\bar\epsilon}$, one has $g\,\partial_{g}Z_{g}=2ca$, so</p>
+<p>$$
+\beta_{g}=-\epsilon g\,\frac{1+ca}{1+3ca}
+=-\epsilon g\left(1-2ca\right)+O(a^{2})
+=-\epsilon g+\frac{2c\,g^{3}}{16\pi^{2}}+O(g^{5}),
+$$</p>
+<p>where the last step uses $\epsilon\,a\to\frac{g^{2}}{16\pi^{2}}$ as $\epsilon\to0$, since $\epsilon/\bar\epsilon\to1$. Comparing with the definition</p>
+<p>$$
+\beta_{g}=-\epsilon g-\frac{g^{3}}{16\pi^{2}}b_{0}+O(g^{5})
+$$</p>
+<p>gives the first relation of the article:</p>
+<p>$$
+\boxed{\;b_{0}=-2c\;}
+$$</p>
+<p><strong>What the factor of two is.</strong> It is not a convention and it is not a symmetry factor. It is the difference between the residue of the coupling's counterterm and the residue of the <em>field's</em> counterterm: the coupling sits at a vertex with three fields, and the field strength's square root contributes half of the coupling's exponent. A reader who drops it gets every coefficient wrong by a factor of two, which is the most common arithmetic failure in this subject and the reason <a href="the-fermion-and-scalar-loops-weyl-dirac-majorana-and-the-count-of-states.html">the fermion-counting article</a> insists on the same factor in the matter sector.</p>
+<p><strong>The QED calibration.</strong> Quantum electrodynamics is the case where every constant is independently known, so it is the place to fix the sign conventions. Write the residue of the gauge field's constant as $\pi$, so that $Z_{3}=1-\pi a$; the Ward identity gives $Z_{1}=Z_{2}$, hence $Z_{g}=Z_{3}^{-1/2}=1+\frac12\pi a$ and $c=+\frac12\pi$. One Dirac fermion of unit charge has $\pi=+\frac43$, so</p>
+<p>$$
+c=+\tfrac23,\qquad b_{0}=-2c=-\tfrac43 ,
+$$</p>
+<p>which is right: QED's coupling grows in the infrared, and $b_0&lt;0$ is what that means. The chain is worth stating as a rule, because it fixes every sign that follows:</p>
+<p>$$
+Z_{3}=1-\pi a,\qquad c=+\tfrac12\pi,\qquad b_{0}=-\pi .
+$$</p>
+<p>The rule is checked in the opposite direction immediately below: the same $\pi$ with the non-Abelian vertex contribution added gives $b_0=2C_A-\pi$, and at $C_A=3$, $N_f=0$ that is $6+5=11$.</p>
+<h2 id="the-transverse-coefficient-and-the-second-relation">The Transverse Coefficient, and the Second Relation</h2>
+<p><strong>What $\pi$ is.</strong> The one-loop two-point function of the gauge field, after the Slavnov–Taylor identity has removed everything but the transverse part, is a single number times the transverse projector:</p>
+<p>$$
+\Pi^{\mu\nu}_{ab}(q)=\frac{g^{2}}{16\pi^{2}}\,\delta_{ab}\left(q^{2}g^{\mu\nu}-q^{\mu}q^{\nu}\right)\pi\,\frac{1}{\bar\epsilon},
+\qquad
+Z_{3}=1-\pi a .
+$$</p>
+<p>Transversality is <a href="the-vacuum-polarization-transversality-and-the-four-diagrams.html">the vacuum-polarization article</a>'s subject; here it is only the statement that $\pi$ is a number.</p>
+<p><strong>The relation.</strong> With $Z_{g}=Z_{1}Z_{2}^{-1}Z_{3}^{-1/2}$ written as $1+(\delta_{1}-\delta_{2})a+\frac12\pi a$ and $b_{0}=-2c$,</p>
+<p>$$
+b_{0}=2C_{A}-\pi ,
+$$</p>
+<p>where the $2C_{A}$ is the net effect of the vertex and fermion-field constants. In the Feynman gauge, where the transverse coefficient is</p>
+<p>$$
+\pi=-\frac53 C_{A}+\frac43 T_{R}N_{f}+\frac16 T_{S}n_{s},
+$$</p>
+<p>the relation gives</p>
+<p>$$
+b_{0}=2C_{A}-\pi=\left(2+\frac53\right)C_{A}-\frac43T_{R}N_{f}-\frac16T_{S}n_{s}
+=\frac{11}{3}C_{A}-\frac43T_{R}N_{f}-\frac16T_{S}n_{s},
+$$</p>
+<p>which is <a href="the-one-loop-coefficient-one-formula-four-inputs-and-the-groups-it-serves.html">the hub article</a>'s formula. The decomposition is worth reading twice: <strong>the self-energy knows $\frac53C_A$ and the beta function knows $\frac{11}{3}C_A$, and the difference $2C_A$ is supplied by the vertex and the field strength</strong>, not by any further loop.</p>
+<p><strong>What the relation buys.</strong> It says precisely where a reader may and may not stop. A self-energy computation alone is not a beta function in a non-Abelian theory; in QED it is, because $Z_{1}=Z_{2}$ makes the vertex and field constants cancel. That is the technical content of the sentence "the ghost and the vertex matter" and it is the reason <a href="the-vacuum-polarization-transversality-and-the-four-diagrams.html">the vacuum-polarization article</a> computes $\pi$ and <a href="assembling-the-coefficient-a-check-ladder-that-is-not-self-certifying.html">the assembly article</a> tests $b_0$.</p>
+<h2 id="scheme-what-the-subtraction-buys-and-what-it-does-not">Scheme: What the Subtraction Buys and What It Does Not</h2>
+<p><strong>The three subtractions.</strong> Dimensional regularisation produces $\frac{1}{\epsilon}$, $\gamma_{E}$ and $\ln4\pi$ together. Minimal subtraction removes the pole and leaves $\gamma_{E}$ and $\ln4\pi$; modified minimal subtraction removes all three, and it is the corpus's scheme because it leaves the coefficients free of the two constants that would otherwise depend on the regularisation's bookkeeping. The residue $c$ is the same in both; the finite parts are not.</p>
+<p><strong>What is scheme-independent.</strong> $b_0$ and $b_1$ are the same in every mass-independent scheme, and that is a theorem rather than an accident: a change of scheme $g\to g'=g(1+\kappa g^2+\ldots)$ changes the beta function first at order $g^7$ — not at $g^3$ or $g^5$ — because a redefinition whose first term is $\kappa g^{2}$ shifts each coefficient only once the next one in the series is present. <a href="the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html">The second-coefficient article</a> states it precisely; here it is the licence for quoting $b_0$ as a physical number.</p>
+<p><strong>What is not.</strong> The two-loop coefficient $b_2$, the value of $\alpha$ at a scale, the location of a Landau pole in a specific scheme, and every threshold correction. A reader who compares a $b_0$ from one source with an $\alpha(M_Z)$ from another is comparing a scheme-independent number with a scheme-dependent one, and the comparison is legitimate only if the second is quoted in the first's scheme.</p>
+<p><strong>The price, restated.</strong> The scheme is a four-dimensional-limit construction: the loop momentum's dimension is continued, and the algebra $\mathbb{B}$ has a fixed four-dimensional frame. <a href="the-renormalization-group-in-biquaternionic-form.html">The renormalization-group article</a> states this as the framework's regulator gap, and this article does not close it. What it does is make the imported object precise, so that the import can be checked.</p>
+<h2 id="the-line-and-two-numbers">The Line, and Two Numbers</h2>
+<p><strong>The line.</strong> Integrating the definition at one loop,</p>
+<p>$$
+\frac{1}{\alpha(\mu)}=\frac{1}{\alpha(\mu_{0})}+\frac{b_{0}}{2\pi}\ln\frac{\mu}{\mu_{0}},
+\qquad
+\alpha\equiv\frac{g^{2}}{4\pi},
+$$</p>
+<p>so the slope of $1/\alpha$ against $\ln\mu$ is $\frac{b_0}{2\pi}$ and nothing else. Deriving it takes one line: $\frac{d}{d\ln\mu}\frac{4\pi}{g^{2}}=-\frac{8\pi}{g^{3}}\beta_{g}=\frac{b_{0}}{2\pi}$.</p>
+<p><strong>Two slopes, checked against the corpus's own numbers.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>theory</th>
+<th>$b_0$</th>
+<th>$b_0/2\pi$</th>
+<th>where the corpus uses it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>primordial $\mathrm{SU}(4)$</td>
+<td>$\frac{34}{3}$</td>
+<td>$\frac{17}{3\pi}=1.8038$</td>
+<td><a href="the-primordial-coupling.html">the primordial coupling</a>, which quotes $1.804$</td>
+</tr>
+<tr>
+<td>QCD at $N_f=5$</td>
+<td>$\frac{23}{3}$</td>
+<td>$\frac{23}{6\pi}=1.2202$</td>
+<td><a href="asymptotic-freedom-and-the-running-of-the-strong-coupling.html">the asymptotic-freedom article</a>, which quotes $1.220$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The agreement to four digits in both rows is the check that the factor of two in $b_0=-2c$ and the factor of $2\pi$ in the slope have not been mislaid between them.</p>
+<p><strong>Where the line ends.</strong> $\beta_g$ has a zero of the one-loop line where $1/\alpha$ vanishes, at $\mu=\mu_{0}\exp(-2\pi/b_{0}\alpha(\mu_{0}))$; below that scale the truncated line is meaningless, not merely inaccurate. <a href="the-primordial-coupling.html">The primordial coupling article</a> treats the case where that artefact sits inside the phase boundary and <a href="asymptotic-freedom-and-the-running-of-the-strong-coupling.html">the asymptotic-freedom article</a> treats the case where it does not. A Landau pole is a statement about the truncation, and this article's contribution to the discussion is the observation that the truncation is a one-loop truncation from the first line onward.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>The exponent.</strong> $g_{0}=\mu^{\epsilon}Z_{g}g$ reproduces the classical dimension $[g]=\epsilon$ at $Z_{g}=1$; setting $\epsilon=0$ returns the four-dimensional definition.</li>
+<li><strong>The expansion.</strong> $-\epsilon g\frac{1+ca}{1+3ca}=-\epsilon g+2c\,g^{3}/16\pi^{2}+\ldots$: the coefficient $3$ in the denominator is $1+2$, the $1$ from $Z_{g}$ and the $2$ from $g\partial_{g}Z_{g}$; dropping the second gives $\beta_{g}=-\epsilon g$ and no coefficient at all, which is why the check fails loudly.</li>
+<li><strong>The QED limit.</strong> $C_{A}=0$, one Dirac of unit charge: $\pi=+\frac43$, $c=+\frac23$, $b_{0}=-\frac43$, and the coupling grows — the observed sign.</li>
+<li><strong>The QCD limit.</strong> $C_{A}=3$, $N_{f}=0$: $\pi=-\frac53\cdot3=-5$, $b_{0}=2\cdot3+5=11$.</li>
+<li><strong>Scheme independence of the residue.</strong> The pole's coefficient is unchanged by the finite subtraction, which is why $\overline{\mathrm{MS}}$ can be chosen for convenience.</li>
+<li><strong>Both slopes.</strong> $17/(3\pi)=1.8038$ and $23/(6\pi)=1.2202$, against the corpus's $1.804$ and $1.220$.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>A beta function is the $\mu$-independence of the bare coupling written as a differential equation. Its one-loop value is the residue of the coupling's counterterm, $b_0=-2c$, with the factor of two coming from the vertex carrying three fields.</p>
+<p>The residue is not the transverse self-energy's coefficient: $b_0=2C_A-\pi$, and the gap of $2C_A$ between the $\frac53C_A$ a self-energy computation returns and the $\frac{11}{3}C_A$ the beta function carries is supplied by the vertex and field-strength constants. In QED the gap closes because the Ward identity makes $Z_1=Z_2$, and that is why QED's beta function can be read off a single diagram while QCD's cannot.</p>
+<p>Everything downstream is a line: $1/\alpha$ rises with slope $b_0/2\pi$, its zero is the one-loop Landau pole, and the scheme that makes $b_0$ universal is a four-dimensional-limit construction the algebra does not host.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$g_0$, $g$</td>
+<td>bare and renormalised coupling</td>
+</tr>
+<tr>
+<td>$Z_g$</td>
+<td>the coupling's renormalisation constant, $1+c\,a$</td>
+</tr>
+<tr>
+<td>$Z_1,Z_2,Z_3$</td>
+<td>vertex, fermion-field and gauge-field constants</td>
+</tr>
+<tr>
+<td>$c$</td>
+<td>the coefficient of $1/\bar\epsilon$ in $Z_g$; $b_0=-2c$</td>
+</tr>
+<tr>
+<td>$\pi$</td>
+<td>the coefficient of $1/\bar\epsilon$ in the transverse self-energy; $Z_3=1-\pi a$</td>
+</tr>
+<tr>
+<td>$a$</td>
+<td>$\dfrac{g^{2}}{16\pi^{2}}\dfrac{1}{\bar\epsilon}$</td>
+</tr>
+<tr>
+<td>$\bar\epsilon$</td>
+<td>$\epsilon^{-1}-\gamma_E+\ln4\pi$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-one-loop-coefficient-one-formula-four-inputs-and-the-groups-it-serves.html">The One-Loop Coefficient</a>. The formula this article's $b_0$ fills in.</li>
+<li><a href="the-group-theory-the-coefficient-needs-casimirs-indices-and-the-adjoint-trace.html">The Group Theory the Coefficient Needs</a>. The indices that enter $\pi$.</li>
+<li><a href="the-vacuum-polarization-transversality-and-the-four-diagrams.html">The Vacuum Polarization</a>. Where $\pi$ is computed and transversality derived.</li>
+<li><a href="the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html">The Second Coefficient</a>. Scheme independence, precisely.</li>
+<li><a href="the-renormalization-group-in-biquaternionic-form.html">The Renormalization Group in Biquaternionic Form</a>. The flow, and the regulator gap this scheme occupies.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

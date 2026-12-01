@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Group Theory the Coefficient Needs: Casimirs, Indices, and the Adjoint Trace (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The one-loop coefficient uses four numbers —,,, — and the one identity among them that the scalar term depends on is; the index is a trace of two…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-group-theory-the-coefficient-needs-casimirs-indices-and-the-adjoint-trace-simplified"><strong>The Group Theory the Coefficient Needs: Casimirs, Indices, and the Adjoint Trace (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-group-theory-the-coefficient-needs-casimirs-indices-and-the-adjoint-trace.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The one-loop coefficient uses four numbers — $C_A$, $T_R$, $N_f$, $T_Sn_s$ — and the one identity among them that the scalar term depends on is $T(\text{adjoint})=C_A$; the index is a trace of two generators and never the dimension of anything.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-three-definitions">1. The three definitions</h3>
+<p>$$
+\operatorname{tr}_R(t_at_b)=T(R)\delta_{ab},\qquad
+f_{acd}f_{bcd}=C_A\delta_{ab},\qquad
+\sum_at_at_a=C_2(R)\mathbb 1_R ,
+$$</p>
+<p>with the corpus's normalisation $T(\text{fundamental})=\tfrac12$, hence $C_A=N$ and $C_F=\frac{N^{2}-1}{2N}$ at $\mathrm{SU}(N)$. Only ratios of indices are convention-free; rescaling $t_a\to\lambda t_a$ rescales every index and every Casimir by $\lambda^2$.</p>
+<h3 id="2-the-identity-in-three-lines">2. The identity, in three lines</h3>
+<p>$$
+\sum_a\operatorname{tr}_R(t_at_a)=d_A\,T(R)=C_2(R)\dim R
+\;\Longrightarrow\;
+T(\text{adjoint})=C_A .
+$$</p>
+<p>This is what makes the corpus's Hermitian $4\times4$ scalar contribute $-\frac16\cdot4=-\frac23$ and not $-\frac16\cdot16=-\frac83$. Using the dimension would move $b_0$ from $\frac{34}{3}$ to $\frac{28}{3}$.</p>
+<h3 id="3-the-table-at-the-corpuss-ranks">3. The table, at the corpus's ranks</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$N$</th>
+<th>$2$</th>
+<th>$3$</th>
+<th>$4$</th>
+<th>$5$</th>
+<th>$6$</th>
+<th>$10$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$C_A=T(\text{adj})$</td>
+<td>$2$</td>
+<td>$3$</td>
+<td>$4$</td>
+<td>$5$</td>
+<td>$6$</td>
+<td>$10$</td>
+</tr>
+<tr>
+<td>$C_F$</td>
+<td>$0.75$</td>
+<td>$1.3333$</td>
+<td>$1.875$</td>
+<td>$2.4$</td>
+<td>$2.9167$</td>
+<td>$4.95$</td>
+</tr>
+<tr>
+<td>$\dim(\text{adj})$</td>
+<td>$3$</td>
+<td>$8$</td>
+<td>$15$</td>
+<td>$24$</td>
+<td>$35$</td>
+<td>$99$</td>
+</tr>
+</tbody>
+</table></div>
+<p>$T_R=\tfrac12$ at every $N$ — the one $N$-independent entry. $C_A/T_R=2N$, which is the factor by which the adjoint outweighs one fundamental; $C_A/C_F=\frac{2N^2}{N^2-1}=\frac94$ at $N=3$ is a different ratio and is not a beta-function input.</p>
+<h3 id="4-real-complex-pseudo-real">4. Real, complex, pseudo-real</h3>
+<p>$T_Sn_s=\sum_{\text{real scalars}}T(R_i)$: a complex scalar counts twice, a real or pseudo-real one counts once per real irreducible component.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>content</th>
+<th>$T_Sn_s$</th>
+<th>term</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hermitian $4\times4$ of $\mathrm{SU}(4)$</td>
+<td>$4+0=4$</td>
+<td>$-\tfrac23$</td>
+</tr>
+<tr>
+<td>complex doublet of $\mathrm{SU}(2)$</td>
+<td>$2\cdot\tfrac12=1$</td>
+<td>$-\tfrac16$</td>
+</tr>
+<tr>
+<td>real adjoint of $\mathrm{SU}(2)$</td>
+<td>$T(\mathbf3)=2$</td>
+<td>$-\tfrac13$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The doublet's $1$ is two real doublets at $\tfrac12$ each, verified by the Standard Model's $\frac{19}{6}$, which needs it.</p>
+<h3 id="5-one-factor-one-coupling-one-coefficient">5. One factor, one coupling, one coefficient</h3>
+<p>Schur's lemma leaves one invariant bilinear form, hence one trace, one coupling, one $C_A$, one $b_0$. An Abelian factor breaks it: there the index is a charge squared and no normalisation is canonical, which is why a $\mathrm{U}(1)$ coefficient without its normalisation is meaningless.</p>
+<h3 id="6-the-degenerate-rank">6. The degenerate rank</h3>
+<p>At $\mathrm{SU}(1)$: no generators, no gauge field, no matter but singlets of index $0$, so $b_0=0$ from the content. The formulas $C_A=N$ and $T(\text{adj})=N$ return $1$ at $N=1$, where no such field exists: the content and the formula disagree there, and the row is kept because the disagreement locates which entries are structural.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Two traces and one normalisation give everything: $T(R)$, $C_A$, $C_2(R)$, with $T_R=\tfrac12$ for the fundamental.</li>
+<li>The identity $T(R)d_A=C_2(R)\dim R$ converts index to dimension, and its adjoint case is $T(\text{adjoint})=C_A$.</li>
+<li>The primordial scalar is $\mathbf{15}\oplus\mathbf1$ with index $4+0=4$, so its term is $-\frac23$; using sixteen components would give $-\frac83$ and $b_0=\frac{28}{3}$.</li>
+<li>A simple group has one invariant bilinear, hence one coupling and one coefficient; an Abelian factor has no canonical normalisation at all.</li>
+<li>The whole group theory of the phase is the row $N=4$: $C_A=4$, $T_R=\tfrac12$, $T_Sn_s=4$.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The index is a trace and not a dimension, $T(\text{adjoint})=C_A$, and at $\mathrm{SU}(4)$ the three inputs are $4$, $\tfrac12$, $4$ — from which $-\frac16\cdot4=-\frac23$ follows and not $-\frac16\cdot16$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The normalisation's convention-freedom argument in full, the other-representation indices (antisymmetric and symmetric two-index tensors), the singlet's vanishing explained, and the notation table.</li>
+<li>The check list is folded into the six ideas.</li>
+</ul>
+<p>Kept: the definitions with the corpus's normalisation; the three-line derivation of the adjoint identity and the $\frac{34}{3}$-versus-$\frac{28}{3}$ comparison; the table at six ranks with the two ratios distinguished; the real/complex/pseudo-real rule and its three worked cases including the doublet's $1$; Schur's lemma and the Abelian exception; and the degenerate rank.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

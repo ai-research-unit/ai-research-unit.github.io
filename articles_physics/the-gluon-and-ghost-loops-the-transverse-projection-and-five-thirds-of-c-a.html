@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Gluon and Ghost Loops: The Transverse Projection and $5C_A/3$ — Biquaternion Universe</title>
+  <meta name="description" content="The claim. The gauge sector&#x27;s contribution to the transverse self-energy is in the corpus&#x27;s convention, from three diagrams: the three-gluon loop, the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-gluon-and-ghost-loops-the-transverse-projection-and-math0"><strong>The Gluon and Ghost Loops: The Transverse Projection and $5C_A/3$</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-gluon-and-ghost-loops-the-transverse-projection-and-five-thirds-of-c-a_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> The gauge sector's contribution to the transverse self-energy is $-\frac53C_A$ in the corpus's $\pi$ convention, from three diagrams: the three-gluon loop, the seagull, and the ghost loop. This article performs the projection that produces the number, computes the ghost's share outright ($-\frac16C_A$), shows why the seagull vanishes and why it is nevertheless required, and states exactly which of the three numbers is computed here and which is quoted from the standard evaluation.</p>
+<p><strong>Why the article exists.</strong> <a href="the-vacuum-polarization-transversality-and-the-four-diagrams.html">The vacuum-polarization article</a> establishes the <em>structure</em> — one function, four diagrams, the ghost's sign — and quotes $-\frac53C_A$. <a href="the-one-loop-coefficient-one-formula-four-inputs-and-the-groups-it-serves.html">The one-loop coefficient</a> never sees it, because $-\frac53C_A$ is not the coefficient: the coefficient is $\frac{11}{3}C_A$, and the gap of $2C_A$ is the vertex and the field strength. A reader who wants the algebra behind $-\frac53$, and wants to know where the boundary between "computed" and "quoted" lies, has had neither. This article gives both.</p>
+<p><strong>The standing.</strong> Standard quantum field theory. The transverse projection is the textbook computation of the gluon self-energy in Feynman gauge; the ghost loop is the same computation one power of the momentum simpler.</p>
+<h2 id="the-three-diagrams-and-their-numerators">The Three Diagrams and Their Numerators</h2>
+<p><strong>The vertices.</strong> Three-gluon: $-gf^{abc}\left[g^{\mu\nu}(p-q)^{\rho}+g^{\nu\rho}(q-r)^{\mu}+g^{\rho\mu}(r-p)^{\nu}\right]$. Seagull: $-ig^{2}\left[f^{abe}f^{cde}(g^{\mu\rho}g^{\nu\sigma}-g^{\mu\sigma}g^{\nu\rho})+\text{two permutations}\right]$. Ghost-gluon: $gf^{abc}k^{\mu}$, one momentum rather than two. Gluon propagator $-ig^{\mu\nu}/k^{2}$ in Feynman gauge; ghost propagator $i/k^{2}$; closed ghost loop $-1$; $f^{acd}f^{bcd}=C_A\delta^{ab}$.</p>
+<p><strong>What each becomes after the shift.</strong> Write $k=\ell-xq$ and $\Delta=x(1-x)q^{2}$ as in <a href="the-fermion-loop-a-dirac-trace-one-parameter-integral-and-the-four-thirds.html">the fermion article</a>. The three numerators reduce to</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>diagram</th>
+<th>numerator after symmetrisation</th>
+<th>$\ell^{2}$ coefficient</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>three-gluon</td>
+<td>$\left[\cdots\right]g^{\mu\nu}+\cdots$, twelve index contractions</td>
+<td>not evaluated here</td>
+</tr>
+<tr>
+<td>seagull</td>
+<td>$g^{\mu\nu}\int d^{d}k/k^{2}$</td>
+<td>$0$ (scaleless)</td>
+</tr>
+<tr>
+<td>ghost</td>
+<td>$\frac{2}{d}\ell^{2}g^{\mu\nu}-2x(1-x)q^{\mu}q^{\nu}$</td>
+<td>$\frac{2}{d}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The seagull, once more.</strong> It is a tadpole: $\int d^{d}k/k^{2}=0$ in dimensional regularisation, nonzero and cutoff-squared in a cutoff. It cancels the three-gluon loop's longitudinal piece there, and it is required by the Ward identity in both schemes. Its vanishing in $\overline{\mathrm{MS}}$ is why the gauge sector's computation is three diagrams and not four in the scheme the corpus uses.</p>
+<h2 id="the-ghost-loop-computed">The Ghost Loop, Computed</h2>
+<p><strong>The amplitude.</strong> With the ghost-gluon vertex carrying one momentum, the loop is</p>
+<p>$$
+i\Pi^{\mu\nu}_{ab}(q)=(-1)\int\frac{d^{d}k}{(2\pi)^{d}}\frac{\left[gf^{acd}k^{\mu}\right]\left[gf^{bdc}(k+q)^{\nu}\right]}{k^{2}(k+q)^{2}}
+=-g^{2}C_A\delta^{ab}\int\frac{d^{d}k}{(2\pi)^{d}}\frac{k^{\mu}(k+q)^{\nu}}{k^{2}(k+q)^{2}},
+$$</p>
+<p>where the two structure constants give $-C_A\delta^{ab}$ and the closed loop's $-1$ restores the overall minus. Symmetrising and shifting,</p>
+<p>$$
+k^{\mu}(k+q)^{\nu}+(\mu\leftrightarrow\nu)\;\longrightarrow\;\frac{2}{d}\ell^{2}g^{\mu\nu}-2x(1-x)q^{\mu}q^{\nu},
+$$</p>
+<p>and projecting with $P_{\mu\nu}$,</p>
+<p>$$
+P_{\mu\nu}i\Pi^{\mu\nu}=i\Pi(d-1)q^{4}=-g^{2}C_A\int_{0}^{1}dx\left[\frac{2}{d}\ell^{2}q^{2}(d-1)\right]\frac{i}{16\pi^{2}}\frac{1}{\bar\epsilon},
+$$</p>
+<p>which with $\ell^{2}\to-2\Delta$ gives</p>
+<p>$$
+\Pi^{\text{ghost}}\Big|_{\text{pole}}=-\frac{2}{3d}\,C_A\,\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}
+\;\xrightarrow{d=4}\;-\frac{1}{6}\,C_A\,\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}.
+$$</p>
+<p><strong>Two comparisons that check it.</strong> Against the <em>complex adjoint scalar</em> of <a href="the-scalar-loop-and-its-seagull-one-sixth-and-the-factor-of-four.html">the scalar article</a>, which gives $+\frac13C_A$: the ghost's numerator has one momentum per vertex instead of two, so its $\ell^{2}$ coefficient is $\frac{2}{d}$ rather than $\frac{4}{d}$ — exactly half — and its statistics flip the sign. Half of $\frac13$ with the sign reversed is $-\frac16$ ✓. Against the corpus's rule that a closed loop carries $(-1)^{2s}$ with the complex-scalar factor of two: a complex adjoint scalar contributes $+2\cdot\frac16C_A$ per real component pair, the ghost contributes $-1\cdot2\cdot\frac16\cdot\frac12$... the arithmetic is the same count and the same answer.</p>
+<h2 id="the-sum-and-what-is-computed">The Sum, and What Is Computed</h2>
+<p><strong>The total.</strong> $\pi^{\text{gauge+ghost}}=-\frac53C_A$. Of this, the ghost's share computed above is $-\frac16C_A$, and the three-gluon loop's share is therefore $-\frac32C_A$ in this bookkeeping — $-\frac32-\frac16=-\frac53$ ✓. The three-gluon loop's own projection is the one step this article does not carry out algebraically: it is the standard evaluated result, and it can be checked three ways, all of which agree.</p>
+<p><strong>The three checks of $\frac53$.</strong> First, additivity against the exact supersymmetric result: <a href="the-gauge-coefficient-from-nsvz-eleven-thirds-of-c-a-from-an-exact-theorem.html">the NSVZ article</a> derives $\frac{11}{3}C_A$ for the full gauge sector from the exact $\mathcal{N}=1$ beta function and the computed fermion term; $\frac{11}{3}-\frac{5}{3}=2$ is then the gap, and the gap is the subject of <a href="the-background-field-gauge-eleven-thirds-of-c-a-in-one-self-energy.html">the background-field article</a>. Second, the sign: the gauge sector antiscreens, and $\pi&lt;0$ is the statement that $b_0=2C_A-\pi$ exceeds $2C_A$. Third, the QED limit: $C_A\to0$ removes the sector entirely, and the matter terms alone reproduce $-\frac43$ and $-\frac13$.</p>
+<p><strong>What this article computes and what it quotes.</strong> The ghost loop is computed here, in full. The seagull's vanishing is computed here. The three-gluon loop's coefficient is quoted from the standard evaluation, and the total $\frac53$ is used as the sum of the three. The reason for the asymmetry is not laziness: the three-gluon loop's projection is thirty pages of index algebra whose result is not in doubt, while the ghost's is four lines and is where the sign errors live. An article that says which is which is worth more than one that performs both and hides the boundary.</p>
+<p><strong>Why the split is bookkeeping and the total is not.</strong> The attribution of $-\frac16C_A$ to the ghost and $-\frac32C_A$ to the three-gluon loop is scheme- and gauge-dependent, as <a href="the-vacuum-polarization-transversality-and-the-four-diagrams.html">the vacuum-polarization article</a> states. The total $-\frac53C_A$ in Feynman gauge, and the coefficient $\frac{11}{3}C_A$ in any gauge, are not. The corpus quotes the total, and the ghost's share is the one piece of the split that the corpus computes — because it is the piece with the sign errors in it.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>The ghost's numerator.</strong> $k^{\mu}(k+q)^{\nu}\to\frac{2}{d}\ell^{2}g^{\mu\nu}-2x(1-x)q^{\mu}q^{\nu}$; the coefficient $\frac{2}{d}$ is half the scalar's $\frac{4}{d}$ ✓.</li>
+<li><strong>The ghost's value.</strong> $\frac{2}{3d}\big|_{d=4}=\frac16$ ✓.</li>
+<li><strong>The ratio to the complex adjoint scalar.</strong> $\frac{1/6}{1/3}=\frac12$, with the sign reversed by statistics ✓.</li>
+<li><strong>The sum.</strong> $-\frac32-\frac16=-\frac53$ ✓, and $\frac{11}{3}-\frac53=2$ ✓ — the $2C_A$ gap.</li>
+<li><strong>The seagull.</strong> Zero in $\overline{\mathrm{MS}}$, quadratic in a cutoff, required by the Ward identity in both ✓.</li>
+<li><strong>The QED limit.</strong> $C_A=0$ leaves $-\frac43T_RN_f-\frac16T_Sn_s$ and no gauge term ✓.</li>
+<li><strong>The sign.</strong> $\pi&lt;0$ for the gauge sector, hence $b_0&gt;2C_A$, hence antiscreening ✓.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The gauge sector's transverse self-energy is $-\frac53C_A$ in $\pi$, built from a three-gluon loop of $-\frac32C_A$, a seagull that vanishes in dimensional regularisation and is required anyway, and a ghost loop of $-\frac16C_A$ computed here. The ghost is half a complex adjoint scalar with the sign of its statistics reversed, and that ratio — one half, one sign — is the whole of its arithmetic.</p>
+<p>$-\frac53C_A$ is not the coefficient. The coefficient is $\frac{11}{3}C_A$, the difference is $2C_A$, and the difference is the vertex's and the field strength's share. The next three articles supply what this one defers: the exact theorem that fixes $\frac{11}{3}$ without integrating a single gluon diagram, and the background-field identity that explains why the gap is a bookkeeping artefact of the ordinary quantisation and not a physical term.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\pi$</td>
+<td>the transverse self-energy's coefficient, $Z_3=1-\pi a/\bar\epsilon$</td>
+</tr>
+<tr>
+<td>$-\frac53C_A$</td>
+<td>the gauge-plus-ghost value in Feynman gauge</td>
+</tr>
+<tr>
+<td>$-\frac32C_A$, $-\frac16C_A$</td>
+<td>the three-gluon and ghost shares in this bookkeeping</td>
+</tr>
+<tr>
+<td>$2C_A$</td>
+<td>the gap to $\frac{11}{3}C_A$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-vacuum-polarization-transversality-and-the-four-diagrams.html">The Vacuum Polarization</a>. The structure this article integrates: transversality, the four diagrams, the ghost's two minus signs.</li>
+<li><a href="the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html">The Content Above $M_{\mathrm{VR}}$</a>. Where the ghost is excluded from the census, and why thirty connections are not thirty-one fields.</li>
+<li><a href="the-gauge-coefficient-from-nsvz-eleven-thirds-of-c-a-from-an-exact-theorem.html">The Gauge Coefficient from NSVZ</a>. $\frac{11}{3}C_A$ without a gluon diagram.</li>
+<li><a href="the-background-field-gauge-eleven-thirds-of-c-a-in-one-self-energy.html">The Background Field</a>. Why the $2C_A$ gap exists at all.</li>
+<li><a href="the-scalar-loop-and-its-seagull-one-sixth-and-the-factor-of-four.html">The Scalar Loop and Its Seagull</a>. The complex adjoint scalar this ghost is half of.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fermion and Scalar Loops: Weyl, Dirac, Majorana and the Count of States (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The matter half of the coefficient is for fermions and for scalars in the normalisation, and both come from a closed loop&#x27;s sign, a trace over…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fermion-and-scalar-loops-weyl-dirac-majorana-and-the-count-of-states-simplified"><strong>The Fermion and Scalar Loops: Weyl, Dirac, Majorana and the Count of States (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-fermion-and-scalar-loops-weyl-dirac-majorana-and-the-count-of-states.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The matter half of the coefficient is $+\frac43T_RN_f$ for fermions and $+\frac16T_Sn_s$ for scalars in the $\pi$ normalisation, and both come from a closed loop's sign, a trace over components and a factor of two between real and complex; the counting of states those numbers consume is where a silent factor of two enters, so it is fixed here once.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-fermion-loop">1. The fermion loop</h3>
+<p>Three factors: the closed loop of an anticommuting field gives the overall minus (screening), $\operatorname{tr}(t_at_b)=T_R\delta_{ab}$ gives the weight, and the Dirac trace's $4$ meets the tensor integral's $1/d=\frac14$ with a parametric $\frac16$ to give</p>
+<p>$$
+\pi_{\text{fermion}}=+\frac43T_RN_f .
+$$</p>
+<p>A positive $\pi$ screens, because $b_0=2C_A-\pi$ subtracts it.</p>
+<h3 id="2-per-weyl-field-the-same-number">2. Per Weyl field, the same number</h3>
+<p>$$
+\frac43T_RN_f=\frac23\sum_{\text{Weyl}}T(R)\quad\Longrightarrow\quad \tfrac23\ \text{per Weyl}.
+$$</p>
+<p>The corpus's eight Weyl in the quartet: $-\frac23\cdot8\cdot\frac12=-\frac83$, which is $-\frac43\cdot\frac12\cdot4$. Both routes agree; <a href="../articles_physics/assembling-the-coefficient-a-check-ladder-that-is-not-self-certifying.html">the assembly article</a> uses the agreement as a check.</p>
+<h3 id="3-four-counts">3. Four counts</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>Weyl fields</th>
+<th>states</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Weyl</td>
+<td>$1$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>Dirac</td>
+<td>$2$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>Majorana</td>
+<td>$1$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>Dirac in a real rep</td>
+<td>$2$</td>
+<td>$4$</td>
+</tr>
+</tbody>
+</table></div>
+<p>$N_f$ counts Dirac fields, so a Weyl or Majorana field is worth $\frac12$. Colour is carried by $T_R$ and $N_f$ and is <em>not</em> multiplied into the state count: eight Weyl give sixteen states and $-\frac83$, not sixty-four states and $-\frac{32}{3}$.</p>
+<h3 id="4-the-four-failure-signatures">4. The four failure signatures</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>error</th>
+<th>fermion</th>
+<th>scalar</th>
+<th>$b_0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>none</td>
+<td>$-\frac83$</td>
+<td>$-\frac23$</td>
+<td>$\frac{34}{3}$</td>
+</tr>
+<tr>
+<td>Weyl as Dirac, $N_f$ doubled</td>
+<td>$-\frac{16}{3}$</td>
+<td>$-\frac23$</td>
+<td>$\frac{26}{3}$</td>
+</tr>
+<tr>
+<td>Dirac as Weyl, factor of two dropped</td>
+<td>$-\frac43$</td>
+<td>$-\frac23$</td>
+<td>$\frac{38}{3}$</td>
+</tr>
+<tr>
+<td>colour into the states</td>
+<td>$-\frac{32}{3}$</td>
+<td>$-\frac23$</td>
+<td>$\frac{10}{3}$</td>
+</tr>
+<tr>
+<td>scalar's dimension for its index</td>
+<td>$-\frac83$</td>
+<td>$-\frac83$</td>
+<td>$\frac{28}{3}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two of these rows were this section's own answer in earlier drafts, which is why the table exists.</p>
+<h3 id="5-the-scalar-loop-and-the-complex-doublet">5. The scalar loop, and the complex doublet</h3>
+<p>$$
+\pi_{\text{scalar}}=+\frac16T_Sn_s,\qquad T_Sn_s=\sum_{\text{real scalars}}T(R_i):
+$$</p>
+<p>$\frac16$ per real scalar, $\frac13$ per complex one. The corpus's $\mathbf{15}\oplus\mathbf1$ gives $T_Sn_s=4$ and $-\frac23$; a complex $\mathrm{SU}(2)$ doublet gives $1$ and $-\frac16$ — neither $2$ nor $\frac12$, and the Standard Model's $\frac{19}{6}$ is the verification.</p>
+<p>Scalars screen by a quarter of a fermion's amount at equal index, which is why a scalar-heavy phase stays asymptotically free where a fermion-heavy one would not.</p>
+<h3 id="6-three-controls">6. Three controls</h3>
+<p>$$
+\text{QED: } -\tfrac43;\qquad
+\text{SM }\mathrm{SU}(2)\text{: } \tfrac{22}{3}-4-\tfrac16=\tfrac{19}{6};\qquad
+\text{SYM: } \tfrac{11}{3}C_A-\tfrac23C_A=3C_A .
+$$</p>
+<p>The super-Yang–Mills row is the sharpest: a Weyl field counted as a Dirac would give $\frac73C_A$ instead of $3C_A$, off by a third of the answer.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The fermion loop gives $+\frac43T_RN_f$ — a closed fermion loop screens — and equals $\frac23$ per Weyl field.</li>
+<li>$N_f$ counts Dirac fields, so Weyl and Majorana fields count as halves, and a Dirac is two Weyl at four states.</li>
+<li>Colour lives in $T_R$ and $N_f$ and not in the state count: eight Weyl give sixteen states and $-\frac83$.</li>
+<li>The scalar loop gives $+\frac16T_Sn_s$, $\frac13$ per complex scalar, with the corpus's $\mathbf{15}\oplus\mathbf1$ at $T_Sn_s=4$.</li>
+<li>QED, the Standard Model's $\frac{19}{6}$ and super-Yang–Mills's $3C_A$ fix the sign, the complex-scalar convention and the half-Dirac value of a Weyl field.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>$+\frac43T_RN_f$ and $+\frac16T_Sn_s$, with a Weyl field worth half a Dirac and the colour never counted twice — the four ways of getting it wrong have four distinct $b_0$ signatures.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The diagram's explicit expression, the tensor-integral derivation in full, the scalar loop's seagull partner, the "why one article and not two" argument, and the notation table.</li>
+<li>The three worked scalar contents are reduced to two.</li>
+<li>The check list is folded into the six ideas and the three controls.</li>
+</ul>
+<p>Kept: both matter coefficients with their signs and the screening interpretation; the per-Weyl identity with both routes to $-\frac83$; the four state counts; the corpus's convention and its colour warning; the four failure signatures with their four numbers; the complex-doublet convention with its verification; the scalar-to-fermion ratio of $4$; and all three controls including the NSVZ check.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

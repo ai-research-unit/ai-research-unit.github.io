@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Symbols in the Running: $g$, $\mu$, $g_0$, and Where the $4\pi$ Comes From — Biquaternion Universe</title>
+  <meta name="description" content="and three things in that line need naming:, the coupling;, the scale at which it is defined; and the, which is where every loop&#x27;s factor of has piled up.…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-symbols-in-the-running-math0-math1-math2-and-where-the-math3-comes-from"><strong>The Symbols in the Running: $g$, $\mu$, $g_0$, and Where the $4\pi$ Comes From</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-symbols-in-the-running-g-mu-g-zero-and-where-the-four-pi-comes-from_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> The running of a gauge coupling is the statement</p>
+<p>$$
+\mu\frac{dg}{d\mu}=\frac{dg}{d\ln\mu}=-\frac{g^{3}}{16\pi^{2}}b_{0},
+$$</p>
+<p>and three things in that line need naming: $g$, the coupling; $\mu$, the scale at which it is defined; and the $16\pi^{2}$, which is where every loop's factor of $4\pi$ has piled up. The coefficient $b_0$ is a pure number from the group and the content, and <a href="the-one-loop-coefficient-one-formula-four-inputs-and-the-groups-it-serves.html">the coefficient section</a> derives it. This article is about the rest of the line — and about the one object in the story that does not run at all, the bare coupling $g_0$.</p>
+<p><strong>The derivative is not a quantity.</strong> $\mu\,dg/d\mu$ is the derivative of $g$ with respect to the logarithm of the scale. It is a rate, not a fourth symbol beside $g$ and $\mu$; the literature gives it a letter and a name, and this article does not need either. What is physical is $g(\mu)$ — a number at each scale — and $g_0$, the bare parameter, which is scale-independent. Both are stated below; the letter is demoted to the closing remark, along with the other symbol the literature adds to a coupling.</p>
+<p><strong>Why the article exists.</strong> Every number in this section is one of these symbols evaluated: the slope $b_0/8\pi^{2}=0.1435$, the line from $1/g_4^{2}=1.370$ at $M_X$ to $5.904$ at $M_P$, the pole at $17\ \mathrm{GeV}$. A reader who does not know which of these symbols is a measurement can read the corpus's numbers as predictions of the model rather than of the line, and there is one more distinction that is easy to lose and is worth an article: the <em>bare</em> coupling $g_0$ does not run at all, and each force has its own.</p>
+<p><strong>The standing.</strong> Definitions, units, one sign convention, and the arithmetic of $16\pi^{2}$. Nothing here is beyond the one-loop formula.</p>
+<h2 id="math25-the-coupling">$g$: the coupling</h2>
+<p><strong>Where it sits.</strong> The coupling multiplies every interaction vertex. It enters through the covariant derivative</p>
+<p>$$
+D_{\mu}=\partial_{\mu}-igA_{\mu}^{a}T^{a},
+$$</p>
+<p>so the gauge field $A_{\mu}^{a}$ couples to whatever carries the charge with strength $g$: $g_4$ for the primordial $\mathrm{SU}(4)$, $g_s$ for $\mathrm{SU}(3)$, $g_2$ and $g_1$ for the Standard Model's two factors. Nothing else in the Lagrangian carries a strength for the gauge force — the kinetic term's coefficient is fixed by gauge invariance — so $g$ is the whole of the force's parameter.</p>
+<p><strong>Its dimensions.</strong> In four dimensions $g$ is dimensionless, which is why no Standard Model gauge coupling carries a mass scale. In $d=4-2\epsilon$ it is not, once the kinetic term is written $\frac14F^{a}_{\mu\nu}F^{a\mu\nu}$: the gauge field has dimension $1-\epsilon$, so $D_{\mu}=\partial_{\mu}-igA_{\mu}$ forces $[g]=\epsilon$. That $\epsilon$-dependence is not a detail — it is what makes the coupling run, and it is why the coefficient is defined in dimensional regularisation rather than in a cutoff, as <a href="the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html">the beta-function article</a> argues. (The other normalisation, $\frac{1}{4g^{2}}F^{2}$, keeps $g$ dimensionless in $d$ dimensions and puts the $\mu^{\epsilon}$ into the relation between the bare and renormalised couplings instead; the physics is the same and the two are related by rescaling the field.)</p>
+<p><strong>The values, in the corpus's cases.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>coupling</th>
+<th>value</th>
+<th>where</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$g_4$</td>
+<td>$0.854$</td>
+<td>primordial, at $M_X$</td>
+</tr>
+<tr>
+<td>$g_s$</td>
+<td>$2.43$</td>
+<td>$\mathrm{SU}(3)$ at $1\ \mathrm{GeV}$</td>
+</tr>
+<tr>
+<td>$g_2$</td>
+<td>$0.653$</td>
+<td>$\mathrm{SU}(2)_L$ at $M_Z$</td>
+</tr>
+<tr>
+<td>$e$</td>
+<td>$0.303$</td>
+<td>$\mathrm{U}(1)_{\mathrm{em}}$ at low energy</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>One parameter, not a function.</strong> $g$ in the Lagrangian is a number. The function $g(\mu)$ is what the renormalisation group produces out of it, and the two are distinguished by the argument: $g$ is a parameter, $g(\mu)$ is a value at a scale. When a paper says "the strong coupling is large" it means $g_s(\mu)$ at hadronic scales; when it says "the strong coupling is a parameter of QCD" it means $g_s$. Both statements are true and they are about different objects.</p>
+<h2 id="math67-the-renormalisation-scale">$\mu$: the renormalisation scale</h2>
+<p><strong>What it is.</strong> $\mu$ is the energy (or momentum) scale at which the coupling is defined: the subtraction point. It has the dimensions of energy, and "the coupling at $1\ \mathrm{TeV}$" means $g(\mu)$ at $\mu=1\ \mathrm{TeV}$ in the scheme the calculation uses.</p>
+<p><strong>What it is not.</strong> It is not a physical observable, and it is not the energy of a collision. A cross section computed to all orders does not depend on $\mu$; at finite order it does, and the residual dependence is the truncation error — which is why a calculation quotes a scale and a band, and why <a href="the-content-meter-and-the-size-of-the-truncation.html">the truncation article</a> treats $\mu$-dependence as a diagnostic. Nor is $\mu$ a scheme: $\overline{\mathrm{MS}}$ and momentum subtraction can be evaluated at the same $\mu$ and differ.</p>
+<p><strong>Why the physics is $\mu$-independent anyway.</strong> The coupling's running cancels the logarithms of the Green's function it multiplies. That cancellation is the content of the renormalisation group: $\mu$ is inserted so that a truncated series can be written at all, and every statement about physics is a statement about the combination.</p>
+<h2 id="the-rate-math79">The Rate: $dg/d\ln\mu$</h2>
+<p><strong>What the derivative says.</strong> $dg/d\ln\mu$ is the change in the coupling per factor of $e$ in the scale — read aloud, <em>if the scale rises by a factor $e$, by how much does $g$ change?</em> It is dimensionless in four dimensions because $g$ is. Writing it as $\mu\,dg/d\mu$ is the same number with the logarithm undone, and the two forms are used interchangeably below.</p>
+<p><strong>The sign convention, stated once.</strong> With $d g/d\ln\mu=-\frac{g^{3}}{16\pi^{2}}b_0$, a positive $b_0$ makes the derivative negative, so the coupling falls as the scale rises. A large part of the literature writes the right-hand side with the opposite sign, absorbing it into $b_0$; the physics is identical and the numbers are not. The corpus fixes this convention in <a href="the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html">the beta-function article</a> and never uses another, so every $b_0$ it quotes — $\frac{34}{3}$, $7$, $-\frac43$, $\frac{19}{6}$, $-\frac{41}{10}$ — is in this one.</p>
+<p><strong>What the exponent of $g$ says.</strong> The one-loop term is odd in $g$ — $g^{3}$ — and the two-loop term is $g^{5}$. That is not an accident of notation: the derivative is odd in the coupling because the coupling can be taken negative without changing the physics (only $g^{2}$ enters the action), so $dg/d\ln\mu$ changes sign with $g$. The odd powers are the whole of the statement, and a truncation at $g^{3}$ is one term of an odd series.</p>
+<p><strong>Why the power is $g^{3}$ and not $g$.</strong> The one-loop divergent part of a three-point function is $\frac{g^{2}}{16\pi^{2}}\frac{1}{\epsilon}$ times a group factor, so the counterterm multiplying the vertex is $1+\frac{g^{2}}{16\pi^{2}}\frac{c}{\epsilon}$; the coupling it renormalises shifts by $g$ times that counterterm, i.e. by $\frac{g^{3}}{16\pi^{2}}\frac{c}{\epsilon}$. A shift in $g$ proportional to $g^{3}$ — with the $\ln\mu$ of the dimensional-regularisation bookkeeping beside it — is a derivative of the size above. The power comes from one coupling per vertex and one factor of $g^{2}$ per counterterm, not from counting legs. That is <a href="the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html">the beta-function article</a>'s argument, and it fixes the exponent before any coefficient is computed.</p>
+<h2 id="where-the-math113-comes-from">Where the $16\pi^{2}$ Comes From</h2>
+<p><strong>The count.</strong> A loop integral in $d$ dimensions carries</p>
+<p>$$
+\int\frac{d^{d}k}{(2\pi)^{d}},
+$$</p>
+<p>and the angular integration in $d=4$ supplies $2\pi^{2}$, the radial measure $k^{3}dk$, and the $(2\pi)^{4}$ in the denominator. The combination that survives every logarithm is</p>
+<p>$$
+\frac{1}{(4\pi)^{2}}=\frac{1}{16\pi^{2}} .
+$$</p>
+<p>So each loop contributes one factor $1/16\pi^{2}$, and the normalisation of the right-hand side is the statement <em>one loop</em>. This is why the coefficient's natural companion is $16\pi^{2}$ and not $\pi$ or $4\pi$: it is the measure's, not the group's.</p>
+<p><strong>Where the $4\pi$ alone appears.</strong> In the coupling's own definition it does not. It appears when a calculation is reorganised so that the expansion parameter is $g^{2}/16\pi^{2}$ — the loop factor — which is the natural small number of a loop expansion:</p>
+<p>$$
+\frac{g_4^{2}}{16\pi^{2}}\bigg|_{M_X}=\frac{0.730}{157.91}=0.0046 .
+$$</p>
+<p>Four per mille per loop at the matching scale, and $0.0011$ at the Planck scale. Every "the expansion is good to a few per cent" in this corpus is a statement about this number times a coefficient ratio, and <a href="the-content-meter-and-the-size-of-the-truncation.html">the content-meter article</a> does the multiplication.</p>
+<p><strong>The one place a lone $4\pi$ is physical.</strong> The boundary between weak and strong is $g^{2}\sim4\pi$ — the point at which the loop-expansion parameter $g^{2}/16\pi^{2}$ reaches $1/4$ and the series stops converging. That is a convention, and it is the one this section uses, which is why <a href="the-pole-at-seventeen-gev-and-why-the-phase-does-not-confine.html">the pole article</a> measures the distance to strong coupling in units of $1/g^{2}=1/4\pi$ rather than $1/g^{2}=0$. (In a large-$N$ theory the equivalent landmark is the 't Hooft coupling $\lambda=g^{2}N\sim4\pi$, i.e. $g^{2}\sim4\pi/N$; at $\mathrm{SU}(4)$ the two conventions differ by a factor of four, and the corpus quotes the $g^{2}\sim4\pi$ one throughout.)</p>
+<p><strong>The arithmetic worth remembering.</strong> $\frac{b_0}{8\pi^{2}}=\frac{34/3}{8\pi^{2}}=0.14354$: the slope of $1/g^{2}$ against $\ln\mu$. And the conversion in the other direction, $8\pi^{2}=78.96$, is the number a reader needs to check any line in this section.</p>
+<h2 id="math144-the-bare-coupling-which-does-not-run">$g_0$: the bare coupling, which does not run</h2>
+<p><strong>The distinction.</strong> The Lagrangian's coupling is not the renormalised one. In dimensional regularisation,</p>
+<p>$$
+g_0=\mu^{\epsilon}Z_g\,g(\mu),
+$$</p>
+<p>with $g_0$ the bare parameter, $Z_g$ the renormalisation constant and $\epsilon=(4-d)/2$. The defining property of $g_0$ is</p>
+<p>$$
+\mu\frac{dg_0}{d\mu}=0 :
+$$</p>
+<p>the bare coupling is constant in $\mu$. That is the whole content of the renormalisation group, and it is worth saying in the order that makes it obvious: $g_0$ is the constant, $g(\mu)$ is the function, and the derivative above is what the requirement $\mu\,dg_0/d\mu=0$ forces on $g(\mu)$. The derivative is therefore not an independent input, and not a quantity of its own — it is the rate at which the function must move to keep the constant still.</p>
+<p><strong>Each force has its own.</strong> There is no single bare coupling of nature:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>force</th>
+<th>group</th>
+<th>bare</th>
+<th>renormalised</th>
+<th>$b_0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>strong</td>
+<td>$\mathrm{SU}(3)$</td>
+<td>$g_{s,0}$</td>
+<td>$g_s(\mu)$</td>
+<td>$7$ (six Dirac)</td>
+</tr>
+<tr>
+<td>weak</td>
+<td>$\mathrm{SU}(2)_L$</td>
+<td>$g_{2,0}$</td>
+<td>$g_2(\mu)$</td>
+<td>$\frac{19}{6}$</td>
+</tr>
+<tr>
+<td>hypercharge</td>
+<td>$\mathrm{U}(1)_Y$</td>
+<td>$g_{1,0}$</td>
+<td>$g_1(\mu)$</td>
+<td>$-\frac{41}{10}$ in the GUT normalisation</td>
+</tr>
+<tr>
+<td>primordial</td>
+<td>$\mathrm{SU}(4)$</td>
+<td>$g_{4,0}$</td>
+<td>$g_4(\mu)$</td>
+<td>$\frac{34}{3}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Four parameters, four coefficients, four running lines. A grand unified embedding would relate them at a matching scale; the Standard Model and the primordial model do not.</p>
+<p><strong>"Constant" needs three qualifications.</strong> It is constant in $\mu$, not in the cutoff or the scheme: change the scheme and $g_0$ changes, so $g_0$ is a bookkeeping device and not a measurement. It is per-force. And it is not the physical coupling, which is always $g(\mu)$ at a specified $\mu$, inferred from data plus a choice of scheme.</p>
+<p><strong>The primordial case.</strong> The corpus works entirely with $g_4(\mu)$, running by $\mu\,dg_4/d\mu=-\frac{g_4^{3}}{16\pi^{2}}\cdot\frac{34}{3}$; $g_{4,0}$ appears only in the identity above, which is where the coefficient comes from in the first place.</p>
+<p><strong>Which of them is "the constant".</strong> Two different constancies are in play and only one of them is a constant of nature. $g_0$ is constant in $\mu$ but changes with the scheme, so it is a bookkeeping device; the value $g(\mu)$ at any fixed $\mu$ is what a measurement returns, and it is a constant only once the scale and the scheme are named. There is no single number "the primordial coupling" that is both scale-free and measurable.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>Units.</strong> $g$ dimensionless in four dimensions; $\mu$ in energy; $dg/d\ln\mu$ dimensionless; $b_0/8\pi^{2}$ dimensionless ✓.</li>
+<li><strong>The exponent.</strong> The derivative is odd in $g$: $g^{3}$ at one loop, $g^{5}$ at two ✓.</li>
+<li><strong>The loop factor.</strong> $1/(4\pi)^{2}=1/16\pi^{2}$ per loop ✓.</li>
+<li><strong>The slope.</strong> $\frac{34/3}{8\pi^{2}}=0.14354$ ✓.</li>
+<li><strong>The expansion parameter.</strong> $g_4^{2}/16\pi^{2}=0.0046$ at $M_X$, $0.0011$ at $M_P$ ✓.</li>
+<li><strong>The values.</strong> $g_4(M_X)=\sqrt{0.730}=0.854$; $g_s(1\ \mathrm{GeV})=\sqrt{5.906}=2.43$; $e=\sqrt{4\pi/137.036}=0.303$ ✓.</li>
+<li><strong>The bare coupling.</strong> $\mu\,dg_0/d\mu=0$ by construction; $g_0=\mu^{\epsilon}Z_gg$ ✓.</li>
+<li><strong>Four forces, four coefficients.</strong> $7$, $\frac{19}{6}$, $-\frac{41}{10}$, $\frac{34}{3}$ ✓.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The running's line has three parts: $g$, the dimensionless strength of the force in four dimensions and a dimension-$\epsilon$ object in $d=4-2\epsilon$; $\mu$, the energy at which it is defined and not an observable; and $16\pi^{2}$, which is $1/(4\pi)^{2}$ per loop from the momentum measure. The left-hand side is the derivative $dg/d\ln\mu$ — a rate, dimensionless and odd in $g$, and not a quantity of its own.</p>
+<p>$g_0$ is the bare coupling: constant in $\mu$, one per force, scheme-dependent, and never measured. Its constancy is what produces the running of $g(\mu)$, and the coefficient $b_0$ is the residue of that requirement.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>units</th>
+<th>primordial value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$g$</td>
+<td>the gauge coupling, $D_\mu=\partial_\mu-igA^{a}_{\mu}T^{a}$</td>
+<td>dimensionless in $4d$</td>
+<td>$g_4=0.854$ at $M_X$</td>
+</tr>
+<tr>
+<td>$\mu$</td>
+<td>renormalisation scale, the subtraction point</td>
+<td>energy</td>
+<td>$M_X=2.33\times10^{5}\ \mathrm{GeV}$</td>
+</tr>
+<tr>
+<td>$dg/d\ln\mu$</td>
+<td>the rate; $=\mu\,dg/d\mu$</td>
+<td>dimensionless</td>
+<td>$-\frac{g_4^{3}}{16\pi^{2}}\frac{34}{3}$</td>
+</tr>
+<tr>
+<td>$b_0$</td>
+<td>the one-loop coefficient</td>
+<td>dimensionless</td>
+<td>$\frac{34}{3}$</td>
+</tr>
+<tr>
+<td>$\frac{b_0}{8\pi^{2}}$</td>
+<td>the slope of $1/g^{2}$ against $\ln\mu$</td>
+<td>dimensionless</td>
+<td>$0.14354$</td>
+</tr>
+<tr>
+<td>$g_0$</td>
+<td>the bare coupling, $\mu\,dg_0/d\mu=0$</td>
+<td>—</td>
+<td>$g_{4,0}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html">The Beta Function as the Residue of a Counterterm</a>. Why the derivative is the residue of a pole, and the corpus's sign convention.</li>
+<li><a href="the-one-loop-coefficient-one-formula-four-inputs-and-the-groups-it-serves.html">The One-Loop Coefficient</a>. Where $b_0$ comes from.</li>
+<li><a href="the-direction-of-the-running-what-the-sign-of-b-zero-says-and-what-it-does-not.html">The Direction of the Running</a>. What the sign of $b_0$ means.</li>
+<li><a href="one-measurement-one-line-the-running-from-a-single-imported-coupling.html">One Measurement, One Line</a>. What the running does with a single number.</li>
+<li><a href="the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html">The Second Coefficient</a>. $b_1$, and why both coefficients are scheme-independent.</li>
+</ul>
+<h2 id="a-remark-on-math241-and-math242">A Remark on $\beta$ and $\alpha$</h2>
+<p>Two symbols of the literature are absent from the body above, and both are absent for the same reason: neither is a quantity.</p>
+<p>$\beta(g)\equiv\mu\,dg/d\mu$ is a name for the derivative. Every equation above can be read with the name in place of the symbol — the literature's $\beta(g)=-\frac{g^{3}}{16\pi^{2}}b_0$ is the same line as the body's — and nothing is lost. The name is convenient when the derivative is an object of study in its own right, which is the case in the corpus's earlier articles and in <a href="the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html">the beta-function article</a>; it is not needed to state a running, and it invites the misreading that a theory has a "beta function" the way it has a mass. What the theory has is $g(\mu)$, and $g_0$ underneath it.</p>
+<p>$\alpha\equiv g^{2}/4\pi$ is a rescaling: every $g^{2}$ in the equations is replaced by $4\pi\alpha$, so that $b_0/8\pi^{2}$ becomes $b_0/2\pi$ and the slope $0.1435$ becomes $1.804$ — multiplied, not divided, by $4\pi$, because the slope is a coefficient of $1/g^{2}$ and $1/g^{2}=1/4\pi\alpha$. The body writes $g$ throughout because $g$ is what the action carries, and because $16\pi^{2}$ stays visible beside it; the corpus's earlier articles write $\alpha$, and the tables that quote $0.058$ or $0.0135$ are quoting $\alpha$ values carried in from them.</p>
+<p>Two rescalings, then, and nothing more. Remove both and what remains is the content of the article: one dimensionless coupling per force, one scale, one loop factor, and one bare constant that does not run.</p>
+<p>The earlier articles use the rescaled variable because the numbers read more easily: $g_4^{2}(M_X)=0.730$ is $0.058$ as an $\alpha$, and $g_4^{2}(M_P)=0.169$ is $0.0135$. Where this section quotes $0.058$ or $0.0135$ in a table, those are $\alpha$ values carried in from the model articles; the equations here are in $g$, and the conversion is $\alpha=g^{2}/4\pi$ throughout.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

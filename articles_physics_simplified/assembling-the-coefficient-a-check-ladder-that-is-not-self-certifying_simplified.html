@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assembling the Coefficient: A Check Ladder That Is Not Self-Certifying (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The three terms are added to give for the corpus&#x27;s content, and the sum is then confronted with seven contents whose coefficients are known…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="assembling-the-coefficient-a-check-ladder-that-is-not-self-certifying-simplified"><strong>Assembling the Coefficient: A Check Ladder That Is Not Self-Certifying (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/assembling-the-coefficient-a-check-ladder-that-is-not-self-certifying.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The three terms are added to give $b_0=\frac{34}{3}$ for the corpus's content, and the sum is then confronted with seven contents whose coefficients are known independently — six failure modes, seven rows, each row a different combination of inputs.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-assembly">1. The assembly</h3>
+<p>$$
+b_0=\frac{11}{3}\cdot4-\frac{4}{3}\cdot\frac{1}{2}\cdot4-\frac{1}{6}\cdot4
+=\frac{44}{3}-\frac{8}{3}-\frac{2}{3}=\frac{34}{3}=11.333 .
+$$</p>
+<p>The intermediates $14.667$ (gauge) and $12$ (with fermions) are components and not candidates; the decimals are a display and the exact form is the answer.</p>
+<h3 id="2-the-ladder">2. The ladder</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>content</th>
+<th>$b_0$</th>
+<th>target comes from</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>pure Yang–Mills $\mathrm{SU}(3)$</td>
+<td>$11$</td>
+<td>known exactly</td>
+</tr>
+<tr>
+<td>QCD, $N_f=6$</td>
+<td>$7$</td>
+<td>textbook; $\frac{23}{3}$ at $N_f=5$ is the measured one</td>
+</tr>
+<tr>
+<td>QED, one Dirac</td>
+<td>$-\frac43$</td>
+<td>measured vacuum polarisation</td>
+</tr>
+<tr>
+<td>Standard Model $\mathrm{SU}(2)$</td>
+<td>$\frac{19}{6}$</td>
+<td>textbook</td>
+</tr>
+<tr>
+<td>Standard Model $\mathrm{U}(1)_Y$</td>
+<td>$-\frac{41}{10}$</td>
+<td>textbook</td>
+</tr>
+<tr>
+<td>super-Yang–Mills</td>
+<td>$3C_A$</td>
+<td>exact (NSVZ)</td>
+</tr>
+<tr>
+<td>the primordial phase</td>
+<td>$\frac{34}{3}$</td>
+<td>the six above</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="3-what-each-row-catches">3. What each row catches</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>row</th>
+<th>the error it exposes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Yang–Mills</td>
+<td>the gauge coefficient or the ghost's sign</td>
+</tr>
+<tr>
+<td>QCD</td>
+<td>the fermion coefficient or the $N_f$ counting</td>
+</tr>
+<tr>
+<td>QED</td>
+<td>the matter term's overall sign</td>
+</tr>
+<tr>
+<td>SM $\mathrm{SU}(2)$</td>
+<td>the complex-scalar convention</td>
+</tr>
+<tr>
+<td>SM $\mathrm{U}(1)$</td>
+<td>an abelian charge's normalisation</td>
+</tr>
+<tr>
+<td>super-Yang–Mills</td>
+<td>the half-Dirac value of a Weyl field</td>
+</tr>
+<tr>
+<td>the primordial phase</td>
+<td>index versus dimension in the adjoint</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="4-the-numbers-behind-three-rows">4. The numbers behind three rows</h3>
+<p>$$
+\text{QCD: } 11-4=7,\ \text{zero at }N_f=\tfrac{11C_A}{4T_R}=16.5;\qquad
+\text{SM: } \tfrac{22}{3}-4-\tfrac16=\tfrac{19}{6};\qquad
+\text{U(1): } \tfrac35\left(-\tfrac{41}{6}\right)=-\tfrac{41}{10} .
+$$</p>
+<h3 id="5-what-the-ladder-cannot-test">5. What the ladder cannot test</h3>
+<p>Two loops (a different function of the same inputs); the truncation (the series' next term); the content (a declaration, not a computation); and the piecewise nature of $b_0$ — $N_f$ changes at a threshold, so a running that crosses one must change its coefficient there.</p>
+<p>It also does not license running $\mathrm{SU}(4)$ below $M_{\mathrm{VR}}$: below that scale the operative group is the Standard Model's, and <a href="../articles_physics/the-primordial-coupling.html">the primordial coupling article</a> uses the line downward only to locate an artefact.</p>
+<h3 id="6-the-edge-at-every-rank">6. The edge, at every rank</h3>
+<p>$$
+N_f&lt;\frac{11}{2}C_A-\frac14T_Sn_s\quad(T_R=\tfrac12):
+$$</p>
+<p>$10.5$, $15.75$, $21$, $26.25$, $31.5$, $52.5$ at $\mathrm{SU}(2,3,4,5,6,10)$ with one adjoint scalar. The corpus's $\mathrm{SU}(4)$ tolerates $21$ Dirac fermions and has four: a margin of five, which is the quantitative form of "comfortably asymptotically free". Each unit of $T_Sn_s$ costs a quarter of a flavour.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The corpus's coefficient is $\frac{44}{3}-\frac83-\frac23=\frac{34}{3}=11.333$, a margin of $4.4$ over its own matter.</li>
+<li>Seven contents reproduce eleven, seven, $-\frac43$, $\frac{19}{6}$, $-\frac{41}{10}$, $3C_A$ and $\frac{34}{3}$, and each constrains a different input.</li>
+<li>Each row names one failure mode: ghost sign, $N_f$ counting, matter sign, scalar convention, charge normalisation, Weyl-halving, adjoint index.</li>
+<li>The ladder proves nothing about two loops, about the truncation, or about whether the content is right.</li>
+<li>$b_0$ is piecewise in $N_f$, so a running that crosses a threshold must change its coefficient there, and no line may be continued below the group's own boundary.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Seven independently known coefficients, one formula, and six failure modes each with its own row — that is what "the arithmetic is checked" means.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The decimal-versus-exact discussion in full, the brackets, the per-row arithmetic for four of the seven rows, the "ceiling" table's derivation, and the notation table.</li>
+<li>The check list is folded into the six ideas.</li>
+</ul>
+<p>Kept: the assembly with both routes and the intermediates; the seven-row ladder with its targets; the failure-mode table; the three numeric rows in full; the four limits of the ladder; the SU(4)-below-$M_{\mathrm{VR}}$ warning; the edge formula with all six values and the quarter-flavour observation.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

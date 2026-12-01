@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Beta Function as the Residue of a Counterterm: Scheme Dependence and the Running Coupling (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A beta function is the -independence of the bare coupling turned into a derivative; its one-loop value is a residue,, and it is not the transverse…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling-simplified"><strong>The Beta Function as the Residue of a Counterterm: Scheme Dependence and the Running Coupling (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> A beta function is the $\mu$-independence of the bare coupling turned into a derivative; its one-loop value is a residue, $b_0=-2c$, and it is not the transverse self-energy's coefficient, because $b_0=2C_A-\pi$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-two-definitions">1. The two definitions</h3>
+<p>$$
+g_0=\mu^{\epsilon}Z_gg,\qquad
+Z_g=1+c\,\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon},\qquad
+\beta_g=-\epsilon g-\frac{g^{3}}{16\pi^{2}}b_0 .
+$$</p>
+<h3 id="2-the-identity-and-the-factor-of-two">2. The identity, and the factor of two</h3>
+<p>$$
+0=\mu\frac{d}{d\mu}g_0\;\Longrightarrow\;
+\beta_g=-\epsilon g\,\frac{1+ca}{1+3ca}=-\epsilon g+\frac{2c\,g^{3}}{16\pi^{2}}
+\;\Longrightarrow\; b_0=-2c .
+$$</p>
+<p>The $3$ in the denominator is $1+2$: one $Z_g$ and one $g\partial_gZ_g$. The factor of two in $b_0=-2c$ is the vertex's three fields — a coupling sits on three legs, and each field strength contributes half an exponent. Drop it and every coefficient in the corpus is off by two.</p>
+<h3 id="3-the-residue-is-not-the-self-energy">3. The residue is not the self-energy</h3>
+<p>$Z_3=1-\pi a$ defines $\pi$; then $b_0=2C_A-\pi$ with $\pi=-\frac53C_A+\frac43T_RN_f+\frac16T_Sn_s$ in Feynman gauge, so</p>
+<p>$$
+b_0=\left(2+\tfrac53\right)C_A-\tfrac43T_RN_f-\tfrac16T_Sn_s=\tfrac{11}{3}C_A-\tfrac43T_RN_f-\tfrac16T_Sn_s .
+$$</p>
+<p>The gap $2C_A$ between $\frac53$ and $\frac{11}{3}$ is supplied by the vertex and the field strength, not by another diagram. In QED the Ward identity $Z_1=Z_2$ closes the gap and a single diagram suffices; in a non-Abelian theory it does not.</p>
+<h3 id="4-signs-fixed-by-qed">4. Signs fixed by QED</h3>
+<p>QED, one Dirac of unit charge: $\pi=+\frac43$, $c=+\frac23$, $b_0=-\frac43$ — the coupling grows in the infrared, as observed. QCD, $C_A=3$ and no matter: $\pi=-5$, $b_0=6+5=11$.</p>
+<h3 id="5-what-the-scheme-buys">5. What the scheme buys</h3>
+<p>$\overline{\mathrm{MS}}$ removes the pole with $\gamma_E$ and $\ln4\pi$. $b_0$ and $b_1$ are scheme-independent; $b_2$, the value of $\alpha$ at a scale, the Landau pole's location in a scheme, and every threshold correction are not. The scheme is a four-dimensional-limit construction, and the algebra does not host it — <a href="../articles_physics/the-renormalization-group-in-biquaternionic-form.html">the renormalization-group article</a>'s regulator gap, unchanged.</p>
+<h3 id="6-the-line-and-two-slopes">6. The line, and two slopes</h3>
+<p>$$
+\frac1{\alpha(\mu)}=\frac1{\alpha(\mu_0)}+\frac{b_0}{2\pi}\ln\frac{\mu}{\mu_0} :
+$$</p>
+<p>$\frac{34}{3}$ gives $\frac{17}{3\pi}=1.8038$, quoted as $1.804$ in <a href="../articles_physics/the-primordial-coupling.html">the primordial coupling</a>; $\frac{23}{3}$ at $N_f=5$ gives $\frac{23}{6\pi}=1.2202$, quoted as $1.220$ in <a href="../articles_physics/asymptotic-freedom-and-the-running-of-the-strong-coupling.html">the asymptotic-freedom article</a>.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The bare coupling's scale-independence, differentiated, gives $\beta_g$ in terms of the residue $c$ of the coupling's counterterm, and $b_0=-2c$.</li>
+<li>The factor of two is the vertex's three fields: each field strength contributes half an exponent, and omitting it halves every coefficient.</li>
+<li>The transverse self-energy's residue $\pi$ is not $b_0$: $b_0=2C_A-\pi$, the difference being the vertex and field-strength constants.</li>
+<li>In QED $Z_1=Z_2$ closes the gap — $\pi=\frac43$, $b_0=-\frac43$ — while in QCD the gap is $2C_A$, which is why $\frac53C_A$ and $\frac{11}{3}C_A$ are both correct and mean different things.</li>
+<li>The line's slope is $b_0/2\pi$, checked at $1.804$ and $1.220$ against the corpus's own numbers.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>$b_0$ is minus twice the residue of the coupling's counterterm, and it differs from the transverse self-energy's coefficient by $2C_A$ — the vertex's share, which QED's Ward identity hides.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full expansion of $\beta_g$ in $a$, the derivation of the slope from $4\pi/g^2$, the scheme-independence theorem's proof sketch, the Landau-pole paragraph, and the notation table.</li>
+<li>The check list is compressed into the six numbered ideas.</li>
+</ul>
+<p>Kept: both definitions; the identity and $b_0=-2c$ with the reason for the two; the $b_0=2C_A-\pi$ relation with the Feynman-gauge $\pi$ and the arithmetic to $\frac{11}{3}$; both QED and QCD sign calibrations; the scheme's content and its non-hosting by the algebra; and both slopes with the corpus numbers they reproduce.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

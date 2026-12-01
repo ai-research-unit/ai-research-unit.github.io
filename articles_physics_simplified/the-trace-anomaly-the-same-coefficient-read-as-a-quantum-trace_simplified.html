@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Trace Anomaly: The Same Coefficient Read as a Quantum Trace (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim., which in units of the gauge Lagrangian density is — the same number as. Asymptotic freedom and the conformal anomaly are one coefficient read…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-trace-anomaly-the-same-coefficient-read-as-a-quantum-trace-simplified"><strong>The Trace Anomaly: The Same Coefficient Read as a Quantum Trace (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-trace-anomaly-the-same-coefficient-read-as-a-quantum-trace.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> $\Theta^{\mu}{}_{\mu}\supset\frac{1}{2g}\frac{dg}{d\ln\mu}F^{2}=-\frac{b_0g^{2}}{32\pi^{2}}F^{2}$, which in units of the gauge Lagrangian density $-\frac14F^{2}$ is $+\frac{b_0g^{2}}{8\pi^{2}}$ — the same number as $d\ln g^{-2}/d\ln\mu$. Asymptotic freedom and the conformal anomaly are one coefficient read twice. The primordial value is $0.105$ at $M_X$; $\mathrm{SU}(3)$'s is $0.673$ at a GeV with three flavours; electromagnetism's is $1.5\times10^{-3}$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-theorem-and-its-second-term">1. The theorem and its second term</h3>
+<p>A classically scale-invariant theory has a traceless stress tensor; the quantum theory acquires $\Theta^{\mu}{}_{\mu}=\frac{1}{2g}\frac{dg}{d\ln\mu}F^{2}+\sum m_f\bar q_fq_f$. In the primordial phase the fermions are massless, so the mass term is absent; the scalar's classical trace is the rest of the classical trace and vanishes at the conformal point, so at nonzero field strength the anomaly is what remains.</p>
+<h3 id="2-the-factor-of-four-made-explicit">2. The factor of four, made explicit</h3>
+<p>$\frac{1}{2g}\frac{dg}{d\ln\mu}=-\frac{b_0g^{2}}{32\pi^{2}}$, so</p>
+<p>$$
+\Theta^{\mu}{}_{\mu}=-\frac{b_0g^{2}}{32\pi^{2}}F^{2}=\left(\frac{b_0g^{2}}{8\pi^{2}}\right)\left(-\frac14F^{2}\right).
+$$</p>
+<p>The corpus quotes the coefficient of the <em>density</em>, $\frac{b_0g^{2}}{8\pi^{2}}$, because it is normalisation-independent and equals $g^{2}\,d(1/g^{2})/d\ln\mu$.</p>
+<h3 id="3-the-numbers-with-flavour-counts-matched">3. The numbers, with flavour counts matched</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>theory</th>
+<th>$b_0$</th>
+<th>$g^{2}$</th>
+<th>$\frac{b_0g^{2}}{8\pi^{2}}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>primordial at $M_X$</td>
+<td>$\frac{34}{3}$</td>
+<td>$0.730$</td>
+<td>$0.105$</td>
+</tr>
+<tr>
+<td>$\mathrm{SU}(3)$ at a GeV, 3 flavours</td>
+<td>$9$</td>
+<td>$5.91$</td>
+<td>$0.673$</td>
+</tr>
+<tr>
+<td>$\mathrm{SU}(3)$ at $M_Z$, 5 flavours</td>
+<td>$\frac{23}{3}$</td>
+<td>$1.483$</td>
+<td>$0.144$</td>
+</tr>
+<tr>
+<td>$\mathrm{U}(1)_{\mathrm{em}}$</td>
+<td>$-\frac43$</td>
+<td>$0.0917$</td>
+<td>$1.5\times10^{-3}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The often-quoted $0.56$ is six flavours' $b_0=7$ with the $1\ \mathrm{GeV}$ coupling: a mismatch of scale and content worth about $20\%$.</p>
+<h3 id="4-the-sign-read-physically">4. The sign, read physically</h3>
+<p>For $b_0&gt;0$ and $F^{2}&gt;0$ the coefficient of $F^{2}$ is negative: the anomaly lowers the trace by $\frac{b_0g^{2}}{8\pi^{2}}$ of the classical field trace $-\frac14F^{2}$. Read as a vacuum piece ($p=-\rho$, so $\Theta=4\rho$) that is a <em>negative</em> energy density, $\rho_{\mathrm{anom}}=\frac14\Theta&lt;0$ — the sign $\mathrm{SU}(3)$'s vacuum has, its bag constant being positive.</p>
+<h3 id="5-what-it-does-not-say">5. What it does not say</h3>
+<p>Not a vacuum source (it vanishes at $F=0$); not a mass fraction (that needs the matrix element); not a mass gap. And it is scheme-independent, because $b_0$ is.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The quantum trace of a gauge theory is $\frac{1}{2g}\frac{dg}{d\ln\mu}F^{2}$, i.e. $-\frac{b_0g^{2}}{32\pi^{2}}F^{2}$, i.e. $\frac{b_0g^{2}}{8\pi^{2}}$ times the gauge Lagrangian density.</li>
+<li>That coefficient is also $d\ln g^{-2}/d\ln\mu$: the running's rate and the anomaly's size are one number.</li>
+<li>The primordial phase gives $0.105$ at $M_X$; $\mathrm{SU}(3)$ gives $0.673$ at a GeV once three flavours are used, and electromagnetism $1.5\times10^{-3}$.</li>
+<li>The sign is the bag-constant sign: a positive energy density in proportion to the field's.</li>
+<li>It is not a vacuum source, not a mass fraction, and not a gap — and it is scheme-independent because $b_0$ is.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>$\Theta^{\mu}{}_{\mu}=-\frac{b_0g^{2}}{32\pi^{2}}F^{2}$, so the coefficient that runs the coupling also weighs the field.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The Euclidean sign convention for $\langle G^{2}\rangle$, the mixing of the trace operator under renormalisation, and the notation table.</li>
+<li>The check list is folded into the five ideas.</li>
+</ul>
+<p>Kept: the theorem with both terms; the algebra with the factor four and both normalisations; the identity with $d\ln g^{-2}/d\ln\mu$; the four-row table with the flavour-matching correction; the bag-constant sign; the three exclusions and the scheme-independence.</p>
+<h2 id="a-remark-on-math62">A Remark on $\alpha$</h2>
+<p>With $\alpha=g^{2}/4\pi$ the coefficient is the corpus's usual $\frac{b_0\alpha}{2\pi}$, and the coefficient of $F^{2}$ is $-\frac{b_0\alpha}{8\pi}$. The numbers do not move, because $\Theta$ does not: $0.105$, $0.67$, $0.144$. The rescaling shifts factors of $4\pi$ between the coupling and the normalisation and leaves every physical coefficient alone.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seven Pure SU(n) Models Compared: Bosons, Fermions, Weyl Fields, and $b_0$ — Biquaternion Universe</title>
+  <meta name="description" content="Status of this note. A single table set for the same construction at. Pure means one carrier, one group, one coupling, and no second factor — it does not…">
+  <link rel="stylesheet" href="../../assets/css/base.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../index.html">Index</a></li>
+      <li><a href="../../maths.html">Maths</a></li>
+      <li><a href="../../physics.html">Physics</a></li>
+      <li><a href="../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="seven-pure-sun-models-compared-bosons-fermions-weyl-fields-and-math0">Seven Pure SU(n) Models Compared: Bosons, Fermions, Weyl Fields, and $b_0$</h1>
+<p><em>Status of this note.</em> A single table set for the same construction at $n=1,2,3,4,5,6,10$. <strong>Pure</strong> means one carrier $\mathbb C^n$, one group $\mathrm{SU}(n)$, one coupling, and no second factor — it does <strong>not</strong> mean pure Yang–Mills, because every row below carries matter. The rule that defines the scan is stated once and never varied:</p>
+<p>$$
+\text{content at } n:\quad n\ \text{Dirac fermions in the fundamental},\quad \text{one real adjoint scalar},\quad \text{one real singlet}.
+$$</p>
+<p>Only $n=4$ is the corpus's model. The other rows are the rule evaluated, not theories of anything observed.</p>
+<h2 id="1-group-data">1. Group Data</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$n$</th>
+<th>carrier</th>
+<th>generators $n^2-1$</th>
+<th>rank $n-1$</th>
+<th>fundamental self-conjugate?</th>
+<th>minimal legal content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td>$\mathbb C$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>trivially</td>
+<td>$\mathbf1$ (nothing to pair)</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>$\mathbb C^2$</td>
+<td>$3$</td>
+<td>$1$</td>
+<td><strong>yes</strong>, $\mathbf2\cong\bar{\mathbf2}$</td>
+<td>$2\cdot\mathbf2=4$ Weyl (Witten parity)</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>$\mathbb C^3$</td>
+<td>$8$</td>
+<td>$2$</td>
+<td>no</td>
+<td>$\mathbf3\oplus\bar{\mathbf3}=2$ Weyl</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>$\mathbb C^4$</td>
+<td>$15$</td>
+<td>$3$</td>
+<td>no</td>
+<td>$\mathbf4\oplus\bar{\mathbf4}=2$ Weyl</td>
+</tr>
+<tr>
+<td>$5$</td>
+<td>$\mathbb C^5$</td>
+<td>$24$</td>
+<td>$4$</td>
+<td>no</td>
+<td>$\mathbf5\oplus\bar{\mathbf5}=2$ Weyl</td>
+</tr>
+<tr>
+<td>$6$</td>
+<td>$\mathbb C^6$</td>
+<td>$35$</td>
+<td>$5$</td>
+<td>no</td>
+<td>$\mathbf6\oplus\bar{\mathbf6}=2$ Weyl</td>
+</tr>
+<tr>
+<td>$10$</td>
+<td>$\mathbb C^{10}$</td>
+<td>$99$</td>
+<td>$9$</td>
+<td>no</td>
+<td>$\mathbf{10}\oplus\bar{\mathbf{10}}=2$ Weyl</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="2-bosons-fermions-weyl-fields-scalars">2. Bosons, Fermions, Weyl Fields, Scalars</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$n$</th>
+<th>gauge bosons</th>
+<th>Weyl fields</th>
+<th>fermion states</th>
+<th>Dirac fermions</th>
+<th>real scalars</th>
+<th>on-shell d.o.f.</th>
+<th>thermal weight $g_*$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td>$0$</td>
+<td>$2$</td>
+<td>$4$</td>
+<td>$1$</td>
+<td>$1$</td>
+<td>$5$</td>
+<td>$4.5$</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>$3$</td>
+<td>$4$</td>
+<td>$8$</td>
+<td>$2$</td>
+<td>$4$</td>
+<td>$18$</td>
+<td>$17$</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>$8$</td>
+<td>$6$</td>
+<td>$12$</td>
+<td>$3$</td>
+<td>$9$</td>
+<td>$37$</td>
+<td>$35.5$</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>$\mathbf{15}$</td>
+<td>$\mathbf{8}$</td>
+<td>$\mathbf{16}$</td>
+<td>$\mathbf{4}$</td>
+<td>$\mathbf{16}$</td>
+<td>$\mathbf{62}$</td>
+<td>$\mathbf{60}$</td>
+</tr>
+<tr>
+<td>$5$</td>
+<td>$24$</td>
+<td>$10$</td>
+<td>$20$</td>
+<td>$5$</td>
+<td>$25$</td>
+<td>$93$</td>
+<td>$90.5$</td>
+</tr>
+<tr>
+<td>$6$</td>
+<td>$35$</td>
+<td>$12$</td>
+<td>$24$</td>
+<td>$6$</td>
+<td>$36$</td>
+<td>$130$</td>
+<td>$127$</td>
+</tr>
+<tr>
+<td>$10$</td>
+<td>$99$</td>
+<td>$20$</td>
+<td>$40$</td>
+<td>$10$</td>
+<td>$100$</td>
+<td>$338$</td>
+<td>$333$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Each column is a single formula, which is the reason the table is worth printing:</p>
+<p>$$
+\text{bosons}=n^2-1,\qquad
+\text{Weyl}=2n,\qquad
+\text{Dirac}=n,\qquad
+\text{scalars}=n^2,
+$$</p>
+<p>$$
+\text{d.o.f.}=2(n^2-1)+4n+n^2=3n^2+4n-2,
+\qquad
+g_*=2(n^2-1)+n^2+\tfrac78\cdot 4n=3n^2+\tfrac72n-2 .
+$$</p>
+<p><strong>The fermion count, stated once.</strong> One Weyl field is two on-shell states — its helicity and the conjugate's — so $2n$ Weyl fields are $4n$ states, and $n$ Dirac fields at four states each give the same $4n$. At $n=2$ the four Weyl fields are four doublets, which is two Dirac pairs: parity allows them and the declared content uses them. The colour index is <em>not</em> multiplied in a second time: it is carried by $N_f$ in the coefficient, and the state count is the one the thermal weight needs. That is a choice, and the only place in the table where a sector is counted without its colour factor; multiplying it in would give $8n$ fermion states, $3n^2+8n-2$ for the d.o.f. and $\tfrac{19}{4}n^2-2$ for $g_*$, which at $n=4$ is the $110$ and $102$ often quoted. Nothing in $b_0$ depends on which is used, because $T_RN_f$ carries the weight already.</p>
+<h2 id="3-the-coefficient">3. The Coefficient</h2>
+<p>$$
+b_0=\frac{11}{3}C_A-\frac{4}{3}T_RN_f-\frac16T_Sn_s ,
+\qquad C_A=n,\quad T_R=\tfrac12,\quad N_f=n,\quad T_Sn_s=n .
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$n$</th>
+<th>gauge $+\tfrac{11}{3}n$</th>
+<th>fermion $-\tfrac23n$</th>
+<th>scalar $-\tfrac16n$</th>
+<th>total $b_0$</th>
+<th>$17n/6$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$\mathbf{0}$</td>
+<td>$17/6=2.833$ ✗</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>$22/3=7.333$</td>
+<td>$-4/3=-1.333$</td>
+<td>$-1/3=-0.333$</td>
+<td>$\mathbf{17/3=5.667}$</td>
+<td>$17/3$ ✓</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>$11$</td>
+<td>$-2$</td>
+<td>$-1/2=-0.5$</td>
+<td>$\mathbf{17/2=8.5}$</td>
+<td>$17/2$ ✓</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>$44/3=14.667$</td>
+<td>$-8/3=-2.667$</td>
+<td>$-2/3=-0.667$</td>
+<td>$\mathbf{34/3=11.333}$</td>
+<td>$34/3$ ✓</td>
+</tr>
+<tr>
+<td>$5$</td>
+<td>$55/3=18.333$</td>
+<td>$-10/3=-3.333$</td>
+<td>$-5/6=-0.833$</td>
+<td>$\mathbf{85/6=14.167}$</td>
+<td>$85/6$ ✓</td>
+</tr>
+<tr>
+<td>$6$</td>
+<td>$22$</td>
+<td>$-4$</td>
+<td>$-1$</td>
+<td>$\mathbf{17}$</td>
+<td>$17$ ✓</td>
+</tr>
+<tr>
+<td>$10$</td>
+<td>$110/3=36.667$</td>
+<td>$-20/3=-6.667$</td>
+<td>$-5/3=-1.667$</td>
+<td>$\mathbf{85/3=28.333}$</td>
+<td>$85/3$ ✓</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the pattern is linear, and what that does and does not prove.</strong> Every term carries one factor of $n$ — the adjoint gives $C_A=n$ and $T_Sn_s=n$, and the rule gives $N_f=n$ — so</p>
+<p>$$
+b_0=\frac{11}{3}n-\frac{4}{3}\cdot\tfrac12\cdot n-\frac16 n
+=\frac{22n-4n-n}{6}=\frac{17n}{6} .
+$$</p>
+<p>With $b_0=\tfrac{17}{6}n$, the step between consecutive rungs is</p>
+<p>$$
+\Delta b_0=\frac{17}{6}=2.833 .
+$$</p>
+<p>The step is identical at every rung because all three terms are linear. The progression is therefore a check on the arithmetic and a statement about the rule, <strong>not</strong> a derivation that $n=4$ gives $34/3$ from anything but the rule itself.</p>
+<h2 id="4-where-the-rule-stops-math178">4. Where the Rule Stops: $n=1$</h2>
+<p>The formula $17n/6$ is derived by substituting $C_A=n$, $T_R=\tfrac12$, $T_Sn_s=n$. At $n=1$ two of those substitutions are false:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>constant</th>
+<th>value at $n\ge2$</th>
+<th>value at $n=1$</th>
+<th>reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$C_A$</td>
+<td>$n$</td>
+<td>$0$</td>
+<td>the adjoint is the singlet; $T(\mathbf1)=0$</td>
+</tr>
+<tr>
+<td>$T_R$</td>
+<td>$\tfrac12$</td>
+<td>$0$</td>
+<td>the fundamental is the singlet; $T(\mathbf1)=0$</td>
+</tr>
+<tr>
+<td>$T_Sn_s$</td>
+<td>$n$</td>
+<td>$0$</td>
+<td>the adjoint is the singlet again</td>
+</tr>
+</tbody>
+</table></div>
+<p>So the true $n=1$ coefficient is $0$, and $17/6$ is the rule extrapolated past its domain. <strong>The progression starts at $n=2$.</strong> This is the only row where a naive reading of the table would be wrong, which is why the row is printed.</p>
+<h2 id="5-where-the-groups-actually-differ">5. Where the Groups Actually Differ</h2>
+<p>Two rows carry structure the others do not:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$n$</th>
+<th>what is special</th>
+<th>consequence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$2$</td>
+<td>$\mathbf2\cong\bar{\mathbf2}$; $d^{abc}=0$</td>
+<td>the cubic anomaly vanishes identically and imposes nothing; the count is fixed by Witten parity instead, and the minimal content is <em>two</em> doublets, not one pair</td>
+</tr>
+<tr>
+<td>$1$</td>
+<td>trivial group</td>
+<td>no adjoint, no coupling, every index zero; $b_0=0$</td>
+</tr>
+<tr>
+<td>$3,4,5,6,10$</td>
+<td>complex fundamental, $d^{abc}\neq0$</td>
+<td>the cubic anomaly cancels only by pairing $\mathbf n$ with $\bar{\mathbf n}$; the minimum is one pair</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Where the group stops fixing the count, and where it does not.</strong> For $n\ge3$ the Weyl count is $2n$ because the content is $n$ copies of $\mathbf n\oplus\bar{\mathbf n}$, and the pairing is forced by the cubic anomaly. At $n=2$ the anomaly vanishes identically and the count is fixed by Witten parity instead, which forbids only an <em>odd</em> number of doublets: the minimum is two doublets, and the declared content doubles that to four, exactly as $n=4$ multiplies the minimum by four. The uniform formula $2n$ therefore holds at every rank, but at $n=2$ it is a declaration where at $n\ge3$ the pairing is a derivation.</p>
+<h2 id="6-the-primordial-row-read-against-the-rest">6. The Primordial Row, Read Against the Rest</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>$n=4$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the group</td>
+<td>$\mathrm{SU}(4)$, pure: one factor, one coupling</td>
+</tr>
+<tr>
+<td>the gauge sector</td>
+<td>$15$ bosons, $C_A=4$, $+\tfrac{44}{3}$</td>
+</tr>
+<tr>
+<td>the matter</td>
+<td>$8$ Weyl $=4$ Dirac, $-\tfrac83$</td>
+</tr>
+<tr>
+<td>the scalar</td>
+<td>one Hermitian $4\times4$, $T_Sn_s=4+0$, $-\tfrac23$</td>
+</tr>
+<tr>
+<td>the coefficient</td>
+<td>$\tfrac{44}{3}-\tfrac83-\tfrac23=\tfrac{34}{3}=11.333$</td>
+</tr>
+<tr>
+<td>the degrees of freedom</td>
+<td>$30+16+16=62$</td>
+</tr>
+<tr>
+<td>the thermal weight</td>
+<td>$60$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Three numbers that are not the model, and are often printed as if they were:</strong></p>
+<p>$$
+\text{pure Yang--Mills } \frac{44}{3}
+\qquad\text{fermions only, no scalar } 12
+\qquad\text{the model } \frac{34}{3}.
+$$</p>
+<p>The first is the gauge sector alone, the second is the model minus its scalar, and only the third is the model. A statement that "$b_0=44/3$" describes a theory this one is not; a statement that "$b_0=12$" describes a theory with the scalar deleted.</p>
+<h2 id="7-checks">7. Checks</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>check</th>
+<th>statement</th>
+<th>result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the boson count</td>
+<td>$n^2-1$</td>
+<td>$0,3,8,15,24,35,99$</td>
+</tr>
+<tr>
+<td>the Weyl count</td>
+<td>$2n$</td>
+<td>$2,4,6,8,10,12,20$</td>
+</tr>
+<tr>
+<td>the Dirac count</td>
+<td>$n$</td>
+<td>$1,2,3,4,5,6,10$</td>
+</tr>
+<tr>
+<td>the scalar count</td>
+<td>$n^2$</td>
+<td>$1,4,9,16,25,36,100$</td>
+</tr>
+<tr>
+<td>the d.o.f.</td>
+<td>$3n^2+4n-2$</td>
+<td>$5,18,37,62,93,130,338$</td>
+</tr>
+<tr>
+<td>the thermal weight</td>
+<td>$3n^2+\tfrac72n-2$</td>
+<td>$4.5,17,35.5,60,90.5,127,333$</td>
+</tr>
+<tr>
+<td>the gauge term</td>
+<td>$\tfrac{11}{3}n$</td>
+<td>$0,\tfrac{22}{3},11,\tfrac{44}{3},\tfrac{55}{3},22,\tfrac{110}{3}$</td>
+</tr>
+<tr>
+<td>the fermion term</td>
+<td>$-\tfrac23n$</td>
+<td>$0,-\tfrac43,-2,-\tfrac83,-\tfrac{10}{3},-4,-\tfrac{20}{3}$</td>
+</tr>
+<tr>
+<td>the scalar term</td>
+<td>$-\tfrac16n$</td>
+<td>$0,-\tfrac13,-\tfrac12,-\tfrac23,-\tfrac56,-1,-\tfrac53$</td>
+</tr>
+<tr>
+<td>the coefficient</td>
+<td>$\tfrac{11}{3}n-\tfrac23n-\tfrac16n$</td>
+<td>$\tfrac{17}{6}n$ for $n\ge2$</td>
+</tr>
+<tr>
+<td>the ratios</td>
+<td>fermion/gauge, scalar/gauge</td>
+<td>$2/11$, $1/22$ at every $n\ge2$</td>
+</tr>
+<tr>
+<td>the anomaly</td>
+<td>$1(+1)+1(-1)$ per pair</td>
+<td>$0$ for $n\ge3$; identically $0$ at $n=2$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="8-what-the-table-does-not-say">8. What the Table Does Not Say</h2>
+<p><strong>It does not say the model has seven versions.</strong> There is one model, $n=4$. The other six rows exist so that the arithmetic can be checked where the answer is not already known.</p>
+<p><strong>It does not derive $N_f=n$.</strong> The fermion number is a declaration at every row, including the primordial one. $\mathrm{SU}(4)$ admits one Dirac field as happily as four.</p>
+<p><strong>It does not survive two loops unchanged.</strong> Every entry is a one-loop coefficient. The linearity in $n$ is a one-loop accident of the three terms all being proportional to $C_A$.</p>
+<p><strong>It does not say the coupling is small.</strong> Positivity of $b_0$ says the coupling falls with scale. Where it has fallen to needs a measured starting value.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="su1.html">A Pure SU(1) Model</a> — no generators, $b_0=0$, where the rule stops.</li>
+<li><a href="su2.html">A Pure SU(2) Model</a> — pseudo-real, parity-fixed count.</li>
+<li><a href="su3.html">A Pure SU(3) Model</a> — the pairing at its minimum.</li>
+<li><a href="su4.html">A Pure SU(4) Model</a> — the corpus's own case.</li>
+<li><a href="su5.html">A Pure SU(5) Model</a>, <a href="su6.html">A Pure SU(6) Model</a>, <a href="su10.html">A Pure SU(10) Model</a> — the scaling check.</li>
+<li><a href="../../articles_physics/the-primordial-coupling.html">The Primordial Coupling</a> — what $34/3$ does to $\alpha_4$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

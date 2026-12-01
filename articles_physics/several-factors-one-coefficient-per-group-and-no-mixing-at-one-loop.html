@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Several Factors: One Coefficient Per Group, and No Mixing at One Loop — Biquaternion Universe</title>
+  <meta name="description" content="The claim. &quot;Any non-Abelian gauge group&quot; means a simple group, or a product with one coefficient per simple factor and no coefficient between two of them.…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="several-factors-one-coefficient-per-group-and-no-mixing-at-one-loop"><strong>Several Factors: One Coefficient Per Group, and No Mixing at One Loop</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/several-factors-one-coefficient-per-group-and-no-mixing-at-one-loop_simplified.html">Simplified version of this article</a></p>
+<!-- link back to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> "Any non-Abelian gauge group" means a <em>simple</em> group, or a product with one coefficient per simple factor and no coefficient between two of them. This article states why, states the one exception — two Abelian factors can mix, by a kinetic term and not by a coefficient — and states what the corpus's position is, which is that it has one factor and needs none of this.</p>
+<p><strong>Why the article exists.</strong> The formula $b_0=\frac{11}{3}C_A-\frac43T_RN_f-\frac16T_Sn_s$ is stated for one group with one coupling. Every group with more than one factor has more than one coupling, and a reader who applies the formula to a product as though it were a simple group obtains one number where there are several. The Standard Model is the case that makes this concrete: three factors, three coefficients, and no fourth.</p>
+<p><strong>The standing.</strong> Standard theory. The article's only original content is the placement of the boundary: after it, "any non-Abelian gauge group" has been read precisely.</p>
+<h2 id="the-structures-a-product-admits">The Structures a Product Admits</h2>
+<p><strong>What a product has.</strong> For $G=G_{1}\times G_{2}\times\cdots$ with simple or Abelian factors, the gauge sector has</p>
+<ul>
+<li>one coupling $g_{i}$ per factor, and one $b_{0}^{(i)}$ per factor — there is no other option, because each factor's field strength is separately gauge invariant and must be normalised separately;</li>
+<li>matter multiplets in representations $(R_{1},R_{2},\dots)$, one representation per factor, each contributing its index to each factor's coefficient;</li>
+<li>if two factors are both Abelian, one extra parameter: a kinetic mixing $\varepsilon F_{1,\mu\nu}F_{2}^{\mu\nu}$, which is dimension four, gauge invariant, and therefore allowed.</li>
+</ul>
+<p><strong>What it does not have, when the factors are simple.</strong> No invariant tensor joining an index of $G_{1}$ to an index of $G_{2}$: the two factors rotate independently, so the only invariant tensors are $\delta_{ab}$ within a factor and $\delta_{a'b'}$ within the other. There is no $\delta_{ab'}$ and no $f_{ab'c}$ to build a mixed two-point function from.</p>
+<p><strong>The consequence for the coefficients.</strong> Three coefficients, no fourth, and no off-diagonal entries in the matrix of beta functions. The matrix is diagonal because gauge invariance removes the off-diagonal entries, not because the loop integrals happen to vanish — a distinction that matters below.</p>
+<h2 id="why-simple-factors-do-not-mix">Why Simple Factors Do Not Mix</h2>
+<p><strong>The two-point function across factors.</strong> Consider $\Pi^{\mu\nu}_{a b'}(q)$ with $a$ an adjoint index of $G_{1}$ and $b'$ an adjoint index of $G_{2}$. The only tensors available are $\delta_{ab'}$ and structures built from the two groups' invariant tensors with mixed indices; none exists, because an invariant tensor with one index in each factor would be a map between the two groups' adjoint spaces commuting with both actions, and Schur's lemma allows one only if the two representations are equivalent — which for distinct simple factors they are not.</p>
+<p><strong>So the correlator vanishes identically.</strong> Not perturbatively, not at one loop: the mixed two-point function is zero at every order, because the symmetry forbids the operator it would renormalise. This is stronger than the statement "the one-loop diagram happens to cancel", and it is enough for the one-loop result: $b_0^{(i)}$ can receive only the $i$-th factor's own self-coupling and the index of matter in that factor, so the one-loop matrix is diagonal. It is not enough for the matrix at every order, and the article's title is careful about the range: at two loops a vertex correction to $g_i$ can contain a $j$-boson loop whenever a field carries both charges, and the matrix then has off-diagonal entries. The Standard Model's two-loop coefficients are quoted as a non-diagonal matrix for exactly that reason.</p>
+<p><strong>What would break it.</strong> Two factors that are the same group — then indices can be contracted across the two — or a factor that is a subgroup of another, a breaking pattern rather than a product: there the contraction runs through the embedding. Neither is a product of distinct simple factors, and the corpus's phase — one simple $\mathrm{SU}(4)$ — is not one either.</p>
+<p><strong>Matter charged under both, and why it does not mix them at one loop.</strong> A complex scalar in $(\mathbf{2},\mathbf{3})$ of $\mathrm{SU}(2)\times\mathrm{SU}(3)$ contributes to <em>both</em> coefficients — the factor of two for a complex scalar included: $-\frac16\cdot2T(\mathbf{2})=-\frac16$ to $b_{0}^{(2)}$ and $-\frac16\cdot2T(\mathbf{3})=-\frac16$ to $b_{0}^{(3)}$. It does not create a mixed coefficient, because it renormalises the two field strengths separately. This is the sense in which matter "sees" both factors while the coefficients stay separate: the same loop contributes twice, once to each diagonal entry.</p>
+<p><strong>The counting rule.</strong> For each factor $i$, $b_{0}^{(i)}$ uses the index of the matter in that factor's representation and the multiplicity from everything else:</p>
+<p>$$
+b_{0}^{(i)}=\frac{11}{3}C_{A}^{(i)}-\frac{4}{3}\sum_{\text{Dirac }f}T_{R_{i}}(f)-\frac{1}{6}\sum_{\text{real scalars }s}T_{R_{i}}(s),
+$$</p>
+<p>with the sums running over all matter, whatever else it is charged under.</p>
+<h2 id="the-abelian-factor-which-is-not-of-this-form">The Abelian Factor, Which Is Not of This Form</h2>
+<p><strong>The coefficient.</strong> For a $\mathrm{U}(1)$ with charges $Q_{f}$ and $Q_{s}$,</p>
+<p>$$
+b_{0}=-\frac{4}{3}\sum_{\text{Dirac}}Q_{f}^{2}-\frac{1}{3}\sum_{\text{complex scalars}}Q_{s}^{2}
+=-\frac{4}{3}\sum_{\text{Dirac}}Q_{f}^{2}-\frac{1}{6}\sum_{\text{real}}Q_{s}^{2},
+$$</p>
+<p>with $C_A=0$: an Abelian factor has no self-coupling and therefore no antiscreening, which is why every $\mathrm{U}(1)$ in nature is non-asymptotically-free.</p>
+<p><strong>The normalisation is not a convention here, and this is the difference.</strong> Rescaling $g\to\lambda g$ rescales every charge by $1/\lambda$ and the coefficient by $1/\lambda^{2}$:</p>
+<p>$$
+b_{0}\to\frac{b_{0}}{\lambda^{2}},\qquad
+\beta_{g}=-\frac{g^{3}}{16\pi^{2}}b_{0}\to-\frac{\lambda^{3}g^{3}}{16\pi^{2}}\frac{b_{0}}{\lambda^{2}}=\lambda\,\beta_{g},
+$$</p>
+<p>so the <em>physical</em> running is unchanged — $\beta_{g}$ scales with $g$ as it must — but the <em>number</em> $b_0$ is meaningless without its normalisation. For a simple group no such freedom exists, because Schur's lemma fixes the trace up to one overall scale that is itself absorbed into the coupling's definition. This is the sharpest difference between the two cases, and it is why a table of Standard Model coefficients always states its normalisation.</p>
+<p><strong>Hypercharge, both ways.</strong> With ordinary hypercharge, $\sum_{\text{Weyl}}Y^{2}=10$ over three generations and $\sum_{\text{real}}Y^{2}=1$ for the Higgs, so</p>
+<p>$$
+b_{0}^{(Y)}=-\frac{2}{3}\cdot10-\frac{1}{6}\cdot1=-\frac{41}{6}=-6.8333 .
+$$</p>
+<p>With the grand-unified normalisation $g_{1}=\sqrt{5/3}\,g_{Y}$ — so $\lambda=\sqrt{5/3}$ and $1/\lambda^{2}=\frac35$ — the coefficient is $b_{0}^{(1)}=\frac{3}{5}b_{0}^{(Y)}=-\frac{41}{10}=-4.1$. The two numbers are the same physics in two normalisations, and the ratio is exactly $\frac35$.</p>
+<p><strong>The Standard Model's three.</strong> In the corpus's convention, $\beta_{i}=-g_{i}^{3}b_{0}^{(i)}/16\pi^{2}$:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>factor</th>
+<th>$b_{0}^{(i)}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathrm{U}(1)_{Y}$, grand-unified</td>
+<td>$-\frac{41}{10}=-4.1$</td>
+</tr>
+<tr>
+<td>$\mathrm{SU}(2)_{L}$</td>
+<td>$+\frac{19}{6}=3.1667$</td>
+</tr>
+<tr>
+<td>$\mathrm{SU}(3)_{c}$</td>
+<td>$+7$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Three factors, three numbers, no fourth. The signs are the Standard Model's story in one line: the strong and weak sectors are asymptotically free or nearly so, and the hypercharge sector is not.</p>
+<h2 id="the-one-exception-kinetic-mixing-between-two-abelian-factors">The One Exception: Kinetic Mixing Between Two Abelian Factors</h2>
+<p><strong>What it is.</strong> With two $\mathrm{U}(1)$'s, the term $\varepsilon F_{1,\mu\nu}F_{2}^{\mu\nu}$ is gauge invariant and dimension four, so it is a legitimate parameter of the theory and is not forbidden by any symmetry. It can be generated at one loop by any field charged under both, with a coefficient $\propto g_{1}g_{2}\sum Q_{1}Q_{2}$, and once generated it must be kept.</p>
+<p><strong>Why it is not a $b_0$.</strong> Kinetic mixing renormalises the <em>off-diagonal</em> field-strength term; the beta functions remain the two diagonal coefficients. A theory with kinetic mixing has three parameters in its gauge kinetic sector — two normalisations and one mixing angle — and three is not the number of $b_0$'s, which is two. The mixing is therefore a separate object, and <a href="the-renormalization-group-in-biquaternionic-form.html">the renormalization-group article</a>'s flow is a flow in a larger space than the two couplings alone.</p>
+<p><strong>Why a non-Abelian product cannot do this.</strong> $F^{a}_{\mu\nu}F^{a'}_{\mu\nu}$ with $a$ in one factor and $a'$ in another is not invariant, since the two indices rotate independently: the only invariant contraction is within a factor, and that is the term whose coefficient is $b_0$. The one qualification is two <em>isomorphic</em> simple factors, where the two adjoints can be identified index by index and $\sum_{a}F^{a}F'^{a}$ is invariant — but that term is removable by a rotation of the two gauge fields, so it is a choice of basis rather than a new parameter, and the corpus has no such pair. The exception proper is therefore Abelian, and it is the precise sense in which "any non-Abelian gauge group" is a smaller class than "any gauge group".</p>
+<p><strong>Does the corpus need this?</strong> No. One simple factor: no second factor to mix with, no kinetic mixing, no matrix of coefficients. The article exists so that a reader coming from the Standard Model — where all three features are present — does not import them into a phase that has none.</p>
+<h2 id="where-the-corpus-stands">Where the Corpus Stands</h2>
+<p><strong>One factor, one coupling, one coefficient.</strong> The phase's group is $\mathrm{SU}(4)$; the coefficient is $\frac{34}{3}$; there is no second factor, so there is no second coefficient and nothing to mix. The count of couplings in the phase is one, and <a href="the-lagrangian-and-the-primordial-model.html">the Lagrangian article</a> states it as one coupling on fifteen generators.</p>
+<p><strong>What changes below $M_{\mathrm{VR}}$.</strong> The broken phase's group is not a product either, but it is a <em>different</em> group, and the coefficient changes with it: the running across the boundary is a matching, not a mixing. <a href="the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.html">The heavy-sector article</a> treats the matching; this article's point is that a change of group is not a product structure and must not be modelled as one.</p>
+<p><strong>The general lesson.</strong> The formula's scope sentence — "any non-Abelian gauge group" — has three clauses: one simple factor gives one coefficient; a product gives one per factor and none between at one loop; and an Abelian factor is not of this form at all, needing a normalisation to be stated and admitting a mixing that is not a coefficient.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>The Standard Model's count.</strong> Three factors, three one-loop coefficients: $\left(-\frac{41}{10},\frac{19}{6},7\right)$, the matrix diagonal at this order.</li>
+<li><strong>The diagonal statement's reason.</strong> No invariant tensor joins two distinct simple factors' adjoint indices; the mixed correlator vanishes identically rather than order by order, which is a statement about the two-point function and about one loop, not about the matrix at every order.</li>
+<li><strong>The double-charged scalar.</strong> A complex $(\mathbf{2},\mathbf{3})$: $-\frac16$ to each of the two coefficients — the factor of two for complexity included — and no third number.</li>
+<li><strong>The normalisation.</strong> $b_0\to b_0/\lambda^{2}$ under $g\to\lambda g$, with $\beta_{g}\to\lambda\beta_{g}$: the running invariant, the number not.</li>
+<li><strong>Hypercharge.</strong> $-\frac{41}{6}$ in ordinary normalisation, $-\frac{41}{10}$ in grand-unified, ratio $\frac35$.</li>
+<li><strong>The Abelian exception.</strong> Kinetic mixing is dimension four and gauge invariant for two $\mathrm{U}(1)$'s, forbidden for a simple factor's pair, and generated at one loop with coefficient $\propto\sum Q_{1}Q_{2}$.</li>
+<li><strong>The corpus.</strong> One factor: the article changes no number in it.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>A product of simple groups has one coefficient per factor and none between at one loop: gauge invariance forbids the mixed two-point function at every order, so nothing mixes the two field strengths, and the one-loop beta matrix is diagonal. Matter charged under several factors contributes its index to each diagonal entry and creates no off-diagonal one.</p>
+<p>An Abelian factor is the exception in two ways: its coefficient depends on the charge normalisation and is meaningless without it, and two Abelian factors admit a kinetic mixing which is a parameter of the theory and not a coefficient. The corpus's phase has one simple factor, so all of this is boundary: it says what the formula's scope sentence excludes, and nothing in $\frac{34}{3}$ depends on it.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$b_{0}^{(i)}$</td>
+<td>the coefficient of the $i$-th factor</td>
+</tr>
+<tr>
+<td>$T_{R_i}(f)$</td>
+<td>the index of matter $f$ in the $i$-th factor's representation</td>
+</tr>
+<tr>
+<td>$\lambda$</td>
+<td>a rescaling of an Abelian coupling, $g\to\lambda g$</td>
+</tr>
+<tr>
+<td>$\varepsilon$</td>
+<td>the kinetic-mixing parameter of two Abelian factors</td>
+</tr>
+<tr>
+<td>$\frac35$</td>
+<td>the ratio of grand-unified to ordinary hypercharge coefficients</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-one-loop-coefficient-one-formula-four-inputs-and-the-groups-it-serves.html">The One-Loop Coefficient</a>. The formula whose scope this article fixes.</li>
+<li><a href="the-group-theory-the-coefficient-needs-casimirs-indices-and-the-adjoint-trace.html">The Group Theory the Coefficient Needs</a>. Where the indices come from.</li>
+<li><a href="assembling-the-coefficient-a-check-ladder-that-is-not-self-certifying.html">Assembling the Coefficient</a>. The Standard Model's three rows in their place.</li>
+<li><a href="the-electroweak-symmetry-group-and-the-hypercharge-assignment.html">The Electroweak Symmetry Group and the Hypercharge Assignment</a>. The $\frac35$ in its own context.</li>
+<li><a href="the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.html">The Heavy Sector Below Its Threshold</a>. A change of group, which is a matching and not a product.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

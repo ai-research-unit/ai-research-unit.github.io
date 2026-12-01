@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The One-Loop Coefficient: One Formula, Four Inputs, and the Groups It Serves (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Any non-Abelian gauge theory has the one-loop coefficient, with three universal numerical coefficients and four inputs a group supplies; the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-one-loop-coefficient-one-formula-four-inputs-and-the-groups-it-serves-simplified"><strong>The One-Loop Coefficient: One Formula, Four Inputs, and the Groups It Serves (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-one-loop-coefficient-one-formula-four-inputs-and-the-groups-it-serves.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Any non-Abelian gauge theory has the one-loop coefficient $b_0=\frac{11}{3}C_A-\frac43T_RN_f-\frac16T_Sn_s$, with three universal numerical coefficients and four inputs a group supplies; the formula is imported standard field theory, and the corpus's $\frac{34}{3}$ is one evaluation of it among many.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-formula-and-its-two-normalisations">1. The formula and its two normalisations</h3>
+<p>$$
+\beta_g=\mu\frac{dg}{d\mu}=-\frac{g^3}{16\pi^2}b_0,\qquad
+b_0=\frac{11}{3}C_A-\frac{4}{3}T_RN_f-\frac{1}{6}T_Sn_s,
+\qquad
+T_Sn_s\equiv\sum_{\text{real scalars}}T(R_i).
+$$</p>
+<p>The same line as a line in $1/\alpha$: $1/\alpha(\mu)=1/\alpha(\mu_0)+\frac{b_0}{2\pi}\ln(\mu/\mu_0)$, so $b_0&gt;0$ is a falling coupling and $b_0&lt;0$ is a growing one.</p>
+<h3 id="2-what-the-group-supplies-and-what-it-does-not">2. What the group supplies, and what it does not</h3>
+<p>Four inputs: $C_A$ (the adjoint Casimir), $T_R$ (the index of one matter multiplet), $N_f$ (the number of Dirac fermions), $T_Sn_s$ (the same index summed over real scalars). In the corpus's normalisation $\operatorname{tr}(t_at_b)=\tfrac12\delta_{ab}$: $C_A=N$, $T_R=\tfrac12$, $C_F=\frac{N^2-1}{2N}$, $T(\text{adjoint})=C_A=N$.</p>
+<p>The dimension of a representation never enters on its own. The adjoint of $\mathrm{SU}(4)$ contributes $T=4$, not fifteen; the adjoint of $\mathrm{SU}(2)$ contributes $2$, not three. Dimension counts degrees of freedom; index counts the coefficient.</p>
+<h3 id="3-three-rows-one-per-spin-and-the-ghosts-two-minus-signs">3. Three rows, one per spin, and the ghost's two minus signs</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>coefficient</th>
+<th>in units of</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge and ghost</td>
+<td>$+\tfrac{11}{3}$</td>
+<td>$C_A$</td>
+</tr>
+<tr>
+<td>fermion, spin $\tfrac12$</td>
+<td>$-\tfrac43$</td>
+<td>$T_RN_f$</td>
+</tr>
+<tr>
+<td>scalar, spin $0$, real</td>
+<td>$-\tfrac16$</td>
+<td>$T_Sn_s$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The ghost is a complex adjoint scalar of an anticommuting field: the Grassmann minus sign and the complex-scalar minus sign cancel, so it <em>adds</em> to the gluon's antiscreening. Omit it, or give it a scalar's sign, and $\frac{11}{3}$ is simply wrong.</p>
+<p>A finer split of the $\frac{11}{3}$ — three-gluon loop against seagull against ghost — is gauge- and bookkeeping-dependent, and so is the transverse self-energy's $\frac53C_A$; only the sum is invariant, and $\frac{11}{3}-\frac53=2C_A$ is the vertex's and the field strength's share.</p>
+<h3 id="4-why-math32-and-not-a-cutoff">4. Why $\overline{\mathrm{MS}}$ and not a cutoff</h3>
+<p>Three reasons: a sharp cutoff breaks the gauge symmetry that makes the transverse projection well defined; dimensional regularisation turns the divergence into a single pole $\frac{1}{\bar\epsilon}$ whose coefficient <em>is</em> the beta function; and it keeps scaleless integrals at zero. The price is that the scheme is not a four-dimensional object, and the algebra does not host it — the same gap <a href="../articles_physics/the-renormalization-group-in-biquaternionic-form.html">the renormalization-group article</a> states.</p>
+<h3 id="5-the-sign-which-is-the-physics">5. The sign, which is the physics</h3>
+<p>Asymptotic freedom is $b_0&gt;0$, and the competition is $\frac{11}{3}C_A$ against $\frac43T_RN_f+\frac16T_Sn_s$. The adjoint index exceeds the fundamental's by $2N$, so antiscreening wins unless the matter is enormous: $N_f&lt;21$ at $\mathrm{SU}(4)$ with one adjoint scalar, against the phase's four.</p>
+<h3 id="6-what-the-section-is-and-where-each-number-is-proved">6. What the section is, and where each number is proved</h3>
+<p>Fourteen articles: the object and its residue; the four inputs; the gauge sector; the matter sector; then five derivation articles; then four checks. The three coefficients are not quoted — each is derived, and twice:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>number</th>
+<th>derived by</th>
+<th>cross-checked by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\frac43$</td>
+<td>the Dirac trace, the projector, $\int_0^1x(1-x)=\frac16$</td>
+<td>QED's measured $-\frac43$</td>
+</tr>
+<tr>
+<td>$\frac16$</td>
+<td>the numerator's $\frac4d$, the same sixth, the seagull</td>
+<td>the Standard Model's $\frac{19}{6}$</td>
+</tr>
+<tr>
+<td>$\frac{11}{3}$</td>
+<td>$3C_A$ (exact $\mathcal{N}=1$) minus $\frac23C_A$ (computed)</td>
+<td>$\frac53C_A$ self-energy $+2C_A$ vertex; background field</td>
+</tr>
+</tbody>
+</table></div>
+<p>The framework is imported; it does not come from $\mathbb{B}$; it does not decide where the coupling starts or whether the theory confines.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The one-loop coefficient of any non-Abelian gauge theory is $\frac{11}{3}C_A-\frac43T_RN_f-\frac16T_Sn_s$, with four inputs and three universal numbers, each derived in this section and each derived twice.</li>
+<li>The three numbers are properties of the spins $1$, $\frac12$, $0$; the four inputs are properties of the group and its content; nothing else enters.</li>
+<li>The adjoint's index is its Casimir, $T(\text{adjoint})=C_A$, which is why one Hermitian $4\times4$ scalar contributes $-\frac23$ and not $-\frac16\cdot16$.</li>
+<li>Positivity of $b_0$ is asymptotic freedom; the gauge term wins because the adjoint index exceeds the fundamental's by $2N$.</li>
+<li>The primordial phase's $\frac{34}{3}$ is one evaluation, and the section's purpose is that every later number be an evaluation rather than an assertion.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Four inputs, three universal coefficients, one formula: $b_0=\frac{11}{3}C_A-\frac43T_RN_f-\frac16T_Sn_s$, of which the corpus's $\frac{34}{3}$ is the $\mathrm{SU}(4)$ row.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The literature-positioning of the three articles the section fills, the per-article descriptions of the eight companion articles, the scheme's three justifications in full, the failure-mode paragraph, and the notation table.</li>
+<li>The list of what the formula decides and does not decide is kept only in compressed form.</li>
+</ul>
+<p>Kept: the formula and both of its normalisations; the four inputs and their values; the index-versus-dimension warning with both numbers; the three rows with the ghost's sign argument; the gauge-dependence of the split; the $\overline{\mathrm{MS}}$ reasons and the algebra's non-hosting of the scheme; the asymptotic-freedom inequality and $21$ at $\mathrm{SU}(4)$; the proof ledger with its six determinations; the fourteen-article arc; and the six checks in compressed form.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

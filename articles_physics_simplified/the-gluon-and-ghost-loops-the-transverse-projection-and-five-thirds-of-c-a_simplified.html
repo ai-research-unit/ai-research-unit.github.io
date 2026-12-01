@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Gluon and Ghost Loops: The Transverse Projection and $5C_A/3$ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The gauge sector&#x27;s transverse self-energy is in, from a three-gluon loop, a seagull that vanishes in, and a ghost loop: the ghost&#x27;s share is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-gluon-and-ghost-loops-the-transverse-projection-and-math0-simplified"><strong>The Gluon and Ghost Loops: The Transverse Projection and $5C_A/3$ (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-gluon-and-ghost-loops-the-transverse-projection-and-five-thirds-of-c-a.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The gauge sector's transverse self-energy is $-\frac53C_A$ in $\pi$, from a three-gluon loop, a seagull that vanishes in $\overline{\mathrm{MS}}$, and a ghost loop: the ghost's share is computed here as $-\frac16C_A$, half a complex adjoint scalar with its statistics sign flipped. The total is not the coefficient: $\frac{11}{3}-\frac53=2$ is the vertex's and field strength's share.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-four-rules">1. The four rules</h3>
+<p>Three-gluon vertex $-gf^{abc}[\dots]$; seagull $-ig^{2}[\dots]$; ghost-gluon vertex $gf^{abc}k^{\mu}$ — one momentum, not two; gluon propagator $-ig^{\mu\nu}/k^{2}$ in Feynman gauge; closed ghost loop $-1$; $f^{acd}f^{bcd}=C_A\delta^{ab}$.</p>
+<h3 id="2-what-survives-the-shift">2. What survives the shift</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>diagram</th>
+<th>what the projection gives</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>three-gluon</td>
+<td>twelve index contractions; not evaluated here</td>
+</tr>
+<tr>
+<td>seagull</td>
+<td>$0$ — scaleless</td>
+</tr>
+<tr>
+<td>ghost</td>
+<td>$\frac{2}{d}\ell^{2}g^{\mu\nu}-2x(1-x)q^{\mu}q^{\nu}$</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="3-the-ghost-computed">3. The ghost, computed</h3>
+<p>$$
+i\Pi^{\mu\nu}_{ab}=-g^{2}C_A\delta^{ab}\int\frac{d^{d}k}{(2\pi)^{d}}\frac{k^{\mu}(k+q)^{\nu}}{k^{2}(k+q)^{2}}
+\quad\Longrightarrow\quad
+k^{\mu}(k+q)^{\nu}\to\frac{2}{d}\ell^{2}g^{\mu\nu}-2x(1-x)q^{\mu}q^{\nu},
+$$</p>
+<p>$$
+\Pi\Big|_{\text{pole}}=-\frac{2}{3d}C_A\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon}\;\xrightarrow{d=4}\;-\frac16C_A .
+$$</p>
+<p>Half a complex adjoint scalar (which gives $+\frac13C_A$) with the sign of its statistics reversed: the numerator has one momentum per vertex instead of two, hence $\frac2d$ instead of $\frac4d$.</p>
+<h3 id="4-the-sum-and-where-the-boundary-lies">4. The sum, and where the boundary lies</h3>
+<p>$-\frac32C_A$ (three-gluon) $-\frac16C_A$ (ghost) $=-\frac53C_A$ ✓. The ghost's share and the seagull's vanishing are computed in this article; the three-gluon loop's coefficient is quoted from the standard evaluation, and the total is what the section uses. That boundary is stated rather than hidden.</p>
+<h3 id="5-why-the-total-is-invariant-and-the-split-is-not">5. Why the total is invariant and the split is not</h3>
+<p>The attribution of $-\frac16C_A$ to the ghost and $-\frac32C_A$ to the three-gluon loop is gauge- and scheme-dependent. The total $-\frac53C_A$ in Feynman gauge, and $\frac{11}{3}C_A$ in any gauge, are not.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The gauge sector's self-energy is $-\frac53C_A$ in $\pi$, from three-gluon, seagull and ghost loops.</li>
+<li>The seagull is a scaleless tadpole: zero in $\overline{\mathrm{MS}}$, quadratic in a cutoff, required by the Ward identity in both.</li>
+<li>The ghost loop is half a complex adjoint scalar with its statistics sign reversed: $-\frac16C_A$.</li>
+<li>The three-gluon loop's share is $-\frac32C_A$ in this bookkeeping, quoted rather than integrated here.</li>
+<li>$-\frac53C_A$ is not the coefficient; the gap to $\frac{11}{3}C_A$ is $2C_A$, the vertex's and field strength's share.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>$-\frac53C_A$ from three diagrams, with the ghost's $-\frac16C_A$ computed and the $2C_A$ gap named.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full vertex contractions, the bookkeeping of the ghost's two structure constants, and the notation table.</li>
+<li>The check list is folded into the five ideas.</li>
+</ul>
+<p>Kept: the rules; the three $\ell^{2}$ coefficients; the ghost's numerator and value; the half-and-a-sign comparison with the complex adjoint scalar; the sum and the quoted/computed boundary; the scheme-dependence of the split against the invariance of the total; the $2C_A$ gap.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

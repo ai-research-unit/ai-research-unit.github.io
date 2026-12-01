@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Vacuum Polarization: Transversality and the Four Diagrams (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Gauge invariance reduces the one-loop gauge self-energy to one function of one variable; four diagrams produce it, three of them weighted by, and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-vacuum-polarization-transversality-and-the-four-diagrams-simplified"><strong>The Vacuum Polarization: Transversality and the Four Diagrams (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-vacuum-polarization-transversality-and-the-four-diagrams.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Gauge invariance reduces the one-loop gauge self-energy to one function of one variable; four diagrams produce it, three of them weighted by $C_A$, and the gauge-plus-ghost sum is $-\frac53C_A$ in the Feynman gauge — which, with $b_0=2C_A-\pi$, gives the $\frac{11}{3}C_A$ of the coefficient.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-two-structures-become-one">1. Two structures become one</h3>
+<p>$$
+\Pi^{\mu\nu}_{ab}(q)=\delta_{ab}\left[\left(q^{2}g^{\mu\nu}-q^{\mu}q^{\nu}\right)\Pi(q^{2})+q^{\mu}q^{\nu}\Pi_{\text{long}}(q^{2})\right],
+\qquad q_\mu\Pi^{\mu\nu}=0\;\Longrightarrow\;\Pi_{\text{long}}=0 .
+$$</p>
+<p>Two Lorentz structures and one colour structure — the Killing form, by simplicity — would allow several functions; the Slavnov–Taylor identity leaves one. A longitudinal piece would be a gauge-field mass, so transversality is the statement that the mass stays zero, and a regulator that breaks the symmetry breaks it.</p>
+<h3 id="2-the-four-diagrams-and-who-carries-what">2. The four diagrams, and who carries what</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>diagram</th>
+<th>loop</th>
+<th>weight</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>three-gluon</td>
+<td>two three-point vertices</td>
+<td>$C_A$</td>
+</tr>
+<tr>
+<td>seagull</td>
+<td>one four-point vertex</td>
+<td>$C_A$</td>
+</tr>
+<tr>
+<td>ghost</td>
+<td>the Faddeev–Popov field</td>
+<td>$C_A$</td>
+</tr>
+<tr>
+<td>matter</td>
+<td>fermion or scalar</td>
+<td>$T_R$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The seagull is a tadpole: scaleless, hence zero in dimensional regularisation, nonzero and cutoff-squared in a cutoff, where it cancels a non-transverse piece of the three-gluon loop. It is required by the Ward identity in either scheme, and dropping it breaks transversality.</p>
+<h3 id="3-the-ghosts-three-factors-and-the-census">3. The ghost's three factors, and the census</h3>
+<p>A complex adjoint scalar contributes $-\frac13C_A$ to the coefficient, twice a real adjoint's $-\frac16C_A$. The ghost is that field with two further differences: fermionic statistics, so a minus, and a vertex $gf^{abc}k^{\mu}$ carrying <em>one</em> momentum where the scalar's carries the sum of two, so a factor of a half. The product is $(+2)(-1)(\frac12)=-1$: the ghost contributes $+\frac16C_A$ where a real adjoint scalar contributes $-\frac16C_A$. It <em>adds</em> to the antiscreening at half a scalar's rate rather than screening. Drop the minus and pure Yang–Mills gives $\frac{10}{3}C_A$ instead of $\frac{11}{3}C_A$ — $10$ instead of $11$ at $\mathrm{SU}(3)$; forget the half as well and it gives $\frac{19}{6}C_A$ and $9.5$.</p>
+<p>The rule: a closed loop carries $(-1)^{2s}$. The ghost is a scalar with spinor statistics, which is why the census does not count it: the thirty of the connections are the gauge field's two polarisations per generator, and the ghost's thirty components leave no on-shell state.</p>
+<h3 id="4-the-gauge-sectors-number-and-the-math23-gap">4. The gauge sector's number, and the $2C_A$ gap</h3>
+<p>$$
+\pi_{\text{gauge+ghost}}=-\frac53C_A,\qquad
+b_0=2C_A-\pi=\left(2+\tfrac53\right)C_A=\tfrac{11}{3}C_A .
+$$</p>
+<p>The $2C_A$ is the vertex's and the field strength's share, not the self-energy's. That gap is why a self-energy is not a beta function in a non-Abelian theory, and why it is in QED.</p>
+<h3 id="5-why-no-per-diagram-split-is-quoted">5. Why no per-diagram split is quoted</h3>
+<p>$\pi_{3g}+\pi_{\text{seagull}}+\pi_{\text{ghost}}$ depends on the scheme and on the bookkeeping: zero seagull in dimensional regularisation, nonzero in a cutoff, different attributions in the background-field gauge. Only the sum is invariant, and $Z_3$'s gauge-parameter dependence cancels against the vertex's in $b_0$.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Lorentz and colour invariance allow two structures, and the Slavnov–Taylor identity kills one, leaving a single function $\Pi(q^2)$.</li>
+<li>Four diagrams produce it: three-gluon, seagull, ghost — all weighted by $C_A$ — and matter, weighted by $T_R$.</li>
+<li>The seagull is a scaleless tadpole, zero in dimensional regularisation and nonzero in a cutoff, required by the Ward identity in both.</li>
+<li>The ghost is a complex adjoint scalar of fermionic statistics with a one-momentum vertex, so it adds $+\frac16C_A$ where a real scalar would subtract $-\frac16C_A$ — half a scalar, sign reversed.</li>
+<li>The gauge-plus-ghost sum is $-\frac53C_A$, and $b_0=2C_A-\pi$ turns it into the $\frac{11}{3}C_A$ of the coefficient.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Transversality leaves one number, the ghost's statistics flip its sign, and $-\frac53C_A$ plus the vertex's $2C_A$ is the $\frac{11}{3}C_A$ the coefficient needs.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The all-orders propagator remark, the numerator and Feynman-parametrisation sketch of the three-gluon loop, the $R_\xi$ discussion in full, the "what the reduction buys" section, and the notation table.</li>
+<li>The check list is compressed into the five ideas.</li>
+</ul>
+<p>Kept: the decomposition and the transversality argument with the mass interpretation; the four-diagram table with weights; the seagull's three-scheme behaviour; the ghost's three factors (complex, anticommuting, one momentum), the $+\frac16C_A$ value, the failure modes $10/3$-instead-of-$11/3$ and $19/6$-instead-of-$11/3$, and the census exclusion; the $-\frac53C_A$ and the $2C_A$ gap; and the scheme-dependence of any finer split.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
