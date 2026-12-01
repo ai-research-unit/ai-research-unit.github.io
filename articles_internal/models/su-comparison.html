@@ -512,11 +512,292 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<h2 id="8-what-the-table-does-not-say">8. What the Table Does Not Say</h2>
+<h2 id="8-mass-status-above-the-breaking-scale">8. Mass Status Above the Breaking Scale</h2>
+<p>Every table above counts fields. None says which are massive, and above the breaking scale the answer is one line per sector and does not depend on $n$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>candidate term</th>
+<th>verdict</th>
+<th>reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge, $n^2-1$</td>
+<td>$\tfrac12m^2A_{a}A_{a}$</td>
+<td><strong>forbidden</strong></td>
+<td>the local shift $A\to UAU^{\dagger}+\tfrac{i}{g}U\partial U^{\dagger}$ contributes a piece linear in $A$ that no quadratic term cancels</td>
+</tr>
+<tr>
+<td>Weyl, $2n$</td>
+<td>$m\,\bar\xi\xi$</td>
+<td><strong>declined</strong></td>
+<td>$\mathbf n\otimes\bar{\mathbf n}\supset\mathbf1$, so a singlet exists and $m$ is set to zero by hand</td>
+</tr>
+<tr>
+<td>scalar, $n^2$</td>
+<td>$\mu_\Xi\operatorname{tr}\Xi^2+\mu_s(\operatorname{tr}\Xi)^2$</td>
+<td><strong>permitted, twice</strong></td>
+<td>two quadratic invariants exist and nothing excludes either</td>
+</tr>
+</tbody>
+</table></div>
+<p>Three verdicts of three different kinds. The vector's zero is a <strong>theorem</strong>: no coefficient restores it. The fermion's zero is a <strong>choice</strong>: any nonzero coefficient turns the phase into a different one. The scalar's mass is the <strong>absence of an obstruction</strong>: no symmetry, no shift, no locality argument applies. Merging the three is the commonest error these notes are meant to prevent.</p>
+<h3 id="the-two-scalar-masses">The two scalar masses</h3>
+<p>A Hermitian $n\times n$ splits as $\Xi=\Xi_0+\tfrac1n(\operatorname{tr}\Xi)\mathbb 1$ with $\Xi_0$ traceless, and</p>
+<p>$$
+\operatorname{tr}\Xi^2=\operatorname{tr}\Xi_0^2+\frac{1}{n}\bigl(\operatorname{tr}\Xi\bigr)^{2},
+$$</p>
+<p>so the quadratic form is diagonal in $\mathbf{n^2-1}\oplus\mathbf1$ and the two eigenvalues are separate:</p>
+<p>$$
+m^2_{n^2-1}=\mu_\Xi,\qquad m^2_{1}=\mu_\Xi+n\mu_s .
+$$</p>
+<p>The $n$ is $\operatorname{tr}\mathbb 1$; at $n=4$ it is the corpus's $4\mu_s$. There are <strong>two masses, not $n^2$</strong>: the adjoint is degenerate because a single quadratic invariant exists in that channel, and the singlet is split off by $\mu_s&gt;0$, so it is strictly heavier.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$n$</th>
+<th>adjoint mass$^2$</th>
+<th>singlet mass$^2$</th>
+<th>trace excess</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$2$</td>
+<td>$\mu_\Xi$</td>
+<td>$\mu_\Xi+2\mu_s$</td>
+<td>$2\mu_s$</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>$\mu_\Xi$</td>
+<td>$\mu_\Xi+3\mu_s$</td>
+<td>$3\mu_s$</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>$\mu_\Xi$</td>
+<td>$\mu_\Xi+4\mu_s$</td>
+<td>$4\mu_s$</td>
+</tr>
+<tr>
+<td>$5$</td>
+<td>$\mu_\Xi$</td>
+<td>$\mu_\Xi+5\mu_s$</td>
+<td>$5\mu_s$</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="why-the-scalar-masses-come-out-similar">Why the scalar masses come out similar</h3>
+<p>"Similar" is two statements of different strength, and they are kept apart here: <strong>within</strong> the adjoint block the masses are identical, and <strong>between</strong> the two blocks they are unforced but not hierarchical.</p>
+<p><strong>The $n^2-1$ are identical, and that is a theorem.</strong> The mass matrix must be a group-invariant quadratic form on Hermitian matrices, and that space is two-dimensional: $\operatorname{tr}\Xi^2$ and $(\operatorname{tr}\Xi)^2$, with $\operatorname{tr}\Xi\Xi^{\mathsf T}$ and $\operatorname{tr}\Xi\Xi^{*}$ excluded because a unitary conjugation moves them (checked on random $\mathrm U(n)$). Two invariants means the mass matrix is a combination of two orthogonal projectors,</p>
+<p>$$
+M^2=\mu_\Xi\,P_{\mathbf{n^2-1}}+\bigl(\mu_\Xi+n\mu_s\bigr)P_{\mathbf 1},
+\qquad
+P_{\mathbf{n^2-1}}\Xi=\Xi-\tfrac1n(\operatorname{tr}\Xi)\mathbb 1,
+\quad
+P_{\mathbf 1}\Xi=\tfrac1n(\operatorname{tr}\Xi)\mathbb 1 ,
+$$</p>
+<p>with $P^2=P$, $P_{\mathbf{n^2-1}}P_{\mathbf 1}=0$, $\operatorname{tr}P_{\mathbf{n^2-1}}=n^2-1$ and $\operatorname{tr}P_{\mathbf 1}=1$. One eigenvalue per irreducible block and none inside either. That is "two masses and not $n^2$" read in the other direction: a spread of the adjoint would need a second quadratic invariant in the adjoint channel, and there is none.</p>
+<p><strong>The degeneracy is radiatively exact, not only classical.</strong> The counterterms are built from the two monomials, because those are the only ones, so a one-loop mass correction is again a combination of the same two projectors. The three, or eight, or fifteen, or ninety-nine therefore stay degenerate at every order: what runs is $\mu_\Xi$ and $\mu_s$, never the multiplet's internal spread. There is no operator in the theory that can tell one adjoint direction from another, which is why the spectrum is one number repeated rather than a generic spread.</p>
+<p><strong>The one exception is off by $n\mu_s$, and nothing makes that small.</strong></p>
+<p>$$
+\frac{m^2_{\mathbf 1}}{m^2_{\mathbf{n^2-1}}}=1+n\frac{\mu_s}{\mu_\Xi}=1+n\rho .
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$n$</th>
+<th>identical block</th>
+<th>the odd one</th>
+<th>ratio at $\rho=1$</th>
+<th>ratio at $\rho=\tfrac14$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$2$</td>
+<td>$3$</td>
+<td>$\mu_\Xi+2\mu_s$</td>
+<td>$1.73$</td>
+<td>$1.22$</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>$8$</td>
+<td>$\mu_\Xi+3\mu_s$</td>
+<td>$2.00$</td>
+<td>$1.32$</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>$15$</td>
+<td>$\mu_\Xi+4\mu_s$</td>
+<td>$2.24$</td>
+<td>$1.41$</td>
+</tr>
+<tr>
+<td>$5$</td>
+<td>$24$</td>
+<td>$\mu_\Xi+5\mu_s$</td>
+<td>$2.45$</td>
+<td>$1.50$</td>
+</tr>
+<tr>
+<td>$10$</td>
+<td>$99$</td>
+<td>$\mu_\Xi+10\mu_s$</td>
+<td>$3.32$</td>
+<td>$1.87$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What "similar" can and cannot mean.</strong> The near-equality is not a prediction. It is the absence of any mechanism that would separate the two numbers: no see-saw, no large logarithm and no small coupling, because both masses come from the two coefficients of one potential, at one scale, with one dimension. So if the coefficients are of the same order the two masses sit within a factor $\sqrt{1+n}$ of each other — $1.7$ at $n=2$, $2.2$ at $n=4$, $3.3$ at $n=10$ — and if $\rho\gg1$ the singlet decouples and the sector is one degenerate multiplet plus one heavy singlet, which is also permitted. What these notes will not say is that the two are equal: equality is $\rho=0$, the point where the singlet monomial is absent and all $n^2$ states degenerate.</p>
+<p>The direction is fixed even though the size is not. Since $\mu_s&gt;0$ is the phase's declaration, the singlet is the heavier of the two at every $n$, and the excess grows with $n$: the trace couples to all $n$ lines with one sign, so it is the coherent combination and it always pays $n$ times over.</p>
+<p><strong>Two traps, both made in drafts of this block.</strong> The Hessian in $s=\operatorname{tr}\Xi$ is $-\tfrac2n(\mu_\Xi+n\mu_s)$, which is $\tfrac2n$ times the mass squared and therefore half of it at $n=4$; the canonical trace field is $\tau=s\sqrt{2/n}$, not $s$. And the fifteen printed in the corpus's cell basis have Gram $2\mathbb1_{12}\oplus(I_3+J_3)$, because the three diagonals share the corner cell $E_{tt}$; diagonalising the quadratic form in those coordinates returns $1,1,2^{\times12},4$, which are coordinate eigenvalues and not masses. The masses are the eigenvalues of $K^{-1}M$, and on the adjoint $M=\mu_\Xi K$, so they come out $\mu_\Xi$ fifteen times.</p>
+<h3 id="what-a-line-breaking-leaves-of-the-scalar">What a line-breaking leaves of the scalar</h3>
+<p>The eaten vector count $2(n-1)$ is also a scalar count, by Goldstone's theorem: every broken generator eats one real component. Under the stabiliser $\mathrm U(n-1)$,</p>
+<p>$$
+\mathbf{n^2-1}\oplus\mathbf1\;\longrightarrow\;\underbrace{(n-1)^2}_{\text{adjoint of }\mathrm U(n-1)}\oplus\underbrace{(n-1)\oplus\overline{(n-1)}}_{2(n-1)\ \text{real, eaten}}\oplus\underbrace{\mathbf1\oplus\mathbf1}_{\text{two singlets}},
+$$</p>
+<p>and $n^2=2(n-1)+\bigl((n-1)^2+1\bigr)$. So</p>
+<p>$$
+\text{survivors}=(n-1)^2+1 .
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$n$</th>
+<th>scalars</th>
+<th>eaten</th>
+<th>survivors</th>
+<th>surviving split</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$2$</td>
+<td>$4$</td>
+<td>$2$</td>
+<td>$2$</td>
+<td>$\mathbf1\oplus\mathbf1$</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>$9$</td>
+<td>$4$</td>
+<td>$5$</td>
+<td>$\mathbf4\oplus\mathbf1$</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>$16$</td>
+<td>$6$</td>
+<td>$10$</td>
+<td>$\mathbf9\oplus\mathbf1$</td>
+</tr>
+<tr>
+<td>$5$</td>
+<td>$25$</td>
+<td>$8$</td>
+<td>$17$</td>
+<td>$\mathbf{16}\oplus\mathbf1$</td>
+</tr>
+</tbody>
+</table></div>
+<p>At $n=4$ the ten are the corpus's $8+1+1$: an octet, a singlet, and the radial mode.</p>
+<h3 id="why-the-fermion-mass-is-set-to-zero-and-not-to-something">Why the fermion mass is set to zero, and not to something</h3>
+<p>The zero is a ledger entry, so the reason has to be stated rather than derived. Five reasons, in order of strength.</p>
+<ol>
+<li><strong>The predicted ratio requires it.</strong> With the Yukawa in place the mass matrix is $yvD+m\mathbb 1$, whose eigenvalues give the ratio $(3yv-m)/(yv+m)$. Only $m=0$ leaves the ratio at the fixed value $3$; any nonzero $m$ makes it a free number and the sector's one prediction disappears. This is the strongest reason and the least often printed.</li>
+<li><strong>The observed spectrum is the constraint.</strong> A Dirac mass at the primordial scale would sit at $M_{\mathrm{VR}}/c^2$ or above. Setting $m=0$ is one number; tuning $m$ to a part in $10^{9}$ of the primordial scale so that the electron comes out right is a coincidence the model cannot state. Between a choice and a coincidence, the corpus takes the choice and prints it.</li>
+<li><strong>The Yukawa channel already carries the mass.</strong> Above the breaking scale $\langle\Xi\rangle=0$, so the only other source of fermion mass contributes nothing; the mass is <em>made</em> at the restructuring. Setting the bare $m=0$ is what leaves the phase with one source of fermion mass instead of two. This is the reason the corpus prints first.</li>
+<li><strong>Nothing in the group objects either way.</strong> Because the content is vector-like, $m$ is a singlet coefficient and the theory is consistent with or without it. A chiral content would have forbidden it outright; this one permits it and declines.</li>
+<li><strong>It costs no parameter that was ever fixed.</strong> $m$ is symmetric-gauge data; the flavour that would give it structure does not exist above the breaking scale, because no generator sees a copy index.</li>
+</ol>
+<p><strong>The honest complication, which the notes state rather than hide.</strong> The corpus's naturalness article protects a fermion mass with <em>chiral</em> symmetry, and a vector-like content has no chiral <em>gauge</em> symmetry: no generator forbids the bilinear, so the zero is not a consequence of the symmetry. But technical naturalness is about the stability of the small value, not about the term being forbidden, and there the zero does hold: $\bar\xi\xi$ is the only gauge-invariant fermion bilinear of dimension three, so it cannot mix and its coefficient renormalises multiplicatively, $dm/d\ln\mu=\gamma_m m$, which makes $m=0$ a fixed point. The Yukawa cannot generate a mass either, because the diagram needs a scalar tadpole and the potential's even minimum at the origin supplies none. So the zero is weaker than forbidden and stronger than unprotected: what a UV completion at $M_P$ can still do is set the coefficient at the matching scale, and that is a property of vector-like content rather than of $n$.</p>
+<h3 id="patisalam-and-why-the-comparison-must-be-made-at-one-stage">Pati–Salam, and why the comparison must be made at one stage</h3>
+<p>The tempting sentence — "Pati–Salam fermions are massive and these are not" — compares two different stages. It is wrong, and the error is worth stating because it is easy to make.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>above the breaking scale</th>
+<th>at and below it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>primordial, $\mathrm{SU}(n)$</td>
+<td>massless: $m=0$ by declaration</td>
+<td>massive: $m_\alpha=y\,v\,D_\alpha$ from $\langle\Xi\rangle$</td>
+</tr>
+<tr>
+<td>Pati–Salam</td>
+<td>massless: the bare bilinear is forbidden</td>
+<td>massive: $m_f=y_f\,v$ from $\langle h\rangle$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Both are massless above their scale and both are massive below it, by the same kind of mechanism: a Yukawa coupling to a scalar that takes a value. The primordial fermion mass is</p>
+<p>$$
+\mathcal{L}_Y=\sum_\alpha y\,\bar\xi_\alpha\Xi\,\xi_\alpha+\text{h.c.},
+\qquad \Xi\to v\operatorname{diag}(-3,1,1,1),
+\qquad m_\alpha=y\,v\,D_\alpha ,
+$$</p>
+<p>so the eight Weyl fields give four Dirac masses in the ratio $3:1:1:1$ — one on the lepton line, one on each spatial line. Nothing about the primordial model keeps its fermions massless below $M_{\mathrm{VR}}$; above it they are massless only because $\langle\Xi\rangle=0$ there and because $m$ was set to zero.</p>
+<p><strong>What actually differs, then.</strong> Two things, and neither is the existence of mass.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>primordial, $\mathrm{SU}(n)$</th>
+<th>Pati–Salam</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>why the bare mass is absent</td>
+<td>declined by hand ($m=0$ in the ledger)</td>
+<td>forbidden by the two weak factors</td>
+</tr>
+<tr>
+<td>the obstruction</td>
+<td>none: $\mathbf n\otimes\bar{\mathbf n}\supset\mathbf1$</td>
+<td>$(\mathbf2,\mathbf1)\otimes(\mathbf1,\mathbf2)=(\mathbf2,\mathbf2)$ has no singlet</td>
+</tr>
+<tr>
+<td>mass parameters</td>
+<td><strong>one</strong> complex $y$, i.e. one real $|y|$</td>
+<td>three $3\times3$ Yukawa matrices, nine masses plus mixing</td>
+</tr>
+<tr>
+<td>mass ratios predicted</td>
+<td>$3:1:1:1$, exactly</td>
+<td>relations only, up to the matrices</td>
+</tr>
+<tr>
+<td>mixing and $CP$ phase</td>
+<td>absent, because there is one number</td>
+<td>CKM and one phase, because there are three matrices</td>
+</tr>
+</tbody>
+</table></div>
+<p>So the difference is a <strong>count of parameters</strong>, not a symmetry that switches mass on. The chiral content of Pati–Salam forces the mass through the bidoublet and leaves three matrices to fit; the primordial phase permits a bare mass, declines it, and is left with one number — which is why it can say $m_\ell=3m_q$ and why that sentence is falsified by $27$: the measured $m_e/m_d=0.109$ against the model's $3$.</p>
+<p><strong>This is Pati–Salam's mass problem, inherited.</strong> The corpus says so plainly: the coupling problem is removed, the mass problem is kept and falsified. The root is the same in both models — one multiplet carries quarks and leptons, so one condensate must serve both — and it survives the removal of the second gauge factor, because the multiplet is still shared. That is why the primordial model is <em>not</em> Pati–Salam by group ($\dim15$ against $21$, one factor, no $B-L$ boson) and yet <em>is</em> Pati–Salam by mass: the same one-condensate relation, the same factor-of-three disease.</p>
+<p><strong>And this is the sharpest reason for $m=0$.</strong> With both terms present the mass matrix is $M=yvD+m\mathbb 1$, whose eigenvalues are $-3yv+m$ and $yv+m$ three times, so the ratio is $(3yv-m)/(yv+m)$ — a free number. Setting $m=0$ is what keeps the sector at one parameter and the ratio at exactly $3$. A nonzero bare mass would not merely add a term; it would turn the sector's one ratio prediction into a function of an unmeasured ratio. The corpus does not usually state the reason this way, and it is the strongest one available.</p>
+<p>A caution. The contrast is about <strong>chirality</strong>, not about the number of fermions. Both models have vector-like content <em>in some sense</em>: Pati–Salam pairs $\mathbf4$ with $\bar{\mathbf4}$, so it is vector-like under colour and chiral under the weak factors. The forbidding symmetry is the weak one, and it is the factor the primordial model lacks.</p>
+<p>A second caution, at $n=2$. There the conjugate <em>is</em> the module, so "$\mathbf n\oplus\bar{\mathbf n}$" is two doublets and not a pair of inequivalent representations; the count is fixed by Witten parity and the first column of the table is still right, but the sentence "the content is vector-like" has no content when the representation is self-conjugate. The $m=0$ verdict does not change.</p>
+<h2 id="9-what-the-table-does-not-say">9. What the Table Does Not Say</h2>
 <p><strong>It does not say the model has seven versions.</strong> There is one model, $n=4$. The other six rows exist so that the arithmetic can be checked where the answer is not already known.</p>
 <p><strong>It does not derive $N_f=n$.</strong> The fermion number is a declaration at every row, including the primordial one. $\mathrm{SU}(4)$ admits one Dirac field as happily as four.</p>
 <p><strong>It does not survive two loops unchanged.</strong> Every entry is a one-loop coefficient. The linearity in $n$ is a one-loop accident of the three terms all being proportional to $C_A$.</p>
 <p><strong>It does not say the coupling is small.</strong> Positivity of $b_0$ says the coupling falls with scale. Where it has fallen to needs a measured starting value.</p>
+<p><strong>It does not say the mass verdicts depend on $n$.</strong> They do not: the vector's zero is a theorem at every $n$, the fermion's zero is a declaration at every $n$, and the scalar's two masses scale as $\mu_\Xi$ and $\mu_\Xi+n\mu_s$ with nothing but the trace factor moving. The one $n$-dependent mass statement is the eaten count $2(n-1)$, which is the same number as the broken-generator count because Goldstone's theorem makes it so.</p>
+<p><strong>It does not compute either scalar mass.</strong> $\mu_\Xi$ and $\mu_s$ are parameters in every row. The corpus bounds the scale from below and prints an order of magnitude read at the bound; it computes nothing.</p>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
 <li><a href="su1.html">A Pure SU(1) Model</a> — no generators, $b_0=0$, where the rule stops.</li>
@@ -525,6 +806,11 @@ $$</p>
 <li><a href="su4.html">A Pure SU(4) Model</a> — the corpus's own case.</li>
 <li><a href="su5.html">A Pure SU(5) Model</a>, <a href="su6.html">A Pure SU(6) Model</a>, <a href="su10.html">A Pure SU(10) Model</a> — the scaling check.</li>
 <li><a href="../../articles_physics/the-primordial-coupling.html">The Primordial Coupling</a> — what $34/3$ does to $\alpha_4$.</li>
+<li><a href="../../articles_physics/the-mass-content-above-m-c-fifteen-zeros-by-theorem-two-by-choice-and-two-masses-by-parameter.html">The Mass Content Above $M_{\mathrm{VR}}$</a> — the three verdicts in the corpus's own words.</li>
+<li><a href="../../articles_physics/the-eight-weyl-fields-above-m-c.html">The Eight Weyl Fields Above $M_{\mathrm{VR}}$</a> — why $m=0$ is a choice.</li>
+<li><a href="../../articles_physics/the-primordial-potential-one-symmetric-minimum-above-m-c.html">The Primordial Potential</a> — the two quadratic invariants and the symmetric minimum.</li>
+<li><a href="../../articles_physics/the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html">The Yukawa Sector of the Primordial Model</a> — the one number, the $3:1:1:1$ ratio, and the falsification by $27$.</li>
+<li><a href="../../articles_physics/the-nine-dirac-masses-and-the-tenth-the-minimal-model-omits.html">The Nine Dirac Masses and the Tenth the Minimal Model Omits</a> — the broken-phase mass list.</li>
 </ul>
       </div>
     </main>

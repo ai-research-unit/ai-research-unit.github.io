@@ -222,6 +222,47 @@ $$</p>
 <p>annihilating the component transverse to the axis and retaining the component along it. The image is the <strong>diameter</strong> of the Bloch ball along $\vec u$: the classical bit that the description retains.</p>
 <h3 id="the-binary-limitation">The Binary Limitation</h3>
 <p>It must be said plainly that a coarse-graining of a single qubit is <strong>binary</strong>. The reason is algebraic and not a shortcoming of the treatment: $\mathbb{B}_{\Psi}$ has only two orthogonal idempotents at a time, so a commutative subalgebra of $\mathbb{B}$ is at most two-dimensional, and a conditional expectation can retain at most one classical bit. A partition of the state space into three or more basis operators is not a conditional expectation of $\mathbb{B}$ and has no image in the sector; it requires the tensor product $\mathbb{B}^{\otimes n}$, whose states are treated in the sibling quantum category. What the single-qubit framework supplies is the <em>mechanism</em> of coarse-graining — the conditional expectation, its idempotency, its contraction of the ball — and the mechanism is what the entropy functional needs. The many-basis operator case is a matter of enlarging the algebra, not of changing the argument.</p>
+<h3 id="a-partial-trace-is-not-a-conditional-expectation">A Partial Trace Is Not a Conditional Expectation</h3>
+<p>The map of the previous subsection is one of two kinds of coarse-graining, and the second must be named here because the rest of the corpus uses it. A <strong>reduction</strong> forgets a factor of a tensor product. On a chain of $N$ modes the algebra is $\mathbb{B}^{\otimes N}\cong M_{2^N}(\mathbb{C})$, and a state is reduced over the modes above $m$ by the partial trace</p>
+<p>$$
+\tilde{Ϛ}_{&lt;m} = \mathrm{Tr}_{&gt;m}\,\tilde{Ϛ},
+\qquad
+\mathrm{Tr}_{&gt;m}\big(\mathrm{I}^{\otimes N}\big) = 2^{N-m}\,\mathrm{I}^{\otimes m},
+$$</p>
+<p>normalised so that $\mathrm{Tr}$ is $2\,\mathrm{Sc}$ on one factor. This is the map of <a href="the-area-law-of-entanglement-entropy-in-biquaternionic-form.html">the area-law article</a> and of <a href="exercise-entanglement-entropy-and-the-partial-trace.html">the entanglement exercise</a>, and it is not a conditional expectation.</p>
+<p>Four properties separate the two, and the reduction fails three of them.</p>
+<ul>
+<li><strong>Not idempotent.</strong> Applying $\mathrm{Tr}_{&gt;m}$ twice reduces two different sets of modes, and there is no image to which the second application could return. Forgetting is not a projection.</li>
+<li><strong>Not unital.</strong> It multiplies the identity by the dimension of what it discards, $2^{N-m}$, so the maximally mixed state of the whole is not sent to the maximally mixed state of the part. Only a reduction over a factor of dimension one would be unital, and no mode has dimension one.</li>
+<li><strong>Not commutative in its image.</strong> The image of a reduction is again a full matrix algebra, $M_{2^m}(\mathbb{C})$, with all of its non-commuting structure intact. A conditional expectation destroys that structure by construction, and destroying it is what makes the image classical.</li>
+</ul>
+<p><strong>The consequence is a scoping, not a defect.</strong> The second law proved below is a statement about unital maps: its first step is the Kadison–Schwarz inequality, which needs $Ξ(e_t) = e_t$. A reduction does not satisfy the premise, so <strong>no monotonicity follows for it in either direction</strong>. Writing $\mathcal{S}(\tilde{Ϛ}) = -\mathrm{Tr}(\tilde{Ϛ}\log\tilde{Ϛ})$ for the entropy of a state on the whole chain, a reduction can raise the entropy of what it keeps and it can lower it:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>state</th>
+<th style="text-align: right;">$\mathcal{S}$ of the whole</th>
+<th>state after the reduction</th>
+<th style="text-align: right;">$\mathcal{S}$ of the part</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the singlet $(\lvert00\rangle-\lvert11\rangle)/\sqrt2$</td>
+<td style="text-align: right;">$0$</td>
+<td>$\tfrac12\mathrm{I}$</td>
+<td style="text-align: right;">$\log 2 = 0.6931$</td>
+</tr>
+<tr>
+<td>$\lvert0\rangle\langle0\rvert\otimes\tfrac12\mathrm{I}$</td>
+<td style="text-align: right;">$\log 2 = 0.6931$</td>
+<td>$\lvert0\rangle\langle0\rvert$</td>
+<td style="text-align: right;">$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The two rows are the same number read in opposite directions, and together they are the whole of the matter: a reduction is not an operation that can only lose information, because what it discards may itself be carrying the information.</p>
+<p>The distinction is therefore not pedantic. Everything proved in this article concerns keeping a <em>description</em> and discarding a distinction within it. The reduction of a tensor factor discards a <em>system</em>, together with the ledger of where the entropy went — which is why a non-unital map that lowers entropy is called refrigeration above, and why the Wilsonian step, which is a reduction, needs a second law of its own. That law is stated in <a href="the-wilsonian-step-as-a-quantum-channel-fixed-points-are-isometries.html">the companion article</a>, in relative entropy rather than in entropy, and the reason it must be is the unitality condition named in this subsection.</p>
 <h3 id="the-coarse-grained-entropy">The Coarse-Grained Entropy</h3>
 <p>With the coarse-graining fixed, the <strong>coarse-grained entropy</strong> is the entropy functional evaluated on the image,</p>
 <p>$$

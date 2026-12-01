@@ -158,6 +158,27 @@ $$</p>
 $$</p>
 <p><strong>Two checks on $36$.</strong> It is $15\cdot\tfrac94+1\cdot\tfrac94$, that is fifteen traceless modes and one trace mode, <strong>all at the same mass</strong> $\tfrac32\lambda_{1}\rho^{2}$ when $\lambda_{2}=0$. And $36=16\cdot\tfrac94$, so the coefficient is $9/(16\pi^{2})$ per the canonical $\frac{1}{64\pi^{2}}\times 36$.</p>
 <p>The sign is positive for the scalar sector, and the scalar sector is not the whole of one loop. $\mathcal{C}&gt;0$ for $\lambda_{1}&gt;0$, so the scalar modes raise the potential at large field and cannot destabilise it from above; the only place they act against the tree term is where $\ln(\rho^{2}/\mu^{2})&lt;0$, that is $\rho&lt;\mu$. <strong>The fermion loop subtracts</strong>, $-\frac{y^{4}}{64\pi^{2}}\rho^{4}\ln(\rho^{2}/\mu^{2})$ for the four Dirac fields at the one Yukawa $y$, so the total coefficient is $\frac{1}{16\pi^{2}}\bigl(9\lambda_{1}^{2}-\tfrac14y^{4}\bigr)$ and it is positive only for $y^{4}&lt;36\lambda_{1}^{2}$. The positivity below is the scalar sector's, and the condition that carries it to the potential is the fermion's.</p>
+<h2 id="correction-the-vacuums-own-background-is-not-the-identity">Correction: The Vacuum's Own Background Is Not the Identity</h2>
+<p>Everything above is computed at $\Xi_{0}=\tfrac{\rho}{2}\mathbb 1$, and that background is not the model's vacuum. The vacuum is $\Xi_{0}=vD$ with $\operatorname{tr}D=0$, and it needs $\lambda_{1}&lt;0$; the identity background gives positive masses only for $\lambda_{1}&gt;0$. The two backgrounds are in <strong>different branches of $\lambda_{1}$</strong>, so the coefficient above is not the one the vacuum sees. Recomputing at $vD$ with $\lambda_{5}=-\lambda_{1}$ so that $t=0$ is stationary (<a href="the-trace-direction-of-the-condensate-above-m-vr-kappa-and-why-the-factor-three-is-not-exact.html">the trace direction</a>) and with $\mu_{\Xi}=(14\lambda_{1}+24\lambda_{2})v^{2}$ fixed by the $v$ equation, the Hessian has the spectrum</p>
+<p>$$
+m^{2}\in\frac{1}{v^{2}}\Bigl\{\ -16\lambda_{1}\ (\times2),\quad 0\ (\times6),\quad -32\lambda_{1}\ (\times6),\quad
+4\bigl[(8\lambda_{1}+12\lambda_{2})v^{2}+\mu_{s}\mp\sqrt{A}\bigr]\ \Bigr\},
+$$</p>
+<p>$$
+A=144\bigl(\lambda_{1}^{2}+\lambda_{1}\lambda_{2}+\lambda_{2}^{2}\bigr)v^{4}
+-12\bigl(\lambda_{1}+2\lambda_{2}\bigr)\mu_{s}v^{2}+\mu_{s}^{2} .
+$$</p>
+<p>$$
+\sum\frac{m^{4}}{v^{4}}=64\Bigl(208\lambda_{1}^{2}+168\lambda_{1}\lambda_{2}+144\lambda_{2}^{2}\Bigr)
++\frac{64\,\mu_{s}}{v^{4}}\Bigl(2\lambda_{1}v^{2}+\mu_{s}\Bigr),
+$$</p>
+<p>so</p>
+<p>$$
+\mathcal{C}=\frac{1}{\pi^{2}}\Bigl[\bigl(208\lambda_{1}^{2}+168\lambda_{1}\lambda_{2}+144\lambda_{2}^{2}\bigr)+\frac{\mu_{s}}{v^{4}}\bigl(2\lambda_{1}v^{2}+\mu_{s}\bigr)\Bigr].
+$$</p>
+<p><strong>The numbers.</strong> At $\lambda_{1}=-0.05$, $\lambda_{2}=0.1$, $\mu_{s}=0.5$ with $\mu_{\Xi}=1$, the spectrum is $0^{6}\oplus(0.8)^{2}\oplus(1.6)^{6}\oplus(4.51,8.69)$ in units of $v^{2}$, $\sum m^{4}/v^{4}=112.5$ and $\mathcal{C}=0.178$ — against $0.0570\lambda_{1}^{2}=1.4\times10^{-4}$ from the identity background at the same $\lambda_{1}$. The coefficient is <strong>three orders of magnitude larger</strong>, and it mixes $\lambda_{2}$ and $\mu_{s}$ in a way the $\lambda_{2}=0$ slice hides.</p>
+<p><strong>Why the $\lambda_{2}=0$ slice is the wrong slice.</strong> At the $D$ vacuum, $\lambda_{2}=0$ with $\lambda_{1}&lt;0$ is outside the boundedness cone $\lambda_{1}+\lambda_{2}\ge0$, so the potential is unbounded and the "coefficient at $\lambda_{2}=0$" is a number for a potential that has no vacuum. The doublet comparison of the next section inherits the same restriction.</p>
+<p><strong>The stability condition.</strong> The cone $\lambda_{1}+\lambda_{2}\ge0$ is <em>not</em> sufficient for $vD$ to be a minimum: at $\lambda_{1}=-0.05$, $\lambda_{2}=0.05$, $\mu_{s}=0.5$ the spectrum above contains $-0.288\,v^{2}$. The missing condition follows from the same spectrum — the pair's sum and product must both be non-negative, and the product inequality is linear in $\mu_{s}$ — and it is $\mu_{s}\ge\mu_{\Xi}T$ with $T$ given in <a href="the-trace-direction-of-the-condensate-above-m-vr-kappa-and-why-the-factor-three-is-not-exact.html">The Trace Direction</a>. What this article establishes is the sign and the size: at the real vacuum the scalar one-loop coefficient is three orders above the value quoted above, and the quoted value is evaluated off-vacuum.</p>
 <h2 id="comparison-with-the-doublet">Comparison With the Doublet</h2>
 <p>The same computation for a doublet, done the same way.</p>
 <div class="table-scroll"><table>
@@ -286,7 +307,7 @@ $$</p>
 </tbody>
 </table></div>
 <h2 id="summary">Summary</h2>
-<p>The coefficient of $\rho^{4}\ln(\rho^{2}/\mu^{2})$ for the Hermitian scalar matrix at $\lambda_{2}=0$ is $\frac{9\lambda_{1}^{2}}{16\pi^{2}}=0.0570\lambda_{1}^{2}$, which is three times a doublet's at equal coupling. It comes from an exactly diagonalised Hessian: fifteen traceless Hermitian modes and one trace mode, all at $\tfrac32\lambda_{1}\rho^{2}$ when the second quartic vanishes.</p>
+<p>The coefficient of $\rho^{4}\ln(\rho^{2}/\mu^{2})$ for the Hermitian scalar matrix at $\lambda_{2}=0$ on the <strong>identity</strong> background is $\frac{9\lambda_{1}^{2}}{16\pi^{2}}=0.0570\lambda_{1}^{2}$, which is three times a doublet's at equal coupling. It is not the vacuum's coefficient: the vacuum is $vD$ and needs $\lambda_{1}&lt;0$, where $\lambda_{2}=0$ is outside the boundedness cone and the coefficient is $\mathcal{C}=\pi^{-2}[208\lambda_{1}^{2}+168\lambda_{1}\lambda_{2}+144\lambda_{2}^{2}+\mu_{s}(2\lambda_{1}v^{2}+\mu_{s})/v^{4}]$ — $0.178$ at $\lambda_{1}=-0.05$, $\lambda_{2}=0.1$, $\mu_{s}=0.5$. It comes from an exactly diagonalised Hessian: fifteen traceless Hermitian modes and one trace mode, all at $\tfrac32\lambda_{1}\rho^{2}$ when the second quartic vanishes.</p>
 <p>The scalar sign is positive, so the scalar modes cannot destabilise the symmetric minimum from above, and the region where they compete with the tree term is $\rho\lesssim9\mu$ at $\lambda_{1}=1$ — which is the region where a one-loop calculation is legitimate anyway. The fermion loop is what can flip that sign, and it does so for $y^{4}&gt;36\lambda_{1}^{2}$.</p>
 <p>The comparison with the doublet is the article's useful output. A claim that the matrix sector is "bigger" becomes a number: three, from sixteen components instead of four and mass ratios of three halves against three and one.</p>
 <p>And the boundary is stated rather than crossed. The coefficient is computed at one background direction, at one loop, without resummation, and the phase's actual restructuring is many orders of magnitude away in field. The number is a coefficient and not a prediction of $M_{\mathrm{VR}}$.</p>

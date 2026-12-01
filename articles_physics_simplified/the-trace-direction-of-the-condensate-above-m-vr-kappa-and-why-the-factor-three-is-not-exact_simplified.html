@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Trace Direction of the Condensate Above $M_{\mathrm{VR}}$: $\kappa$, and Why the Factor Three Is Not Exact (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A colour-preserving condensate is not the direction: it is a two-parameter plane whose invariant content is one ratio. The traceless reading is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-trace-direction-of-the-condensate-above-math0-math1-and-why-the-factor-three-is-not-exact-simplified"><strong>The Trace Direction of the Condensate Above $M_{\mathrm{VR}}$: $\kappa$, and Why the Factor Three Is Not Exact (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-trace-direction-of-the-condensate-above-m-vr-kappa-and-why-the-factor-three-is-not-exact.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> A colour-preserving condensate is not the direction $D$: it is a two-parameter plane whose invariant content is one ratio $\kappa=\ell/q$. The traceless reading is $\kappa=-3$, and the potential does not sit there — $\operatorname{tr}\Xi^{4}$ carries a term linear in the trace, so the traceless vacuum requires the quartic relation $\lambda_{5}=-\lambda_{1}$, which the corpus does not choose. With the corpus's own $\lambda_{5}=0$ the ratio is further from the data, not closer, and the measured value lies outside the branch that has colour.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-plane-and-the-one-number">1. The plane, and the one number</h3>
+<p>A vacuum that keeps $\mathrm{SU}(3)_{c}$ exact must commute with the colour algebra. Those matrices are $\mathbb 1$ and $E_{tt}$ and nothing else, so</p>
+<p>$$
+\Xi=\operatorname{diag}(\ell,q,q,q)=t\,\mathbb 1+v\,D,
+\qquad
+\kappa=\frac{\ell}{q},\qquad
+\tau=\frac{t}{v}=\frac{3+\kappa}{1-\kappa}.
+$$</p>
+<p>Two real parameters, one after the scale is fixed. The corpus writes $vD$ as though the trace condition chose it; the trace condition is one equation on two parameters and fixes a <strong>line</strong>, which is the direction $\kappa=-3$. Whether the vacuum is on that line is a computation.</p>
+<h3 id="2-the-traces-and-the-term-that-decides">2. The traces, and the term that decides</h3>
+<p>On $\Xi=t\mathbb 1+vD$,</p>
+<p>$$
+\operatorname{tr}\Xi^{4}=4t^{4}+72t^{2}v^{2}-96tv^{3}+84v^{4},
+\qquad
+\operatorname{tr}\Xi^{3}\operatorname{tr}\Xi=16t^{4}+144t^{2}v^{2}-96tv^{3}.
+$$</p>
+<p>Both carry $-96tv^{3}$. A term linear in $t$ at nonzero $v$ is a <strong>tadpole for the trace</strong>: it pulls the vacuum off the hyperplane as soon as the condensate forms.</p>
+<h3 id="3-the-evenness-correction">3. The evenness correction</h3>
+<p>$\operatorname{tr}\Xi^{3}\operatorname{tr}\Xi$ has degree four, one odd factor and one odd factor, so it is <strong>even</strong> under $\Xi\to-\Xi$. All five quartics are even, so $\mathbb Z_{2}$ removes no quartic; it removes the three cubics, which are separately odd. The coefficients surviving the declared symmetry are <strong>seven</strong> — two quadratics and five quartics — and not six.</p>
+<p>So $\lambda_{5}=0$ is a declaration with no symmetry behind it.</p>
+<h3 id="4-stationarity-is-not-stability">4. Stationarity is not stability</h3>
+<p>$$
+\frac{\partial V}{\partial t}\Big|_{t=0}=-96\,(\lambda_{1}+\lambda_{5})\,v^{3},
+$$</p>
+<p>so the vacuum is traceless <strong>iff</strong> $\lambda_{5}=-\lambda_{1}$. The condition $\mu_{s}&gt;\mu_{\Xi}/4$ is different in kind: it makes $t=0$ a minimum in the trace direction at fixed $v$, and it says nothing about whether $t=0$ is stationary. The corpus states the first and uses it as the second.</p>
+<h3 id="5-the-shift-and-its-sign">5. The shift, and its sign</h3>
+<p>$$
+\tau=\frac{12\lambda_{1}v^{2}}{4\mu_{s}-\mu_{\Xi}},
+\qquad
+\kappa=-3+\frac{48\lambda_{1}v^{2}}{4\mu_{s}-\mu_{\Xi}},
+\qquad
+v^{2}=\frac{\mu_{\Xi}}{14\lambda_{1}+24\lambda_{2}} .
+$$</p>
+<p>Three ways back to $-3$: $\lambda_{5}=-\lambda_{1}$ (exact), $\mu_{s}/\mu_{\Xi}\to\infty$, or $\lambda_{1}\to0$. The corpus's $\lambda_{5}=0$ is none of them. With $\mu_{\Xi}=1$, $\mu_{s}=\tfrac12$, $\lambda_{1}=-0.05$, $\lambda_{2}=0.1$ the exact minimisation gives $\kappa=-3.95$; at $\lambda_{1}=-0.005$ it gives $-3.052$; the tuning $\lambda_{5}=-\lambda_{1}$ returns $-3.000000$.</p>
+<h3 id="6-the-branch-and-the-data">6. The branch, and the data</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>measured</th>
+<th>value</th>
+<th>model</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$m_{e}/m_{d}$</td>
+<td>$0.109$</td>
+<td>$\kappa$</td>
+</tr>
+<tr>
+<td>$m_{e}/m_{u}$</td>
+<td>$0.237$</td>
+<td>$\kappa$</td>
+</tr>
+<tr>
+<td>$m_{\mu}/m_{s}$</td>
+<td>$1.13$</td>
+<td>$\kappa$</td>
+</tr>
+<tr>
+<td>$m_{\tau}/m_{b}$</td>
+<td>$0.425$</td>
+<td>$\kappa$</td>
+</tr>
+</tbody>
+</table></div>
+<p>One number for four different measured values: at the traceless point the sector is excluded at the level of pattern.</p>
+<h3 id="6b-what-the-data-require-and-what-the-vacuum-gives">6b. What the data require, and what the vacuum gives</h3>
+<p>The two ratios are related exactly: with $\ell=t-3v$ and $q=t+v$,</p>
+<p>$$
+\kappa=\frac{\tau-3}{\tau+1},\qquad \tau=\frac{3+\kappa}{1-\kappa}.
+$$</p>
+<p>The measured $0.109$ and $0.237$ need $\tau&gt;2.2$: $\tau\in[2.23,2.61]$ for a negative lepton entry and $[3.49,4.24]$ for a positive one — a trace more than twice the traceless part, with $t$ and $v$ of the same sign. The linear form $\kappa=-3+4\tau$ is only the expansion at $\tau=0$ and it is not valid here.</p>
+<p>Solving the potential on this slice with the full $16\times16$ Hessian at $\lambda_{1}=-0.05$, $\lambda_{2}=0.1$, $\mu_{\Xi}=1$, $\lambda_{5}=0$ gives two families of minima. The deeper one is trace-suppressed, $\tau\approx-0.94$, $\kappa\approx-57$; the shallower is trace-dominated, $\tau\approx1.6$, $\kappa\approx-0.54$, and it is what moves toward the data. At $\mu_{s}=0.0065\,\mu_{\Xi}$ the shallow one reaches $\kappa=-0.109$ — the measured magnitude with the opposite sign — but it sits $2.1\,\mu_{\Xi}^{2}$ above the deep one and disappears above $\mu_{s}\approx0.03\,\mu_{\Xi}$. It is metastable, not the vacuum.</p>
+<p>Allowing $\lambda_{5}\ne0$ moves $\kappa$ up, but boundedness of the quartic form confines $\lambda_{5}$ to $[0,\,0.775]$ at this $(\lambda_{1},\lambda_{2})$, and the best any stable minimum reaches inside that window is $\kappa\approx-2.1$. So</p>
+<p>$$
+\lvert m_{\ell}/m_{q}\rvert=\lvert\kappa\rvert\ \ge\ 2.1
+$$</p>
+<p>for every admissible coupling, and $\ge3$ at the corpus's own $\lambda_{5}=0$. The ratio is predicted, and it has the wrong sign and a magnitude at least nineteen times too large. That is a falsification, not a free parameter — and it is stronger than the first draft's "$\kappa\le-3$" and opposite to the second draft's "the ratio is an input", which came from the linearised relation.</p>
+<h3 id="7-what-survives-and-the-price">7. What survives, and the price</h3>
+<p>The stabiliser $\mathrm{U}(3)$, the nine massless connections, the six heavy, the charges and $B-L=D/3$ are all independent of $\kappa$, because $\mathbb 1$ commutes with the fifteen. The gap is $\ell-q=(\kappa-1)q$, so</p>
+<p>$$
+M_{X}^{2}=2(\kappa-1)^{2}q^{2},
+$$</p>
+<p>which is $32q^{2}$ at $\kappa=-3$ and reproduces the corpus. At the measured ratio it falls to $1.6q^{2}$ — a factor of twenty. Combined with the kaon bound $M_{X}\gtrsim250$ TeV that is not a contradiction but a rescaling of the scale the bound applies to: $v_{C}\gtrsim250/(\sqrt2\lvert\kappa-1\rvert)$ TeV, which is $44$ TeV at $\kappa=-3$ and $221$ TeV at the measured ratio. The sector pays a factor of five in $v_{C}$, not a refutation.</p>
+<h3 id="8-the-three-routes">8. The three routes</h3>
+<p>$\lambda_{5}=-\lambda_{1}$ is a symmetry statement still to be made. A second condensate is closed, because $N$ copies in $\mathbf{15}\oplus\mathbf1$ span the same two-dimensional plane and give the same $\kappa$. A representation outside $\mathbf{15}\oplus\mathbf1$ is closed by the corpus's own argument, since $\mathbf4\otimes\mathbf4$ contains no singlet and the $\mathbf 6$ can only enter the Majorana contraction the corpus declines.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A colour-preserving condensate lives on a two-parameter plane and carries one ratio $\kappa=\ell/q$, with $\kappa=-3$ the traceless direction.</li>
+<li>$\operatorname{tr}\Xi^{4}$ carries $-96tv^{3}$, a tadpole for the trace, so the traceless point is stationary only for $\lambda_{5}=-\lambda_{1}$ — and the corpus sets $\lambda_{5}=0$.</li>
+<li>The zero is a declaration, not a symmetry: $\operatorname{tr}\Xi^{3}\operatorname{tr}\Xi$ has degree four and is even, and $\mathbb Z_{2}$ leaves seven coefficients rather than six.</li>
+<li>With the corpus's zero the ratio is $\kappa=(\tau-3)/(\tau+1)$ at a $\tau&lt;0$, so $\kappa\le-3$; allowing $\lambda_{5}\ne0$ inside its boundedness window lifts it only to $-2.1$.</li>
+<li>The measured ratios need $\tau&gt;2.2$; a metastable trace-dominated branch reaches the measured magnitude with the opposite sign but lies $2.1\,\mu_{\Xi}^{2}$ above the vacuum, so the prediction fails in sign, and $\lvert m_{\ell}/m_{q}\rvert\ge2.1$ always.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The factor three is the traceless point of a two-parameter plane, the potential leaves that point unless $\lambda_{5}=-\lambda_{1}$, and with the corpus's own $\lambda_{5}=0$ the ratio moves the wrong way — so the prediction is a declared coefficient's consequence, not the trace mass's.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The commutant computation in full, the table of all eight invariants on the plane, the Möbius algebra of $\kappa$ and $\tau$, the derivative in $t$ term by term, the worked minimisations, the checks list, the notation table and further reading.</li>
+</ul>
+<p>Kept: the plane and the one ratio; the invariance table's two decisive rows; the evenness correction and the count seven; stationarity against stability; the shift, its sign and the three routes back to $-3$; the four measured ratios against one predicted number; what survives and the leptoquark price.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scheme Dependence as a Field Redefinition: Which Running Couplings Survive a Change of Regulator — Biquaternion Universe</title>
+  <meta name="description" content="A scheme is a choice of variables. This article states that identification precisely, derives from it a test for whether a computed quantity is physical…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="scheme-dependence-as-a-field-redefinition-which-running-couplings-survive-a-change-of-regulator"><strong>Scheme Dependence as a Field Redefinition: Which Running Couplings Survive a Change of Regulator</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/scheme-dependence-as-a-field-redefinition-which-running-couplings-survive_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p>A scheme is a choice of variables. This article states that identification precisely, derives from it a test for whether a computed quantity is physical, and applies the test to the numbers the corpus already quotes. The corpus has a rule — <a href="the-regulator-and-the-subtraction-what-a-divergence-is-and-what-removing-it-costs.html">the regulator article</a> says that a number is quoted with its regulator's name attached — and the rule has never been given a justification. The justification is the subject here: a quantity that survives a change of regulator is a quantity of the theory, and a quantity that does not is a quantity of the calculation.</p>
+<p>The finding is stated at the outset, in the shape the parents use.</p>
+<ul>
+<li><strong>What the algebra supplies.</strong> Nothing that is specific to a change of scheme, and that is the honest starting point. Field redefinitions, the invariance of the S-matrix, and the equivalence of actions differing by a total derivative or by an equation-of-motion term are standard field theory. What the corpus supplies is a vocabulary in which the redefinition is a change of the element that represents a field, and a set of two regulators that agree on exactly one number.</li>
+<li><strong>What the framework adds.</strong> A discipline. The corpus computes the same quantity twice, with a sharp shell and with dimensional regularisation, and the agreement of the two is treated in <a href="the-renormalization-group-in-biquaternionic-form.html">the renormalization-group article</a> as a check on the regulator rather than as a result. This article says what that agreement is evidence <em>for</em>: it is evidence that the coefficient agrees with itself across one change of variables, and one change is a weak test that is nevertheless the only test the corpus can mount.</li>
+<li><strong>The gap, left visible.</strong> The corpus has no third scheme, no lattice, and no non-perturbative regulator, so the family of variables it can vary is small. The test below is therefore sharp in principle and thin in practice, and the article says so rather than presenting two schemes as a survey.</li>
+</ul>
+<h2 id="a-change-of-regulator-is-a-change-of-variables">A Change of Regulator Is a Change of Variables</h2>
+<p><strong>The statement.</strong> The Wilsonian effective action at scale $\Lambda$ is not a function of "the field". It is a function of a field that has been defined by a particular procedure: a particular cutoff, a particular subtraction, and a particular normalisation of the kinetic term. Change the procedure and the field changes,</p>
+<p>$$
+\xi \longmapsto \xi' = \xi + \epsilon\,F[\xi],
+$$</p>
+<p>with $F$ local and of the same quantum numbers as $\xi$, and the action changes with it. Two effective actions related by such a redefinition describe the same theory, because every correlation function of the redefined field computed from the redefined action reproduces the original correlation function of the original field.</p>
+<p><strong>The consequence is a filter.</strong> A quantity computed in a scheme is a number. If the number changes when the field is redefined, it is a property of the scheme; if it does not, it is a property of the theory. There is no third possibility, and the filter needs no assumption about which scheme is preferred.</p>
+<p><strong>The filter is the classical one in a new place.</strong> In classical field theory the same statement is familiar: an action and the action obtained from it by the substitution $\xi\to\xi+\epsilon F[\xi]$ have the same S-matrix, and the difference between them is a term proportional to the equations of motion plus a total derivative. The quantum statement is the same statement applied to the effective action, with the additional content that the field redefinition is now scale-dependent: the redefinition that relates two schemes is not one map but a one-parameter family of maps, one at each scale.</p>
+<p><strong>This is why the running is not a property of the theory.</strong> The beta functions are coefficients of the flow of the couplings under a change of scale, and the couplings are coefficients in a particular field's action. A change of the field's normalisation changes the couplings at every scale, so it changes the beta functions. What does not change is the statement that the theory has a fixed point, or the sign of the approach to it, or the coefficient of a logarithm that both schemes compute.</p>
+<h2 id="the-test-stated">The Test, Stated</h2>
+<p>The procedure has four steps and no free parameters.</p>
+<ol>
+<li><strong>Choose the quantity.</strong> A number the corpus quotes, with the regulator named.</li>
+<li><strong>Write the most general field redefinition compatible with the symmetries</strong>, to the order at which the quantity is computed. Local, with the quantum numbers of the field, with coefficients that may depend on the scale.</li>
+<li><strong>Apply it</strong> and recompute the quantity. This is a change of variables in a functional integral, so it is exact; at the order computed it is a finite computation.</li>
+<li><strong>Read the answer.</strong> Invariant: the quantity is physical. Changed: the quantity is a scheme constant, and the article that quotes it must say so.</li>
+</ol>
+<p><strong>The test is never vacuous and it is never complete.</strong> Any scheme supplies a family of field redefinitions — the identity plus a local operator of the right dimension — so the test can always be run. What it cannot do is prove that a quantity is physical; it can only fail to find a redefinition that moves it. A quantity that survives every redefinition one can write down to the order computed is physical <em>at that order</em>, and the qualification is the whole of the practical difficulty.</p>
+<p><strong>The invariance criterion, in the form the corpus needs.</strong> Two descriptions of a theory are the same theory when they are related by a transformation that leaves the observable content fixed, and the observable content is the set of correlation functions of the fields, or equivalently the S-matrix. A reparametrisation of the space of couplings is such a transformation. So "the coupling is tuned" can be a statement about a specific parametrisation, and "the theory has a large derivative of the matching function with respect to the high-scale mass" cannot, because the derivative is defined without a choice of parametrisation. That distinction is used in <a href="the-hierarchy-problem-and-naturalness.html">the hierarchy article</a> and this section is its source.</p>
+<h2 id="the-minimum-number-of-schemes">The Minimum Number of Schemes</h2>
+<p><strong>One scheme is enough for the test and not enough for a check.</strong> A single regulator supplies the family of redefinitions the test needs, so the test is not blocked by having one. What one regulator cannot supply is an <em>independent</em> evaluation: applying the test within a scheme tells one which quantities are scheme-independent, and it does not tell one whether the computation was done correctly.</p>
+<p><strong>Two regulators give a check, and the corpus has exactly two.</strong> The sharp momentum shell and dimensional regularisation are structurally different: one imposes a bound on a central scalar and breaks local invariance, the other continues the loop measure to $d=4-\epsilon$ and preserves it. When they agree on a number, the agreement is evidence that the number is not an artefact of either. When they disagree, one of them has been misapplied.</p>
+<p><strong>The corpus's one worked comparison is the coefficient of the logarithm.</strong> The shell integration gives</p>
+<p>$$
+I_&gt;(0) = \frac{1}{8\pi^2}\log b + O\!\left(\frac{m_0^2}{\Lambda^2}\right),
+$$</p>
+<p>and the massless bubble in $d=4-\epsilon$ gives</p>
+<p>$$
+\int\!\frac{d^dk}{(2\pi)^d}\frac{1}{(k^2)^2} = \frac{1}{8\pi^2}\cdot\frac{1}{\epsilon} + O(\epsilon^0).
+$$</p>
+<p>The two computations share no step: one is an integral over a shell of a regulated four-dimensional momentum, the other a pole in a continued dimension. They agree on $1/(8\pi^2)$, and that agreement is the corpus's evidence that the coefficient is physical. It is the only such comparison in the corpus, and it deserves to be called what it is.</p>
+<h2 id="what-survives-the-corpuss-own-comparison">What Survives the Corpus's Own Comparison</h2>
+<p>The verdicts below are not new computations. They are the four-step test applied to numbers the corpus already has, and each verdict can be checked against the article that computes the number.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>survives a change of regulator?</th>
+<th>where it is computed</th>
+<th>why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the coefficient $1/(8\pi^2)$ of the logarithm</td>
+<td>yes</td>
+<td>RG article, both regulators</td>
+<td>both schemes give it; it is the residue of the same short-distance physics</td>
+</tr>
+<tr>
+<td>$b_0$, the one-loop coefficient</td>
+<td>yes</td>
+<td><a href="the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html">The Second Coefficient</a></td>
+<td>a one-loop coefficient is the residue of a triangle and carries no scheme constant</td>
+</tr>
+<tr>
+<td>$b_1$, the two-loop coefficient</td>
+<td>yes, in a mass-independent scheme</td>
+<td>the same article</td>
+<td>the statement is scheme-dependent in a mass-dependent scheme and invariant in a mass-independent one</td>
+</tr>
+<tr>
+<td>the signs of $\beta_{\varpi_{\mathrm{cpl}}}$, $\beta_e$, $\beta_g$</td>
+<td>yes</td>
+<td>RG article</td>
+<td>a sign is a statement about the approach to a fixed point, and fixed points are invariant</td>
+</tr>
+<tr>
+<td>the existence of the Wilson–Fisher and Banks–Zaks fixed points</td>
+<td>yes</td>
+<td>RG article</td>
+<td>existence is a property of the flow's geometry, not of a coefficient</td>
+</tr>
+<tr>
+<td>the value of the Wilsonian action at a scale</td>
+<td>no</td>
+<td>—</td>
+<td>it is the quantity the redefinition acts on first</td>
+</tr>
+<tr>
+<td>any coefficient read from a derivative expansion at fixed order</td>
+<td>no, unless the cutoff is physical</td>
+<td>—</td>
+<td>the expansion and the removal of the cutoff do not commute</td>
+</tr>
+<tr>
+<td>the numerical value of $\Lambda$</td>
+<td>no</td>
+<td>—</td>
+<td>the cutoff is a parameter of the parametrisation</td>
+</tr>
+<tr>
+<td>the numerical value of $\mu$ in a dimensional scheme</td>
+<td>no</td>
+<td>—</td>
+<td>the subtraction point is a choice of where the constant is fixed</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The pattern is worth naming.</strong> The quantities that survive are the ones attached to a <em>dimensionless ratio</em> or to a <em>sign</em>: a residue, a coefficient of a logarithm, a sign, an existence statement. The quantities that do not survive are the ones attached to a <em>scale</em>: the value of an action at a scale, a coefficient of a fixed-order expansion, the cutoff itself. The filter separates dimensionless physics from dimensional bookkeeping, which is what one should expect, and the corpus's numbers fall on the right sides of the line.</p>
+<h2 id="why-the-cutoff-does-not-survive-and-why-that-is-not-a-problem">Why the Cutoff Does Not Survive, and Why That Is Not a Problem</h2>
+<p><strong>The cutoff is a parameter of the parametrisation.</strong> A change of field definition with a scale-dependent coefficient changes which modes are called "high" and which are called "low", so it changes the surface at which the cut is made. That is a change of the description and not of the physics, and no experiment can report a value of $\Lambda$.</p>
+<p><strong>A cutoff becomes physical only when something physical sits at it.</strong> If a state of known mass exists at a scale, then a cutoff at that scale is a cutoff at the mass of a state, and a change of field definition cannot move the state. That is why the corpus's hierarchy article can speak of a cutoff at $M_{\mathrm{Pl}}$ as physical while this article says that a cutoff is a scheme parameter: the Planck scale is a threshold with a state behind it, and an arbitrary $\Lambda$ is not.</p>
+<p><strong>This is also why the empty intersection of the regulator table is not a crisis.</strong> The four regulators preserve different things, and the quantities that survive all four are exactly the ones the table's fourth column does not touch. The regulator article's rule — a number is quoted with its regulator's name attached — is the operational form of the filter, and the table above is the reason the rule is worth obeying: the reader can tell from the name whether the number is one of the surviving kind or one of the bookkeeping kind.</p>
+<h2 id="truncation-and-the-non-commuting-limit">Truncation and the Non-Commuting Limit</h2>
+<p><strong>An exact flow has no scheme dependence; a truncated one does.</strong> The exact renormalization-group equation is equivalent to the functional integral, so a change of regulator changes the equation and not the solution. Truncate the equation — keep a finite set of operators, or a finite order of the derivative expansion — and the solution is no longer the exact one, so the truncation's error is now scheme-dependent. The scheme dependence of a truncated result is therefore not a property of the theory; it is a measure of what the truncation left out.</p>
+<p><strong>The two limits do not commute.</strong> Taking the derivative expansion to high order and then removing the cutoff is not the same as removing the cutoff and then expanding. The reason is that the expansion's coefficients are functions of the cutoff, and a coefficient that vanishes in one order of the limits need not vanish in the other. The practical consequence is that a number read from a truncated derivative expansion at finite order is scheme-dependent unless the cutoff is physical, which is the verdict already entered in the table.</p>
+<p><strong>Where the corpus stands relative to this.</strong> The corpus works at one loop, which is the first order at which the question can be asked and the order at which the answer is unambiguous: a one-loop coefficient is a residue, and residues survive. The corpus's two-loop statements — the two-loop coefficient $b_1$ and the Banks–Zaks fixed point — are quoted in a mass-independent scheme and are marked as such. Nothing in the corpus is computed at an order where the non-commutation of the limits would bite, and that is a consequence of the corpus's truncations being shallow rather than of its having avoided the problem.</p>
+<h2 id="what-a-change-of-scheme-does-not-change-the-state">What a Change of Scheme Does Not Change: the State</h2>
+<p><strong>A field redefinition does not touch the state's information.</strong> The channel structure of <a href="the-wilsonian-step-as-a-quantum-channel-fixed-points-are-isometries.html">the Wilsonian-step article</a> survives every change of regulator, because the data-processing inequality holds for every channel and the reduction is a channel in every scheme. What changes with the scheme is the <em>map</em> — the unitary part, the cut, the normalisation — and what does not change is the monotonicity of relative entropy under it.</p>
+<p><strong>That is the sharpest form of the filter available to this corpus.</strong> A quantity computed from the state is scheme-independent if it is a relative entropy against a state that is itself redefined consistently; a quantity computed from the action's coefficients is scheme-independent only if it is a residue or a sign. The two classes are different, and the second is where most of the corpus's numbers live.</p>
+<p><strong>And it is why the two halves of this batch are one argument.</strong> The channel article says what the RG step does to a state; this article says what a change of scheme does to a number. The state's monotone is invariant under the change; the number's is not, unless it is a residue. Neither statement needs the other, and together they say that the corpus's numbers should be trusted in proportion to how dimensionless they are.</p>
+<h2 id="what-the-algebra-supplies-and-what-it-does-not">What the Algebra Supplies and What It Does Not</h2>
+<p><strong>Supplied.</strong></p>
+<ul>
+<li><strong>The representation of the field.</strong> A field is an element of a module over $\mathbb{B}$, so a redefinition is a change of the element that represents it — $\tilde{Ξ}\to\tilde{Ξ}+\epsilon\tilde{F}$ with $\tilde F$ in the same module. The framework's vocabulary makes the statement grammatical; it does not make it true or false.</li>
+<li><strong>The two regulators.</strong> The central cutoff and the dimensional continuation, with the sharp-shell computation and the $1/\epsilon$ pole that agree.</li>
+<li><strong>The invariance criterion's objects.</strong> Correlation functions of module-valued fields and the S-matrix of <a href="the-s-matrix-in-biquaternionic-form.html">the S-matrix article</a> are the observables the filter is defined against.</li>
+</ul>
+<p><strong>Not supplied.</strong></p>
+<ul>
+<li><strong>A third scheme.</strong> No lattice, no zeta-function comparison, no non-perturbative regulator. The filter is therefore run over one change of variables, and one change is a weak test.</li>
+<li><strong>A physical cutoff.</strong> The corpus has no state at a known mass that could make a cutoff physical, so the surviving-kind analysis at a threshold is imported from the Standard Model.</li>
+<li><strong>The general field redefinition.</strong> No article writes down the most general redefinition compatible with the framework's symmetries, so the test is applied only to the redefinitions the standard literature supplies.</li>
+</ul>
+<p><strong>What is interpretation.</strong> That a scheme is a choice of variables is not an interpretation; it is a theorem. That the corpus's two regulators constitute a check is an interpretation of what the corpus has, and the article states it as one.</p>
+<h2 id="open-questions">Open Questions</h2>
+<ol>
+<li>
+<p><strong>A third scheme.</strong> Would a zeta-function or a lattice evaluation of $1/(8\pi^2)$ add anything to the two-regulator agreement? The determinant article supplies the zeta-function machinery and no computation of the bubble.</p>
+</li>
+<li>
+<p><strong>The general redefinition.</strong> What is the most general local field redefinition compatible with the framework's central phase and with the two sectors, to operator dimension six? Without it, the test's fourth step is only as complete as the literature's list.</p>
+</li>
+<li>
+<p><strong>Scheme dependence and the two sectors.</strong> If the material and informational sectors could be renormalised differently, a change of scheme that mixes them would be allowed, and the filter would have a larger family to run over. The question is the same one that <a href="the-renormalization-group-in-biquaternionic-form.html">the renormalization-group article</a> leaves open as sector-sensitive scales.</p>
+</li>
+<li>
+<p><strong>The state's filter.</strong> Is there a quantity computed from a state — a relative entropy, a Rényi divergence — that the corpus could compute and that would be scheme-independent by the argument of §<em>What a Change of Scheme Does Not Change</em>? That would be a physical number of a different kind from the corpus's residues.</p>
+</li>
+<li>
+<p><strong>Empirical content.</strong> As everywhere, whether any of this distinguishes the framework from standard field theory. The filter is standard; the two regulators are standard; the corpus's contribution is the discipline of applying them.</p>
+</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>A scheme is a choice of variables, and a change of regulator is a scale-dependent field redefinition, $\xi\to\xi+\epsilon F[\xi]$. A quantity that changes under the redefinition is a scheme constant; a quantity that does not is physical. The test has four steps — choose the number, write the most general redefinition, apply it, read the answer — and it is never vacuous and never complete.</p>
+<p>Applied to the corpus, the filter separates two classes. <strong>What survives</strong> is the coefficient $1/(8\pi^2)$ of the logarithm, obtained identically from the sharp shell, $I_&gt;(0)=\frac{1}{8\pi^2}\log b$, and from the dimensional pole, $\frac{1}{8\pi^2}\cdot\frac{1}{\epsilon}$; the one- and two-loop coefficients $b_0$ and $b_1$; the signs of the three beta functions; and the existence of the Wilson–Fisher and Banks–Zaks fixed points. <strong>What does not survive</strong> is the value of the Wilsonian action at a scale, any coefficient of a derivative expansion at fixed order unless the cutoff is physical, and the numerical value of the cutoff — because the cutoff is a parameter of the parametrisation, and it becomes physical only when a state sits at it.</p>
+<p>Two regulators are enough for a check and not for a survey: the corpus's agreement on $1/(8\pi^2)$ is one change of variables and the only one it can mount, and the article calls it what it is. The truncation adds a second layer — an exact flow has no scheme dependence and a truncated one does, and the derivative expansion and the removal of the cutoff do not commute — but the corpus computes at one loop and at two, where the residue is unambiguous and the non-commutation does not bite.</p>
+<p>The sharpest statement is the one about the state: a field redefinition does not touch the channel structure, so the monotonicity of relative entropy survives every change of scheme while the coefficients of the action do not. The corpus's numbers should therefore be trusted in proportion to how dimensionless they are, and quoted with their regulator's name attached, which is the rule <a href="the-regulator-and-the-subtraction-what-a-divergence-is-and-what-removing-it-costs.html">the regulator article</a> already states and this article is the reason for.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\xi$, $\tilde{Ξ}$</td>
+<td>The field and its biquaternionic representative</td>
+</tr>
+<tr>
+<td>$\xi\to\xi+\epsilon F[\xi]$</td>
+<td>A local field redefinition; the change of variables the test uses</td>
+</tr>
+<tr>
+<td>$\Lambda$</td>
+<td>Cutoff; a parameter of the parametrisation, physical only at a threshold</td>
+</tr>
+<tr>
+<td>$\mu$</td>
+<td>Renormalisation or subtraction point; a scheme parameter</td>
+</tr>
+<tr>
+<td>$I_&gt;(0)$</td>
+<td>The shell integral; $\frac{1}{8\pi^2}\log b$ at one loop</td>
+</tr>
+<tr>
+<td>$1/(8\pi^2)$</td>
+<td>The residue both regulators agree on; the corpus's one surviving coefficient</td>
+</tr>
+<tr>
+<td>$b_0$, $b_1$</td>
+<td>One- and two-loop coefficients; scheme-independent in a mass-independent scheme</td>
+</tr>
+<tr>
+<td>$\epsilon=4-d$</td>
+<td>Dimensional-regularisation parameter</td>
+</tr>
+<tr>
+<td>$\beta_i$</td>
+<td>Beta functions; not invariant, and their signs are</td>
+</tr>
+<tr>
+<td>Truncation</td>
+<td>A finite set of operators, or a finite order of the derivative expansion</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>J. C. Collins, <em>Renormalization</em> (Cambridge, 1984), for the equivalence of actions under field redefinitions and the invariance of the S-matrix.</li>
+<li>R. Haag, <em>Local Quantum Physics</em> (Springer, 1996), for the reconstruction of the theory from its correlation functions, which is what makes the redefinition a change of description.</li>
+<li>J. Polchinski, "Renormalization and effective Lagrangians," <em>Nuclear Physics B</em> <strong>231</strong> (1984) 269–295, for the exact flow with an arbitrary cutoff and the sense in which two cutoffs give two actions.</li>
+<li>C. Wetterich, "Exact evolution equation for the effective potential," <em>Physics Letters B</em> <strong>301</strong> (1993) 90–94, for the flow whose regulator is an explicit function.</li>
+<li>T. R. Morris, "Elements of the continuous renormalization group," <em>Progress of Theoretical Physics Supplement</em> <strong>131</strong> (1998) 395–414, for the derivative expansion and the scheme dependence of its coefficients.</li>
+<li>J. M. Pawlowski, "Aspects of the functional renormalisation group," <em>Annals of Physics</em> <strong>322</strong> (2007) 2831–2915, for the treatment of truncations and the modified identities.</li>
+<li>S. Weinberg, <em>The Quantum Theory of Fields</em>, Vol. 2 (Cambridge, 1996), for scheme dependence and the running of the couplings.</li>
+<li>Companion articles: <a href="the-regulator-and-the-subtraction-what-a-divergence-is-and-what-removing-it-costs.html">The Regulator and the Subtraction</a>; <a href="the-renormalization-group-in-biquaternionic-form.html">The Renormalization Group in Biquaternionic Form</a>; <a href="the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html">The Second Coefficient</a>; <a href="the-wilsonian-step-as-a-quantum-channel-fixed-points-are-isometries.html">Wilsonian Blocking as a Quantum Channel</a>; <a href="the-hierarchy-problem-and-naturalness.html">The Hierarchy Problem and Naturalness</a>; <a href="the-s-matrix-in-biquaternionic-form.html">The S-Matrix in Biquaternionic Form</a>.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

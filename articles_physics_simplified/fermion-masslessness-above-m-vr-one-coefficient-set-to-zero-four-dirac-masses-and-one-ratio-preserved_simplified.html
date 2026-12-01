@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fermion Masslessness Above $M_{\mathrm{VR}}$: One Coefficient Set to Zero, Four Dirac Masses, and One Ratio Preserved (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The phase&#x27;s fermions are massless because one coefficient is written as zero. The group admits the mass term — contains a singlet — the phase has…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="fermion-masslessness-above-math0-one-coefficient-set-to-zero-four-dirac-masses-and-one-ratio-preserved-simplified"><strong>Fermion Masslessness Above $M_{\mathrm{VR}}$: One Coefficient Set to Zero, Four Dirac Masses, and One Ratio Preserved (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/fermion-masslessness-above-m-vr-one-coefficient-set-to-zero-four-dirac-masses-and-one-ratio-preserved.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The phase's fermions are massless because one coefficient is written as zero. The group admits the mass term — $\mathbf4\otimes\bar{\mathbf4}=\mathbf{15}\oplus\mathbf1$ contains a singlet — the phase has no chiral symmetry to forbid it, and no vacuum exists at this scale to make it through the Yukawa coupling. The zero is a fixed point of the renormalisation flow and the reason the ratio $3:1:1:1$ below the restructuring is exact.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>question</th>
+<th>answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>is the mass term allowed?</td>
+<td>yes: one singlet in $\mathbf4\otimes\bar{\mathbf4}$</td>
+</tr>
+<tr>
+<td>is it written?</td>
+<td>no: the coefficient is zero</td>
+</tr>
+<tr>
+<td>what forbids it?</td>
+<td>nothing in $\mathrm{SU}(4)$</td>
+</tr>
+<tr>
+<td>what keeps it zero?</td>
+<td>the bilinear is unique, so the mass renormalises multiplicatively</td>
+</tr>
+<tr>
+<td>what does the zero buy?</td>
+<td>one exact ratio and one parameter</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-one-singlet-and-it-is-the-trace">1. One singlet, and it is the trace</h3>
+<p>A mass contracts two fermions to a Lorentz scalar, so it needs a singlet in the product of the representations the two fermions carry. Three products, one singlet:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>product</th>
+<th>decomposition</th>
+<th>singlet?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbf4\otimes\mathbf4$</td>
+<td>$\mathbf{10}\oplus\mathbf6$</td>
+<td>no</td>
+</tr>
+<tr>
+<td>$\bar{\mathbf4}\otimes\bar{\mathbf4}$</td>
+<td>$\bar{\mathbf{10}}\oplus\bar{\mathbf6}$</td>
+<td>no</td>
+</tr>
+<tr>
+<td>$\mathbf4\otimes\bar{\mathbf4}$</td>
+<td>$\mathbf{15}\oplus\mathbf1$</td>
+<td><strong>yes</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>The dimensions check it without a table of representations: $4\times4=16=10+6$ and $16=15+1$. No Majorana mass is available, because a singlet would need a $\mathbf4$ paired with a $\mathbf4$; the only mass is the Dirac one, and its invariant is $\delta^{\alpha}{}_{\beta}$, so</p>
+<p>$$
+m\,\bar\xi_\alpha\xi^\alpha+\text{h.c.}
+$$</p>
+<p>The sum over the quartet index is forced. A mass matrix carrying the adjoint index would contract $\bar\xi T_a\xi$, which is not a singlet, so the mass is proportional to the identity in the quartet index: <strong>one number, the same on the four lines, and no component of the fifteen in it.</strong></p>
+<h3 id="2-exactly-one-bilinear-of-dimension-three">2. Exactly one bilinear of dimension three</h3>
+<p>A fermion has dimension $\tfrac32$, so two fermions with no derivative have dimension three, and the Lorentz-scalar options are $\bar\xi\xi$ and $\bar\xi\gamma_5\xi$, which differ by a chiral rotation of the fields. The tensor $\bar\xi\sigma_{\imath\jmath}\xi$ carries two Lorentz indices and is not a mass; it needs a field strength, which makes it dimension five. So the mass is the unique gauge-invariant fermion bilinear of dimension three — the same closure-of-the-list count the corpus applies to the whole density.</p>
+<h3 id="3-nothing-forbids-it-because-the-content-is-vector-like">3. Nothing forbids it, because the content is vector-like</h3>
+<p>Under $\xi\mapsto U\xi$ and $\bar\xi\mapsto\bar\xi U^{\dagger}$,</p>
+<p>$$
+\bar\xi_\alpha\xi^\alpha\mapsto\bar\xi_\alpha\bigl(U^{\dagger}U\bigr)^{\alpha}{}_{\beta}\xi^{\beta}=\bar\xi_\alpha\xi^\alpha ,
+$$</p>
+<p>so the term is invariant under the group and under its local version. A chiral theory would forbid it outright, the two chiralities sitting in inequivalent representations with no invariant contraction; here the content is four copies of $\mathbf4\oplus\bar{\mathbf4}$, vector-like, so each $\mathbf4$ has its $\bar{\mathbf4}$ beside it.</p>
+<p>The contrast with the connections is the whole difference of kinds. The vector mass is also a group singlet, and it dies because the local shift contributes a term linear in $A_{a,\imath}$ that no quadratic cancels. A fermion transforms homogeneously, so there is no shift and no obstruction. <strong>Nothing in $\mathrm{SU}(4)$ forbids the fermion mass, and nothing in the phase requires it</strong>: the zero is a declaration of the ledger.</p>
+<h3 id="4-three-reasons-for-the-zero-of-three-strengths">4. Three reasons for the zero, of three strengths</h3>
+<p><strong>The observed spectrum.</strong> At the one-sided bound $M_{\mathrm{VR}}\gtrsim4.0\times10^{-5}\ \mathrm{J}$ the phase's own scale is $4.9\times10^{8}$ electron masses. A mass there is nine orders above the observed fermions; setting $m=0$ costs one number, tuning it to a part in $10^9$ costs a coincidence.
+<strong>The single source of mass.</strong> The Yukawa $\bar\xi\Xi\xi$ is the only other channel, and it contributes nothing at $\langle\Xi\rangle=0$. So the phase has two independent zeros, one a coefficient and one a property of the phase, and exactly one source of fermion mass, downstream.
+<strong>The ratio.</strong> Below the restructuring the masses are $m_\alpha=yvD_\alpha$ with $D=\operatorname{diag}(-3,1,1,1)$. A bare mass adds to all four equally, giving $-3yv+m$ and $yv+m$ three times, hence</p>
+<p>$$
+\frac{m_\ell}{m_q}=\left|\frac{3yv-m}{yv+m}\right| ,
+$$</p>
+<p>a function of an unmeasured ratio. At $m=0$ it is the number $3$; at $m=0.2\,yv$ it is $2.8/1.2=2.33$.</p>
+<h3 id="5-the-zero-stays-zero-and-the-reason-is-not-a-symmetry">5. The zero stays zero, and the reason is not a symmetry</h3>
+<p>The mass is the coefficient of the only dimension-three bilinear, so it cannot mix with anything and renormalises multiplicatively:</p>
+<p>$$
+\frac{dm}{d\ln\mu}=\gamma_m\,m,\qquad \gamma_m=\gamma_m(g_4,y),
+$$</p>
+<p>so $m=0$ is a fixed point: a zero written at one scale is zero at every scale. The warrant is uniqueness of the operator, not a symmetry — and it is exactly what would fail if a gauge-singlet fermion were added, bringing a second dimension-three operator with it.</p>
+<p>The Yukawa cannot generate a mass either. The diagram needs a scalar tadpole and is proportional to $\langle\Xi\rangle$; the potential is declared even in $\Xi$ with its minimum at the origin, so the tadpole vanishes. At $\langle\Xi\rangle=0$ the operator $y^2\bar\xi\Xi\Xi\xi$ is a four-fermion interaction. And no condensate substitutes for one: the phase declares no $\langle\bar\xi\xi\rangle\neq0$.</p>
+<p><strong>Weaker than forbidden, stronger than unprotected.</strong> A chiral gauge symmetry would forbid the operator; here it exists and its coefficient is a fixed point. The difference shows at the matching scale, where a UV completion can set the coefficient to anything.</p>
+<h3 id="6-what-the-zero-buys-and-what-it-costs">6. What the zero buys, and what it costs</h3>
+<p><strong>Buys.</strong> The ratio $3:1:1:1$ is exact, since the entries of $D$ are integers, and a deviation would be a measurement of $m/(yv)$. One complex Yukawa number, so the mass matrix is diagonal in the same basis everywhere: no mixing matrix, no $CP$ phase, one parameter.</p>
+<p><strong>Costs.</strong> The phase has no chiral symmetry, so its world is parity-symmetric; a vector-like sector cannot produce a parity-odd rate and $C$ is a symmetry of the content. The zero does not add to that — the phase would be parity-symmetric with or without $m$ — and it says nothing about how heavy the fermions are below the line.</p>
+<h3 id="7-the-masslessness-is-not-inherited">7. The masslessness is not inherited</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>stage</th>
+<th>fermion mass</th>
+<th>what sets it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>above $M_{\mathrm{VR}}$</td>
+<td>$0$</td>
+<td>$m=0$ and $\langle\Xi\rangle=0$</td>
+</tr>
+<tr>
+<td>below $M_{\mathrm{VR}}$</td>
+<td>$3v|y|$ and $v|y|$</td>
+<td>$\langle\Xi\rangle=v\operatorname{diag}(-3,1,1,1)$</td>
+</tr>
+</tbody>
+</table></div>
+<p>So the phase's statement is scoped, and the scope is the line. Below it the same coupling makes four masses in the ratio the zero was protecting, and the measurement rejects $m_\ell=3m_q$: $m_e/m_d=0.109$ against $3$, a factor of about $27$.</p>
+<p>The comparison with a chiral unification is a table, and it is why two theories can both be massless above their scale without saying the same thing:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>this phase, $\mathrm{SU}(4)$</th>
+<th>Pati–Salam</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>content</td>
+<td>$\mathbf4\oplus\bar{\mathbf4}$, vector-like</td>
+<td>$(\mathbf4,\mathbf2,\mathbf1)\oplus(\bar{\mathbf4},\mathbf1,\mathbf2)$, chiral</td>
+</tr>
+<tr>
+<td>bare bilinear</td>
+<td>allowed, declined by hand</td>
+<td>forbidden by the two weak factors</td>
+</tr>
+<tr>
+<td>parameters</td>
+<td>one complex number</td>
+<td>three matrices</td>
+</tr>
+<tr>
+<td>above the scale</td>
+<td>massless</td>
+<td>massless</td>
+</tr>
+<tr>
+<td>below the scale</td>
+<td>massive, ratio $3:1:1:1$</td>
+<td>massive, ratios fitted</td>
+</tr>
+</tbody>
+</table></div>
+<p>Both are massless above and massive below. The difference is the number of parameters that survive: one here, three there. That is why the falsification here is sharp and the one there is not.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The fermion mass term exists: $\mathbf4\otimes\bar{\mathbf4}=\mathbf{15}\oplus\mathbf1$ has one singlet, it is the trace $\delta^{\alpha}{}_{\beta}$, and the mass it builds is one number, the same on the four lines, with no adjoint component.</li>
+<li>Nothing in $\mathrm{SU}(4)$ forbids it, because the content is vector-like, so the masslessness of the four Dirac fields is a coefficient written as zero and not a theorem like the fifteen connections' zero.</li>
+<li>Three reasons support the zero, of different strengths: the observed spectrum sits nine orders below the phase's scale, the Yukawa is inert at $\langle\Xi\rangle=0$ so mass has a single downstream source, and the ratio $3:1:1:1$ is exact only at $m=0$, since a bare mass turns it into $|(3yv-m)/(yv+m)|$.</li>
+<li>The zero stays zero: $\bar\xi\xi$ is the only dimension-three bilinear, so the mass renormalises multiplicatively and $m=0$ is a fixed point, while the Yukawa cannot generate a mass without a tadpole and the even minimum supplies none — weaker than forbidden, stronger than unprotected.</li>
+<li>The zero buys one exact ratio and one parameter at the cost of a phase with no chiral symmetry, and it is not inherited: below $M_{\mathrm{VR}}$ the same coupling makes four masses, which the measurement rejects by a factor of about $27$.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The four Dirac fermions are massless above $M_{\mathrm{VR}}$ because one invariant coefficient is set to zero — the singlet in $\mathbf4\otimes\bar{\mathbf4}$ exists and nothing forbids it, the zero is a fixed point of the mass anomalous dimension, and it is what makes the ratio $3:1:1:1$ below the line exact.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's status paragraph and its statement of the strongest objection, the section on what the group permits read at length, the subsection headings of the three reasons, the longer discussion of the matching scale, the checks list, and the summary, notation table and further reading.</li>
+</ul>
+<p>Kept: the claim and the question-and-answer table; the three products with their decompositions; the uniqueness of the dimension-three bilinear with the tensor excluded; the invariance and the vector-like reason; the three reasons with both numbers; the fixed-point and tadpole arguments with their limiting case; what the zero buys and costs; the two-stage table, the factor $27$, and the Pati–Salam comparison.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

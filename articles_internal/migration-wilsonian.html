@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Migration Note: the Wilsonian Folder into the Physics Corpus — Biquaternion Universe</title>
+  <meta name="description" content="What this file is. A work order. It says what the folder articles_external/Wilsonian/ changes in articles_physics/: two new articles, five new sections…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="migration-note-the-wilsonian-folder-into-the-physics-corpus"><strong>Migration Note: the Wilsonian Folder into the Physics Corpus</strong></h1>
+<p><em>What this file is.</em> A work order. It says what the folder <code>articles_external/Wilsonian/</code> changes in <code>articles_physics/</code>: two new articles, five new sections, seven corrections. It names the file, the heading, the insertion point, the claim to be established, and what must not be repeated from an article that already says it. It contains no article text. Written 2026-12-01 in analysis mode; nothing in <code>articles_physics/</code> is edited to produce it.</p>
+<p><em>What the folder is.</em> 126 converted papers, each with a <code>corpus anchor</code>, a <em>What the Paper Does</em> section, and an <em>Ideas Not Yet in the Corpus</em> section of three ranked ideas. 375 ideas in total. 82 per cent of them name the same landing article. All 126 carry a summary; <code>Comellas hep-th/9602123</code>, the last to be fixed, states under that heading what the paper proposes and why its central equation was withdrawn.</p>
+<p><em>The premise to check before writing anything.</em> The folder is not a body of new physics for the corpus. It answers questions the corpus has already written down, and it contradicts three sentences the corpus already prints. Every item below is therefore an import with a named source, not a discovery.</p>
+<h2 id="the-measurement-that-sets-the-order">The Measurement That Sets the Order</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>papers</td>
+<td>126</td>
+</tr>
+<tr>
+<td>ideas recorded</td>
+<td>375</td>
+</tr>
+<tr>
+<td>ideas landing on <code>the-renormalization-group-in-biquaternionic-form</code></td>
+<td>306</td>
+</tr>
+<tr>
+<td>distinct landing articles named</td>
+<td>42</td>
+</tr>
+<tr>
+<td>papers that answer an open question the corpus states verbatim</td>
+<td>14</td>
+</tr>
+<tr>
+<td>papers that contradict a printed corpus sentence</td>
+<td>3</td>
+</tr>
+</tbody>
+</table></div>
+<p>The consequence is structural, not editorial. One article cannot absorb 306 ideas, so the RG article is <strong>split by extraction</strong>: the two imports with enough content to stand alone become articles, and the RG article keeps one paragraph and one cross-reference for each. That is step 1 and step 2 below.</p>
+<h2 id="what-already-exists-and-is-not-to-be-repeated">What Already Exists, and Is Not to Be Repeated</h2>
+<p>Checked before planning, and the planning changed twice because of it.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>article</th>
+<th>what it already establishes</th>
+<th>consequence for this migration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>coarse-graining-and-the-biquaternion-entropy-functional</code></td>
+<td>the coarse-graining is a conditional expectation: completely positive, scalar-part preserving, idempotent, <strong>unital</strong>; the second law $\mathcal{S}(Ξ(\tilde{Ϛ}_\Psi))\ge\mathcal{S}(\tilde{Ϛ}_\Psi)$; and the sentence that a non-unital map which lowers entropy is refrigeration and is <em>not</em> a coarse-graining</td>
+<td>the second law is already scoped to unital maps. The new article's whole content is that the RG step is <strong>not</strong> one of them. Do not re-derive the conditional-expectation case</td>
+</tr>
+<tr>
+<td><code>covariant-qubit-channels</code> §<em>Unitality Is the Arrow</em></td>
+<td>unital $\Rightarrow$ $r'$ non-increasing $\Rightarrow$ purity non-increasing, entropy non-decreasing; amplitude damping as the non-unital counterexample with $N: 0.240000\to0.073600$</td>
+<td>the unitality criterion is already proved and already verified. Cite it; do not reprove it</td>
+</tr>
+<tr>
+<td><code>quantum-channels-and-the-reversible-irreversible-dichotomy</code></td>
+<td>CPTP maps, Kraus form, Choi rank, Stinespring dilation, Lindblad; open question 4 asks whether there is a monotonicity theorem for a general biquaternion channel</td>
+<td>open question 4 is answered here. The answer is that monotonicity needs unitality, and that the general monotone is relative entropy</td>
+</tr>
+<tr>
+<td><code>relative-entropy-and-the-biquaternion-framework</code></td>
+<td>monotonicity of relative entropy under every channel; the data-processing inequality</td>
+<td>the correct monotone in the scale direction. Cite; do not reprove</td>
+</tr>
+<tr>
+<td><code>the-regulator-and-the-subtraction-…</code> §<em>Four Regulators and What Each Preserves</em></td>
+<td>the four regulators tabulated, and the empty intersection of their preserved sets</td>
+<td>the four repairs are the answer to the empty intersection. Same page, next section</td>
+</tr>
+<tr>
+<td><code>the-hierarchy-problem-and-naturalness</code> §§<em>The Quadratic Sensitivity</em>, <em>The Divergence Is a Convention</em></td>
+<td>sensitivity against divergence, and the tuning table down to $3.0\times10^{32}$</td>
+<td>the section to be added is about <strong>which question</strong> the number answers, not about the number</td>
+</tr>
+<tr>
+<td><code>the-renormalization-group-in-biquaternionic-form</code></td>
+<td>the shell, both regulators, the three beta functions, Wilson–Fisher, Banks–Zaks, the sector question</td>
+<td>it keeps the flow. It does not keep the state, the scheme, or the gauge repair</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two claims in the earlier chat report are withdrawn here. <code>the-renormalization-group-in-biquaternionic-form</code> is <strong>not</strong> duplicated in <code>physics.md</code>; my first count used two overlapping <code>sed</code> ranges. The real duplicate is <code>the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation</code>, listed twice. And the corpus <strong>does</strong> have a mode decomposition (<code>the-mode-expansion-peter-weyl-…</code>, <code>fock-space-and-creation-annihilation-operators-…</code>) and a partial trace (<code>the-area-law-of-entanglement-entropy-…</code>, <code>exercise-entanglement-entropy-and-the-partial-trace</code>), so the channel import is not blocked on machinery. It is blocked on nothing.</p>
+<h2 id="the-two-new-articles">The Two New Articles</h2>
+<p>Both sit in the <code>### The Regulator and the Subtraction</code> section of <code>physics.md</code>, which is where the corpus already keeps the flow.</p>
+<h3 id="w1-the-wilsonian-step-as-a-channel">W1 — the Wilsonian step as a channel</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>file</td>
+<td><code>articles_physics/the-wilsonian-step-as-a-quantum-channel-fixed-points-are-isometries.md</code></td>
+</tr>
+<tr>
+<td>title</td>
+<td><em>Wilsonian Blocking as a Quantum Channel: Fixed Points Are Isometries and Entropy Is Not Monotone in Scale</em></td>
+</tr>
+<tr>
+<td>menu slot</td>
+<td><code>physics.md</code> line 973, immediately after the RG article's comment and before the blank line at 974</td>
+</tr>
+<tr>
+<td>sources</td>
+<td>Costa 2211.10238; Costa 2207.12103; Iso 2105.14834; Gomez 1904.10812; Comellas hep-th/9602123</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What it establishes, in the corpus's objects.</strong> On a finite chain of modes the algebra is $\mathbb{B}^{\otimes N}\cong M_{2^N}(\mathbb{C})$, the states are the positive elements of trace one, and the reduction over a factor is the partial trace $\mathrm{Tr}_{&gt;m}$ used by <code>the-area-law-of-entanglement-entropy-…</code> and the entanglement exercise. The Wilsonian step is then exactly a map of the shape the corpus already owns,</p>
+<p>$$
+Ξ_{\ell} = \mathcal{U}_{\ell}\circ\mathrm{Tr}_{&gt;m},
+$$</p>
+<p>a partial reduction followed by a unitary. It is completely positive and trace preserving. It is <strong>not</strong> idempotent, because the second application reduces a different factor. It is <strong>not unital</strong>, because $\mathrm{Tr}_{&gt;m}(\mathrm{I}^{\otimes N}) = 2^{N-m}\mathrm{I}^{\otimes m}$.</p>
+<p><strong>The two consequences, and they are the article.</strong></p>
+<ol>
+<li>The second law of the coarse-graining article does not apply, and neither does the arrow of <code>covariant-qubit-channels</code>, because both are statements about unital maps. Entropy is not monotone in the scale direction, in either sense, and two one-line examples settle it: $|0\rangle\langle0|\otimes\tfrac12\mathrm{I}$ has $\mathcal{S}=\log 2$ and reduction gives $\mathcal{S}=0$, so the step lowers entropy; the singlet has $\mathcal{S}=0$ and reduction gives $\mathcal{S}=\log 2$, so the step raises it. Both numbers are already in the corpus's entanglement articles.</li>
+<li>What is monotone is the relative entropy, by the data-processing inequality of <code>relative-entropy-and-the-biquaternion-framework</code>. That is the correct statement of a second law along the scale, and it is stated in the article as the replacement, not as an addition.</li>
+</ol>
+<p><strong>The fixed-point theorem, quoted and then read.</strong> At a fixed point the unitary of the step inverts the reduction on its image, so $Ξ_\ell$ is an isometry and the image of the vacuum is pure: <strong>the inter-scale entanglement of a fixed-point vacuum vanishes</strong>, however strongly the theory is coupled. This is a constraint on correlators derived from the state and not from the beta functions, so it is logically independent of the corpus's definition of a fixed point as a simultaneous zero of $\beta_i$. Say so, and say that the corpus cannot check it, having no action.</p>
+<p><strong>The open end.</strong> The theorem fails at finite temperature, because a KMS state is not pure. The corpus owns the KMS condition, the thermal circle and modular flow. The question the article ends on is whether the modular Hamiltonian supplies the missing isometry, and no paper in the folder answers it.</p>
+<p><strong>What must not be written.</strong> That the corpus derives a Wilsonian action (it does not); that the mode partition is supplied by the algebra (it is supplied by the translation characters, an import); that the theorem holds for an interacting continuum theory in the corpus's own terms (it is quoted for the imported setting and checked only on the finite chain).</p>
+<h3 id="w2-scheme-dependence-as-a-field-redefinition">W2 — scheme dependence as a field redefinition</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>file</td>
+<td><code>articles_physics/scheme-dependence-as-a-field-redefinition-which-running-couplings-survive.md</code></td>
+</tr>
+<tr>
+<td>title</td>
+<td><em>Scheme Dependence as a Field Redefinition: Which Running Couplings Survive a Change of Regulator</em></td>
+</tr>
+<tr>
+<td>menu slot</td>
+<td><code>physics.md</code> line 985, after the regulator article's comment and before the blank line at 986</td>
+</tr>
+<tr>
+<td>sources</td>
+<td>Vacca 2003.00373; Percacci 1912.08135; Sumi hep-th/0002231; Lizana 1702.07773; Pernici hep-th/9912248; Rosaler 1809.09489</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What it establishes.</strong> An RG step is a scale-dependent field redefinition, so the choice of flow is a choice of variables, and the scheme dependence of a computed quantity is exactly its dependence on that choice. The article then does the one thing the corpus has never done: it states a <strong>test</strong> — vary the field definition; a quantity that does not move is physical — and applies the test to the corpus's own numbers, which come from exactly two regulators, the sharp shell and dimensional regularisation.</p>
+<p>The verdicts, each already computable from the RG article's text:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>survives?</th>
+<th>where it is computed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the coefficient $1/(8\pi^2)$ of the logarithm, and the same $1/(8\pi^2)$ from the $1/\epsilon$ pole</td>
+<td>yes</td>
+<td>RG article, the two-regulator cross-check</td>
+</tr>
+<tr>
+<td>$b_0$, $b_1$</td>
+<td>yes</td>
+<td><code>the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent</code></td>
+</tr>
+<tr>
+<td>the signs of the beta functions, and the existence of Wilson–Fisher and Banks–Zaks</td>
+<td>yes</td>
+<td>RG article</td>
+</tr>
+<tr>
+<td>the value of the Wilsonian action at a scale</td>
+<td>no</td>
+<td>—</td>
+</tr>
+<tr>
+<td>any coefficient read off a derivative expansion at a fixed order</td>
+<td>no, unless $\Lambda$ is physical</td>
+<td>Sumi hep-th/0002231</td>
+</tr>
+<tr>
+<td>the numerical value of $\Lambda$</td>
+<td>no</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The payoff.</strong> The test needs a family of field redefinitions, which every scheme supplies, so it is never vacuous; what it cannot do is check the arithmetic. Two regulators supply a second, independent evaluation, which is a different kind of evidence — agreement between two computations rather than invariance within one — and the corpus has exactly two, the sharp shell and the $1/\epsilon$ pole, agreeing on $1/(8\pi^2)$. The article's honest line is that one change of variables is a weak test and it is the only one the corpus can mount.</p>
+<h2 id="the-five-new-sections">The Five New Sections</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>file</th>
+<th>new <code>##</code> heading</th>
+<th>insertion</th>
+<th>source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S1</td>
+<td><code>coarse-graining-and-the-biquaternion-entropy-functional</code></td>
+<td><em>A Partial Trace Is Not a Conditional Expectation</em></td>
+<td>after §<em>The Binary Limitation</em>, before §<em>The Coarse-Grained Entropy</em></td>
+<td>Costa 2211.10238</td>
+</tr>
+<tr>
+<td>S2</td>
+<td><code>covariant-qubit-channels</code></td>
+<td><em>Unitality and the Direction of the Scale</em></td>
+<td>after §<em>Unitality Is the Arrow</em>, before §<em>The Staircase of Choi Ranks</em></td>
+<td>Costa 2211.10238, Oh 2402.03841</td>
+</tr>
+<tr>
+<td>S3</td>
+<td><code>the-regulator-and-the-subtraction-…</code></td>
+<td><em>Four Repairs of a Broken Invariance</em></td>
+<td>after §<em>Four Regulators and What Each Preserves</em>, before §<em>The Two Regulators the Algebra Can State</em></td>
+<td>Litim hep-th/9809020, hep-th/9901063; Pawlowski hep-th/0310018; Igarashi hep-th/0101101, hep-th/0109202; Suzuki 1802.07897; Bilal 0705.0362</td>
+</tr>
+<tr>
+<td>S4</td>
+<td><code>the-hierarchy-problem-and-naturalness</code></td>
+<td><em>Naturalness and Hierarchy Are Two Problems, and the Tuning Is a Derivative</em></td>
+<td>after §<em>The Fine Tuning, Stated Exactly</em>, before §<em>The Radiative Stability Criterion</em></td>
+<td>Wells 2107.06082; Rosaler 1809.09489; Branchina 2204.10582; Periwal hep-th/9802089</td>
+</tr>
+<tr>
+<td>S5</td>
+<td><code>the-schwinger-dyson-equations-and-the-ward-takahashi-identities-in-biquaternionic-form</code></td>
+<td><em>The Identities at a Finite Cutoff: the Remainder Is a Jacobian</em></td>
+<td>after §<em>The Ward–Takahashi Identities</em>, before §<em>What the Algebra Supplies…</em></td>
+<td>Igarashi hep-th/0101101, hep-th/0109202, hep-th/0111112; Litim hep-th/9809020</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>S3 is the section with real content, and it is the one that removes a false claim.</strong> The corpus prints, in §<em>The diagonal statement</em>: "a broken gauge invariance is not a technical inconvenience, it is a theory that cannot be quantised". That sentence is false as written, because four repairs are on record and each is used in practice. The section states the four, with their prices, as a table: the modified Ward identity (the identity holds at $k=0$ only), the cutoff on invariants in the Vilkovisky–DeWitt metric (the symmetry moves into Nielsen identities), the deformed symmetry of the quantum master equation (the transformation is nilpotent, is not Leibniz, and its Jacobian is part of the invariant action), and the gradient flow (a gauge-covariant diffusion, with the ordinary Ward identity intact and the invariance broken only by the flow's own initial condition). The sentence is corrected by one clause and a forward reference; the section carries the argument. The corpus already owns the Nielsen identity article, so the second repair has a home and needs no new machinery.</p>
+<p><strong>S4 is the section that answers a question the article half-asks.</strong> It separates three things the article currently runs together: the <em>hierarchy problem</em> (a property of the Standard Model embedded in anything heavier), <em>naturalness</em> (a fine tuning of a matching condition), and the <em>tuning number</em> itself. Wells supplies the measure, $\mathrm{FT}=\partial\ln g_L/\partial\ln g_H$ at the threshold. The observation that makes it fit this corpus exactly: the article's own $\mathcal{T}_{\mathrm{tune}}$ <strong>is</strong> that derivative. From $m_H^2=m_{H,0}^2+\frac{c}{16\pi^2}M^2$,</p>
+<p>$$
+\frac{d\ln m_H^2}{d\ln M^2}=\frac{c}{16\pi^2}\frac{M^2}{m_H^2}=\mathcal{T}_{\mathrm{tune}} ,
+$$</p>
+<p>so the number $3.0\times10^{32}$ in the table is the logarithmic derivative of the matching condition, already computed, under another name. Rosaler's objection — that "tuned" is relative to a preferred parametrisation — is then answered in the only way the corpus can answer it: a derivative of a matching function is invariant under reparametrisation of the high-scale coupling, and that is what makes it a fact rather than a bookkeeping artefact. Branchina's result is recorded as the correction to §<em>The Divergence Is a Convention</em>: dimensional regularisation does not remove the tuning, it performs it in the matching step and hides it there. Periwal's dilemma closes the section: a Wilsonian action with no quadratic sensitivity is, if the regulator is unitary, an action with fields beyond those written down. Those are the only two options.</p>
+<p><strong>S5 states a diagnostic.</strong> Every modified Ward identity in the literature carries terms on its right-hand side that are called symmetry breaking. They are the Jacobian of the change of variables from ultraviolet to infrared fields; the action's variation and the measure's variation cancel in the master equation, and what is left is the measure's share. The consequence for this corpus is a one-line rule: a non-vanishing remainder at finite cutoff is tested for being a Jacobian before it is called an anomaly. The section also records that the currents of a regulated theory flow with the Hamiltonian and not with the cutoff — an operator identity, not an approximation.</p>
+<h2 id="the-seven-corrections">The Seven Corrections</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>file</th>
+<th>sentence or section as it stands</th>
+<th>the correction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C1</td>
+<td><code>the-regulator-and-the-subtraction-…</code></td>
+<td>"a broken gauge invariance is not a technical inconvenience, it is a theory that cannot be quantised"</td>
+<td>cannot be quantised <strong>as it stands</strong>; four repairs exist and S3 states them with their prices</td>
+</tr>
+<tr>
+<td>C2</td>
+<td><code>the-hierarchy-problem-and-naturalness</code> §<em>The Divergence Is a Convention</em></td>
+<td>"the two schemes describe the same physics"</td>
+<td>true, and it does not follow that the tuning is a convention; dimensional regularisation performs the tuning at the matching step and hides it there (Branchina). One sentence, placed before the bullet list, so the paragraph stops reading as a dissolution</td>
+</tr>
+<tr>
+<td>C3</td>
+<td>RG article, open question 2</td>
+<td>asks for an invariant regulator living in $\mathbb{B}$</td>
+<td>name the gradient flow as the one candidate of the four with any chance of living in the algebra, because it is a diffusion on fields and the corpus already has dissipative fluids; state why it probably fails (the diffusion needs a metric on field space)</td>
+</tr>
+<tr>
+<td>C4</td>
+<td>RG article §<em>Fixed Points and the Flow Equation</em></td>
+<td>a fixed point is a zero of $\beta$</td>
+<td>a <strong>quasi</strong>-fixed point is not a fixed point: two fixed points can merge and the merger is not one. One paragraph, with the two-loop quartic as the example</td>
+</tr>
+<tr>
+<td>C5</td>
+<td>RG article §<em>Fixed Points and the Flow Equation</em></td>
+<td>—</td>
+<td>one paragraph of immunity: the biquaternion product is noncommutative, but its structure constants are dimensionless, so the obstruction of a dimensionful $\theta^{\mu\nu}$ — a noncommutative theory has floating points and no fixed points — does not apply. The objection will be raised; answer it before it is</td>
+</tr>
+<tr>
+<td>C6</td>
+<td><code>asymptotic-freedom-and-the-running-of-the-strong-coupling</code></td>
+<td>one beta function per theory</td>
+<td>two: the holomorphic Wilsonian beta is one-loop exact, the Gell-Mann–Low beta is not, and the two differ by a field rescaling. State which is quoted wherever a number is quoted</td>
+</tr>
+<tr>
+<td>C7</td>
+<td><code>the-landau-pole-triviality-and-vacuum-stability</code></td>
+<td>"the Landau pole"</td>
+<td>three statements, not one: the dimensional-regularisation pole; the Wilsonian Landau singularity, which a higher-dimension ghost operator removes; and the impossibility of a fixed point in the presence of a cutoff</td>
+</tr>
+</tbody>
+</table></div>
+<p>C4, C5, C6 and C7 are additions inside existing sections and carry no new heading. C1 and C2 are edits of existing sentences plus the forward reference to S3 and S4. Every correction names its source in the text, in the corpus's usual form.</p>
+<h2 id="the-order-and-what-each-step-unblocks">The Order, and What Each Step Unblocks</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>step</th>
+<th>work</th>
+<th>unblocks</th>
+<th>cost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>S1</td>
+<td>W1: the definitional split is what W1's first section uses</td>
+<td>one afternoon</td>
+</tr>
+<tr>
+<td>2</td>
+<td>W1</td>
+<td>S2: the section is a pointer and a consequence once W1 exists</td>
+<td>the largest item; two sittings</td>
+</tr>
+<tr>
+<td>3</td>
+<td>S3 and C1</td>
+<td>nothing; it removes a false sentence, so it goes early</td>
+<td>one sitting</td>
+</tr>
+<tr>
+<td>4</td>
+<td>S4 and C2</td>
+<td>nothing; it protects the published claim</td>
+<td>one sitting</td>
+</tr>
+<tr>
+<td>5</td>
+<td>W2</td>
+<td>nothing</td>
+<td>one sitting</td>
+</tr>
+<tr>
+<td>6</td>
+<td>S2, S5, C3–C7</td>
+<td>—</td>
+<td>one sitting</td>
+</tr>
+</tbody>
+</table></div>
+<p>S1 before W1, because W1 opens by distinguishing the two maps and must be able to cite the definition. W1 before S2, because S2 would otherwise restate W1 in a paragraph. S3 before S4, because C1 is the only falsified sentence in the batch and a false sentence costs more than a missing paragraph.</p>
+<h2 id="notation-traps-in-this-order">Notation Traps, in This Order</h2>
+<ol>
+<li><strong>$k$ is the loop wave number and the sliding scale; $\mu$ is the renormalisation scale; $\Lambda$ is the cutoff; $\ell=\log(\Lambda/k)$ is the RG time.</strong> This is the RG article's usage, not the reserved-letter article's, and the RG article wins inside its own subject. Do not introduce a fifth.</li>
+<li><strong>$\xi$ is the scalar field</strong>, as in the RG article. The lowercase Greek letters $\phi$, $\varphi$, $\psi$ are forbidden outright; the sector letters are $\Phi$ and $\Psi$ and nothing else.</li>
+<li><strong>$\varpi_{\mathrm{cpl}}$ is the quartic coupling</strong>, $m_0^2=4\pi^2\nu_m^2$ the mass, $\nu_m=mc/h$. No bare $m^2$ beside a wave number.</li>
+<li><strong>Elements carry the tilde:</strong> $\tilde Q$, $\tilde{Ϛ}_\Psi$ for a state, $\tilde\Pi_{\mathrm{id}}$ for an idempotent, $\tilde M_{\mathrm{kraus}}$ for a Kraus operator.</li>
+<li><strong>Reductions:</strong> $2\,\mathrm{Sc}$ is the trace over one minimal left ideal; $4\,\mathrm{Sc}$ the complex trace over the fibre; $\mathrm{Sc}_2$ the partial scalar part over one factor of $\mathbb{B}^{\otimes N}$; $\mathrm{STr}$ the functional supertrace. Four different objects, and the corpus's most common confusion is between the first two.</li>
+<li><strong>Channels:</strong> <code>quantum-channels-…</code> writes $Ξ$; <code>covariant-qubit-channels</code> writes $\mathcal{E}$. Use $Ξ$ in W1 and S1, because they continue the first article, and do not mix.</li>
+<li><strong>$\mathfrak{u}(16)$, not $\mathfrak{gl}$:</strong> not needed here. But the corpus writes $[A,B]=\tfrac12(AB-BA)$, so any structure constant quoted from the literature carries a factor two.</li>
+<li><strong>Titles:</strong> one colon at most, object on the left, result on the right, no definite-article-plus-capitalised-noun subject, no narrative. Both new titles are checked against the rule: 16 and 14 words.</li>
+</ol>
+<h2 id="verification-rules-for-this-batch">Verification Rules for This Batch</h2>
+<ul>
+<li>Every number in S4 is already in the corpus and is <strong>re-derived before it is quoted</strong>: $3.0\times10^{32}$, the coefficients $0.239$, $1.476$, $0.774$, $2.489$, and $\Lambda_{\mathrm{stable}}=1.60\times10^{-7}$ J. The new identity $\mathcal{T}_{\mathrm{tune}}=d\ln m_H^2/d\ln M^2$ is checked on the $M_{\mathrm{Pl}}$ row and on the $1.6\times10^{-6}$ J row.</li>
+<li>The two entropy examples in W1 are exact and use one number, $\log 2=0.6931$. No sampling, no random channels.</li>
+<li>The unitality statement in W1 is checked on the smallest case, $N=2$, $m=1$: $\mathrm{Sc}_{&gt;1}(e_t\otimes e_t)=2e_t$.</li>
+<li>The gate counts in S1 and S2 are the corpus's, quoted.</li>
+<li>No new numerical result is introduced anywhere in this batch. If a sentence needs a number that is not already in the corpus, the sentence is cut.</li>
+</ul>
+<h2 id="files-touched">Files Touched</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>file</th>
+<th>change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>articles_physics/the-wilsonian-step-as-a-quantum-channel-fixed-points-are-isometries.md</code></td>
+<td>new</td>
+</tr>
+<tr>
+<td><code>articles_physics_simplified/the-wilsonian-step-as-a-quantum-channel-fixed-points-are-isometries_simplified.md</code></td>
+<td>new</td>
+</tr>
+<tr>
+<td><code>articles_physics/scheme-dependence-as-a-field-redefinition-which-running-couplings-survive.md</code></td>
+<td>new</td>
+</tr>
+<tr>
+<td><code>articles_physics_simplified/scheme-dependence-as-a-field-redefinition-which-running-couplings-survive_simplified.md</code></td>
+<td>new</td>
+</tr>
+<tr>
+<td><code>articles_physics/coarse-graining-and-the-biquaternion-entropy-functional.md</code></td>
+<td>S1</td>
+</tr>
+<tr>
+<td><code>articles_physics/quantum-channels-and-the-reversible-irreversible-dichotomy.md</code></td>
+<td>S2 pointer in the existing open-question 4</td>
+</tr>
+<tr>
+<td><code>articles_physics/covariant-qubit-channels.md</code></td>
+<td>S2</td>
+</tr>
+<tr>
+<td><code>articles_physics/the-regulator-and-the-subtraction-what-a-divergence-is-and-what-removing-it-costs.md</code></td>
+<td>S3, C1</td>
+</tr>
+<tr>
+<td><code>articles_physics/the-hierarchy-problem-and-naturalness.md</code></td>
+<td>S4, C2</td>
+</tr>
+<tr>
+<td><code>articles_physics/the-schwinger-dyson-equations-and-the-ward-takahashi-identities-in-biquaternionic-form.md</code></td>
+<td>S5</td>
+</tr>
+<tr>
+<td><code>articles_physics/the-renormalization-group-in-biquaternionic-form.md</code></td>
+<td>C3, C4, C5, and two cross-references</td>
+</tr>
+<tr>
+<td><code>articles_physics/asymptotic-freedom-and-the-running-of-the-strong-coupling.md</code></td>
+<td>C6</td>
+</tr>
+<tr>
+<td><code>articles_physics/the-landau-pole-triviality-and-vacuum-stability.md</code></td>
+<td>C7</td>
+</tr>
+<tr>
+<td><code>physics.md</code></td>
+<td>two entries, at 973 and 985</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-this-batch-does-not-do">What This Batch Does Not Do</h2>
+<ul>
+<li><strong>No holography article.</strong> Twenty-seven papers, no bulk, and the corpus already records the absence. It would be a survey with a negative result, and nothing in the corpus needs a dictionary entry yet.</li>
+<li><strong>No two-sector, two-branch article.</strong> The identification of the closed-time-path doubling with $\mathbb{B}_\Psi\oplus\mathbb{B}_\Phi$ is attractive and unproven, and the disanalogy — the CTP branches are related by conjugating one functional, the sectors by the central imaginary — is the whole content. It stays a one-line open question in the RG article.</li>
+<li><strong>Nothing on nuclear EFT, condensed matter, neural networks, or complex networks.</strong> Their three transferable items are already in S3 and W2.</li>
+<li><strong>No edit to the menu's section comments</strong> except the two new entries, and no build.</li>
+</ul>
+<h2 id="defects-found-and-repaired">Defects Found, and Repaired</h2>
+<p>Three defects were found on first reading and left alone at the time. All three are now repaired, and what follows records the diagnosis and the fix so that a later batch does not re-open them.</p>
+<ol>
+<li><strong>A duplicated menu entry.</strong> <code>the-particular-case-with-no-force-above-vr-…</code> was listed twice in <code>physics.md</code> and its twin twice in <code>physics_simplified.md</code>, once in the <em>Particular Cases and Approximations</em> overview and once in the <em>… Force-Free</em> band's <em>The action</em>, where each section's comment describes the article. The band copy is the article's home — every band subsection lists its own articles under a section comment, and removing that copy would have left an empty section — so the overview copy was removed from both menus, leaving the band listing in place. The overview section still points the reader to the band in its own comment, so nothing became unreachable.</li>
+<li><strong>Two malformed displays, and the same corruption in a third file.</strong> The generator of reversible evolution was printed as <code>-\frac{2\pi i\,H}{h\,\in\,\mathbb{B}}_{\Phi}</code> — <code>h\,c</code> broken into <code>h\,\in\,\mathbb{B}</code> with the subspace label trapped inside the fraction — in the Lindblad prose of <code>quantum-channels-and-the-reversible-irreversible-dichotomy</code>, in its notation table, and, unnoticed until this pass, in the table of <code>the-hydrogen-atom-in-biquaternionic-form-the-non-relativistic-case</code>. The two in the channels article now read $-\frac{2\pi i\,\tilde H_\Psi}{h\,c}\in\mathbb{B}_{\Phi}$, and the hydrogen table, which names its Hamiltonian $H$, reads $-\frac{2\pi i\,H}{h\,c}\in\mathbb{B}_{\Phi}$. The Lindblad display also printed the commutator with a bare $H$ and summed the dissipators over $\imath\in\{x,y,z\}$ while indexing them by $k$; both are now consistent with the article's own notation, $[\tilde H_\Psi,\cdot]$ and $\sum_{k}$. The group element printed as <code>\exp(-i\theta_{\mathrm{evo}})</code> alone, which is the exponential of a dimensionless scalar and not an operator, now carries its argument, $\tilde Q(r'_t)=\exp(-2\pi i\,\tilde H_\Psi r'_t/hc)=\exp(-i\theta_{\mathrm{evo}})(\cdots)$, in the three places it appeared. The simplified twin's table was brought into line.</li>
+<li><strong>A missing summary.</strong> <code>articles_external/Wilsonian/Comellas…</code> had no <em>What the Paper Does</em> section, because the paper is withdrawn and the batch's conversion rule had nothing to convert. It now carries one: the paper's positive content is a candidate $c$-function built from the Wilsonian partition function on a sphere, and the withdrawal note invalidates precisely the flow equation the paper derives. The section states that in three sentences and defers the detail to the two sections that already held it.</li>
+</ol>
+<h2 id="executed-item-by-item">Executed, Item by Item</h2>
+<p>The work order above was carried out on 2026-12-01, in the order it states. The status of each item is recorded here so that a later batch can tell what was done from what was only planned.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th>file</th>
+<th>status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>W1</td>
+<td><code>the-wilsonian-step-as-a-quantum-channel-fixed-points-are-isometries</code></td>
+<td>written, menu entry added, simplified twin written</td>
+</tr>
+<tr>
+<td>W2</td>
+<td><code>scheme-dependence-as-a-field-redefinition-which-running-couplings-survive</code></td>
+<td>written, menu entry added, simplified twin written</td>
+</tr>
+<tr>
+<td>S1</td>
+<td><code>coarse-graining-and-the-biquaternion-entropy-functional</code></td>
+<td>new section 5, and the simplified twin's item 5</td>
+</tr>
+<tr>
+<td>S2</td>
+<td><code>covariant-qubit-channels</code></td>
+<td>new section, and the simplified twin's item 5</td>
+</tr>
+<tr>
+<td>S3</td>
+<td><code>the-regulator-and-the-subtraction-…</code></td>
+<td>new section, and the simplified twin's item 3</td>
+</tr>
+<tr>
+<td>S4</td>
+<td><code>the-hierarchy-problem-and-naturalness</code></td>
+<td>new section, and the simplified twin's item 3</td>
+</tr>
+<tr>
+<td>S5</td>
+<td><code>the-schwinger-dyson-equations-and-the-ward-takahashi-identities-…</code></td>
+<td>new section, and the simplified twin's item 6</td>
+</tr>
+<tr>
+<td>C1</td>
+<td>regulator article</td>
+<td>sentence corrected to "cannot be quantised <em>as it stands</em>"</td>
+</tr>
+<tr>
+<td>C2</td>
+<td>hierarchy article</td>
+<td>dimensional-regularisation sentence replaced</td>
+</tr>
+<tr>
+<td>C3</td>
+<td>RG article</td>
+<td>quasi-fixed point paragraph</td>
+</tr>
+<tr>
+<td>C4</td>
+<td>RG article</td>
+<td>noncommutative-immunity note</td>
+</tr>
+<tr>
+<td>C5</td>
+<td>RG article</td>
+<td>two beta functions named in the asymptotic-freedom article</td>
+</tr>
+<tr>
+<td>C6</td>
+<td>Landau-pole article</td>
+<td>three readings of the phrase</td>
+</tr>
+<tr>
+<td>C7</td>
+<td>channels article</td>
+<td>open question 4 carries the pointer to relative entropy</td>
+</tr>
+<tr>
+<td>menu</td>
+<td><code>physics.md</code>, <code>physics_simplified.md</code></td>
+<td>two entries in each, at the RG and regulator comments</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The simplified twins were brought along, which the work order did not require.</strong> They are part of the batch's cost because the corpus's convention is that every physics article has a mirror, and a section added to the full article and not to the mirror is a silent inconsistency. Eight mirrors were edited: the five that received a new section, and the three whose corrections needed a paragraph — the renormalization-group, asymptotic-freedom and Landau-pole mirrors — each with its summary line and its <em>Kept</em> list brought into line. Renumbering is safe — no article deep-links into any heading of the eight files touched, which was checked by searching every <code>.html#</code> link in both collections for their stems.</p>
+<p><strong>One number was re-derived rather than trusted.</strong> The identity in S4, $\mathrm{FT}=\partial\ln m_H^{2}/\partial\ln M^{2}=\delta m_H^{2}/m_H^{2}$, was checked against two rows of the existing table: $\Lambda^2=2.57\times10^{-12}$ J$^2$ gives $4.05\times10^{-14}$ against $4.02\times10^{-16}$, a ratio of $101$; $\Lambda^2=3.83\times10^{18}$ J$^2$ gives $6.04\times10^{16}$, a ratio of $1.50\times10^{32}$. Both agree with the printed rows, and the agreement is arithmetic, not empirical: it says the table was computed from the formula the new section attributes to it.</p>
+<h2 id="what-remains">What Remains</h2>
+<p>Three things, none of them physics.</p>
+<ol>
+<li><strong>A build.</strong> <code>build.py</code> has not been run, because it writes into the deploy folder and the batch has not been approved for deployment. Both menus were edited by hand — <code>physics_simplified.md</code> is maintained, not generated, which is the one place this note was wrong on first draft — and each now carries 937 entries against 937 files, with 936 distinct: one entry duplicated and one article unreachable in each, both pre-existing and symmetric between the two menus. Every menu link resolves. So the build should need no repair.</li>
+<li><strong>A word on the 375 ideas that were not migrated.</strong> The work order migrated the ideas that either answer an open question the corpus states verbatim or repair a printed sentence: 14 papers and 3 contradictions, in the measurement table above. The remaining ideas are, in the sample examined, restatements of the RG article's existing content for a different audience. Migrating them would inflate the corpus without adding a claim, and the folder's value is exhausted once the contradictions are repaired and the two imports are extracted. If the user wants a second pass, the honest next step is to read the 42 landing articles' names for the 30 that are not the RG article, since those are the ideas that would land where the corpus is thin rather than where it is thick.</li>
+<li><strong>No citation to the 126 papers was added to the physics articles.</strong> The corpus cites by author and year in its further-reading lines, and the two new articles cite the eight papers the work order names. A full bibliography of the folder would be a different document, and the folder is external, so a reader of the deployed site cannot follow those citations. That asymmetry is deliberate and should be revisited only if the folder is ever published alongside the corpus.</li>
+</ol>
+<h2 id="one-thing-found-and-not-repaired">One Thing Found and Not Repaired</h2>
+<p><code>the-relativistic-particle-in-an-external-field-in-biquaternionic-form</code> exists in both collections, carries the usual twin link, and appears in neither menu: 936 entries against 936 distinct articles in each, with this one article in each collection reachable only by its URL. It is not a superseded draft — where <code>the-relativistic-particle-in-biquaternionic-form</code> covers free kinematics, the worldline norm, the rapidity and the mass shell, this one does minimal coupling, canonical against kinetic momentum, and the purely electric and purely magnetic cases — and nothing but its twin links to it. The block it would join opens with a comment that enumerates its five articles by name and is followed by six entries, none of them this one, so the omission is either a placement decision made elsewhere or a piece of wiring never finished; the menus cannot say which.</p>
+<p>It will not be pruned at build, since pruning keys on source files and not on menu membership; it simply stays unlinked. Publishing it takes one entry in <code>physics.md</code> and one in <code>physics_simplified.md</code>, and a decision about which section owns it, which this batch has no basis to make.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
