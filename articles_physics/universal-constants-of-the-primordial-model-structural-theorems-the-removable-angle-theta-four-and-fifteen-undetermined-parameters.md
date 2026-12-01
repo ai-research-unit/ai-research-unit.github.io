@@ -9,7 +9,7 @@
 
 The test, stated before the answers. A number earns the name *universal constant* here only if it passes two checks. **The first is invariance:** it must not be changeable without changing the theory, so that no Lagrangian, vacuum, coefficient or convention moves it. **The second is reportability:** a measurement must be able to return it, at least in principle. A number that a field redefinition removes fails the first; a number that only a normalisation produces fails the second. Most candidates fail one or the other, and the failures are the substance of this article.
 
-**The phase.** The primordial phase is the theory above $M_{\mathrm{VR}}$, where the scalar vanishes. That boundary is not a convenience; it decides which objects exist. Above it the group is $\mathrm{SU}(4)$, the fifteen connections are massless, no direction of the carrier is distinguished, and the sixteen Weyl fields are massless. The direction, the spectrum, the mass of the six, the rank chain and the charges of the sextet all presuppose a condensate and are absent here; they are objects of the vacuum restructuring.
+**The phase.** The primordial phase is the theory above $M_{\mathrm{VR}}$, where the scalar vanishes. That boundary is not a convenience; it decides which objects exist. Above it the group is $\mathrm{SU}(4)$, the fifteen connections are massless, no direction of the carrier is distinguished, and the eight Weyl fields are massless. The direction, the spectrum, the mass of the six, the rank chain and the charges of the sextet all presuppose a condensate and are absent here; they are objects of the vacuum restructuring.
 
 $$
 \boxed{\ \dim\mathfrak{su}(4)=15=4^{2}-1,\qquad \operatorname{rank}\mathfrak{su}(4)=3\ }
@@ -195,9 +195,9 @@ $$
 8-6=2 ,
 $$
 
-and the two are its singular values. **The pair is not twice one**: rows $10$ and $11$ share one $\mathrm{U}(2)\times\mathrm{U}(2)$, so sixteen real numbers are acted on by a group of eight, and a generic pair has no stabiliser, leaving $16-8=8$ — two singular values each plus the four numbers in the relative unitary.
+and the two are its singular values. **The pair is not twice one**: rows $10$ and $11$ share one $\mathrm{U}(2)\times\mathrm{U}(2)$, so sixteen real numbers are acted on by a group of eight, and a generic pair has no stabiliser, leaving $16-8=8$ — two singular values each plus the four numbers in the relative unitary. That count needs the two-valued index, and the index arrives at the doubling; above $M_{\mathrm{VR}}$ the same rows carry three numbers, not eight.
 
-The model writes one matrix. The tie $y'=\tfrac14 y$ is written, so the pair collapses to a single matrix's two. The census therefore prints fifteen constants in the untied convention, and the action as written carries nine. A reader who quotes fifteen is quoting the wider convention; a reader who quotes nine is quoting the Lagrange density the corpus prints. Neither number is a decomposition of the fifteen generators, and the two fifteens are not the same fifteen.
+The model writes one matrix. The tie $y'=\tfrac14 y$ is written, so the pair collapses to a single coefficient. The census therefore prints ten constants in the untied convention, and the action as written carries nine, the tie leaving one complex $y$ and therefore two real numbers. A reader who quotes fifteen is quoting the model across the doubling — ten above it, five written by it — and a reader who quotes nine is quoting the Lagrange density the corpus prints. Neither number is a decomposition of the fifteen generators, and the two fifteens are not the same fifteen.
 
 Seven more constants sleep in the declared zeros: two in the bare mass, one in the linear term, three in the cubics and one in the fifth quartic. They are not counted above, and they are the price of writing the action this way.
 
@@ -220,10 +220,10 @@ $$
 and what the corpus computes is the coefficient, not the value:
 
 $$
-b_{0}=\tfrac{26}{3}=8.667,\qquad \alpha_{4}(M_{P})=0.0165 .
+b_{0}=\tfrac{34}{3}=11.333,\qquad \alpha_{4}(M_{P})=0.0135 .
 $$
 
-The coefficient is a property of the content; the value is a property of the world. The running is asymptotically free, and the pole the line would reach, $885\ \mathrm{MeV}$, lies far below the restructuring and therefore outside the theory's claim.
+The coefficient is a property of the content; the value is a property of the world. The running is asymptotically free, and the pole the line would reach, $17\ \mathrm{GeV}$, lies far below the restructuring and therefore outside the theory's claim.
 
 None of the constants is derived. A different $\lambda_{1}$ leaves the same group, the same fifteen directions and the same dimension; that is precisely why these are parameters and the theorems of §*The Theorems* are not.
 
@@ -293,7 +293,7 @@ The objection applies the reportability test to the theorems and rejects them by
 
 ## Summary
 
-The question was conditional, and the phase comes first. Above $M_{\mathrm{VR}}$ the vacuum is $\Xi=0$, the fifteen are massless, the sixteen Weyl fields are massless, and no direction of the carrier is distinguished.
+The question was conditional, and the phase comes first. Above $M_{\mathrm{VR}}$ the vacuum is $\Xi=0$, the fifteen are massless, the eight Weyl fields are massless, and no direction of the carrier is distinguished.
 
 Two theorems are the universal content. The dimension is $15=4^{2}-1$, counted by cells with the identity removed, and by directions as six real planes, six imaginary planes and three diagonals; the rank is $3$, the dimension of the traceless diagonal. Every stable part of the fifteen is a multiple of three, and the partitions that exist are $3+3+9$, $6+9$ and $3+3+3+3+3$. No coefficient, vacuum or convention can move any of this, because a different value would be a different group.
 
@@ -326,7 +326,7 @@ Three numerals are refused as structures. The trace norm is one direction printe
 | $\bar\theta_{4}$ | $\theta_{4}+\arg\det m$, the invariant; zero here because $m=0$ |
 | $S_{\mathrm{inst}}$ | $2\pi/\alpha_{4}(M_{X})=108.2$, the instanton action |
 | $g_{4}$, $\alpha_{4}$ | the one coupling and $\alpha_{4}=g_{4}^{2}/4\pi$ |
-| $b_{0}$ | the one-loop coefficient, $\tfrac{26}{3}=8.667$ |
+| $b_{0}$ | the one-loop coefficient, $\tfrac{34}{3}=11.333$ |
 | $M_{X}$ | the matching scale, where $\alpha_{4}=\alpha_{s}$ |
 | $\mu_{\Xi}$, $\mu_{s}$ | the two scalar masses |
 | $\lambda_{1}$–$\lambda_{4}$ | the four quartics; the fifth quartic is a declared zero |
@@ -339,13 +339,14 @@ Three numerals are refused as structures. The trace norm is one direction printe
 - [The Coefficients Above $M_{\mathrm{VR}}$](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html), for the block table, the eight Yukawa entries and the two constants outside the census.
 - [The Boundary of the List Above $M_{\mathrm{VR}}$](the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four.html), for the seven absences, the six zero rows, and $\theta_{4}$ outside the census rather than declined inside it.
 - [The $\mathrm{SU}(4)$ Instanton](the-su4-instanton-a-matrix-transcription-outside-the-algebra.html), for the period, the action, the axial anomaly, and the chiral rotation that removes $\theta_{4}$ above $M_{\mathrm{VR}}$.
-- [The Primordial Coupling](the-primordial-coupling.html), for $b_{0}=\tfrac{26}{3}$, the imported boundary condition, the running to $0.0165$ and the pole at $885\ \mathrm{MeV}$.
+- [The Primordial Coupling](the-primordial-coupling.html), for $b_{0}=\tfrac{34}{3}$, the imported boundary condition, the running to $0.0135$ and the pole at $17\ \mathrm{GeV}$.
 - [The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html), for eleven rows, seven interaction types, and one coupling reaching five of them.
 - [Charge Quantisation from the Fourth Line](charge-quantisation-from-the-fourth-line-one-trace-one-third.html), for the three normalisations of one direction and their norms.
 - [Construction of the Axf Matrices of the Fifteen Generators](construction-of-the-axf-matrices-of-the-fifteen-generators.html), for the printed arrays, the norm two on all fifteen, and the $-3$ that survives only in the sum.
 - [The Yukawa Sector of the Primordial Model](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html), for $8-6=2$ and the single matrix the model writes.
 - [The Sixteen Weyl Fields Above $M_{\mathrm{VR}}$](the-sixteen-weyl-fields-above-m-c.html), for the masslessness by assumption that makes the rotation legitimate.
-- [The Primordial Model: Four Lines, Fifteen Generators, One Declaration](the-primordial-model-four-lines-fifteen-generators-one-declaration.html), for the simplicity of the fifteen and the degeneration the octet reading names.
+- [The Primordial Model: Four Lines, Fifteen Generators, One Declaration](the-primordial-model-four-lines-fifteen-generators-one-declaration.html), for the simplicity of the fifteen and the one-group construction.
+- [The Symmetry Group SU(3) of the Strong Force](the-symmetry-group-su3-of-the-strong-force.html), for the octet as the stabiliser of a line and the degeneration of the frame at $v_t=0$.
 - [$\mathrm{SU}(4)$ Adjoint Under the Spatial Permutation](su4-adjoint-under-the-spatial-permutation-five-triplet-orbits-and-the-multiple-of-three-rule.html), for the five orbits of three and the proof that the multiple-of-three list is complete.
 - [The Restructuring of the Primordial Model and the Mass of the Six Leptoquarks](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html), for the other half of the question: the direction, the spectrum and the mass the six acquire below $M_{\mathrm{VR}}$.
 - [The Symmetric Diagonal Frame of the Fifteen](the-symmetric-diagonal-frame-of-the-fifteen.html), for the module decomposition under the permutation and the rank two the octet reading names.

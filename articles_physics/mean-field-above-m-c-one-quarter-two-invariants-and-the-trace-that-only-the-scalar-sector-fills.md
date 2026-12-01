@@ -15,7 +15,7 @@ $$
 
 What the corner produces, and what it must not be asked for. It produces a scalar free energy that depends on two invariants and not on sixteen components, and a stress whose trace has one source: the scalar sector. **It does not produce a condensate**, because the phase's only homogeneous stationary point is $\Xi=0$, and it does not by itself produce a radiation-like equation of state, because a coherent field and a gas of quanta are two different things and only the second gives $p=\rho/3$.
 
-**The scope.** Above $M_{\mathrm{VR}}$ only: $\mathrm{SU}(4)$, $\Xi=0$, fifteen massless connections, sixteen massless Weyl fields, sixteen scalars at $\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}$. The fluid below $M_{\mathrm{VR}}$ is a different fluid, and this article does not use it.
+**The scope.** Above $M_{\mathrm{VR}}$ only: $\mathrm{SU}(4)$, $\Xi=0$, fifteen massless connections, eight massless Weyl fields, sixteen scalars at $\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}$. The fluid below $M_{\mathrm{VR}}$ is a different fluid, and this article does not use it.
 
 The received letters, recorded once. The literature writes the sixteen scalar components φ; this article writes the components $\Xi_i$ of the condensate $\Xi$.
 
@@ -71,7 +71,7 @@ First, a static configuration at the quadratic order has $\rho-3p=2\sum m_{i}^{2
 
 Second, a coherent configuration is not radiation-like even when its field is massless. A homogeneous $\dot\Xi^{2}$-dominated configuration has $p\approx\rho$, not $p=\rho/3$; the radiation-like equation of state belongs to a gas of quanta, not to a single coherent mode. That is the correction a reader of the broken-phase fluid articles needs, because there $p=\rho/3$ is quoted for a thermal bath and not for a condensate.
 
-Third, a gas of the massless fields does give $p=\rho/3$ exactly. The fifteen connections and the sixteen Weyl fields carry no mass, so at any temperature their contribution to the trace is zero, and the same is true of the scalars once $T\gg m=\sqrt{\mu_{\Xi}}$. The trace is therefore a thermometer for the scalar sector: it is zero in the massless limit and it is $2\sum m_{i}^{2}\Xi_{i}^{2}$ in the static massive one.
+Third, a gas of the massless fields does give $p=\rho/3$ exactly. The fifteen connections and the eight Weyl fields carry no mass, so at any temperature their contribution to the trace is zero, and the same is true of the scalars once $T\gg m=\sqrt{\mu_{\Xi}}$. The trace is therefore a thermometer for the scalar sector: it is zero in the massless limit and it is $2\sum m_{i}^{2}\Xi_{i}^{2}$ in the static massive one.
 
 ## What the Corner Refuses
 

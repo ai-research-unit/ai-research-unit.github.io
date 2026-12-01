@@ -39,7 +39,7 @@ At size two the same data appear at half the size: $\operatorname{Tr}\mathsf{M}_
 | rank | $r$ | $2r$ | double |
 | minimal polynomial | degree $2$ | degree $2$ | unchanged |
 
-The last row is the exception: the characteristic polynomial squares and the minimal polynomial does not, because the square of a minimal polynomial is not minimal — the element has two eigenmodes and not four. The doubling is bookkeeping and not physical multiplicity: the copy index is not a chirality, not a generation, not a particle label, because the two copies are the two columns of the module and the two minimal left ideals they correspond to are isomorphic.
+The last row is the exception: the characteristic polynomial squares and the minimal polynomial does not, because the square of a minimal polynomial is not minimal — the element has two eigenmodes and not four. The doubling is bookkeeping and not physical multiplicity: the column index is not a chirality, not a generation, not a particle label, because the two columns are the dimensions of the module and the two minimal left ideals they correspond to are isomorphic.
 
 ### 3. The Pauli correspondence, and the one-sidedness of the qubit
 
@@ -65,7 +65,7 @@ At size four the two operations separate, and that separation is what the regula
 
 ### 4. Left carries, right couples: the mass is a right action
 
-Left multiplication composes forward, $L(\tilde Q_2\tilde Q)=L(\tilde Q_2)L(\tilde Q)$, which is associativity read on the left; right multiplication carries the product backwards, $R(\tilde Q_2\tilde Q)=R(\tilde Q)R(\tilde Q_2)$. Left multiplication preserves the copy index, so a term coupling the two copies cannot be a left action. The coupling is the right multiplication by the column swap
+Left multiplication composes forward, $L(\tilde Q_2\tilde Q)=L(\tilde Q_2)L(\tilde Q)$, which is associativity read on the left; right multiplication carries the product backwards, $R(\tilde Q_2\tilde Q)=R(\tilde Q)R(\tilde Q_2)$. Left multiplication preserves the column index, so a term coupling the two columns cannot be a left action. The coupling is the right multiplication by the column swap
 
 $$
 J=i\vec e_x,\qquad J^{2}=e_t,\qquad \mathsf{M}_2(J)=\sigma_1,\qquad R_J(\tilde Q)=\tilde QJ ,
@@ -130,7 +130,7 @@ Two further readings of the same picture: a boost stores half its rapidity in th
 1. A root of the unit fixes a Peirce frame — the standard root $i\vec e_z$ with a four-real-parameter family of alternatives, only six coordinate roots keeping the sparsity — and gives the tensor display $L=\mathrm{I}_2\otimes\mathsf{M}_2$, $R=\mathsf{M}_2^{\mathsf{T}}\otimes\mathrm{I}_2$.
 2. The $4\times4$ image is the $2\times2$ image written twice: additive quantities double, multiplicative ones square, the spectrum repeats, and the minimal polynomial alone stays at degree two.
 3. The Pauli correspondence maps $e_t$ to $\mathrm{I}_2$, $\vec e_{\imath}$ to $-i\sigma_{\imath}$ and $i\vec e_{\imath}$ to $\sigma_{\imath}$, giving a one-sided qubit picture in which transposition and conjugation coincide through $\varepsilon=i\sigma_2$.
-4. Left multiplication carries and preserves the copy index, so the mass is a right multiplication by an invertible element such as $J=i\vec e_x$, never by a nilpotent.
+4. Left multiplication carries and preserves the column index, so the mass is a right multiplication by an invertible element such as $J=i\vec e_x$, never by a nilpotent.
 5. Pauli and gamma displays carry an unmarked spatial direction — the relabelling test separates the algebra's $\vec e_{\imath}^{2}=-e_t$ from the page's $\sigma_3=\operatorname{diag}(1,-1)$ — though no computation in them is wrong.
 
 ## One-Sentence Version
@@ -141,4 +141,4 @@ The two displays are the same algebra at half size with one side, and their only
 
 - The readings I.2.p (the Peirce frame as a choice of axis) and I.2.q (the element's own diagonalising chart with its singularity at $B=Q_z$), the migration rules, the Summary of Notation and the Further Reading.
 
-Kept: the root condition with the four-parameter family, the standard idempotents and nilpotents, the tensor display and pure-swap stitch, the six sparse roots; the full doubling table and the copy-index caution; the Pauli correspondence table and formula, the forced factor, the one-sidedness with $\varepsilon=i\sigma_2$; the left/right composition laws with the mass as $J=i\vec e_x$ and the nilpotent failure; the relabelling test with both statements; the unmarked-direction argument with the $\sigma_3[\vec u]$ comparison and the time-as-sign model; the five gammas with their Clifford relations, traces, non-canonical frame and the switch $C_{\Pi}$ with $\det=-\tfrac14$; the half-rapidity and central-phase readings; and the explicit statement that no such computation is wrong.
+Kept: the root condition with the four-parameter family, the standard idempotents and nilpotents, the tensor display and pure-swap stitch, the six sparse roots; the full doubling table and the column-index caution; the Pauli correspondence table and formula, the forced factor, the one-sidedness with $\varepsilon=i\sigma_2$; the left/right composition laws with the mass as $J=i\vec e_x$ and the nilpotent failure; the relabelling test with both statements; the unmarked-direction argument with the $\sigma_3[\vec u]$ comparison and the time-as-sign model; the five gammas with their Clifford relations, traces, non-canonical frame and the switch $C_{\Pi}$ with $\det=-\tfrac14$; the half-rapidity and central-phase readings; and the explicit statement that no such computation is wrong.

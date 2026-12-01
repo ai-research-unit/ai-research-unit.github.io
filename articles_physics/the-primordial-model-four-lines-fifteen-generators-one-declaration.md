@@ -1,4 +1,4 @@
-# __The Primordial Model: Four Lines, Fifteen Generators, One Declaration of Rank Three__
+# __The Primordial Model: Four Lines, Fifteen Generators, One Declaration__
 
 ----> <a href="../articles_physics_simplified/the-primordial-model-four-lines-fifteen-generators-one-declaration_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -20,7 +20,7 @@ The box states the construction, and the construction is not a sum of irreducibl
 
 Nothing in this article needs a line letter to be a charge. The four lines are $(t,x,y,z)$; a direction of the group is a pair of lines or a trace-free diagonal, and that is the whole vocabulary. A line letter has no physical reality behind it: it is a coordinate on the $4\times4$ table, and [The Three Lines in $\mathrm{SU}(4)$](the-three-lines-in-su4-a-coordinate-label-on-the-fifteen-not-a-charge.html) prints the test: a sentence that names a line is physics only if it survives a relabelling of the four lines. The corpus's rule is to write *four lines* for $(t,x,y,z)$ and *twelve directions and three diagonal directions* for the fifteen, and this article follows it, admitting a broken-phase word only with its phase named.
 
-The fifteen do not split, and the article says so once and means it. $\mathfrak{su}(4)$ is simple: every one of the fifteen generates all fifteen by brackets, so there is no factor, no ideal and no invariant subspace. Writing the fifteen as an octet beside an abelian direction names a degeneration of the fifteen, at one value of the frame's own parameter, where the rank drops from three to two — it is the limit you reach by deleting a line of $\mathbb C^4$, and deleting a line is not a decomposition. §*The Eight Is a Degeneration, Not a Piece* states the parameter and the drop.
+The fifteen do not split. $\mathfrak{su}(4)$ is simple: every one of the fifteen generates all fifteen by brackets, so there is no factor, no ideal and no invariant subspace, and no decomposition of the adjoint into pieces is used here. The octet belongs to the rung below, where the vacuum fixes a line and $\mathrm{SU}(3)=\mathrm{Stab}_{\mathrm{SU}(4)}(\mathbb C e_t)$ is what survives; that bookkeeping is [The Symmetry Group SU(3) of the Strong Force](the-symmetry-group-su3-of-the-strong-force.html), and none of it applies above $M_{\mathrm{VR}}$.
 
 One group, fifteen generators, one declaration. There is one group, one adjoint and one coupling, and one thing the algebra does not say: which of the four lines is the lepton. That is the whole of the declaration. It adds no block to the fifteen, and it moves no eigenvalue. The cell labels are coordinates on the table, and [The Three Lines in $\mathrm{SU}(4)$](the-three-lines-in-su4-a-coordinate-label-on-the-fifteen-not-a-charge.html) prints all fifteen and shows why none of them is a charge.
 
@@ -28,7 +28,7 @@ Why the group is one and not three. The fifteen contains a real $\mathfrak{so}(4
 
 The two layers, and the one that matters here. Layer A is what the algebra does on its own carrier. Layer B is $\mathrm{SU}(4)$ acting on a formal copy of that carrier. **The distinction is load-bearing**: the algebra's commutant forces the copy, and §*The Carrier Is a Copy* proves it with a count.
 
-**What this article establishes.** That the group is $\mathrm{SU}(4)$ and the count is fifteen, built as twelve planes and three diagonals; that the fifteen do not branch at all, every generator generating all fifteen, and that the eight is a degeneration of the diagonal frame rather than a piece of the algebra; that the matter content is the sixteen and that it is vector-like under the group, so its anomaly cancels by counting; that one coupling multiplies all fifteen generators; that the fifteen already contains a real $\mathfrak{so}(4)$ of six dimensions and rank two; that the sixteen is closed under $C$ and, since $P$ maps it to itself as well, under $CP$, so the content is real under both while the Lagrangian's phases remain free; and that the ceiling on any group commuting with the Lorentz action is $\mathrm{SU}(2)$, which is why the carrier is a copy.
+**What this article establishes.** That the group is $\mathrm{SU}(4)$ and the count is fifteen, built as twelve planes and three diagonals; that the fifteen do not branch at all, every generator generating all fifteen; that the matter content is the quartet and its conjugate, eight Weyl fields and four Dirac fermions, which is vector-like under the group, so its anomaly cancels by pairing; that one coupling multiplies all fifteen generators; that the fifteen already contains a real $\mathfrak{so}(4)$ of six dimensions and rank two; that the content is closed under $C$ and, since $P$ maps it to itself as well, under $CP$, so the content is real under both while the Lagrangian's phases remain free; and that the ceiling on any group commuting with the Lorentz action is $\mathrm{SU}(2)$, which is why the carrier is a copy.
 
 What it does not establish. That the algebra derives the group — it derives the group *given* the carrier. That the lepton line is $e_t$ and not another line — that is declaration (A). That the model is chiral where the symmetry acts — it is not, and §*The Chiral Wall* shows that this is now a theorem about the model rather than a caveat about a representation.
 
@@ -79,98 +79,37 @@ $$
 
 **One grid, sixteen cells.** A product of factors would need one grid per factor, and a trace to remove from each; one group needs one grid, and one trace removed from its sixteen cells gives the fifteen generators.
 
-## The Eight Is a Degeneration, Not a Piece
+## The Matter Content: Eight Weyl Fields, Four Dirac Fermions
 
-**One. No factor exists.** $\mathfrak{su}(4)$ is simple: close any single generator under brackets with the whole algebra and the closure is all fifteen.
-
-$$
-\dim\overline{\langle X\rangle}_{\text{Lie}}=15\qquad\text{for each of the fifteen }X .
-$$
-
-So there is no proper ideal, no invariant subspace and no splitting to split along. A decomposition into an octet beside an abelian direction is therefore not a statement about $\mathfrak{su}(4)$.
-
-Two. The diagonal frame is a family, and the eight is its degenerate member. Take a diagonal with one odd entry on a vector line and equal entries on the other two,
+The matter is the quartet and its conjugate, and nothing else.
 
 $$
-v=(v_t,\alpha,\beta,\beta),\qquad v_t+\alpha+2\beta=0 ,
+\mathbf4\oplus\bar{\mathbf4},\qquad 4+4=8 .
 $$
 
-so that it is traceless. Its orbit under the spatial $S_3$ has size three, and the inner product of two members of the orbit is
+**Eight Weyl fields.** Four in the quartet, four in the conjugate. Pairing a $\mathbf4$ with a $\bar{\mathbf4}$ gives one Dirac field, so eight Weyl fields are **four Dirac fermions**, and that is the whole content.
+
+**Why the pair and not the quartet alone.** The cubic index is $+1$ on the $\mathbf4$ and $-1$ on the $\bar{\mathbf4}$, so a single quartet is anomalous and there is nothing to cancel it with:
 
 $$
-\langle v_x,v_y\rangle=v_t^{2}+2\alpha\beta+\beta^{2}
-=v_t^{2}-2\beta v_t-3\beta^{2}=(v_t-3\beta)(v_t+\beta).
+1(+1)+1(-1)=0 .
 $$
 
-For $\beta\neq0$ the rank is three everywhere except at one value of $v_t$:
+The conjugate is therefore neither optional nor a matter of taste. It is what makes the content consistent, and it is where the antiparticles live: $\bar{\mathbf4}$ is a different module from $\mathbf4$, with its own indices and its own charges.
 
-| $v_t$ | orbit | rank | sum |
-| --- | --- | --- | --- |
-| $3\beta$ | $(3,-5,1,1)$ and permutations | $3$ | $-3D$ |
-| $-\beta$ | $(-1,-1,1,1)$ and permutations | $3$ | $D$ |
-| $0$ | $(0,-2,1,1)$ and permutations | $\mathbf 2$ | $0$ |
+**Nothing else is added.** There is no second index, no multiplicity and no label on the matter beyond the four lines. $\mathfrak{su}(4)$ supplies one quartet, its conjugate, and no further slot, and eight Weyl fields, sixteen states, is exactly what those two modules give.
 
-At $v_t=0$ the three vectors become dependent and their sum vanishes. That is a degeneration, in the strict sense: the rank drops, and the frame stops being a frame. And the degenerate orbit is exactly the $\mathfrak{su}(3)$ democratic triple, $\operatorname{diag}(0,-2,1,1)$ and its two images, spanning a two-dimensional space.
+**What this count is not.** It is not a statement about generations: it is one generation's worth of content, and how many generations there are is not said here. It is not a doubling either — the four in the conjugate are the antiparticles of the four, not a second copy of them.
 
-Three. So the eight is what remains when a line is deleted. Set $v_t=0$ and the seven arrays that touch $t$ — six planes $A_{ta},iS_{ta}$ and the one $t$-diagonal direction — have nowhere to live. The eight is the residue of deleting a line, and deleting a line is a degeneration of the frame and not a decomposition of the algebra.
+**A larger content is possible, and is not this one.** Two quartets and two antiquartets, $2\cdot\mathbf4\oplus2\cdot\bar{\mathbf4}$, sixteen states, is also consistent: the anomaly cancels term by term there too. That is a declaration about what the matter contains, and this article does not make it. What follows from the group and from consistency is eight, and eight is what is written.
 
-Four. The permutation arithmetic says the same thing, and says why the eight cannot carry the frame. Under the spatial $S_3$ the two spaces decompose with different multiplicities of the trivial representation:
+**The anomaly, by counting.** The cubic coefficient is
 
 $$
-\mathbf{15}=4\cdot\mathbf 1\oplus\mathbf 1'\oplus 5\cdot\mathbf 2,
-\qquad
-\mathbf 8=\mathbf 1\oplus\mathbf 1'\oplus 3\cdot\mathbf 2 .
+1(+1)+1(-1)=0 ,
 $$
 
-Four invariant directions against one. The fifteen carry four $S_3$-invariant directions and the eight carry one; the three that are lost are exactly the directions along $t$. A frame permuted by $S_3$ needs a line outside the permutation to absorb the trace, and the eight has no such line — [The Symmetric Diagonal Frame of the Fifteen](the-symmetric-diagonal-frame-of-the-fifteen.html) proves this in two independent ways and is the reference for the whole section.
-
-Five. What this means for the split of the nine. Partitioning $\mathfrak{u}(3)$ into an octet and an abelian direction names a **degeneration**, at one value of $v_t$, and writing the partition as though it were a structure writes the limit as though it were one. Above $M_{\mathrm{VR}}$ there is no $v_t$ to set and no line to delete, so there is no eight: the fifteen are one adjoint, twelve planes and three diagonals, and this article is written entirely above that scale. Below $M_{\mathrm{VR}}$ the vacuum itself picks the degenerate value, and that is where the word *eight* earns its place.
-
-## The Sixteen, and the Copy Index
-
-The matter content, in one line.
-
-$$
-\mathbf{16}=\mathbf 4\otimes\mathbf 2\ \oplus\ \bar{\mathbf4}\otimes\mathbf 2,
-\qquad
-4\cdot2+4\cdot2=16 .
-$$
-
-Read the two factors of each term. The first is the quartet index: the lepton line and the three others. The second is a **copy index**, two-dimensional. Nothing else.
-
-The copy index is a label here, not a group factor. It does not multiply a generator in the covariant derivative, it has no coupling, and no field in this model transforms under it. It records that the matter comes in two copies, and that is all it does in this article.
-
-What the two copies are. They are the two chiralities of the sixteen, each a doublon of the quartet:
-
-$$
-\mathbf{16}=\underbrace{\mathbf 4\otimes\mathbf 2}_{\text{two copies of the quartet}}\oplus\underbrace{\bar{\mathbf4}\otimes\mathbf 2}_{\text{two copies of its conjugate}} .
-$$
-
-The neutrino is not added. The lepton line of the conjugate quartet, at $B-L=+1$, is the right-handed neutrino's slot. The moment the lepton is one of the four lines, the fourth component of the $\bar{\mathbf4}$ is forced, and it is a neutrino. That is forced by the four lines alone.
-
-**The anomaly, by counting.** Under $\mathrm{SU}(4)$ alone the content is
-
-$$
-2\cdot\mathbf 4\ \oplus\ 2\cdot\bar{\mathbf4},
-$$
-
-two quartets and two antiquartets. The cubic index is $+1$ on the $\mathbf4$ and $-1$ on the $\bar{\mathbf4}$, so the $\mathrm{SU}(4)^3$ triangle coefficient is
-
-$$
-2(+1)+2(-1)=0 .
-$$
-
-Zero by pairing, not by a numerical accident. The spectrum is vector-like in pairs, so the anomaly cancels identically — and so does every mixed coefficient, because there is only one factor and nothing to mix with.
-
-The cancellation here costs no trace computation, because the spectrum is vector-like in pairs. The three hypercharge traces are conditions elsewhere: hypercharge and the weak factors enter at $M_{\mathrm{VR}}$, and $\operatorname{tr}Y=0$, $\operatorname{tr}Y^{3}=0$ and the even doublet count become conditions on the spectrum below that scale.
-
-One remark, kept because it is a real computation. The left-handed quartet gave $\operatorname{tr}Y^{3}=-\tfrac29$, computed as
-
-$$
-6\cdot\Bigl(\tfrac16\Bigr)^{3}+2\cdot\Bigl(-\tfrac12\Bigr)^{3}=\tfrac{1}{36}-\tfrac14=-\tfrac29 ,
-$$
-
-and its conjugate gave $+\tfrac29$ with the signs reversed, so the sum vanished. The cancellation was between a representation and its own conjugate — which is exactly the pairing that now makes the $\mathrm{SU}(4)$ anomaly vanish by counting. The same structural fact, read on a smaller group.
+zero by pairing and not by a numerical accident. Every mixed coefficient vanishes for the same reason: there is one factor and nothing to mix with. No trace is computed, because none is needed — a module beside its own conjugate makes the cancellation structural.
 
 ## One Covariant Derivative
 
@@ -264,9 +203,9 @@ Three different strengths, and the difference has to be stated or the article ov
 | $\mathrm{SU}(4)$ | the unitary group of the carrier | derived, given the carrier |
 | the split $\mathbf 4=\mathbf 1\oplus\mathbf 3$ | $\mathbb C e_t\oplus B_V$ | derived, and the only canonical one |
 | the identification with the quark–lepton quartet | — | declared, (A) |
-| the sixteen | two copies of $\mathbf4$ and of $\bar{\mathbf4}$ | declared content, vector-like by construction |
-| the copy index | — | declared, and not made local here |
-| chirality | the copy index | declared |
+| the eight | $\mathbf4\oplus\bar{\mathbf4}$, forced by the cancellation of the cubic anomaly | derived, given that the fermions are in the quartet |
+| the four Dirac fields | pairing each $\mathbf4$ with a $\bar{\mathbf4}$ | derived, given the eight |
+| the identification of the four lines with observed states | — | declared |
 | any equality of couplings | — | not applicable: one coupling |
 
 The criterion of legitimacy, restated. The corpus once carried an implicit test: a symmetry group is legitimate only if its generators are elements of the algebra, $X\in\mathbb B$. That test is wrong and it has to go, because $\mathfrak{su}(3)$ and $\mathfrak{su}(4)$ live in the endomorphisms of $\mathbb B$ and never in $\mathbb B$.
@@ -365,17 +304,17 @@ so $\mathfrak{k}_R$ is broken at $M_{\mathrm{VR}}$, and its three directions are
 
 Under one group the statement gets simpler and stronger.
 
-What a chiral connection theory needs. A connection action that distinguishes left from right at the level of the *coupling* — an action of the group on one copy of the matter and not on its conjugate.
+What a chiral connection theory needs. A connection action that distinguishes a module from its conjugate at the level of the *coupling* — an action on one and not on the other.
 
-**What this model has.** One copy index, not made local, and one coupling multiplying the fifteen. The local content is $2\cdot\mathbf4\oplus2\cdot\bar{\mathbf4}$, vector-like in pairs. A vector-like local sector has no chiral connection coupling at all, and therefore:
+**What this model has.** One coupling multiplying the fifteen, and a content that is a module beside its own conjugate. A sector built that way has no chiral connection coupling at all, and therefore:
 
-> The model is not chiral where the symmetry acts. This is not a caveat about a representation; it is a property of the model, proved by the same count that makes its anomaly vanish.
+> The model is not chiral where the symmetry acts. This is not a caveat about a representation; it is a property of the model, proved by the same pairing that makes its anomaly vanish.
 
-**Where the chirality is.** Nowhere in this article, and the article says so. The copy index is a label the group does not see. A single $\mathrm{SU}(2)$ acting on it would not change that, because $\mathbf2\simeq\bar{\mathbf2}$ and $(\mathbf4,\mathbf2)\oplus(\bar{\mathbf4},\mathbf2)$ is its own conjugate — the count $2\cdot4\oplus2\cdot\bar4$ is vector-like under any group that acts on the copy index the same way in both terms. A chiral content needs the two copies acted on by two different factors, $(\mathbf4,\mathbf2,\mathbf1)\oplus(\bar{\mathbf4},\mathbf1,\mathbf2)$, and that split is a postulate of the restructuring rather than a consequence of this article — [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html) carries it as exactly one postulate and names it.
+**Where the chirality is.** Nowhere in this article, and the article says so. The reason is structural rather than bookkeeping: the content is $\mathbf4\oplus\bar{\mathbf4}$, which is real, and a real content admits a mass for each Dirac field and no coupling that could tell the two halves apart. Nothing has to be declared to make this true and nothing can be declared to make it false.
 
-What would count as the algebra supplying chirality. A one-sided action of the algebra on a chiral spinor module. That remains the corpus's open problem, unchanged, and it is not solved here. What has changed is that the model no longer pretends to have the answer in a representation: it declares the copy index, and the declaration is honest because the index is visible.
+What would count as the algebra supplying chirality. A one-sided action of the algebra on a chiral spinor module, so that the coupling sees a module and not its conjugate. That remains the corpus's open problem, unchanged, and it is not solved here.
 
-**What is refused.** Writing the sixteen as a single multiplet of a larger group and calling the chirality derived, when the multiplet is real. **A real multiplet cannot be chiral**, and the sixteen becomes chiral only when the copy index splits into two separately local factors.
+**What is refused.** Writing the content as a single multiplet of a larger group and calling the chirality derived when the multiplet is real. **A real multiplet cannot be chiral**, and eight states in $\mathbf4\oplus\bar{\mathbf4}$ are as real as a content gets.
 
 ## The Checks
 
@@ -384,20 +323,16 @@ What would count as the algebra supplying chirality. A one-sided action of the a
 | the dimension | arrays: $6$ pairs $\times\,2+3$ diagonals | $15$ |
 | the cells | $4\times4$ minus the trace | $1+15$ |
 | the algebra is simple | Lie closure of each single generator | $15$ of $15$, all fifteen |
-| the eight is a degeneration | rank of the orbit at $v_t=0$ | $2$, against $3$ elsewhere |
-| the degenerate orbit is $\mathfrak{su}(3)$ | $(0,-2,1,1)$ and permutations | sum $0$, rank $2$ |
-| the eight has no symmetric frame | $S_3$-fixed directions, $15$ against $8$ | $4$ against $1$ |
-| the characters | $S_3$ on $15$ and on $8$, at (id, cycle, swap) | $(15,0,3)$ and $(8,-1,0)$ |
 | the masses, by array | $2v^{2}[D,[D,\cdot\,]]$ on each of the fifteen | $32v^{2}$ on six, $0$ on nine |
 | the frame's own norms | $\operatorname{tr}((iM_{j})^{\dagger}iM_{j})$ | $2$ on all three |
 | the Gram of the frame | $\operatorname{tr}(M_{j}M_{k})$ | $2$ diagonal, $+1$ off it |
 | the orthogonal frame | $\operatorname{tr}(A_{j}A_{k})$, $A_{j}=\sum_k M_k-2M_j$ | $4\delta_{jk}$ |
 | the six heavy directions | $[D,E_{ta}]=\mp4E_{ta}$ | they move $e_t$ |
 | the rank | maximal torus of $\mathfrak{su}(4)$ | $3$ |
-| the matter content | $(4\otimes2)\oplus(\bar4\otimes2)$ | $8+8=16$ |
-| the $\mathrm{SU}(4)$ content | two quartets, two antiquartets | vector-like |
-| the $\mathrm{SU}(4)^3$ index | $2(+1)+2(-1)$ | $0$ |
-| the classical trace check | $\operatorname{tr}Y^{3}$ left, right | $-\tfrac29,+\tfrac29$, sum $0$ |
+| the matter content | $\mathbf4\oplus\bar{\mathbf4}$ | $4+4=8$ |
+| a single quartet | cubic index $+1$, nothing to cancel it | anomalous, so the conjugate is required |
+| the $\mathrm{SU}(4)^3$ index | $1(+1)+1(-1)$ | $0$ |
+| Weyl against Dirac | two Weyl fields per Dirac field | $8\to4$ |
 | the mixed anomaly | one factor, nothing to mix with | absent |
 | the commutant | $8\to4\to3$ | $\mathfrak{su}(2)$ |
 | $\mathfrak{so}(4)$ inside the fifteen | $\operatorname{span}\{A_{ab}\}$ | $\dim6$, rank $2$, closed |
@@ -409,11 +344,9 @@ What would count as the algebra supplying chirality. A one-sided action of the a
 
 A subalgebra is not a factor. $\mathfrak{so}(4)$ is six real dimensions inside the fifteen; a factor would be a group multiplying the fields. Rank three against rank five is the difference (*The Real $\mathfrak{so}(4)$*).
 
-A degeneration is not a decomposition. The fifteen are twelve planes and three diagonals, and the eight is the value $v_t=0$ of the diagonal frame's parameter, where the rank drops from three to two and the frame stops being a frame (*The Eight Is a Degeneration, Not a Piece*).
+An octet is not a piece. $\mathfrak{su}(4)$ is simple, so the adjoint has no invariant subspace, no proper ideal and no factor; the octet is not a part of the fifteen set aside but the algebra of the rung below, $\mathrm{SU}(3)=\mathrm{Stab}_{\mathrm{SU}(4)}(\mathbb C e_t)$, which the vacuum supplies at $M_{\mathrm{VR}}$ (*The Symmetry Group SU(3)*).
 
-A subalgebra is not a factor. The eight is closed under brackets and is a genuine subalgebra, and that is exactly why it cannot be used as a factor: the algebra is simple, so no subalgebra of it is invariant (*The Eight Is a Degeneration, Not a Piece*).
-
-The copy index is not a group factor. It labels two copies of the quartet and carries no coupling; it becomes a factor only at the restructuring, and the split of that factor into two weak factors is the restructuring's postulate and not this article's (*The Sixteen*, *The Chiral Wall*).
+A conjugate is not a second copy. The $\bar{\mathbf4}$ is a module with its own indices and charges, and the antiparticles live in it. It doubles the state count because it is a different module, not because a label was attached to the quartet.
 
 Vector-like is not a defect. It is why the anomaly vanishes by counting, and it is why the model has no chiral connection coupling — the second being what the restructuring to $M_{\mathrm{VR}}$ exists to fix (*The Chiral Wall*).
 
@@ -425,9 +358,9 @@ A theorem about another group is not evidence about this one. The Boyle–Farnsw
 
 **One group.** $\mathrm{SU}(4)$, fifteen real dimensions, rank three, one connection coupling. No product, no second factor, and no rank five anywhere above $M_{\mathrm{VR}}$ — the four factors and the rank five are what the vacuum leaves at that scale, and they are not a piece of this group.
 
-The count is fifteen, and the construction is not a sum. Twelve plane arrays and three diagonals, from six pairs of indices and one trace removed; or sixteen cells minus the trace. There is no eight in the construction and no eight in the algebra: the fifteen are one simple adjoint, and the eight is a degeneration that appears only when a line of $\mathbb C^4$ is deleted. The symmetric frame is three diagonals permuted by $S_3$, summing to $D$, and the eight cannot repeat it because it has no fourth line to absorb the trace.
+The count is fifteen, and the construction is not a sum. Twelve plane arrays and three diagonals, from six pairs of indices and one trace removed; or sixteen cells minus the trace. There is no eight in the construction and no eight in the algebra: the fifteen are one simple adjoint, and the octet is the algebra of the rung below, not a piece of this one. The symmetric frame is three diagonals permuted by $S_3$, summing to $D$.
 
-The sixteen is $2\cdot\mathbf4\oplus2\cdot\bar{\mathbf4}$ — two copies of the quartet and two of its conjugate, with the copy index as a label. Vector-like in pairs, so the anomaly cancels by counting rather than by three traces, and the model is not chiral where the symmetry acts.
+The matter is $\mathbf4\oplus\bar{\mathbf4}$ — the quartet and its conjugate, eight Weyl fields, four Dirac fermions. The conjugate is required because a single quartet is anomalous, and the anomaly then cancels by pairing rather than by a trace. No second index, no multiplicity, and no factor: the group supplies one quartet and no further slot.
 
 The fifteen already contains a real $\mathfrak{so}(4)$ of six dimensions and rank two, spanned by the six antisymmetric planes and equal to $\mathfrak k_L\oplus\mathfrak k_R$. It is the subalgebra that looks like two weak factors and is not. It is a subalgebra, not a factor, and the condensate puts $32v^{2}$ on three of its planes and $0$ on the other three — which is why the six arrays are not the weak bosons.
 
@@ -442,8 +375,7 @@ The ceiling on a commuting group is $\mathrm{SU}(2)$, by the commutant count $8\
 | $G=\mathrm{SU}(4)$ | the group, acting on the four-dimensional complex carrier |
 | $\mathfrak m$ | the six that move the lepton line, $\mathbf3_{+4/3}\oplus\bar{\mathbf3}_{-4/3}$ |
 | $iD$ | $\operatorname{diag}(-3i,i,i,i)$, the abelian direction and the restructuring's vacuum |
-| $\mathbf{16}$ | the matter content, $\mathbf4\otimes\mathbf2\oplus\bar{\mathbf4}\otimes\mathbf2$ |
-| the copy index | the two-dimensional label on the quartet; not made local here |
+| the matter | eight Weyl fields, $\mathbf4\oplus\bar{\mathbf4}$, four Dirac fermions |
 | $\mathfrak k_L,\mathfrak k_R$ | the two commuting triples from the two-sided action |
 | $\mathfrak{so}(4)$ | $\mathfrak k_L\oplus\mathfrak k_R=\operatorname{span}\{A_{ab}\}$, six real dimensions inside the fifteen |
 | $A_{ab},iS_{ab}$ | the real antisymmetric and imaginary symmetric plane arrays |
@@ -458,3 +390,5 @@ The ceiling on a commuting group is $\mathrm{SU}(2)$, by the commutant count $8\
 - [Charge Quantisation From the Fourth Line: One Trace, One Third](charge-quantisation-from-the-fourth-line-one-trace-one-third.html). Why the corner is forced and the charges are in thirds.
 - [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). What the restructuring does to the fifteen.
 - [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html). Why the six arrays are not a factor, and what is.
+- [The Symmetry Group SU(3) of the Strong Force](the-symmetry-group-su3-of-the-strong-force.html). The octet as the stabiliser of a line, and why it is the algebra of the rung below rather than a piece of the fifteen.
+- [The Symmetric Diagonal Frame of the Fifteen](the-symmetric-diagonal-frame-of-the-fifteen.html). The three-diagonal frame, its $S_3$ action, and why the octet cannot carry it.

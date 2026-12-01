@@ -25,7 +25,7 @@ What *one* does not mean. One force is not one parameter. The scalar's six coeff
 
 ## The Display, and What *One* Means in It
 
-The action in one display. With $Ξ$ the scalar and $\xi_f$ the sixteen Weyl fields,
+The action in one display. With $Ξ$ the scalar and $\xi_f$ the eight Weyl fields,
 
 $$
 \mathcal{L}
@@ -310,7 +310,7 @@ Two senses of residual, and only one applies. The strong group is a residual in 
 
 ## Further Reading
 
-- [The Primordial Model: Four Lines, Fifteen Generators, One Declaration of Rank Three](the-primordial-model-four-lines-fifteen-generators-one-declaration.html). The carrier, the declaration and the content.
+- [The Primordial Model: Four Lines, Fifteen Generators, One Declaration](the-primordial-model-four-lines-fifteen-generators-one-declaration.html). The carrier, the declaration and the content.
 - [The Lagrangian and the Primordial Model](the-lagrangian-and-the-primordial-model.html). The display, its variation, and the statement that it is a transcription.
 - [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). The adjoint spectrum, the kernel and the sextet.
 - [The Centraliser, the Complement, and the Index](the-centraliser-the-complement-and-the-index-dimension-and-rank.html). The three words *survives*, *breaks* and *arrives*.

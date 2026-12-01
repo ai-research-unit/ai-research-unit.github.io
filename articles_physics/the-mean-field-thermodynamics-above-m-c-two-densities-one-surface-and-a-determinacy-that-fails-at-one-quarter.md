@@ -17,7 +17,7 @@ Two statements and one comparison. The state space is two-dimensional at leading
 
 **The article's thesis.** This is the one corner whose object is already a thermodynamic potential, so the closure's three tests are *statements about a function* rather than constructions: consistency is its differentiability, integrability its existence, and determinacy the one that fails, in a way the master section calls content rather than defect.
 
-**The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, $N=4$, sixteen scalars, fifteen massless connections, sixteen Weyl fields. The identification $N=4$ is the corner's modelling choice and is named as one.
+**The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, $N=4$, sixteen scalars, fifteen massless connections, eight Weyl fields. The identification $N=4$ is the corner's modelling choice and is named as one.
 
 **Position.** Sixth article above VR: [the action](the-mean-field-action-above-m-c-one-quarter-two-invariants-and-the-effective-potential-at-large-n.html) writes $V/N$, [the gap equation](the-mean-field-gap-equation-above-m-c-a-trivial-saddle-by-symmetry-and-two-self-energies-at-order-one-over-n.html) solves it, [the fluid](the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill.html) gives the gas, and this one reads the closure.
 

@@ -17,7 +17,7 @@ $$
 S_E\ge\frac{2\pi}{\alpha_4}|n|,
 $$
 
-with equality on (anti-)self-dual fields. The weight is $e^{-2\pi/\alpha_4}$: $9.0\times10^{-48}$ at $M_X$ and $4.2\times10^{-166}$ at $M_P$; the prefactor $(2\pi/\alpha_4)^8$ is $1.9\times10^{16}$ and $4.4\times10^{20}$, so the contribution is $1.7\times10^{-31}$ and $1.8\times10^{-145}$.
+with equality on (anti-)self-dual fields. The weight is $e^{-2\pi/\alpha_4}$: $9.0\times10^{-48}$ at $M_X$ and $3.7\times10^{-203}$ at $M_P$; the prefactor $(2\pi/\alpha_4)^8$ is $1.9\times10^{16}$ and $2.2\times10^{21}$, so the contribution is $1.7\times10^{-31}$ and $8.3\times10^{-182}$.
 
 The sixteen moduli split $4+1+11$, with $N=4$: the eleven orientations are the eight embedding parameters of the coset, $4N-8=8$, plus the instanton's own three rotations — the count is not the coset alone, and a reader who stops at the coset gets it wrong. The moduli are not a condensate: a sum over sectors is not a background, and the corner has no vacuum expectation value.
 
@@ -31,7 +31,7 @@ $$
 
 a sum over sectors, with the running coupling evaluated at the instanton size: $\rho^{-5}$ is the measure of the size, the power of the coupling is the one-loop determinant, and the exponential is the weight.
 
-The running is the loop cut's: this category is the non-perturbative corner of a phase whose loop corrections are refused — the coupling's value falls across the phase ($b_0=26/3>0$), but $\alpha_4(1/\rho)$ at the instanton size is not available, and the measure cannot be written. That is the first reason the apparatus is empty: the object that would make the gas dilute is the object the corner does not have. The diluteness parameter is stated where the fluid is written, and it is not a Feynman rule.
+The running is the loop cut's: this category is the non-perturbative corner of a phase whose loop corrections are refused — the coupling's value falls across the phase ($b_0=34/3>0$), but $\alpha_4(1/\rho)$ at the instanton size is not available, and the measure cannot be written. That is the first reason the apparatus is empty: the object that would make the gas dilute is the object the corner does not have. The diluteness parameter is stated where the fluid is written, and it is not a Feynman rule.
 
 ### 3. The missing sixteen-leg vertex at dimension four
 
@@ -49,7 +49,7 @@ The corner's emptiness is a statement about the coupling: $\alpha_4$ falls, so t
 
 ## Five-Sentence Summary
 
-1. The Euclidean weight is $e^{-2\pi/\alpha_4}$, $9.0\times10^{-48}$ at $M_X$ and $4.2\times10^{-166}$ at $M_P$, with a prefactor that lifts the contribution to $1.7\times10^{-31}$ and $1.8\times10^{-145}$.
+1. The Euclidean weight is $e^{-2\pi/\alpha_4}$, $9.0\times10^{-48}$ at $M_X$ and $3.7\times10^{-203}$ at $M_P$, with a prefactor that lifts the contribution to $1.7\times10^{-31}$ and $8.3\times10^{-182}$.
 2. The sixteen moduli split $4+1+11$, the eleven being eight coset directions plus three internal rotations, and they are parameters rather than a condensate.
 3. The angle rotates away above $M_{\mathrm{VR}}$, so the sector has no $CP$ violation rather than a suppressed one.
 4. A gas would need $\int d\rho/\rho^5$ with the running coupling at $1/\rho$, and that running is exactly what the loop cut refuses.
@@ -63,4 +63,4 @@ The strong-field apparatus is empty twice over — its measure needs a running c
 
 - The checks list, the summary, the notation table and further reading; the position paragraph.
 
-Kept: the boxed pair of requirements; the bound and both weight values; the prefactor and both contributions; the $4+1+11$ split with $4N-8=8$; the not-a-condensate remark; the angle's two removals and the no-$CP$-violation statement; the full measure display with its three readings; $b_0=26/3>0$ and the falling coupling; the diluteness pointer; the dimensional reason; the sixteen-external-fermion argument; the rank-two obstruction; the dimension-twenty-four 't Hooft vertex; the four supplies; and the no-confinement-condensate-$\eta'$-soliton list.
+Kept: the boxed pair of requirements; the bound and both weight values; the prefactor and both contributions; the $4+1+11$ split with $4N-8=8$; the not-a-condensate remark; the angle's two removals and the no-$CP$-violation statement; the full measure display with its three readings; $b_0=34/3>0$ and the falling coupling; the diluteness pointer; the dimensional reason; the sixteen-external-fermion argument; the rank-two obstruction; the dimension-twenty-four 't Hooft vertex; the four supplies; and the no-confinement-condensate-$\eta'$-soliton list.

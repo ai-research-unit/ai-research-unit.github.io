@@ -46,7 +46,7 @@ $$
 is proportional to $F_{\imath\jmath}F^{\imath\jmath}$ and therefore zero on a configuration with $F=0$ — at the perturbative vacuum the field strength is zero, so the anomaly is zero there, and a nonperturbative condensate with $\langle F^2\rangle\ne0$ would be a separate quantum contribution the corpus does not compute. Its coefficient above VR is the same $b_0$ that makes the force asymptotically free:
 
 $$
-b_0=\frac{26}{3},\qquad \alpha_4(M_{\mathrm{VR}})=0.058,\qquad \frac{b_0\alpha_4}{2\pi}=0.080,
+b_0=\frac{34}{3},\qquad \alpha_4(M_{\mathrm{VR}})=0.058,\qquad \frac{b_0\alpha_4}{2\pi}=0.105,
 $$
 
 against QCD's $0.56$ at a GeV, the coefficient quoted against $\tfrac14F^2$ so that the two forms differ by exactly that factor of four and nothing else, with no second factor of two hiding in the conversion. The number measures the quantum trace in a configuration with a field strength; it is not the trace of the vacuum.
@@ -64,7 +64,7 @@ The vacuum's quantum source is the zero-point sum, over degrees of freedom and n
 | quantum vacuum energy | the zero-point sum | the zero-point sum, not computed |
 | classical vacuum stress | $-V_{\min}\eta_{\imath\jmath}\ne0$ | $\mathbf{0}$ identically |
 | classical trace at the vacuum | $-4V_{\min}>0$ | $0$ |
-| quantum trace at nonzero $F$ | QCD anomaly, $b_0\alpha_s/2\pi=0.56$ at a GeV | $\mathrm{SU}(4)$ anomaly, $0.080$ |
+| quantum trace at nonzero $F$ | QCD anomaly, $b_0\alpha_s/2\pi=0.56$ at a GeV | $\mathrm{SU}(4)$ anomaly, $0.105$ |
 | source at the vacuum | classical $+$ quantum | purely quantum |
 
 The last row is the article, and the vacuum-stress row is why: above VR the classical stress is zero identically, so the vacuum's source is the zero-point sum and nothing else, while below VR the classical stress is nonzero — the phase difference is categorical, a difference in the presence of a classical source. And the sharp difference between the phases is not the trace anomaly against the potential: read that way the comparison sets a quantum trace beside a classical potential, and both phases have an anomaly and both have a potential, the anomaly not being a vacuum source in either. The row says something else: the broken vacuum carries a classical stress and the primordial one carries none.
@@ -87,7 +87,7 @@ The potential is a function of the trace, so every direction in the fifteen is d
 1. The vacuum here is the field-theoretic one, $\langle\Xi\rangle$, a matrix-valued order parameter equal to the zero matrix above $M_{\mathrm{VR}}$ — not the algebraic idempotent and not the Fock vector.
 2. The stress is the frame derivative of the matter action, and at the vacuum it vanishes one term at a time — $D_{\imath}\Xi=0$, $V(0)=0$, $F_{\imath\jmath}=0$, the fermions zero — so it is zero identically and not by cancellation.
 3. The classical trace is the scalar's alone above VR, the gauge part being traceless in four dimensions, and it is zero at the vacuum; the quantum anomaly is proportional to $F_{\imath\jmath}F^{\imath\jmath}$, zero at $F=0$, and so is a quantum trace at nonzero field strength and not a vacuum source.
-4. The vacuum's quantum source is the zero-point sum, with coefficient $b_0\alpha_4/2\pi=0.080$ against QCD's $0.56$ at a GeV for the anomaly, and the corpus computes neither the sum nor its subtraction.
+4. The vacuum's quantum source is the zero-point sum, with coefficient $b_0\alpha_4/2\pi=0.105$ against QCD's $0.56$ at a GeV for the anomaly, and the corpus computes neither the sum nor its subtraction.
 5. The categorical difference between the phases is the presence of a classical source — $-\eta_{\imath\jmath}V_{\min}$ below against zero identically above — while the direction $\operatorname{diag}(-3,1,1,1)$ stays latent above VR and becomes physical when $\mu_{\Xi}$ flips sign.
 
 ## One-Sentence Version

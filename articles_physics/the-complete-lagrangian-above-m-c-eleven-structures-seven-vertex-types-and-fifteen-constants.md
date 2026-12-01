@@ -10,10 +10,10 @@
 **The answer.**
 
 $$
-\boxed{\;11\ \text{rows},\quad 7\ \text{types},\quad 15=1+2+4+8,\quad 19=11+6+1+1.\;}
+\boxed{\;11\ \text{rows},\quad 7\ \text{types},\quad 10=1+2+4+3,\quad 19=11+6+1+1.\;}
 $$
 
-Eleven rows with nonzero coefficients, seven interaction types, fifteen constants, and three items outside the row count.
+Eleven rows with nonzero coefficients, seven interaction types, ten constants, and three items outside the row count.
 
 "Complete" means complete at dimension four, for the content of §*The Assembly*, with the six scalar coefficients as declared in [the boundary](the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four.html) and no bare fermion mass. The tower above dimension four, and the general potential with its cubics restored, are outside this article; both are named at the end.
 
@@ -31,7 +31,7 @@ $$
 \begin{aligned}
 \mathcal{L}={}&
 \underbrace{-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}}_{1}
-\underbrace{{}+\sum_{f=1}^{16}\bar\xi_{f}\bigl(-i{\textstyle\sum_{\imath}}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi_{f}}_{2}
+\underbrace{{}+\sum_{f=1}^{8}\bar\xi_{f}\bigl(-i{\textstyle\sum_{\imath}}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi_{f}}_{2}
 \underbrace{{}+\operatorname{tr}\bigl(D_{\imath}\Xi\bigr)^{\dagger}\bigl(D_{\imath}\Xi\bigr)}_{3}\\[3pt]
 &{}\underbrace{{}-\mu_{\Xi}\operatorname{tr}\Xi^{2}}_{4}
 \underbrace{{}-\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)^{2}}_{5}
@@ -54,7 +54,7 @@ The last line is not among the eleven. Its first two terms are rows the group do
 The covariant derivatives are two, and both carry the one coupling.
 
 $$
-D_{\imath}\xi_{f}=\partial_{\imath}\xi_{f}-ig_{4}\sum_{a}A_{a,\imath}\,\bigl(t_{a}\otimes\mathbb1_{2}\bigr)\xi_{f},
+D_{\imath}\xi_{f}=\partial_{\imath}\xi_{f}-ig_{4}\sum_{a}A_{a,\imath}\,t_{a}\xi_{f},
 \qquad
 D_{\imath}\Xi=\partial_{\imath}\Xi-ig_{4}\sum_{a}A_{a,\imath}\bigl[t_{a},\Xi\bigr].
 $$
@@ -161,7 +161,7 @@ No term above dimension four. No $F^{3}$, no Pauli term, no four-fermion term. T
 
 ## Summary
 
-Eleven rows, seven interaction types, fifteen constants, and two gauge rows the group does not act on. One coupling reaches five of the seven types because the covariant derivative sits in all three kinetic terms; the quartics and the Yukawa matrices are the reverse, four and eight constants behind one shape each, with the two masses on the two-point vertices and not on the four-point one.
+Eleven rows, seven interaction types, ten constants, and two gauge rows the group does not act on. One coupling reaches five of the seven types because the covariant derivative sits in all three kinetic terms; the quartics and the Yukawa matrices are the reverse, four and eight constants behind one shape each, with the two masses on the two-point vertices and not on the four-point one.
 
 The closure is nineteen candidates against nineteen rows — $11+6+1+1$ against $11+6+2$ — **and the audit is a union.** The controls are $\theta_{4}$, which reaches no vertex because its structure is a total derivative, and the ghost, which reaches a vertex that belongs to the gauge-fixing row.
 
@@ -175,7 +175,7 @@ The expression is complete at dimension four and silent above it. What it does n
 | $t_{a}$ | the fifteen generators, $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ |
 | $g_{4}$ | the one coupling, in rows $1$, $2$, $3$ |
 | $\Xi$, $\Xi_{0}$ | the Hermitian $4\times4$ scalar and its traceless part |
-| $\xi_{f}$ | the sixteen Weyl fields; $\alpha$ the copy index |
+| $\xi_{f}$ | the eight Weyl fields, $f=1,\dots,8$ |
 | $y$, $y'$ | the traceless and trace Yukawa matrices |
 | $\zeta$ | the gauge parameter of $\mathcal{L}_{\mathrm{gf}}$ |
 | $\theta_{4}$ | the vacuum angle, a parameter with no row |

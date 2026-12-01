@@ -12,7 +12,7 @@
 | row | piece | coefficient | propagates | real components |
 |---|---|---|---|---|
 | $1$ | $-\tfrac14\sum_aF_aF_a$ | $\tfrac14$ | fifteen vectors | $30$ |
-| $2$ | $+\sum_f\bar\xi\,(-i\sum\varepsilon\gamma D)\xi$ | $1$ | sixteen Weyl fields | $32$ |
+| $2$ | $+\sum_f\bar\xi\,(-i\sum\varepsilon\gamma D)\xi$ | $1$ | eight Weyl fields | $32$ |
 | $3$ | $+\operatorname{tr}(D\Xi)^{\dagger}(D\Xi)$ | $1$ | one Hermitian matrix | $16$ |
 
 One coupling sits in all three, because the covariant derivative sits in rows $2$ and $3$ and the curvature is the derivative of the connection in row $1$ — so the free parts already contain every interaction of the category that carries a derivative. And "free" here means the quadratic piece of a row, the part that produces a propagator and no vertex: rows $1$ and $3$ also make the $AAA$, $AAAA$, $A\Xi\Xi$ and $AA\Xi\Xi$ vertices, which this article does not read. Above $M_{\mathrm{VR}}$ there is no vacuum, so no field has a mass and "free" means kinetic — a free part with a mass term in it is a broken-phase object.
@@ -38,7 +38,7 @@ What the row does not carry: no mass, since $\operatorname{tr}\sum_\mu\varepsilo
 A fermion has no $\tfrac12$ because it has no real component to halve: a real scalar needs $\tfrac12(\partial\xi)^2$ so that its conjugate momentum is $\dot\xi$, while a Grassmann field's kinetic term already carries the right coefficient at $1$.
 
 $$
--\sum_{f=1}^{16}\xi_f^{\dagger}\,i\sum_{\imath}\varepsilon_{\imath}\sigma_{\imath}D_{\imath}\,\xi_f,\qquad D_{\imath}\xi_f=\partial_{\imath}\xi_f-ig_4A_{a,\imath}\bigl(t_a\otimes\mathbb{1}_2\bigr)\xi_f,
+-\sum_{f=1}^{8}\xi_f^{\dagger}\,i\sum_{\imath}\varepsilon_{\imath}\sigma_{\imath}D_{\imath}\,\xi_f,\qquad D_{\imath}\xi_f=\partial_{\imath}\xi_f-ig_4A_{a,\imath}\bigl(t_a\otimes\mathbb{1}_2\bigr)\xi_f,
 $$
 
 the coefficient one and the field complex belonging together: a complex field has two real components and a first-order equation, so the $\tfrac12$ a real second-order field needs has nowhere to go. The $-i$ and the weight are the Dirac operator written with its sum out, and the overall sign is a convention and not a second theory — the other sign is reached by $\xi\mapsto\gamma_5\xi$ together with $g_4\mapsto-g_4$, and the free spectrum is $\pm\sqrt{k^2}$ under both — but it fixes the printed sign of the $\bar\xi A\xi$ vertex and of the fermion's term in $j_a$, so no reader should flip it alone. The sixteen are $2\cdot\mathbf4\oplus2\cdot\bar{\mathbf4}$ and the covariant derivative is block-diagonal: the quartet half carries $t_a\otimes\mathbb{1}_2$ and the conjugate half $-t_a^{T}\otimes\mathbb{1}_2$, the minus not a convention — a $\bar{\mathbf4}$ transforms with the transpose-inverse, and a vertex that forgot it would give the $\mathrm{SU}(4)^3$ index $+4$ instead of $0$. The copy index is untouched by every generator: the algebra acts on the quartet index alone, and the commutant of that action is where the family lives. The row carries no mass, no chirality projection, no second structure: a mass is $m\bar\xi\xi$, invariant because the content is vector-like, and it is row $12$ with a zero coefficient.

@@ -1,4 +1,4 @@
-# __The Content Above $M_{\mathrm{VR}}$: Fifteen Connections, Sixteen Weyl Fields and One Hermitian Scalar (simplified)__
+# __The Content Above $M_{\mathrm{VR}}$: Fifteen Connections, Eight Weyl Fields and One Hermitian Scalar (simplified)__
 
 ----> <a href="../articles_physics/the-content-above-m-c-fifteen-connections-sixteen-weyl-fields-and-one-hermitian-scalar.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
@@ -10,10 +10,10 @@
 ### 1. The count, and the absence of a fourth field
 
 $$
-\underbrace{15}_{\text{connections}}+\underbrace{16}_{\text{Weyl fields}}+\underbrace{16}_{4\times4\text{ Hermitian}}=78\ \text{real degrees of freedom},\qquad 30+32+16=78 .
+\underbrace{15}_{\text{connections}}+\underbrace{16}_{\text{Weyl fields}}+\underbrace{16}_{4\times4\text{ Hermitian}}=62\ \text{real degrees of freedom},\qquad 30+16+16=62 .
 $$
 
-One connection in the adjoint of $\mathrm{SU}(4)$, sixteen Weyl fields in two copies of $\mathbf4\oplus\bar{\mathbf4}$, and one Hermitian $4\times4$ matrix — and there is no second scalar, no second connection and no family index, each absence a declaration the census inherits.
+One connection in the adjoint of $\mathrm{SU}(4)$, eight Weyl fields in $\mathbf4\oplus\bar{\mathbf4}$, and one Hermitian $4\times4$ matrix — and there is no second scalar, no second connection and no family index, each absence a declaration the census inherits.
 
 ### 2. The connection: fifteen, one coupling, massless by theorem
 
@@ -23,18 +23,18 @@ $$
 
 Fifteen and not sixteen, the adjoint of $\mathrm{SU}(4)$ being $\mathbf{15}$ because the group has rank three and $4^2-1=15$; the generators are Hermitian and traceless in the normalisation every trace in the category uses. The connection is one field and not fifteen forces: a local symmetry has one coupling per simple factor, $\mathrm{SU}(4)$ has one factor, so one $g_4$ multiplies all fifteen and the fifteen directions differ by what they act on, not by what they cost. Masslessness is forced here, unlike the fermions: the term $m^2\operatorname{tr}\sum_{\imath}\varepsilon_{\imath}A_{\imath}A_{\imath}$ is a Lorentz scalar of dimension two and is not invariant under the local transformation — with $A_{\imath}\to UA_{\imath}U^{\dagger}+(i/g_4)U\partial_{\imath}U^{\dagger}$ the shift contributes a piece linear in $A$ that no quadratic term can cancel — so the vector mass is forbidden by local invariance and not declined by the author. Two polarisations each give $15\times2=30$.
 
-### 3. The sixteen Weyl fields: thirty-two states and no conserved charge
+### 3. The eight Weyl fields: sixteen states and no conserved charge
 
 | representation | Weyl fields | states |
 |---|---|---|
-| $\mathbf4$ | $2$ per copy value | $8$ |
-| $\bar{\mathbf4}$ | $2$ per copy value | $8$ |
-| total | $\mathbf{16}$ | $\mathbf{32}$ |
+| $\mathbf4$ | $4$ | $8$ |
+| $\bar{\mathbf4}$ | $4$ | $8$ |
+| total | $\mathbf{8}$ | $\mathbf{16}$ |
 
-The "two per copy value" is the whole subtlety: the copy index $\alpha=1,2$ is a two-valued degeneracy and not a family label — it is the index the Yukawa matrix lives on and a commutant of the gauge action, so no generator sees it. The pair $\mathbf4\oplus\bar{\mathbf4}$ is what makes a Dirac mass possible at all, since a mass needs a left-handed and a right-handed field of the same charge and the content supplies them — so the absent fermion mass is a choice and not a prohibition, which is the one place this phase differs in kind from the Standard Model's. And the currents are vector currents whose ordinary divergence does not vanish:
+There is no second value to count: each Weyl field has two states and nothing else, so the quartet contributes eight and the conjugate eight. A two-valued copy index is what the doubling writes at $M_{\mathrm{VR}}$, and it is not in this phase. The pair $\mathbf4\oplus\bar{\mathbf4}$ is what makes a Dirac mass possible at all, since a mass needs a left-handed and a right-handed field of the same charge and the content supplies them — so the absent fermion mass is a choice and not a prohibition, which is the one place this phase differs in kind from the Standard Model's. And the currents are vector currents whose ordinary divergence does not vanish:
 
 $$
-j_{\xi,a,\imath}=\sum_{f=1}^{16}\bar\xi_f\gamma_{\imath}t_a\xi_f,\qquad \sum_{\imath}\varepsilon_{\imath}\partial_{\imath}j_{\xi,a,\imath}\ne0,\qquad \sum_{\imath}\varepsilon_{\imath}D_{\imath}j_{\xi,a,\imath}=0,
+j_{\xi,a,\imath}=\sum_{f=1}^{8}\bar\xi_f\gamma_{\imath}t_a\xi_f,\qquad \sum_{\imath}\varepsilon_{\imath}\partial_{\imath}j_{\xi,a,\imath}\ne0,\qquad \sum_{\imath}\varepsilon_{\imath}D_{\imath}j_{\xi,a,\imath}=0,
 $$
 
 so no conserved charge exists in this phase, the corpus's conserved charges being properties of the residual group below $M_{\mathrm{VR}}$.
@@ -64,15 +64,15 @@ Fifteen connections enter the $AAA$ and $AAAA$ vertices and the $80$ brackets; s
 
 ## Five-Sentence Summary
 
-1. Three fields give seventy-eight real degrees of freedom: fifteen connections at two polarisations each, sixteen Weyl fields at two helicities each, and sixteen scalar components.
+1. Three fields give sixty-two real degrees of freedom: fifteen connections at two polarisations each, eight Weyl fields at two helicities each, and sixteen scalar components.
 2. The fifteen are the adjoint of one simple factor, so one coupling multiplies all of them, and their mass is forbidden rather than declined, because no dimension-two invariant exists in the adjoint.
-3. The sixteen Weyl fields are two copies of $\mathbf4\oplus\bar{\mathbf4}$ with a copy index no generator sees, and they make a Dirac mass possible — so the missing fermion mass is a choice, and the vector currents ensure no conserved charge exists here.
+3. The eight Weyl fields are $\mathbf4\oplus\bar{\mathbf4}$, and they make a Dirac mass possible — so the missing fermion mass is a choice, and the vector currents ensure no conserved charge exists here.
 4. The scalar is a Hermitian $4\times4$ with sixteen real components in $\mathbf{15}\oplus\mathbf1$, whose trace mode is the one a field redefinition rescales and whose eleven monomials are why the census is not shorter than the broken phase's.
 5. Vector mass forbidden, fermion mass declined, scalar mass permitted twice, gravity absent — and the only dimensionful constants are $\mu_{\Xi}$ and $\mu_s$, with no vacuum expectation value above $M_{\mathrm{VR}}$.
 
 ## One-Sentence Version
 
-Fifteen connections, sixteen Weyl fields and one Hermitian scalar give seventy-eight degrees of freedom, one coupling and two masses, with the vector mass forbidden, the fermion mass merely declined and no condensate anywhere.
+Fifteen connections, eight Weyl fields and one Hermitian scalar give sixty-two degrees of freedom, one coupling and two masses, with the vector mass forbidden, the fermion mass merely declined and no condensate anywhere.
 
 ## What This Simplification Omits
 

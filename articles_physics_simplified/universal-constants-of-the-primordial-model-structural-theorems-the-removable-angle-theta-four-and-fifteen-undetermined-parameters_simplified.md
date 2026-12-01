@@ -11,7 +11,7 @@
 
 A number earns the name universal constant here only if it passes two checks: invariance — it must not be changeable without changing the theory, so that no Lagrangian, vacuum, coefficient or convention moves it — and reportability — a measurement must be able to return it, at least in principle. A number a field redefinition removes fails the first; a number only a normalisation produces fails the second. Most candidates fail one or the other, and the failures are the substance of the article.
 
-And the phase decides which objects exist: above $M_{\mathrm{VR}}$ the group is $\mathrm{SU}(4)$, the fifteen connections are massless, no direction of the carrier is distinguished, and the sixteen Weyl fields are massless; the direction $D=\operatorname{diag}(-3,1,1,1)$, the spectrum $0^9\oplus(\pm4i)^3$, the sextet mass $M_X^2=16g_4^2v_C^2$, the rank chain $3\to5\to4\to3$ and the charge $Q=\pm\tfrac23$ all presuppose a condensate and are absent here — a number that exists only after a condensate cannot be measured before one forms.
+And the phase decides which objects exist: above $M_{\mathrm{VR}}$ the group is $\mathrm{SU}(4)$, the fifteen connections are massless, no direction of the carrier is distinguished, and the eight Weyl fields are massless; the direction $D=\operatorname{diag}(-3,1,1,1)$, the spectrum $0^9\oplus(\pm4i)^3$, the sextet mass $M_X^2=16g_4^2v_C^2$, the rank chain $3\to5\to4\to3$ and the charge $Q=\pm\tfrac23$ all presuppose a condensate and are absent here — a number that exists only after a condensate cannot be measured before one forms.
 
 ### 2. The theorems: the dimension and the rank
 
@@ -71,10 +71,10 @@ One coupling and not fifteen, because $\mathrm{SU}(4)$ is one simple factor and 
 One coupling with an imported boundary condition: it is matched to the measured strong coupling at the matching scale,
 
 $$
-\alpha_4(M_X)=\alpha_s(M_X)=0.0581,\qquad b_0=\tfrac{26}{3}=8.667,\qquad \alpha_4(M_P)=0.0165,
+\alpha_4(M_X)=\alpha_s(M_X)=0.0581,\qquad b_0=\tfrac{34}{3}=11.333,\qquad \alpha_4(M_P)=0.0135,
 $$
 
-and what the corpus computes is the coefficient, not the value — the coefficient is a property of the content, the value a property of the world. The running is asymptotically free, and the pole the line would reach, $885\ \mathrm{MeV}$, lies far below the restructuring and is therefore outside the theory's claim. None of the constants is derived: a different $\lambda_1$ leaves the same group, the same fifteen directions and the same dimension — which is precisely why these are parameters and the theorems are not.
+and what the corpus computes is the coefficient, not the value — the coefficient is a property of the content, the value a property of the world. The running is asymptotically free, and the pole the line would reach, $17\ \mathrm{GeV}$, lies far below the restructuring and is therefore outside the theory's claim. None of the constants is derived: a different $\lambda_1$ leaves the same group, the same fifteen directions and the same dimension — which is precisely why these are parameters and the theorems are not.
 
 ### 7. The octet is not a piece of the fifteen
 
@@ -96,4 +96,4 @@ Above $M_{\mathrm{VR}}$ the only universal numbers are the theorems fifteen and 
 
 - The phase table of objects above and below, the objections section, the "numerals that are not structures" section, the verdict section, the summary, and the notation table and further reading.
 
-Kept: the two-part test; the phase's exclusions; both theorems with all three partitions, the identity remark and the three reasons; the three normalisations with both conversions; the $\theta_4$ display, its no-row status, the ledger count of seventeen, the period and both action numbers, the axial-anomaly licence and $\bar\theta_4$; the parameters table with the dimensionless count; both Yukawa counts and the tie; the seven sleeping constants; all three forcing arguments with $\alpha_4$, $b_0$, $\alpha_4(M_P)$ and $885\ \mathrm{MeV}$; and both readings of the eight.
+Kept: the two-part test; the phase's exclusions; both theorems with all three partitions, the identity remark and the three reasons; the three normalisations with both conversions; the $\theta_4$ display, its no-row status, the ledger count of seventeen, the period and both action numbers, the axial-anomaly licence and $\bar\theta_4$; the parameters table with the dimensionless count; both Yukawa counts and the tie; the seven sleeping constants; all three forcing arguments with $\alpha_4$, $b_0$, $\alpha_4(M_P)$ and $17\ \mathrm{GeV}$; and both readings of the eight.

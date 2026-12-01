@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The question.** [The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) writes the phase once: eleven rows, seven vertex types, fifteen constants, and a last line of three entries the count excludes — the gauge fixing, its ghosts and the vacuum angle. What is added when that expression is integrated over the four coordinates of the material four-position, and in what sense does the result carry the dimension of action?
+**The question.** [The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) writes the phase once: eleven rows, seven vertex types, ten constants, and a last line of three entries the count excludes — the gauge fixing, its ghosts and the vacuum angle. What is added when that expression is integrated over the four coordinates of the material four-position, and in what sense does the result carry the dimension of action?
 
 **The answer.**
 
@@ -13,7 +13,7 @@ $$
 \boxed{\;S\equiv\frac{1}{c}\int d^{4}r_{\Phi}\;\mathcal L_{\mathrm{PMEFT}}^{(4)},\qquad [S]=\text{action}=\left[\frac{h}{2\pi}\right]=[h]\;}
 $$
 
-Three statements, and the article is their explanation. The integral is linear, so every count of the density survives it: the eleven rows, the seven vertex types and the fifteen constants are counts of the integrand, and not one of them is a count of the integration. The dimension is fixed twice over — by the density, which is an energy per volume, and by the measure, which is four lengths with the conversion $1/c$ beside them — so the product carries the dimension of $h$, the dimension of $\frac{h}{2\pi}$, and the ratio $2\pi S/h$ is a pure number. And the integral is not a convenience: the action is the object that is varied, exponentiated and continued, while the density is only its integrand.
+Three statements, and the article is their explanation. The integral is linear, so every count of the density survives it: the eleven rows, the seven vertex types and the ten constants are counts of the integrand, and not one of them is a count of the integration. The dimension is fixed twice over — by the density, which is an energy per volume, and by the measure, which is four lengths with the conversion $1/c$ beside them — so the product carries the dimension of $h$, the dimension of $\frac{h}{2\pi}$, and the ratio $2\pi S/h$ is a pure number. And the integral is not a convenience: the action is the object that is varied, exponentiated and continued, while the density is only its integrand.
 
 One thing differs from the broken phase's version of this construction, and the difference is in the expression and not in the argument. The broken-phase density is written in unitary gauge and carries neither a fixing nor a ghost, so integrating it adds no row. **This density carries both**, because a phase with no vacuum has no field basis in which they can be dropped. So the expression inside this integral has thirteen rows where the ledger has eleven, and the two extra ones carry one parameter between them and belong to no physical count. §*Boundary Terms, the Vacuum Angle and the Zero of the Action* states why the integral is where that choice becomes unavoidable.
 
@@ -49,7 +49,7 @@ The measure carries no weight at all. $d^{4}r_{\Phi}$ multiplies four real lengt
 
 **The superscript.** $\mathcal L_{\mathrm{PMEFT}}^{(4)}$ is the dimension-four truncation. The $(4)$ is a label and not an exponent: the object is the density, and its dimension is an energy per volume.
 
-**The brackets.** The bracket is read from what stands inside it: $[S]$ is the dimension of the action, $[d^{4}r_{\Phi}]$ the dimension of the measure, and $[X]$ the dimension of a generic quantity $X$. The same bracket over the fields is a functional, $S[Ξ,\xi,\bar\xi,A,c,\bar c]$, and the fields are the density's own: the Hermitian $4\times4$ scalar $Ξ$, the sixteen Weyl fields $\xi_{f}$, the fifteen connections $A_{a,\imath}$ and the fifteen ghost pairs $c_{a}$, $\bar c_{a}$. The two uses are told apart by what stands inside the brackets.
+**The brackets.** The bracket is read from what stands inside it: $[S]$ is the dimension of the action, $[d^{4}r_{\Phi}]$ the dimension of the measure, and $[X]$ the dimension of a generic quantity $X$. The same bracket over the fields is a functional, $S[Ξ,\xi,\bar\xi,A,c,\bar c]$, and the fields are the density's own: the Hermitian $4\times4$ scalar $Ξ$, the eight Weyl fields $\xi_{f}$, the fifteen connections $A_{a,\imath}$ and the fifteen ghost pairs $c_{a}$, $\bar c_{a}$. The two uses are told apart by what stands inside the brackets.
 
 **The region.** $S$ is written over a region $\Omega$ with boundary $\partial\Omega$. When the region is all of spacetime the boundary terms are assumed to fall off; when it is finite they are kept, and §*Boundary Terms, the Vacuum Angle and the Zero of the Action* says what they do.
 
@@ -69,7 +69,7 @@ $$
 \begin{aligned}
 \mathcal{L}_{\mathrm{PMEFT}}^{(4)}={}&
 \underbrace{-\tfrac14\sum_{a}\sum_{\imath}\varepsilon_{\imath}\sum_{\jmath}\varepsilon_{\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}}_{1}
-\underbrace{{}+\sum_{f=1}^{16}\bar\xi_{f}\bigl(-i{\textstyle\sum_{\imath}}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi_{f}}_{2}
+\underbrace{{}+\sum_{f=1}^{8}\bar\xi_{f}\bigl(-i{\textstyle\sum_{\imath}}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi_{f}}_{2}
 \underbrace{{}+\sum_{\imath}\varepsilon_{\imath}\operatorname{tr}\bigl(D_{\imath}Ξ\bigr)^{\dagger}\bigl(D_{\imath}Ξ\bigr)}_{3}\\[3pt]
 &{}\underbrace{{}-\mu_{\Xi}\operatorname{tr}Ξ^{2}}_{4}
 \underbrace{{}-\mu_{s}\bigl(\operatorname{tr}Ξ\bigr)^{2}}_{5}
@@ -343,7 +343,7 @@ The row count is closed under integration. A closed list of eleven rows whose pi
 
 ## Five Checks
 
-**1. The counting check.** Eleven rows in the display, seven vertex types read off them, fifteen constants, and the ladder $19=11+6+1+1$ against the row count $19=11+6+2$. Integrate term by term, and the same numbers come out. Any integration that changed one of them would have to add or remove a term, and linearity forbids both.
+**1. The counting check.** Eleven rows in the display, seven vertex types read off them, ten constants, and the ladder $19=11+6+1+1$ against the row count $19=11+6+2$. Integrate term by term, and the same numbers come out. Any integration that changed one of them would have to add or remove a term, and linearity forbids both.
 
 **2. The dimensional check.** $[\mathcal L]=ML^{-1}T^{-2}$, $[d^{4}r_{\Phi}]=L^{4}$ and $[1/c]=TL^{-1}$, so $[S]=ML^{2}T^{-1}=\left[\frac{h}{2\pi}\right]=[h]$ and the exponent $2\pi S/h$ is a pure number. Read without the $1/c$, the integral is $ML^{3}T^{-2}$: an action times a velocity, an energy times a length, a mass times a velocity squared times a length. If any row totalled three or five the check would fail and the truncation would not be dimension four, which is the same statement the census makes by counting.
 
@@ -351,7 +351,7 @@ The row count is closed under integration. A closed list of eleven rows whose pi
 
 **4. The boundary check.** Two densities that differ by $\sum_{\imath}\varepsilon_{\imath}\frac{\partial V_{\imath}}{\partial r_{\imath}}$ have the same equations of motion and different actions on a bounded region. So the action is the object that carries the boundary data, and the density is not. The vacuum angle is the case where the difference is a parameter: its structure is a total derivative, it is absent as a row, and its integral counts a winding.
 
-**5. The reproduction check.** The action reproduces the density's own results: the eleven rows integrate to the phase's action whose Feynman rules are the seven vertex types, whose parameters are the fifteen, and whose zeroth-order term in the constant of action is the tree-level corner. The fifteen constants reach the seven types by the union $\{g_{4}\}\cup\{\mu_{\Xi},\mu_{s}\}\cup\{\lambda_{1},\dots,\lambda_{4}\}\cup\{y,y'\}=15$, which is what [the audit](the-audit-above-m-c-every-constant-against-every-piece.html) checks, and the integral neither adds a member nor removes one.
+**5. The reproduction check.** The action reproduces the density's own results: the eleven rows integrate to the phase's action whose Feynman rules are the seven vertex types, whose parameters are the fifteen, and whose zeroth-order term in the constant of action is the tree-level corner. The ten constants reach the seven types by the union $\{g_{4}\}\cup\{\mu_{\Xi},\mu_{s}\}\cup\{\lambda_{1},\dots,\lambda_{4}\}\cup\{y,y'\}=15$, which is what [the audit](the-audit-above-m-c-every-constant-against-every-piece.html) checks, and the integral neither adds a member nor removes one.
 
 ## Summary
 
@@ -369,7 +369,7 @@ S\equiv\frac{1}{c}\int d^{4}r_{\Phi}\,\mathcal L,
 ML^{-1}T^{-2}\cdot L^{3}T=ML^{2}T^{-1}.
 $$
 
-The density is the integrand and the action is the integral, and the difference is exactly the density times a four-volume, divided by $c$, over one region. The counts belong to the density: eleven rows, seven vertex types and fifteen constants, with nineteen candidates against nineteen rows. **The dimension belongs to the action**: the action is the quantity quoted in the unit of $h$, the exponent of the path integral is $2\pi S/h$, and the classical limit is $\delta S=0$.
+The density is the integrand and the action is the integral, and the difference is exactly the density times a four-volume, divided by $c$, over one region. The counts belong to the density: eleven rows, seven vertex types and ten constants, with nineteen candidates against nineteen rows. **The dimension belongs to the action**: the action is the quantity quoted in the unit of $h$, the exponent of the path integral is $2\pi S/h$, and the classical limit is $\delta S=0$.
 
 What the integral adds is a functional, a variational principle, a phase and a boundary; what it does not add is a row. It does not remove one either. But the expression it integrates carries two rows the ledger does not, and that is this phase's own feature: a covariant density with no vacuum to furnish a physical basis, so the fixing and its ghosts are written, the one parameter $\zeta$ cancels from every observable, and the eleven stay eleven.
 
@@ -392,7 +392,7 @@ The tower above dimension four adds integrals of operators of dimension $d$ with
 | $\delta_{\imath\jmath}$, $\varepsilon$ | the unit metric, $(1,1,1,1)$, which raises nothing; and the plain weight, $(1,-1,-1,-1)$, a sign vector of the product that rides on a contraction |
 | $c$ | the local speed of light, $TL^{-1}$; the conversion between $r'_{t}$ and $t'$, and the factor in front of the integral |
 | $Ξ$, $Ξ_{0}$ | the Hermitian $4\times4$ scalar, sixteen real components, and its traceless part |
-| $\xi_{f}$, $\xi_{\alpha}$ | the sixteen Weyl fields; $\alpha$ the copy index |
+| $\xi_{f}$, $\xi_{\alpha}$ | the eight Weyl fields; $\alpha$ the copy index |
 | $A_{a,\imath}$, $F_{a,\imath\jmath}$ | the fifteen connections and their curvatures; $t_{a}$ the generators |
 | $g_{4}$ | the one coupling, in rows $1$, $2$ and $3$; $M^{-1/2}L^{-3/2}T$, and $g_{4}\sqrt{\frac{h}{2\pi}c}$ is dimensionless |
 | $\mu_{\Xi}$, $\mu_{s}$ | the two mass coefficients: two powers of mass in the grading, and the wave numbers $mc/h$, $L^{-1}$, in SI |

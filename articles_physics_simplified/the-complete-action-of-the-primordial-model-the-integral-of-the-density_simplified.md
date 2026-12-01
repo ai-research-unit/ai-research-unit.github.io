@@ -102,7 +102,7 @@ The one entry that changes is a dimension, and it changes by the measure: the in
 2. That dimension is the measure's $L^{4}$, the conversion's $TL^{-1}$ and the density's $ML^{-1}T^{-2}$ multiplying out, and without the $1/c$ the integral is an action times the very velocity that would have converted the fourth length into a time.
 3. The integral adds a functional, a variational principle, an exponent for the path integral and boundary data, but no parameter, vertex, field or row.
 4. The vacuum angle survives as a parameter with no row because its structure is a total derivative and its integral counts a winding, $S_{\theta_4}=\frac{h}{2\pi}\theta_4 n$, and it is removable above $M_{\mathrm{VR}}$ only because the fermions are massless and the Yukawa block carries no relative phase, so $\theta_4-\arg\det y$ moves with $\theta_4$ alone.
-5. The fixing and the ghosts sit inside because a path integral over orbits diverges, the tower above dimension four changes the value of $S$ and not its dimension, and every count — eleven rows, seven types, fifteen constants, seventeen parameters, both nineteens — is untouched.
+5. The fixing and the ghosts sit inside because a path integral over orbits diverges, the tower above dimension four changes the value of $S$ and not its dimension, and every count — eleven rows, seven types, ten constants, seventeen parameters, both nineteens — is untouched.
 
 ## One-Sentence Version
 

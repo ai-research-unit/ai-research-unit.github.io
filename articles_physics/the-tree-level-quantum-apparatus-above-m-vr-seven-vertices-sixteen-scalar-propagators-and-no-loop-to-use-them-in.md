@@ -53,7 +53,7 @@ At $\Xi=0$ the spectrum is simple.
 | --- | --- | --- |
 | the fifteen connections | $15$ | $0$ |
 | the fifteen ghosts | $15$ | $0$ |
-| the sixteen Weyl fields | $16$ | $0$ |
+| the eight Weyl fields | $16$ | $0$ |
 | the traceless scalar block | $15$ | $\mu_{\Xi}$ |
 | the scalar trace | $1$ | $\mu_{\Xi}+4\mu_s$ |
 
@@ -67,7 +67,7 @@ The propagators are not used at tree order to close a loop, but they are used to
 
 **No running.** A running coupling needs a loop; the corner sets the loop order to zero, so $g_4$ is a number and $b_0=26/3$ is a statement about the order above it. **The apparatus has no renormalisation-scale dependence**, and a reader looking for the running will not find it in a vertex.
 
-**No width.** A width needs a channel that opens; the sixteen Weyl fields are massless, the cubic scalar is declined, and the only massive states are the scalars, whose sector has no three-point vertex, so no two-body channel opens at tree level. **So no propagator carries a width**, and the tree apparatus is a set of stable lines.
+**No width.** A width needs a channel that opens; the eight Weyl fields are massless, the cubic scalar is declined, and the only massive states are the scalars, whose sector has no three-point vertex, so no two-body channel opens at tree level. **So no propagator carries a width**, and the tree apparatus is a set of stable lines.
 
 **No bound state.** A bound state needs a resummation or a non-perturbative input; the tree corner has neither. The apparatus can describe scattering, and it cannot describe a pole that is not in the Lagrangian.
 

@@ -185,14 +185,14 @@ $$
 proportional to $F_{\imath\jmath}F^{\imath\jmath}$ and therefore zero on a configuration with $F=0$. At the perturbative vacuum the field strength is zero, so the anomaly is zero there; a nonperturbative condensate with $\langle F^{2}\rangle\neq0$ would be a separate quantum contribution, and the corpus does not compute one. The anomaly is a quantum trace at nonzero field strength, not a classical vacuum stress. Its coefficient above VR is the same $b_{0}$ that makes the force asymptotically free:
 
 $$
-b_{0}=\frac{26}{3},\qquad
+b_{0}=\frac{34}{3},\qquad
 \alpha_{4}(M_{\mathrm{VR}})=0.058,\qquad
-\frac{b_{0}\alpha_{4}}{2\pi}=0.080,
+\frac{b_{0}\alpha_{4}}{2\pi}=0.105,
 $$
 
 against QCD's $0.56$ at a GeV. The coefficient is quoted against $\tfrac14F^{2}$, so that the $\beta/(2g_{4})$ form above and the $b_{0}\alpha_{4}/2\pi$ form differ by exactly that factor of four and by nothing else, and no second factor of two is hiding in the conversion: the anomalous dimension enters once, through $\beta$, and the trace is the $F^{2}$ term of one loop. The number is a measure of the quantum trace in a configuration with a field strength; it is not the trace of the vacuum.
 
-The vacuum's quantum source is the zero-point sum. Above VR the content is fifteen gauge fields, sixteen Weyl fields and the sixteen real scalars of $\Xi$; the sum is over degrees of freedom and not over fields, so each bosonic state contributes $+\tfrac12\frac{h}{2\pi}\omega$ and each fermionic state $-\tfrac12\frac{h}{2\pi}\omega$, a massless vector counting two polarizations and a massive one three. The counting sentence is therefore a statement about the content, not about the sum: the corpus does not compute the sum, and it does not fix the subtraction either. [Minimal Coupling and the Total Action with the Primordial Model](minimal-coupling-and-the-total-action-with-the-primordial-model.html) states the open item exactly: above VR the zero-point sum is the whole of the cosmological-constant problem, and no article of the block computes it. That is the sense in which the primordial vacuum's source is purely quantum: the classical term is zero, and the quantum term is the zero-point sum, sign conventions and subtraction included.
+The vacuum's quantum source is the zero-point sum. Above VR the content is fifteen gauge fields, eight Weyl fields and the sixteen real scalars of $\Xi$; the sum is over degrees of freedom and not over fields, so each bosonic state contributes $+\tfrac12\frac{h}{2\pi}\omega$ and each fermionic state $-\tfrac12\frac{h}{2\pi}\omega$, a massless vector counting two polarizations and a massive one three. The counting sentence is therefore a statement about the content, not about the sum: the corpus does not compute the sum, and it does not fix the subtraction either. [Minimal Coupling and the Total Action with the Primordial Model](minimal-coupling-and-the-total-action-with-the-primordial-model.html) states the open item exactly: above VR the zero-point sum is the whole of the cosmological-constant problem, and no article of the block computes it. That is the sense in which the primordial vacuum's source is purely quantum: the classical term is zero, and the quantum term is the zero-point sum, sign conventions and subtraction included.
 
 The trace anomaly is not the zero-point sum. The anomaly is a quantum trace at nonzero $F$; the zero-point sum is a quantum energy at zero $F$. Both are quantum; only the second is a vacuum source. The companion article's prose sometimes runs them together, and the ledger's row is the place to keep them apart.
 
@@ -209,7 +209,7 @@ The comparison that carries the article is a table, and one row in it is the sha
 | quantum vacuum energy | the zero-point sum | the zero-point sum, not computed |
 | classical vacuum stress | $-V_{\min}\eta_{\imath\jmath}\neq0$ | $\mathbf{0}$ identically |
 | classical trace at the vacuum | $-4V_{\min}>0$ | $0$ |
-| quantum trace at nonzero $F$ | QCD anomaly, $b_{0}\alpha_{s}/2\pi=0.56$ at a GeV | $\mathrm{SU}(4)$ anomaly, $b_{0}\alpha_{4}/2\pi=0.080$ |
+| quantum trace at nonzero $F$ | QCD anomaly, $b_{0}\alpha_{s}/2\pi=0.56$ at a GeV | $\mathrm{SU}(4)$ anomaly, $b_{0}\alpha_{4}/2\pi=0.105$ |
 | source at the vacuum | classical $+$ quantum | purely quantum |
 
 The last row is the article, and the vacuum-stress row is why. Above VR the classical stress is zero identically, so the vacuum's source is the zero-point sum and nothing else. Below VR the classical stress is nonzero, so the vacuum's source has a classical term and a quantum term. The phase difference is categorical, and it is a difference in the presence of a classical source.
@@ -260,7 +260,7 @@ So the direction is not a choice above VR and not a gauge artefact below it. Abo
 | the stress | every term at the vacuum | $\Theta_{\imath\jmath}=0$ |
 | the trace | sum of the diagonal entries | $0$ |
 | the direction | $D$ Hermitian, $iD$ anti-Hermitian, $\operatorname{tr}D^{2}=12$ | $12$, an array; nothing selects it |
-| the anomaly coefficient | $b_{0}\alpha_{4}/2\pi$ with $b_{0}=26/3$, $\alpha_{4}=0.058$ | $0.080$ |
+| the anomaly coefficient | $b_{0}\alpha_{4}/2\pi$ with $b_{0}=34/3$, $\alpha_{4}=0.058$ | $0.105$ |
 | the QCD comparison | $b_{0}\alpha_{s}/2\pi$ at a GeV | $0.56$ |
 | the vacuum energy | the zero-point sum | not computed in the corpus |
 | the algebraic vacuum | the minimal idempotent | a different object |
@@ -289,7 +289,7 @@ The primordial vacuum is the zero matrix. At $\mu_{\Xi}>0$, $\mu_{s}>0$ the pote
 
 Its stress is zero identically. $\Theta_{\imath\jmath}=\operatorname{tr}(D_{\imath}\Xi D_{\jmath}\Xi)+g_{\imath\jmath}\mathcal L_{\Xi}$ vanishes term by term at the vacuum: the gradient is zero, the potential is zero, the connection is zero, the fermions are zero. **The classical trace vanishes with it.**
 
-Its source is purely quantum. The zero-point sum over the phase's degrees of freedom — fifteen gauge fields, sixteen Weyl fields, sixteen real scalars, bosons with a plus and fermions with a minus — is the vacuum energy above VR at one loop, and the corpus does not compute it. The trace anomaly is a quantum trace at nonzero $F$, not a vacuum source.
+Its source is purely quantum. The zero-point sum over the phase's degrees of freedom — fifteen gauge fields, eight Weyl fields, sixteen real scalars, bosons with a plus and fermions with a minus — is the vacuum energy above VR at one loop, and the corpus does not compute it. The trace anomaly is a quantum trace at nonzero $F$, not a vacuum source.
 
 **Its direction is none.** $D=\operatorname{diag}(-3,1,1,1)$ is a Hermitian direction the order parameter could take and the generator $iD=\operatorname{diag}(-3i,i,i,i)$ is in the algebra at $\operatorname{tr}D^{2}=12$; the vacuum at the origin is invariant under all of $\mathrm{SU}(4)$, so it selects neither. The direction becomes physical when the sign of $\mu_{\Xi}$ flips at $M_{\mathrm{VR}}$.
 
@@ -308,7 +308,7 @@ The sharp difference from the broken vacuum is the classical source, not the ano
 | $\eta_{\imath\jmath}$ | the flat metric $\operatorname{diag}(-1,1,1,1)$ |
 | $D$ | $\operatorname{diag}(-3,1,1,1)$, the Hermitian order-parameter direction |
 | $iD$ | $\operatorname{diag}(-3i,i,i,i)$, the anti-Hermitian generator direction, $\operatorname{tr}D^{2}=12$ |
-| $b_{0}$ | the one-loop coefficient $26/3$ |
+| $b_{0}$ | the one-loop coefficient $34/3$ |
 | $\alpha_{4}$ | the primordial coupling, $0.058$ at $M_{\mathrm{VR}}$ |
 | $\tilde\Pi_{\mathrm{id}}(\vec u)$ | the algebraic one-mode vacuum, $\tfrac12(e_t+i\vec u)$ with $\lvert\vec u\rvert=1$; the canonical frame's $\vec e_z$ is one axis of the orbit |
 
@@ -320,6 +320,6 @@ The sharp difference from the broken vacuum is the classical source, not the ano
 - [Matter Into the Frame](matter-into-the-frame-the-variation-that-defines-the-source.html). The dictionary $\Theta_{\imath\jmath}=G_{\imath\jmath}\mathcal L+2\partial\mathcal L/\partial g_{\imath\jmath}$.
 - [The Scalar Sector on a Frame](the-scalar-sector-on-a-frame.html). The scalar's stress, $\rho$, $p$, and $w=-1$ at a potential-dominated vacuum.
 - [Minimal Coupling and the Total Action with the Primordial Model](minimal-coupling-and-the-total-action-with-the-primordial-model.html). The ledger, the anomaly coefficient, and the open zero-point sum.
-- [The Primordial Coupling](the-primordial-coupling.html). $b_{0}=26/3$ and $\alpha_{4}$ at the restructuring.
+- [The Primordial Coupling](the-primordial-coupling.html). $b_{0}=34/3$ and $\alpha_{4}$ at the restructuring.
 - [The Biquaternion Vacuum as a Minimal Idempotent](the-biquaternion-vacuum-as-a-minimal-idempotent.html). The algebraic vacuum, which is a different object.
 - [The Broken Vacuum](the-broken-vacuum-the-matrix-direction-id-the-negative-minimum-and-the-classical-source.html). The companion article: the matrix $vD$, the direction $iD$, and the classical source.

@@ -15,7 +15,7 @@ $$
 
 Three kinds of statement, and the article separates them. The **spectrum** is fixed: two numbers produce sixteen masses. The **ratios between vertices** are fixed: the quartic is the square of the triple, and that is the phase's analogue of $g=2$. **The values are not fixed**: one coupling is matched to data below $M_{\mathrm{VR}}$, and fourteen numbers are free.
 
-**The scope.** Above $M_{\mathrm{VR}}$ only. The group is $\mathrm{SU}(4)$, the vacuum is $\Xi=0$, the content is fifteen connections, sixteen Weyl fields and one Hermitian $4\times4$ scalar, and the coefficients are the fifteen of [the complete Lagrangian density](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). **No condensate appears anywhere below**, and no mass is read off an expectation value.
+**The scope.** Above $M_{\mathrm{VR}}$ only. The group is $\mathrm{SU}(4)$, the vacuum is $\Xi=0$, the content is fifteen connections, eight Weyl fields and one Hermitian $4\times4$ scalar, and the coefficients are the fifteen of [the complete Lagrangian density](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). **No condensate appears anywhere below**, and no mass is read off an expectation value.
 
 What this article is not. It is not [the corner article](tree-level-above-m-c-eleven-rows-at-loop-order-zero-and-the-error-alpha-four-over-pi.html) again. That article says what the cut costs; this one writes the object the cut acts on and reads its content out: the rows at their tree values, the quadratic form and its sixteen eigenvalues, and the one relation between two vertices that the tree theory fixes and a loop moves.
 
@@ -46,7 +46,7 @@ Three corrections and one sum, and each is computed elsewhere and none is a term
 
 | correction | its size | where it is computed |
 |---|---|---|
-| the running of $g_{4}$, coefficient $b_{0}=\tfrac{26}{3}$ | $\Delta(1/\alpha_{4})=1.379\ln(\mu/M_X)$, which is $43.6$ from $M_X$ to $M_{P}$ | [the coupling](the-primordial-coupling.html) |
+| the running of $g_{4}$, coefficient $b_{0}=\tfrac{34}{3}$ | $\Delta(1/\alpha_{4})=1.804\ln(\mu/M_X)$, which is $57.0$ from $M_X$ to $M_{P}$ | [the coupling](the-primordial-coupling.html) |
 | the one-loop potential | $(9\lambda_{1}^{2}-\tfrac12y^{4})/(16\pi^{2})$ on $\rho^{4}\ln\rho^{2}$ | [the one-loop potential](the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components.html) |
 | the trace anomaly | proportional to $F_{\imath\jmath}F_{\imath\jmath}$ | [the primordial vacuum](the-primordial-vacuum-zero-classical-trace-zero-stress-and-a-purely-quantum-source.html) |
 | the zero-point sum | the sum over $78$ degrees of freedom, bosons plus and fermions minus | open; the corpus does not compute it |
@@ -105,7 +105,7 @@ The scalar's four-point vertex carries four constants and not six. Rows $6$–$9
 
 ## The Coupling as Input, and the Fourteen Numbers That Are Not
 
-One constant is matched and fourteen are free, and the count is $15=1+2+4+8$.
+One constant is matched and fourteen are free, and the count is $10=1+2+4+3$.
 
 | block | constants | fixed by |
 |---|---|---|
@@ -114,7 +114,7 @@ One constant is matched and fourteen are free, and the count is $15=1+2+4+8$.
 | quartics | $\lambda_{1},\dots,\lambda_{4}$ | free; boundedness constrains them, nothing fixes them |
 | Yukawa | $y$, $y'$ | free as matrices; the tie $y'=\tfrac14y$ is a choice, and it removes six numbers |
 
-The coupling is an input because a boundary condition is a value and a running is a computation. $\alpha_{4}(M_X)=0.058$ is read from below $M_{\mathrm{VR}}$; $\alpha_{4}(M_{P})=0.0165$ is then computed, and the two-loop term moves it by about two per cent. So the tree action has one measured number and fourteen free ones, counting the Yukawa block untied; the tie below reduces the fourteen to eight, and all of them are free in the honest sense: no equation of the phase determines them.
+The coupling is an input because a boundary condition is a value and a running is a computation. $\alpha_{4}(M_X)=0.058$ is read from below $M_{\mathrm{VR}}$; $\alpha_{4}(M_{P})=0.0135$ is then computed, and the two-loop term moves it by about two per cent. So the tree action has one measured number and fourteen free ones, counting the Yukawa block untied; the tie below reduces the fourteen to eight, and all of them are free in the honest sense: no equation of the phase determines them.
 
 The tie is worth its own sentence, because it is the one place a coefficient is chosen for a reason. Writing one matrix $y\,\bar\xi\Xi\xi$ sets $y'=\tfrac14y$, and the tie is a choice of ledger and not a group-theoretic fact: the product $\bar{\mathbf4}\otimes\mathbf4=\mathbf{15}\oplus\mathbf1$ carries two singlets, hence two matrices and eight numbers. A reader who wants an independent $y'$ is asking for a longer ledger, and the census prices it at a row and six parameters.
 
@@ -122,11 +122,11 @@ The tie is worth its own sentence, because it is the one place a coefficient is 
 
 Five refusals, and each is a value the action does not carry.
 
-**No running.** The coupling is a number. A question about the phase at another scale is a question for the one-loop theory, and the corpus's answer, $b_{0}=\tfrac{26}{3}$, is precisely the piece the corner removes.
+**No running.** The coupling is a number. A question about the phase at another scale is a question for the one-loop theory, and the corpus's answer, $b_{0}=\tfrac{34}{3}$, is precisely the piece the corner removes.
 
 No anomaly, and therefore no vacuum source. The classical trace of the stress vanishes at the vacuum, and the quantum source is the anomaly, which is a loop.
 
-No width and no decay. The sixteen Weyl fields are massless and the cubic $\operatorname{tr}\Xi^{3}$ is set to zero by declaration, so there is no two-body channel and no three-scalar vertex. The stability is structural and not dynamical.
+No width and no decay. The eight Weyl fields are massless and the cubic $\operatorname{tr}\Xi^{3}$ is set to zero by declaration, so there is no two-body channel and no three-scalar vertex. The stability is structural and not dynamical.
 
 No matching beyond the coupling. One number is read from below $M_{\mathrm{VR}}$ and nothing else is: the other fourteen are inputs, and a tree-level statement about them would need a measurement that does not exist yet.
 
@@ -134,18 +134,18 @@ No statement about the vacuum's energy. The zero-point sum is a loop, so the tre
 
 **The strongest objection.** *If fourteen constants are free and four corrections are omitted, the tree action is a template and not a theory.* The objection is right about the values and wrong about the content, and the reply is the two exact statements above: the spectrum and the vertex ratio. A template with a fixed spectrum and a fixed ratio between two vertices is a theory with two predictions and fourteen parameters, which is not the same thing as a theory with no predictions.
 
-The error bar, in one line. The neglected correction is one power of $\alpha_{4}$, giving $\alpha_{4}/\pi=1.85\%$ at $M_X$ and $0.53\%$ at $M_{P}$, and the corner improves as the energy rises because the phase is asymptotically free — the one place where the above-$M_{\mathrm{VR}}$ reading inverts the below-$M_{\mathrm{VR}}$ one.
+The error bar, in one line. The neglected correction is one power of $\alpha_{4}$, giving $\alpha_{4}/\pi=1.85\%$ at $M_X$ and $0.43\%$ at $M_{P}$, and the corner improves as the energy rises because the phase is asymptotically free — the one place where the above-$M_{\mathrm{VR}}$ reading inverts the below-$M_{\mathrm{VR}}$ one.
 
 ## Checks
 
-1. $15=1+2+4+8$: one coupling, two masses, four quartics, eight Yukawa numbers.
+1. $10=1+2+4+3$: one coupling, two masses, four quartics, eight Yukawa numbers.
 2. $11$ rows, and rows $4$ and $5$ are the only ones of operator dimension two, each with a coefficient of dimension two.
 3. $\operatorname{tr}\Xi^{2}=\operatorname{tr}\Xi_{0}^{2}+4c^{2}$ and $(\operatorname{tr}\Xi)^{2}=16c^{2}$ with $\Xi=\Xi_{0}+c\,\mathbb 1$; the canonical field is $\xi=\sqrt8\,c$, and the trace's mass is $\mu_{\Xi}+4\mu_{s}$ and not $\mu_{\Xi}+2\mu_{s}$.
 4. The $4$ in $\operatorname{tr}\Xi^{2}$ cancels between the potential and the kinetic term; the $4$ that survives is the ratio $16/4$, which is $\operatorname{tr}\mathbb 1$.
 5. $\binom{15}{2}=105$ pairs, $80$ nonzero, $25$ zero.
 6. $15\cdot16/2=120$ symmetric pairs, which is the count of the quartic's realisations and of $AA\Xi\Xi$.
-7. $\alpha_{4}/\pi=0.058/\pi=1.85\%$ and $0.0165/\pi=0.53\%$.
-8. $1/0.058=17.24$ and $1/0.0165=60.61$, and the running between them is $43.6$, which is $1.379\ln(M_{P}/M_X)$ as [the coupling](the-primordial-coupling.html) states it.
+7. $\alpha_{4}/\pi=0.058/\pi=1.85\%$ and $0.0135/\pi=0.43\%$.
+8. $1/0.058=17.24$ and $1/0.0135=74.07$, and the running between them is $56.8$, which is $1.804\ln(M_{P}/M_X)$ as [the coupling](the-primordial-coupling.html) states it.
 9. The quadratic form at the origin has rank $16$ for $\mu_{\Xi}>0$, so all sixteen components are massive and none is eaten.
 10. $6-2=4$: the potential's six constants appear as two two-point numbers and four four-point numbers.
 
@@ -167,7 +167,7 @@ It fixes two statements exactly. The quadratic form gives sixteen masses from tw
 | $\lambda_{1}$–$\lambda_{4}$ | the four quartics, one amplitude on the scalar's four-point vertex |
 | $y$, $y'$ | the two Yukawa matrices, eight real numbers, tied by $y'=\tfrac14y$ |
 | $g_{AAA}$, $g_{AAAA}$ | the cubic and quartic gauge vertices, related by $g_{AAAA}=g_{AAA}^{2}$ |
-| $\alpha_{4}/\pi$ | the corner's error bar: $1.85\%$ at $M_X$, $0.53\%$ at $M_{P}$ |
+| $\alpha_{4}/\pi$ | the corner's error bar: $1.85\%$ at $M_X$, $0.43\%$ at $M_{P}$ |
 
 ## Further Reading
 
@@ -175,5 +175,5 @@ It fixes two statements exactly. The quadratic form gives sixteen masses from tw
 - [The Complete Lagrangian Density of the Primordial Model](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). The eleven rows as written.
 - [The Mass Content Above $M_{\mathrm{VR}}$](the-mass-content-above-m-c-fifteen-zeros-by-theorem-two-by-choice-and-two-masses-by-parameter.html). Why one sector cannot be massive, one is not, and one is.
 - [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html). The quadratic form's two blocks and the branch structure.
-- [The Primordial Coupling](the-primordial-coupling.html). $b_{0}=\tfrac{26}{3}$ and the running the corner deletes.
+- [The Primordial Coupling](the-primordial-coupling.html). $b_{0}=\tfrac{34}{3}$ and the running the corner deletes.
 - [Classical Relativity: The Corner with No Quanta](classical-relativity-the-corner-with-no-quanta.html). The same move below $M_{\mathrm{VR}}$.

@@ -432,7 +432,7 @@ The source stays attached to the condensate through the Yukawa block, and detach
 |---|---|---|
 | fifteen vorticities | nothing | free, linear, passive |
 | condensate, sixteen real scalars | itself (quartic) and the source (Yukawa) | unchanged |
-| sixteen Weyl fields | the condensate (Yukawa) | free in the vacuum, coupled off it |
+| eight Weyl fields | the condensate (Yukawa) | free in the vacuum, coupled off it |
 
 The middle row is why this is a case and not a truncation. Setting $g_{4}=0$ would be a much poorer theory if it also removed the potential; it removes exactly one thing — the coupling — and the fluid keeps its equation of state, its stratification and its source.
 

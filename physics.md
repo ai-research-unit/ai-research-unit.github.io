@@ -1382,7 +1382,7 @@
 
 #### The group and its lines
 
-<a href="articles_physics/the-primordial-model-four-lines-fifteen-generators-one-declaration.html">The Primordial Model: Four Lines, Fifteen Generators, One Declaration of Rank Three</a>
+<a href="articles_physics/the-primordial-model-four-lines-fifteen-generators-one-declaration.html">The Primordial Model: Four Lines, Fifteen Generators, One Declaration</a>
 <!-- one compact group and nothing beside it: the quartet $(t,x,y,z)$ as four lines of one multiplet, the lepton line a declaration and no strong group made local above $M_{\mathrm{VR}}$, one generator or none per cell, fifteen generators with no weak pair, nine massless and six heavy, and one covariant derivative with one coupling; the fermion content $2\cdot4\oplus2\cdot\bar4$ vector-like and closed under $C$, the anomaly cancelled by counting, the scalar content deferred to the restructuring, where the quartet, its doublet and the nine eaten directions are counted; the restructuring to the weak pair as an index, marked downstream. -->
 
 <a href="articles_physics/the-three-lines-in-su4-a-coordinate-label-on-the-fifteen-not-a-charge.html">The Three Lines in $\mathrm{SU}(4)$: A Coordinate Label on the Fifteen, Not a Charge</a>

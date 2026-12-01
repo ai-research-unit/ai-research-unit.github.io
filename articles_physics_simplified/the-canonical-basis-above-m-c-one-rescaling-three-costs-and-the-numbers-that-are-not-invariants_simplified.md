@@ -43,7 +43,7 @@ $$
 \bar\xi_{\alpha}\Xi\,\xi_{\beta}=\bar\xi_{\alpha}\Xi_0\,\xi_{\beta}+\tfrac14\bigl(\operatorname{tr}\Xi\bigr)\bar\xi_{\alpha}\xi_{\beta},\qquad y\longrightarrow y,\qquad y'\longrightarrow\frac{y'}{1+4b},\qquad \frac{y'}{y}\longrightarrow\frac{1}{1+4b}\,\frac{y'}{y}.
 $$
 
-The ratio moves; the pair's eight numbers stay eight, and $y$'s spectrum alone is invariant.
+The ratio moves; the block's three numbers stay three, and $y$'s modulus alone is invariant.
 
 ### 5. What moves, and what the count does
 

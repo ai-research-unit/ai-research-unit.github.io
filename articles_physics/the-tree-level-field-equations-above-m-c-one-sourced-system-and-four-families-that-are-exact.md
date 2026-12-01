@@ -38,10 +38,10 @@ The two covariant derivatives are the two ways the connection acts, and both car
 $$
 D_{\imath}\Xi=\partial_{\imath}\Xi-ig_{4}\sum_{a}A_{a,\imath}[t_{a},\Xi],
 \qquad
-D_{\imath}\xi_{f}=\partial_{\imath}\xi_{f}-ig_{4}\sum_{a}A_{a,\imath}\bigl(t_{a}\otimes\mathbb 1_{2}\bigr)\xi_{f}.
+D_{\imath}\xi_{f}=\partial_{\imath}\xi_{f}-ig_{4}\sum_{a}A_{a,\imath}\,t_{a}\xi_{f}.
 $$
 
-The scalar transforms in the adjoint and the fermion in the fundamental times a blind copy index, so the commutator and the matrix are not two conventions but two representations.
+The scalar transforms in the adjoint and the fermion in the fundamental, so the commutator and the matrix are not two conventions but two representations.
 
 ## The Connection Equation: Sourced, Nonlinear and Fifteen at Once
 
@@ -178,7 +178,7 @@ The last row is unchanged and it is worth saying why. The Yukawa mass needs a no
 4. On $\Xi=c\,\mathbb 1$ every commutator with $A$ vanishes, so the trace direction is exactly the force-free reduction.
 5. $\Lambda_{4}=\lambda_{1}+4\lambda_{2}+16\lambda_{3}+64\lambda_{4}$: the four monomials evaluate to $4c^{4}$, $16c^{4}$, $64c^{4}$, $256c^{4}$, all divided by $4c^{4}$.
 6. Fifteen constraints, each first class, each removing one canonical pair: $2\times15=30$ transverse modes.
-7. The component count matches: $60$ for $A$, $16$ for $\Xi$, $32$ for the Weyl pair, and the same number of equations.
+7. The component count matches: $60$ for $A$, $16$ for $\Xi$, $16$ for the Weyl pair, and the same number of equations.
 8. Pure gauge with $\Xi=\xi=0$ satisfies all three equations, since $F=0$ and the sources vanish.
 
 ## Summary
@@ -193,7 +193,7 @@ What is not available is a general solution, and the obstruction has two sources
 
 | symbol | meaning |
 |---|---|
-| $D_{\imath}$ | the covariant derivative: adjoint on $\Xi$, $t_{a}\otimes\mathbb 1_{2}$ on $\xi$ |
+| $D_{\imath}$ | the covariant derivative: adjoint on $\Xi$, $t_{a}$ on $\xi$ |
 | $j_{a,\jmath}$ | the current: fermion bilinear plus $2i\operatorname{tr}((D_{\jmath}\Xi)[t_{a},\Xi])$ |
 | $\mathcal{Y}$ | the Yukawa source in the scalar equation, bilinear in $\xi$ |
 | $\mathbb M(\Xi)$ | the fermion mass matrix $y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1$ |

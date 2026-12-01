@@ -22,7 +22,7 @@ What the substitution does not fix is not the same list as the Standard Model's,
 
 Blindness holds, and the primordial content makes it sharper rather than weaker. A frame carries no internal index; the fifteen act on a carrier labelled by the same four lines the frame is labelled by; and the coincidence of labels is a coincidence of the table, not a shared index. The article states why, because above VR it is the one place a naive reading manufactures a coupling that does not exist.
 
-The content has a component that sees the frame and nothing else. The scalar enters the gauge sector through the commutator $[t_{a},\Xi]$, and a commutator annihilates the identity. So the trace direction of the scalar is invisible to the fifteen, and its couplings are the frame's, the potential's and one Yukawa's, and no others. The fifteen and the sixteen Weyl fields, by contrast, are massless above VR and contribute nothing to the classical trace at all.
+The content has a component that sees the frame and nothing else. The scalar enters the gauge sector through the commutator $[t_{a},\Xi]$, and a commutator annihilates the identity. So the trace direction of the scalar is invisible to the fifteen, and its couplings are the frame's, the potential's and one Yukawa's, and no others. The fifteen and the eight Weyl fields, by contrast, are massless above VR and contribute nothing to the classical trace at all.
 
 Three curvature couplings where the Standard Model has one, and the conformal condition is therefore a point and not a line. $\xi_{1}R\operatorname{tr}\Xi^{2}$ and $\xi_{2}R(\operatorname{tr}\Xi)^{2}$ are different invariant channels, and $\xi_{R}R\operatorname{tr}\Xi$ is a third. Verified below: each is a total divergence in its own right, so no charge moves; the map $(\xi_{1},\xi_{2})\mapsto(\xi_{1}+4\xi_{2},\xi_{1})$ from the two coefficients to the singlet and traceless couplings is invertible, so the trace fixes both at the single point $(1/6,0)$ — and only because $\operatorname{tr}\Xi^{2}$ retains a traceless piece: a content with a singlet alone would give both channels the same functional and a line of solutions. At that point the on-shell trace stops seeing the field's motion and reduces to the potential's own trace $\sum_{i}\Xi_{i}\partial_{i}V-4V$, which is $-m^{2}\Xi^{2}$ for a mass and zero for a pure quartic. **And the numeral is not channel-independent**: $(\operatorname{tr}\Xi)^{2}$ weights the singlet by four, so the local redistribution is $0.50$ at an effective coupling of $1/6$ and $1.98$ at $2/3$.
 
@@ -36,12 +36,12 @@ The received letters, recorded once. The literature writes the Higgs doublet Φ 
 
 The frame is $\tilde E_{\Phi,\imath}$, its Gram matrix $g_{\imath\jmath}$, its inverse $G_{\imath\jmath}$, its dual $\tilde F_{\Phi,\imath}=G_{\imath\jmath}\tilde E_{\Phi,\jmath}$, and the volume density $\sqrt{|g|}$. The source is $\Theta_{\imath\jmath}=G_{\imath\jmath}\mathcal L+2\partial\mathcal L/\partial g_{\imath\jmath}$; the Einstein tensor is $\mathcal G_{\imath\jmath}$; the bare $G$ is Newton's constant.
 
-The content, as the primordial block states it. Fifteen connections $A_{a,\imath}$ with one coupling $g_{4}$; sixteen Weyl fields $\xi_{f}$, $f=1,\dots,16$, in two copies of $\mathbf 4\oplus\bar{\mathbf4}$; and one Hermitian $4\times4$ scalar $\Xi$ with **sixteen** real components, $\Xi\rightarrow U\Xi U^{\dagger}$ so the fifteen traceless components are the adjoint and the trace is the singlet. $15+1=16$ and the $+1$ is not optional: a generator is traceless because $\mathfrak{su}(4)$ removes the trace, and a field is not a generator.
+The content, as the primordial block states it. Fifteen connections $A_{a,\imath}$ with one coupling $g_{4}$; eight Weyl fields $\xi_{f}$, $f=1,\dots,16$, in two copies of $\mathbf 4\oplus\bar{\mathbf4}$; and one Hermitian $4\times4$ scalar $\Xi$ with **sixteen** real components, $\Xi\rightarrow U\Xi U^{\dagger}$ so the fifteen traceless components are the adjoint and the trace is the singlet. $15+1=16$ and the $+1$ is not optional: a generator is traceless because $\mathfrak{su}(4)$ removes the trace, and a field is not a generator.
 
 The two derivatives, both carrying the one coupling, and they are not the same operator.
 
 $$
-D_{\imath}\xi_{f}=\partial_{\imath}\xi_{f}-ig_{4}\sum_{a}A_{a,\imath}\left(t_{a}\otimes\mathbb 1_{2}\right)\xi_{f},
+D_{\imath}\xi_{f}=\partial_{\imath}\xi_{f}-ig_{4}\sum_{a}A_{a,\imath}\,t_{a}\,\xi_{f},
 \qquad
 D_{\imath}\Xi=\partial_{\imath}\Xi-ig_{4}\sum_{a}A_{a,\imath}\left[t_{a},\Xi\right].
 $$
@@ -54,7 +54,7 @@ Two letters this article adds, and one it inherits. $\vec\Gamma_{\imath}$ is the
 
 ## The Coupling Is Blind, and the Labels Coincide
 
-**The claim.** The gravitational coupling of a field depends on its spin and on nothing else. Its representation, its colour and its copy index are invisible to the frame. This holds above VR exactly as it holds below it, and the reason is worth stating once because the labels make it tempting to deny.
+**The claim.** The gravitational coupling of a field depends on its spin and on nothing else. Its representation and its colour are invisible to the frame. This holds above VR exactly as it holds below it, and the reason is worth stating once because the labels make it tempting to deny.
 
 **The temptation.** The fifteen act on a carrier that the corpus labels by the same four lines $(t,x,y,z)$ that label the frame's legs. So the internal index of $\Xi$ and the frame index of $g_{\imath\jmath}$ are written with the same four letters, and a reader can reach for a contraction $\sum_{\imath\jmath}G_{\imath\jmath}\Xi_{\imath\jmath}$ that would be a scalar–metric mixing with no counterpart anywhere else in the corpus.
 
@@ -66,7 +66,7 @@ The consequence, as a count. $\Theta$ sums over spin structures and not over par
 
 $$
 \Theta_{\imath\jmath}=\underbrace{\sum_{a=1}^{15}\Theta^{(A)}_{\imath\jmath}}_{\text{fifteen copies}}
-+\underbrace{\sum_{f=1}^{16}\Theta^{(\xi)}_{\imath\jmath}}_{\text{sixteen copies}}
++\underbrace{\sum_{f=1}^{8}\Theta^{(\xi)}_{\imath\jmath}}_{\text{sixteen copies}}
 +\underbrace{\sum_{i=1}^{16}\Theta^{(\Xi)}_{\imath\jmath}}_{\text{sixteen real}},
 $$
 
@@ -82,7 +82,7 @@ What blindness does not mean. It does not mean the three sectors look alike. The
 | --- | --- | --- | --- | --- |
 | scalar $\Xi$ | yes | yes | no | $\partial_{\imath}\Xi$ contracted with $G$; a commutator, and no spin |
 | fifteen connections | yes | twice | no | $F$ is a two-form and needs no Christoffel symbol |
-| sixteen Weyl fields | yes | yes | yes | $\gamma_{\imath}$ and $\vec\Gamma_{\imath}$ are not functions of $g$ |
+| eight Weyl fields | yes | yes | yes | $\gamma_{\imath}$ and $\vec\Gamma_{\imath}$ are not functions of $g$ |
 | ghosts, fifteen | yes | yes | no | a scalar with the wrong statistics |
 | gravity | yes | yes | yes | the frame is the variable, not a field on it |
 
@@ -103,7 +103,7 @@ The matter term, which is the census's eleven rows with three more, written in o
 $$
 \mathcal L_{\mathrm{primordial}}=
 \underbrace{-\tfrac14\sum_{a}\sum_{\imath\jmath}G_{\imath m}G_{\jmath n}F_{a,\imath\jmath}F_{a,mn}}_{1}
-\underbrace{{}+\sum_{f=1}^{16}\bar\xi_{f}\Bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\Bigr)\xi_{f}}_{2}
+\underbrace{{}+\sum_{f=1}^{8}\bar\xi_{f}\Bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\Bigr)\xi_{f}}_{2}
 \underbrace{{}+\operatorname{tr}\bigl(D_{\imath}\Xi\bigr)^{\dagger}\bigl(D_{\jmath}\Xi\bigr)G_{\imath\jmath}}_{3}
 $$
 
@@ -142,7 +142,7 @@ $$
 \Theta^{(y)}_{\imath\jmath}=g_{\imath\jmath}\mathcal L_{\mathrm{Yuk}},
 $$
 
-and the traces are the physics. The fifteen are massless above VR and the sixteen Weyl fields are massless above VR, so neither contributes a classical trace: a massless vector's source is traceless identically, and a massless fermion's is traceless on shell. The whole classical trace of the primordial content is the scalar sector's.
+and the traces are the physics. The fifteen are massless above VR and the eight Weyl fields are massless above VR, so neither contributes a classical trace: a massless vector's source is traceless identically, and a massless fermion's is traceless on shell. The whole classical trace of the primordial content is the scalar sector's.
 
 $$
 \sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath}\Big|_{\text{classical}}=\sum_{i}\left(6\xi_{\mathrm{eff},i}-1\right)\left(\partial\Xi_{i}\right)^{2}-4V(\Xi),
@@ -293,10 +293,10 @@ The last two rows are the ones worth stating twice, and they are one fact. Above
 
 **Established.**
 
-1. Minimal coupling of the primordial content is the companion article's substitution, unchanged: the frame is blind to the fifteen, the copy index and the internal labels, exactly and for the same reason.
+1. Minimal coupling of the primordial content is the companion article's substitution, unchanged: the frame is blind to the fifteen and to the internal labels, exactly and for the same reason.
 2. The coincidence of the four line labels with the four frame legs manufactures no coupling, because the two index sets carry different transformation laws; the corpus's line-letter rule is what prevents the identification.
 3. The scalar's derivative is a commutator, so the trace direction is annihilated by all fifteen: one component of the content sees the frame, the potential and one Yukawa, and nothing else.
-4. The assembled source is $15+16+16$ contributions; the classical trace above VR is the scalar sector's alone, the fifteen and the sixteen being massless; the one-loop trace is the same $b_{0}=26/3$ that makes the force asymptotically free.
+4. The assembled source is $15+8+16$ contributions; the classical trace above VR is the scalar sector's alone, the fifteen and the sixteen being massless; the one-loop trace is the same $b_{0}=26/3$ that makes the force asymptotically free.
 5. Each curvature–scalar channel is a total divergence with all ten charges unchanged; verified symbolically in all four components and numerically, where $\int\Delta\Theta_{00}/\int\Theta_{00}<10^{-14}$.
 6. At the conformal point the on-shell trace is the potential's own trace, $\sum_{i}\Xi_{i}\partial_{i}V-4V$ — zero for a homogeneous quartic and $-m^{2}\Xi^{2}$ for a mass. The conformal coupling is the choice at which the trace measures scale-invariance violation and not the field's motion; "the trace vanishes" is the massless special case and holds only at configurations where the fields and the potential both vanish.
 7. The conformal point is the single point $(1/6,0)$ because the map $(\xi_{1},\xi_{2})\mapsto(\xi_{1}+4\xi_{2},\xi_{1})$ is invertible, that is because $\operatorname{tr}\Xi^{2}$ retains a traceless piece. A singlet-only content would give a line of couplings describing one theory. The declared trace-free vacuum is the one on which the condition is silent.
@@ -309,7 +309,7 @@ The last two rows are the ones worth stating twice, and they are one fact. Above
 2. The spin connection's equation: the fermion's entry is stated and not solved, as in the companion article.
 3. The functional whose frame variation is $\mathcal G_{\imath\jmath}$; every source statement above is independent of it.
 4. Whether $\xi_{R}\neq0$ is compatible with the boundary conditions the restructuring assumes. The article shows the group survives it; it does not show the transition does.
-5. The vacuum energy at one loop above VR, where the zero-point sum of fifteen vectors, thirty-two fermion states and sixteen scalars would have to be compared with the measured $\Lambda$. Above VR that sum is the whole of the problem, and no article of the block computes it.
+5. The vacuum energy at one loop above VR, where the zero-point sum of fifteen vectors, sixteen fermion states and sixteen scalars would have to be compared with the measured $\Lambda$. Above VR that sum is the whole of the problem, and no article of the block computes it.
 6. The vacuum above VR once $R\sim M_{\mathrm{VR}}^{2}$. There $\langle\operatorname{tr}\Xi\rangle\sim M_{\mathrm{VR}}$ and the linearised minimisation used here is invalid, so the displacement at the restructuring needs the full potential and not the quadratic approximation.
 
 ## Summary
@@ -328,24 +328,24 @@ So the primordial phase's central claim — the group is exact above VR because 
 | $\sigma$, $\operatorname{tr}\Xi=2\sigma$ | the singlet direction |
 | $A_{a,\imath}$, $a=1,\dots,15$ | the fifteen connections, one coupling $g_{4}$ |
 | $t_{a}$ | the generators, $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ |
-| $\xi_{f}$, $f=1,\dots,16$ | the sixteen Weyl fields, two copies of $\mathbf4\oplus\bar{\mathbf4}$ |
+| $\xi_{f}$, $f=1,\dots,16$ | the eight Weyl fields, two copies of $\mathbf4\oplus\bar{\mathbf4}$ |
 | $D_{\imath}\Xi$ | $\partial_{\imath}\Xi-ig_{4}\sum_{a}A_{a,\imath}[t_{a},\Xi]$ |
-| $D_{\imath}\xi_{f}$ | $\partial_{\imath}\xi_{f}-ig_{4}\sum_{a}A_{a,\imath}(t_{a}\otimes\mathbb 1_{2})\xi_{f}+\vec\Gamma_{\imath}\xi_{f}$ |
+| $D_{\imath}\xi_{f}$ | $\partial_{\imath}\xi_{f}-ig_{4}\sum_{a}A_{a,\imath}t_{a}\xi_{f}+\vec\Gamma_{\imath}\xi_{f}$ |
 | $\Theta_{\imath\jmath}$ | the source, $G_{\imath\jmath}\mathcal L+2\partial\mathcal L/\partial g_{\imath\jmath}$ |
 | $\xi_{1}$, $\xi_{2}$ | dimensionless coefficients of $R\operatorname{tr}\Xi^{2}$, $R(\operatorname{tr}\Xi)^{2}$ |
 | $\xi_{\mathrm{eff}}$ | $\xi_{1}+4\xi_{2}$ on the singlet, $\xi_{1}$ on the fifteen traceless directions |
 | $\xi_{R}$ | coefficient of $R\operatorname{tr}\Xi$, dimension one; the only relevant one |
-| $b_{0}=26/3$ | the one-loop coefficient, positive; asymptotic freedom and the trace anomaly |
+| $b_{0}=34/3$ | the one-loop coefficient, positive; asymptotic freedom and the trace anomaly |
 
 ## Further Reading
 
 - [Minimal Coupling and the Total Action with the Standard Model](minimal-coupling-and-the-total-action-with-the-standard-model.html), for the substitution, the vierbein argument and the one-$\xi$ ledger this article extends.
-- [The Primordial Model: Four Lines, Fifteen Generators, One Declaration of Rank Three](the-primordial-model-four-lines-fifteen-generators-one-declaration.html), for the group, the carrier and the line-letter rule.
+- [The Primordial Model: Four Lines, Fifteen Generators, One Declaration](the-primordial-model-four-lines-fifteen-generators-one-declaration.html), for the group, the carrier and the line-letter rule.
 - [The Lagrangian and the Primordial Model](the-lagrangian-and-the-primordial-model.html) and [The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html), for the flat-space display this article puts on a frame.
 - [The Census Above $M_{\mathrm{VR}}$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html), for the nineteen candidates that contain no curvature and cannot.
 - [The Primordial Potential: One Symmetric Minimum Above $M_{\mathrm{VR}}$](the-primordial-potential-one-symmetric-minimum-above-m-c.html), for the region of parameter space that the odd channel bounds.
 - [The Two Masses Above $M_{\mathrm{VR}}$](the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third.html) and [The Scalar's Two Indices](the-scalars-two-indices-and-the-count-sixteen.html), for the trace mode's mass and the count that keeps it.
-- [No Confinement Above $M_{\mathrm{VR}}$](no-confinement-above-m-c.html), for $b_{0}=26/3$ and the coupling at the restructuring.
+- [No Confinement Above $M_{\mathrm{VR}}$](no-confinement-above-m-c.html), for $b_{0}=34/3$ and the coupling at the restructuring.
 - [Matter Into the Frame: The Variation That Defines the Source](matter-into-the-frame-the-variation-that-defines-the-source.html) and [The Scalar Sector on a Frame](the-scalar-sector-on-a-frame.html), for the dictionary and the single-field improvement the singlet inherits.
 - [Power Counting on a Frame](power-counting-on-a-frame.html), for the curvature-square trim and the suppression argument.
 - [The Exact Gravitational Action](the-exact-gravitational-action-the-functional-the-boundary-term-and-the-variation.html), for the absent first term.

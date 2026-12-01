@@ -268,4 +268,4 @@ The letter $\rho$ carries the mass ratio in this article and is given the subscr
 - [The Yukawa Sector of the Primordial Model: One Matrix and Its Diagonalisation](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html). Where the mass matrix is written and why its eigenvalues are input.
 - [The CKM Matrix and CP Violation in Biquaternionic Form](the-ckm-matrix-and-cp-violation-in-biquaternionic-form.html). The misalignment between the flavour basis and the mass basis.
 - [Lepton Flavour in the Primordial Model: No Generator Joins the Two Copies](lepton-flavour-in-the-primordial-model.html). The operator's chiral structure, and the question of the generation matrix that the mass sector leaves open.
-- [The Primordial Model: Four Lines, Fifteen Generators, One Declaration of Rank Three](the-primordial-model-four-lines-fifteen-generators-one-declaration.html). The frame whose module the ladder multiplies.
+- [The Primordial Model: Four Lines, Fifteen Generators, One Declaration](the-primordial-model-four-lines-fifteen-generators-one-declaration.html). The frame whose module the ladder multiplies.

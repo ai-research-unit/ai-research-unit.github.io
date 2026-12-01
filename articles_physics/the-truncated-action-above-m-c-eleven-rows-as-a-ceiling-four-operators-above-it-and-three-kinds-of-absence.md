@@ -17,7 +17,7 @@ The arithmetic is [the census](the-census-above-m-c-nineteen-structures-eighteen
 
 The sharpest example is the vector mass. $\tfrac12m^{2}A_{a,\imath}A_{a,\imath}$ has operator dimension two and coefficient dimension two, so the dimension count admits it and would have made it a twelfth row. It is absent because it is not gauge-invariant — a symmetry's absence, sitting inside the cut's ceiling and invisible to it.
 
-**The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, fifteen connections, sixteen Weyl fields, one Hermitian $4\times4$ scalar. The truncation is at dimension four and the article takes it as given; the corner's error bar, its two evaluations of $\Lambda$ and its refusal to name the scale are quoted and not re-derived.
+**The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, fifteen connections, eight Weyl fields, one Hermitian $4\times4$ scalar. The truncation is at dimension four and the article takes it as given; the corner's error bar, its two evaluations of $\Lambda$ and its refusal to name the scale are quoted and not re-derived.
 
 **Position.** First article of this category: this one writes the truncated functional as a graded object, [the field equations](the-truncated-field-equations-above-m-c-two-second-order-systems-one-first-order-pair-and-the-ghost-the-tower-would-add.html) ask what order they are, and [the fluid](the-truncated-fluid-above-m-c-the-second-order-flow-and-the-korteweg-stress-the-tower-would-add.html) reads the truncation in flow variables.
 

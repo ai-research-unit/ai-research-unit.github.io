@@ -15,7 +15,7 @@ $$
 
 Why empty is the interesting answer. A non-perturbative corner is worth taking when the neglected sector is large and uncontrolled. Above VR the neglected sector is bounded and tiny, so the corner's content is a bound rather than a phenomenon: the phase can say how much it is missing, which the broken phase's version of the corner cannot.
 
-**The scope.** Above $M_{\mathrm{VR}}$ only: $\mathrm{SU}(4)$, $\Xi=0$, one coupling at $0.058$ and $0.0165$, no condensate, sixteen massless Weyl fields. Every statement about confinement, chiral condensation and the $\eta'$ below is made in order to be refused.
+**The scope.** Above $M_{\mathrm{VR}}$ only: $\mathrm{SU}(4)$, $\Xi=0$, one coupling at $0.058$ and $0.0165$, no condensate, eight massless Weyl fields. Every statement about confinement, chiral condensation and the $\eta'$ below is made in order to be refused.
 
 ## What a Strong-Field Corner Needs
 
@@ -56,7 +56,7 @@ $\theta_4$ is excluded from the census by the fourth condition, and above VR it 
 
 **The census's argument.** $\theta_4$ is a scalar, it is invariant, it is dimension four, and it is a total derivative — so it passes three conditions and fails the fourth. **That is [the census rule](the-census-rule-above-m-c-four-conditions-two-counting-conventions-and-the-eighteen-candidates.html)'s removal**, and it is a statement that a surface term is a boundary condition and not a coupling.
 
-The stronger statement above VR. A chiral rotation of the sixteen Weyl fields,
+The stronger statement above VR. A chiral rotation of the eight Weyl fields,
 
 $$
 \xi_{f}\ \longrightarrow\ e^{i\alpha_{f}\gamma_{5}}\xi_{f},

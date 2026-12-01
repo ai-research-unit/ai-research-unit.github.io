@@ -17,7 +17,7 @@ The answer, in one table.
 
 Two second-order systems and one first-order pair, and the count of initial data is the reason the truncation is a stability condition and not only a bookkeeping rule. A second-order equation needs two data per component and no more; a fourth-order equation needs four, one of which carries negative energy. That is Ostrogradsky's theorem, and the truncation is what keeps the phase on the right side of it.
 
-**The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, fifteen connections, sixteen Weyl fields, sixteen real scalars. **The equations are the tree-level ones**; the truncation's error, $(E/\Lambda)$, is [the truncated action](the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence.html)'s and is not re-derived.
+**The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, fifteen connections, eight Weyl fields, sixteen real scalars. **The equations are the tree-level ones**; the truncation's error, $(E/\Lambda)$, is [the truncated action](the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence.html)'s and is not re-derived.
 
 **Position.** Second article of this category: [the action](the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence.html) grades the rows, this one asks what order they propagate at, and [the fluid](the-truncated-fluid-above-m-c-the-second-order-flow-and-the-korteweg-stress-the-tower-would-add.html) asks the same question in flow variables.
 
@@ -59,7 +59,7 @@ The count of initial data, and the constraint that reduces it.
 |---|---|---|---|
 | connections | $4\times15=60$ | $2$ | $2\times15=30$ |
 | scalar | $16$ | $2$ | $16$ |
-| fermions | $32$ | $1$ | $32$ |
+| fermions | $16$ | $1$ | $16$ |
 | total | | | $78$ |
 
 The subtraction is the Gauss law's and it is two components per generator, because each of the fifteen is first class and a first-class constraint removes a canonical pair from a four-component field: $4\times15\to2\times15$, which is [the Lagrangian article](the-lagrangian-and-the-primordial-model.html)'s count of the connections' thirty. The scalar and the fermion rows need no constraint, and the three on-shell rows add to the phase's seventy-eight. A reader who subtracts the ghosts a second time gets zero for the vectors: the ghosts restore unitarity in loops and are not asymptotic states, which is why the corpus counts them at zero.

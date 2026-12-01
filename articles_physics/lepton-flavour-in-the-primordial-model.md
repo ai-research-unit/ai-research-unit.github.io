@@ -1,11 +1,11 @@
-# __Lepton Flavour in the Primordial Model: No Generator Joins the Two Copies__
+# __Lepton Flavour in the Primordial Model: No Generator Joins Two Lines__
 
 ----> <a href="../articles_physics_simplified/lepton-flavour-in-the-primordial-model_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction
 
-No connection vertex changes a lepton's line, and the proof is three matrix statements. The fifteen act on the sixteen as $X\otimes\mathbb 1_{2}$; the lepton is the temporal line $\mathbb C e_{t}$; and every array either annihilates $e_{t}$, multiplies it by a phase, or sends it into the three lines. None sends it to itself with a different label, and none sends it to a different lepton.
+No connection vertex changes a lepton's line, and the proof is three matrix statements. The fifteen act on the eight as $X$, with no second index to act on; the lepton is the temporal line $\mathbb C e_{t}$; and every array either annihilates $e_{t}$, multiplies it by a phase, or sends it into the three lines. None sends it to itself with a different label, and none sends it to a different lepton.
 
 Two sentences that are easy to confuse, and the article keeps them apart.
 
@@ -54,15 +54,15 @@ The third row is the whole of the model's lepton physics. A mixed plane sends a 
 
 The reason is a count of entries, and it is worth stating in that form. Each of the fifteen has at most one entry in the $t$ row and the $t$ column together, except the corner, which has one entry in each and no off-diagonal entry at all. So the space of generators that act within $\mathbb C e_{t}$ is one-dimensional, spanned by $D$, and one dimension cannot produce a second lepton.
 
-The copy index does not help. It is the weak-doublet slot, the algebra is $\mathbb 1$ on it, and **no generator joins $\alpha=1$ to $\alpha=2$** — the commutation statement $[\mathbb 1_{4}\otimes\tau_{3},X\otimes\mathbb 1_{2}]=0$ of [the vertex article](the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.html). Two leptons that differ only in the copy index are the two members of a doublet, not two generations.
+There is no second index to help. The algebra is simple, so the only matrix commuting with all fifteen is a multiple of the identity, and **no generator joins one cell to another within a line** — the six mixed planes join $t$ to a spatial line and never $r$ to $g$. A lepton and a second lepton kept apart by a label outside the algebra would be a doublet the group cannot see, and [the vertex article](the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.html) shows there is no such label.
 
 ## The Matrix That Would Have To
 
-A flavour-changing channel needs two matrices that disagree, and this model has one.
+A flavour-changing channel needs two matrices that disagree, and this phase has one coefficient per structure and no index for a matrix.
 
-The Yukawa sector is one matrix $y$ on the copy index, and after diagonalisation the mass matrix is $y_{\alpha\beta}vD_{\imath}\delta_{\imath\jmath}$ — proportional to one matrix in the copy index and diagonal in the quartet index. Two sectors would need two different matrices; one matrix is aligned with itself by construction, so the mixing is the identity and the phase is absent ([the Yukawa article](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html)).
+The Yukawa sector is one number $y$, and the mass matrix is $y\,vD_{\imath}\delta_{\imath\jmath}$ — a multiple of one diagonal in the quartet index. Two sectors would need two matrices; one number is aligned with itself by construction, so the mixing is the identity and the phase is absent ([the Yukawa article](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html)).
 
-The prediction that follows is falsified, and that is the honest end of the argument. $m_{\ell}=3m_{q}$ within a copy, against a measured $m_{e}/m_{d}=0.109$: **wrong by a factor $27$.** So the model's one matrix cannot be the whole story, and a second one is needed below $M_{\mathrm{VR}}$. The corpus does not write that second matrix, and an article that pretends otherwise is inventing a coefficient.
+The prediction that follows is falsified, and that is the honest end of the argument. $m_{\ell}=3m_{q}$ with no identification needed, against a measured $m_{e}/m_{d}=0.109$: **wrong by a factor $27$.** So the model's one matrix cannot be the whole story, and a second one is needed below $M_{\mathrm{VR}}$. The corpus does not write that second matrix, and an article that pretends otherwise is inventing a coefficient.
 
 What can be said without inventing anything.
 
@@ -113,7 +113,7 @@ The absence of a lepton–lepton vertex. No operator built from the fifteen join
 | generators acting inside $\mathbb C e_{t}$ | entries in the $t$ row and column | $1$, the corner |
 | generators sending $e_{t}$ to $B_V$ | the six mixed planes | $6$ |
 | generators annihilating $e_{t}$ | the spatial block | $8$ |
-| copy-index-changing generators | entries joining $\alpha=1$ to $\alpha=2$ | $0$ |
+| generators joining two leptons | entries off the $t$ diagonal, within the line | $0$ |
 | chirality coefficients | one coupling, quartet and conjugate | equal |
 | group factor | one line, diagonal propagator | $1$ |
 | $M_X^{2}$ | adjoint mass matrix, then the physical normalisation | $32v^{2}=16g_4^{2}v_C^{2}$ |
@@ -149,7 +149,7 @@ What the restructuring must supply is named and not invented: a second matrix, a
 
 - [The Fermion–Connection vertex in the Quartet Basis](the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.html). The selection rule this article applies, and the $128$ entries behind it.
 - [The Yukawa Sector of the Primordial Model](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html). The one matrix, the aligned mass basis, and the factor three.
-- [The Classification of the Fermions](classification-of-the-fermions-in-the-primordial-model-sixteen-weyl-fields-closed-under-c-and-cp.html). The sixteen, and the copy index that is not a generation.
+- [The Classification of the Fermions](classification-of-the-fermions-in-the-primordial-model-sixteen-weyl-fields-closed-under-c-and-cp.html). The eight fields, and why there is no index to be a generation.
 - [An Introduction to Flavour](an-introduction-to-flavour.html). Why an index the algebra cannot see is invisible to every symmetry measurement.
 - [Three Diagrams of the Primordial Model](three-diagrams-of-the-primordial-model-the-kaon-the-proton-chain-and-a-gluon-exchange.html). The same operator, drawn, with the kaon rate and the group factor.
 - [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html). The sextet in full, with its quantum numbers and the bound.

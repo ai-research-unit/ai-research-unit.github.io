@@ -1,4 +1,4 @@
-# __Tree Level Above $M_{\mathrm{VR}}$: Eleven Rows at Loop Order Zero, and the Error $\alpha_4/\pi$ Between $0.53\%$ and $1.85\%$__
+# __Tree Level Above $M_{\mathrm{VR}}$: Eleven Rows at Loop Order Zero, and the Error $\alpha_4/\pi$ Between $0.43\%$ and $1.85\%$__
 
 ----> <a href="../articles_physics_simplified/tree-level-above-m-c-eleven-rows-at-loop-order-zero-and-the-error-alpha-four-over-pi_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -10,12 +10,12 @@
 **The answer.**
 
 $$
-\boxed{\;11\ \text{rows}\to11,\quad 7\ \text{types}\to7,\quad 15\ \text{constants}\to15;\qquad \frac{\alpha_4}{\pi}=1.85\%\ \text{at}\ M_X,\ \ 0.53\%\ \text{at}\ M_{P}\;}
+\boxed{\;11\ \text{rows}\to11,\quad 7\ \text{types}\to7,\quad 15\ \text{constants}\to15;\qquad \frac{\alpha_4}{\pi}=1.85\%\ \text{at}\ M_X,\ \ 0.43\%\ \text{at}\ M_{P}\;}
 $$
 
 Why this is worth an article when nothing is deleted. In the broken phase the corner is a choice: a reader may compute at tree level or at one loop, and [the discipline](the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html) asks him to say which. Above VR the choice has already been made, by the census, and it was made silently. This article says what that silent choice costs and what it forbids.
 
-**The scope.** Above $M_{\mathrm{VR}}$ only. The group is $\mathrm{SU}(4)$, the vacuum is $\Xi=0$, the content is the fifteen connections, the sixteen Weyl fields and the Hermitian $\Xi$ of [the complete Lagrangian density](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). No condensate, no eaten component and no mass read off an expectation value appears anywhere below.
+**The scope.** Above $M_{\mathrm{VR}}$ only. The group is $\mathrm{SU}(4)$, the vacuum is $\Xi=0$, the content is the fifteen connections, the eight Weyl fields and the Hermitian $\Xi$ of [the complete Lagrangian density](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). No condensate, no eaten component and no mass read off an expectation value appears anywhere below.
 
 ## The Move, and Why It Deletes Nothing
 
@@ -25,7 +25,7 @@ What the phase does hold, at one loop, is three numbers and they are worth namin
 
 | correction | where it is computed | what the corner deletes |
 |---|---|---|
-| the running of $g_4$, coefficient $b_0=\tfrac{26}{3}$ | [the coupling](the-primordial-coupling.html) | the whole change of $\alpha_4$ with scale |
+| the running of $g_4$, coefficient $b_0=\tfrac{34}{3}$ | [the coupling](the-primordial-coupling.html) | the whole change of $\alpha_4$ with scale |
 | the one-loop potential, coefficient $(9\lambda_{1}^{2}-\tfrac12y^{4})/(16\pi^{2})$ | [the one-loop effective potential](the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components.html) | the $\rho^{4}\ln\rho^{2}$ term of both sectors |
 | the trace anomaly, proportional to $F_{\imath\jmath}F_{\imath\jmath}$ | [the primordial vacuum](the-primordial-vacuum-zero-classical-trace-zero-stress-and-a-purely-quantum-source.html) | the whole quantum source of the vacuum |
 
@@ -49,14 +49,14 @@ The neglected correction is one power of $\alpha_4$, and the number is small bec
 
 | source | size | note |
 |---|---|---|
-| the leading loop correction | $\alpha_4/\pi=1.85\%$ at $M_X$, $0.53\%$ at $M_{P}$ | the corner's own error bar |
-| the running the corner deletes | $\Delta(1/\alpha_4)=1.379\ln(\mu/M_X)$, which is $43.6$ from $M_X$ to $M_{P}$ | the largest single correction |
+| the leading loop correction | $\alpha_4/\pi=1.85\%$ at $M_X$, $0.43\%$ at $M_{P}$ | the corner's own error bar |
+| the running the corner deletes | $\Delta(1/\alpha_4)=1.804\ln(\mu/M_X)$, which is $57.0$ from $M_X$ to $M_{P}$ | the largest single correction |
 | the one-loop potential | $(9\lambda_{1}^{2}-\tfrac12y^{4})/(16\pi^{2})$ on $\rho^{4}\ln\rho^{2}$ | the scalar sector's, with the fermion's subtracted |
 | the two-loop term | about $2\%$ of the change | [the coupling](the-primordial-coupling.html)'s own estimate |
 
 The corner gets better as the energy rises, and that is the opposite of the broken phase's classical corner. There $\alpha_{s}$ grows downward from $m_Z$ and the tree theory is worst at low energy. Here $b_0=\tfrac{26}{3}>0$, so $\alpha_4$ falls with the scale and the tree theory is best at the top of its range. A reader who carries the broken phase's intuition about classical limits into this phase gets the direction of the error backwards.
 
-The running is the number that makes the error concrete. Between $M_X$ and $M_{P}$ the inverse coupling climbs by $43.6$ units, from $1/0.058=17.2$ to $60.8$. The corner sets that climb to zero, and a reader who wants to know what the corner is worth can read the answer off the two endpoints: the coupling at the far end is wrong by a factor of three and a half if the running is omitted.
+The running is the number that makes the error concrete. Between $M_X$ and $M_{P}$ the inverse coupling climbs by $57.0$ units, from $1/0.058=17.2$ to $74.2$. The corner sets that climb to zero, and a reader who wants to know what the corner is worth can read the answer off the two endpoints: the coupling at the far end is wrong by a factor of three and a half if the running is omitted.
 
 The error is one number and not a budget, because the phase has one coupling. Below VR a calculation adds $\alpha/\pi$ to $\alpha_s/\pi$ in quadrature and the two differ by a factor of twenty. Here there is nothing to add.
 
@@ -68,7 +68,7 @@ Five refusals, and each is a correction the corner sets to zero rather than a te
 
 **No trace anomaly.** Above VR the classical trace of the stress is zero at the vacuum and the source is purely quantum, as [the primordial vacuum](the-primordial-vacuum-zero-classical-trace-zero-stress-and-a-purely-quantum-source.html) states. At tree level the vacuum carries nothing at all, so the corner has no vacuum energy, no cosmological term and no anomaly.
 
-**No width.** All sixteen Weyl fields are massless, so no two-body decay of a fermion exists. **The scalar cannot decay either**, because the cubic $\operatorname{tr}\Xi^{3}$ is set to zero by declaration and no three-scalar vertex is written. The corner's stability is therefore structural and not dynamical, and it survives at every loop order for the same reason.
+**No width.** All eight Weyl fields are massless, so no two-body decay of a fermion exists. **The scalar cannot decay either**, because the cubic $\operatorname{tr}\Xi^{3}$ is set to zero by declaration and no three-scalar vertex is written. The corner's stability is therefore structural and not dynamical, and it survives at every loop order for the same reason.
 
 **No matching.** Nothing is matched at tree level: the coupling is an input and the coefficients are free. **Matching is the one-loop operation**, and the corner has nothing to match.
 
@@ -88,9 +88,9 @@ So the non-relativistic corner is not available above VR, and the reason is a co
 2. The type count. Seven before, seven after, because a loop adds no monomial.
 3. The constant count. Fifteen before, fifteen after, because a loop corrects a coefficient without adding one.
 4. The error at $M_X$. $0.058/\pi=1.85\%$.
-5. The error at $M_{P}$. $0.0165/\pi=0.53\%$.
-6. The running deleted. $1.379\times\ln(M_{P}/M_X)=1.379\times31.6=43.6$.
-7. The endpoints. $1/0.058=17.2$ and $17.2+43.6=60.8$, which is $0.0164$ against the quoted $0.0165$.
+5. The error at $M_{P}$. $0.0135/\pi=0.43\%$.
+6. The running deleted. $1.804\times\ln(M_{P}/M_X)=1.804\times31.6=57.0$.
+7. The endpoints. $1/0.058=17.2$ and $17.2+57.0=74.2$, which is $0.01348$ against the quoted $0.0135$.
 8. The ratio kept. $g_{AAAA}=g_{AAA}^{2}$ with no independent constant, which is the above-VR analogue of $g=2$.
 9. The masses kept. Fifteen at $\mu_{\Xi}$ and one at $\mu_{\Xi}+4\mu_{s}$, both tree values.
 10. The massless count. $30+32=62$ of $78$, which is $79.5\%$, and the reason the non-relativistic corner has no carrier.
@@ -99,7 +99,7 @@ So the non-relativistic corner is not available above VR, and the reason is a co
 
 The classical corner transfers above $M_{\mathrm{VR}}$, and it transfers as the identity on the display: no row, no type and no constant moves, because no loop is written in the eleven rows. What the corner deletes is the correction that is not a row, and the three of them are named — the running of $g_4$, the one-loop potential and the trace anomaly.
 
-The error is $\alpha_4/\pi$, which is $1.85\%$ at $M_X$ and $0.53\%$ at $M_{P}$, and the corner improves with energy because the phase is asymptotically free. That is the opposite direction from the broken phase's classical corner, and it is the one place where the above-VR reading inverts the below-VR one.
+The error is $\alpha_4/\pi$, which is $1.85\%$ at $M_X$ and $0.43\%$ at $M_{P}$, and the corner improves with energy because the phase is asymptotically free. That is the opposite direction from the broken phase's classical corner, and it is the one place where the above-VR reading inverts the below-VR one.
 
 The corner keeps the sixteen tree masses, the relation between the cubic and the quartic, and all seven interaction types. It refuses the running, the anomaly, every width, every matching and any statement about the vacuum's energy. It has no non-relativistic companion, because sixty-two of the seventy-eight degrees of freedom are massless and the Thomas term has no carrier.
 
@@ -109,15 +109,15 @@ The corner keeps the sixteen tree masses, the relation between the cubic and the
 |---|---|
 | the classical corner | the loop cut alone, $h\to0$ with every other coordinate fixed |
 | tree level above VR | the eleven rows read as the classical action, with every loop correction set to zero |
-| $\alpha_4$ | $g_4^{2}/4\pi$, the phase's one coupling; $0.058$ at $M_X$ and $0.0165$ at $M_{P}$ |
-| $b_0$ | $\tfrac{26}{3}$, the one-loop coefficient of the running, and the piece this corner deletes |
-| $\alpha_4/\pi$ | the corner's error bar: $1.85\%$ at $M_X$, $0.53\%$ at $M_{P}$ |
+| $\alpha_4$ | $g_4^{2}/4\pi$, the phase's one coupling; $0.058$ at $M_X$ and $0.0135$ at $M_{P}$ |
+| $b_0$ | $\tfrac{34}{3}$, the one-loop coefficient of the running, and the piece this corner deletes |
+| $\alpha_4/\pi$ | the corner's error bar: $1.85\%$ at $M_X$, $0.43\%$ at $M_{P}$ |
 | trace anomaly | the quantum term proportional to $F_{\imath\jmath}F_{\imath\jmath}$, zero in this corner and not cancelled |
 
 ## Further Reading
 
 - [The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). The eleven rows this corner reads.
-- [The Primordial Coupling](the-primordial-coupling.html). $b_0=\tfrac{26}{3}$ and the running the corner deletes.
+- [The Primordial Coupling](the-primordial-coupling.html). $b_0=\tfrac{34}{3}$ and the running the corner deletes.
 - [The One-Loop Effective Potential](the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components.html). The correction the corner removes.
 - [The Primordial Vacuum](the-primordial-vacuum-zero-classical-trace-zero-stress-and-a-purely-quantum-source.html). Why the vacuum's source is purely quantum.
 - [Classical Relativity: The Corner with No Quanta](classical-relativity-the-corner-with-no-quanta.html). The same move below $M_{\mathrm{VR}}$, where it deletes the loop and keeps the spectrum.

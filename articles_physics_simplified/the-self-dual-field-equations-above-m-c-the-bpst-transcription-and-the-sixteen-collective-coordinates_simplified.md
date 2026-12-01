@@ -43,7 +43,7 @@ The check that the distinction is real: if the algebra had a cubic invariant, th
 
 ### 4. Sixteen zero modes and the vertex that cannot weigh
 
-Each of the sixteen Weyl fields has one zero mode in the instanton's background: the index theorem gives one for the $\mathbf{4}$ and one for the $\bar{\mathbf{4}}$ per instanton, and the phase has two copies of each, so
+Each of the eight Weyl fields has one zero mode in the instanton's background: the index theorem gives one for the $\mathbf{4}$ and one for the $\bar{\mathbf{4}}$ per instanton, and the phase has two copies of each, so
 
 $$
 n_0=16 .

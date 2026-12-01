@@ -17,7 +17,7 @@ The adiabatic corner replaces one field equation by two equations, and the two a
 
 What the corner is, in one sentence. A substitution — one fast phase, one slow amplitude — and a counting of gradient orders; it is not a limit on the momentum and not a statement about any particular solution. What it approximates is the action, and the error it makes is the amplitude's second derivative measured against the phase's.
 
-**The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, sixteen real scalars, sixteen Weyl fields, fifteen massless connections. The article's three cases are the scalar's, the fermion's and the connection's, and the last is where the corner is exact and empty at the same time.
+**The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, sixteen real scalars, eight Weyl fields, fifteen massless connections. The article's three cases are the scalar's, the fermion's and the connection's, and the last is where the corner is exact and empty at the same time.
 
 **Position.** First article of this category: this one writes the action in the corner's variables, [the field equations](the-adiabatic-field-equations-above-m-c-hamilton-jacobi-the-transport-equation-and-the-commuting-wave-that-is-exact.html) derive the corner's two equations from them, and [the fluid](the-adiabatic-fluid-above-m-c-potential-flow-one-vorticity-and-the-sound-speed-of-the-quartic.html) reads them as a flow.
 

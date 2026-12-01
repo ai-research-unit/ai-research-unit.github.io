@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/an-introduction-to-flavour.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The tripling of the particle table produces exactly three differences between generations — mass, lifetime and decay pattern — and only the first is independent: given the three masses of a sector, the lifetimes and the decay patterns follow, while no symmetry measurement can distinguish the copies at all, because the copy index is the commutant of the algebra and the sector is blind to it.
+**Claim.** The tripling of the particle table produces exactly three differences between generations — mass, lifetime and decay pattern — and only the first is independent: given the three masses of a sector, the lifetimes and the decay patterns follow, while no symmetry measurement can distinguish anything inside a cell, because the algebra is simple and the only matrix commuting with it is a multiple of the identity.
 
 ## The Load-Bearing Ideas
 
@@ -13,19 +13,19 @@
 - Flavour is the basis — the label in which the mass matrix is not diagonal, and the label a charged current can change and a neutral current cannot.
 - Family is the informal word for the set of three columns taken together, and it carries no technical content.
 
-A generation is a bookkeeping device that is always diagonal; a flavour is a basis that can be misaligned with the mass basis, and the misalignment is what makes oscillation and mixing possible. The vocabulary is the weak sector's: this model has a two-valued copy index and no generation label — its sixteen fields are eight, counted twice, and the copy index is the weak-doublet slot. The three-column data therefore describe the weak sector below $M_{\mathrm{VR}}$, and what this article establishes is why no symmetry measurement could ever explain the columns, which is a statement about the group.
+A generation is a bookkeeping device that is always diagonal; a flavour is a basis that can be misaligned with the mass basis, and the misalignment is what makes oscillation and mixing possible. The vocabulary is the weak sector's: this model has no generation label and no second index — its eight fields are four Dirac fermions, one per line. The three-column data therefore describe the weak sector below $M_{\mathrm{VR}}$, and what this article establishes is why no symmetry measurement could ever explain the columns, which is a statement about the group.
 
 ### 2. The index is inert: one line of algebra, and everything follows
 
-Let the fermions of a sector be the module $S$ of the symmetry group, and let a copy index of dimension $n$ multiply it: $S\to S\otimes\mathbb{C}^n$ with $\tilde Q\cdot(\Xi\otimes f)=(\tilde Q\cdot\Xi)\otimes f$. Every operator the model builds from the symmetry group is therefore $O\otimes\mathbb{1}_n$, and the operators that commute with the whole algebra are all of $M_n(\mathbb{C})$: the index factor is the commutant, and nothing in the algebra selects a direction inside it. In this model $S$ is the sixteen and $n=2$:
+Let the fermions of a sector be the module $S$ of the symmetry group, and let an index of dimension $n$ multiply it: $S\to S\otimes\mathbb{C}^n$ with $\tilde Q\cdot(\Xi\otimes f)=(\tilde Q\cdot\Xi)\otimes f$. Every operator the model builds from the symmetry group is therefore $O\otimes\mathbb{1}_n$, and the operators that commute with the whole algebra are all of $M_n(\mathbb{C})$: the index factor is the commutant, and nothing in the algebra selects a direction inside it. In this model $S$ is the quartet and its conjugate and $n=1$: there is no index factor at all, and
 
 $$
-Q\otimes\mathbb{1}_2=\begin{pmatrix}q&0\\0&q\end{pmatrix},\qquad [X\otimes\mathbb{1}_2,\ \mathbb{1}_4\otimes M]=0\ \ \text{for every }M ,
+[Y,X]=0\ \ \text{for every }X\ \Longrightarrow\ Y\propto\mathbb{1}_4 ,
 $$
 
-so the copy index carries a global $\mathrm{U}(2)$ that the sector cannot see.
+because the algebra is simple, so the commutant is the identity.
 
-Three consequences organise everything else. No symmetry measurement distinguishes the copies — a charge measurement returns $q$ twice, and the copies are distinguished only by mass; that is the structural fact the whole of flavour rests on, visible here in a $2\times2$ matrix. No connection changes the index at tree level — a connection vertex is $\mathbb{1}_n$ on the index, a vertex joining two sectors is $X^{\dagger}Y$, and only a vertex that changes the sector can leave a misalignment — and in this model there is no such vertex at all, because no generator carries $\alpha$; the misalignment exists only below $M_{\mathrm{VR}}$, where a charged current joins two doublet slots. The only free object in the sector is the Yukawa matrix — since no generator distinguishes the copies, the difference must sit where the algebra does not constrain, and that place holds two numbers.
+Three consequences organise everything else. No symmetry measurement could distinguish two copies, because there are none — a charge measurement returns one value per line; that is the structural fact the whole of flavour rests on, visible here in a single diagonal. No connection changes a line at tree level — a connection vertex is diagonal in the quartet index, and only the six mixed planes are off-diagonal, moving between the lepton line and a spatial line; so no misalignment can be generated here, and a charged current exists only below $M_{\mathrm{VR}}$. The only free object in the sector is the Yukawa coupling — since no generator distinguishes anything inside a cell, the difference sits where the algebra does not constrain, and that place holds one modulus.
 
 The symbols to avoid: writing $\mathbf{16}\otimes\mathbb{C}^3$ and multiplying a weak-isospin generator into family space imports the weak sector — the $\mathbf{16}$ is not a representation of $\mathfrak{su}(4)$ and no weak-isospin generator is one of the fifteen; the theorem survives the translation, the symbols do not.
 
@@ -96,15 +96,15 @@ One thing the model does not settle: the leptoquarks carry one coupling for ever
 
 ## Five-Sentence Summary
 
-1. Generation is the index, flavour is the basis misaligned with the mass basis, and family is informal; the model has a two-valued copy index and no generation label, so the three columns are the weak sector's data.
-2. The index is inert by one line of algebra — operators are $O\otimes\mathbb{1}_n$ and the index factor is the commutant $M_n(\mathbb{C})$ — so no symmetry measurement distinguishes the copies, no tree-level connection changes the index, and only the Yukawa matrix is free.
+1. Generation is the index, flavour is the basis misaligned with the mass basis, and family is informal; the model has no generation index, so the three columns are the weak sector's data.
+2. An index, if present, is inert by one line of algebra — operators are $O\otimes\mathbb{1}_n$ and the index factor is the commutant — and this model has $n=1$, so no symmetry measurement distinguishes anything, no tree-level connection changes a line, and only one Yukawa number is free.
 3. Of the three handles only mass is independent; lifetime and decay pattern are the mass seen at coarser resolution, and the relation is confirmed by the fifth-power law, $(16.817)^5=1.3451\times10^6$ against the measured $1.3486\times10^6$, agreeing to $0.26$ parts in a thousand.
 4. The masses themselves are not computed — nine invariant parameters from a generic $3\times3$ Yukawa matrix, the hierarchy $1:206.8:3477$ unexplained — while the sameness of the three $Z$ widths tests the blindness at the level of two parts in a thousand.
 5. Oscillation is the one measured change of flavour and confirms the blindness, and the article derives neither the number three, nor any mass, nor any mixing angle or phase, while predicting the absence of tree-level flavour-changing neutral currents.
 
 ## One-Sentence Version
 
-Flavour is exhausted by three handles of which only the mass matrix is free, since the copy index is the algebra's commutant and invisible to every symmetry measurement, so the model predicts sameness and no tree-level flavour-changing neutral currents, computes no mass, angle or phase, and cannot even say whether charged-lepton flavour is violated.
+Flavour is exhausted by three handles of which only the mass is free, since the algebra is simple and carries no label beyond the quartet, so the model predicts sameness and no tree-level flavour-changing neutral currents, computes no mass, angle or phase, and cannot even say whether charged-lepton flavour is violated.
 
 ## What This Simplification Omits
 

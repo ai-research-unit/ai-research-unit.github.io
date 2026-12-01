@@ -19,7 +19,7 @@ $$
 F_{a,\imath\jmath}\longrightarrow\partial_{\imath}A_{a,\jmath}-\partial_{\jmath}A_{a,\imath},\qquad D_{\imath}\longrightarrow\partial_{\imath},
 $$
 
-and the expression collapses, since nothing then distinguishes the fifteen connections from one another or the sixteen Weyl fields:
+and the expression collapses, since nothing then distinguishes the fifteen connections from one another or the eight Weyl fields:
 
 $$
 \mathcal{L}_{g_4=0}=15\,\mathcal{L}_{\mathrm{conn}}+16\,\mathcal{L}_{\mathrm{Weyl}}+\mathcal{L}_{\Xi}+\mathcal{L}_{Y}+15\,\mathcal{L}_{\mathrm{gf}}+\mathcal{L}_{\theta_4},
@@ -37,7 +37,7 @@ $$
 Z=\Bigl[Z_{\mathrm{conn}}\Bigr]^{15}\int\!\mathcal{D}\Xi\;e^{\,i\!\int\mathcal{L}_{\Xi}}\;\det M(\Xi),\qquad M(\Xi)=\Bigl[i\partial\!\!\!/+y\,\Xi_0+y'(\operatorname{tr}\Xi)\Bigr].
 $$
 
-What factorises is the connection sector and the free part of the fermion sector; what does not is the Yukawa coupling, since $\mathcal{L}_{Y}$ still couples the Weyl fields bilinearly to $\Xi$, so the determinant is field-dependent and the scalar integral is not the scalar sector's own. The collapse buys this and no more: no ghost loops (the ghosts are free and their determinant constant), no gauge-fixing dependence (no amplitude depends on $\zeta$), no running of a gauge coupling (there is none to run), only the trivial abelian Ward identities on the free connections and no non-trivial matter-current identity, and Yukawa vertices present as the whole of the remaining dynamics. So the honest statement is a factorisation of the gauge sector and an exactness of the fermion determinant, not a reduction of the S-matrix to the scalar sector's. And the row count of the ledger does not fall, because $g_4$ is the only one of the fifteen constants that multiplies a piece inside a row instead of being a row's coefficient: rows $1$, $2$ and $3$ have coefficient $1$ each, so the case cannot delete them but does collapse them from three written rows to two multiplicities.
+What factorises is the connection sector and the free part of the fermion sector; what does not is the Yukawa coupling, since $\mathcal{L}_{Y}$ still couples the Weyl fields bilinearly to $\Xi$, so the determinant is field-dependent and the scalar integral is not the scalar sector's own. The collapse buys this and no more: no ghost loops (the ghosts are free and their determinant constant), no gauge-fixing dependence (no amplitude depends on $\zeta$), no running of a gauge coupling (there is none to run), only the trivial abelian Ward identities on the free connections and no non-trivial matter-current identity, and Yukawa vertices present as the whole of the remaining dynamics. So the honest statement is a factorisation of the gauge sector and an exactness of the fermion determinant, not a reduction of the S-matrix to the scalar sector's. And the row count of the ledger does not fall, because $g_4$ is the only one of the ten constants that multiplies a piece inside a row instead of being a row's coefficient: rows $1$, $2$ and $3$ have coefficient $1$ each, so the case cannot delete them but does collapse them from three written rows to two multiplicities.
 
 ### 3. A point and not a ray
 
@@ -45,7 +45,7 @@ A ray is needed when two constants are tied, so that moving one drags another, a
 
 ### 4. What the value does to the algebra
 
-Setting $g_4=0$ does not gauge the group away; it changes the algebra the connections obey: the structure constants leave the curvature, so the fifteen connections obey fifteen independent abelian algebras, their gauge transformations commute, and $[A_{a,\imath},A_{b,\jmath}]$ no longer appears in any row. The fifteen connections carry a local $[\mathrm{U}(1)]^{15}$, one abelian redundancy per generator, because the curvature is $\mathrm{d}A$ and each $A_a\to A_a+\partial\alpha_a$ leaves it fixed; the sixteen Weyl fields and the scalar matrix carry global $\mathrm{SU}(4)$ only, because $D_{\imath}=\partial_{\imath}$ and a local rotation is not compensated. So the local symmetry lives entirely in the connection sector and acts on the connections and nothing else, while matter retains the global $\mathrm{SU}(4)$ that keeps the case a case of the same expression — the fields still carry the quartet index, the Yukawa rows still contract it and relate one line to another, and rows $4$–$9$ are still the four invariants of a $4\times4$ matrix. The case has more gauge redundancy in one sense and less in another: fifteen commuting local phase rotations instead of one non-abelian local group, and no local action on matter at all — wider and weaker at once.
+Setting $g_4=0$ does not gauge the group away; it changes the algebra the connections obey: the structure constants leave the curvature, so the fifteen connections obey fifteen independent abelian algebras, their gauge transformations commute, and $[A_{a,\imath},A_{b,\jmath}]$ no longer appears in any row. The fifteen connections carry a local $[\mathrm{U}(1)]^{15}$, one abelian redundancy per generator, because the curvature is $\mathrm{d}A$ and each $A_a\to A_a+\partial\alpha_a$ leaves it fixed; the eight Weyl fields and the scalar matrix carry global $\mathrm{SU}(4)$ only, because $D_{\imath}=\partial_{\imath}$ and a local rotation is not compensated. So the local symmetry lives entirely in the connection sector and acts on the connections and nothing else, while matter retains the global $\mathrm{SU}(4)$ that keeps the case a case of the same expression — the fields still carry the quartet index, the Yukawa rows still contract it and relate one line to another, and rows $4$–$9$ are still the four invariants of a $4\times4$ matrix. The case has more gauge redundancy in one sense and less in another: fifteen commuting local phase rotations instead of one non-abelian local group, and no local action on matter at all — wider and weaker at once.
 
 ### 5. The five types that die and the two that survive
 
@@ -71,7 +71,7 @@ which is not $\sum_{\imath}\varepsilon_{\imath}A_{\imath}A_{\imath}$ — the cha
 | written structures (the eleven rows) | $11$ | $11$ | no coefficient is $g_4$ or $1/v$ |
 | written terms | $11$ rows | $4$ terms $+2$ auxiliary | a multiplicity replaces an enumeration; the free ghosts leave as a constant |
 | interaction types | $7$ | $2$ | $g_4$ reaches five |
-| constants | $15=1+2+4+8$ | $14=2+4+8$ | only $g_4$ dies |
+| constants | $10=1+2+4+3$ | $14=2+4+8$ | only $g_4$ dies |
 | constant blocks | $4$ | $3$ | the gauge block is empty |
 | beyond the eleven | $\zeta$, $\theta_4$ | $\zeta$, $\theta_4$ | neither is $g_4$'s |
 
@@ -79,7 +79,7 @@ The union check closes the same way, $\{\mu_{\Xi},\mu_s\}\cup\{\lambda_1,\dots,\
 
 ### 8. What the case is not
 
-It is not the force switched off in a physical process: no process changes $g_4$, and the case is a value inside the expression, used to separate what the coupling does from what it does not. It is not a weak-coupling limit: a limit takes $g_4\to0$ along a trajectory and keeps a leading term, while this is the value itself, and the difference is visible in the algebra — at the value the local algebra is abelian, and no power series in $g_4$ reproduces that, because every finite order still has the non-abelian structure. And it is not the model with fewer fields: the field list is untouched, fifteen connections, sixteen Weyl fields, one Hermitian scalar with sixteen real components — a case changes a constant, a model changes a list.
+It is not the force switched off in a physical process: no process changes $g_4$, and the case is a value inside the expression, used to separate what the coupling does from what it does not. It is not a weak-coupling limit: a limit takes $g_4\to0$ along a trajectory and keeps a leading term, while this is the value itself, and the difference is visible in the algebra — at the value the local algebra is abelian, and no power series in $g_4$ reproduces that, because every finite order still has the non-abelian structure. And it is not the model with fewer fields: the field list is untouched, fifteen connections, eight Weyl fields, one Hermitian scalar with sixteen real components — a case changes a constant, a model changes a list.
 
 ## Five-Sentence Summary
 
@@ -91,7 +91,7 @@ It is not the force switched off in a physical process: no process changes $g_4$
 
 ## One-Sentence Version
 
-Fifteen connections and sixteen Weyl fields become free copies, seven interaction types become two, fifteen constants become fourteen, and the eleven rows remain — with no Proca equation, because no gauge-invariant vector mass exists at any value of $g_4$.
+Fifteen connections and eight Weyl fields become free copies, seven interaction types become two, ten constants become fourteen, and the eleven rows remain — with no Proca equation, because no gauge-invariant vector mass exists at any value of $g_4$.
 
 ## What This Simplification Omits
 

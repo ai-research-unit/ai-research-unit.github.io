@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The question.** The phase has three sectors: fifteen connections, sixteen Weyl fields, and one Hermitian $4\times4$ scalar carrying sixteen real components. Which of them carries a mass, and on whose authority?
+**The question.** The phase has three sectors: fifteen connections, eight Weyl fields, and one Hermitian $4\times4$ scalar carrying sixteen real components. Which of them carries a mass, and on whose authority?
 
 **The answer.**
 
@@ -29,7 +29,7 @@ $$
 \underbrace{15\times2}_{\text{connections}}+\underbrace{16\times2}_{\text{Weyl fields}}+\underbrace{16}_{\text{scalars}}=78 .
 $$
 
-The three rows of the table in the introduction are three different objects and not three copies of one. The connection is one field in the adjoint, so its fifteen is fifteen components of one object with one coupling. The sixteen Weyl fields are two copies of $\mathbf4\oplus\bar{\mathbf4}$. The scalar is one Hermitian matrix, and its sixteen is the algebra's count, $\mathbf{15}\oplus\mathbf1$.
+The three rows of the table in the introduction are three different objects and not three copies of one. The connection is one field in the adjoint, so its fifteen is fifteen components of one object with one coupling. The eight Weyl fields are two copies of $\mathbf4\oplus\bar{\mathbf4}$. The scalar is one Hermitian matrix, and its sixteen is the algebra's count, $\mathbf{15}\oplus\mathbf1$.
 
 A mass is a quadratic term in one of the three kinetic structures, and each sector answers the same question differently. Write the three candidate terms:
 
@@ -202,10 +202,10 @@ And it does not say the masses are natural. The hierarchy question of this phase
 
 ## Checks
 
-1. The content. $15$ connections, $16$ Weyl fields, $16$ real scalars.
-2. The degrees of freedom. $15\times2+16\times2+16=78$.
-3. The states. Sixteen Weyl fields carry $32$ states, each with two helicities.
-4. The same $32$ as Dirac fields. Eight massive Dirac fields carry $4$ states each, so $8\times4=32$; the count is invariant and the physics is not.
+1. The content. $15$ connections, $8$ Weyl fields, $16$ real scalars.
+2. The degrees of freedom. $15\times2+8\times2+16=62$.
+3. The states. Eight Weyl fields carry $16$ states, each with two helicities.
+4. The same $16$ as Dirac fields. Four massive Dirac fields carry $4$ states each, so $4\times4=16$; the count is invariant and the physics is not.
 5. The scalar count. $16=15+1$, the traceless part plus the trace.
 6. The scalar dimension. $\dim\mathrm{SU}(4)=4^{2}-1=15$, and the traceless Hermitian matrices have that many real entries.
 7. The invariant ring. Exactly two quadratic monomials, $\operatorname{tr}\Xi^{2}$ and $(\operatorname{tr}\Xi)^{2}$.
@@ -220,7 +220,7 @@ And it does not say the masses are natural. The hierarchy question of this phase
 
 ## Summary
 
-Three sectors, three kinds of answer. The fifteen connections are massless because a mass term for a connection is not gauge invariant: a theorem. The sixteen Weyl fields are massless because two masses are set to zero: a choice the group permits and does not protect. The sixteen scalars are massive because two quadratic invariants exist and nothing excludes them: a parameter.
+Three sectors, three kinds of answer. The fifteen connections are massless because a mass term for a connection is not gauge invariant: a theorem. The eight Weyl fields are massless because two masses are set to zero: a choice the group permits and does not protect. The sixteen scalars are massive because two quadratic invariants exist and nothing excludes them: a parameter.
 
 The scalar's two masses are one number repeated fifteen times and one number of its own. The fifteen traceless directions sit at $\mu_{\Xi}$ by the group's degeneracy; the trace sits at $\mu_{\Xi}+4\mu_{s}$, with the four equal to $\operatorname{tr}\mathbb 1$. Two numbers, one ratio $\rho=\mu_{s}/\mu_{\Xi}$, and $m_{2}>m_{1}$ by $\rho>0$.
 
@@ -231,7 +231,7 @@ No number in this article is predicted. The two constants are free, the scale is
 | symbol | meaning |
 | --- | --- |
 | $A_{a,\imath}$, $a=1,\dots,15$ | the connection, in the adjoint of $\mathrm{SU}(4)$, fifteen components, one coupling |
-| $\xi_{\alpha}$, $\bar\xi_{\alpha}$ | the Weyl fields, two copies of $\mathbf4\oplus\bar{\mathbf4}$ |
+| $\xi_{\alpha}$, $\bar\xi_{\alpha}$ | the Weyl fields, $\mathbf4\oplus\bar{\mathbf4}$ |
 | $\Xi$, $\Xi_{0}$ | the Hermitian scalar; $\Xi_{0}=\Xi-\tfrac14(\operatorname{tr}\Xi)\mathbb 1$, the traceless part |
 | $s$, $\tau$ | $s=\operatorname{tr}\Xi$; $\tau=s/\sqrt2$, the canonical trace field |
 | $\chi_{a}$ | the fifteen components of $\Xi_{0}=\chi_{a}t_{a}$ |

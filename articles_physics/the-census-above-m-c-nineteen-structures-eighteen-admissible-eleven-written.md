@@ -5,7 +5,7 @@
 
 ## Introduction
 
-The claim, and its scope. In this corpus's Primordial Model — one connection, sixteen Weyl fields, one Hermitian $4\times4$ scalar, and the coefficient declarations the corpus makes — the group admits **nineteen** structures at dimension four or below. **Eighteen are admissible**, because the rule's fourth condition removes the total derivative. **Seventeen survive canonical normalisation**, which removes a second scalar kinetic term. **Eleven carry a nonzero coefficient**, and the other six are declared zero and printed with their warrants.
+The claim, and its scope. In this corpus's Primordial Model — one connection, eight Weyl fields, one Hermitian $4\times4$ scalar, and the coefficient declarations the corpus makes — the group admits **nineteen** structures at dimension four or below. **Eighteen are admissible**, because the rule's fourth condition removes the total derivative. **Seventeen survive canonical normalisation**, which removes a second scalar kinetic term. **Eleven carry a nonzero coefficient**, and the other six are declared zero and printed with their warrants.
 
 Four numbers, and each one names a filter. A number is a claim only when its filter is attached, and the corpus quotes different numbers at different rungs. This article keeps the ladder explicit: candidates, admissible, canonical, written. A reader who wants a different total can read the ladder at the rung that matches those conventions.
 
@@ -48,14 +48,14 @@ Canonical normalisation is therefore carried as a separate filter here, and it i
 
 Three bounds close the candidate set. Locality bounds the derivatives, dimension bounds the total degree, and the carrier bounds the contractions. They are [the closure of the term list](the-closure-of-the-term-list-dimension-locality-and-the-count-that-ends-the-search.html)'s three bounds.
 
-The content is three fields. Fifteen connections, sixteen Weyl fields, one Hermitian $4\times4$ matrix in sixteen real components. No second scalar, no second fermion, no second connection — and the count is finite for that reason and for no other.
+The content is three fields. Fifteen connections, eight Weyl fields, one Hermitian $4\times4$ matrix in sixteen real components. No second scalar, no second fermion, no second connection — and the count is finite for that reason and for no other.
 
 ## The Content
 
 | field | multiplicity | mass above $M_{\mathrm{VR}}$ |
 |---|---|---|
 | the connection $A_{a,\imath}$ | fifteen, $30$ degrees of freedom | $0$, exactly |
-| the Weyl fields $\xi_{f}$ | sixteen, $32$ states | $0$, by declaration |
+| the Weyl fields $\xi_{f}$ | eight, $16$ states | $0$, by declaration |
 | the scalar $\Xi$ | sixteen real | $\mu_{\Xi}$ on $15$; $\mu_{\Xi}+4\mu_{s}$ on the trace |
 
 The phase is not a massless phase. It has no vector mass and no fermion mass, and it has sixteen scalar masses. "Above $M_{\mathrm{VR}}$ everything is massless" is true of the fifteen directions and false of the scalar.
@@ -72,7 +72,7 @@ $$
 \begin{aligned}
 \mathcal{L}={}&
 \underbrace{-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}}_{1}
-\underbrace{{}+\sum_{f=1}^{16}\bar\xi_{f}\bigl(-i{\textstyle\sum_{\imath}}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi_{f}}_{2}
+\underbrace{{}+\sum_{f=1}^{8}\bar\xi_{f}\bigl(-i{\textstyle\sum_{\imath}}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi_{f}}_{2}
 \underbrace{{}+\operatorname{tr}\bigl(D_{\imath}\Xi\bigr)^{\dagger}\bigl(D_{\imath}\Xi\bigr)}_{3}\\[3pt]
 &{}\underbrace{{}-\mu_{\Xi}\operatorname{tr}\Xi^{2}}_{4}
 \underbrace{{}-\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)^{2}}_{5}
@@ -90,12 +90,12 @@ with $\Xi_{0}=\Xi-\tfrac14(\operatorname{tr}\Xi)\mathbb 1$ the traceless part. R
 The covariant derivatives are two, and both carry the one coupling.
 
 $$
-D_{\imath}\xi_{f}=\partial_{\imath}\xi_{f}-ig_{4}\sum_{a}A_{a,\imath}\,\bigl(t_{a}\otimes\mathbb 1_{2}\bigr)\xi_{f},
+D_{\imath}\xi_{f}=\partial_{\imath}\xi_{f}-ig_{4}\sum_{a}A_{a,\imath}\,t_{a}\xi_{f},
 \qquad
 D_{\imath}\Xi=\partial_{\imath}\Xi-ig_{4}\sum_{a}A_{a,\imath}\bigl[t_{a},\Xi\bigr].
 $$
 
-The commutator and not a multiplication is the scalar's matrix index: $\Xi$ carries one line label up and one down, and the mass operator needs both. **The two-index rule on the fermion** — $X\otimes\mathbb 1_{2}$, every generator blind to the copy index — is the whole of the flavour structure of this phase.
+The commutator and not a multiplication is the scalar's matrix index: $\Xi$ carries one line label up and one down, and the mass operator needs both. **One index on the fermion** — $X$ on the quartet, and nothing else — is the whole of the flavour structure of this phase. There is no copy label for a generator to be blind to, because there is no copy label.
 
 Three structures stand outside the seventeen, and they are of three kinds.
 
@@ -170,7 +170,7 @@ Row $13$ is the one that would be dishonest to leave out. $\operatorname{tr}\Xi$
 
 Row $17$ is the declaration that evenness does not cover. $\operatorname{tr}\Xi^{3}\operatorname{tr}\Xi$ is even under $\Xi\to-\Xi$, since both factors flip sign, so it survives the discrete symmetry that removes rows $14$–$16$. Its zero is a separate declaration: the potential uses $\Xi$ through $\Xi^{2}$ and $\operatorname{tr}\Xi$ only. So the cubics are removed by one symmetry and row $17$ by one sentence, and the two are not the same argument.
 
-What the six zeros would cost if switched on. Row $12$ brings two, by the same singular-value count alone. Rows $14$–$16$ bring three. Row $17$ brings one. Row $13$ brings one and destroys the phase. So the declared part of the census is seven parameters deep, counted separately from the nine the Lagrangian carries. And the bare mass shares its flavour group with $y$, so switching both on is not simply additive: one $\mathrm{U}(2)\times\mathrm{U}(2)$ must suffice for two matrices, and the pair then carries more than two.
+What the six zeros would cost if switched on. Row $12$ brings two, by the same singular-value count alone. Rows $14$–$16$ bring three. Row $17$ brings one. Row $13$ brings one and destroys the phase. So the declared part of the census is seven parameters deep, counted separately from the nine the Lagrangian carries in its tied form. And the bare mass shares its flavour group with $y$, so switching both on is not simply additive: one $\mathrm{U}(2)\times\mathrm{U}(2)$ must suffice for two matrices, and the pair then carries more than two.
 
 ## The Two Yukawa Structures
 
@@ -180,9 +180,9 @@ $$
 \bar\xi_{\alpha}\Xi\,\xi_{\beta}=\bar\xi_{\alpha}\Xi_{0}\,\xi_{\beta}+\tfrac14\bigl(\operatorname{tr}\Xi\bigr)\bar\xi_{\alpha}\xi_{\beta},
 $$
 
-and each piece is invariant on its own. The traceless one contracts the $\mathbf{15}$ of $\bar{\mathbf4}\otimes\mathbf4$ with the $\mathbf{15}$ in $\Xi$; the trace one contracts the singlet with the singlet. Two contractions, two independent $2\times2$ matrices, two rows.
+and each piece is invariant on its own. The traceless one contracts the $\mathbf{15}$ of $\bar{\mathbf4}\otimes\mathbf4$ with the $\mathbf{15}$ in $\Xi$; the trace one contracts the singlet with the singlet. Two contractions, two independent complex coefficients, two rows.
 
-The corpus writes one, and that is a tie. Writing $y\,\bar\xi\Xi\xi$ is the choice $y'=\tfrac14y$. The tie is not a group-theoretic fact, and its cost is six parameters — a pair's eight against a single matrix's two.
+The corpus writes one, and that is a tie. Writing $y\,\bar\xi\Xi\xi$ is the choice $y'=\tfrac14y$. The tie is not a group-theoretic fact, and its cost is two parameters — three untied against one tied.
 
 The field redefinition that removes the second kinetic structure acts on the two matrices, and the transformation is not the identity on either. With $\Xi\to\Xi+b\,(\operatorname{tr}\Xi)\mathbb 1$ the traceless part is unchanged and the trace is rescaled by $1+4b$, so
 
@@ -196,7 +196,7 @@ $$
 
 Nothing here is invariant, and the article does not claim that anything is. The ratio $y'/y$ is not preserved by the redefinition; it is moved by exactly the amount that the kinetic normalisation then undoes, because the same $b$ which rescales $y'$ is the one which rescales the coefficient of $(\partial_{\imath}\operatorname{tr}\Xi)^{2}$.
 
-So the physical statement is a statement about a fixed basis and not about an invariant. Canonical normalisation sets $b$ once and for all, and what remains is the flavour content of the pair, which is the eight numbers §*The Tally* counts**; the tie $y'=\tfrac14y$ is **one point in those eight rather than a symmetry of them.
+So the physical statement is a statement about a fixed basis and not about an invariant. Canonical normalisation sets $b$ once and for all, and what remains is the flavour content of the pair, which is the three numbers §*The Tally* counts**; the tie $y'=\tfrac14y$ is **one point in those three rather than a symmetry of them.
 
 Two consequences, and both matter for the count. First, the two rows are independent in the canonical basis, which is why the census counts two and not one. Second, **the tie is a basis statement**, so a reader working in a basis with a nonzero second kinetic coefficient will find $y'$ adjustable and the same physics. The census is quoted in one basis and says which.
 
@@ -218,11 +218,11 @@ The third column counts realisations and not operators. $80$ is not eighty Feynm
 
 Seven is the count of types for the eleven written rows, and it is not a group-theoretic seven. Three additions would move it: the three cubics switched on add $\Xi^{3}$, making eight; $\theta_4$ written adds two parity-odd structures in $AAAA$ and $AAA$, making ten; and a second Lorentz structure in the fermion bilinear would add a type of its own — the Pauli term, which is dimension five and out of range.
 
-**Fifteen parameters are carried.** $g_{4}$; $\mu_{\Xi}$ and $\mu_{s}$; $\lambda_{1}$–$\lambda_{4}$; and eight in the Yukawa sector. Sixteen including $\zeta$, which is a gauge parameter and not physical. Seventeen including $\theta_4$.
+**Ten parameters are carried in this phase.** $g_{4}$; $\mu_{\Xi}$ and $\mu_{s}$; $\lambda_{1}$–$\lambda_{4}$; and three in the Yukawa sector. Eleven including $\zeta$, which is a gauge parameter and not physical. Twelve including $\theta_4$. The model's fifteen is these ten plus the five that the doubling writes, and the next column of the ladder is where the other five live.
 
-The eight in the Yukawa sector are singular values, and the count is not four per matrix. A single $2\times2$ matrix has eight real entries; **the copy basis removes six**, because a global $\mathrm{U}(2)$ on $\xi_{\alpha}$ and an independent one on $\bar\xi_{\alpha}$ act as $y\to W^{\dagger}yV$ and leave a generic $y$ alone only through the two diagonal phases. So one matrix carries $8-6=2$. A count by phases alone removes four and reports four, and it double-counts, because the copy basis is unobservable and the gauge group is blind to it. [The Yukawa sector](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html) states $8-6=2$ by the same route.
+The three in the Yukawa sector are one complex coefficient per structure and one axial rotation. Two structures give four real numbers; **the axial rotation of the Dirac pair removes one**, because it multiplies both by the same phase and so fixes their common phase and not their ratio. So the block carries $4-1=3$: $\lvert y\rvert$, $\lvert y'\rvert$ and $\arg(y'/y)$. A count that expected a matrix has assumed a second index; a count by phases alone removes four and reports four, and it double-counts, because the copy basis is unobservable and the gauge group is blind to it. [The Yukawa sector](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html) states $8-6=2$ by the same route.
 
-Two matrices are not twice one, and the answer is eight and not four or ten. Rows $10$ and $11$ transform under the same $\mathrm{U}(2)\times\mathrm{U}(2)$, so the pair is sixteen real numbers acted on by one group of eight. **A generic pair has no stabiliser** — the diagonalisation a single matrix admits is spent once, and the second matrix's rotation is then fixed — so $16-8=8$ survive. They are the two singular values of $y$, the two of $y'$, and the four numbers in the relative unitary $y'y^{-1}$ — two magnitudes, one angle and three phases. **The corpus writes one matrix**, which is the tie $y'=\tfrac14y$, and the tie collapses the pair to a single matrix's two.
+Two coefficients are not eight numbers, and the eight appear one rung down. At the doubling the condensate announces a two-valued index, each structure becomes a $2\times2$ matrix, and the familiar count returns: sixteen real numbers under one $\mathrm{U}(2)\times\mathrm{U}(2)$ of eight, with **a generic pair having no stabiliser** — the diagonalisation a single matrix admits is spent once, and the second matrix's rotation is then fixed — so $16-8=8$ survive. They are the two singular values of $y$, the two of $y'$, and the four numbers in the relative unitary $y'y^{-1}$ — two magnitudes, one angle and three phases. **The corpus writes one matrix**, which is the tie $y'=\tfrac14y$, and the tie collapses the pair to a single matrix's two.
 
 Seven sleep in the declared zeros: two in the bare mass, one in the linear term, three in the cubics and one in the fifth quartic. A count of "twelve parameters" would have been a count of a different convention, and a count of four per Yukawa matrix would have been a count that stops one removal early.
 
@@ -235,11 +235,11 @@ Three conventions move the row count, each at its own rung, and a fourth moves t
 | total derivatives | excluded as rows, kept as parameters | $19\to18$, and the row count $20\to19$ |
 | canonical normalisation | one kinetic term per field | $18\to17$, and fixes $b$, which makes $y'/y$ a parameter |
 | zero coefficients | printed as rows and marked | $17\to11$ written; keeping them gives $17=11+6$ |
-| the Yukawa tie | untied: two rows and eight parameters | tying $y'=\tfrac14y$ removes a row ($11\to10$) and six parameters ($15\to9$) |
+| the Yukawa tie | untied: two rows and three parameters | tying $y'=\tfrac14y$ removes a row ($11\to10$) and two parameters ($10\to8$) |
 
 The first is the rule's and the second and third are the author's. A reader who disagrees with either of the two gets a different total, and the table says which total. A reader who disagrees with the first is disagreeing with the category's rule, and the broken phase applies the same rule to forty-seven rows.
 
-What does not depend on a convention. The partition count $1,2,3,5$ for degree $1,2,3,4$; the trace mass split $\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}$; the degrees of freedom $30+32+16$; the realisation counts $15$, $80$ and $120$; and the exclusion of the vector mass. Those are the arithmetic, and the arithmetic is not what the headline rests on.
+What does not depend on a convention. The partition count $1,2,3,5$ for degree $1,2,3,4$; the trace mass split $\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}$; the degrees of freedom $30+16+16$; the realisation counts $15$, $80$ and $120$; and the exclusion of the vector mass. Those are the arithmetic, and the arithmetic is not what the headline rests on.
 
 ## What Is Not in It
 
@@ -247,7 +247,7 @@ What does not depend on a convention. The partition count $1,2,3,5$ for degree $
 
 **No strong sector.** No $\mathrm{SU}(3)$, no confinement, no gluon. The phase distinguishes no direction among the fifteen: the eight that the restructuring will call colour are eight of the fifteen here, massless with the other seven and equal to them in every coupling. That is a statement about the restructuring and not a result of the count — nothing in this article names the eight, and [no confinement](no-confinement-above-m-c.html) states the negative.
 
-No flavour structure beyond two matrices. No CKM, no PMNS, no Jarlskog invariant. **The copy index is a commutant**: every generator acts as $X\otimes\mathbb 1_{2}$, so no boson changes it and the whole of flavour sits in $y$ and $y'$.
+No flavour structure beyond two coefficients. No CKM, no PMNS, no Jarlskog invariant. **There is no index for a boson to act on**: every generator acts as $X$ on the quartet alone, so the whole of flavour sits in $y$ and $y'$, and a mixing matrix needs a second index that only the doubling supplies.
 
 **Not Pati–Salam.** Pati–Salam gauges $\mathrm{SU}(4)\times\mathrm{SU}(2)_{L}\times\mathrm{SU}(2)_{R}$ and puts $B-L$ inside the four as a fourth colour. This theory gauges one simple factor and nothing beside it: rank three, one coupling, no second factor to break, no $B-L$ boson. The four lines $(t,x,y,z)$ are coordinates on one multiplet and the lepton line is a declaration. The $\mathrm{SU}(3)$ below $M_{\mathrm{VR}}$ is $\mathrm{Stab}_{\mathrm{SU}(4)}(\mathbb C e_{t})$ and not a factor of a product, and the $B-L$ the corpus uses is a number the cells carry, computed entry by entry. Rank three cannot reach the endpoint's five, which is why the weak factors arrive as a copy index and not as debris. A Pati–Salam reader will look for $\mathrm{SU}(2)_{R}$ and find an index in its place.
 
@@ -263,11 +263,11 @@ No flavour structure beyond two matrices. No CKM, no PMNS, no Jarlskog invariant
 8. The trace's mass. $\mu_{\Xi}+4\mu_{s}$ with $4=\operatorname{tr}\mathbb 1$.
 9. The kinetic split. The canonical term supplies $\tfrac14(\partial\operatorname{tr}\Xi)^{2}$, since $\operatorname{tr}(D\Xi_0)^{\dagger}=0$.
 10. The realisation counts. $15$ generators, $80$ nonzero brackets of $105$ pairs, $15\cdot16/2=120$ symmetric pairs.
-11. The carried parameters. $1+1+1+4+8=15$; with $\zeta$, $16$; with $\theta_4$, $17$.
-12. The Yukawa count. One matrix: $8-8+2=2$. A generic pair: $16-8+0=8$. Neither is four, and the pair is not twice the single matrix.
+11. The carried parameters. $1+1+1+4+3=10$ in the phase; the doubling adds five, and the model carries $15$; with $\zeta$, $16$; with $\theta_4$, $17$.
+12. The Yukawa count. Two structures, one complex each: $4-1=3$. At the doubling, $2\times2$: $8-8+2=2$ per matrix and $16-8=8$ for a generic pair.
 13. The sleeping parameters. Two in the bare mass, one in the linear term, three in the cubics and one in the fifth quartic: $7$.
 14. The Yukawa transformation. $y\to y$ and $y'\to y'/(1+4b)$, so $y'/y$ is moved and is fixed only once $b$ is.
-15. The degrees of freedom. $30+32+16=78$.
+15. The degrees of freedom. $30+16+16=62$.
 16. The one coupling. $g_{4}$ appears in rows $1$, $2$, $3$ and in no coefficient of rows $4$–$11$.
 
 ## Summary
@@ -278,7 +278,7 @@ The count is a count under a rule, and the rule is the broken phase's. The ladde
 
 Two masses, both the scalar's, and no vector mass because invariance forbids it and no fermion mass because the phase declines it. One force, one coupling, no scale, and a $4\times4$ scalar that supplies eleven of the nineteen rows.
 
-Fifteen parameters are carried, and the Yukawa block contributes eight. Singular values and not entries: the copy basis is unobservable, and a count that forgets it stops one removal early — and a count that treats the two matrices independently overcounts, because one group serves both.
+Ten parameters are carried in the phase, and the Yukawa block contributes three. Complex coefficients and one axial rotation: a count that expects eight has already written the doubling's index, and a count that treats the two structures independently overcounts because one rotation serves both. The five that complete the model's fifteen are the doubling's, and they are written at the rung where the index exists.
 
 And the census is not a derivation. It enumerates what a declared set of fields and coefficients admits. What the enumeration cannot say is why these coefficients, and no article in this category claims otherwise.
 
@@ -290,7 +290,7 @@ And the census is not a derivation. It enumerates what a declared set of fields 
 | $t_{a}$ | the fifteen normalised Hermitian generators, $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ |
 | $g_{4}$ | the one coupling, the same in rows $1$, $2$, $3$ |
 | $\Xi$, $\Xi_{0}$ | the Hermitian $4\times4$ scalar and its traceless part |
-| $\xi_{f}$ | the sixteen Weyl fields; $\alpha$ the copy index, $i$ the quartet index |
+| $\xi_{f}$ | the eight Weyl fields, $f=1,\dots,8$: four in the quartet, four in the conjugate |
 | $y$, $y'$ | the traceless and trace Yukawa matrices |
 | $m_{\alpha\beta}$ | the bare Dirac mass matrix, row $12$, coefficient zero |
 | $\theta_{4}$ | the vacuum angle, a parameter with no row |

@@ -1,9 +1,9 @@
-# __The Primordial Coupling: $b_0=\tfrac{26}{3}$, Asymptotic Freedom, and $\alpha_4$ Falling to $0.0165$ (simplified)__
+# __The Primordial Coupling: $b_0=\tfrac{34}{3}$, Asymptotic Freedom, and $\alpha_4$ Falling to $0.0135$ (simplified)__
 
 ----> <a href="../articles_physics/the-primordial-coupling.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Above $M_{\mathrm{VR}}$ the one coupling of the model runs with coefficient $b_0=\tfrac{26}{3}=8.667$ — positive, so the primordial phase is asymptotically free and the coupling falls as the scale rises, from $\alpha_4(M_X)=0.058$ to $\alpha_4(M_P)=0.0165$ — and this is the first place in the corpus where the same coupling is integrated upward instead of fixed from below.
+**Claim.** Above $M_{\mathrm{VR}}$ the one coupling of the model runs with coefficient $b_0=\tfrac{34}{3}=11.333$ — positive, so the primordial phase is asymptotically free and the coupling falls as the scale rises, from $\alpha_4(M_X)=0.058$ to $\alpha_4(M_P)=0.0135$ — and this is the first place in the corpus where the same coupling is integrated upward instead of fixed from below.
 
 ## The Load-Bearing Ideas
 
@@ -15,7 +15,7 @@ $$
 \beta_{g_4}=\mu\frac{dg_4}{d\mu}=-\frac{g_4^3}{16\pi^2}b_0,\qquad\text{equivalently}\qquad \mu\frac{d\alpha_4}{d\mu}=-\frac{b_0}{2\pi}\alpha_4^2,
 $$
 
-the same convention QCD's article uses, so $\tfrac{26}{3}$ can be set beside $11-\tfrac23N_f$ without a conversion. The value is imported: $g_4^2=4\pi\alpha_s(M_X)$ with $\alpha_s(M_X)$ obtained by running the measured $\alpha_s(M_Z)=0.1179$ up through the Standard Model's content — that running uses the strong sector's own coefficient and not $\mathrm{SU}(4)$'s, so the identification is a matching statement, that the two theories are the same at $M_X$. The corpus imposes it at $M_X$ while a strict matching is at $M_{\mathrm{VR}}$, and between the two scales the inverse couplings separate by $\Delta(1/\alpha)=\frac{\tfrac{26}{3}-7}{2\pi}\ln(M_X/M_{\mathrm{VR}})=0.265\ln(M_X/M_{\mathrm{VR}})$: at the corpus's own pair ($M_X=2.33\times10^5\ \mathrm{GeV}$, $M_{\mathrm{VR}}=2.5\times10^5\ \mathrm{GeV}$) the shift is $0.019$ against $1/\alpha_4\approx17.2$, a tenth of a per cent; for a factor of two, $0.18$, one per cent; for $M_{\mathrm{VR}}$ a decade above $M_X$, $0.61$, or $3.5$ per cent.
+the same convention QCD's article uses, so $\tfrac{34}{3}$ can be set beside $11-\tfrac23N_f$ without a conversion. The value is imported: $g_4^2=4\pi\alpha_s(M_X)$ with $\alpha_s(M_X)$ obtained by running the measured $\alpha_s(M_Z)=0.1179$ up through the Standard Model's content — that running uses the strong sector's own coefficient and not $\mathrm{SU}(4)$'s, so the identification is a matching statement, that the two theories are the same at $M_X$. The corpus imposes it at $M_X$ while a strict matching is at $M_{\mathrm{VR}}$, and between the two scales the inverse couplings separate by $\Delta(1/\alpha)=\frac{\tfrac{34}{3}-7}{2\pi}\ln(M_X/M_{\mathrm{VR}})=0.690\ln(M_X/M_{\mathrm{VR}})$: at the corpus's own pair ($M_X=2.33\times10^5\ \mathrm{GeV}$, $M_{\mathrm{VR}}=2.5\times10^5\ \mathrm{GeV}$) the shift is $0.05$ against $1/\alpha_4\approx17.2$, three tenths of a per cent; for a factor of two, $0.48$, nearly three per cent; for $M_{\mathrm{VR}}$ a decade above $M_X$, $1.6$, or nine per cent.
 
 Three consequences of one number for the whole group: no ratio to fix — there is no $\alpha_1/\alpha_2$ to match and no unification condition to impose; the matching at $M_{\mathrm{VR}}$ is a set of equalities among derived couplings; no free parameter in the connection — a measurement of any one vertex or rate fixes it, and the corpus uses $K_L\to\mu e$ because it is the one channel predicted at tree level with no unknown matrix beyond the generation entries; and nothing for it to protect — $\rho=1$ at tree level is unaffected by $g_4$ and is a property of the scalar sector.
 
@@ -30,30 +30,30 @@ with $C_A=N=4$ for $\mathrm{SU}(4)$, $T_R=\tfrac12$ for a fundamental fermion, $
 | contribution | what counts | the count | its term |
 |---|---|---|---|
 | the fifteen connections | $C_A=4$ | $1$ adjoint | $+\tfrac{44}{3}=+14.667$ |
-| the sixteen Weyl fields | $N_f=8$ Dirac | $2\cdot\mathbf{4}\oplus2\cdot\bar{\mathbf{4}}$ | $-\tfrac{16}{3}=-5.333$ |
+| the eight Weyl fields | $N_f=4$ Dirac | $\mathbf{4}\oplus\bar{\mathbf{4}}$ | $-\tfrac{8}{3}=-2.667$ |
 | the scalar | $T_S=4$ | $\mathbf{15}\oplus\mathbf{1}$, sixteen real | $-\tfrac23=-0.667$ |
-| total | | | $\mathbf{\tfrac{26}{3}=8.667}$ |
+| total | | | $\mathbf{\tfrac{34}{3}=11.333}$ |
 
-The fermion count is eight and not sixteen because a Weyl field contributes half a Dirac field's screening, and the sixteen Weyl fields are eight Dirac fields once the copies are paired — the pairing is exact above $M_{\mathrm{VR}}$, because the content is vector-like there: $2\times(\mathbf{4}+\bar{\mathbf{4}})=8$, each Dirac field being one $\mathbf{4}$ Weyl field and one $\bar{\mathbf{4}}$ Weyl field. Below $M_{\mathrm{VR}}$ the count changes and the same sixteen fields are counted with the Standard Model's hypercharges. The scalar term is $\tfrac16T_Sn_s=\tfrac16(4+0)=\tfrac23$, the weight one sixth and not one third because the field is real: $\Xi$ is Hermitian, so its sixteen components are sixteen real fields and not eight complex ones, and a complex multiplet would enter at $-\tfrac13T_S$ per unit of Dynkin index — twice the screening. There is no second index to multiply by: $\Xi$ has a lower and an upper index and nothing else, fifteen components the adjoint and one the trace, and a count that doubles this is counting components the algebra does not have.
+The fermion count is four and not eight: a Weyl field contributes half a Dirac field's screening, and the eight Weyl fields pair into four Dirac fields — the pairing is exact above $M_{\mathrm{VR}}$, because the content is vector-like there: $\mathbf{4}+\bar{\mathbf{4}}=8$ Weyl fields, each Dirac field being one $\mathbf{4}$ Weyl field and one $\bar{\mathbf{4}}$ Weyl field. Below $M_{\mathrm{VR}}$ the count changes and the same sixteen fields are counted with the Standard Model's hypercharges. The scalar term is $\tfrac16T_Sn_s=\tfrac16(4+0)=\tfrac23$, the weight one sixth and not one third because the field is real: $\Xi$ is Hermitian, so its sixteen components are sixteen real fields and not eight complex ones, and a complex multiplet would enter at $-\tfrac13T_S$ per unit of Dynkin index — twice the screening. There is no second index to multiply by: $\Xi$ has a lower and an upper index and nothing else, fifteen components the adjoint and one the trace, and a count that doubles this is counting components the algebra does not have.
 
 The scalar term is the one term that reads the model's content, and sharply:
 
 | scalar sector | real components | $T_Sn_s$ | scalar term | $b_0$ |
 |---|---|---|---|---|
-| the Hermitian $\mathbf{15}\oplus\mathbf{1}$, the model's | $16$ | $4$ | $-\tfrac23$ | $\tfrac{26}{3}=8.667$ |
-| a complex $\mathbf{15}\oplus\mathbf{1}$ | $32$ | $8$ | $-\tfrac43$ | $8$ |
-| a complex matrix with a two-valued label | $64$ | $16$ | $-\tfrac83$ | $\tfrac{20}{3}=6.667$ |
+| the Hermitian $\mathbf{15}\oplus\mathbf{1}$, the model's | $16$ | $4$ | $-\tfrac23$ | $\tfrac{34}{3}=11.333$ |
+| a complex $\mathbf{15}\oplus\mathbf{1}$ | $32$ | $8$ | $-\tfrac43$ | $\tfrac{32}{3}=10.667$ |
+| a complex matrix with a two-valued label | $64$ | $16$ | $-\tfrac83$ | $\tfrac{28}{3}=9.333$ |
 
-Each doubling of the scalar count doubles the scalar term, and the running, the pole and the Planck-scale value all move with it.
+Each doubling of the scalar count doubles the scalar term, by $\tfrac23$ and then by another $\tfrac43$, and the running, the pole and the Planck-scale value all move with it.
 
-Set beside QCD: $b_{\mathrm{QCD},0}=11-\tfrac23\times6=7$ at six flavours, so the primordial coefficient is larger by $\tfrac53$ — $\tfrac{11}{3}\times4$ against $\tfrac{11}{3}\times3$ gains $3.667$, while the extra matter (two more Dirac fields, eight against six, costing $\tfrac43$, and the scalar, costing $\tfrac23$) subtracts $2$, netting $+1.667$. A larger coefficient means a faster approach to freedom, and the difference is one part in five.
+Set beside QCD: $b_{\mathrm{QCD},0}=11-\tfrac23\times6=7$ at six flavours, so the primordial coefficient is larger by $\tfrac{13}{3}$ — $\tfrac{11}{3}\times4$ against $\tfrac{11}{3}\times3$ gains $3.667$, while the matter (two fewer Dirac fields, four against six, returning $\tfrac43$) and the scalar (costing $\tfrac23$) add $\tfrac23$, netting $+\tfrac{13}{3}=4.333$. A larger coefficient means a faster approach to freedom, and the difference is two parts in three.
 
 What the coefficient does not read: how the connection acts on $\Xi$ (the commutator $[T_a,\Xi]$, fixed by the matrix index, not a multiplication); how many directions are eaten at $M_{\mathrm{VR}}$ (six); how many components survive (ten, of which eight are an octet). All three are the scalar articles', and none enters the running.
 
 ### 3. The solution and the numbers
 
 $$
-\frac{1}{\alpha_4(\mu)}=\frac{1}{\alpha_4(M_X)}+\frac{b_0}{2\pi}\ln\frac{\mu}{M_X},\qquad \frac{b_0}{2\pi}=\frac{26}{6\pi}=1.379 .
+\frac{1}{\alpha_4(\mu)}=\frac{1}{\alpha_4(M_X)}+\frac{b_0}{2\pi}\ln\frac{\mu}{M_X},\qquad \frac{b_0}{2\pi}=\frac{34}{6\pi}=1.804 .
 $$
 
 With $g_4^2=0.730$ at $M_X=3.73\times10^{-5}\ \mathrm{J}$ (that is $2.3\times10^5\ \mathrm{GeV}$, using $1\ \mathrm{J}=6.24\times10^9\ \mathrm{GeV}$), $\alpha_4(M_X)=0.730/4\pi=0.0581$ and $1/\alpha_4(M_X)=17.21$.
@@ -61,16 +61,16 @@ With $g_4^2=0.730$ at $M_X=3.73\times10^{-5}\ \mathrm{J}$ (that is $2.3\times10^
 | scale | $\mu$ in GeV | $1/\alpha_4$ | $\alpha_4$ | $g_4^2$ |
 |---|---|---|---|---|
 | $M_X$, the matching point | $2.3\times10^5$ | $17.21$ | $0.0581$ | $0.730$ |
-| a decade above | $2.3\times10^6$ | $20.39$ | $0.0490$ | $0.616$ |
-| the Planck scale | $1.22\times10^{19}$ | $60.79$ | $0.0165$ | $0.207$ |
+| a decade above | $2.3\times10^6$ | $18.80$ | $0.0532$ | $0.668$ |
+| the Planck scale | $1.22\times10^{19}$ | $74.2$ | $0.0135$ | $0.170$ |
 
-Every entry is the line evaluated, not a fit; the slope between any two rows is $1.379$, and the fall from $0.058$ to $0.0165$ over fourteen decades is the whole content of the coefficient. Continued downward the line gives a larger coupling — $\alpha_4=0.103$ at $1\ \mathrm{TeV}$ — a forbidden extrapolation quoted only to show the direction, because below $M_{\mathrm{VR}}$ the group is not $\mathrm{SU}(4)$ and the coefficient is the Standard Model's. The line is drawn only where the phase it belongs to exists.
+Every entry is the line evaluated, not a fit; the slope between any two rows is $1.804$, and the fall from $0.058$ to $0.0135$ over fourteen decades is the whole content of the coefficient. Continued downward the line gives a larger coupling — $\alpha_4=0.136$ at $1\ \mathrm{TeV}$ — a forbidden extrapolation quoted only to show the direction, because below $M_{\mathrm{VR}}$ the group is not $\mathrm{SU}(4)$ and the coefficient is the Standard Model's. The line is drawn only where the phase it belongs to exists.
 
 ### 4. What the running says about the phase, and what it does not
 
 The phase is weakly coupled at the restructuring: $\alpha_4(M_X)=0.058$, so $\alpha_4/\pi=0.018$ and the one-loop expansion is good to a few per cent; the two-loop term is about two per cent of the change — one loop misses two by ten per cent at $\alpha_s\approx0.3$, the relative size scales as $\alpha$, and $10\%\times0.058/0.3\approx2\%$ — which is what makes the tree-level rates legitimate and why no resummation appears in the primordial block.
 
-The phase is asymptotically free: $b_0=\tfrac{26}{3}>0$, so $\alpha_4\to0$ as $\mu\to\infty$; the primordial force does not grow at short distances, and no Landau-pole cosmology is available to it — an asymptotically free sector cannot be strongly coupled in the early universe, so it can drive neither a confining restructuring nor a thermal relic abundance through its own connection interactions.
+The phase is asymptotically free: $b_0=\tfrac{34}{3}>0$, so $\alpha_4\to0$ as $\mu\to\infty$; the primordial force does not grow at short distances, and no Landau-pole cosmology is available to it — an asymptotically free sector cannot be strongly coupled in the early universe, so it can drive neither a confining restructuring nor a thermal relic abundance through its own connection interactions.
 
 The coupling is weakest where the content is heaviest: antiscreening wins because the matter above $M_{\mathrm{VR}}$ is more than the Standard Model's per connection, and the coupling at $M_P$ is under a third of its value at $M_X$; a unified description at a high scale would therefore be a weakly coupled one, the opposite of the strong-coupling picture a GUT without asymptotic freedom would need.
 
@@ -81,10 +81,10 @@ What the running does not say: it does not say the three Standard Model coupling
 ### 5. The pole below the restructuring, and its status
 
 $$
-\ln\frac{\mu_{\mathrm{pole}}}{M_X}=-\frac{1}{\alpha_4(M_X)}\frac{2\pi}{b_0}=-\frac{17.21}{1.379}=-12.48,\qquad \mu_{\mathrm{pole}}=885\ \mathrm{MeV}.
+\ln\frac{\mu_{\mathrm{pole}}}{M_X}=-\frac{1}{\alpha_4(M_X)}\frac{2\pi}{b_0}=-\frac{17.21}{1.804}=-9.54,\qquad \mu_{\mathrm{pole}}=17\ \mathrm{GeV}.
 $$
 
-The pole is real arithmetic and not a physical object: it lies below $M_{\mathrm{VR}}$ ($\gtrsim2.5\times10^5\ \mathrm{GeV}$ by the leptoquark bound, five and a half decades above the pole); below $M_{\mathrm{VR}}$ the coefficient is neither $\tfrac{26}{3}$ nor constant, it is the Standard Model's, $7$ with six flavours and $5$ with five, and the line of this article is not the line the theory follows; so the pole is a boundary of the description — it marks where the primordial phase would become strong if it were extended, and the theory does not extend it. It is the same kind of object as QED's Landau pole, which the asymptotic-freedom article puts at $1.6\times10^{270}\ \mathrm{J}$: a zero of a one-loop line at a scale the truncation abandoned long before. It is not the same kind of object as QCD's coupling reaching order one at $0.111\ \mathrm{GeV}$, which is physical because the strong sector confines and the scale measures it. Reading the pole as a prediction of new physics would be wrong: a confining regime at $885\ \mathrm{MeV}$ is excluded by the Standard Model's own success there, and the exclusion says the primordial phase has already ended, not that the model is in tension.
+The pole is real arithmetic and not a physical object: it lies below $M_{\mathrm{VR}}$ ($\gtrsim2.5\times10^5\ \mathrm{GeV}$ by the leptoquark bound, four decades above the pole); below $M_{\mathrm{VR}}$ the coefficient is neither $\tfrac{34}{3}$ nor constant, it is the Standard Model's, $7$ with six flavours and $5$ with five, and the line of this article is not the line the theory follows; so the pole is a boundary of the description — it marks where the primordial phase would become strong if it were extended, and the theory does not extend it. It is the same kind of object as QED's Landau pole, which the asymptotic-freedom article puts at $1.6\times10^{270}\ \mathrm{J}$: a zero of a one-loop line at a scale the truncation abandoned long before. It is not the same kind of object as QCD's coupling reaching order one at $0.111\ \mathrm{GeV}$, which is physical because the strong sector confines and the scale measures it. Reading the pole as a prediction of new physics would be wrong: a confining regime at $17\ \mathrm{GeV}$ is excluded by the Standard Model's own success there, and the exclusion says the primordial phase has already ended, not that the model is in tension.
 
 ## What Is Imported and What Is Computed
 
@@ -92,9 +92,9 @@ The pole is real arithmetic and not a physical object: it lies below $M_{\mathrm
 |---|---|
 | $g_4$ has one value for all fifteen generators | structural, from the single covariant derivative |
 | $g_4^2=4\pi\alpha_s(M_X)$ | imported, a matching to measured data |
-| $b_0=\tfrac{26}{3}$ | computed, from the content and the group |
-| $\alpha_4(M_P)=0.0165$ | computed, one logarithm from the imported value |
-| the pole at $885\ \mathrm{MeV}$ | computed arithmetic, with no physical reading |
+| $b_0=\tfrac{34}{3}$ | computed, from the content and the group |
+| $\alpha_4(M_P)=0.0135$ | computed, one logarithm from the imported value |
+| the pole at $17\ \mathrm{GeV}$ | computed arithmetic, with no physical reading |
 
 Only one line is data. The claim is not that the primordial coupling is predicted; it is that, given the one imported number, everything else about the coupling above $M_{\mathrm{VR}}$ follows and nothing else is free — the difference between a coupling and a parameter.
 
@@ -106,14 +106,14 @@ Only one line is data. The claim is not that the primordial coupling is predicte
 ## Five-Sentence Summary
 
 1. The model's one coupling has one value for all fifteen generators, its value imported by matching $g_4^2=4\pi\alpha_s(M_X)$ to the measured strong coupling, its coefficient computed from the content.
-2. The coefficient is $b_0=\tfrac{44}{3}-\tfrac{16}{3}-\tfrac23=\tfrac{26}{3}=8.667$ — the connection's antiscreening at $C_A=4$, the sixteen Weyl fields read as eight Dirac fields, and the scalar $\mathbf{15}\oplus\mathbf{1}$ taken at the weight of sixteen real fields.
-3. Inverting the one-loop line from $g_4^2=0.730$ at $M_X=3.73\times10^{-5}\ \mathrm{J}$ gives $\alpha_4=0.0581$ there and $0.0165$ at the Planck scale, a slope $b_0/2\pi=1.379$ and a fall over fourteen decades.
+2. The coefficient is $b_0=\tfrac{44}{3}-\tfrac{8}{3}-\tfrac23=\tfrac{34}{3}=11.333$ — the connection's antiscreening at $C_A=4$, the eight Weyl fields read as four Dirac fields, and the scalar $\mathbf{15}\oplus\mathbf{1}$ taken at the weight of sixteen real fields.
+3. Inverting the one-loop line from $g_4^2=0.730$ at $M_X=3.73\times10^{-5}\ \mathrm{J}$ gives $\alpha_4=0.0581$ there and $0.0135$ at the Planck scale, a slope $b_0/2\pi=1.804$ and a fall over fourteen decades.
 4. Because $b_0>0$ the phase is asymptotically free and weakly coupled at the restructuring, so it cannot confine, cannot drive a Landau-pole cosmology, and does not make the three low-energy couplings meet.
-5. The pole at $885\ \mathrm{MeV}$ is a boundary of the description five and a half decades below $M_{\mathrm{VR}}$, like QED's Landau pole and unlike QCD's physical scale, and the article computes no two-loop term, no higher matching and no anomalous dimension.
+5. The pole at $17\ \mathrm{GeV}$ is a boundary of the description four decades below $M_{\mathrm{VR}}$, like QED's Landau pole and unlike QCD's physical scale, and the article computes no two-loop term, no higher matching and no anomalous dimension.
 
 ## One-Sentence Version
 
-Given one imported number, the primordial coupling above $M_{\mathrm{VR}}$ runs with $b_0=\tfrac{26}{3}$ to $\alpha_4=0.0165$ at the Planck scale, asymptotically free and weakly coupled, with a pole at $885\ \mathrm{MeV}$ that marks the description's boundary rather than a prediction.
+Given one imported number, the primordial coupling above $M_{\mathrm{VR}}$ runs with $b_0=\tfrac{34}{3}$ to $\alpha_4=0.0135$ at the Planck scale, asymptotically free and weakly coupled, with a pole at $17\ \mathrm{GeV}$ that marks the description's boundary rather than a prediction.
 
 ## What This Simplification Omits
 

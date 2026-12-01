@@ -34,7 +34,7 @@ The count is not a limit of the general count: at $g_4\ne0$ the seven types are 
 |---|---|---|---|
 | the fifteen connections | $15$ | $0$ | $\dfrac{i\delta_{ab}(-\delta_{\imath\jmath}+k_{\imath}k_{\jmath}/k^2)}{k^2+i\epsilon}$ |
 | the fifteen ghosts | $15$ | $0$ | $\dfrac{i\delta_{ab}}{k^2}$ |
-| the sixteen Weyl fields | $16$ | $0$ | $\dfrac{i\sum_{\imath}\varepsilon_{\imath}\sigma_{\imath}k_{\imath}}{k^2}$ per field |
+| the eight Weyl fields | $16$ | $0$ | $\dfrac{i\sum_{\imath}\varepsilon_{\imath}\sigma_{\imath}k_{\imath}}{k^2}$ per field |
 | the traceless scalar block | $15$ | $\mu_{\Xi}$ | $\dfrac{i}{k^2-\mu_{\Xi}+i\epsilon}$ |
 | the scalar trace | $1$ | $\mu_{\Xi}+4\mu_s$ | $\dfrac{i}{k^2-(\mu_{\Xi}+4\mu_s)+i\epsilon}$ |
 
@@ -54,11 +54,11 @@ And the ghost pole is at $k^2=0$ and is not shared with a Goldstone: there is no
 
 ### 5. What the apparatus does not contain
 
-No three-connection or four-connection vertex: the connection is free and abelian, and its only interactions would be with a charged current, and there is none. No fermion–connection vertex: the sixteen Weyl fields are free in the connection, the general fermion–connection table vanishes identically, and the selection rule that table carried is no longer a rule of this case. No scalar–connection vertex: the scalar kinetic term is ordinary, so the two- and three-point vertices of the general scalar sector are gone, and with them the $120$ symmetric pairs of the $AA\Xi\Xi$ block, leaving the scalar with only its quartic and its Yukawa. No ghost–connection vertex: the ghosts are free, and the vertex that would cancel longitudinal connection contributions in a loop has nothing to cancel. And no anomaly triangle: with no fermion–connection vertex there is no triangle of charged fermions, and the abelian anomaly of the case is absent because the charges are zero.
+No three-connection or four-connection vertex: the connection is free and abelian, and its only interactions would be with a charged current, and there is none. No fermion–connection vertex: the eight Weyl fields are free in the connection, the general fermion–connection table vanishes identically, and the selection rule that table carried is no longer a rule of this case. No scalar–connection vertex: the scalar kinetic term is ordinary, so the two- and three-point vertices of the general scalar sector are gone, and with them the $120$ symmetric pairs of the $AA\Xi\Xi$ block, leaving the scalar with only its quartic and its Yukawa. No ghost–connection vertex: the ghosts are free, and the vertex that would cancel longitudinal connection contributions in a loop has nothing to cancel. And no anomaly triangle: with no fermion–connection vertex there is no triangle of charged fermions, and the abelian anomaly of the case is absent because the charges are zero.
 
 ### 6. Scope, and the names that are refused
 
-Above $M_{\mathrm{VR}}$, at $g_4=0$, with fifteen abelian connections, sixteen Weyl fields, the Hermitian scalar matrix $\Xi$ and the fixing and ghosts that the census keeps outside the eleven rows; nothing below $M_{\mathrm{VR}}$ is used, and the names Maxwell, Dirac and Proca are refused for the same reason they are refused in the field-equation article — the particles those names denote do not exist above the restructuring.
+Above $M_{\mathrm{VR}}$, at $g_4=0$, with fifteen abelian connections, eight Weyl fields, the Hermitian scalar matrix $\Xi$ and the fixing and ghosts that the census keeps outside the eleven rows; nothing below $M_{\mathrm{VR}}$ is used, and the names Maxwell, Dirac and Proca are refused for the same reason they are refused in the field-equation article — the particles those names denote do not exist above the restructuring.
 
 ## Five-Sentence Summary
 

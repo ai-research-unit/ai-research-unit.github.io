@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The question.** [The Complete Lagrangian Density of the Primordial Model](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) carries fifteen constants and eleven rows. Which of them may be given a value, what does each value do, and what is the difference between taking a value and taking a regime?
+**The question.** [The Complete Lagrangian Density of the Primordial Model](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) carries ten constants and eleven rows. Which of them may be given a value, what does each value do, and what is the difference between taking a value and taking a regime?
 
 **The answer.**
 
@@ -13,7 +13,7 @@ $$
 \boxed{\;\text{one constant multiplies a piece inside a row, fourteen are rows, and one of the fifteen can be zeroed without deleting anything.}\;}
 $$
 
-Of the fifteen constants, exactly one — $g_{4}$ — sits inside rows $1$, $2$ and $3$ rather than being the coefficient of a row. The other fourteen are the coefficients of eight rows. That single fact decides which particular cases exist, which of them shorten the expression, and why the force-free case is the only one that leaves the eleven rows standing.
+Of the ten constants, exactly one — $g_{4}$ — sits inside rows $1$, $2$ and $3$ rather than being the coefficient of a row. The other fourteen are the coefficients of eight rows. That single fact decides which particular cases exist, which of them shorten the expression, and why the force-free case is the only one that leaves the eleven rows standing.
 
 **The scope.** This article is **above VR only**. The group is $\mathrm{SU}(4)$ and the vacuum is $\Xi=0$; $M_{\mathrm{VR}}$ is the energy of *Biquaternion Universe Vacuum Restructuring (VR)*, where the vacuum is taken and masses appear. Nothing here takes a vacuum, and nothing here reads a mass off a condensate.
 
@@ -37,7 +37,7 @@ The corpus keeps the two apart because they are answerable to different checks. 
 
 ## Where Each of the Fifteen Sits
 
-The fifteen constants are one coupling, two masses, four quartics and eight Yukawa numbers, and their placement in the row list is not uniform.
+The ten constants are one coupling, two masses, four quartics and eight Yukawa numbers, and their placement in the row list is not uniform.
 
 | constant | block | how it occurs | rows |
 |---|---|---|---|
@@ -78,11 +78,11 @@ $g_{4}=0$ is the case with no force, and it is worked in full one category below
 
 First, the row list cannot shrink. $g_{4}$ multiplies pieces inside three rows, so its value empties those pieces and leaves the rows. **Eleven rows before, eleven after**, and no rearrangement of the display changes that.
 
-Second, the simplification is a factorisation. The case separates into four blocks — the fifteen abelian connections, the sixteen Weyl fields, the scalar potential, the Yukawa coupling — and only the Yukawa block carries two different fields. The gauge block and the fermion block hold no parameter at all, so all fourteen remaining constants sit in two blocks instead of four.
+Second, the simplification is a factorisation. The case separates into four blocks — the fifteen abelian connections, the eight Weyl fields, the scalar potential, the Yukawa coupling — and only the Yukawa block carries two different fields. The gauge block and the fermion block hold no parameter at all, so all fourteen remaining constants sit in two blocks instead of four.
 
 Third, the algebra changes and the content does not. The structure constants leave the curvature, the local symmetry becomes fifteen commuting phase rotations, and global $\mathrm{SU}(4)$ survives and keeps the quartet index contracting in rows $2$, $3$, $10$ and $11$.
 
-**The count, for reference.** Seven interaction types become two, fifteen constants become fourteen, four constant blocks become three, and the eleven rows are untouched.
+**The count, for reference.** Seven interaction types become two, ten constants become fourteen, four constant blocks become three, and the eleven rows are untouched.
 
 ## The Four Absences, Which Are Approximations
 
@@ -117,7 +117,7 @@ The middle three are open and each is a short article, and none of them is a for
 
 ## Checks
 
-1. $15=1+2+4+8$: one coupling, two masses, four quartics, eight Yukawa numbers.
+1. $10=1+2+4+3$: one coupling, two masses, four quartics, eight Yukawa numbers.
 2. $g_{4}$ appears inside rows $1$, $2$, $3$; those rows have coefficient $1$; hence $g_{4}$ owns no row.
 3. $\mu_{\Xi}$, $\mu_{s}$ own rows $4$, $5$; $\lambda_{1}$–$\lambda_{4}$ own rows $6$–$9$; $y$, $y'$ own rows $10$, $11$.
 4. Zeroing an owned coefficient deletes its rows; zeroing $g_{4}$ deletes none.

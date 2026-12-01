@@ -1,4 +1,4 @@
-# __Lepton Flavour in the Primordial Model: No Generator Joins the Two Copies (simplified)__
+# __Lepton Flavour in the Primordial Model: No Generator Joins Two Lines (simplified)__
 
 ----> <a href="../articles_physics/lepton-flavour-in-the-primordial-model.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
@@ -52,11 +52,11 @@ The third row is the whole of the model's lepton physics: a mixed plane sends a 
 
 The reason is a count of entries: each of the fifteen has at most one entry in the $t$ row and the $t$ column together, except the corner, which has one entry in each and no off-diagonal entry at all — so the space of generators that act within $\mathbb{C}e_t$ is one-dimensional, spanned by $D$, and one dimension cannot produce a second lepton.
 
-The copy index does not help: it is the weak-doublet slot, the algebra is $\mathbb{1}$ on it, and no generator joins $\alpha=1$ to $\alpha=2$ — the commutation statement $[\mathbb{1}_4\otimes\tau_3,X\otimes\mathbb{1}_2]=0$ — and two leptons that differ only in the copy index are the two members of a doublet, not two generations.
+There is no second index to help: the algebra is simple, so the only matrix commuting with all fifteen is a multiple of the identity, and no generator joins one cell to another within a line — the statement $[Y,X]=0\Rightarrow Y\propto\mathbb{1}_4$ — and two leptons that differ only in the copy index are the two members of a doublet, not two generations.
 
 ### 3. The matrix that would have to exist
 
-A flavour-changing channel needs two matrices that disagree, and this model has one: the Yukawa sector is one matrix $y$ on the copy index, and after diagonalisation the mass matrix is $y_{\alpha\beta}vD_{\imath}\delta_{\imath\jmath}$ — proportional to one matrix in the copy index and diagonal in the quartet index. Two sectors would need two different matrices; one matrix is aligned with itself by construction, so the mixing is the identity and the phase is absent.
+A flavour-changing channel needs two matrices that disagree, and this phase has one coefficient and no index for a matrix: the Yukawa sector is one number $y$, and the mass matrix is $y\,vD_{\imath}\delta_{\imath\jmath}$ — a multiple of one diagonal in the quartet index. Two sectors would need two matrices; one number is aligned with itself by construction, so the mixing is the identity and the phase is absent.
 
 The prediction that follows is falsified, and that is the honest end of the argument: $m_\ell=3m_q$ within a copy, against a measured $m_e/m_d=0.109$ — wrong by a factor $27$ — so the model's one matrix cannot be the whole story and a second one is needed below $M_{\mathrm{VR}}$; the corpus does not write that second matrix, and an article that pretends otherwise is inventing a coefficient.
 
@@ -97,7 +97,7 @@ The group factor of one: two vertices on one spatial line, a propagator diagonal
 ## Five-Sentence Summary
 
 1. No vertex of the fifteen moves a lepton into a lepton: the spatial planes and the corner do not, and the mixed planes send it into a quark.
-2. The generators acting inside $\mathbb{C}e_t$ span one dimension, so a second lepton cannot be produced, and the copy index is a doublet slot rather than a generation.
+2. The generators acting inside $\mathbb{C}e_t$ span one dimension, so a second lepton cannot be produced, and the absent index is a doublet slot rather than a generation.
 3. The integrated sextet gives one operator with equal chiral coefficients, group factor one, and coefficient $g_4^2/(2M_X^2)=1/(32v_C^2)$.
 4. One Yukawa matrix means the mixing is the identity and every flavour-changing channel vanishes, so the $3.7\times10^{-5}$ J bound rests on an assumed maximal mixing.
 5. What survives is the $K_L$ selection rule with $K_S$ suppressed by $|\epsilon_K|^2\sim10^{-20}$, the unit group factor, the invisible $\Delta F=0$ shift $1/32$, and the absence of any lepton–lepton vertex.
@@ -108,6 +108,6 @@ The model's lepton physics is exact where the operator is concerned — equal ch
 
 ## What This Simplification Omits
 
-- The checks table, the summary, the notation table and further reading; the vertex article's proof of the copy-index commutation; and the derivation of the adjoint mass matrix.
+- The checks table, the summary, the notation table and further reading; the vertex article's proof that the commutant is the identity; and the derivation of the adjoint mass matrix.
 
 Kept: the claim and the no-generator proof sketch; the two-sentences-apart pair; the list of what is fixed and not fixed; the $3.7\times10^{-5}$ J attribution; the operator display and the absent $LR$ term; the group-factor-one argument; $M_X^2=32v^2=16g_4^2v_C^2$ with $1/(32v_C^2)$; the $\Delta F=0$ shift of order $1/32$; the $\mathbf{4}=\mathbb{C}e_t\oplus B_V$ split; the three-family table with $-3i$ and $+i$; the $\mp\tfrac43$ species statement; the entry-count argument; the copy-index commutation and the doublet-versus-generation distinction; the one-matrix argument with $m_\ell=3m_q$ and the factor $27$; the seven-row status table; the rate formula with $4.01\times10^{-5}$ J, $3.5\times10^{-12}$ and $4.7\times10^{-12}$; the identity-matrix list; the $M_X^{-4}$ remark; the parity selection rule with the vanishing matrix element and $|\epsilon_K|^2\sim10^{-20}$; the $N_c$ remark; the invisible contact term; and the no-lepton–lepton-vertex argument.

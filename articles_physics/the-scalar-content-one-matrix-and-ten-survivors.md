@@ -143,7 +143,7 @@ A survivor is not a light field. All ten survivors of $Ξ$ are heavy at $M_{\mat
 
 A Hermitian matrix is not half a complex one. $\mathbf{15}\oplus\mathbf1$ is sixteen real, and the sixteen is $15+1$, not $32$.
 
-A count of components is not a count of particles. Sixteen real components are the scalar's degrees of freedom one for one; a fermion's sixteen Weyl fields are thirty-two states, and the two counts are not the same kind of count.
+A count of components is not a count of particles. Sixteen real components are the scalar's degrees of freedom one for one; a fermion's eight Weyl fields are sixteen states, and the two counts are not the same kind of count.
 
 ## Summary
 

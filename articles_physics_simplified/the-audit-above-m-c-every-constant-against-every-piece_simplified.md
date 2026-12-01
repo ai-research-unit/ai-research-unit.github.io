@@ -3,13 +3,13 @@
 ----> <a href="../articles_physics/the-audit-above-m-c-every-constant-against-every-piece.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Three independently derived lists describe one Lagrangian — eleven written structures, fifteen constants and seven vertex types — and checking them against each other in both directions, every constant reaches a vertex and every vertex traces to a row, with nothing orphaned.
+**Claim.** Three independently derived lists describe one Lagrangian — eleven written structures, ten constants and seven vertex types — and checking them against each other in both directions, every constant reaches a vertex and every vertex traces to a row, with nothing orphaned.
 
 ## The Load-Bearing Ideas
 
 ### 1. The three lists, whose agreement is evidence
 
-Eleven written and nineteen admitted structures come from the invariant ring, fifteen constants from the coefficients, and seven vertex types from the Feynman rules; the sizes agree by no formula — eleven rows give seven types because the four quartics are one type with four monomials, and fifteen constants give seven types because eight Yukawa numbers are one type — and each list is derived independently, which is what makes their agreement evidence rather than arithmetic.
+Eleven written and nineteen admitted structures come from the invariant ring, ten constants from the coefficients, and seven vertex types from the Feynman rules; the sizes agree by no formula — eleven rows give seven types because the four quartics are one type with four monomials, and ten constants give seven types because eight Yukawa numbers are one type — and each list is derived independently, which is what makes their agreement evidence rather than arithmetic.
 
 ### 2. Constant by constant
 
@@ -50,7 +50,7 @@ It cannot check a value, so it says nothing about whether $\lambda_2$ is $0.3$ o
 
 ## One-Sentence Version
 
-Eleven structures, fifteen constants and seven vertex types close in both directions, with $g_4$ one constant behind five types, many constants behind one shape, and $\theta_4$ the control that reaches nothing.
+Eleven structures, ten constants and seven vertex types close in both directions, with $g_4$ one constant behind five types, many constants behind one shape, and $\theta_4$ the control that reaches nothing.
 
 ## What This Simplification Omits
 

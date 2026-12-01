@@ -1,11 +1,11 @@
-# __The Particular Case With No Force: $g_{4}\to0$ Above VR, Fifteen Constants to Fourteen and No Proca Equation__
+# __The Particular Case With No Force: $g_{4}\to0$ Above VR, Ten Constants to Nine and No Proca Equation__
 
 ----> <a href="../articles_physics_simplified/the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction
 
-**The question.** [The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) writes one expression: eleven rows, seven interaction types, fifteen constants. What is that expression's particular case with no force, $g_{4}=0$?
+**The question.** [The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) writes one expression: eleven rows, seven interaction types, ten constants. What is that expression's particular case with no force, $g_{4}=0$?
 
 **The answer.**
 
@@ -13,7 +13,7 @@ $$
 \boxed{\;g_{4}\to0:\qquad 11\ \text{rows}\to4\ \text{terms},\qquad 7\ \text{types}\to2,\qquad 15\to14,\qquad \text{one free connection}\times15\ \text{and one free Weyl field}\times16.\;}
 $$
 
-One constant is set to zero and the display collapses from eleven rows to four terms: fifteen copies of one free abelian connection, sixteen copies of one free Weyl field, the scalar matrix with its six constants, and one Yukawa coupling with eight. Five of the seven interaction types vanish, and the two that remain are the quartic and the Yukawa — the only two the covariant derivative never fed.
+One constant is set to zero and the display collapses from eleven rows to four terms: fifteen copies of one free abelian connection, eight copies of one free Weyl field, the scalar matrix with its six constants, and one Yukawa block with three. Five of the seven interaction types vanish, and the two that remain are the quartic and the Yukawa — the only two the covariant derivative never fed.
 
 The scope, because every number below depends on it. This article is **above VR only**. $M_{\mathrm{VR}}$ is the energy of *Biquaternion Universe Vacuum Restructuring (VR)*; above it the group is $\mathrm{SU}(4)$ and the vacuum is $\Xi=0$, below it the group is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$. The case is taken inside the above-VR expression and read there. What the corresponding move does below VR is a different calculation with a different answer, made in VR, and nothing in this article uses it.
 
@@ -27,7 +27,7 @@ F_{a,\imath\jmath}\;\longrightarrow\;\partial_{\imath}A_{a,\jmath}-\partial_{\jm
 D_{\imath}\;\longrightarrow\;\partial_{\imath}.
 $$
 
-**And the expression collapses.** With the commutators gone, nothing distinguishes the fifteen connections from one another and nothing distinguishes the sixteen Weyl fields. Fifteen copies of one free abelian action is fifteen times that action. So the eleven-row core becomes four terms, with the auxiliary rows carried separately:
+**And the expression collapses.** With the commutators gone, nothing distinguishes the fifteen connections from one another and nothing distinguishes the eight Weyl fields. Fifteen copies of one free abelian action is fifteen times that action. So the eleven-row core becomes four terms, with the auxiliary rows carried separately:
 
 $$
 \boxed{\;\mathcal{L}_{g_{4}=0}\;=\;\underbrace{15\,\mathcal{L}_{\mathrm{conn}}\;+\;16\,\mathcal{L}_{\mathrm{Weyl}}\;+\;\mathcal{L}_{\Xi}\;+\;\mathcal{L}_{Y}}_{\text{the eleven rows, as four terms}}\;+\;\underbrace{15\,\mathcal{L}_{\mathrm{gf}}\;+\;\mathcal{L}_{\theta_{4}}}_{\text{auxiliary, outside the eleven}}\;}
@@ -86,7 +86,7 @@ This is the simplification, and it is a collapse rather than a deletion. The ele
 | as written above VR | at $g_{4}=0$ |
 |---|---|
 | $-\tfrac14\sum_{a=1}^{15}F_{a}^{2}$ with $F=\mathrm{d}A+g_{4}[A,A]$ | $15\times\bigl(-\tfrac14F^{2}\bigr)$, one prototype |
-| $\sum_{f=1}^{16}\bar\xi_{f}\,i\partial\!\!\!/\xi_{f}$ with $D=\partial-ig_{4}A$ | $16\times\bigl(\bar\xi\,i\partial\!\!\!/\xi\bigr)$, one prototype |
+| $\sum_{f=1}^{8}\bar\xi_{f}\,i\partial\!\!\!/\xi_{f}$ with $D=\partial-ig_{4}A$ | $16\times\bigl(\bar\xi\,i\partial\!\!\!/\xi\bigr)$, one prototype |
 | rows $4$–$9$, the masses and quartics | $\mathcal{L}_{\Xi}$, unchanged, six constants |
 | rows $10$, $11$, the two Yukawa structures | $\mathcal{L}_{Y}$, unchanged, eight constants |
 | *aux:* $-\tfrac{1}{2\zeta}\sum_{a}(\partial\!\cdot\!A_{a})^{2}$ | $15\,\mathcal{L}_{\mathrm{gf}}$, one fixing |
@@ -129,7 +129,7 @@ What factorises is the connection sector and the free part of the fermion sector
 
 So the honest statement is a factorisation of the gauge sector and an exactness of the fermion determinant, not a reduction of the S-matrix to the scalar sector's. A reader who wants the full amplitude still has to compute the scalar integral with a determinant insertion, and that is a one-loop object in $\Xi$ rather than a free one.
 
-What does not simplify, and the honest reason. The row count of the ledger does not fall, because $g_{4}$ is the only one of the fifteen constants that multiplies a piece inside a row instead of being a row's coefficient. Rows $1$, $2$ and $3$ have coefficient $1$ each. So the case cannot delete them — but it can and does collapse them, from three written rows to two multiplicities.
+What does not simplify, and the honest reason. The row count of the ledger does not fall, because $g_{4}$ is the only one of the ten constants that multiplies a piece inside a row instead of being a row's coefficient. Rows $1$, $2$ and $3$ have coefficient $1$ each. So the case cannot delete them — but it can and does collapse them, from three written rows to two multiplicities.
 
 
 ## Why It Is a Point and Not a Ray
@@ -151,10 +151,10 @@ Which symmetry acts on what must be said separately, because the two halves of t
 | sector | symmetry at $g_{4}=0$ | why |
 |---|---|---|
 | the fifteen connections | local $[\mathrm{U}(1)]^{15}$, one abelian redundancy per generator | the curvature is $\mathrm{d}A$ and each $A_{a}\to A_{a}+\partial\alpha_{a}$ leaves it fixed |
-| the sixteen Weyl fields | global $\mathrm{SU}(4)$ only | $D_{\imath}=\partial_{\imath}$, so a local rotation is not compensated and the kinetic term is not invariant |
+| the eight Weyl fields | global $\mathrm{SU}(4)$ only | $D_{\imath}=\partial_{\imath}$, so a local rotation is not compensated and the kinetic term is not invariant |
 | the scalar matrix | global $\mathrm{SU}(4)$ only, by conjugation | same reason, in row $3$ |
 
-So the local symmetry of the case lives entirely in the connection sector, and it acts on the connections and on nothing else. The matter fields are inert under it. What matter retains is the global $\mathrm{SU}(4)$, and that is what keeps the case a case of the same expression: the fields still carry the quartet index — the sixteen Weyl fields are still $2\cdot\mathbf4\oplus2\cdot\bar{\mathbf4}$, the scalar is still Hermitian $4\times4$ — the Yukawa rows still contract the quartet index and therefore still relate one line to another, and rows $4$–$9$ are still the four invariants of a $4\times4$ matrix. A global $\mathrm{SU}(4)$ rotation moves these rows into themselves, which is the check that the case has lost the coupling and not the content.
+So the local symmetry of the case lives entirely in the connection sector, and it acts on the connections and on nothing else. The matter fields are inert under it. What matter retains is the global $\mathrm{SU}(4)$, and that is what keeps the case a case of the same expression: the fields still carry the quartet index — the eight Weyl fields are still $2\cdot\mathbf4\oplus2\cdot\bar{\mathbf4}$, the scalar is still Hermitian $4\times4$ — the Yukawa rows still contract the quartet index and therefore still relate one line to another, and rows $4$–$9$ are still the four invariants of a $4\times4$ matrix. A global $\mathrm{SU}(4)$ rotation moves these rows into themselves, which is the check that the case has lost the coupling and not the content.
 
 One consequence is worth stating because it is easy to overread. The case has *more* gauge redundancy in one sense and *less* in another: fifteen commuting local phase rotations instead of one non-abelian local group, and no local action on matter at all. A reader who expects the local symmetry to have got smaller should notice that it got wider and weaker at once.
 
@@ -217,7 +217,7 @@ Four counts move together, and the two parameters outside the eleven stay put.
 | written structures (the eleven rows) | $11$ | $11$ | no coefficient is $g_{4}$ or $1/v$ |
 | written terms | $11$ rows | $4$ terms $+2$ auxiliary | a multiplicity replaces an enumeration; the free ghosts leave as a constant |
 | interaction types | $7$ | $2$ | $g_{4}$ reaches five |
-| constants | $15=1+2+4+8$ | $14=2+4+8$ | only $g_{4}$ dies |
+| constants | $10=1+2+4+3$ | $14=2+4+8$ | only $g_{4}$ dies |
 | constant blocks | $4$ | $3$ | the gauge block is empty |
 | beyond the eleven | $\zeta$, $\theta_{4}$ | $\zeta$, $\theta_{4}$ | neither is $g_{4}$'s |
 
@@ -237,12 +237,12 @@ It is not the force switched off in a physical process. No process changes $g_{4
 
 It is not a weak-coupling limit. A limit takes $g_{4}\to0$ along a trajectory and keeps a leading term; **this is the value itself**, and the difference is visible in the algebra: at the value the local algebra is abelian, and no power series in $g_{4}$ reproduces that, because every finite order still has the non-abelian structure.
 
-It is not the model with fewer fields. The field list is untouched: fifteen connections, sixteen Weyl fields, one Hermitian scalar with sixteen real components. A case changes a constant; a model changes a list.
+It is not the model with fewer fields. The field list is untouched: fifteen connections, eight Weyl fields, one Hermitian scalar with sixteen real components. A case changes a constant; a model changes a list.
 
 ## Checks
 
 1. $g_{4}$ appears in rows $1$, $2$, $3$ and in five of the seven types; rows $4$–$11$ never mention it.
-2. $15=1+2+4+8$ becomes $14=2+4+8$; the four blocks become three.
+2. $10=1+2+4+3$ becomes $14=2+4+8$; the four blocks become three.
 3. $7=5+2$: five types carry $g_{4}$, two carry $\lambda$ and $y$.
 4. Eleven rows in, eleven rows out, because no coefficient is $g_{4}$ or $1/v$; the fixing and the ghost pair are auxiliary and lie outside the eleven either way.
 5. No vector mass at any $g_{4}$: $\sum_{\imath}\varepsilon_{\imath}A_{\imath} A_{\imath}\to A^{2}+2A\!\cdot\!\partial\alpha+(\partial\alpha)^{2}$ under an abelian transformation, so the term is not invariant and the census refuses the row.
@@ -253,13 +253,13 @@ It is not the model with fewer fields. The field list is untouched: fifteen conn
 
 ## Summary
 
-One constant to zero, and the display collapses from eleven rows to four terms. Above VR the coupling lives inside the three kinetic rows, so setting it to zero makes the fifteen connections fifteen identical free abelian fields and the sixteen Weyl fields sixteen identical free fields:
+One constant to zero, and the display collapses from eleven rows to four terms. Above VR the coupling lives inside the three kinetic rows, so setting it to zero makes the fifteen connections fifteen identical free abelian fields and the eight Weyl fields sixteen identical free fields:
 
 $$
 \mathcal{L}_{g_{4}=0}=\underbrace{15\,\mathcal{L}_{\mathrm{conn}}+16\,\mathcal{L}_{\mathrm{Weyl}}+\mathcal{L}_{\Xi}+\mathcal{L}_{Y}}_{\text{eleven rows, four terms}}+\underbrace{15\,\mathcal{L}_{\mathrm{gf}}+\mathcal{L}_{\theta_{4}}}_{\text{auxiliary}},
 $$
 
-with the first two terms carrying no parameter and the last two carrying six and eight. Seven interaction types become two, fifteen constants become fourteen, four blocks become three.
+with the first two terms carrying no parameter and the last two carrying six and three. Seven interaction types become two, ten constants become nine, four blocks become three.
 
 The simplification is a collapse and a factorisation. A multiplicity is the honest way to write fifteen identical copies, so the gauge sector becomes one object counted fifteen times and the fermion sector one object counted sixteen times. Thirty-one of the thirty-two fields are copies of two free prototypes; the scalar matrix is the only object that is not a copy and the only one carrying a number.
 
@@ -271,7 +271,7 @@ $$
 
 So there are no ghost loops, no gauge-fixing dependence and no running of a gauge coupling — because there is no gauge coupling — but the Yukawa coupling remains and the scalar integral is not the scalar sector's own. The only interactions left are the quartic and the Yukawa, both written without a derivative, so every vertex is momentum-independent and momentum lives only in the propagators.
 
-No row of the ledger is deleted, and the reason is structural. $g_{4}$ is the only one of the fifteen constants that multiplies a piece inside a row instead of being a row's coefficient, so it empties three rows' interiors without removing the rows. The ghost pair is auxiliary and lies outside the eleven, so it is not an exception to that: what happens to it is that its determinant becomes field-independent and the pair drops out of the path integral.
+No row of the ledger is deleted, and the reason is structural. $g_{4}$ is the only one of the ten constants that multiplies a piece inside a row instead of being a row's coefficient, so it empties three rows' interiors without removing the rows. The ghost pair is auxiliary and lies outside the eleven, so it is not an exception to that: what happens to it is that its determinant becomes field-independent and the pair drops out of the path integral.
 
 The five dying types are $AAA$, $AAAA$, $\bar\xi A\xi$, $A\Xi\Xi$ and $AA\Xi\Xi$; the two survivors are the scalar quartic and the Yukawa coupling. So the case is force-free and not free: the scalar matrix still interacts with itself and still masses the fermions, while the fifteen connections lose every vertex, every source and every mass.
 

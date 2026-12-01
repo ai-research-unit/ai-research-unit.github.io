@@ -195,7 +195,7 @@ Every statement that uses a line letter is downstream of a declared line. The de
 
 ## Further Reading
 
-- [The Primordial Model: Four Lines, Fifteen Generators, One Declaration of Rank Three](the-primordial-model-four-lines-fifteen-generators-one-declaration.html), for the group, the count of fifteen and the place of declaration (A).
+- [The Primordial Model: Four Lines, Fifteen Generators, One Declaration](the-primordial-model-four-lines-fifteen-generators-one-declaration.html), for the group, the count of fifteen and the place of declaration (A).
 - [The Counts of the Fifteen: Sixteen Cells, Six Pairs, Twelve Arrays, Fifteen Generators](the-counts-of-the-fifteen-sixteen-cells-six-pairs-twelve-arrays-fifteen-generators.html), for the cell, plane and array vocabulary used above.
 - [Classification of the Bosons in the Primordial Model](classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy.html), for the same grid read with names in every cell, and for what changes at the restructuring.
 - [The Lagrangian and the Primordial Model](the-lagrangian-and-the-primordial-model.html), for the covariant derivative, the one coupling and the local transformation quoted above.

@@ -9,7 +9,7 @@
 
 The classification of one generation is a closed list. Sixteen cells, one name per cell, one charge per row, and no room left for a question. The question arrives the moment a second copy is written beside the first, because the copy is identical in every column but one: the mass.
 
-A warning before the reader starts, because the vocabulary is the weak sector's. This model has a two-valued copy index and no generation label: its sixteen fields are eight, counted twice, and the copy index is the weak-doublet slot. The three-column table below is measured data and describes the weak sector below $M_{\mathrm{VR}}$; what this article establishes is why no symmetry measurement could ever explain the columns, which is a statement about the group.
+A warning before the reader starts, because the vocabulary is the weak sector's. This model has no generation label and no second index either: its eight fields are four Dirac fermions, one per line. The three-column table below is measured data and describes the weak sector below $M_{\mathrm{VR}}$; what this article establishes is why no symmetry measurement could ever explain the columns, which is a statement about the group.
 
 This article is about that second copy and the third. It asks what distinguishes a generation from its neighbours, and it gets exactly three answers. Charge, the triplet index, weak isospin and $B-L$ are the same in all three columns, so they cannot distinguish anything. Mass differs, lifetime differs, and the decay pattern differs. Those three differences are the whole of flavour, and the first task is to show that they are not three independent things.
 
@@ -31,7 +31,7 @@ The distinction between the first two is the whole content of *The One Sharp Pre
 
 ## Why the Index Is Inert
 
-The theorem first, and it is one line of algebra. Let the fermions of one sector be the module $S$ of the symmetry group, and let a copy index of dimension $n$ multiply it:
+The theorem first, and it is one line of algebra. Let the fermions of one sector be the module $S$ of the symmetry group, and let an index of dimension $n$ multiply it:
 
 $$
 S\;\longrightarrow\;S\otimes\mathbb C^{n},
@@ -41,25 +41,25 @@ $$
 
 Every operator the model builds from the symmetry group is therefore $O\otimes\mathbb 1_{n}$, and the operators that commute with the whole algebra are all of $M_{n}(\mathbb C)$. The index factor is the commutant, and nothing in the algebra selects a direction inside it.
 
-In this model $S$ is the sixteen and $n=2$. The copy index is the weak-doublet slot, the algebra is $\mathfrak{su}(4)$, and
+In this model $S$ is the quartet and its conjugate, and $n=1$: there is no index factor at all. The algebra is $\mathfrak{su}(4)$, the carrier is $\mathbf4\oplus\bar{\mathbf4}$, and
 
 $$
-Q\otimes\mathbb 1_{2}=\begin{pmatrix}q&0\\0&q\end{pmatrix},
-\qquad
-\bigl[X\otimes\mathbb 1_{2},\,\mathbb 1_{4}\otimes M\bigr]=0\ \ \text{for every }M .
+[\,Y, X\,]=0\ \text{for every }X\ \Longrightarrow\ Y\propto\mathbb 1_{4},
 $$
 
-The copy index carries a global $\mathrm{U}(2)$ that the sector cannot see, which is the statement [the vertex article](the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.html) proves as a commutation relation.
+because the algebra is simple. So the commutant is the identity and no label of any kind survives outside the quartet.
+
+The consequence is sharper than in a model with an index. There, a symmetry measurement returns the same charge twice and the copies are distinguished only by mass. Here there is no second time: the four lines are the whole list, and [the vertex article](the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.html) proves the corresponding commutation statement.
 
 Three consequences follow, and they organise everything else in this article.
 
-No symmetry measurement distinguishes the two copies. A charge measurement returns $q$ twice, and the copies are distinguished only by mass. That is the structural fact the whole of flavour rests on, and here it is visible in a $2\times2$ matrix.
+No symmetry measurement could distinguish two copies, because there are none. A charge measurement returns one value per line, and the lines are distinguished by their cell. That is the structural fact the whole of flavour rests on, and here it is visible in a single diagonal.
 
-No connection changes the index at tree level. A connection vertex is $\mathbb 1_{n}$ on the index, so a vertex that joins two different sectors is the product of two different rotations, $X^{\dagger}Y$, and only a vertex that changes the sector can leave a misalignment. In this model there is no such vertex at all, because no generator carries $\alpha$; the misalignment exists only below $M_{\mathrm{VR}}$, where a charged current joins two doublet slots.
+No connection changes a line at tree level. A connection vertex is diagonal in the quartet index, so a vertex that joined two different lines would have to be off-diagonal in it; only the six mixed planes are, and they move between the lepton line and a spatial line, never within a type. So no misalignment can be generated here, and a charged current exists only below $M_{\mathrm{VR}}$.
 
-The only free object in the sector is the Yukawa matrix. Since no generator can distinguish the copies, the difference between them must sit where the algebra does not constrain — [the Yukawa article](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html) is that place, and it holds two numbers.
+The only free object in the sector is the Yukawa coupling, and it is one number. Since no generator can distinguish anything inside a cell, the difference between lines sits where the algebra does not constrain — [the Yukawa article](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html) is that place, and it holds one modulus.
 
-What the lemma does not give, and the honest sentence. The measured flavour data are a *three*-column table, and this model has a two-valued index and no generation label: the three columns describe the weak sector, and every number below is data. The lemma is quoted because it is the reason no symmetry measurement can ever explain them, not because it produces them.
+What the lemma does not give, and the honest sentence. The measured flavour data are a *three*-column table, and this model has no generation index: the three columns describe the weak sector, and every number below is data. The lemma is quoted because it is the reason no symmetry measurement can ever explain them, not because it produces them.
 
 The symbols to avoid, and why. Writing $\mathbf{16}\otimes\mathbb C^{3}$ and multiplying a weak-isospin generator into the family space imports the weak sector: the $\mathbf{16}$ is not a representation of $\mathfrak{su}(4)$, and no weak-isospin generator is one of the fifteen. The theorem survives the translation, and the symbols do not.
 

@@ -1,61 +1,55 @@
-# __The Fermion–Connection Vertex in the Quartet Basis: The Fifteen Read on the Sixteen__
+# __The Fermion–Connection Vertex in the Quartet Basis: The Fifteen Read on the Eight__
 
 ----> <a href="../articles_physics_simplified/the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction
 
-This article prints the fermion side of the connection interaction: the fifteen arrays of $\mathfrak{su}(4)$ acting on the sixteen fields, entry by entry, with the quantum numbers of every entry. It is the companion of [The Feynman Rules](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html), which states the rule $\Gamma_{a,\imath}=-ig_{4}\gamma_{\imath}(t_{a}\otimes\mathbb{1}_{2})$ and hands the matrices to this article.
+This article prints the fermion side of the connection interaction: the fifteen arrays of $\mathfrak{su}(4)$ acting on the eight fields, entry by entry, with the quantum numbers of every entry. It is the companion of [The Feynman Rules](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html), which states the rule $\Gamma_{a,\imath}=-ig_{4}\gamma_{\imath}t_{a}$ and hands the matrices to this article.
 
 Three questions it answers, and one it does not.
 
-- Where does each entry go? Every one of the $120$ nonzero fermion–connection entries is a coefficient joining one quartet line to one quartet line. There are $60$ on the quartet half and $60$ on the conjugate half, and the article names the four families, prints their matrices, and lists the pairs.
+- Where does each entry go? Every one of the $60$ nonzero fermion–connection entries is a coefficient joining one quartet line to one quartet line. There are $30$ on the quartet half and $30$ on the conjugate half, and the article names the four families, prints their matrices, and lists the pairs.
 - What does each entry carry? $B-L$ is read off the entry and computed for every family. The fifteen carry $B-L$ and do not carry $T_{3}$, and the article says exactly where that split sits and why the missing half is a wall and not an oversight.
-- What does the algebra forbid? No generator moves a fermion along the lepton line into another lepton line, no generator changes the copy index, and the six mixed planes are the only entries that change a line at all. Each of the three is a statement with a proof, not a remark.
+- What does the algebra forbid? No generator moves a fermion along the lepton line into another lepton line, and the six mixed planes are the only entries that change a line at all. Each of the three is a statement with a proof, not a remark.
 - It does not derive the fermion Lagrangian. The matrices are the corpus's; the dynamics is the transcription. The dynamics is [the spin note](../articles_internal/internal-note-on-the-spin-of-the-lagrangian-articles.html)'s ledger, and this article inherits it without softening it.
 
-## Conventions, and the Order of the Sixteen
+## Conventions, and the Order of the Eight
 
-The sixteen fields, and the two indices they carry.
-
-$$
-\xi_{\alpha,i},\qquad \bar\xi_{\alpha,i},\qquad i\in\{t,r,g,b\},\quad \alpha\in\{1,2\}.
-$$
-
-The quartet index $i$ is slow and the copy index $\alpha$ is fast, and every matrix below is printed in that order. The sixteen are two quartets and two antiquartets: eight fields in $\mathbf 4$ and eight in $\bar{\mathbf4}$.
-
-The copy index is the weak-doublet slot, and the model does not representative it. $\alpha$ distinguishes the two members of a cell — for the lepton line the neutrino from the electron, for a spatial line the up from the down — and no generator of the fifteen carries an $\alpha$: every array is $\mathbb 1$ on it. The consequence is the whole of §*What the Algebra Forbids*.
-
-The convention of the whole article.
+The eight fields, and the one index they carry.
 
 $$
-X\ \text{on the sixteen} = X\otimes\mathbb{1}_{2},
+\xi_{\alpha},\qquad \bar\xi_{\alpha},\qquad \alpha\in\{t,r,g,b\}.
+$$
+
+There is one index and it is the quartet index, so every matrix below is $4\times4$ and is printed once. The eight are four fields in $\mathbf 4$ and four in $\bar{\mathbf4}$; a $\xi$ and a $\bar\xi$ on the same line are a particle and its antiparticle, not two members of a doublet.
+
+**A generator acts oppositely on the two halves.** On the quartet it is $X$, on the conjugate it is $-X^{T}$, so
+
+$$
+X\ \text{on the eight} = \operatorname{diag}\bigl(X,\ -X^{T}\bigr),
 \qquad
-\bigl[X\otimes\mathbb{1}_{2},\ \mathbb{1}_{4}\otimes M\bigr]=0\ \ \text{for every }M .
+\operatorname{tr}X=0 .
 $$
 
-Each $4\times4$ array is printed twice on the diagonal and never off it. A reader who wants the quartet content can read the top-left $8\times8$ block and stop.
+Each $4\times4$ array appears once on the quartet half and once, transposed and negated, on the conjugate half. A reader who wants the quartet content reads the top-left $4\times4$ block and stops.
 
-The charges, and which of them the group owns.
+**What the algebra carries, and what it does not.** One of the fifteen is the difference of the diagonals,
 
 $$
 B-L=\tfrac13 D=\operatorname{diag}\bigl(-1,\tfrac13,\tfrac13,\tfrac13\bigr),
-\qquad
-Q=\tau_{3}+\tfrac12(B-L),
 $$
 
-with $\tau_{3}=\pm\tfrac12$ on the copy index. $B-L$ is a generator and $Q$ is not: $B-L=\tfrac13D$ is one of the fifteen up to normalisation, while $Q$ mixes a diagonal of the fifteen with $\tau_{3}$, and $\tau_{3}$ is not in the algebra. A quantum number built from a generator and a non-generator is not a symmetry charge, and that is the sentence the electroweak wall is made of.
+and every $B-L$ statement below is a statement about this one generator. Electric charge is **not** in the algebra: $Q$ would need a half that distinguishes the two members of a cell, and there is no such half among the fifteen. The four cells carry $B-L$ and nothing finer.
 
-The four cells and their two charges each.
+| cell | $B-L$ | the field |
+| --- | --- | --- |
+| $(t,t)$ | $-1$ | the lepton line |
+| $(x,x)$ | $+\tfrac13$ | the first spatial line |
+| $(y,y)$ | $+\tfrac13$ | the second spatial line |
+| $(z,z)$ | $+\tfrac13$ | the third spatial line |
 
-| cell | $B-L$ | $Q$ on copy $1$ | $Q$ on copy $2$ | the particles |
-| --- | --- | --- | --- | --- |
-| $(t,t)$ | $-1$ | $0$ | $-1$ | $\nu$, $e$ |
-| $(x,x)$ | $+\tfrac13$ | $+\tfrac23$ | $-\tfrac13$ | $u_{r}$, $d_{r}$ |
-| $(y,y)$ | $+\tfrac13$ | $+\tfrac23$ | $-\tfrac13$ | $u_{g}$, $d_{g}$ |
-| $(z,z)$ | $+\tfrac13$ | $+\tfrac23$ | $-\tfrac13$ | $u_{b}$, $d_{b}$ |
-
-Two sums, and both are zero. $B-L$ over one generation: $2(-1)+6(\tfrac13)=0$. Electric charge over one generation: $0-1+3(\tfrac23)-3(\tfrac13)=0$. The second sum is what makes the generation neutral, and it holds because $D$ is traceless — the trace of the diagonal is $-3+1+1+1=0$, and one generation is one full pass over the quartet.
+One sum, and it is zero. $B-L$ over one generation: $(-1)+3(\tfrac13)=0$. It holds because $D$ is traceless — the trace of the diagonal is $-3+1+1+1=0$ — and one generation is one full pass over the quartet.
 
 ## The Fifteen, in Four Families
 
@@ -90,21 +84,15 @@ A_{tx}=\begin{pmatrix}0&1&0&0\\-1&0&0&0\\0&0&0&0\\0&0&0&0\end{pmatrix},
 iS_{tx}=\begin{pmatrix}0&i&0&0\\i&0&0&0\\0&0&0&0\\0&0&0&0\end{pmatrix}.
 $$
 
-The eight-by-eight form of one of them, printed once. With $A_{tx}\otimes\mathbb{1}_{2}$ in the order $(t_{1},t_{2},x_{1},x_{2})$, the acting block is
+The shape of one of them, printed once. $A_{tx}$ has its two entries in the $t$ row and the $x$ column and their negatives in the transpose positions,
 
 $$
-A_{tx}\otimes\mathbb{1}_{2}=
-\begin{pmatrix}
-0&0&1&0\\
-0&0&0&1\\
--1&0&0&0\\
-0&-1&0&0
-\end{pmatrix},
+A_{tx}=\begin{pmatrix}0&1&0&0\\-1&0&0&0\\0&0&0&0\\0&0&0&0\end{pmatrix},
 $$
 
-and the shape is the whole two-index rule. The array moves $t_{1}\leftrightarrow x_{1}$ and $t_{2}\leftrightarrow x_{2}$ and annihilates every other pair. **No entry mixes $\alpha=1$ with $\alpha=2$**, because the copy index is acted on by the identity.
+and that shape is the whole rule. The array moves $t\leftrightarrow x$ and annihilates every other pair; on the conjugate half the same array enters transposed and negated, so it moves $\bar t\leftrightarrow\bar x$ with the opposite sign.
 
-## The Selection Rule, and the Count $48+12$
+## The Selection Rule, and the Count $24+6$
 
 Dividing the fifteen by what each does to $e_{t}$ is the one classification that matters for physics.
 
@@ -119,20 +107,20 @@ The count is exhaustive and each row is a computation. A spatial plane $A_{ab}$ 
 The count of entries, family by family.
 
 $$
-\underbrace{48}_{\text{twelve planes}\times2\times2}
-+\underbrace{12}_{\text{three frame directions}\times2\times2}
-=\underbrace{60}_{\text{one half}},
+\underbrace{24}_{\text{twelve planes}\times2}
++\underbrace{6}_{\text{three frame directions}\times2}
+=\underbrace{30}_{\text{one half}},
 \qquad
-60+60=\mathbf{120}.
+30+30=\mathbf{60}.
 $$
 
-A printed list that takes $iD$ as a member gives $48+8+8=64$ instead, and its extra $8$ belongs to a sum: $iD$'s four entries sit on the same four diagonal cells that the three frame directions already occupy, two each. The count of vertex positions is therefore a basis statement; the selection rule below is not.
+A printed list that takes $iD$ as a member gives $24+4+4=32$ instead, and its extra $4$ belongs to a sum: $iD$'s four entries sit on the same four diagonal cells that the three frame directions already occupy. The count of vertex positions is therefore a basis statement; the selection rule below is not.
 
-The second $60$ is the conjugate half, where the vertex is $-t_{a}^{T}\otimes\mathbb{1}_{2}$ and every entry is reversed with a minus. The two halves have the same count and the opposite sign, which is the statement §*The Conjugate Half* makes precise.
+The second $30$ is the conjugate half, where the vertex is $-t_{a}^{T}$ and every entry is reversed with a minus. The two halves have the same count and the opposite sign, which is the statement §*The Conjugate Half* makes precise.
 
 What the first row forbids is lepton flavour. No generator has an entry joining the lepton line to itself except the diagonal weight on it, so no connection vertex can turn one lepton into another. That is [the lepton-flavour article](lepton-flavour-in-the-primordial-model.html)'s structural result, and here it is one row of a table.
 
-What the second row forbids is a representative origin for $Q$. The corner gives the same phase $-3i$ to both copies in the lepton cell and the same phase $+i$ to both copies in a spatial cell. A matrix that is $\mathbb 1$ on the copy index cannot separate $\nu$ from $e$, and the statement is exact: the two copy entries of every array are equal.
+What the second row forbids is a representative origin for $Q$. The corner gives the same phase $-3i$ to both copies in the lepton cell and the same phase $+i$ to both copies in a spatial cell. A matrix that is proportional to the identity on the quartet cannot separate one line from another, and the statement is exact: the diagonal entries are fixed by the trace alone.
 
 What the third row allows is the whole of the model's new physics. Six entries join the lepton line to a spatial line, each carries $B-L=\mp\tfrac43$, and each conserves $B-L$ at the vertex because the boson carries it away. Six generators, three lines and the two plane types, and that is the leptoquark sector.
 
@@ -140,51 +128,51 @@ What the third row allows is the whole of the model's new physics. Six entries j
 
 The charge an entry transfers is the difference of the diagonals it joins. An entry at row $\imath$, column $\jmath$ sends a fermion on line $\jmath$ to line $\imath$, so the fermion's $B-L$ changes by $\tfrac13(D_{\imath}-D_{\jmath})$ and the boson carries the opposite. Three families, five rows, and two of them are nonzero.
 
-| family | entry | $\Delta(B-L)$ of the fermion | boson's $B-L$ | boson's $Q$ |
-| --- | --- | --- | --- | --- |
-| spatial plane | $(\imath,\jmath)$ both spatial | $0$ | $0$ | $0$ |
-| $\mathfrak{su}(3)$ Cartan | diagonal | $0$ | $0$ | $0$ |
-| corner | diagonal | $0$ | $0$ | $0$ |
-| mixed plane | $(t,a)$: spatial $\to$ lepton | $\tfrac13(-3-1)=-\tfrac43$ | $+\tfrac43$ | $+\tfrac23$ |
-| mixed plane | $(a,t)$: lepton $\to$ spatial | $\tfrac13(1+3)=+\tfrac43$ | $-\tfrac43$ | $-\tfrac23$ |
+| family | entry | $\Delta(B-L)$ of the fermion | boson's $B-L$ |
+| --- | --- | --- | --- |
+| spatial plane | $(\imath,\jmath)$ both spatial | $0$ | $0$ |
+| $\mathfrak{su}(3)$ Cartan | diagonal | $0$ | $0$ |
+| corner | diagonal | $0$ | $0$ |
+| mixed plane | $(t,a)$: spatial $\to$ lepton | $\tfrac13(-3-1)=-\tfrac43$ | $+\tfrac43$ |
+| mixed plane | $(a,t)$: lepton $\to$ spatial | $\tfrac13(1+3)=+\tfrac43$ | $-\tfrac43$ |
 
-The $Q$ column is half the $B-L$ column, and that is not a coincidence. Every connection vertex is diagonal in the copy index, so $\tau_{3}$ is the same before and after: $\Delta Q=\Delta(B-L)/2$ for the fermion, which is why the boson's $Q$ is $\mp\tfrac23$ where its $B-L$ is $\mp\tfrac43$. The two charges agree on the sector because the sector cannot see $\tau_{3}$.
+One charge, one column. There is no second column to print, because $Q$ is not in the algebra: the transfer is fixed by the diagonal of $D$ alone, and nothing in the model adds a half to it.
 
 The six mixed planes in the naming of particles.
 
-| entry | line changed | the vertex | boson's $Q$ |
+| entry | line changed | the vertex | boson's $B-L$ |
 | --- | --- | --- | --- |
-| $A_{tr}$, $iS_{tr}$ | $t\leftrightarrow r$ | $\nu\to u_{r}$, $e\to d_{r}$ | $\mp\tfrac23$ |
-| $A_{tg}$, $iS_{tg}$ | $t\leftrightarrow g$ | $\nu\to u_{g}$, $e\to d_{g}$ | $\mp\tfrac23$ |
-| $A_{tb}$, $iS_{tb}$ | $t\leftrightarrow b$ | $\nu\to u_{b}$, $e\to d_{b}$ | $\mp\tfrac23$ |
+| $A_{tr}$, $iS_{tr}$ | $t\leftrightarrow r$ | lepton $\leftrightarrow$ first spatial line | $\mp\tfrac43$ |
+| $A_{tg}$, $iS_{tg}$ | $t\leftrightarrow g$ | lepton $\leftrightarrow$ second spatial line | $\mp\tfrac43$ |
+| $A_{tb}$, $iS_{tb}$ | $t\leftrightarrow b$ | lepton $\leftrightarrow$ third spatial line | $\mp\tfrac43$ |
 
-Each of the six is one entry in the quartet and two in the sixteen, because the copy index doubles it. So the leptoquark couples to both members of the doublet with the same strength, and that equality is again the absence of $\tau_{3}$ from the algebra. The pairing is fixed and not chosen: $\nu$ goes to $u$ and $e$ to $d$, never $e$ to $u$, because the vertex cannot change $\alpha$.
+Each of the six is one entry in the quartet and one in the conjugate, so the leptoquark couples to the lepton line and to a spatial line with equal strength. The pairing is fixed and not chosen: a lepton goes to a spatial line and back, never to another lepton line, because no generator has two entries in the lepton row.
 
 ## The Conjugate Half, and Where the Minus Actually Sits
 
 The conjugate fields carry the transposed matrix with a minus, and the minus is not a convention.
 
 $$
-\Gamma_{a,\imath}\bigl(\bar\xi\bigr)=-ig_{4}\gamma_{\imath}\bigl(t_{a}^{T}\otimes\mathbb{1}_{2}\bigr),
+\Gamma_{a,\imath}\bigl(\bar\xi\bigr)=-ig_{4}\gamma_{\imath}t_{a}^{T},
 $$
 
 because $C^{-1}t_{a}C=-t_{a}^{T}$ for the generators of a real form. A vertex read off the quartet half and copied to the conjugate half with the same sign is wrong on every entry, and the error is invisible in a square.
 
 What the minus does to the charges. The transfer is computed the same way with the row and column exchanged, so every entry of the conjugate half carries the opposite $B-L$: $+\tfrac43$ where the quartet half had $-\tfrac43$. That is the statement that the sextet's six fields come in conjugate pairs, three at $+\tfrac43$ and three at $-\tfrac43$.
 
-The equality of the two halves' counts is a check on the transpose. Transposing a matrix moves nonzero entries and does not create or destroy them, so $64=64$ is automatic — and the per-family count is a check that no family is diagonal-heavy: the corner has four entries and transposes to four.
+The equality of the two halves' counts is a check on the transpose. Transposing a matrix moves nonzero entries and does not create or destroy them, so $32=32$ is automatic — and the per-family count is a check that no family is diagonal-heavy: the corner has four entries and transposes to four.
 
 ## What the Algebra Forbids
 
 Three prohibitions, and each is one line of matrix arithmetic.
 
-1. No generator changes the copy index. Every array is $\mathbb 1_{2}$ on $\alpha$, so $(X\otimes\mathbb 1_{2})$ has no entry between $\alpha=1$ and $\alpha=2$. The consequence is that no connection vertex converts a $\nu$ into an $e$ or a $u$ into a $d$, and there is no $W$ in the model for the same reason. The copy index carries a global $\mathrm{U}(2)$ that the sector cannot see; whether the Yukawa sector breaks it is [the Yukawa article](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html)'s question.
+1. No generator is a charge. Every array is traceless, and the only matrices commuting with the whole algebra are the multiples of the identity, so no generator can act as a quantum number: a charge needs a direction the algebra does not contain. The consequence is that no connection vertex converts one line into itself with a weight, and there is no vector boson in the model carrying a $B-L$ of its own beyond the one diagonal already counted.
 2. No generator has two entries on the lepton line. The corner has one, the six mixed planes have one each in the $t$ row, and the spatial block has none. So a lepton can be turned into a quark or given a phase, and not into another lepton.
-3. No generator carries $T_{3}$. The fifteen are $\mathbb 1$ on the copy index, so no combination of them can produce $\tau_{3}$: $[\mathbb 1_{4}\otimes\tau_{3},X\otimes\mathbb 1_{2}]=0$ for every $X$ in the fifteen, so $\tau_{3}$ commutes with the whole algebra and is not in it. That is the wall, and it is a commutation statement.
+3. No generator carries electric charge beyond $B-L$. A $T_{3}$-like direction would have to commute with the algebra to be a symmetry, and the centre of $\mathfrak{su}(4)$ is trivial, so no such direction exists: the algebra is simple and offers one diagonal charge, $B-L$. That is the wall, and it is a statement about the centre.
 
 ## What the Article Does Not Do
 
-No weak matrices, because there are none. Three matrices $\mathbb 1_{4}\otimes\tau_{i}$ would sit beside the fifteen and make $88$ vertices per chirality. They are not generators of this model, and a table that lists them as connection vertices is a table of a different Lagrangian. **The weak sector is treated downstream**, where the second factor exists.
+No weak matrices, because there are none. Matrices $\tau_{i}$ of any kind would sit beside the fifteen and make vertices of a different Lagrangian. They are not generators of this model, and a table that lists them as connection vertices is a table of another theory.
 
 No derivation of the fermion action and no loop. The matrices are exact; the statement that a fermion propagates with them is imported. No anomalous magnetic moment, no running coupling, no vertex correction: all three need the loop expansion the corpus does not attempt here.
 
@@ -192,24 +180,24 @@ No derivation of the fermion action and no loop. The matrices are exact; the sta
 
 | check | statement | result |
 | --- | --- | --- |
-| entries per half | $48+12$ | $60$ |
-| entries in all | $60+60$ | $120$ |
+| entries per half | $24+6$ | $30$ |
+| entries in all | $30+30$ | $60$ |
 | quartet entries of the fifteen | $12\cdot2+3\cdot2$ | $30$ |
 | nonzero brackets | of the $105$ pairs | $80$ |
 | mixed planes | three lines, two plane types | $6$ |
 | corner entries | four diagonal cells, a sum of three arrays | $4$ |
 | $B-L$ transfer, mixed plane | $-1=\tfrac13-\tfrac43$ | $-1$ |
-| $B-L$ per generation | $2(-1)+6(\tfrac13)$ | $0$ |
-| $Q$ per generation | $0-1+3(\tfrac23)-3(\tfrac13)$ | $0$ |
-| copy-index mixing | $[X\otimes\mathbb 1_{2},\mathbb 1_{4}\otimes\tau_{3}]=0$ | exact |
+| $B-L$ per generation | $(-1)+3(\tfrac13)$ | $0$ |
+| electric charge | not a generator | absent |
+| centre of the algebra | $\mathfrak{su}(4)$ is simple | trivial |
 | trace of $D$ | $-3+1+1+1$ | $0$ |
-| transposed count | nonzero entries of $t_{a}^{T}$ | $60$ |
+| transposed count | nonzero entries of $t_{a}^{T}$ | $30$ |
 
 ## Summary
 
-The fifteen act on the sixteen as $X\otimes\mathbb 1_{2}$, and the shadow they cast has $120$ nonzero entries. Three families and a sum, one selection rule: the spatial block does not see the lepton, the corner gives it a phase, and the six mixed planes move it to a spatial line and carry $\mp\tfrac43$ away with them.
+The fifteen act on the eight as $X$ on the quartet and $-X^{T}$ on the conjugate, and the shadow they cast has $60$ nonzero entries. Three families and a sum, one selection rule: the spatial block does not see the lepton, the corner gives it a phase, and the six mixed planes move it to a spatial line and carry $\mp\tfrac43$ away with them.
 
-The copy index is where the model stops. Every array is the identity on it, so no connection vertex can change it, and $Q$ therefore has a global half and a connection half that never meet. That is the chiral wall, stated as a matrix fact.
+The algebra is where the model stops. It is simple, so its centre is trivial, and no direction commuting with it can supply a second charge: the model has $B-L$ and no electric charge, which is the chiral wall stated as a matrix fact.
 
 The conjugate half is the same table with the sign flipped on every entry, and the sextet's three-plus-three is that sign, read at the level of charges.
 
@@ -217,12 +205,11 @@ The conjugate half is the same table with the sign flipped on every entry, and t
 
 | symbol | meaning |
 | --- | --- |
-| $\xi_{\alpha,i}$, $\bar\xi_{\alpha,i}$ | the sixteen Weyl fields, quartet index slow, copy index fast |
-| $\alpha$ | the copy index, the weak-doublet slot, not made local |
-| $X\otimes\mathbb 1_{2}$ | an array on the quartet, uniform in the copy index |
-| $D=\operatorname{diag}(-3,1,1,1)$ | the condensate direction, and $B-L=\tfrac13D$ |
-| $\tau_{3}$ | the global isospin on the copy index, not a generator |
-| $Q=\tau_{3}+\tfrac12(B-L)$ | the electric charge, half global and half representative |
+| $\xi_{\alpha}$, $\bar\xi_{\alpha}$ | the eight Weyl fields, quartet index $\alpha$ |
+| $\alpha$ | the quartet index, $\alpha\in\{t,r,g,b\}$ |
+| $X$ on the quartet, $-X^{T}$ on the conjugate | an array's action on the eight |
+| $D=\operatorname{diag}(-3,1,1,1)$ | the diagonal, and $B-L=\tfrac13D$ |
+| $Q$ | electric charge; not a generator of this model |
 | $t_{a}$ | the normalised generator, $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ |
 | $\mp\tfrac43$ | the $B-L$ a mixed plane's boson carries |
 

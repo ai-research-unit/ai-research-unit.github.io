@@ -210,7 +210,7 @@ The order is a cost and not a rank. The thinnest band in the menu is the one tha
 - [The Nonlinear Sigma Model in Biquaternionic Form](the-nonlinear-sigma-model-in-biquaternionic-form.html), for the group-valued scalar and its targets.
 - [The Higgs Mechanism in Biquaternionic Form](the-higgs-mechanism-in-biquaternionic-form.html), for the count $4=4$ that moves a scalar degree of freedom into a vector state.
 - [Classification of the Bosons in the Primordial Model](classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy.html), for the fifteen directions, nine massless and six heavy.
-- [Classification of the Fermions in the Primordial Model](classification-of-the-fermions-in-the-primordial-model-sixteen-weyl-fields-closed-under-c-and-cp.html), for the sixteen Weyl fields and their discrete symmetries.
+- [Classification of the Fermions in the Primordial Model](classification-of-the-fermions-in-the-primordial-model-sixteen-weyl-fields-closed-under-c-and-cp.html), for the eight Weyl fields and their discrete symmetries.
 - [Canonical Quantization of the Biquaternion Graviton Field](../articles_internal/archives/canonical-quantization-of-the-biquaternion-graviton-field.html), for the symmetric square $0\oplus 2$ and $6=1+5$.
 - [The Rarita–Schwinger Equation: Spin Three-Halves from the Vector Carrier and the Dirac Field](../articles_internal/archives/the-rarita-schwinger-equation-spin-three-halves-from-the-vector-carrier-and-the-dirac-field.html), for the first carrier that is not a subcarrier of $\mathbb{B}$.
 - [The Invariant Density: Which Pairing the Action Can Integrate](the-invariant-density-which-pairing-the-action-can-integrate.html), for the trace that turns a carrier into a number.

@@ -72,7 +72,7 @@ The fermion's leading order is the massless on-shell condition, and its transpor
 
 The connection's leading order is the free equation, with the exact commuting wave as the island. The corner does not add a connection--connection vertex; the three- and four-connection vertices are the band's and are simply not used at leading order.
 
-The would-be spin product is absent. Above $M_{\mathrm{VR}}$ the sixteen Weyl fields are massless, so the spin is the helicity and there is no rest frame for a spin precession. A semiclassical propagator for a spinning particle would need a spin connection and a Pauli term; the corner has neither.
+The would-be spin product is absent. Above $M_{\mathrm{VR}}$ the eight Weyl fields are massless, so the spin is the helicity and there is no rest frame for a spin precession. A semiclassical propagator for a spinning particle would need a spin connection and a Pauli term; the corner has neither.
 
 ## What the Corner Cannot Supply
 

@@ -11,18 +11,18 @@ The answer, in one sentence. It uses the PMEFT expression **unchanged** — the 
 
 So nothing at dimension four is dropped and no coefficient is set to zero. The word for the relation is not *truncation* but *evaluation*: one expression, read at one point of field space and in one set of variables. The distinction is worth a section of its own (§*What Is Chosen and What Is Dropped*), because a reader who meets the fluid equations first will reasonably assume a model was cut down to produce them, and no model was.
 
-Why this case belongs under *Relativistic Quantum Theory*. The eight matter rungs and the primordial rung are read four times in the corpus, once per choice of the two limits: relativistic or not, quantum or not. This case takes neither limit.** **No $c\to\infty$: the covariant derivative keeps all four indices with $\varepsilon_{\imath\jmath}=(1,-1,-1,-1)$, nothing is reduced to a Galilean or instantaneous form, and the flow's equation stays second order. No classical limit: the sixteen Weyl fields remain fields in the action rather than sources for one, and the condensate remains a sixteen-component matrix field rather than a point on its vacuum manifold, so the four labels are read off a matrix and not off a trajectory. That is what the band's name asserts, and nothing more: the two limits are named by their absence, not by a derivation.
+Why this case belongs under *Relativistic Quantum Theory*. The eight matter rungs and the primordial rung are read four times in the corpus, once per choice of the two limits: relativistic or not, quantum or not. This case takes neither limit.** **No $c\to\infty$: the covariant derivative keeps all four indices with $\varepsilon_{\imath\jmath}=(1,-1,-1,-1)$, nothing is reduced to a Galilean or instantaneous form, and the flow's equation stays second order. No classical limit: the eight Weyl fields remain fields in the action rather than sources for one, and the condensate remains a sixteen-component matrix field rather than a point on its vacuum manifold, so the four labels are read off a matrix and not off a trajectory. That is what the band's name asserts, and nothing more: the two limits are named by their absence, not by a derivation.
 
 What this article does not do. It does not re-derive the expression — [the assembly](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) does that — and it does not derive the fluid equations. It fixes the Lagrangian, states what was chosen, and gives the one number that the choice produces: the scalar mass content of the same six coefficients at the vacuum.
 
 ## The Expression, Row by Row
 
-The action, and it is the PMEFT display with one notational change. With $\Xi$ the Hermitian $4\times4$ scalar, $\xi_{f}$ the sixteen Weyl fields and one covariant derivative,
+The action, and it is the PMEFT display with one notational change. With $\Xi$ the Hermitian $4\times4$ scalar, $\xi_{f}$ the eight Weyl fields and one covariant derivative,
 
 $$
 \mathcal{L}
 =-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}
-+\sum_{f=1}^{16}\bar\xi_{f}\Bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\Bigr)\xi_{f}
++\sum_{f=1}^{8}\bar\xi_{f}\Bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\Bigr)\xi_{f}
 +\operatorname{tr}\bigl(D_{\imath}\Xi\bigr)^{\dagger}\bigl(D_{\imath}\Xi\bigr)-V(\Xi)
 +\mathcal{L}_{\mathrm{gf}}+\mathcal{L}_{\mathrm{gh}}+\mathcal{L}_{\mathrm{Yuk}} ,
 $$

@@ -269,7 +269,7 @@ The collapse of the Lagrangian is matched by a collapse of the equations, and th
 
 The scalar sector is one matrix equation, and its trace settles the normalisation. Linearising about the vacuum gives $\mu_{\Xi}$ on the fifteen traceless modes and $\mu_{\Xi}+4\mu_{s}$ on the trace; the four is $\operatorname{tr}\mathbb 1$, produced by taking the trace of the equation itself — the factor is a matrix dimension and is not a convention, though the *value* of $\mu_{s}$ that it multiplies is, as the convention block above states. The trace *component* is not a closed system once the quartic is present; the trace *direction* is, and it is the only closed reduction the case has.
 
-The fermion equation carries a mass matrix that vanishes in the vacuum. Above VR the phase sits at $\Xi=0$, so $\mathbb M(0)=0$ and the sixteen Weyl fields are massless; the Yukawa terms are the apparatus for a mass and not a mass, and they matter only off-vacuum, where they also source the scalar equation through $\bar\xi\xi$.
+The fermion equation carries a mass matrix that vanishes in the vacuum. Above VR the phase sits at $\Xi=0$, so $\mathbb M(0)=0$ and the eight Weyl fields are massless; the Yukawa terms are the apparatus for a mass and not a mass, and they matter only off-vacuum, where they also source the scalar equation through $\bar\xi\xi$.
 
 The one closed-form nonlinear solution is the homogeneous trace mode, an elliptic cosine with an amplitude-dependent frequency — the signature of the quartic, and the strongest exact statement in the scalar sector.
 

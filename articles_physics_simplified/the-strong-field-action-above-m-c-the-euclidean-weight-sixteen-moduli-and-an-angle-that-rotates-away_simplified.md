@@ -3,10 +3,10 @@
 ----> <a href="../articles_physics/the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The strong-field corner's action is the phase's action continued to Euclidean signature and restricted to a topological sector, whose weight spans a hundred and eighteen orders of magnitude across the phase's window; but the sector's contribution is not the small exponential alone, because the one-instanton measure carries a large power $(2\pi/\alpha_4)^8$; and the angle $\theta_4$ carries no physics, because the sixteen Weyl fields are massless and a chiral rotation removes it.
+**Claim.** The strong-field corner's action is the phase's action continued to Euclidean signature and restricted to a topological sector, whose weight spans a hundred and fifty-five orders of magnitude across the phase's window; but the sector's contribution is not the small exponential alone, because the one-instanton measure carries a large power $(2\pi/\alpha_4)^8$; and the angle $\theta_4$ carries no physics, because the eight Weyl fields are massless and a chiral rotation removes it.
 
 $$
-S_E=\frac{8\pi^2}{g_4^2}|n|=\frac{2\pi}{\alpha_4}|n|,\qquad n\in\mathbb{Z},\qquad e^{-2\pi/\alpha_4}=\begin{cases}9.0\times10^{-48}, & \alpha_4=0.058\\ 4.2\times10^{-166}, & \alpha_4=0.0165\end{cases},\qquad \theta_4\ \text{rotates away}
+S_E=\frac{8\pi^2}{g_4^2}|n|=\frac{2\pi}{\alpha_4}|n|,\qquad n\in\mathbb{Z},\qquad e^{-2\pi/\alpha_4}=\begin{cases}9.0\times10^{-48}, & \alpha_4=0.058\\ 3.7\times10^{-203}, & \alpha_4=0.0135\end{cases},\qquad \theta_4\ \text{rotates away}
 $$
 
 ## The Load-Bearing Ideas
@@ -25,7 +25,7 @@ $$
 
 the integrality being the topology's: $\pi_3(\mathrm{SU}(4))=\mathbb{Z}$, so the winding number is an integer and the bound is attained exactly on the (anti-)self-dual configurations. The $8\pi^2$ and not $16\pi^2$ is the trace's: with $\operatorname{tr}(t_at_b)=\tfrac12\delta_{ab}$ the unit-charge configuration has $\int\operatorname{tr}(F\wedge F)=8\pi^2$, the helicity quantum's $8\pi^2\mathbb{Z}$.
 
-The equality $8\pi^2/g_4^2=2\pi/\alpha_4$ is one line of algebra: with $\alpha_4=g_4^2/4\pi$, $8\pi^2/(4\pi\alpha_4)=2\pi/\alpha_4$ — so the action's exponential is $e^{-2\pi/\alpha_4}$, and the exponent is $108.3$ at $M_X$ and $380.8$ at $M_P$.
+The equality $8\pi^2/g_4^2=2\pi/\alpha_4$ is one line of algebra: with $\alpha_4=g_4^2/4\pi$, $8\pi^2/(4\pi\alpha_4)=2\pi/\alpha_4$ — so the action's exponential is $e^{-2\pi/\alpha_4}$, and the exponent is $108.3$ at $M_X$ and $466$ at $M_P$.
 
 ### 2. The weight, its prefactor, and the two ends of a window
 
@@ -38,11 +38,11 @@ the prefactor being a power of the same number that appears in the exponent: the
 | $\alpha_4$ | exponent $2\pi/\alpha_4$ | $e^{-2\pi/\alpha_4}$ | $(2\pi/\alpha_4)^8$ | product |
 |---|---|---|---|---|
 | $0.058$ at $M_X$ | $108.3$ | $9.0\times10^{-48}$ | $\approx1.9\times10^{16}$ | $\approx1.7\times10^{-31}$ |
-| $0.0165$ at $M_P$ | $380.8$ | $4.2\times10^{-166}$ | $\approx4.4\times10^{20}$ | $\approx1.8\times10^{-145}$ |
+| $0.0135$ at $M_P$ | $466$ | $3.7\times10^{-203}$ | $\approx2.2\times10^{21}$ | $\approx8.3\times10^{-182}$ |
 
-The prefactor is a fixed power and not a small correction: at $M_X$ it is $1.9\times10^{16}$ and at $M_P$ $4.4\times10^{20}$, lifting the exponential by sixteen and twenty-one orders of magnitude — enough to change the leading digits and not enough to change the verdict. So a reader who quotes $10^{-48}$ and $10^{-166}$ has quoted the exponential and not the contribution, which is $1.7\times10^{-31}$ and $1.8\times10^{-145}$; the corner's own range is a range of the exponential.
+The prefactor is a fixed power and not a small correction: at $M_X$ it is $1.9\times10^{16}$ and at $M_P$ $2.2\times10^{21}$, lifting the exponential by sixteen and twenty-one orders of magnitude — enough to change the leading digits and not enough to change the verdict. So a reader who quotes $10^{-48}$ and $10^{-203}$ has quoted the exponential and not the contribution, which is $1.7\times10^{-31}$ and $8.3\times10^{-182}$; the corner's own range is a range of the exponential.
 
-Both statements can be true: the range $10^{-47}$ to $10^{-165}$ is the exponential's, and it is the right range for "how small can a topological weight be", while the contribution additionally carries a large prefactor — the article's claim being that the corner's number is the exponential and should be labelled as such. The two ends are two evaluations and not a range of ignorance: $\alpha_4=0.058$ is matched at $M_X$ and $0.0165$ is computed at $M_P$ by the coupling's running, so the weight's span is the phase's own span in energy, a hundred and eighteen orders because the exponent is linear in $1/\alpha$ and the coupling spans a factor of three and a half. The objection that a weight of $10^{-166}$ is indistinguishable from zero is answered by the claim being about what the sector is: a topological contribution whose size is a computable function of the coupling and whose prefactor exceeds the exponential by a known power — whether it matters is a question about the observable.
+Both statements can be true: the range $10^{-47}$ to $10^{-202}$ is the exponential's, and it is the right range for "how small can a topological weight be", while the contribution additionally carries a large prefactor — the article's claim being that the corner's number is the exponential and should be labelled as such. The two ends are two evaluations and not a range of ignorance: $\alpha_4=0.058$ is matched at $M_X$ and $0.0135$ is computed at $M_P$ by the coupling's running, so the weight's span is the phase's own span in energy, a hundred and fifty-five orders because the exponent is linear in $1/\alpha$ and the coupling spans a factor of four. The objection that a weight of $10^{-203}$ is indistinguishable from zero is answered by the claim being about what the sector is: a topological contribution whose size is a computable function of the coupling and whose prefactor exceeds the exponential by a known power — whether it matters is a question about the observable.
 
 ### 3. Sixteen moduli, and what they are
 
@@ -56,24 +56,24 @@ The moduli are the integration variables of the one-instanton measure, and the s
 
 ### 4. The angle that rotates away
 
-The angle enters only as a total derivative, $\theta_4\operatorname{tr}(F\wedge F)=\theta_4\,\mathrm{d}\,\mathrm{CS}(A)$, so it changes no equation of motion and its only effect is a weight $e^{in\theta_4}$ per winding sector, a relative phase between the $|n\rangle$. A chiral rotation of the sixteen Weyl fields shifts it: under $\xi_f\to e^{i\alpha\gamma_5}\xi_f$ the measure shifts by the anomaly, $\theta_4\to\theta_4-2\alpha c_4$ with $c_4$ the anomaly coefficient, and the action is invariant under the rotation because every fermion is massless — there is no $\bar\xi\xi$ to break it.
+The angle enters only as a total derivative, $\theta_4\operatorname{tr}(F\wedge F)=\theta_4\,\mathrm{d}\,\mathrm{CS}(A)$, so it changes no equation of motion and its only effect is a weight $e^{in\theta_4}$ per winding sector, a relative phase between the $|n\rangle$. A chiral rotation of the eight Weyl fields shifts it: under $\xi_f\to e^{i\alpha\gamma_5}\xi_f$ the measure shifts by the anomaly, $\theta_4\to\theta_4-2\alpha c_4$ with $c_4$ the anomaly coefficient, and the action is invariant under the rotation because every fermion is massless — there is no $\bar\xi\xi$ to break it.
 
 So the angle can be set to zero by choosing $\alpha$ and carries no physics: the statement is exact above $M_{\mathrm{VR}}$ and fails below, where the fermions acquire masses and the rotation is no longer a symmetry. A reader who expects a strong-$CP$ problem of the ordinary kind will not find one here — the phase is above $M_{\mathrm{VR}}$, the fermions are massless and the angle is a gauge choice; the problem returns below $M_{\mathrm{VR}}$, and the corpus's silence there is a silence about the broken phase. The objection that a removable angle should not be counted is answered by the census counting rows: $\theta_4$ is a row's coefficient, admitted by the group and by dimension, and its removability is a statement about the phase and not about the ledger.
 
 ## Five-Sentence Summary
 
 1. Continuing the action to Euclidean signature and restricting to winding number $n$ gives $S_E=2\pi|n|/\alpha_4$, bounded below and saturated on self-dual configurations.
-2. The one-instanton measure carries $(2\pi/\alpha_4)^8$, so the contribution is $1.7\times10^{-31}$ at $M_X$ and $1.8\times10^{-145}$ at $M_P$ rather than the exponentials alone.
-3. The two evaluations are the phase's own energy span, a hundred and eighteen orders because the exponent is linear in $1/\alpha$.
+2. The one-instanton measure carries $(2\pi/\alpha_4)^8$, so the contribution is $1.7\times10^{-31}$ at $M_X$ and $8.3\times10^{-182}$ at $M_P$ rather than the exponentials alone.
+3. The two evaluations are the phase's own energy span, a hundred and fifty-five orders because the exponent is linear in $1/\alpha$.
 4. One instanton has sixteen moduli, four translations, one scale and eleven orientations, the last being eight embedding directions plus three internal rotations.
 5. The scale modulus runs, the $\rho$ integral is cut off at both ends and unevaluated, and the angle rotates away by a chiral rotation because the fermions are massless above $M_{\mathrm{VR}}$.
 
 ## One-Sentence Version
 
-The strong-field sector weighs $e^{-2\pi/\alpha_4}$ times $(2\pi/\alpha_4)^8$, spans a hundred and eighteen orders between $M_X$ and $M_P$, sits on sixteen moduli, and carries an angle that a massless chiral rotation removes.
+The strong-field sector weighs $e^{-2\pi/\alpha_4}$ times $(2\pi/\alpha_4)^8$, spans a hundred and fifty-five orders between $M_X$ and $M_P$, sits on sixteen moduli, and carries an angle that a massless chiral rotation removes.
 
 ## What This Simplification Omits
 
 - The checks list, the summary, the notation table and further reading; the position paragraph.
 
-Kept: the boxed weight with both numerical cases; the two-term Euclidean action; the completion of the square and the bound; the $\pi_3$ integrality; the $8\pi^2$-versus-$16\pi^2$ trace remark; the $2\pi/\alpha_4$ algebra with both exponents; the $Z_1$ display; the full arithmetic table with products; the sixteen-and-twenty-one order lifts; the two-evaluations-not-a-range statement and the factor three and a half; the $10^{-166}$ objection; the $4+1+11$ split with the coset dimension; the hyperkähler quotient; the $\int d\rho/\rho^5$ density and the two cutoffs; the total-derivative and anomaly shift; the below-$M_{\mathrm{VR}}$ failure; and the census objection.
+Kept: the boxed weight with both numerical cases; the two-term Euclidean action; the completion of the square and the bound; the $\pi_3$ integrality; the $8\pi^2$-versus-$16\pi^2$ trace remark; the $2\pi/\alpha_4$ algebra with both exponents; the $Z_1$ display; the full arithmetic table with products; the sixteen-and-twenty-one order lifts; the two-evaluations-not-a-range statement and the factor three and a half; the $10^{-203}$ objection; the $4+1+11$ split with the coset dimension; the hyperkähler quotient; the $\int d\rho/\rho^5$ density and the two cutoffs; the total-derivative and anomaly shift; the below-$M_{\mathrm{VR}}$ failure; and the census objection.

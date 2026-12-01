@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** In the Primordial Model above $M_{\mathrm{VR}}$ — one connection, sixteen Weyl fields, one Hermitian $4\times4$ scalar — the group admits nineteen structures at dimension four or below, eighteen are admissible once the total derivative is removed, seventeen survive canonical normalisation, and eleven carry a nonzero coefficient while six are declared zero and printed with their warrants:
+**Claim.** In the Primordial Model above $M_{\mathrm{VR}}$ — one connection, eight Weyl fields, one Hermitian $4\times4$ scalar — the group admits nineteen structures at dimension four or below, eighteen are admissible once the total derivative is removed, seventeen survive canonical normalisation, and eleven carry a nonzero coefficient while six are declared zero and printed with their warrants:
 
 $$
 19\ \xrightarrow{\ \text{no total derivative}\ }\ 18\ \xrightarrow{\ \text{one kinetic per field}\ }\ 17=11+6,\qquad 11=1+1+1+2+4+2 .
@@ -40,7 +40,7 @@ because the cross terms vanish — $\operatorname{tr}(D_{\imath}\Xi_0)^{\dagger}
 
 ### 3. The content, the two mass rows and the absent vector mass
 
-The content is three fields — fifteen connections, sixteen Weyl fields, one Hermitian $4\times4$ matrix in sixteen real components — and no second scalar, no second fermion, no second connection; the count is finite for that reason and no other. Rows $4$ and $5$ are the only masses carried, and they are the trace decomposition of one quadratic form:
+The content is three fields — fifteen connections, eight Weyl fields, one Hermitian $4\times4$ matrix in sixteen real components — and no second scalar, no second fermion, no second connection; the count is finite for that reason and no other. Rows $4$ and $5$ are the only masses carried, and they are the trace decomposition of one quadratic form:
 
 $$
 -\mu_{\Xi}\operatorname{tr}\Xi^2-\mu_s\bigl(\operatorname{tr}\Xi\bigr)^2\quad\Longrightarrow\quad m^2_{ab}=\mu_{\Xi}\ (15\ \text{traceless}),\qquad m^2_{\mathrm{tr}}=\mu_{\Xi}+4\mu_s\ (\text{the trace}),
@@ -52,7 +52,7 @@ the four being $\operatorname{tr}\mathbb{1}$ since along $\Xi=c\mathbb{1}$ the r
 
 Row $12$ (the bare mass, dimension three) is declined: the phase has no vacuum, and the masses are made below $M_{\mathrm{VR}}$. Row $13$ ($c\operatorname{tr}\Xi$, dimension one) is forced: a linear term is not stationary at $\Xi=0$, so a symmetric vacuum sets it to zero — and it is the one it would be dishonest to leave out, since $\operatorname{tr}\Xi$ is gauge-invariant, dimension one and not a total derivative, so the four conditions admit it, and its zero is a statement about the vacuum and not about the group. Rows $14$–$16$ ($\operatorname{tr}\Xi^3$, $\operatorname{tr}\Xi^2\operatorname{tr}\Xi$, $(\operatorname{tr}\Xi)^3$) are declared zero by evenness under $\Xi\to-\Xi$. Row $17$ ($\lambda_5\operatorname{tr}\Xi^3\operatorname{tr}\Xi$) is declared separately, because evenness does not remove it — both factors flip sign — so its zero is the sentence that the potential uses $\Xi$ through $\Xi^2$ and $\operatorname{tr}\Xi$ only.
 
-What the six would cost if switched on: row $12$ brings two by the singular-value count alone, rows $14$–$16$ bring three, row $17$ brings one, and row $13$ brings one and destroys the phase — so the declared part of the census is seven parameters deep, counted separately from the nine the Lagrangian carries. And the bare mass shares its flavour group with $y$, so switching both on is not simply additive: one $\mathrm{U}(2)\times\mathrm{U}(2)$ must suffice for two matrices.
+What the six would cost if switched on: row $12$ brings two by the counting alone, rows $14$–$16$ bring three, row $17$ brings one, and row $13$ brings one and destroys the phase — so the declared part of the census is seven parameters deep, counted separately from the nine the Lagrangian carries. And the bare mass shares its flavour group with $y$, so switching both on is not simply additive: one $\mathrm{U}(2)\times\mathrm{U}(2)$ must suffice for two matrices.
 
 ### 5. Two Yukawa rows, and the tie that is a basis statement
 

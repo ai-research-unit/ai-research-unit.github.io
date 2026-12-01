@@ -5,7 +5,7 @@
 
 ## Introduction
 
-Three lists describe one Lagrangian: eleven written structures, fifteen constants, seven vertex types. This article checks them against each other in both directions.
+Three lists describe one Lagrangian: eleven written structures, ten constants, seven vertex types. This article checks them against each other in both directions.
 
 Both directions close. Every constant reaches a vertex; every vertex traces to a row. Nothing is orphaned.
 
@@ -17,7 +17,7 @@ Both directions close. Every constant reaches a vertex; every vertex traces to a
 | constants | $15$ | [the coefficients](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html) |
 | vertex types | $7$ | [the Feynman rules](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html) |
 
-The sizes agree by no formula. Eleven rows give seven types because the four quartics are one type with four monomials; fifteen constants give seven types because eight Yukawa numbers are one type. Each list is derived independently, which is what makes their agreement evidence.
+The sizes agree by no formula. Eleven rows give seven types because the four quartics are one type with four monomials; ten constants give seven types because three Yukawa numbers are one type. Each list is derived independently, which is what makes their agreement evidence.
 
 ## Constant by Constant
 
@@ -66,8 +66,8 @@ It cannot check a value, so it says nothing about whether $\lambda_{2}$ is $0.3$
 
 ## Checks
 
-1. Fifteen constants, seven types, no orphan either way.
-2. $1+2+4+8=15$, and the union over types is the same fifteen.
+1. Ten constants, seven types, no orphan either way.
+2. $1+2+4+3=10$, and the union over types is the same fifteen.
 3. Appearances give twenty-one; the answer is fifteen.
 4. Every type has at least one constant.
 5. $\theta_4$ reaches no vertex.
@@ -76,7 +76,7 @@ It cannot check a value, so it says nothing about whether $\lambda_{2}$ is $0.3$
 
 ## Summary
 
-Fifteen constants, eleven structures, seven vertex types, and both directions of the audit close. $g_{4}$ is one constant with five doors; the quartics and Yukawa matrices are the reverse, many constants behind one shape. The control is $\theta_4$, a parameter that reaches nothing. The audit checks presence, row and power, and cannot check a value, a sign, or a completeness claim.
+Ten constants, eleven structures, seven vertex types, and both directions of the audit close. $g_{4}$ is one constant with five doors; the quartics and Yukawa matrices are the reverse, many constants behind one shape. The control is $\theta_4$, a parameter that reaches nothing. The audit checks presence, row and power, and cannot check a value, a sign, or a completeness claim.
 
 ## Summary of Notation
 

@@ -15,7 +15,7 @@ $$
 
 **Two statements.** The vertex list is not the general list with $g_4$ erased from each entry: five of the seven vertex types disappear because the structures that carried them were the commutator, the connection in the fermion kinetic term and the connection in the scalar kinetic term. And the ghost sector survives as a measure but not as an interaction: the fifteen ghosts are present, massless and decoupled, and the identities they would enforce are the identities of fifteen commuting phase rotations.
 
-**The scope.** Above $M_{\mathrm{VR}}$, at $g_4=0$, with fifteen abelian connections, sixteen Weyl fields, the Hermitian scalar matrix $\Xi$ and the fixing and ghosts that the census keeps outside the eleven rows. **Nothing below $M_{\mathrm{VR}}$ is used**, and the names Maxwell, Dirac and Proca are refused for the same reason they are refused in the field-equation article: the particles those names denote do not exist above the restructuring.
+**The scope.** Above $M_{\mathrm{VR}}$, at $g_4=0$, with fifteen abelian connections, eight Weyl fields, the Hermitian scalar matrix $\Xi$ and the fixing and ghosts that the census keeps outside the eleven rows. **Nothing below $M_{\mathrm{VR}}$ is used**, and the names Maxwell, Dirac and Proca are refused for the same reason they are refused in the field-equation article: the particles those names denote do not exist above the restructuring.
 
 **Position.** The apparatus article of *Biquaternion Universe Primordial Model Force-Free*. The general rules are [the band's](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html); this article records only what the substitution changes.
 
@@ -60,7 +60,7 @@ The quadratic part is diagonal in the fifteen labels and in the sixteen scalar c
 | --- | --- | --- | --- |
 | the fifteen connections | $15$ | $0$ | $\dfrac{i\delta_{ab}(-\delta_{\imath\jmath}+k_{\imath}k_{\jmath}/k^{2})}{k^{2}+i\epsilon}$ |
 | the fifteen ghosts | $15$ | $0$ | $\dfrac{i\delta_{ab}}{k^{2}}$ |
-| the sixteen Weyl fields | $16$ | $0$ | $\dfrac{i\sum_{\imath}\varepsilon_{\imath}\sigma_{\imath}k_{\imath}}{k^{2}}$ per field |
+| the eight Weyl fields | $8$ | $0$ | $\dfrac{i\sum_{\imath}\varepsilon_{\imath}\sigma_{\imath}k_{\imath}}{k^{2}}$ per field |
 | the traceless scalar block | $15$ | $\mu_{\Xi}$ | $\dfrac{i}{k^{2}-\mu_{\Xi}+i\epsilon}$ |
 | the scalar trace | $1$ | $\mu_{\Xi}+4\mu_{s}$ | $\dfrac{i}{k^{2}-(\mu_{\Xi}+4\mu_{s})+i\epsilon}$ |
 
@@ -90,7 +90,7 @@ The ghost pole is at $k^{2}=0$ and is not shared with a Goldstone. There is no G
 
 No three-connection or four-connection vertex. The connection is free and abelian; its only interactions would be with a charged current, and there is none.
 
-**No fermion--connection vertex.** The sixteen Weyl fields are free in the connection. **The general fermion--connection table vanishes identically**, and the selection rule that table carried is no longer a rule of this case.
+**No fermion--connection vertex.** The eight Weyl fields are free in the connection. **The general fermion--connection table vanishes identically**, and the selection rule that table carried is no longer a rule of this case.
 
 **No scalar--connection vertex.** The scalar kinetic term is ordinary, so the scalar does not see the connection. The two- and three-point vertices of the general scalar sector are gone, and with them the $120$ symmetric pairs of the $AA\Xi\Xi$ block, and the scalar's only interactions are its quartic and its Yukawa.
 
@@ -112,7 +112,7 @@ No three-connection or four-connection vertex. The connection is free and abelia
 
 ## Summary
 
-The force-free case has an apparatus, and it is small. Two vertex types survive — the scalar quartic and the Yukawa — and five propagator types remain: fifteen massless connections, fifteen free ghosts, sixteen massless Weyl fields, fifteen scalars at $\mu_{\Xi}$ and one at $\mu_{\Xi}+4\mu_{s}$. The ghosts are present but decoupled, and the identities they enforce are the abelian ones. The general rules are not recovered by setting $g_4=0$ in their vertices; the case is a different algebra, and its apparatus is the algebra's.
+The force-free case has an apparatus, and it is small. Two vertex types survive — the scalar quartic and the Yukawa — and five propagator types remain: fifteen massless connections, fifteen free ghosts, eight massless Weyl fields, fifteen scalars at $\mu_{\Xi}$ and one at $\mu_{\Xi}+4\mu_{s}$. The ghosts are present but decoupled, and the identities they enforce are the abelian ones. The general rules are not recovered by setting $g_4=0$ in their vertices; the case is a different algebra, and its apparatus is the algebra's.
 
 ## Summary of Notation
 

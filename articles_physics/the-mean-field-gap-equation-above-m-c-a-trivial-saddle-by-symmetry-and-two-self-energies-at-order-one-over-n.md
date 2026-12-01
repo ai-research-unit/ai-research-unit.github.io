@@ -17,7 +17,7 @@ The saddle is exactly trivial, and the exactness is a symmetry's. The potential 
 
 The fluctuations are the article's content. At the symmetric saddle the fluctuation operator is $\mathrm{U}(4)$-invariant, so its self-energy has **two** independent values and not sixteen: one on the traceless block and one on the trace. The $15+1$ pattern survives the $1/N$ correction, and that survival is a statement about the saddle's symmetry and not about the size of the correction.
 
-**The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, sixteen real scalars, sixteen massless Weyl fields. **$N=4$** and $1/N=25\%$. The trace-log's zero-point part is not computed anywhere in the corpus, and this article is careful to separate what it establishes structurally from what would need that sum.
+**The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, sixteen real scalars, eight massless Weyl fields. **$N=4$** and $1/N=25\%$. The trace-log's zero-point part is not computed anywhere in the corpus, and this article is careful to separate what it establishes structurally from what would need that sum.
 
 **Position.** Second article of this category: [the action](the-mean-field-action-above-m-c-one-quarter-two-invariants-and-the-effective-potential-at-large-n.html) writes the functional, this one solves the saddle and reads the fluctuations, and [the fluid](the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill.html) reads the thermodynamics.
 
@@ -37,7 +37,7 @@ Three consequences, and the first is the one the corner article states.
 
 The saddle does not move. $\bar\Xi=0$ solves the gap equation at tree level, at one loop, and at every order; the gap equation has no non-trivial solution above $M_{\mathrm{VR}}$, and that is a theorem of the potential's parity and not a result of the $1/N$ truncation.
 
-**No mass is generated.** A fermion mass requires $\langle\Xi\rangle\ne0$; with $\bar\Xi=0$ the one-loop self-energy is proportional to $y^{2}\langle\Xi\rangle$ and vanishes. So the sixteen Weyl fields stay massless at order $1/N$, which is the mean-field version of [the mass content](the-mass-content-above-m-c-fifteen-zeros-by-theorem-two-by-choice-and-two-masses-by-parameter.html)'s "declined".
+**No mass is generated.** A fermion mass requires $\langle\Xi\rangle\ne0$; with $\bar\Xi=0$ the one-loop self-energy is proportional to $y^{2}\langle\Xi\rangle$ and vanishes. So the eight Weyl fields stay massless at order $1/N$, which is the mean-field version of [the mass content](the-mass-content-above-m-c-fifteen-zeros-by-theorem-two-by-choice-and-two-masses-by-parameter.html)'s "declined".
 
 No Goldstone boson appears, because nothing is broken; the sixteen scalars all remain massive, fifteen at $\mu_{\Xi}$ and one at $\mu_{\Xi}+4\mu_{s}$, with $1/N$ shifts.
 

@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/su4-fluid-equations-from-the-primordial-action.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The $\mathrm{SU}(4)$ action admits an exact fluid chart — fifteen connections read as fifteen vorticity potentials, the condensate's polar frame read as one velocity, the sixteen Weyl fields read as the source — and its mark is that the fluid is two objects where the eight earlier rungs had one, so every conservation law splits: the covariant statements hold, the ordinary ones fail, and the failure is one and the same term in all of them, the connection contracted with the field it transports.
+**Claim.** The $\mathrm{SU}(4)$ action admits an exact fluid chart — fifteen connections read as fifteen vorticity potentials, the condensate's polar frame read as one velocity, the eight Weyl fields read as the source — and its mark is that the fluid is two objects where the eight earlier rungs had one, so every conservation law splits: the covariant statements hold, the ordinary ones fail, and the failure is one and the same term in all of them, the connection contracted with the field it transports.
 
 This is a fluid-like chart and not a hydrodynamic limit: "Euler equation" is shorthand for the Yang–Mills equation, the velocity is an internal frame derivative, and the force slot is a momentum balance rather than a force law.
 
@@ -71,7 +71,7 @@ Every invariant $\operatorname{tr}\Xi^n$ is $\sum_k\rho_k^n$, so $V$ is a functi
 
 The helicity term: $\operatorname{tr}(\mathbb{F}\wedge\mathbb{F})$ is $\mathrm{d}\,\mathrm{CS}(A)$, a total derivative whose integral is quantised under standard boundary conditions, admitted by the group with a free coefficient $\theta_4$; in the abelian case $\int A\wedge\mathrm{d}A=\int\vec A\cdot\vec B$ is exactly the fluid's helicity, so $\theta_4$ is the coefficient of the flow's helicity — an identification and not a derivation, and a total derivative does not enter the local equations at all.
 
-The sixteen Weyl fields enter only through $j_a$ and the Yukawa matrix: they are not a second fluid here, and the alternative chart of sixteen zitterbewegung flows is a different chart of the same action. The source rides the flow and exchanges with it, the Euler equation is not homogeneous, and at the eight rungs the source *was* the fluid while here the fluid is the vacuum's condensate and the source is matter — the rung's largest change of vocabulary.
+The eight Weyl fields enter only through $j_a$ and the Yukawa matrix: they are not a second fluid here, and the alternative chart of sixteen zitterbewegung flows is a different chart of the same action. The source rides the flow and exchanges with it, the Euler equation is not homogeneous, and at the eight rungs the source *was* the fluid while here the fluid is the vacuum's condensate and the source is matter — the rung's largest change of vocabulary.
 
 ### 8. What the rung adds, and what it does not claim
 

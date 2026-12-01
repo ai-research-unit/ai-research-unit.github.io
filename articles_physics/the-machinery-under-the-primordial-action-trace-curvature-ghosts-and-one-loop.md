@@ -26,7 +26,7 @@ Why one article and not four references. Four steps are used by more than one ar
 | the one-loop master formula and which determinants drop out | the $\rho^{4}\ln\rho^{2}$ coefficient | §*The Determinants* |
 
 
-**What is assumed and not derived.** That the fifteen arrays exist, that the group is $\mathrm{SU}(4)$, that the content is the sixteen Weyl fields and the Hermitian matrix $\Xi$, and that the sector carries one coupling $g_{4}$. The arrays are the boson block's subject; this article takes them as the representation it is handed.
+**What is assumed and not derived.** That the fifteen arrays exist, that the group is $\mathrm{SU}(4)$, that the content is the eight Weyl fields and the Hermitian matrix $\Xi$, and that the sector carries one coupling $g_{4}$. The arrays are the boson block's subject; this article takes them as the representation it is handed.
 
 
 **The ceiling, stated at the door.** Only the first step needs a representation the algebra does not contain: the trace runs on $\mathbb{C}^{4}$ while $\mathbb{B}\cong M_{2}(\mathbb{C})$ holds $\mathbb{C}^{2}$, so the density is transcribed in a precise sense. The other three steps are theorems about any connection or any first-class algebra and do not inherit the ceiling. §*The Ceiling* separates the two cases and says what the difference costs.
@@ -229,7 +229,7 @@ The count, with the ghosts placed where they belong.
 
 | the fifteen $A_{a,\imath}$ | $60$ | $30$ |
 
-| the sixteen $\xi_{f}$ | $64$ real | $32$ states |
+| the eight $\xi_{f}$ | $32$ real | $16$ states |
 
 | $\Xi$ | $16$ real | $16$ |
 
@@ -292,7 +292,7 @@ The same commutator is why the vacuum's trace costs nothing in the sector: a shi
 The fermion determinant does not drop out, and the reason is the operator the block exists to have.
 
 
-With the Yukawa $\mathcal{L}_{\mathrm{Yuk}}=y_{\alpha\beta}\bar\xi_{\alpha}\Xi\xi_{\beta}$ and the identity background, each of the sixteen Weyl fields acquires a mass, and the $2\times2$ matrix $y_{\alpha\beta}$ gives two eigenvalues $y_{1}$, $y_{2}$, each carried by four copies:
+With the Yukawa $\mathcal{L}_{\mathrm{Yuk}}=y_{\alpha\beta}\bar\xi_{\alpha}\Xi\xi_{\beta}$ and the identity background, each of the eight Weyl fields acquires a mass, and the $2\times2$ matrix $y_{\alpha\beta}$ gives two eigenvalues $y_{1}$, $y_{2}$, each carried by four copies:
 
 
 $$

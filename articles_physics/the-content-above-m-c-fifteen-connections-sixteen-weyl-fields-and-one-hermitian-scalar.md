@@ -1,4 +1,4 @@
-# __The Content Above $M_{\mathrm{VR}}$: Fifteen Connections, Sixteen Weyl Fields and One Hermitian Scalar__
+# __The Content Above $M_{\mathrm{VR}}$: Fifteen Connections, Eight Weyl Fields and One Hermitian Scalar__
 
 ----> <a href="../articles_physics_simplified/the-content-above-m-c-fifteen-connections-sixteen-weyl-fields-and-one-hermitian-scalar_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -10,10 +10,10 @@
 **The answer.**
 
 $$
-\boxed{\;\underbrace{15}_{\text{connections}}+\underbrace{16}_{\text{Weyl fields}}+\underbrace{16}_{4\times4\text{ Hermitian}}=78\ \text{real degrees of freedom}.\;}
+\boxed{\;\underbrace{30}_{15\ \text{connections}}+\underbrace{16}_{8\ \text{Weyl fields}}+\underbrace{16}_{4\times4\text{ Hermitian}}=62\ \text{real degrees of freedom}.\;}
 $$
 
-Three fields and no fourth. One connection in the adjoint of $\mathrm{SU}(4)$, sixteen Weyl fields in two copies of $\mathbf4\oplus\bar{\mathbf4}$, and one Hermitian $4\times4$ matrix. There is no second scalar, no second connection and no family index, and each absence is a declaration the census inherits.
+Three fields and no fourth. One connection in the adjoint of $\mathrm{SU}(4)$, eight Weyl fields in $\mathbf4\oplus\bar{\mathbf4}$, and one Hermitian $4\times4$ matrix. There is no second scalar, no second connection and no family index, and each absence is a declaration the census inherits.
 
 ## The Connection
 
@@ -31,24 +31,24 @@ Masslessness is forced here, unlike the fermions. The term $m^{2}\operatorname{t
 
 Two degrees of freedom each. A massless vector in four dimensions carries two polarisations, so the connection contributes $15\times2=30$.
 
-## The Sixteen Weyl Fields
+## The Eight Weyl Fields
 
-Two copies of the quartet and its conjugate.
+One quartet and its conjugate.
 
 | representation | Weyl fields | states |
 |---|---|---|
-| $\mathbf4$ | $2$ per copy value | $8$ |
-| $\bar{\mathbf4}$ | $2$ per copy value | $8$ |
-| total | $\mathbf{16}$ | $\mathbf{32}$ |
+| $\mathbf4$ | $4$ | $8$ |
+| $\bar{\mathbf4}$ | $4$ | $8$ |
+| total | $\mathbf{8}$ | $\mathbf{16}$ |
 
-The "two per copy value" is the whole subtlety. The copy index $\alpha=1,2$ is a two-valued degeneracy and not a family label; it is the index the Yukawa matrix lives on, and [the copy index's article](the-scalars-two-indices-and-the-count-sixteen.html) shows it to be a commutant of the gauge action. **No generator sees it.**
+One field per cell and no degeneracy. The four cells are the whole list, and the pair is what makes a Dirac mass possible at all; a model with a second label would need the label to be a commutant of the gauge action, and [the count article](the-scalars-two-indices-and-the-count-sixteen.html) shows that a simple algebra leaves only the identity. **No generator sees anything but the quartet.**
 
-Sixteen Weyl fields carry thirty-two states. Each Weyl field has two helicities, and the pair $\mathbf4\oplus\bar{\mathbf4}$ is what makes a Dirac mass possible at all: a mass needs a left-handed and a right-handed field of the same charge, and the content supplies them. So the absent fermion mass is a choice and not a prohibition, which is the one place this phase differs in kind from the Standard Model's.
+Eight Weyl fields carry sixteen states. Each Weyl field has two helicities, and the pair $\mathbf4\oplus\bar{\mathbf4}$ is what makes a Dirac mass possible at all: a mass needs a left-handed and a right-handed field of the same charge, and the content supplies them. So the absent fermion mass is a choice and not a prohibition, which is the one place this phase differs in kind from the Standard Model's.
 
 The currents are vector currents and their ordinary divergence does not vanish.
 
 $$
-j_{\xi,a,\imath}=\sum_{f=1}^{16}\bar\xi_{f}\gamma_{\imath}t_{a}\xi_{f},
+j_{\xi,a,\imath}=\sum_{f=1}^{8}\bar\xi_{f}\gamma_{\imath}t_{a}\xi_{f},
 \qquad
 \sum_{\imath}\varepsilon_{\imath}\partial_{\imath}j_{\xi,a,\imath}\neq0,\qquad
 \sum_{\imath}\varepsilon_{\imath}D_{\imath}j_{\xi,a,\imath}=0 .
@@ -96,7 +96,7 @@ Every number in the category is downstream of this table.
 | connections | $15$ | the $AAA$ and $AAAA$ vertices; the $80$ brackets |
 | Weyl fields | $16$ | the $\bar\xi A\xi$ block; the Yukawa matrix |
 | scalar components | $16$ | the eleven potential monomials; the $\mathbf{15}\oplus\mathbf1$ |
-| degrees of freedom | $78$ | the loop count and the thermal count |
+| degrees of freedom | $62$ | the loop count and the thermal count |
 | couplings | $1$ | $g_{4}$, in rows $1$, $2$, $3$ |
 | dimensionful constants | $2$ | $\mu_{\Xi}$, $\mu_{s}$ |
 
@@ -105,16 +105,16 @@ The content is small and the census is not. Three fields, one coupling, two mass
 ## Checks
 
 1. The adjoint. $4^{2}-1=15$.
-2. The fermions. $2$ copies $\times\,2$ representations $\times\,2$ chiralities $\times\,4=32$ states in $16$ Weyl fields.
+2. The fermions. $\mathbf4\oplus\bar{\mathbf4}$: $4+4=8$ Weyl fields, each with two states, hence $16$ states.
 3. The scalar. $4^{2}=16$ real entries; $\mathbf{15}\oplus\mathbf1$ under $\mathrm{SU}(4)$.
-4. The degrees of freedom. $30+32+16=78$.
+4. The degrees of freedom. $30+16+16=62$.
 5. The generator normalisation. $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$.
 6. The mass verdicts. Vector forbidden, fermion declined, scalar permitted twice.
 7. The minimum. $\Xi=0$ above $M_{\mathrm{VR}}$; the condensate is the restructuring's.
 
 ## Summary
 
-Fifteen connections, sixteen Weyl fields and one Hermitian $4\times4$ scalar: three fields and seventy-eight real degrees of freedom. One coupling multiplies the fifteen, and the copy index is a degeneracy no generator sees.
+Fifteen connections, eight Weyl fields and one Hermitian $4\times4$ scalar: three fields and sixty-two real degrees of freedom. One coupling multiplies the fifteen, and there is no index beyond the quartet.
 
 The three mass verdicts differ and must not be merged. The vector mass is forbidden by invariance; the fermion mass is allowed and declined; the scalar mass is permitted twice, and those two are the phase's only dimensionful constants.
 
@@ -126,8 +126,7 @@ The scalar's sixteen components are why the census is not small. A doublet admit
 |---|---|
 | $A_{a,\imath}$ | the fifteen connection fields, $a=1,\dots,15$ |
 | $t_{a}$ | the fifteen Hermitian traceless generators, $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ |
-| $\xi_{f}$, $\bar\xi_{f}$ | the sixteen Weyl fields, $f=1,\dots,16$ |
-| $\alpha$ | the copy index, $\alpha=1,2$; a degeneracy, not a family |
+| $\xi_{\alpha}$ | the eight Weyl fields, $\alpha\in\{t,r,g,b\}$ and its conjugate |
 | $\Xi$ | the Hermitian $4\times4$ scalar, sixteen real components |
 | $\Xi_{0}$ | its traceless part |
 | $g_{4}$ | the one coupling |
@@ -135,8 +134,8 @@ The scalar's sixteen components are why the census is not small. A doublet admit
 ## Further Reading
 
 - [The Census Above $M_{\mathrm{VR}}$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html). The nineteen structures this content admits.
-- [The Sixteen Weyl Fields Above $M_{\mathrm{VR}}$](the-sixteen-weyl-fields-above-m-c.html). Why they are massless and what the choice costs.
-- [The Scalars, Two Indices and the Count Sixteen](the-scalars-two-indices-and-the-count-sixteen.html). The index structure of the matrix.
+- [The Eight Weyl Fields Above $M_{\mathrm{VR}}$](the-sixteen-weyl-fields-above-m-c.html). Why they are massless and what the choice costs.
+- [The Scalars and the Count Sixteen](the-scalars-two-indices-and-the-count-sixteen.html). The index structure of the matrix.
 - [The Force Content of the Primordial Model](the-force-content-of-the-primordial-model-one-connection-a-nine-dimensional-kernel-and-rank-five.html). What one connection means.
 - [The Canonical Basis Above $M_{\mathrm{VR}}$](the-canonical-basis-above-m-c-one-rescaling-three-costs-and-the-numbers-that-are-not-invariants.html). The trace mode and the basis.
 - [The Coefficients Above $M_{\mathrm{VR}}$](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html). The fifteen constants the content carries.

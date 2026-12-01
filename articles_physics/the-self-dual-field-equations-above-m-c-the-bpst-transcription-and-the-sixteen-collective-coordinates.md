@@ -17,7 +17,7 @@ Self-duality is a first-order equation whose solutions solve the second-order on
 
 The article's thesis, and it is a negative one with a sharp boundary. The transcription is exact as algebra and it is **not** a derivation: the biquaternion norm is of rank two, so there is no algebra-invariant cubic form and no winding number inside the algebra. The topological charge needs the fundamental trace of $\mathrm{SU}(4)$, which is outside the algebra — so the sector is imported rather than constructed, and the article states exactly which step is imported.
 
-**The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, fifteen connections, sixteen massless Weyl fields. **Euclidean signature throughout**, since the configuration is not static; nothing below $M_{\mathrm{VR}}$ appears.
+**The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, fifteen connections, eight massless Weyl fields. **Euclidean signature throughout**, since the configuration is not static; nothing below $M_{\mathrm{VR}}$ appears.
 
 **Position.** Second article of this category: [the action](the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html) writes the Euclidean sector, this one solves it, and [the gas](the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html) asks what it does to a fluid.
 
@@ -83,7 +83,7 @@ The check that the distinction is real. If the algebra had a cubic invariant, th
 
 The index, in the phase's content.
 
-Each of the sixteen Weyl fields has one zero mode in the instanton's background. The index theorem gives one for the $\mathbf4$ and one for the $\bar{\mathbf4}$ per instanton, and the phase has two copies of each, so
+Each of the eight Weyl fields has one zero mode in the instanton's background. The index theorem gives one for the $\mathbf4$ and one for the $\bar{\mathbf4}$ per instanton, and the phase has two copies of each, so
 
 $$
 n_{0}=16 .
@@ -118,7 +118,7 @@ The consequence for the corpus's vocabulary is one sentence. The strong-field co
 3. $\int\tfrac14F^{2}=8\pi^{2}/g^{2}=2\pi/\alpha_{4}$, independent of $\rho$.
 4. The embedded configuration has $[A_{\imath},A_{\jmath}]$ closing in the three-generator subgroup, so the $\mathrm{SU}(4)$ equation reduces to the $\mathrm{SU}(2)$ one.
 5. The algebra's invariant form is of rank two, so no cubic invariant and no charge inside the algebra.
-6. Sixteen Weyl fields, one zero mode each, hence sixteen zero modes and a sixteen-leg 't Hooft vertex — of dimension $16\times\tfrac32=24$, and therefore nowhere near the eleven rows.
+6. Eight Weyl fields, one zero mode each, hence eight zero modes and a sixteen-leg 't Hooft vertex — of dimension $16\times\tfrac32=24$, and therefore nowhere near the eleven rows.
 7. The vertex has no $\bar\xi\xi$ insertion, so it generates no mass.
 8. $4N=16$ moduli: four translations, one scale, eleven orientations.
 

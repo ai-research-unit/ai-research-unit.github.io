@@ -3,10 +3,10 @@
 ----> <a href="../articles_physics/the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** "Complete" means complete at dimension four for this content, with the six scalar coefficients as declared and no bare fermion mass — eleven rows with nonzero coefficients, seven interaction types, fifteen constants, and three items outside the row count:
+**Claim.** "Complete" means complete at dimension four for this content, with the six scalar coefficients as declared and no bare fermion mass — eleven rows with nonzero coefficients, seven interaction types, ten constants, and three items outside the row count:
 
 $$
-11\ \text{rows},\quad 7\ \text{types},\quad 15=1+2+4+8,\quad 19=11+6+1+1 .
+11\ \text{rows},\quad 7\ \text{types},\quad 10=1+2+4+3,\quad 19=11+6+1+1 .
 $$
 
 ## The Load-Bearing Ideas
@@ -17,7 +17,7 @@ $$
 \begin{aligned}
 \mathcal{L}={}&
 \underbrace{-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}}_{1}
-\underbrace{{}+\sum_{f=1}^{16}\bar\xi_f\bigl(-i{\textstyle\sum_{\imath}}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi_f}_{2}
+\underbrace{{}+\sum_{f=1}^{8}\bar\xi_f\bigl(-i{\textstyle\sum_{\imath}}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi_f}_{2}
 \underbrace{{}+\operatorname{tr}\bigl(D_{\imath}\Xi\bigr)^{\dagger}\bigl(D_{\imath}\Xi\bigr)}_{3}\\[3pt]
 &{}\underbrace{{}-\mu_{\Xi}\operatorname{tr}\Xi^2}_{4}
 \underbrace{{}-\mu_s\bigl(\operatorname{tr}\Xi\bigr)^2}_{5}
@@ -81,7 +81,7 @@ No term above dimension four: no $F^3$, no Pauli term, no four-fermion term, the
 
 ## Five-Sentence Summary
 
-1. Eleven rows, seven types and fifteen constants, with a last line of gauge fixing, ghosts and $\theta_4$ that completes the expression without belonging to the eleven.
+1. Eleven rows, seven types and ten constants, with a last line of gauge fixing, ghosts and $\theta_4$ that completes the expression without belonging to the eleven.
 2. The two covariant derivatives are a commutator on the scalar and $t_a\otimes\mathbb{1}_2$ on the fermion, both carrying the one coupling.
 3. The seven types are read off the rows, and their realisation counts — eighty brackets, a hundred and twenty pairs, fifteen generators — are arrays and not couplings.
 4. The last line makes two different nineteens equal: eleven plus six plus one plus one for the candidates against eleven plus six plus two for the rows, with the normalisation term and the angle on one side and the fixing and ghosts on the other.
@@ -89,7 +89,7 @@ No term above dimension four: no $F^3$, no Pauli term, no four-fermion term, the
 
 ## One-Sentence Version
 
-Eleven rows and seven types built from fifteen constants, completed by a last line of fixing, ghosts and an angle that carries no row, with the audit closing in both directions to fifteen.
+Eleven rows and seven types built from ten constants, completed by a last line of fixing, ghosts and an angle that carries no row, with the audit closing in both directions to fifteen.
 
 ## What This Simplification Omits
 

@@ -118,5 +118,5 @@ The permission has four edges drawn, and the sharpest is the fourth: the low-ene
 
 - [The One Coupling That Returns the Standard Model](the-one-coupling-that-returns-the-standard-model.html). The single claim, its arithmetic, its failure, and the Yukawa sector under the same test.
 - [The Weinberg Angle and the Three Neutral States](the-weinberg-angle-and-the-three-neutral-states.html). The second claim: the mixing as a ratio, with the form the generators fix.
-- [The Primordial Model: Four Lines, Fifteen Generators, One Declaration of Rank Three](the-primordial-model-four-lines-fifteen-generators-one-declaration.html). The frame, stated with every strength a symbol.
+- [The Primordial Model: Four Lines, Fifteen Generators, One Declaration](the-primordial-model-four-lines-fifteen-generators-one-declaration.html). The frame, stated with every strength a symbol.
 - [The Matching at $M_{\mathrm{VR}}$](matching-at-m-c.html). The chain, with the coupling block kept in the coupling article.

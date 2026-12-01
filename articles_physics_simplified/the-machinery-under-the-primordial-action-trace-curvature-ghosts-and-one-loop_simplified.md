@@ -46,7 +46,7 @@ One $\zeta$ and not four, because the group is simple and the number of fixing p
 | field | components | on shell |
 |---|---|---|
 | the fifteen $A_{a,\imath}$ | $60$ | $30$ |
-| the sixteen $\xi_f$ | $64$ real | $32$ states |
+| the sixteen $\xi_f$ | $64$ real | $16$ states |
 | $\Xi$ | $16$ real | $16$ |
 | the ghosts $c_a$, $\bar c_a$ | $30$ Grassmann | $0$, loops only |
 | total | | $\mathbf{78}$ |
@@ -63,7 +63,7 @@ one factor of $1/64\pi^2$ per real bosonic degree of freedom and minus one per f
 
 The connection and ghost determinants drop out, and the reason is one commutator: $M^2_{ab}\propto\operatorname{tr}([\Xi_0,t_a][\Xi_0,t_b])=(\tfrac{\rho}{2})^2\operatorname{tr}([\mathbb{1},t_a][\mathbb{1},t_b])=0$ for $\Xi_0=\tfrac{\rho}{2}\mathbb{1}$, because the identity commutes with every generator — so no vector acquires a $\rho$-dependent mass, the Faddeev–Popov determinant is a field-independent constant, and the ghost determinant is too, through the same commutator. The one-loop article's assumption is therefore a consequence of the background it chooses, and it fails at any background not proportional to the identity. The same commutator is why a shift $\Xi_0\mapsto\Xi_0+c\mathbb{1}$ costs nothing in the sector.
 
-The fermion determinant does not drop out: with the Yukawa $\mathcal{L}_{\mathrm{Yuk}}=y_{\alpha\beta}\bar\xi_\alpha\Xi\xi_\beta$ and the identity background, each of the sixteen Weyl fields acquires a mass $m_i=y_i\rho/2$ for the two eigenvalues of the $2\times2$ matrix $y_{\alpha\beta}$, each carried by four copies — eight Dirac fields in all — so no fermion condenses, but every fermion is massive once $\Xi_0\ne0$, and the same coupling that gives the leptoquarks their masses in the broken phase gives the sixteen theirs in the symmetric one.
+The fermion determinant does not drop out: with the Yukawa $\mathcal{L}_{\mathrm{Yuk}}=y_{\alpha\beta}\bar\xi_\alpha\Xi\xi_\beta$ and the identity background, each of the eight Weyl fields acquires a mass $m_i=y_i\rho/2$ for the two eigenvalues of the $2\times2$ matrix $y_{\alpha\beta}$, each carried by four copies — eight Dirac fields in all — so no fermion condenses, but every fermion is massive once $\Xi_0\ne0$, and the same coupling that gives the leptoquarks their masses in the broken phase gives the sixteen theirs in the symmetric one.
 
 $$
 V_1^f=-\frac{4}{64\pi^2}\sum_{i=1}^2 4m_i^4\ln\frac{m_i^2}{\mu^2}=-\frac{\rho^4}{64\pi^2}\bigl(y_1^4+y_2^4\bigr)\ln\frac{\rho^2}{\mu^2},

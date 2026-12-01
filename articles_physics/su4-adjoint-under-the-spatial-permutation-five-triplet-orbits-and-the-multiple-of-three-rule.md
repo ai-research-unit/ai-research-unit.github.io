@@ -126,7 +126,7 @@ Every entry is a union of the five orbits, and the list is complete. The two spl
 
 No group of one, two, four or eight directions is stable. The reason is the orbit list and nothing else: a union of three-element orbits has a size divisible by three.
 
-The eight is the case that looks structural and is not. The octet of the unbroken reading is the six spatial planes together with two of the three diagonals. The six are two orbits and are stable; the two are one half of the diagonal orbit, and which two survive is the frame's decision. Omit a different line and the octet changes. This is the arithmetic form of the corpus's own sentence, that writing the fifteen as an octet beside an abelian direction names a degeneration of the fifteen at one value of the frame's own parameter: $8\not\equiv0\pmod 3$.
+The eight is the case that looks structural and is not. The octet of the unbroken reading is the six spatial planes together with two of the three diagonals. The six are two orbits and are stable; the two are one half of the diagonal orbit, and which two survive is the frame's decision. Omit a different line and the octet changes. This is the arithmetic form of the sentence in [The Symmetry Group SU(3) of the Strong Force](the-symmetry-group-su3-of-the-strong-force.html), that writing the fifteen as an octet beside an abelian direction names a degeneration of the fifteen at one value of the frame's own parameter: $8\not\equiv0\pmod 3$.
 
 So the octet is not a part of the fifteen at any scale. Below $M_{\mathrm{VR}}$ the octet is a multiplet of a subgroup, which is a different object with a different owner, and the distinction is drawn in [Classification of the Bosons in the Primordial Model](classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy.html).
 
@@ -253,7 +253,8 @@ The split $1+2+4+8$ is excluded four times over: no part is stable, the eight is
 ## Further Reading
 
 - [The Symmetric Diagonal Frame of the Fifteen](the-symmetric-diagonal-frame-of-the-fifteen.html), for the frame, the module decomposition this article confirms, and the rank-two tables.
-- [The Primordial Model: Four Lines, Fifteen Generators, One Declaration](the-primordial-model-four-lines-fifteen-generators-one-declaration.html), for the simplicity of the fifteen and the degeneration the octet reading names.
+- [The Primordial Model: Four Lines, Fifteen Generators, One Declaration](the-primordial-model-four-lines-fifteen-generators-one-declaration.html), for the simplicity of the fifteen and the one-group construction.
+- [The Symmetry Group SU(3) of the Strong Force](the-symmetry-group-su3-of-the-strong-force.html), for the octet as the stabiliser of a line and the degeneration of the frame at $v_t=0$.
 - [The Three Lines in $\mathrm{SU}(4)$](the-three-lines-in-su4-a-coordinate-label-on-the-fifteen-not-a-charge.html), for the line labels as coordinates on the table.
 - [Construction of the Axf Matrices of the Fifteen Generators](construction-of-the-axf-matrices-of-the-fifteen-generators.html), for the printed arrays, their norm two, and the entry $-3$ that survives only in the sum.
 - [The Counts of the Fifteen](the-counts-of-the-fifteen-sixteen-cells-six-pairs-twelve-arrays-fifteen-generators.html), for sixteen cells, twelve arrays and fifteen generators.

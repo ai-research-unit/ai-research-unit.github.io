@@ -194,17 +194,17 @@ The claim is about the page. A fundamental equation should not be written in a f
 
 ### I.2.i — One Element, Two Pictures, and the Doubling Is Not a Second Particle
 
-Read: the $4\times4$ regular image is the $2\times2$ image written twice, and the two copies are the two dimensions of the module.
+Read: the $4\times4$ regular image is the $2\times2$ image written twice, and the two columns are the two dimensions of the module.
 
-The tensor display makes the doubling visible as a block structure. $L=\mathrm I_2\otimes\mathsf M_2$ and $R=\mathsf M_2^{\mathsf T}\otimes\mathrm I_2$: the first factor of each tensor is the copy index, the second is the element. The matrix is a two-by-two array of blocks, each block a copy of $\mathsf M_2(\tilde Q)$.
+The tensor display makes the doubling visible as a block structure. $L=\mathrm I_2\otimes\mathsf M_2$ and $R=\mathsf M_2^{\mathsf T}\otimes\mathrm I_2$: the first factor of each tensor is the column index, the second is the element. The matrix is a two-by-two array of blocks, each block a copy of $\mathsf M_2(\tilde Q)$.
 
 The consequences are bookkeeping and they are not optional. The trace doubles because there are two blocks. The determinant squares because it is multiplicative over the blocks. The spectrum repeats because each block has the same two eigenvalues. The rank doubles because both blocks have the same rank. None of these is a physical multiplicity.
 
-The boundary. The copy index is not a chirality, not a generation and not a particle label. The two copies are the two columns of the module, and the two minimal left ideals they correspond to are isomorphic, so nothing in the algebra distinguishes them. A reading that treats the two copies as two species is reading the display and not the algebra.
+The boundary. The column index is not a chirality, not a generation and not a particle label. The two columns are the dimensions of the module, and the two minimal left ideals they correspond to are isomorphic, so nothing in the algebra distinguishes them. A reading that treats the two columns as two species is reading the display and not the algebra.
 
 ### I.2.j — The Qubit Is the $2\times2$ Image, and It Has One Side
 
-Read: the compressed image is the state space of a two-level system, and the regular image is the same object with its copy index exposed.
+Read: the compressed image is the state space of a two-level system, and the regular image is the same object with its column index exposed.
 
 At size two the picture is complete and it has one side. The carrier is $M_2(\mathbb{C})$ itself: the element acts on a two-component column, and the column is a spinor. The right action there is an ordinary matrix product, and it is not the left multiplication by a second matrix. So the element yields one matrix, and the "before" and "after" pictures collapse into one.
 
@@ -224,15 +224,15 @@ Read: the two families are the two things an element can do to another element. 
 
 The reason is one line of the composition laws. $L(\tilde Q_2\tilde Q)=L(\tilde Q_2)L(\tilde Q)$ is associativity read on the left, so left multiplication composes forward. $R(\tilde Q_2\tilde Q)=R(\tilde Q)R(\tilde Q_2)$ carries the product backwards, so right multiplication is a map on the other side of the argument.
 
-**The mass is a right multiplication, and the algebra says why.** Left multiplication preserves the copy index, so a term that couples the two copies cannot be a left action. The coupling is the right multiplication by the column swap
+**The mass is a right multiplication, and the algebra says why.** Left multiplication preserves the column index, so a term that couples the two columns cannot be a left action. The coupling is the right multiplication by the column swap
 
 $$
 J=i\vec e_x,\qquad J^{2}=e_t,\qquad \mathsf M_2(J)=\sigma_1,\qquad R_J(\tilde Q)=\tilde QJ ,
 $$
 
-and $R_J$ exchanges the two columns with $R_J^{2}=\mathrm I$. The coupling element has to be invertible, because the mass is a bijection between the copies: one coefficient in each direction. A nilpotent cannot serve. For $\vec\Pi_{\mathrm{nil},x}$ the matrix is $E_{21}$, the right multiplication carries the first column into the second and annihilates the second, and the map has rank two and no inverse. That is a one-way copy flip, not a mass.
+and $R_J$ exchanges the two columns with $R_J^{2}=\mathrm I$. The coupling element has to be invertible, because the mass is a bijection between the columns: one coefficient in each direction. A nilpotent cannot serve. For $\vec\Pi_{\mathrm{nil},x}$ the matrix is $E_{21}$, the right multiplication carries the first column into the second and annihilates the second, and the map has rank two and no inverse. That is a one-way copy flip, not a mass.
 
-The boundary. The statement is structural: it says which kind of action can couple the two copies, and it says that the coupling element must be off the cone. It does not give the coupling a value, and it does not produce a mass spectrum. The magnitude of the mass is an input, and the algebra is scale-free.
+The boundary. The statement is structural: it says which kind of action can couple the two columns, and it says that the coupling element must be off the cone. It does not give the coupling a value, and it does not produce a mass spectrum. The magnitude of the mass is an input, and the algebra is scale-free.
 
 ### I.2.l — The Factor $i$ Separates the Generators from the Observables
 
@@ -322,7 +322,7 @@ The entry reads displays and not the algebra. It states what each picture makes 
 
 The entry does not read the spectrum. The eigenvalue pair is named because the matrix invariants carry it, and the spectral theory is the subject of its own entry.
 
-Three readings are labelled and not proved. The identification of the four matrix involutions with the physical conjugations, the identification of the copy index with an internal index that a mass couples, and the naming of the phase as a fibre are conventions of the corpus with a stated reason. The algebra supplies the two sides, the two involutions and the circle; which physical name goes with which is a naming.
+Three readings are labelled and not proved. The identification of the four matrix involutions with the physical conjugations, the identification of the column index with an internal index that a mass couples, and the naming of the phase as a fibre are conventions of the corpus with a stated reason. The algebra supplies the two sides, the two involutions and the circle; which physical name goes with which is a naming.
 
 The gamma section is a dictionary and not a derivation. The five operators are identified with five of the sixteen basis operators in a particular coefficient frame, and a different normalisation of the basis operators changes the identification. Nothing in the physics depends on which five are chosen, because the frame is not canonical.
 
@@ -333,7 +333,7 @@ The gamma section is a dictionary and not a derivation. The five operators are i
 - The Peirce frame is built from a root of the unit; the standard root is $i\vec e_z$, and the frame gives the tensor display $L=\mathrm I_2\otimes\mathsf M_2$, $R=\mathsf M_2^{\mathsf T}\otimes\mathrm I_2$ with a pure-swap stitch.
 - The $4\times4$ image is the $2\times2$ image written twice: additive quantities double, multiplicative ones square, the spectrum repeats, the minimal polynomial is unchanged.
 - The $2\times2$ image is the qubit and it has one side; the second side appears only when the element acts on a carrier.
-- Left multiplication preserves the copy index, so a mass term is a right multiplication, and the element that carries it must be invertible because the mass is a bijection.
+- Left multiplication preserves the column index, so a mass term is a right multiplication, and the element that carries it must be invertible because the mass is a bijection.
 - The factor $i$ in the Pauli correspondence separates the anti-Hermitian generators from the Hermitian observables.
 - A boost stores half its rapidity in the element and the whole of it in the congruence; that factor is the double cover.
 - The central phase is the fibre of the ray map and it acts trivially in the two-sided operator, so it is not an observable.
@@ -370,4 +370,4 @@ The gamma section is a dictionary and not a derivation. The five operators are i
 - [The AXF Matrices: Axis-Free, Integer Entries](the-axf-matrices-axis-free-integer-entries.html), for the display that chooses no direction.
 - [The AXF Matrices: Axis-Free, Integer Entries](the-axf-matrices-axis-free-integer-entries.html#why-the-pauli-and-the-gamma-displays-are-refused), for the argument and the migration rules.
 - [Idempotents, Ideals and Observables](idempotents-ideals-and-observables.html), for the roots of $+e_t$ and $-e_t$ and the Peirce corners named here.
-- [The Modules: What the Algebra Acts On](the-modules-what-the-algebra-acts-on.html), for the carrier the copy index belongs to.
+- [The Modules: What the Algebra Acts On](the-modules-what-the-algebra-acts-on.html), for the carrier the column index belongs to.

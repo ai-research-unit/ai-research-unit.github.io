@@ -37,7 +37,7 @@ The cut's error has no value. The neglected term is $(E/\Lambda)^{2}$, and $\Lam
 
 ## Why the Section Is Not Empty
 
-The truncated theory has a full apparatus, and it is the band's. Seven vertex types, the fifteen connections, the sixteen Weyl fields, the sixteen scalar components, the fixing and the ghosts. What the section records is that the cut changes none of them, and that is a positive statement: a reader who wants the rules of the truncated theory reads the band's rules and stops at dimension four.
+The truncated theory has a full apparatus, and it is the band's. Seven vertex types, the fifteen connections, the eight Weyl fields, the sixteen scalar components, the fixing and the ghosts. What the section records is that the cut changes none of them, and that is a positive statement: a reader who wants the rules of the truncated theory reads the band's rules and stops at dimension four.
 
 The section also records what the cut forbids. The Pauli term and the four-fermion term are absent, and their absence is the cut's statement and not a symmetry's. **That distinction matters for the apparatus**: a symmetry's absence would be enforced by a Ward identity or a selection rule, while the cut's absence is enforced by the ceiling and would be violated by any operator above it. The truncated rules therefore have no identity that forbids the tower; they have a definition that stops before it.
 

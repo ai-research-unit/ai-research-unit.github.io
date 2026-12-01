@@ -28,7 +28,7 @@ Two readings, and the article needs both. For a bath of quanta the left side van
 | sector | classical trace | why |
 |---|---|---|
 | fifteen connections, massless | zero | scale invariance of the dimension-four kinetic term |
-| sixteen Weyl fields, massless | zero | scale invariance, no mass term |
+| eight Weyl fields, massless | zero | scale invariance, no mass term |
 | sixteen scalars | $4V-\sum\dot\Xi^2$ | the potential has a scale |
 
 Only the scalars fill it, and this is the sharp statement: the fifteen massless connections have a traceless classical stress and the sixteen massless Weyl fields have one too, so the classical trace is the scalar sector's and nothing else's. In the symmetric phase the scalar's trace is zero at the vacuum and non-zero for a configuration, which makes the trace a scalar-sector thermometer — a non-zero trace is a statement that the scalars are out of their vacuum; and if the scalar sector is at its vacuum the trace is zero at tree level and equal to the anomaly at one loop.
@@ -41,7 +41,7 @@ $$
 p=\frac{\varepsilon}{3},\qquad \varepsilon=\frac{\pi^2}{30}g_*T^4,\qquad g_*=30+16+\tfrac78\cdot32=74 .
 $$
 
-The $30$, the $16$ and the $32$ are the phase's own counts — fifteen massless vectors at two polarisations, sixteen real scalars, sixteen Weyl fields at two real components — and the $7/8$ is the fermionic weight: the thermal weight is $74$ and the degrees of freedom are $78$, and the difference of four is $32/8$ and not $78-74$ by coincidence.
+The $30$, the $16$ and the $16$ are the phase's own counts — fifteen massless vectors at two polarisations, sixteen real scalars, eight Weyl fields at two states each — and the $7/8$ is the fermionic weight: the thermal weight is $60$ and the degrees of freedom are $62$, and the difference of two is $16/8$ and not $62-60$ by coincidence.
 
 The two numbers should be kept apart and usually are not: the $78$ counts components and answers "how many fields are there", while the $74$ weights them thermally and answers "how much does a bath of them hold" — a reader who substitutes $78$ into the Stefan–Boltzmann formula has counted the fermions as bosons.
 
@@ -71,7 +71,7 @@ And the comparison with the cut's scale is the closing remark: the derivative cu
 
 1. The trace identity $\varepsilon-3p=4V-\sum\dot\Xi_i^2$ is exact and is filled by the scalar sector alone, the connections and Weyl fields being classically traceless.
 2. For a thermal bath the trace vanishes and $p=\varepsilon/3$ is exact, a line in the $(p,\varepsilon)$ plane rather than a curve.
-3. The thermal weight is $g_*=74$ against $78$ components, the difference being the fermionic $7/8$ weight, and the two numbers must not be substituted for one another.
+3. The thermal weight is $g_*=60$ against $62$ components, the difference being the fermionic $7/8$ weight, and the two numbers must not be substituted for one another.
 4. The state space is the two-invariant plane at leading order in $1/N$, a surface whose third direction appears only in the correction.
 5. The mean field is uniform above $\ell\approx5.0\times10^{-21}$ m, an illustration rather than a prediction, and the fluid is described only between $\ell$ and the unnamed $\Lambda$.
 

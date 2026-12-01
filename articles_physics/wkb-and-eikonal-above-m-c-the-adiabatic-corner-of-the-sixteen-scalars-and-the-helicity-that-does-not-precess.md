@@ -15,7 +15,7 @@ $$
 
 Why one of the two surviving pieces is not new. For a massive field, the ratio of the de Broglie wavelength to the Compton wavelength is $1/(\gamma\beta)$. So if the only scale over which the phase's potential varies is the scalar's own Compton wavelength, the adiabatic coordinate and the velocity coordinate are the same number, and the corner above VR is the scalar-restricted non-relativistic corner written in another variable.
 
-**The scope.** Above $M_{\mathrm{VR}}$ only: $\mathrm{SU}(4)$, $\Xi=0$, fifteen massless connections, sixteen massless Weyl fields, sixteen massive scalars. No condensate and no background with a scale appears below, and that absence is the article's central subject.
+**The scope.** Above $M_{\mathrm{VR}}$ only: $\mathrm{SU}(4)$, $\Xi=0$, fifteen massless connections, eight massless Weyl fields, sixteen massive scalars. No condensate and no background with a scale appears below, and that absence is the article's central subject.
 
 ## The Two Coordinates
 
@@ -69,7 +69,7 @@ That is a structural statement about this phase and not a complaint. Below VR th
 
 Three refusals, and the first is the one that separates this phase from the broken one.
 
-**No spin precession.** The BMT equation needs a rest frame. All sixteen Weyl fields are massless above VR, so no rest frame exists, and the spin degree of freedom is the helicity, which for a vector-like coupling is conserved at tree level. The corner's third product — "the spin that precesses" — has no carrier. Below VR the same corner describes the muon $g-2$ experiment; above VR there is no experiment for it to describe, because there is no mass to precess.
+**No spin precession.** The BMT equation needs a rest frame. All eight Weyl fields are massless above VR, so no rest frame exists, and the spin degree of freedom is the helicity, which for a vector-like coupling is conserved at tree level. The corner's third product — "the spin that precesses" — has no carrier. Below VR the same corner describes the muon $g-2$ experiment; above VR there is no experiment for it to describe, because there is no mass to precess.
 
 No eikonal phase for the connections, unless the group is broken first. The vertex $A\Xi\Xi$ produces a potential only for a background that does not commute with the generator. The identity direction commutes with all fifteen — $[t_{a},\tfrac{\rho}{2}\mathbb 1]=0$ — so a uniform background along it gives the connections nothing. A background along a traceless direction gives them something, and that background is not a solution of the phase: it breaks $\mathrm{SU}(4)$ to a stabiliser, which is [the restructuring](../physics.html)'s work. And a uniform background would not give a phase in any case: a constant mixing produces no $\int V\,dz$, so the eikonal needs the background to vary, which needs a configuration — a soliton or a domain wall — that the phase does not contain. So the eikonal above VR needs both the breaking and a configuration the phase is defined by not having.
 
