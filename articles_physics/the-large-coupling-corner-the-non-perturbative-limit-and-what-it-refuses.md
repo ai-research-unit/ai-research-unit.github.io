@@ -1,6 +1,6 @@
 # __The Large-Coupling Corner: The Non-Perturbative Limit and What It Refuses__
 
-----> <a href="../articles_physics_simplified/strong-field-the-non-perturbative-corner_simplified.html">Simplified version of this article</a>
+----> <a href="../articles_physics_simplified/the-large-coupling-corner-the-non-perturbative-limit-and-what-it-refuses_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction

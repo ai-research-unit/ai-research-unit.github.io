@@ -10,16 +10,16 @@
 **The answer.**
 
 $$
-\boxed{\;\varepsilon-3p=4V-\sum_{i}\dot\Xi_{i}^{2},\qquad \text{a gas of quanta: } p=\frac{\varepsilon}{3},\qquad g_{*}=30+16+\tfrac{7}{8}\cdot32=74,\qquad \frac{1}{N}=25\%.\;}
+\boxed{\;\varepsilon-3p=4V-\sum_{i}\dot\Xi_{i}^{2},\qquad \text{a gas of quanta: } p=\frac{\varepsilon}{3},\qquad g_{*}=30+16+\tfrac{7}{8}\cdot64=102,\qquad \frac{1}{N}=25\%.\;}
 $$
 
-Three statements of three different kinds. The **identity** is exact and holds for any configuration of the scalar sector. The **equation of state** is exact for one distribution — a thermal bath — and it is not a function of the state's density alone. **The counting** is arithmetic and it separates the phase's $62$ degrees of freedom from its thermal weight $60$.
+Three statements of three different kinds. The **identity** is exact and holds for any configuration of the scalar sector. The **equation of state** is exact for one distribution — a thermal bath — and it is not a function of the state's density alone. **The counting** is arithmetic and it separates the phase's $110$ degrees of freedom from its thermal weight $102$.
 
 **The article's thesis.** In the mean-field corner the fluid is a gas, and a gas is the one case where the equation of state is supplied: $p=\varepsilon/3$ for a bath of quanta, exactly, because the trace vanishes. Everything else the fluid article would want — four pressures, three sound speeds, a stratification — is absent, and its absence is the symmetric phase's.
 
 **One convention, fixed once.** $\rho$ is the **label**, an eigenvalue of $\Xi$, as in [the parent chart](su4-fluid-equations-from-the-primordial-action.html); $\varepsilon$ is the **energy density** of the stress. The corpus uses $\rho$ for both and this article does not, because the identity below relates $\varepsilon$ to $p$ and a reader who confuses $\rho$ with $\varepsilon$ will read the trace identity as a statement about eigenvalues.
 
-**The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, $62$ degrees of freedom. **The mean field's error is $1/N=25\%$** and it is the corner's; no loop integral is evaluated here beyond the count, because the zero-point sum is open.
+**The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, $110$ degrees of freedom. **The mean field's error is $1/N=25\%$** and it is the corner's; no loop integral is evaluated here beyond the count, because the zero-point sum is open.
 
 **Position.** Third article of this category: [the action](the-mean-field-action-above-m-c-one-quarter-two-invariants-and-the-effective-potential-at-large-n.html) writes the functional, [the gap equation](the-mean-field-gap-equation-above-m-c-a-trivial-saddle-by-symmetry-and-two-self-energies-at-order-one-over-n.html) solves it, and this one reads the thermodynamics.
 
@@ -67,12 +67,12 @@ p=\frac{\varepsilon}{3},
 \qquad
 \varepsilon=\frac{\pi^{2}}{30}g_{*}T^{4},
 \qquad
-g_{*}=30+16+\tfrac{7}{8}\cdot32=74 .
+g_{*}=30+16+\tfrac{7}{8}\cdot64=102 .
 $$
 
-The $30$, the $16$ and the $16$ are the phase's own counts — fifteen massless vectors at two polarisations, sixteen real scalars, eight Weyl fields at two real components — and the $7/8$ is the fermionic weight. So the thermal weight is $60$ and the degrees of freedom are $62$, and the difference is the $7/8$: **two**, which is $16/8$ and not $62-60$ by coincidence.
+The $30$, the $16$ and the $64$ are the phase's own counts — fifteen massless vectors at two polarisations, sixteen real scalars, and eight Weyl fields at two helicities each in the quartet's four colours — and the $7/8$ is the fermionic weight. So the thermal weight is $102$ and the degrees of freedom are $110$, and the difference is not a coincidence: **eight**, which is $64/8$.
 
-The two numbers should be kept apart and usually are not. The $62$ counts components and answers "how many fields are there"; the $60$ weights them thermally and answers "how much does a bath of them hold". A reader who substitutes $62$ into the Stefan–Boltzmann formula has counted the fermions as bosons.
+The two numbers should be kept apart and usually are not. The $110$ counts components and answers "how many fields are there"; the $102$ weights them thermally and answers "how much does a bath of them hold". A reader who substitutes $110$ into the Stefan–Boltzmann formula has counted the fermions as bosons.
 
 The equation of state is exact and it is not a function of the density. $p=\varepsilon/3$ holds for every $T$ in the relativistic regime, and it says nothing about $\varepsilon$'s value: the relation between $\varepsilon$ and $T$ needs $g_{*}$ and the relation between $p$ and the state needs the distribution. So the fluid has an equation of state of the form $p=w\varepsilon$ with $w=\tfrac13$, which is a line in the $(p,\varepsilon)$ plane and not a curve.
 
@@ -113,8 +113,8 @@ The comparison with the truncation's scale is the article's closing remark. The 
 
 1. $\varepsilon-3p=(\tfrac12\dot\Xi^{2}+V)-3(\tfrac12\dot\Xi^{2}-V)=4V-\dot\Xi^{2}$ for one homogeneous scalar.
 2. The trace's four is the number of dimensions: $\varepsilon-3p$ from $\mathrm{diag}(1,1,1,-1)$.
-3. $30+16+\tfrac78\cdot16=30+16+14=60$, and $62-60=2=16/8$.
-4. Fifteen massless vectors give two polarisations each, hence $30$; eight Weyl fields give two states each, hence $16$.
+3. $30+16+\tfrac78\cdot64=30+16+56=102$, and $110-102=8=64/8$.
+4. Fifteen massless vectors give two polarisations each, hence $30$; eight Weyl fields give two helicities each in four colours, hence $64$.
 5. $p=\varepsilon/3$ is exact in the relativistic regime and fixes $w$ but not $\varepsilon$.
 6. At $O(1/N^{0})$ the effective potential depends on $u$ and $w$ only; the deviation is $O(1/N)$.
 7. $\ell=1/\sqrt{\mu_{\Xi}}$ is the scale below which the uniform gas description fails.
@@ -124,7 +124,7 @@ The comparison with the truncation's scale is the article's closing remark. The 
 
 The trace identity $\varepsilon-3p=4V-\sum\dot\Xi^{2}$ is exact for the scalar sector, and its right-hand side is the only classical contribution: the fifteen massless connections and the eight massless Weyl fields are traceless. So the trace is a scalar-sector quantity, zero at the vacuum and zero for a gas of quanta, non-zero for a coherent mode.
 
-The mean-field fluid is a gas, and a gas is the one case where the equation of state is supplied: $p=\varepsilon/3$, with the thermal weight $60$ and the component count $62$ differing by the fermionic $7/8$.
+The mean-field fluid is a gas, and a gas is the one case where the equation of state is supplied: $p=\varepsilon/3$, with the thermal weight $102$ and the component count $110$ differing by the fermionic $7/8$.
 
 The state space is the two-invariant plane at leading order in $1/N$, and the equation of state lives on it as a surface; a distribution, not the theory, collapses it to a curve — which is the corner's refusal in fluid variables.
 
@@ -134,7 +134,7 @@ The state space is the two-invariant plane at leading order in $1/N$, and the eq
 |---|---|
 | $\varepsilon$, $p$ | the energy density and the pressure; $\rho$ is reserved for the label |
 | $4V-\sum\dot\Xi^{2}$ | the scalar sector's classical trace |
-| $g_{*}=60$ | the thermal weight: $30$ vectors, $16$ scalars, $\tfrac78\cdot16$ fermions |
+| $g_{*}=102$ | the thermal weight: $30$ vectors, $16$ scalars, $\tfrac78\cdot64$ fermions |
 | $u$, $w$ | the two invariants on which the free energy depends at leading order |
 | $\ell=1/\sqrt{\mu_{\Xi}}$ | the Compton scale at which the mean field's uniformity fails |
 | $w=\tfrac13$ | the equation-of-state parameter of a bath of quanta |

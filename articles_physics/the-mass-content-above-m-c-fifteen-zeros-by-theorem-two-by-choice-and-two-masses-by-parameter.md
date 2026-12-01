@@ -26,7 +26,7 @@ What this article does not do. It says nothing about the phase below $M_{\mathrm
 Seventy-eight real degrees of freedom, and the split is a count of propagating modes.
 
 $$
-\underbrace{15\times2}_{\text{connections}}+\underbrace{8\times2}_{\text{Weyl fields}}+\underbrace{16}_{\text{scalars}}=62 .
+\underbrace{15\times2}_{\text{connections}}+\underbrace{8\times2\times4}_{\text{Weyl fields in 4 colours}}+\underbrace{16}_{\text{scalars}}=110 .
 $$
 
 The three rows of the table in the introduction are three different objects and not three copies of one. The connection is one field in the adjoint, so its fifteen is fifteen components of one object with one coupling. The eight Weyl fields are four copies of $\mathbf{4}\oplus\bar{\mathbf{4}}$ as Weyl multiplets — four in the $\mathbf4$ and four in the $\bar{\mathbf4}$ — which pair into four Dirac fields. The scalar is one Hermitian matrix, and its sixteen is the algebra's count, $\mathbf{15}\oplus\mathbf1$.
@@ -203,8 +203,8 @@ And it does not say the masses are natural. The hierarchy question of this phase
 ## Checks
 
 1. The content. $15$ connections, $8$ Weyl fields, $16$ real scalars.
-2. The degrees of freedom. $15\times2+8\times2+16=62$.
-3. The states. Eight Weyl fields carry $16$ states, each with two helicities.
+2. The degrees of freedom. $15\times2+8\times2\times4+16=110$.
+3. The states. Eight Weyl fields carry $64$ states: two helicities each, in the quartet's four colours.
 4. The same $16$ as Dirac fields. Four massive Dirac fields carry $4$ states each, so $4\times4=16$; the count is invariant and the physics is not.
 5. The scalar count. $16=15+1$, the traceless part plus the trace.
 6. The scalar dimension. $\dim\mathrm{SU}(4)=4^{2}-1=15$, and the traceless Hermitian matrices have that many real entries.
@@ -243,9 +243,9 @@ No number in this article is predicted. The two constants are free, the scale is
 
 ## Further Reading
 
-- [The Content Above $M_{\mathrm{VR}}$](the-content-above-m-c-fifteen-connections-sixteen-weyl-fields-and-one-hermitian-scalar.html). The three sectors, their counts and the $62$ degrees of freedom.
+- [The Content Above $M_{\mathrm{VR}}$](the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html). The three sectors, their counts and the $110$ degrees of freedom.
 - [The Two Masses Above $M_{\mathrm{VR}}$](the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third.html). The quadratic form, the two blocks and the origin of the four.
-- [The Eight Weyl Fields Above $M_{\mathrm{VR}}$](the-sixteen-weyl-fields-above-m-c.html). Why the fermion zero is a choice and the vector zero is a theorem.
+- [The Eight Weyl Fields Above $M_{\mathrm{VR}}$](the-eight-weyl-fields-above-m-c.html). Why the fermion zero is a choice and the vector zero is a theorem.
 - [The Scalar's Two Indices](the-scalars-two-indices-and-the-count-sixteen.html). Why the scalar is a matrix, and why the count is sixteen.
 - [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html). The minimum at the origin and the region that defines the phase.
 - [The Coefficients Above $M_{\mathrm{VR}}$](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html). $\mu_{\Xi}$ and $\mu_{s}$ as rows $4$ and $5$ of the fifteen.

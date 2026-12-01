@@ -1,4 +1,4 @@
-# __The Primordial Coupling: $b_0=\tfrac{34}{3}$, Asymptotic Freedom, and $\alpha_4$ Falling to $0.0135$ (simplified)__
+# __The Primordial Coupling: $b_0=\tfrac{34}{3}$, Asymptotic Freedom, and $\alpha_4$ Falling to $0.0135$ (One Loop, One Imported Number) (simplified)__
 
 ----> <a href="../articles_physics/the-primordial-coupling.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

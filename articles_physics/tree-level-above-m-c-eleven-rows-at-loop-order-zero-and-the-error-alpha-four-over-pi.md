@@ -76,7 +76,7 @@ No statement about the vacuum's energy. The zero-point sum is a loop, so the cor
 
 ## The Scalar Sector Alone, and Why the Non-Relativistic Corner Is Not Available
 
-The non-relativistic corner needs a mass, and above VR only the scalars have one. The count is $62$ degrees of freedom: $15\times2$ for the connections, $8\times2$ for the Weyl fields and $16$ for the scalars. **Forty-six of the sixty-two are massless**, so $v/c$ equals one for them and the velocity coordinate is undefined.
+The non-relativistic corner needs a mass, and above VR only the scalars have one. The count is $110$ degrees of freedom: $15\times2$ for the connections, $8\times2\times4$ for the Weyl fields and $16$ for the scalars. **Forty-six of the one hundred and ten are massless**, so $v/c$ equals one for them and the velocity coordinate is undefined.
 
 The scalar sub-case exists and is a different article. Sixteen massive scalars admit a non-relativistic reading, and at $\mu_{\Xi}$ that reading has an expansion parameter set by the scalar mass against the momentum. What it does not have is a spin, so the Thomas half — the whole content of [the classical non-relativistic corner](classical-non-relativistic-planck-first-then-velocity.html) — has no carrier: a scalar has no spin–orbit coupling, and a massless fermion has no rest frame in which to precess.
 
@@ -93,7 +93,7 @@ So the non-relativistic corner is not available above VR, and the reason is a co
 7. The endpoints. $1/0.058=17.2$ and $17.2+57.0=74.2$, which is $0.01348$ against the quoted $0.0135$.
 8. The ratio kept. $g_{AAAA}=g_{AAA}^{2}$ with no independent constant, which is the above-VR analogue of $g=2$.
 9. The masses kept. Fifteen at $\mu_{\Xi}$ and one at $\mu_{\Xi}+4\mu_{s}$, both tree values.
-10. The massless count. $30+16=46$ of $62$, which is $74.2\%$, and the reason the non-relativistic corner has no carrier.
+10. The massless count. $30+64=94$ of $110$, which is $85.5\%$, and the reason the non-relativistic corner has no carrier.
 
 ## Summary
 
@@ -101,7 +101,7 @@ The classical corner transfers above $M_{\mathrm{VR}}$, and it transfers as the 
 
 The error is $\alpha_4/\pi$, which is $1.85\%$ at $M_X$ and $0.43\%$ at $M_{P}$, and the corner improves with energy because the phase is asymptotically free. That is the opposite direction from the broken phase's classical corner, and it is the one place where the above-VR reading inverts the below-VR one.
 
-The corner keeps the sixteen tree masses, the relation between the cubic and the quartic, and all seven interaction types. It refuses the running, the anomaly, every width, every matching and any statement about the vacuum's energy. It has no non-relativistic companion, because forty-six of the sixty-two degrees of freedom are massless and the Thomas term has no carrier.
+The corner keeps the sixteen tree masses, the relation between the cubic and the quartic, and all seven interaction types. It refuses the running, the anomaly, every width, every matching and any statement about the vacuum's energy. It has no non-relativistic companion, because ninety-four of the one hundred and ten degrees of freedom are massless and the Thomas term has no carrier.
 
 ## Summary of Notation
 

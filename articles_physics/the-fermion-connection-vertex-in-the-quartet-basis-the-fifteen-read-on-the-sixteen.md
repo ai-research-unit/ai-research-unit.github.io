@@ -216,7 +216,7 @@ The conjugate half is the same table with the sign flipped on every entry, and t
 ## Further Reading
 
 - [The Feynman Rules of the Primordial Model](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html). The rule this article expands, and the normalisation that precedes it.
-- [The Classification of the Fermions](classification-of-the-fermions-in-the-primordial-model-sixteen-weyl-fields-closed-under-c-and-cp.html). The sixteen, the $B-L$ column, and the two copies.
+- [The Classification of the Fermions](classification-of-the-fermions-in-the-primordial-model-eight-weyl-fields-closed-under-c-and-cp.html). The sixteen, the $B-L$ column, and the two copies.
 - [Charge Quantisation from the Fourth Line](charge-quantisation-from-the-fourth-line-one-trace-one-third.html). Why the corner is $-3$ and the three are $+1$.
 - [Lepton Flavour in the Primordial Model](lepton-flavour-in-the-primordial-model.html). The same prohibition, from the flavour side.
 - [The Commutation Table of the Fifteen Generators](the-commutation-table-of-the-fifteen-generators-225-entries-105-independent-80-nonzero-and-five-rules.html). The $80$ nonzero brackets this article quotes.

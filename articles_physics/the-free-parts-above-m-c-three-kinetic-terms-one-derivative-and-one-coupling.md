@@ -143,7 +143,7 @@ Two facts about these rows are choices and the rest are not. The coefficient $1$
 ## Further Reading
 
 - [The Census Above $M_{\mathrm{VR}}$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html). The eleven rows and the rungs that produce them.
-- [The Content Above $M_{\mathrm{VR}}$](the-content-above-m-c-fifteen-connections-sixteen-weyl-fields-and-one-hermitian-scalar.html). The fields these rows propagate.
+- [The Content Above $M_{\mathrm{VR}}$](the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html). The fields these rows propagate.
 - [The Canonical Basis](the-canonical-basis-above-m-c-one-rescaling-three-costs-and-the-numbers-that-are-not-invariants.html). The rescaling that removes the second kinetic term and the four costs.
 - [The Gauge Self-Couplings](the-gauge-self-couplings-above-m-c-aaa-aaaa-and-the-eighty-brackets.html). What row $1$ contains beyond its propagator.
 - [The Two Masses](the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third.html). The quadratic potential, which is where the $\sqrt2$ pays off.

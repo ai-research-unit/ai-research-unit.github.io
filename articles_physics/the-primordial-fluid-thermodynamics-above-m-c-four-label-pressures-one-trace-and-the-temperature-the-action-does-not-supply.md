@@ -19,7 +19,7 @@ Three statements of three different standing. The **pressure** is one object, th
 
 The received letters, recorded once. The literature writes the four mode amplitudes φ; this article writes $\Xi_{k}$, the components of the condensate $\Xi$ whose moduli are the densities $\rho_{k}$.
 
-**The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, four label densities, fifteen massless connections, eight massless Weyl fields, sixty-two real components. No coupling is set to zero and no limit is taken, which is why this rung is the block's own.
+**The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, four label densities, fifteen massless connections, eight massless Weyl fields, one hundred and ten real components. No coupling is set to zero and no limit is taken, which is why this rung is the block's own.
 
 **Position.** The band's thermal instance, following its fluid slot. The rung and its three tests are stated once, in *From the Fluid Equations to the Thermodynamic Equations* under *Biquaternion Universe Action*, and are used here rather than restated.
 
@@ -75,7 +75,7 @@ so $w=-1$: a static configuration sitting in its potential has the equation of s
 
 **A rolling configuration.** $\tfrac12\sum_{k}\dot\Xi_{k}^{2}\gg V$ gives $w\to+1$ with $c_{s}^{2}=\mathrm{d}p/\mathrm{d}\varepsilon=1$ at fixed $V$ — the stiff end of the same interval, and the same stiff limit [the spin-zero fluid](the-spin-zero-fluid-thermodynamics-a-pressure-that-is-not-a-function-of-the-density-and-the-quantum-stress.html) states one rung down as $w\in[-1,+1]$.
 
-**A bath of quanta.** With the occupations supplied from outside, $p=\varepsilon/3$ and $\varepsilon=\frac{\pi^{2}}{30}g_{*}T^{4}$ with $g_{*}=60$ — fifteen vectors at two polarisations, sixteen scalars, eight Weyl fields at the fermionic weight, against $62$ counted components. The difference of four is $32/8$ and is the only place the chart's count and the thermal weight disagree.
+**A bath of quanta.** With the occupations supplied from outside, $p=\varepsilon/3$ and $\varepsilon=\frac{\pi^{2}}{30}g_{*}T^{4}$ with $g_{*}=102$ — fifteen vectors at two polarisations, sixteen scalars, eight Weyl fields at the fermionic weight, against $110$ counted components. The difference of four is $32/8$ and is the only place the chart's count and the thermal weight disagree.
 
 ## Checks
 
@@ -83,7 +83,7 @@ so $w=-1$: a static configuration sitting in its potential has the equation of s
 2. At $\rho_{k}=0$: $p=0$, $\varepsilon=0$, and $T$ is undefined rather than zero.
 3. $\sum_{k}\rho_{k}\pi_{k}=2V$ for $V$ homogeneous of degree two, so the four potentials sum to the potential and not to the pressure.
 4. $\varepsilon-3p=(\tfrac12\dot\Xi^{2}+V)-3(\tfrac12\dot\Xi^{2}-V)=4V-\sum\dot\Xi^{2}$.
-5. $g_{*}=30+16+\tfrac78\cdot16=74$ against $62$ components; $62-60=2$.
+5. $g_{*}=30+16+\tfrac78\cdot64=102$ against $110$ components; $110-102=8$.
 6. $\mu_{\mathrm{chm}}=-\partial_{t'}S$ is a frequency and carries the phase's units; no amplitude appears in it.
 7. $\sum_{k}\rho_{k}\mathrm{d}\pi_{k}=\mathrm{d}V$ identically, because the four $\pi_{k}$ are partial derivatives of one $V$.
 
@@ -101,7 +101,7 @@ Every thermodynamic statement about the primordial phase therefore has the same 
 | $p$, $\varepsilon$ | the pressure $\tfrac12\sum\dot\Xi_{k}^{2}-V$ and the energy density |
 | $\pi_{k}$, $\mu_{\mathrm{chm}}$ | the four label potentials $\partial V/\partial\rho_{k}$; the chemical potential $-\partial_{t'}S$ |
 | $\Theta=\beta\lvert\vec h_{\Psi}\rvert$ | the thermal rapidity, a state's datum and not the action's |
-| $g_{*}=60$ | the thermal weight against $62$ components |
+| $g_{*}=102$ | the thermal weight against $110$ components |
 
 ## Further Reading
 

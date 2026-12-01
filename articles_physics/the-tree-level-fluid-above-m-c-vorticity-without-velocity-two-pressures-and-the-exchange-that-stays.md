@@ -96,7 +96,7 @@ At the vacuum every difference vanishes, so all six off-diagonal connection dire
 
 This is where a reader is most likely to lose the plot, so it is worth a paragraph. Three statements sound alike and are different. *The vector mass is forbidden*: no coefficient makes $m^{2}A^{2}$ invariant, which is a theorem. *The vector mass vanishes at the vacuum*: the formula's weight is zero, which is a property of the state. *The vector mass vanishes at $g_{4}=0$*: the coefficient is zero, which is a property of the corner. Only the first is a statement about the group, and the second is the one that holds above $M_{\mathrm{VR}}$.
 
-The counting consequence is immediate and it is checked against the phase's dof count. Fifteen massless connections contribute $30$ polarisations; the sixteen scalars contribute $16$; the eight Weyl fields $16$; and $30+16+16=62$. Nothing is eaten, so no longitudinal mode is borrowed, and the $62$ is the symmetric-phase count of [the mass content](the-mass-content-above-m-c-fifteen-zeros-by-theorem-two-by-choice-and-two-masses-by-parameter.html).
+The counting consequence is immediate and it is checked against the phase's dof count. Fifteen massless connections contribute $30$ polarisations; the sixteen scalars contribute $16$; the eight Weyl fields $64$; and $30+64+16=110$. Nothing is eaten, so no longitudinal mode is borrowed, and the $110$ is the symmetric-phase count of [the mass content](the-mass-content-above-m-c-fifteen-zeros-by-theorem-two-by-choice-and-two-masses-by-parameter.html).
 
 **The objection.** *A "stratification mass" that is zero at the phase's own vacuum is a formula about a phase the article is not in.* It is a formula about both phases and it is evaluated here at the one this category is about: above $M_{\mathrm{VR}}$ the fluid is unstratified, so the formula's content is its *vanishing*, and the six-vector spectrum is the below-$M_{\mathrm{VR}}$ illustration the parent borrows. The article's claim is the negative one: above $M_{\mathrm{VR}}$ there is no stratification to weigh.
 
@@ -159,7 +159,7 @@ All four are numbers multiplying or shifting terms the chart already has, and no
 1. At $\rho_{k}=0$ every weight $(\rho_{k}-\rho_{l})^{2}$ vanishes, so the second sum of the kinetic term is identically zero.
 2. The Hessian at $\rho=0$ is $2\mu_{\Xi}\delta_{kl}+2\mu_{s}$; the all-ones vector is its eigenvector with eigenvalue $2\mu_{\Xi}+8\mu_{s}$.
 3. Halving the Hessian gives $\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}$, which are the masses of [the tree-level action](the-tree-level-action-above-m-c-eleven-rows-at-loop-order-zero-and-the-sixteen-tree-masses.html).
-4. $30+16+16=62$: the symmetric-phase count, with nothing eaten.
+4. $30+64+16=110$: the symmetric-phase count, with nothing eaten.
 5. The exchange coefficient is one real number, $-g_{4}$, in the transport, the continuity failure and the Bianchi identity.
 6. No central element of $\mathfrak{su}(4)$ exists, so no combination of the fifteen currents closes.
 7. Every quartic monomial has degree four, so its second derivative at $\rho=0$ vanishes and no $\lambda$ enters a pressure there.
@@ -169,7 +169,7 @@ All four are numbers multiplying or shifting terms the chart already has, and no
 
 At the phase's vacuum the fluid has vorticity and no velocity. The polar frame degenerates at $\Xi=0$, so the velocity is a gauge artefact and the chart's twelve frame directions carry no physics; the connection's curvature is unchanged and remains the only fluid object with content.
 
-Two zeros that look alike are different. The stratification mass vanishes here because the weight $(\rho_{k}-\rho_{l})^{2}$ vanishes, not because the coupling does; so above $M_{\mathrm{VR}}$ the six heavy vectors are light for a reason about the state, and the phase has $62$ degrees of freedom with nothing eaten.
+Two zeros that look alike are different. The stratification mass vanishes here because the weight $(\rho_{k}-\rho_{l})^{2}$ vanishes, not because the coupling does; so above $M_{\mathrm{VR}}$ the six heavy vectors are light for a reason about the state, and the phase has $110$ degrees of freedom with nothing eaten.
 
 The exchange survives at full strength, and with it the covariant continuity, the self-transporting vorticity and the absence of any conserved combination of the fifteen currents. The pressures collapse from four to two — three traceless directions at $\mu_{\Xi}$ in the chart and the trace at $\mu_{\Xi}+4\mu_{s}$, with the frame's twelve joining the traceless value — because the Hessian at the origin is two blocks and the quartics contribute nothing there.
 
@@ -189,6 +189,6 @@ The exchange survives at full strength, and with it the covariant continuity, th
 - [The $\mathrm{SU}(4)$ Fluid Equations from the Primordial Action](su4-fluid-equations-from-the-primordial-action.html). The parent chart, at a condensate.
 - [The Fluid Equations of the Case With No Force](the-fluid-equations-of-the-case-with-no-force-fifteen-passive-vorticities-one-decoupled-frame-and-fifteen-ordinary-continuities.html). The far end of the coupling, where four statements reverse.
 - [The Tree-Level Field Equations Above $M_{\mathrm{VR}}$](the-tree-level-field-equations-above-m-c-one-sourced-system-and-four-families-that-are-exact.html). The Euler equation and the continuity this article reads.
-- [The Mass Content Above $M_{\mathrm{VR}}$](the-mass-content-above-m-c-fifteen-zeros-by-theorem-two-by-choice-and-two-masses-by-parameter.html). The $62$ and the three verdicts.
+- [The Mass Content Above $M_{\mathrm{VR}}$](the-mass-content-above-m-c-fifteen-zeros-by-theorem-two-by-choice-and-two-masses-by-parameter.html). The $110$ and the three verdicts.
 - [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html). The Hessian at the origin and the $\mathrm{U}(4)$ degeneracy.
 - [Mean Field Above $M_{\mathrm{VR}}$](mean-field-above-m-c-one-quarter-two-invariants-and-the-trace-that-only-the-scalar-sector-fills.html). The trace identity at the vacuum.

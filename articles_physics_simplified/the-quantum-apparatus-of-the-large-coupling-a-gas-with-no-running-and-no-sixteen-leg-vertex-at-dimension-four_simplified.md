@@ -1,6 +1,6 @@
 # __The Quantum Apparatus of the Large-Coupling Corner: A Gas With No Running and No Sixteen-Leg Vertex at Dimension Four (simplified)__
 
-----> <a href="../articles_physics/the-quantum-apparatus-of-the-strong-field-a-gas-with-no-running-and-no-sixteen-leg-vertex-at-dimension-four.html">Full version of this article</a>
+----> <a href="../articles_physics/the-quantum-apparatus-of-the-large-coupling-a-gas-with-no-running-and-no-sixteen-leg-vertex-at-dimension-four.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** A gas of instantons would need two things the band does not have — a measure $\int d\rho/\rho^5$ with the running coupling evaluated at the instanton size $1/\rho$, and a vertex with sixteen legs at dimension four — and the large-coupling corner supplies neither, which is why its apparatus slot is empty.

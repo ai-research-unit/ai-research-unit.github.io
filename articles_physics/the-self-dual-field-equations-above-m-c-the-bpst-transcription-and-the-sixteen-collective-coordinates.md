@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The question.** [The large-coupling action](the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html) has a bound saturated by (anti-)self-dual fields. What is the equation, what is its solution in the fifteen, and where does the transcription stop being a derivation?
+**The question.** [The large-coupling action](the-large-coupling-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html) has a bound saturated by (anti-)self-dual fields. What is the equation, what is its solution in the fifteen, and where does the transcription stop being a derivation?
 
 **The answer.**
 
@@ -19,7 +19,7 @@ The article's thesis, and it is a negative one with a sharp boundary. The transc
 
 **The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, fifteen connections, eight massless Weyl fields. **Euclidean signature throughout**, since the configuration is not static; nothing below $M_{\mathrm{VR}}$ appears.
 
-**Position.** Second article of this category: [the action](the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html) writes the Euclidean sector, this one solves it, and [the gas](the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html) asks what it does to a fluid.
+**Position.** Second article of this category: [the action](the-large-coupling-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html) writes the Euclidean sector, this one solves it, and [the gas](the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html) asks what it does to a fluid.
 
 ## Self-Duality, and Why It Is Not the Equation of Motion
 
@@ -33,7 +33,7 @@ $$
 
 The implication is two lines and it is the Bianchi identity's. The covariant divergence of $F$ vanishes identically when contracted with the cyclic sum; for a self-dual field the divergence is proportional to that same cyclic sum, so the equation of motion follows. **The converse does not hold**: every solution of the second-order equation is a sum of a self-dual and an anti-self-dual piece, and only the pure cases saturate the bound.
 
-So self-duality is a stronger equation and a smaller solution space, and its virtue is that it is first order. A first-order equation for the connection is a gradient flow, and its solutions are the minima of the action in their sector — which is why the bound of [the large-coupling article](the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html) is attained exactly here.
+So self-duality is a stronger equation and a smaller solution space, and its virtue is that it is first order. A first-order equation for the connection is a gradient flow, and its solutions are the minima of the action in their sector — which is why the bound of [the large-coupling article](the-large-coupling-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html) is attained exactly here.
 
 The count, stated so it is not confused with the perturbative one. A self-dual configuration is not a small fluctuation; it is a solution whose action is $8\pi^{2}/g^{2}$ and whose topological charge is one, and no expansion in $g_{4}$ produces it. That is why the large-coupling corner is a corner and not a term in a series.
 
@@ -89,7 +89,7 @@ $$
 n_{0}=16 .
 $$
 
-The vertex is the product of all sixteen zero modes, and it is the only fermion operator the sector generates. Its coefficient is $e^{-2\pi/\alpha_{4}}$ times the prefactor of [the large-coupling article](the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html), and it carries sixteen external fermion legs.
+The vertex is the product of all sixteen zero modes, and it is the only fermion operator the sector generates. Its coefficient is $e^{-2\pi/\alpha_{4}}$ times the prefactor of [the large-coupling article](the-large-coupling-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html), and it carries sixteen external fermion legs.
 
 And it cannot generate a mass, for the reason the corner gives. A mass term needs a $\bar\xi\xi$ insertion, i.e. two legs contracted with a mass; the vertex has sixteen legs, all of them external, and nothing to contract them with. So the sector's contribution is a sixteen-fermion interaction and not a mass.
 
@@ -143,8 +143,8 @@ Sixteen zero modes make a sixteen-leg 't Hooft vertex, and it cannot weigh anyth
 
 ## Further Reading
 
-- [The Large-Coupling Action Above $M_{\mathrm{VR}}$](the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html). The bound this article saturates.
+- [The Large-Coupling Action Above $M_{\mathrm{VR}}$](the-large-coupling-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html). The bound this article saturates.
 - [The Dilute Instanton Gas Above $M_{\mathrm{VR}}$](the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html). What the sector does to a fluid, which is nothing.
 - [The $\mathrm{SU}(4)$ Instanton](the-su4-instanton-a-matrix-transcription-outside-the-algebra.html). The matrix transcription in full.
 - [Instantons and Solitons in Biquaternionic Form](instantons-and-solitons-in-biquaternionic-form.html). The corpus's wider treatment.
-- [The Large-Coupling Corner Above $M_{\mathrm{VR}}$](strong-field-above-m-c-an-empty-corner-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-one-sixty-five.html). The corner and its three absences.
+- [The Large-Coupling Corner Above $M_{\mathrm{VR}}$](the-large-coupling-corner-above-m-c-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-two-hundred-and-two.html). The corner and its three absences.

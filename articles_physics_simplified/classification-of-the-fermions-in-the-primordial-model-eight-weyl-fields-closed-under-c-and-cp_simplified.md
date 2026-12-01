@@ -1,6 +1,6 @@
 # __Classification of the Fermions in the Primordial Model: Eight Weyl Fields, Four Dirac Fermions, Closed Under $C$ and $CP$ (simplified)__
 
-----> <a href="../articles_physics/classification-of-the-fermions-in-the-primordial-model-sixteen-weyl-fields-closed-under-c-and-cp.html">Full version of this article</a>
+----> <a href="../articles_physics/classification-of-the-fermions-in-the-primordial-model-eight-weyl-fields-closed-under-c-and-cp.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** $\mathbf4+\bar{\mathbf4}=8$ Weyl fields per generation and four Dirac fermions with sixteen states, closed under charge conjugation $C$ — which sends $\mathbf4\mapsto\bar{\mathbf4}$ and is a permutation of the eight rather than an enlargement — and therefore closed under $CP$, while the electric charge is not a generator of the algebra and no second index exists.

@@ -149,7 +149,7 @@ What the restructuring must supply is named and not invented: a second matrix, a
 
 - [The Fermion–Connection vertex in the Quartet Basis](the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.html). The selection rule this article applies, and the $128$ entries behind it.
 - [The Yukawa Sector of the Primordial Model](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html). The one matrix, the aligned mass basis, and the factor three.
-- [The Classification of the Fermions](classification-of-the-fermions-in-the-primordial-model-sixteen-weyl-fields-closed-under-c-and-cp.html). The eight fields, and why there is no index to be a generation.
+- [The Classification of the Fermions](classification-of-the-fermions-in-the-primordial-model-eight-weyl-fields-closed-under-c-and-cp.html). The eight fields, and why there is no index to be a generation.
 - [An Introduction to Flavour](an-introduction-to-flavour.html). Why an index the algebra cannot see is invisible to every symmetry measurement.
 - [Three Diagrams of the Primordial Model](three-diagrams-of-the-primordial-model-the-kaon-the-proton-chain-and-a-gluon-exchange.html). The same operator, drawn, with the kaon rate and the group factor.
 - [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html). The sextet in full, with its quantum numbers and the bound.

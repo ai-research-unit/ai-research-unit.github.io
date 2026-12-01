@@ -133,5 +133,5 @@ Conflating "declined" with "forbidden" is the error this article exists to preve
 - [The Census Above $M_{\mathrm{VR}}$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html). The six declared zeros and their warrants.
 - [The Coefficients Above $M_{\mathrm{VR}}$](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html). The seven sleeping constants.
 - [The Yukawa Sector](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html). What the bare mass's absence costs.
-- [The Content Above $M_{\mathrm{VR}}$](the-content-above-m-c-fifteen-connections-sixteen-weyl-fields-and-one-hermitian-scalar.html). Why the vector mass is forbidden.
+- [The Content Above $M_{\mathrm{VR}}$](the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html). Why the vector mass is forbidden.
 - [The Census Rule Above $M_{\mathrm{VR}}$](the-census-rule-above-m-c-four-conditions-two-counting-conventions-and-the-eighteen-candidates.html). $\theta_4$'s exclusion.

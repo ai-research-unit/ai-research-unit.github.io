@@ -1,6 +1,6 @@
 # __The Quantum Apparatus of the Large-Coupling Corner: A Gas With No Running and No Sixteen-Leg Vertex at Dimension Four__
 
-----> <a href="../articles_physics_simplified/the-quantum-apparatus-of-the-strong-field-a-gas-with-no-running-and-no-sixteen-leg-vertex-at-dimension-four_simplified.html">Simplified version of this article</a>
+----> <a href="../articles_physics_simplified/the-quantum-apparatus-of-the-large-coupling-a-gas-with-no-running-and-no-sixteen-leg-vertex-at-dimension-four_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction
@@ -91,7 +91,7 @@ The large-coupling apparatus is empty for two reasons: the measure needs the run
 
 ## Further Reading
 
-- [The Large-Coupling Action Above $M_{\mathrm{VR}}$](the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html). The weight and the moduli.
+- [The Large-Coupling Action Above $M_{\mathrm{VR}}$](the-large-coupling-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html). The weight and the moduli.
 - [The Self-Dual Field Equations Above $M_{\mathrm{VR}}$](the-self-dual-field-equations-above-m-c-the-bpst-transcription-and-the-sixteen-collective-coordinates.html). The BPST transcription and the imported step.
 - [The Dilute Instanton Gas Above $M_{\mathrm{VR}}$](the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html). The diluteness parameter.
 - [Biquaternion Universe Primordial Model Large-Coupling Corner](../physics.html). The category.

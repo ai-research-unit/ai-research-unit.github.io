@@ -1167,8 +1167,7 @@
      Temperature* is the potential whose stationarity is the state and whose value is the grand potential: it turns the
      equation of state from a stipulation into a variation, it makes Euler, Gibbs–Duhem and the Maxwell relations one
      functional's calculus, and it shows the three tests to be its integrability, its consistency and its truncated
-     determinacy. *The Chemical Potential Is the Phase's Frequency* identifies $\mu_{\mathrm{chm}}=-\partial_{t'}S
-     =\frac{h}{2\pi}\omega_\mu$, the last parameter the closure writes without deriving and the same object every
+     determinacy. *The Chemical Potential Is the Phase's Frequency* identifies $\mu_{\mathrm{chm}}=-\partial_{t'}S =\frac{h}{2\pi}\omega_\mu$, the last parameter the closure writes without deriving and the same object every
      charged band couples to, and thereby justifies the count of three. The closure above can now be read as
      generated rather than stipulated; its three tests did not depend on the two, and they now have a derivation
      behind them. -->
@@ -1396,13 +1395,13 @@
 
 #### The coupling and the unbroken content
 
-<a href="articles_physics/the-primordial-coupling.html">The Primordial Coupling: $b_0=\tfrac{34}{3}$, Asymptotic Freedom, and $\alpha_4$ Falling to $0.0135$</a>
+<a href="articles_physics/the-primordial-coupling.html">The Primordial Coupling: $b_0=\tfrac{34}{3}$, Asymptotic Freedom, and $\alpha_4$ Falling to $0.0135$ (One Loop, One Imported Number)</a>
 <!-- the one connection coupling the model has, fixed from below and never from above: $g_4^{2}=4\pi\alpha_s(M_X)$ at the matching scale, the substitution that turns the kaon rate into a mass bound, and the integration upward that the corpus did not do until now; the coefficient, $b_0=\tfrac{34}{3}$ from the adjoint, four Dirac fermions (eight Weyl fields) and one Hermitian $\mathbf{15}\oplus\mathbf1$ taken at the real-scalar weight, and the scalar table that turns it into a diagnostic of the scalar content, sixteen real components giving $\tfrac{34}{3}$ and each doubling doubling the term; the running, $\alpha_4(M_X)=0.058$ and $\alpha_4(M_P)=0.0135$, so the phase is weakly coupled everywhere it exists and asymptotically free, the two-loop term about two per cent of the change; the statement that a boundary condition is a value taken from experiment while a running is a computation; the pole at $17\ \mathrm{GeV}$ as arithmetic and not prediction, four decades below the restructuring and compared to the QED Landau pole rather than to anything QCD has; the ledger, the coupling standard input, the matching structural, the coefficient and the running computed, the pole computed arithmetic. -->
 
 <a href="articles_physics/the-su4-instanton-a-matrix-transcription-outside-the-algebra.html">The $\mathrm{SU}(4)$ Instanton: A Matrix Transcription Outside the Algebra</a>
 <!-- the BPST solution carried from $\mathrm{SU}(2)$ to the fifteen by a matrix transcription, and the two things the corpus cannot supply for it: the non-abelian topological density $\mathrm{Tr}(F\wedge F)$ needs a second algebra slot that the rank-two biquaternion norm does not have, and the norm of the biquaternion representative is not locally invariant under $F_{\imath\jmath}\mapsto\tilde UF_{\imath\jmath}\tilde U^{-1}$, a failure already checked numerically in *Instantons and Solitons*; the moduli of the one-instanton family and which of them survive the enlargement of the group; the $\theta_4$ that weights the winding sectors, with its normalisation, its $2\pi$ period and the finding that it is redundant above $M_{\mathrm{VR}}$ because the sixteen are massless, so the phase has no $\theta_4$ dependence to suppress; the limits, no algebra invariant, no soliton, and the honest sentence that this is transcription and not derivation. -->
 
-<a href="articles_physics/the-sixteen-weyl-fields-above-m-c.html">The Eight Weyl Fields Above $M_{\mathrm{VR}}$: Vector-Like by Pairing, Massless by Assumption, Anomaly-Free by Counting</a>
+<a href="articles_physics/the-eight-weyl-fields-above-m-c.html">The Eight Weyl Fields Above $M_{\mathrm{VR}}$: Vector-Like by Pairing, Massless by Assumption, Anomaly-Free by Counting</a>
 <!-- the content $\mathbf4\oplus\bar{\mathbf4}$ in the unbroken phase, massless because no vacuum has formed; the anomaly cancelled by pairing and not by three traces, so that the cancellation costs no computation and yields no condition; the price of that economy, which is that the model is not chiral where the symmetry acts, the chirality sitting entirely in the copy index, an index and not a coupling; what the phase therefore cannot do, namely distinguish left from right, and why that is the reason the restructuring exists; the masslessness as two tunings and not one, the $\theta_4$ term removed by that same masslessness so the phase has no $CP$ violation at all and not merely a suppressed one, the chirality as the restructuring's postulate, and $g_*=58$ as the one place the state count is a physical number. -->
 
 #### The machinery under the action
@@ -1452,7 +1451,7 @@
 
 #### The content
 
-<a href="articles_physics/classification-of-the-fermions-in-the-primordial-model-sixteen-weyl-fields-closed-under-c-and-cp.html">Classification of the Fermions in the Primordial Model: Eight Weyl Fields, Four Dirac Fermions, Closed Under $C$ and $CP$</a>
+<a href="articles_physics/classification-of-the-fermions-in-the-primordial-model-eight-weyl-fields-closed-under-c-and-cp.html">Classification of the Fermions in the Primordial Model: Eight Weyl Fields, Four Dirac Fermions, Closed Under $C$ and $CP$</a>
 <!-- the fermion side of the classification: the content $2\cdot4+2\cdot\bar4=16$ Weyl fields as a product over the quartet index and a copy index, thirty-two states, the sum of $B-L$ zero and the $\mathrm{SU}(4)^{3}$ anomaly cancelled by counting $2(+1)+2(-1)$; charge conjugation as a permutation of the sixteen with $C^{2}=1$, so the model is closed under $C$ and under $CP$ where the old chiral pair was closed under $CP$ only; $B-L$ fixed and $Q$ not fixed, because the copy index carries no $T_3$; eleven checks. -->
 
 ### Spin 0
@@ -1544,8 +1543,7 @@ $19\to18\to17=11+6$ with $11=1+1+1+2+4+2$, thirteen dimensionless against two of
 by simplicity, by the two invariant quadratics, by the fifth quartic's zero and by $16-8=8$ for the Yukawa pair, the
 values not derived, $\alpha_4(M_X)=\alpha_s(M_X)=0.0581$ imported, $b_0=\tfrac{34}{3}$ computed,
 $\alpha_4(M_P)=0.0135$, the pole at $17$ GeV outside the claim, and the Yukawa block the one whose count moves, one
-matrix carrying eight real entries of which six are copy-basis rotations and two survive, so that the tie $y'=
-\tfrac14y$ leaves nine where the untied census prints fifteen, the seven sleeping in the declared zeros, and the two
+matrix carrying eight real entries of which six are copy-basis rotations and two survive, so that the tie $y'= \tfrac14y$ leaves nine where the untied census prints fifteen, the seven sleeping in the declared zeros, and the two
 masses as one scale and one ratio; the numeral eight refused as a piece of the boson dimension in both of its roles,
 the fermion entries of one Yukawa matrix and the eight directions that survive the deletion of the declared line,
 closed under brackets and a genuine subalgebra and exactly for that reason no factor, the octet naming a degeneration
@@ -1582,7 +1580,7 @@ fermion kinetic, scalar kinetic, the scalar monomials of degrees one to four, th
 term at higher dimension, and the field-independent constant — and gives for each the verdict and the reason,
 since a candidate can fail for three different reasons. -->
 
-<a href="articles_physics/the-content-above-m-c-fifteen-connections-sixteen-weyl-fields-and-one-hermitian-scalar.html">The Content Above $M_{\mathrm{VR}}$: Fifteen Connections, Eight Weyl Fields and One Hermitian Scalar</a>
+<a href="articles_physics/the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html">The Content Above $M_{\mathrm{VR}}$: Fifteen Connections, Eight Weyl Fields and One Hermitian Scalar</a>
 
 <a href="articles_physics/the-census-rule-above-m-c-four-conditions-two-counting-conventions-and-the-eighteen-candidates.html">The Census Rule Above $M_{\mathrm{VR}}$: Four Conditions, Two Counting Conventions and the Eighteen Candidates</a>
 
@@ -1773,7 +1771,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      $\alpha_4/\pi=1.85\%$ at $M_X$ and $0.53\%$ at $M_{P}$, and the corner improves with energy because the
      coupling falls — the opposite direction from the broken phase's classical corner, which is the one place the
      above-VR reading inverts the below-VR one. **What it cannot do**: no running, no anomaly, no width, no
-     matching, no vacuum energy, and no non-relativistic companion, since $62$ of $78$ degrees of freedom are
+     matching, no vacuum energy, and no non-relativistic companion, since $94$ of $110$ degrees of freedom are
      massless and the Thomas term has no carrier. -->
 
 <a href="articles_physics/wkb-and-eikonal-above-m-c-the-adiabatic-corner-of-the-sixteen-scalars-and-the-helicity-that-does-not-precess.html">WKB and Eikonal Above $M_{\mathrm{VR}}$: The Adiabatic Corner of the Sixteen Scalars, and the Helicity That Does Not Precess</a>
@@ -1821,7 +1819,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      wavelength $5.0\times10^{-21}\ \mathrm{m}$. **What it refuses**: an equation of state beyond that identity, a
      condensate, a vortex and a directional sound speed, all of which need a nonzero order parameter. -->
 
-<a href="articles_physics/strong-field-above-m-c-an-empty-corner-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-one-sixty-five.html">The Large-Coupling Corner Above $M_{\mathrm{VR}}$: An Empty Corner, the Removable Angle, and the Weight Between $10^{-47}$ and $10^{-202}$</a>
+<a href="articles_physics/the-large-coupling-corner-above-m-c-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-two-hundred-and-two.html">The Large-Coupling Corner Above $M_{\mathrm{VR}}$: An Empty Corner, the Removable Angle, and the Weight Between $10^{-47}$ and $10^{-202}$</a>
 <!-- **the non-perturbative corner above VR, and it is empty.** Three ingredients a non-perturbative corner needs and none of them
      present: a coupling that grows — $\alpha_4$ falls, $b_0=\tfrac{34}{3}>0$ — a condensate, and a confining group.
      **The weights**: $e^{-2\pi/\alpha_4}=9.0\times10^{-48}$ at $M_X$ and $4.2\times10^{-166}$ at $M_{P}$, against
@@ -2026,8 +2024,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <!-- three equations, and the reason the equations collapse the way the Lagrangian did. **The connection
      equation** is the prototype's fifteen times: $\partial_{\imath}F_{a}^{\imath\jmath}=0$, linear, sourceless
      (no current exists once $D\to\partial$), decoupled, superposable at any amplitude, the fifteen labels
-     exactly degenerate. **Its general solution** $A^{T}+\partial\alpha$ with $\partial\!\cdot\!A^{T}=\Box A^{T}
-     =\Box\alpha=0$ gives two polarisations per label and $30$ physical modes, and the longitudinal part is a
+     exactly degenerate. **Its general solution** $A^{T}+\partial\alpha$ with $\partial\!\cdot\!A^{T}=\Box A^{T} =\Box\alpha=0$ gives two polarisations per label and $30$ physical modes, and the longitudinal part is a
      gauge orbit rather than a mode — **which is the no-Proca result read as a statement about the solution space**
      rather than about a coefficient, and the reason no mass can be added without breaking the redundancy.
      **The scalar equation** is one matrix equation, not sixteen, with the potential's gradient written out; its
@@ -2036,8 +2033,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      itself, since $\operatorname{tr}\mathbb 1=4$** — the definitive settlement of the normalisation. The trace
      *component* is not closed once the quartic is present (its trace contains $\operatorname{tr}\Xi^{3}$), while
      the trace *direction* $\Xi\propto\mathbb 1$ is invariant, which is the only closed reduction the case has,
-     and on it the equation is an anharmonic oscillator with coefficient $\Lambda_{4}=\lambda_{1}+4\lambda_{2}
-     +16\lambda_{3}+64\lambda_{4}$. **The fermion equation** $(i\partial\!\!\!/\,+\mathbb M(\Xi))\xi=0$ has a
+     and on it the equation is an anharmonic oscillator with coefficient $\Lambda_{4}=\lambda_{1}+4\lambda_{2} +16\lambda_{3}+64\lambda_{4}$. **The fermion equation** $(i\partial\!\!\!/\,+\mathbb M(\Xi))\xi=0$ has a
      mass matrix $\mathbb M=y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1$ that **vanishes in the vacuum**, so above
      VR the eight Weyl fields are massless even though the Yukawas are not zero: the apparatus for a mass exists
      and has no expectation value to multiply. **Which families are exact**, since the Yukawa back-reacts: the
@@ -2182,7 +2178,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      running coupling, which is this phase's analogue of $g=2$. **The parameter count** $15=1+2+4+8$, with one matched
      number ($\alpha_{4}(M_X)=0.058$) and fourteen free, eight after the Yukawa tie. **And five refusals**, each a value
      the action does not carry: no running, no anomaly, no width, no matching beyond the coupling, no vacuum energy and
-     no non-relativistic companion, since $62$ of $78$ degrees of freedom are massless. -->
+     no non-relativistic companion, since $94$ of $110$ degrees of freedom are massless. -->
 
 ### The field equation and its solutions
 
@@ -2243,7 +2239,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      seventy-eight real components and the three tests pass for a reason that carries no dynamics: **determinacy** holds
      because the occupation is the equilibrium one, **consistency** because Euler's and Gibbs–Duhem's relations are
      algebraic identities of a sum, and **integrability** because the free energy is a sum of one term per component. **The equation of state is therefore
-     $p=\varepsilon/3$ exactly**, with $g_{*}=60$ thermally weighted against $62$ counted, and the corner adds one
+     $p=\varepsilon/3$ exactly**, with $g_{*}=102$ thermally weighted against $110$ counted, and the corner adds one
      parameter — a temperature — and fixes none of the fourteen. **The instance is written once and belongs to two
      corners**, here and at mean field, and it is [the gas of quanta](articles_physics/the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill.html);
      a second article repeating it with a different heading would be the same number twice. **What the corner cannot
@@ -2387,7 +2383,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      the scalar to four** through $\Xi D^{4}\Xi/\Lambda^{2}$, and a fourth-order equation carries four data, one of them
      of negative energy. **That is Ostrogradsky's theorem and the article's thesis**: the cut is a stability condition
      and not only a bookkeeping rule. **The count is redone from the constraint side** — $4\times15\to2\times15=30$,
-     plus $16$ and $32$, $78$ — so that the truncated theory's content matches the band's. -->
+     plus $16$ and $64$, $110$ — so that the truncated theory's content matches the band's. -->
 
 ### The quantum apparatus
 
@@ -2489,7 +2485,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      application of a condensate** — a gap, a Goldstone mode, a vortex, a directional sound speed — and here the mean
      field is the zero matrix, so there is no condensate to apply. **What survives is thermodynamics**, and it is
      [the fluid article's](articles_physics/the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill.html):
-     a gas of quanta with $g_{*}=60$ and $w=\tfrac13$, and a trace that only the scalars fill. -->
+     a gas of quanta with $g_{*}=102$ and $w=\tfrac13$, and a trace that only the scalars fill. -->
 
 ### The fluid's equations and their solutions
 
@@ -2500,8 +2496,8 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <!-- **the fluid the corner supports, and it is a gas.** The trace identity $\varepsilon-3p=4V-\sum\dot\Xi^{2}$ is
      exact for the scalar sector and zero for the fifteen massless connections and the eight Weyl fields, so **the
      trace is a scalar sector's thermometer**: zero at the vacuum, zero for a bath of quanta, non-zero for a coherent
-     mode. **The equation of state is $p=\varepsilon/3$ with $g_{*}=30+16+\tfrac78\cdot32=74$**, and the $78$ against the
-     $74$ is the difference between counting components and weighting them thermally. **The state space is the
+     mode. **The equation of state is $p=\varepsilon/3$ with $g_{*}=30+16+\tfrac78\cdot64=102$**, and the $110$ against the
+     $102$ is the difference between counting components and weighting them thermally. **The state space is the
      two-invariant plane, a surface and not a curve**, and what collapses it to a curve is the distribution and not the
      theory. **And the length** $\ell=1/\sqrt{\mu_{\Xi}}\approx5.0\times10^{-21}\ \mathrm{m}$ is where uniformity fails —
      an illustration of a formula, since the corpus has no value for $\mu_{\Xi}$. -->
@@ -2520,7 +2516,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      holds by construction for the same reason; **determinacy fails at $1/N=25\%$ and fails in a stated way**, which is
      the corpus's rule that a large-$N$ corner names which terms lead and never bounds a number. **The instance is
      written** — [the gas of quanta](articles_physics/the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill.html),
-     with $g_{*}=60$, $w=\tfrac13$ and the trace that only the scalars fill — and the section links it instead of
+     with $g_{*}=102$, $w=\tfrac13$ and the trace that only the scalars fill — and the section links it instead of
      repeating it. -->
 
 ## Biquaternion Universe Primordial Model Large-Coupling Corner
@@ -2542,7 +2538,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 
 <!-- the Euclidean action, its bound, the weight with its prefactor, the sixteen moduli and the angle that rotates away. -->
 
-<a href="articles_physics/the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html">The Large-Coupling Action Above $M_{\mathrm{VR}}$: The Euclidean Weight, Sixteen Moduli and an Angle That Rotates Away</a>
+<a href="articles_physics/the-large-coupling-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html">The Large-Coupling Action Above $M_{\mathrm{VR}}$: The Euclidean Weight, Sixteen Moduli and an Angle That Rotates Away</a>
 <!-- **the Euclidean sector, its weight and its moduli.** $S_{E}\ge(2\pi/\alpha_{4})|n|$ with equality on (anti-)self-dual
      fields; **the weight** $e^{-2\pi/\alpha_{4}}$ is $9.0\times10^{-48}$ at $M_X$ and $7.4\times10^{-203}$ at $M_{P}$,
      and the prefactor $(2\pi/\alpha_{4})^{8}$ is $1.9\times10^{16}$ and $4.4\times10^{20}$, so the contribution is
@@ -2569,7 +2565,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 
 ### The quantum apparatus
 
-<a href="articles_physics/the-quantum-apparatus-of-the-strong-field-a-gas-with-no-running-and-no-sixteen-leg-vertex-at-dimension-four.html">The Quantum Apparatus of the Large-Coupling Corner: A Gas With No Running and No Sixteen-Leg Vertex at Dimension Four</a>
+<a href="articles_physics/the-quantum-apparatus-of-the-large-coupling-a-gas-with-no-running-and-no-sixteen-leg-vertex-at-dimension-four.html">The Quantum Apparatus of the Large-Coupling Corner: A Gas With No Running and No Sixteen-Leg Vertex at Dimension Four</a>
 <!-- none, and the reasons are a measure and a missing vertex: **a gas of instantons needs $\int d\rho/\rho^{5}$ with the running at $1/\rho$**, which the loop cut refuses, and there is no sixteen-leg vertex at dimension four. The weight, the sixteen moduli and the angle that rotates away are not Feynman rules. -->
 
 
@@ -2599,7 +2595,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 
 ### The Thermodynamic equations and their solutions
 
-<a href="articles_physics/the-strong-field-thermodynamics-above-m-c-a-dust-of-units-and-why-the-pressure-is-zero-and-not-negative.html">The Large-Coupling Thermodynamics Above $M_{\mathrm{VR}}$: A Dust of Units, and Why the Pressure Is Zero and Not Negative</a>
+<a href="articles_physics/the-large-coupling-thermodynamics-above-m-c-a-dust-of-units-and-why-the-pressure-is-zero-and-not-negative.html">The Large-Coupling Thermodynamics Above $M_{\mathrm{VR}}$: A Dust of Units, and Why the Pressure Is Zero and Not Negative</a>
 <!-- the sector writes an energy and no pressure, and the section exists to say why that is not the vacuum-energy answer.
      **Each unit's stress vanishes identically**, because a self-dual field's energy–momentum tensor is zero pointwise
      and not only in the trace, so at leading order in diluteness the gas has $\varepsilon\neq0$ and $p=0$ — **a dust of
@@ -2994,8 +2990,7 @@ twenty-eight degrees of freedom. -->
 
 <a href="articles_physics/the-coefficients-the-list-carries-eighteen-constants-and-the-one-that-multiplies-no-piece.html">The Coefficients the List Carries: Eighteen Constants and the One That Multiplies No Piece</a>
 <!-- the eighteen constants by name and the rows each fixes, symbols only, with the values deferred to
-The Data Boundary. The two parametrisations and the correspondences $e=g\sin\theta_W$, $v^2=\mu^2/
-\varpi_{\mathrm{cpl}}$, $m_h^2=2\varpi_{\mathrm{cpl}}v^2$, $m_f=y_fv/\sqrt2$. The nineteen in two
+The Data Boundary. The two parametrisations and the correspondences $e=g\sin\theta_W$, $v^2=\mu^2/ \varpi_{\mathrm{cpl}}$, $m_h^2=2\varpi_{\mathrm{cpl}}v^2$, $m_f=y_fv/\sqrt2$. The nineteen in two
 columns: ten masses, one scale, eight dimensionless. The vacuum angle, absent as a piece and present as
 a parameter. -->
 
@@ -3175,7 +3170,7 @@ and the tower above dimension four, which changes the value of the action and no
 <a href="articles_physics/mean-field-the-large-n-corner-and-the-fluid-that-comes-out.html">Mean Field: The Large-$N$ Corner and the Fluid That Comes Out</a>
 <!-- case 7: $1/N$ with the gradient, giving five fluid variables per point in place of a field's infinity; continuity exact, Euler once the quantum potential is dropped, and the spin transported by BMT; quantised circulation $h/m$ surviving as a topological statement; interference, the discrete spectrum, tunnelling and fluctuations all absent, and $1/N=1/3$ a warning rather than an error bar. -->
 
-<a href="articles_physics/strong-field-the-non-perturbative-corner.html">The Large-Coupling Corner: The Non-Perturbative Limit and What It Refuses</a>
+<a href="articles_physics/the-large-coupling-corner-the-non-perturbative-limit-and-what-it-refuses.html">The Large-Coupling Corner: The Non-Perturbative Limit and What It Refuses</a>
 <!-- case 8, reached by not taking a limit at all: the instanton weight $e^{-2\pi/\alpha_s}$, the $\theta$ angle that stops being a total derivative, confinement, and the chiral condensate; error bars only by symmetry, by a lattice spacing or by large $N$, and none in general; dimensional transmutation as a scale that is not a nineteenth parameter; and the appeal to the $\eta'$ mass and the hadronic vacuum polarisation. -->
 
 <a href="articles_physics/the-eight-corners-in-one-table.html">The Eight Corners in One Table</a>

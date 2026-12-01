@@ -1,6 +1,6 @@
 # __The Content Above $M_{\mathrm{VR}}$: Fifteen Connections, Eight Weyl Fields and One Hermitian Scalar__
 
-----> <a href="../articles_physics_simplified/the-content-above-m-c-fifteen-connections-sixteen-weyl-fields-and-one-hermitian-scalar_simplified.html">Simplified version of this article</a>
+----> <a href="../articles_physics_simplified/the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction
@@ -10,8 +10,10 @@
 **The answer.**
 
 $$
-\boxed{\;\underbrace{30}_{15\ \text{connections}}+\underbrace{16}_{8\ \text{Weyl fields}}+\underbrace{16}_{4\times4\text{ Hermitian}}=62\ \text{real degrees of freedom}.\;}
+\boxed{\;\underbrace{30}_{15\ \text{connections}}+\underbrace{64}_{8\ \text{Weyl fields}\times4\ \text{colours}}+\underbrace{16}_{4\times4\text{ Hermitian}}=110\ \text{real degrees of freedom}.\;}
 $$
+
+**The counting convention, stated once.** The quartet index is a colour index and is counted here. A Weyl field in the $\mathbf4$ carries two complex components, and the $\mathbf4$ multiplies both the components and the helicities: two states in each of four colours, eight states per Weyl field, $8\times8=64$ for the eight — the same number a reader gets by counting four Dirac fields at four states each in four colours. The connections are counted the same way, fifteen generators at two polarisations, and the scalar once, sixteen real components. A count that gives sixteen for the fermions has read the quartet as a label and not as a multiplicity. The beta function does not care, because $T_RN_f$ already carries the quartet; the thermal weight does, and $g_*=102$ is the count that keeps it.
 
 Three fields and no fourth. One connection in the adjoint of $\mathrm{SU}(4)$, eight Weyl fields in $\mathbf4\oplus\bar{\mathbf4}$, and one Hermitian $4\times4$ matrix. There is no second scalar, no second connection and no family index, and each absence is a declaration the census inherits.
 
@@ -70,7 +72,7 @@ The split into traceless and trace is the article's working tool. Fifteen compon
 
 The scalar is not a doublet and the difference is a factor of eight. A doublet has four real components and two invariants at degree two; this matrix has sixteen and needs a partition count to enumerate its potential — $1,2,3,5$ monomials at degrees one to four, eleven in all. That eleven is the reason this phase's census is not shorter than the broken phase's.
 
-Sixteen degrees of freedom and no eaten ones. Above $M_{\mathrm{VR}}$ there is no condensate, so no Goldstone is absorbed and no scalar is subtracted; the sixteen are all physical, and the count $30+16+16=62$ is the count of propagating modes.
+Sixteen degrees of freedom and no eaten ones. Above $M_{\mathrm{VR}}$ there is no condensate, so no Goldstone is absorbed and no scalar is subtracted; the sixteen are all physical, and the count $30+64+16=110$ is the count of propagating modes.
 
 ## What the Content Forbids, Declines and Permits
 
@@ -96,7 +98,7 @@ Every number in the category is downstream of this table.
 | connections | $15$ | the $AAA$ and $AAAA$ vertices; the $80$ brackets |
 | Weyl fields | $16$ | the $\bar\xi A\xi$ block; the Yukawa matrix |
 | scalar components | $16$ | the eleven potential monomials; the $\mathbf{15}\oplus\mathbf1$ |
-| degrees of freedom | $62$ | the loop count and the thermal count |
+| degrees of freedom | $110$ | the loop count and the thermal count |
 | couplings | $1$ | $g_{4}$, in rows $1$, $2$, $3$ |
 | dimensionful constants | $2$ | $\mu_{\Xi}$, $\mu_{s}$ |
 
@@ -105,16 +107,16 @@ The content is small and the census is not. Three fields, one coupling, two mass
 ## Checks
 
 1. The adjoint. $4^{2}-1=15$.
-2. The fermions. $\mathbf4\oplus\bar{\mathbf4}$: $4+4=8$ Weyl fields, each with two states, hence $16$ states.
+2. The fermions. $\mathbf4\oplus\bar{\mathbf4}$: $4+4=8$ Weyl fields, each with two helicities in the quartet's four colours, hence $64$ states.
 3. The scalar. $4^{2}=16$ real entries; $\mathbf{15}\oplus\mathbf1$ under $\mathrm{SU}(4)$.
-4. The degrees of freedom. $30+16+16=62$.
+4. The degrees of freedom. $30+64+16=110$.
 5. The generator normalisation. $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$.
 6. The mass verdicts. Vector forbidden, fermion declined, scalar permitted twice.
 7. The minimum. $\Xi=0$ above $M_{\mathrm{VR}}$; the condensate is the restructuring's.
 
 ## Summary
 
-Fifteen connections, eight Weyl fields and one Hermitian $4\times4$ scalar: three fields and sixty-two real degrees of freedom. One coupling multiplies the fifteen, and there is no index beyond the quartet.
+Fifteen connections, eight Weyl fields and one Hermitian $4\times4$ scalar: three fields and one hundred and ten real degrees of freedom. One coupling multiplies the fifteen, and there is no index beyond the quartet.
 
 The three mass verdicts differ and must not be merged. The vector mass is forbidden by invariance; the fermion mass is allowed and declined; the scalar mass is permitted twice, and those two are the phase's only dimensionful constants.
 
@@ -134,7 +136,7 @@ The scalar's sixteen components are why the census is not small. A doublet admit
 ## Further Reading
 
 - [The Census Above $M_{\mathrm{VR}}$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html). The nineteen structures this content admits.
-- [The Eight Weyl Fields Above $M_{\mathrm{VR}}$](the-sixteen-weyl-fields-above-m-c.html). Why they are massless and what the choice costs.
+- [The Eight Weyl Fields Above $M_{\mathrm{VR}}$](the-eight-weyl-fields-above-m-c.html). Why they are massless and what the choice costs.
 - [The Scalars and the Count Sixteen](the-scalars-two-indices-and-the-count-sixteen.html). The index structure of the matrix.
 - [The Force Content of the Primordial Model](the-force-content-of-the-primordial-model-one-connection-a-nine-dimensional-kernel-and-rank-five.html). What one connection means.
 - [The Canonical Basis Above $M_{\mathrm{VR}}$](the-canonical-basis-above-m-c-one-rescaling-three-costs-and-the-numbers-that-are-not-invariants.html). The trace mode and the basis.

@@ -42,7 +42,7 @@ No running: the coupling is fixed at its value at the scale where it is matched,
 
 ### 5. The non-relativistic corner is not available
 
-The non-relativistic corner needs a mass, and above VR only the scalars have one: the content is $62$ degrees of freedom — $15\times2$ for the connections, $8\times2$ for the Weyl fields and $16$ for the scalars — and forty-six of the sixty-two are massless, $74.2\%$, so $v/c$ equals one for them and the velocity coordinate is undefined. The scalar sub-case exists and is a different article: sixteen massive scalars admit a non-relativistic reading with an expansion parameter set by the scalar mass against the momentum, but they have no spin, so the Thomas half — the whole content of the classical non-relativistic corner — has no carrier, a scalar having no spin–orbit coupling and a massless fermion no rest frame in which to precess. So the corner is not available above VR, and the reason is a count and not a taste: a corner available for only one sixth of the content and losing the term that defines it is not the corner.
+The non-relativistic corner needs a mass, and above VR only the scalars have one: the content is $110$ degrees of freedom — $15\times2$ for the connections, $8\times2\times4$ for the Weyl fields and $16$ for the scalars — and ninety-four of the one hundred and ten are massless, $85.5\%$, so $v/c$ equals one for them and the velocity coordinate is undefined. The scalar sub-case exists and is a different article: sixteen massive scalars admit a non-relativistic reading with an expansion parameter set by the scalar mass against the momentum, but they have no spin, so the Thomas half — the whole content of the classical non-relativistic corner — has no carrier, a scalar having no spin–orbit coupling and a massless fermion no rest frame in which to precess. So the corner is not available above VR, and the reason is a count and not a taste: a corner available for only one sixth of the content and losing the term that defines it is not the corner.
 
 ## Five-Sentence Summary
 
@@ -50,7 +50,7 @@ The non-relativistic corner needs a mass, and above VR only the scalars have one
 2. It deletes the running of $g_4$ with $b_0=\tfrac{34}{3}$, the one-loop potential and the trace anomaly, none of which is a row.
 3. It keeps the tree masses, the ratio $g_{AAAA}=g_{AAA}^2$ and the seven types, while folding no loop correction into any number.
 4. The error is $\alpha_4/\pi$, $1.85\%$ at $M_X$ and $0.43\%$ at $M_P$, and the corner improves with energy because the phase is asymptotically free — the opposite direction from the broken phase.
-5. It cannot run, match, give a width or state a vacuum energy, and the non-relativistic corner is unavailable because forty-six of sixty-two degrees of freedom are massless and the scalars carry no spin.
+5. It cannot run, match, give a width or state a vacuum energy, and the non-relativistic corner is unavailable because ninety-four of one hundred and ten degrees of freedom are massless and the scalars carry no spin.
 
 ## One-Sentence Version
 
@@ -60,4 +60,4 @@ The tree-level corner above $M_{\mathrm{VR}}$ deletes no row, type or constant a
 
 - The checks list of ten items, the summary, the notation table and further reading; the scope paragraph's reminders.
 
-Kept: the boxed counts and both percentages; the loop-is-not-a-term argument; the three named corrections with their coefficients; the below/above contrast; the three kept quantities with their qualifications; the full error table; the $57.0$, $17.2$ and $74.2$ numbers and the factor of three and a half; the one-coupling remark; all five refusals; and the sixty-two, forty-six and $74.2\%$ count with the missing spin.
+Kept: the boxed counts and both percentages; the loop-is-not-a-term argument; the three named corrections with their coefficients; the below/above contrast; the three kept quantities with their qualifications; the full error table; the $57.0$, $17.2$ and $74.2$ numbers and the factor of three and a half; the one-coupling remark; all five refusals; and the one hundred and ten, ninety-four and $85.5\%$ count with the missing spin.

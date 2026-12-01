@@ -163,7 +163,7 @@ $CP$ is conserved exactly, because one number cannot disagree with itself. A pha
 ## Further Reading
 
 - [The Primordial Model](the-primordial-model-four-lines-fifteen-generators-one-declaration.html). The content, the scalar, and the ledger this sector sits in.
-- [The Classification of the Fermions](classification-of-the-fermions-in-the-primordial-model-sixteen-weyl-fields-closed-under-c-and-cp.html). Why the model is closed under $C$ and $CP$.
+- [The Classification of the Fermions](classification-of-the-fermions-in-the-primordial-model-eight-weyl-fields-closed-under-c-and-cp.html). Why the model is closed under $C$ and $CP$.
 - [The Fermion–Connection vertex in the Quartet Basis](the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.html). The matrices of the fifteen on the eight, and what they forbid.
 - [The Feynman Rules](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html). The Lagrangian this sector is one line of.
 - [An Introduction to Flavour](an-introduction-to-flavour.html). What a generation index would have to supply, and why this model has none.

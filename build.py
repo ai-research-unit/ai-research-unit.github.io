@@ -51,6 +51,22 @@ COLLECTIONS = [
 # So every rename leaves a stub here — a meta refresh plus a canonical — and
 # this list grows and never shrinks. Keyed by (collection, old slug).
 REDIRECTS = {
+    ("physics", "the-sixteen-weyl-fields-above-m-c"):
+        "the-eight-weyl-fields-above-m-c",
+    ("physics", "the-content-above-m-c-fifteen-connections-sixteen-weyl-fields-and-one-hermitian-scalar"):
+        "the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar",
+    ("physics", "classification-of-the-fermions-in-the-primordial-model-sixteen-weyl-fields-closed-under-c-and-cp"):
+        "classification-of-the-fermions-in-the-primordial-model-eight-weyl-fields-closed-under-c-and-cp",
+    ("physics", "strong-field-the-non-perturbative-corner"):
+        "the-large-coupling-corner-the-non-perturbative-limit-and-what-it-refuses",
+    ("physics", "strong-field-above-m-c-an-empty-corner-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-one-sixty-five"):
+        "the-large-coupling-corner-above-m-c-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-two-hundred-and-two",
+    ("physics", "the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away"):
+        "the-large-coupling-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away",
+    ("physics", "the-strong-field-thermodynamics-above-m-c-a-dust-of-units-and-why-the-pressure-is-zero-and-not-negative"):
+        "the-large-coupling-thermodynamics-above-m-c-a-dust-of-units-and-why-the-pressure-is-zero-and-not-negative",
+    ("physics", "the-quantum-apparatus-of-the-strong-field-a-gas-with-no-running-and-no-sixteen-leg-vertex-at-dimension-four"):
+        "the-quantum-apparatus-of-the-large-coupling-a-gas-with-no-running-and-no-sixteen-leg-vertex-at-dimension-four",
     ("physics", "the-su4-model-four-lines-fifteen-generators-one-declaration"):
         "the-primordial-model-four-lines-fifteen-generators-one-declaration",
     ("physics", "lepton-flavour-in-the-su4-model"):

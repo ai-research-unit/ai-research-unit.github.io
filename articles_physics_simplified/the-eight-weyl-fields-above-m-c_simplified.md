@@ -1,6 +1,6 @@
 # __The Eight Weyl Fields Above $M_{\mathrm{VR}}$: Vector-Like by Pairing, Massless by Assumption, Anomaly-Free by Counting (simplified)__
 
-----> <a href="../articles_physics/the-sixteen-weyl-fields-above-m-c.html">Full version of this article</a>
+----> <a href="../articles_physics/the-eight-weyl-fields-above-m-c.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** Above $M_{\mathrm{VR}}$ the eight Weyl fields are massless, vector-like in pairs and parity-symmetric, and the three properties have three different grounds — vector-like is a theorem of the content, parity symmetry is a consequence of vector-likeness, and masslessness is an assumption, since the local symmetry permits an invariant mass and the model sets it to zero.
@@ -76,7 +76,7 @@ The generation row is neither because the benefit was never on offer: a chiral t
 
 ## Numbers Kept from the Original
 
-- Content $4+4=8$; states $8\times2=16$, or $4\times4=16$ as Dirac fields; cubic indices $+1$, $-1$; $\mathrm{SU}(4)^3$ coefficient $0$; mixed coefficients none; global anomaly absent with $\pi_4(\mathrm{SU}(4))=0$; $g_*=30+14=44$; the electron mass $9.1\times10^{-31}\ \mathrm{kg}$.
+- Content $4+4=8$; states $8\times2\times4=64$, or $4\times4\times4=64$ as Dirac fields; cubic indices $+1$, $-1$; $\mathrm{SU}(4)^3$ coefficient $0$; mixed coefficients none; global anomaly absent with $\pi_4(\mathrm{SU}(4))=0$; $g_*=30+14=44$; the electron mass $9.1\times10^{-31}\ \mathrm{kg}$.
 - One decomposition, three consequences: the singlet of $\mathbf{4}\otimes\bar{\mathbf{4}}=\mathbf{15}\oplus\mathbf{1}$ is the same singlet that makes the mass term invariant, that makes the anomaly cancel, and that made the coupling article's coefficient blind to the scalar's representation.
 
 ## Five-Sentence Summary

@@ -113,4 +113,4 @@ The current is covariantly conserved and not ordinarily conserved, so this phase
 - [The Lagrangian and the Sixteen](the-lagrangian-and-the-sixteen-kinetic-term-and-yukawa-coupling.html). The kinetic term and the Yukawa operator.
 - [The Scalars and the Count Sixteen](the-scalars-two-indices-and-the-count-sixteen.html). The scalar content, and why no second index exists.
 - [The Coefficients Above $M_{\mathrm{VR}}$](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html). The six removed entries.
-- [The Content Above $M_{\mathrm{VR}}$](the-content-above-m-c-fifteen-connections-sixteen-weyl-fields-and-one-hermitian-scalar.html). The fields themselves.
+- [The Content Above $M_{\mathrm{VR}}$](the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html). The fields themselves.

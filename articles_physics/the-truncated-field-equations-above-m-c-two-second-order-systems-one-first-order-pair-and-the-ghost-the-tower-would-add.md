@@ -58,11 +58,11 @@ The count of initial data, and the constraint that reduces it.
 | sector | components | data per component | on shell |
 |---|---|---|---|
 | connections | $4\times15=60$ | $2$ | $2\times15=30$ |
-| scalar | $16$ | $2$ | $16$ |
-| fermions | $16$ | $1$ | $16$ |
-| total | | | $62$ |
+| scalar | $16$ | $1$ | $16$ |
+| fermions | $2\times4\times8=64$ | $1$ | $64$ |
+| total | | | $110$ |
 
-The subtraction is the Gauss law's and it is two components per generator, because each of the fifteen is first class and a first-class constraint removes a canonical pair from a four-component field: $4\times15\to2\times15$, which is [the Lagrangian article](the-lagrangian-and-the-primordial-model.html)'s count of the connections' thirty. The scalar and the fermion rows need no constraint, and the three on-shell rows add to the phase's sixty-two. A reader who subtracts the ghosts a second time gets zero for the vectors: the ghosts restore unitarity in loops and are not asymptotic states, which is why the corpus counts them at zero.
+The subtraction is the Gauss law's and it is two components per generator, because each of the fifteen is first class and a first-class constraint removes a canonical pair from a four-component field: $4\times15\to2\times15$, which is [the Lagrangian article](the-lagrangian-and-the-primordial-model.html)'s count of the connections' thirty. The scalar and the fermion rows need no constraint, and the three on-shell rows add to the phase's one hundred and ten. A reader who subtracts the ghosts a second time gets zero for the vectors: the ghosts restore unitarity in loops and are not asymptotic states, which is why the corpus counts them at zero.
 
 **The objection.** *A first-order equation among second-order ones means the system is not of a single type, so "second-order theory" is a misnomer.* The truncation is a statement about the Lagrangian's operator content and not about the equations' orders: dimension four means every term has at most one derivative per field, and a term with one derivative on a fermion bilinear is dimension four while a term with two is not. The orders differ because the fields' dimensions differ, and the Lagrangian's grading is the uniform object.
 

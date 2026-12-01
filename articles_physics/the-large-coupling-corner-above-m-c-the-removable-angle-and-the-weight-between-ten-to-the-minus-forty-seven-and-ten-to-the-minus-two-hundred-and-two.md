@@ -1,11 +1,11 @@
 # __The Large-Coupling Corner Above $M_{\mathrm{VR}}$: An Empty Corner, the Removable Angle, and the Weight Between $10^{-47}$ and $10^{-202}$__
 
-----> <a href="../articles_physics_simplified/strong-field-above-m-c-an-empty-corner-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-one-sixty-five_simplified.html">Simplified version of this article</a>
+----> <a href="../articles_physics_simplified/the-large-coupling-corner-above-m-c-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-two-hundred-and-two_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction
 
-**The claim.** [The non-perturbative corner of the approximation lattice](strong-field-the-non-perturbative-corner.html) is the corner in which the coupling is large and the expansion in it fails. Above $M_{\mathrm{VR}}$ the corner exists and is empty: the phase is asymptotically free, so the coupling is smallest where the phase is best defined, and the non-perturbative weight is a number the phase can compute and cannot use.
+**The claim.** [The non-perturbative corner of the approximation lattice](the-large-coupling-corner-the-non-perturbative-limit-and-what-it-refuses.html) is the corner in which the coupling is large and the expansion in it fails. Above $M_{\mathrm{VR}}$ the corner exists and is empty: the phase is asymptotically free, so the coupling is smallest where the phase is best defined, and the non-perturbative weight is a number the phase can compute and cannot use.
 
 **The answer.**
 
@@ -64,7 +64,7 @@ $$
 \xi_{f}\ \longrightarrow\ e^{i\alpha_{f}\gamma_{5}}\xi_{f},
 $$
 
-shifts $\theta_4$ by the anomaly and leaves the Lagrangian invariant, because every fermion mass is zero. A mass term would break the rotation; there is none, because [the sixteen fields are massless by assumption](the-sixteen-weyl-fields-above-m-c.html). So $\theta_4$ has no observable consequence above VR in any correlation function, and the phase has no $CP$ violation at all rather than a suppressed one.
+shifts $\theta_4$ by the anomaly and leaves the Lagrangian invariant, because every fermion mass is zero. A mass term would break the rotation; there is none, because [the sixteen fields are massless by assumption](the-eight-weyl-fields-above-m-c.html). So $\theta_4$ has no observable consequence above VR in any correlation function, and the phase has no $CP$ violation at all rather than a suppressed one.
 
 That is a sharp statement and it is worth its own sentence. The strong $CP$ problem is the problem of why a coefficient that could be anything is small. Above VR there is nothing to be small, because the coefficient can be rotated away. The problem is created by the restructuring, when the fermions acquire mass, and it is not inherited from this phase.
 
@@ -122,8 +122,8 @@ What the corner refuses is the whole broken-phase list: confinement, a chiral co
 
 ## Further Reading
 
-- [The Large-Coupling Corner: The Non-Perturbative Limit and What It Refuses](strong-field-the-non-perturbative-corner.html). The same corner below $M_{\mathrm{VR}}$, where it is large and uncontrolled.
+- [The Large-Coupling Corner: The Non-Perturbative Limit and What It Refuses](the-large-coupling-corner-the-non-perturbative-limit-and-what-it-refuses.html). The same corner below $M_{\mathrm{VR}}$, where it is large and uncontrolled.
 - [The Primordial Coupling](the-primordial-coupling.html). $b_0=\tfrac{34}{3}$, the running and the pole at $17\ \mathrm{GeV}$.
 - [The $\mathrm{SU}(4)$ Instanton](the-su4-instanton-a-matrix-transcription-outside-the-algebra.html). The sectors, the moduli and the missing algebra invariant.
-- [The Eight Weyl Fields Above $M_{\mathrm{VR}}$](the-sixteen-weyl-fields-above-m-c.html). Massless by assumption, which is why the angle rotates away.
+- [The Eight Weyl Fields Above $M_{\mathrm{VR}}$](the-eight-weyl-fields-above-m-c.html). Massless by assumption, which is why the angle rotates away.
 - [The Census Rule Above $M_{\mathrm{VR}}$](the-census-rule-above-m-c-four-conditions-two-counting-conventions-and-the-eighteen-candidates.html). Why $\theta_4$ is not among the eleven.

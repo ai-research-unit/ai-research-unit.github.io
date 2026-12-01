@@ -344,7 +344,7 @@ Three numerals are refused as structures. The trace norm is one direction printe
 - [Charge Quantisation from the Fourth Line](charge-quantisation-from-the-fourth-line-one-trace-one-third.html), for the three normalisations of one direction and their norms.
 - [Construction of the Axf Matrices of the Fifteen Generators](construction-of-the-axf-matrices-of-the-fifteen-generators.html), for the printed arrays, the norm two on all fifteen, and the $-3$ that survives only in the sum.
 - [The Yukawa Sector of the Primordial Model](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html), for $8-6=2$ and the single matrix the model writes.
-- [The Eight Weyl Fields Above $M_{\mathrm{VR}}$](the-sixteen-weyl-fields-above-m-c.html), for the masslessness by assumption that makes the rotation legitimate.
+- [The Eight Weyl Fields Above $M_{\mathrm{VR}}$](the-eight-weyl-fields-above-m-c.html), for the masslessness by assumption that makes the rotation legitimate.
 - [The Primordial Model: Four Lines, Fifteen Generators, One Declaration](the-primordial-model-four-lines-fifteen-generators-one-declaration.html), for the simplicity of the fifteen and the one-group construction.
 - [The Symmetry Group SU(3) of the Strong Force](the-symmetry-group-su3-of-the-strong-force.html), for the octet as the stabiliser of a line and the degeneration of the frame at $v_t=0$.
 - [$\mathrm{SU}(4)$ Adjoint Under the Spatial Permutation](su4-adjoint-under-the-spatial-permutation-five-triplet-orbits-and-the-multiple-of-three-rule.html), for the five orbits of three and the proof that the multiple-of-three list is complete.

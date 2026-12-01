@@ -1,6 +1,6 @@
 # __The Large-Coupling Thermodynamics Above $M_{\mathrm{VR}}$: A Dust of Units, and Why the Pressure Is Zero and Not Negative__
 
-----> <a href="../articles_physics_simplified/the-strong-field-thermodynamics-above-m-c-a-dust-of-units-and-why-the-pressure-is-zero-and-not-negative_simplified.html">Simplified version of this article</a>
+----> <a href="../articles_physics_simplified/the-large-coupling-thermodynamics-above-m-c-a-dust-of-units-and-why-the-pressure-is-zero-and-not-negative_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction
@@ -19,7 +19,7 @@ Two statements and a warning. **A self-dual configuration's stress vanishes poin
 
 **The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, $\pi_{3}(\mathrm{SU}(4))=\mathbb{Z}$, diluteness $(2\pi/\alpha_{4})^{8}e^{-2\pi/\alpha_{4}}=1.7\times10^{-31}$ at $M_X$. No condensate, no confined phase, and no bath.
 
-**Position.** Seventh article above VR: [the large-coupling action](the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html) gives the weight, [the self-dual equations](the-self-dual-field-equations-above-m-c-the-bpst-transcription-and-the-sixteen-collective-coordinates.html) give the configuration, [the gas](the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html) gives the fluid, and this one reads the state.
+**Position.** Seventh article above VR: [the large-coupling action](the-large-coupling-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html) gives the weight, [the self-dual equations](the-self-dual-field-equations-above-m-c-the-bpst-transcription-and-the-sixteen-collective-coordinates.html) give the configuration, [the gas](the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html) gives the fluid, and this one reads the state.
 
 ## The Stress of One Unit
 
@@ -85,6 +85,6 @@ A pressure would require the moduli measure's volume dependence, which requires 
 
 ## Further Reading
 
-- [The Large-Coupling Action Above $M_{\mathrm{VR}}$](the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html). The weight this gas counts.
+- [The Large-Coupling Action Above $M_{\mathrm{VR}}$](the-large-coupling-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html). The weight this gas counts.
 - [The Dilute Instanton Gas Above $M_{\mathrm{VR}}$](the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html). The fluid reading of the same sentence.
 - [The Primordial Vacuum](the-primordial-vacuum-zero-classical-trace-zero-stress-and-a-purely-quantum-source.html). Why the vacuum's stress is not this gas's.

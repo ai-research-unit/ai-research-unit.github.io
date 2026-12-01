@@ -1,4 +1,4 @@
-# __The Primordial Coupling: $b_0=\tfrac{34}{3}$, Asymptotic Freedom, and $\alpha_4$ Falling to $0.0135$__
+# __The Primordial Coupling: $b_0=\tfrac{34}{3}$, Asymptotic Freedom, and $\alpha_4$ Falling to $0.0135$ (One Loop, One Imported Number)__
 
 ----> <a href="../articles_physics_simplified/the-primordial-coupling_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -38,6 +38,8 @@ The gauge bosons *antiscreen* — they make the force weaker at high energy — 
 The force is weak where it is used — $\alpha_4/\pi\approx0.018$, so one loop is good to a few per cent — and weaker still as the energy rises.
 
 **The $17\ \mathrm{GeV}$ pole, in one paragraph.** The formula is a straight line in $1/\alpha_4$, and a straight line continued *downward* crosses zero: at $17\ \mathrm{GeV}$ the coupling would become infinite. That is arithmetic and not a prediction. Below $M_{\mathrm{VR}}\approx2.5\times10^{5}\ \mathrm{GeV}$ the group is not $\mathrm{SU}(4)$, the coefficient is the Standard Model's, and the line this article draws is not the line the theory follows; the crossing lies four decades below the scale at which the description was abandoned. It is the same kind of object as a Landau pole: a zero of a one-loop approximation, quoted so that no reader mistakes it for new physics.
+
+**The number in the title is conditional.** $0.0135$ is not a prediction: it is where a one-loop line lands when it starts from an imported number. Move the matching scale by a factor of two and the value moves by a few per cent; add the two-loop term and it moves again. What is not conditional is the sign, and the sign is the physics: $b_0=\tfrac{34}{3}>0$ says the coupling falls, and it falls at every scale at one loop. The decimal is what the fall reaches from where the data place it.
 
 **What is imported and what is computed.** One number is imported — $\alpha_4$ at $M_X$, from measured data. Everything else is computed from it: the coefficient from the content and the group, the running from the coefficient, the Planck-scale value from the running, and the pole from the same line. The article does not derive the coupling, and says so.
 

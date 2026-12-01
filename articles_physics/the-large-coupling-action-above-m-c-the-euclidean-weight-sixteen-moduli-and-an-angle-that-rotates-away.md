@@ -1,11 +1,11 @@
 # __The Large-Coupling Action Above $M_{\mathrm{VR}}$: The Euclidean Weight, Sixteen Moduli and an Angle That Rotates Away__
 
-----> <a href="../articles_physics_simplified/the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away_simplified.html">Simplified version of this article</a>
+----> <a href="../articles_physics_simplified/the-large-coupling-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction
 
-**The question.** [The large-coupling corner](strong-field-above-m-c-an-empty-corner-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-one-sixty-five.html) names an angle, a weight and a vanishing. Which action is being continued to Euclidean signature, what is the weight's arithmetic, and why does the angle carry no physics?
+**The question.** [The large-coupling corner](the-large-coupling-corner-above-m-c-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-two-hundred-and-two.html) names an angle, a weight and a vanishing. Which action is being continued to Euclidean signature, what is the weight's arithmetic, and why does the angle carry no physics?
 
 **The answer.**
 
@@ -138,7 +138,7 @@ The moduli number sixteen, four translations, one scale and eleven orientations,
 
 ## Further Reading
 
-- [The Large-Coupling Corner Above $M_{\mathrm{VR}}$](strong-field-above-m-c-an-empty-corner-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-one-sixty-five.html). The corner and its three ingredients.
+- [The Large-Coupling Corner Above $M_{\mathrm{VR}}$](the-large-coupling-corner-above-m-c-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-two-hundred-and-two.html). The corner and its three ingredients.
 - [The Self-Dual Field Equations Above $M_{\mathrm{VR}}$](the-self-dual-field-equations-above-m-c-the-bpst-transcription-and-the-sixteen-collective-coordinates.html). The configuration that saturates the bound.
 - [The Dilute Instanton Gas Above $M_{\mathrm{VR}}$](the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html). What the sector offers a fluid.
 - [The $\mathrm{SU}(4)$ Instanton](the-su4-instanton-a-matrix-transcription-outside-the-algebra.html). The matrix transcription and the norm's obstruction.

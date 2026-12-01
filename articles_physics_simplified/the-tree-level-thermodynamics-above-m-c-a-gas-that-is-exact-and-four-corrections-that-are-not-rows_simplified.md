@@ -34,10 +34,10 @@ so the trace is filled by masses alone, and the tree spectrum gives fifteen equa
 The spectrum's $15+1$ split is the equation of state's only structure. At $T\gg M_X$ every mode is relativistic and $p=\varepsilon/3$ with
 
 $$
-\varepsilon=\frac{\pi^2}{30}g_*T^4,\qquad g_*=30+16+\tfrac78\cdot16=60,
+\varepsilon=\frac{\pi^2}{30}g_*T^4,\qquad g_*=30+16+\tfrac78\cdot64=60,
 $$
 
-the $30$ from the fifteen connections' polarisations, the $16$ from the scalars and the $\tfrac78\cdot16$ from the sixteen fermionic components. At $T\sim M_X$ the split matters: fifteen modes at $\mu_{\Xi}$ and one at $\sqrt{\mu_{\Xi}+4\mu_s}$ decouple at different temperatures, so the equation of state has a two-step crossover and not one — the thermodynamic shadow of the mass matrix's block structure, and the only place the corner's spectrum is visible in a thermal quantity. At $T\lesssim M_{\mathrm{VR}}$ the band stops, since below $M_{\mathrm{VR}}$ the group breaks and the spectrum is not this one, so the corner's equation of state lives on a bounded interval of $T$ whose ends are the relativistic line and the crossover.
+the $30$ from the fifteen connections' polarisations, the $16$ from the scalars and the $\tfrac78\cdot64$ from the sixteen fermionic components. At $T\sim M_X$ the split matters: fifteen modes at $\mu_{\Xi}$ and one at $\sqrt{\mu_{\Xi}+4\mu_s}$ decouple at different temperatures, so the equation of state has a two-step crossover and not one — the thermodynamic shadow of the mass matrix's block structure, and the only place the corner's spectrum is visible in a thermal quantity. At $T\lesssim M_{\mathrm{VR}}$ the band stops, since below $M_{\mathrm{VR}}$ the group breaks and the spectrum is not this one, so the corner's equation of state lives on a bounded interval of $T$ whose ends are the relativistic line and the crossover.
 
 ### 3. Four corrections that are not rows
 
@@ -54,22 +54,22 @@ The error's entry point is therefore precise: a thermodynamic quantity computed 
 
 ### 4. The scope
 
-Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, sixteen tree masses, eight massless Weyl fields, sixty-two components.
+Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, sixteen tree masses, eight massless Weyl fields, one hundred and ten components.
 
 ## Five-Sentence Summary
 
 1. At the corner's order no vertex corrects an occupation, so $\ln Z$ is a product of free gases and the free energy is a sum of one-dimensional integrals, one per tree mass.
 2. The zero-point sum is the $T=0$ part of $\ln Z$ and is refused, so $F$ begins at $T^4$, with $F/V=-p$ by the Legendre transform's sign.
-3. The equation of state is the two-mass gas's, with $g_*=30+16+\tfrac78\cdot16=60$ relativistically and a two-step crossover when the fifteen modes at $\mu_{\Xi}$ and the one at $\sqrt{\mu_{\Xi}+4\mu_s}$ decouple.
+3. The equation of state is the two-mass gas's, with $g_*=30+16+\tfrac78\cdot64=60$ relativistically and a two-step crossover when the fifteen modes at $\mu_{\Xi}$ and the one at $\sqrt{\mu_{\Xi}+4\mu_s}$ decouple.
 4. The corner's thermodynamics lives only between the relativistic line and $M_{\mathrm{VR}}$, because below it the spectrum is not this one.
 5. Three corrections enter at order $\alpha_4/\pi$ — $1.85\%$ at $M_X$, $0.53\%$ at $M_P$ — while the fourth, the zero-point sum, is an absent term and not a correction.
 
 ## One-Sentence Version
 
-Above $M_{\mathrm{VR}}$ the tree-level state is an exact free gas of the sixteen-mass spectrum with $g_*=60$, corrected at order $\alpha_4/\pi$ by three non-rows and missing the zero-point sum by refusal.
+Above $M_{\mathrm{VR}}$ the tree-level state is an exact free gas of the sixteen-mass spectrum with $g_*=102$, corrected at order $\alpha_4/\pi$ by three non-rows and missing the zero-point sum by refusal.
 
 ## What This Simplification Omits
 
 - The checks list, the summary, the notation table and further reading; the position paragraph.
 
-Kept: the boxed free energy with both masses; the $\ln Z$ display with the refused zero-point term; the $F/V=-p$ sign discussion; the no-$T=0$-piece statement; $s$, $\varepsilon$ and the trace formula; $g_*=60$ with its $30+16+\tfrac78\cdot16$ decomposition; the two-step crossover; the bounded $T$ interval; the four-correction table with $b_0=26/3$ and the two orders; the shape-versus-value distinction; and both error percentages.
+Kept: the boxed free energy with both masses; the $\ln Z$ display with the refused zero-point term; the $F/V=-p$ sign discussion; the no-$T=0$-piece statement; $s$, $\varepsilon$ and the trace formula; $g_*=102$ with its $30+16+\tfrac78\cdot64$ decomposition; the two-step crossover; the bounded $T$ interval; the four-correction table with $b_0=26/3$ and the two orders; the shape-versus-value distinction; and both error percentages.

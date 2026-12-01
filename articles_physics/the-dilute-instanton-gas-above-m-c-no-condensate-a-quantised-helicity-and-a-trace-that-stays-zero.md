@@ -21,7 +21,7 @@ What the gas's stress is, stated before it is derived. A self-dual configuration
 
 **The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, fifteen connections, sixteen massless Weyl fields. **Euclidean signature for the sector**, and no statement is made about a Minkowski static configuration, because a self-dual one does not exist there.
 
-**Position.** Third article of this category: [the action](the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html) writes the sector, [the equations](the-self-dual-field-equations-above-m-c-the-bpst-transcription-and-the-sixteen-collective-coordinates.html) solve it, and this one asks what a fluid can be made of it.
+**Position.** Third article of this category: [the action](the-large-coupling-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html) writes the sector, [the equations](the-self-dual-field-equations-above-m-c-the-bpst-transcription-and-the-sixteen-collective-coordinates.html) solve it, and this one asks what a fluid can be made of it.
 
 The received letters, recorded once. The literature writes the scalar sector's φ; this article writes $\Xi$.
 
@@ -146,8 +146,8 @@ The trace stays zero because the stress of a self-dual configuration vanishes id
 ## Further Reading
 
 - [The Self-Dual Field Equations Above $M_{\mathrm{VR}}$](the-self-dual-field-equations-above-m-c-the-bpst-transcription-and-the-sixteen-collective-coordinates.html). The solution this gas is made of.
-- [The Large-Coupling Action Above $M_{\mathrm{VR}}$](the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html). The weight and the prefactor.
-- [The Large-Coupling Corner Above $M_{\mathrm{VR}}$](strong-field-above-m-c-an-empty-corner-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-one-sixty-five.html). The corner and its three absences.
+- [The Large-Coupling Action Above $M_{\mathrm{VR}}$](the-large-coupling-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html). The weight and the prefactor.
+- [The Large-Coupling Corner Above $M_{\mathrm{VR}}$](the-large-coupling-corner-above-m-c-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-two-hundred-and-two.html). The corner and its three absences.
 - [The $\mathrm{SU}(4)$ Fluid Equations](su4-fluid-equations-from-the-primordial-action.html). Where $\theta_{4}$ is the helicity's coefficient.
 - [The Tree-Level Fluid Above $M_{\mathrm{VR}}$](the-tree-level-fluid-above-m-c-vorticity-without-velocity-two-pressures-and-the-exchange-that-stays.html). The other corner's zero stratification.
 - [The Primordial Vacuum](the-primordial-vacuum-zero-classical-trace-zero-stress-and-a-purely-quantum-source.html). The trace's classical zero and its quantum source.

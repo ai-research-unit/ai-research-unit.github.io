@@ -20,7 +20,7 @@ One covariant derivative with fifteen matrices of each kind, and one complex coe
 
 **What this article does.** It writes both pieces, counts the states and the vertices, derives why the Yukawa operator is a trace, extracts the mass matrix after the condensate, and computes the one ratio the sector predicts — the ratio that falsifies it.
 
-What it does not do. It does not diagonalise the Yukawa matrix or run the masses; that is [The Yukawa Sector](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html)'s, and this article stops where that one begins. Nor does it repeat the masslessness argument, which is [The Eight Weyl Fields Above $M_{\mathrm{VR}}$](the-sixteen-weyl-fields-above-m-c.html)'s.
+What it does not do. It does not diagonalise the Yukawa matrix or run the masses; that is [The Yukawa Sector](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html)'s, and this article stops where that one begins. Nor does it repeat the masslessness argument, which is [The Eight Weyl Fields Above $M_{\mathrm{VR}}$](the-eight-weyl-fields-above-m-c.html)'s.
 
 ## The Kinetic Term
 
@@ -44,7 +44,7 @@ The content and the state count.
 | $\bar{\mathbf4}$ | $4$ | $8$ | $-t_{a}^{T}$, $4\times4$ |
 | total | $8$ | $\mathbf{16}$ | |
 
-Sixteen states, eight fields, and the pair is what makes a mass possible. A Dirac mass needs a left-handed and a right-handed field of the same charge, and the content supplies them in conjugate pairs — which is why the corpus's choice not to write a bare mass is a choice and not a prohibition. [The Eight Weyl Fields Above $M_{\mathrm{VR}}$](the-sixteen-weyl-fields-above-m-c.html) states what that choice costs.
+Sixteen states, eight fields, and the pair is what makes a mass possible. A Dirac mass needs a left-handed and a right-handed field of the same charge, and the content supplies them in conjugate pairs — which is why the corpus's choice not to write a bare mass is a choice and not a prohibition. [The Eight Weyl Fields Above $M_{\mathrm{VR}}$](the-eight-weyl-fields-above-m-c.html) states what that choice costs.
 
 The current the kinetic term produces.
 
@@ -173,6 +173,6 @@ And the scale is not a prediction. $v_{C}=68\ \mathrm{TeV}$ comes from the match
 ## Further Reading
 
 - [The Yukawa Sector of the Primordial Model](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html). The diagonalisation this article stops short of, and the falsification in full.
-- [The Eight Weyl Fields Above $M_{\mathrm{VR}}$](the-sixteen-weyl-fields-above-m-c.html). Why the content is massless above the restructuring, and what the vector-like pairing costs.
+- [The Eight Weyl Fields Above $M_{\mathrm{VR}}$](the-eight-weyl-fields-above-m-c.html). Why the content is massless above the restructuring, and what the vector-like pairing costs.
 - [The Lagrangian and the Primordial Model](the-lagrangian-and-the-primordial-model.html). Both pieces inside the full display.
 - [The Primordial Coupling](the-primordial-coupling.html). $g_4$ at $M_X$, from which $v_{C}$ is computed here.
