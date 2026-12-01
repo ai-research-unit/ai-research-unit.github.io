@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Eight Weyl Fields Above $M_{\mathrm{VR}}$: Vector-Like by Pairing, Massless by Assumption, Anomaly-Free by Counting — Biquaternion Universe</title>
+  <meta name="description" content="This article is about a phase and not about a multiplet. Classification of the Fermions assigns off the grid and writes the conjugation as a permutation…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-eight-weyl-fields-above-math0-vector-like-by-pairing-massless-by-assumption-anomaly-free-by-counting"><strong>The Eight Weyl Fields Above $M_{\mathrm{VR}}$: Vector-Like by Pairing, Massless by Assumption, Anomaly-Free by Counting</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-eight-weyl-fields-above-m-c_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p>This article is about a phase and not about a multiplet. <em>Classification of the Fermions</em> assigns $B-L$ off the grid and writes the conjugation as a permutation; <em>The Primordial Model</em> fixes the content and shows the anomaly cancels by pairing. Neither says what the content does above $M_{\mathrm{VR}}$, and the phase has three properties that no other article states together: the fields are massless, the content is a quartet beside its own conjugate, and both facts are consequences of the vacuum and of the pairing rather than of the local symmetry.</p>
+<p>The three claims, and one of them is uncomfortable.</p>
+<ul>
+<li><em>Massless</em> is asserted by the phase and not protected by the group. The boson sector's masslessness is protected: a mass term $\tfrac12m^{2}A_{a,\imath}A_{a,\imath}$ is not invariant, so local invariance forbids it and the fifteen must be massless until a vacuum forms. The fermions have no such protection. $\mathbf4\otimes\bar{\mathbf4}=\mathbf{15}\oplus\mathbf1$, the singlet is an invariant bilinear, and a mass term built from it is allowed at every scale. So the fermions' masslessness above $M_{\mathrm{VR}}$ is a parameter set to zero and not a theorem.</li>
+<li><em>Vector-like</em> is a theorem: the content is $\mathbf4\oplus\bar{\mathbf4}$, so the quartet appears with its conjugate in equal number.</li>
+<li><em>What it costs</em> is the whole of §<em>What the Phase Cannot Do</em>: a local vector-like sector cannot tell a module from its conjugate, so the phase has no parity violation and no $CP$ violation from the sector.</li>
+</ul>
+<p>Why the uncomfortable claim is written first. A block that described the unbroken phase as though every masslessness were protected would be describing a theory that does not exist. The corpus's own scalar census refuses to write a potential because the group does not fix one; the same honesty applies to the fermion mass, and it is the sharper case because a mass term exists and is simply not used.</p>
+<h2 id="conventions">Conventions</h2>
+<p><strong>The content.</strong> Eight Weyl fields per generation, $\xi_{\alpha}$ and $\bar\xi_{\alpha}$ with $\alpha$ the quartet index, so that</p>
+<p>$$
+\mathbf4\oplus\bar{\mathbf4},
+\qquad
+4+4=8 .
+$$</p>
+<p>Pairing the quartet with its conjugate gives one Dirac field per component, so eight Weyl fields are <strong>four Dirac fermions</strong>. There is no further index: the fifteen act on $\alpha$ and on nothing else, so every array is $X$ on the quartet and $\bar X$ on the conjugate.</p>
+<p><strong>The coupling.</strong> One $g_4$, in the covariant derivative $D_{\imath}=\partial_{\imath}-ig_4\sum_{a}A_{a,\imath}t_{a}$, with the normalisation of <em>The Lagrangian and the Primordial Model</em>.</p>
+<p><strong>The phase.</strong> Above $M_{\mathrm{VR}}$ the scalar's expectation value vanishes, $\langleΞ\rangle=0$, so no Yukawa vertex can dress a fermion line and no invariant mass is generated dynamically. The phase is defined by that vanishing and by nothing else.</p>
+<p><strong>The indices.</strong> All low, all sums weighted, as everywhere in the series. There is one index, $\alpha$, the quartet index: it is a frame slot of the group, it is gauged, and it never contracts with a spacetime index. No second label is carried by the matter.</p>
+<h2 id="what-the-phase-asserts">What the Phase Asserts</h2>
+<p>Four statements, and the second is the one that needs care.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>statement</th>
+<th>why it holds above $M_{\mathrm{VR}}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>every fermion is massless</td>
+<td>$\langleΞ\rangle=0$, so the Yukawa contributes nothing</td>
+</tr>
+<tr>
+<td>every fermion is in a definite chirality</td>
+<td>a Weyl field is, by construction, at every scale</td>
+</tr>
+<tr>
+<td>no fermion mixes with its conjugate</td>
+<td>no mass term is written</td>
+</tr>
+<tr>
+<td>the quartet and the conjugate carry conjugate generators</td>
+<td>$X$ on $\mathbf4$, $\bar X$ on $\bar{\mathbf4}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first three are statements about the vacuum; the fourth is a statement about the group. The distinction matters because the fourth cannot change at any later stage while the first three can.</p>
+<p>The masslessness is a choice with a name. Since $\mathbf4\otimes\bar{\mathbf4}$ contains a singlet, the local symmetry admits</p>
+<p>$$
+\mathcal{L}_{m}=-m\,\bar\xi_{\alpha}\xi_{\alpha}+\text{h.c.} ,
+$$</p>
+<p>with $m$ a single complex number, the contraction over $\alpha$ the singlet of $\mathbf4\otimes\bar{\mathbf4}$. <strong>Nothing in the group forbids it.</strong> The setting is one number, not several: a phase rotation of the field brings $m$ to a non-negative real value, so the physical content of $m=0$ is one mass set to zero, and no symmetry of the phase protects it.</p>
+<p>The model sets $m=0$ above $M_{\mathrm{VR}}$, and the setting is of the same kind as $\mu_{\Xi}&gt;0$ in the potential: a coefficient the group does not fix, chosen so that the phase has the spectrum the block describes.</p>
+<p>Why the choice is not arbitrary. Three reasons, in order of strength.</p>
+<ul>
+<li><em>A mass at that scale is unobserved.</em> If $m$ were nonzero, the fermions would be massive at every scale and the lightest generation would weigh $m$, and the masses would not come from the vacuum that the other articles are about.</li>
+<li><em>The observed spectrum is the constraint.</em> The electron's mass is $9.1\times10^{-31}\ \mathrm{kg}$, and a Dirac mass at the primordial scale would be at least fourteen orders of magnitude larger unless $m$ were tuned. Tuning $m$ to zero is a choice; tuning it to $10^{-18}$ of the primordial scale is a coincidence, and the model prefers the choice it can state.</li>
+<li><em>The local symmetry does not care either way.</em> Because the content is vector-like, a mass term is a singlet and the theory is consistent with or without it. A chiral theory would have forbidden it, which is the one place where being vector-like costs nothing and buys nothing.</li>
+</ul>
+<h3 id="the-bosons-are-protected-and-the-fermions-are-not">The Bosons Are Protected and the Fermions Are Not</h3>
+<p>The asymmetry, stated once, because it is easy to lose.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>mass term</th>
+<th>invariant?</th>
+<th>so the masslessness is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the fifteen</td>
+<td>$\tfrac12m^{2}\sum_{a,\imath}A_{a,\imath}A_{a,\imath}$</td>
+<td>no</td>
+<td>protected</td>
+</tr>
+<tr>
+<td>the eight</td>
+<td>$m\,\bar\xi\xi$</td>
+<td>yes</td>
+<td>assumed</td>
+</tr>
+<tr>
+<td>the scalar</td>
+<td>$m^{2}\operatorname{tr}Ξ^{2}$</td>
+<td>yes</td>
+<td>assumed</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two of the three sectors have an assumed masslessness and only one has a protected one. The boson sector is the exception because a connection's mass term breaks the symmetry that defines it, and that is the only structural protection in the model. A reader who takes "all fifteen directions are massless above $M_{\mathrm{VR}}$" as a theorem should take "the eight are massless" as an assumption, and the two sentences sit in the same paragraph of the declaration article without that distinction being drawn.</p>
+<h2 id="vector-like-and-what-the-anomaly-count-buys">Vector-Like, and What the Anomaly Count Buys</h2>
+<p>The pairing is exact and the count is a cancellation.</p>
+<p>$$
+1(+1)+1(-1)=0 ,
+$$</p>
+<p>the cubic index $+1$ on the $\mathbf4$ and $-1$ on the $\bar{\mathbf4}$, so the $\mathrm{SU}(4)^{3}$ triangle vanishes. <strong>The cancellation costs no trace computation</strong>, because it is a cancellation between a representation and its own conjugate rather than among three distinct charges. <strong>And every mixed coefficient is absent</strong>, since there is one factor and nothing to mix with: no $\mathrm{SU}(4)^{2}\mathrm{U}(1)$, no gravitational–$\mathrm{SU}(4)$, no $\mathrm{U}(1)^{3}$.</p>
+<p>What the count buys, item by item.</p>
+<ul>
+<li><em>No anomaly condition on the spectrum.</em> The content is fixed by consistency and not by a cancellation requirement: the conjugate is present because a lone quartet is anomalous, and once it is present the triangle vanishes identically. Compare the Standard Model, where $\operatorname{tr}Y=0$, $\operatorname{tr}Y^{3}=0$ and the even doublet count are conditions on the hypercharges and a wrong assignment would break the theory.</li>
+<li><em>No global anomaly, and the reason is the group and not the count.</em> $\pi_{4}(\mathrm{SU}(4))=0$, so the Witten $\mathbb{Z}_{2}$ obstruction that an $\mathrm{SU}(2)$ with an odd number of doublets carries has nothing to attach to above $M_{\mathrm{VR}}$. The pairing is what cancels the triangle, and the group is what removes the global obstruction — two different facts that a single word, anomaly-free, would run together.</li>
+<li><em>No Green–Schwarz mechanism.</em> No axion, no Wess–Zumino term, no anomaly inflow. The question does not arise, and its absence is not a gap.</li>
+<li><em>No constraint on the number of generations.</em> One generation gives $1(+1)+1(-1)=0$; so does any number. The generation count is therefore unexplained by the anomaly, which is the honest statement and the one the corpus makes about flavour generally.</li>
+</ul>
+<p>What the count does not buy. It buys nothing for chirality, and the next section is why. The same pairing that cancels the anomaly is the pairing that forbids a chiral connection coupling, and the two statements have one cause: a representation and its conjugate are the same object twice.</p>
+<h2 id="the-sixteen-states">The Sixteen States</h2>
+<p>Eight fields, sixteen states, and the count does not distinguish the phases.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>configuration</th>
+<th>fields</th>
+<th>states each</th>
+<th>total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>eight massless Weyl fields</td>
+<td>$8$</td>
+<td>$2$</td>
+<td>$16$</td>
+</tr>
+<tr>
+<td>four massive Dirac fields</td>
+<td>$4$</td>
+<td>$4$</td>
+<td>$16$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The arithmetic is the same and the physics is not. A massless Weyl field has two helicities and no rest frame; a massive Dirac field has two spin states and two antiparticle states and always has a rest frame. So the state count is not a test of masslessness, and any argument that infers the phase from the multiplicity is wrong.</p>
+<p>What does distinguish them is the dispersion. Above $M_{\mathrm{VR}}$ every mode has $\omega=\lvert\vec k\rvert$, so no mode can be brought to rest, no longitudinal polarisation exists, and the eight fields propagate at one speed. At a later stage the same eight fields pair into four massive Dirac fields and the dispersion acquires four masses. The count is invariant; the dispersion is not.</p>
+<p>Consequence for the thermal history, stated as a limit. A phase with sixteen massless fermionic states and thirty massless representative states is a radiation-dominated plasma with</p>
+<p>$$
+g_{*}=\underbrace{15\times2}_{\text{the fifteen}}+\underbrace{16}_{\text{the eight}}\times\tfrac78
+=30+14=44 ,
+$$</p>
+<p>counting the connections' two polarisations each and the fermions' factor $\tfrac78$ — the fifteen contribute the thirty states the table above counts, and the eight contribute sixteen, so $g_*$ is $44$. That number is the phase's contribution to a thermal bath, it is stated here only because it is the one place the state count is a physical quantity, and no cosmological use of it is made in this block: the phase may never have been populated, and the corpus does not claim it was.</p>
+<h2 id="what-the-phase-cannot-do">What the Phase Cannot Do</h2>
+<p>Five things, and each is a consequence of one fact: the local sector is a module beside its own conjugate.</p>
+<ul>
+<li><em>No parity violation.</em> A connection interaction that treats a module and its conjugate symmetrically cannot produce a parity-odd rate. Every tree-level process above $M_{\mathrm{VR}}$ is parity-symmetric, and the asymmetry the weak sector shows at lower scales has no counterpart above it.</li>
+<li><em>No $C$ violation from the connection.</em> The content is closed under $C$ as a permutation of the field set — $C$ carries $\mathbf4$ to $\bar{\mathbf4}$, and the $\bar{\mathbf4}$ fields are already there, which is what vector-like means — and a symmetry of the content that the interaction also respects gives no asymmetric rate.</li>
+<li><em>No $CP$ violation above $M_{\mathrm{VR}}$.</em> With $C$ and $P$ each respected by the sector, the product is. The observed $CP$ violation is therefore a statement about the physics at lower scales, and it is not in the primordial sector at all.</li>
+<li><em>And the $\theta_4$ term does not reopen it.</em> $\theta_4\operatorname{tr}(F\tilde F)$ is $P$-odd and $C$-even, so the product argument does not reach it; what removes it is the masslessness. The axial rotation shifts $\theta_4$ and costs nothing above $M_{\mathrm{VR}}$, because no mass term is there to absorb the shift, so the angle is redundant rather than merely suppressed — <a href="the-su4-instanton-a-matrix-transcription-outside-the-algebra.html">The $\mathrm{SU}(4)$ Instanton</a> carries that argument. The statement is exact, and not an estimate at $e^{-S}$.</li>
+<li><em>No left–right asymmetry in the spectrum.</em> The four Dirac fields have a common mass — zero — because the only thing that could split them is the mass parameter $m$, and it is zero.</li>
+</ul>
+<p>Where the corpus says the same thing more sharply. <em>The Chiral Wall</em> states it as a theorem: the model is not chiral where the symmetry acts, because the content is real. This article's contribution is the ledger that goes with it — what the non-chirality forbids, item by item, and why the forbiddance is a property of the phase rather than of the group.</p>
+<h2 id="the-ledger-what-it-costs">The Ledger: What It Costs</h2>
+<p>Three costs, three benefits, and one item that is neither, side by side, so that none is read alone.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th>what it is</th>
+<th>sign</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>no chiral connection coupling</td>
+<td>parity and $CP$ respected above $M_{\mathrm{VR}}$</td>
+<td>cost</td>
+</tr>
+<tr>
+<td>no anomaly condition</td>
+<td>content fixed by consistency alone</td>
+<td>benefit</td>
+</tr>
+<tr>
+<td>no generation constraint</td>
+<td>three generations unexplained</td>
+<td>neither</td>
+</tr>
+<tr>
+<td>assumed fermion masslessness</td>
+<td>one mass set to zero, not a theorem</td>
+<td>cost</td>
+</tr>
+<tr>
+<td>the content is minimal</td>
+<td>one quartet and one conjugate, nothing added</td>
+<td>benefit</td>
+</tr>
+<tr>
+<td>masses from one source</td>
+<td>one scale, one mechanism, no second source</td>
+<td>benefit</td>
+</tr>
+<tr>
+<td>chirality absent</td>
+<td>the content is real, so no chiral coupling exists at all</td>
+<td>cost</td>
+</tr>
+</tbody>
+</table></div>
+<p>The generation row is neither because the benefit was never on offer. A chiral theory does not explain three generations either — the Standard Model's anomaly conditions are satisfied generation by generation and fix nothing — so the absence of a constraint is a benefit <em>not collected</em> rather than a cost paid, and calling it a cost would overstate what vector-likeness took away.</p>
+<p>The last row is the ledger's sum. A phase that is vector-like cannot be the whole theory, because the world is chiral. So the absence of chirality is not an oversight of the article; it is a consequence of the content, and the requirement is quantitative: without a chiral sector the model would be parity-symmetric at every scale and would predict zero for every parity-odd observable.</p>
+<p>What the ledger is not. It is not a criticism of the model. What the ledger establishes is which of its statements are theorems and which are choices, so that a reader who wants to attack the model attacks the right ones. The choice is $m=0$, that is one mass set to zero; the theorem is the pairing.</p>
+<h2 id="the-checks">The Checks</h2>
+<p><strong>Nine numbers, each recomputed.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>statement</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the content</td>
+<td>$4+4=8$</td>
+</tr>
+<tr>
+<td>the states</td>
+<td>$8\times2\times4=64$</td>
+</tr>
+<tr>
+<td>the cubic index on the $\mathbf4$ and the $\bar{\mathbf4}$</td>
+<td>$+1$, $-1$</td>
+</tr>
+<tr>
+<td>the $\mathrm{SU}(4)^{3}$ coefficient</td>
+<td>$1(+1)+1(-1)=0$</td>
+</tr>
+<tr>
+<td>the mixed coefficients</td>
+<td>none, one factor</td>
+</tr>
+<tr>
+<td>the global anomaly</td>
+<td>$\pi_{4}(\mathrm{SU}(4))=0$</td>
+</tr>
+<tr>
+<td>the states as four massive Dirac fields</td>
+<td>$4\times4=16$</td>
+</tr>
+<tr>
+<td>$g_{*}$ of the phase, representative $15\times2$ and fermion $16\times\tfrac78$</td>
+<td>$30+14=44$</td>
+</tr>
+<tr>
+<td>the mass channel</td>
+<td>the singlet of $\mathbf4\otimes\bar{\mathbf4}=\mathbf{15}\oplus\mathbf1$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The last row is the article's technical point in one line: the singlet that makes the mass term invariant is the same singlet that makes the anomaly cancel and the same one that made the coupling article's coefficient blind to the scalar's representation. <strong>One decomposition, three consequences</strong>, and a reader who has met all three in different articles has met one fact three times.</p>
+<h2 id="summary">Summary</h2>
+<p>Above $M_{\mathrm{VR}}$ the eight are massless, vector-like and parity-symmetric, and the three properties have three different grounds. <strong>Masslessness is assumed</strong>: $\mathbf4\otimes\bar{\mathbf4}$ contains a singlet, so an invariant mass exists and the model sets it to zero, exactly as it sets $\mu_{\Xi}&gt;0$. <strong>Vector-like is a theorem</strong>: the content is $\mathbf4\oplus\bar{\mathbf4}$ and each representation appears with its conjugate in equal number. Parity symmetry is a consequence of vector-likeness: a sector that treats a module and its conjugate equally cannot produce a parity-odd rate.</p>
+<p>The anomaly cancels by counting and costs nothing. $1(+1)+1(-1)=0$, no mixed coefficient exists because there is one factor, and no condition is imposed on the spectrum, the hypercharges or the number of generations. That is the benefit side of vector-likeness and it is real, not a consolation.</p>
+<p>The cost side is that the phase cannot be the whole theory. No parity violation, no $CP$ violation from the sector, no left–right asymmetry. The $CP$ statement is exact and not a truncation: the $\theta_4$ term is the one sector operator that is $CP$-odd, and the masslessness makes it removable rather than merely suppressed.</p>
+<p>The state count is sixteen either way. Eight massless Weyl fields and four massive Dirac fields give the same multiplicity and different dispersions, so no argument from multiplicity can tell the phases apart. What tells them apart is $\omega=\lvert\vec k\rvert$ above and four masses below.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\xi_{\alpha}$, $\bar\xi_{\alpha}$</td>
+<td>Fermion field, quartet index $\alpha$, in the quartet and the conjugate</td>
+</tr>
+<tr>
+<td>$\mathbf4\oplus\bar{\mathbf4}$</td>
+<td>the content, eight Weyl fields, four Dirac fermions</td>
+</tr>
+<tr>
+<td>$\alpha$</td>
+<td>the quartet index; the only index the matter carries</td>
+</tr>
+<tr>
+<td>$m$</td>
+<td>The invariant mass parameter; set to zero above $M_{\mathrm{VR}}$</td>
+</tr>
+<tr>
+<td>$T_{a}$</td>
+<td>A generator's action on the quartet, $\bar T_a$ on the conjugate</td>
+</tr>
+<tr>
+<td>$g_4$</td>
+<td>The one coupling</td>
+</tr>
+<tr>
+<td>$g_{*}$</td>
+<td>$44$ for the phase, from $30$ representative and $14$ fermionic states</td>
+</tr>
+<tr>
+<td>$C$</td>
+<td>The conjugation carrying $\mathbf4$ to $\bar{\mathbf4}$</td>
+</tr>
+<tr>
+<td>$\mathbf4\otimes\bar{\mathbf4}$</td>
+<td>$\mathbf{15}\oplus\mathbf1$; the singlet is the mass channel</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="classification-of-the-fermions-in-the-primordial-model-eight-weyl-fields-closed-under-c-and-cp.html">Classification of the Fermions in the Primordial Model</a>. The count, the $B-L$ assignment and the conjugation as a permutation.</li>
+<li><a href="the-primordial-model-four-lines-fifteen-generators-one-declaration.html">The Primordial Model: Four Lines, Fifteen Generators, One Declaration</a>. The declaration of the content and the anomaly count that this article reads as a phase statement.</li>
+<li><a href="the-primordial-model-four-lines-fifteen-generators-one-declaration.html">The Chiral Wall</a>. §<em>The Chiral Wall</em> of the declaration article: why the model is not chiral where the symmetry acts.</li>
+<li><a href="the-lagrangian-and-the-primordial-model.html">The Lagrangian and the Primordial Model</a>. The normalisation of the coupling and the kinetic term this article takes as given.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

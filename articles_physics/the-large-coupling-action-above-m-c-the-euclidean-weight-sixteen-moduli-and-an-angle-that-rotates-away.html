@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Large-Coupling Action Above $M_{\mathrm{VR}}$: The Euclidean Weight, Sixteen Moduli and an Angle That Rotates Away — Biquaternion Universe</title>
+  <meta name="description" content="The question. The large-coupling corner names an angle, a weight and a vanishing. Which action is being continued to Euclidean signature, what is the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-large-coupling-action-above-math0-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away"><strong>The Large-Coupling Action Above $M_{\mathrm{VR}}$: The Euclidean Weight, Sixteen Moduli and an Angle That Rotates Away</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-large-coupling-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> <a href="the-large-coupling-corner-above-m-c-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-two-hundred-and-two.html">The large-coupling corner</a> names an angle, a weight and a vanishing. Which action is being continued to Euclidean signature, what is the weight's arithmetic, and why does the angle carry no physics?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;S_{E}=\frac{8\pi^{2}}{g_{4}^{2}}|n|=\frac{2\pi}{\alpha_{4}}|n|,\qquad n\in\mathbb{Z},\qquad e^{-2\pi/\alpha_{4}}=\begin{cases}9.0\times10^{-48}, &amp; \alpha_{4}=0.058\\ 3.7\times10^{-203}, &amp; \alpha_{4}=0.0135\end{cases},\qquad \theta_{4}\ \text{rotates away}.\;}
+$$</p>
+<p>Three statements, and the third is the corner's subject. The <strong>weight</strong> is fixed arithmetic and it spans a hundred and fifty-five orders of magnitude across the phase's window. The <strong>moduli</strong> number sixteen for $\mathrm{SU}(4)$, and they are what the weight multiplies. <strong>The angle does not survive</strong>, because the eight Weyl fields are massless and a chiral rotation therefore removes it.</p>
+<p><strong>The article's thesis.</strong> The large-coupling corner's action is the phase's action continued to Euclidean signature and restricted to a topological sector, and the sector's contribution is not small because the exponential is small: the one-instanton measure carries $(2\pi/\alpha_{4})^{2N}=(2\pi/\alpha_{4})^{8}$, and that prefactor lifts the weight by about sixteen orders of magnitude. A reader who quotes only the exponential has quoted the wrong power of the number.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, fifteen connections, eight massless Weyl fields. <strong>Nothing below $M_{\mathrm{VR}}$ is used</strong>, and the corner's own refusal — that no condensate supplies the mass insertions a vertex would need — is stated where it belongs, in the field-equations article.</p>
+<p><strong>Position.</strong> First article of this category: this one writes the Euclidean action and its topological sector, <a href="the-self-dual-field-equations-above-m-c-the-bpst-transcription-and-the-sixteen-collective-coordinates.html">the self-dual equations</a> solve the sector, and <a href="the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html">the gas</a> asks what it does to a fluid.</p>
+<h2 id="the-euclidean-action-and-the-topological-term">The Euclidean Action and the Topological Term</h2>
+<p>The continuation, and the two terms that matter at large coupling.</p>
+<p>$$
+S_{E}=\int d^{4}x_{E}\Bigl[\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}+\tfrac14\sum_{a,\imath,\jmath}\tilde F_{a,\imath\jmath}F_{a,\imath\jmath}\,\theta_{4}\Bigr],
+\qquad
+\tilde F_{a,\imath\jmath}=\tfrac12\varepsilon_{\imath\jmath\kappa\lambda}F_{a,\kappa\lambda}.
+$$</p>
+<p>The first term is positive definite and the second is a total derivative, so the second cannot change the equations and can change the weight. That combination — a positive term and a topological one — is what makes a lower bound possible, and the bound is the article's next display.</p>
+<p>The bound, and the completion of the square.</p>
+<p>$$
+\tfrac14\bigl(F\mp\tilde F\bigr)^{2}=\tfrac12F^{2}\mp\tfrac12F\tilde F\ \ge0
+\qquad\Longrightarrow\qquad
+S_{E}\ \ge\ \frac{8\pi^{2}}{g_{4}^{2}}|n|,
+\qquad
+n=\frac{1}{8\pi^{2}}\int\operatorname{tr}\bigl(F\wedge F\bigr)\in\mathbb{Z},
+$$</p>
+<p>The integrality is the topology's: $\pi_{3}(\mathrm{SU}(4))=\mathbb{Z}$, so the winding number is an integer and the bound is attained exactly on the (anti-)self-dual configurations. The $8\pi^{2}$ and not $16\pi^{2}$ is the trace's: with $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ the unit-charge configuration has $\int\operatorname{tr}(F\wedge F)=8\pi^{2}$, which is <a href="the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html">the helicity quantum</a>'s $8\pi^{2}\mathbb{Z}$. The bound's saturation is what makes the sector tractable, and <a href="the-self-dual-field-equations-above-m-c-the-bpst-transcription-and-the-sixteen-collective-coordinates.html">the next article</a> writes the saturating configuration.</p>
+<p>The equality $8\pi^{2}/g_{4}^{2}=2\pi/\alpha_{4}$ is one line of algebra and it is worth checking. With $\alpha_{4}=g_{4}^{2}/4\pi$, $8\pi^{2}/g_{4}^{2}=8\pi^{2}/(4\pi\alpha_{4})=2\pi/\alpha_{4}$. <strong>So the action's exponential is $e^{-2\pi/\alpha_{4}}$</strong>, and the exponent is $108.3$ at $M_X$ and $466$ at $M_{P}$.</p>
+<h2 id="the-weight-its-prefactor-and-the-two-ends-of-a-window">The Weight, Its Prefactor, and the Two Ends of a Window</h2>
+<p>The one-instanton measure, at the level the corpus needs.</p>
+<p>$$
+Z_{1}\ \sim\ \Bigl(\frac{2\pi}{\alpha_{4}}\Bigr)^{2N}e^{-2\pi/\alpha_{4}}\times\bigl(\text{moduli measure}\bigr),
+\qquad
+2N=8\ \text{for } \mathrm{SU}(4).
+$$</p>
+<p>The prefactor is a power of the same number that appears in the exponent, and this is the standard one-instanton result: the collective-coordinate measure brings $(8\pi^{2}/g^{2})^{2N}$ and the modulus integration brings the rest. <strong>For $\mathrm{SU}(4)$ the power is eight</strong>, and the corpus's corner quotes the exponential alone.</p>
+<p>The arithmetic of quoting one without the other.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$\alpha_{4}$</th>
+<th>exponent $2\pi/\alpha_{4}$</th>
+<th>$e^{-2\pi/\alpha_{4}}$</th>
+<th>$(2\pi/\alpha_{4})^{8}$</th>
+<th>product</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$0.058$ at $M_X$</td>
+<td>$108.3$</td>
+<td>$9.0\times10^{-48}$</td>
+<td>$\approx1.9\times10^{16}$</td>
+<td>$\approx1.7\times10^{-31}$</td>
+</tr>
+<tr>
+<td>$0.0135$ at $M_{P}$</td>
+<td>$466$</td>
+<td>$3.7\times10^{-203}$</td>
+<td>$\approx2.2\times10^{21}$</td>
+<td>$\approx8.3\times10^{-182}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The prefactor is a fixed power and not a small correction. At $M_X$ it is $1.9\times10^{16}$ and at $M_P$ $2.2\times10^{21}$, so it lifts the exponential by sixteen and twenty-one orders of magnitude — enough to change the leading digits and not enough to change the verdict. So a reader who quotes $10^{-48}$ and $10^{-203}$ has quoted the exponential and not the contribution, which is $1.7\times10^{-31}$ and $8.3\times10^{-182}$; the corner's own range is a range of the exponential.</p>
+<p>Both statements can be true and the distinction is what matters. The corner's range $10^{-47}$ to $10^{-202}$ is the range of the <em>exponential</em>, and it is the right range for the question "how small can a topological weight be"; <strong>the contribution additionally carries the prefactor</strong>, which is large. The article's claim is that the corner's number is the exponential and should be labelled as such.</p>
+<p>The two ends are two evaluations and not a range of ignorance. $\alpha_{4}=0.058$ is matched at $M_X$ and $0.0135$ is computed at $M_{P}$ by <a href="the-primordial-coupling.html">the coupling</a>'s running; so the weight's span is the phase's own span in energy, and it is a hundred and fifty-five orders of magnitude because the exponent is linear in $1/\alpha$ and the coupling spans a factor of four.</p>
+<p><strong>The objection.</strong> <em>An instanton weight of $10^{-203}$ is indistinguishable from zero, so the sector is empty.</em> At $M_{P}$ it is, for any practical purpose, and the article does not claim otherwise. The claim is about what the sector <em>is</em>: a topological contribution whose size is a computable function of the coupling, and whose prefactor makes it larger than the exponential by a known power. Whether it matters is a question about the observable.</p>
+<h2 id="sixteen-moduli-and-what-they-are">Sixteen Moduli, and What They Are</h2>
+<p>The collective coordinates of one instanton in $\mathrm{SU}(4)$.</p>
+<p>$$
+4N=16=\underbrace{4}_{\text{translations}}+\underbrace{1}_{\text{scale }\rho}+\underbrace{11}_{\text{orientations}}.
+$$</p>
+<p>The count is $4N$ and the split is $4+1+(4N-5)$, so eleven orientations for $N=4$. The orientation parameters are of two kinds and a reader who counts only one will get eight.</p>
+<p>The embedding contributes $4N-8$ and the instanton's own rotations three. The instanton sits in an $\mathrm{SU}(2)$ subgroup, and the space of such embeddings is the coset $\mathrm{SU}(4)/(\mathrm{SU}(2)\times\mathrm{SU}(2)\times\mathrm{U}(1))$ of dimension $15-3-3-1=8$; the $\mathrm{SU}(2)$ instanton also carries its own three rotational parameters, which the embedding does not. <strong>So $8+3=11=4N-5$</strong>, and the sum is the orientation count.</p>
+<p>A reader who computes the coset and stops reports eight, and the missing three are the internal rotations of the solution rather than of its embedding. The moduli space is a hyperkähler quotient of dimension $4N$, and the split above is its standard reading; the corpus quotes it and does not re-derive it.</p>
+<p>What the moduli are for. They are the integration variables of the one-instanton measure, and the scale $\rho$ is the one that runs: the quantum theory's instanton density is $\int d\rho/\rho^{5}$ times the running coupling at $1/\rho$, so the moduli are where the renormalisation group enters the topological sector.</p>
+<p>The scale $\rho$ and the phase's window. A large instanton probes small momenta and a small one probes large; so the integral over $\rho$ spans the phase's window and is cut off at both ends — below by $M_{\mathrm{VR}}$, where the group changes, and above by $\Lambda$, where the truncation ends. The corpus does not evaluate that integral, and the article says so rather than quoting a number.</p>
+<h2 id="the-angle-that-rotates-away">The Angle That Rotates Away</h2>
+<p>The mechanism, in three steps.</p>
+<p>The angle enters only as a total derivative, $\theta_{4}\operatorname{tr}(F\wedge F)=\theta_{4}\,\mathrm{d}\,\mathrm{CS}(A)$, so it changes no equation of motion. Its only effect is a weight $e^{in\theta_{4}}$ per winding sector, i.e. a relative phase between the $|n\rangle$.</p>
+<p>A chiral rotation of the eight Weyl fields shifts it. Under $\xi_{f}\to e^{i\alpha\gamma_{5}}\xi_{f}$ the measure shifts by the anomaly, $\theta_{4}\to\theta_{4}-2\alpha\,c_{4}$ with $c_{4}$ the anomaly coefficient, and the action is invariant under the rotation because every fermion is massless — there is no $\bar\xi\xi$ to break it.</p>
+<p>So the angle can be set to zero by choosing $\alpha$, and it carries no physics. The statement is exact above $M_{\mathrm{VR}}$ and it fails below, where the fermions acquire masses and the rotation is no longer a symmetry.</p>
+<p>This is the corner's "removable angle" and its content is a scope statement. A reader who expects a strong-$CP$ problem of the ordinary kind will not find one here: the phase is above $M_{\mathrm{VR}}$, the fermions are massless, and the angle is a gauge choice. The problem returns below $M_{\mathrm{VR}}$, and the corpus's silence on it there is a silence about the broken phase.</p>
+<p><strong>The objection.</strong> <em>If $\theta_{4}$ is removable, why does the census count it?</em> Because the census counts rows and $\theta_{4}$ is a row's coefficient — the term is admitted by the group and by dimension, and its removability is a statement about the <em>phase</em> and not about the ledger. A coefficient that can be rotated away is still a coefficient, and the census's job is to list it.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>$8\pi^{2}/g_{4}^{2}=2\pi/\alpha_{4}$ with $\alpha_{4}=g_{4}^{2}/4\pi$, so the exponential is $e^{-2\pi/\alpha_{4}}$.</li>
+<li>$2\pi/0.058=108.3$ and $2\pi/0.0135=466$; $e^{-108.3}=9.0\times10^{-48}$ and $e^{-466}=3.7\times10^{-203}$.</li>
+<li>$(2\pi/\alpha_{4})^{8}$ is $1.9\times10^{16}$ at $M_X$ and $2.2\times10^{21}$ at $M_{P}$, so the prefactor spans five orders of magnitude.</li>
+<li>$\tfrac14(F\mp\tilde F)^{2}\ge0$ gives $S_{E}\ge(8\pi^{2}/g^{2})|n|$, saturated by (anti-)self-dual fields.</li>
+<li>$\pi_{3}(\mathrm{SU}(4))=\mathbb{Z}$, so $n\in\mathbb{Z}$ and the bound is a bound in each sector.</li>
+<li>$4N=16$ for $N=4$, split $4+1+11$.</li>
+<li>$\theta_{4}$ enters only through $\mathrm{d}\,\mathrm{CS}$, so it changes no equation of motion.</li>
+<li>The chiral rotation is a symmetry because every fermion is massless, so $\theta_{4}$ is removable above $M_{\mathrm{VR}}$.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The large-coupling action is the phase's action in Euclidean signature, restricted to a winding sector, with $S_{E}\ge(2\pi/\alpha_{4})|n|$ and equality on self-dual fields.</p>
+<p>The weight is $e^{-2\pi/\alpha_{4}}$ and it is only the exponential: the one-instanton measure carries $(2\pi/\alpha_{4})^{2N}=(2\pi/\alpha_{4})^{8}$, which lifts the exponential by sixteen orders of magnitude at $M_X$ and twenty-one at $M_{P}$: the contributions are $1.7\times10^{-31}$ and $8.3\times10^{-182}$. The corner's range is the exponential's range and should be labelled so.</p>
+<p>The moduli number sixteen, four translations, one scale and eleven orientations, and the scale is where the renormalisation group enters. The angle rotates away because the fermions are massless, and that is a statement about the phase and not about the ledger.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$S_{E}$</td>
+<td>the Euclidean action; $\ge(8\pi^{2}/g_{4}^{2})|n|$</td>
+</tr>
+<tr>
+<td>$n$</td>
+<td>the winding number, $\int\operatorname{tr}(F\wedge F)/16\pi^{2}\in\mathbb{Z}$</td>
+</tr>
+<tr>
+<td>$e^{-2\pi/\alpha_{4}}$</td>
+<td>the weight; $9.0\times10^{-48}$ and $3.7\times10^{-203}$</td>
+</tr>
+<tr>
+<td>$(2\pi/\alpha_{4})^{2N}$</td>
+<td>the one-instanton prefactor; power eight for $\mathrm{SU}(4)$</td>
+</tr>
+<tr>
+<td>$4N=16$</td>
+<td>the moduli: $4+1+11$</td>
+</tr>
+<tr>
+<td>$\theta_{4}$</td>
+<td>the vacuum angle, a coefficient of a total derivative, removable here</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-large-coupling-corner-above-m-c-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-two-hundred-and-two.html">The Large-Coupling Corner Above $M_{\mathrm{VR}}$</a>. The corner and its three ingredients.</li>
+<li><a href="the-self-dual-field-equations-above-m-c-the-bpst-transcription-and-the-sixteen-collective-coordinates.html">The Self-Dual Field Equations Above $M_{\mathrm{VR}}$</a>. The configuration that saturates the bound.</li>
+<li><a href="the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html">The Dilute Instanton Gas Above $M_{\mathrm{VR}}$</a>. What the sector offers a fluid.</li>
+<li><a href="the-su4-instanton-a-matrix-transcription-outside-the-algebra.html">The $\mathrm{SU}(4)$ Instanton</a>. The matrix transcription and the norm's obstruction.</li>
+<li><a href="the-primordial-coupling.html">The Primordial Coupling</a>. $\alpha_{4}$ at the two ends of the weight's span.</li>
+<li><a href="instantons-and-solitons-in-biquaternionic-form.html">Instantons and Solitons in Biquaternionic Form</a>. The corpus's wider treatment.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

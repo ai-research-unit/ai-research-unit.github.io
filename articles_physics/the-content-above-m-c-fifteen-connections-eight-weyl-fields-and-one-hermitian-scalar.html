@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Content Above $M_{\mathrm{VR}}$: Fifteen Connections, Eight Weyl Fields and One Hermitian Scalar — Biquaternion Universe</title>
+  <meta name="description" content="The question. The census counts structures. Before it can, there must be fields to build them from. This article states the content, counts its degrees of…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-content-above-math0-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar"><strong>The Content Above $M_{\mathrm{VR}}$: Fifteen Connections, Eight Weyl Fields and One Hermitian Scalar</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> <a href="the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html">The census</a> counts structures. Before it can, there must be fields to build them from. This article states the content, counts its degrees of freedom, and says which masses the content permits.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\underbrace{30}_{15\ \text{connections}}+\underbrace{64}_{8\ \text{Weyl fields}\times4\ \text{colours}}+\underbrace{16}_{4\times4\text{ Hermitian}}=110\ \text{real degrees of freedom}.\;}
+$$</p>
+<p><strong>The counting convention, stated once.</strong> The quartet index is a colour index and is counted here. A Weyl field in the $\mathbf4$ carries two complex components, and the $\mathbf4$ multiplies both the components and the helicities: two states in each of four colours, eight states per Weyl field, $8\times8=64$ for the eight — the same number a reader gets by counting four Dirac fields at four states each in four colours. The connections are counted the same way, fifteen generators at two polarisations, and the scalar once, sixteen real components. A count that gives sixteen for the fermions has read the quartet as a label and not as a multiplicity. The beta function does not care, because $T_RN_f$ already carries the quartet; the thermal weight does, and $g_*=102$ is the count that keeps it.</p>
+<p>Three fields and no fourth. One connection in the adjoint of $\mathrm{SU}(4)$, eight Weyl fields in $\mathbf4\oplus\bar{\mathbf4}$, and one Hermitian $4\times4$ matrix. There is no second scalar, no second connection and no family index, and each absence is a declaration the census inherits.</p>
+<h2 id="the-connection">The Connection</h2>
+<p>Fifteen real vector fields, all massless, all in one multiplet.</p>
+<p>$$
+A_{\imath}=A_{a,\imath}t_{a},\qquad a=1,\dots,15,\qquad [t_{a},t_{b}]=if_{abc}t_{c}.
+$$</p>
+<p>Fifteen and not sixteen: the adjoint of $\mathrm{SU}(4)$ is $\mathbf{15}$, because the group has rank three and $4^{2}-1=15$. <strong>The generators are Hermitian and traceless</strong>, and their normalisation is $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$, which is the convention every trace in this category uses.</p>
+<p>The connection is one field and not fifteen forces. A local symmetry has one coupling per simple factor; $\mathrm{SU}(4)$ has one factor, so <strong>one $g_{4}$ multiplies all fifteen.</strong> The fifteen directions differ by what they act on and not by what they cost.</p>
+<p>Masslessness is forced here, unlike the fermions. The term $m^{2}\operatorname{tr}\sum_{\imath}\varepsilon_{\imath}A_{\imath} A_{\imath}$ is a Lorentz scalar of dimension two, and it is not invariant under the local transformation: with $A_{\imath}\to UA_{\imath}U^{\dagger}+(i/g_{4})U\partial_{\imath}U^{\dagger}$ the shift contributes a piece linear in $A$ that no quadratic term can cancel. So the vector mass is forbidden by local invariance and not declined by the author, and <a href="the-force-content-of-the-primordial-model-one-connection-a-nine-dimensional-kernel-and-rank-five.html">the force content</a> draws the consequence: the fifteen stay massless until a condensate supplies a direction and the gauge is fixed.</p>
+<p>Two degrees of freedom each. A massless vector in four dimensions carries two polarisations, so the connection contributes $15\times2=30$.</p>
+<h2 id="the-eight-weyl-fields">The Eight Weyl Fields</h2>
+<p>One quartet and its conjugate.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>representation</th>
+<th>Weyl fields</th>
+<th>states</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbf4$</td>
+<td>$4$</td>
+<td>$8$</td>
+</tr>
+<tr>
+<td>$\bar{\mathbf4}$</td>
+<td>$4$</td>
+<td>$8$</td>
+</tr>
+<tr>
+<td>total</td>
+<td>$\mathbf{8}$</td>
+<td>$\mathbf{16}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>One field per cell and no degeneracy. The four cells are the whole list, and the pair is what makes a Dirac mass possible at all; a model with a second label would need the label to be a commutant of the gauge action, and <a href="the-scalars-two-indices-and-the-count-sixteen.html">the count article</a> shows that a simple algebra leaves only the identity. <strong>No generator sees anything but the quartet.</strong></p>
+<p>Eight Weyl fields carry sixteen states. Each Weyl field has two helicities, and the pair $\mathbf4\oplus\bar{\mathbf4}$ is what makes a Dirac mass possible at all: a mass needs a left-handed and a right-handed field of the same charge, and the content supplies them. So the absent fermion mass is a choice and not a prohibition, which is the one place this phase differs in kind from the Standard Model's.</p>
+<p>The currents are vector currents and their ordinary divergence does not vanish.</p>
+<p>$$
+j_{\xi,a,\imath}=\sum_{f=1}^{8}\bar\xi_{f}\gamma_{\imath}t_{a}\xi_{f},
+\qquad
+\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}j_{\xi,a,\imath}\neq0,\qquad
+\sum_{\imath}\varepsilon_{\imath}D_{\imath}j_{\xi,a,\imath}=0 .
+$$</p>
+<p>No conserved charge exists in this phase, and the corpus's conserved charges are properties of the residual group below $M_{\mathrm{VR}}$.</p>
+<h2 id="the-scalar">The Scalar</h2>
+<p>One Hermitian $4\times4$ matrix, sixteen real components.</p>
+<p>$$
+\Xi=\Xi^{\dagger},\qquad \Xi=\Xi_{0}+\tfrac14\bigl(\operatorname{tr}\Xi\bigr)\mathbb 1,\qquad \operatorname{tr}\Xi_{0}=0 .
+$$</p>
+<p>Sixteen and not fifteen or twenty-five. A Hermitian $4\times4$ has $4^{2}=16$ real entries by the diagonal-real, off-diagonal-complex count; the group acts as $\Xi\to U\Xi U^{\dagger}$, which is the $\mathbf{15}\oplus\mathbf1$ of $\mathrm{SU}(4)$.</p>
+<p>The split into traceless and trace is the article's working tool. Fifteen components ride in the traceless part and one in the trace; <a href="the-canonical-basis-above-m-c-one-rescaling-three-costs-and-the-numbers-that-are-not-invariants.html">the canonical basis</a> shows the trace mode to be the one that rescales under a field redefinition, and every basis statement in the category is a statement about it.</p>
+<p>The scalar is not a doublet and the difference is a factor of eight. A doublet has four real components and two invariants at degree two; this matrix has sixteen and needs a partition count to enumerate its potential — $1,2,3,5$ monomials at degrees one to four, eleven in all. That eleven is the reason this phase's census is not shorter than the broken phase's.</p>
+<p>Sixteen degrees of freedom and no eaten ones. Above $M_{\mathrm{VR}}$ there is no condensate, so no Goldstone is absorbed and no scalar is subtracted; the sixteen are all physical, and the count $30+64+16=110$ is the count of propagating modes.</p>
+<h2 id="what-the-content-forbids-declines-and-permits">What the Content Forbids, Declines and Permits</h2>
+<p>Three verdicts, and they are not the same verdict.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>structure</th>
+<th>verdict</th>
+<th>reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>vector mass</td>
+<td>forbidden</td>
+<td>no invariant of dimension two in the adjoint</td>
+</tr>
+<tr>
+<td>fermion mass</td>
+<td>declined</td>
+<td>allowed by the group, omitted by the ledger</td>
+</tr>
+<tr>
+<td>scalar mass</td>
+<td>permitted, two of them</td>
+<td>$\operatorname{tr}\Xi^{2}$ and $(\operatorname{tr}\Xi)^{2}$</td>
+</tr>
+<tr>
+<td>gravity</td>
+<td>absent</td>
+<td>no slot in the connection</td>
+</tr>
+</tbody>
+</table></div>
+<p>The vector mass's prohibition is a theorem and the fermion mass's absence is a choice. A reader who treats them alike will think the model forbids $\bar\xi\xi$; it does not, and <a href="the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html">the Yukawa sector</a> says what that costs. The corpus omits the bare mass because the ledger carries one source of fermion mass and not two.</p>
+<p>The scalar's two masses are the only dimensionful constants in the phase. Combined with $g_{4}$ they give one scale and one ratio, and <strong>no vacuum expectation value appears</strong> — $v$ is what the restructuring creates, and above $M_{\mathrm{VR}}$ the potential's minimum is the symmetric point $\Xi=0$.</p>
+<h2 id="the-ledger">The Ledger</h2>
+<p>Every number in the category is downstream of this table.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th>count</th>
+<th>where it enters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>connections</td>
+<td>$15$</td>
+<td>the $AAA$ and $AAAA$ vertices; the $80$ brackets</td>
+</tr>
+<tr>
+<td>Weyl fields</td>
+<td>$16$</td>
+<td>the $\bar\xi A\xi$ block; the Yukawa matrix</td>
+</tr>
+<tr>
+<td>scalar components</td>
+<td>$16$</td>
+<td>the eleven potential monomials; the $\mathbf{15}\oplus\mathbf1$</td>
+</tr>
+<tr>
+<td>degrees of freedom</td>
+<td>$110$</td>
+<td>the loop count and the thermal count</td>
+</tr>
+<tr>
+<td>couplings</td>
+<td>$1$</td>
+<td>$g_{4}$, in rows $1$, $2$, $3$</td>
+</tr>
+<tr>
+<td>dimensionful constants</td>
+<td>$2$</td>
+<td>$\mu_{\Xi}$, $\mu_{s}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The content is small and the census is not. Three fields, one coupling, two masses — and nineteen structures, because a $4\times4$ matrix admits eleven monomials where a doublet admits two. The content's size and the census's size are different questions.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The adjoint. $4^{2}-1=15$.</li>
+<li>The fermions. $\mathbf4\oplus\bar{\mathbf4}$: $4+4=8$ Weyl fields, each with two helicities in the quartet's four colours, hence $64$ states.</li>
+<li>The scalar. $4^{2}=16$ real entries; $\mathbf{15}\oplus\mathbf1$ under $\mathrm{SU}(4)$.</li>
+<li>The degrees of freedom. $30+64+16=110$.</li>
+<li>The generator normalisation. $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$.</li>
+<li>The mass verdicts. Vector forbidden, fermion declined, scalar permitted twice.</li>
+<li>The minimum. $\Xi=0$ above $M_{\mathrm{VR}}$; the condensate is the restructuring's.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>Fifteen connections, eight Weyl fields and one Hermitian $4\times4$ scalar: three fields and one hundred and ten real degrees of freedom. One coupling multiplies the fifteen, and there is no index beyond the quartet.</p>
+<p>The three mass verdicts differ and must not be merged. The vector mass is forbidden by invariance; the fermion mass is allowed and declined; the scalar mass is permitted twice, and those two are the phase's only dimensionful constants.</p>
+<p>The scalar's sixteen components are why the census is not small. A doublet admits two invariants at degree two and this matrix admits eleven monomials at degree four or below, and that eleven is the whole difference from a Standard Model count.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A_{a,\imath}$</td>
+<td>the fifteen connection fields, $a=1,\dots,15$</td>
+</tr>
+<tr>
+<td>$t_{a}$</td>
+<td>the fifteen Hermitian traceless generators, $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$</td>
+</tr>
+<tr>
+<td>$\xi_{\alpha}$</td>
+<td>the eight Weyl fields, $\alpha\in\{t,r,g,b\}$ and its conjugate</td>
+</tr>
+<tr>
+<td>$\Xi$</td>
+<td>the Hermitian $4\times4$ scalar, sixteen real components</td>
+</tr>
+<tr>
+<td>$\Xi_{0}$</td>
+<td>its traceless part</td>
+</tr>
+<tr>
+<td>$g_{4}$</td>
+<td>the one coupling</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html">The Census Above $M_{\mathrm{VR}}$</a>. The nineteen structures this content admits.</li>
+<li><a href="the-eight-weyl-fields-above-m-c.html">The Eight Weyl Fields Above $M_{\mathrm{VR}}$</a>. Why they are massless and what the choice costs.</li>
+<li><a href="the-scalars-two-indices-and-the-count-sixteen.html">The Scalars and the Count Sixteen</a>. The index structure of the matrix.</li>
+<li><a href="the-force-content-of-the-primordial-model-one-connection-a-nine-dimensional-kernel-and-rank-five.html">The Force Content of the Primordial Model</a>. What one connection means.</li>
+<li><a href="the-canonical-basis-above-m-c-one-rescaling-three-costs-and-the-numbers-that-are-not-invariants.html">The Canonical Basis Above $M_{\mathrm{VR}}$</a>. The trace mode and the basis.</li>
+<li><a href="the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html">The Coefficients Above $M_{\mathrm{VR}}$</a>. The fifteen constants the content carries.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

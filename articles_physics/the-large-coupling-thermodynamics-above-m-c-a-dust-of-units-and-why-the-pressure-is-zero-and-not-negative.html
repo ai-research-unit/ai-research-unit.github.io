@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Large-Coupling Thermodynamics Above $M_{\mathrm{VR}}$: A Dust of Units, and Why the Pressure Is Zero and Not Negative — Biquaternion Universe</title>
+  <meta name="description" content="The question. The dilute instanton gas has an energy and a vanishing trace. What pressure does that gas exert, why is the answer not the a vacuum-energy…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-large-coupling-thermodynamics-above-math0-a-dust-of-units-and-why-the-pressure-is-zero-and-not-negative"><strong>The Large-Coupling Thermodynamics Above $M_{\mathrm{VR}}$: A Dust of Units, and Why the Pressure Is Zero and Not Negative</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-large-coupling-thermodynamics-above-m-c-a-dust-of-units-and-why-the-pressure-is-zero-and-not-negative_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> <a href="the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html">The dilute instanton gas</a> has an energy and a vanishing trace. What pressure does that gas exert, why is the answer not the $-1$ a vacuum-energy reading would give, and what would be needed for a pressure at all?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;T^{\mu\nu}_{\text{one unit}}=0\ \text{identically for a self-dual field};\qquad \varepsilon&gt;0,\quad p=0,\quad w=0;\qquad p\neq-\varepsilon\ \text{because } \theta_{4}\ \text{rotates away}.\;}
+$$</p>
+<p>Two statements and a warning. <strong>A self-dual configuration's stress vanishes pointwise</strong>, so its energy is not the integral of a $T^{00}$: it is the integral of a topological density times $1/g_{4}^{2}$, fixed by the unit count and independent of the box. <strong>That independence is the pressure's vanishing</strong>, $p=-\partial E/\partial V|_{N}=0$, while the energy density is $E/V$ — a dust, $w=0$, and not a cosmological constant.</p>
+<p><strong>The article's thesis.</strong> The difference between $w=0$ and $w=-1$ is the difference between a gas of extended objects and a vacuum energy, and the corpus can tell them apart because it knows what the energy is: $e^{-2\pi/\alpha_{4}}$ counts units and not the vacuum's zero-point sum, which the ledger refuses. A reader who assumes the latter will get the sign of the pressure wrong and the magnitude by $10^{31}$.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, $\pi_{3}(\mathrm{SU}(4))=\mathbb{Z}$, diluteness $(2\pi/\alpha_{4})^{8}e^{-2\pi/\alpha_{4}}=1.7\times10^{-31}$ at $M_X$. No condensate, no confined phase, and no bath.</p>
+<p><strong>Position.</strong> Seventh article above VR: <a href="the-large-coupling-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html">the large-coupling action</a> gives the weight, <a href="the-self-dual-field-equations-above-m-c-the-bpst-transcription-and-the-sixteen-collective-coordinates.html">the self-dual equations</a> give the configuration, <a href="the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html">the gas</a> gives the fluid, and this one reads the state.</p>
+<h2 id="the-stress-of-one-unit">The Stress of One Unit</h2>
+<p>Self-duality makes the stress vanish, and the energy is elsewhere.</p>
+<p>$$
+F=\pm\tilde F\ \Longrightarrow\ T^{\mu\nu}=2\operatorname{tr}\bigl(F^{\mu\alpha}F^{\nu}{}_{\alpha}-\tfrac14\eta^{\mu\nu}F^{2}\bigr)=0\ \text{pointwise},
+\qquad
+E=\frac{1}{g_{4}^{2}}\int\!\mathrm{d}^{3}x\,\operatorname{tr}\bigl(F\wedge\star F\bigr)
+$$</p>
+<p><strong>with $\vec B=\pm\vec E$.</strong> The two statements are not in conflict, because the energy is the topological charge's and not the stress's. $T^{00}$ vanishes with the rest of the stress; what is positive is $E$, the integral of $\operatorname{tr}(F\wedge\star F)$, which is $8\pi^{2}/g_{4}^{2}=2\pi/\alpha_{4}$ per unit and does not depend on the box.</p>
+<p>So the pressure is zero and the energy is positive. A gas of such units at density $n$ has $\varepsilon=n\cdot 2\pi/\alpha_{4}$ and $p=0$: <strong>a dust</strong>.</p>
+<p>The trace vanishes for the ordinary reason too, which is why the two articles agree: a conformal field's stress has zero trace, and a (anti-)self-dual one has a zero stress.</p>
+<h2 id="why-not-math26">Why Not $w=-1$</h2>
+<p>A vacuum energy has a stress proportional to the metric; this does not.</p>
+<p>$$
+T^{\mu\nu}_{\text{vac}}=-\varepsilon_{\mathrm{vac}}\,\eta^{\mu\nu}\ (w=-1)\qquad\text{against}\qquad T^{\mu\nu}_{\text{unit}}=0\ (w=0).
+$$</p>
+<p>The two differ in the pressure's sign and in the pressure's existence. A $\theta$-vacuum would give the first, and this phase has no $\theta$ dependence at all: $\theta_{4}$ is a total derivative by the census and removable again by a chiral rotation of the sixteen massless Weyl fields. So the sector's energy cannot be the $\theta$-dependent vacuum energy, and its equation of state cannot be $-1$.</p>
+<p>The magnitude settles it independently. $\varepsilon_{\mathrm{vac}}$ would be the zero-point sum, which the ledger refuses; the gas's energy is $n\cdot2\pi/\alpha_{4}$ with $n$ carrying the diluteness $1.7\times10^{-31}$, so the two differ by the reciprocal of the diluteness and not by a factor of order one.</p>
+<h2 id="their-solutions">Their Solutions</h2>
+<p>Three states, and only the first is a state at all.</p>
+<p><strong>The dilute gas.</strong> $\varepsilon=n\,2\pi/\alpha_{4}$, $p=0$, $w=0$, and no temperature: a dust has a stress and no state, so the closure's first datum is missing and the other two are vacuous.</p>
+<p><strong>A single unit.</strong> The same with $n=1/V$: the energy is a boundary term and the pressure is zero, and the configuration is not in equilibrium with anything because there is nothing to equilibrate with.</p>
+<p>A hypothetical gas with a box-dependent measure. If the moduli measure depended on the volume, $p=-\partial E/\partial V$ would be non-zero and would be computable only with the running at $1/\rho$ — the loop quantity this corner refuses. That is the honest statement of what the pressure would cost: not a sign, but an apparatus the category does not have.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>$T^{\mu\nu}=0$ pointwise for $F=\pm\tilde F$, so $p=-\partial E/\partial V\vert_{N}=0$; the energy is the topological charge's and is not $\int T^{00}$.</li>
+<li>$\varepsilon_{\text{unit}}=8\pi^{2}/g_{4}^{2}=2\pi/\alpha_{4}$.</li>
+<li>$w=p/\varepsilon=0$ against a vacuum's $w=-1$.</li>
+<li>$\theta_{4}$ is a total derivative and is removable by a chiral rotation, so no $\theta$-dependent energy exists.</li>
+<li>The diluteness parameter is $1.7\times10^{-31}$ at $M_X$, so $n$ is exponentially small.</li>
+<li>$p=-\partial E/\partial V$ needs the measure's volume dependence, hence the running.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The sector's gas is a dust: energy without pressure. Its units have vanishing stress and topological energy, so $w=0$; the vacuum-energy reading, $w=-1$, is excluded twice — by the stress's structure and by the absence of any $\theta$ dependence.</p>
+<p>A pressure would require the moduli measure's volume dependence, which requires the running at $1/\rho$, which is the loop cut's. The corner states the leading order and stops, and the stopping point is a computation and not an opinion.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$T^{\mu\nu}_{\text{unit}}$</td>
+<td>the stress of one (anti-)self-dual unit, identically zero</td>
+</tr>
+<tr>
+<td>$2\pi/\alpha_{4}$</td>
+<td>the energy per unit, $8\pi^{2}/g_{4}^{2}$</td>
+</tr>
+<tr>
+<td>$w=0$</td>
+<td>the equation-of-state parameter of a dust</td>
+</tr>
+<tr>
+<td>$n$</td>
+<td>the number density, exponentially small</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-large-coupling-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html">The Large-Coupling Action Above $M_{\mathrm{VR}}$</a>. The weight this gas counts.</li>
+<li><a href="the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html">The Dilute Instanton Gas Above $M_{\mathrm{VR}}$</a>. The fluid reading of the same sentence.</li>
+<li><a href="the-primordial-vacuum-zero-classical-trace-zero-stress-and-a-purely-quantum-source.html">The Primordial Vacuum</a>. Why the vacuum's stress is not this gas's.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

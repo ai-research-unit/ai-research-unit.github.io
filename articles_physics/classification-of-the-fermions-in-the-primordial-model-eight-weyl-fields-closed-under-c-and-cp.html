@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Classification of the Fermions in the Primordial Model: Eight Weyl Fields, Four Dirac Fermions, Closed Under $C$ and $CP$ — Biquaternion Universe</title>
+  <meta name="description" content="The question. The bosons fill the cells of the grid. Do the fermions fill them too, how many are there, and what happens to a fermion under charge…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="classification-of-the-fermions-in-the-primordial-model-eight-weyl-fields-four-dirac-fermions-closed-under-math0-and-math1"><strong>Classification of the Fermions in the Primordial Model: Eight Weyl Fields, Four Dirac Fermions, Closed Under $C$ and $CP$</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/classification-of-the-fermions-in-the-primordial-model-eight-weyl-fields-closed-under-c-and-cp_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The bosons fill the cells of the grid. Do the fermions fill them too, how many are there, and what happens to a fermion under charge conjugation?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\underbrace{\mathbf4}_{\text{quartet}}+\underbrace{\bar{\mathbf4}}_{\text{antiquartet}}=8\ \text{Weyl fields}=4\ \text{Dirac fermions},
+\qquad
+C:\ \mathbf4\longmapsto\bar{\mathbf4},
+$$</p>
+<p>eight fields, sixteen states, closed under $C$ and, since $P$ maps the list to itself, under $CP$. There is one index, the quartet index, and one local group; the eight are its fermion content.</p>
+<p>Why the count adds two fours and does not multiply squares. A fermion is one vector in one representation, so the count is $4$ on one side and $\bar4$ on the other, and the pair is one Dirac field. The arithmetic is $4+4=8$ fields and $8/2=4$ particles.</p>
+<p><strong>What this article is.</strong> The fermion side of the classification and its conjugation: the count, the $B-L$ assignment read off the grid, the anomaly cancellation as a count, and the conjugation as a permutation of the field set.</p>
+<p>What this article is not. It is not a flavour article and it says nothing about why there are three generations. Nor does it assign electric charge: $Q$ is not a generator of $\mathfrak{su}(4)$, and §<em>The Charge the Model Does Not Carry</em> says so explicitly.</p>
+<h2 id="the-count-is-a-sum-of-two-fours-not-a-sum-of-squares">The Count Is a Sum of Two Fours, Not a Sum of Squares</h2>
+<p>The fermions are a pair of conjugate multiplets, and the pair is one Dirac field.</p>
+<p>$$
+\underbrace{4}_{\mathbf4}+\underbrace{4}_{\bar{\mathbf4}}=8\ \text{Weyl fields},
+\qquad
+8\ \text{fields}\ \longmapsto\ 4\ \text{Dirac fermions}.
+$$</p>
+<p>The sum of squares is the wrong operation and it is worth naming why. $4^{2}+4^{2}=32$ counts the components of a tensor product of the two spaces, which is the count of a boson's adjoint content. A fermion is not a bilinear of the frame; it is a vector in one representation, and the representation is fixed once the quartet index is fixed. The sum is the count of vectors; the sum of squares is the count of operators.</p>
+<h2 id="the-fermions-on-the-same-grid">The Fermions, on the Same Grid</h2>
+<p>Four per chirality, and they sit on the quartet's four labels. A $\xi_\alpha$ and a $\bar\xi_\alpha$ on the same label are a particle and its antiparticle — together, one Dirac fermion.</p>
+<p>The quartet $\mathbf4$: the four labels.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>cell</th>
+<th>$B-L$</th>
+<th>$Q$ in this model</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>lepton</td>
+<td>$t$</td>
+<td>$-1$</td>
+<td>not a generator</td>
+</tr>
+<tr>
+<td>quark $r$</td>
+<td>$r$</td>
+<td>$+\tfrac13$</td>
+<td>not a generator</td>
+</tr>
+<tr>
+<td>quark $g$</td>
+<td>$g$</td>
+<td>$+\tfrac13$</td>
+<td>not a generator</td>
+</tr>
+<tr>
+<td>quark $b$</td>
+<td>$b$</td>
+<td>$+\tfrac13$</td>
+<td>not a generator</td>
+</tr>
+</tbody>
+</table></div>
+<p>The antiquartet $\bar{\mathbf4}$: the same, with every $B-L$ reversed.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>cell</th>
+<th>$B-L$</th>
+<th>$Q$ in this model</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>antilepton</td>
+<td>$t$</td>
+<td>$+1$</td>
+<td>not a generator</td>
+</tr>
+<tr>
+<td>antiquark $r$</td>
+<td>$r$</td>
+<td>$-\tfrac13$</td>
+<td>not a generator</td>
+</tr>
+<tr>
+<td>antiquark $g$</td>
+<td>$g$</td>
+<td>$-\tfrac13$</td>
+<td>not a generator</td>
+</tr>
+<tr>
+<td>antiquark $b$</td>
+<td>$b$</td>
+<td>$-\tfrac13$</td>
+<td>not a generator</td>
+</tr>
+</tbody>
+</table></div>
+<p>Three remarks about the pairing.</p>
+<ul>
+<li>The four labels are the whole index. There is no second label the group does not see, so nothing in the algebra can split a cell; the cell carries one $B-L$ and one field per chirality.</li>
+<li>A massive fermion needs both halves. $\mathbf4$ and $\bar{\mathbf4}$ are one Dirac field read twice; the lepton is the pair, not either row alone. So a count of fields is eight and a count of particles is four.</li>
+<li>Three generations multiply the table by three: twenty-four Weyl fields and twelve Dirac fermions. The number of generations is not fixed by the grid.</li>
+</ul>
+<h2 id="the-charge-the-model-does-not-carry">The Charge the Model Does Not Carry</h2>
+<p>One statement, made once, because the model's tables cannot carry it.</p>
+<p>The model fixes $B-L$ and it does not fix $Q$. $B-L$ is a generator of the algebra, so every entry of the quartet has a definite value of it. $Q$ is not a generator of $\mathrm{SU}(4)$: the algebra is simple, so the only matrices commuting with it are the multiples of the identity, and no combination of the fifteen is the electric charge of a fermion.</p>
+<p><strong>Why the distinction is worth a section.</strong> A table of $Q$ values in an $\mathrm{SU}(4)$-only article would be a table of charges that this model does not carry. The honest column is the one above, and its fourth entry reads "not a generator". The familiar charges come back only when a second factor is added; that is another article's subject, and it is not used in this article's tables.</p>
+<h2 id="the-conjugate-grid">The Conjugate Grid</h2>
+<h3 id="the-operation">The Operation</h3>
+<p>Charge conjugation reverses the quartet.</p>
+<p>$$
+C:\ \mathbf4\longmapsto\bar{\mathbf4},\qquad
+C^{2}=\mathbb 1 .
+$$</p>
+<p>On the algebra it sends a generator to the corresponding generator of the conjugate group, which is the same fifteen read oppositely, and the boson articles already use it: the antiparticle of a boson is the same array with the opposite $i$. For the fermions the statement is shorter: $C$ acts on the representation label and it is a permutation of the eight fields, because for every $\mathbf4$ the list contains a $\bar{\mathbf4}$.</p>
+<p>A chiral content would fail here, and the contrast is the point. Content of the form $\mathbf4\oplus\bar{\mathbf4}$ is vector-like: it is closed under $C$ and under $CP$, and the reason is a count, four against four.</p>
+<h3 id="the-antiparticle-math64">The Antiparticle $B-L$</h3>
+<p>Reversal of the quartet reverses the eigenvalue.</p>
+<p>$$
+B-L\bigl(\bar{\mathbf4}\bigr)=-\bigl(B-L\bigr)(\mathbf4):\qquad
+(-1,\,\tfrac13,\,\tfrac13,\,\tfrac13)\longmapsto(+1,\,-\tfrac13,\,-\tfrac13,\,-\tfrac13).
+$$</p>
+<p>The trace of the conjugate is minus the trace of the original, and both vanish: $(-1+\tfrac13+\tfrac13+\tfrac13)=0$ and its negative. So conjugation preserves the tracelessness of the algebra and reverses the charge of every state — which is what "antiparticle" means, stated as a statement about a diagonal.</p>
+<h3 id="the-count">The Count</h3>
+<p>Eight fields, sixteen states, and no missing multiplet.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>what</th>
+<th>count</th>
+<th>why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Weyl fields per generation</td>
+<td>$8$</td>
+<td>$4+\bar4$</td>
+</tr>
+<tr>
+<td>Dirac fermions per generation</td>
+<td>$4$</td>
+<td>one per label</td>
+</tr>
+<tr>
+<td>states per generation</td>
+<td>$16$</td>
+<td>each Weyl field has two helicities</td>
+</tr>
+<tr>
+<td>fields with $B-L=-1$</td>
+<td>$1$</td>
+<td>the lepton</td>
+</tr>
+<tr>
+<td>fields with $B-L=+1$</td>
+<td>$1$</td>
+<td>its conjugate</td>
+</tr>
+<tr>
+<td>fields with $B-L=+\tfrac13$</td>
+<td>$3$</td>
+<td>the three quarks</td>
+</tr>
+<tr>
+<td>fields with $B-L=-\tfrac13$</td>
+<td>$3$</td>
+<td>their conjugates</td>
+</tr>
+<tr>
+<td>the sum of $B-L$ over the eight</td>
+<td>$(-1)+(+1)+3(\tfrac13)+3(-\tfrac13)$</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The last row is the anomaly check in one line, and it is a count. The $\mathrm{SU}(4)^{3}$ anomaly coefficient is $+1$ on $\mathbf4$ and $-1$ on $\bar{\mathbf4}$, so</p>
+<p>$$
+(+1)+(-1)=0 .
+$$</p>
+<p>Vector-like content cancels by counting and needs no repair term. That is the structural gain of the SU(4)-only frame: the cancellation is visible in the field list and does not rest on a coincidence between different multiplets.</p>
+<h3 id="what-charge-conjugation-does-not-do">What Charge Conjugation Does Not Do</h3>
+<p>It does not add a field. The eight are closed, so $C$ permutes them; there is no second octet and no missing partner.</p>
+<p>It does not reverse the triplet label. The quartet and the antiquartet both carry the three cell labels, with opposite $B-L$. The representation of $\bar u$ is $\bar{\mathbf3}$, and its <em>label</em> is still one of the three. A reader who expects $C$ to exchange $r$ with $\bar r$ has conflated the label with the representation.</p>
+<p>It does not give the mass. $C$ is a symmetry of the content and not a mass term: a mass needs a scalar that converts $\mathbf4$ into $\bar{\mathbf4}$, which exists — the scalar $Ξ$ — and whose value is what the Yukawa sector reads. The Yukawa sector is <a href="the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html">The Yukawa Sector</a>, and it is downstream of this count.</p>
+<h2 id="the-checks">The Checks</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>claim</th>
+<th>check</th>
+<th>result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the content</td>
+<td>$4+\bar4$</td>
+<td>$8$</td>
+</tr>
+<tr>
+<td>Dirac fermions</td>
+<td>$8/2$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>states</td>
+<td>$2\times8$</td>
+<td>$16$</td>
+</tr>
+<tr>
+<td>the sum of $B-L$</td>
+<td>$(-1)+(1)+3(\tfrac13)+3(-\tfrac13)$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>the $\mathrm{SU}(4)^{3}$ anomaly</td>
+<td>$(+1)+(-1)$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$C$ as a permutation</td>
+<td>every $\mathbf4$ has a $\bar{\mathbf4}$</td>
+<td>$4$ of $4$</td>
+</tr>
+<tr>
+<td>$C^{2}$</td>
+<td>two reversals</td>
+<td>$\mathbb 1$</td>
+</tr>
+<tr>
+<td>the conjugate trace</td>
+<td>$-(-3+1+1+1)$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$CP$</td>
+<td>$C$ closed, $P$ a space operation</td>
+<td>closed</td>
+</tr>
+<tr>
+<td>the sum of squares, as a control</td>
+<td>$4^{2}+4^{2}$</td>
+<td>$32$, wrong operation</td>
+</tr>
+<tr>
+<td>$Q$ from the algebra alone</td>
+<td>any combination of the fifteen</td>
+<td>impossible: centre is trivial</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="distinctions-that-are-easy-to-lose">Distinctions That Are Easy to Lose</h2>
+<p>A label is not a representation. The three cell labels are the same on both sides of the conjugate pair; the representation is $\mathbf3$ on one side and $\bar{\mathbf3}$ on the other.</p>
+<p>$B-L$ is not $Q$. The model fixes the first, and the second is not in the algebra.</p>
+<p>Closed under $C$ is not the same as closed under $CP$. This model has both, because the content is vector-like; a chiral content would have only the second.</p>
+<h2 id="summary">Summary</h2>
+<p>Eight Weyl fields per generation, as a quartet and an antiquartet, four Dirac fermions. The sum of $B-L$ vanishes and the $\mathrm{SU}(4)^{3}$ anomaly cancels by counting: $(+1)+(-1)=0$.</p>
+<p>Charge conjugation is a permutation of the eight, not an enlargement of them, and $C^{2}=\mathbb 1$. The content is vector-like, so the model is closed under $C$ and under $CP$ — a chiral content would be closed under $CP$ only.</p>
+<p>The model fixes $B-L$ and does not carry $Q$ at all. Printing a charge table here would be printing numbers this model does not contain.</p>
+<p>Three generations multiply the table by three, and the grid does not fix the number.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbf4$, $\bar{\mathbf4}$</td>
+<td>the quartet and its conjugate</td>
+</tr>
+<tr>
+<td>$\alpha\in\{t,r,g,b\}$</td>
+<td>the quartet index</td>
+</tr>
+<tr>
+<td>$B-L$</td>
+<td>$\tfrac13\operatorname{diag}(-3,1,1,1)$ on $\mathbf4$, negated on $\bar{\mathbf4}$</td>
+</tr>
+<tr>
+<td>$C$</td>
+<td>charge conjugation, $\mathbf4\mapsto\bar{\mathbf4}$</td>
+</tr>
+<tr>
+<td>$Q$</td>
+<td>electric charge, not a generator of this model</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy.html">Classification of the Bosons</a>. The cell picture the fermion labels use.</li>
+<li><a href="the-primordial-model-four-lines-fifteen-generators-one-declaration.html">The Primordial Model</a>. The declaration, the group, and the fermion content stated as a principle.</li>
+<li><a href="the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html">The Yukawa Sector</a>. The masses of these states.</li>
+<li><a href="rank-five-from-three-the-weak-factors-as-a-condensate-index.html">Rank Five From Three</a>. Where $T_3$ comes from.</li>
+<li><a href="charge-quantisation-from-the-fourth-line-one-trace-one-third.html">Charge Quantisation from the Fourth Line</a>. Why the lepton line is minus the trace over the triplet index.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
