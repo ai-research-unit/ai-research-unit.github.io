@@ -1,4 +1,4 @@
-# __The Generating Functional and the Effective Action in Biquaternionic Form (simplified)__
+# __The Effective Action: The Legendre Transform, the 1PI Correlators and the Quantum Equation of Motion (simplified)__
 
 ----> <a href="../articles_physics/the-generating-functional-and-the-effective-action-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

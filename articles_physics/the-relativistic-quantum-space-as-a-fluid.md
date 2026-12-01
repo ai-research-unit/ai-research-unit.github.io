@@ -146,7 +146,7 @@ The domain restriction is not an approximation. Nothing in the reading is expand
 ### Not second quantization
 
 One element is not a field operator. The reading has no Fock space, no creation or annihilation operator, no vacuum, no Wick theorem and no S-matrix. The quantized
-field, with its grading, its GNS construction and its scattering theory, is *From the Field Equation to the Quantum Field* in *Biquaternion Universe
+field, with its grading, its GNS construction and its scattering theory, is *The Promotion* and the sections after it in *Biquaternion Universe
 Action*, whose ladder begins with [The Biquaternion Vacuum as a Minimal Idempotent](the-biquaternion-vacuum-as-a-minimal-idempotent.html), and no result of that
 section is used here.
 

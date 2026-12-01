@@ -1,15 +1,17 @@
-# __One Measurement, One Line (simplified)__
+# __One Number, One Line (simplified)__
 
 ----> <a href="../articles_physics/one-measurement-one-line-the-running-from-a-single-imported-coupling.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** One measured coupling plus $b_0$ fixes the coupling at every other scale in the phase, exactly within the truncation: $\frac{1}{g^{2}(\mu)}=\frac{1}{g^{2}(\mu_0)}+\frac{b_0}{8\pi^{2}}\ln\frac{\mu}{\mu_0}$ is a straight line in $1/g^{2}$, and a point and a slope fix it. For the primordial phase the slope is $0.14354$ and the line runs from $1.370$ at $M_X$ to $5.904$ at $M_P$, giving $g_4^{2}(M_P)=0.169$.
+**Claim.** One anchored value of the coupling plus $b_0$ fixes it at every other scale in the phase, exactly within the truncation: $\frac{1}{g^{2}(\mu)}=\frac{1}{g^{2}(\mu_0)}+\frac{b_0}{8\pi^{2}}\ln\frac{\mu}{\mu_0}$ is a straight line in $1/g^{2}$, and a point and a slope fix it. For the primordial phase the slope is $0.14354$ and the line runs from $1.370$ at $M_X$ to $5.904$ at $M_P$, giving $g_4^{2}(M_P)=0.169$.
 
 ## The Load-Bearing Ideas
 
 ### 1. The reciprocal is the linear variable
 
 $g$ solves a nonlinear equation; $1/g^{2}$ solves a linear one, with slope $b_0/8\pi^{2}$. Two consequences follow immediately: the *slope* is exact at one loop and no measurement enters it, and the *absolute* error in $1/g^{2}$ is conserved along the line.
+
+Here $\mu_0$ is the *reference* scale — where the line is anchored, a choice — and $g(\mu_0)$ is the coupling there. Neither is the bare coupling $g_0$, which is constant in $\mu$, scheme-dependent and never measured. The zero subscript means "reference", not "bare".
 
 ### 2. The corpus's line
 
@@ -21,9 +23,11 @@ $$
 
 At $10^{7}\ \mathrm{GeV}$, inside the phase, the same line gives $1/g^{2}=1.910$ and $g^{2}=0.524$ — smaller at the higher scale, as $b_0>0$ requires. Continued to $1\ \mathrm{TeV}$ it gives $1/g^{2}=0.587$ and $g^{2}=1.704$: correct arithmetic below the boundary, where the line has no referent. Read backwards it crosses zero at $17\ \mathrm{GeV}$.
 
-### 3. What one measurement buys
+### 3. What one imported number buys
 
 The whole line and therefore every ratio, because the intercept cancels in $g^{2}(\mu_1)/g^{2}(\mu_2)$. Not a second independent number: a second measurement either confirms $b_0$ or shows the content or the truncation is wrong. And not the truth of the line outside the phase, where the group is different.
+
+For the primordial phase the anchor is not itself a measurement: $g_4^{2}(M_X)=0.730$ is $\alpha_s(M_Z)=0.1179$ run up three decades and then matched to the primordial coupling by hypothesis. One number in that chain is data, and it is about QCD.
 
 ### 4. The error ledger
 
@@ -35,15 +39,15 @@ Not the distance: the logarithm is exact. The coefficient's truncation and the c
 
 ## Five-Sentence Summary
 
-1. $\mu\,dg/d\mu=-b_0g^{3}/16\pi^{2}$ integrates to a straight line in $1/g^{2}$ with slope $b_0/8\pi^{2}=0.14354$ and one measured intercept.
+1. $\mu\,dg/d\mu=-b_0g^{3}/16\pi^{2}$ integrates to a straight line in $1/g^{2}$ with slope $b_0/8\pi^{2}=0.14354$ and one anchored intercept.
 2. For the primordial phase the line runs from $1.370$ at $M_X$ to $5.904$ at $M_P$, so $g_4^{2}(M_P)=0.169$; at $10^{7}\ \mathrm{GeV}$ the line gives $g_4^{2}=0.524$, and at $1\ \mathrm{TeV}$ — below the boundary — $1.70$.
-3. The slope is computed and the height measured: one measurement gives every ratio on the line and no more.
+3. The slope is computed and the height imported: one number gives every ratio on the line and no more.
 4. The absolute error in $1/g^{2}$ is conserved, so the longest extrapolation is the most precise in relative terms — $0.23$ per cent at $M_P$ from one per cent at $M_X$.
 5. What limits the answer is the content and the truncation, not the decade count.
 
 ## One-Sentence Version
 
-A slope you compute and a height you measure: the line follows, all the way to the Planck scale.
+A slope you compute and a height you import: the line follows, all the way to the Planck scale.
 
 ## What This Simplification Omits
 

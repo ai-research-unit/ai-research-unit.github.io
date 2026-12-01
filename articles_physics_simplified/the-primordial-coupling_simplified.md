@@ -27,6 +27,16 @@ the same convention QCD's article uses, so $\tfrac{34}{3}$ can be set beside $11
 
 Three consequences of one number for the whole group: no ratio to fix — there is no $\alpha_1/\alpha_2$ to match and no unification condition to impose; the matching at $M_{\mathrm{VR}}$ is a set of equalities among derived couplings; no free parameter in the connection — a measurement of any one vertex or rate fixes it, and the corpus uses $K_L\to\mu e$ because it is the one channel predicted at tree level with no unknown matrix beyond the generation entries; and nothing for it to protect — $\rho=1$ at tree level is unaffected by $g_4$ and is a property of the scalar sector.
 
+**Where the two numbers come from.** The running solution needs a reference scale $\mu_0$ and a value $g_4(\mu_0)$, and neither is a measurement of the primordial force.
+
+*$\mu_0$ is a choice.* The corpus anchors at $\mu_0=M_X=2.33\times10^{5}\ \mathrm{GeV}$, the leptoquark scale, because that is where the model's own phenomenology lives: $M_X$ appears in $M_X^2=16g_4^2v_C^2$ and is bounded below by the $K_L\to\mu e$ rate. Any scale in the phase would do; $M_{\mathrm{VR}}$ would be the more natural anchor, and the difference is a fraction of a per cent.
+
+*$g_4(\mu_0)$ is QCD data run up and matched, not a measurement at $M_X$.* The chain is: measured $\alpha_s(M_Z)=0.1179$; Standard-Model running over $3.4$ decades with $b_0=7$; $\alpha_s(M_X)=0.0581$; then the matching hypothesis $g_4^2=4\pi\alpha_s(M_X)$, giving $0.730$. The middle step is one line — $1/\alpha_s(M_X)=1/0.1179+(7/2\pi)\ln(2.33\times10^{5}/91.19)=8.482+8.741=17.22$ — and $4\pi/17.22=0.730$. Only the first number is data.
+
+*A subscript that does not mean "bare".* $\mu_0$ means *reference*, not *bare*: $g_4(\mu_0)$ is a renormalised coupling at a chosen scale. The bare coupling $g_{4,0}$ is a different object — constant in $\mu$, scheme-dependent, never measured — and it does not appear here at all.
+
+**What that makes the article.** One number in the chain is data, and it is about QCD at the $Z$ mass. The group, the content, the matching and the scale are the model's assumptions; the arithmetic is exact at one loop but the premises are not established. A direct test would need a probe above $M_{\mathrm{VR}}\gtrsim250\ \mathrm{TeV}$, which no collider provides, so there is no second point on the line to check it against. The line is a model input carried forward, not an empirical result.
+
 ### 2. The coefficient: three terms, three counts
 
 $$
@@ -99,12 +109,12 @@ The pole is real arithmetic and not a physical object: it lies below $M_{\mathrm
 | statement | status |
 |---|---|
 | $g_4$ has one value for all fifteen generators | structural, from the single covariant derivative |
-| $g_4^2=4\pi\alpha_s(M_X)$ | imported, a matching to measured data |
+| $g_4^2=4\pi\alpha_s(M_X)$ | assumed: a matching hypothesis applied to an extrapolated value |
 | $b_0=\tfrac{34}{3}$ | computed, from the content and the group |
 | $\alpha_4(M_P)=0.0135$ | computed, one logarithm from the imported value |
 | the pole at $17\ \mathrm{GeV}$ | computed arithmetic, with no physical reading |
 
-Only one line is data. The claim is not that the primordial coupling is predicted; it is that, given the one imported number, everything else about the coupling above $M_{\mathrm{VR}}$ follows and nothing else is free — the difference between a coupling and a parameter.
+Only one number in the chain is data — $\alpha_s(M_Z)=0.1179$ — and it reaches the line through two steps that are not data. Of the rows above, one is assumed and three are computed. The claim is not that the primordial coupling is predicted; it is that, given the one imported number and the matching hypothesis, everything else about the coupling above $M_{\mathrm{VR}}$ follows and nothing else is free.
 
 ## What the Article Does Not Do
 
@@ -113,7 +123,7 @@ Only one line is data. The claim is not that the primordial coupling is predicte
 
 ## Five-Sentence Summary
 
-1. The model's one coupling has one value for all fifteen generators, its value imported by matching $g_4^2=4\pi\alpha_s(M_X)$ to the measured strong coupling, its coefficient computed from the content.
+1. The model's one coupling has one value for all fifteen generators, its value imported by matching $g_4^2=4\pi\alpha_s(M_X)$ to the strong coupling — a measurement of QCD at $M_Z$ extrapolated three decades and then identified with the primordial force — and its coefficient computed from the content.
 2. The coefficient is $b_0=\tfrac{44}{3}-\tfrac{8}{3}-\tfrac23=\tfrac{34}{3}=11.333$ — the connection's antiscreening at $C_A=4$, the eight Weyl fields read as four Dirac fields, and the scalar $\mathbf{15}\oplus\mathbf{1}$ taken at the weight of sixteen real fields.
 3. Inverting the one-loop line from $g_4^2=0.730$ at $M_X=3.73\times10^{-5}\ \mathrm{J}$ gives $\alpha_4=0.0581$ there and $0.0135$ at the Planck scale, a slope $b_0/2\pi=1.804$ and a fall over fourteen decades.
 4. Because $b_0>0$ the phase is asymptotically free and weakly coupled at the matching scale, so — together with the phase ending at $M_{\mathrm{VR}}$ — it cannot confine, cannot drive a Landau-pole cosmology, and does not make the three low-energy couplings meet.
@@ -127,4 +137,4 @@ Given one imported number, the primordial coupling above $M_{\mathrm{VR}}$ runs 
 
 - The introduction's list of what was missing and what the article supplies, the re-derivation of the $\mathrm{SU}(4)$ matching-scale rows, the eleven-row checks table, and the summary, notation table and further reading.
 
-Kept: the conventions with the normalisation and the matching-scale correction in all three cases; the three-term formula with its table, the fermion pairing, the real-scalar weight and the content-diagnostic table; the solution with the starting value and all three evaluated rows; the four statements about the phase with their numbers and the refusal of "unification"; the pole with its three status sentences and both comparisons; and the imported/computed ledger.
+Kept: the conventions with the normalisation and the matching-scale correction in all three cases; the three-term formula with its table, the fermion pairing, the real-scalar weight and the content-diagnostic table; the solution with the starting value and all three evaluated rows; the four statements about the phase with their numbers and the refusal of "unification"; the pole with its three status sentences and both comparisons; the provenance chain with the status of each quantity, from $\alpha_s(M_Z)$ to $g_4^2(M_X)$; the reference-versus-bare subscript warning; and the imported/computed ledger.

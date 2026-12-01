@@ -490,57 +490,6 @@
 <!-- the two projections onto the Hermitian and anti-Hermitian slices, and the non-additivity of the product; the map $J(\tilde Q)=i\tilde Q$, its square $-e_t$, its commutation with the congruence, its reversal of the product and the proof that no rescaling makes it a homomorphism; the sign flip of the natural norm and the preservation of the Hermitian form; the coordinate dictionary $i r'_t e_t+\vec r\mapsto-r'_t e_t+i\vec r$ and the two inertias; what the map does not carry, a four-vector not being a state and a composition needing a sign. -->
 
 ## Biquaternion Universe Action
-
-<!-- one chain, and the category is read downwards: first what may be an integrand, then the object, then the arrows that
-     use it. *What May Be an Integrand* runs the filters that precede any density — the carrier roster, the group's
-     acceptance, the pairing, the closure of the term list, invariance *and the residue it leaves* in one article, and
-     then the one bound that is not the group's: Helmholtz's inverse problem asked of the equation. It stands first
-     because each of its claims is a precondition of writing one, and Ostrogradsky's bound on the density's derivative
-     order stands in the section below, beside the object it bounds.
-     *The Lagrangian* states
-     the object itself — one real scalar density, the stationary-action principle that
-     turns the density into an equation, the general shape every rung's Lagrangian has, and the one claim that shape buys:
-     across the five rungs only the kinetic term's order and the algebraic term's content change, and nothing else does.
-     **The action quantum appears once, and late.** *What May Be an Integrand*, *The Lagrangian* and *From the Action
-     to the Field Equation* are written without it: a density, its variation, its currents and its connection need no
-     constant, and a coupling is carried by a single letter until the quantum fixes what that letter means. The
-     constant enters in *From the Field Equation to the Quantum Field*, at the promotion of the bracket, and every
-     category that follows — the fluid and thermodynamics first, then the particular forces — uses it from there.
-     *From the Action to the Field Equation* gives the classical apparatus every force block applies — Noether's theorem
-     and the stress–energy of translation, the connection a local symmetry forces, the curvature and its Bianchi
-     identity, the same chain non-abelian, and the Yang–Mills equation its variation gives — and closes on the three
-     carriers every spin band is cut along. *From the Field Equation to the Force* differentiates the field
-     equation's polar statement once and fixes which of the terms that produces may be called a force — the three
-     kinds, the three tests, and the matrix rung where a contraction is replaced by the commutator; it is the step
-     every sector performs. The renormalisation group is not in that arrow: it belongs to the measure,
-     and it sits with the other three measure results in *The Euclidean Reading, the Anomaly and the Index*.
-     *From the Field Equation to the Quantum Field* is the second arrow and the one the sectors import: the promotion of
-     the bracket to a commutator, stated as a postulate and used afterwards, then the ladder the postulate needs, the objects built on the ladder, the four results read off
-     the measure, and the promotion applied to the connection. It carries no carrier of its own; the six canonical
-     quantisations sit in the band of the field each one quantises, in *Biquaternion Universe Relativistic Quantum Theory*
-     and in the sectors, and the section's hub article is the index that says which carrier took which. **The Lagrangian is the premise, the field equation is
-     its output, the measure is what renormalisation reads off it, and the promotion is what every sector's quantum
-     apparatus imports.** Every sector below — primordial, strong, electroweak, electromagnetic — is a declension of that
-     chain, and a declension either passes the five steps or names the step it breaks.
-     **The category holds no fluid and no thermal content, and that is a rule and not an accident.** The polar chart, the
-     criterion that grades an equation as a fluid's, the five-step skeleton and the thermal closure are *Biquaternion
-     Universe Fluid Physics and Thermodynamics*, the category immediately below; they are a reading a reader may take
-     up or leave, and the chain above reaches its end without them. The force is not a fluid quantity either: the
-     balance of *From the Field Equation to the Force* is the derivative of the field equation's own phase relation,
-     and the chart only supplies names for its terms when a sector chooses to read them as a flow.
-
-     The chain is stated at no particular group so that it specialises to the $\mathrm{SU}(4)$ instance below and not away
-     from it. A reader who meets the apparatus inside a sector reads it with that sector's notation already doing work; the
-     generic sections are read first for that reason.
-
-     The quantum apparatus this chain needs is a section of its own, the second continuation, and it is not part of any
-     of the arrows above. The functional integral, its determinant, the index count and the orbit read as redundancy sit
-     in *From the Field Equation to the Quantum Field* below, and the Yang–Mills path integral with Faddeev–Popov sits in
-     the strong sector, where the procedure is instantiated; the classical chain does not depend on any of them, and the
-     dependency runs the other way. The $\mathrm{SU}(4)$ instance of the same machinery — the trace, the curvature and the
-     ghosts — is stated once in *The Machinery Under the Primordial Action*,
-     in the category *Biquaternion Universe Primordial Model*, and is not repeated here. -->
-
 ### What May Be an Integrand
 
 <!-- **The section exists to state two things, and every article in it serves one of them.** FIRST: **each symmetry group
@@ -584,7 +533,7 @@
      density rather than on the equation, and it stands in the section below beside the object it bounds: a nondegenerate density past one derivative gives a linear Hamiltonian and an
      unbounded energy, no rung has one, and the second-order appearances are first-order densities whose variation
      raises the equation's order — so the test is to count derivatives in the density and not in the equation. **The
-     section stands before *The Lagrangian* because every claim in it is a precondition of writing one**, and because
+     section stands before *The Density and the Action* because every claim in it is a precondition of writing one**, and because
      the question it answers is asked of a density that does not yet exist. The carrier roster is defined in
      *Biquaternion Universe Relativity* — *Rotor, Spin, Pair and Carrier* and the three introductions to the spin-zero,
      spin-half and spin-one subspaces — and read at its own rung in *Relativistic Quantum Theory* and *Electroweak
@@ -760,19 +709,20 @@
      them is the error the article prevents; the four differences from Wong as a logical chain; and the six-line
      inventory a force block owes its reader. -->
 
-### From the Field Equation to the Quantum Field
+### The Promotion
 
-<!-- the second continuation of the field equation, beside the fluid one: where *The Skeleton*
-     reads the equation as five fluid data and the obstructions to a wave reading, this section reads the same
-     element as a field operator and states the promotion that makes it one. The two continuations are independent —
-     neither presupposes the other — and both presuppose the same premise, the action of the section above. The
-     order of the section is the order of the operation: the basis the promotion consumes, the postulate and its
-     ledger, the ladder the postulate needs, the objects built on the ladder, the three results read off the measure,
-     and the promotion applied to the connection. The deposit is deliberate: the algebra supplies the module, the grading and the direction of every
-     import, and supplies no ladder, no vertex and no Standard Model; each subsection names its own residue. The six
+<!-- the hinge, and the section the whole second half hangs from: where the classical chain ends at a field equation
+     written without the action quantum, this section states the promotion that makes the equation's element a field
+     operator, and it states it once as a postulate rather than deriving it. The two continuations of the classical
+     chain are independent — the fluid reading is *The Skeleton*'s and neither presupposes the other — and both
+     presuppose the same premise, the action of the section above. The order is the order of the operation: the basis
+     the promotion consumes, the postulate and its ledger, the functional integral the postulate admits, the ladder
+     the state space requires, and spin–statistics as the statement of which bracket each carrier takes. The six
      canonical quantisations are not here — they sit in the band of the carrier they quantise, in *Biquaternion
      Universe Relativistic Quantum Theory* and in the sectors — and the hub below is the index that says which
-     carrier took which. -->
+     carrier took which. What leaves this section is a set of objects and not a computation: the correlator, the
+     generating functional and the propagator are *The Chain*'s, the diagram and the amplitude are *The Diagram and
+     the Cross Section*'s, and the finite residue is the coefficient's. -->
 
 #### The Basis the Promotion Consumes
 
@@ -829,12 +779,14 @@
      a Fock space — are written out in order, and the ledger records which of the four the corpus performs and
      which it assumes. The hub is the index of the operation: the six canonical quantisations that carry the
      postulate, the two ladder articles, and the eight objects every later computation uses. It is an index and
-     not a category: of its sixteen, ten are here — the two ladder articles and seven of the objects in this
-     section, plus the renormalization group in *The Euclidean Reading, the Anomaly and the Index* below — and six
-     sit in the band of their carrier. The hub says where each one went. **The section's own count is
-     twenty-six**, and the sixteen are an import list and not a census of the section: an article that is not one
-     of the sixteen is a provider of the ladder or the objects, and the hub's being a list of sixteen says nothing
-     about how many articles the section has. Nothing here is derived from the algebra, and the section states the import
+     not a category: of its sixteen, nine are here or in the section that continues this one — the two ladder articles,
+     the functional integral and the spin-statistics theorem in this section, and the Wick theorem, the functional
+     determinant, the generating functional, the S-matrix and LSZ in *The Chain* and *The Diagram and the Cross
+     Section* below — and six sit in the band of their carrier, with the renormalization group in *The Regulator and
+     the Subtraction*. The hub says where each one went. **The section's own count is twelve**, and the sixteen are
+     an import list and not a census of the section: an article that is not one of the sixteen is a provider of the
+     ladder or the objects, and the hub's being a list of sixteen says nothing about how many articles the section
+     has. Nothing here is derived from the algebra, and the section states the import
      rather than concealing it; what the algebra does supply is the direction of every promotion, and that is the
      one thing a generic quantum field theory cannot state. -->
 
@@ -843,6 +795,17 @@
 
 <a href="articles_physics_simplified/the-quantisation-hub-the-sixteen-articles-that-import-the-promotion_simplified.html">The Quantisation Hub: The Sixteen Articles That Import the Promotion (simplified)</a>
 <!-- the sixteen articles that turn the classical actions into a quantum field theory, in the order the operation is performed; the six canonical quantisations carry the postulate and the other ten use it; no native ladder, no native vertex, no derivation of the Standard Model. -->
+
+#### The Integral the Postulate Admits
+
+<!-- the object that gives the promotion a representation: the functional integral over field configurations, its
+     measure as a limit of finite-dimensional measures, the Gaussian evaluation for a quadratic density, and the
+     sector factorisation a central kinetic operator gives. It stands here and not with the objects because it is a
+     representation of the promoted algebra and not a consequence of it: the integral is defined before anything is
+     computed from it, and what is computed from it belongs to the sections below. -->
+
+<a href="articles_physics_simplified/the-functional-integral-in-biquaternionic-form_simplified.html">The Functional Integral in Biquaternionic Form (simplified)</a>
+<!-- the functional integral and the path integral; the field and the central-scalar action; the Gaussian functional integral; sector factorization; the free scalar field; the Euclidean rotation; localisation to a causally complete region; the measure and the gap. -->
 
 #### The Ladder and the State Space
 
@@ -878,118 +841,67 @@
 <a href="articles_physics_simplified/the-reeh-schlieder-theorem-under-the-biquaternion-framework_simplified.html">The Reeh–Schlieder Theorem under the Biquaternion Framework (simplified)</a>
 <!-- the Reeh–Schlieder theorem; cyclicity and separating in the Hermitian GNS construction; the biquaternion vacuum; a finite model of the hypothesis; the Reeh–Schlieder lemma; from the single mode to the field algebra. -->
 
-#### The Objects Built on the Ladder
+#### Spin and Statistics
 
-<!-- the objects every later computation uses — the hub's eight, one of which the section above carries —
-     each stated in the algebra's own chart: Wick's theorem and
-     the contraction as the propagator, with the fermionic sign carried by the grading; the functional integral and
-     its measure; the functional determinant, with the phase of the fermionic case; the generating functional, the
-     Legendre transform and the effective action; the Schwinger–Dyson equations and the Ward–Takahashi identities as
-     the total-derivative argument applied to the invariance of the measure; the S-matrix, with the two notions of
-     unitary the algebra admits; the LSZ reduction, with amputation as the inverse mass-shell operator; and the
-     spin–statistics theorem, which is the one place where the choice of bracket is itself the content. **The list
-     is eight and not nine**: bosonization was listed here as a neighbour and not as a member, and it now stands with
-     the reductions, where its subject lives — a two-dimensional equivalence between two models is not an object every
-     later computation uses. The section is a list of
-     imports, each with its residue stated. -->
-
-<a href="articles_physics_simplified/the-wick-theorem-in-biquaternionic-form_simplified.html">The Wick Theorem in Biquaternionic Form (simplified)</a>
-<!-- the Wick theorem in the standard theory; normal ordering and contraction; the one-mode subalgebra; the one-mode Wick identity; the contraction is the propagator; the fermionic sign and the grading. -->
-
-<a href="articles_physics_simplified/the-functional-integral-in-biquaternionic-form_simplified.html">The Functional Integral in Biquaternionic Form (simplified)</a>
-<!-- the functional integral and the path integral; the field and the central-scalar action; the Gaussian functional integral; sector factorization; the free scalar field; the Euclidean rotation; localisation to a causally complete region; the measure and the gap. -->
-
-<a href="articles_physics_simplified/the-functional-determinant-in-biquaternionic-form_simplified.html">The Functional Determinant in Biquaternionic Form (simplified)</a>
-<!-- the determinant of a module operator; the fundamental determinant and the biquaternion norm; the determinant in the Gaussian integral; regularisation; the fermionic determinant and its phase; the conformal variation of the determinant. -->
-
-<a href="articles_physics_simplified/the-generating-functional-and-the-effective-action-in-biquaternionic-form_simplified.html">The Generating Functional and the Effective Action in Biquaternionic Form (simplified)</a>
-<!-- the connected generating functional; the classical field and the Legendre transform; the effective action and the loop expansion; sector factorization of the effective action; the effective potential and the vacuum; the one-loop term and the determinant. -->
-
-<a href="articles_physics_simplified/the-schwinger-dyson-equations-and-the-ward-takahashi-identities-in-biquaternionic-form_simplified.html">The Schwinger–Dyson Equations and the Ward–Takahashi Identities in Biquaternionic Form (simplified)</a>
-<!-- the total-derivative argument; the Schwinger–Dyson equations from the invariance of the functional integral; the equations in the framework's scalar, spinor and connection theories; the Ward–Takahashi identities and the photon self-energy; what the algebra supplies, what it imports, and what it does not supply. -->
-
-<a href="articles_physics_simplified/the-s-matrix-in-biquaternionic-form_simplified.html">The S-Matrix in Biquaternionic Form (simplified)</a>
-<!-- the S-matrix in the interaction picture; two notions of unitary in the algebra; the one-mode S-matrix; the S-matrix element and the Born rule; unitarity, the optical theorem and the algebra; the Dyson series, the propagator and the contour.  The amplitude is read on the polar word as scale, phase, velocity and spin-rotation moduli. -->
-
-<a href="articles_physics_simplified/the-lsz-reduction-formula-in-biquaternionic-form_simplified.html">The LSZ Reduction Formula in Biquaternionic Form (simplified)</a>
-<!-- the LSZ formula; amputation as the inverse mass-shell operator; the external wavefunctions; wave-function renormalization as a residue; the scalar and spin reductions, with the two Dirac equations and the two values of the chirality; the one-mode truncation and the gap; the reduction from the functional integral; the spectral representation and the residue. -->
+<!-- which bracket each carrier takes, and the one place in the section where the choice of bracket is itself the
+     content: the theorem in the algebra's chart, the grading that supplies the fermionic sign without a factor of the
+     operator, and the two sectors it leaves. It closes the section because it is a statement about the promotion and
+     not about a field, and it is what makes the ladder's one-dimensional fermionic mode a consequence rather than a
+     stipulation. -->
 
 <a href="articles_physics_simplified/the-spin-statistics-theorem-in-biquaternionic-form_simplified.html">The Spin–Statistics Theorem in Biquaternionic Form (simplified)</a>
 <!-- the theorem and its ingredients; spin as a representation of $SU(2)$; the sign of the two-pi rotation; the algebra's own one fermionic mode; microcausality and the equal-time brackets; the energy and the norm; the four quantizations. -->
 
-#### The Euclidean Reading, the Anomaly and the Index
+### The Chain: the Correlator, the Generating Functional and the Propagators
 
-<!-- the five results that belong beside the action rather than beside any one carrier, three read off a
-     determinant, one read off its flow and one read off the positivity of the reflection. The renormalisation
-     group goes first because it is the scale on which the other four are defined: the scale dependence of the
-     effective action, the regulator and the shell, and the fixed
-     points of the flow — a statement about the measure and not about the classical variation, which is why it is
-     here and no longer in *From the Action to the Field Equation*. Then the Wick rotation as a coefficient map on
-     the algebra, with the two reality conditions it induces and the square root of the time reflection it is; the
-     conformal anomaly as the variation of the determinant, with the multiplicity of the fibre and the heat-kernel
-     coefficients; the index theorem with its zero-mode count, where the rank-two limitation of the algebra is
-     stated rather than hidden; and the Osterwalder–Schrader axioms, which are the conditions under which the
-     Euclidean slice is the shadow of a relativistic theory and which the reconstruction inverts. Each is a
-     statement about the measure, and the measure is the action's own object, which is why the five sit here and
-     not with a field. -->
+<!-- the objects the promotion exists to build, in the order a computation uses them: the vacuum and its amplitude,
+     the expectation value and the correlation function, the generating functional that collects the correlators into
+     one object, the contraction that evaluates it, and the propagator the contraction leaves. The section holds the
+     category's own map of the rungs, so that a reader can see where each later section sits before meeting it. The
+     two propagators are collected here from the bands that derive them — the Klein–Gordon propagator from the
+     spin-zero band and the Feynman propagator from the spin-half — because the chain needs one address for the step
+     and each band keeps its own path integral where it is. Nothing here is derived from the algebra; each article
+     names which of its objects the algebra supplies. -->
 
-<a href="articles_physics_simplified/the-renormalization-group-in-biquaternionic-form_simplified.html">The Renormalization Group in Biquaternionic Form (simplified)</a>
-<!-- the scale dependence of the effective action; the regulator and the shell; integrating out a shell and the scalar quartic coupling; the non-abelian connection coupling; fixed points and the flow equation; whether the regulator respects the two sectors. -->
+<a href="articles_physics_simplified/the-chain-after-the-action-from-the-integral-to-the-cross-section_simplified.html">The Chain After the Action: From the Integral to the Cross Section (simplified)</a>
+<!-- the category's map of the second half: eight rungs from the action to the cross section, each a statement of what it is a functional of, what the rung above supplies, what the rung below discards, and where it is written; two rows are the corpus's own, the single factor of h over two pi in every exponent and the sector split that factorises every functional rung and dies at the amplitude. -->
 
-<a href="articles_physics_simplified/interpretation-of-the-wick-rotation-in-the-biquaternion-universe_simplified.html">Interpretation of the Wick Rotation in the Biquaternion Universe (simplified)</a>
-<!-- the three subspaces of $\mathbb{B}$; the standard Wick rotation as the coefficient map $W=\mathrm{diag}(-i,1,1,1)$; the two reality conditions on one algebra, $\flat=\bar{\cdot}\circ T$ with $W^{2}=T$ and $W$ a square root of the time reflection; why the compact slice is easier, the six rows of the table being one property under five names; why the change sometimes fails, by the analyticity of the continued quantity in the strip; the split of applications that transfer and those that resist, with the thermal objection answered; what is established and what is interpretation. -->
+<a href="articles_physics_simplified/the-expectation-value-and-the-correlation-function-from-the-vacuum-expectation-to-g-n_simplified.html">The Expectation Value and the Correlation Function: From the Vacuum Expectation to $G_n$ (simplified)</a>
+<!-- the one-point function and why it vanishes at the expansion point, for the even carriers because the density admits no linear term and for the odd ones by the grading; the expansion point as a chart; the time-ordered product and the ordering as the contour's and not the algebra's; the two-point function as the propagator, trivially and then as the dressed one; the module-valued correlator and its sector split; the first Schwinger–Dyson identity as the Legendre relation. -->
 
-<a href="articles_physics_simplified/the-osterwalder-schrader-axioms-in-biquaternionic-form_simplified.html">The Osterwalder–Schrader Axioms in Biquaternionic Form: Reflection Positivity and the Reconstruction of a Relativistic Theory (simplified)</a>
-<!-- the five axioms on the Euclidean slice: regularity, analyticity, invariance, reflection positivity and clustering; the rotations as the congruence action of the unit quaternions, $q\mapsto uqv^{-1}$, orthogonal of determinant one and checked on twenty pairs; the time reflection as minus the natural conjugation, $\mathrm{J}_{\mathrm{rfl}}=-\natural$, with the spatial parity $\natural$ and the composite $\mathrm{J}_{\mathrm{rfl}}\circ\natural=-1$ a central phase; the value-map of the reflection as the real structure $\flat=-{}^{*}$, the identity on $\mathbb{B}_{\Phi}$ and minus the identity on $\mathbb{B}_{\Psi}$, which is the sign the Hermitian GNS construction records as indefiniteness; reflection positivity as a positive transfer matrix, $\mathrm{Tr}(TA^{\dagger}TA)=\lVert T^{1/2}AT^{1/2}\rVert_{2}^{2}\ge0$, checked with a positive and with a negative eigenvalue; the reconstruction into a Hilbert space, a positive Hamiltonian, covariant fields and local commutativity; and clustering as the one axiom the algebra cannot supply, with the gap $\ln(1/0.5)=0.693147$ in the finite model and with the two things it does and does not fix. -->
+<a href="articles_physics_simplified/the-generating-functional-the-source-the-vacuum-subtraction-and-the-taylor-expansion_simplified.html">The Generating Functional: The Source, the Vacuum Subtraction and the Taylor Expansion (simplified)</a>
+<!-- the source as an external probe and not a field; z at zero source as the vacuum's third level, beside the idempotent and the Fock vector; the division that removes exactly the diagrams with a component carrying no external point, as a combinatorial identity; the Taylor expansion in the source, the free closing and the two-vertex count of the symmetry factor; the logarithm as a second and different removal, and the finite-dimensional check where the divided correlator is still disconnected; the sector split and its condition. -->
 
-<a href="articles_physics_simplified/the-conformal-anomaly-in-biquaternionic-form_simplified.html">The Conformal Anomaly in Biquaternionic Form (simplified)</a>
-<!-- the arena metric declared once and the one metric of the series; the conformal response as a diagonal sum of the matrix of components; its classical vanishing and the improvement term; the quantum response as the variation of the determinant; the spectral sum and the heat-kernel coefficient; the multiplicity of the fibre, four complex and eight real; the coefficients in two and four dimensions and the weights; the rescaling at the three levels; the anomaly and the renormalisation group; the chiral pair, the mass and the non-central determinant; the proper-time representation. -->
+<a href="articles_physics_simplified/the-wick-theorem-in-biquaternionic-form_simplified.html">The Wick Theorem in Biquaternionic Form (simplified)</a>
+<!-- the Wick theorem in the standard theory; normal ordering and contraction; the one-mode subalgebra; the one-mode Wick identity; the contraction is the propagator; the fermionic sign and the grading. -->
 
-<a href="articles_physics_simplified/the-index-theorem-and-the-zero-mode-count-in-biquaternionic-form_simplified.html">The Index Theorem and the Zero-Mode Count in Biquaternionic Form (simplified)</a>
-<!-- the Dirac operator and its index; the Atiyah–Singer theorem; the density, the charge and the total derivative; a worked case, the abelian index and the charge-$n$ zero modes; the index and the instanton moduli; the biquaternion reading and the rank-two limitation. -->
+<a href="articles_physics_simplified/the-functional-determinant-in-biquaternionic-form_simplified.html">The Functional Determinant in Biquaternionic Form (simplified)</a>
+<!-- the determinant of a module operator; the fundamental determinant and the biquaternion norm; the determinant in the Gaussian integral; regularisation; the fermionic determinant and its phase; the conformal variation of the determinant. -->
 
-#### The Gauge Promotion
+<a href="articles_physics_simplified/the-schwinger-dyson-equations-and-the-ward-takahashi-identities-in-biquaternionic-form_simplified.html">The Schwinger–Dyson Equations and the Ward–Takahashi Identities in Biquaternionic Form (simplified)</a>
+<!-- the total-derivative argument; the Schwinger–Dyson equations from the invariance of the functional integral; the equations in the framework's scalar, spinor and connection theories; the Ward–Takahashi identities and the photon self-energy; what the algebra supplies, what it imports, and what it does not supply. -->
 
-<!-- the promotion applied to the connection, which is the one case where the redundancy is itself the object.
-     BRST symmetry as the cohomological replacement for the gauge slice; the connection path integral, where the
-     integral runs over connections modulo the orbit and the measure is the one the classical chain already fixed;
-     and the orbit read as redundancy, which states what the information in a gauge orbit is and why the physical
-     content is the quotient. The three are the general form of the Faddeev–Popov procedure, which the strong
-     sector then instantiates; the instantiation is not repeated here. -->
+<a href="articles_physics_simplified/the-klein-gordon-propagator-and-its-greens-functions-in-biquaternionic-form_simplified.html">The Klein–Gordon Propagator and Its Green's Functions in Biquaternionic Form (simplified)</a>
+<!-- the operator and the defining equation; the poles and the four prescriptions; the retarded Green's function in position space; the advanced kernel and the boundary condition; microcausality and the Pauli–Jordan function; the Feynman propagator and time ordering. -->
 
-<a href="articles_physics_simplified/brst-symmetry-in-biquaternionic-form_simplified.html">BRST Symmetry in Biquaternionic Form (simplified)</a>
-<!-- the fixing problem and the ghost fields; the BRST transformation; the fixing fermion and the BRST-exact Lagrangian; ghost number, the BRST charge and cohomology; the massive case as a control. -->
+<a href="articles_physics_simplified/the-feynman-propagator-in-biquaternionic-form_simplified.html">The Feynman Propagator in Biquaternionic Form (simplified)</a>
+<!-- the two-point function of the quantized Dirac field; the pole structure and the contour; Feynman, retarded and advanced, and what selects the contour; the biquaternion form of the prescription; the propagator as a distribution; the relation to the thermal two-point function; what the algebra adds and what it does not. -->
 
-<a href="articles_physics_simplified/the-connection-path-integral-in-biquaternionic-form_simplified.html">The Connection Path Integral in Biquaternionic Form (simplified)</a>
-<!-- the functional integral for a connection field; fixing and the Faddeev–Popov construction; the Gaussian integral and the propagator; the measure, the ghosts and what is being summed over. -->
+### The Diagram and the Cross Section
 
-<a href="articles_physics_simplified/redundancy-and-the-information-in-the-orbit-in-biquaternionic-form_simplified.html">Redundancy and the Information in the Orbit in Biquaternionic Form (simplified)</a>
-<!-- the orbit as a torsor; the orbit as the fibre of the curvature map; what the orbit carries, redundancy not state; information-theoretic invariance of the orbit; the global information of the orbit, holonomy; redundancy and loss, three operations compared. -->
-
-### The Lagrangian Method
-
-<!-- the capstone: the quantum arrow stated once, stage by stage, as *Five Steps from a Lagrangian to Fluid Equations*
-     states the classical arrow once for the fluid. The method is the composite a physicist calls perturbative QFT —
-     take the truncated density, define Z[J], invert the quadratic part, expand the polynomial part, contract into
-     diagrams — and the section states the order rather than re-deriving the parts, each of which already has its own
-     article above. It sits after the promotion because it uses the action quantum. Its subject is the method in
-     general: no single rung, no single limit and no single expansion parameter is its topic, and the articles outside
-     the stages state what the stages presuppose. The density is a member of a family read at a stated label; the
-     series is graded by a parameter that can be chosen and whose truncations do not commute; a rung is derived from
-     its parent by integrating out and matching; and a change of representation is legitimate only where it commutes
-     with the operations. The interacting scalar's quartic stays the running example at every stage: one field, one
-     coupling, one vertex, every step visible without an index. The method is an effective field theory method and is
-     named as one: the density is an effective Lagrangian at a stated cutoff, the coefficients are Wilson coefficients,
-     and which of the admitted terms a stated accuracy keeps is decided by one rule, stated here once. The two sections
-     that write a complete Lagrangian — the primordial and the Standard Model effective field theories — apply the
-     method, and this section takes no example from either. **Five articles and not fourteen**: the stages are one
-     argument, and the page that names the method states them and then performs them in one article, so that the
-     ladder is read once and in order rather than six times in pieces. The article that carries the limits keeps the
-     section from claiming universal competence, and it is the same article as the one that carries the renormalisation
-     and the dictionary, because all three are statements about the method's own edges. Nothing here is derived from the algebra, and each article names which of its
-     objects the algebra supplies. -->
-
-#### The Method and Its Name
+<!-- the method, stated once and stage by stage: take the truncated density, define the generating functional, invert
+     the quadratic part, expand the polynomial part, contract into diagrams, and then reduce the diagram to a number a
+     detector can compare with. The section states the order rather than re-deriving the parts, each of which has its
+     article in the sections above. The interacting scalar's quartic stays the running example at every stage: one
+     field, one coupling, one vertex, every step visible without an index. The method is an effective field theory
+     method and is named as one — the density is an effective Lagrangian at a stated cutoff, the coefficients are
+     Wilson coefficients, and which admitted terms a stated accuracy keeps is decided by one rule stated here once —
+     while the matching that turns one effective theory into another is *The Effective Theory*'s, where it belongs
+     with the effective action it produces. Nothing here is derived from the algebra, and each article names which of
+     its objects the algebra supplies. It closes on the symmetry among the results rather than on a further stage: one
+     amplitude is one analytic function of the Mandelstam variables, so the channels are one computation and not
+     several — crossing, stated with its four-process count and its limits, since a statement that multiplies results
+     is the last statement a section about producing them needs. -->
 
 <a href="articles_physics_simplified/the-lagrangian-method-from-a-truncated-effective-lagrangian-to-the-feynman-diagram_simplified.html">The Lagrangian Method: From a Truncated Effective Lagrangian to the Feynman Diagram (simplified)</a>
 <!-- the four stages in one display; the seven names and what each denotes; the two gradings of one density, by field
@@ -1001,8 +913,6 @@
      the most general density consistent with the symmetries reproduces any parent's low-energy limit; the two traps,
      the list not closed under lowering the degree and the coefficient attributed to the wrong label. The hub of the
      five, and the article the four stage articles are stages of. -->
-
-#### The Input: A Truncated Action
 
 <a href="articles_physics_simplified/the-action-as-input-the-quadratic-part-the-interaction-part-and-the-truncation_simplified.html">The Action as Input: The Quadratic Part, the Interaction Part, and the Truncation (simplified)</a>
 <!-- stage zero, and the grading that makes the stages possible: the list, the three bounds on it, the cut that makes
@@ -1017,8 +927,6 @@
      three regimes recovered as a consequence, the estimate of a coefficient at its generation label with its three
      failures, the two senses of relevant, the three fates of a term, and the three-line check. -->
 
-#### The Stages: From the Gaussian to the Amputated Amplitude
-
 <a href="articles_physics_simplified/the-feynman-rules-and-the-diagram-expansion-propagators-vertices-loops-and-symmetry-factors_simplified.html">The Feynman Rules and the Diagram Expansion: From the Gaussian to the Amputated Amplitude (simplified)</a>
 <!-- the whole ladder of the method in one article, because the four stages are one argument and were being read as
      four. Z[J] and its derivatives, the split and the shift, the Gaussian checked by exact quadrature; the inverse as
@@ -1030,8 +938,6 @@
      divergence with the cutoff taken, and amputation by the mass-shell operator with the residue as Z. It closes on
      the four rule sets the corpus has already transcribed and the four things the rules do not give. -->
 
-#### The Leading Order and the Observables
-
 <a href="articles_physics_simplified/the-leading-order-tree-diagrams-as-the-stationary-phase-of-the-path-integral_simplified.html">The Leading Order: Tree Diagrams as the Stationary Phase, and the Ladder to the Observables (simplified)</a>
 <!-- stationary phase and the field equation; the tree series as the perturbative solution, checked against a Newton
      solution; one loop as one power of h/(2pi), checked by the linear vanishing of the deviation; the two routes as
@@ -1041,40 +947,74 @@
      are unphysical; rung three as the only algebraic-to-physical step, and the reason a correlator is more general
      than an S-matrix element; the corpus's four reduction articles placed on the ladder. -->
 
-#### The Reduction Between Theories
+<a href="articles_physics_simplified/the-s-matrix-in-biquaternionic-form_simplified.html">The S-Matrix in Biquaternionic Form (simplified)</a>
+<!-- the S-matrix in the interaction picture; two notions of unitary in the algebra; the one-mode S-matrix; the S-matrix element and the Born rule; unitarity, the optical theorem and the algebra; the Dyson series, the propagator and the contour.  The amplitude is read on the polar word as scale, phase, velocity and spin-rotation moduli. -->
 
-<a href="articles_physics_simplified/integrating-out-and-matching-from-one-effective-field-theory-to-another_simplified.html">Integrating Out, Matching and the Dictionary: From One Member of the Family to Another (simplified)</a>
-<!-- a rung derived from its parent rather than postulated beside it: the integration of the field beyond the regime,
-     its locality, its series, and its residue; matching as equality of observables and the count of conditions that
-     makes it neither under- nor over-determined; running as a third operation; the invariant, tested on a quantity
-     not used in matching; and the other route to the same member, bottom-up from symmetry with one measurement per
-     coefficient, which must agree with the top-down one wherever both exist. The corpus's heavy sector and its
-     threshold matching as the worked instances. The renormalisation the arrow along a member needs — the scale as the
-     price of truncating, the three steps of define, fix and evolve, the cancellation that defines the beta functions
-     and the truncated beta functions of a truncated density — and the dictionary that licenses every other article's
-     transcription: the functional integral invariant up to its Jacobian, the shifts that vanish on the equations of
-     motion, and the commutation condition with its three tests, completeness, innocence and commutation with
-     truncation. It closes on the limits: the singular kernel and the R_xi repair, the factorial growth with the toy
-     series computed to a hundred orders, and the four classes of physics a large coupling hides. -->
+<a href="articles_physics_simplified/the-lsz-reduction-formula-in-biquaternionic-form_simplified.html">The LSZ Reduction Formula in Biquaternionic Form (simplified)</a>
+<!-- the LSZ formula; amputation as the inverse mass-shell operator; the external wavefunctions; wave-function renormalization as a residue; the scalar and spin reductions, with the two Dirac equations and the two values of the chirality; the one-mode truncation and the gap; the reduction from the functional integral; the spectral representation and the residue. -->
 
-<a href="articles_physics_simplified/bosonization-in-biquaternionic-form_simplified.html">Bosonization in Two Dimensions in Biquaternionic Form (simplified)</a>
-<!-- a two-dimensional equivalence between two models, and the reduction subsection's second entry: fermion against boson, and not a rung of either. The two-dimensional arena and why it is a theorem about the current algebra; the abelian bosonization dictionary; the module–centre correspondence, the finding of the article: the fermionic side is one element of the algebra and the bosonic side is a central scalar, so the equivalence is a correspondence between the algebra on the element and the algebra generated by the exponential of a central field; the mass term as a right factor and the central phase as a shift of the boson field; the anomaly and the central-charge matching; vertex operators and the current algebra; the non-abelian case and the Wess–Zumino term; the gamma formulation. It stands with the reductions and not among the objects every computation uses, because it is an exact equivalence between two models — the dictionary's largest instance — and not an instrument. -->
+<a href="articles_physics_simplified/crossing-one-amplitude-four-processes-and-the-continuation-that-relates-them_simplified.html">Crossing: One Amplitude, Four Processes and the Continuation That Relates Them (simplified)</a>
+<!-- the step between the amplitude and the cross section that the corpus states four times and owns nowhere: the
+     three Mandelstam variables and the permutation group that makes crossing a relabelling; the antiparticle as the
+     mode expansion's negative-energy leg, the operation identified with the charge-conjugation real structure on the
+     doubled module; the corpus's Møller, Bhabha and Compton articles as one analytic function in three channels, with
+     the $s\leftrightarrow u$ identity checked exactly at $\tfrac{169}{8}$ and described as arithmetic; the
+     four-process, two-amplitude count, with pair annihilation as Compton's crossed channel; and the limits — a channel
+     truncation, a non-analytic regulator and a bound state each break it, and the cross sections stay four kinematic
+     factors on one matrix element. It closes on the sheet: the $\pm i\epsilon$ the algebra names and does not choose,
+     so the amplitude's unity is the unity of the prescription. -->
 
+### The Regulator and the Subtraction
 
+<!-- the two steps between a computed coefficient and a finite prediction, and the place where *What May Be an
+     Integrand*'s closure is used a second time: a counterterm is a density of the Lagrangian's own form, so the
+     closure that ended the classical term list is what gives the subtraction a place to go. The section states what a
+     divergence is — a property of the product and not of a term — what a regulator preserves and what it costs, the
+     counterterm as a local density, the subtraction point and the scheme, and the flow the subtraction point's
+     movement generates. The beta function is here and not with the coefficient because it is the residue of a
+     subtraction and not a computation; the two coefficients that survive a scheme change are here for the same
+     reason; and the renormalisation group is here because it is the flow of what the subtraction leaves behind. The
+     section is a statement about the measure and not about the classical variation. -->
+
+<a href="articles_physics_simplified/the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling_simplified.html">The Beta Function as the Residue of a Counterterm: Scheme Dependence and the Running Coupling (simplified)</a>
+<!-- the definition: mu dg/dmu, the residue of Z_3's pole, the counterterm's two jobs, and the bookkeeping that makes
+     the running exact while the coefficients are approximate; b_0 = 2C_A - pi, the QED calibration that fixes the
+     sign, the scheme definition by minimal subtraction, and the divergence ledger. -->
+
+<a href="articles_physics_simplified/the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent_simplified.html">The Second Coefficient: Why b_0 and b_1 Are Scheme-Independent (simplified)</a>
+<!-- the four-line scheme argument, the known values, the conformal window with its two edges, and the honest status of
+     the corpus's two-per-cent two-loop estimate: an order-of-magnitude expectation, with the missing primordial b_1
+     named and the three steps that would make it a computation. -->
+
+<a href="articles_physics_simplified/the-renormalization-group-in-biquaternionic-form_simplified.html">The Renormalization Group in Biquaternionic Form (simplified)</a>
+<!-- the scale dependence of the effective action; the regulator and the shell; integrating out a shell and the scalar quartic coupling; the non-abelian connection coupling; fixed points and the flow equation; whether the regulator respects the two sectors. -->
+
+<a href="articles_physics_simplified/the-regulator-and-the-subtraction-what-a-divergence-is-and-what-removing-it-costs_simplified.html">The Regulator and the Subtraction: What a Divergence Is and What Removing It Costs (simplified)</a>
+<!-- the section's general article, assembling what the three below it each do in a section of their own: the divergence
+     as a property of the counting — finite terms, infinite number, a degree from the dimensions and a locality from the
+     large-momentum region, with the Seeley–DeWitt coefficient as its address in the term list; the four regulators
+     tabulated by what each preserves and what each costs, and the empty intersection that makes the anomaly a theorem;
+     the corpus's own cutoff as a bound on a central scalar, which is what preserves the sector split where a
+     non-central regulator does not; the counterterm as a local density satisfying the four declarations with a
+     computed coefficient, and the closure of the term list as the finite place the subtraction has to go — which is
+     what *renormalisable* means; the subtraction point, the scheme and the equation; the renormalised correlator, with
+     the subtraction's $Z$ identified with the residue LSZ divides out; and the sentence the corpus has never written,
+     that $b_0$ buys the running and only the running. -->
 
 ### The One-Loop Coefficient
 
-<!-- fourteen articles, one formula read at any group: b_0 = (11/3)C_A - (4/3)T_R N_f - (1/6)T_S n_s. **General for
+<!-- twelve articles, one formula read at any group: b_0 = (11/3)C_A - (4/3)T_R N_f - (1/6)T_S n_s. **General for
      any non-Abelian gauge group in MS-bar, not a statement about SU(4)**: the corpus's 34/3 is one row of a table. The
      four inputs are the group's Casimir, the matter's index, the count of Dirac fields and the scalar count, and only
      the group-theory factors change from group to group. **The arc: the formula and the debt its three numbers owe;
-     the counterterm that makes it a beta function; the group theory the inputs need; the gauge sector's one function;
-     the matter sector's counting; then the derivation, coefficient by coefficient — the transverse projection and the
-     ghost's share, the two written-out integrals, the exact supersymmetric subtraction for 11/3, and the
-     background-field identity behind the 2C_A gap; then the assembly with a ladder of checks drawn from outside; the
-     second coefficient, where the scheme argument ends; the product-group case, which fixes what the scope sentence
-     excludes; and the table at seven ranks, the corpus's number seen as one spacing of a family.** It sits after
-     *The Lagrangian Method* because it is that method's first physical output stated for a general group. Nothing in
+     the group theory the inputs need; the gauge sector's one function; the matter sector's counting; then the
+     derivation, coefficient by coefficient — the transverse projection and the ghost's share, the two written-out
+     integrals, the exact supersymmetric subtraction for 11/3, and the background-field identity behind the 2C_A gap;
+     then the assembly with a ladder of checks drawn from outside; the product-group case, which fixes what the scope
+     sentence excludes; and the table at seven ranks, the corpus's number seen as one spacing of a family.** It sits
+     after *The Regulator and the Subtraction*, which holds the counterterm and the two coefficients that survive a
+     scheme change: this section computes the residue and that one removes the divergence. It is that method's first
+     physical output stated for a general group. Nothing in
      it depends on the primordial phase's content; the phase is the fourth row of the last table. -->
 <!-- the word "coupling" may stand in a title: the interdiction that demoted it to "force" outside one flagged
      section is withdrawn. -->
@@ -1084,11 +1024,6 @@
      subtracting, the mean-field substitution and its failure, the phase-versus-threshold distinction, the answer 34/3
      in its bracket 14.667 to 11.333 with the 4.4 margin, and the failure table from omitting the gauge field to
      counting colour twice. -->
-
-<a href="articles_physics_simplified/the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling_simplified.html">The Beta Function as the Residue of a Counterterm: Scheme Dependence and the Running Coupling (simplified)</a>
-<!-- the definition: mu dg/dmu, the residue of Z_3's pole, the counterterm's two jobs, and the bookkeeping that makes
-     the running exact while the coefficients are approximate; b_0 = 2C_A - pi, the QED calibration that fixes the
-     sign, the scheme definition by minimal subtraction, and the divergence ledger. -->
 
 <a href="articles_physics_simplified/the-group-theory-the-coefficient-needs-casimirs-indices-and-the-adjoint-trace_simplified.html">The Group Theory the Coefficient Needs: Casimirs, Indices and the Adjoint Trace (simplified)</a>
 <!-- the index as a trace, the Casimir as a squared generator sum, and T(adjoint) = C_A from T(R) d_A = C_2(R) dim R;
@@ -1137,11 +1072,6 @@
      four limits of the ladder, including the warning against running a group below its own boundary; and the edge of
      asymptotic freedom at every rank, 21 at SU(4) against the phase's four. -->
 
-<a href="articles_physics_simplified/the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent_simplified.html">The Second Coefficient: Why b_0 and b_1 Are Scheme-Independent (simplified)</a>
-<!-- the four-line scheme argument, the known values, the conformal window with its two edges, and the honest status of
-     the corpus's two-per-cent two-loop estimate: an order-of-magnitude expectation, with the missing primordial b_1
-     named and the three steps that would make it a computation. -->
-
 <a href="articles_physics_simplified/several-factors-one-coefficient-per-group-and-no-mixing-at-one-loop_simplified.html">Several Factors: One Coefficient Per Group, and No Mixing at One Loop (simplified)</a>
 <!-- one coefficient per simple factor and none between, because the mixed correlator vanishes identically; matter
      charged under several factors contributing to each diagonal entry; the Abelian factor's normalisation dependence
@@ -1167,7 +1097,7 @@
 <!-- the equivalence, the ledger and the edge, five theories with their b_0, the three things the sign buys, and the
      confinement refusal with both counterexamples and the two-loop fixed point. -->
 
-<a href="articles_physics_simplified/one-measurement-one-line-the-running-from-a-single-imported-coupling_simplified.html">One Measurement, One Line (simplified)</a>
+<a href="articles_physics_simplified/one-measurement-one-line-the-running-from-a-single-imported-coupling_simplified.html">One Number, One Line (simplified)</a>
 <!-- the linear variable, exact slope against measured height, 1.370 to 5.904 giving g^2 = 0.169 with 1.70 at a TeV,
      the ratio cancellation, and the conserved error in 1/g^2. -->
 
@@ -1183,6 +1113,115 @@
 <!-- the three readings, the step of 0.267 in 1/g^2, the bracket 1.7 to 7.4 per cent, the verdict that the step and
      the omission are comparable, and the three routes to sharpening. -->
 
+### The Effective Theory
+
+<!-- what the chain does when the coefficient is resummed rather than spent: the effective action as the Legendre
+     transform of the generating functional, with the one-particle-irreducible correlators it generates and the
+     quantum equation of motion its variation gives; the integration-out that produces one effective theory from
+     another, with the matching that makes the two agree at the boundary; the bosonization that is the one case where
+     the change of representation is exact; and the background field that keeps a gauge theory's symmetry while the
+     effective action is computed. The section is the classical chain's own subject read at the quantum level — a
+     density, its variation and its equation — with the coefficients the sections above produced carried as its
+     parameters. It sits after the coefficient because the effective action is the object the coefficient is a term
+     of. -->
+
+<a href="articles_physics_simplified/the-generating-functional-and-the-effective-action-in-biquaternionic-form_simplified.html">The Effective Action: The Legendre Transform, the 1PI Correlators and the Quantum Equation of Motion (simplified)</a>
+<!-- the connected generating functional; the classical field and the Legendre transform; the effective action and the loop expansion; sector factorization of the effective action; the effective potential and the vacuum; the one-loop term and the determinant. -->
+
+<a href="articles_physics_simplified/integrating-out-and-matching-from-one-effective-field-theory-to-another_simplified.html">Integrating Out, Matching and the Dictionary: From One Member of the Family to Another (simplified)</a>
+<!-- a rung derived from its parent rather than postulated beside it: the integration of the field beyond the regime,
+     its locality, its series, and its residue; matching as equality of observables and the count of conditions that
+     makes it neither under- nor over-determined; running as a third operation; the invariant, tested on a quantity
+     not used in matching; and the other route to the same member, bottom-up from symmetry with one measurement per
+     coefficient, which must agree with the top-down one wherever both exist. The corpus's heavy sector and its
+     threshold matching as the worked instances. The renormalisation the arrow along a member needs — the scale as the
+     price of truncating, the three steps of define, fix and evolve, the cancellation that defines the beta functions
+     and the truncated beta functions of a truncated density — and the dictionary that licenses every other article's
+     transcription: the functional integral invariant up to its Jacobian, the shifts that vanish on the equations of
+     motion, and the commutation condition with its three tests, completeness, innocence and commutation with
+     truncation. It closes on the limits: the singular kernel and the R_xi repair, the factorial growth with the toy
+     series computed to a hundred orders, and the four classes of physics a large coupling hides. -->
+
+<a href="articles_physics_simplified/bosonization-in-biquaternionic-form_simplified.html">Bosonization in Two Dimensions in Biquaternionic Form (simplified)</a>
+<!-- a two-dimensional equivalence between two models, and the reduction subsection's second entry: fermion against boson, and not a rung of either. The two-dimensional arena and why it is a theorem about the current algebra; the abelian bosonization dictionary; the module–centre correspondence, the finding of the article: the fermionic side is one element of the algebra and the bosonic side is a central scalar, so the equivalence is a correspondence between the algebra on the element and the algebra generated by the exponential of a central field; the mass term as a right factor and the central phase as a shift of the boson field; the anomaly and the central-charge matching; vertex operators and the current algebra; the non-abelian case and the Wess–Zumino term; the gamma formulation. It stands with the reductions and not among the objects every computation uses, because it is an exact equivalence between two models — the dictionary's largest instance — and not an instrument. -->
+
+<a href="articles_physics_simplified/the-background-field-method-the-split-the-background-covariant-derivative-and-the-invariant-effective-action_simplified.html">The Background-Field Method: The Split, the Background Covariant Derivative and the Gauge-Invariant Effective Action (simplified)</a>
+<!-- the general article the $11C_A/3$ instance applies: the split as exact because connections live on an affine space,
+     literally so in the algebra where the connection is a vector-space element; the gauge fixing of the fluctuation,
+     whose form is forced by fluctuation-only together with background-covariant, the background derivative being the
+     unique resolution; the invariance of $\Gamma[\tilde B]$ under background transformations and the non-invariance of
+     $\Gamma[\tilde A]$ under any, with the equation-of-motion relation between the two functionals and the exclusion of
+     the effective potential; the Ward identity $Z_g=Z_B^{-1/2}$ and the absorption of the vertex's $2C_A$; and the
+     limits — the ordinary action is not made invariant, a non-connection background does not support the method, and
+     the potential's gauge dependence is the Nielsen identity's and stays where it is owned. -->
+
+### The Gauge Promotion, the Anomaly and the Axioms
+
+<!-- what the promotion does when the symmetry is local, and what it cannot preserve. Three subsections: the gauge
+     promotion, where the redundancy is itself the object — BRST as the cohomological replacement for the gauge
+     slice, the connection path integral, and the orbit read as redundancy; the Euclidean reading, where the Wick
+     rotation is a coefficient map on the algebra and the axioms on the two sides of it are stated, with reflection
+     positivity as the condition under which the Euclidean slice is the shadow of a relativistic theory; and the
+     anomaly and the index, where the measure fails to keep a classical symmetry and the failure is counted. The
+     three are the general form of the Faddeev–Popov procedure and of the measure's defects, which the strong and
+     electroweak sectors then instantiate; the instantiations are not repeated here. -->
+
+#### The Gauge Promotion
+
+<!-- the promotion applied to the connection, which is the one case where the redundancy is itself the object.
+     BRST symmetry as the cohomological replacement for the gauge slice; the connection path integral, where the
+     integral runs over connections modulo the orbit and the measure is the one the classical chain already fixed;
+     and the orbit read as redundancy, which states what the information in a gauge orbit is and why the physical
+     content is the quotient. The three are the general form of the Faddeev–Popov procedure, which the strong
+     sector then instantiates; the instantiation is not repeated here. -->
+
+<a href="articles_physics_simplified/brst-symmetry-in-biquaternionic-form_simplified.html">BRST Symmetry in Biquaternionic Form (simplified)</a>
+<!-- the fixing problem and the ghost fields; the BRST transformation; the fixing fermion and the BRST-exact Lagrangian; ghost number, the BRST charge and cohomology; the massive case as a control. -->
+
+<a href="articles_physics_simplified/the-connection-path-integral-in-biquaternionic-form_simplified.html">The Connection Path Integral in Biquaternionic Form (simplified)</a>
+<!-- the functional integral for a connection field; fixing and the Faddeev–Popov construction; the Gaussian integral and the propagator; the measure, the ghosts and what is being summed over. -->
+
+<a href="articles_physics_simplified/redundancy-and-the-information-in-the-orbit-in-biquaternionic-form_simplified.html">Redundancy and the Information in the Orbit in Biquaternionic Form (simplified)</a>
+<!-- the orbit as a torsor; the orbit as the fibre of the curvature map; what the orbit carries, redundancy not state; information-theoretic invariance of the orbit; the global information of the orbit, holonomy; redundancy and loss, three operations compared. -->
+
+#### The Euclidean Reading
+
+<!-- the two results read off the positivity of the reflection, and the coefficient map that produces the first of
+     them. The Wick rotation as a coefficient map on the algebra, with the two reality conditions it induces and the
+     square root of the time reflection it is; and the Osterwalder–Schrader axioms, which are the conditions under
+     which the Euclidean slice is the shadow of a relativistic theory and which the reconstruction inverts. The
+     renormalisation group is no longer here: it is a statement about the measure and about the subtraction, and it
+     stands in *The Regulator and the Subtraction* beside the subtraction it is the flow of. -->
+
+<a href="articles_physics_simplified/interpretation-of-the-wick-rotation-in-the-biquaternion-universe_simplified.html">Interpretation of the Wick Rotation in the Biquaternion Universe (simplified)</a>
+<!-- the three subspaces of $\mathbb{B}$; the standard Wick rotation as the coefficient map $W=\mathrm{diag}(-i,1,1,1)$; the two reality conditions on one algebra, $\flat=\bar{\cdot}\circ T$ with $W^{2}=T$ and $W$ a square root of the time reflection; why the compact slice is easier, the six rows of the table being one property under five names; why the change sometimes fails, by the analyticity of the continued quantity in the strip; the split of applications that transfer and those that resist, with the thermal objection answered; what is established and what is interpretation. -->
+
+<a href="articles_physics_simplified/the-osterwalder-schrader-axioms-in-biquaternionic-form_simplified.html">The Osterwalder–Schrader Axioms in Biquaternionic Form: Reflection Positivity and the Reconstruction of a Relativistic Theory (simplified)</a>
+<!-- the five axioms on the Euclidean slice: regularity, analyticity, invariance, reflection positivity and clustering; the rotations as the congruence action of the unit quaternions, $q\mapsto uqv^{-1}$, orthogonal of determinant one and checked on twenty pairs; the time reflection as minus the natural conjugation, $\mathrm{J}_{\mathrm{rfl}}=-\natural$, with the spatial parity $\natural$ and the composite $\mathrm{J}_{\mathrm{rfl}}\circ\natural=-1$ a central phase; the value-map of the reflection as the real structure $\flat=-{}^{*}$, the identity on $\mathbb{B}_{\Phi}$ and minus the identity on $\mathbb{B}_{\Psi}$, which is the sign the Hermitian GNS construction records as indefiniteness; reflection positivity as a positive transfer matrix, $\mathrm{Tr}(TA^{\dagger}TA)=\lVert T^{1/2}AT^{1/2}\rVert_{2}^{2}\ge0$, checked with a positive and with a negative eigenvalue; the reconstruction into a Hilbert space, a positive Hamiltonian, covariant fields and local commutativity; and clustering as the one axiom the algebra cannot supply, with the gap $\ln(1/0.5)=0.693147$ in the finite model and with the two things it does and does not fix. -->
+
+<a href="articles_physics_simplified/the-wightman-axioms-fields-as-distributions-the-spectrum-condition-and-the-reconstruction_simplified.html">The Wightman Axioms: Fields as Distributions, the Spectrum Condition and the Reconstruction (simplified)</a>
+<!-- the Lorentzian axioms beside the Euclidean ones, and the statement of the equivalence the companion assumes:
+     temperedness, covariance of the rotor group's covering with the spin–statistics sign inside it, the spectrum
+     condition, locality as the vanishing commutator, and positivity — with the argument that only the last has content; the
+     reconstruction in three steps and the exact role of positivity in the quotient; the correspondence table, with
+     analyticity moving from consequence to axiom and the pair (spectrum, positivity) collapsing into reflection
+     positivity; and the corpus's one paragraph, that the map behind both positivity statements is the real structure
+     $\flat$, whose sector sign is at once the reflected field's sign and the norm's indefiniteness — with the statement
+     that the corpus's positivity is the real form's and not the norm's. -->
+
+#### The Anomaly and the Index
+
+<!-- the measure's failure to keep a classical symmetry, and the count that records it. The conformal anomaly as the
+     variation of the determinant, with the multiplicity of the fibre and the heat-kernel coefficients; and the index
+     theorem with its zero-mode count, where the rank-two limitation of the algebra is stated rather than hidden. Both
+     are read off the determinant, so both belong beside the measure and not beside a field; the coefficient the
+     anomaly shares with the beta function is stated where the two are computed and not here. -->
+
+<a href="articles_physics_simplified/the-conformal-anomaly-in-biquaternionic-form_simplified.html">The Conformal Anomaly in Biquaternionic Form (simplified)</a>
+<!-- the arena metric declared once and the one metric of the series; the conformal response as a diagonal sum of the matrix of components; its classical vanishing and the improvement term; the quantum response as the variation of the determinant; the spectral sum and the heat-kernel coefficient; the multiplicity of the fibre, four complex and eight real; the coefficients in two and four dimensions and the weights; the rescaling at the three levels; the anomaly and the renormalisation group; the chiral pair, the mass and the non-central determinant; the proper-time representation. -->
+
+<a href="articles_physics_simplified/the-index-theorem-and-the-zero-mode-count-in-biquaternionic-form_simplified.html">The Index Theorem and the Zero-Mode Count in Biquaternionic Form (simplified)</a>
+<!-- the Dirac operator and its index; the Atiyah–Singer theorem; the density, the charge and the total derivative; a worked case, the abelian index and the charge-$n$ zero modes; the index and the instanton moduli; the biquaternion reading and the rank-two limitation. -->
 ## Biquaternion Universe Fluid Physics and Thermodynamics
 
 <!-- the two consequences of a Lagrangian that the field chain does not need, stated once at no particular group. The
@@ -1664,7 +1703,10 @@
      factor of a product. **The number is a number under a rule and not a theorem about $\mathrm{SU}(4)$**, and the
      census article names each filter and the number it moves. The category's discipline is the broken-phase
      category's: enumerate, do not derive, and say which zero is a prohibition and which is a choice of
-     coefficient. -->
+     coefficient. **The census is the input to a chain and not the end of one**: the subsection *The Chain
+     After the Action of the Primordial Model*, below, carries this density through $Z$, $W$ and $\Gamma$ to the
+     $S$-matrix, and its four members obey the pack's rule — each instantiates a rung, cites an object that
+     exists, or closes an obstruction — so the chain adds no structure this census does not contain. -->
 
 ### The Census
 
@@ -1856,6 +1898,61 @@ that the expression inside the integral has thirteen rows where the ledger has e
 the vacuum angle as the one parameter with no row, whose integral counts a winding and which a chiral rotation of the sixteen removes above $M_{\mathrm{VR}}$; the zero of the action;
 and the tower above dimension four, whose operators carry coefficients of dimension $4-d$ and so change the value of the action and not its dimension.
 **The general statements it uses — the definition, the measure, the dimensional identity, the boundary and the zero — are *The Complete Action of a Model*'s, and this article cites them rather than repeating them**: what is kept here is the integrand, the row-by-row dimension check against this model's own fields, and the model's own angle. -->
+
+### The Chain After the Action of the Primordial Model
+
+<!-- **the action raised into the quantum theory, one rung at a time, with the general articles cited and not
+     re-derived.** A chain is not a list: each article takes one rung of the general chain, writes it in this
+     model's carriers, and names the rung above it. The rule the whole band obeys is the Complete Action article's
+     own — the general statements are *The Complete Action of a Model*'s and *Biquaternion Universe Action*'s §6,
+     and this pack cites them — so each member does exactly one of three things: **instantiates** a general rung in
+     the quartet, the eight and the fifteen; **cites** an object that already exists in the band; or **closes** an
+     obstruction this rung has and no other has. **The one obstruction is the fourth article's**: at the matrix rung
+     the fifteen Gauss laws are first-class constraints, and the reduction formula's amputation does not commute with
+     them — a sentence the general article states and cannot develop without the matrix rung in hand. **The
+     counterterm is a section of the third article and not a fifth**, because a subtraction at this rung adds no
+     structure: it changes the values of the eleven rows' coefficients and never the list. **What the pack does not
+     do**: it does not recompute a propagator, a determinant or a one-loop potential that the band already has, and
+     it does not cross $M_{\mathrm{VR}}$ — below it the group, the expansion point and the fields are the
+     restructuring's, and that object is another category's. -->
+
+<a href="articles_physics_simplified/the-generating-functional-of-the-primordial-model-sources-for-the-quartet-the-eight-and-the-fifteen_simplified.html">The Generating Functional of the Primordial Model: Sources for the Quartet, the Eight and the Fifteen</a>
+<!-- step 6 instantiated: the roster and why each source is the conjugate of what its row carries — sixteen real on
+     the scalar, sixteen odd on the eight Weyl fields, fifteen on the connections, thirty on the ghosts; the affine
+     measure on the connections and the Faddeev–Popov insertion that puts the ghosts in the roster; the three entries
+     the density writes and the ledger does not count — the fixing, the ghosts and $\theta_{4}$, the last a phase per
+     winding and removable by a chiral rotation; the four determinants, of which the connection's and the ghost's are
+     field-independent at $\Xi_{0}\propto\mathbb 1$ because $[\mathbb 1,t_{a}]=0$, while the fermion's and the
+     scalar's carry opposite signs; and the sentence that bounds the result, that below $M_{\mathrm{VR}}$ this $Z$ is
+     the restructuring's object. -->
+
+<a href="articles_physics_simplified/the-connected-functional-of-the-primordial-model-the-free-gaussian-and-the-classical-limit_simplified.html">The Connected Functional of the Primordial Model: The Free Gaussian and the Classical Limit</a>
+<!-- $W$ instantiated: three Gaussians and no mixing, because no admissible two-point row pairs two carriers — the
+     kernel is block diagonal and the three inverses are the fifteen massless connections, the eight massless Weyl
+     fields and the sixteen scalars at $\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}$, the $4$ being $\operatorname{tr}\mathbb 1$;
+     $W_{\mathrm{tree}}=S[\Xi_{\mathrm{cl}}]+\langle J,\Xi_{\mathrm{cl}}\rangle$ with the saddle the model's own sourced
+     system, so $\Gamma$'s tree part is $S$ and the loop expansion starts at one loop; stability read as convexity,
+     which is the positivity of the two masses and nothing else. -->
+
+<a href="articles_physics_simplified/the-effective-action-of-the-primordial-model-1pi-the-one-loop-potential-and-the-derivative-expansion_simplified.html">The Effective Action of the Primordial Model: 1PI, the One-Loop Potential and the Derivative Expansion</a>
+<!-- $\Gamma$ instantiated, and the pack's one joining sentence: the loop series in $\frac{h}{2\pi}$ and the derivative
+     series are two expansions of one object, so **the eleven rows are the leading term of $\Gamma$ and the tower is
+     $\Gamma$**; the 1PI set with the normalisation stated once, $\operatorname{tr}\mathbb 1=4$ being the factor that
+     separates a matrix from a multiplet; the one-loop potential $0.0570\lambda_{1}^{2}$ quoted as a ceiling, with the
+     fermion's $y^{4}$ flipping the sign at $y=2.449\sqrt{\lambda_{1}}$; the mean-field series as a large-$N$
+     truncation of the same object; the trace anomaly at $b_{0}g_{4}^{2}/8\pi^{2}=0.1048$; and the counterterm **as a
+     section and not an article**, since the divergence is absorbed inside the eleven-row span, $b_{0}=\frac{34}{3}$
+     is scheme-independent while the fifteen constants are not, and the matching scale is $M_{\mathrm{VR}}$. -->
+
+<a href="articles_physics_simplified/lsz-at-the-matrix-rung-fifteen-constraints-and-why-amputation-and-the-mass-shell-do-not-commute_simplified.html">LSZ at the Matrix Rung: Fifteen Constraints and Why Amputation and the Mass Shell Do Not Commute</a>
+<!-- the pack's one closure, and the sentence *The LSZ Reduction Formula* states and cannot develop: sixty components,
+     fifteen first-class constraints each removing a canonical pair, thirty transverse modes, fifteen generators
+     against two polarisations; the kernel singular along the gauge orbit and the fixing that makes it invertible;
+     $\Pi_{\mathrm T}K\neq K\Pi_{\mathrm T}$ off shell, so amputate-then-constrain differs from
+     constrain-then-amputate by a term that survives the residue only if the projection comes first, which is why the
+     order is a prescription; what an amplitude here can be — a matrix on thirty modes, colour-ordered, invariant on
+     the projected data — and the three things it cannot be; and why the obstruction is this model's, since the broken
+     phase eats its constraints and this one has nothing to eat them. -->
 
 ### The Particular Cases and Approximations
 
@@ -3108,7 +3205,10 @@ objections answered; the ledger $3\to5\to4\to3$, the five gaps and the sixteen c
      group is $\mathrm{SU}(4)$ and the primordial force holds, below it the group is
      $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ and this category counts what survives. **No row of
      this census exists above VR**, and no primordial row exists below it: the two censuses are the two
-     sides of one energy and not two descriptions of one regime. -->
+     sides of one energy and not two descriptions of one regime. **The census is the input to a chain and not the
+     end of one**: the subsection *The Chain After the Action of the Standard Model*, below, carries this density
+     through $Z$, $W$ and $\Gamma$ to the $S$-matrix, and its five members inherit the primordial pack's rule.
+     The two chains meet at $M_{\mathrm{VR}}$, where each one's last matching is the other's first condition. -->
 
 <!-- the category the restructuring returns: the Standard Model's broken phase enumerated as a census
      instead of quoted. The content after the vacuum $iD$: twelve gauge fields, one real scalar, twelve
@@ -3277,6 +3377,63 @@ while the integration adds a functional, a variational principle $\delta S=0$, t
 the vacuum angle as the one parameter with no row, whose integral is $\theta_{\mathrm{QCD}}n$; the zero of the action;
 and the tower above dimension four, which changes the value of the action and not its dimension.
 **The general statements it uses — the definition, the measure, the dimensional identity, the boundary and the zero — are *The Complete Action of a Model*'s, and this article cites them rather than repeating them**: what is kept here is the integrand, the row-by-row dimension check against this model's own fields, and the model's own angle. -->
+
+### The Chain After the Action of the Standard Model
+
+<!-- **the same chain, one rung over, and the harder rung of the two.** The primordial pack's four articles take the
+     action into the quantum theory at a symmetric vacuum with three carriers; this pack's five do it at a broken one
+     with five propagator types, twelve ghosts, four gauge parameters and an angle that cannot be rotated away. **The
+     rule is the primordial pack's**, taken from *The Complete Action of the Standard Model*'s own last comment: the
+     general statements are *Biquaternion Universe Action*'s §6 and §11, and this pack cites them — each member
+     instantiates a rung, cites an object that exists, or closes an obstruction this rung has and no other has. **Two
+     members close something.** The fourth closes the place a reader will look for a twentieth parameter: the
+     counterterm is an element of the same forty-nine-row span, so the nineteen become scale-dependent and the list
+     does not move. The fifth closes the gauge dependence of the effective action, which is the one obstruction that
+     makes this the corpus's hardest rung for step 14 — $\Gamma$ is gauge-dependent, the identity confines the
+     dependence to the equation of motion, and only here are there four parameters for it to depend on. **What the
+     pack does not do**: it does not recompute a propagator, a potential or a beta function the corpus already has,
+     it does not cross $M_{\mathrm{VR}}$ — above it the group, the vacuum and the fields are the primordial block's —
+     and it does not derive the Standard Model's spectrum, which the corpus transcribes and says so. -->
+
+<a href="articles_physics_simplified/the-generating-functional-of-the-standard-model-sources-fixing-the-ghosts-and-the-angle_simplified.html">The Generating Functional of the Standard Model: Sources, Fixing, the Ghosts and the Angle (simplified)</a>
+<!-- step 6 instantiated over the forty-nine rows: the roster of four carriers with a source on each, the chiral
+     split of the twenty-four slots and why a vector-like source loses the correlators the anomaly is about; the
+     twelve ghosts as the group's dimension; unitary gauge against $R_{\xi}$ and what each does to the Goldstone and
+     ghost determinants; $\theta_{\mathrm{QCD}}=\theta n$ as a phase per winding that no source probes and that the
+     anomalous axial rotation cannot remove here; the four cancellation conditions, transcribed and not derived; and
+     $\langle H\rangle=v/\sqrt2$ as an expansion point and not a gauge choice. -->
+
+<a href="articles_physics_simplified/the-connected-functional-of-the-standard-model-the-propagator-table-and-the-tree-level-amplitude_simplified.html">The Connected Functional of the Standard Model: The Propagator Table and the Tree-Level Amplitude (simplified)</a>
+<!-- $W$ instantiated: one kernel with five types — massive vector, photon, Goldstone, ghost, physical scalar — and
+     the two coincident poles at $\Pi=\zeta M^{2}$ that make the Goldstone and the ghost two halves of one Jacobian;
+     the Ward identities as invariances of $Z$ and not of $W$, which is where the corpus's Schwinger–Dyson statement
+     is used and no model article has used it; $W_{\mathrm{tree}}$ as the sourced solution, with $G_{F}=1/(\sqrt2\,v^{2})$
+     and the triple-Higgs coupling $\lambda v$ following; and the Goldstone equivalence theorem as the cancellation of
+     the $\zeta$-dependent parts at the pole. -->
+
+<a href="articles_physics_simplified/the-effective-action-of-the-standard-model-1pi-the-smeft-tower-and-the-quantum-equation-of-motion_simplified.html">The Effective Action of the Standard Model: 1PI, the SMEFT Tower and the Quantum Equation of Motion (simplified)</a>
+<!-- $\Gamma$ instantiated, and the pack's one joining sentence: the SMEFT tower and the loop expansion are two
+     expansions of one object in two independent parameters, so the tower **is** the derivative series of $\Gamma$ and
+     neither series orders the other; the effective potential at constant field, with the vacuum's position,
+     curvature and stability its properties and not the classical potential's; the quantum equation of motion
+     $\delta\Gamma/\delta h_{c}=0$, which makes $v$ an output and $V_{\mathrm{eff}}''$ the mass; and the flow of
+     $\Gamma$ as the running, with the count fixed at nineteen and the trace anomaly read as the scale response. -->
+
+<a href="articles_physics_simplified/the-subtraction-and-the-nineteen-parameters-what-the-counterterms-do-not-add_simplified.html">The Subtraction and the Nineteen Parameters: What the Counterterms Do Not Add (simplified)</a>
+<!-- the first closure: the closure argument of *What May Be an Integrand* applied to the quantum theory, so the
+     counterterm is a linear combination of the forty-nine numbered rows and never a structure the list lacks; the
+     counts $47,49,53,20,18,19$ unchanged by a loop; the anomalous dimensions as functions and not parameters; the
+     one coefficient fixed by topology, $\theta$'s, which cannot run because its integral is a winding; and the
+     distinction that answers the reader's question — a tower coefficient is finite and new, a counterterm is
+     divergent and old, and there is no third possibility. -->
+
+<a href="articles_physics_simplified/the-nielsen-identity-and-the-gauge-dependence-of-the-effective-action-of-the-standard-model_simplified.html">The Nielsen Identity and the Gauge Dependence of the Effective Action of the Standard Model (simplified)</a>
+<!-- the second closure, and the reason this rung is step 14's hardest: $\Gamma$ is gauge-dependent and only here are
+     there four parameters for it to depend on; $\zeta\,\partial_{\zeta}\Gamma=\mathcal{F}\,\delta\Gamma/\delta\phi_{c}$,
+     so the potential's value at its minimum is invariant while its location and curvature are not, and the
+     $\zeta$-variation is the truncation's error bar; why the nineteen physical parameters escape the dependence —
+     poles, residues and cross sections — at the cost of the potential's value being its only invariant reading; and
+     the background-field route, invariant by construction at the price of computing a different functional. -->
 
 ### The Particular Cases and Approximations
 
@@ -3820,6 +3977,12 @@ and the tower above dimension four, which changes the value of the action and no
 <a href="articles_physics_simplified/the-lagrangian-and-the-spin-zero-fluid_simplified.html">The Lagrangian and the Spin-Zero Fluid (simplified)</a>
 <!-- the action in the fluid variables, $-\frac{m\rho_{\mathrm{num}}}{2}[\sum_\mu V_{\Phi,\mu}V_{\Phi,\mu}+c^{2}]-\frac{h^{2}}{8\pi^{2}m}\sum_\mu(\partial_\mu r)^{2}$, the dust term and the gradient energy, both per proper volume against the current's per lab volume, the factor $\gamma$ between the two densities being a Jacobian and not a dynamical statement; the density's variation returns the mass shell, so at this rung the shell is an Euler–Lagrange equation and not a condition imposed on the flow, and the acceleration law is its gradient and not a third equation; the absence of an equation of state is visible as the absence of a term, the only density-only term being the mass constant per particle; the gradient energy is indefinite because its operator is the d'Alembertian and not the Laplacian, so there is no positive-definite energy functional and no ground state, and $\varepsilon$ cancels in every term, so the two branches are one functional and the action cannot select between them, which is the action's version of the block's two-branch reading; the stress is the translation current, dust plus gradient, and the three-by-three identity of the stress article is its conservation projected, with the requirement that the amplitude be stationary in the material time explained as the projection's cost rather than left as a caveat; and the point-dependent metric of the polar companion and the quantum potential are one object read in two charts. -->
 
+<!-- the equation and its solutions, and one object this band no longer prints: the propagator that stood here,
+     *The Klein–Gordon Propagator and Its Green's Functions*, is a rung of *The Chain: the Correlator, the Generating
+     Functional and the Propagators* of *Biquaternion Universe Action*, because a propagator is the inverse of the
+     quadratic part and not a property of the spin. The spin keeps its own path integral, which is what the band's
+     ladder claims; what moved is the propagator, and it moved from every spin alike. -->
+
 #### The field equation and its solutions
 
 <a href="articles_physics_simplified/the-klein-gordon-equation-in-biquaternionic-form_simplified.html">The Klein–Gordon Equation in Biquaternionic Form (simplified)</a>
@@ -3828,8 +3991,7 @@ and the tower above dimension four, which changes the value of the action and no
 <a href="articles_physics_simplified/the-klein-gordon-equation-in-biquaternionic-polar-variables_simplified.html">The Klein–Gordon Equation in Biquaternionic Polar Variables (simplified)</a>
 <!-- the equation, then the polar word of the $N$-regular element and its domain, then the equation rewritten in those variables: the collapse of the word on a central field, with the count and the sign $\varepsilon$, the bijection to the nonzero complex coefficient, and the scope, the centre and not the algebra; the nodal set as the cone; the exact pair of real equations; the amplitude equation and the companion's boxed dispersion relation as its constant-amplitude case; the quantum potential as the logarithmic curvature of the density; the transport equation; the phase gradient as the four-momentum; the current as the density times the four-momentum; conservation as the transport equation; the two defects read as one mechanism, the sign of the energy; the central $i$ as a translation of the phase and complex conjugation as a reflection; the sector split as two quadratures; where $\frac{h}{2\pi}$ sits; the non-relativistic limit in polar variables; what the word does and does not add; the general field; open questions. -->
 
-<a href="articles_physics_simplified/the-klein-gordon-propagator-and-its-greens-functions-in-biquaternionic-form_simplified.html">The Klein–Gordon Propagator and Its Green's Functions in Biquaternionic Form (simplified)</a>
-<!-- the operator and the defining equation; the poles and the four prescriptions; the retarded Green's function in position space; the advanced kernel and the boundary condition; microcausality and the Pauli–Jordan function; the Feynman propagator and time ordering. -->
+<!-- the propagator itself is stated in *Biquaternion Universe Action*, in *The Chain: the Correlator, the Generating Functional and the Propagators*, where the chain collects the step; this band keeps its own path integral and its own mode expansion, which is where the promotion is instantiated. -->
 
 <a href="articles_physics_simplified/wave-particle-duality-and-the-three-positions-of-one-zero_simplified.html">Wave–Particle Duality and the Three Positions of One Zero: Bound States, Resonances and Decay (simplified)</a>
 <!-- one zero, three positions: the zero set of the central symbol as the graph $k_{\Phi}^{2}=k_{t}^{\prime\,2}-k_m^{2}$, so exactly one zero per frequency and the three names are three addresses on one curve; the partition by two questions, is the frequency real and is the momentum squared real, in a five-row table of which one row is impossible, real frequency against complex momentum, and one holds no stationary state, a purely imaginary frequency with $k_{\Phi}^{2}<-k_m^{2}$; the theorem that no real frequency can sit at a complex momentum, and its converse, that with real parameters the zero is real or purely imaginary and never genuinely complex, so a decaying position needs a medium or a continuum; the bound positions on the circle $k_{t}^{\prime\,2}+\kappa^{2}=k_m^{2}$, checked to $2.2\times10^{-16}$ over twelve depths of a Klein–Gordon square well of width $2/k_m$, with the decay constant maximal at zero frequency; the ceiling $\kappa\le k_m$ as the reduced Compton wavelength $3.8616\times10^{-13}$ m for the electron, saturated at $k_{t}^{\prime}=0$, and hydrogen realising it exactly, $\kappa=k_m\mathfrak Z\alpha$ with $E^{2}+\frac{h^{2}}{4\pi^{2}}c^{2}\kappa^{2}=m^{2}c^{4}$ and the ceiling at $\mathfrak Z\alpha=1$, the endpoint of the corpus's exact spectrum; the Galilean symbol replacing the circle by the parabola $k_{\mathrm{s}}=-\kappa^{2}/(2k_m)$ and destroying the ceiling, with the delta well's $\kappa=k_m^{2}\lvert\lambda\rvert/(mc^{2})$ as the case in point; the reflection $D(-\overline{k})=\overline{D(k)}$ verified at one hundred random complex wave numbers with zero residual, its fixed locus the imaginary axis, so that a bound position is its own partner and a resonance position is a proper pair across the axis, and the retarded condition selecting the decaying member, which is the choice of sheet seen as a choice between two positions; one determinant with both kinds of zero for $\eta=10$, four bound at $\kappa a=1.92693$, $6.41057$, $8.54684$, $9.65261$ and five resonances from $7.21923-2.29987\,i$ to $22.79971-3.42551\,i$, all zeros of one analytic function and all above threshold; the width as a coordinate, $\Gamma=\frac{hc}{\pi}\lvert\Im k_{t}^{\prime}\rvert$ by definition, $\frac{h}{\pi} v\alpha$ exactly in the non-relativistic variable and $\frac{h}{\pi} v_g\alpha$ to first order relativistically with the error falling as $\alpha^{2}$; the quality factor $\Re E/(2\lvert\Im E\rvert)=\Re E/\Gamma$, taken on the energy above rest, and its ladder from $0.705$, which does not complete a cycle, to $1.626$, beside the width column $\Gamma/V_0=2\lvert\Im E\rvert/V_0$; the two exponentials of a resonance cancelling along the outgoing ray, so that the probability density is steady in space and falls only in time; the duality at each position, two idealisations, two discrete counts, and a mode against a lifetime; the partition as a partition of the centre, which nothing non-central can move; and the limits, constant coefficients, the local graph against the global determinant, the graded word state, the dive outside the one-particle description, and the same zero set for the first-order root with the mass term included, whose block determinant is $\sigma_{\mathcal{P}}^{4}$, with spin as multiplicity only. -->
@@ -4201,6 +4363,13 @@ and the tower above dimension four, which changes the value of the action and no
 <a href="articles_physics_simplified/the-fourier-transform-and-the-charged-spin-half-fluid_simplified.html">The Fourier Transform and the Charged Spin-Half Fluid: A Phase Cannot Rotate a Rotor (simplified)</a>
 <!-- the covariant label of a mode is $ik_m\tilde U_{\Psi,\mathrm b}^{-2}$, four numbers of fixed norm equal to the boost up to the mass wave number, so **the label has room for the momentum and the frame and no room for the rotor**, and a representative acting on the label cannot turn the spin — a counting form of the type argument of the companion that holds for every profile and not only the constant one; the loop invariant is a Lorentz transformation times a phase, and at a mode the frame is constant so the Lorentz factor is the identity and the invariant is $\exp(iϙ\digamma_{\mathrm{flx}}\frac{2\pi}{h})$ alone, the frozen-frame sector being exactly the set of modes and the product $\mathbb{C}^{\ast}\times SL(2,\mathbb{C})$ therefore an inter-mode object with one factor on the diagonal; both slots of the connection are translations at a mode, so the velocity is constant, the acceleration zero and the Lorentz force vanishes identically, the force being inter-mode; the vorticity is $ϙF/m$ and a constant connection has no curvature, so a mode is irrotational; and across the four charged rungs the only locally invariant object of the reading is the curvature, the spinor rung being the one whose label is exactly the frame. -->
 
+<!-- the apparatus of one spin, and the one object it no longer prints: *The Feynman Propagator* stands in
+     *The Chain: the Correlator, the Generating Functional and the Propagators* of *Biquaternion Universe Action*,
+     because a propagator is the inverse of the quadratic part and belongs with the chain rather than with the spin.
+     Everything else stays — the two path integrals, the canonical quantisation, the sea, the quantised field, the
+     Fock space, the coherent states and the fermionic integral — and the spin keeps its path integral, so the band's
+     claim that each spin carries its own apparatus survives the move. -->
+
 #### The quantum apparatus
 
 <a href="articles_physics_simplified/the-path-integral-and-the-coupled-dirac-equation-in-biquaternionic-form_simplified.html">The Path Integral and the Coupled Dirac Equation in Biquaternionic Form (simplified)</a>
@@ -4224,8 +4393,7 @@ and the tower above dimension four, which changes the value of the action and no
 <a href="articles_physics_simplified/grassmann-coherent-states-in-biquaternionic-form_simplified.html">Grassmann Coherent States in Biquaternionic Form (simplified)</a>
 <!-- the Grassmann algebra as the odd extension; the coherent states; the analytic representation; the biquaternion reading; the thermal kernel. -->
 
-<a href="articles_physics_simplified/the-feynman-propagator-in-biquaternionic-form_simplified.html">The Feynman Propagator in Biquaternionic Form (simplified)</a>
-<!-- the two-point function of the quantized Dirac field; the pole structure and the contour; Feynman, retarded and advanced, and what selects the contour; the biquaternion form of the prescription; the propagator as a distribution; the relation to the thermal two-point function; what the algebra adds and what it does not. -->
+<!-- the propagator itself is stated in *Biquaternion Universe Action*, in *The Chain: the Correlator, the Generating Functional and the Propagators*, where the chain collects the step; this band keeps its own path integral and its own Fock space, which is where the promotion is instantiated. -->
 
 <a href="articles_physics_simplified/the-fermionic-path-integral-in-biquaternionic-form_simplified.html">The Fermionic Path Integral in Biquaternionic Form (simplified)</a>
 <!-- the action in biquaternion form; the Berezin measure; the Gaussian integral and the determinant; the Pfaffian and the real structure; the Euclidean integral and the boundary conditions; parity sectors, the phase and the sign problem. -->

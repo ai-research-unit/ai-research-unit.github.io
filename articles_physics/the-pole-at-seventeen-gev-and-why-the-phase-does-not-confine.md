@@ -100,7 +100,7 @@ The phase does not confine for a quantitative reason: at its boundary the coupli
 ## Further Reading
 
 - [The Primordial Coupling](the-primordial-coupling.html). The matching ledger the pole's arithmetic starts from.
-- [One Measurement, One Line](one-measurement-one-line-the-running-from-a-single-imported-coupling.html). The line being continued.
+- [One Number, One Line](one-measurement-one-line-the-running-from-a-single-imported-coupling.html). The line being continued.
 - [The Direction of the Running](the-direction-of-the-running-what-the-sign-of-b-zero-says-and-what-it-does-not.html). Why the pole's direction is the sign of $b_0$.
 - [Asymptotic Freedom and the Running of the Strong Force](asymptotic-freedom-and-the-running-of-the-strong-coupling.html). The $\mathrm{SU}(3)$ pole, where the coupling does become strong.
 - [The Broken Vacuum](the-broken-vacuum-the-matrix-direction-id-the-negative-minimum-and-the-classical-source.html). What actually happens at $M_{\mathrm{VR}}$.

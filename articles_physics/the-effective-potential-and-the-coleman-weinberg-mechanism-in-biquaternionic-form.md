@@ -31,7 +31,7 @@ The findings are the following, and they are separated at the outset in the corp
 
 - Companion article *The Higgs Mechanism in Biquaternionic Form*, for the tree-level central potential and the symmetry-breaking conventions.
 - Companion article *Goldstone's Theorem in Biquaternionic Form*, for the flat Goldstone direction whose loop treatment is discussed here.
-- Companion article *The Generating Functional and the Effective Action in Biquaternionic Form*, for the effective action, its Legendre structure, and the identification of its one-loop term with $\tfrac12\mathrm{Tr}\log S^{(2)}$.
+- Companion article *The Effective Action: The Legendre Transform, the 1PI Correlators and the Quantum Equation of Motion*, for the effective action, its Legendre structure, and the identification of its one-loop term with $\tfrac12\mathrm{Tr}\log S^{(2)}$.
 - Companion article *The Functional Determinant in Biquaternionic Form*, for the determinant, its proper-time form and its regularization.
 - Companion article *The Renormalization Group in Biquaternionic Form*, for the scale dependence of the renormalized couplings.
 - Companion article *The Conformal Anomaly in Biquaternionic Form*, for the anomalous part of the one-loop effective action.

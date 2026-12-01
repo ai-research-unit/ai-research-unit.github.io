@@ -156,7 +156,7 @@ It comes in two faces, imaginary time for the equilibrium potential and the clos
 - L. Dolan and R. Jackiw, "Symmetry behavior at finite temperature," *Physical Review D* 9 (1974), 3320–3341, for the thermal part of the one-loop potential.
 - Alexander L. Fetter and John Dirk Walecka, *Quantum Theory of Many-Particle Systems* (McGraw-Hill, 1971), for the grand potential, its derivatives and the Maxwell relations in the many-body setting.
 - [The Partition Function in Biquaternionic Form](the-partition-function-in-biquaternionic-form.html), whose $\log Z$ this article Legendre-transforms.
-- [The Generating Functional and the Effective Action in Biquaternionic Form](the-generating-functional-and-the-effective-action-in-biquaternionic-form.html), the zero-temperature version of the same construction.
+- [The Effective Action: The Legendre Transform, the 1PI Correlators and the Quantum Equation of Motion](the-generating-functional-and-the-effective-action-in-biquaternionic-form.html), the zero-temperature version of the same construction.
 - [The One-Loop Effective Potential of the Scalar Matrix at Sixteen Real Components](the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components.html), the one-loop term in the corpus's letters.
 - [The Chemical Potential Is the Phase's Frequency](the-chemical-potential-is-the-phases-frequency.html), for the $\mu$ that the grand-canonical version couples.
 - [The Local Thermal State of a Fluid](the-local-thermal-state-of-a-fluid.html), whose three tests this article derives from one functional.

@@ -154,7 +154,7 @@ $g_0$ is the bare coupling: constant in $\mu$, one per force, scheme-dependent, 
 - [The Beta Function as the Residue of a Counterterm](the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html). Why the derivative is the residue of a pole, and the corpus's sign convention.
 - [The One-Loop Coefficient](the-one-loop-coefficient-one-formula-four-inputs-and-the-groups-it-serves.html). Where $b_0$ comes from.
 - [The Direction of the Running](the-direction-of-the-running-what-the-sign-of-b-zero-says-and-what-it-does-not.html). What the sign of $b_0$ means.
-- [One Measurement, One Line](one-measurement-one-line-the-running-from-a-single-imported-coupling.html). What the running does with a single number.
+- [One Number, One Line](one-measurement-one-line-the-running-from-a-single-imported-coupling.html). What the running does with a single number.
 - [The Second Coefficient](the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html). $b_1$, and why both coefficients are scheme-independent.
 
 ## A Remark on $\beta$ and $\alpha$

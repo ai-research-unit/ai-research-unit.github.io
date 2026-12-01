@@ -1,11 +1,11 @@
-# __The Generating Functional and the Effective Action in Biquaternionic Form__
+# __The Effective Action: The Legendre Transform, the 1PI Correlators and the Quantum Equation of Motion__
 
 ----> <a href="../articles_physics_simplified/the-generating-functional-and-the-effective-action-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction
 
-The generating functional $Z[\tilde J_{\Phi}]$ of the previous article is a bookkeeping device: its functional derivatives with respect to the source $\tilde J_{\Phi}$ produce the correlation functions. Two derived objects carry almost all of the quantum content of a field theory. The first is its logarithm,
+The generating functional $Z[\tilde J_{\Phi}]$ — [its article](the-generating-functional-the-source-the-vacuum-subtraction-and-the-taylor-expansion.html) is the section's earlier entry, and this one takes it as given — is a bookkeeping device: its functional derivatives with respect to the source $\tilde J_{\Phi}$ produce the correlation functions. Two derived objects carry almost all of the quantum content of a field theory. The first is its logarithm,
 $$
 W[\tilde J_{\Phi}] = \log Z[\tilde J_{\Phi}],
 $$
@@ -25,7 +25,7 @@ $$
 \qquad
 \Gamma[\tilde{Ξ}_{\mathrm{cl}}] = \tfrac12\big\langle \tilde{Ξ}_{\mathrm{cl}},W_{\mathrm{kinetic}}\tilde{Ξ}_{\mathrm{cl}}\big\rangle\;},
 $$
-built from the real bilinear form $\langle \tilde{Q},\tilde{Q}_1\rangle=2\,\mathrm{Re}\,\mathrm{Sc}(\tilde{Q}^{*}\tilde{Q}_1)$ of the previous article, with the inverse-Hessian relation $\Gamma^{(2)}W^{(2)}=I$ and the Legendre identity $W[\tilde J_{\Phi}]+\Gamma[\tilde{Ξ}_{\mathrm{cl}}]=\langle \tilde J_{\Phi},\tilde{Ξ}_{\mathrm{cl}}\rangle$ at $\tilde{Ξ}_{\mathrm{cl}}=\delta W/\delta\tilde J_{\Phi}$. These were checked in finite dimension with explicit matrices.
+built from the real bilinear form $\langle \tilde{Q},\tilde{Q}_1\rangle=2\,\mathrm{Re}\,\mathrm{Sc}(\tilde{Q}^{*}\tilde{Q}_1)$ that [the generating-functional article](the-generating-functional-the-source-the-vacuum-subtraction-and-the-taylor-expansion.html) fixes, with the inverse-Hessian relation $\Gamma^{(2)}W^{(2)}=I$ and the Legendre identity $W[\tilde J_{\Phi}]+\Gamma[\tilde{Ξ}_{\mathrm{cl}}]=\langle \tilde J_{\Phi},\tilde{Ξ}_{\mathrm{cl}}\rangle$ at $\tilde{Ξ}_{\mathrm{cl}}=\delta W/\delta\tilde J_{\Phi}$. These were checked in finite dimension with explicit matrices.
 - **Established (algebra).** Because the source $\tilde J_{\Phi}$, the classical field $\tilde{Ξ}_{\mathrm{cl}}=\delta W/\delta\tilde J_{\Phi}$, and the fluctuations all live in the same module, the effective action is a functional **on the module**, and its convexity is convexity with respect to the real form of the algebra — the positive-definite Hilbert–Schmidt form; the sector signs belong to the biquaternion norm, not to this form. For a central kinetic operator the effective action **factorizes** over the sectors,
 $$
 \Gamma[\tilde{Ξ}_{\mathrm{cl}}] = \Gamma_-[\tilde{Ξ}_{\mathrm{cl},-}]+\Gamma_+[\tilde{Ξ}_{\mathrm{cl},+}] ,
@@ -42,7 +42,7 @@ The article proceeds as follows. The next section defines the connected function
 
 ## The Connected Generating Functional
 
-Write the functional integral with a source as in the previous article,
+Write the functional integral with a source as in [the generating-functional article](the-generating-functional-the-source-the-vacuum-subtraction-and-the-taylor-expansion.html),
 $$
 Z[\tilde J_{\Phi}] = \int\mathcal{D}\tilde{Ξ}\; \exp(\,i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}),\qquad \theta_{\mathrm{act}}:=\frac{2\pi \mathrm{Re}\,S[\tilde{Ξ}]}{h},\quad \theta_{\mathrm{src}}:=\frac{2\pi \langle\tilde J_{\Phi},\tilde{Ξ}\rangle}{h},
 $$
@@ -82,6 +82,8 @@ $$
 \qquad
 \frac{\delta\Gamma}{\delta\tilde{Ξ}_{\mathrm{cl}}} = \tilde J_{\Phi} .
 $$
+
+**The quantum equation of motion.** Setting the source to zero leaves $\delta\Gamma/\delta\tilde{Ξ}_{\mathrm{cl}}=0$, and its solutions are the configurations the theory actually sits at: the classical equation of motion corrected by every loop the effective action contains. The expansion of $\Gamma$ in powers of $\frac{h}{2\pi}$ makes the statement a series — the tree equation first, then the one-loop correction from the determinant — and it is the third object the title names, beside the Legendre transform and the 1PI correlators, which are the same variation's two other readings.
 The two functionals $\Gamma$ and $W$ differ by the product of the conjugate variables, and the map $\tilde J_{\Phi}\leftrightarrow\tilde{Ξ}_{\mathrm{cl}}$ is inverted by the second relation. The Legendre transform is defined by a supremum over $\tilde J_{\Phi}$, and it is finite exactly when $W$ is convex.
 
 **Convexity is convexity in the real form.** In this framework the appropriate notion of convexity is with respect to the real bilinear form $\langle\cdot,\cdot\rangle$: a functional $F[\tilde{Ξ}_{\mathrm{cl}}]$ is convex if, on the module,

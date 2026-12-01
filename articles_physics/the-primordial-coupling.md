@@ -7,7 +7,7 @@
 
 *This section is for a reader who wants the result before the conventions. Nothing here is used later; everything later restates it with the arithmetic attached.*
 
-**One sentence.** Above the restructuring scale the model has a single gauge force, and this article computes how its strength changes with energy: it *falls*, from $\alpha_4=0.058$ at $2.3\times10^{5}\ \mathrm{GeV}$ to $0.0135$ at the Planck scale, because the coefficient that governs the fall is positive. The starting strength is borrowed from measured QCD; the fall is computed at one loop. That is the whole claim, and it is a consistency calculation inside a speculative model, not a derivation of the model.
+**One sentence.** Above the restructuring scale the model has a single gauge force, and this article computes how its strength changes with energy: it *falls*, from $\alpha_4=0.058$ at $2.3\times10^{5}\ \mathrm{GeV}$ to $0.0135$ at the Planck scale, because the coefficient that governs the fall is positive. The starting strength is borrowed from QCD data and matched to the primordial force by hypothesis; the fall is computed at one loop. That is the whole claim, and it is a consistency calculation inside a speculative model, not a derivation of the model.
 
 **What a running coupling is, for a reader meeting the idea once.** In quantum field theory the strength of a force is not a constant. It is a function of the energy at which the force is probed, because the vacuum screens or antiscreens it: virtual particle pairs polarise the medium between two charges, and how much they polarise depends on the resolution of the probe. QCD's strong force is the standard example — weak at short distances, strong at long ones — and that behaviour is called *asymptotic freedom*. The rate of change is set by a single number, the one-loop coefficient $b_0$: **if $b_0>0$ the force weakens as the energy rises, and if $b_0<0$ it strengthens.** The article computes $b_0$ for the model's high-energy phase and finds $b_0=\tfrac{34}{3}=11.33>0$.
 
@@ -31,7 +31,7 @@ The gauge bosons *antiscreen* — they make the force weaker at high energy — 
 
 | step | quantity | value |
 |---|---|---|
-| the import | $\alpha_4$ at $M_X=2.3\times10^{5}\ \mathrm{GeV}$, from measured $\alpha_s$ | $0.0581$ |
+| the import | $\alpha_4$ at $M_X=2.3\times10^{5}\ \mathrm{GeV}$: measured $\alpha_s(M_Z)$, run up and matched | $0.0581$ |
 | the slope | $b_0/2\pi$ | $1.804$ |
 | the far end | $\alpha_4$ at the Planck scale, $1.22\times10^{19}\ \mathrm{GeV}$ | $0.0135$ |
 
@@ -41,7 +41,7 @@ The force is weak where it is used — $\alpha_4/\pi\approx0.018$, so one loop i
 
 **The number in the title is conditional.** $0.0135$ is not a prediction: it is where a one-loop line lands when it starts from an imported number. Move the matching scale by a factor of two and the value moves by a few per cent; add the two-loop term and it moves again. What is not conditional is the sign, and the sign is the physics: $b_0=\tfrac{34}{3}>0$ says the coupling falls, and it falls at every scale at one loop. The decimal is what the fall reaches from where the data place it.
 
-**What is imported and what is computed.** One number is imported — $\alpha_4$ at $M_X$, from measured data. Everything else is computed from it: the coefficient from the content and the group, the running from the coefficient, the Planck-scale value from the running, and the pole from the same line. The article does not derive the coupling, and says so.
+**What is imported and what is computed.** One number is imported — $\alpha_4$ at $M_X$, which is not itself measured but is a QCD measurement run up three decades and then identified with the primordial coupling. Everything else is computed from it: the coefficient from the content and the group, the running from the coefficient, the Planck-scale value from the running, and the pole from the same line. The article does not derive the coupling, and says so; §*Where the Two Numbers Come From* shows exactly how far the import is from a measurement.
 
 **The jargon, translated.** The article is written in the corpus's vocabulary, and these are its words:
 
@@ -54,7 +54,7 @@ The force is weak where it is used — $\alpha_4/\pi\approx0.018$, so one loop i
 | *Weyl field* | one two-component chiral fermion; two of them make one Dirac fermion |
 | *Hermitian scalar*, *$\mathbf{15}\oplus\mathbf1$* | a real $4\times4$ matrix-valued scalar, sixteen real components |
 | *Dynkin index* | the group-theory number that weighs how much a representation screens |
-| *the matching scale $M_X$* | the scale at which the model's coupling is set equal to the measured strong coupling |
+| *the matching scale $M_X$* | the scale at which the model's coupling is set equal to the strong coupling, itself extrapolated from $M_Z$ |
 | *sign convention for $b_0$* | positive means the coupling falls as the energy rises |
 
 Read with that table, the rest of the article is the arithmetic behind the five lines above.
@@ -63,9 +63,9 @@ Read with that table, the rest of the article is the arithmetic behind the five 
 
 **What this article is, for a reader arriving from the previous article.** The corpus's model gauges one group above the restructuring scale $M_{\mathrm{VR}}$, and one only. Above that scale the group is $\mathrm{SU}(4)$ and the content is fixed — fifteen gauge bosons, eight Weyl fields and one Hermitian scalar — so the theory has a single connection and a single coupling $g_4$, with no ratio between couplings to adjust. Below $M_{\mathrm{VR}}$ the group breaks and the Standard Model's three couplings are derived from $g_4$ by matching. This article asks the one question that regime leaves open: what does the single coupling do as the scale rises? It answers with the one-loop coefficient, the direction of the running, and the numbers that follow.
 
-**The symbols, once.** $g_4$ is the $\mathrm{SU}(4)$ gauge coupling, the number that multiplies all fifteen generators in the covariant derivative. $\alpha_4=g_4^{2}/4\pi$ is the same number written as a fine-structure constant, so that $\alpha_4=\alpha_s$ where the two are matched. $b_0$ is the one-loop coefficient of the beta function, in the convention $\mu\,d\alpha_4/d\mu=-(b_0/2\pi)\alpha_4^{2}$ — the same convention in which QCD's coefficient is $11-\tfrac23N_f$. $M_{\mathrm{VR}}$ is the restructuring scale, the top of the Standard Model's range; $M_X$ is the leptoquark scale, where $g_4$ is fixed from measured data. Each is defined again, with its value, in *Conventions* below.
+**The symbols, once.** $g_4$ is the $\mathrm{SU}(4)$ gauge coupling, the number that multiplies all fifteen generators in the covariant derivative. $\alpha_4=g_4^{2}/4\pi$ is the same number written as a fine-structure constant, so that $\alpha_4=\alpha_s$ where the two are matched. $b_0$ is the one-loop coefficient of the beta function, in the convention $\mu\,d\alpha_4/d\mu=-(b_0/2\pi)\alpha_4^{2}$ — the same convention in which QCD's coefficient is $11-\tfrac23N_f$. $M_{\mathrm{VR}}$ is the restructuring scale, the top of the Standard Model's range; $M_X$ is the leptoquark scale, where $g_4$ is fixed by matching extrapolated QCD data (the chain is in §*Where the Two Numbers Come From*). Each is defined again, with its value, in *Conventions* below.
 
-**What is imported and what is computed.** Exactly one number is imported: the value of $\alpha_4$ at $M_X$, fixed by matching the measured strong coupling with $g_4^{2}=4\pi\alpha_s(M_X)$. The coefficient, the solution and the numbers are computed from it; the pole is arithmetic. Keeping that split visible is the article's main discipline, and §*What Is Imported and What Is Computed* tabulates it.
+**What is imported and what is computed.** Exactly one number is imported: the value of $\alpha_4$ at $M_X$, fixed by matching the strong coupling with $g_4^{2}=4\pi\alpha_s(M_X)$. That value is not itself a measurement — it is $\alpha_s(M_Z)$ extrapolated and then identified with the primordial coupling by hypothesis — and §*Where the Two Numbers Come From* gives the chain step by step. The coefficient, the solution and the numbers are computed from the import; the pole is arithmetic. Keeping that split visible is the article's main discipline, and §*What Is Imported and What Is Computed* tabulates it.
 
 **Where the other pieces come from.** Nothing below depends on a result the reader has not seen. The group, the four lines and the fifteen generators are *The group and its lines*; the matching that fixes $g_4$ from below, and the $K_L\to\mu e$ bound behind $M_X$, are *The One Coupling That Returns the Standard Model* and *The Threshold Scales*, which may be read before or after this article; the eight Weyl fields whose index this article sums are *The Eight Weyl Fields Above $M_{\mathrm{VR}}$* and *The Content Above $M_{\mathrm{VR}}$*.
 
@@ -107,6 +107,57 @@ the same convention QCD's article uses, so that the number $\tfrac{34}{3}$ below
 
 **The scale above.** $M_{P}=1.22\times10^{19}\ \mathrm{GeV}$ is used only as a far end at which to evaluate the solution. No claim is made that the primordial phase survives to it, and §*The Pole Below the Transition* says what would end it.
 
+## Where the Two Numbers Come From
+
+**The running solution has two inputs,** a reference scale $\mu_0$ and the coupling there, $g_4(\mu_0)$. Everything else in the article — the slope, the value at the Planck scale, the pole — is computed from them. Neither input is a measurement of the primordial force, and this section says exactly what each one is.
+
+**$\mu_0$ is a choice.** It is the scale at which the line is anchored, not a scale nature supplies. The corpus anchors at the leptoquark scale,
+
+$$
+\mu_0=M_X=2.33\times10^{5}\ \mathrm{GeV}\;(=3.73\times10^{-5}\ \mathrm{J}),
+$$
+
+because $M_X$ is where the model's own phenomenology lives: it is the mass appearing in $M_X^{2}=16g_4^{2}v_C^{2}$, and it is bounded below by the $K_L\to\mu e$ rate, $M_X\gtrsim2.3\times10^{5}\ \mathrm{GeV}$ — the row of the coupling article's table that sits at the experimental limit, and the conservative row, since a larger $M_X$ gives a smaller $\alpha_4$. Any other scale in the phase would serve equally well as an anchor; $M_{\mathrm{VR}}$ would be the more natural one, and the paragraph on the $M_X$–$M_{\mathrm{VR}}$ interval below shows the difference is a fraction of a per cent.
+
+**$g_4(\mu_0)$ is a measured number of QCD, run up and then matched.** It is not measured at $M_X$, and nothing has ever been measured at $M_X$. The chain has four steps and only the first is data:
+
+$$
+\underbrace{\alpha_s(M_Z)=0.1179}_{\text{measured}}
+\;\xrightarrow[\text{3.4 decades}]{\text{Standard-Model running}}\;
+\underbrace{\alpha_s(M_X)=0.0581}_{\text{extrapolated}}
+\;\xrightarrow[\;g_4^{2}=4\pi\alpha_s(M_X)\;]{\text{matching hypothesis}}\;
+\underbrace{g_4^{2}(M_X)=0.730}_{\text{assumed}} .
+$$
+
+The arithmetic of the middle step is one line, with the Standard Model's six-flavour coefficient:
+
+$$
+\frac{1}{\alpha_s(M_X)}=\frac{1}{0.1179}+\frac{7}{2\pi}\ln\frac{2.33\times10^{5}}{91.19}
+=8.482+8.741=17.22 ,
+\qquad
+\alpha_s(M_X)=\frac{1}{17.22}=0.0581 ,
+$$
+
+and $4\pi\times0.0581=0.730$. Two qualifications belong to that line. The running is done with $b_0=7$ across the whole interval, whereas the sixth flavour only joins above the top mass; splitting the interval at $173\ \mathrm{GeV}$ moves $1/\alpha_s$ by $0.07$, four-tenths of a per cent, which is below the truncation the article already declares. And the extrapolation assumes the Standard Model's content from $M_Z$ to $M_X$ with no new physics in between — an assumption, not a result, though a mild one over three decades.
+
+**A subscript that does not mean "bare".** Two different objects are conventionally written with a zero subscript, and this article uses only one of them. $\mu_0$ is the *reference* scale of the running solution — a choice of where to anchor the line. $g_{4,0}$ is the *bare* coupling — the unrenormalised parameter of the bare Lagrangian, constant in $\mu$, scheme-dependent, and never measured. The subscript in $\mu_0$ means "reference", not "bare", and $g_4(\mu_0)$ is a renormalised coupling at a chosen scale, not $g_{4,0}$. [The Symbols in the Running](the-symbols-in-the-running-g-mu-g-zero-and-where-the-four-pi-comes-from.html) owns the bare coupling and the identity $g_{4,0}=\mu^{\epsilon}Z_gg_4(\mu)$ that connects the two; nothing in this article needs it.
+
+**Every quantity in the chain, with its status.**
+
+| quantity | value | status |
+|---|---|---|
+| $\alpha_s(M_Z)$ | $0.1179$ | measured, at the $Z$ mass |
+| $\alpha_s(M_X)$ | $0.0581$ | extrapolated, 3.4 decades of Standard-Model running |
+| $g_4^{2}(M_X)=4\pi\alpha_s(M_X)$ | $0.730$ | assumed: the matching hypothesis |
+| $\mu_0=M_X$ | $2.33\times10^{5}\ \mathrm{GeV}$ | chosen: the $K_L\to\mu e$ limit |
+| the content (four Dirac fermions, $\mathbf{15}\oplus\mathbf{1}$) | — | assumed: chosen by the model, not observed |
+| $b_0$ | $\tfrac{34}{3}$ | computed from the assumed content |
+| $\alpha_4(M_P)$ | $0.0135$ | computed from the assumed value |
+
+**The honest reading.** One number in this chain is data, and it is a number about QCD at the $Z$ mass, two steps removed from the line. The group, the content, the matching and the scale are the model's assumptions. What the article computes is therefore conditional in a precise sense: *if* the content is what the model says and *if* the primordial coupling equals the strong coupling at $M_X$, then the line follows and nothing else is free. It is not conditional in its arithmetic — that part is exact at one loop — but it is conditional in its premises, and the premise that carries the most weight is the matching, which is the model's central hypothesis rather than a consequence of it.
+
+**What would make it empirical.** A measurement of the primordial coupling at some scale. The phase is claimed to begin above $M_{\mathrm{VR}}\gtrsim2.5\times10^{5}\ \mathrm{GeV}$, two hundred and fifty teraelectronvolts, far beyond any collider; so no direct measurement exists, no second point on the line exists, and there is nothing at present against which the line can be checked except the Standard Model data it was matched to. Until such a measurement exists — or until one of the model's other predictions, a leptoquark mass or a cosmological signature, is confirmed — the primordial coupling's value is a model input. The article's discipline is to say so in every section, and this table is that statement in one place.
+
 ## The Coupling the Model Has, and What It Is Not
 
 $g_4$ is one number for the whole group. Three consequences follow and each is a departure from what a reader expects:
@@ -115,7 +166,7 @@ $g_4$ is one number for the whole group. Three consequences follow and each is a
 - *No free parameter in the connection.* The value enters every vertex and every rate, so a measurement of any one of them fixes it. The corpus uses $K_L\to\mu e$, because it is the one channel the model predicts at tree level with no unknown matrix beyond the generation entries.
 - *Nothing for it to protect.* $\rho=1$ at tree level is unaffected by the value of $g_4$ and is not a relation among couplings; it is a property of the scalar sector, and [The Custodial Symmetry and the $\rho$ Parameter](custodial-symmetry-and-the-rho-parameter.html) owns that argument and states what it does and does not establish.
 
-The value is imported, and the import is not a derivation. $\alpha_s(M_X)$ is obtained by running the measured $\alpha_s(M_Z)=0.1179$ up through the Standard Model's content. That running uses the strong sector's own coefficient and not $\mathrm{SU}(4)$'s, so the identification $g_4^{2}=4\pi\alpha_s(M_X)$ is a matching statement: it says the two theories are the same theory at $M_X$. The corpus imposes it at $M_X$ while a strict matching is at $M_{\mathrm{VR}}$, and the two differ by one interval of running.
+The value is imported, and the import is not a derivation — §*Where the Two Numbers Come From* gives the chain in full. $\alpha_s(M_X)$ is obtained by running the measured $\alpha_s(M_Z)=0.1179$ up through the Standard Model's content, and that running uses the strong sector's own coefficient and not $\mathrm{SU}(4)$'s, so the identification $g_4^{2}=4\pi\alpha_s(M_X)$ is a matching statement: it says the two theories are the same theory at $M_X$. The corpus imposes it at $M_X$ while a strict matching is at $M_{\mathrm{VR}}$, and the two differ by one interval of running.
 
 How large the difference is. Between $M_{\mathrm{VR}}$ and $M_X$ the strong coupling runs with $b_0=7$ at six flavours and the primordial coupling with $b_0=\tfrac{34}{3}$, so the two inverse couplings separate by
 
@@ -243,12 +294,12 @@ Four lines, and the gradings differ.
 | statement | status |
 |---|---|
 | $g_4$ has one value for all fifteen generators | structural, from the single covariant derivative |
-| $g_4^{2}=4\pi\alpha_s(M_X)$ | imported, a matching to measured data |
+| $g_4^{2}=4\pi\alpha_s(M_X)$ | assumed, a matching hypothesis applied to an extrapolated value |
 | $b_0=\tfrac{34}{3}$ | computed, from the content and the group |
 | $\alpha_4(M_P)=0.0135$ | computed, one logarithm from the imported value |
 | the pole at $17\ \mathrm{GeV}$ | computed arithmetic, with no physical reading |
 
-Only one line is data. The article's claim is not that the primordial coupling is predicted; it is that, given the one imported number, everything else about the coupling above $M_{\mathrm{VR}}$ follows and nothing else is free. That is the difference between a coupling and a parameter, and it is the sense in which the model has one of the first and not one of the second.
+Only one number in the chain is data, and it is not in this table: it is $\alpha_s(M_Z)=0.1179$, which reaches the line through the extrapolation and the matching of §*Where the Two Numbers Come From*. Of the four rows above, one is assumed and three are computed. The article's claim is not that the primordial coupling is predicted; it is that, given the one imported number and the matching hypothesis that connects it, everything else about the coupling above $M_{\mathrm{VR}}$ follows and nothing else is free. That is the difference between a coupling and a parameter, and it is the sense in which the model has one of the first and not one of the second.
 
 ## The Checks
 
@@ -278,7 +329,7 @@ The model has one connection coupling and this article computes what it does abo
 
 The coefficient is a diagnostic of the scalar sector. Sixteen real components give $\tfrac{34}{3}$; a complex matrix doubles the term and gives $\tfrac{32}{3}$; a further label doubles it again and gives $\tfrac{28}{3}$. **Each doubling doubles the scalar term**, by $\tfrac23$ and then by $\tfrac43$; a doubling moves $b_0$ by $\tfrac23$, a change of about six per cent in the slope (from $\tfrac{34}{3}$ to $\tfrac{32}{3}$), which is some three times the two-loop estimate at its QCD-like end and *less* than the estimate at its pure-gauge end — the bracket is $1.7$ to $7.4$ per cent, as [the content-meter article](the-content-meter-and-the-size-of-the-truncation.html) works out, so the scalar count is not decoration in this section but is not separable from the truncation either.
 
-The value is imported and the running is computed. $g_4^{2}=4\pi\alpha_s(M_X)$ is a matching to measured data; the coefficient, the solution and the numbers are not. The import is exact at $M_X$ and approximate as a matching at $M_{\mathrm{VR}}$, by about a quarter of a per cent at the corpus's own pair of scales and by nearly three per cent for a factor of two between them, which is far inside the truncation the article already declares.
+The value is imported and the running is computed. $g_4^{2}=4\pi\alpha_s(M_X)$ is a matching hypothesis applied to an extrapolation of measured data; the coefficient, the solution and the numbers are not. The import is exact at $M_X$ and approximate as a matching at $M_{\mathrm{VR}}$, by about a quarter of a per cent at the corpus's own pair of scales and by nearly three per cent for a factor of two between them, which is far inside the truncation the article already declares.
 
 The Landau pole at $17\ \mathrm{GeV}$ is arithmetic and not physics. It lies four decades below $M_{\mathrm{VR}}$, where the coefficient is the Standard Model's and the line of this article is not the line the theory follows.
 
