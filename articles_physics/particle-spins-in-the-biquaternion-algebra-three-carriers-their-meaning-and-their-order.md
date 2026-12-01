@@ -119,7 +119,7 @@ so spin two is built from the spin-one carrier by a symmetric square and a remov
 
 ### The state: the fermions
 
-Fermions are the ideal read as a field. Sixteen Weyl fields in the Primordial Model, the quarks and the leptons, the electron and the neutrinos. Chirality is a property of the carrier and not of the algebra: left multiplication carries the chiral spinor $(\tfrac12,0)$, and its conjugate $(0,\tfrac12)$ is the conjugate module, with a conjugate-linear action, and not a complex module of $\mathbb{B}$ at all. The framework therefore has one chiral spinor carrier and reaches the other chirality by conjugation.
+Fermions are the ideal read as a field. Eight Weyl fields in the Primordial Model, the quarks and the leptons, the electron and the neutrinos. Chirality is a property of the carrier and not of the algebra: left multiplication carries the chiral spinor $(\tfrac12,0)$, and its conjugate $(0,\tfrac12)$ is the conjugate module, with a conjugate-linear action, and not a complex module of $\mathbb{B}$ at all. The framework therefore has one chiral spinor carrier and reaches the other chirality by conjugation.
 
 The statistics sign is a property of the carrier as well. The exchange sign is $(-1)^{2s}$, and the algebra separates the two cases by the action of $-e_t$: it acts as $-1$ on the ideal and trivially on the centre and on $\mathfrak{k}$. The module and the adjoint sector track the two integrality classes, so the sign is read off the carrier and the spin–statistics theorem is not needed to see which side a field is on.
 

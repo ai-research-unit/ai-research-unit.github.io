@@ -17,7 +17,7 @@ Three statements, and the first is the corner's whole thermal content. The free 
 
 **The article's thesis.** At tree level the closure is not approximate, it is **exact for the wrong theory**: the state is a gas of the tree spectrum, and every interaction effect — the running, the one-loop potential, the anomaly, the zero-point sum — is a non-row the corner declines. The thermodynamics is therefore the place where that refusal is most visible, because the zero-point sum is precisely the $T=0$ part of the free energy.
 
-**The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, sixteen tree masses, sixteen massless Weyl fields, seventy-eight components. **The expansion parameter is $\alpha_{4}/\pi$**, $1.85\%$ at $M_X$ and $0.53\%$ at $M_{P}$.
+**The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, sixteen tree masses, eight massless Weyl fields, sixty-two components. **The expansion parameter is $\alpha_{4}/\pi$**, $1.85\%$ at $M_X$ and $0.53\%$ at $M_{P}$.
 
 **Position.** Third article above VR: [the action](the-tree-level-action-above-m-c-eleven-rows-at-loop-order-zero-and-the-sixteen-tree-masses.html) fixes the spectrum, [the field equations](the-tree-level-field-equations-above-m-c-one-sourced-system-and-four-families-that-are-exact.html) fix the equations, [the fluid](the-tree-level-fluid-above-m-c-vorticity-without-velocity-two-pressures-and-the-exchange-that-stays.html) reads the chart, and this one reads the state.
 
@@ -50,7 +50,7 @@ The spectrum's $15+1$ split is the equation of state's only structure.
 At $T\gg M_X$ every mode is relativistic and
 
 $$
-p=\frac{\varepsilon}{3},\qquad \varepsilon=\frac{\pi^{2}}{30}g_{*}T^{4},\qquad g_{*}=30+16+\tfrac78\cdot32=74 .
+p=\frac{\varepsilon}{3},\qquad \varepsilon=\frac{\pi^{2}}{30}g_{*}T^{4},\qquad g_{*}=30+16+\tfrac78\cdot16=74 .
 $$
 
 At $T\sim M_X$ the split matters: fifteen modes at $\mu_{\Xi}$ and one at $\sqrt{\mu_{\Xi}+4\mu_{s}}$ decouple at different temperatures, so the equation of state has a **two-step crossover** and not one. That is the thermodynamic shadow of the mass matrix's block structure, and it is the only place the corner's spectrum is visible in a thermal quantity.
@@ -63,7 +63,7 @@ Each is named with its size, and none is a line of the Lagrangian.
 
 | correction | what it changes | size |
 |---|---|---|
-| the running of $\alpha_{4}$ | the vertex, hence the $\alpha_{4}/\pi$ error itself | $b_{0}=\tfrac{26}{3}$ |
+| the running of $\alpha_{4}$ | the vertex, hence the $\alpha_{4}/\pi$ error itself | $b_{0}=\tfrac{34}{3}$ |
 | the one-loop potential | $V$, hence every $\pi_{k}$ | $O(\alpha_{4})$ |
 | the trace anomaly | the trace, which is otherwise the masses' | $O(\alpha_{4})$ |
 | the zero-point sum | the $T=0$ free energy | refused, not small |
@@ -75,7 +75,7 @@ The error's entry point is therefore precise. A thermodynamic quantity computed 
 ## Checks
 
 1. At the corner's order no vertex corrects an occupation, so $\ln Z$ is a product of free gases.
-2. $g_{*}=30+16+\tfrac78\cdot32=74$, and $78-74=4$.
+2. $g_{*}=30+16+\tfrac78\cdot16=74$, and $62-60=2$.
 3. $\varepsilon=T\partial p/\partial T-p$ with $p\propto T^{4}$ returns $\varepsilon=3p$.
 4. The trace vanishes for massless modes and is positive for massive ones, fifteen at $\mu_{\Xi}$ and one at $\sqrt{\mu_{\Xi}+4\mu_{s}}$.
 5. $\alpha_{4}/\pi=0.058/\pi=1.85\%$ at $M_X$ and $0.53\%$ at $M_{P}$.
@@ -92,7 +92,7 @@ Three of the four corrections the corner declines would shift terms the closure 
 | symbol | meaning |
 |---|---|
 | $m_{15}=\mu_{\Xi}$, $m_{\mathrm{tr}}=\sqrt{\mu_{\Xi}+4\mu_{s}}$ | the tree spectrum's two masses |
-| $g_{*}=74$ | the thermal weight against $78$ components |
+| $g_{*}=60$ | the thermal weight against $62$ components |
 | $\alpha_{4}/\pi$ | the corner's error, $1.85\%$ at $M_X$ |
 | zero-point sum | the $T=0$ term of $\ln Z$, refused by the ledger |
 

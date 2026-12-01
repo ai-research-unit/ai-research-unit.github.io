@@ -21,7 +21,7 @@ Why one article and not four references. Four steps are used by more than one ar
 
 | $[D_{\imath},D_{\jmath}]=-ig_{4}F_{\imath\jmath}$, adjoint covariance, Bianchi | the Gauss laws, the Feynman rules, the instanton | §*The Curvature* |
 
-| Faddeev–Popov fixing, fifteen ghosts, one $\zeta$ | $\mathcal{L}_{\mathrm{gf}}$, $\mathcal{L}_{\mathrm{gh}}$, the count $78$ | §*The Ghosts* |
+| Faddeev–Popov fixing, fifteen ghosts, one $\zeta$ | $\mathcal{L}_{\mathrm{gf}}$, $\mathcal{L}_{\mathrm{gh}}$, the count $62$ | §*The Ghosts* |
 
 | the one-loop master formula and which determinants drop out | the $\rho^{4}\ln\rho^{2}$ coefficient | §*The Determinants* |
 
@@ -238,7 +238,7 @@ The count, with the ghosts placed where they belong.
 | total | | $\mathbf{78}$ |
 
 
-**The two subtractions are one subtraction.** Sixty components, less two per first-class constraint, leaves thirty; the ghost pair then contributes minus two per generator to the *loop* count and nothing to the on-shell one. So a table that subtracts the ghosts from the on-shell vectors subtracts twice and leaves no vector at all. The $78$ is a count of this phase only, and it is the number the block's census quotes.
+**The two subtractions are one subtraction.** Sixty components, less two per first-class constraint, leaves thirty; the ghost pair then contributes minus two per generator to the *loop* count and nothing to the on-shell one. So a table that subtracts the ghosts from the on-shell vectors subtracts twice and leaves no vector at all. The $62$ is a count of this phase only, and it is the number the block's census quotes.
 
 
 The ghost operator is field-dependent, and the Faddeev–Popov determinant at the identity background is not. That asymmetry is used in §*The Determinants*: the ghost loop depends on $\Xi$ through $[\Xi,\cdot]$, so at a background proportional to the identity it depends on nothing.

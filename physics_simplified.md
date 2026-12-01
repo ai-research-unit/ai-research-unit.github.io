@@ -1019,7 +1019,7 @@
 
 #### The Stages: From the Gaussian to the Amputated Amplitude
 
-<a href="articles_physics_simplified/the-feynman-rules-and-the-diagram-expansion-propagators-vertices-loops-and-symmetry-factors_simplified.html">The Feynman Rules and the Diagram Expansion: Propagators, Vertices, Loops and Symmetry Factors (simplified)</a>
+<a href="articles_physics_simplified/the-feynman-rules-and-the-diagram-expansion-propagators-vertices-loops-and-symmetry-factors_simplified.html">The Feynman Rules and the Diagram Expansion: From the Gaussian to the Amputated Amplitude (simplified)</a>
 <!-- the whole ladder of the method in one article, because the four stages are one argument and were being read as
      four. Z[J] and its derivatives, the split and the shift, the Gaussian checked by exact quadrature; the inverse as
      the propagator, with the sign of the mass-shell operator verified; the determinant as the vacuum bubble; the
@@ -1032,7 +1032,7 @@
 
 #### The Leading Order and the Observables
 
-<a href="articles_physics_simplified/the-leading-order-tree-diagrams-as-the-stationary-phase-of-the-path-integral_simplified.html">The Leading Order and the Observables: Tree Diagrams as the Stationary Phase, and the Ladder of Reduction (simplified)</a>
+<a href="articles_physics_simplified/the-leading-order-tree-diagrams-as-the-stationary-phase-of-the-path-integral_simplified.html">The Leading Order: Tree Diagrams as the Stationary Phase, and the Ladder to the Observables (simplified)</a>
 <!-- stationary phase and the field equation; the tree series as the perturbative solution, checked against a Newton
      solution; one loop as one power of h/(2pi), checked by the linear vanishing of the deviation; the two routes as
      one table; and the three things the equivalence does not say — no convergence, no small loops, no global
@@ -1043,7 +1043,7 @@
 
 #### The Reduction Between Theories
 
-<a href="articles_physics_simplified/integrating-out-and-matching-from-one-effective-field-theory-to-another_simplified.html">Integrating Out and Matching: From One Effective Field Theory to Another (simplified)</a>
+<a href="articles_physics_simplified/integrating-out-and-matching-from-one-effective-field-theory-to-another_simplified.html">Integrating Out, Matching and the Dictionary: From One Member of the Family to Another (simplified)</a>
 <!-- a rung derived from its parent rather than postulated beside it: the integration of the field beyond the regime,
      its locality, its series, and its residue; matching as equality of observables and the count of conditions that
      makes it neither under- nor over-determined; running as a third operation; the invariant, tested on a quantity
@@ -1438,14 +1438,14 @@
 
 #### The coupling and the unbroken content
 
-<a href="articles_physics_simplified/the-primordial-coupling_simplified.html">The Primordial Coupling: $b_0=\tfrac{26}{3}$, Asymptotic Freedom, and $\alpha_4$ Falling to $0.0165$ (simplified)</a>
-<!-- the one connection coupling the model has, fixed from below and never from above: $g_4^{2}=4\pi\alpha_s(M_X)$ at the matching scale, the substitution that turns the kaon rate into a mass bound, and the integration upward that the corpus did not do until now; the coefficient, $b_0=\tfrac{26}{3}$ from the adjoint, eight Dirac fermions and one Hermitian $\mathbf{15}\oplus\mathbf1$ taken at the real-scalar weight, and the scalar table that turns it into a diagnostic of the scalar content, sixteen real components giving $\tfrac{26}{3}$ and each doubling doubling the term; the running, $\alpha_4(M_X)=0.058$ and $\alpha_4(M_P)=0.0165$, so the phase is weakly coupled everywhere it exists and asymptotically free, the two-loop term about two per cent of the change; the statement that a boundary condition is a value taken from experiment while a running is a computation; the pole at $885\ \mathrm{MeV}$ as arithmetic and not prediction, five decades below the restructuring and compared to the QED Landau pole rather than to anything QCD has; the ledger, the coupling standard input, the matching structural, the coefficient and the running computed, the pole computed arithmetic. -->
+<a href="articles_physics_simplified/the-primordial-coupling_simplified.html">The Primordial Coupling: $b_0=\tfrac{34}{3}$, Asymptotic Freedom, and $\alpha_4$ Falling to $0.0135$ (simplified)</a>
+<!-- the one connection coupling the model has, fixed from below and never from above: $g_4^{2}=4\pi\alpha_s(M_X)$ at the matching scale, the substitution that turns the kaon rate into a mass bound, and the integration upward that the corpus did not do until now; the coefficient, $b_0=\tfrac{34}{3}$ from the adjoint, four Dirac fermions (eight Weyl fields) and one Hermitian $\mathbf{15}\oplus\mathbf1$ taken at the real-scalar weight, and the scalar table that turns it into a diagnostic of the scalar content, sixteen real components giving $\tfrac{34}{3}$ and each doubling doubling the term; the running, $\alpha_4(M_X)=0.058$ and $\alpha_4(M_P)=0.0135$, so the phase is weakly coupled everywhere it exists and asymptotically free, the two-loop term about two per cent of the change; the statement that a boundary condition is a value taken from experiment while a running is a computation; the pole at $17\ \mathrm{GeV}$ as arithmetic and not prediction, four decades below the restructuring and compared to the QED Landau pole rather than to anything QCD has; the ledger, the coupling standard input, the matching structural, the coefficient and the running computed, the pole computed arithmetic. -->
 
 <a href="articles_physics_simplified/the-su4-instanton-a-matrix-transcription-outside-the-algebra_simplified.html">The $\mathrm{SU}(4)$ Instanton: A Matrix Transcription Outside the Algebra (simplified)</a>
 <!-- the BPST solution carried from $\mathrm{SU}(2)$ to the fifteen by a matrix transcription, and the two things the corpus cannot supply for it: the non-abelian topological density $\mathrm{Tr}(F\wedge F)$ needs a second algebra slot that the rank-two biquaternion norm does not have, and the norm of the biquaternion representative is not locally invariant under $F_{\imath\jmath}\mapsto\tilde UF_{\imath\jmath}\tilde U^{-1}$, a failure already checked numerically in *Instantons and Solitons*; the moduli of the one-instanton family and which of them survive the enlargement of the group; the $\theta_4$ that weights the winding sectors, with its normalisation, its $2\pi$ period and the finding that it is redundant above $M_{\mathrm{VR}}$ because the sixteen are massless, so the phase has no $\theta_4$ dependence to suppress; the limits, no algebra invariant, no soliton, and the honest sentence that this is transcription and not derivation. -->
 
-<a href="articles_physics_simplified/the-sixteen-weyl-fields-above-m-c_simplified.html">The Sixteen Weyl Fields Above $M_{\mathrm{VR}}$: Vector-Like by Theorem, Massless by Assumption, Anomaly-Free by Counting (simplified)</a>
-<!-- the content $2\cdot\mathbf4\oplus2\cdot\bar{\mathbf4}$ in the unbroken phase, massless because no vacuum has formed; the anomaly cancelled by pairing and not by three traces, so that the cancellation costs no computation and yields no condition; the price of that economy, which is that the model is not chiral where the symmetry acts, the chirality sitting entirely in the copy index, an index and not a coupling; what the phase therefore cannot do, namely distinguish left from right, and why that is the reason the restructuring exists; the masslessness as two tunings and not one, the $\theta_4$ term removed by that same masslessness so the phase has no $CP$ violation at all and not merely a suppressed one, the chirality as the restructuring's postulate, and $g_*=58$ as the one place the state count is a physical number. -->
+<a href="articles_physics_simplified/the-sixteen-weyl-fields-above-m-c_simplified.html">The Eight Weyl Fields Above $M_{\mathrm{VR}}$: Vector-Like by Pairing, Massless by Assumption, Anomaly-Free by Counting (simplified)</a>
+<!-- the content $\mathbf4\oplus\bar{\mathbf4}$ in the unbroken phase, massless because no vacuum has formed; the anomaly cancelled by pairing and not by three traces, so that the cancellation costs no computation and yields no condition; the price of that economy, which is that the model is not chiral where the symmetry acts, the chirality sitting entirely in the copy index, an index and not a coupling; what the phase therefore cannot do, namely distinguish left from right, and why that is the reason the restructuring exists; the masslessness as two tunings and not one, the $\theta_4$ term removed by that same masslessness so the phase has no $CP$ violation at all and not merely a suppressed one, the chirality as the restructuring's postulate, and $g_*=58$ as the one place the state count is a physical number. -->
 
 #### The machinery under the action
 
@@ -1494,7 +1494,7 @@
 
 #### The content
 
-<a href="articles_physics_simplified/classification-of-the-fermions-in-the-primordial-model-sixteen-weyl-fields-closed-under-c-and-cp_simplified.html">Classification of the Fermions in the Primordial Model: Sixteen Weyl Fields, Thirty-Two States, Closed Under $C$ and $CP$ (simplified)</a>
+<a href="articles_physics_simplified/classification-of-the-fermions-in-the-primordial-model-sixteen-weyl-fields-closed-under-c-and-cp_simplified.html">Classification of the Fermions in the Primordial Model: Eight Weyl Fields, Four Dirac Fermions, Closed Under $C$ and $CP$ (simplified)</a>
 <!-- the fermion side of the classification: the content $2\cdot4+2\cdot\bar4=16$ Weyl fields as a product over the quartet index and a copy index, thirty-two states, the sum of $B-L$ zero and the $\mathrm{SU}(4)^{3}$ anomaly cancelled by counting $2(+1)+2(-1)$; charge conjugation as a permutation of the sixteen with $C^{2}=1$, so the model is closed under $C$ and under $CP$ where the old chiral pair was closed under $CP$ only; $B-L$ fixed and $Q$ not fixed, because the copy index carries no $T_3$; eleven checks. -->
 
 ### Spin 0
@@ -1556,7 +1556,7 @@ with no row, so that the row count with the gauge pair is nineteen and not twent
 including the no-total-derivative condition that moves $\theta_4$ out exactly as it moves $\theta_{\mathrm{QCD}}$
 out below $M_{\mathrm{VR}}$; the arithmetic that closes the candidate set, the invariants of a Hermitian $4\times4$ matrix
 numbering $1,2,3,5$ for degree $1,2,3,4$ because they are partitions into at most four parts; **the two Yukawa
-structures, the tie $y'=\tfrac14y$ that the corpus writes and the group does not require, and the trace-mode
+structures, the tie $y'=\t\tfrac14y$ that the corpus writes and the group does not require, and the trace-mode
 rescaling that fixes the basis in which the tie is physical**; the tally of seven
 interaction types for the eleven written rows, with the realisation counts $15$, $80$ and $120$ labelled as
 realisation counts and not operator counts, fifteen carried parameters and seven sleeping in the zeros; **the four
@@ -1574,20 +1574,20 @@ directions as six real planes, six imaginary planes and three diagonals, equival
 every part a multiple of three, and the rank $3$ as the traceless diagonal, one orbit of three, with no coefficient,
 vacuum or convention able to move either; the trace norm refused as a constant because the corpus prints one
 direction in three normalisations and says which article uses which, with every one of the fifteen arrays of norm two
-and the $-3$ surviving only in the sum $D=M_x+M_y+M_z$, which is not a generator; $    heta_4$ denied the name of
+and the $-3$ surviving only in the sum $D=M_x+M_y+M_z$, which is not a generator; $\theta_4$ denied the name of
 constant of this phase on the corpus's own argument, one coefficient of a total derivative with no row, period
-$2\pi$, $S_{\mathrm{inst}}=2\pi/lpha_4(M_X)=108.2$ and $e^{-S}=1.1   imes10^{-47}$, free and protected and yet
+$2\pi$, $S_{\mathrm{inst}}=2\pi/\alpha_4(M_X)=108.2$ and $e^{-S}=1.1   imes10^{-47}$, free and protected and yet
 removable, because the axial anomaly is nonzero with coefficient eight times a single fundamental Dirac field's,
-every term in $\sum_f 2T(R_f)$ positive, so a chiral rotation carries $      heta_4  o       heta_4+clpha$ with the
-shift costing nothing while $m=0$, and $ar     heta_4= heta_4+rg\det m$ is fixed at zero — a coefficient of the
+every term in $\sum_f 2T(R_f)$ positive, so a chiral rotation carries $\theta_4\to\theta_4+c\alpha$ with the
+shift costing nothing while $m=0$, and $\bar\theta_4=\theta_4+\arg\det m$ is fixed at zero — a coefficient of the
 Lagrangian and not a parameter of the phase, physical only with the massive fermions this phase does not write, and
 neither the strong-$CP$ parameter nor a reason to want an axion; the constants of the action as the parametric tier,
-$19  o18     o17=11+6$ with $11=1+1+1+2+4+2$, thirteen dimensionless against two of dimension two, the counts forced
+$19\to18\to17=11+6$ with $11=1+1+1+2+4+2$, thirteen dimensionless against two of dimension two, the counts forced
 by simplicity, by the two invariant quadratics, by the fifth quartic's zero and by $16-8=8$ for the Yukawa pair, the
-values not derived, $lpha_4(M_X)=lpha_s(M_X)=0.0581$ imported, $b_0=     frac{26}{3}$ computed,
-$lpha_4(M_P)=0.0165$, the pole at $885$ MeV outside the claim, and the Yukawa block the one whose count moves, one
+values not derived, $\alpha_4(M_X)=\alpha_s(M_X)=0.0581$ imported, $b_0=\tfrac{34}{3}$ computed,
+$\alpha_4(M_P)=0.0135$, the pole at $17$ GeV outside the claim, and the Yukawa block the one whose count moves, one
 matrix carrying eight real entries of which six are copy-basis rotations and two survive, so that the tie $y'=
-frac14y$ leaves nine where the untied census prints fifteen, the seven sleeping in the declared zeros, and the two
+\tfrac14y$ leaves nine where the untied census prints fifteen, the seven sleeping in the declared zeros, and the two
 masses as one scale and one ratio; the numeral eight refused as a piece of the boson dimension in both of its roles,
 the fermion entries of one Yukawa matrix and the eight directions that survive the deletion of the declared line,
 closed under brackets and a genuine subalgebra and exactly for that reason no factor, the octet naming a degeneration
@@ -1608,7 +1608,7 @@ why the count of structures cannot move under a coordinate change; and the decla
 since a trace shift turns on a cubic and turns $\tfrac14(\partial\operatorname{tr}\Xi)^{2}$ into a second
 kinetic term. -->
 
-<a href="articles_physics_simplified/the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row_simplified.html">The Coefficients Above $M_{\mathrm{VR}}$: Fifteen Constants, One Gauge Parameter and One Angle Without a Row (simplified)</a>
+<a href="articles_physics_simplified/the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row_simplified.html">The Coefficients Above $M_{\mathrm{VR}}$: Ten Constants, One Gauge Parameter and One Angle Without a Row (simplified)</a>
 <!-- the parameter ledger of the category: the three-part test for what counts as a parameter (it multiplies a
 written structure, no field redefinition removes it, no gauge choice or rephasing removes it); the block count
 $1+2+4+8$ over gauge, scalar mass, quartic and Yukawa; the dimension split, thirteen dimensionless against two of
@@ -1624,7 +1624,7 @@ fermion kinetic, scalar kinetic, the scalar monomials of degrees one to four, th
 term at higher dimension, and the field-independent constant — and gives for each the verdict and the reason,
 since a candidate can fail for three different reasons. -->
 
-<a href="articles_physics_simplified/the-content-above-m-c-fifteen-connections-sixteen-weyl-fields-and-one-hermitian-scalar_simplified.html">The Content Above $M_{\mathrm{VR}}$: Fifteen Connections, Sixteen Weyl Fields and One Hermitian Scalar (simplified)</a>
+<a href="articles_physics_simplified/the-content-above-m-c-fifteen-connections-sixteen-weyl-fields-and-one-hermitian-scalar_simplified.html">The Content Above $M_{\mathrm{VR}}$: Fifteen Connections, Eight Weyl Fields and One Hermitian Scalar (simplified)</a>
 
 <a href="articles_physics_simplified/the-census-rule-above-m-c-four-conditions-two-counting-conventions-and-the-eighteen-candidates_simplified.html">The Census Rule Above $M_{\mathrm{VR}}$: Four Conditions, Two Counting Conventions and the Eighteen Candidates (simplified)</a>
 
@@ -1663,7 +1663,7 @@ direction the restructuring will pick. -->
 
 <a href="articles_physics_simplified/the-covariant-derivative-pieces-above-m-c-fifteen-a-xi-xi-and-one-hundred-and-twenty-aa-xi-xi_simplified.html">The Covariant Derivative Pieces Above $M_{\mathrm{VR}}$: Fifteen $A\Xi\Xi$ and One Hundred and Twenty $AA\Xi\Xi$ (simplified)</a>
 
-<a href="articles_physics_simplified/the-fermion-connection-pieces-above-m-c-one-lorentz-structure-two-blocks-and-one-untouched-index_simplified.html">The Fermion--Connection Pieces Above $M_{\mathrm{VR}}$: One Lorentz Structure, Two Blocks and One Untouched Index (simplified)</a>
+<a href="articles_physics_simplified/the-fermion-connection-pieces-above-m-c-one-lorentz-structure-two-blocks-and-one-untouched-index_simplified.html">The Fermion–Connection Pieces Above $M_{\mathrm{VR}}$: One Lorentz Structure, Two Blocks and No Extra Index (simplified)</a>
 
 <a href="articles_physics_simplified/the-gauge-self-couplings-above-m-c-aaa-aaaa-and-the-eighty-brackets_simplified.html">The Gauge Self-Couplings Above $M_{\mathrm{VR}}$: $AAA$, $AAAA$ and the Eighty Brackets (simplified)</a>
 
@@ -1682,7 +1682,7 @@ $\mu_{\Xi}=0$. -->
 
 ### The Yukawa Block
 
-<a href="articles_physics_simplified/the-yukawa-block-above-m-c-two-matrices-eight-numbers-and-no-phase_simplified.html">The Yukawa Block Above $M_{\mathrm{VR}}$: Two Matrices, Eight Numbers and No Phase (simplified)</a>
+<a href="articles_physics_simplified/the-yukawa-block-above-m-c-two-matrices-eight-numbers-and-no-phase_simplified.html">The Yukawa Block Above $M_{\mathrm{VR}}$: Two Structures, Three Numbers and No Phase (simplified)</a>
 
 <!-- to write: *The Copy Index as a Commutant: Why No Generator Sees It*, which states the inertness
 lemma $[X\otimes\mathbb1_2,\mathbb1_4\otimes M]=0$, draws its three consequences, and locates the whole of
@@ -1702,7 +1702,7 @@ edge of a census that stops at four. -->
 
 ### The Complete Lagrangian Density of the Primordial Model
 
-<a href="articles_physics_simplified/the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants_simplified.html">The Complete Lagrangian Density of the Primordial Model (simplified)</a>
+<a href="articles_physics_simplified/the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants_simplified.html">The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$ (simplified)</a>
 <!-- the assembly, the interactions and the closure: the eleven rows written once as one expression with the
 census's row numbers; the two covariant derivatives and the two index rules, the commutator on the scalar and
 $t_a\otimes\mathbb1_2$ on the fermion; the seven vertex types expanded with their realisation counts, $80$
@@ -1781,7 +1781,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      any constant reaches a $W$, an octet, a second Yukawa matrix or a scale. And **the ledger of cases**, six
      rows, two of them marked not worth taking because $\zeta$ is a gauge choice and $\theta_{4}$ an exact form. -->
 
-<a href="articles_physics_simplified/the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation_simplified.html">The Particular Case With No Force: $g_{4}\to0$ Above VR, Fifteen Constants to Fourteen and No Proca Equation (simplified)</a>
+<a href="articles_physics_simplified/the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation_simplified.html">The Particular Case With No Force: $g_{4}\to0$ Above VR, Ten Constants to Nine and No Proca Equation (simplified)</a>
 <!-- the special case itself, standing beside the placement argument that produced it: **the complete Lagrangian**
      of the phase with the one coupling set to zero, written in full and then collapsed to four terms —
      $\mathcal{L}=15\,\mathcal{L}_{\mathrm{conn}}+16\,\mathcal{L}_{\mathrm{Weyl}}+\mathcal{L}_{\Xi}+\mathcal{L}_{Y}$,
@@ -1804,11 +1804,11 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      the electron and the Higgs do not exist above VR. And **the counts** $11\to4$ terms, $7\to2$, $15\to14$,
      $4\to3$, with the union check $2+4+8=14$. -->
 
-<a href="articles_physics_simplified/tree-level-above-m-c-eleven-rows-at-loop-order-zero-and-the-error-alpha-four-over-pi_simplified.html">Tree Level Above $M_{\mathrm{VR}}$: Eleven Rows at Loop Order Zero, and the Error $\alpha_4/\pi$ Between $0.53\%$ and $1.85\%$ (simplified)</a>
+<a href="articles_physics_simplified/tree-level-above-m-c-eleven-rows-at-loop-order-zero-and-the-error-alpha-four-over-pi_simplified.html">Tree Level Above $M_{\mathrm{VR}}$: Eleven Rows at Loop Order Zero, and the Error $\alpha_4/\pi$ Between $0.43\%$ and $1.85\%$ (simplified)</a>
 <!-- **the classical corner above VR, and it deletes nothing.** A loop is not a row, so the loop cut is the identity on the
      display: eleven rows, seven types and fifteen constants before and after, and the article's subject is the
      silent choice the census already made. **What the corner deletes is the correction that is not a row**, and
-     the three are named — the running with $b_0=\tfrac{26}{3}$, the one-loop potential with coefficient
+     the three are named — the running with $b_0=\tfrac{34}{3}$, the one-loop potential with coefficient
      $(9\lambda_{1}^{2}-\tfrac12y^{4})/(16\pi^{2})$, and the trace anomaly — with their articles. **What it
      keeps**: the sixteen tree masses, fifteen at $\mu_{\Xi}$ and the trace at $\mu_{\Xi}+4\mu_{s}$; the ratio
      $g_{AAAA}=g_{AAA}^{2}$, which is this phase's analogue of $g=2$; and all seven types. **The error bar**:
@@ -1863,9 +1863,9 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      wavelength $5.0\times10^{-21}\ \mathrm{m}$. **What it refuses**: an equation of state beyond that identity, a
      condensate, a vortex and a directional sound speed, all of which need a nonzero order parameter. -->
 
-<a href="articles_physics_simplified/strong-field-above-m-c-an-empty-corner-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-one-sixty-five_simplified.html">Strong Field Above $M_{\mathrm{VR}}$: An Empty Corner, the Removable Angle, and the Weight Between $10^{-47}$ and $10^{-165}$ (simplified)</a>
+<a href="articles_physics_simplified/strong-field-above-m-c-an-empty-corner-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-one-sixty-five_simplified.html">Strong Field Above $M_{\mathrm{VR}}$: An Empty Corner, the Removable Angle, and the Weight Between $10^{-47}$ and $10^{-202}$ (simplified)</a>
 <!-- **the non-perturbative corner above VR, and it is empty.** Three ingredients a non-perturbative corner needs and none of them
-     present: a coupling that grows — $\alpha_4$ falls, $b_0=\tfrac{26}{3}>0$ — a condensate, and a confining group.
+     present: a coupling that grows — $\alpha_4$ falls, $b_0=\tfrac{34}{3}>0$ — a condensate, and a confining group.
      **The weights**: $e^{-2\pi/\alpha_4}=9.0\times10^{-48}$ at $M_X$ and $4.2\times10^{-166}$ at $M_{P}$, against
      QCD's $7.5\times10^{-24}$ at $m_Z$, so the winding sectors exist, $\pi_3(\mathrm{SU}(4))=\mathbb Z$, and the
      tunnelling between them does not. **The angle is removable twice over**: the census removes $\theta_4$ because it
@@ -1916,7 +1916,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      census and not an assurance. **The choices are inside the expression and not around it**:
      the vacuum, which above VR is $\Xi=0$ — the symmetric minimum, since a non-zero $\langle\Xi\rangle$
      is a below-VR object and belongs to *Biquaternion Universe Vacuum Restructuring (VR)* — the Yukawa
-     tie $y'=\tfrac14y$, the polar chart $\Xi=U_{\mathrm{frm}}PU_{\mathrm{frm}}^{\dagger}$ with
+     tie $y'=\t\tfrac14y$, the polar chart $\Xi=U_{\mathrm{frm}}PU_{\mathrm{frm}}^{\dagger}$ with
      $16=4+12$, and the covariant gauge — a point of field space, a value, a set of variables and a
      gauge, and not one of them deletes a term. **So the relation to PMEFT is evaluation and not
      case-selection**: the same functional, read at a configuration and in a basis. **What is not here,
@@ -1944,7 +1944,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <a href="articles_physics_simplified/the-lagrangian-and-the-primordial-model_simplified.html">The Lagrangian and the Primordial Model: The $\mathrm{SU}(4)$ Action, One Coupling on Fifteen Generators (simplified)</a>
 <!-- the action in one display, the article the block exists for: $-\tfrac14\sum F_{\imath\jmath}F_{\imath\jmath}$ traced over the fifteen with one coupling, then the boson, fermion and scalar pieces together, read in the unbroken phase where every direction is massless; the variation giving $D_\imath F_{\imath\jmath}=J_\jmath$ with the fermion and scalar currents, the Gauss law per generator and the count of constraints, $3\times15$ first-class; the invariant density and the trace it needs, which is the matrix trace and not the informational reduction $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$, the second not being cyclic and therefore not locally invariant, the distinction proved in *The Lagrangian and the Non-Abelian Connections* and cited here rather than repeated; the normalisation, the two trace norms $2$ and $12$, the rotation $c_2=d_2+d_3$, $c_3=d_2-d_3$ that makes $\mathfrak{su}(3)$ Cartan orthogonal, and the family rescaling $\tfrac12$ and $1/\sqrt{24}$ that the vertex article assumes, the two bases differing by the $i$ and by that rescaling in the bracket as well, $F^{c}{}_{ab}=\nu_{c}f^{c}{}_{ab}/\nu_{a}\nu_{b}$, so that $[A_{tx},A_{ty}]=-A_{xy}$ carries $f=-1$ printed and $F=-\tfrac12$ normalised; the sentence that fixes the article's status, that this is a matrix transcription and not an action on the algebra's own elements, the compact part of $\mathbb{B}$ having real dimension four, so that $\mathrm{SU}(4)$ stands with $\mathrm{SU}(3)$ on the transcribed side of the ceiling and not with $\mathrm{SU}(2)$; the boundary, no fixing, no ghost, no loop, no running, all three deferred to the general connection machinery and to *The Primordial Coupling*. -->
 
-<a href="articles_physics_simplified/the-lagrangian-and-the-sixteen-kinetic-term-and-yukawa-coupling_simplified.html">The Lagrangian and the Sixteen: The Kinetic Term and the Yukawa Coupling (simplified)</a>
+<a href="articles_physics_simplified/the-lagrangian-and-the-sixteen-kinetic-term-and-yukawa-coupling_simplified.html">The Lagrangian and the Eight: The Kinetic Term and the Yukawa Coupling (simplified)</a>
 <!-- the fermion piece of the $\mathrm{SU}(4)$ action assembled: the kinetic term on $2\cdot\mathbf4\oplus2\cdot\bar{\mathbf4}$ with the one covariant derivative, read on the quartet index with the copy index untouched, so that every array acts as $X\otimes\mathbb 1_{2}$ and the two-index rule of the vertex article is recovered rather than assumed; the mass term and the Yukawa vertex with the single matrix whose diagonalisation is *The Yukawa Sector*'s, the action writing the matrix and the spectrum being that article's finding; the sign and the normalisation fixed by the same one coupling as the boson piece; the count of degrees of freedom, thirty-two states against sixteen fields, and where the factor two sits; the boundary, no second Yukawa, no seesaw, no neutrino mass. -->
 
 <a href="articles_physics_simplified/the-lagrangian-and-the-scalar-matrix-one-field-one-commutator-four-quartics_simplified.html">The Lagrangian and the Scalar Matrix: One Field, One Commutator, Four Quartics (simplified)</a>
@@ -1969,7 +1969,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <a href="articles_physics_simplified/the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen_simplified.html">The Feynman Rules of the Primordial Model: The Vertices of the Fifteen and the Sixteen (simplified)</a>
 <!-- the dictionary of the model: which of the fifteen couples to which pair of the sixteen, with what group factor, at what normalisation and with which sign; one covariant derivative with one symbolic coupling and four pieces, and a vertex budget of seven types; **the normalisation settled before any rule**, the two trace norms $2$ and $12$, and the fact the trace-norm table hides, that the printed fifteen is not an orthogonal basis either, the whole $15\times15$ Gram matrix carrying exactly one nonzero off-diagonal entry $\langle d_{2},d_{3}\rangle=-1$, so $\mathfrak{su}(3)$ Cartan needs one rotation before canonical normalisation, $c_{2}=d_{2}+d_{3}$ and $c_{3}=d_{2}-d_{3}$ of norms squared $2$ and $6$, and the family rescaling $\tfrac12$ and $1/\sqrt{24}$ with the corner weaker than a plane by $\sqrt{2/24}=0.2887$; **the propagators**, nine massless and six at $32v^{2}$ with no mixing matrix to invert, and the two different reasons for the nine; **the vertex list**, $48+8+8=64$ entries per half and $128$ in all, the two-index rule $X\otimes\mathbb 1_{2}$, and the $B-L$ arithmetic of the leptoquark vertex $-1=\tfrac13-\tfrac43$; **the three-connection vertices**, $80$ nonzero brackets of $105$ pairs and $29$ nonzero triples in the normalised basis, $31$ in the printed one, with six computed brackets including $[A_{tx},A_{ty}]=-A_{xy}$ and the two that show the $D$-grading, $[iD,A_{ta}]=-4iS_{ta}$ and $[iD,iS_{ta}]=-4iA_{ta}$; ghosts, fixing with one parameter, and the hermitean $4\times4$ scalar with six eaten components; **what the rules do not contain**, no $W$, no $Z$, no photon, no mixing angle, no coupling value, no loop; fourteen checks. -->
 
-<a href="articles_physics_simplified/the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen_simplified.html">The Fermion–Connection Vertex in the Quartet Basis: The Fifteen Read on the Sixteen (simplified)</a>
+<a href="articles_physics_simplified/the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen_simplified.html">The Fermion–Connection Vertex in the Quartet Basis: The Fifteen Read on the Eight (simplified)</a>
 <!-- the fermion side printed entry by entry: the sixteen fields as $\xi^{\alpha}_{i}$ with the quartet index slow and the copy index fast, so that every array is $X\otimes\mathbb 1_{2}$ and a reader can read the top-left block and stop; the four families as $4\times4$ blocks, spatial planes, $\mathfrak{su}(3)$ Cartan, corner and mixed planes, with the $B-L$ the *boson* carries, $\mp\tfrac43$ for the six that join the lepton line to a spatial line, so that $-1=\tfrac13-\tfrac43$ conserves it exactly; one $8\times8$ display of $A_{tx}\otimes\mathbb{1}_{2}$ and the shape that is the whole two-index rule, $t_{1}\leftrightarrow x_{1}$ and $t_{2}\leftrightarrow x_{2}$ and no entry mixing the two copies; **the selection rule as a count**, eight of the fifteen annihilating $e_{t}$, one multiplying it, six taking it into the triple, and $48+8+8=64$ entries per half and $128$ in all; the three consequences named one at a time, no representative channel for lepton flavour, no representative origin for $Q$ because the corner gives both copies the same phase, and the whole of the leptoquark sector from the six, with the pairing $\nu\to u$ and $e\to d$ fixed by the copy index; **the charges of every entry**, $\Delta Q=\Delta(B-L)/2$ on the connection sector, and the conjugate half where the minus of $-t_{a}^{T}$ flips every transfer; **what the algebra forbids as commutation statements**, including $[\mathbb 1_{4}\otimes\tau_{3},X\otimes\mathbb 1_{2}]=0$, which is the chiral wall in one line; twelve checks. -->
 
 ### The applications
@@ -1978,7 +1978,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      the falsified mass ratio $m_{e}=3m_{d}$, the negative statement that nothing confines above
      $M_{\mathrm{VR}}$, and the one-loop coefficient $0.0570\lambda_{1}^{2}$ with the stability bound it implies. -->
 
-<a href="articles_physics_simplified/no-confinement-above-m-c_simplified.html">No Confinement Above $M_{\mathrm{VR}}$: Eleven E-Folds of Perturbative Coupling (simplified)</a>
+<a href="articles_physics_simplified/no-confinement-above-m-c_simplified.html">No Confinement Above $M_{\mathrm{VR}}$: Nine E-Folds of Perturbative Coupling (simplified)</a>
 <!-- the negative statement the block owes a reader who has met the strong sector: nothing confines above $M_{\mathrm{VR}}$; the coupling there, $\alpha_s\approx0.08$ at $250\ \mathrm{TeV}$, so the phase is perturbative; the group broken at $M_{\mathrm{VR}}$ by $\Phi$, so that no confining $\mathrm{SU}(4)$ phase occurs anywhere in the model's history; the contrast with $\mathrm{SU}(3)_c$, where confinement is the residual's long-distance regime and is described in *Confinement and the Loss of Partonic Information*; the two mechanisms kept apart, a phase that never exists and a phase that confines; and the ledger, what the absence forbids and what it leaves open, no deconfinement restructuring, no primordial plasma of free preons, no cosmological relic of the unbroken phase. -->
 
 <a href="articles_physics_simplified/the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components_simplified.html">The One-Loop Effective Potential of the Scalar Matrix at Sixteen Real Components: $0.0570\lambda_1^{2}$ (simplified)</a>
@@ -2047,7 +2047,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      above VR. **The no-Proca argument closes it**: a vector mass is not $\mathrm{SU}(4)$-invariant, the census
      refuses the row, and a particular case cannot create a row it is not given. -->
 
-<a href="articles_physics_simplified/the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation_simplified.html">The Particular Case With No Force: $g_{4}\to0$ Above VR, Fifteen Constants to Fourteen and No Proca Equation (simplified)</a>
+<a href="articles_physics_simplified/the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation_simplified.html">The Particular Case With No Force: $g_{4}\to0$ Above VR, Ten Constants to Nine and No Proca Equation (simplified)</a>
 <!-- the complete Lagrangian with the one coupling set to zero, written once: the abelian curvature, the sixteen
      free Weyl kinetic terms, the sixteen-component free scalar kinetic term, the two quadratics and four
      quartics unchanged, the two Yukawa structures unchanged, the fixing, the free ghosts and the angle; then a
@@ -2202,7 +2202,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      $0.53\%$ at $M_{P}$ — and it falls as the energy rises because the phase is asymptotically free, which is the one
      place the above-$M_{\mathrm{VR}}$ reading inverts the below-$M_{\mathrm{VR}}$ one. **Nothing in the display moves**:
      eleven rows, seven types and fifteen constants are the same before and after, because a loop is not a row. **What
-     the corner removes is four corrections that are not rows** — the running with $b_{0}=\tfrac{26}{3}$, the one-loop
+     the corner removes is four corrections that are not rows** — the running with $b_{0}=\tfrac{34}{3}$, the one-loop
      potential, the trace anomaly and the zero-point sum — and each is named with the article that carries it. **The
      apparatus and the applications are empty and each says why**: an apparatus is what a loop needs and this is the
      loop cut, so the rules are the band's unchanged, and an application needs a width, a running or a bound state,
@@ -2569,10 +2569,10 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 
 <!-- **Above VR only, and the corner of the non-perturbative coordinate — empty, and honest about it.** Three ingredients a
      non-perturbative corner needs and none of them present: a coupling that grows ($\alpha_{4}$ falls,
-     $b_{0}=\tfrac{26}{3}>0$), a condensate, and a confining group. **The winding sectors exist**,
+     $b_{0}=\tfrac{34}{3}>0$), a condensate, and a confining group. **The winding sectors exist**,
      $\pi_{3}(\mathrm{SU}(4))=\mathbb{Z}$, and the tunnelling between them does not: $e^{-2\pi/\alpha_{4}}$ is
-     $9.0\times10^{-48}$ at $M_X$ and $4.2\times10^{-166}$ at $M_{P}$, and the prefactor $(2\pi/\alpha_{4})^{8}$ lifts
-     those to $1.7\times10^{-31}$ and $1.8\times10^{-145}$. **The angle is removable twice**, by the census as a total
+     $9.0\times10^{-48}$ at $M_X$ and $7.4\times10^{-203}$ at $M_{P}$, and the prefactor $(2\pi/\alpha_{4})^{8}$ lifts
+     those to $1.7\times10^{-31}$ and $1.6\times10^{-181}$. **The angle is removable twice**, by the census as a total
      derivative and by a chiral rotation of massless fermions, so the phase has no $CP$ violation at all rather than a
      suppressed one. **The three articles are the weight, the equation that saturates it and the fluid that can be made
      of it** — a quantised helicity and nothing else. **The apparatus and the applications are empty and each says
@@ -2586,7 +2586,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 
 <a href="articles_physics_simplified/the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away_simplified.html">The Strong-Field Action Above $M_{\mathrm{VR}}$: The Euclidean Weight, Sixteen Moduli and an Angle That Rotates Away (simplified)</a>
 <!-- **the Euclidean sector, its weight and its moduli.** $S_{E}\ge(2\pi/\alpha_{4})|n|$ with equality on (anti-)self-dual
-     fields; **the weight** $e^{-2\pi/\alpha_{4}}$ is $9.0\times10^{-48}$ at $M_X$ and $4.2\times10^{-166}$ at $M_{P}$,
+     fields; **the weight** $e^{-2\pi/\alpha_{4}}$ is $9.0\times10^{-48}$ at $M_X$ and $7.4\times10^{-203}$ at $M_{P}$,
      and the prefactor $(2\pi/\alpha_{4})^{8}$ is $1.9\times10^{16}$ and $4.4\times10^{20}$, so the contribution is
      $1.7\times10^{-31}$ and $1.8\times10^{-145}$ — **the corner's quoted range is the exponential's, and the article
      says so**. **Sixteen moduli** split $4+1+11$, the eleven orientations being $4N-8=8$ embeddings plus the
@@ -2742,7 +2742,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <a href="articles_physics_simplified/the-su4-action-of-the-relativistic-quantum-case-eleven-pfeft-rows-at-the-traceless-vacuum-and-three-scalar-masses_simplified.html">The $\mathrm{SU}(4)$ Action of the Relativistic Quantum Case: Eleven PMEFT Rows at the Traceless Vacuum and Three Scalar Masses (simplified)</a>
 <!-- the Lagrangian settled before anything is derived from it: the seven-term display written and each
      of PMEFT's eleven rows located in it, with a row-by-row ledger in which six of the eight entries are
-     identical, the seventh is the declared tie $y'=\tfrac14y$ and the eighth is $\theta_{4}$, which carries
+     identical, the seventh is the declared tie $y'=\t\tfrac14y$ and the eighth is $\theta_{4}$, which carries
      no row in either expression; **the sign of the potential** as the one place a difference is seen and
      there is none, rows $4$–$9$ being $-V$ in six coefficients and six monomials, the sign absorbed only so
      that the chart can differentiate it; **the distinction between a choice and a truncation** made the
@@ -2769,7 +2769,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      legitimate because an action does not depend on a vacuum — and why the covariant gauge is kept
      although the phase is broken, the price being $\zeta$ and a ghost sector both declared fluid-empty. -->
 
-<a href="articles_physics_simplified/the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation_simplified.html">The Yukawa Sector of the Primordial Model: One Matrix and Its Diagonalisation (simplified)</a>
+<a href="articles_physics_simplified/the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation_simplified.html">The Yukawa Sector of the Primordial Model: One Number and Its Modulus (simplified)</a>
 <!-- one operator, one matrix, two masses, no phase: $\mathcal{L}_{Y}=y_{\alpha\beta}\bar\xi^{\alpha\dagger}\Xi\xi^{\beta}$ with $y$ a $2\times2$ complex matrix on the copy index and nothing else, invariant because $\bar{\mathbf4}\otimes\mathbf4=\mathbf{15}\oplus\mathbf1$ contains the identity; **the parameter count** $8-2-2-2=2$, rephasing and one $\mathrm{U}(2)$ rotation removing six and leaving the two eigenvalues; the mass matrix $M=y_{\alpha\beta}vD_{\imath}\delta_{\imath\jmath}$ diagonal in the quartet index and proportional to $y$ in the copy index, hence **the factor three** $m_{\ell}=3m_{q}$ because the condensate is $v\operatorname{diag}(-3,1,1,1)$, and the exact block degeneracy because the three spatial lines share the entry $+v$; four distinct masses from two numbers, $3v|y_{1}|$, $v|y_{1}|$, $3v|y_{2}|$, $v|y_{2}|$; **bi-unitary diagonalisation with no residue**, since $W^{\dagger}W=\mathbb 1$ and the phase a second matrix would leave has nothing to multiply, so $CP$ is conserved exactly and $J=\operatorname{Im}\det[y y^{\dagger},y y^{\dagger}]=0$; **the one ratio prediction** $m_{e}/m_{d}=3$ against the measured $0.109$, wrong by $27.4$, and the structural reason it cannot be repaired, the same $-3$ that makes the leptoquark heavy; the Dirac neutrino at $3v|y_{1}|$ with no Majorana term because $\mathbf4\otimes\mathbf4\not\supset\mathbf1$; **what the sector does not do**, no three generations, no loop, no running, no hadronic input; thirteen checks. -->
 
 <a href="articles_physics_simplified/the-one-coupling-that-returns-the-standard-model_simplified.html">The One Coupling That Returns the Standard Model: One Equation, One Scale, One Content Statement (simplified)</a>
@@ -2799,7 +2799,7 @@ objections answered; the ledger $3\to5\to4\to3$, the five gaps and the sixteen c
 
 <!-- the two entries that use the six heavy directions as propagating states: both need the vacuum $iD$ and the mass $M_X^{2}=8g_4^{2}v^{2}$, so both sit below $M_{\mathrm{VR}}$ and neither is a statement about the unbroken phase. -->
 
-<a href="articles_physics_simplified/lepton-flavour-in-the-primordial-model_simplified.html">Lepton Flavour in the Primordial Model: No Generator Joins the Two Copies (simplified)</a>
+<a href="articles_physics_simplified/lepton-flavour-in-the-primordial-model_simplified.html">Lepton Flavour in the Primordial Model: No Generator Joins Two Lines (simplified)</a>
 <!-- why there is no flavour change, and why this model has no lepton flavour to change: the lepton is the temporal line $\mathbb C e_t$, the strong group is the eight generators of $\mathfrak{su}(3)$ that fix that line and rotate the spatial triple $B_V$, and of the fifteen generators of $\mathfrak{su}(4)$ none turns the lepton into a lepton, eight annihilating it, one phasing it and six taking it into the triple, so the space of generators acting inside the lepton line is one-dimensional and one dimension cannot make a second lepton; **what the model fixes about the operator**, equal chirality coefficients from one coupling, group factor one because both vertices sit on one spatial line, $M_X^{2}=8g_4^{2}v^{2}$ so the coefficient is $1/(16v^{2})$, and the $\Delta F=0$ shift of order $1/(8g_4^{2})$; **the matrix that would have to turn it**, and why this model has one matrix aligned with itself, hence $U=\mathbb 1$, no phase, and $m_{\ell}=3m_{q}$ falsified by $27$, so the channel $K_L\to\mu e$ is undecided and the quoted $M_X$ floor is an assumption with the mixing set to one; the $K_L$ selection rule and the $|\epsilon_K|^{2}$ suppression of the $K_S$ residue; the $M_X^{-4}$ shape that survives every assumption; thirteen checks. -->
 
 <a href="articles_physics_simplified/three-diagrams-of-the-primordial-model-the-kaon-the-proton-chain-and-a-gluon-exchange_simplified.html">Three Diagrams of the Primordial Model: The Kaon, the Proton Chain, and a Gluon Exchange (simplified)</a>

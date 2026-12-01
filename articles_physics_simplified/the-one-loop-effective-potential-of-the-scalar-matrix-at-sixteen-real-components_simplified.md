@@ -25,7 +25,7 @@ $$
 
 with $\chi_i$ the sixteen real components, $\mu$ the renormalisation scale and $M^2$ the Hessian; the $\tfrac{1}{64\pi^2}$ is per real scalar degree of freedom, and sixteen components mean sixteen modes and no more.
 
-Three assumptions, each named: the background is constant, so gradient terms are dropped and the result is a potential and not an action; the tree potential is the whole of the tree level, and no other field has a background — the connection and ghost determinants then drop out, because the identity background commutes with every generator and no vector mass depends on $\rho$, while the fermion determinant does not, because the Yukawa turns the same background into a mass $y_i\rho/2$ for each of the sixteen Weyl fields; and the expansion is one loop, first order in $\frac{h}{2\pi}$.
+Three assumptions, each named: the background is constant, so gradient terms are dropped and the result is a potential and not an action; the tree potential is the whole of the tree level, and no other field has a background — the connection and ghost determinants then drop out, because the identity background commutes with every generator and no vector mass depends on $\rho$, while the fermion determinant does not, because the Yukawa turns the same background into a mass $y_i\rho/2$ for each of the eight Weyl fields; and the expansion is one loop, first order in $\frac{h}{2\pi}$.
 
 The direction is chosen for a reason: the identity $\Xi_0=\frac{\rho}{2}\mathbb{1}$ is the phase's most symmetric point, and its little group is all of $\mathrm{SU}(4)$, so the Hessian's blocks are fixed by symmetry and no numerical diagonalisation is needed.
 

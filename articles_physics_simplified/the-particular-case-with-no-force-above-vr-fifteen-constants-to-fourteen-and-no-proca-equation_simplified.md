@@ -1,4 +1,4 @@
-# __The Particular Case With No Force: $g_{4}\to0$ Above VR, Fifteen Constants to Fourteen and No Proca Equation (simplified)__
+# __The Particular Case With No Force: $g_{4}\to0$ Above VR, Ten Constants to Nine and No Proca Equation (simplified)__
 
 ----> <a href="../articles_physics/the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

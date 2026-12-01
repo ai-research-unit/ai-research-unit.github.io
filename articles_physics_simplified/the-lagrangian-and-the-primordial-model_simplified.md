@@ -69,7 +69,7 @@ The temporal component contains no second time derivative of $A_{a,t}$ and fixes
 | field | components | on shell |
 |---|---|---|
 | the fifteen $A_{a,\imath}$ | $4\times15=60$ | $30$ |
-| the sixteen $\xi_f$ | $4\times16=64$ real | $32$ states |
+| the eight $\xi_f$ | $4\times8=32$ real | $16$ states |
 | $\Xi$ | $15+1=16$ real | $16$ real |
 | the ghosts $c_a$, $\bar c_a$ | $2\times15$ | $0$, loops only |
 
@@ -92,7 +92,7 @@ Six deliberate absences: no mass for the fifteen, since $\tfrac12m^2\sum A_{a,\i
 1. The display has seven terms and four dynamical pieces, with the same $g_4$ in the representative, fermion and scalar kinetic terms, which is all "one force" means.
 2. The normalisation is one integer rotation $A_j=\sum_kM_k-2M_j$ and one rescaling to $\operatorname{tr}(t_at_b)=\tfrac12\delta_{ab}$, with the $1/\sqrt6$ belonging to the vacuum direction and not to any vertex written in $t_a$.
 3. The invariant density must use the cyclic matrix trace, because $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$ is not cyclic and the algebra's own pairing is exactly the one the action cannot use.
-4. The variation gives one equation plus fifteen Gauss laws, with one $g_4$ and a plus sign, one $\varepsilon$ per contraction, the factor two of the commutator, and an on-shell count of $78$.
+4. The variation gives one equation plus fifteen Gauss laws, with one $g_4$ and a plus sign, one $\varepsilon$ per contraction, the factor two of the commutator, and an on-shell count of $62$.
 5. The action is transcribed rather than derived because fifteen generators do not fit inside $\mathrm{U}(2)$'s dimension four, so the trace, the bracket table and the unavailable pairing are choices of representation, while the group's content stays exact.
 
 ## One-Sentence Version
@@ -103,4 +103,4 @@ One display, one coupling, seven terms and four dynamical pieces, built on fifte
 
 - The conventions section (the biquaternion frame, the two generator sets, the bracket coefficients $F_{cab}$), the derivations of the scalar piece's $i$ and the two-quartics argument, the trace shift along the identity, the fourteen-row checks, the summary, the notation table and further reading.
 
-Kept: the display and the piece table; the nine further numbers; the normalisation table's norms, the $60^\circ$ obliqueness, the integer rotation and all three $t$ assignments; the $\sqrt6$ conversion; the cyclicity display and the reduction's failure; reality versus positivity; the variation equation with all four cautions, the current's conservation and the $78$ count table; the ceiling's dimension argument with the three costs and four non-costs; the four disclaimers and six absences.
+Kept: the display and the piece table; the nine further numbers; the normalisation table's norms, the $60^\circ$ obliqueness, the integer rotation and all three $t$ assignments; the $\sqrt6$ conversion; the cyclicity display and the reduction's failure; reality versus positivity; the variation equation with all four cautions, the current's conservation and the $62$ count table; the ceiling's dimension argument with the three costs and four non-costs; the four disclaimers and six absences.

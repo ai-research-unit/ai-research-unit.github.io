@@ -1,4 +1,4 @@
-# __Strong Field Above $M_{\mathrm{VR}}$: An Empty Corner, the Removable Angle, and the Weight Between $10^{-47}$ and $10^{-165}$__
+# __Strong Field Above $M_{\mathrm{VR}}$: An Empty Corner, the Removable Angle, and the Weight Between $10^{-47}$ and $10^{-202}$__
 
 ----> <a href="../articles_physics_simplified/strong-field-above-m-c-an-empty-corner-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-one-sixty-five_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -10,12 +10,12 @@
 **The answer.**
 
 $$
-\boxed{\;e^{-2\pi/\alpha_4}=9.0\times10^{-48}\ \text{at}\ M_X,\quad 4.2\times10^{-166}\ \text{at}\ M_{P};\qquad \theta_{4}\ \text{removable};\qquad \text{no condensate, no confinement, no soliton}\;}
+\boxed{\;e^{-2\pi/\alpha_4}=9.0\times10^{-48}\ \text{at}\ M_X,\quad 7.4\times10^{-203}\ \text{at}\ M_{P};\qquad \theta_{4}\ \text{removable};\qquad \text{no condensate, no confinement, no soliton}\;}
 $$
 
 Why empty is the interesting answer. A non-perturbative corner is worth taking when the neglected sector is large and uncontrolled. Above VR the neglected sector is bounded and tiny, so the corner's content is a bound rather than a phenomenon: the phase can say how much it is missing, which the broken phase's version of the corner cannot.
 
-**The scope.** Above $M_{\mathrm{VR}}$ only: $\mathrm{SU}(4)$, $\Xi=0$, one coupling at $0.058$ and $0.0165$, no condensate, eight massless Weyl fields. Every statement about confinement, chiral condensation and the $\eta'$ below is made in order to be refused.
+**The scope.** Above $M_{\mathrm{VR}}$ only: $\mathrm{SU}(4)$, $\Xi=0$, one coupling at $0.058$ and $0.0135$, no condensate, eight massless Weyl fields. Every statement about confinement, chiral condensation and the $\eta'$ below is made in order to be refused.
 
 ## What a Strong-Field Corner Needs
 
@@ -23,7 +23,7 @@ Three ingredients, and the phase has none of them.
 
 | ingredient | what it supplies | above VR |
 |---|---|---|
-| a coupling that grows with distance | a scale at which the expansion fails | $\alpha_4$ falls; $b_0=\tfrac{26}{3}>0$ |
+| a coupling that grows with distance | a scale at which the expansion fails | $\alpha_4$ falls; $b_0=\tfrac{34}{3}>0$ |
 | a condensate | the order parameter that a non-perturbative calculation computes | $\langle\Xi\rangle=0$ |
 | a confining group | the mass gap and the spectrum | the phase's own unbroken group is not confined |
 
@@ -38,15 +38,15 @@ The third row is a statement about the group and not about the coupling. $\mathr
 The instanton weight is one number at each scale, and the factor is $2\pi/\alpha_4$ because $8\pi^{2}/g_4^{2}=2\pi/\alpha_4$.
 
 $$
-e^{-8\pi^{2}/g_4^{2}}=e^{-2\pi/\alpha_4},\qquad \frac{2\pi}{0.058}=108.3,\qquad \frac{2\pi}{0.0165}=380.8 .
+e^{-8\pi^{2}/g_4^{2}}=e^{-2\pi/\alpha_4},\qquad \frac{2\pi}{0.058}=108.3,\qquad \frac{2\pi}{0.0135}=465.4 .
 $$
 
 | scale | $2\pi/\alpha_4$ | weight | for comparison |
 |---|---|---|---|
 | $M_X$ | $108.3$ | $9.0\times10^{-48}$ | QCD at $m_Z$ gives $7.5\times10^{-24}$ |
-| $M_{P}$ | $380.8$ | $4.2\times10^{-166}$ | — |
+| $M_{P}$ | $465.4$ | $7.4\times10^{-203}$ | — |
 
-The comparison row is the point of the table. QCD's instanton weight at the $Z$ mass is already $10^{-24}$, which is why instantons are a controlled correction there and not a phenomenon. Above VR the weight is twenty-four orders of magnitude smaller at the bottom of the phase and a hundred and forty-two orders smaller at the top. So the sector is present — $\pi_3(\mathrm{SU}(4))=\mathbb Z$, so the winding sectors exist — and it contributes nothing.
+The comparison row is the point of the table. QCD's instanton weight at the $Z$ mass is already $10^{-24}$, which is why instantons are a controlled correction there and not a phenomenon. Above VR the weight is twenty-four orders of magnitude smaller at the bottom of the phase and a hundred and seventy-eight orders smaller at the top. So the sector is present — $\pi_3(\mathrm{SU}(4))=\mathbb Z$, so the winding sectors exist — and it contributes nothing.
 
 The winding sectors are there and the tunnelling between them is not. A vacuum angle weights a sum over sectors, and the sum's terms are these weights. At $10^{-48}$ a single instanton is not a configuration the phase can have at any density, and the statement is exact in the sense that the weight is a computed number of the one-loop effective action and not an estimate.
 
@@ -82,26 +82,26 @@ Four refusals, each a broken-phase object that a reader will look for.
 
 One place, and it is outside the phase's claim.
 
-The running hits a pole at $885\ \mathrm{MeV}$, five decades below the restructuring, as [the coupling article](the-primordial-coupling.html) computes. That is where $\alpha_4$ would become large, and it is where the perturbative description ends. It lies below $M_{\mathrm{VR}}$, so it lies where the phase has already been replaced, and the coupling article says so rather than quoting a strong-coupling phenomenon as a prediction.
+The running hits a pole at $17\ \mathrm{GeV}$, four decades below the restructuring, as [the coupling article](the-primordial-coupling.html) computes. That is where $\alpha_4$ would become large, and it is where the perturbative description ends. It lies below $M_{\mathrm{VR}}$, so it lies where the phase has already been replaced, and the coupling article says so rather than quoting a strong-coupling phenomenon as a prediction.
 
 So the phase's strong-field corner is empty in both directions. Above, the coupling is too small; below, the phase is not the description.
 
 ## Checks
 
-1. The direction of the running. $b_0=\tfrac{26}{3}>0$, so $\alpha_4$ falls with the scale.
+1. The direction of the running. $b_0=\tfrac{34}{3}>0$, so $\alpha_4$ falls with the scale.
 2. The weight at $M_X$. $2\pi/0.058=108.3$ and $e^{-108.3}=9.0\times10^{-48}$.
-3. The weight at $M_{P}$. $2\pi/0.0165=380.8$ and $e^{-380.8}=4.2\times10^{-166}$.
+3. The weight at $M_{P}$. $2\pi/0.0135=465.4$ and $e^{-465.4}=7.4\times10^{-203}$.
 4. The QCD comparison. $2\pi/0.118=53.2$ and $e^{-53.2}=7.5\times10^{-24}$.
 5. The winding sectors. $\pi_3(\mathrm{SU}(4))=\mathbb Z$, so the sectors exist and only their weights are small.
 6. The census's removal of $\theta_4$. Admissible by three conditions and excluded by the fourth.
 7. The stronger removal. Massless fermions make the chiral rotation exact, so $\theta_4$ is unobservable and not merely small.
 8. The condensate. $\langle\Xi\rangle=0$, so no order parameter is available.
 9. The $\eta'$ refusal. The Witten–Veneziano relation needs a condensate and a mass gap.
-10. The pole. $885\ \mathrm{MeV}$ is five decades below $M_{\mathrm{VR}}$ and outside the phase.
+10. The pole. $17\ \mathrm{GeV}$ is four decades below $M_{\mathrm{VR}}$ and outside the phase.
 
 ## Summary
 
-The non-perturbative corner transfers above $M_{\mathrm{VR}}$, and it is empty. Asymptotic freedom means the coupling is smallest where the phase is best defined, the weight is $9.0\times10^{-48}$ at $M_X$ and $4.2\times10^{-166}$ at $M_{P}$, and the comparison with QCD's $7.5\times10^{-24}$ at $m_Z$ shows how much emptier the sector is here than in a theory where instantons are already a correction.
+The non-perturbative corner transfers above $M_{\mathrm{VR}}$, and it is empty. Asymptotic freedom means the coupling is smallest where the phase is best defined, the weight is $9.0\times10^{-48}$ at $M_X$ and $7.4\times10^{-203}$ at $M_{P}$, and the comparison with QCD's $7.5\times10^{-24}$ at $m_Z$ shows how much emptier the sector is here than in a theory where instantons are already a correction.
 
 The angle is removable twice over. The census removes it because it is a total derivative, and the phase removes it again because every fermion is massless, so a chiral rotation shifts it and changes nothing. The phase has no $CP$ violation at all, and the strong $CP$ problem is created by the restructuring rather than inherited.
 
@@ -112,8 +112,8 @@ What the corner refuses is the whole broken-phase list: confinement, a chiral co
 | symbol | meaning |
 |---|---|
 | the non-perturbative corner | large coupling, no expansion, topological sectors |
-| $e^{-2\pi/\alpha_4}$ | the instanton weight; $9.0\times10^{-48}$ at $M_X$, $4.2\times10^{-166}$ at $M_{P}$ |
-| $b_0$ | $\tfrac{26}{3}$, positive, hence no strong-coupling scale above VR |
+| $e^{-2\pi/\alpha_4}$ | the instanton weight; $9.0\times10^{-48}$ at $M_X$, $7.4\times10^{-203}$ at $M_{P}$ |
+| $b_0$ | $\tfrac{34}{3}$, positive, hence no strong-coupling scale above VR |
 | $\theta_4$ | the vacuum angle; a total derivative, and removable by a chiral rotation when the fermions are massless |
 | winding sector | a topological class of field configurations, labelled by $\mathbb Z$ |
 | $\eta'$ | the broken phase's handle on the instanton density, unavailable here for want of a condensate |
@@ -121,7 +121,7 @@ What the corner refuses is the whole broken-phase list: confinement, a chiral co
 ## Further Reading
 
 - [Strong Field: The Non-Perturbative Corner and What It Refuses](strong-field-the-non-perturbative-corner.html). The same corner below $M_{\mathrm{VR}}$, where it is large and uncontrolled.
-- [The Primordial Coupling](the-primordial-coupling.html). $b_0=\tfrac{26}{3}$, the running and the pole at $885\ \mathrm{MeV}$.
+- [The Primordial Coupling](the-primordial-coupling.html). $b_0=\tfrac{34}{3}$, the running and the pole at $17\ \mathrm{GeV}$.
 - [The $\mathrm{SU}(4)$ Instanton](the-su4-instanton-a-matrix-transcription-outside-the-algebra.html). The sectors, the moduli and the missing algebra invariant.
-- [The Sixteen Weyl Fields Above $M_{\mathrm{VR}}$](the-sixteen-weyl-fields-above-m-c.html). Massless by assumption, which is why the angle rotates away.
+- [The Eight Weyl Fields Above $M_{\mathrm{VR}}$](the-sixteen-weyl-fields-above-m-c.html). Massless by assumption, which is why the angle rotates away.
 - [The Census Rule Above $M_{\mathrm{VR}}$](the-census-rule-above-m-c-four-conditions-two-counting-conventions-and-the-eighteen-candidates.html). Why $\theta_4$ is not among the eleven.

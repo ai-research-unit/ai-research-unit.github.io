@@ -37,13 +37,13 @@ $$
 \varepsilon=\frac{\pi^2}{30}g_*T^4,\qquad g_*=30+16+\tfrac78\cdot16=60,
 $$
 
-the $30$ from the fifteen connections' polarisations, the $16$ from the scalars and the $\tfrac78\cdot32$ from the thirty-two fermionic components. At $T\sim M_X$ the split matters: fifteen modes at $\mu_{\Xi}$ and one at $\sqrt{\mu_{\Xi}+4\mu_s}$ decouple at different temperatures, so the equation of state has a two-step crossover and not one — the thermodynamic shadow of the mass matrix's block structure, and the only place the corner's spectrum is visible in a thermal quantity. At $T\lesssim M_{\mathrm{VR}}$ the band stops, since below $M_{\mathrm{VR}}$ the group breaks and the spectrum is not this one, so the corner's equation of state lives on a bounded interval of $T$ whose ends are the relativistic line and the crossover.
+the $30$ from the fifteen connections' polarisations, the $16$ from the scalars and the $\tfrac78\cdot16$ from the sixteen fermionic components. At $T\sim M_X$ the split matters: fifteen modes at $\mu_{\Xi}$ and one at $\sqrt{\mu_{\Xi}+4\mu_s}$ decouple at different temperatures, so the equation of state has a two-step crossover and not one — the thermodynamic shadow of the mass matrix's block structure, and the only place the corner's spectrum is visible in a thermal quantity. At $T\lesssim M_{\mathrm{VR}}$ the band stops, since below $M_{\mathrm{VR}}$ the group breaks and the spectrum is not this one, so the corner's equation of state lives on a bounded interval of $T$ whose ends are the relativistic line and the crossover.
 
 ### 3. Four corrections that are not rows
 
 | correction | what it changes | size |
 |---|---|---|
-| the running of $\alpha_4$ | the vertex, hence the $\alpha_4/\pi$ error itself | $b_0=\tfrac{26}{3}$ |
+| the running of $\alpha_4$ | the vertex, hence the $\alpha_4/\pi$ error itself | $b_0=\tfrac{34}{3}$ |
 | the one-loop potential | $V$, hence every pressure | $O(\alpha_4)$ |
 | the trace anomaly | the trace, which is otherwise the masses' | $O(\alpha_4)$ |
 | the zero-point sum | the $T=0$ free energy | refused, not small |
@@ -54,7 +54,7 @@ The error's entry point is therefore precise: a thermodynamic quantity computed 
 
 ### 4. The scope
 
-Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, sixteen tree masses, sixteen massless Weyl fields, seventy-eight components.
+Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, sixteen tree masses, eight massless Weyl fields, sixty-two components.
 
 ## Five-Sentence Summary
 
@@ -66,10 +66,10 @@ Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, sixteen tree ma
 
 ## One-Sentence Version
 
-Above $M_{\mathrm{VR}}$ the tree-level state is an exact free gas of the sixteen-mass spectrum with $g_*=74$, corrected at order $\alpha_4/\pi$ by three non-rows and missing the zero-point sum by refusal.
+Above $M_{\mathrm{VR}}$ the tree-level state is an exact free gas of the sixteen-mass spectrum with $g_*=60$, corrected at order $\alpha_4/\pi$ by three non-rows and missing the zero-point sum by refusal.
 
 ## What This Simplification Omits
 
 - The checks list, the summary, the notation table and further reading; the position paragraph.
 
-Kept: the boxed free energy with both masses; the $\ln Z$ display with the refused zero-point term; the $F/V=-p$ sign discussion; the no-$T=0$-piece statement; $s$, $\varepsilon$ and the trace formula; $g_*=74$ with its $30+16+\tfrac78\cdot32$ decomposition; the two-step crossover; the bounded $T$ interval; the four-correction table with $b_0=26/3$ and the two orders; the shape-versus-value distinction; and both error percentages.
+Kept: the boxed free energy with both masses; the $\ln Z$ display with the refused zero-point term; the $F/V=-p$ sign discussion; the no-$T=0$-piece statement; $s$, $\varepsilon$ and the trace formula; $g_*=60$ with its $30+16+\tfrac78\cdot16$ decomposition; the two-step crossover; the bounded $T$ interval; the four-correction table with $b_0=26/3$ and the two orders; the shape-versus-value distinction; and both error percentages.

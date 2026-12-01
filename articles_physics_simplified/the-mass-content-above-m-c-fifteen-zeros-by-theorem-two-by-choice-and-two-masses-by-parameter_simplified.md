@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-mass-content-above-m-c-fifteen-zeros-by-theorem-two-by-choice-and-two-masses-by-parameter.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Of the phase's three sectors the fifteen connections are massless by theorem, the sixteen Weyl fields are massless by choice, and the sixteen-component scalar carries two masses by parameter — three verdicts of three different kinds, and the difference of kinds matters more than the numbers.
+**Claim.** Of the phase's three sectors the fifteen connections are massless by theorem, the eight Weyl fields are massless by choice, and the sixteen-component scalar carries two masses by parameter — three verdicts of three different kinds, and the difference of kinds matters more than the numbers.
 
 | sector | count | spin | mass | why |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ $$
 \underbrace{15\times2}_{\text{connections}}+\underbrace{8\times2}_{\text{Weyl fields}}+\underbrace{16}_{\text{scalars}}=62 .
 $$
 
-The three rows are three different objects and not three copies of one: the connection is one field in the adjoint, so its fifteen is fifteen components of one object with one coupling; the sixteen Weyl fields are two copies of $\mathbf{4}\oplus\bar{\mathbf{4}}$; the scalar is one Hermitian matrix whose sixteen is the algebra's count, $\mathbf{15}\oplus\mathbf{1}$. A mass is a quadratic term in one of the three kinetic structures, and the three candidates are
+The three rows are three different objects and not three copies of one: the connection is one field in the adjoint, so its fifteen is fifteen components of one object with one coupling; the eight Weyl fields are one copy of $\mathbf{4}\oplus\bar{\mathbf{4}}$; the scalar is one Hermitian matrix whose sixteen is the algebra's count, $\mathbf{15}\oplus\mathbf{1}$. A mass is a quadratic term in one of the three kinetic structures, and the three candidates are
 
 $$
 \tfrac12m^2A_{a,\imath}A_{a,\imath},\qquad \sum_{\alpha,\beta}m_{\alpha\beta}\,\bar\xi_\alpha\xi_\beta,\qquad \mu_{\Xi}\operatorname{tr}\Xi^2+\mu_s\bigl(\operatorname{tr}\Xi\bigr)^2 .
@@ -105,4 +105,4 @@ Fifteen zeros by gauge theorem, two zeros by explicit choice and two masses by f
 
 - The introduction's status paragraph, the enumeration of the sixteen components beyond the two blocks, the checks table, and the summary, notation table and further reading.
 
-Kept: the three-row verdict table and the three candidate terms; the 78 count; the vector prohibition with its shift; the fermion singlet, the two singular values and both zeros; the two scalar invariants with the phase definition; the block table with the canonical $\tau$; $\rho$ and the ordering theorem; the full estimate with all ratios, the wave number and wavelength; the three caveats and all four disclaimers.
+Kept: the three-row verdict table and the three candidate terms; the 62 count; the vector prohibition with its shift; the fermion singlet, the two singular values and both zeros; the two scalar invariants with the phase definition; the block table with the canonical $\tau$; $\rho$ and the ordering theorem; the full estimate with all ratios, the wave number and wavelength; the three caveats and all four disclaimers.

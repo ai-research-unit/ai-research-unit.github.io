@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-content-above-m-c-fifteen-connections-sixteen-weyl-fields-and-one-hermitian-scalar.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The phase has exactly three fields — fifteen connections, sixteen Weyl fields and one Hermitian $4\times4$ scalar — for $15+16+16=78$ real degrees of freedom, with one coupling multiplying all fifteen, the copy index visible to no generator, and three different verdicts on the three possible masses: the vector mass forbidden, the fermion mass declined, the scalar mass permitted twice.
+**Claim.** The phase has exactly three fields — fifteen connections, eight Weyl fields and one Hermitian $4\times4$ scalar — for $15+8+16=62$ real degrees of freedom, with one coupling multiplying all fifteen, the copy index visible to no generator, and three different verdicts on the three possible masses: the vector mass forbidden, the fermion mass declined, the scalar mass permitted twice.
 
 ## The Load-Bearing Ideas
 
@@ -45,7 +45,7 @@ $$
 \Xi=\Xi^{\dagger},\qquad \Xi=\Xi_0+\tfrac14\bigl(\operatorname{tr}\Xi\bigr)\mathbb{1},\qquad \operatorname{tr}\Xi_0=0,
 $$
 
-sixteen real entries by the diagonal-real, off-diagonal-complex count, transforming as the $\mathbf{15}\oplus\mathbf1$ of $\mathrm{SU}(4)$ under $\Xi\to U\Xi U^{\dagger}$. The split into traceless and trace is the working tool: fifteen components in the traceless part and one in the trace, and the trace mode is the one that rescales under a field redefinition, so every basis statement in the category is a statement about it. The scalar is not a doublet and the difference is a factor of eight: a doublet has four real components and two invariants at degree two, while this matrix has sixteen and needs a partition count — $1,2,3,5$ monomials at degrees one to four, eleven in all — and that eleven is why this phase's census is not shorter than the broken phase's. Sixteen degrees of freedom and no eaten ones: above $M_{\mathrm{VR}}$ there is no condensate, so no Goldstone is absorbed and no scalar subtracted, and $30+32+16=78$ is the count of propagating modes.
+sixteen real entries by the diagonal-real, off-diagonal-complex count, transforming as the $\mathbf{15}\oplus\mathbf1$ of $\mathrm{SU}(4)$ under $\Xi\to U\Xi U^{\dagger}$. The split into traceless and trace is the working tool: fifteen components in the traceless part and one in the trace, and the trace mode is the one that rescales under a field redefinition, so every basis statement in the category is a statement about it. The scalar is not a doublet and the difference is a factor of eight: a doublet has four real components and two invariants at degree two, while this matrix has sixteen and needs a partition count — $1,2,3,5$ monomials at degrees one to four, eleven in all — and that eleven is why this phase's census is not shorter than the broken phase's. Sixteen degrees of freedom and no eaten ones: above $M_{\mathrm{VR}}$ there is no condensate, so no Goldstone is absorbed and no scalar subtracted, and $30+16+16=62$ is the count of propagating modes.
 
 ### 5. The three verdicts, which are not the same verdict
 
@@ -60,7 +60,7 @@ The vector mass's prohibition is a theorem and the fermion mass's absence is a c
 
 ### 6. The ledger, and what the content does and does not determine
 
-Fifteen connections enter the $AAA$ and $AAAA$ vertices and the $80$ brackets; sixteen Weyl fields the $\bar\xi A\xi$ block and the Yukawa matrix; sixteen scalar components the eleven potential monomials and the $\mathbf{15}\oplus\mathbf1$; $78$ degrees of freedom the loop and thermal counts; one coupling $g_4$ rows $1$, $2$, $3$; two dimensionful constants $\mu_{\Xi}$ and $\mu_s$. The content is small and the census is not: three fields, one coupling, two masses, and nineteen structures, because a $4\times4$ matrix admits eleven monomials where a doublet admits two — the content's size and the census's size are different questions.
+Fifteen connections enter the $AAA$ and $AAAA$ vertices and the $80$ brackets; eight Weyl fields the $\bar\xi A\xi$ block and the Yukawa matrix; sixteen scalar components the eleven potential monomials and the $\mathbf{15}\oplus\mathbf1$; $62$ degrees of freedom the loop and thermal counts; one coupling $g_4$ rows $1$, $2$, $3$; two dimensionful constants $\mu_{\Xi}$ and $\mu_s$. The content is small and the census is not: three fields, one coupling, two masses, and nineteen structures, because a $4\times4$ matrix admits eleven monomials where a doublet admits two — the content's size and the census's size are different questions.
 
 ## Five-Sentence Summary
 
@@ -78,4 +78,4 @@ Fifteen connections, eight Weyl fields and one Hermitian scalar give sixty-two d
 
 - The checks list of seven items, the summary, and the notation table and further reading.
 
-Kept: the $78$ and its $30+32+16$ split; the connection's count, normalisation, single coupling and the invariance argument against its mass; both fermion tables rows with the copy-index interpretation, the Dirac-mass remark, the current divergence and the absent conserved charge; the scalar's count, split, trace-mode remark, the factor-of-eight comparison with a doublet and the eleven monomials; all four verdicts; and the ledger's downstream numbers.
+Kept: the $62$ and its $30+16+16$ split; the connection's count, normalisation, single coupling and the invariance argument against its mass; both fermion tables rows with the copy-index interpretation, the Dirac-mass remark, the current divergence and the absent conserved charge; the scalar's count, split, trace-mode remark, the factor-of-eight comparison with a doublet and the eleven monomials; all four verdicts; and the ledger's downstream numbers.

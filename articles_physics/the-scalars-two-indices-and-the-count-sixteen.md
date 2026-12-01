@@ -110,7 +110,7 @@ Once as entries, once as a decomposition.
 
 The two tables agree, and the agreement is the check. Six pairs above the diagonal give twelve real, plus four real diagonal entries: sixteen. No component is double-counted and none is missing.
 
-Degrees of freedom and components are the same number here. A real scalar has one degree of freedom per component, unlike a fermion, so sixteen components are sixteen degrees of freedom before any eating. The vector case is where the two differ, and [The Sixteen Weyl Fields Above $M_{\mathrm{VR}}$](the-sixteen-weyl-fields-above-m-c.html) works that difference out for the fermions.
+Degrees of freedom and components are the same number here. A real scalar has one degree of freedom per component, unlike a fermion, so sixteen components are sixteen degrees of freedom before any eating. The vector case is where the two differ, and [The Eight Weyl Fields Above $M_{\mathrm{VR}}$](the-sixteen-weyl-fields-above-m-c.html) works that difference out for the fermions.
 
 ## What the Counting Does Not Fix
 
@@ -148,7 +148,7 @@ Sixteen real components: fifteen from the algebra and one from the trace. The re
 
 Two labels, both made local, and no third. There is no family index and no copy index anywhere: $Ξ$ carries the quartet index and the fermion carries it, and a second label on $Ξ$ would be a different model with sixty-four components.
 
-Thirty-two is the number to avoid, and it is the one that looks right. It is the count of a general complex $4\times4$, a different field from a Hermitian one, and the coupling article reads the count straight off the beta coefficient: sixteen real components give $b_0=\tfrac{26}{3}$, thirty-two give $8$, and a two-valued label on the matrix gives $\tfrac{20}{3}$ — each rung of that ladder moves $b_0$ by more than the two-loop term the running omits, which is why the count has to be this one and not one step up.
+Thirty-two is the number to avoid, and it is the one that looks right. It is the count of a general complex $4\times4$, a different field from a Hermitian one, and the coupling article reads the count straight off the beta coefficient: sixteen real components give $b_0=\tfrac{34}{3}$, thirty-two give $\tfrac{32}{3}$, and a two-valued label on the matrix gives $\tfrac{28}{3}$ — each rung of that ladder moves $b_0$ by more than the two-loop term the running omits, which is why the count has to be this one and not one step up.
 
 ## Summary of Notation
 

@@ -60,7 +60,7 @@ The content is three fields. Fifteen connections, eight Weyl fields, one Hermiti
 
 The phase is not a massless phase. It has no vector mass and no fermion mass, and it has sixteen scalar masses. "Above $M_{\mathrm{VR}}$ everything is massless" is true of the fifteen directions and false of the scalar.
 
-The three counts add to seventy-eight. $30+32+16$. The vectors are massless because a mass term for a connection is not invariant, not because the vacuum is far away: $m^{2}A_{\imath}A_{\imath}$ fails the invariance condition here exactly as it fails it below $M_{\mathrm{VR}}$.
+The three counts add to sixty-two. $30+16+16$. The vectors are massless because a mass term for a connection is not invariant, not because the vacuum is far away: $m^{2}A_{\imath}A_{\imath}$ fails the invariance condition here exactly as it fails it below $M_{\mathrm{VR}}$.
 
 One fermion kinetic structure and not two, and the reason is chirality and not a coefficient. A kinetic term with $\gamma_{\imath}\gamma_{5}$ differs from the vector one by $\gamma_{5}$, which acts as $\pm1$ on a Weyl field; so the two are the same row up to a sign on each chirality, and the row counts once.
 

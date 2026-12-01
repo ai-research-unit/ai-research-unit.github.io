@@ -48,15 +48,15 @@ The consequence is a refusal: the band closes the equation of state and cannot c
 | the vacuum, $\rho_k=0$ for all $k$ | $V=0$ | $p=0$, $\varepsilon=0$; $T$ undefined rather than zero, because there are no occupations to distribute — a vacuum has a stress and no state |
 | potential-dominated, $V=\tfrac12\mu_{\Xi}^2\sum_k\rho_k^2$ | a static field | $p=-V=-\varepsilon$, $w=-1$, and $\sum_k\rho_k\pi_k=2V$ — the equation of state of a cosmological constant |
 | rolling, $\tfrac12\sum_k\dot\Xi_k^2\gg V$ | the roll | $w\to+1$ with $c_s^2=\mathrm{d}p/\mathrm{d}\varepsilon=1$ at fixed $V$, the stiff end of the same interval |
-| a bath of quanta | the occupations supplied from outside | $p=\varepsilon/3$ and $\varepsilon=\frac{\pi^2}{30}g_*T^4$ with $g_*=74$ |
+| a bath of quanta | the occupations supplied from outside | $p=\varepsilon/3$ and $\varepsilon=\frac{\pi^2}{30}g_*T^4$ with $g_*=60$ |
 
-The potential-dominated row is not a curiosity: it is why a scalar's $w=-1$ is not evidence of a vacuum, and the radiation-like $w=\tfrac13$ appears only when a bath equipartitions the modes. In the bath row, $g_*=74$ counts fifteen vectors at two polarisations, sixteen scalars and sixteen Weyl fields at the fermionic weight, against $78$ counted components — $g_*=30+16+\tfrac78\cdot32=74$, and the difference $78-74=4$ is $32/8$, the only place the chart's count and the thermal weight disagree.
+The potential-dominated row is not a curiosity: it is why a scalar's $w=-1$ is not evidence of a vacuum, and the radiation-like $w=\tfrac13$ appears only when a bath equipartitions the modes. In the bath row, $g_*=60$ counts fifteen vectors at two polarisations, sixteen scalars and eight Weyl fields at the fermionic weight, against $62$ counted components — $g_*=30+16+\tfrac78\cdot16=74$, and the difference $62-60=2$ is $32/8$, the only place the chart's count and the thermal weight disagree.
 
 ### 4. The checks the band passes
 
 The pressure is $-V$ at rest and $+\tfrac12\sum\dot\Xi^2-V$ at maximal roll, so $w$ sweeps $[-1,+1]$; at $\rho_k=0$ both $p$ and $\varepsilon$ vanish and $T$ is undefined rather than zero; $\sum_k\rho_k\pi_k=2V$ because $V$ is homogeneous of degree two; $\varepsilon-3p=(\tfrac12\dot\Xi^2+V)-3(\tfrac12\dot\Xi^2-V)=4V-\sum\dot\Xi^2$; $\mu_{\mathrm{chm}}=-\partial_{t'}S$ is a frequency carrying the phase's units with no amplitude in it; and $\sum_k\rho_k\mathrm{d}\pi_k=\mathrm{d}V$ identically because the four $\pi_k$ are partial derivatives of one $V$.
 
-The trace identity is exact for the scalar sector and zero for the other two: the whole $\varepsilon-3p$ comes from the condensate, and the fifteen massless connections and sixteen massless Weyl fields contribute nothing to it. The scope is above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, four label densities, fifteen massless connections, sixteen massless Weyl fields, seventy-eight real components, with no coupling set to zero and no limit taken.
+The trace identity is exact for the scalar sector and zero for the other two: the whole $\varepsilon-3p$ comes from the condensate, and the fifteen massless connections and sixteen massless Weyl fields contribute nothing to it. The scope is above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, four label densities, fifteen massless connections, eight massless Weyl fields, sixty-two real components, with no coupling set to zero and no limit taken.
 
 ## Five-Sentence Summary
 
@@ -64,7 +64,7 @@ The trace identity is exact for the scalar sector and zero for the other two: th
 2. The pressure is the stress's spatial trace and not $\partial V/\partial\rho_k$, and confusing the two turns $w=-1$ into $w=+1$.
 3. Gibbs–Duhem holds structurally because the four potentials are derivatives of one function, while a fitted potential would fail it.
 4. The temperature is missing: a density is an amplitude and an occupation is a number, so $\beta$ is a datum of a state, and only the chemical potential, the phase's frequency, crosses from the action to the thermal state.
-5. Three configurations are exact — vacuum with undefined $T$, potential-dominated with $w=-1$, rolling with $w\to+1$ — and the bath gives $p=\varepsilon/3$ with $g_*=74$ against $78$ components.
+5. Three configurations are exact — vacuum with undefined $T$, potential-dominated with $w=-1$, rolling with $w\to+1$ — and the bath gives $p=\varepsilon/3$ with $g_*=60$ against $62$ components.
 
 ## One-Sentence Version
 
@@ -74,4 +74,4 @@ The primordial fluid's closure is exact in its cold variables — one pressure, 
 
 - The received-letters note, the band's three tests (stated once elsewhere), the notation table and further reading.
 
-Kept: the boxed closure; the homogeneity argument and the $w=+1$ warning; the four-potential content and the degenerate corner; Gibbs–Duhem; the amplitude-versus-occupation argument with $\Theta=\beta\lvert\vec h_\Psi\rvert$; the chemical potential formula; the refusal about entropy and the rigid-flow qualification; all four configurations with their values; the $g_*=74$ count and the $32/8$ difference; all seven checks; the trace identity; and the scope.
+Kept: the boxed closure; the homogeneity argument and the $w=+1$ warning; the four-potential content and the degenerate corner; Gibbs–Duhem; the amplitude-versus-occupation argument with $\Theta=\beta\lvert\vec h_\Psi\rvert$; the chemical potential formula; the refusal about entropy and the rigid-flow qualification; all four configurations with their values; the $g_*=60$ count and the $32/8$ difference; all seven checks; the trace identity; and the scope.

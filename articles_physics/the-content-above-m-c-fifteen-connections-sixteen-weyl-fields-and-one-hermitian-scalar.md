@@ -70,7 +70,7 @@ The split into traceless and trace is the article's working tool. Fifteen compon
 
 The scalar is not a doublet and the difference is a factor of eight. A doublet has four real components and two invariants at degree two; this matrix has sixteen and needs a partition count to enumerate its potential — $1,2,3,5$ monomials at degrees one to four, eleven in all. That eleven is the reason this phase's census is not shorter than the broken phase's.
 
-Sixteen degrees of freedom and no eaten ones. Above $M_{\mathrm{VR}}$ there is no condensate, so no Goldstone is absorbed and no scalar is subtracted; the sixteen are all physical, and the count $30+32+16=78$ is the count of propagating modes.
+Sixteen degrees of freedom and no eaten ones. Above $M_{\mathrm{VR}}$ there is no condensate, so no Goldstone is absorbed and no scalar is subtracted; the sixteen are all physical, and the count $30+16+16=62$ is the count of propagating modes.
 
 ## What the Content Forbids, Declines and Permits
 

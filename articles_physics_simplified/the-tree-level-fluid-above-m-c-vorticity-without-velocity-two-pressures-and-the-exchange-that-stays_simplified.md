@@ -60,7 +60,7 @@ so at the vacuum every difference vanishes and all six off-diagonal connection d
 
 Three statements sound alike and are different: *the vector mass is forbidden*, since no coefficient makes $m^2A^2$ invariant, which is a theorem about the group; *the vector mass vanishes at the vacuum*, where the formula's weight is zero, which is a property of the state; and *the vector mass vanishes at $g_4=0$*, where the coefficient is zero, which is a property of the corner. Only the first is a statement about the group, and the second is the one that holds above $M_{\mathrm{VR}}$.
 
-The counting consequence follows: fifteen massless connections contribute $30$ polarisations, the sixteen scalars $16$, the eight Weyl fields $32$, and $30+16+32=78$ — nothing is eaten, so no longitudinal mode is borrowed. The objection, that a "stratification mass" vanishing at the phase's own vacuum is a formula about a phase the article is not in, is answered by the claim being the negative one: above $M_{\mathrm{VR}}$ there is no stratification to weigh, so the formula's content is its vanishing, and the six-vector spectrum is the below-$M_{\mathrm{VR}}$ illustration the parent borrows.
+The counting consequence follows: fifteen massless connections contribute $30$ polarisations, the sixteen scalars $16$, the eight Weyl fields $16$, and $30+16+16=62$ — nothing is eaten, so no longitudinal mode is borrowed. The objection, that a "stratification mass" vanishing at the phase's own vacuum is a formula about a phase the article is not in, is answered by the claim being the negative one: above $M_{\mathrm{VR}}$ there is no stratification to weigh, so the formula's content is its vanishing, and the six-vector spectrum is the below-$M_{\mathrm{VR}}$ illustration the parent borrows.
 
 ### 4. The equation of state: two pressures and not four
 
@@ -99,7 +99,7 @@ All four are numbers multiplying or shifting terms the chart already has, and no
 1. At $\Xi=0$ the polar frame degenerates, so the velocity is a gauge artefact and the vorticity is the only fluid object with content.
 2. The exchange term stays at full strength because it is classical, one number $-g_4$ appearing in the transport, the continuity failure and the Bianchi identity.
 3. No charge closes because $\mathfrak{su}(4)$ has no centre, so the verdict on charges matches both the parent and the force-free case while the vorticity's dynamics differs.
-4. The stratification mass $g_4^2(\rho_k-\rho_l)^2$ vanishes because the state is unstratified, not because the coupling is zero, giving $30+16+32=78$ and nothing eaten.
+4. The stratification mass $g_4^2(\rho_k-\rho_l)^2$ vanishes because the state is unstratified, not because the coupling is zero, giving $30+16+16=62$ and nothing eaten.
 5. The four pressures collapse to two, $2\mu_{\Xi}$ and $2(\mu_{\Xi}+4\mu_s)$, the quartics enter no pressure at the symmetric point, and the three loop corrections plus the zero-point sum move no fluid statement.
 
 ## One-Sentence Version
@@ -110,4 +110,4 @@ Above $M_{\mathrm{VR}}$ at the phase's vacuum the fluid has vorticity but no vel
 
 - The checks list, the summary, the notation table and further reading; the position paragraph.
 
-Kept: the six-row master table; the two-zeros distinction; the polar decomposition with the degeneracy argument and the sixteen-count; the kinetic term; the Euler equation with the exchange and the three occurrences of $-g_4$; the continuity failure and the fermion-only current; the no-centre argument; the two-extremes comparison; the mass formula and its three sound-alike statements; $30+16+32=78$; the stratification objection; the full potential; the Hessian with the two-eigenvalue table and the half-factor; the quartic's absence and $V''(c)$; the trace identity; the pressures objection; the four-correction table with the anomaly qualification.
+Kept: the six-row master table; the two-zeros distinction; the polar decomposition with the degeneracy argument and the sixteen-count; the kinetic term; the Euler equation with the exchange and the three occurrences of $-g_4$; the continuity failure and the fermion-only current; the no-centre argument; the two-extremes comparison; the mass formula and its three sound-alike statements; $30+16+16=62$; the stratification objection; the full potential; the Hessian with the two-eigenvalue table and the half-factor; the quartic's absence and $V''(c)$; the trace identity; the pressures objection; the four-correction table with the anomaly qualification.

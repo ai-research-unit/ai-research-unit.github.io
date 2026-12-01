@@ -15,7 +15,7 @@ $$
 
 Two statements, and the second is the article's discovery. The thermal weight of a massive vector is three, because a solution of the Proca equation has three polarisations and not two. The third polarisation is the one the fluid's density reads, so the counting difference between this band and the symmetric phase is exactly the degree of freedom the polar word calls $r$.
 
-**The article's thesis.** Above $M_{\mathrm{VR}}$ the fifteen vectors are massless and count two each — thirty components. In the free band the mass is the whole content, and the mass is what turns the third polarisation on. So the corpus's $g_{*}=74$ is the massless count and the free band's is larger, and the difference has a name in the fluid language.
+**The article's thesis.** Above $M_{\mathrm{VR}}$ the fifteen vectors are massless and count two each — thirty components. In the free band the mass is the whole content, and the mass is what turns the third polarisation on. So the corpus's $g_{*}=60$ is the massless count and the free band's is larger, and the difference has a name in the fluid language.
 
 **The scope.** The free Proca field, mass $m$, quantised: Fock space, three polarisations, one species. No coupling; the thermal state is a Gibbs state on the Fock space.
 

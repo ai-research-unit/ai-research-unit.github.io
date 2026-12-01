@@ -27,7 +27,7 @@ $$
 S_E\ge\frac{2\pi}{\alpha_4}|n|,
 $$
 
-with equality on (anti-)self-dual fields. The weight is $e^{-2\pi/\alpha_4}$: $9.0\times10^{-48}$ at $M_X$ and $4.2\times10^{-166}$ at $M_P$. The prefactor $(2\pi/\alpha_4)^{8}$ is $1.9\times10^{16}$ and $4.4\times10^{20}$, so the contribution is $1.7\times10^{-31}$ and $1.8\times10^{-145}$.
+with equality on (anti-)self-dual fields. The weight is $e^{-2\pi/\alpha_4}$: $9.0\times10^{-48}$ at $M_X$ and $7.4\times10^{-203}$ at $M_P$. The prefactor $(2\pi/\alpha_4)^{8}$ is $1.9\times10^{16}$ and $2.2\times10^{21}$, so the contribution is $1.7\times10^{-31}$ and $1.6\times10^{-181}$.
 
 The sixteen moduli split $4+1+11$. The eleven orientations are the eight embedding parameters of the coset, $4N-8=8$, plus the instanton's own three rotations; the count is not the coset alone, and a reader who stops at the coset gets it wrong. **The moduli are not a condensate**: a sum over sectors is not a background, and the corner has no vacuum expectation value.
 

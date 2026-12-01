@@ -68,7 +68,7 @@ The realisation column counts realisations and not operators: $80$ is not eighty
 
 Three conventions move the row count and a fourth moves the parameters: excluding total derivatives gives $19\to18$ and the row count $20\to19$; canonical normalisation gives $18\to17$ and fixes $b$, which makes $y'/y$ a parameter; printing zero coefficients and marking them gives $17\to11$, while keeping them gives $17=11+6$; and the untied Yukawa gives two rows and eight parameters, where tying $y'=\tfrac14y$ removes a row ($11\to10$) and six parameters ($15\to9$). The first is the rule's and the second and third are the author's; a reader who disagrees with the first is disagreeing with the category's rule, and the broken phase applies the same rule to forty-seven rows.
 
-What does not depend on a convention: the partition count $1,2,3,5$ for degree $1,2,3,4$; the trace mass split $\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_s$; the degrees of freedom $30+32+16$; the realisation counts $15$, $80$ and $120$; and the exclusion of the vector mass.
+What does not depend on a convention: the partition count $1,2,3,5$ for degree $1,2,3,4$; the trace mass split $\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_s$; the degrees of freedom $30+16+16$; the realisation counts $15$, $80$ and $120$; and the exclusion of the vector mass.
 
 ### 8. What is not in it
 
@@ -86,7 +86,7 @@ And it is not Pati–Salam: that theory gauges $\mathrm{SU}(4)\times\mathrm{SU}(
 
 ## One-Sentence Version
 
-The census is a ladder — nineteen admitted, eighteen admissible, seventeen canonical, eleven written — and its headline depends on three named conventions while its arithmetic, its mass split, its degrees of freedom $30+32+16$ and its realisation counts do not.
+The census is a ladder — nineteen admitted, eighteen admissible, seventeen canonical, eleven written — and its headline depends on three named conventions while its arithmetic, its mass split, its degrees of freedom $30+16+16$ and its realisation counts do not.
 
 ## What This Simplification Omits
 

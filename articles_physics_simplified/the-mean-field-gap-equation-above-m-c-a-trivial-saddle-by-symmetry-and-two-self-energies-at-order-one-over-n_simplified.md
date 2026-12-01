@@ -21,7 +21,7 @@ where $\bar\Xi$ is the mean field, $S_{\mathrm{cl}}$ the tree action and $N$ the
 
 The saddle does not move: $\bar\Xi=0$ solves the gap equation at tree level, at one loop and at every order, so the gap equation has no non-trivial solution above $M_{\mathrm{VR}}$ — a theorem of the potential's parity and not a result of the $1/N$ truncation.
 
-No mass is generated: a fermion mass requires $\langle\Xi\rangle\ne0$, and with $\bar\Xi=0$ the one-loop self-energy is proportional to $y^2\langle\Xi\rangle$ (with $y$ the Yukawa coupling) and vanishes, so the sixteen Weyl fields stay massless at order $1/N$. And no Goldstone boson appears, because nothing is broken: the sixteen scalars all remain massive, fifteen at $\mu_{\Xi}$ and one at $\mu_{\Xi}+4\mu_s$, with $1/N$ shifts.
+No mass is generated: a fermion mass requires $\langle\Xi\rangle\ne0$, and with $\bar\Xi=0$ the one-loop self-energy is proportional to $y^2\langle\Xi\rangle$ (with $y$ the Yukawa coupling) and vanishes, so the eight Weyl fields stay massless at order $1/N$. And no Goldstone boson appears, because nothing is broken: the sixteen scalars all remain massive, fifteen at $\mu_{\Xi}$ and one at $\mu_{\Xi}+4\mu_s$, with $1/N$ shifts.
 
 The parity is load-bearing and not decorative: $\operatorname{tr}\Xi^3$ is dimensionally admissible and is set to zero because neither phase needs it, and a cubic would put a linear term in $\Gamma'$ and move the saddle off the origin even in the symmetric phase. The objection that an exactly trivial saddle carries no information is answered by its carrying the information that there is no gap: no condensate, no generated mass and no broken symmetry — three separate statements a non-trivial gap equation would have obscured.
 

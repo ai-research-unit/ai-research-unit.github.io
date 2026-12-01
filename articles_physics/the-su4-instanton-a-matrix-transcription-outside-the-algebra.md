@@ -180,7 +180,7 @@ And the whole construction is transcribed. Winding numbers need a group with a t
 
 - [The Lagrangian and the Primordial Model](the-lagrangian-and-the-primordial-model.html). The term $\theta_4$ multiplies, and the trace-versus-pairing argument this article inherits.
 - [The Primordial Coupling](the-primordial-coupling.html). The $\alpha_4$ from which the action is computed.
-- [The Sixteen Weyl Fields Above $M_{\mathrm{VR}}$](the-sixteen-weyl-fields-above-m-c.html). The masslessness that makes $\theta_4$ removable, and the $m=0$ the removability is a statement about.
+- [The Eight Weyl Fields Above $M_{\mathrm{VR}}$](the-sixteen-weyl-fields-above-m-c.html). The masslessness that makes $\theta_4$ removable, and the $m=0$ the removability is a statement about.
 - [The Axion and the Peccei–Quinn Mechanism](the-axion-and-the-peccei-quinn-mechanism-in-biquaternionic-form.html). The parameter $\theta_4$ is not.
 - [No Confinement Above $M_{\mathrm{VR}}$: Eleven E-Folds of Perturbative Coupling](no-confinement-above-m-c.html). The perturbative phase this non-perturbative sector sits in without changing.
 - [The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$](the-compact-sector-of-the-biquaternions-is-u2.html). The ceiling this article places the instanton under.

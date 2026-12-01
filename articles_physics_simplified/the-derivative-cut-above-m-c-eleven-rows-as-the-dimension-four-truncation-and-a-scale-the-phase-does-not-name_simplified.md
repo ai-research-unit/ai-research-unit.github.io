@@ -42,7 +42,7 @@ And $M_{\mathrm{VR}}$ is not $\Lambda$: $M_{\mathrm{VR}}$ is where the descripti
 
 ### 5. What the corner reproduces
 
-The count eleven, finite because the dimension is bounded and equal to eleven because the content is what it is. The seven interaction types, since a type is a monomial of dimension four or less and the type list is the cut read as a list. The absence of a Pauli term and of a four-fermion term, both above the cut — so a reader who says "the phase has no anomalous moment" is saying "the phase is truncated at four", and the two sentences are the same sentence. And the irrelevance of the tower to every number the phase quotes: $\alpha_4$, $b_0=\tfrac{26}{3}$, the sixteen masses and the eighty brackets are all dimension-four quantities, which a dimension-five operator shifts at order $1/\Lambda$ and a dimension-six at $1/\Lambda^2$ — the corner's error and not a correction the phase can compute.
+The count eleven, finite because the dimension is bounded and equal to eleven because the content is what it is. The seven interaction types, since a type is a monomial of dimension four or less and the type list is the cut read as a list. The absence of a Pauli term and of a four-fermion term, both above the cut — so a reader who says "the phase has no anomalous moment" is saying "the phase is truncated at four", and the two sentences are the same sentence. And the irrelevance of the tower to every number the phase quotes: $\alpha_4$, $b_0=\tfrac{34}{3}$, the sixteen masses and the eighty brackets are all dimension-four quantities, which a dimension-five operator shifts at order $1/\Lambda$ and a dimension-six at $1/\Lambda^2$ — the corner's error and not a correction the phase can compute.
 
 ### 6. Three refusals
 
@@ -54,7 +54,7 @@ It cannot state its own validity: the error is $E/\Lambda$ at the first excluded
 2. Every row is dimension four, rows $4$ and $5$ reaching four through a dimension-two operator times a dimension-two coefficient, so the cut is a ceiling on the row and not a floor on the operator.
 3. The tower's first two dimensions supply a Pauli term, a scalar-generated mass, a four-fermion contact and a third-order gauge coupling, none of them written.
 4. The error is one power of $E/\Lambda$ per dimension above four, $1.9\times10^{-14}$ at $\Lambda=M_P$ and $1$ at $\Lambda=M_X$, and since $\Lambda=M_X$ is excluded, $\Lambda>M_X$ is a requirement the phase cannot quantify.
-5. The corner reproduces eleven, seven, the absent Pauli and four-fermion terms, and the irrelevance of the tower to $\alpha_4$, $b_0=\tfrac{26}{3}$, the masses and the eighty brackets, while refusing to state its validity, improve in place or be checked.
+5. The corner reproduces eleven, seven, the absent Pauli and four-fermion terms, and the irrelevance of the tower to $\alpha_4$, $b_0=\tfrac{34}{3}$, the masses and the eighty brackets, while refusing to state its validity, improve in place or be checked.
 
 ## One-Sentence Version
 

@@ -65,7 +65,7 @@ $$
 \text{dilute}\iff \Bigl(\frac{2\pi}{\alpha_{4}}\Bigr)^{8}e^{-2\pi/\alpha_{4}}\ll1 .
 $$
 
-The diluteness is a statement about the weight and not about the density, and it is satisfied at both ends of the phase's window — $1.7\times10^{-31}$ at $M_X$ and $1.8\times10^{-145}$ at $M_{P}$. So the gas is dilute, which is the one quantitative statement the sector supports.
+The diluteness is a statement about the weight and not about the density, and it is satisfied at both ends of the phase's window — $1.7\times10^{-31}$ at $M_X$ and $1.6\times10^{-181}$ at $M_{P}$. So the gas is dilute, which is the one quantitative statement the sector supports.
 
 The interactions are the sixteen-fermion vertex and the long-range dipole forces. The vertex is [the previous article](the-self-dual-field-equations-above-m-c-the-bpst-transcription-and-the-sixteen-collective-coordinates.html)'s; the dipole force is the standard one between instantons of equal and opposite charge, and both are corrections to the free gas.
 
@@ -118,7 +118,7 @@ What would make the trace nonzero. The anomaly, which is a loop, and the fermion
 1. Self-duality makes $B=E$ in the self-dual frame, component by component.
 2. $\int\mathrm{CS}$ shifts by $8\pi^{2}\mathbb{Z}$ under a large gauge transformation, so the helicity's class is quantised.
 3. $T_{\imath\jmath}=F_{\imath\kappa}F_{\jmath\kappa}-\tfrac14\delta_{\imath\jmath}F^{2}=0$ for a self-dual $F$, identically.
-4. The gas's diluteness parameter is $(2\pi/\alpha_{4})^{8}e^{-2\pi/\alpha_{4}}$, which is $1.7\times10^{-31}$ at $M_X$ and $1.8\times10^{-145}$ at $M_{P}$.
+4. The gas's diluteness parameter is $(2\pi/\alpha_{4})^{8}e^{-2\pi/\alpha_{4}}$, which is $1.7\times10^{-31}$ at $M_X$ and $1.6\times10^{-181}$ at $M_{P}$.
 5. The absence of a velocity is the absence of a frame, which is $\Xi=0$.
 6. The stratification vanishes for the same reason it vanishes in the tree-level fluid: all labels are equal.
 7. Two independent reasons for a zero classical trace: self-duality and the absence of masses.

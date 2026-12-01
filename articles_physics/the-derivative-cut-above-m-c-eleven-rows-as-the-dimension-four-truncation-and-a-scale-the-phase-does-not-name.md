@@ -89,7 +89,7 @@ Four results of the phase are results of this corner, and none of them is availa
 
 The absence of a Pauli term and of a four-fermion term. Both are above the cut, and their absence is therefore a statement about the cut and not about a symmetry. A reader who says "the phase has no anomalous moment" is saying "the phase is truncated at four", and the two sentences are the same sentence.
 
-The irrelevance of the tower to every number the phase quotes. $\alpha_4$, $b_0=\tfrac{26}{3}$, the sixteen masses and the eighty brackets are all dimension-four quantities. A dimension-five operator shifts them at order $1/\Lambda$ and a dimension-six at $1/\Lambda^{2}$, which is the corner's error and not a correction the phase can compute.
+The irrelevance of the tower to every number the phase quotes. $\alpha_4$, $b_0=\tfrac{34}{3}$, the sixteen masses and the eighty brackets are all dimension-four quantities. A dimension-five operator shifts them at order $1/\Lambda$ and a dimension-six at $1/\Lambda^{2}$, which is the corner's error and not a correction the phase can compute.
 
 ## What the Corner Cannot Do
 

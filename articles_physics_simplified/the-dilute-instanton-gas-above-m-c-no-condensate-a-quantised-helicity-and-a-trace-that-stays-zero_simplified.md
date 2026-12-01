@@ -33,7 +33,7 @@ $$
 \frac{N}{V}\ \sim\ \Bigl(\frac{2\pi}{\alpha_4}\Bigr)^8e^{-2\pi/\alpha_4}\times\frac{1}{\rho^4},\qquad \text{dilute}\iff \Bigl(\frac{2\pi}{\alpha_4}\Bigr)^8e^{-2\pi/\alpha_4}\ll1,
 $$
 
-a superposition of well-separated instantons, with $\rho$ the instanton size: the density is the one-instanton weight times the volume, and the interactions are the overlaps. The diluteness is a statement about the weight and not about the density, and it is satisfied at both ends of the phase's window — $1.7\times10^{-31}$ at $M_X$ and $1.8\times10^{-145}$ at $M_P$ — the one quantitative statement the sector supports.
+a superposition of well-separated instantons, with $\rho$ the instanton size: the density is the one-instanton weight times the volume, and the interactions are the overlaps. The diluteness is a statement about the weight and not about the density, and it is satisfied at both ends of the phase's window — $1.7\times10^{-31}$ at $M_X$ and $1.6\times10^{-181}$ at $M_P$ — the one quantitative statement the sector supports.
 
 The interactions are the sixteen-fermion vertex and the long-range dipole forces between instantons of equal and opposite charge, both corrections to the free gas. And the gas is not a condensate: its density is not an order parameter and its weight is not an expectation value — a reader who calls it a "topological condensate" has taken a sum over sectors for a background.
 
@@ -74,7 +74,7 @@ The fourth row is the honest one: a gas of instantons does shift the vacuum ener
 
 1. Self-duality equates the vorticity with its electric partner, the maximally stretched configuration, so the sector's vorticity is fixed rather than dynamical.
 2. The helicity integral is quantised in units of $8\pi^2$, a class invariant under large gauge transformations, so the sector offers a counting law and no continuous flow.
-3. The gas of such units is dilute by $1.7\times10^{-31}$ at $M_X$ and $1.8\times10^{-145}$ at $M_P$, with sixteen-fermion and dipole interactions as corrections.
+3. The gas of such units is dilute by $1.7\times10^{-31}$ at $M_X$ and $1.6\times10^{-181}$ at $M_P$, with sixteen-fermion and dipole interactions as corrections.
 4. Velocity, density, stratification and pressure are all absent, the sector keeping only the quantised helicity.
 5. The stress of a single instanton vanishes identically because self-dual two-forms are conformal, while the gas's volume-averaged shift is not computed.
 
