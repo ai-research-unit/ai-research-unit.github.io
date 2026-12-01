@@ -279,12 +279,12 @@ The comparison is a table, and one row in it is the sharp one.
 | quantum vacuum energy | the zero-point sum | the zero-point sum, not computed |
 | classical vacuum stress | $-V_{\min}\eta_{\imath\jmath}\neq0$ | $\mathbf{0}$ identically |
 | classical trace at the vacuum | $-4V_{\min}>0$ | $0$ |
-| quantum trace at nonzero $F$ | QCD anomaly, $b_{0}\alpha_{s}/2\pi=0.56$ at a GeV | $\mathrm{SU}(4)$ anomaly, $b_{0}\alpha_{4}/2\pi=0.080$ |
+| quantum trace at nonzero $F$ | QCD anomaly, $b_{0}\alpha_{s}/2\pi=0.56$ at a GeV | $\mathrm{SU}(4)$ anomaly, $b_{0}\alpha_{4}/2\pi=0.105$ |
 | source at the vacuum | classical $+$ quantum | purely quantum |
 
 The row in bold is the sharp statement, and the article's title is its two halves. Below VR the classical vacuum stress is nonzero; above VR it is zero identically. The broken vacuum carries a classical source and the primordial vacuum carries none. That is the difference the ledger had right.
 
-The prose that says the phases "have different gravitating objects" is weaker than the row, and it is easy to read wrongly. Read as *QCD anomaly against potential*, it compares a quantum trace with a classical potential. Both phases have an anomaly; both have a potential; and the anomaly is not a vacuum source in either, because it is proportional to $F_{\imath\jmath}F^{\imath\jmath}$ and $F=0$ at the perturbative vacuum. The anomaly coefficients differ, $0.56$ against $0.080$, but the difference is a difference of quantum traces in matter, not a difference of vacuum sources. The row says something else: the broken vacuum carries a classical stress and the primordial vacuum carries none.
+The prose that says the phases "have different gravitating objects" is weaker than the row, and it is easy to read wrongly. Read as *QCD anomaly against potential*, it compares a quantum trace with a classical potential. Both phases have an anomaly; both have a potential; and the anomaly is not a vacuum source in either, because it is proportional to $F_{\imath\jmath}F^{\imath\jmath}$ and $F=0$ at the perturbative vacuum. The anomaly coefficients differ, $0.56$ against $0.105$, but the difference is a difference of quantum traces in matter, not a difference of vacuum sources. The row says something else: the broken vacuum carries a classical stress and the primordial vacuum carries none.
 
 The row labelled "classical trace on shell" in the companion table is the one label that needs correcting. It puts the QCD anomaly in the below-VR column and calls the row classical. **The anomaly is quantum.** The classical trace below VR at the vacuum is $-4V_{\min}$; the anomaly is an additional quantum term, and on a configuration with $F=0$ it vanishes. The row that carries the phase distinction is the vacuum-stress row, not the trace-on-shell row. The correction is small in the table and large in the reading: it moves the sharp statement from the trace to the stress, where it belongs.
 
@@ -333,7 +333,7 @@ It does not mean the two condensations are one. The matrix $\Xi$ at $M_{\mathrm{
 | the equation of state | $p/\rho$ | $-1$ |
 | the trace | $-4V_{\min}$ | positive |
 | the rank of the group | $\operatorname{rank}\mathrm{SU}(4)=\operatorname{rank}\mathrm{U}(3)=3$ | unchanged |
-| the anomaly | $b_{0}\alpha_{4}/2\pi$ | $0.080$ against QCD's $b_{0}\alpha_{s}/2\pi=0.56$ |
+| the anomaly | $b_{0}\alpha_{4}/2\pi$ | $0.105$ against QCD's $b_{0}\alpha_{s}/2\pi=0.56$ |
 
 The first seven rows are the direction and whether it is a minimum, the next six are the source, and the last two are the rank and the quantum comparison. The direction is fixed by the declaration and the trace, its stability by the signs $\lambda_{1}<0$ and $\mu_{s}>\mu_{\Xi}/4$; the source is fixed by the depth. No row is a fit; the depths are the potential's parameters and the masses are the vacuum's spectrum.
 

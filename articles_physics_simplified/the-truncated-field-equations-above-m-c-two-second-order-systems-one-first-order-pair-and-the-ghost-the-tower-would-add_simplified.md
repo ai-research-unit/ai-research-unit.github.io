@@ -46,9 +46,9 @@ one derivative, one initial datum per real component — and a first-order equat
 | connections | $4\times15=60$ | $2$ | $2\times15=30$ |
 | scalar | $16$ | $1$ | $16$ |
 | fermions | $32$ | $1$ | $32$ |
-| total | | | $110$ |
+| total | | | $62$ |
 
-The subtraction is the Gauss law's and it is two components per generator, because each of the fifteen is first class and a first-class constraint removes a canonical pair from a four-component field: $4\times15\to2\times15$, the Lagrangian article's count of the connections' thirty. The scalar and fermion rows need no constraint, and the three on-shell rows add to the phase's one hundred and ten; a reader who subtracts the ghosts a second time gets zero for the vectors, since the ghosts restore unitarity in loops and are not asymptotic states, which is why the corpus counts them at zero.
+The subtraction is the Gauss law's and it is two components per generator, because each of the fifteen is first class and a first-class constraint removes a canonical pair from a four-component field: $4\times15\to2\times15$, the Lagrangian article's count of the connections' thirty. The scalar and fermion rows need no constraint, and the three on-shell rows add to the phase's sixty-two; a reader who subtracts the ghosts a second time gets zero for the vectors, since the ghosts restore unitarity in loops and are not asymptotic states, which is why the corpus counts them at zero.
 
 ### 3. What the tower would do, operator by operator
 
@@ -76,14 +76,14 @@ The fermions are outside the equivalence, for their dimension: a fermion bilinea
 ## Five-Sentence Summary
 
 1. The gauge and scalar equations are second order and the fermion's is first order, the difference coming from the fields' dimensions rather than from any inconsistency.
-2. On shell the connections contribute $2\times15=30$ data after the Gauss law removes two components per first-class generator, the scalars $16$ and the fermions $16$, totalling $110$.
+2. On shell the connections contribute $2\times15=30$ data after the Gauss law removes two components per first-class generator, the scalars $16$ and the fermions $16$, totalling $62$.
 3. Of the four restored operators only $\operatorname{tr}F^3/\Lambda^2$ raises the order, to third, and it brings Ostrogradsky's ghost.
 4. The scalar tower's $\Xi D^4\Xi/\Lambda^2$ is the archetype: dimension six, fourth order, two extra data and a negative-energy mode.
 5. Dimension four, renormalisability and equations of order at most two are one condition, and it says the truncation introduces no instability, not that the vacuum is stable.
 
 ## One-Sentence Version
 
-The truncation yields two second-order systems and one first-order pair with one hundred and ten on-shell data, and its ceiling is exactly the condition that no restored operator turns an equation third or fourth order and thereby installs an Ostrogradsky ghost.
+The truncation yields two second-order systems and one first-order pair with sixty-two on-shell data, and its ceiling is exactly the condition that no restored operator turns an equation third or fourth order and thereby installs an Ostrogradsky ghost.
 
 ## What This Simplification Omits
 

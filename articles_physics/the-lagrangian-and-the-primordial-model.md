@@ -291,14 +291,14 @@ The count, side by side.
 | field | components | on shell |
 | --- | --- | --- |
 | the fifteen $A_{a,\imath}$ | $4\times15=60$ | $30$ |
-| the eight $\xi_{f}$ | $4\times8\times4=128$ real (two complex components each, in the quartet's four colours) | $64$ states |
+| the eight $\xi_{f}$ | $2\times8\times4=64$ real (two complex components each, in the quartet's four colours) | $32$ states |
 | $Ξ$ | $15+1=16$ real | $16$ real |
 | the ghosts $c_{a}$, $\bar c_{a}$ | $2\times15$ | $0$, loops only |
 
 The ghosts are not asymptotic states, and counting them again subtracts the vectors twice. The ghosts restore unitarity in loops and contribute nothing on shell, exactly as in the strong sector; a row that reads $-2\times15$ against the already-reduced $30$ leaves no vector state at all. The on-shell total of this phase is therefore
 
 $$
-30+64+16=110 ,
+30+16+16=62 ,
 $$
 
 and the count is a statement about this phase only.
@@ -370,7 +370,7 @@ The $\mathrm{SU}(4)$ Lagrangian is one coupling on fifteen generators and seven 
 
 The normalisation is one integer rotation and one rescaling. The printed fifteen fail to be orthogonal in the three diagonal directions, $\operatorname{tr}(M_{j}M_{k})=2\delta_{jk}+(1-\delta_{jk})$; the rotation $A_{j}=\sum_{k}M_{k}-2M_{j}$ repairs it, with norm $4$; and $t_{a}=iG_{a}/2$, $t_{j}=i(iA_{j})/\sqrt{8}=-A_{j}/\sqrt{8}$, $t_{15}=i(iD)/\sqrt{24}=-D/\sqrt{24}$ then give $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ on the fifteen — the twelve planes and the three $A_{j}$ — and $t_{15}=(t_{x}+t_{y}+t_{z})/\sqrt3$ is the normalised sum direction, a combination of the three and not a sixteenth generator. The vacuum direction is longer than a plane by $\sqrt6$, so a vertex that touches $B'$ and is read off the printed arrays carries the factor $1/\sqrt6$; in the normalised $t_{a}$ there is no such factor, and the $\sqrt6$ comes from the trace and not from the group.
 
-The variation gives one equation and fifteen constraints. $D_{\imath}F_{a,\imath\jmath}=+g_4j_{a,\jmath}$ with a fermion term and a scalar term, the scalar one vanishing at $\langleΞ\rangle=0$; the temporal component is a Gauss law per generator; thirty degrees of freedom survive for the connections, sixty-four states for the fermions and sixteen real for the scalar, and the ghosts contribute nothing on shell, so the total is one hundred and ten.
+The variation gives one equation and fifteen constraints. $D_{\imath}F_{a,\imath\jmath}=+g_4j_{a,\jmath}$ with a fermion term and a scalar term, the scalar one vanishing at $\langleΞ\rangle=0$; the temporal component is a Gauss law per generator; thirty degrees of freedom survive for the connections, sixteen states for the fermions and sixteen real for the scalar, and the ghosts contribute nothing on shell, so the total is sixty-two.
 
 The trace is the matrix trace and not the informational reduction. Only cyclicity makes the density invariant, $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$ is not cyclic, and the two agree only where one factor is a scalar. This is the sharpest technical point of the article: the one pairing the algebra owns is the one the action cannot use.
 

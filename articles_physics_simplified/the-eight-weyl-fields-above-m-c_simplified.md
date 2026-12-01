@@ -76,7 +76,7 @@ The generation row is neither because the benefit was never on offer: a chiral t
 
 ## Numbers Kept from the Original
 
-- Content $4+4=8$; states $8\times2\times4=64$, or $4\times4\times4=64$ as Dirac fields; cubic indices $+1$, $-1$; $\mathrm{SU}(4)^3$ coefficient $0$; mixed coefficients none; global anomaly absent with $\pi_4(\mathrm{SU}(4))=0$; $g_*=30+14=44$; the electron mass $9.1\times10^{-31}\ \mathrm{kg}$.
+- Content $4+4=8$; states $8\times2=16$ per colour, or $4\times4=16$ as Dirac fields; cubic indices $+1$, $-1$; $\mathrm{SU}(4)^3$ coefficient $0$; mixed coefficients none; global anomaly absent with $\pi_4(\mathrm{SU}(4))=0$; $g_*=30+14=44$; the electron mass $9.1\times10^{-31}\ \mathrm{kg}$.
 - One decomposition, three consequences: the singlet of $\mathbf{4}\otimes\bar{\mathbf{4}}=\mathbf{15}\oplus\mathbf{1}$ is the same singlet that makes the mass term invariant, that makes the anomaly cancel, and that made the coupling article's coefficient blind to the scalar's representation.
 
 ## Five-Sentence Summary

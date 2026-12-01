@@ -23,7 +23,7 @@ $$
 
 The corner is a cut in the loop coordinate and in nothing else. The Lagrangian is not rewritten, no row is removed, no coupling is set to zero, and no field is integrated out. The eleven rows, seven vertex types and fifteen constants are the same before and after, because a loop is not a row. That is [the action article's](the-tree-level-action-above-m-c-eleven-rows-at-loop-order-zero-and-the-sixteen-tree-masses.html) thesis, and it is also the reason this section has no new rules.
 
-What the corner removes is four corrections that are not rows: the running with $b_0=26/3$, the one-loop potential, the trace anomaly and the zero-point sum. **None of them is a vertex**, and none of them changes a propagator at tree level. The apparatus therefore remains exactly the general apparatus, and the only number the corner supplies is the size of the corrections it removed.
+What the corner removes is four corrections that are not rows: the running with $b_0=34/3$, the one-loop potential, the trace anomaly and the zero-point sum. **None of them is a vertex**, and none of them changes a propagator at tree level. The apparatus therefore remains exactly the general apparatus, and the only number the corner supplies is the size of the corrections it removed.
 
 The expansion parameter is $\alpha_4/\pi$, $1.85\%$ at $M_X$ and $0.53\%$ at $M_P$. It is an error bar and not a coupling in a vertex: no rule below carries $\alpha_4/\pi$, because a loop correction is what the number multiplies and the loop is what the corner sets to zero.
 
@@ -65,7 +65,7 @@ The propagators are not used at tree order to close a loop, but they are used to
 
 ## What the Corner Cannot Supply
 
-**No running.** A running coupling needs a loop; the corner sets the loop order to zero, so $g_4$ is a number and $b_0=26/3$ is a statement about the order above it. **The apparatus has no renormalisation-scale dependence**, and a reader looking for the running will not find it in a vertex.
+**No running.** A running coupling needs a loop; the corner sets the loop order to zero, so $g_4$ is a number and $b_0=34/3$ is a statement about the order above it. **The apparatus has no renormalisation-scale dependence**, and a reader looking for the running will not find it in a vertex.
 
 **No width.** A width needs a channel that opens; the eight Weyl fields are massless, the cubic scalar is declined, and the only massive states are the scalars, whose sector has no three-point vertex, so no two-body channel opens at tree level. **So no propagator carries a width**, and the tree apparatus is a set of stable lines.
 

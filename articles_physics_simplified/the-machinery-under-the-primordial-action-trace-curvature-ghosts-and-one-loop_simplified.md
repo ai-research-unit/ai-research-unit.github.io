@@ -46,12 +46,12 @@ One $\zeta$ and not four, because the group is simple and the number of fixing p
 | field | components | on shell |
 |---|---|---|
 | the fifteen $A_{a,\imath}$ | $60$ | $30$ |
-| the eight $\xi_f$ | $128$ real | $64$ states |
+| the eight $\xi_f$ | $64$ real | $32$ states |
 | $\Xi$ | $16$ real | $16$ |
 | the ghosts $c_a$, $\bar c_a$ | $30$ Grassmann | $0$, loops only |
 | total | | $\mathbf{78}$ |
 
-A table that subtracts the ghosts from the on-shell vectors subtracts twice and leaves no vector at all; the $110$ counts this phase only. The ghost operator is field-dependent, and the Faddeev–Popov determinant at the identity background is not — that asymmetry is used below.
+A table that subtracts the ghosts from the on-shell vectors subtracts twice and leaves no vector at all; the $62$ counts this phase only. The ghost operator is field-dependent, and the Faddeev–Popov determinant at the identity background is not — that asymmetry is used below.
 
 ### 4. The determinants: three drop out and one does not
 
@@ -93,7 +93,7 @@ So the machinery is not the weak part of the block: the transcribed objects are 
 
 ## One-Sentence Version
 
-The block's four pieces of machinery are all derived in its own notation — a cyclic trace forced to $\tfrac14$, $[D,D]=-ig_4\mathbb{F}$ with Bianchi and fifteen Gauss laws, one gauge-fixing parameter with fifteen ghosts giving the count $110$, and a one-loop determinant in which only the fermions survive the identity background and can flip the stability sign at $y=2.449\sqrt{\lambda_1}$ — and only the trace's pairing is transcribed.
+The block's four pieces of machinery are all derived in its own notation — a cyclic trace forced to $\tfrac14$, $[D,D]=-ig_4\mathbb{F}$ with Bianchi and fifteen Gauss laws, one gauge-fixing parameter with fifteen ghosts giving the count $62$, and a one-loop determinant in which only the fermions survive the identity background and can flip the stability sign at $y=1.456\sqrt{\lambda_1}$ — and only the trace's pairing is transcribed.
 
 ## What This Simplification Omits
 

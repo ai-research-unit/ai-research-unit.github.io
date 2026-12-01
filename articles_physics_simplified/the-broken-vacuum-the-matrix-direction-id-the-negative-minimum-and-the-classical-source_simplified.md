@@ -124,7 +124,7 @@ The background stress is isotropic, so the direction cannot be in it: a constant
 | quantum vacuum energy | the zero-point sum | the zero-point sum, not computed |
 | classical vacuum stress | $-V_{\min}\eta_{\imath\jmath}\neq0$ | $\mathbf{0}$ identically |
 | classical trace at the vacuum | $-4V_{\min}>0$ | $0$ |
-| quantum trace at nonzero $F$ | QCD anomaly, $b_0\alpha_s/2\pi=0.56$ at a GeV | $\mathrm{SU}(4)$ anomaly, $b_0\alpha_4/2\pi=0.080$ |
+| quantum trace at nonzero $F$ | QCD anomaly, $b_0\alpha_s/2\pi=0.56$ at a GeV | $\mathrm{SU}(4)$ anomaly, $b_0\alpha_4/2\pi=0.105$ |
 | source at the vacuum | classical $+$ quantum | purely quantum |
 
 The row in bold is the sharp statement: below VR the classical vacuum stress is nonzero, above VR it is zero identically — the broken vacuum carries a classical source and the primordial vacuum carries none.

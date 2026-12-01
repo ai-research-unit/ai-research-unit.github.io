@@ -15,7 +15,7 @@ $$
 
 **Two statements.** A gas of instantons is a sum over sectors whose measure needs the running coupling at the instanton size, and the running is the loop cut's, refused in this category. **And the other reason is dimensional**: there is no vertex with sixteen legs at dimension four, so there is no dimension-four rule to print even before the measure is written.
 
-**The scope.** Above $M_{\mathrm{VR}}$, at the non-perturbative corner, with $\pi_3(\mathrm{SU}(4))=\mathbb{Z}$, the Euclidean weight $e^{-2\pi/\alpha_4}$ and sixteen collective coordinates. **The coupling falls**, $b_0=26/3>0$, so the corner is not one where a strong-coupling expansion can start.
+**The scope.** Above $M_{\mathrm{VR}}$, at the non-perturbative corner, with $\pi_3(\mathrm{SU}(4))=\mathbb{Z}$, the Euclidean weight $e^{-2\pi/\alpha_4}$ and sixteen collective coordinates. **The coupling falls**, $b_0=34/3>0$, so the corner is not one where a strong-coupling expansion can start.
 
 **Position.** The apparatus article of *Biquaternion Universe Primordial Model Large-Coupling Corner*. The weight, the self-dual equation and the dilute gas are the three companion articles'; this one states why the apparatus slot is empty and what would fill it.
 
@@ -84,7 +84,7 @@ The large-coupling apparatus is empty for two reasons: the measure needs the run
 | symbol | meaning |
 | --- | --- |
 | $\alpha_4$ | the primordial coupling, falling with energy |
-| $b_0=26/3$ | the one-loop coefficient, positive |
+| $b_0=34/3$ | the one-loop coefficient, positive |
 | $\rho$ | the instanton size |
 | $a_i$ | the sixteen collective coordinates |
 | $e^{-2\pi/\alpha_4}$ | the Euclidean weight |

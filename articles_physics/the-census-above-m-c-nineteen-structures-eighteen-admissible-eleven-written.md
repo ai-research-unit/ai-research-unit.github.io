@@ -55,12 +55,12 @@ The content is three fields. Fifteen connections, eight Weyl fields, one Hermiti
 | field | multiplicity | mass above $M_{\mathrm{VR}}$ |
 |---|---|---|
 | the connection $A_{a,\imath}$ | fifteen, $30$ degrees of freedom | $0$, exactly |
-| the Weyl fields $\xi_{f}$ | eight, $64$ states | $0$, by declaration |
+| the Weyl fields $\xi_{f}$ | eight, $32$ states | $0$, by declaration |
 | the scalar $\Xi$ | sixteen real | $\mu_{\Xi}$ on $15$; $\mu_{\Xi}+4\mu_{s}$ on the trace |
 
 The phase is not a massless phase. It has no vector mass and no fermion mass, and it has sixteen scalar masses. "Above $M_{\mathrm{VR}}$ everything is massless" is true of the fifteen directions and false of the scalar.
 
-The three counts add to one hundred and ten. $30+64+16$. The vectors are massless because a mass term for a connection is not invariant, not because the vacuum is far away: $m^{2}A_{\imath}A_{\imath}$ fails the invariance condition here exactly as it fails it below $M_{\mathrm{VR}}$.
+The three counts add to sixty-two. $30+16+16$. The vectors are massless because a mass term for a connection is not invariant, not because the vacuum is far away: $m^{2}A_{\imath}A_{\imath}$ fails the invariance condition here exactly as it fails it below $M_{\mathrm{VR}}$.
 
 One fermion kinetic structure and not two, and the reason is chirality and not a coefficient. A kinetic term with $\gamma_{\imath}\gamma_{5}$ differs from the vector one by $\gamma_{5}$, which acts as $\pm1$ on a Weyl field; so the two are the same row up to a sign on each chirality, and the row counts once.
 
@@ -239,7 +239,7 @@ Three conventions move the row count, each at its own rung, and a fourth moves t
 
 The first is the rule's and the second and third are the author's. A reader who disagrees with either of the two gets a different total, and the table says which total. A reader who disagrees with the first is disagreeing with the category's rule, and the broken phase applies the same rule to forty-seven rows.
 
-What does not depend on a convention. The partition count $1,2,3,5$ for degree $1,2,3,4$; the trace mass split $\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}$; the degrees of freedom $30+64+16$; the realisation counts $15$, $80$ and $120$; and the exclusion of the vector mass. Those are the arithmetic, and the arithmetic is not what the headline rests on.
+What does not depend on a convention. The partition count $1,2,3,5$ for degree $1,2,3,4$; the trace mass split $\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}$; the degrees of freedom $30+16+16$; the realisation counts $15$, $80$ and $120$; and the exclusion of the vector mass. Those are the arithmetic, and the arithmetic is not what the headline rests on.
 
 ## What Is Not in It
 
@@ -267,7 +267,7 @@ No flavour structure beyond two coefficients. No CKM, no PMNS, no Jarlskog invar
 12. The Yukawa count. Two structures, one complex each: $4-1=3$. At the doubling, $2\times2$: $8-8+2=2$ per matrix and $16-8=8$ for a generic pair.
 13. The sleeping parameters. Two in the bare mass, one in the linear term, three in the cubics and one in the fifth quartic: $7$.
 14. The Yukawa transformation. $y\to y$ and $y'\to y'/(1+4b)$, so $y'/y$ is moved and is fixed only once $b$ is.
-15. The degrees of freedom. $30+64+16=110$.
+15. The degrees of freedom. $30+16+16=62$.
 16. The one coupling. $g_{4}$ appears in rows $1$, $2$, $3$ and in no coefficient of rows $4$–$11$.
 
 ## Summary

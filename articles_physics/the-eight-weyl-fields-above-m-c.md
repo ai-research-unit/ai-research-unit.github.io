@@ -154,7 +154,7 @@ What the ledger is not. It is not a criticism of the model. What the ledger esta
 | statement | value |
 |---|---|
 | the content | $4+4=8$ |
-| the states | $8\times2\times4=64$ |
+| the states | $8\times2=16$ |
 | the cubic index on the $\mathbf4$ and the $\bar{\mathbf4}$ | $+1$, $-1$ |
 | the $\mathrm{SU}(4)^{3}$ coefficient | $1(+1)+1(-1)=0$ |
 | the mixed coefficients | none, one factor |

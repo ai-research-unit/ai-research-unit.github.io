@@ -16,7 +16,7 @@
 ### 1. Seventy-eight degrees of freedom, three different objects
 
 $$
-\underbrace{15\times2}_{\text{connections}}+\underbrace{8\times2\times4}_{\text{Weyl fields in 4 colours}}+\underbrace{16}_{\text{scalars}}=110 .
+\underbrace{15\times2}_{\text{connections}}+\underbrace{8\times2}_{\text{Weyl fields, two states each}}+\underbrace{16}_{\text{scalars}}=62 .
 $$
 
 The three rows are three different objects and not three copies of one: the connection is one field in the adjoint, so its fifteen is fifteen components of one object with one coupling; the eight Weyl fields are four copies of $\mathbf{4}\oplus\bar{\mathbf{4}}$ as Weyl multiplets — four in the $\mathbf{4}$ and four in the $\bar{\mathbf{4}}$; the scalar is one Hermitian matrix whose sixteen is the algebra's count, $\mathbf{15}\oplus\mathbf{1}$. A mass is a quadratic term in one of the three kinetic structures, and the three candidates are
@@ -91,7 +91,7 @@ Every statement holds at $E>M_{\mathrm{VR}}$, where the group is $\mathrm{SU}(4)
 
 ## Five-Sentence Summary
 
-1. The phase has one hundred and ten real degrees of freedom — thirty from the fifteen connections, sixteen from the eight Weyl fields, sixteen from the scalar — and the three sectors answer the mass question in three different kinds of way.
+1. The phase has sixty-two real degrees of freedom — thirty from the fifteen connections, sixteen from the eight Weyl fields, sixteen from the scalar — and the three sectors answer the mass question in three different kinds of way.
 2. The fifteen are massless by theorem, since the shift in the gauge transformation contributes a term linear in $A_{\imath}$ that no quadratic can cancel, and the degeneracy at zero is exact because the symmetry protects all fifteen at once.
 3. The sixteen are massless by choice: $\mathbf{4}\otimes\bar{\mathbf{4}}$ contains a singlet, so an invariant mass with two physical values exists, and it is set to zero — as is the Yukawa contribution, the vacuum being zero — with vector-like content the reason no symmetry forbids it.
 4. The scalar has exactly two quadratic invariants, giving the traceless fifteen a mass squared $\mu_\Xi$ and the trace field $\tau$ a mass squared $\mu_\Xi+4\mu_s$, with $m_2=m_1\sqrt{1+4\rho}$ and $m_2>m_1$ a theorem because $\mu_s>0$.
