@@ -202,19 +202,6 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>The transposition's count is worth reading slowly. Three directions are fixed outright — the two mixed planes on the untouched line and the diagonal on it — the symmetric spatial plane of the swapped pair is fixed, and the antisymmetric plane of the swapped pair is fixed with a minus sign, which contributes $-1$. Four plus one minus one is three. A count that forgets the minus gives five and is wrong; the sign is the same asymmetry that made the spatial $A$ orbit $\mathbf 1'\oplus\mathbf 2$.</p>
-<p>The multiplicities follow from the three irreducible characters $\mathbf 1=(1,1,1)$, $\mathbf 1'=(1,-1,1)$, $\mathbf 2=(2,0,-1)$, with class sizes $1,3,2$:</p>
-<p>$$
-m_{\mathbf 1}=\tfrac{1}{6}\bigl(15+3\cdot3+2\cdot0\bigr)=4,\qquad
-m_{\mathbf 1'}=\tfrac{1}{6}\bigl(15-3\cdot3+2\cdot0\bigr)=1,\qquad
-m_{\mathbf 2}=\tfrac{1}{6}\bigl(15\cdot2\bigr)=5,
-$$</p>
-<p>so</p>
-<p>$$
-\mathbf{15}=4\cdot\mathbf 1\oplus\mathbf 1'\oplus\mathbf 2\oplus 5\cdot\mathbf 2,\qquad 4+1+10=15 .
-$$</p>
-<p>This confirms the decomposition the frame article states, and it locates the one term that article does not localise: the $\mathbf 1'$ is carried by the antisymmetric spatial orbit, and by no other. The five orbits contribute $5\cdot\mathbf 2$ between them — one standard doublet each — and four of them contribute a $\mathbf 1$ apiece.</p>
-<p>Five orbits and four trivial summands are not in conflict, and the difference is the sign. An orbit contributes an invariant direction exactly when the permutation acts on it without a sign; the antisymmetric spatial orbit does not, and contributes $\mathbf 1'$ instead. So the count of stable three-element sets is five, the trivial multiplicity is four, and the missing one is accounted for by name.</p>
 <h2 id="the-rule">The Rule</h2>
 <p>A group of directions is stable only if the permutation maps it to itself. Every orbit of the action on the fifteen has size three, so a stable group is a union of orbits and</p>
 <p>$$
@@ -267,9 +254,9 @@ $$</p>
 <h2 id="what-the-rule-excludes">What the Rule Excludes</h2>
 <h3 id="sizes-one-two-four-and-eight">Sizes One, Two, Four and Eight</h3>
 <p>No group of one, two, four or eight directions is stable. The reason is the orbit list and nothing else: a union of three-element orbits has a size divisible by three.</p>
-<p>The eight is the case that looks structural and is not. The octet of the unbroken reading is the six spatial planes together with two of the three diagonals. The six are two orbits and are stable; the two are one half of the diagonal orbit, and which two survive is the frame's decision. Omit a different line and the octet changes. This is the arithmetic form of the sentence in <a href="the-symmetry-group-su3-of-the-strong-force.html">The Symmetry Group SU(3) of the Strong Force</a>, that writing the fifteen as an octet beside an abelian direction names a degeneration of the fifteen at one value of the frame's own parameter: $8\not\equiv0\pmod 3$.</p>
+<p>The eight is the case that looks structural and is not. The octet of the unbroken reading is the six spatial planes together with two of the three diagonals. The six are two orbits and are stable; the two are one half of the diagonal orbit, and which two survive is the frame's decision. Omit a different line and the octet changes, and writing the fifteen as an octet beside an abelian direction names a degeneration of the fifteen at one value of the frame's own parameter: $8\not\equiv0\pmod 3$.</p>
 <p>So the octet is not a part of the fifteen at any scale. Below $M_{\mathrm{VR}}$ the octet is a multiplet of a subgroup, which is a different object with a different owner, and the distinction is drawn in <a href="classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy.html">Classification of the Bosons in the Primordial Model</a>.</p>
-<h3 id="math107">$1+2+4+8$</h3>
+<h3 id="math94">$1+2+4+8$</h3>
 <p>The split $15=1+2+4+8$ fails four times, and no repair reaches the first failure.</p>
 <p>First, no part is stable. Sizes $1$, $2$, $4$, $8$ are each impossible as a group of directions.</p>
 <p>Second, the parts do not belong to one ledger. The $8$ of that sum is a count of real entries in a $2\times2$ Yukawa matrix — a fermion coupling — and the fifteen is a count of bosonic generators. A fermion-sector count cannot be a part of a boson-generator dimension, and the equality of the two totals is a coincidence of bookkeeping.</p>
@@ -278,11 +265,7 @@ $$</p>
 <p><strong>The rule that follows.</strong> The boson dimension decomposes into multiples of three; the coefficients of the action are counted on their own ledger, by rows; and the two ledgers are never added to one another, nor set beside one another as though one explained the other.</p>
 <h2 id="stability-is-not-closure">Stability Is Not Closure</h2>
 <p>A stable split is not automatically a split into subalgebras, and the two tests must be kept apart. The permutation's test is stability; the bracket's test is closure.</p>
-<p>The nine is stable and closed. The stabiliser of the declared line is</p>
-<p>$$
-\mathfrak{u}(3)=\mathfrak{su}(3)\oplus\mathfrak{u}(1)_{B-L},\qquad 9=8+1,
-$$</p>
-<p>which is the diagonal orbit together with the two spatial plane orbits, and it is a subalgebra.</p>
+<p>The nine is stable and closed. The stabiliser of the declared line is the diagonal orbit together with the two spatial plane orbits, and it is a subalgebra.</p>
 <p>The six is stable and not closed. The bracket of two mixed planes is spatial:</p>
 <p>$$
 \bigl[A_{tx},\,iS_{tx}\bigr]=2i\bigl(E_{tt}-E_{xx}\bigr)=-2i\,M_{x},
@@ -309,7 +292,7 @@ $$</p>
 <td>$9$</td>
 <td>yes</td>
 <td>yes</td>
-<td>$\mathfrak{u}(3)$, the stabiliser of the line</td>
+<td>the stabiliser of the line</td>
 </tr>
 <tr>
 <td>$6$</td>
@@ -346,17 +329,10 @@ $$</p>
 <p><strong>What is true.</strong> Every stable <em>group</em> has a size divisible by three. Every <em>invariant subspace spanned by whole orbits</em> has a dimension divisible by three, because an orbit spans three.</p>
 <p>What is also true and does not conflict. The representation has one-dimensional invariant subspaces: $D$ itself, the symmetric sums $iS_{tx}+iS_{ty}+iS_{tz}$ and $iS_{xy}+iS_{xz}+iS_{yz}$, and the corresponding sums of mixed antisymmetric planes. <strong>Every orbit contains a two-dimensional submodule</strong> as well. The antisymmetric spatial orbit is the one orbit with no invariant line at all, which is the $\mathbf 1'$ of §<em>The Character</em> seen from the subspace side.</p>
 <p>So the correct statement is the one about the census. A census names groups of directions and assigns each a role; a census part is stable when the permutation maps the group to itself. A "part of size $4$" is not a small subspace; it is a claim that four named directions form a natural group, and that claim is false under the permutation. The arithmetic of the orbits is what refutes it, and no statement about invariant subspaces is needed to see it.</p>
-<h2 id="objections">Objections</h2>
-<h3 id="why-not-math136">"Why Not $5+5+5$?"</h3>
-<p>No group of five is stable, because five is not a sum of threes. The available sizes are the multiples of three and there are no others.</p>
-<h3 id="why-math137-and-not-math138">"Why $S_3$ and Not $S_4$?"</h3>
-<p>Because $S_4$ does not permute the fifteen. It permutes the four lines, and the three diagonals $M_{j}$ are not a four-element set: the temporal entry is what makes the spatial three independent, and moving the temporal line destroys the orbit. The declaration of the lepton line reduces the symmetry to $S_3$, and the reduction is why the stable groups are five threes rather than something else.</p>
-<h3 id="does-the-sign-break-the-rule">"Does the Sign Break the Rule?"</h3>
-<p>No, and it is what makes the rule precise. A stable orbit may be mapped to itself with signs on some members; four orbits have none and the antisymmetric spatial orbit has one. <strong>Stability is set-stability</strong>, and it is what a census needs. The sign shows up in the module ledger as $\mathbf 1'$, which is where §<em>The Character</em> spends it.</p>
 <h2 id="summary">Summary</h2>
 <p>The lepton line is declared and the three spatial lines are interchangeable, so every structural statement about the fifteen must survive $S_3$.</p>
-<p>The fifteen carry five orbits of three: mixed $A$, mixed $S$, spatial $A$, spatial $S$, and the diagonal. The character is $(15,3,0)$, and the decomposition is $\mathbf{15}=4\cdot\mathbf 1\oplus\mathbf 1'\oplus5\cdot\mathbf 2$; four orbits contribute a trivial summand and one — the antisymmetric spatial orbit, where the permutation carries a sign — contributes $\mathbf 1'$.</p>
-<p>Every stable group has size $0,3,6,9,12$ or $15$; there are $32$ of them. The admissible splits are $15$, $12+3$, $9+6$, $9+3+3$, $6+6+3$ and $3+3+3+3+3$. Of those, the nine and the three are closed under the bracket as well, the nine being $\mathfrak{u}(3)$ and the three the Cartan; the six and the twelve are stable and not closed.</p>
+<p>The fifteen carry five orbits of three: mixed $A$, mixed $S$, spatial $A$, spatial $S$, and the diagonal. The character is $(15,3,0)$.</p>
+<p>Every stable group has size $0,3,6,9,12$ or $15$; there are $32$ of them. The admissible splits are $15$, $12+3$, $9+6$, $9+3+3$, $6+6+3$ and $3+3+3+3+3$. Of those, the nine and the three are closed under the bracket as well, the nine being the line stabiliser and the three the Cartan; the six and the twelve are stable and not closed.</p>
 <p>The split $1+2+4+8$ is excluded four times over: no part is stable, the eight is a fermion count in a boson ledger, the total moves under the Yukawa tie, and the summands are not of one kind. The boson dimension decomposes into multiples of three; the coefficients of the action are a separate ledger; and the two are never set beside one another as though one explained the other.</p>
 <div class="table-scroll"><table>
 <thead>
@@ -376,11 +352,6 @@ $$</p>
 <td>the character</td>
 <td>$(15,3,0)$</td>
 <td>count the fixed directions, with the antisymmetric minus</td>
-</tr>
-<tr>
-<td>the decomposition</td>
-<td>$4\cdot\mathbf 1\oplus\mathbf 1'\oplus5\cdot\mathbf 2$</td>
-<td>inner products with the three irreducible characters</td>
 </tr>
 <tr>
 <td>the $\mathbf 1'$</td>
@@ -450,10 +421,6 @@ $$</p>
 <td>the three irreducible characters of $S_3$</td>
 </tr>
 <tr>
-<td>$4\cdot\mathbf 1\oplus\mathbf 1'\oplus5\cdot\mathbf 2$</td>
-<td>the adjoint of $\mathfrak{su}(4)$ under $S_3$</td>
-</tr>
-<tr>
 <td>$D=M_{x}+M_{y}+M_{z}$</td>
 <td>the invariant element of the diagonal orbit</td>
 </tr>
@@ -463,7 +430,6 @@ $$</p>
 <ul>
 <li><a href="the-symmetric-diagonal-frame-of-the-fifteen.html">The Symmetric Diagonal Frame of the Fifteen</a>, for the frame, the module decomposition this article confirms, and the rank-two tables.</li>
 <li><a href="the-primordial-model-four-lines-fifteen-generators-one-declaration.html">The Primordial Model: Four Lines, Fifteen Generators, One Declaration</a>, for the simplicity of the fifteen and the one-group construction.</li>
-<li><a href="the-symmetry-group-su3-of-the-strong-force.html">The Symmetry Group SU(3) of the Strong Force</a>, for the octet as the stabiliser of a line and the degeneration of the frame at $v_t=0$.</li>
 <li><a href="the-three-lines-in-su4-a-coordinate-label-on-the-fifteen-not-a-charge.html">The Three Lines in $\mathrm{SU}(4)$</a>, for the line labels as coordinates on the table.</li>
 <li><a href="construction-of-the-axf-matrices-of-the-fifteen-generators.html">Construction of the Axf Matrices of the Fifteen Generators</a>, for the printed arrays, their norm two, and the entry $-3$ that survives only in the sum.</li>
 <li><a href="the-counts-of-the-fifteen-sixteen-cells-six-pairs-twelve-arrays-fifteen-generators.html">The Counts of the Fifteen</a>, for sixteen cells, twelve arrays and fifteen generators.</li>
