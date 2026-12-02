@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Complete Lagrangian Density of the Standard Model: Forty-Seven Terms, Fifty-Three Vertices, Five Spin Blocks and Nineteen Parameters (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The whole broken-phase Lagrangian is five spin blocks, written in the mass eigenbasis as one eight-line expression; every row of it carries a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-five-spin-blocks-and-nineteen-parameters-simplified"><strong>The Complete Lagrangian Density of the Standard Model: Forty-Seven Terms, Fifty-Three Vertices, Five Spin Blocks and Nineteen Parameters (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-five-spin-blocks-and-nineteen-parameters.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The whole broken-phase Lagrangian is five spin blocks, written in the mass eigenbasis as one eight-line expression; every row of it carries a number in a table of forty-seven, two further rows (the vector masses) sit outside, six further structures (the gauge self-interactions) are vertices rather than rows, and the numbers that multiply the rows are eighteen — or nineteen with the vacuum angle.</p>
+<p>$$
+47=4+8+17+18,\qquad 49=47+2,\qquad 53=47+6,\qquad 20=47-27,\qquad 19=18+1.
+$$</p>
+<p>"Complete" means complete at dimension four, in unitary gauge, under four counting conventions; the tower above dimension four, and the covariant-gauge form with its ghosts, lie outside the article — the first is named at the end and the second is the price of the gauge, not a different theory. The domain is equally explicit: the Standard Model exists below $M_{\mathrm{VR}}$ (the energy of vacuum restructuring), above which the group is $\mathrm{SU}(4)$ and the fifteen directions are massless; every row here is a below-VR object, and no row of this census exists above VR.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-four-counting-rules-that-turn-the-table-into-the-numbers">1. The four counting rules that turn the table into the numbers</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Statement</th>
+<th>Consequence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1+1+2$</td>
+<td>one row per curvature, three for the electroweak ones</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>$1+1+2+2+2$</td>
+<td>the scalar's eight rows: kinetic, mass, two $hVV$, two $hhVV$, two self</td>
+<td>$8$</td>
+</tr>
+<tr>
+<td>$12+5$</td>
+<td>twelve kinetics and five interactions</td>
+<td>$17$</td>
+</tr>
+<tr>
+<td>$9+9$</td>
+<td>nine masses and nine $h\bar ff$</td>
+<td>$18$</td>
+</tr>
+<tr>
+<td>$+6$</td>
+<td>the two triple and four quartic gauge structures</td>
+<td>$53$ vertices</td>
+</tr>
+<tr>
+<td>$-27$</td>
+<td>the three flavour sums folded</td>
+<td>$20$ folded row groups</td>
+</tr>
+</tbody>
+</table></div>
+<p>The arithmetic closes because $4+8+17+18=47$, $47+2=49$, $47+6=53$, $47-11-8-8=20$ and $18+1=19$. And the three counts are confirmations of one another: eighteen constants carry the forty-seven rows with the nineteenth multiplying none of them, the six gauge structures give the fifty-three a diagrammatic calculation uses, and the twenty folded row groups appear only once the three sums over species are folded — a folding that changes no physics and changes the count, which is why it is stated as a convention and not as a discovery. The five spin blocks are a different grouping, by spin rather than by folded flavour sum, and they are the subject of the next section.</p>
+<p>The finer vertex count is fifty-seven when the eight monomials inside the four gauge families are counted separately, and that number is a statement about measurement channels rather than about parameters.</p>
+<h3 id="2-the-five-spin-blocks">2. The five spin blocks</h3>
+<p>Grouped by spin, the same density is five blocks:</p>
+<p>$$
+\mathcal L=\mathcal L_1+\mathcal L_{1/2}+\mathcal L_{1/2\otimes0}+\mathcal L_0+\mathcal L_{1,\mathrm{top}},
+$$
+$$
+\begin{aligned}
+\mathcal L_1={}&amp;-\tfrac14\sum_a\sum_\mu\varepsilon_\mu\sum_\nu\varepsilon_\nu G_{a,\mu\nu}G_{a,\mu\nu}
+-\tfrac14\sum_a\sum_\mu\varepsilon_\mu\sum_\nu\varepsilon_\nu W_{a,\mu\nu}W_{a,\mu\nu}
+-\tfrac14\sum_{\mu\nu}\varepsilon_\mu\varepsilon_\nu B_{\mu\nu}B_{\mu\nu},\\
+\mathcal L_{1/2}={}&amp;\sum_f\sum_\mu\varepsilon_\mu\,\bar{\tilde\Xi}_f\,i\gamma_\mu D_\mu\tilde{\Xi}_f,\\
+\mathcal L_{1/2\otimes0}={}&amp;-\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_LH d_R+y_e\bar L_LH e_R\right)+\mathrm{h.c.},\\
+\mathcal L_0={}&amp;\sum_\mu\varepsilon_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
+\mathcal L_{1,\mathrm{top}}={}&amp;\frac{\theta_{\mathrm{QCD}}g_s^2}{32\pi^2}\sum_a\sum_\mu\varepsilon_\mu\sum_\nu\varepsilon_\nu G_{a,\mu\nu}\tilde G_{a,\mu\nu}.
+\end{aligned}
+$$</p>
+<p>The row map is $4+17+18+8=47$, and with the two Proca rows $49$; $\mathcal L_{1,\mathrm{top}}$ has no row because it is a total derivative. The eight-line display is the mass-eigenbasis writing of these five, not a second theory: the split changes the line count and no coefficient.</p>
+<h3 id="3-what-the-display-is-for">3. What the display is for</h3>
+<p>For checking a claim about the framework: a reader who wants to know what the corpus's algebra contributes can see that the display contains no element of the biquaternion algebra $\mathbb{B}$ — the list is the Standard Model's, and the algebra's contribution is exhausted at the $\mathrm{U}(2)$ ceiling, the dictionary carrying the rest.</p>
+<p>For checking a claim about the text: every article of the category names a spin block or a row group and a number, so a reader who finds a sentence contradicting the table has found an error, and the table is the arbiter.</p>
+<p>For checking a claim about a measurement: a measured coupling is one of the eighteen, a measured mass one of the ten, a measured mixing parameter one of the four — and a number that appears in no cell of this table is not a parameter of the theory.</p>
+<h3 id="4-the-eight-lines-and-where-each-part-of-the-category-sits">4. The eight lines, and where each part of the category sits</h3>
+<p>Line 1 carries rows 1–4, the four curvatures, and inside them the six gauge vertices; line 2 rows 5, 6, 11, 12, the $h$ kinetic, mass, $h^3$ and $h^4$; line 3 rows 48 and 49, the $W$ and $Z$ masses; line 4 rows 7–10, the $hVV$ and $hhVV$; line 5 rows 13–24 and 30–47, the fermion kinetics, masses and $h\bar ff$; line 6 rows 25 and 26, QCD and QED; line 7 rows 27 and 28, the charged current for quarks and leptons; line 8 row 29, the neutral current.</p>
+<p>No row is carried by two lines: the curvatures are nonlinear, so the triple and quartic gauge vertices sit inside line 1 and appear nowhere else, and the fermion kinetic term carries $\partial_\mu$ while the interactions are lines 6 to 8, so no covariant derivative is expanded twice. The complete display has eight lines, twenty-one underbraces, and every one of the forty-nine rows labelled exactly once.</p>
+<h3 id="5-what-is-deliberately-not-in-it">5. What is deliberately not in it</h3>
+<p>No gauge-fixing term and no ghost: the list is written in unitary gauge, which has neither, and the choice is available here and not above $M_{\mathrm{VR}}$ — a broken phase has a field basis in which the Goldstones are eaten and an unbroken one has none, which is why the corresponding above-VR Lagrangian carries a fixing and its ghosts and this one does not.</p>
+<h3 id="6-the-sign-rule-between-the-two-bookkeepings">6. The sign rule between the two bookkeepings</h3>
+<p>The eight lines are written in the corpus's coordinates, where the temporal component is $X_t=iX_0$; a display in a standard text uses the opposite convention on the time component, and one identity reconciles them:</p>
+<p>$$
+-\sum_\imath X_\imath Y_\imath=X\cdot Y,
+$$</p>
+<p>with the right-hand side contracted with the metric $(+,-,-,-)$. The proof is one line: the temporal term is $X_tY_t=(iX_0)(iY_0)=-X_0Y_0$ and the spatial ones add, so the leading minus makes the left-hand side $X_0Y_0-\sum_{\imath\in\{x,y,z\}}X_\imath Y_\imath$, exactly the contraction on the right.</p>
+<p>The rule fixes the sign of a kinetic term and nothing else: a text's $+\tfrac12\partial\xi\cdot\partial\xi$ becomes $-\tfrac12\partial_\imath\xi\,\partial_\imath\xi$, whose expansion is the standard $\tfrac12\dot\xi^2-\tfrac12(\vec\nabla\xi)^2$; a text's $-\tfrac14F\cdot F$ becomes $-\tfrac14\varepsilon_\imath\varepsilon_\jmath F_{\imath\jmath}F_{\imath\jmath}$ with the sign unchanged, because the weight over two indices cancels the flip; and with $F_{tk}=iE_k$ and $F_{kl}=\epsilon_{kln}B_n$ the sum is $-2E^2+2B^2$, so $-\tfrac14$ of it is $\tfrac12(E^2-B^2)$, the standard result — while a fermion bilinear is not fixed by the rule, since it carries the spin structure.</p>
+<p>Its one structural consequence is separate from its arithmetic: local invariance is a property of the sum and not of the pieces — the fermion kinetic term is invariant only if its covariant derivative is built from the same three connections whose curvatures line 1 carries.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Five spin blocks carry the whole broken-phase Lagrangian, written as one eight-line expression, with forty-seven numbered rows, two rows outside them for the vector masses and six gauge structures as vertices.</li>
+<li>The rows split as $4+8+17+18$ by the four counting rules, giving $47$, $49=47+2$, $53=47+6$, $20=47-27$ and $19=18+1$.</li>
+<li>Eighteen constants carry the forty-seven rows and the nineteenth multiplies none, a count that agrees with the symmetric-phase count sector by sector.</li>
+<li>The list contains nothing of the biquaternion algebra, is written in unitary gauge with no fixing and no ghosts, and its every row is labelled once across eight lines and twenty-one underbraces.</li>
+<li>One sign identity, $-\sum X_\imath Y_\imath=X\cdot Y$, lets the corpus's coordinates be read as standard ones, and its structural lesson is that local invariance belongs to the sum and not to the pieces.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The complete broken-phase Lagrangian is five spin blocks, written as one eight-line expression, whose forty-seven rows, fifty-three vertices, twenty folded row groups and nineteen parameters are all accounted for by four counting conventions, with completeness claimed only at dimension four and in unitary gauge.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The summary, notation table, further reading, the printed expression itself, the full numbered table of forty-seven rows with their constants, the checks section, and the cross-references to the nineteen-and-nineteen, gauge-self-interaction, above-VR, Dirac and data articles.</li>
+</ul>
+<p>Kept: the claim with the boxed identity chain; the below-VR domain statement; the meaning of "complete"; the four-row counting table; the five-block decomposition with its row map; all five arithmetic closures; the three confirmations including the folded-sums convention and the fifty-seven finer count; the three uses of the display; the full eight-line row map; the no-double-carriage argument; the twenty-one underbraces; the no-fixing, no-ghost statement with its below-VR reason; the sign identity with its proof; the three worked cases including the $E^2-B^2$ check and the fermion-bilinear exception; and the local-invariance lesson.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

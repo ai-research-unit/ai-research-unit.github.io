@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Complete Lagrangian Density of the Standard Model — Biquaternion Universe</title>
+  <meta name="description" content="The claim. The complete broken-phase Lagrangian density is five terms:">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-complete-lagrangian-density-of-the-standard-model"><strong>The Complete Lagrangian Density of the Standard Model</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-complete-lagrangian-density-of-the-standard-model_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> The complete broken-phase Lagrangian density is five terms:</p>
+<p>$$
+\mathcal L
+=\mathcal L_{1}
++\mathcal L_{1/2}
++\mathcal L_{1/2\otimes0}
++\mathcal L_{0}
++\mathcal L_{1,\mathrm{top}}.
+$$</p>
+<p>The five terms are the five blocks. $\mathcal L_{1}$ is the spin-1 term; $\mathcal L_{1/2}$ the spin-1/2 term; $\mathcal L_{1/2\otimes0}$ the spin-1/2–spin-0 interaction term; $\mathcal L_{0}$ the spin-0 term; and $\mathcal L_{1,\mathrm{top}}$ the spin-1 topological term. The first four are the spin blocks; the fifth is the topological term.</p>
+<p><strong>The question.</strong> The writings below are not rival theories. They are the same density in different variables, different gauges and different groupings. No one of them is more correct than another. The question is what each one makes visible.</p>
+<p><strong>The domain.</strong> The Standard Model exists below $M_{\mathrm{VR}}$, the energy of the vacuum restructuring. Above it the group is $\mathrm{SU}(4)$ and the fifteen directions are massless; below it the group is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$, and the five terms below are the theory. Every term here is a below-VR object.</p>
+<p>"Complete" means complete at dimension four, with the field content of the minimal Standard Model. The tower above dimension four, and the covariant-gauge form with its ghosts, lie outside this article. The first is a different truncation; the second is the same theory in another gauge.</p>
+<h2 id="the-five-block-decomposition">The Five-Block Decomposition</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Name</th>
+<th>Spin</th>
+<th>Content</th>
+<th>Strong content</th>
+<th>Electroweak content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal L_{1}$</td>
+<td>spin-1 term</td>
+<td>$1$</td>
+<td>gauge kinetic and the six gauge self-interactions</td>
+<td>gluon kinetic and gluon self-interactions</td>
+<td>$W,B$ kinetic and self-interactions</td>
+</tr>
+<tr>
+<td>$\mathcal L_{1/2}$</td>
+<td>spin-1/2 term</td>
+<td>$1/2$</td>
+<td>fermion kinetic and gauge interactions inside $D_\mu$</td>
+<td>quark kinetic with colour</td>
+<td>quark and lepton kinetic with $\mathrm{SU}(2)\times\mathrm{U}(1)$</td>
+</tr>
+<tr>
+<td>$\mathcal L_{1/2\otimes0}$</td>
+<td>spin-1/2–spin-0 interaction term</td>
+<td>$1/2\otimes0$</td>
+<td>nine masses and nine $h\bar ff$ terms</td>
+<td>none at tree level</td>
+<td>Yukawa couplings</td>
+</tr>
+<tr>
+<td>$\mathcal L_{0}$</td>
+<td>spin-0 term</td>
+<td>$0$</td>
+<td>Higgs kinetic, vector masses, Higgs potential</td>
+<td>none</td>
+<td>Higgs kinetic, potential, vector masses</td>
+</tr>
+<tr>
+<td>$\mathcal L_{1,\mathrm{top}}$</td>
+<td>spin-1 topological term</td>
+<td>$1$ (top)</td>
+<td>topological term</td>
+<td>$G\tilde G$, i.e. $\theta_{\mathrm{QCD}}$</td>
+<td>none, unless electroweak $\theta$ terms are added</td>
+</tr>
+</tbody>
+</table></div>
+<p>The gauge interaction is inside the spin-1/2 term. With $D_\mu$ it is already in the fermion kinetic term. Written separately it is the gauge-interaction rewriting. The six gauge self-interactions are inside the gauge curvatures.</p>
+<p><strong>Index convention.</strong> All Lorentz indices are lower. In the formulas below, $\sum_\mu$ is shorthand for $\sum_\mu\varepsilon_\mu$, and $\sum_{\mu\nu}$ for $\sum_\mu\varepsilon_\mu\sum_\nu\varepsilon_\nu$. The sums are written explicitly in every contracted block; no contravariant Lorentz index is used. Group indices are lower as well, and repeated group indices are summed explicitly.</p>
+<h2 id="the-compact-writing">The Compact Writing</h2>
+<p>$$
+\mathcal L
+=\mathcal L_{1}
++\mathcal L_{1/2}
++\mathcal L_{1/2\otimes0}
++\mathcal L_{0}
++\mathcal L_{1,\mathrm{top}},
+$$
+with
+$$
+\begin{aligned}
+\mathcal L_{1}&amp;=-\tfrac14\sum_a\sum_{\mu\nu}F_{a,\mu\nu}F_{a,\mu\nu},\\
+\mathcal L_{1/2}&amp;=\sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f,\\
+\mathcal L_{1/2\otimes0}&amp;=
+-\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)\\
+&amp;\quad-\sum_{u,d,e}\left(y_u^*\bar u_R\tilde H^\dagger Q_L+y_d^*\bar d_R H^\dagger Q_L+y_e^*\bar e_R H^\dagger L_L\right),\\
+\mathcal L_{0}&amp;=\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
+\mathcal L_{1,\mathrm{top}}&amp;=\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}.
+\end{aligned}
+$$</p>
+<p>One curvature symbol $F_{a,\mu\nu}$ stands for all gauge fields, and
+$$
+D_\mu=\partial_\mu+ig_s\sum_aT_aG_{a,\mu}+ig\sum_a\tau_aW_{a,\mu}+ig_YYB_\mu,
+$$
+with $\tau_a=\sigma_a/2$ on the doublet, and in $\mathcal L_0$ the quartic coupling is $\lambda=m_h^2/(2v^2)$.</p>
+<p>The gauge-interaction rewriting is not independent:
+$$
+\mathcal L_{1/2}^{\mathrm{gi}}
+=\mathcal L_{1/2}(D)
+-\mathcal L_{1/2}(\partial)
+=-\sum_f\sum_\mu\bar\psi_f\gamma_\mu\left(g_s\sum_aG_{a,\mu}T_a+g\sum_aW_{a,\mu}\tau_a+g_YB_\mu Y\right)\psi_f.
+$$
+Here $\mathcal L_{1/2}(\partial)$ is the same block with $D_\mu$ replaced by $\partial_\mu$. It is the same term written as vertices. Using $D_\mu$ shows that the split between the fermion kinetic term and the gauge interaction is artificial: the gauge interaction is already inside $D_\mu$. The five-block table therefore places the gauge interaction inside the spin-1/2 term.</p>
+<p>This writing shows the five terms and the symmetry content in one display. It hides the separation of the three gauge factors, the physical vector masses and the individual vertices.</p>
+<h2 id="the-unbroken-gauge-basis">The Unbroken Gauge Basis</h2>
+<p>$$
+\begin{aligned}
+\mathcal L_{1}={}&amp;
+-\tfrac14\sum_a\sum_{\mu\nu}G_{a,\mu\nu}G_{a,\mu\nu}
+-\tfrac14\sum_a\sum_{\mu\nu}W_{a,\mu\nu}W_{a,\mu\nu}
+-\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu},\\
+\mathcal L_{1/2}={}&amp;
+\sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f,\\
+\mathcal L_{1/2\otimes0}={}&amp;
+-\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)\\
+&amp;-\sum_{u,d,e}\left(y_u^*\bar u_R\tilde H^\dagger Q_L+y_d^*\bar d_R H^\dagger Q_L+y_e^*\bar e_R H^\dagger L_L\right),\\
+\mathcal L_{0}={}&amp;
+\sum_\mu(D_\mu H)^\dagger(D_\mu H)
+-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
+\mathcal L_{1,\mathrm{top}}={}&amp;
+\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu},
+\end{aligned}
+$$
+and
+$$
+\mathcal L
+=\mathcal L_{1}
++\mathcal L_{1/2}
++\mathcal L_{1/2\otimes0}
++\mathcal L_{0}
++\mathcal L_{1,\mathrm{top}}.
+$$</p>
+<p>This separates the three gauge factors. The curvatures contain the gauge self-interactions, so the triple and quartic vertices are not written separately. The covariant derivative is
+$$
+D_\mu=\partial_\mu+ig_s\sum_aT_aG_{a,\mu}+ig\sum_a\tau_aW_{a,\mu}+ig_YYB_\mu,
+$$
+and for the Higgs field
+$$
+D_\mu H=\left(\partial_\mu+ig\sum_a\tau_aW_{a,\mu}+\tfrac{i}{2}g_YB_\mu\right)H.
+$$</p>
+<p>This writing shows the three gauge factors and the fermion representations. It hides the physical vector masses and the separation into $A$, $Z$ and $W_\pm$.</p>
+<h2 id="the-unitary-gauge">The Unitary Gauge</h2>
+<p>$$
+\begin{aligned}
+\mathcal L_{1}={}&amp;
+-\tfrac14\sum_a\sum_{\mu\nu}G_{a,\mu\nu}G_{a,\mu\nu}
+-\tfrac14\sum_a\sum_{\mu\nu}W_{a,\mu\nu}W_{a,\mu\nu}
+-\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu},\\
+\mathcal L_{1/2}={}&amp;
+\sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f,\\
+\mathcal L_{1/2\otimes0}={}&amp;
+-\sum_f m_f\bar\psi_f\psi_f-\sum_f\tfrac{m_f}{v}h\,\bar\psi_f\psi_f,\\
+\mathcal L_{0}={}&amp;
+\sum_\mu\tfrac12\partial_\mu h\,\partial_\mu h
++\sum_\mu\tfrac{g^2}{8}(v+h)^2\left(W_{1,\mu}W_{1,\mu}+W_{2,\mu}W_{2,\mu}\right)
++\sum_\mu\tfrac18(v+h)^2\left(gW_{3,\mu}-g_YB_\mu\right)^2\\
+&amp;-\tfrac12m_h^2h^2-\tfrac{m_h^2}{2v}h^3-\tfrac{m_h^2}{8v^2}h^4,\\
+\mathcal L_{1,\mathrm{top}}={}&amp;
+\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu},
+\end{aligned}
+$$
+and
+$$
+\mathcal L
+=\mathcal L_{1}
++\mathcal L_{1/2}
++\mathcal L_{1/2\otimes0}
++\mathcal L_{0}
++\mathcal L_{1,\mathrm{top}}.
+$$</p>
+<p>This is unitary gauge with the gauge sector still in the unbroken basis. The Goldstones are absent. The vector masses are the constant terms of the two $(v+h)^2$ squares; expanding them gives the $W$ and $Z$ masses and the $hVV$ and $hhVV$ couplings. The gauge curvatures still contain the gauge self-interactions.</p>
+<p>This writing shows the physical scalar and the absence of the Goldstone fields. It hides the gauge symmetry and the Goldstone origin of the vector masses.</p>
+<h2 id="the-gauge-vertices-expanded">The Gauge Vertices Expanded</h2>
+<p>$$
+\begin{aligned}
+\mathcal L_{1}={}&amp;
+\mathcal L_G^{\mathrm{exp}}+\mathcal L_W^{\mathrm{exp}}
+-\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu},\\
+\mathcal L_{1/2}={}&amp;
+\sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f,\\
+\mathcal L_{1/2\otimes0}={}&amp;
+-\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)\\
+&amp;-\sum_{u,d,e}\left(y_u^*\bar u_R\tilde H^\dagger Q_L+y_d^*\bar d_R H^\dagger Q_L+y_e^*\bar e_R H^\dagger L_L\right),\\
+\mathcal L_{0}={}&amp;
+\sum_\mu(D_\mu H)^\dagger(D_\mu H)
+-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
+\mathcal L_{1,\mathrm{top}}={}&amp;
+\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu},
+\end{aligned}
+$$
+and
+$$
+\mathcal L
+=\mathcal L_{1}
++\mathcal L_{1/2}
++\mathcal L_{1/2\otimes0}
++\mathcal L_{0}
++\mathcal L_{1,\mathrm{top}},
+$$
+with
+$$
+\begin{aligned}
+\mathcal L_G^{\mathrm{exp}}={}&amp;
+-\tfrac14\sum_a\sum_{\mu\nu}(\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu})^2\\
+&amp;-\tfrac{g_s}{2}\sum_{a,b,c}\sum_{\mu\nu}f_{abc}(\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu})G_{b,\mu}G_{c,\nu}\\
+&amp;-\tfrac{g_s^2}{4}\sum_{a,b,c,d,e}\sum_{\mu\nu}f_{abc}f_{ade}G_{b,\mu}G_{c,\nu}G_{d,\mu}G_{e,\nu},
+\end{aligned}
+$$
+and $\mathcal L_W^{\mathrm{exp}}$ the same expression with $W_{a,\mu}$, $g$ and the $\mathrm{SU}(2)$ structure constants. This is the full unbroken-basis writing with every gauge vertex visible. It shows the triple and quartic vertices one by one; it hides the compactness of the curvature.</p>
+<h2 id="the-mass-eigenbasis">The Mass Eigenbasis</h2>
+<p>This is the mass basis for gauge bosons and fermions, with the Higgs in unitary gauge.</p>
+<p>$$
+\begin{aligned}
+\mathcal L_{1}={}&amp;
+-\tfrac14\sum_a\sum_{\mu\nu}G_{a,\mu\nu}G_{a,\mu\nu}
+-\tfrac14\sum_{\mu\nu}F_{\mu\nu}F_{\mu\nu}
+-\tfrac14\sum_{\mu\nu}Z_{\mu\nu}Z_{\mu\nu}
+-\tfrac12\sum_{\mu\nu}W^+_{\mu\nu}W^-_{\mu\nu},\\
+\mathcal L_{1/2}={}&amp;
+\sum_i\sum_\mu\bar\psi_i\,i\gamma_\mu D_\mu\psi_i,\\
+\mathcal L_{1/2\otimes0}={}&amp;
+-\sum_f m_f\bar\psi_f\psi_f-\sum_f\frac{m_f}{v}h\,\bar\psi_f\psi_f,\\
+\mathcal L_{0}={}&amp;
+\sum_\mu\tfrac12\partial_\mu h\,\partial_\mu h
++\sum_\mu M_W^2W^+_\mu W^-_\mu
++\sum_\mu\tfrac12M_Z^2Z_\mu Z_\mu\\
+&amp;+\sum_\mu\tfrac{2M_W^2}{v}h\,W^+_\mu W^-_\mu
++\sum_\mu\tfrac{M_Z^2}{v}h\,Z_\mu Z_\mu
++\sum_\mu\tfrac{M_W^2}{v^2}h^2W^+_\mu W^-_\mu
++\sum_\mu\tfrac{M_Z^2}{2v^2}h^2Z_\mu Z_\mu\\
+&amp;-\tfrac12m_h^2h^2-\tfrac{m_h^2}{2v}h^3-\tfrac{m_h^2}{8v^2}h^4,\\
+\mathcal L_{1,\mathrm{top}}={}&amp;
+\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu},
+\end{aligned}
+$$
+and
+$$
+\mathcal L
+=\mathcal L_{1}
++\mathcal L_{1/2}
++\mathcal L_{1/2\otimes0}
++\mathcal L_{0}
++\mathcal L_{1,\mathrm{top}}.
+$$
+Here
+$$
+W^\pm_{\mu\nu}=D_\mu W^\pm_\nu-D_\nu W^\pm_\mu,
+\qquad
+D_\mu W^\pm_\nu=(\partial_\mu\mp ieA_\mu\mp ig\cos\theta_W Z_\mu)W^\pm_\nu,
+$$
+and
+$$
+F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu,
+\qquad
+Z_{\mu\nu}=\partial_\mu Z_\nu-\partial_\nu Z_\mu.
+$$
+The fermion covariant derivative contains $G,A,Z,W_\pm$; the charged current contains the CKM matrix, and the neutral currents are diagonal. This writing shows the physical masses and the $W/Z/\gamma$ separation. It hides the gauge symmetry and the flavour origin of the Yukawa couplings.</p>
+<h2 id="what-is-invariant">What Is Invariant</h2>
+<p>The rewritings change the expression, not the theory. The invariant content is:</p>
+<ul>
+<li>the gauge group $\mathrm{SU}(3)\times\mathrm{SU}(2)\times\mathrm U(1)$ and the representations;</li>
+<li>the field content: twelve vectors, twelve fermions, one scalar;</li>
+<li>the parameters: $g_s,g,g_Y,v,m_h$, the nine fermion masses and the four CKM numbers, plus $\theta_{\mathrm{QCD}}$;</li>
+<li>the on-shell $S$-matrix.</li>
+</ul>
+<p>The rewritings differ by:</p>
+<ul>
+<li><strong>field basis:</strong> $B,W_a$ versus $A,Z,W_\pm$; flavour versus mass; Higgs doublet versus $h$ and Goldstones;</li>
+<li><strong>gauge choice:</strong> unitary versus $R_\xi$; ghosts and Goldstones appear or disappear;</li>
+<li><strong>grouping:</strong> a sum versus explicit terms; a curvature versus expanded vertices; a covariant derivative versus separate vertices;</li>
+<li><strong>total derivative:</strong> the $\theta$ term;</li>
+<li><strong>integration by parts and field redefinitions:</strong> the same $S$-matrix and a different density.</li>
+</ul>
+<h2 id="what-is-not-a-rewriting">What Is Not a Rewriting</h2>
+<p>Adding right-handed neutrinos, a second Higgs doublet, a dark sector, or higher-dimension operators changes the field content or the dimension of the theory. Those are different models, not different writings of this density. The same applies to a different gauge group or a different representation assignment.</p>
+<h2 id="counting-conventions">Counting Conventions</h2>
+<p>A parameter is a number that multiplies a term, except $\theta_{\mathrm{QCD}}$, which is counted separately. The nine fermion masses and the four CKM numbers are parameters; the vector masses are images of $g,g_Y,v$ and are not. The number of blocks is five.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Block</th>
+<th>Name</th>
+<th>Compact writing</th>
+<th>Expanded writing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal L_{1}$</td>
+<td>spin-1 term</td>
+<td>$-\tfrac14\sum F^2$</td>
+<td>mass eigenstates or expanded vertices</td>
+</tr>
+<tr>
+<td>$\mathcal L_{1/2}$</td>
+<td>spin-1/2 term</td>
+<td>$\sum_f\sum_\mu\bar\psi i\gamma_\mu D_\mu\psi$</td>
+<td>twelve explicit fields</td>
+</tr>
+<tr>
+<td>$\mathcal L_{0}$</td>
+<td>spin-0 term</td>
+<td>$\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda(H^\dagger H-v^2/2)^2$</td>
+<td>$h$ kinetic, $hVV$, $hhVV$, $M_V^2VV$, $h$ mass, $h^3$, $h^4$</td>
+</tr>
+<tr>
+<td>$\mathcal L_{1/2\otimes0}$</td>
+<td>spin-1/2–spin-0 interaction term</td>
+<td>explicit chiral Yukawa</td>
+<td>masses and $h\bar ff$</td>
+</tr>
+<tr>
+<td>$\mathcal L_{1,\mathrm{top}}$</td>
+<td>spin-1 topological term</td>
+<td>$\frac{\theta g_s^2}{32\pi^2}G\tilde G$</td>
+<td>explicit $G\tilde G$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The density is one object. The decomposition is five blocks: four spin blocks plus the $\theta$ term. Each block has a compact writing that shows the symmetry and an expanded writing that shows the physical terms. The writings are the map between them.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-unitary-gauge-image-the-lineage-of-every-piece-and-where-the-three-goldstones-went.html">The Unitary-Gauge Image</a>. The same five blocks in unitary gauge, and where the three Goldstones go.</li>
+<li><a href="the-gauge-self-interactions-two-triple-vertices-and-four-quartic-vertices.html">The Gauge Self-Interactions</a>. The vertices inside $\mathcal L_1$.</li>
+<li><a href="the-replacement-of-the-derivative-five-blocks-and-nothing-else.html">The Replacement of the Derivative</a>. The gauge interactions inside $\mathcal L_{1/2}$.</li>
+<li><a href="the-complete-action-of-the-standard-model-the-integral-of-the-density.html">The Complete Action of the Standard Model</a>. The integral of this density.</li>
+<li><a href="what-the-list-omits-ghosts-the-theta-term-neutrino-mass-and-gravity.html">What the List Omits</a>. Ghosts, the $\theta$ term, neutrino mass and gravity.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

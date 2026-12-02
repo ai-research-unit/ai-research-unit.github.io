@@ -129,11 +129,11 @@ $$</p>
 <p>$$
 \underbrace{4}_{\text{curvatures}}+\underbrace{8}_{\text{scalar}}+\underbrace{17}_{\text{fermion kinetic and interactions}}+\underbrace{18}_{\text{Yukawa}}=47 .
 $$</p>
-<p>The blocks behind the four numbers.</p>
+<p>The row groups behind the four numbers.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
-<th>Block</th>
+<th>Row group</th>
 <th>Rows</th>
 <th>What it contains</th>
 </tr>
@@ -162,9 +162,10 @@ $$</p>
 </tbody>
 </table></div>
 <p>The two rows the summation excludes, and why. The $W$ and $Z$ masses are not invariants of the unbroken group; they exist only after the vacuum is chosen, and they are counted separately. With them the row count is $47+2=49$. The forty-seven is the count of rows with an ancestor term; the forty-nine is the count of rows.</p>
-<p><strong>The three derived counts.</strong> Vertices: $47+6=53$. Blocks: folding the three sums of one type gives $47-11-8-8=20$. Parameters: eighteen constants, and nineteen with the vacuum angle. Each is a different question asked of the same list.</p>
+<p><strong>The three derived counts.</strong> Vertices: $47+6=53$. Folded row groups: folding the three sums of one type gives $47-11-8-8=20$. Parameters: eighteen constants, and nineteen with the vacuum angle. Each is a different question asked of the same list.</p>
+<p><strong>The five spin blocks.</strong> The same rows group by spin into five blocks: $\mathcal L_1$ (the four curvatures), $\mathcal L_{1/2}$ (the fermion kinetics and the five gauge-interaction rows), $\mathcal L_{1/2\otimes0}$ (the nine masses and nine $h\bar ff$), $\mathcal L_0$ (the eight scalar rows, plus the two Proca rows as their constant level) and $\mathcal L_{1,\mathrm{top}}$ ($\theta_{\mathrm{QCD}}$, no row). The map is $4+17+18+8=47$, and with the Proca rows $49$. The twenty folded row groups are not these five: the first folds flavour sums, the second groups by spin.</p>
 <h2 id="the-three-counts">The Three Counts</h2>
-<p><strong>Pieces, vertices, blocks.</strong></p>
+<p><strong>Pieces, vertices, folded rows.</strong></p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -190,7 +191,7 @@ $$</p>
 <td>how many Feynman rules at tree level</td>
 </tr>
 <tr>
-<td>blocks</td>
+<td>folded row groups</td>
 <td>$20$</td>
 <td>how many structures once the flavour sums are folded</td>
 </tr>
@@ -206,9 +207,9 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>Why the three do not contradict each other. They count different objects: a monomial, a vertex, a structure with a sum inside it. A reader who expects one number is expecting the list to have one purpose, and it has three, because it is used to enumerate terms, to draw diagrams and to count parameters.</p>
+<p>Why the three do not contradict each other. They count different objects: a monomial, a vertex, a row group with a sum inside it. A reader who expects one number is expecting the list to have one purpose, and it has three, because it is used to enumerate terms, to draw diagrams and to count parameters.</p>
 <p>Why the piece count is smaller than the vertex count. Six structures are vertices and not pieces, and each is a monomial in the field strength rather than in the fields. A vertex is what a diagram uses; a piece is what a Lagrangian writes.</p>
-<p>Why the block count is smaller than the piece count. A block is a piece with its colour and flavour sums folded. Twelve kinetic rows are one block because they share a coefficient and a tensor structure; the same for nine masses and nine $h\bar ff$.</p>
+<p>Why the folded-row count is smaller than the piece count. A folded row group is a piece with its colour and flavour sums folded. Twelve kinetic rows are one group because they share a coefficient and a tensor structure; the same for nine masses and nine $h\bar ff$.</p>
 <h2 id="what-the-count-is-not">What the Count Is Not</h2>
 <p>It is not a count of measurements. The nineteen parameters are nineteen measurements in principle, but several are measured once and determine many rows. A count of rows would be a count of observables only if every row were measured separately, and most are not.</p>
 <p>It is not a derivation. The rule says which terms are possible; it does not say why the content is the content, why the group is the group, or why the couplings have the values they have. Those are the questions of <a href="the-compact-sector-of-the-biquaternions-is-u2.html">The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$</a>, and this article does not answer them.</p>
@@ -219,16 +220,16 @@ $$</p>
 <li>The piece sum. $4+8+17+18=47$.</li>
 <li>The row count. $47+2=49$ with the two Proca masses.</li>
 <li>The vertex count. $47+6=53$, the six being two triple and four quartic structures.</li>
-<li>The block count. $47-11-8-8=20$.</li>
+<li>The folded-row count. $47-11-8-8=20$.</li>
 <li>The constants. Eighteen, and nineteen with the vacuum angle.</li>
-<li>The scalar block. $1+1+2+2+2=8$: kinetic, mass, two $hVV$, two $hhVV$, two self-pieces.</li>
-<li>The fermion block. $12+5=17$: twelve kinetics and five interactions.</li>
-<li>The Yukawa block. $9+9=18$, in bijection through $m_f=y_fv/\sqrt2$.</li>
+<li>The scalar group. $1+1+2+2+2=8$: kinetic, mass, two $hVV$, two $hhVV$, two self-pieces.</li>
+<li>The fermion group. $12+5=17$: twelve kinetics and five interactions.</li>
+<li>The Yukawa group. $9+9=18$, in bijection through $m_f=y_fv/\sqrt2$.</li>
 <li>The conventions. Four stated, and each with the count it changes.</li>
 </ol>
 <h2 id="summary">Summary</h2>
 <p>The list is generated by a criterion — Lorentz scalar, invariant under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, dimension at most four, built from the broken content — and counted by four stated conventions.</p>
-<p>The count is forty-seven pieces: four from the curvatures, eight from the scalar, seventeen from the fermion kinetic term and its interactions, eighteen from the Yukawa term. Two further rows, the Proca masses, are not invariants of the unbroken group and bring the row count to forty-nine. Six further structures are vertices and bring the vertex count to fifty-three. Folding the three flavour sums gives twenty blocks. The constants are eighteen and the parameters nineteen.</p>
+<p>The count is forty-seven pieces: four from the curvatures, eight from the scalar, seventeen from the fermion kinetic term and its interactions, eighteen from the Yukawa term. Two further rows, the Proca masses, are not invariants of the unbroken group and bring the row count to forty-nine. Six further structures are vertices and bring the vertex count to fifty-three. Folding the three flavour sums gives twenty folded row groups. The constants are eighteen and the parameters nineteen.</p>
 <p>The numbers differ because they count different objects, and each article of the category prints the rule beside the number it uses.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
@@ -256,7 +257,7 @@ $$</p>
 <td>a tree-level Feynman rule</td>
 </tr>
 <tr>
-<td>block</td>
+<td>folded row group</td>
 <td>a piece with its colour and flavour sums folded</td>
 </tr>
 </tbody>
@@ -265,9 +266,8 @@ $$</p>
 <ul>
 <li><a href="the-completeness-of-the-list-why-no-other-dimension-four-piece-exists.html">The Completeness of the List</a>. Why no fiftieth piece exists.</li>
 <li><a href="the-unitary-gauge-image-the-lineage-of-every-piece-and-where-the-three-goldstones-went.html">The Unitary-Gauge Image</a>. The forty-seven rows against their ancestors.</li>
-<li><a href="the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html">The Complete Lagrangian Density of the Standard Model</a>. The numbered table.</li>
+<li><a href="the-complete-lagrangian-density-of-the-standard-model.html">The Complete Lagrangian Density of the Standard Model</a>. The five terms and their alternative writings.</li>
 <li><a href="the-coefficients-the-list-carries-eighteen-constants-and-the-one-that-multiplies-no-piece.html">The Coefficients the List Carries</a>. The eighteen and the nineteenth.</li>
-<li><a href="the-audit-every-constant-against-every-piece.html">The Audit</a>. The rows against the numbers that fix them.</li>
 </ul>
       </div>
     </main>
