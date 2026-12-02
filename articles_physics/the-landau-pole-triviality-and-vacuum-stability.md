@@ -10,7 +10,7 @@
 **The answer.**
 
 $$
-\boxed{\;M_{\text{pole}}=2.884\times10^{31}\ \mathrm{J},\qquad
+\boxed{\;M_{\text{pole}}=1.8\times10^{38}\ \mathrm{TeV},\qquad
 m_H\le2.567\times10^{-25}\ \text{kg},\qquad
 \tau_{\text{vac}}=10^{649}\,t_{U}\;}
 $$
@@ -21,7 +21,7 @@ $$
 
 | Question | Quantity | Answer's form | This article's value |
 |---|---|---|---|
-| Does the theory remain defined at arbitrarily high energy? | $g_{\mathrm Y}(\mu)$ | A pole scale | $2.884\times10^{31}\ \mathrm{J}$ |
+| Does the theory remain defined at arbitrarily high energy? | $g_{\mathrm Y}(\mu)$ | A pole scale | $1.8\times10^{38}\ \mathrm{TeV}$ |
 | Can a fundamental scalar be both weakly coupled and UV-complete? | $\varpi_{\mathrm{cpl}}(\mu)$ | An upper bound on $m_H$ | $2.567\times10^{-25}$ kg at the Planck scale |
 | What is the fate of the vacuum we live in? | $\varpi_{\mathrm{cpl}}(\mu)$ | A lifetime | Metastable, $10^{649}$ times the age of the universe |
 
@@ -29,7 +29,7 @@ $$
 
 **The four results.**
 
-- The hypercharge Landau pole is at $2.884\times10^{31}\ \mathrm{J}$, which is $1.5\times10^{22}$ Planck masses. So it is not a problem for the Standard Model alone: gravity intervenes $22$ orders of magnitude first. But it is a statement about the *kind* of group $\mathrm{U}(1)_Y$ is, and that statement is structural.
+- The hypercharge Landau pole is at $1.8\times10^{38}\ \mathrm{TeV}$, which is $1.5\times10^{22}$ Planck masses. So it is not a problem for the Standard Model alone: gravity intervenes $22$ orders of magnitude first. But it is a statement about the *kind* of group $\mathrm{U}(1)_Y$ is, and that statement is structural.
 - Triviality bounds the Higgs mass from above at every cutoff, and at the Planck scale the bound is $m_H=2.567\times10^{-25}$ kg. The measured $m_H=2.230\times10^{-25}$ kg is $86.8\%$ of it. That is a striking saturation and this article refuses to call it a hint.
 - The vacuum is metastable, not unstable, and the distinction is $649$ orders of magnitude. The tunnelling exponent is $S_E\approx1880$ against a threshold of about $440$.
 - We sit $\Delta m_t=2.48\times10^{-27}$ kg above the stability edge, which is $4.6$ standard deviations of the top mass. That is one of the sharpest statements of its kind in the model, and it is a statement about where we are, not about what the theory says.
@@ -77,14 +77,14 @@ $$
 \ln\frac{\Lambda}{\mu}=\frac{2\pi}{b_1\,\alpha_{\mathrm Y}(\mu)}=\frac{6\pi\cdot98.41}{41}=90.48 .
 $$
 
-With $\mu=1.461\times10^{-8}\ \mathrm{J}$ at the $Z$ pole, $\Lambda=2.9\times10^{31}\ \mathrm{J}$.
+With $\mu=91.19\ \mathrm{GeV}$ at the $Z$ pole, $\Lambda=1.8\times10^{38}\ \mathrm{TeV}$.
 
 Where that sits.
 
 | Comparison | Value |
 |---|---|
-| $\Lambda_{\mathrm{Landau}}$ | $2.884\times10^{31}\ \mathrm{J}$ |
-| Planck scale | $1.9\times10^{9}\ \mathrm{J}$ |
+| $\Lambda_{\mathrm{Landau}}$ | $1.8\times10^{38}\ \mathrm{TeV}$ |
+| Planck scale | $1.2\times10^{16}\ \mathrm{TeV}$ |
 | Ratio | $1.5\times10^{22}$ |
 | In Planck masses | $1.5\times10^{22}\,M_{\mathrm{Pl}}$ |
 
@@ -94,11 +94,11 @@ The coupling along the way, which is the more useful table.
 
 | $\mu$ | $g_{\mathrm Y}$ | Comment |
 |---|---|---|
-| $1.461\times10^{-8}\ \mathrm{J}$ ($Z$ pole) | $0.357$ | Input |
-| $1.6\times10^{-7}$ J | $0.362$ | Barely moves |
-| $1.6\times10^{-6}$ J | $0.367$ | — |
-| $1.6\times10^{1}$ J | $0.407$ | $14\%$ above the input |
-| $1.6\times10^{6}$ J | $0.446$ | $25\%$ |
+| $91.19\ \mathrm{GeV}$ ($Z$ pole) | $0.357$ | Input |
+| $1\ \mathrm{TeV}$ | $0.362$ | Barely moves |
+| $10\ \mathrm{TeV}$ | $0.367$ | — |
+| $1\times10^{8}\ \mathrm{TeV}$ | $0.407$ | $14\%$ above the input |
+| $1\times10^{13}\ \mathrm{TeV}$ | $0.446$ | $25\%$ |
 | $M_{\mathrm{Pl}}$ | $0.476$ | $33\%$, still perturbative |
 
 **The physical statement.** $g_{\mathrm Y}$ grows by a third over thirty-eight e-folds. That is not a crisis; it is the mark of an abelian factor with matter that carries hypercharge. The growth is slow because $b_1$ is small and because logarithms are logarithms.
@@ -107,7 +107,7 @@ Why the pole is nevertheless worth printing. Because it is the only place in the
 
 What the framework says about it, stated here so it is not repeated. The framework's minimal coupling produces a *central* abelian factor — this is the ceiling's constructive half, recorded in [the symmetry group article](the-electroweak-symmetry-group-and-the-hypercharge-assignment.html) — and a central factor has no self-interaction by definition. So the positive $b_1$ is not a choice the framework could have made differently. That is a real structural statement and it is the strongest thing this article has to say on the subject.
 
-**A word used three ways.** "The Landau pole" is three statements, and the number $2.884\times10^{31}$ J is the position of the first only.
+**A word used three ways.** "The Landau pole" is three statements, and the number $1.8\times10^{38}\ \mathrm{TeV}$ is the position of the first only.
 
 - **The one-loop zero.** In the one-loop solution $1/\alpha$ reaches zero at a finite scale, and that is where the number comes from. Its position moves when the next order is added, so the position is a property of the truncation and not of the theory; only the sign of the approach is robust.
 - **The triviality statement.** If a cutoff is removed at fixed renormalised coupling, the coupling goes to zero, so the theory is trivial. This is the statement that survives the truncation, and it is what the phrase means when it is used as an argument rather than as a number.
@@ -154,7 +154,7 @@ $$
 The consequence. $\varpi_{\mathrm{cpl}}(\mu)$ diverges at
 
 $$
-\Lambda_{\mathrm{pole}}=v\exp\left(\frac{16\pi^2}{24\varpi_{\mathrm{cpl}}(v)}\right)=246.22\times e^{50.97}=5.45\times10^{14}\ \mathrm{J} .
+\Lambda_{\mathrm{pole}}=v\exp\left(\frac{16\pi^2}{24\varpi_{\mathrm{cpl}}(v)}\right)=246.22\times e^{50.97}=3.4\times10^{21}\ \mathrm{TeV} .
 $$
 
 That pole is $2.8\times10^{5}$ Planck masses away, so it is not reached either. But the *bound* that follows from it is sharp, because it can be turned around: for a given cutoff $\Lambda$, $\varpi_{\mathrm{cpl}}$ must satisfy $1/\varpi_{\mathrm{cpl}}(\Lambda)>0$, that is
@@ -169,13 +169,13 @@ The bound as a function of cutoff.
 
 | Cutoff $\Lambda$ | $\varpi_{\mathrm{cpl},\max}$ | $m_H$ ceiling (kg) | $m_{H,\text{meas}}/m_{H,\max}$ |
 |---|---|---|---|
-| $1.6\times10^{-7}$ J | $4.69$ | $1.344\times10^{-24}$ | $0.166$ |
-| $1.6\times10^{-6}$ J | $1.78$ | $8.270\times10^{-25}$ | $0.270$ |
-| $1.6\times10^{-4}$ J | $0.792$ | $5.526\times10^{-25}$ | $0.404$ |
-| $1.6\times10^{1}$ J | $0.332$ | $3.583\times10^{-25}$ | $0.624$ |
+| $1\ \mathrm{TeV}$ | $4.69$ | $1.344\times10^{-24}$ | $0.166$ |
+| $10\ \mathrm{TeV}$ | $1.78$ | $8.270\times10^{-25}$ | $0.270$ |
+| $1\times10^{3}\ \mathrm{TeV}$ | $0.792$ | $5.526\times10^{-25}$ | $0.404$ |
+| $1\times10^{8}\ \mathrm{TeV}$ | $0.332$ | $3.583\times10^{-25}$ | $0.624$ |
 | $M_{\mathrm{Pl}}$ | $0.171$ | $2.567\times10^{-25}$ | $0.868$ |
 
-The direction of the bound, which is the counter-intuitive part. A *larger* cutoff gives a *tighter* bound. At $1.6\times10^{-7}$ J a Higgs of $1.344\times10^{-24}$ kg is allowed; at the Planck scale only $2.567\times10^{-25}$ kg is. So triviality says: the further the theory is claimed to reach, the lighter the scalar must be.
+The direction of the bound, which is the counter-intuitive part. A *larger* cutoff gives a *tighter* bound. At $1\ \mathrm{TeV}$ a Higgs of $1.344\times10^{-24}$ kg is allowed; at the Planck scale only $2.567\times10^{-25}$ kg is. So triviality says: the further the theory is claimed to reach, the lighter the scalar must be.
 
 Why it is called triviality. If $\varpi_{\mathrm{cpl}}(v)$ is held fixed while $\Lambda\to\infty$, then $1/\varpi_{\mathrm{cpl}}(\Lambda)\to-\infty$, which means the theory is not defined. The only way to take the cutoff to infinity is $\varpi_{\mathrm{cpl}}(v)\to0$, that is a free field — a trivial theory. Hence: a $\xi_{\mathrm{pot}}^4$ theory in four dimensions is at best an *effective* theory with a finite cutoff. This is a rigorous lattice result, not a perturbative artefact.
 
@@ -190,18 +190,18 @@ The observation. Run the three connection couplings to the Planck scale with the
 | $\mu$ | $g_{\mathrm Y}$ | $g$ | $g_s$ | Spread |
 |---|---|---|---|---|
 | $M_Z$ | $0.357$ | $0.652$ | $1.221$ | $0.864$ |
-| $1.6\times10^{-6}$ J | $0.367$ | $0.627$ | $0.959$ | $0.592$ |
-| $1.6\times10^{1}$ J | $0.407$ | $0.560$ | $0.630$ | $0.223$ |
-| $1.6\times10^{6}$ J | $0.446$ | $0.523$ | $0.532$ | $0.086$ |
+| $10\ \mathrm{TeV}$ | $0.367$ | $0.627$ | $0.959$ | $0.592$ |
+| $1\times10^{8}\ \mathrm{TeV}$ | $0.407$ | $0.560$ | $0.630$ | $0.223$ |
+| $1\times10^{13}\ \mathrm{TeV}$ | $0.446$ | $0.523$ | $0.532$ | $0.086$ |
 | $M_{\mathrm{Pl}}$ | $0.476$ | $0.504$ | $0.490$ | $0.028$ |
 
 The numbers. At the Planck scale the three couplings are $0.476$, $0.504$ and $0.490$ — a spread of $0.028$, which is $5.7\%$ of their mean $0.490$. They do not meet, but they come within $6\%$ of doing so, at the scale where the calculation stops.
 
-Why this is worth a section. Because it is the strongest single hint that the Standard Model is a fragment of something larger, and because it is *quantitatively* strong: three couplings that start two orders of magnitude apart and converge to within $6\%$ at $1.6\times10^{9}$ J is not a coincidence that happens by chance. The standard reading is that a Grand Unified group completes the meeting at a scale near $1.6\times10^{6}$ J, and that the mismatch at the Planck scale is the footprint of the states that complete it.
+Why this is worth a section. Because it is the strongest single hint that the Standard Model is a fragment of something larger, and because it is *quantitatively* strong: three couplings that start two orders of magnitude apart and converge to within $6\%$ at $1\times10^{16}\ \mathrm{TeV}$ is not a coincidence that happens by chance. The standard reading is that a Grand Unified group completes the meeting at a scale near $1\times10^{13}\ \mathrm{TeV}$, and that the mismatch at the Planck scale is the footprint of the states that complete it.
 
 **What the framework can say, which is nothing.** [The ceiling article](the-compact-sector-of-the-biquaternions-is-u2.html) established that no compact algebra of dimension above four fits inside $\mathbb{B}$, so no Grand Unified group is available and the near miss has no completion here. This is the cleanest case in the corpus where an empirical hint points at precisely the structure the algebra forbids.
 
-What the near miss does not prove. That unification happens, that it happens at $1.6\times10^{6}$ J, or that a GUT exists. It says that the three couplings' trajectories converge, which is a fact about the spectrum the model happens to have. Supersymmetry changes the convergence point; a different matter content changes it too. The observation is robust; its interpretation is not.
+What the near miss does not prove. That unification happens, that it happens at $1\times10^{13}\ \mathrm{TeV}$, or that a GUT exists. It says that the three couplings' trajectories converge, which is a fact about the spectrum the model happens to have. Supersymmetry changes the convergence point; a different matter content changes it too. The observation is robust; its interpretation is not.
 
 ## The Fate of $\varpi_{\mathrm{cpl}}$: a Difference of Terms of Order One
 
@@ -227,7 +227,7 @@ Why that makes the answer a precision question.
 So the article quotes the higher-order result and labels it. The three-loop computation with $m_H=2.230\times10^{-25}$ kg and $m_t=3.079\times10^{-25}$ kg gives
 
 $$
-\varpi_{\mathrm{cpl}}(\mu)=0\ \text{at}\ \mu\approx1.6\times10^{1}\ \mathrm{J},
+\varpi_{\mathrm{cpl}}(\mu)=0\ \text{at}\ \mu\approx1\times10^{8}\ \mathrm{TeV},
 \qquad
 \varpi_{\mathrm{cpl}}(M_{\mathrm{Pl}})\approx-0.014 .
 $$
@@ -300,9 +300,9 @@ $$
 
 and the triviality ceiling is $2.567\times10^{-25}$ kg. The allowed window for absolute stability to the Planck scale is therefore about $[2.309,\,2.567]\times10^{-25}$ kg, and the measured value sits $7.86\times10^{-27}$ kg below it.
 
-**The temptation, and the refusal.** The measured Higgs mass sits just below a stability bound and just below a triviality bound, in a window about $2.59\times10^{-26}$ kg wide out of a range spanning five orders of magnitude. It is tempting to read this as selection or design. The corpus records the numbers and declines the inference, for a reason [the naturalness article](the-hierarchy-problem-and-naturalness.html) already gave: the window is a bound from an *assumption* — that the Standard Model holds to $M_{\mathrm{Pl}}$ — and if new physics enters at $1.6\times10^{1}$ J, which is where $\varpi_{\mathrm{cpl}}$ crosses zero, the whole window moves.
+**The temptation, and the refusal.** The measured Higgs mass sits just below a stability bound and just below a triviality bound, in a window about $2.59\times10^{-26}$ kg wide out of a range spanning five orders of magnitude. It is tempting to read this as selection or design. The corpus records the numbers and declines the inference, for a reason [the naturalness article](the-hierarchy-problem-and-naturalness.html) already gave: the window is a bound from an *assumption* — that the Standard Model holds to $M_{\mathrm{Pl}}$ — and if new physics enters at $1\times10^{8}\ \mathrm{TeV}$, which is where $\varpi_{\mathrm{cpl}}$ crosses zero, the whole window moves.
 
-The one legitimate inference. The crossing scale $1.6\times10^{1}$ J is below the Planck scale, so the Standard Model *as an effective theory* is self-consistent up to that scale and no further, and new physics between $10^{11}$ and $1.6\times10^{9}$ J is not merely allowed but required to prevent the vacuum from being the wrong one. That is a real constraint on model building, and it is the same constraint that makes the stability statement interesting.
+The one legitimate inference. The crossing scale $1\times10^{8}\ \mathrm{TeV}$ is below the Planck scale, so the Standard Model *as an effective theory* is self-consistent up to that scale and no further, and new physics between $10^{11}$ and $1\times10^{16}\ \mathrm{TeV}$ is not merely allowed but required to prevent the vacuum from being the wrong one. That is a real constraint on model building, and it is the same constraint that makes the stability statement interesting.
 
 ## The Renormalisation Group Input
 
@@ -317,9 +317,9 @@ What [the renormalisation-group article](the-renormalization-group-in-biquaterni
 | Quantity | Scale | Sector |
 |---|---|---|
 | The weak scale, $v$ | $4.3893\times10^{-25}\ \mathrm{kg}$ | Electroweak |
-| $\Lambda_{\mathrm{QCD}}$ | $3.2\times10^{-11}\ \mathrm{J}$ | Strong |
-| Instability of $\varpi_{\mathrm{cpl}}$ | $1.6\times10^{1}$ J | Electroweak |
-| $\mathrm{U}(1)_Y$ Landau pole | $2.884\times10^{31}\ \mathrm{J}$ | Hypercharge |
+| $\Lambda_{\mathrm{QCD}}$ | $200\ \mathrm{MeV}$ | Strong |
+| Instability of $\varpi_{\mathrm{cpl}}$ | $1\times10^{8}\ \mathrm{TeV}$ | Electroweak |
+| $\mathrm{U}(1)_Y$ Landau pole | $1.8\times10^{38}\ \mathrm{TeV}$ | Hypercharge |
 
 The span is $42$ orders of magnitude, and a single central-norm cutoff serves all of it. That is not wrong — a common cutoff is exactly what a Wilsonian scheme does — but it means the framework's regulator cannot be the *physical* cutoff of any one sector, because the physical cutoffs are $42$ orders apart. [The RG article](the-renormalization-group-in-biquaternionic-form.html) already flagged this as an open question; this article gives it a number.
 
@@ -349,12 +349,12 @@ Four possibilities, with their consequences.
 
 | Change | Effect on the three questions |
 |---|---|
-| New physics at $1.6\times10^{1}$ J | Vacuum stability restored; instability scale becomes a threshold, not a fate |
+| New physics at $1\times10^{8}\ \mathrm{TeV}$ | Vacuum stability restored; instability scale becomes a threshold, not a fate |
 | A composite Higgs | Triviality moot: $\varpi_{\mathrm{cpl}}$ is not fundamental; the bound disappears |
-| A GUT at $1.6\times10^{6}$ J | The near miss is completed; $g_{\mathrm Y}$ runs into a non-abelian group, so no pole |
+| A GUT at $1\times10^{13}\ \mathrm{TeV}$ | The near miss is completed; $g_{\mathrm Y}$ runs into a non-abelian group, so no pole |
 | Supersymmetry | All three change: two Higgs doublets, a different quartic, and the couplings meet exactly |
 
-**Which of these the framework can express.** The last two, no: [the ceiling](the-compact-sector-of-the-biquaternions-is-u2.html) forbids both a GUT group and a second confining sector, so neither a GUT nor compositeness is available. The first, yes in principle — new physics at $1.6\times10^{1}$ J is not a statement about the algebra — but the framework offers no candidate for it. The second, no, for the ceiling's reason.
+**Which of these the framework can express.** The last two, no: [the ceiling](the-compact-sector-of-the-biquaternions-is-u2.html) forbids both a GUT group and a second confining sector, so neither a GUT nor compositeness is available. The first, yes in principle — new physics at $1\times10^{8}\ \mathrm{TeV}$ is not a statement about the algebra — but the framework offers no candidate for it. The second, no, for the ceiling's reason.
 
 The honest position. Of the four standard escapes, two are forbidden by the framework's own structure and two it cannot populate. That is a stronger statement than silence, and it is worth stating plainly: the framework's ceiling costs it exactly the escape routes that this article's three problems require.
 
@@ -364,21 +364,21 @@ One structural result, three imports, one gap.
 
 Supplied. The structural origin of the hypercharge Landau pole: a central abelian factor has no self-coupling, hence no antiscreening, hence $b_1>0$ necessarily. The algebraic home for the regulator, as a central biquaternion norm, which [the RG article](the-renormalization-group-in-biquaternionic-form.html) constructs. The observation that the framework's single cutoff is $42$ orders of magnitude too coarse to be any one sector's physical cutoff.
 
-Imported. The three $\beta$ functions and their coefficients. The two- and three-loop running that locates the instability at $1.6\times10^{1}$ J and gives $\varpi_{\mathrm{cpl}}(M_{\mathrm{Pl}})=-0.014$. The pole-to-$\overline{\mathrm{MS}}$ top mass conversion. The bounce action and the lifetime criterion. The stability edge $m_{\mathrm{crit},t}=2.745\times10^{-8}\ \mathrm{J}$ and the metastability ceiling $2.85\times10^{-8}\ \mathrm{J}$.
+Imported. The three $\beta$ functions and their coefficients. The two- and three-loop running that locates the instability at $1\times10^{8}\ \mathrm{TeV}$ and gives $\varpi_{\mathrm{cpl}}(M_{\mathrm{Pl}})=-0.014$. The pole-to-$\overline{\mathrm{MS}}$ top mass conversion. The bounce action and the lifetime criterion. The stability edge $m_{\mathrm{crit},t}=171.3\ \mathrm{GeV}$ and the metastability ceiling $178\ \mathrm{GeV}$.
 
 The ledger.
 
 | Item | Status |
 |---|---|
 | $b_1=41/6$, $b_2=-19/6$, $b_3=-7$ | **Imported** one-loop coefficients |
-| $\Lambda_{\mathrm{Landau}}=2.9\times10^{31}$ J | **Computed** here |
+| $\Lambda_{\mathrm{Landau}}=1.8\times10^{38}\ \mathrm{TeV}$ | **Computed** here |
 | $g_{\mathrm Y}(M_{\mathrm{Pl}})=0.476$ | **Computed** here |
-| $\Lambda_{\mathrm{pole}}(\varpi_{\mathrm{cpl}})=5.4\times10^{14}$ J | **Computed** here from $24\varpi_{\mathrm{cpl}}^2$ alone |
+| $\Lambda_{\mathrm{pole}}(\varpi_{\mathrm{cpl}})=3.4\times10^{21}\ \mathrm{TeV}$ | **Computed** here from $24\varpi_{\mathrm{cpl}}^2$ alone |
 | The triviality ceiling table, $2.567\times10^{-25}$ kg at the Planck scale | **Computed** here; the criterion stated |
 | $m_{\mathrm{meas},H}/m_{H,\max}=0.868$ | **Computed** here |
 | The three couplings at $M_{\mathrm{Pl}}$, spread $0.028$ | **Computed** here |
 | $\beta_{\varpi_{\mathrm{cpl}}}$ decomposition, sum $-4.13$ | **Computed** here at one loop, convention stated |
-| $\varpi_{\mathrm{cpl}}=0$ at $1.6\times10^{1}$ J, $\varpi_{\mathrm{cpl}}(M_{\mathrm{Pl}})=-0.014$ | **Imported**, three loops; the one-loop value differs and is not printed |
+| $\varpi_{\mathrm{cpl}}=0$ at $1\times10^{8}\ \mathrm{TeV}$, $\varpi_{\mathrm{cpl}}(M_{\mathrm{Pl}})=-0.014$ | **Imported**, three loops; the one-loop value differs and is not printed |
 | $S_E=1880$, margin $10^{649}$ | **Computed** here from the imported $\varpi_{\mathrm{cpl}}$ |
 | $m_{\mathrm{crit},t}=3.054\times10^{-25}$ kg, metastability to $3.173\times10^{-25}$ kg | **Imported** |
 | $2.48\times10^{-27}$ kg in $m_t$, equal to $4.6\sigma$ | **Computed** here |
@@ -386,19 +386,19 @@ The ledger.
 | The structural origin of $b_1>0$ | **Framework** result |
 | A UV completion, a GUT, a composite Higgs | **Not available**, by the ceiling |
 
-**What this article does not do.** It does not re-derive the three-loop running, does not compute a two-loop bounce, does not survey the vacuum-stability literature, and does not propose new physics at $1.6\times10^{1}$ J. It collects three questions into one calculation, prints the arithmetic, and states what the algebra does and does not say about the space of couplings.
+**What this article does not do.** It does not re-derive the three-loop running, does not compute a two-loop bounce, does not survey the vacuum-stability literature, and does not propose new physics at $1\times10^{8}\ \mathrm{TeV}$. It collects three questions into one calculation, prints the arithmetic, and states what the algebra does and does not say about the space of couplings.
 
 ## Summary
 
 Three questions about the Standard Model's high-energy behaviour share one calculation, and the answers have the same shape.
 
-The hypercharge coupling grows, because an abelian factor has no self-coupling and therefore no antiscreening: $b_1=+41/6$, and the pole is at $2.884\times10^{31}\ \mathrm{J}$, which is $1.5\times10^{22}$ Planck masses. The pole is never reached, but it is structural — a central factor cannot be UV-complete alone — and it singles out as the framework's weakest coupling the very object the framework supplies most naturally.
+The hypercharge coupling grows, because an abelian factor has no self-coupling and therefore no antiscreening: $b_1=+41/6$, and the pole is at $1.8\times10^{38}\ \mathrm{TeV}$, which is $1.5\times10^{22}$ Planck masses. The pole is never reached, but it is structural — a central factor cannot be UV-complete alone — and it singles out as the framework's weakest coupling the very object the framework supplies most naturally.
 
-The quartic's growth bounds the Higgs mass from above at every cutoff: $1.344\times10^{-24}$ kg at $1.6\times10^{-7}$ J, $5.526\times10^{-25}$ kg at $1.6\times10^{-4}$ J, $2.567\times10^{-25}$ kg at the Planck scale. A larger cutoff gives a tighter bound, and at infinity the theory is free. The measured $2.230\times10^{-25}$ kg is $86.8\%$ of the Planck-scale ceiling.
+The quartic's growth bounds the Higgs mass from above at every cutoff: $1.344\times10^{-24}$ kg at $1\ \mathrm{TeV}$, $5.526\times10^{-25}$ kg at $1\times10^{3}\ \mathrm{TeV}$, $2.567\times10^{-25}$ kg at the Planck scale. A larger cutoff gives a tighter bound, and at infinity the theory is free. The measured $2.230\times10^{-25}$ kg is $86.8\%$ of the Planck-scale ceiling.
 
 The three connection couplings almost meet: $0.476$, $0.504$, $0.490$ at $M_{\mathrm{Pl}}$, a spread of $5.7\%$. They do not meet, and the framework cannot complete them, because the ceiling forbids any algebra above dimension four.
 
-The quartic itself turns negative, because $\beta_{\varpi_{\mathrm{cpl}}}$ is a difference of terms of order one: $-6y_t^4=-5.76$ against $+0.400+0.250+0.98$. That structure makes the answer a precision question, and the three-loop answer is $\varpi_{\mathrm{cpl}}=0$ at $1.6\times10^{1}$ J and $\varpi_{\mathrm{cpl}}(M_{\mathrm{Pl}})=-0.014$. A one-loop estimate gets the sign right and the scale wrong by orders of magnitude, which is why the corpus prints the order with the number.
+The quartic itself turns negative, because $\beta_{\varpi_{\mathrm{cpl}}}$ is a difference of terms of order one: $-6y_t^4=-5.76$ against $+0.400+0.250+0.98$. That structure makes the answer a precision question, and the three-loop answer is $\varpi_{\mathrm{cpl}}=0$ at $1\times10^{8}\ \mathrm{TeV}$ and $\varpi_{\mathrm{cpl}}(M_{\mathrm{Pl}})=-0.014$. A one-loop estimate gets the sign right and the scale wrong by orders of magnitude, which is why the corpus prints the order with the number.
 
 The vacuum is metastable, not unstable. The bounce action is $S_E=1880$ against a threshold of about $440$, so $e^{S_E}=10^{816}$ against $H_0^{-4}=10^{167}$: a margin of $10^{649}$.
 
@@ -417,10 +417,10 @@ The framework supplies one structural result — the sign of $b_1$ — one regul
 | $\Lambda_{\mathrm{pole}}$ | Scale of the quartic's own pole |
 | $y_t$ | Top Yukawa, $\sqrt2\,m_t/v=0.991$ |
 | $S_E$ | Euclidean bounce action |
-| $H_0$ | Hubble constant, $2.4\times10^{-52}\ \mathrm{J}$ |
+| $H_0$ | Hubble constant, $1.5\times10^{-33}\ \mathrm{eV}$ |
 | $m_{\mathrm{crit},t}$ | Top mass at the stability edge, $3.054\times10^{-25}$ kg |
 | $m_{\mathrm{crit},h}$ | Higgs mass at the stability edge, $2.309\times10^{-25}$ kg |
-| $M_{\mathrm{Pl}}$ | Planck scale, $1.95\times10^{9}\ \mathrm{J}$ |
+| $M_{\mathrm{Pl}}$ | Planck scale, $1.22\times10^{16}\ \mathrm{TeV}$ |
 
 ## Further Reading
 

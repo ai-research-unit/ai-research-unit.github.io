@@ -10,7 +10,7 @@ $$
 $$
 
 $$
-M_X\gtrsim4.0\times10^{-5}\ \mathrm{J}=2.5\times10^{2}\ \mathrm{TeV}\quad\text{from }K_L\to\mu e,\qquad \text{proton decay is dimension nine}
+M_X\gtrsim2.5\times10^{2}\ \mathrm{TeV}\quad\text{from }K_L\to\mu e,\qquad \text{proton decay is dimension nine}
 $$
 
 And before the restructuring the six are massless — exactly zero, not a convention or an approximation: above $M_{\mathrm{VR}}$ there is no condensate, so the sextet's mass is exactly zero, and an unbroken local symmetry keeps it zero to every order in perturbation theory. The mass below is created by the breaking and does not exist before it, so "the leptoquarks are heavy" is a statement about one phase, not about $\mathrm{SU}(4)$.
@@ -59,8 +59,8 @@ $K_L\to\mu e$ is mediated at tree level by a leptoquark, with no loop suppressio
 
 | quantity | value |
 | --- | --- |
-| bound on $M_X$, order-one generation matrix | $3.69\times10^{-5}$ J |
-| rounded value used throughout the corpus | $4.0\times10^{-5}$ J |
+| bound on $M_X$, order-one generation matrix | $230\ \mathrm{TeV}$ |
+| rounded value used throughout the corpus | $250\ \mathrm{TeV}$ |
 | in gigaelectronvolts | $2.5\times10^{5}$ GeV |
 | in teraelectronvolts | $2.5\times10^{2}$ TeV |
 
@@ -79,7 +79,7 @@ Six extra powers on the rate, and they are the whole of the model's survival; th
 The one field that would change it: an antitriplet coupling to two quarks, a diquark, gives dimension six from a single exchange; the fifteen does not contain one, since its triplet carries $B-L=\pm\tfrac43$ and a $qq$ pair carries $+\tfrac23$, so the coupling violates the local $B-L$ — a $(\mathbf{6},\mathbf{1},\mathbf{1})$ scalar would supply it and the frame has none, and adding one gives
 
 $$
-M_\Sigma\gtrsim1.60\times10^{5}\ \mathrm{J}=10^{15}\ \mathrm{GeV}=10^{12}\ \mathrm{TeV},
+M_\Sigma\gtrsim10^{15}\ \mathrm{GeV}=10^{12}\ \mathrm{TeV},
 $$
 
 four orders above the flavour bound and enough to make the sextet unseeable even in principle. So the fork is decided by the multiplet list and not by a symmetry: the model is testable only while no sextet scalar is added.
@@ -100,7 +100,7 @@ where the singlet is neutral identically — three spin states, all $Q=0$, no ch
 
 1. The sextet is the off-diagonal block $\mathbf3_{+4/3}\oplus\bar{\mathbf3}_{-4/3}$ with $B-L=\pm\tfrac43$ and $Q=\pm\tfrac23$, made of one lepton index and one spatial index.
 2. It is massless above $M_{\mathrm{VR}}$ and acquires $M_X^2=16g_4^2v_C^2$ below, so its bound is a bound on the restructuring scale.
-3. The tree-level mediation of $K_L\to\mu e$ gives $M_X\gtrsim3.69\times10^{-5}$ J, quoted as $4.0\times10^{-5}$ J $=2.5\times10^2$ TeV, with the coefficient uncertain by a factor of a few.
+3. The tree-level mediation of $K_L\to\mu e$ gives $M_X\gtrsim230\ \mathrm{TeV}$, quoted as $250\ \mathrm{TeV}$ $=2.5\times10^2$ TeV, with the coefficient uncertain by a factor of a few.
 4. Proton decay is dimension nine because each vertex carries $\Delta B=\pm\tfrac13$, and no diquark exists in the fifteen, which is why the sector survives.
 5. The six cannot be recomposed into the weak pair, since every charge is $\pm\tfrac23$ and any bound state weighs at least $250$ TeV.
 

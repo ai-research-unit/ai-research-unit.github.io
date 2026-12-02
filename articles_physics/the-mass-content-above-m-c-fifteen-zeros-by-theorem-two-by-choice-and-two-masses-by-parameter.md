@@ -153,7 +153,7 @@ No article of the corpus computes the two masses, and this section does not comp
 **The bound.** The flavour-changing decay $K_{L}\to\mu e$ requires the restructuring scale to satisfy
 
 $$
-M_{\mathrm{VR}}\gtrsim4.0\times10^{-5}\ \mathrm{J},
+M_{\mathrm{VR}}\gtrsim250\ \mathrm{TeV},
 $$
 
 one-sided: a lower bound and never an upper one. Nothing in the corpus forbids the scale from being larger, and nothing forbids the scalar from being lighter than the scale.
@@ -163,7 +163,7 @@ one-sided: a lower bound and never an upper one. Nothing in the corpus forbids t
 **The arithmetic.** With $m_{1}\simeq M_{\mathrm{VR}}/c^{2}$ and $M_{\mathrm{VR}}$ at its bound,
 
 $$
-m_{1}\simeq\frac{4.0\times10^{-5}\ \mathrm{J}}{c^{2}}=4.5\times10^{-22}\ \mathrm{kg}.
+m_{1}\simeq\frac{250\ \mathrm{TeV}}{c^{2}}=4.5\times10^{-22}\ \mathrm{kg}.
 $$
 
 The same number in the ratios the corpus uses, all dimensionless:
@@ -212,8 +212,8 @@ And it does not say the masses are natural. The hierarchy question of this phase
 8. The mass splitting. On $\Xi=c\mathbb 1$, $(\operatorname{tr}\Xi)^{2}/\operatorname{tr}\Xi^{2}=(4c)^{2}/(4c^{2})=4=\operatorname{tr}\mathbb 1$.
 9. The canonical trace field. $\operatorname{tr}(\partial\Xi)^{2}=\tfrac14(\partial\operatorname{tr}\Xi)^{2}$, so $\tau=\operatorname{tr}\Xi/\sqrt2$.
 10. The ratio form. $m_{2}^{2}=\mu_{\Xi}+4\mu_{s}=m_{1}^{2}(1+4\rho)$ with $\rho=\mu_{s}/\mu_{\Xi}$; $\rho>0$ gives $m_{2}>m_{1}$.
-11. The bound. $4.0\times10^{-5}\ \mathrm{J}$, one-sided.
-12. The mass at the bound. $4.0\times10^{-5}\ \mathrm{J}$ divided by $c^{2}$ gives $4.5\times10^{-22}\ \mathrm{kg}$.
+11. The bound. $250\ \mathrm{TeV}$, one-sided.
+12. The mass at the bound. $250\ \mathrm{TeV}$ divided by $c^{2}$ gives $4.5\times10^{-22}\ \mathrm{kg}$.
 13. The ratios. $4.5\times10^{-22}\ \mathrm{kg}$ over the proton mass $1.67\times10^{-27}\ \mathrm{kg}$ is $2.7\times10^{5}$; over the electron mass $9.11\times10^{-31}\ \mathrm{kg}$ is $4.9\times10^{8}$; over $3.08\times10^{-25}\ \mathrm{kg}$ is $1.4\times10^{3}$.
 14. The Compton wavelength. $\nu_{m_{1}}=m_{1}c/h=(4.5\times10^{-22}\times3.00\times10^{8})/6.63\times10^{-34}=2.0\times10^{20}\ \mathrm{m^{-1}}$, and $\lambda_{m_{1}}=1/\nu_{m_{1}}=5.0\times10^{-21}\ \mathrm{m}$.
 15. The verdicts. Vector forbidden, fermion declined, scalar permitted twice; one theorem, one choice, one parameter.
@@ -224,7 +224,7 @@ Three sectors, three kinds of answer. The fifteen connections are massless becau
 
 The scalar's two masses are one number repeated fifteen times and one number of its own. The fifteen traceless directions sit at $\mu_{\Xi}$ by the group's degeneracy; the trace sits at $\mu_{\Xi}+4\mu_{s}$, with the four equal to $\operatorname{tr}\mathbb 1$. Two numbers, one ratio $\rho=\mu_{s}/\mu_{\Xi}$, and $m_{2}>m_{1}$ by $\rho>0$.
 
-No number in this article is predicted. The two constants are free, the scale is bounded below and not fixed, and the one mass printed is arithmetic read at that bound: $4.5\times10^{-22}\ \mathrm{kg}$ if the scalar sits at $4.0\times10^{-5}\ \mathrm{J}$, with a Compton wavelength of $5.0\times10^{-21}\ \mathrm{m}$ and a ratio to the proton of $2.7\times10^{5}$.
+No number in this article is predicted. The two constants are free, the scale is bounded below and not fixed, and the one mass printed is arithmetic read at that bound: $4.5\times10^{-22}\ \mathrm{kg}$ if the scalar sits at $250\ \mathrm{TeV}$, with a Compton wavelength of $5.0\times10^{-21}\ \mathrm{m}$ and a ratio to the proton of $2.7\times10^{5}$.
 
 ## Summary of Notation
 

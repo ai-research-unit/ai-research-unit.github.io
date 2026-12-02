@@ -17,7 +17,7 @@ Standing: everything below is standard theory in the corpus's coordinates — st
 
 ### 1. The counting problem
 
-Adding the current masses of the two up quarks and the down quark, $\overline{\mathrm{MS}}$ at $3.2\times10^{-10}$ J, gives $2m_u+m_d=2(2.16)+4.67=1.60\times10^{-29}$ kg, which is $8.99/938.27=0.96\%$ of the proton's $1.673\times10^{-27}$ kg. Adding the strange quark does not help: $m_u+m_d+m_s=1.78\times10^{-28}$ kg is still $10.7\%$, and the proton carries no net valence strangeness.
+Adding the current masses of the two up quarks and the down quark, $\overline{\mathrm{MS}}$ at $2\ \mathrm{GeV}$, gives $2m_u+m_d=2(2.16)+4.67=1.60\times10^{-29}$ kg, which is $8.99/938.27=0.96\%$ of the proton's $1.673\times10^{-27}$ kg. Adding the strange quark does not help: $m_u+m_d+m_s=1.78\times10^{-28}$ kg is still $10.7\%$, and the proton carries no net valence strangeness.
 
 The constituent quark model escapes by renaming: it assigns each quark about $M_N/3=5.58\times10^{-28}$ kg and then obtains $M_N=3\times5.58\times10^{-28}$ kg — exact arithmetic and empty, because the constituent mass was defined by dividing the nucleon mass by three; the independent handle is the magnetic moment, which gives $336/2.16=156$, so $99.4\%$ of a constituent quark's mass is not the quark's mass but its share of the strong field.
 
@@ -41,7 +41,7 @@ Dimensional transmutation turns the dimensionless coupling into a scale, $\Lambd
 
 The test: imitating the exponential by $\alpha_s^{10}$ needs a coefficient of $1.7\times10^{4}$ at $\alpha_s=0.30$, $3.0\times10^{5}$ at $0.20$, $1.7\times10^{6}$ at $0.15$ and $9.3\times10^{6}$ at $0.10$ — growing without bound as the coupling falls, by a factor of thirty when $\alpha_s$ halves from $0.20$ to $0.10$. That divergence is the definition of an essential singularity, and its consequence is exact: the Taylor series of $e^{-c/\alpha_s}$ about $\alpha_s=0$ is identically zero, so the perturbative expansion of the mass is zero at every order.
 
-The same shows in the scale's instability: at three scales with higher-order couplings $0.45$, $0.30$ and $0.22$ the values $2\pi/(b_0\alpha_s)=1.551$, $2.327$, $3.173$ give $\Lambda=3.78$, $3.48$ and $2.98\times10^{-28}$ kg — disagreeing because a $26\%$ excess in the coupling at $1.6\times10^{-10}$ J becomes a $49\%$ excess in $\Lambda$, the exponent carrying $1/\alpha_s$.
+The same shows in the scale's instability: at three scales with higher-order couplings $0.45$, $0.30$ and $0.22$ the values $2\pi/(b_0\alpha_s)=1.551$, $2.327$, $3.173$ give $\Lambda=3.78$, $3.48$ and $2.98\times10^{-28}$ kg — disagreeing because a $26\%$ excess in the coupling at $1\ \mathrm{GeV}$ becomes a $49\%$ excess in $\Lambda$, the exponent carrying $1/\alpha_s$.
 
 What this forbids is stated plainly: no calculation at any finite order can produce a proton mass, not because the calculation is hard but because the answer is not in the space of functions finite-order perturbation theory spans. What it does not forbid is a numerical evaluation of the path integral, since the path integral is not an expansion in $\alpha_s$ — that is the lattice, and it is the only route to the number that does not begin by assuming the answer is perturbative.
 

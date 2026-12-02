@@ -28,7 +28,7 @@ V(\omicron_{\mathrm{hgs}})=-\mu^{2}\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\m
 \qquad \mu^{2}>0,\quad \varpi_{\mathrm{cpl}}>0,
 $$
 
-and its minimum sits at $\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}}=\mu^{2}/2\varpi_{\mathrm{cpl}}\equiv v^{2}/2$, so that $v^{2}=\mu^{2}/\varpi_{\mathrm{cpl}}$ and $v\simeq3.9449\times10^{-8}\ \mathrm{J}$.
+and its minimum sits at $\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}}=\mu^{2}/2\varpi_{\mathrm{cpl}}\equiv v^{2}/2$, so that $v^{2}=\mu^{2}/\varpi_{\mathrm{cpl}}$ and $v\simeq246.22\ \mathrm{GeV}$.
 
 **The radial variable, named once.** Write $r=\sqrt{2\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}}}$, a real non-negative field with $\dim r=1$. Every statement in this article that is not about the phase is a statement about $V$ as a function of $r$, and the notation is used to make that visible.
 
@@ -130,11 +130,11 @@ g_{hhhh}=6\varpi_{\mathrm{cpl}}=\frac{3m_h^{2}}{v^{2}},
 \frac{g_{hhhh}}{g_{hhh}}=\frac1v .
 $$
 
-With $m_h\simeq2.0067\times10^{-8}\ \mathrm{J}$ and $v\simeq3.9449\times10^{-8}\ \mathrm{J}$, $\varpi_{\mathrm{cpl}}=m_h^{2}/2v^{2}\simeq0.129$, $g_{hhh}\simeq3.06\times10^{-8}\ \mathrm{J}$ and $g_{hhhh}\simeq0.78$. The ratio is a number with the dimensions of an inverse energy and no free parameter: a reader who measures the triple coupling and the mass has tested the potential, not fitted it.
+With $m_h\simeq125.25\ \mathrm{GeV}$ and $v\simeq246.22\ \mathrm{GeV}$, $\varpi_{\mathrm{cpl}}=m_h^{2}/2v^{2}\simeq0.129$, $g_{hhh}\simeq191\ \mathrm{GeV}$ and $g_{hhhh}\simeq0.78$. The ratio is a number with the dimensions of an inverse energy and no free parameter: a reader who measures the triple coupling and the mass has tested the potential, not fitted it.
 
 What the claim forbids. It forbids three things. A quartic coupling tuned independently of the mass, because the same $\varpi_{\mathrm{cpl}}$ is both. A cubic coupling treated as a separate parameter, because the expansion of a quartic potential has no other cubic term. And a "Higgs mass" read as $\sqrt{2}\mu$ with $\mu$ chosen freely and $\varpi_{\mathrm{cpl}}$ adjusted afterwards: the theory has $(\mu^{2},\varpi_{\mathrm{cpl}})$ and the observables are $(m_h,g_{hhh},g_{hhhh})$, three functions of two numbers, so one relation among the three is exact at this order.
 
-The consequence the article does not resolve. The same display gives a vacuum energy. At the minimum $V(v)=-\varpi_{\mathrm{cpl}} v^{4}/4=-m_h^{2}v^{2}/8\simeq-2.5\times10^{45}\ \mathrm{J\,m^{-3}}$, and nothing in the action makes it zero. That number is more than fifty orders of magnitude above the observed vacuum energy density when both are written as an energy density, and the corpus has no mechanism that removes it. It is recorded here because it is a consequence of the potential and not an assumption about it; the cosmology articles state the problem and do not solve it either.
+The consequence the article does not resolve. The same display gives a vacuum energy. At the minimum $V(v)=-\varpi_{\mathrm{cpl}} v^{4}/4=-m_h^{2}v^{2}/8\simeq-1.20\times10^{8}\ \mathrm{GeV^{4}}$, and nothing in the action makes it zero. That number is more than fifty orders of magnitude above the observed vacuum energy density when both are written as an energy density, and the corpus has no mechanism that removes it. It is recorded here because it is a consequence of the potential and not an assumption about it; the cosmology articles state the problem and do not solve it either.
 
 ## The Noether Currents and the Sign of the Charge
 
@@ -186,7 +186,7 @@ $$
 |---|---|
 | $\omicron_{\mathrm{hgs}}$ | Complex doublet, four real components $\xi_{\mathrm{pot},A}$ |
 | $\mu^{2},\ \varpi_{\mathrm{cpl}}$ | Mass-squared parameter and quartic coupling, both positive |
-| $v=\sqrt{\mu^{2}/\varpi_{\mathrm{cpl}}}$ | Magnitude of the vacuum expectation value, $\simeq3.9449\times10^{-8}\ \mathrm{J}$ |
+| $v=\sqrt{\mu^{2}/\varpi_{\mathrm{cpl}}}$ | Magnitude of the vacuum expectation value, $\simeq246.22\ \mathrm{GeV}$ |
 | $r=\sqrt{2\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}}}$ | Radial field, the potential's only argument |
 | $h=r-v$ | Physical scalar fluctuation in the unitary chart |
 | $m_h^{2}=2\varpi_{\mathrm{cpl}} v^{2}$ | Curvature of the potential at the minimum |

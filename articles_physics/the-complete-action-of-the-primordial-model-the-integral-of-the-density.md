@@ -169,7 +169,7 @@ which is a joule-second: an energy times a time, a momentum times a length. The 
 The same identity in SI units. With the joule, the metre and the second,
 
 $$
-[\mathcal L]=\mathrm{J\,m^{-3}},\qquad
+[\mathcal L]=\mathrm{GeV^{4}},\qquad
 [d^{4}r_{\Phi}]=\mathrm{m^{4}},\qquad
 [1/c]=\mathrm{s\,m^{-1}},\qquad
 [S]=\mathrm{J\,s},

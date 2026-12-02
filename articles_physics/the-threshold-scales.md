@@ -101,13 +101,13 @@ A tree-level flavour-changing decay is the whole bound.
 
 **3.1 The process.** $K_L\to\mu e$, mediated at tree level by a leptoquark: $s\bar d\to X\to\mu\bar e$. It is flavour-changing, neutral-current, and loop-free, so it is suppressed only by $1/M_X^{2}$ and not by a loop factor as well.
 
-**3.2 The number.** The measured null result converts to $M_X\gtrsim4.0\times10^{-5}$ J when the generation matrix is taken of order one, with a coefficient uncertain by a factor of a few. The corpus states the number and its band; this article does not restate the arithmetic.
+**3.2 The number.** The measured null result converts to $M_X\gtrsim250\ \mathrm{TeV}$ when the generation matrix is taken of order one, with a coefficient uncertain by a factor of a few. The corpus states the number and its band; this article does not restate the arithmetic.
 
 3.3 Why a tree-level process and not a precision observable. A precision observable is sensitive to $M_{\mathrm{VR}}$ through loop corrections suppressed by $1/M_{\mathrm{VR}}^{2}$ and by a loop factor. The flavour-changing decay has the same $1/M_{\mathrm{VR}}^{2}$ and no loop factor, so it wins by the size of the loop. That is why one rare decay sets the scale and the electroweak precision data do not.
 
 3.4 What the bound is not. It is not a measurement of $M_{\mathrm{VR}}$, and it is not a prediction. It is a floor, it can be evaded by generation-dependent couplings, and the corpus says the evasion would be a modification of the frame rather than of the chain.
 
-3.5 The stronger bound that may or may not apply. If the scalar sector contains a triplet coupling to two quarks, a diquark, then proton decay bounds that scalar at $M_\Sigma\gtrsim1.60\times10^{5}$ J — about ten orders above the leptoquark bound. The minimal content has no such scalar, so in the minimal content the weaker bound stands alone.
+3.5 The stronger bound that may or may not apply. If the scalar sector contains a triplet coupling to two quarks, a diquark, then proton decay bounds that scalar at $M_\Sigma\gtrsim9.99\times10^{11}\ \mathrm{TeV}$ — about ten orders above the leptoquark bound. The minimal content has no such scalar, so in the minimal content the weaker bound stands alone.
 
 ## Why There Is One Restructuring and Not Two
 
@@ -131,7 +131,7 @@ Four routes, in order of strength.
 
 **6.4 A second scalar.** A second field with a vacuum of its own splits the restructuring into two thresholds and gives a scale where there was one. It fixes nothing by itself, but it makes the two separately boundable — and it changes the running, which is the point of §*The Tension*.
 
-6.5 What none of them does. None of them removes the hierarchy problem. A scale fixed at $10^{-5}$ J by a rare decay and an electroweak scale at $10^{-17}$ J is a ratio of $10^{12}$ that nothing in the chain explains. That is [The Hierarchy Problem and Naturalness](the-hierarchy-problem-and-naturalness.html), and it is the price of the chain rather than a defect of this article.
+6.5 What none of them does. None of them removes the hierarchy problem. A scale fixed at $62\ \mathrm{TeV}$ by a rare decay and an electroweak scale at $62\ \mathrm{eV}$ is a ratio of $10^{12}$ that nothing in the chain explains. That is [The Hierarchy Problem and Naturalness](the-hierarchy-problem-and-naturalness.html), and it is the price of the chain rather than a defect of this article.
 
 ## The Tension
 
@@ -171,7 +171,7 @@ The one prediction and the one failure are the same equation.
 
 **$M_W$.** Measured, through the Fermi constant.
 
-**$M_{\mathrm{VR}}$.** Bounded below by $K_L\to\mu e$ at tree level, $M_X\gtrsim4.0\times10^{-5}$ J for order-one couplings, with a band of a factor of a few.
+**$M_{\mathrm{VR}}$.** Bounded below by $K_L\to\mu e$ at tree level, $M_X\gtrsim250\ \mathrm{TeV}$ for order-one couplings, with a band of a factor of a few.
 
 **No second heavy vector.** The minimal content has the sextet and nothing else, so there is no second mass to bound.
 

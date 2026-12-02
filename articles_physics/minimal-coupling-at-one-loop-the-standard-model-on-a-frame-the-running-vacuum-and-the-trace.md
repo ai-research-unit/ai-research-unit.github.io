@@ -156,7 +156,7 @@ The last row is the phase distinction read at one loop, and it sharpens the pare
 
 ## The Vacuum Energy, and the Number Behind the Table
 
-**What the parent estimated.** The parent article tabulates the zero-point excess against the measured $\rho_{\Lambda}c^{2}=5.3\times10^{-10}\ \mathrm{J\,m^{-3}}$ at three cutoffs: $5.5\times10^{120}$ at the Planck scale, $9.1\times10^{53}$ at the electroweak scale, $4.0\times10^{41}$ at the QCD scale. Those are quartic-divergence estimates, and the article says so: the dependence on the cutoff is the point.
+**What the parent estimated.** The parent article tabulates the zero-point excess against the measured $\rho_{\Lambda}c^{2}=2.54\times10^{-47}\ \mathrm{GeV^{4}}$ at three cutoffs: $5.5\times10^{120}$ at the Planck scale, $9.1\times10^{53}$ at the electroweak scale, $4.0\times10^{41}$ at the QCD scale. Those are quartic-divergence estimates, and the article says so: the dependence on the cutoff is the point.
 
 **What the determinant gives instead.** With the quartic divergence absorbed by $\Lambda$ and the quadratic one by $1/G$ — the same two absorptions the primordial article records — the finite remainder is
 

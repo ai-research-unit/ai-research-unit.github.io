@@ -54,7 +54,7 @@ Four measurements, one conclusion. Each of the four sees $N_c$ in a different wa
 | Measurement | Dependence on $N_c$ | What is seen |
 |---|---|---|
 | $R=\sigma(e^+e^-\to\text{hadrons})/\sigma(e^+e^-\to\mu^+\mu_{-})$ | $N_c\sum_fQ_f^2$ | $11/3$ above the bottom threshold, against $3.9$ measured |
-| $\Gamma(\pi_\to\gamma\gamma)$ | $N_c^2$ | $1.2\times10^{-18}\ \mathrm{J}$, against $1.2\times10^{-18}\ \mathrm{J}$ predicted for $N_c=3$ |
+| $\Gamma(\pi_\to\gamma\gamma)$ | $N_c^2$ | $7.5\ \mathrm{eV}$, against $7.5\ \mathrm{eV}$ predicted for $N_c=3$ |
 | $\Gamma(Z\to\text{hadrons})/\Gamma(Z\to\ell^+\ell^-)$ | $N_c$ | $20.77$, the factor three times the coupling ratio |
 | Existence of $\mathcal{B}^{++}$ and $\Omega_{-}$ | rank of the antisymmetric invariant | three quarks in a totally antisymmetric triplet state |
 
@@ -64,7 +64,7 @@ $$
 R=N_c\sum_fQ_f^2 ,
 $$
 
-so that $R=2$ below the charm threshold, $10/3$ below the bottom, $11/3$ below the top and $5$ above it. The measured values follow this staircase, with a residual excess of order $\alpha_s/\pi$: at $5.4\times10^{-9}\ \mathrm{J}$ the parton-model $11/3=3.67$ becomes $3.8$ once the first-order correction is included, against $3.9$ measured.
+so that $R=2$ below the charm threshold, $10/3$ below the bottom, $11/3$ below the top and $5$ above it. The measured values follow this staircase, with a residual excess of order $\alpha_s/\pi$: at $34\ \mathrm{GeV}$ the parton-model $11/3=3.67$ becomes $3.8$ once the first-order correction is included, against $3.9$ measured.
 
 Counting versus structure. The first three measurements count triplet states, and each would move if the count were four: $R$ would be $4\sum_fQ_f^2$ and the $Z$ hadronic width larger by a third, and both are excluded. The fourth measurement does something different. A baryon is a singlet, and the only invariant tensor available to build one from $N_c$ triplets is the totally antisymmetric $\epsilon$ of rank $N_c$. The $\mathcal{B}^{++}$ is $uuu$ with $J=3/2$ and zero orbital angular momentum, so its spin–flavour wavefunction is totally symmetric, and Fermi statistics forces its spin–flavour wavefunction to be totally antisymmetric. A totally antisymmetric three-index invariant exists only for $N_c=3$. The particle's existence is therefore the statement that the antisymmetriser has exactly three slots.
 

@@ -50,7 +50,7 @@ The group and the couplings. $SU(2)_L$ with coupling $g$ and generators $\tau_{a
 
 The curvatures. $W_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\sum_{b,c}\varepsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath}$, with $\partial_{\imath}=\partial/\partial R_{\imath}$.
 
-The vacuum. $\langle\omicron_{\mathrm{hgs}}\rangle=(0,\;v/\sqrt2)^{T}$ with $v=3.9449\times10^{-8}\ \mathrm{J}$; the potential is $V=\digamma_{\mathrm{qtc}}(\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}}-v^2/2)^2$, so that $\partial V/\partial\omicron_{\mathrm{hgs}}^{\dagger}=0$ at the minimum and the mass of the radial mode is $\sqrt{2\digamma_{\mathrm{qtc}}}\,v$.
+The vacuum. $\langle\omicron_{\mathrm{hgs}}\rangle=(0,\;v/\sqrt2)^{T}$ with $v=246.22\ \mathrm{GeV}$; the potential is $V=\digamma_{\mathrm{qtc}}(\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}}-v^2/2)^2$, so that $\partial V/\partial\omicron_{\mathrm{hgs}}^{\dagger}=0$ at the minimum and the mass of the radial mode is $\sqrt{2\digamma_{\mathrm{qtc}}}\,v$.
 
 The sign convention. The curvature terms enter with $-\tfrac14$, the scalar kinetic term with a plus sign, and the potential with a minus sign, so that the Hamiltonian is positive and the potential's minimum is the vacuum. Every sign below follows from that choice.
 
@@ -236,7 +236,7 @@ The boundary. Both lines are carried by the algebra, since the compact factor is
 | $W_{a,\imath\jmath}$, $B_{\imath\jmath}$ | their curvatures |
 | $g$, $g_{\mathrm Y}$ | the two couplings |
 | $\omicron_{\mathrm{hgs}}$ | scalar doublet, $Y_{\mathrm{hch}}=\tfrac12$ |
-| $v$ | vacuum value, $3.9449\times10^{-8}\ \mathrm{J}$ |
+| $v$ | vacuum value, $246.22\ \mathrm{GeV}$ |
 | $\theta_W$ | $\arctan(g_{\mathrm Y}/g)$ |
 | $W_{\pm,\imath}$, $Z_{\imath}$, $A_{\imath}$ | mass eigenstates |
 | $\rho$ | $M_W^2/(M_Z^2\cos^2\theta_W)$ |

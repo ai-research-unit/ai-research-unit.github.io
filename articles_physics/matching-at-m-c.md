@@ -109,7 +109,7 @@ The rank, in the same reading. It falls by one at $M_{\mathrm{VR}}$: the broken 
 
 The second arrow is $v$, and it is the Standard Model's. The weak bosons acquire mass from $H$, and the nine of the kernel remain: eight gluons and the $B-L$ vector.
 
-And the values, in the two-unit convention the corpus uses. The sextet's bound is $4.0\times10^{-5}$ J, which is $2.5\times10^{2}$ TeV; the weak scale is $80.4$ GeV; the ratio is $3.1\times10^{3}$, three and a half decades, and that is the whole of the hierarchy the first step is allowed to create.
+And the values, in the two-unit convention the corpus uses. The sextet's bound is $250\ \mathrm{TeV}$, which is $2.5\times10^{2}$ TeV; the weak scale is $80.4$ GeV; the ratio is $3.1\times10^{3}$, three and a half decades, and that is the whole of the hierarchy the first step is allowed to create.
 
 ## The Coupling at the Matching
 
@@ -121,7 +121,7 @@ $$
 
 which fixes one relation among the two and leaves the other as a prediction of the matching.
 
-The corpus's condition, and its failure, stated once. The natural boundary condition is equal couplings at the restructuring, $g_3=g_{B-L}=g_4$. That condition fixes one number, the normalisation $\sin^{2}\theta_W=\tfrac38$ at $M_{\mathrm{VR}}$, and the corpus computes that the measured couplings are met four decades apart: $1.63\times10^{3}$ J and $1.57\times10^{7}$ J, that is $1.0\times10^{13}$ GeV and $9.8\times10^{16}$ GeV. **No single threshold satisfies it.**
+The corpus's condition, and its failure, stated once. The natural boundary condition is equal couplings at the restructuring, $g_3=g_{B-L}=g_4$. That condition fixes one number, the normalisation $\sin^{2}\theta_W=\tfrac38$ at $M_{\mathrm{VR}}$, and the corpus computes that the measured couplings are met four decades apart: $1.02\times10^{10}\ \mathrm{TeV}$ and $9.8\times10^{13}\ \mathrm{TeV}$, that is $1.0\times10^{13}$ GeV and $9.8\times10^{16}$ GeV. **No single threshold satisfies it.**
 
 What the migration does about it: nothing, and that is the correct amount. The failure is a statement about unification — about whether one coupling at one scale can reproduce three measured ones — and the migration is a statement about origins. A construction that births a group does not have to unify its couplings, and pretending otherwise would be the kind of overreach that makes a reframing look like a solution.
 

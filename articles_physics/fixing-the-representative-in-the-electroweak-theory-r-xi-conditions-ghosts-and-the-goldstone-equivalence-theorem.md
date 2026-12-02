@@ -162,7 +162,7 @@ $$
 M_{\mathrm{gh}}^2=\frac{\zeta v^2}{4}\begin{pmatrix}g^2 & -g\,g_{\mathrm Y}\\ -g_{\mathrm Y}\,g & g_{\mathrm Y}^2\end{pmatrix},
 $$
 
-whose determinant vanishes identically and whose trace is $\zeta M_Z^2$. Its eigenvalues are therefore $0$ and $\zeta M_Z^2$; verified at $\zeta=0.5$, $1$ and $3$, where the computed determinant stayed below $4.17\times10^{29}\ \mathrm{J\,m^{-3}}$ against a trace squared of order $2.09\times10^{45}$ J m$^{-3}$, that is zero to floating-point precision. The zero eigenvalue is the photon's ghost, and its existence is the statement that the residual symmetry is unbroken. A connection theory with a compact unbroken factor has a massless ghost per generator of that factor, and the count is a check on the breaking pattern rather than on the representative.
+whose determinant vanishes identically and whose trace is $\zeta M_Z^2$. Its eigenvalues are therefore $0$ and $\zeta M_Z^2$; verified at $\zeta=0.5$, $1$ and $3$, where the computed determinant stayed below $2.00\times10^{-8}\ \mathrm{GeV^{4}}$ against a trace squared of order $1.3\times10^{52}\ \mathrm{TeV}$ m$^{-3}$, that is zero to floating-point precision. The zero eigenvalue is the photon's ghost, and its existence is the statement that the residual symmetry is unbroken. A connection theory with a compact unbroken factor has a massless ghost per generator of that factor, and the count is a check on the breaking pattern rather than on the representative.
 
 Three weights are attached to each ghost, and they are separate facts:
 
@@ -230,7 +230,7 @@ The third limit is not a representative in which one can compute loops: the vect
 
 ## What the Parameter Cannot Change
 
-The pole at $\Pi=M^2$ sits in the first term only, whose residue is $P_{\imath\jmath}$, and $P$ carries no $\zeta$. Verified: multiplying $D$ by $(\Pi-M^2)$ and subtracting $P$ leaves a deviation that vanishes linearly with the off-shellness, $1.4\times10^{-9}$ for $2M\epsilon=7.19\times10^{-29}$ J$^{2}$. The physical pole's residue is $\zeta$-independent, and the $\zeta$-pole is somewhere else.
+The pole at $\Pi=M^2$ sits in the first term only, whose residue is $P_{\imath\jmath}$, and $P$ carries no $\zeta$. Verified: multiplying $D$ by $(\Pi-M^2)$ and subtracting $P$ leaves a deviation that vanishes linearly with the off-shellness, $1.4\times10^{-9}$ for $2M\epsilon=4.49\times10^{-10}\ \mathrm{eV}$$^{2}$. The physical pole's residue is $\zeta$-independent, and the $\zeta$-pole is somewhere else.
 
 For a conserved external current, $\sum_{\jmath} p_{\jmath} j_{\jmath}=0$, the longitudinal projector annihilates it, $L_{\imath\jmath}j_{\jmath}=0$, so
 
@@ -314,7 +314,7 @@ $$
 \sqrt{s}=\sqrt{8\pi}\,v=1.97\times10^{-7}\ \text{J} .
 $$
 
-With the scalar present, the $s/v^2$ growth cancels against the scalar exchange and the residual is of order $M_H^2/v^2$. The $1.97\times10^{-7}\ \mathrm{J}$ is therefore the energy at which the sector must either show its scalar or show something else.
+With the scalar present, the $s/v^2$ growth cancels against the scalar exchange and the residual is of order $M_H^2/v^2$. The $1.23\ \mathrm{TeV}$ is therefore the energy at which the sector must either show its scalar or show something else.
 
 The theorem is the dynamical counterpart of the counting. The count is $12=12$: the three eaten components become the three longitudinal polarisations. The theorem says which is which: at high energy the eaten Goldstone and the longitudinal polarisation are the same object, and the equality of their couplings is what makes the count a statement about dynamics and not only about arithmetic.
 
@@ -332,7 +332,7 @@ At the three standard makes the local Goldstone and ghost masses are these.
 
 Physical pole at $\Pi=M^2$; $\zeta$-pole at $\Pi=\zeta M^2$, shared by the Goldstone and the ghost. At $\zeta=2$ the $\zeta$-pole of the $W$ sector sits at $\Pi=2M_W^2$, that is at $\sqrt2\,M_W=2.026\times10^{-25}\ \mathrm{kg}$, above the physical pole by a factor $\sqrt2$ in mass.
 
-The unitarity scale is $\sqrt{8\pi}\,v c^{2}=1.97\times10^{-7}\ \mathrm{J}$, and $\sqrt{16\pi}\,v c^{2}=2.80\times10^{-7}\ \mathrm{J}$ for the bound $\lvert a_0\rvert\le1$. The two differ by $\sqrt2$, which is the difference between the two conventions for the partial-wave bound, and both are quoted in the literature.
+The unitarity scale is $\sqrt{8\pi}\,v c^{2}=1.23\ \mathrm{TeV}$, and $\sqrt{16\pi}\,v c^{2}=1.75\ \mathrm{TeV}$ for the bound $\lvert a_0\rvert\le1$. The two differ by $\sqrt2$, which is the difference between the two conventions for the partial-wave bound, and both are quoted in the literature.
 
 One number is zero and must be: the determinant of the neutral ghost mass matrix. It vanishes for every $\zeta$, and it does so because the photon is massless. A non-zero determinant would mean that $\mathrm{U}(1)_{\mathrm{em}}$ was broken by the fixing the representative, which cannot happen: a fixing condition cannot break a symmetry that the fixing condition respects.
 
@@ -370,7 +370,7 @@ One propagator formula covers the family, $D_{\imath\jmath}=\frac{P_{\imath\jmat
 
 The parameter changes nothing observable: the residue at the physical pole is $P_{\imath\jmath}$ and carries no $\zeta$, and a conserved current is blind to the parameter, drifting by $4.5\times10^{-16}$ across five fixing conditions while a non-conserved current drifts by $0.78$. Every $R_\xi$ propagator falls as $1/\Pi$, so the superficial degree of divergence is bounded by four independently of the number of loops; the unitary fixing condition loses that property, which is why renormalisability is proved in the family and not at its endpoint.
 
-The equivalence theorem follows from $\epsilon_{L,\imath}=p_{\imath}/M+O(M^2/E^2)$, since $p_{\imath}/M$ contracts to the divergence of the current and the Goldstone couples to that divergence by the Ward identity. Without the scalar the $W_LW_L$ amplitude grows as $s/v^2$ and the $J=0$ partial wave saturates unitarity at $\sqrt{8\pi}\,v=1.97\times10^{-7}\ \mathrm{J}$.
+The equivalence theorem follows from $\epsilon_{L,\imath}=p_{\imath}/M+O(M^2/E^2)$, since $p_{\imath}/M$ contracts to the divergence of the current and the Goldstone couples to that divergence by the Ward identity. Without the scalar the $W_LW_L$ amplitude grows as $s/v^2$ and the $J=0$ partial wave saturates unitarity at $\sqrt{8\pi}\,v=1.23\ \mathrm{TeV}$.
 
 The framework realises the fixing the representative procedure itself, not the selection of a section, and it transcribes the electroweak instantiation, which needs the group, the representation and the scalar that the framework does not have. The parameter $\zeta$ is a coordinate and is not derivable in principle.
 

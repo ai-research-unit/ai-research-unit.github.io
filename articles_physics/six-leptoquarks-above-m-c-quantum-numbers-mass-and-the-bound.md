@@ -21,7 +21,7 @@ $$
 
 $$
 \boxed{\;
-M_X\gtrsim4.0\times10^{-5}\ \mathrm{J}=2.5\times10^{2}\ \mathrm{TeV}
+M_X\gtrsim2.5\times10^{2}\ \mathrm{TeV}
 \quad\text{from }K_L\to\mu e,\qquad
 \text{proton decay is dimension nine} ;
 \;}
@@ -110,7 +110,7 @@ The number, in the corpus's units and in the reader's.
 
 | quantity | value |
 | --- | --- |
-| bound on $M_X$, order-one generation matrix | $3.69\times10^{-5}$ J |
+| bound on $M_X$, order-one generation matrix | $230\ \mathrm{TeV}$ |
 | in TeV | $2.5\times10^{2}$ TeV |
 
 So the scale is not free and not low. Whatever else the model does, the sextet cannot be lighter than roughly $2.7\times10^{2}$ TeV, because a lighter one would have been seen in a kaon decay.
@@ -174,7 +174,7 @@ Six extra powers on the rate, and they are the whole of the model's survival. Th
 The one field that would change it. An antitriplet coupling to two quarks — a diquark — gives dimension six from a single exchange. **The fifteen does not contain one**: its triplet carries $B-L=\pm\tfrac43$ and a $qq$ pair carries $+\tfrac23$, so the coupling violates the local $B-L$. A $(\mathbf{6},\mathbf1,\mathbf1)$ scalar would supply it, and the frame has none. Add one and the bound becomes
 
 $$
-M_\Sigma\gtrsim1.60\times10^{5}\ \mathrm{J}=10^{15}\ \mathrm{GeV}=10^{12}\ \mathrm{TeV},
+M_\Sigma\gtrsim10^{15}\ \mathrm{GeV}=10^{12}\ \mathrm{TeV},
 $$
 
 four orders above the flavour bound and enough to make the sextet unseeable even in principle.
@@ -218,7 +218,7 @@ So the sextet's role in the story is exactly two things: it is what the restruct
 | the charge | $\tfrac12(\pm\tfrac43)$ | $\pm\tfrac23$ |
 | the mass | $(\Delta d)^{2}=(1-(-3))^{2}$, times the $\tfrac12M^{2}A^{2}$ factor | $M_X^{2}=16g_4^{2}v_C^{2}$ |
 | the mass above $M_{\mathrm{VR}}$ | no vacuum, unbroken symmetry | $0$, exact to every order |
-| the flavour bound | $3.69\times10^{-5}$ J, times $g_4/\sqrt2$ | $2.7\times10^{2}$ TeV on $M_X$ |
+| the flavour bound | $230\ \mathrm{TeV}$, times $g_4/\sqrt2$ | $2.7\times10^{2}$ TeV on $M_X$ |
 | the proton's dimension | three vertices, $\Delta B=\tfrac13$ each | $9$, rate $\propto M^{-10}$ |
 | the diquark's absence | $\pm\tfrac43$ against a $qq$ pair's $+\tfrac23$ | no coupling in the fifteen |
 | the diquark bound | $\tau\propto M_\Sigma^{4}$ | $10^{12}$ TeV, four orders above the flavour bound |

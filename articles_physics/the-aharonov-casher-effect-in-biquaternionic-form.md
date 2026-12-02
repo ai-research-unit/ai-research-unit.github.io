@@ -218,10 +218,10 @@ for the counterclockwise traversal, using $2\pi R E = \digamma_{\mathrm{chg}}/\e
 
 ### Orders of Magnitude
 
-With $\frac{h}{2\pi}\,c^{2}= 1.0546\times10^{-34}\times(2.998\times10^8)^2\,\mathrm{J\,m} \approx  9.48\times10^{-18}\,\mathrm{J\,m}$:
+With $\frac{h}{2\pi}\,c^{2}= 1.0546\times10^{-34}\times(2.998\times10^8)^1.2\times10^{7}\ \mathrm{TeV\,m} \approx  59.2\ \mathrm{eV\,m}$:
 
-- **Neutron.** $\mu_n \approx 1.913\,\mu_N \approx 9.66\times10^{-27}\,\mathrm{J/T}$. For a path of length $L = 0.1\,\mathrm{m}$ with $\vec E\perp d\vec r$ and $E = 10^{7}\,\mathrm{V/m}$, the phase is $\theta_{\mathrm{pha},AC} =\frac{2\pi  \mu_n E L}{h\,c^{2}} \approx  1.02\times10^{-3}\,\mathrm{rad}$, a milliradian-scale phase readily measured by interferometry.
-- **Electron.** $\mu_e \approx 9.28\times10^{-24}\,\mathrm{J/T}$, giving $\theta_{\mathrm{pha},AC} \approx 0.98\,\mathrm{rad}$ for the same field and path — the effect is roughly a thousand times larger for the electron because of the mass ratio in the Bohr magneton.
+- **Neutron.** $\mu_n \approx 1.913\,\mu_N \approx 6.03\times10^{-8}\ \mathrm{eV/T}$. For a path of length $L = 0.1\,\mathrm{m}$ with $\vec E\perp d\vec r$ and $E = 10^{7}\,\mathrm{V/m}$, the phase is $\theta_{\mathrm{pha},AC} =\frac{2\pi  \mu_n E L}{h\,c^{2}} \approx  1.02\times10^{-3}\,\mathrm{rad}$, a milliradian-scale phase readily measured by interferometry.
+- **Electron.** $\mu_e \approx 5.79\times10^{-5}\ \mathrm{eV/T}$, giving $\theta_{\mathrm{pha},AC} \approx 0.98\,\mathrm{rad}$ for the same field and path — the effect is roughly a thousand times larger for the electron because of the mass ratio in the Bohr magneton.
 - **Line charge.** For $\digamma_{\mathrm{chg}} = 10^{-8}\,\mathrm{C/m}$ and the neutron moment, $\theta_{\mathrm{pha},AC} =\frac{2\pi  \digamma_{\mathrm{chg}}\mu_n}{h\,c^{2}\,\epsilon_{0}} \approx  1.15\times10^{-6}\,\mathrm{rad}$; the smallness reflects the small enclosed charge.
 
 These are order-of-magnitude estimates; the point is that the phase is linear in the field, the moment and the path length, so it can be tuned into the detectable range.

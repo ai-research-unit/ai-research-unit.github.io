@@ -93,7 +93,7 @@ A bound state weighs at least the scale that binds it, $m_{\text{composite}}\gtr
 In this model the confinement scale is fixed by experiment: the sextet's own bound is
 
 $$
-M_X\ \gtrsim4.0\times10^{-5}\ \mathrm{J}=2.5\times10^{5}\ \mathrm{GeV}=250\ \mathrm{TeV},
+M_X\ \gtrsim2.5\times10^{5}\ \mathrm{GeV}=250\ \mathrm{TeV},
 $$
 
 from $K_L\to\mu e$ and not from proton decay, because $B$ moves in thirds and the leading operator is dimension nine. So any $\mathrm{SU}(4)$-bound object weighs hundreds of teraelectronvolts, while a $1.433\,26\times10^{-25}$ kg composite would need a confinement scale of order $1.426\,13\times10^{-25}$ kg — this model's is above that by at least three and a half decades, and it is not a parameter that can be dialled, since lowering it would put the sextet inside the reach of a kaon decay that has not been seen.
@@ -121,4 +121,4 @@ The sextet fails as a weak pair both arithmetically, since singlets it builds ca
 
 - The checks table, the "distinctions easy to lose" list, the summary, the notation table and further reading; the position paragraphs.
 
-Kept: both boxed closures; the index-structure origin of the charges; the theorem with the $n-m=3k$ proof; the parity argument; the independence from coupling, scale, basis and vacuum; the $\mathbf3\otimes\bar{\mathbf3}$ channel; the identically neutral singlet; the three spin states; the two-chirality six-neutral count; the all-channels-closed argument; all six identity displays; the three consequences including the $\mathfrak{so}(4)$ remark; the mass table with $32v^2$ and $0$; the $2\times2$ mass matrix with eigenvalues $64v^2$ and $0$; the degenerate-mixing argument; the $45^\circ$ with $0.5$ and $2.16$ against $0.23122$; the falsified reading; the bound-state argument with QCD's $1.383\times10^{-27}$ kg and $5.883\times10^{-28}$ kg; the $4.0\times10^{-5}$ J $=250$ TeV bound from $K_L\to\mu e$ with dimension nine; the $1.433\,26\times10^{-25}$ kg comparison; and the two-row decades table with $22$'s provenance.
+Kept: both boxed closures; the index-structure origin of the charges; the theorem with the $n-m=3k$ proof; the parity argument; the independence from coupling, scale, basis and vacuum; the $\mathbf3\otimes\bar{\mathbf3}$ channel; the identically neutral singlet; the three spin states; the two-chirality six-neutral count; the all-channels-closed argument; all six identity displays; the three consequences including the $\mathfrak{so}(4)$ remark; the mass table with $32v^2$ and $0$; the $2\times2$ mass matrix with eigenvalues $64v^2$ and $0$; the degenerate-mixing argument; the $45^\circ$ with $0.5$ and $2.16$ against $0.23122$; the falsified reading; the bound-state argument with QCD's $1.383\times10^{-27}$ kg and $5.883\times10^{-28}$ kg; the $250\ \mathrm{TeV}$ $=250$ TeV bound from $K_L\to\mu e$ with dimension nine; the $1.433\,26\times10^{-25}$ kg comparison; and the two-row decades table with $22$'s provenance.

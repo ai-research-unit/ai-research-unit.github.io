@@ -39,7 +39,7 @@ $$
 \kappa_{\imath\jmath} = \frac{1}{\Lambda_{NC}^2}\,\epsilon_{\imath\jmath},
 $$
 
-with $\epsilon_{\imath\jmath}$ dimensionless and antisymmetric and $\Lambda_{NC}\ge 1.6\times10^{-7}$ J the bound the source quotes. Two consequences are stated at once, because they shape everything that follows. The tensor $\kappa_{\imath\jmath}$ is constant, so it picks out a direction in the Lorentz group: **Lorentz invariance is broken** on the deformed arena. And because a constant $\kappa$ can be traded for a shift of the coordinates,
+with $\epsilon_{\imath\jmath}$ dimensionless and antisymmetric and $\Lambda_{NC}\ge 1\ \mathrm{TeV}$ the bound the source quotes. Two consequences are stated at once, because they shape everything that follows. The tensor $\kappa_{\imath\jmath}$ is constant, so it picks out a direction in the Lorentz group: **Lorentz invariance is broken** on the deformed arena. And because a constant $\kappa$ can be traded for a shift of the coordinates,
 
 $$
 \tilde q_i = x_i +\frac{1}{2\,\frac{h}{2\pi}}\kappa_{ij}p_j,
@@ -335,7 +335,7 @@ Second, **non-commutative spacetime is not the non-commutative quaternion algebr
 
 Third, the deformation breaks Lorentz invariance by construction, because $\vec\kappa$ is a fixed tensor. The corpus's framework is Lorentz-covariant, so this is a genuinely different arena and not a variant of the corpus's own. The corpus records it as a neighbouring theory.
 
-Fourth, the effects are $\kappa$-suppressed, and the bound the source quotes, $\Lambda_{NC}\ge 1.6\times10^{-7}$ J, is far below the Planck scale the corpus's empirical discussion already invokes. So nothing here is an observable sign; the value of the paper to the corpus is structural.
+Fourth, the effects are $\kappa$-suppressed, and the bound the source quotes, $\Lambda_{NC}\ge 1\ \mathrm{TeV}$, is far below the Planck scale the corpus's empirical discussion already invokes. So nothing here is an observable sign; the value of the paper to the corpus is structural.
 
 The corpus's *The Empirical Status of the Biquaternion Framework* lists three routes by which the framework could acquire content that distinguishes it, and names "a non-commutative spacetime" as the first. The paper recorded here does not derive that deformation from the biquaternion algebra — it inserts it, exactly as the article predicts such a deformation would have to be inserted. What it supplies is the answer to the question that article leaves open: a deformation of the arena of the Moyal type makes the vacuum non-linear, preserves plane waves, breaks duality, and produces a classical trace anomaly. That is a sharper statement than "a scale would help", and it is what the corpus takes from the paper.
 

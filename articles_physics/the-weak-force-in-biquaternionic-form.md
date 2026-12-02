@@ -41,13 +41,13 @@ $$
 \frac{G_{\mathrm F}}{\sqrt2}=\frac{g^2}{8M_W^2}.
 $$
 
-What this article uses from that result is the coefficient and nothing else. The framework's companion article on Møller scattering uses the same elimination on the neutral current, and the parity-violating asymmetry computed there is the neutral counterpart of what follows. With the standard inputs $G_{\mathrm F}=4.544\times10^{14}$ J$^{-2}$ and $M_W=1.4328\times10^{-25}$ kg, the relation was verified to give $g=0.65283$, the accepted value to four figures, and it inverts to $v=(\sqrt2\,G_{\mathrm F})^{-1/2}=3.9449\times10^{-8}$ J.
+What this article uses from that result is the coefficient and nothing else. The framework's companion article on Møller scattering uses the same elimination on the neutral current, and the parity-violating asymmetry computed there is the neutral counterpart of what follows. With the standard inputs $G_{\mathrm F}=2.836\times10^{21}\ \mathrm{TeV}$$^{-2}$ and $M_W=1.4328\times10^{-25}$ kg, the relation was verified to give $g=0.65283$, the accepted value to four figures, and it inverts to $v=(\sqrt2\,G_{\mathrm F})^{-1/2}=246.22\ \mathrm{GeV}$.
 
 **The current in the algebra's own generators.** The charged current is $\bar\Xi\,\vec e_+\,\Xi$ up to normalisation, and the factor $\sqrt2$ in the contact coefficient is not a convention that has to be looked up: with $\vec e_\pm=\tfrac12(\vec e_x\pm i\vec e_y)$ the ladder moves the neutral label by one unit, $[\vec e_z,\vec e_\pm]=\mp i\,\vec e_\pm$, and the normalisation the current needs is the one for which the pair has unit scalar part, $\mathrm{Sc}(\sqrt2\vec e_+\cdot\sqrt2\vec e_-)=2\cdot(-\tfrac12)=-1$, the sign being carried by the metric as everywhere in the corpus. So a current normalised to unit charge carries the $\sqrt2$ and the contact coefficient $G_{\mathrm F}/\sqrt2=g^2/(8M_W^2)$ follows from it. The group is the one the standard theory calls $SU(2)$, and in this algebra it is $\mathrm{SU}(2)=\mathrm{Spin}(3)$: the objects in the current are two elements of its triple, $\vec e_\pm$, and the $\sqrt2$ is their length. No matrix display of the group is used anywhere in the computation. The ladder and the naming are fixed in [The $W$, $Z$ and $W_R$ Bosons in Biquaternionic Form](the-w-and-z-bosons-in-biquaternionic-form.html).
 
 ### The contact is a very good approximation, and that is the point
 
-The eliminated propagator was expanded at $q^2/M_W^2$. For a momentum transfer of $1.602\times10^{-11}$ J the ratio is $1.55\times10^{-6}$, so the contact is accurate to a part per million for nuclear beta decay, and the W never appears as a propagating degree of freedom. That fact fixes the shape of the question this article asks: whatever the framework does or does not supply for the W's mass, the process does not see it, so a framework that could supply the current exactly would be tested by the contact and not by the carrier. What the process exhibits directly is the **vertex**, and the vertex is what the algebra can be asked about.
+The eliminated propagator was expanded at $q^2/M_W^2$. For a momentum transfer of $99.99\ \mathrm{MeV}$ the ratio is $1.55\times10^{-6}$, so the contact is accurate to a part per million for nuclear beta decay, and the W never appears as a propagating degree of freedom. That fact fixes the shape of the question this article asks: whatever the framework does or does not supply for the W's mass, the process does not see it, so a framework that could supply the current exactly would be tested by the contact and not by the carrier. What the process exhibits directly is the **vertex**, and the vertex is what the algebra can be asked about.
 
 ### What the rates say
 
@@ -65,7 +65,7 @@ $$
 \Gamma(\pi\to l\xi_{\mathrm{neu},l})=\frac{G_{\mathrm F}^2f_\pi^2m_\pi m_l^2}{8\pi}\Big(1-\frac{m_l^2}{m_\pi^2}\Big)^{2},
 $$
 
-with $f_\pi=2.086\times10^{-11}$ J. The factor $m_l^2$ is the whole content of the chiral structure: the pion is spinless and the antineutrino is right-handed, so angular momentum forces the charged lepton into the wrong helicity, which the $V-A$ vertex meets with one power of the mass for the one chirality flip, hence a factor $m_l^2$ in the rate. The measurable consequence is the ratio of the two rates,
+with $f_\pi=130.2\ \mathrm{MeV}$. The factor $m_l^2$ is the whole content of the chiral structure: the pion is spinless and the antineutrino is right-handed, so angular momentum forces the charged lepton into the wrong helicity, which the $V-A$ vertex meets with one power of the mass for the one chirality flip, hence a factor $m_l^2$ in the rate. The measurable consequence is the ratio of the two rates,
 
 $$
 \frac{\Gamma(\pi\to e\xi_{\mathrm{neu},e})}{\Gamma(\pi\to\mu\xi_{\mathrm{neu},\imath})}=\frac{m_e^2}{m_\mu^2}\frac{\big(1-m_e^2/m_\pi^2\big)^2}{\big(1-m_\mu^2/m_\pi^2\big)^2}=1.2833\times10^{-4},
@@ -243,13 +243,13 @@ What the framework does not supply is the coupling, the scale, the selection of 
 | $\tilde{Ξ}^{\dagger}iR_{\vec e_x}$ | Dirac adjoint |
 | $\mathcal{L}_{\mathrm{eff}}=-\frac{4G_{\mathrm F}}{\sqrt2}\sum_{\imath}\varepsilon_{\imath} J_{+,\imath} J_{-,\imath}$ | Four-fermion contact |
 | $G_{\mathrm F}/\sqrt2=g^2/(8M_W^2)$ | Contact coefficient |
-| $G_{\mathrm F}=4.544\times10^{14}$ J$^{-2}$ | Fermi constant |
-| $v=(\sqrt2\,G_{\mathrm F})^{-1/2}=3.9449\times10^{-8}$ J | Electroweak scale |
+| $G_{\mathrm F}=2.836\times10^{21}\ \mathrm{TeV}$$^{-2}$ | Fermi constant |
+| $v=(\sqrt2\,G_{\mathrm F})^{-1/2}=246.22\ \mathrm{GeV}$ | Electroweak scale |
 | $g_V=T_3-2ϙ\sin^2\theta_W$, $g_A=T_3$ | Neutral current weights; the charged current has $g_V=g_A=1$ |
 | $\varsigma_{\mathrm{pty}}=iR_{\vec e_x}$ | Internal parity factor, $\varsigma_{\mathrm{pty}}^2=I_4$, $\varsigma_{\mathrm{pty,P}}P_R=P_L\varsigma_{\mathrm{pty}}$, $\varsigma_{\mathrm{pty}}\xi\varsigma_{\mathrm{pty}}=-\xi$ |
 | $Q_W=1-4\sin^2\theta_W$ | Weak charge of the electron; **its measured value is an input, and this article carries the symbol** |
 | $\tau_{\imath}=192\pi^3/(G_{\mathrm F}^2m_\mu^5)$ | Muon lifetime at the tree level |
-| $\Gamma(\pi\to l\xi_{\mathrm{neu},l})=G_{\mathrm F}^2f_\pi^2m_\pi m_l^2(1-m_l^2/m_\pi^2)^2/(8\pi)$ | Pion decay rate, $f_\pi=2.086\times10^{-11}$ J |
+| $\Gamma(\pi\to l\xi_{\mathrm{neu},l})=G_{\mathrm F}^2f_\pi^2m_\pi m_l^2(1-m_l^2/m_\pi^2)^2/(8\pi)$ | Pion decay rate, $f_\pi=130.2\ \mathrm{MeV}$ |
 
 ## Further Reading
 

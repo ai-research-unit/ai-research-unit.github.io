@@ -103,7 +103,7 @@ $$
 
 the same convention QCD's article uses, so that the number $\tfrac{34}{3}$ below can be set beside $11-\tfrac23N_f$ without a conversion.
 
-**The energy scale.** $M_X^{2}=16g_4^{2}v_C^{2}$ with $Ξ_0=v_CD$, and $M_X\gtrsim3.7\times10^{-5}\ \mathrm{J}$, which is $2.3\times10^{5}\ \mathrm{GeV}$ or $230\ \mathrm{TeV}$; the conversion is $1\ \mathrm{J}=6.24\times10^{9}\ \mathrm{GeV}$ and it is used once, here. **Every number below uses $M_X=3.73\times10^{-5}\ \mathrm{J}$**, the row of the coupling article's table that sits at the $K_L\to\mu e$ limit, and the choice is the conservative one: a larger $M_X$ gives a smaller $\alpha_4$ and a weaker phase.
+**The energy scale.** $M_X^{2}=16g_4^{2}v_C^{2}$ with $Ξ_0=v_CD$, and $M_X\gtrsim230\ \mathrm{TeV}$, which is $2.3\times10^{5}\ \mathrm{GeV}$ or $230\ \mathrm{TeV}$; the conversion is $6.24\times10^{9}\ \mathrm{GeV}$ per joule, and it is used once, here. **Every number below uses $M_X=233\ \mathrm{TeV}$**, the row of the coupling article's table that sits at the $K_L\to\mu e$ limit, and the choice is the conservative one: a larger $M_X$ gives a smaller $\alpha_4$ and a weaker phase.
 
 **The scale above.** $M_{P}=1.22\times10^{19}\ \mathrm{GeV}$ is used only as a far end at which to evaluate the solution. No claim is made that the primordial phase survives to it, and §*The Pole Below the Transition* says what would end it.
 
@@ -114,7 +114,7 @@ the same convention QCD's article uses, so that the number $\tfrac{34}{3}$ below
 **$\mu_0$ is a choice.** It is the scale at which the line is anchored, not a scale nature supplies. The corpus anchors at the leptoquark scale,
 
 $$
-\mu_0=M_X=2.33\times10^{5}\ \mathrm{GeV}\;(=3.73\times10^{-5}\ \mathrm{J}),
+\mu_0=M_X=2.33\times10^{5}\ \mathrm{GeV}
 $$
 
 because $M_X$ is where the model's own phenomenology lives: it is the energy appearing in $M_X^{2}=16g_4^{2}v_C^{2}$, and it is bounded below by the $K_L\to\mu e$ rate, $M_X\gtrsim2.3\times10^{5}\ \mathrm{GeV}$ — the row of the coupling article's table that sits at the experimental limit, and the conservative row, since a larger $M_X$ gives a smaller $\alpha_4$. Any other scale in the phase would serve equally well as an anchor; $M_{\mathrm{VR}}$ would be the more natural one, and the paragraph on the $M_X$–$M_{\mathrm{VR}}$ interval below shows the difference is a fraction of a per cent.
@@ -237,7 +237,7 @@ $$
 \frac{b_0}{2\pi}=\frac{34/3}{2\pi}=\frac{34}{6\pi}=1.804 .
 $$
 
-**The starting value.** With $g_4^{2}=0.730$ at $M_X=3.73\times10^{-5}\ \mathrm{J}$,
+**The starting value.** With $g_4^{2}=0.730$ at $M_X=233\ \mathrm{TeV}$,
 
 $$
 \alpha_4(M_X)=\frac{0.730}{4\pi}=0.0581 ,
@@ -283,7 +283,7 @@ The pole is real arithmetic and not a physical object. Three sentences fix its s
 
 - *It lies below $M_{\mathrm{VR}}$.* $M_{\mathrm{VR}}\gtrsim2.5\times10^{5}\ \mathrm{GeV}$ by the leptoquark bound, about four decades above the pole.
 - *Below $M_{\mathrm{VR}}$ the coefficient is neither $\tfrac{34}{3}$ nor constant.* It is the Standard Model's, $7$ with six flavours and $5$ with five, and the line of this article is not the line the theory follows.
-- *So the pole is a boundary of the description.* It marks where the primordial phase would become strong if it were extended, and the theory does not extend it. It is the same kind of object as the Landau pole of QED, which the asymptotic-freedom article puts at $2.3\times10^{267}\ \mathrm{J}$ (an order-of-magnitude estimate, not an exact value): a zero of a one-loop line, at a scale the truncation abandoned long before. It is not the same kind of object as QCD's coupling reaching order one at $0.111\ \mathrm{GeV}$: that one is physical, because the strong sector confines and the scale measures it, and nothing here does.
+- *So the pole is a boundary of the description.* It marks where the primordial phase would become strong if it were extended, and the theory does not extend it. It is the same kind of object as the Landau pole of QED, which the asymptotic-freedom article puts at $1.4\times10^{274}\ \mathrm{TeV}$ (an order-of-magnitude estimate, not an exact value): a zero of a one-loop line, at a scale the truncation abandoned long before. It is not the same kind of object as QCD's coupling reaching order one at $0.111\ \mathrm{GeV}$: that one is physical, because the strong sector confines and the scale measures it, and nothing here does.
 
 What would be wrong is to read the pole as a prediction of new physics. A confining or strong-coupling regime at $17\ \mathrm{GeV}$ is excluded by the Standard Model's own success there, and the exclusion is a statement that the primordial phase has already ended, not a tension in the model.
 
@@ -345,7 +345,7 @@ The Landau pole at $17\ \mathrm{GeV}$ is arithmetic and not physics. It lies fou
 | $T_{S}=4$ | Total scalar Dynkin index, $\mathbf{15}$ giving $C_{A}=4$ and $\mathbf1$ giving $0$ |
 | $N_{f}=4$ | Dirac fermions, the eight Weyl fields paired |
 | $T_{S}n_{s}$ | Total real-scalar Dynkin index, $\sum_{\text{real }i}T(R_{i})=4+0=4$ for the Hermitian $\mathbf{15}\oplus\mathbf1$ (one real multiplet, $n_{s}=1$) |
-| $M_X$ | The leptoquark scale, $\gtrsim3.7\times10^{-5}\ \mathrm{J}=2.3\times10^{5}\ \mathrm{GeV}$ |
+| $M_X$ | The leptoquark scale, $\gtrsim2.3\times10^{5}\ \mathrm{GeV}$ |
 | $M_{\mathrm{VR}}$ | The restructuring scale, above the leptoquark bound |
 | $M_{P}$ | $1.22\times10^{19}\ \mathrm{GeV}$, used only as a far end |
 | $\mu_{\mathrm{pole}}$ | $17\ \mathrm{GeV}$, the zero of the extended one-loop line |

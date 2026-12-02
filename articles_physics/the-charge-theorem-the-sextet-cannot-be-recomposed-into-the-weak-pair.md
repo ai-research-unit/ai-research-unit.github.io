@@ -179,7 +179,7 @@ This is not a dynamical preference; it is what a bound state is. In QCD the ligh
 In this model the confinement scale is fixed by experiment. The sextet's own bound is
 
 $$
-M_X\ \gtrsim4.0\times10^{-5}\ \mathrm{J}=2.5\times10^{5}\ \mathrm{GeV}=250\ \mathrm{TeV},
+M_X\ \gtrsim2.5\times10^{5}\ \mathrm{GeV}=250\ \mathrm{TeV},
 $$
 
 from $K_L\to\mu e$ and not from proton decay, because $B$ moves in thirds and the leading operator is dimension nine.

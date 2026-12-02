@@ -67,13 +67,13 @@ Two numbers reduce to one scale and one ratio, no field redefinition removes $\r
 No article of the corpus computes the two masses and this one does not either; what can be done is arithmetic on the one scale the phase has, bounded from below. The bound: $K_L\to\mu e$ requires
 
 $$
-M_{\mathrm{VR}}\gtrsim4.0\times10^{-5}\ \mathrm{J},
+M_{\mathrm{VR}}\gtrsim250\ \mathrm{TeV},
 $$
 
 one-sided — a lower bound and never an upper one. The assumption: take $m_1\simeq M_{\mathrm{VR}}/c^2$, since a scalar much lighter would itself be a tuning the corpus does not make — an Occam reading and not a result. The arithmetic:
 
 $$
-m_1\simeq\frac{4.0\times10^{-5}\ \mathrm{J}}{c^2}=4.5\times10^{-22}\ \mathrm{kg},
+m_1\simeq\frac{250\ \mathrm{TeV}}{c^2}=4.5\times10^{-22}\ \mathrm{kg},
 $$
 
 which is $2.7\times10^5$ proton masses, $4.9\times10^8$ electron masses and $1.4\times10^3$ times the heaviest quark; the third ratio is the one that decides whether any experiment can see it. Its wave number is $\nu_{m_1}=m_1c/h=2.0\times10^{20}\ \mathrm{m^{-1}}$, so its Compton wavelength is $\lambda_{m_1}=5.0\times10^{-21}\ \mathrm{m}$ — four orders below a proton radius, so a particle whose own wavelength is smaller than any hadron is not a constituent of anything the colliders have built, and no resonance at that scale has been seen.
@@ -95,7 +95,7 @@ Every statement holds at $E>M_{\mathrm{VR}}$, where the group is $\mathrm{SU}(4)
 2. The fifteen are massless by theorem, since the shift in the gauge transformation contributes a term linear in $A_{\imath}$ that no quadratic can cancel, and the degeneracy at zero is exact because the symmetry protects all fifteen at once.
 3. The sixteen are massless by choice: $\mathbf{4}\otimes\bar{\mathbf{4}}$ contains a singlet, so an invariant mass with two physical values exists, and it is set to zero — as is the Yukawa contribution, the vacuum being zero — with vector-like content the reason no symmetry forbids it.
 4. The scalar has exactly two quadratic invariants, giving the traceless fifteen a mass squared $\mu_\Xi$ and the trace field $\tau$ a mass squared $\mu_\Xi+4\mu_s$, with $m_2=m_1\sqrt{1+4\rho}$ and $m_2>m_1$ a theorem because $\mu_s>0$.
-5. Reading $m_1$ at the bound $M_{\mathrm{VR}}\gtrsim4.0\times10^{-5}\ \mathrm{J}$ gives $4.5\times10^{-22}\ \mathrm{kg}$ and a Compton wavelength $5.0\times10^{-21}\ \mathrm{m}$, an estimate of a bound and not a prediction, with the scalars neither observable at any collider nor able to decay into one another.
+5. Reading $m_1$ at the bound $M_{\mathrm{VR}}\gtrsim250\ \mathrm{TeV}$ gives $4.5\times10^{-22}\ \mathrm{kg}$ and a Compton wavelength $5.0\times10^{-21}\ \mathrm{m}$, an estimate of a bound and not a prediction, with the scalars neither observable at any collider nor able to decay into one another.
 
 ## One-Sentence Version
 

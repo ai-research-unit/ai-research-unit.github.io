@@ -157,7 +157,7 @@ $$
 
 The first line is the norm of one element and the second is the mass shell divided by $h^{2}c^{2}$; the two are one statement, and the equality is what the rest of the article reads.
 
-The arithmetic, once. For the electron at $1.6022\times10^{-13}\ \mathrm{J}$ the three numbers of §*The Values* are $\nu_t^{\prime}=8.0655\times10^{11}$, $\nu_{\Phi}=6.9330\times10^{11}$ and $\nu_m=4.1215\times10^{11}\ \mathrm{m^{-1}}$, and in $\mathrm{m^{-2}}$
+The arithmetic, once. For the electron at $1\ \mathrm{MeV}$ the three numbers of §*The Values* are $\nu_t^{\prime}=8.0655\times10^{11}$, $\nu_{\Phi}=6.9330\times10^{11}$ and $\nu_m=4.1215\times10^{11}\ \mathrm{m^{-1}}$, and in $\mathrm{m^{-2}}$
 
 $$
 -\nu_t^{\prime\,2}+\nu_{\Phi}^{2}=-6.505\times10^{23}+4.807\times10^{23}=-1.699\times10^{23}=-\nu_m^{2},
@@ -193,7 +193,7 @@ Its inverse, up to the factor $2\pi$, is a distance, and each of the three dista
 |---|---|---|---|
 | $\nu_m=\frac{m\,c}{h}$ | waves of the rest-frame phase per metre | $3.86\times10^{-13}\ \mathrm{m}$ for the electron | the distance over which the phase of a particle at rest turns one radian; the order of length at which relativistic effects begin; the shortest distance at which it is still one particle; the range of the force it carries |
 | $\nu_{\Phi}=\frac{p}{h}$ | waves of the spatial phase per metre | $5.29\times10^{-11}\ \mathrm{m}$ for the hydrogen ground state | the distance over which the phase of the state turns one radian; the unit of the fringe spacing; the coherence scale of the state |
-| $\nu_t^{\prime}=\frac{E}{h\,c}$ | waves of the temporal phase per metre of light travel | $1.97\times10^{-13}\ \mathrm{m}$ for a $1.6022\times10^{-13}\ \mathrm{J}$ electron | the distance light covers while the phase turns one radian; the length a duration becomes; the decay length of an unstable particle |
+| $\nu_t^{\prime}=\frac{E}{h\,c}$ | waves of the temporal phase per metre of light travel | $1.97\times10^{-13}\ \mathrm{m}$ for a $1\ \mathrm{MeV}$ electron | the distance light covers while the phase turns one radian; the length a duration becomes; the decay length of an unstable particle |
 
 **The three distances are in the inverse ratio of the wave numbers.** Since $\nu_t^{\prime}\ge \nu_{\Phi}$ and $\nu_t^{\prime}\ge \nu_m$, the energy distance is the shortest of the three at every speed, with equality at rest for the momentum one and in the massless limit for the mass one. And $\nu_{\Phi}/\nu_t^{\prime}=\beta$ reads as $\lambda_{\Phi}/\lambda_{t}=1/\beta$: the phase distance of the state is the light-travel distance divided by the speed, which is the statement that a slow particle winds slowly in space and quickly in time.
 
@@ -277,24 +277,24 @@ At rest. The energy wave number equals the mass wave number, and the momentum wa
 
 | particle | $mc^2$ | $\nu_m$ | $1/(2\pi\nu_m)$ |
 |---|---|---|---|
-| electron | $8.1871\times10^{-14}\ \mathrm{J}$ | $4.1215\times10^{11}\ \mathrm{m^{-1}}$ | $3.86159\times10^{-13}\ \mathrm{m}$ |
-| muon | $1.6928\times10^{-11}\ \mathrm{J}$ | $8.5218\times10^{13}\ \mathrm{m^{-1}}$ | $1.8676\times10^{-15}\ \mathrm{m}$ |
-| charged pion | $2.2362\times10^{-11}\ \mathrm{J}$ | $1.1258\times10^{14}\ \mathrm{m^{-1}}$ | $1.4138\times10^{-15}\ \mathrm{m}$ |
-| proton | $1.5033\times10^{-10}\ \mathrm{J}$ | $7.5675\times10^{14}\ \mathrm{m^{-1}}$ | $2.103\times10^{-16}\ \mathrm{m}$ |
-| top quark | $2.7668\times10^{-8}\ \mathrm{J}$ | $1.3928\times10^{17}\ \mathrm{m^{-1}}$ | $1.1427\times10^{-18}\ \mathrm{m}$ |
+| electron | $511\ \mathrm{keV}$ | $4.1215\times10^{11}\ \mathrm{m^{-1}}$ | $3.86159\times10^{-13}\ \mathrm{m}$ |
+| muon | $105.66\ \mathrm{MeV}$ | $8.5218\times10^{13}\ \mathrm{m^{-1}}$ | $1.8676\times10^{-15}\ \mathrm{m}$ |
+| charged pion | $139.57\ \mathrm{MeV}$ | $1.1258\times10^{14}\ \mathrm{m^{-1}}$ | $1.4138\times10^{-15}\ \mathrm{m}$ |
+| proton | $938.29\ \mathrm{MeV}$ | $7.5675\times10^{14}\ \mathrm{m^{-1}}$ | $2.103\times10^{-16}\ \mathrm{m}$ |
+| top quark | $172.69\ \mathrm{GeV}$ | $1.3928\times10^{17}\ \mathrm{m^{-1}}$ | $1.1427\times10^{-18}\ \mathrm{m}$ |
 
 The electron in motion. The mass wave number is the same in every row and the other two move.
 
 | $E$ | $\beta$ | $\nu_t^{\prime}$ | $\nu_{\Phi}$ | $\nu_m$ |
 |---|---|---|---|---|
-| $8.187\times10^{-14}\ \mathrm{J}$ | $0$ | $4.1215\times10^{11}$ | $0$ | $4.1215\times10^{11}$ |
-| $1.6022\times10^{-13}\ \mathrm{J}$ | $0.860$ | $8.0655\times10^{11}$ | $6.9330\times10^{11}$ | $4.1215\times10^{11}$ |
-| $1.6022\times10^{-11}\ \mathrm{J}$ | $0.99999$ | $8.0655\times10^{13}$ | $8.0655\times10^{13}$ | $4.1215\times10^{11}$ |
-| $1.6022\times10^{-10}\ \mathrm{J}$ | $1.000$ | $8.0655\times10^{14}$ | $8.0655\times10^{14}$ | $4.1215\times10^{11}$ |
+| $511\ \mathrm{keV}$ | $0$ | $4.1215\times10^{11}$ | $0$ | $4.1215\times10^{11}$ |
+| $1\ \mathrm{MeV}$ | $0.860$ | $8.0655\times10^{11}$ | $6.9330\times10^{11}$ | $4.1215\times10^{11}$ |
+| $100\ \mathrm{MeV}$ | $0.99999$ | $8.0655\times10^{13}$ | $8.0655\times10^{13}$ | $4.1215\times10^{11}$ |
+| $1\ \mathrm{GeV}$ | $1.000$ | $8.0655\times10^{14}$ | $8.0655\times10^{14}$ | $4.1215\times10^{11}$ |
 
 The unit of the last three columns is $\mathrm{m^{-1}}$.
 
-A check of the relation. At $1.6022\times10^{-13}\ \mathrm{J}$ the three numbers satisfy the box, and the check is arithmetic in $\mathrm{m^{-2}}$:
+A check of the relation. At $1\ \mathrm{MeV}$ the three numbers satisfy the box, and the check is arithmetic in $\mathrm{m^{-2}}$:
 
 $$
 (8.0655\times10^{11})^{2} = 6.505\times10^{23},
@@ -302,7 +302,7 @@ $$
 (6.9330\times10^{11})^{2}+(4.1215\times10^{11})^{2} = 4.807\times10^{23}+1.699\times10^{23} = 6.505\times10^{23}.
 $$
 
-A photon. For $m=0$ the mass wave number vanishes and the other two coincide. At $1.6022\times10^{-19}\ \mathrm{J}$ both are $8.0655\times10^{5}\ \mathrm{m^{-1}}$, the wave number of that photon; the angular wave number is $5.0677\times10^{6}\ \mathrm{m^{-1}}$, the same number multiplied by $2\pi$, that is $8.0655\times10^{5}\ \mathrm{m^{-1}}$, and the wavelength is $1.239842\times10^{-6}\ \mathrm{m}$.
+A photon. For $m=0$ the mass wave number vanishes and the other two coincide. At $1\ \mathrm{eV}$ both are $8.0655\times10^{5}\ \mathrm{m^{-1}}$, the wave number of that photon; the angular wave number is $5.0677\times10^{6}\ \mathrm{m^{-1}}$, the same number multiplied by $2\pi$, that is $8.0655\times10^{5}\ \mathrm{m^{-1}}$, and the wavelength is $1.239842\times10^{-6}\ \mathrm{m}$.
 
 What the tables say. The electron's mass wave number is $4.1215\times10^{11}\ \mathrm{m^{-1}}$, one wavelength per $2.426\times10^{-12}\ \mathrm{m}$, that is one radian of phase per $3.86\times10^{-13}\ \mathrm{m}$. The wave numbers are in direct proportion to the masses, so the ordering of the mass wave numbers is the ordering of the masses, and that is the whole content of the definition.
 
@@ -390,9 +390,9 @@ $$
 
 The energy available in the region has reached the energy needed to make a second particle of the same mass. Beyond that point the description with a fixed number of particles fails, not because the calculation is difficult, but because the state that would be described has the energy to become a different state.
 
-The crossing, said three ways. It is the point where the Compton wave number is resolved, the point where a probe photon carries the rest energy, and the point where the pair threshold is reached. The three are one number. For the electron the probe photon is $8.187\times10^{-14}\ \mathrm{J}$, which is a hard gamma ray, and the corresponding length is $3.86\times10^{-13}\ \mathrm{m}$, which is why no microscope resolves a free electron's own scale: the photon that would resolve it would create pairs instead.
+The crossing, said three ways. It is the point where the Compton wave number is resolved, the point where a probe photon carries the rest energy, and the point where the pair threshold is reached. The three are one number. For the electron the probe photon is $511\ \mathrm{keV}$, which is a hard gamma ray, and the corresponding length is $3.86\times10^{-13}\ \mathrm{m}$, which is why no microscope resolves a free electron's own scale: the photon that would resolve it would create pairs instead.
 
-The same statement for any mass. Since $\nu_m$ is proportional to $m$, the crossing is at a higher energy and a higher wave number for a heavier particle. A proton needs $1.503\times10^{-10}\ \mathrm{J}$ and $\nu_m=7.57\times10^{14}\ \mathrm{m^{-1}}$; a top quark needs $2.772\times10^{-8}\ \mathrm{J}$ and $1.395\times10^{17}\ \mathrm{m^{-1}}$. The rest energy per unit of mass wave number is $mc^2/\nu_m=h\,c$, a constant, which is why the ladder of the last section has one slope for every species.
+The same statement for any mass. Since $\nu_m$ is proportional to $m$, the crossing is at a higher energy and a higher wave number for a heavier particle. A proton needs $938.1\ \mathrm{MeV}$ and $\nu_m=7.57\times10^{14}\ \mathrm{m^{-1}}$; a top quark needs $173\ \mathrm{GeV}$ and $1.395\times10^{17}\ \mathrm{m^{-1}}$. The rest energy per unit of mass wave number is $mc^2/\nu_m=h\,c$, a constant, which is why the ladder of the last section has one slope for every species.
 
 ### The Rest-Frame Clock
 
@@ -445,10 +445,10 @@ The measured ranges.
 
 | carrier | $mc^2$ | $\nu_m$ | $1/(2\pi\nu_m)$ | force |
 |---|---|---|---|---|
-| photon | $<1.602\times10^{-46}\ \mathrm{J}$ | $<5\times10^{-21}\ \mathrm{m^{-1}}$ | $>2\times10^{20}\ \mathrm{m}$ | electromagnetism |
-| pion | $2.2361\times10^{-11}\ \mathrm{J}$ | $1.1258\times10^{14}\ \mathrm{m^{-1}}$ | $1.4138\times10^{-15}\ \mathrm{m}$ | the nuclear force |
-| $W$ | $1.2878\times10^{-8}\ \mathrm{J}$ | $6.483\times10^{16}\ \mathrm{m^{-1}}$ | $2.455\times10^{-18}\ \mathrm{m}$ | the weak charged current |
-| $Z$ | $1.4610\times10^{-8}\ \mathrm{J}$ | $7.355\times10^{16}\ \mathrm{m^{-1}}$ | $2.164\times10^{-18}\ \mathrm{m}$ | the weak neutral current |
+| photon | $<9.999\times10^{-28}\ \mathrm{eV}$ | $<5\times10^{-21}\ \mathrm{m^{-1}}$ | $>2\times10^{20}\ \mathrm{m}$ | electromagnetism |
+| pion | $139.57\ \mathrm{MeV}$ | $1.1258\times10^{14}\ \mathrm{m^{-1}}$ | $1.4138\times10^{-15}\ \mathrm{m}$ | the nuclear force |
+| $W$ | $80.378\ \mathrm{GeV}$ | $6.483\times10^{16}\ \mathrm{m^{-1}}$ | $2.455\times10^{-18}\ \mathrm{m}$ | the weak charged current |
+| $Z$ | $91.188\ \mathrm{GeV}$ | $7.355\times10^{16}\ \mathrm{m^{-1}}$ | $2.164\times10^{-18}\ \mathrm{m}$ | the weak neutral current |
 
 The ordering of the force ranges is the ordering of the mass wave numbers, read backwards. The electromagnetic force is long ranged because the wave number of its carrier is zero; the weak force is the shortest because its carriers have the largest wave numbers among the known connections; the nuclear force sits between them because the pion is light on the scale of the weak bosons. In every case the number that decides is $\nu_m$, and no other number enters.
 
@@ -520,15 +520,15 @@ $$
 
 to five figures, the two differing only in the fifth because the binding energy is $2.7\times10^{-5}$ of the rest energy; and the ordering $\nu_m\simeq \nu_t^{\prime}\gg \nu_{\Phi}$ is the statement that the electron is slow. Only one ratio is large: $\nu_{m_e}/\nu_{\Phi}=\nu_t^{\prime}/\nu_{\Phi}=1/\beta\simeq1/\alpha$, so the momentum wave number is $1/(2\pi a_0)$ while the other two stay at the mass wave number.
 
-The binding has a wave number of its own, and it is not one of the three. The energy that moves inside the atom is the binding energy, and $\frac{h\,c}{2.179\times10^{-18}\ \mathrm{J}}$ is the wavelength at the ionization threshold, that is $\nu_{\gamma}=1.097\times10^{7}\ \mathrm{m^{-1}}$. That number is not $\nu_t^{\prime}$ of the state, because $\nu_t^{\prime}$ is built from the total energy and the total energy carries the rest energy. It is the energy wave number of an energy difference, of the kind read in §*The Uncertainty in Time*, and it is two hundred and seventy times smaller than the momentum wave number of the ground state: the photon that ionizes hydrogen has a wave number far below the inverse radius of the atom it ionizes, which is why the photo-ionization cross-section is so small.
+The binding has a wave number of its own, and it is not one of the three. The energy that moves inside the atom is the binding energy, and $\frac{h\,c}{13.6\ \mathrm{eV}}$ is the wavelength at the ionization threshold, that is $\nu_{\gamma}=1.097\times10^{7}\ \mathrm{m^{-1}}$. That number is not $\nu_t^{\prime}$ of the state, because $\nu_t^{\prime}$ is built from the total energy and the total energy carries the rest energy. It is the energy wave number of an energy difference, of the kind read in §*The Uncertainty in Time*, and it is two hundred and seventy times smaller than the momentum wave number of the ground state: the photon that ionizes hydrogen has a wave number far below the inverse radius of the atom it ionizes, which is why the photo-ionization cross-section is so small.
 
-What the ratio buys. Because the ratio is the inverse fine-structure constant divided by $2\pi$, a relativistic correction is smaller than the non-relativistic energy by a factor $\alpha^{2}$. The binding energy itself is $\tfrac12\alpha^{2}m_ec^{2}=2.179\times10^{-18}\ \mathrm{J}$, and the corrections to it are of order $\alpha^{4}m_ec^{2}=2.24\times10^{-22}\ \mathrm{J}$, a relative size of $2\alpha^{2}=1.1\times10^{-4}$. The scale $\alpha^{2}m_ec^{2}=4.358\times10^{-18}\ \mathrm{J}$ is the binding scale and not the size of a correction; confusing the two overstates the corrections by the factor $1/\alpha^{2}=1.9\times10^{4}$. That the corrections sit four powers of $\alpha$ down follows from the same small parameter that makes $\nu_{\Phi}\ll \nu_m$, and it is why the Schrödinger equation with a Coulomb potential works as well as it does.
+What the ratio buys. Because the ratio is the inverse fine-structure constant divided by $2\pi$, a relativistic correction is smaller than the non-relativistic energy by a factor $\alpha^{2}$. The binding energy itself is $\tfrac12\alpha^{2}m_ec^{2}=13.6\ \mathrm{eV}$, and the corrections to it are of order $\alpha^{4}m_ec^{2}=1.4\times10^{-3}\ \mathrm{eV}$, a relative size of $2\alpha^{2}=1.1\times10^{-4}$. The scale $\alpha^{2}m_ec^{2}=27.2\ \mathrm{eV}$ is the binding scale and not the size of a correction; confusing the two overstates the corrections by the factor $1/\alpha^{2}=1.9\times10^{4}$. That the corrections sit four powers of $\alpha$ down follows from the same small parameter that makes $\nu_{\Phi}\ll \nu_m$, and it is why the Schrödinger equation with a Coulomb potential works as well as it does.
 
 ## The Momentum Wave Number
 
 ### It Belongs to the State
 
-**It is the wave number of the preparation.** Two electrons of the same mass, one at $1.6022\times10^{-13}\ \mathrm{J}$ and one at $1.6022\times10^{-7}\ \mathrm{J}$, have the same $\nu_m$ and momentum wave numbers that differ by six orders of magnitude. Nothing about $\nu_{\Phi}$ can be tabulated for a species. It is quoted for a beam, a trap, a thermal ensemble or a bound orbit, and it changes when any of those changes.
+**It is the wave number of the preparation.** Two electrons of the same mass, one at $1\ \mathrm{MeV}$ and one at $1\ \mathrm{TeV}$, have the same $\nu_m$ and momentum wave numbers that differ by six orders of magnitude. Nothing about $\nu_{\Phi}$ can be tabulated for a species. It is quoted for a beam, a trap, a thermal ensemble or a bound orbit, and it changes when any of those changes.
 
 It is the reciprocal of the momentum wavelength, exactly. A plane wave of momentum $\vec p_{\Phi}$ has the spatial phase $e^{i\theta_{\mathrm{spa}}}$, so its wave vector is the vector part of the element, $\vec\nu_{\Phi}=\frac{\vec p_{\Phi}}{h}$, and its magnitude is the momentum wave number:
 
@@ -557,7 +557,7 @@ $$
 \frac{1}{2\pi\nu_{\Phi}}=\frac{h}{2\pi p_{\Phi}} ,
 $$
 
-the full turn being $2\pi$ times as long, $\lambda_{\Phi}=1/\nu_{\Phi}=h/p_{\Phi}$, the de Broglie wavelength. The quotient is one radian of the spatial phase, and it is the distance this section is about. It is not a property of the species but of the preparation: for the electron in the hydrogen ground state it is the Bohr radius, $5.29\times10^{-11}\ \mathrm{m}$; for a $1.6022\times10^{-17}\ \mathrm{J}$ electron it is $1.95\times10^{-11}\ \mathrm{m}$; for a thermal neutron it is $1.60\times10^{-11}\ \mathrm{m}$.
+the full turn being $2\pi$ times as long, $\lambda_{\Phi}=1/\nu_{\Phi}=h/p_{\Phi}$, the de Broglie wavelength. The quotient is one radian of the spatial phase, and it is the distance this section is about. It is not a property of the species but of the preparation: for the electron in the hydrogen ground state it is the Bohr radius, $5.29\times10^{-11}\ \mathrm{m}$; for a $100\ \mathrm{eV}$ electron it is $1.95\times10^{-11}\ \mathrm{m}$; for a thermal neutron it is $1.60\times10^{-11}\ \mathrm{m}$.
 
 It is the unit of every interference spacing. The fringe spacing of two slits is
 
@@ -583,7 +583,7 @@ $$
 
 which is the ordinary formula $\lambda D/d$ with $\lambda=1/\nu_{\Phi}$. The wave number enters the phase with its $2\pi$ in front, and the wavelength enters the ruler on the screen.
 
-A number. Electrons of $1.6022\times10^{-17}\ \mathrm{J}$ have $\nu_{\Phi}=8.154\times10^{9}\ \mathrm{m^{-1}}$, so with $d=1\times10^{-6}\ \mathrm{m}$ and $D=1\ \mathrm{m}$ the fringes are $1.2\times10^{-4}\ \mathrm{m}$ apart and plainly visible. The same electrons through a crystal, whose planes are $2\times10^{-10}\ \mathrm{m}$ apart, give diffraction angles of order $1/(2d\,\nu_{\Phi})=0.3\ \mathrm{rad}$: the crystal is the grating that matches the wave number.
+A number. Electrons of $100\ \mathrm{eV}$ have $\nu_{\Phi}=8.154\times10^{9}\ \mathrm{m^{-1}}$, so with $d=1\times10^{-6}\ \mathrm{m}$ and $D=1\ \mathrm{m}$ the fringes are $1.2\times10^{-4}\ \mathrm{m}$ apart and plainly visible. The same electrons through a crystal, whose planes are $2\times10^{-10}\ \mathrm{m}$ apart, give diffraction angles of order $1/(2d\,\nu_{\Phi})=0.3\ \mathrm{rad}$: the crystal is the grating that matches the wave number.
 
 Diffraction is the same statement. An aperture of width $w$ spreads the beam over an angle of order $1/(w\,\nu_{\Phi})$. The pattern is wide when the wave number is small compared with the inverse aperture, which is the wave regime, and narrow when it is large, which is the ray regime. The boundary between the two is a product of two lengths, one of them $1/(2\pi\nu_{\Phi})$ and the other the apparatus.
 
@@ -603,7 +603,7 @@ The arithmetic, relativistically. An electron through a potential difference $V$
 
 **The limit met in practice is not the diffraction one.** A transmission electron microscope resolves $50$ to $1.00\times10^{-10}\ \mathrm{m}$, whereas $\lambda_{\Phi}/2$ at $300\ \mathrm{kV}$ is $1\times10^{-12}\ \mathrm{m}$: the instrument sits a factor of fifty to a hundred above its own diffraction limit. The gap is the aberration of the magnetic lenses, chiefly spherical and chromatic, together with the small aperture those aberrations force. So the electron microscope is the case where the wavelength stops being the obstacle: at these wave numbers the instrument is the limit and the wave is not. That is the opposite of the optical microscope, where the wavelength is the limit and the glass is nearly perfect.
 
-The mass wave number plays no part in the argument and must not be put in its place. To resolve $1/(2\pi\nu_{m_e})=3.86\times10^{-13}\ \mathrm{m}$ a probe would need a wave number $\nu_{m_e}$, and a photon of that wave number carries $8.187\times10^{-14}\ \mathrm{J}$. That is the pair threshold: the photon that reaches the electron's own scale makes an electron-positron pair instead of resolving the electron. The resolution of an instrument is written in $\nu_{\Phi}$, and the boundary beyond which the one-particle description ends is written in $\nu_m$. They are different numbers and they answer different questions.
+The mass wave number plays no part in the argument and must not be put in its place. To resolve $1/(2\pi\nu_{m_e})=3.86\times10^{-13}\ \mathrm{m}$ a probe would need a wave number $\nu_{m_e}$, and a photon of that wave number carries $511\ \mathrm{keV}$. That is the pair threshold: the photon that reaches the electron's own scale makes an electron-positron pair instead of resolving the electron. The resolution of an instrument is written in $\nu_{\Phi}$, and the boundary beyond which the one-particle description ends is written in $\nu_m$. They are different numbers and they answer different questions.
 
 ### No State Is Narrower Than Half Its Wavelength
 
@@ -635,7 +635,7 @@ The same count for any potential. A bound state has $\oint\nu_{\Phi}\,dq=n+\tfra
 
 ### Matter Waves at the Crystal
 
-Two numbers worth remembering. A $1.6022\times10^{-17}\ \mathrm{J}$ electron has $\nu_{\Phi}=8.154\times10^{9}\ \mathrm{m^{-1}}$ and an ordinary wavelength of $1.23\times10^{-10}\ \mathrm{m}$. A neutron at $300\ \mathrm{K}$ has the thermal wave number $\nu_T=\frac{p_T}{h}$, giving $\nu_{\Phi}=9.963\times10^{9}\ \mathrm{m^{-1}}$ and an ordinary wavelength of $1.00\times10^{-10}\ \mathrm{m}$.
+Two numbers worth remembering. A $100\ \mathrm{eV}$ electron has $\nu_{\Phi}=8.154\times10^{9}\ \mathrm{m^{-1}}$ and an ordinary wavelength of $1.23\times10^{-10}\ \mathrm{m}$. A neutron at $300\ \mathrm{K}$ has the thermal wave number $\nu_T=\frac{p_T}{h}$, giving $\nu_{\Phi}=9.963\times10^{9}\ \mathrm{m^{-1}}$ and an ordinary wavelength of $1.00\times10^{-10}\ \mathrm{m}$.
 
 The crystal spacing matches them. Atomic planes are of order $2\times10^{-10}\ \mathrm{m}$ apart, the same decade as both wavelengths, so a crystal diffracts both electrons and neutrons. The Bragg condition in this notation is $2d\sin\theta=n\lambda=n/\nu_{\Phi}$, which is the textbook form read with $\lambda=1/\nu_{\Phi}$.
 
@@ -669,7 +669,7 @@ $$
 \nu_{\Phi} =\gamma\,\frac{v}{c}\,\nu_m = \gamma\beta\,\nu_m .
 $$
 
-At rest it vanishes; at $\beta=1/\sqrt{2}$ it equals the mass wave number; at $\beta\to1$ it approaches $\gamma \nu_m$ and grows without bound as the energy rises. The momentum and energy wave numbers can both be made arbitrarily large by raising the energy; only the mass wave number is fixed. At $1.6022\times10^{-7}\ \mathrm{J}$ an electron's momentum wave number is $8.07\times10^{17}\ \mathrm{m^{-1}}$, and its energy wave number is the same number.
+At rest it vanishes; at $\beta=1/\sqrt{2}$ it equals the mass wave number; at $\beta\to1$ it approaches $\gamma \nu_m$ and grows without bound as the energy rises. The momentum and energy wave numbers can both be made arbitrarily large by raising the energy; only the mass wave number is fixed. At $1\ \mathrm{TeV}$ an electron's momentum wave number is $8.07\times10^{17}\ \mathrm{m^{-1}}$, and its energy wave number is the same number.
 
 That is the resolution of a collider. Two beams collide with a wave number far above the inverse size of a proton, and the collisions resolve structure at that wave number. The statement that a collider probes a given distance is a statement about $\nu_{\Phi}$, not about any particle's size.
 
@@ -735,7 +735,7 @@ $$
 
 the full turn being $2\pi$ times as long, $\lambda_{t}=1/\nu_t^{\prime}=h\,c/E$, the wavelength of the temporal phase.
 
-The distance is the one the energy becomes when a duration is converted into a length, and the conversion is the speed of light and nothing else. For an electron of $1.6022\times10^{-13}\ \mathrm{J}$ it is $1.97\times10^{-13}\ \mathrm{m}$; at rest it equals the mass distance, because the energy is the rest energy.
+The distance is the one the energy becomes when a duration is converted into a length, and the conversion is the speed of light and nothing else. For an electron of $1\ \mathrm{MeV}$ it is $1.97\times10^{-13}\ \mathrm{m}$; at rest it equals the mass distance, because the energy is the rest energy.
 
 It is the length a time becomes. A process of duration $\tau$ has the wave number $1/(2\pi c\tau)$, and the distance light covers while it runs is $c\tau$, the reciprocal of $2\pi$ times that wave number. A lifetime and a length are therefore one measurement in two units, and the decay of §*The Decay Wave Number* is the case where the duration is the mean life.
 
@@ -781,7 +781,7 @@ $$
 
 which is the inverse of the distance the particle travels before it decays. The same number is a wave number and an inverse flight path, and the equality is not a coincidence: both are an energy divided by $h\,c$.
 
-Two numbers. The charged pion has $\tau=2.60\times10^{-8}\ \mathrm{s}$, so $c\tau=7.80\ \mathrm{m}$ and $\nu_t^{\prime}=0.0204\ \mathrm{m^{-1}}$: a pion at rest decays after seven metres of light travel, which is why a pion beam line is measured in metres. The $Z$ boson has $\Gamma=4.000\times10^{-10}\ \mathrm{J}$, so $\nu_t^{\prime}=1.265\times10^{16}\ \mathrm{m^{-1}}$: its decay distance is $7.91\times10^{-17}\ \mathrm{m}$, about a tenth of the proton charge radius, which is why it leaves no track.
+Two numbers. The charged pion has $\tau=2.60\times10^{-8}\ \mathrm{s}$, so $c\tau=7.80\ \mathrm{m}$ and $\nu_t^{\prime}=0.0204\ \mathrm{m^{-1}}$: a pion at rest decays after seven metres of light travel, which is why a pion beam line is measured in metres. The $Z$ boson has $\Gamma=2.497\ \mathrm{GeV}$, so $\nu_t^{\prime}=1.265\times10^{16}\ \mathrm{m^{-1}}$: its decay distance is $7.91\times10^{-17}\ \mathrm{m}$, about a tenth of the proton charge radius, which is why it leaves no track.
 
 The pair of statements is one measurement. A width read in an energy spectrum and a lifetime read in a beam line give the same wave number, and the conversion between them is the same $h\,c$ that converts every energy in this article into a wave number.
 
@@ -789,7 +789,7 @@ The pair of statements is one measurement. A width read in an energy spectrum an
 
 **The hypotenuse is the longest side.** Since $\nu_t^{\prime}$ is the hypotenuse of the triangle, $\nu_t^{\prime}\ge \nu_{\Phi}$ and $\nu_t^{\prime}\ge \nu_m$, with equality at rest for the first and in the massless limit for the second. The energy wave number is the largest of the three at every speed.
 
-It grows without bound. It tracks the total energy, and the total energy grows without limit as the particle is accelerated, so the energy wave number can be made as large as the energy allows. At the Planck energy, $1.955\times10^{9}\ \mathrm{J}$, it reaches $9.85\times10^{33}\ \mathrm{m^{-1}}$, whose inverse is the Planck length. That is not a coincidence either: the Planck length is defined as the inverse energy wave number of the Planck energy, so the statement is a tautology once the definition is read.
+It grows without bound. It tracks the total energy, and the total energy grows without limit as the particle is accelerated, so the energy wave number can be made as large as the energy allows. At the Planck energy, $1.22\times10^{16}\ \mathrm{TeV}$, it reaches $9.85\times10^{33}\ \mathrm{m^{-1}}$, whose inverse is the Planck length. That is not a coincidence either: the Planck length is defined as the inverse energy wave number of the Planck energy, so the statement is a tautology once the definition is read.
 
 ### It Is Not Independent
 
@@ -803,17 +803,17 @@ One column of energies, one column of wave numbers. The conversion $h\\,c=1.986\
 
 | energy | $\nu_t^{\prime}$ | temperature | $\nu_t^{\prime}$ |
 |---|---|---|---|
-| $1.6022\times10^{-22}\ \mathrm{J}$ | $8.066\times10^{2}\ \mathrm{m^{-1}}$ | $1\ \mathrm{K}$ | $69.49\ \mathrm{m^{-1}}$ |
-| $1.6022\times10^{-19}\ \mathrm{J}$ | $8.066\times10^{5}\ \mathrm{m^{-1}}$ | $2.725\ \mathrm{K}$ | $189.4\ \mathrm{m^{-1}}$ |
-| $1.6022\times10^{-16}\ \mathrm{J}$ | $8.066\times10^{8}\ \mathrm{m^{-1}}$ | $300\ \mathrm{K}$ | $2.085\times10^{4}\ \mathrm{m^{-1}}$ |
-| $1.6022\times10^{-13}\ \mathrm{J}$ | $8.066\times10^{11}\ \mathrm{m^{-1}}$ | $10^{9}\ \mathrm{K}$ | $6.949\times10^{10}\ \mathrm{m^{-1}}$ |
-| $1.6022\times10^{-10}\ \mathrm{J}$ | $8.066\times10^{14}\ \mathrm{m^{-1}}$ | | |
-| $1.6022\times10^{-7}\ \mathrm{J}$ | $8.066\times10^{17}\ \mathrm{m^{-1}}$ | | |
-| $1.955\times10^{9}\ \mathrm{J}$ | $9.847\times10^{33}\ \mathrm{m^{-1}}$ | | |
+| $1\times10^{-3}\ \mathrm{eV}$ | $8.066\times10^{2}\ \mathrm{m^{-1}}$ | $1\ \mathrm{K}$ | $69.49\ \mathrm{m^{-1}}$ |
+| $1\ \mathrm{eV}$ | $8.066\times10^{5}\ \mathrm{m^{-1}}$ | $2.725\ \mathrm{K}$ | $189.4\ \mathrm{m^{-1}}$ |
+| $1\ \mathrm{keV}$ | $8.066\times10^{8}\ \mathrm{m^{-1}}$ | $300\ \mathrm{K}$ | $2.085\times10^{4}\ \mathrm{m^{-1}}$ |
+| $1\ \mathrm{MeV}$ | $8.066\times10^{11}\ \mathrm{m^{-1}}$ | $10^{9}\ \mathrm{K}$ | $6.949\times10^{10}\ \mathrm{m^{-1}}$ |
+| $1\ \mathrm{GeV}$ | $8.066\times10^{14}\ \mathrm{m^{-1}}$ | | |
+| $1\ \mathrm{TeV}$ | $8.066\times10^{17}\ \mathrm{m^{-1}}$ | | |
+| $1.22\times10^{16}\ \mathrm{TeV}$ | $9.847\times10^{33}\ \mathrm{m^{-1}}$ | | |
 
-**Three columns are the same column.** The row for $1.6022\times10^{-19}\ \mathrm{J}$ is the row for $11605\ \mathrm{K}$ and the row for $1.78\times10^{-36}\ \mathrm{kg}$; the three quantities are related by exact constants, and a wave number is one way of writing any of them. The ladder is the conversion table of the whole series, and every order-of-magnitude statement in it can be read from this table alone.
+**Three columns are the same column.** The row for $1\ \mathrm{eV}$ is the row for $11605\ \mathrm{K}$ and the row for $1.78\times10^{-36}\ \mathrm{kg}$; the three quantities are related by exact constants, and a wave number is one way of writing any of them. The ladder is the conversion table of the whole series, and every order-of-magnitude statement in it can be read from this table alone.
 
-A caution that the table invites. The ladder gives a wave number for every energy, and the wave number is a scale and not an extent. The $1.6022\times10^{-19}\ \mathrm{J}$ entry, $8.066\times10^{5}\ \mathrm{m^{-1}}$, is the wave number of a visible photon; it is not the inverse size of anything. The $1.6022\times10^{-13}\ \mathrm{J}$ entry, $8.066\times10^{11}\ \mathrm{m^{-1}}$, is the wave number of a gamma ray; it is not the inverse radius of a nucleus. Reading the table as a list of sizes is the mistake that §*It Is Not the Size of the Particle* refutes.
+A caution that the table invites. The ladder gives a wave number for every energy, and the wave number is a scale and not an extent. The $1\ \mathrm{eV}$ entry, $8.066\times10^{5}\ \mathrm{m^{-1}}$, is the wave number of a visible photon; it is not the inverse size of anything. The $1\ \mathrm{MeV}$ entry, $8.066\times10^{11}\ \mathrm{m^{-1}}$, is the wave number of a gamma ray; it is not the inverse radius of a nucleus. Reading the table as a list of sizes is the mistake that §*It Is Not the Size of the Particle* refutes.
 
 ## The Non-Relativistic Criterion
 
@@ -1010,11 +1010,11 @@ The mass shell, divided by $h^{2}$ term by term, gives the box $\nu_t^{\prime\,2
 
 The mass wave number is where localization costs the rest energy: at $1/(2\pi\nu_m)$ the wave number spread is $\nu_m$ and the energy spread is $mc^{2}$, so a second particle can be made and the one-particle description ends. It is the rest-frame clock, $\omega_C=2\pi c\,\nu_m$, which is $7.76\times10^{20}\ \mathrm{rad\,s^{-1}}$ for the electron. It is twice the trembling amplitude, and the amplitude times the trembling frequency is exactly $c$. It is the range of the force the particle carries, from $1.126\times10^{14}\ \mathrm{m^{-1}}$ for the pion to $7.36\times10^{16}\ \mathrm{m^{-1}}$ for the $Z$. It is the field that pays for a pair, $\frac{2\pi c^{3}\,m^{2}}{h\,e}=1.32\times10^{18}\ \mathrm{V\,m^{-1}}$ for the electron. It is the inverse of the Compton wavelength, and the wave number at which elastic scattering gives way. It is the scale the hydrogen atom is $21.8$ of, and that ratio is the inverse fine-structure constant over $2\pi$.
 
-The momentum wave number is the rate at which the phase winds. It fixes the fringe spacing $D/(d\,\nu_{\Phi})$, and no state is narrower than half the inverse of its spread. It is the ruler of a bound state: the ground state of hydrogen is the one whose momentum wave number is the inverse Bohr radius, and the Bohr condition is the statement that the orbit accumulates a whole number of turns of phase. It is what a crystal diffracts, $8.15\times10^{9}\ \mathrm{m^{-1}}$ for a $1.6022\times10^{-17}\ \mathrm{J}$ electron and $9.96\times10^{9}\ \mathrm{m^{-1}}$ for a thermal neutron. It sets quantum degeneracy through $n/\nu_T^{3}\sim1$, met by a metal and not by a gas at room temperature. It grows with speed as $\gamma\beta \nu_m$, and it is the resolution of a collider.
+The momentum wave number is the rate at which the phase winds. It fixes the fringe spacing $D/(d\,\nu_{\Phi})$, and no state is narrower than half the inverse of its spread. It is the ruler of a bound state: the ground state of hydrogen is the one whose momentum wave number is the inverse Bohr radius, and the Bohr condition is the statement that the orbit accumulates a whole number of turns of phase. It is what a crystal diffracts, $8.15\times10^{9}\ \mathrm{m^{-1}}$ for a $100\ \mathrm{eV}$ electron and $9.96\times10^{9}\ \mathrm{m^{-1}}$ for a thermal neutron. It sets quantum degeneracy through $n/\nu_T^{3}\sim1$, met by a metal and not by a gas at room temperature. It grows with speed as $\gamma\beta \nu_m$, and it is the resolution of a collider.
 
 The energy wave number is the temporal coefficient of $\tilde\Upsilon_{\Phi}$, and it is the wave number the particle would have if it were massless, with $\nu_{\Phi}/\nu_t^{\prime}=\beta$ the measure of how far it is from that. It is one radian per $1/(2\pi\nu_t^{\prime})$ of light travel. It is the inverse reach of a virtual deficit of energy, and the Yukawa range is the case of a deficit $mc^{2}$. It is the inverse decay length, $\frac{\Gamma}{h\,c}=1/(2\pi c\tau)$: $0.0204\ \mathrm{m^{-1}}$ for the pion and $1.265\times10^{16}\ \mathrm{m^{-1}}$ for the $Z$. It is the largest of the three, and at the Planck energy it is the inverse Planck length.
 
-For the electron $\nu_m=4.1215\times10^{11}\ \mathrm{m^{-1}}$, and it is the same at every energy; at $1.6022\times10^{-13}\ \mathrm{J}$ the other two are $\nu_t^{\prime}=8.0655\times10^{11}\ \mathrm{m^{-1}}$ and $\nu_{\Phi}=6.9330\times10^{11}\ \mathrm{m^{-1}}$, at $1.6022\times10^{-11}\ \mathrm{J}$ both are $8.0655\times10^{13}\ \mathrm{m^{-1}}$, and at rest the energy wave number equals the mass wave number while the momentum wave number vanishes.
+For the electron $\nu_m=4.1215\times10^{11}\ \mathrm{m^{-1}}$, and it is the same at every energy; at $1\ \mathrm{MeV}$ the other two are $\nu_t^{\prime}=8.0655\times10^{11}\ \mathrm{m^{-1}}$ and $\nu_{\Phi}=6.9330\times10^{11}\ \mathrm{m^{-1}}$, at $100\ \mathrm{MeV}$ both are $8.0655\times10^{13}\ \mathrm{m^{-1}}$, and at rest the energy wave number equals the mass wave number while the momentum wave number vanishes.
 
 None of the three is the size of the particle: the proton's charge radius times $2\pi\nu_m$ is four, and the electron is pointlike far below its own inverse. At $m=0$ the triangle degenerates, $\nu_t^{\prime}=\nu_{\Phi}$ and the mass wave number is no longer a wave number of the problem. The massless equations of the series are exact for that reason, not approximate.
 
@@ -1044,7 +1044,7 @@ The history is two relations and one measurement. Compton's shift, $\Delta\lambd
 | $E_c =\frac{2\pi c^{3}\,m^{2}}{h\,e}$ | The pair-creation field, $1.32\times10^{18}\ \mathrm{V\,m^{-1}}$ for the electron |
 | $a_0\,\nu_{m_e} = \frac{1}{2\pi\alpha}=21.81$ | The Bohr radius in wave numbers, and the inverse fine-structure constant over $2\pi$ |
 | $\nu_T =\frac{p_T}{h}$ | The thermal wave number, whose cube sets the degeneracy criterion $n/\nu_T^{3}\sim1$ |
-| $\frac{h}{2\pi}\,c= 3.161\,527\times10^{-26}\ \mathrm{J\,m}$ | The conversion between an energy and a wave number |
+| $\frac{h}{2\pi}\,c= 3.161\,3.29\times10^{-5}\ \mathrm{eV\,m}$ | The conversion between an energy and a wave number |
 | $\Omega = \nu_t^{\prime}-\nu_m$ | The excess wave number; the part of the energy wave number above the mass side, $\Omega=\sqrt{\nu_{\Phi}^{2}+\nu_m^{2}}-\nu_m=\nu_{\Phi}^{2}/2\nu_m-\cdots$ |
 | $\nu_{\Phi}^{2}=2\nu_m\Omega+\Omega^{2}$ | The triangle with its origin moved to the mass side; exact, one term linear in the excess and one quadratic |
 | $\digamma_{\mathrm{nr}} = \frac{\Omega}{2\nu_m}=\frac{\gamma-1}{2}$ | The ratio of the quadratic term to the linear one; the small parameter of the limit, with $-\digamma_{\mathrm{nr}}/(1+\digamma_{\mathrm{nr}})$ the error of the truncation |

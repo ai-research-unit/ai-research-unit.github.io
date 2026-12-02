@@ -339,19 +339,19 @@ $$
 \frac{d}{e} \sim \frac{m_fc^{2}}{\Lambda^{2}}\,\frac{h\,c}{2\pi}\,\sin\theta_{\mathrm{pha}} .
 $$
 
-For the electron, $m_e=9.109\times10^{-31}\ \mathrm{kg}$, and the conversion $h\,c/(2\pi)=3.1615\times10^{-26}\ \mathrm{J\,m}$ was used; the numbers were recomputed,
+For the electron, $m_e=9.109\times10^{-31}\ \mathrm{kg}$, and the conversion $h\,c/(2\pi)=1.9733\times10^{-7}\ \mathrm{eV\,m}$ was used; the numbers were recomputed,
 
 $$
-\frac{m_ec^{2}}{(1.6022\times10^{-7}\ \mathrm{J})^{2}}\,\frac{h\,c}{2\pi} = 1.0\times10^{-25}\ \mathrm{m},
+\frac{m_ec^{2}}{(1\ \mathrm{TeV})^{2}}\,\frac{h\,c}{2\pi} = 1.0\times10^{-25}\ \mathrm{m},
 $$
 
-where the length is also the number of metres that the bound quotes, since $d/e$ is a length in SI units. A new-physics scale of $1.6022\times10^{-7}\ \mathrm{J}$ with an order-one CP phase would give an electron EDM some six orders of magnitude above the present bound. Reproducing the bound $1.8\times10^{-50}\ \mathrm{C\,m}$ requires the scale to be larger by the square root of the ratio, $\sqrt{9\times10^{5}}\simeq950$, i.e.
+where the length is also the number of metres that the bound quotes, since $d/e$ is a length in SI units. A new-physics scale of $1\ \mathrm{TeV}$ with an order-one CP phase would give an electron EDM some six orders of magnitude above the present bound. Reproducing the bound $1.8\times10^{-50}\ \mathrm{C\,m}$ requires the scale to be larger by the square root of the ratio, $\sqrt{9\times10^{5}}\simeq950$, i.e.
 
 $$
-\Lambda \gtrsim 1.602\times10^{-4}\ \mathrm{J}
+\Lambda \gtrsim 999.9\ \mathrm{TeV}
 $$
 
-for an order-one phase and no loop suppression. This is the standard statement that the electron EDM probes scales up to a few times $10^{-4}\ \mathrm{J}$, which is why it is a leading constraint on new physics and why it is the target of the next generation of experiments. The neutron and proton bounds probe their own combinations of quark and gluon CP-odd operators, and the framework's proton and neutron articles state that no value is predicted.
+for an order-one phase and no loop suppression. This is the standard statement that the electron EDM probes scales up to a few times $624\ \mathrm{TeV}$, which is why it is a leading constraint on new physics and why it is the target of the next generation of experiments. The neutron and proton bounds probe their own combinations of quark and gluon CP-odd operators, and the framework's proton and neutron articles state that no value is predicted.
 
 **The magnetic moment for comparison.** The anomalous magnetic moment of the muon is measured to a precision of about half a part per million and its theoretical uncertainty is dominated by hadronic effects; the companion article treats it. The EDM bounds are in a different regime: the electron EDM bound corresponds to a dipole moment about $5.7\times10^{-19}$ of the electron's magnetic moment, since $\mu_e/e=\frac{h}{2\pi (2m_e c)}=1.93\times10^{-13}\ \mathrm{m}$ and $d_e/e\lesssim1.1\times10^{-31}\ \mathrm{m}$. The two observables are the Hermitian and anti-Hermitian members of the same dimension-five pair, and the framework places them in the informational and material sectors respectively.
 
@@ -368,7 +368,7 @@ for an order-one phase and no loop suppression. This is the standard statement t
 | The definition of the EDM and its $\mathbf{P}$-, $\mathbf{T}$-, $\mathbf{CP}$-odd character | **Transcribed**; standard |
 | The form-factor decomposition and the nonrelativistic limit | **Transcribed**; standard |
 | The CKM and $\theta$-term contributions, and their smallness | **Standard**; the $\theta$ parameter belongs to the general connection apparatus |
-| The experimental bounds and the reach $\Lambda\gtrsim1.6\times10^{-4}\ \mathrm{J}$ | **Transcribed**; standard, with the arithmetic recomputed |
+| The experimental bounds and the reach $\Lambda\gtrsim1\times10^{3}\ \mathrm{TeV}$ | **Transcribed**; standard, with the arithmetic recomputed |
 | The value of $d$ for any particle | **Not supplied**; empirical |
 | A CP-violating phase, and its origin | **Not supplied**; the framework has none |
 | The electron, neutron, and proton EDMs as framework predictions | **Not supplied**; the composite articles state the same |
@@ -492,7 +492,7 @@ $$
 +\frac{i}{2\,m\,c}\,2\pi\nu_{\Phi\jmath}\,\mathcal{O}_{\imath\jmath}\tilde{Ξ}\,F_3 + \cdots
 $$
 
-exhibits the magnetic moment $F_2$ and the EDM $F_3$ as the Hermitian and anti-Hermitian members of one dimension-five pair, which the framework places in the informational and material sectors; they are the whole list, the pseudotensor being $i$ times the dual of the tensor. The framework does not supply the coefficient: it has no CP-violating phase, predicts no measurable EDM, and inherits the Standard Model's tiny CKM contribution and the $\theta$-term constraint, $|\theta|\lesssim10^{-10}$ from $|d_n|\lesssim2.9\times10^{-47}\ \mathrm{C\,m}$. The present electron bound $|d_e|\lesssim1.8\times10^{-50}\ \mathrm{C\,m}$, combined with the dimensional estimate $d/e\sim m_e\sin\theta_{\mathrm{pha}}/\Lambda^2$, probes new-physics scales $\Lambda\gtrsim1.6\times10^{-4}\ \mathrm{J}$, and the framework's contribution is to state exactly where in the algebra such a coefficient would sit.
+exhibits the magnetic moment $F_2$ and the EDM $F_3$ as the Hermitian and anti-Hermitian members of one dimension-five pair, which the framework places in the informational and material sectors; they are the whole list, the pseudotensor being $i$ times the dual of the tensor. The framework does not supply the coefficient: it has no CP-violating phase, predicts no measurable EDM, and inherits the Standard Model's tiny CKM contribution and the $\theta$-term constraint, $|\theta|\lesssim10^{-10}$ from $|d_n|\lesssim2.9\times10^{-47}\ \mathrm{C\,m}$. The present electron bound $|d_e|\lesssim1.8\times10^{-50}\ \mathrm{C\,m}$, combined with the dimensional estimate $d/e\sim m_e\sin\theta_{\mathrm{pha}}/\Lambda^2$, probes new-physics scales $\Lambda\gtrsim1\times10^{3}\ \mathrm{TeV}$, and the framework's contribution is to state exactly where in the algebra such a coefficient would sit.
 
 ## Summary of Notation
 

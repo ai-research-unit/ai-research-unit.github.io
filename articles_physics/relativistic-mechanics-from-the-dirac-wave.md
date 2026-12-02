@@ -146,7 +146,7 @@ The other order is the companion's. Subtracting the rest phase first gives the n
 
 ## Case Checked
 
-The electron at $\beta=0.01$. $2\pi\nu_m=2.589605\times10^{12}\ \mathrm{m^{-1}}$, $\frac{1}{2\pi\nu_m}=3.86159\times10^{-13}\ \mathrm{m}$ (the wavelength is $\lambda_m=2.426\times10^{-12}\ \mathrm{m}$), $mc^{2}=8.1871\times10^{-14}\ \mathrm{J}$, and $\gamma=1.0000500$, $\gamma-1=5.0004\times10^{-5}$.
+The electron at $\beta=0.01$. $2\pi\nu_m=2.589605\times10^{12}\ \mathrm{m^{-1}}$, $\frac{1}{2\pi\nu_m}=3.86159\times10^{-13}\ \mathrm{m}$ (the wavelength is $\lambda_m=2.426\times10^{-12}\ \mathrm{m}$), $mc^{2}=511\ \mathrm{keV}$, and $\gamma=1.0000500$, $\gamma-1=5.0004\times10^{-5}$.
 
 | quantity | relativistic | Newtonian | ratio, Newtonian to relativistic |
 |---|---|---|---|

@@ -111,7 +111,7 @@ The number four appears twice and is a parameter neither time. Once as the four 
 In SI units the same identity reads
 
 $$
-[\mathcal L]=\mathrm{J\,m^{-3}},\qquad
+[\mathcal L]=\mathrm{GeV^{4}},\qquad
 [d^{4}r_{\Phi}]=\mathrm{m^{4}},\qquad
 [1/c]=\mathrm{s\,m^{-1}},\qquad
 [S]=\mathrm{J\,s},

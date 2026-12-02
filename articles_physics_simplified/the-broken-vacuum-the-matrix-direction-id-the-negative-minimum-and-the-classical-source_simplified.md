@@ -71,7 +71,7 @@ $$
 V(H)=-\mu^2H^{\dagger}H+\lambda_H\bigl(H^{\dagger}H\bigr)^2,\qquad v^2=\frac{\mu^2}{\lambda_H},
 $$
 $$
-V_{\min}^{(H)}=-\frac{\mu^4}{4\lambda_H}=-\frac{\lambda_Hv^4}{4}=-\frac{M_H^2v^2}{8}\simeq-2.5\times10^{45}\ \mathrm{J\,m^{-3}}\simeq-1.2\times10^{8}\ \mathrm{GeV}^4\simeq-(105\ \mathrm{GeV})^4 .
+V_{\min}^{(H)}=-\frac{\mu^4}{4\lambda_H}=-\frac{\lambda_Hv^4}{4}=-\frac{M_H^2v^2}{8}\simeq-1.20\times10^{8}\ \mathrm{GeV^{4}}\simeq-(105\ \mathrm{GeV})^4 .
 $$
 
 The minimum is a three-sphere of radius $v/\sqrt2$, the vacuum is one point of it, and the depth has the same $-\mu^4/(4\lambda)$ shape as the matrix minimum. Two minima, two scales, one sign: both negative, both minima, both classical — the sign flip makes the first nonzero, the electroweak breaking makes the second, and the classical source is switched on at $M_{\mathrm{VR}}$ and added to at $v$. So the total classical stress below VR is a sum,
@@ -139,17 +139,17 @@ It does not solve the cosmological-constant problem: the classical term is negat
 
 | contribution below VR | sign | magnitude |
 | --- | --- | --- |
-| classical Higgs depth | negative | $2.5\times10^{45}\ \mathrm{J\,m^{-3}}$ |
+| classical Higgs depth | negative | $1.20\times10^{8}\ \mathrm{GeV^{4}}$ |
 | zero-point sum | by species | cutoff-dependent, $\pi\Lambda_{\mathrm{cut}}^4/(2h^3c^3)$ per boson, opposite per fermion |
 | QCD anomaly at nonzero $F$ | quantum | not computed at the vacuum |
-| measured vacuum energy | positive | $5.3\times10^{-10}\ \mathrm{J\,m^{-3}}$ |
+| measured vacuum energy | positive | $2.54\times10^{-47}\ \mathrm{GeV^{4}}$ |
 
 The classical depth is fifty-five orders of magnitude above the measured value and has the wrong sign, the zero-point sum depends on the cutoff, and nothing in the model cancels the first against the second. It also does not mean the vacuum energy is the Higgs depth alone — the classical term is one term, the zero-point sum and the anomaly are others, and the total is not measured; nor does it mean the direction is observable in the background stress, since a measurement of the stress sees the depth and a measurement of the masses sees the direction; nor that the broken vacuum is stable, since the electroweak vacuum can decay; nor that the two condensations are one, since $\Xi$ at $M_{\mathrm{VR}}$ and $H$ at $v$ are different fields with different vacua and depths — two classical sources at two scales.
 
 ## Five-Sentence Summary
 
 1. The broken vacuum is $\langle\Xi\rangle=vD$ with $D=\operatorname{diag}(-3,1,1,1)$, the trace condition $\ell+3q=0$ fixing the direction up to scale, with generator direction $iD=\operatorname{diag}(-3i,i,i,i)$.
-2. The minimum is negative, $V_{\min}^{(\Xi)}=-\mu_{\Xi}^2/(4c)$ with $c=\tfrac{7}{12}\lambda_1+\lambda_2>0$ in the branch $\lambda_1<0$, $\mu_s>\mu_{\Xi}/4>0$; the Higgs minimum is $-M_H^2v^2/8\simeq-2.5\times10^{45}\ \mathrm{J\,m^{-3}}$.
+2. The minimum is negative, $V_{\min}^{(\Xi)}=-\mu_{\Xi}^2/(4c)$ with $c=\tfrac{7}{12}\lambda_1+\lambda_2>0$ in the branch $\lambda_1<0$, $\mu_s>\mu_{\Xi}/4>0$; the Higgs minimum is $-M_H^2v^2/8\simeq-1.20\times10^{8}\ \mathrm{GeV^{4}}$.
 3. At the vacuum the stress is $\Theta_{\imath\jmath}=-V_{\min}\eta_{\imath\jmath}$, with $\rho=V_{\min}$, $p=-V_{\min}$, $w=-1$ and trace $-4V_{\min}>0$: a negative cosmological constant.
 4. The direction is in the spectrum, not the stress, because the stress is proportional to the metric and the internal direction is contracted away.
 5. The broken vacuum therefore carries a classical source the primordial vacuum lacks — nonzero against $\mathbf{0}$ identically — and that source shifts the cosmological-constant problem without solving it.
@@ -162,4 +162,4 @@ A broken vacuum with a negative minimum is a stress proportional to the metric, 
 
 - The checks table, the "distinctions easy to lose" list, the summary, the notation table and further reading; the detailed derivation of the quartic coefficient from the maximisation of $\operatorname{tr}\Xi^4$; the full stress derivation from the frame derivative and the $\Xi$ Lagrangian; the negative-$\mu_s$ third case; and the Landau-pole and vacuum-stability references.
 
-Kept: both boxes with the $\imath\jmath$ note; the two-objects paragraph; the not-established list; the two-condensation table with both depths; the matrix-versus-doublet separation and the weak-index contrast; the $v_C=\sqrt2\,v/g_4$ relation; the $\ell+3q=0$ derivation; the quadratic display with $\mu_{\Xi},\mu_s>0$; the Hessian blocks and $\mu_s>\mu_{\Xi}/4$; the quartic coefficient $c=\tfrac{7}{12}\lambda_1+\lambda_2$ with the $\tfrac{7}{12}X^2$ maximum; the $V_{\min}^{(\Xi)}$ box; the two-half minimum check with the cone conditions and the absent cross terms; the Higgs display with all four values of $-2.5\times10^{45}\ \mathrm{J\,m^{-3}}$, $-1.2\times10^8\ \mathrm{GeV}^4$, $-(105\ \mathrm{GeV})^4$; the sum stress with the ellipsis; the $-V_{\min}g_{\imath\jmath}$ result; the component displays with $\rho$, $p$, $w=-1$; the $-4V_{\min}$ trace and its sign explanation; the $\Xi$ stress form; the two-matrices warning; the stress-sees-depth argument; the full nine-row ledger; the anomaly comparison $0.56$ and $0.080$; both corrections; the "sources gravity" and the five "does not" paragraphs with the four-row table, fifty-five orders, $5.3\times10^{-10}\ \mathrm{J\,m^{-3}}$ and the $\pi\Lambda^4/(2h^3c^3)$ form.
+Kept: both boxes with the $\imath\jmath$ note; the two-objects paragraph; the not-established list; the two-condensation table with both depths; the matrix-versus-doublet separation and the weak-index contrast; the $v_C=\sqrt2\,v/g_4$ relation; the $\ell+3q=0$ derivation; the quadratic display with $\mu_{\Xi},\mu_s>0$; the Hessian blocks and $\mu_s>\mu_{\Xi}/4$; the quartic coefficient $c=\tfrac{7}{12}\lambda_1+\lambda_2$ with the $\tfrac{7}{12}X^2$ maximum; the $V_{\min}^{(\Xi)}$ box; the two-half minimum check with the cone conditions and the absent cross terms; the Higgs display with all four values of $-1.20\times10^{8}\ \mathrm{GeV^{4}}$, $-1.2\times10^8\ \mathrm{GeV}^4$, $-(105\ \mathrm{GeV})^4$; the sum stress with the ellipsis; the $-V_{\min}g_{\imath\jmath}$ result; the component displays with $\rho$, $p$, $w=-1$; the $-4V_{\min}$ trace and its sign explanation; the $\Xi$ stress form; the two-matrices warning; the stress-sees-depth argument; the full nine-row ledger; the anomaly comparison $0.56$ and $0.080$; both corrections; the "sources gravity" and the five "does not" paragraphs with the four-row table, fifty-five orders, $2.54\times10^{-47}\ \mathrm{GeV^{4}}$ and the $\pi\Lambda^4/(2h^3c^3)$ form.

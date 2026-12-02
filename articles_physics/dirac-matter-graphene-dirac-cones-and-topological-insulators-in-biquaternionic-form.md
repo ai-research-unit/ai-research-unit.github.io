@@ -17,7 +17,7 @@ The conventions are those of the companion articles: $\mathbb{B}=\mathbb{C}\otim
 
 ### The honeycomb lattice and the two-site cell
 
-Graphene is a single layer of carbon atoms on a honeycomb lattice. The lattice is bipartite: it is a triangular Bravais lattice with a **two-atom basis**, so each unit cell carries two sites, conventionally labelled $A$ and $B$. The electronic states near the Fermi level are built from one $p_z$ orbital per site, and the tight-binding hopping $\gamma_0\approx 4.5\times10^{-19}$ J between nearest neighbours gives two bands. A cell with two sites and two orbitals per cell necessarily gives a two-component Bloch spinor, and the two components are the amplitudes on the two sublattices. This two-valued label is the **sublattice pseudospin**; it is not the electron's spin.
+Graphene is a single layer of carbon atoms on a honeycomb lattice. The lattice is bipartite: it is a triangular Bravais lattice with a **two-atom basis**, so each unit cell carries two sites, conventionally labelled $A$ and $B$. The electronic states near the Fermi level are built from one $p_z$ orbital per site, and the tight-binding hopping $\gamma_0\approx 2.8\ \mathrm{eV}$ between nearest neighbours gives two bands. A cell with two sites and two orbitals per cell necessarily gives a two-component Bloch spinor, and the two components are the amplitudes on the two sublattices. This two-valued label is the **sublattice pseudospin**; it is not the electron's spin.
 
 ### The low-energy effective equation
 
@@ -166,7 +166,7 @@ The biquaternion framework transcribes these equations exactly and locates two s
 | $A$, $B$ | The two sublattices of the honeycomb cell |
 | $\boldsymbol{\sigma}$ | Pauli matrices acting on sublattice pseudospin |
 | $v_F \approx 10^6$ m/s | Fermi velocity, replacing $c$ in the effective equation |
-| $\gamma_0 \approx 4.5\times10^{-19}$ J | Nearest-neighbour hopping of graphene |
+| $\gamma_0 \approx 2.8\ \mathrm{eV}$ | Nearest-neighbour hopping of graphene |
 | $K_+$, $K_-$ | The two inequivalent zone corners (valleys) |
 | $g_v = 2$ | Valley degeneracy |
 | $\mathcal{G}_{\mathrm{gap}}$ | Sublattice-symmetry-breaking gap parameter, mass $m=\mathcal{G}_{\mathrm{gap}}/v_F^2$ |

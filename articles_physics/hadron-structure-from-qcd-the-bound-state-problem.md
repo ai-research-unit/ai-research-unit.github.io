@@ -20,7 +20,7 @@ The claim, in four parts.
 
 ## The Counting Problem
 
-**The arithmetic that fails.** Take the quark content $uud$ and add the current masses, $\overline{\mathrm{MS}}$ at $3.2\times10^{-10}$ J:
+**The arithmetic that fails.** Take the quark content $uud$ and add the current masses, $\overline{\mathrm{MS}}$ at $2\ \mathrm{GeV}$:
 
 $$
 2m_u+m_d=2(2.16)+4.67=1.60\times10^{-29}\ \mathrm{kg},
@@ -100,15 +100,15 @@ $$
 
 with $b_0=9$ at three flavours. The same formula is [the running article's](asymptotic-freedom-and-the-running-of-the-strong-coupling.html); what this article does with it is examine its analytic structure.
 
-The values, at three scales. Every entry in the coupling column is a higher-order value — PDG's at $1.6\times10^{-10}$ J, the running article's two-loop entries at $2$ and $4$ — and none is the one-loop value:
+The values, at three scales. Every entry in the coupling column is a higher-order value — PDG's at $1\ \mathrm{GeV}$, the running article's two-loop entries at $2$ and $4$ — and none is the one-loop value:
 
 | $\mu$ | $\alpha_s(\mu)$, higher order | $2\pi/(b_0\alpha_s)$ | $\Lambda$ |
 |---|---|---|---|
-| $1.6\times10^{-10}$ J | $0.45$ | $1.551$ | $3.78\times10^{-28}\ \mathrm{kg}$ |
-| $3.2\times10^{-10}$ J | $0.30$ | $2.327$ | $3.48\times10^{-28}\ \mathrm{kg}$ |
-| $6.4\times10^{-10}$ J | $0.22$ | $3.173$ | $2.98\times10^{-28}\ \mathrm{kg}$ |
+| $1\ \mathrm{GeV}$ | $0.45$ | $1.551$ | $3.78\times10^{-28}\ \mathrm{kg}$ |
+| $2\ \mathrm{GeV}$ | $0.30$ | $2.327$ | $3.48\times10^{-28}\ \mathrm{kg}$ |
+| $4\ \mathrm{GeV}$ | $0.22$ | $3.173$ | $2.98\times10^{-28}\ \mathrm{kg}$ |
 
-The three values do not agree, and the reason is in the first column rather than in $\Lambda$. At $1.6\times10^{-10}$ J the one-loop line gives $\alpha_s=0.358$ where PDG's value is $0.45$; a $26\%$ excess in the coupling becomes a $49\%$ excess in $\Lambda$, because the exponent carries $1/\alpha_s$. Feeding higher-order couplings to a one-loop transmutation formula therefore manufactures a scale dependence, and the drift from $212$ to $2.98\times10^{-28}\ \mathrm{kg}$ is the measure of the orders missing from the *coupling*, not of a higher-order correction to $\Lambda$ itself. The two extremes are both standard numbers and neither is a mistake: the corpus's $\Lambda_3=2.53\times10^{-28}\ \mathrm{kg}$ is a one-loop $\Lambda$, the PDG four-loop $\overline{\mathrm{MS}}$ value is $\Lambda_3\approx6.06\times10^{-28}\ \mathrm{kg}$, and $3.78\times10^{-28}\ \mathrm{kg}$ is what a one-loop formula returns when it is handed the four-loop coupling at $1.6\times10^{-10}$ J. Three values of one symbol, distinguished only by the order at which each is defined. Taken from the one-loop line instead, the three pairs $(1,0.358)$, $(2,0.264)$, $(4,0.209)$ return $\Lambda_3=2.53\times10^{-28}\ \mathrm{kg}$ at every scale, to better than $1.8\times10^{-30}\ \mathrm{kg}$, which is [the running article's](asymptotic-freedom-and-the-running-of-the-strong-coupling.html) $\Lambda_3$. That invariance is the physical statement: one number replaces one dimensionless coupling and one scale, and neither of the latter two survives on its own.
+The three values do not agree, and the reason is in the first column rather than in $\Lambda$. At $1\ \mathrm{GeV}$ the one-loop line gives $\alpha_s=0.358$ where PDG's value is $0.45$; a $26\%$ excess in the coupling becomes a $49\%$ excess in $\Lambda$, because the exponent carries $1/\alpha_s$. Feeding higher-order couplings to a one-loop transmutation formula therefore manufactures a scale dependence, and the drift from $212$ to $2.98\times10^{-28}\ \mathrm{kg}$ is the measure of the orders missing from the *coupling*, not of a higher-order correction to $\Lambda$ itself. The two extremes are both standard numbers and neither is a mistake: the corpus's $\Lambda_3=2.53\times10^{-28}\ \mathrm{kg}$ is a one-loop $\Lambda$, the PDG four-loop $\overline{\mathrm{MS}}$ value is $\Lambda_3\approx6.06\times10^{-28}\ \mathrm{kg}$, and $3.78\times10^{-28}\ \mathrm{kg}$ is what a one-loop formula returns when it is handed the four-loop coupling at $1\ \mathrm{GeV}$. Three values of one symbol, distinguished only by the order at which each is defined. Taken from the one-loop line instead, the three pairs $(1,0.358)$, $(2,0.264)$, $(4,0.209)$ return $\Lambda_3=2.53\times10^{-28}\ \mathrm{kg}$ at every scale, to better than $1.8\times10^{-30}\ \mathrm{kg}$, which is [the running article's](asymptotic-freedom-and-the-running-of-the-strong-coupling.html) $\Lambda_3$. That invariance is the physical statement: one number replaces one dimensionless coupling and one scale, and neither of the latter two survives on its own.
 
 **The essential singularity.** The function $e^{-c/\alpha_s}$ with $c=2\pi/b_0$ vanishes at $\alpha_s=0$ faster than any power. The test is the effective coefficient needed if the exponential is to be imitated by a polynomial term $\alpha_s^{n}$:
 
@@ -328,7 +328,7 @@ The framework represents the proton, the condensate, the anomaly and the winding
 | Symbol | Meaning |
 |---|---|
 | $m_p$, $m_n$ | Proton and neutron masses |
-| $m_u$, $m_d$, $m_s$ | Current quark masses, $\overline{\mathrm{MS}}$ at $3.2\times10^{-10}$ J |
+| $m_u$, $m_d$, $m_s$ | Current quark masses, $\overline{\mathrm{MS}}$ at $2\ \mathrm{GeV}$ |
 | $T_{\imath\jmath}$, $\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}$ | Energy–momentum tensor and its trace |
 | $\beta_{g_s}$, $b_0$ | Beta function and its one-loop coefficient, $11-\tfrac23N_f$; $b_0=9$ at three flavours |
 | $\alpha_s(\mu)$ | Strong coupling, always quoted with its scale |

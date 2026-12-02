@@ -150,7 +150,7 @@ An angle is a ratio, and a ratio can be derived from a structure even when the n
 
 1. The angle is the rotation that makes the photon pure charge, $\tan\theta_W=g_{\mathrm{Y}}/g$, giving $\sin^2\theta_W=g_{\mathrm{Y}}^2/(g^2+g_{\mathrm{Y}}^2)$ and $g_Z^2=g^2+g_{\mathrm{Y}}^2$, so the square is bookkeeping and the angle is a ratio of two couplings, not a third.
 2. The chiral couplings are $g_L=T_3-Q\sin^2\theta_W$ and $g_R=-Q\sin^2\theta_W$, with $g_V=T_3-2Q\sin^2\theta_W$ and $g_A=T_3$ exactly, so the neutrino's coupling is angle-free and the electron's vector coupling is $-0.0376$, small because $\sin^2\theta_W$ sits near $\tfrac14$.
-3. The low-energy contact strength is $4G_F/\sqrt2$; on the pole the computed widths match the measured ones, from $2.658$ against $2.676\times10^{-11}$ J for neutrinos to $2.783$ against $2.795\times10^{-10}$ J for hadrons.
+3. The low-energy contact strength is $4G_F/\sqrt2$; on the pole the computed widths match the measured ones, from $2.658$ against $167\ \mathrm{MeV}$ for neutrinos to $2.783$ against $1.745\ \mathrm{GeV}$ for hadrons.
 4. The three angles $0.22305$, $0.23122$, $0.23148$ differ by the radiative corrections, with $\kappa_{\mathrm{OS}}=0.9647$ a partly cancelled running effect and $\kappa_{\mathrm{eff}}=1.0011$ a top-dominated mixing effect thirty times smaller, so every number must carry its scheme.
 5. The framework supplies the arena — a two-dimensional neutral space — but not the metric, the embedding, or a chiral abelian factor, so the row stands as *no route yet*.
 

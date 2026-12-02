@@ -57,11 +57,11 @@ Recomputed directly from the integral, in units of the cutoff, for $N_c=3$ and $
 
 | Quantity | Value |
 |---|---|
-| $I_1(0)=\Lambda^2/4\pi^2$ | $2.75\times10^{-22}\ \mathrm{J^2}$ |
-| $G_c=\pi^2/(N_c\Lambda^2)$ | $3.04\times10^{19}\ \mathrm{J^{-2}}$ |
-| $I_1(m)$ at $m=0.3$ | $2.14\times10^{-22}\ \mathrm{J^2}$ |
-| $1/(4N_cI_1(m))$ | $3.90\times10^{19}\ \mathrm{J^{-2}}$ |
-| $\langle\tilde{\Xi}^*iR_{\mathrm{axf},\vec e_x}\tilde{\Xi}\rangle$ at $m=0.3$ | $-6.17\times10^{-31}\ \mathrm{J^3}$ |
+| $I_1(0)=\Lambda^2/4\pi^2$ | $1.07\times10^{4}\ \mathrm{MeV^{2}}$ |
+| $G_c=\pi^2/(N_c\Lambda^2)$ | $0.78\ \mathrm{GeV^{-2}}$ |
+| $I_1(m)$ at $m=0.3$ | $8.34\times10^{3}\ \mathrm{MeV^{2}}$ |
+| $1/(4N_cI_1(m))$ | $1\ \mathrm{GeV^{-2}}$ |
+| $\langle\tilde{\Xi}^*iR_{\mathrm{axf},\vec e_x}\tilde{\Xi}\rangle$ at $m=0.3$ | $-1.5\times10^{8}\ \mathrm{MeV^{3}}$ |
 
 The fourth row is the coupling that makes $m=0.3$ a solution — $28\%$ above $G_c$, so a modest overshoot of the critical coupling sustains a constituent mass of that size. A constituent mass of order $5.35\times10^{-28}$ kg with a cutoff of order $1.16\times10^{-27}$ kg produces a condensate of order $-(4.46\times10^{-28}\ \mathrm{kg})^3$, which is the accepted size of the quark condensate. The multiplicity $N_c=3$ belongs to the transcribed model, not the framework, which has no strong group.
 
@@ -97,7 +97,7 @@ And the second kind of mass is not involved: the condensate is a chiral pairing,
 
 1. A chiral condensate is a nonzero expectation of the chirality-odd bilinear in a massless Lagrangian, and in the framework that bilinear is exactly what the linear chiral pair multiplies, so the mass coefficient equals the condensate times $-2G$.
 2. The bilinear rotates into its pseudoscalar partner by twice the axial angle, so a nonzero condensate forces the axial symmetry to break while the central vector phase survives.
-3. The NJL gap equation $m=4N_cGmI_1(m)$ gives a critical coupling $G_c=\pi^2/(N_c\Lambda^2)=3.04\times10^{19}\ \mathrm{J^{-2}}$ for $N_c=3$ and $\Lambda=1.16\times10^{-27}$ kg, with a second-order transition.
+3. The NJL gap equation $m=4N_cGmI_1(m)$ gives a critical coupling $G_c=\pi^2/(N_c\Lambda^2)=0.78\ \mathrm{GeV^{-2}}$ for $N_c=3$ and $\Lambda=1.16\times10^{-27}$ kg, with a second-order transition.
 4. The coefficient is a real mass, since the pair implies $\Box_\Phi\tilde{\Xi}_R=4\pi^2\nu_m^2\tilde{\Xi}_R$, and the effective potential's stationarity is the same gap equation.
 5. The breaking is $\mathrm{SU}(N_f)_A\to\mathrm{SU}(N_f)_V$, giving $N_f^2-1$ pseudoscalar Goldstones — three pions, eight for $N_f=3$ — with $\mathrm{U}(1)_A$'s would-be mode kept heavy by the anomaly, while the framework supplies the carrier and not the strong dynamics.
 

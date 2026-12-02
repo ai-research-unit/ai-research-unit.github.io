@@ -107,7 +107,7 @@ The pairing. The pairing is the real scalar part, and it is forced. The integran
 
 Why the pairing cannot be $\mathrm{Sc}(j_{\imath} j_{\imath})$. That form is the negative of the one above only when $j_{\imath}$ is anti-Hermitian, which it is, so the two differ by a sign and not by a defect. The genuine alternative, $\mathrm{Re}\,\mathrm{Sc}(j_{\imath} j_{\imath})$ without the conjugate, would fail to be invariant under $\tilde U\mapsto g_L\tilde U g_R^{*}$ because the left and right factors do not commute with $j_{\imath}$ in the same order; the conjugated pairing is the one that survives, and this is the same selection that fixes the Dirac bilinear in the element articles.
 
-The type of the coefficient. The coefficient is a squared decay constant, real and dimensionful. $f^2$ has dimension of mass squared, is real by construction, and its value is fixed by the pion decay constant $f_\pi=2.086\times10^{-11}\ \mathrm{J}$ in the corpus's normalization. It is not a coupling: it multiplies the whole action and cancels in the equation of motion, exactly as a coupling would not.
+The type of the coefficient. The coefficient is a squared decay constant, real and dimensionful. $f^2$ has dimension of mass squared, is real by construction, and its value is fixed by the pion decay constant $f_\pi=130.2\ \mathrm{MeV}$ in the corpus's normalization. It is not a coupling: it multiplies the whole action and cancels in the equation of motion, exactly as a coupling would not.
 
 What that means for the count. Because $f$ cancels from the equation, the classical content of the model is $f$-independent, and $f$ enters only when the field is normalized canonically — that is, only in the interactions. This is the structural fact behind the statement that the sigma model has one parameter and no coupling.
 
@@ -232,7 +232,7 @@ The boundary. The target, the metric and the flat current are the algebra's; the
 |---|---|
 | $\tilde U\in\mathbb{H}^1_{\mathbb{B}}$ | sigma-model field, a unit real quaternion |
 | $\vec\pi$ | the three Goldstone coordinates, $\vec\pi^{\natural}=-\vec\pi$ |
-| $f=f_\pi$ | decay constant, $2.086\times10^{-11}\ \mathrm{J}$ |
+| $f=f_\pi$ | decay constant, $130.2\ \mathrm{MeV}$ |
 | $j_{\imath}=\tilde U^{\natural}\partial_{\imath}\tilde U$ | Maurer–Cartan current, flat, anti-Hermitian |
 | $\mathrm{Sc}(\cdot)$, $\langle\cdot\rangle_\natural$ | scalar part; Minkowski square |
 | $g_L,g_R$ | constant unit quaternions acting on the left and right |

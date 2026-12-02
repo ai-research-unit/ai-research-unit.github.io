@@ -75,7 +75,7 @@ Route B, from $\alpha$, $G_F$ and $M_Z$: with $M_W=M_Z\cos\theta_W$ and $\sin^2\
 
 The correction has a name and a size: $\delta r=1-\frac{\pi\alpha(0)}{\sqrt2G_FM_W^2\sin^2\theta_W}=0.0355$, with the running of $\alpha$ from zero momentum to $M_Z$ contributing $+0.071$ and the top-quark and scalar loops about $-0.033$. Route A lands between the others because its three inputs already have radiative corrections folded in.
 
-The scale comes from the muon lifetime: $\frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2}=\frac{1}{2v^2}$ gives $v=(\sqrt2G_F)^{-1/2}=4.38926\times10^{-25}\ \mathrm{kg}$, a low-energy constant measured to five digits. And $\Gamma(W\to e\xi_{\mathrm{neu}})=\frac{G_FM_W^3}{6\pi\sqrt2}=3.637\times10^{-11}\ \mathrm{J}$ against the measured $3.573\times10^{-11}\ \mathrm{J}$, two per cent, again the radiative correction. The sector has five measured quantities and four tree relations, so one combination is a genuine test, and it passes to the accuracy of the one-loop correction.
+The scale comes from the muon lifetime: $\frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2}=\frac{1}{2v^2}$ gives $v=(\sqrt2G_F)^{-1/2}=4.38926\times10^{-25}\ \mathrm{kg}$, a low-energy constant measured to five digits. And $\Gamma(W\to e\xi_{\mathrm{neu}})=\frac{G_FM_W^3}{6\pi\sqrt2}=227\ \mathrm{MeV}$ against the measured $223\ \mathrm{MeV}$, two per cent, again the radiative correction. The sector has five measured quantities and four tree relations, so one combination is a genuine test, and it passes to the accuracy of the one-loop correction.
 
 ### 7. $\rho$, the equivalence theorem, and where the framework stops
 

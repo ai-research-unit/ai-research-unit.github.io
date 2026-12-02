@@ -75,7 +75,7 @@ The count, however, is taken from the data, and that is where the name comes fro
 | $Z$ invisible width | $N_\nu=2.984\pm0.008$ | light neutrinos with standard couplings |
 | big-bang nucleosynthesis | $N_{\mathrm{eff}}\approx3$ at $1.16\times10^{13}\ \mathrm{K}$ | rungs light and coupled at that temperature |
 | $H\to gg$, $H\to\gamma\gamma$ | matches three | families at any mass |
-| direct search | none below about $1.6\times10^{-7}\ \mathrm{J}$ | new charged or non-singlet states |
+| direct search | none below about $1\ \mathrm{TeV}$ | new charged or non-singlet states |
 
 A fourth family is excluded at any mass and not only at low mass, because it does not decouple: the Yukawa grows with the mass, so its contribution to $H\to gg$ and $H\to\gamma\gamma$ approaches a constant, and the measured Higgs rates match three.
 
@@ -95,7 +95,7 @@ $$
 \sigma=\sigma_{\mathrm{QED}}\Bigl(1+O\Bigl(\frac{s}{\Lambda^2}\Bigr)\Bigr),
 $$
 
-and present data put $\Lambda>1.6\times10^{-6}\ \mathrm{J}$; continued absence pushes the structure out of reach and leaves the theory indistinguishable from three fields with three masses.
+and present data put $\Lambda>10\ \mathrm{TeV}$; continued absence pushes the structure out of reach and leaves the theory indistinguishable from three fields with three masses.
 
 ## Five-Sentence Summary
 
@@ -103,7 +103,7 @@ and present data put $\Lambda>1.6\times10^{-6}\ \mathrm{J}$; continued absence p
 2. The ladder fails in mass — successive ratios $206.77$ and $16.82$ shrink by $12.3$ — but works in the square root, as a coordinate, where the steps $13.379$ and $44.589$ grow by $3.3326$, which is $10/3$ to $0.02$ per cent.
 3. The variable is the root of the coupling ratio, $y_i/y_1$, and it is a coordinate and not a tower: the step ratio $\frac{\sqrt3}{2}\cot\delta-\frac12$ is the phase $\delta$ alone, blind to the closure, and with three rungs one ratio is true of every triple. It predicts no sum: Koide's relation is quoted with $Q=0.666\,660\,51$, $9.2$ parts per million from $\tfrac23$, and is neither derived nor used.
 4. The count is three, taken from data and costing one prediction only if the closure $\sigma=\mu$ is granted, with the $Z$ width $N_\nu=2.984\pm0.008$, nucleosynthesis $N_{\mathrm{eff}}\approx3$, the Higgs rates and direct search all agreeing, and a fourth family excluded at any mass by non-decoupling.
-5. Temperature lights the rungs but cannot change their number, and the theory still owes a dispersion relation, a rule for the phase and a width rule, with a fourth family as its falsifier and a QED deviation at $\Lambda>1.6\times10^{-6}\ \mathrm{J}$ as its confirmer.
+5. Temperature lights the rungs but cannot change their number, and the theory still owes a dispersion relation, a rule for the phase and a width rule, with a fourth family as its falsifier and a QED deviation at $\Lambda>10\ \mathrm{TeV}$ as its confirmer.
 
 ## One-Sentence Version
 

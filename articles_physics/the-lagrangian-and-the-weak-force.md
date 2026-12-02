@@ -47,7 +47,7 @@ The conventions are restated here so that every sign below is checkable from thi
 
 The current. $J_{+,\imath}=\bar{\tilde\Xi}_{\mathrm u}iR_{\vec e_z}\gamma_{\imath}(1-\gamma_5)\tilde\Xi_{\mathrm d}$, with $\mathrm u$ the upper and $\mathrm d$ the lower member of a doublet; $J_{-,\imath}=(J_{+,\imath})^{\dagger}$. The right multiplication by $\vec e_z$ is the corpus's chirality insertion, and the factor $(1-\gamma_5)$ is its component form.
 
-The $W$. $W_{\pm,\imath}$ are complex vector fields with mass $M_W=1.2878\times10^{-8}\ \mathrm{J}$; the curvature is $W_{+,\imath\jmath}=\partial_{\imath} W_{+,\jmath}-\partial_{\jmath} W_{+,\imath}$. The coupling is $g$, and the Fermi constant is $G_F=4.544\times10^{14}$ J$^{-2}$.
+The $W$. $W_{\pm,\imath}$ are complex vector fields with mass $M_W=80.378\ \mathrm{GeV}$; the curvature is $W_{+,\imath\jmath}=\partial_{\imath} W_{+,\jmath}-\partial_{\jmath} W_{+,\imath}$. The coupling is $g$, and the Fermi constant is $G_F=2.836\times10^{21}\ \mathrm{TeV}$$^{-2}$.
 
 The sign convention. The mass term enters with a plus sign after the corpus's sign rule and the curvature term with $-\tfrac12$; the interaction term carries the minus of the coupling. Every sign below follows from that choice.
 
@@ -117,9 +117,9 @@ $$
 \frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2}\;}
 $$
 
-with the second term of the expansion suppressed by $k^2/M_W^2$. At a momentum transfer of $1.60\times10^{-11}\ \mathrm{J}$ the ratio is $1.55\times10^{-6}$, so the contact is accurate to a part per million for nuclear beta decay, and this is why the $W$ is never seen as a propagating degree of freedom in that setting.
+with the second term of the expansion suppressed by $k^2/M_W^2$. At a momentum transfer of $99.9\ \mathrm{MeV}$ the ratio is $1.55\times10^{-6}$, so the contact is accurate to a part per million for nuclear beta decay, and this is why the $W$ is never seen as a propagating degree of freedom in that setting.
 
-The coefficient, counted from the action and not remembered. The interaction carries $\frac{g}{2\sqrt2}$; squaring it gives $\frac{g^2}{8}$, and the eliminated mass supplies $M_W^{-2}$, so the contact is $-\frac{g^2}{8M_W^2}J_{+}J_{-}$ and the coefficient is $\frac{G_F}{\sqrt2}$ with no further factor. A reader who meets $\frac{4G_F}{\sqrt2}$ in a textbook is reading a current written $\barΞ_{\mathrm{wfn}}\gamma_{\imath} P_LΞ_{\mathrm{wfn}}$: the projector $P_L$ halves the current, so the product of two such currents is four times smaller and the coefficient four times larger. With the full $(1-\gamma_5)$ current used here, the $\frac{4G_F}{\sqrt2}$ form would be wrong by that factor and the muon rate too large by sixteen. The rate computed from the coefficient above, $\Gamma=G_F^2m_\mu^5/(192\pi^3)=4.82\times10^{-29}$ J, is $\tau_{\imath}=2.187\times10^{-6}$ s against the measured $2.197\times10^{-6}$ s — $0.44\%$ short, which is the size of the radiative correction the tree-level formula omits — and that agreement is the check on the coefficient.
+The coefficient, counted from the action and not remembered. The interaction carries $\frac{g}{2\sqrt2}$; squaring it gives $\frac{g^2}{8}$, and the eliminated mass supplies $M_W^{-2}$, so the contact is $-\frac{g^2}{8M_W^2}J_{+}J_{-}$ and the coefficient is $\frac{G_F}{\sqrt2}$ with no further factor. A reader who meets $\frac{4G_F}{\sqrt2}$ in a textbook is reading a current written $\barΞ_{\mathrm{wfn}}\gamma_{\imath} P_LΞ_{\mathrm{wfn}}$: the projector $P_L$ halves the current, so the product of two such currents is four times smaller and the coefficient four times larger. With the full $(1-\gamma_5)$ current used here, the $\frac{4G_F}{\sqrt2}$ form would be wrong by that factor and the muon rate too large by sixteen. The rate computed from the coefficient above, $\Gamma=G_F^2m_\mu^5/(192\pi^3)=3.01\times10^{-10}\ \mathrm{eV}$, is $\tau_{\imath}=2.187\times10^{-6}$ s against the measured $2.197\times10^{-6}$ s — $0.44\%$ short, which is the size of the radiative correction the tree-level formula omits — and that agreement is the check on the coefficient.
 
 ## The Constraints the Action Imposes: The Contact Is a Limit with a Scale
 
@@ -189,7 +189,7 @@ The three findings. The contact is an exact Gaussian elimination followed by a m
 | $J_{+,\imath}=\bar{\tilde\Xi}_{\mathrm u}\gamma_{\imath}(1-\gamma_5)\tilde\Xi_{\mathrm d}$ | charged current |
 | $W_{\pm,\imath}$ | charged vector fields, mass $M_W$ |
 | $g$ | weak coupling |
-| $G_F$ | Fermi constant, $4.544\times10^{14}\ \mathrm{J^{-2}}$ |
+| $G_F$ | Fermi constant, $1.166\times10^{-5}\ \mathrm{GeV^{-2}}$ |
 | $G(k)$ | massive-vector propagator $1/(M_W^2-k^2)$ |
 
 ## Further Reading

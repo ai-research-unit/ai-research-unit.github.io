@@ -66,7 +66,7 @@ $$
 \qquad
 \langle{\xi_{\mathrm{scl}}}^0\rangle=\frac{v}{\sqrt2},
 \qquad
-v=3.9449\times10^{-8}\ \mathrm{J},
+v=246.22\ \mathrm{GeV},
 $$
 gives, through the covariant kinetic term $|D_{\imath}\xi_{\mathrm{scl}}|^2$, the squared norm summed over the two components, with $D_{\imath}=\partial/\partial R_{\imath}+ig\sum_a T_aW_{\imath a}+i\,g_{\mathrm Y}Y_{\mathrm{scl},\xi} B_{\imath}$, the mass terms
 $$
@@ -86,9 +86,9 @@ and the Fermi constant fixes the scale,
 $$
 \frac{G_F}{\sqrt{2}}=\frac{g^2}{8M_W^2}=\frac{1}{2v^2},
 \qquad
-G_F=4.544\times10^{14}\ \mathrm{J}^{-2},
+G_F=2.836\times10^{21}\ \mathrm{TeV}^{-2},
 \qquad
-v=( \sqrt{2}\,G_F )^{-1/2}=3.9449\times10^{-8}\ \mathrm{J}.
+v=( \sqrt{2}\,G_F )^{-1/2}=246.22\ \mathrm{GeV}.
 $$
 The masses obey the tree-level relation
 $$
@@ -377,7 +377,7 @@ M_Z=\frac{\sqrt{g^2+g_{\mathrm Y}^2}\,v}{2}=\frac{M_W}{\cos\theta_W},
 \qquad
 e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W ,
 $$
-all hold in the standard theory and were verified as identities with the standard inputs ($v=3.9449\times10^{-8}$ J from $G_F$); the measured masses, $M_W=1.4329\times10^{-25}$ kg and $M_Z=1.6256\times10^{-25}$ kg, differ from the tree-level expressions by the radiative correction. The framework's abelian Higgs mechanism gives a mass $M_A=\kappa v$ to the central direction, and the Stueckelberg mechanism gives an invariant mass to the abelian direction without a potential; neither reaches the charged W's, because the framework's scalar is central and its covariant kinetic term carries no adjoint action on the charged directions. An adjoint scalar would give a mass of order $gv$, not $gv/2$; the observed factor of one-half requires the doublet, that is a Lorentz scalar in the fundamental of the compact factor, and the algebra's Lorentz-scalar carriers hold only the singlet and the adjoint, so the doublet is not available.
+all hold in the standard theory and were verified as identities with the standard inputs ($v=246.22\ \mathrm{GeV}$ from $G_F$); the measured masses, $M_W=1.4329\times10^{-25}$ kg and $M_Z=1.6256\times10^{-25}$ kg, differ from the tree-level expressions by the radiative correction. The framework's abelian Higgs mechanism gives a mass $M_A=\kappa v$ to the central direction, and the Stueckelberg mechanism gives an invariant mass to the abelian direction without a potential; neither reaches the charged W's, because the framework's scalar is central and its covariant kinetic term carries no adjoint action on the charged directions. An adjoint scalar would give a mass of order $gv$, not $gv/2$; the observed factor of one-half requires the doublet, that is a Lorentz scalar in the fundamental of the compact factor, and the algebra's Lorentz-scalar carriers hold only the singlet and the adjoint, so the doublet is not available.
 
 The charged current is chiral, $J_{+,\imath}$ of §*The Currents and the Self-Couplings*, which reads the down field on its $L$ part only, and the framework's connection actions — the central phase, the adjoint action on the material sector, and left multiplication — are vector-like, so none of them supplies the asymmetric assignment; the companion article on chiral fermions establishes the obstruction for a central action and records the non-central case as the open question. The W's mass and its chiral coupling are therefore imported, while its carrier, its charge, its polarizations and its self-couplings are supplied.
 
@@ -405,7 +405,7 @@ The charged current is chiral, $J_{+,\imath}$ of §*The Currents and the Self-Co
 | $M_W=gv/2$, $M_Z=M_W/\cos\theta_W$, $M_\gamma=0$ | Tree-level masses |
 | $\rho=M_W^2/(M_Z^2\cos^2\theta_W)=1$ | Tree-level relation for a doublet |
 | $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$ | Electromagnetic coupling |
-| $v=( \sqrt{2}G_F)^{-1/2}=3.9449\times10^{-8}$ J | Electroweak scale |
+| $v=( \sqrt{2}G_F)^{-1/2}=246.22\ \mathrm{GeV}$ | Electroweak scale |
 | $M_A=\kappa v=\frac{2\pi ϙ\,v}{h}$ | Framework abelian mass from the central scalar |
 | $J_{+,\imath}=\sum_{\text{doublets}}\mathrm{Sc}\big(\tilde{Ξ}_{\mathrm u}^*\,i\,(i\vec e_{\imath}\tilde{Ξ}_{\mathrm d,\mathrm L}\vec e_{\mathrm{spt}(\imath)})\vec e_x\big)$ | Charged current (chiral) |
 | $J_{Z\imath}=\sum_f\mathrm{Sc}\big(f^{*}\,i\,(i\vec e_{\imath}(T_{3f}f_{\mathrm L}-Q_f\sin^2\theta_Wf)\vec e_{\mathrm{spt}(\imath)})\vec e_x\big)$ | Neutral current |

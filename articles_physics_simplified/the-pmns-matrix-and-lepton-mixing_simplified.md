@@ -50,10 +50,10 @@ The phase is $\frac{2\pi\delta m^2c^3}{4h}\frac{L}{E}=6.388\times10^{58}\frac{\d
 
 | Experiment | $L$ | $E$ | $\delta m^2$ | Phase | Oscillation length |
 |---|---|---|---|---|---|
-| T2K | $2.95\times10^{5}$ m | $9.613\times10^{-11}$ J | $7.978\times10^{-75}$ | $1.56$ rad $=89.6^\circ$ | $5.93\times10^{5}$ m |
-| NOvA | $8.10\times10^{5}$ m | $3.204\times10^{-10}$ J | $7.978\times10^{-75}$ | $1.29$ rad $=73.8^\circ$ | $1.976\times10^{6}$ m |
-| KamLAND | $1.80\times10^{5}$ m | $4.807\times10^{-13}$ J | $2.358\times10^{-76}$ | $5.64$ rad | $1.00\times10^{5}$ m |
-| Solar | $1.5\times10^{11}$ m | $8.011\times10^{-13}$ J | $2.358\times10^{-76}$ | $2.8\times10^{6}$ rad | $1.67\times10^{5}$ m |
+| T2K | $2.95\times10^{5}$ m | $600\ \mathrm{MeV}$ | $7.978\times10^{-75}$ | $1.56$ rad $=89.6^\circ$ | $5.93\times10^{5}$ m |
+| NOvA | $8.10\times10^{5}$ m | $2\ \mathrm{GeV}$ | $7.978\times10^{-75}$ | $1.29$ rad $=73.8^\circ$ | $1.976\times10^{6}$ m |
+| KamLAND | $1.80\times10^{5}$ m | $3\ \mathrm{MeV}$ | $2.358\times10^{-76}$ | $5.64$ rad | $1.00\times10^{5}$ m |
+| Solar | $1.5\times10^{11}$ m | $5\ \mathrm{MeV}$ | $2.358\times10^{-76}$ | $2.8\times10^{6}$ rad | $1.67\times10^{5}$ m |
 
 T2K's $89.6^\circ$ is not a coincidence: the beamline and off-axis energy were chosen so the flux peaks at the first oscillation maximum, where the rate is most sensitive to the parameters. The solar phase of $2.8\times10^6$ radians averages the oscillation out entirely, leaving the average $\bar{P}_{ee,\text{vacuum}}=1-\frac12\sin^22\theta_{12}=0.578$ and, with matter, $P_{ee,\text{matter}}\to|U_{e2}|^2=0.296$ — against the measured roughly $0.55$ for $pp$ and $0.30$ for $^8$B neutrinos, and that measured difference is a measurement of the matter effect.
 

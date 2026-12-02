@@ -159,7 +159,7 @@ The bounds agree, and they agree on three:
 | $Z$ invisible width | $N_{\xi_{\mathrm{neu}}}=2.984\pm0.008$ | light neutrinos with standard couplings |
 | big-bang nucleosynthesis | $N_{\mathrm{eff}}\approx3$ at $1.16\times10^{13}$ K | rungs light and coupled at $1.16\times10^{13}$ K |
 | $H\to gg$, $H\to\gamma\gamma$ | matches three | families at any mass |
-| direct search | none below about $1.6\times10^{-7}$ J | new charged or non-singlet states |
+| direct search | none below about $1\ \mathrm{TeV}$ | new charged or non-singlet states |
 
 A fourth family is excluded at any mass and not only at low mass, because it does not decouple: the Yukawa grows with the mass, so its contribution to $H\to gg$ and $H\to\gamma\gamma$ approaches a constant, and the measured Higgs rates match three.
 
@@ -234,7 +234,7 @@ $$
 \sigma=\sigma_{\mathrm{QED}}\left(1+O\!\left(\frac{s}{\Lambda^{2}}\right)\right),
 $$
 
-and present data put $\Lambda>1.6\times10^{-6}$ J. Continued absence of such a signal pushes the structure out of reach and leaves the theory indistinguishable from three fields with three masses.
+and present data put $\Lambda>10\ \mathrm{TeV}$. Continued absence of such a signal pushes the structure out of reach and leaves the theory indistinguishable from three fields with three masses.
 
 ## Checks
 

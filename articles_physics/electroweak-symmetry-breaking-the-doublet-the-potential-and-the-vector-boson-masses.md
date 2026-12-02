@@ -23,7 +23,7 @@ Three results that the single-particle articles do not state.
 
 - The mass matrix and its trace. In the basis $(W_1,W_2,W_3,B)$ the squared-mass matrix is one $4\times4$ object with three non-zero eigenvalues, and it obeys the trace sum rule $2M_W^2+M_Z^2=\tfrac{v^2}{4}(3g^2+g_{\mathrm Y}^2)$.
 - Why the photon is massless, structurally. Not because of a tuning: the eigenvalue is zero because the generator $Q=T_3+Y$ annihilates the vacuum. The zero is a consequence of the alignment of the vacuum with the charge, and it is the only reason the electromagnetic group survives.
-- The numbers, from three independent sets of inputs. From $g$, $g_{\mathrm Y}$ and $v$ at $M_Z$ the values are $80.24$ and $1.631\times10^{-25}\ \mathrm{kg}$. From $\alpha$, $G_F$ and $M_Z$ the tree value of $M_W$ is $1.423\times10^{-25}\ \mathrm{kg}$ with $\alpha$ at the Z pole and $1.443\times10^{-25}\ \mathrm{kg}$ with $\alpha$ at zero momentum, against the measured $80.377$. The two brackets miss in opposite directions by about $8.0\times10^{-11}$ J, and $\delta r=0.0355$ reconciles them.
+- The numbers, from three independent sets of inputs. From $g$, $g_{\mathrm Y}$ and $v$ at $M_Z$ the values are $80.24$ and $1.631\times10^{-25}\ \mathrm{kg}$. From $\alpha$, $G_F$ and $M_Z$ the tree value of $M_W$ is $1.423\times10^{-25}\ \mathrm{kg}$ with $\alpha$ at the Z pole and $1.443\times10^{-25}\ \mathrm{kg}$ with $\alpha$ at zero momentum, against the measured $80.377$. The two brackets miss in opposite directions by about $500\ \mathrm{MeV}$, and $\delta r=0.0355$ reconciles them.
 
 The order. What the doublet must do; the potential and its minimum; the covariant derivative at the vacuum; the mass matrix; its eigenvalues and the two structural zeros; the counting of degrees of freedom; the unitary fixing condition and the physical spectrum; the scalar's own mass and couplings; the numbers; the $\rho$ parameter and custodial symmetry; the equivalence theorem; and the framework's position.
 
@@ -418,10 +418,10 @@ This is the sector's counterpart of the pion decay constant: a low-energy consta
 A third number, for the same reason. The width of the $W$ into one lepton pair is computable at tree level from the same three inputs,
 
 $$
-\Gamma\left(W\to e\xi_{\mathrm{neu}}\right)=\frac{G_F\,M_W^3}{6\pi\sqrt2}=3.637\times10^{-11}\ \mathrm{J} ,
+\Gamma\left(W\to e\xi_{\mathrm{neu}}\right)=\frac{G_F\,M_W^3}{6\pi\sqrt2}=227\ \mathrm{MeV} ,
 $$
 
-against the measured $3.573\times10^{-11}$ J. The agreement to two per cent is a check on the coupling $g/\sqrt2$ that enters the leptonic vertex, and the difference is again the radiative correction.
+against the measured $223\ \mathrm{MeV}$. The agreement to two per cent is a check on the coupling $g/\sqrt2$ that enters the leptonic vertex, and the difference is again the radiative correction.
 
 What the three numbers establish. The sector has five measured quantities — $M_W$, $M_Z$, $\sin^2\theta_W$, $\alpha$ and $G_F$ — and four relations among them at tree level, so one combination is a genuine test. The test passes at tree level to the accuracy of the one-loop correction, which is the strongest empirical statement available about the sector and is the subject of [The Electroweak Precision Observables](electroweak-precision-observables-the-oblique-parameters-s-t-u.html).
 
@@ -457,7 +457,7 @@ Why it is true here. The Goldstone fields are the redundant directions that the 
 
 The use. The theorem converts a calculation in a connection theory into a calculation in a scalar theory, which is the reason the longitudinal amplitudes of the Standard Model are computable. It is also the reason the sector is testable: the scattering of longitudinal connections at high energy would grow with energy if the scalar were absent, and the scalar exchange cancels the growth. The cancellation is exact only if the scalar's couplings are the ones in the table above, so a measurement of longitudinal scattering is a measurement of that table.
 
-The bound it gives. Without a scalar, the amplitude for $W_LW_L\to W_LW_L$ grows as $E^2/v^2$ and violates unitarity at about $2.1\times10^{-24}\ \mathrm{kg}$. The scalar's exchange cancels the growth, and the residual term is of order $M_H^2/v^2$. The scale $2.1\times10^{-24}\ \mathrm{kg}$ is therefore the scale at which something must appear if the sector is not as described, and it is the reason the scalar was expected below about $1.6\times10^{-7}$ J.
+The bound it gives. Without a scalar, the amplitude for $W_LW_L\to W_LW_L$ grows as $E^2/v^2$ and violates unitarity at about $2.1\times10^{-24}\ \mathrm{kg}$. The scalar's exchange cancels the growth, and the residual term is of order $M_H^2/v^2$. The scale $2.1\times10^{-24}\ \mathrm{kg}$ is therefore the scale at which something must appear if the sector is not as described, and it is the reason the scalar was expected below about $1\ \mathrm{TeV}$.
 
 **The theorem is a check on the counting.** It says that the eaten Goldstone and the longitudinal polarisation are the same object at high energy, which is the dynamical counterpart of the counting identity $12=12$ of §*The Counting of Degrees of Freedom*. The count says the number is right; the theorem says which number is which.
 
@@ -489,7 +489,7 @@ The mass matrix in the basis $(W_1,W_2,W_3,B)$ is $\tfrac{v^2}{4}$ times a block
 
 The counting balances at twelve. Before the breaking, four massless vectors give eight polarisations and the four real scalar components give four. After, the photon gives two, the three massive vectors nine and the physical scalar one. Three scalar components ceased to be independent fields and three fixing condition polarisations were gained, and the two events are one. In the unitary fixing condition the spectrum is a massless photon, a $W$ pair, a $Z$ and one scalar, with couplings $g_{hWW}=2M_W^2/v$, $g_{hZZ}=2M_Z^2/v$, $g_{hhh}=3M_H^2/v$ and $g_{hhhh}=3M_H^2/v^2$, all fixed by the masses.
 
-Numerically the sector is over-determined and the over-determination is the test. From $g$, $g_{\mathrm Y}$ and $v$ the tree masses are $80.24$ and $1.631\times10^{-25}\ \mathrm{kg}$; from $\alpha$, $G_F$ and $M_Z$ the tree value of $M_W$ is $1.423\times10^{-25}\ \mathrm{kg}$ against the measured $80.377$. Both routes miss by about $8.0\times10^{-11}$ J, in opposite directions, and the discrepancy is the one-loop correction: $\delta r=0.0355$, of which $+0.071$ is the running of $\alpha$ from zero momentum to $M_Z$ and about $-0.033$ is the top-quark and scalar loop contribution. The scale itself comes from the muon lifetime, $v=(\sqrt2G_F)^{-1/2}=4.38926\times10^{-25}\ \mathrm{kg}$, which is the electroweak counterpart of a pion decay constant. The same three inputs give $\Gamma(W\to e\xi_{\mathrm{neu}})=3.637\times10^{-11}\ \mathrm{J}$ at tree level against $223$ measured.
+Numerically the sector is over-determined and the over-determination is the test. From $g$, $g_{\mathrm Y}$ and $v$ the tree masses are $80.24$ and $1.631\times10^{-25}\ \mathrm{kg}$; from $\alpha$, $G_F$ and $M_Z$ the tree value of $M_W$ is $1.423\times10^{-25}\ \mathrm{kg}$ against the measured $80.377$. Both routes miss by about $500\ \mathrm{MeV}$, in opposite directions, and the discrepancy is the one-loop correction: $\delta r=0.0355$, of which $+0.071$ is the running of $\alpha$ from zero momentum to $M_Z$ and about $-0.033$ is the top-quark and scalar loop contribution. The scale itself comes from the muon lifetime, $v=(\sqrt2G_F)^{-1/2}=4.38926\times10^{-25}\ \mathrm{kg}$, which is the electroweak counterpart of a pion decay constant. The same three inputs give $\Gamma(W\to e\xi_{\mathrm{neu}})=227\ \mathrm{MeV}$ at tree level against $223$ measured.
 
 The $\rho$ parameter is unity by identity for a doublet and deviates for larger multiplets, through the general formula $\rho=\sum v_i^2[T_i(T_i+1)-T_{3i}^2]/\sum 2v_i^2T_{3i}^2$, which gives one half for a triplet. The identity is the visible sign of a custodial $SU(2)$ symmetry of the potential that the vacuum preserves and the hypercharge making local breaks. The measurement of $\rho$ to four parts in $10^4$ is therefore a bound on any additional multiplet's vacuum expectation value.
 
@@ -515,7 +515,7 @@ The framework supplies the abelian mechanism whole and stops at three items: the
 | $g_{hWW}$, $g_{hZZ}$, $g_{hhh}$, $g_{hhhh}$ | Scalar couplings, fixed by the masses |
 | $\rho$ | $M_W^2/(M_Z^2\cos^2\theta_W)$, identically one for a doublet |
 | $\delta r$ | The correction to the tree-level mass relation, $0.0355$, computed from $\alpha(0)$ |
-| $G_F$ | $4.5438\times10^{14}\ \mathrm{J}^{-2}$, fixing $v$ |
+| $G_F$ | $2.836\times10^{21}\ \mathrm{TeV}^{-2}$, fixing $v$ |
 | $\xi_a$ | The three would-be Goldstone fields |
 
 ## Further Reading

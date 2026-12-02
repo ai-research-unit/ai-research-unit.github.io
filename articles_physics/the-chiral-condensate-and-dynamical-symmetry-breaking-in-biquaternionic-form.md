@@ -340,11 +340,11 @@ where the second form is the leading term for $m\ll\Lambda$. At the values used 
 
 | quantity | value (recomputed) |
 |---|---|
-| $I_1(0)=\Lambda^2/(4\pi^2)$ | $2.75\times10^{-22}\ \mathrm{J^2}$ |
-| $G_c=\pi^2/(N_c\Lambda^2)$ | $3.04\times10^{19}\ \mathrm{J^{-2}}$ |
-| $I_1(m)$ at $m=0.3$ | $2.14\times10^{-22}\ \mathrm{J^2}$ |
-| $1/(4N_cI_1(m))$ | $3.90\times10^{19}\ \mathrm{J^{-2}}$ |
-| $\langle\tilde{Ξ}^*iR_{\mathrm{axf},\vec e_x}\tilde{Ξ}\rangle$ at $m=0.3$ | $-6.17\times10^{-31}\ \mathrm{J^3} = -(8.54\times10^{-83}\ \mathrm{kg})^3$ |
+| $I_1(0)=\Lambda^2/(4\pi^2)$ | $1.07\times10^{4}\ \mathrm{MeV^{2}}$ |
+| $G_c=\pi^2/(N_c\Lambda^2)$ | $0.78\ \mathrm{GeV^{-2}}$ |
+| $I_1(m)$ at $m=0.3$ | $8.34\times10^{3}\ \mathrm{MeV^{2}}$ |
+| $1/(4N_cI_1(m))$ | $1\ \mathrm{GeV^{-2}}$ |
+| $\langle\tilde{Ξ}^*iR_{\mathrm{axf},\vec e_x}\tilde{Ξ}\rangle$ at $m=0.3$ | $-1.5\times10^{8}\ \mathrm{MeV^{3}} = -(8.54\times10^{-83}\ \mathrm{kg})^3$ |
 
 The fourth row is the coupling that makes $m=0.3$ a solution of the gap equation: it is $28\%$ above $G_c$, so a modest overshoot of the critical coupling sustains a constituent mass of that size. The last row is the point of the table: a constituent mass of order $5.35\times10^{-28}$ kg with a cutoff of order $1.16\times10^{-27}$ kg produces a condensate of order $-(4.46\times10^{-28}\ \mathrm{kg})^3$, which is the accepted size of the quark condensate. The multiplicity $N_c=3$ is part of the transcribed model and not of the framework, which has no strong group; it enters here because it is what fixes the size in nature. Nothing in the computation is the framework's; it is the standard NJL mean field, reproduced to fix the size of the object the framework is naming.
 

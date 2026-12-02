@@ -20,8 +20,8 @@ Three claims are refused at the outset.
 Four claims are then established, each with a number.
 
 - The sensitivity is real and it is quadratic. The one-loop shift is $\delta m_H^2=\frac{\Lambda^2}{16\pi^2}(2.49)$, the coefficient being the sum of a representative part $0.239$, a top part $1.476$ and a quartic part $0.774$. The top dominates, as it does everywhere in the scalar sector.
-- The tuning is $\Lambda^2$-scaled and the stable window is narrow. $\Lambda=1.6\times10^{-7}\ \mathrm{J}$ costs nothing; $\Lambda=1.6\times10^{-6}\ \mathrm{J}$ costs a factor $10^2$; $\Lambda=M_{\mathrm{Pl}}$ costs $10^{32}$. Radiative stability requires new physics within about $8$ Higgs masses, that is around $1.6\times10^{-7}\ \mathrm{J}$.
-- Three standard responses exist, and each has a measured cost. Supersymmetry needs stops below about $1.6\times10^{-7}\ \mathrm{J}$ to keep the tuning under $10\%$, and the LHC has not found them. Compositeness needs $f\lesssim1.6\times10^{-7}\ \mathrm{J}$ for the same, and has not been found either. The landscape needs no new physics and cannot be tested by the same means.
+- The tuning is $\Lambda^2$-scaled and the stable window is narrow. $\Lambda=1\ \mathrm{TeV}$ costs nothing; $\Lambda=10\ \mathrm{TeV}$ costs a factor $10^2$; $\Lambda=M_{\mathrm{Pl}}$ costs $10^{32}$. Radiative stability requires new physics within about $8$ Higgs masses, that is around $1\ \mathrm{TeV}$.
+- Three standard responses exist, and each has a measured cost. Supersymmetry needs stops below about $1\ \mathrm{TeV}$ to keep the tuning under $10\%$, and the LHC has not found them. Compositeness needs $f\lesssim1\ \mathrm{TeV}$ for the same, and has not been found either. The landscape needs no new physics and cannot be tested by the same means.
 - The framework's answer is that it has no cutoff, and therefore no quadratic sensitivity, and therefore nothing to say. That is not a solution; it is a statement that the problem is imported whole. But it comes with one structural observation that is worth the section: a dimensionless algebra cannot generate a dimensionful parameter by itself, which is exactly the statement [the hadron article](hadron-structure-from-qcd-the-bound-state-problem.html) made about $\Lambda_{\mathrm{QCD}}$ — and there, the mechanism exists and is non-perturbative, while here it does not exist at all.
 
 ## The Quadratic Sensitivity
@@ -73,10 +73,10 @@ The cutoff reappears in one place. If gravity is included, the Planck scale is a
 With the total coefficient $2.489$,
 
 $$
-\delta m_H^2=\frac{2.489}{16\pi^2}\left(1.22\times10^{19}\right)^2=6.03\times10^{16}\ \mathrm{J^{2}} ,
+\delta m_H^2=\frac{2.489}{16\pi^2}\left(1.22\times10^{19}\right)^2=2.35\times10^{30}\ \mathrm{TeV^{2}} ,
 $$
 
-against $m_H^2/2=2.01\times10^{-16}\ \mathrm{J^{2}}$. The ratio is $3.0\times10^{32}$.
+against $m_H^2/2=7.83\times10^{3}\ \mathrm{GeV^{2}}$. The ratio is $3.0\times10^{32}$.
 
 ## The Fine Tuning, Stated Exactly
 
@@ -92,15 +92,15 @@ The tuning scales with $\Lambda^2$.
 
 | $\Lambda$ | $\Lambda^2$ (J$^2$) | $\delta m_H^2$ (J$^2$) | $\delta m_H^2/m_H^2$ | $1/\mathcal{T}_{\mathrm{tune}}$ |
 |---|---|---|---|---|
-| $1.6\times10^{-7}$ J | $2.57\times10^{-14}$ | $4.06\times10^{-16}$ | $1.01$ | $0.99$ |
-| $3.2\times10^{-7}$ J | $1.03\times10^{-13}$ | $1.62\times10^{-15}$ | $4.03$ | $0.25$ |
-| $8.0\times10^{-7}$ J | $6.42\times10^{-13}$ | $1.01\times10^{-14}$ | $25.2$ | $0.040$ |
-| $1.6\times10^{-6}$ J | $2.57\times10^{-12}$ | $4.06\times10^{-14}$ | $101$ | $9.9\times10^{-3}$ |
-| $1.6\times10^{-5}$ J | $2.57\times10^{-10}$ | $4.06\times10^{-12}$ | $1.01\times10^{4}$ | $9.9\times10^{-5}$ |
-| $1.6\times10^{1}$ J | $2.57\times10^{2}$ | $4.06\times10^{0}$ | $1.01\times10^{16}$ | $9.9\times10^{-17}$ |
+| $1\ \mathrm{TeV}$ | $2.57\times10^{-14}$ | $4.06\times10^{-16}$ | $1.01$ | $0.99$ |
+| $2\ \mathrm{TeV}$ | $1.03\times10^{-13}$ | $1.62\times10^{-15}$ | $4.03$ | $0.25$ |
+| $5\ \mathrm{TeV}$ | $6.42\times10^{-13}$ | $1.01\times10^{-14}$ | $25.2$ | $0.040$ |
+| $10\ \mathrm{TeV}$ | $2.57\times10^{-12}$ | $4.06\times10^{-14}$ | $101$ | $9.9\times10^{-3}$ |
+| $100\ \mathrm{TeV}$ | $2.57\times10^{-10}$ | $4.06\times10^{-12}$ | $1.01\times10^{4}$ | $9.9\times10^{-5}$ |
+| $1\times10^{8}\ \mathrm{TeV}$ | $2.57\times10^{2}$ | $4.06\times10^{0}$ | $1.01\times10^{16}$ | $9.9\times10^{-17}$ |
 | $M_{\mathrm{Pl}}$ | $3.83\times10^{18}$ | $6.03\times10^{16}$ | $1.50\times10^{32}$ | $6.7\times10^{-33}$ |
 
-The first row is the statement that new physics at $1.6\times10^{-7}\ \mathrm{J}$ costs nothing: the shift is the same size as the mass. The fourth row is the statement that new physics at $1.6\times10^{-6}\ \mathrm{J}$ costs one part in a hundred. The seventh is one part in $3\times10^{32}$.
+The first row is the statement that new physics at $1\ \mathrm{TeV}$ costs nothing: the shift is the same size as the mass. The fourth row is the statement that new physics at $10\ \mathrm{TeV}$ costs one part in a hundred. The seventh is one part in $3\times10^{32}$.
 
 The tuning is not a probability. A small $\mathcal{T}_{\mathrm{tune}}$ does not mean the value is unlikely; it means that a small change in the input produces a large change in the output, and that a theory which produces $m_H$ from a cancellation is one whose parameters must be tuned. The distinction matters for the landscape discussion below, where the same number is read as a selection effect.
 
@@ -121,7 +121,7 @@ $$
 \mathrm{FT}=\frac{\partial\ln m_H^2}{\partial\ln M^2}=\frac{c}{16\pi^2}\,\frac{M^2}{m_H^2}=\frac{\delta m_H^2}{m_H^2},
 $$
 
-and the last equality holds when the heavy scale is the cutoff, $\Lambda=M$. **Every row of the table of §*The Fine Tuning, Stated Exactly* is therefore the value of this derivative at the corresponding scale**, and the column headed $\delta m_H^2/m_H^2$ has been the naturalness measure all along: it is $4.03$ at $1.6\times10^{-7}\ \mathrm{J}$, $101$ at $1.6\times10^{-6}\ \mathrm{J}$, and $1.50\times10^{32}$ at $M_{\mathrm{Pl}}$. The number the article calls a tuning is a derivative, and that is a better thing to call it.
+and the last equality holds when the heavy scale is the cutoff, $\Lambda=M$. **Every row of the table of §*The Fine Tuning, Stated Exactly* is therefore the value of this derivative at the corresponding scale**, and the column headed $\delta m_H^2/m_H^2$ has been the naturalness measure all along: it is $4.03$ at $1\ \mathrm{TeV}$, $101$ at $10\ \mathrm{TeV}$, and $1.50\times10^{32}$ at $M_{\mathrm{Pl}}$. The number the article calls a tuning is a derivative, and that is a better thing to call it.
 
 **Why a derivative is the right kind of object, and what it answers.** A ratio of magnitudes depends on what one thinks a coupling "should" be, and a judgement of that kind has no place in a computation. A derivative of a matching function does not: it is a property of the relation between the two theories, it is computable before any measurement, and it is invariant under a reparametrisation of the high-scale coupling in the usual way, because a logarithmic derivative of a function is unchanged when the function is reparametrised. That is the precise sense in which the tuning is a fact and not a convention.
 
@@ -148,21 +148,21 @@ At what $\Lambda$ does the shift equal the mass itself?
 $$
 \frac{2.489}{16\pi^2}\Lambda^2=m_H^2
 \quad\Longrightarrow\quad
-\Lambda=\sqrt{\frac{16\pi^2}{2.489}}\,m_H=8.0\,m_H=1.60\times10^{-7}\ \mathrm{J}=4.05\,v .
+\Lambda=\sqrt{\frac{16\pi^2}{2.489}}\,m_H=8.0\,m_H=4.05\,v .
 $$
 
 The window is narrow.
 
 | Criterion | $\Lambda$ | Physical statement |
 |---|---|---|
-| $\delta m_H^2=m_H^2/10$ | $5.05\times10^{-8}\ \mathrm{J}$ | Uncomfortably close to $m_H$ |
-| $\delta m_H^2=m_H^2$ | $1.60\times10^{-7}\ \mathrm{J}$ | The stability edge |
-| $\delta m_H^2=10\,m_H^2$ | $5.05\times10^{-7}\ \mathrm{J}$ | One part in ten tuning |
-| $\delta m_H^2=100\,m_H^2$ | $1.60\times10^{-6}\ \mathrm{J}$ | One part in a hundred |
+| $\delta m_H^2=m_H^2/10$ | $315\ \mathrm{GeV}$ | Uncomfortably close to $m_H$ |
+| $\delta m_H^2=m_H^2$ | $999\ \mathrm{GeV}$ | The stability edge |
+| $\delta m_H^2=10\,m_H^2$ | $3.15\ \mathrm{TeV}$ | One part in ten tuning |
+| $\delta m_H^2=100\,m_H^2$ | $9.99\ \mathrm{TeV}$ | One part in a hundred |
 
 So the statement is: new physics should be within a factor of four of the weak scale, and a $10\%$ tuning allows at most a factor of thirteen.
 
-The window is above the reach of LEP (which excluded new physics below $1.60\times10^{-8}\ \mathrm{J}$ by the $Z$ width) and below a few $10^{-6}$ J (which the LHC reaches). The LHC found the Higgs and found nothing else. The natural window is now closed, in the sense that no new state couples to the Higgs above about $1$–$3.2\times10^{-7}\ \mathrm{J}$, and that is the precise form of the hierarchy problem as it stands in 2026.
+The window is above the reach of LEP (which excluded new physics below $99.9\ \mathrm{GeV}$ by the $Z$ width) and below a few $6.2\ \mathrm{TeV}$ (which the LHC reaches). The LHC found the Higgs and found nothing else. The natural window is now closed, in the sense that no new state couples to the Higgs above about $1$–$2\ \mathrm{TeV}$, and that is the precise form of the hierarchy problem as it stands in 2026.
 
 Something could still be there. States with small couplings to the Higgs — a hidden sector, a heavy singlet, a state whose coupling is suppressed by a symmetry — shift the mass less than the estimate and are not excluded. This is a real loophole and it is why the problem is stated as a tension rather than a refutation.
 
@@ -204,7 +204,7 @@ The numbers are these, and there are two problems.
 | $3.565\times10^{-24}$ | $3.08\times10^{-15}$ | $7.69$ | $0.13$ |
 | $8.915\times10^{-24}$ | $8.32\times10^{-15}$ | $20.7$ | $0.048$ |
 
-So a stop below $1.78\times10^{-24}\ \mathrm{kg}$, that is a supersymmetry-breaking scale of $1.6\times10^{-7}$ J, keeps the tuning under $30\%$, and a stop at $8.90\times10^{-24}\ \mathrm{kg}$ costs a factor of twenty. The LHC's stop searches reach about $1.34$–$2.34\times10^{-24}\ \mathrm{kg}$, at scales of $1.2$–$2.1\times10^{-7}$ J, in favourable topologies and have found nothing, so the natural region is excluded for the simplest models.
+So a stop below $1.78\times10^{-24}\ \mathrm{kg}$, that is a supersymmetry-breaking scale of $1\ \mathrm{TeV}$, keeps the tuning under $30\%$, and a stop at $8.90\times10^{-24}\ \mathrm{kg}$ costs a factor of twenty. The LHC's stop searches reach about $1.34$–$2.34\times10^{-24}\ \mathrm{kg}$, at scales of $1.2$–$1.3\ \mathrm{TeV}$, in favourable topologies and have found nothing, so the natural region is excluded for the simplest models.
 
 The second problem is independent. In the minimal supersymmetric Standard Model the quartic is fixed by the connection couplings,
 
@@ -234,12 +234,12 @@ The tuning follows from $f/v$.
 
 | $f$ | $v/f$ | $\mathcal{T}_{\mathrm{tune}}=(f/v)^2$ | $1/\mathcal{T}_{\mathrm{tune}}$ |
 |---|---|---|---|
-| $8.01\times10^{-8}\ \mathrm{J}$ | $0.492$ | $4.1$ | $0.24$ |
-| $1.28\times10^{-7}\ \mathrm{J}$ | $0.308$ | $10.6$ | $0.095$ |
-| $1.6\times10^{-7}\ \mathrm{J}$ | $0.246$ | $16.5$ | $0.061$ |
-| $4.8\times10^{-7}\ \mathrm{J}$ | $0.082$ | $148$ | $0.007$ |
+| $500\ \mathrm{GeV}$ | $0.492$ | $4.1$ | $0.24$ |
+| $799\ \mathrm{GeV}$ | $0.308$ | $10.6$ | $0.095$ |
+| $1\ \mathrm{TeV}$ | $0.246$ | $16.5$ | $0.061$ |
+| $3\ \mathrm{TeV}$ | $0.082$ | $148$ | $0.007$ |
 
-So $f$ must be within a factor of two of the weak scale for a $10\%$ tuning, and the LHC's exclusion of vector-like quarks and of $W'$-like resonances below about $1.5$–$3.2\times10^{-7}\ \mathrm{J}$ pushes $f$ up. The same tension as supersymmetry: the natural region is the excluded region.
+So $f$ must be within a factor of two of the weak scale for a $10\%$ tuning, and the LHC's exclusion of vector-like quarks and of $W'$-like resonances below about $1.5$–$2\ \mathrm{TeV}$ pushes $f$ up. The same tension as supersymmetry: the natural region is the excluded region.
 
 The connection to this corpus is exact. Compositeness is the mechanism [the hadron article](hadron-structure-from-qcd-the-bound-state-problem.html) described for the proton: a mass generated by strong dynamics, non-perturbatively, with no dimensionful parameter in the Lagrangian. The difference is that the QCD case has a known dynamics and the electroweak case does not. The framework hosts the QCD mechanism in principle and does not host a second strong sector, which is the subject of the next section.
 
@@ -290,7 +290,7 @@ The framework says nothing about the tuning, and the reason it says nothing is e
 The statement has three parts.
 
 - There is no measure. [The symmetry group ceiling article](the-compact-sector-of-the-biquaternions-is-u2.html) and [the lattice article](lattice-connection-theory-and-the-biquaternion-path-integral.html) record between them that the path integral over $\mathbb{B}$-valued fields is a formal object, that the fermionic measure is not an algebraic operation, and that a cutoff is imposed from outside. So the framework's loop integrals are not defined and the quadratic term cannot be computed in it.
-- There is no second strong sector. Compositeness requires a new confining dynamics at $f\sim1.6\times10^{-7}\ \mathrm{J}$. The framework has exactly one strong sector available — the imported $SU(3)$ — and no second one. [The ceiling](the-compact-sector-of-the-biquaternions-is-u2.html) is the reason: no compact algebra of dimension above four, so no second confining group.
+- There is no second strong sector. Compositeness requires a new confining dynamics at $f\sim1\ \mathrm{TeV}$. The framework has exactly one strong sector available — the imported $SU(3)$ — and no second one. [The ceiling](the-compact-sector-of-the-biquaternions-is-u2.html) is the reason: no compact algebra of dimension above four, so no second confining group.
 - There is no vacuum selection. A landscape requires a space of vacua with a measure. The algebra has one vacuum, the identity of the field algebra, and no family of them.
 
 One structural observation is not silence. A dimensionless algebra cannot generate a dimensionful parameter by itself. [The hadron article](hadron-structure-from-qcd-the-bound-state-problem.html) established this and then established the resolution: QCD generates $\Lambda_{\mathrm{QCD}}$ non-perturbatively, by dimensional transmutation, with an essential singularity at $\alpha_s=0$. The electroweak sector has the same logical gap and no such mechanism. The Higgs mass is a *parameter*, not an anomaly's matrix element, and no conformal anomaly generates it.
@@ -299,8 +299,8 @@ The contrast is the article's one real contribution:
 
 | Sector | Dimensionful quantity | Origin | Framework's role |
 |---|---|---|---|
-| QCD | $\Lambda_{\mathrm{QCD}}=3.12\times10^{-11}\ \mathrm{J}$ | Dimensional transmutation, non-perturbative | Hosts the mechanism; cannot compute it |
-| Electroweak | $v=3.94\times10^{-8}\ \mathrm{J}$ | A parameter of a potential, tuned | Hosts the potential; has no mechanism |
+| QCD | $\Lambda_{\mathrm{QCD}}=195\ \mathrm{MeV}$ | Dimensional transmutation, non-perturbative | Hosts the mechanism; cannot compute it |
+| Electroweak | $v=246\ \mathrm{GeV}$ | A parameter of a potential, tuned | Hosts the potential; has no mechanism |
 
 The two look like the same problem and are not. QCD's scale *is* generated and the generation is understood in principle. The electroweak scale is *not* generated, and the tuning is the statement that the model provides no generation. That is a sharper statement of the hierarchy problem than "the scalar mass is quadratically divergent", and the framework's structure is what makes it visible.
 
@@ -335,15 +335,15 @@ Five candidates have been weighed.
 
 | Mechanism | Predicts | Status |
 |---|---|---|
-| Supersymmetry | Superpartners below $\sim1.6\times10^{-7}\ \mathrm{J}$ | Not found; natural region excluded for minimal models |
-| Compositeness | Resonances at $f\lesssim1.6\times10^{-7}\ \mathrm{J}$ | Not found; $f$ pushed above $1.5$–$3.2\times10^{-7}\ \mathrm{J}$ |
+| Supersymmetry | Superpartners below $\sim1\ \mathrm{TeV}$ | Not found; natural region excluded for minimal models |
+| Compositeness | Resonances at $f\lesssim1\ \mathrm{TeV}$ | Not found; $f$ pushed above $1.5$–$2\ \mathrm{TeV}$ |
 | Extra dimensions | Kaluza–Klein states | Not found |
 | Landscape | Nothing | Untestable at colliders |
 | Veltman | $m_t=2.549\times10^{-25}$ kg | Refuted, $m_t=3.079\times10^{-25}$ kg |
 
 The corpus would accept a statement that makes $m_H/v$ a function of quantities already in the nineteen, at the second grade, with a measured consequence. No such statement exists, in the framework or outside it. The question is open, and it is neither to the framework's credit nor to its discredit.
 
-Two things would change the picture. A new state coupled to the Higgs below a few $10^{-6}$ J would reopen the natural window. A demonstration that the landscape measure exists and is calculable would close the question in the other direction. Neither is in hand.
+Two things would change the picture. A new state coupled to the Higgs below a few $6.2\ \mathrm{TeV}$ would reopen the natural window. A demonstration that the landscape measure exists and is calculable would close the question in the other direction. Neither is in hand.
 
 ## What the Framework Supplies
 
@@ -358,9 +358,9 @@ The table gives each item and its provenance.
 | $\delta m_H^2=\frac{c}{16\pi^2}\Lambda^2$ | Imported one-loop result |
 | The coefficients $0.239$, $1.476$, $0.774$, sum $2.489$ | Computed here |
 | The divergence-against-sensitivity distinction | This article's argument; the dim-reg statement imported |
-| $\delta m_H^2=6.03\times10^{16}$ J$^2$ at $M_{\mathrm{Pl}}$ | Computed here |
+| $\delta m_H^2=3.76\times10^{23}\ \mathrm{TeV}$$^2$ at $M_{\mathrm{Pl}}$ | Computed here |
 | The tuning table, $10^{32}$ at $M_{\mathrm{Pl}}$ | Computed here |
-| $\Lambda_{\mathrm{stable}}=1.60\times10^{-7}\ \mathrm{J}$ $=8.0\,m_H$ | Computed here |
+| $\Lambda_{\mathrm{stable}}=999\ \mathrm{GeV}$ $=8.0\,m_H$ | Computed here |
 | Chiral and representative protection of fermion and vector masses | Imported |
 | The MSSM bound $m_h\le M_Z$ | Imported; the number $1.6258\times10^{-25}$ kg quoted |
 | The stop-tuning table | Computed here |
@@ -375,13 +375,13 @@ The table gives each item and its provenance.
 
 The Higgs mass is the only dimensionful parameter with no symmetry to protect it. Every heavy state coupled to the Higgs shifts it by $\frac{c}{16\pi^2}\Lambda^2$, with coefficients $0.239$ from connections, $1.476$ from the top and $0.774$ from the quartic, summing to $2.489$.
 
-The divergence is a convention — dimensional regularisation gives no quadratic term at all — but the sensitivity is not. It is a statement about heavy states, and it produces the tuning: $\Lambda=1.6\times10^{-7}\ \mathrm{J}$ costs nothing, $1.6\times10^{-6}\ \mathrm{J}$ costs one part in a hundred, $M_{\mathrm{Pl}}$ costs one part in $3.0\times10^{32}$.
+The divergence is a convention — dimensional regularisation gives no quadratic term at all — but the sensitivity is not. It is a statement about heavy states, and it produces the tuning: $\Lambda=1\ \mathrm{TeV}$ costs nothing, $10\ \mathrm{TeV}$ costs one part in a hundred, $M_{\mathrm{Pl}}$ costs one part in $3.0\times10^{32}$.
 
-Radiative stability requires new physics within $8.0$ Higgs masses, that is $1.60\times10^{-7}\ \mathrm{J}$ or $4.05\,v$, and the LHC's null results have closed that window for states with Standard-Model-like couplings.
+Radiative stability requires new physics within $8.0$ Higgs masses, that is $999\ \mathrm{GeV}$ or $4.05\,v$, and the LHC's null results have closed that window for states with Standard-Model-like couplings.
 
 Fermion and connection masses are protected because a symmetry forbids the mass term and hence its correction. The scalar has no such symmetry, and that is the whole content of the problem.
 
-Three responses: supersymmetry needs stops below $1.6\times10^{-7}\ \mathrm{J}$ for $30\%$ tuning, and its tree-level bound $m_h\le1.6258\times10^{-25}$ kg pulls the other way; compositeness needs $f\lesssim1.6\times10^{-7}\ \mathrm{J}$, and its tuning is $(f/v)^2=16.5$ at $f=1.6\times10^{-7}\ \mathrm{J}$; the landscape needs no new physics and makes no collider prediction. A fourth, the Veltman condition, is arithmetically refuted: it requires $m_t=2.549\times10^{-25}$ kg against a measured $3.079\times10^{-25}$ kg.
+Three responses: supersymmetry needs stops below $1\ \mathrm{TeV}$ for $30\%$ tuning, and its tree-level bound $m_h\le1.6258\times10^{-25}$ kg pulls the other way; compositeness needs $f\lesssim1\ \mathrm{TeV}$, and its tuning is $(f/v)^2=16.5$ at $f=1\ \mathrm{TeV}$; the landscape needs no new physics and makes no collider prediction. A fourth, the Veltman condition, is arithmetically refuted: it requires $m_t=2.549\times10^{-25}$ kg against a measured $3.079\times10^{-25}$ kg.
 
 The framework has no cutoff — no measure — so the quadratic term cannot be computed in it, and it has no second confining sector and no family of vacua. Its one contribution is the contrast between the two scales: $\Lambda_{\mathrm{QCD}}$ is generated non-perturbatively and $v$ is not, and the tuning is the statement that the electroweak sector has no counterpart of the mechanism the strong sector does have.
 
@@ -397,11 +397,11 @@ Naturalness is a heuristic with one success (GIM) and one failure (weak-scale su
 | $\mathcal{T}_{\mathrm{tune}}$ | Tuning, $\lvert\delta m_H^2\rvert/m_H^2$ |
 | $\varpi_{\mathrm{cpl}}$ | Higgs quartic, $0.1291$ |
 | $y_t$ | $m_t/v=0.7014$ in this article's convention, with $m_t=3.079\times10^{-25}$ kg and $v=4.3893\times10^{-25}$ kg; the $\sqrt2$-normalised Yukawa is $0.9919$ |
-| $v$ | Higgs expectation value, $4.3893\times10^{-25}$ kg (an energy of $3.9449\times10^{-8}$ J) |
+| $v$ | Higgs expectation value, $4.3893\times10^{-25}$ kg (an energy of $246.22\ \mathrm{GeV}$) |
 | $f$ | Compositeness scale |
 | $M_{\mathrm{SUSY}}$, $m_{\tilde t}$ | Supersymmetry breaking scale, stop mass |
-| $M_{\mathrm{Pl}}$ | Planck scale, $1.95\times10^{9}\ \mathrm{J}$ |
-| $\Lambda_{\mathrm{QCD}}$ | Strong-interaction scale, $\approx3.12\times10^{-11}\ \mathrm{J}$ |
+| $M_{\mathrm{Pl}}$ | Planck scale, $1.22\times10^{16}\ \mathrm{TeV}$ |
+| $\Lambda_{\mathrm{QCD}}$ | Strong-interaction scale, $\approx195\ \mathrm{MeV}$ |
 
 ## Further Reading
 

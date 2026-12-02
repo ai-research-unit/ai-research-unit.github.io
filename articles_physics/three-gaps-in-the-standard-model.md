@@ -18,7 +18,7 @@ The three are different kinds of failure. Dark matter is an inventory failure: t
 - The dark matter is $5.36$ times the baryon density, and the model's only dark candidates are excluded: neutrinos by their mass, the Higgs by its lifetime, the neutron by decaying. So the inventory is empty and the failure is structural.
 - The neutral-current bound is the cleanest exclusion in the model. The $Z$ width counts neutrino species: $N_{\xi_{\mathrm{neu}}}=2.9963\pm0.0074$. A fourth generation with a light neutrino is excluded by the same measurement that confirms the first three.
 - The baryon asymmetry is $\digamma_{\mathrm{bau}}=6.1\times10^{-10}$, one baryon per $1.6\times10^{9}$ photons. The Standard Model cannot produce it, and the reason is not that its CP violation is small — it is that $B-L$ is conserved exactly, so from a symmetric start the answer is zero, and not merely small.
-- The sphaleron is at $1.44\times10^{-6}$ J, and its rate is Boltzmann-suppressed: $\exp(-E_{\mathrm{sph}}/k_BT)=10^{-39}$ at $T=1.16\times10^{15}$ K and *exactly zero* today. Its physical consequence is a proton lifetime above $10^{160}$ years.
+- The sphaleron is at $8.99\ \mathrm{TeV}$, and its rate is Boltzmann-suppressed: $\exp(-E_{\mathrm{sph}}/k_BT)=10^{-39}$ at $T=1.16\times10^{15}$ K and *exactly zero* today. Its physical consequence is a proton lifetime above $10^{160}$ years.
 - The electroweak phase transition is a crossover, not a first-order transition, for any Higgs above about $1.28\times10^{-25}$ kg. At $2.23\times10^{-25}$ kg there is no bubble nucleation, hence no departure from equilibrium, hence the third Sakharov condition fails outright.
 
 [The theta-vacuum](the-theta-vacuum-in-biquaternionic-form.html) and [instanton](instantons-and-solitons-in-biquaternionic-form.html) articles supply the anomaly identity that makes $B$ violation possible and the topology that quantises it — and they do *not* supply the sphaleron, for a reason this article states exactly: the sphaleron is not self-dual, so the biquaternionic instanton construction has no counterpart for it.
@@ -210,10 +210,10 @@ Baryogenesis in the Standard Model therefore requires new physics that violates 
 
 | Mechanism | Violates $B-L$? | Scale |
 |---|---|---|
-| Electroweak baryogenesis | No | $1.60\times10^{-8}$ J |
-| GUT baryogenesis | Yes, via leptoquarks | $1.60\times10^{6}$ J |
-| Leptogenesis | Yes, via Majorana neutrino masses | $1.6\times10^{-1}$–$1.6\times10^{2}$ J |
-| Affleck–Dine | Yes, via a flat direction | $\gtrsim1.6\times10^{-7}$ J |
+| Electroweak baryogenesis | No | $99.9\ \mathrm{GeV}$ |
+| GUT baryogenesis | Yes, via leptoquarks | $9.99\times10^{12}\ \mathrm{TeV}$ |
+| Leptogenesis | Yes, via Majorana neutrino masses | $1.6\times10^{-1}$–$1\times10^{9}\ \mathrm{TeV}$ |
+| Affleck–Dine | Yes, via a flat direction | $\gtrsim1\ \mathrm{TeV}$ |
 
 The framework's contribution is the identity itself. [The anomalies article](anomalies-and-anomaly-cancellation.html) derives the anomalous divergence from the biquaternionic path integral, and [the Fujikawa article](the-fujikawa-method-and-the-path-integral-anomaly-in-biquaternionic-form.html) constructs it by the measure's non-invariance under the anomalous transformation. So the framework supplies the *mechanism of the anomaly* — the reason a classical conservation law fails — and therefore supplies the only ingredient of baryogenesis that the model has. What it does not supply is any reason for $B-L$ to be violated, since it has no leptoquark and no Majorana mass of its own.
 
@@ -226,7 +226,7 @@ The sphaleron is a static, finite-energy saddle-point solution of the Minkowski 
 The barrier height is computable.
 
 $$
-E_{\mathrm{sph}}=\frac{4\pi v}{g}B\!\left(\frac{\digamma_{\mathrm{qtc}}}{g^2}\right)=1.44\times10^{-6}\ \mathrm{J} ,
+E_{\mathrm{sph}}=\frac{4\pi v}{g}B\!\left(\frac{\digamma_{\mathrm{qtc}}}{g^2}\right)=8.99\ \mathrm{TeV} ,
 $$
 
 where the dimensionless function of the quartic is $B=1.90$ at the measured couplings, computed here from $E_{\mathrm{sph}}g/(4\pi v)$. The number is set by $v$ and $g$ and only weakly by $\digamma_{\mathrm{qtc}}$: it is a *weak-scale* object, not a QCD-scale or Planck-scale one, and that is the structural fact behind everything that follows.
@@ -248,7 +248,7 @@ The two limits are the whole physics.
 
 The sphaleron rate is fast above $T_c$ and exponentially slow below. So there is a temperature at which $B$ violation switches off — and any asymmetry generated must be generated above it. The transition itself is the subject of the next section but one.
 
-The number $1.44\times10^{-6}$ J matters beyond cosmology. It is the energy at which $B$ violation becomes accessible, so it is the energy a future collider would need to reach to see it directly. That is roughly $100$ times the LHC's center-of-mass energy, and it is the reason sphaleron processes are studied only through their cosmological and low-energy consequences.
+The number $8.99\ \mathrm{TeV}$ matters beyond cosmology. It is the energy at which $B$ violation becomes accessible, so it is the energy a future collider would need to reach to see it directly. That is roughly $100$ times the LHC's center-of-mass energy, and it is the reason sphaleron processes are studied only through their cosmological and low-energy consequences.
 
 ## Instanton Against Sphaleron
 
@@ -351,7 +351,7 @@ The table gives each number the article uses and says whether it was imported or
 | $\digamma_{\mathrm{bau}}\sim10^{-20}$ from $J$, eleven orders short | Imported estimate; the gap computed here |
 | $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} j_{B,\imath}=N_g g^2F\tilde F/32\pi^2$ | Imported; derived in the corpus's anomaly articles |
 | $\delta B=\delta L=3$, $\delta(B-L)=0$ | Imported; the integer from the $\theta$-vacuum article |
-| $E_{\mathrm{sph}}=1.44\times10^{-6}$ J, $B=1.90$ | Imported energy; $B$ recomputed here |
+| $E_{\mathrm{sph}}=8.99\ \mathrm{TeV}$, $B=1.90$ | Imported energy; $B$ recomputed here |
 | $\exp(-E_{\mathrm{sph}}/k_BT)=10^{-39}$ at $1.16\times10^{15}$ K | Computed here |
 | $\tau_p>10^{160}$ yr | Imported ('t Hooft) |
 | $m_H>1.283\times10^{-25}$ kg gives a crossover; $T_c=1.851\times10^{15}$ K | Imported; the comparison with $m_H=2.230\times10^{-25}$ kg computed here |
@@ -366,7 +366,7 @@ The dark matter is $5.36$ times the baryon density, and the model's spectrum is 
 
 The baryon asymmetry is $\digamma_{\mathrm{bau}}=6.1\times10^{-10}$, one per $1.6\times10^{9}$ photons, and it cannot be an initial condition because inflation erases it. The model satisfies the three Sakharov conditions nominally and fails all three quantitatively: the sphaleron violates $B$, but $B-L$ is conserved exactly, so from $B-L=0$ the answer is zero and not merely small; the CKM phase has $J=3.13\times10^{-5}$ and yields $\digamma_{\mathrm{bau}}\sim10^{-20}$, eleven orders short; and the electroweak transition is a crossover for any Higgs above $1.28\times10^{-25}$ kg, so there is no departure from equilibrium at $2.23\times10^{-25}$ kg.
 
-The sphaleron is a $1.44\times10^{-6}$ J saddle point, and its rate is $\exp(-E_{\mathrm{sph}}/k_BT)$: $10^{-39}$ at $1.16\times10^{15}$ K, $10^{-24}$ near $T_c$, and exactly zero today. Its physical consequence is a proton lifetime above $10^{160}$ years.
+The sphaleron is a $8.99\ \mathrm{TeV}$ saddle point, and its rate is $\exp(-E_{\mathrm{sph}}/k_BT)$: $10^{-39}$ at $1.16\times10^{15}$ K, $10^{-24}$ near $T_c$, and exactly zero today. Its physical consequence is a proton lifetime above $10^{160}$ years.
 
 The framework supplies the anomaly identity, the quantised winding number, the instanton gas and the Majorana condition, and it does not supply the sphaleron — because the sphaleron is not self-dual and the algebra's topological machinery is. The framework's topological apparatus stops at the barrier.
 
@@ -382,7 +382,7 @@ The one route it can build is leptogenesis, with $B=28L/79$, and that route exis
 | $J$ | Jarlskog invariant, $3.13\times10^{-5}$ |
 | $j_{B,\imath}$, $j_{L,\imath}$ | Baryon and lepton number currents |
 | $F\tilde F$ | Topological charge density |
-| $E_{\mathrm{sph}}$ | Sphaleron energy, $1.44\times10^{-6}$ J |
+| $E_{\mathrm{sph}}$ | Sphaleron energy, $8.99\ \mathrm{TeV}$ |
 | $B(\digamma_{\mathrm{qtc}}/g^2)$ | Sphaleron energy function, $1.90$ |
 | $T_c$ | Electroweak transition temperature, $1.851\times10^{15}$ K |
 | $\sigma_{\mathrm{SI}}$ | Spin-independent dark matter cross-section per nucleon |

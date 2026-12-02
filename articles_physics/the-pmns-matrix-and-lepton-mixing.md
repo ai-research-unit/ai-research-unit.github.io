@@ -136,14 +136,14 @@ and the numbers explain the whole experimental programme:
 
 | Experiment | $L$ | $E$ | $\delta m^2$ | Phase $\delta m^{2}c^{3}L/(\frac{2h}{\pi} E)$ | Oscillation length |
 |---|---|---|---|---|---|
-| T2K | $2.95\times10^{5}$ m | $9.613\times10^{-11}$ J | $7.978\times10^{-75}$ | $1.56$ rad $=89.6^\circ$ | $5.93\times10^{5}$ m |
-| NOvA | $8.10\times10^{5}$ m | $3.204\times10^{-10}$ J | $7.978\times10^{-75}$ | $1.29$ rad $=73.8^\circ$ | $1.976\times10^{6}$ m |
-| KamLAND | $1.80\times10^{5}$ m | $4.807\times10^{-13}$ J | $2.358\times10^{-76}$ | $5.64$ rad | $1.00\times10^{5}$ m |
-| Solar | $1.5\times10^{11}$ m | $8.011\times10^{-13}$ J | $2.358\times10^{-76}$ | $2.8\times10^{6}$ rad | $1.67\times10^{5}$ m |
+| T2K | $2.95\times10^{5}$ m | $600\ \mathrm{MeV}$ | $7.978\times10^{-75}$ | $1.56$ rad $=89.6^\circ$ | $5.93\times10^{5}$ m |
+| NOvA | $8.10\times10^{5}$ m | $2\ \mathrm{GeV}$ | $7.978\times10^{-75}$ | $1.29$ rad $=73.8^\circ$ | $1.976\times10^{6}$ m |
+| KamLAND | $1.80\times10^{5}$ m | $3\ \mathrm{MeV}$ | $2.358\times10^{-76}$ | $5.64$ rad | $1.00\times10^{5}$ m |
+| Solar | $1.5\times10^{11}$ m | $5\ \mathrm{MeV}$ | $2.358\times10^{-76}$ | $2.8\times10^{6}$ rad | $1.67\times10^{5}$ m |
 
 The last column is one full cycle of the $\sin^2$, $L_{\mathrm{osc}}=\pi E/(6.388\times10^{58}\,\delta m^{2})=4.918\times10^{-59}\,E[\mathrm{J}]/\delta m^{2}[\mathrm{kg}^{2}]$ m, at which the phase advances by $\pi$. Two of its entries are worth reading against the baseline beside them: T2K's $2.95\times10^{5}$ m is half an oscillation length, so its phase is $\pi/2$ and its $\sin^2$ is at the first maximum; KamLAND's $1.80\times10^{5}$ m is $1.8$ oscillation lengths, phase $1.79\pi$, so the reactor experiment sits on the falling side of its second maximum.
 
-T2K's phase is $89.6^\circ$. That is not a coincidence: the beamline and the off-axis energy were chosen so that the flux peaks at the first oscillation maximum, where the $\sin^2$ is one and the rate is most sensitive to the parameters. The design of a long-baseline experiment is the choice of $L/E$ such that the phase is $\pi/2$ for the $\delta m^2$ of interest, which is $L=L_{\mathrm{osc}}/2$ — and the T2K numbers sit there to half a per cent, $2.95\times10^{5}$ against $5.93\times10^{5}/2=2.965\times10^{5}$. NOvA, at $8.10\times10^{5}$ m and $3.204\times10^{-10}$ J, sits at $0.41$ of an oscillation length and $73.8^\circ$ — short of the maximum, which is what lets its flux cover both the rise toward the first peak and the fall beyond it, and that shape is what separates the octant and the phase.
+T2K's phase is $89.6^\circ$. That is not a coincidence: the beamline and the off-axis energy were chosen so that the flux peaks at the first oscillation maximum, where the $\sin^2$ is one and the rate is most sensitive to the parameters. The design of a long-baseline experiment is the choice of $L/E$ such that the phase is $\pi/2$ for the $\delta m^2$ of interest, which is $L=L_{\mathrm{osc}}/2$ — and the T2K numbers sit there to half a per cent, $2.95\times10^{5}$ against $5.93\times10^{5}/2=2.965\times10^{5}$. NOvA, at $8.10\times10^{5}$ m and $2\ \mathrm{GeV}$, sits at $0.41$ of an oscillation length and $73.8^\circ$ — short of the maximum, which is what lets its flux cover both the rise toward the first peak and the fall beyond it, and that shape is what separates the octant and the phase.
 
 Why the solar case is different. Its phase is $2.8\times10^{6}$ radians, so the oscillation is averaged out entirely and the survival probability is the average, which depends on $\theta_{12}$ alone. That averaging is what makes the solar measurement a measurement of one angle rather than of a phase. And the matter effect — coherent forward scattering off electrons, which the electron flavour feels and the others do not — makes the high-energy survival tend to the *other* composition:
 

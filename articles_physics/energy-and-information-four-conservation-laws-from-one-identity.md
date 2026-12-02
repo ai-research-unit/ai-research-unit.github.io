@@ -617,15 +617,15 @@ The rest of this section sets the two ledgers side by side. It gives each one a 
 
 ### The Material Ledger: The Doubled Scalar Part Is a Frame Label
 
-**One particle, two frames.** A muon has $mc^2=1.6929\times10^{-11}\ \mathrm{J}$. At rest its energy is $1.6929\times10^{-11}\ \mathrm{J}$ and its rapidity is zero. At $E=1.6022\times10^{-9}\ \mathrm{J}$ its rapidity is $\theta_{\mathrm{rpd}}=5.24$, because $\cosh\theta_{\mathrm{rpd}}=94.6$, and its momentum is $5.344\times10^{-18}\ \mathrm{kg\,m\,s^{-1}}$. The doubled scalar part grows by the factor $94.6$. The norm is the same number in both frames.
+**One particle, two frames.** A muon has $mc^2=105.66\ \mathrm{MeV}$. At rest its energy is $105.66\ \mathrm{MeV}$ and its rapidity is zero. At $E=10\ \mathrm{GeV}$ its rapidity is $\theta_{\mathrm{rpd}}=5.24$, because $\cosh\theta_{\mathrm{rpd}}=94.6$, and its momentum is $5.344\times10^{-18}\ \mathrm{kg\,m\,s^{-1}}$. The doubled scalar part grows by the factor $94.6$. The norm is the same number in both frames.
 
 The eigenvalues show the mechanism. They are $imc\,e^{+\theta_{\mathrm{rpd}}}$ and $imc\,e^{-\theta_{\mathrm{rpd}}}$, and they move apart by the same factor in opposite directions. Their product is fixed by construction, and their sum is not. The doubled scalar part is the sum and the norm is the product, so one number moves and the other cannot. This is the whole ledger in one line of algebra.
 
-**Two particles, one energy.** An electron and a proton at $E=1.6022\times10^{-10}\ \mathrm{J}$ have the same doubled scalar part, $2i(1.6022\times10^{-10}\ \mathrm{J})/c$. Their norms are $-6.700\times10^{-27}\ \mathrm{J^2}$ and $-2.259\times10^{-20}\ \mathrm{J^2}$, a ratio of $3.4\times10^{6}$. That number does not tell the two particles apart. The norm does.
+**Two particles, one energy.** An electron and a proton at $E=1.6022\times10^{-10}\ \mathrm{J}$ have the same doubled scalar part, $2i(1.6022\times10^{-10}\ \mathrm{J})/c$. Their norms are $-2.61\times10^{5}\ \mathrm{keV^{2}}$ and $-8.8\times10^{5}\ \mathrm{MeV^{2}}$, a ratio of $3.4\times10^{6}$. That number does not tell the two particles apart. The norm does.
 
 So the doubled scalar part is not the material identity of the object. It records how much energy the frame assigns, and it is blind to which particle carries it. The mass is the number that survives the change of frame, and it is the number that names the particle.
 
-**One particle, every energy.** A photon has zero norm at every energy. At $1.6022\times10^{-19}\ \mathrm{J}$ and at $1.6022\times10^{-7}\ \mathrm{J}$ its doubled scalar parts differ by $10^{12}$, and its norm is zero in both cases. The invariant can sit on the boundary of the cone, where it separates nothing at all.
+**One particle, every energy.** A photon has zero norm at every energy. At $1\ \mathrm{eV}$ and at $1\ \mathrm{TeV}$ its doubled scalar parts differ by $10^{12}$, and its norm is zero in both cases. The invariant can sit on the boundary of the cone, where it separates nothing at all.
 
 On the null cone the separation is total. The doubled scalar part carries the whole description of the photon and the norm carries none of it. This is why a mass measurement cannot determine a momentum, and why the material ledger needs both numbers even though only one of them is invariant.
 
@@ -673,12 +673,12 @@ The last row has no partner in the informational sector, because states do not a
 
 | object | $2\,\mathrm{Sc}$ | $\langle\cdot\rangle_\natural$ | $S$ |
 | --- | --- | --- | --- |
-| muon at rest | $2i(1.6929\times10^{-11}\ \mathrm{J})/c$ | $-2.865\times10^{-22}\ \mathrm{J^2}$ | — |
-| the same muon at $1.6022\times10^{-9}\ \mathrm{J}$ | $2i(1.6022\times10^{-9}\ \mathrm{J})/c$, $94.6$ times larger | unchanged | — |
-| photon at $1.6022\times10^{-19}\ \mathrm{J}$ | $2i(1.6022\times10^{-19}\ \mathrm{J})/c$ | $0$ | — |
-| photon at $1.6022\times10^{-7}\ \mathrm{J}$ | $2i(1.6022\times10^{-7}\ \mathrm{J})/c$, $10^{12}$ times larger | $0$ | — |
-| electron at $1.6022\times10^{-10}\ \mathrm{J}$ | $2i(1.6022\times10^{-10}\ \mathrm{J})/c$ | $-6.700\times10^{-27}\ \mathrm{J^2}$ | — |
-| proton at $1.6022\times10^{-10}\ \mathrm{J}$ | $2i(1.6022\times10^{-10}\ \mathrm{J})/c$, the same | $-2.259\times10^{-20}\ \mathrm{J^2}$ | — |
+| muon at rest | $2i(1.6929\times10^{-11}\ \mathrm{J})/c$ | $-1.116\times10^{4}\ \mathrm{MeV^{2}}$ | — |
+| the same muon at $10\ \mathrm{GeV}$ | $2i(10\ \mathrm{GeV})/c$, $94.6$ times larger | unchanged | — |
+| photon at $1\ \mathrm{eV}$ | $2i(1\ \mathrm{eV})/c$ | $0$ | — |
+| photon at $1\ \mathrm{TeV}$ | $2i(1\ \mathrm{TeV})/c$, $10^{12}$ times larger | $0$ | — |
+| electron at $1.6022\times10^{-10}\ \mathrm{J}$ | $2i(1.6022\times10^{-10}\ \mathrm{J})/c$ | $-2.61\times10^{5}\ \mathrm{keV^{2}}$ | — |
+| proton at $1.6022\times10^{-10}\ \mathrm{J}$ | $2i(1.6022\times10^{-10}\ \mathrm{J})/c$, the same | $-8.8\times10^{5}\ \mathrm{MeV^{2}}$ | — |
 | pure qubit | $1$ | $0$ | $0$ |
 | qubit at $\lvert\vec s_{\Psi}\rvert=\tfrac12$ | $1$ | $0.1875$ | $0.811$ |
 | maximally mixed qubit | $1$ | $0.25$ | $1$ |
@@ -816,7 +816,7 @@ The angle is $\theta_{\mathrm{pwt}}$, a real frequency times a real interval, $\
 - Conservation is not invariance. The doubled scalar part is fixed by the $*$-unitary flow and moved by a boost, so energy is conserved and frame-dependent; the norm is fixed by both, so mass is conserved and frame-independent.
 - The duality is the thesis: the norm is fixed and the doubled scalar part free on the material side, that number fixed and the norm free on the informational side.
 - The two freedoms are of different kinds. On $\mathbb{B}_{\Phi}$ the free number is a frame label, and the Lorentz group moves it. On $\mathbb{B}_{\Psi}$ the reversible group fixes both numbers, and the norm moves only under a loss of information.
-- The doubled scalar part identifies nothing on either side. An electron and a proton at $1.6022\times10^{-10}\ \mathrm{J}$ share it, and so do a pure and a maximally mixed state. The norm is the identifying number of both ledgers.
+- The doubled scalar part identifies nothing on either side. An electron and a proton at $1\ \mathrm{GeV}$ share it, and so do a pure and a maximally mixed state. The norm is the identifying number of both ledgers.
 - The two sectors are separated by the sign of the discriminant: non-positive for the four-momentum, non-negative for the state.
 - There is no $h_0$ in the corpus. The algebra supplies $c$ and the bit, and imports $\frac{h}{2\pi}$ and $k_B$. The two exchange rates the corpus does have are $c^2$ (mechanics) and $k_BT$ (thermodynamics).
 - The slogan "energy equals mass plus information" is exact as a duality of readings, and false as an additive decomposition. The exact additive split is rest energy plus kinetic energy, $E=mc^2+T$.

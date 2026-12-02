@@ -7,7 +7,7 @@
 
 **Symbols:** $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ with basis $e_t=1,\vec e_x,\vec e_y,\vec e_z$, $\vec e_\imath^2=-e_t$, $\vec e_j\vec e_\imath=-\delta_{j\imath}e_t+\sum_l\varepsilon_{j\imath l}\vec e_l$; $L_a$ and $R_b$ the left and right multiplications; $\Gamma_t=iR_{\mathrm{axf},\vec e_x}$ and $\Gamma_{\imath}=iL_{\mathrm{axf},\vec e_k}R_{\mathrm{axf},\vec e_y}$ the vector vertex, $\xi=-iR_{\mathrm{axf},\vec e_z}$ the chirality operator, $\varepsilon_\imath$ the metric sign, $g_V$ and $g_A$ the vector and axial weights, $P_{L,R}$ the chiral projectors, and $\vec\Pi_{\mathrm{nil},1}=\tfrac12(i\vec e_x-\vec e_y)$, $\vec\Pi_{\mathrm{nil},2}=\tfrac12(i\vec e_x+\vec e_y)$ the two Peirce nilpotents.
 
-Standing: the article treats the process level, not the carriers — the companion $W$/$Z$ article settles the bosons and states plainly that it stops at the chiral coupling. The coefficient $G_{\mathrm F}/\sqrt2=g^2/(8M_W^2)$ is transcribed from the weak-force Lagrangian article, which obtains the contact $\mathcal{L}_{\mathrm{eff}}=-\frac{4G_{\mathrm F}}{\sqrt2}\sum_\imath\varepsilon_\imath J_{+,\imath}J_{-,\imath}$; with $G_{\mathrm F}=4.544\times10^{14}\ \mathrm{J^{-2}}$ the contact is accurate to a part per million at low momentum transfer.
+Standing: the article treats the process level, not the carriers — the companion $W$/$Z$ article settles the bosons and states plainly that it stops at the chiral coupling. The coefficient $G_{\mathrm F}/\sqrt2=g^2/(8M_W^2)$ is transcribed from the weak-force Lagrangian article, which obtains the contact $\mathcal{L}_{\mathrm{eff}}=-\frac{4G_{\mathrm F}}{\sqrt2}\sum_\imath\varepsilon_\imath J_{+,\imath}J_{-,\imath}$; with $G_{\mathrm F}=1.166\times10^{-5}\ \mathrm{GeV^{-2}}$ the contact is accurate to a part per million at low momentum transfer.
 
 ## The Load-Bearing Ideas
 
@@ -41,7 +41,7 @@ Three things follow. First, the chiral vertex is nilpotent and only the chiral o
 
 The muon lifetime follows from the contact with the electron mass neglected, $\Gamma=\frac{G_{\mathrm F}^2m_\mu^5}{192\pi^3}$, giving $\tau=2.1873\times10^{-6}$ s against the measured $2.1969811\times10^{-6}$ s, the residual $0.44\%$ being the radiative and electron-mass corrections.
 
-The charged pion rate is $\Gamma(\pi\to l\xi_{\mathrm{neu},l})=\frac{G_{\mathrm F}^2f_\pi^2m_\pi m_l^2}{8\pi}(1-m_l^2/m_\pi^2)^2$ with $f_\pi=2.086\times10^{-11}$ J. The factor $m_l^2$ is the whole content of the chiral structure: the pion is spinless and the antineutrino right-handed, so angular momentum forces the charged lepton into the wrong helicity, which the $V-A$ vertex meets with one power of the mass for the one chirality flip. Hence
+The charged pion rate is $\Gamma(\pi\to l\xi_{\mathrm{neu},l})=\frac{G_{\mathrm F}^2f_\pi^2m_\pi m_l^2}{8\pi}(1-m_l^2/m_\pi^2)^2$ with $f_\pi=130.2\ \mathrm{MeV}$. The factor $m_l^2$ is the whole content of the chiral structure: the pion is spinless and the antineutrino right-handed, so angular momentum forces the charged lepton into the wrong helicity, which the $V-A$ vertex meets with one power of the mass for the one chirality flip. Hence
 
 $$
 \frac{\Gamma(\pi\to e\xi_{\mathrm{neu},e})}{\Gamma(\pi\to\mu\xi_{\mathrm{neu},\imath})}=\frac{m_e^2}{m_\mu^2}\frac{(1-m_e^2/m_\pi^2)^2}{(1-m_\mu^2/m_\pi^2)^2}=1.2833\times10^{-4},

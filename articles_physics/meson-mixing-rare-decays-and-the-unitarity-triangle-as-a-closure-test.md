@@ -149,7 +149,7 @@ The status today. The charm loop is now a precision input rather than a predicti
 
 ## The Kaon System
 
-The two eigenstates, and why they are so different. $K_S$ and $K_L$ differ in mass by $5.608\times10^{-25}\ \mathrm{J}$ and in lifetime by a factor of $580$ ($8.95\times10^{-11}\ \mathrm{s}$ against $5.12\times10^{-8}\ \mathrm{s}$). The lifetime difference is not a small perturbation: it comes from the nearly complete cancellation of the $K^0\to\pi\pi$ amplitude by the GIM-suppressed box contribution, so $K_S$ decays to two pions and $K_L$ cannot (it is CP-forbidden) and must go to three.
+The two eigenstates, and why they are so different. $K_S$ and $K_L$ differ in mass by $3.5\times10^{-6}\ \mathrm{eV}$ and in lifetime by a factor of $580$ ($8.95\times10^{-11}\ \mathrm{s}$ against $5.12\times10^{-8}\ \mathrm{s}$). The lifetime difference is not a small perturbation: it comes from the nearly complete cancellation of the $K^0\to\pi\pi$ amplitude by the GIM-suppressed box contribution, so $K_S$ decays to two pions and $K_L$ cannot (it is CP-forbidden) and must go to three.
 
 The three CP observables.
 
@@ -195,7 +195,7 @@ $b\to s\gamma$.
 
 | Quantity | Value |
 |---|---|
-| Measured $\mathcal{B}(B\to X_s\gamma)$ at $E_\gamma>2.564\times10^{-10}\ \mathrm{J}$ | $(3.32\pm0.15)\times10^{-4}$ |
+| Measured $\mathcal{B}(B\to X_s\gamma)$ at $E_\gamma>1.6\ \mathrm{GeV}$ | $(3.32\pm0.15)\times10^{-4}$ |
 | Standard Model | $(3.36\pm0.23)\times10^{-4}$ |
 | Ratio | $0.988$ |
 

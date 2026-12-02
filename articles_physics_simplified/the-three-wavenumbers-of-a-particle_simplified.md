@@ -29,26 +29,26 @@ That box is the whole geometry: a right triangle with hypotenuse $\nu_t^{\prime}
 
 ### 3. The values
 
-The conversion constant is $hc=1.986\,446\times10^{-25}\ \mathrm{J\,m}$: a wave number in $\mathrm{m^{-1}}$ is the corresponding energy in J divided by that number.
+The conversion constant is $hc=1.986\,2.78\times10^{-4}\ \mathrm{eV\,m}$: a wave number in $\mathrm{m^{-1}}$ is the corresponding energy in J divided by that number.
 
 | particle | $mc^2$ | $\nu_m$ | $1/(2\pi\nu_m)$ |
 |---|---|---|---|
-| electron | $8.1871\times10^{-14}\ \mathrm{J}$ | $4.1215\times10^{11}\ \mathrm{m^{-1}}$ | $3.86159\times10^{-13}\ \mathrm{m}$ |
-| muon | $1.6928\times10^{-11}\ \mathrm{J}$ | $8.5218\times10^{13}\ \mathrm{m^{-1}}$ | $1.8676\times10^{-15}\ \mathrm{m}$ |
-| charged pion | $2.2362\times10^{-11}\ \mathrm{J}$ | $1.1258\times10^{14}\ \mathrm{m^{-1}}$ | $1.4138\times10^{-15}\ \mathrm{m}$ |
-| proton | $1.5033\times10^{-10}\ \mathrm{J}$ | $7.5675\times10^{14}\ \mathrm{m^{-1}}$ | $2.103\times10^{-16}\ \mathrm{m}$ |
-| top quark | $2.7668\times10^{-8}\ \mathrm{J}$ | $1.3928\times10^{17}\ \mathrm{m^{-1}}$ | $1.1427\times10^{-18}\ \mathrm{m}$ |
+| electron | $511\ \mathrm{keV}$ | $4.1215\times10^{11}\ \mathrm{m^{-1}}$ | $3.86159\times10^{-13}\ \mathrm{m}$ |
+| muon | $105.66\ \mathrm{MeV}$ | $8.5218\times10^{13}\ \mathrm{m^{-1}}$ | $1.8676\times10^{-15}\ \mathrm{m}$ |
+| charged pion | $139.57\ \mathrm{MeV}$ | $1.1258\times10^{14}\ \mathrm{m^{-1}}$ | $1.4138\times10^{-15}\ \mathrm{m}$ |
+| proton | $938.29\ \mathrm{MeV}$ | $7.5675\times10^{14}\ \mathrm{m^{-1}}$ | $2.103\times10^{-16}\ \mathrm{m}$ |
+| top quark | $172.69\ \mathrm{GeV}$ | $1.3928\times10^{17}\ \mathrm{m^{-1}}$ | $1.1427\times10^{-18}\ \mathrm{m}$ |
 
 The electron in motion, with $\nu_m$ fixed at $4.1215\times10^{11}\ \mathrm{m^{-1}}$ and the other two moving:
 
 | $E$ | $\beta$ | $\nu_t^{\prime}$ | $\nu_\Phi$ |
 |---|---|---|---|
-| $8.187\times10^{-14}\ \mathrm{J}$ | $0$ | $4.1215\times10^{11}$ | $0$ |
-| $1.6022\times10^{-13}\ \mathrm{J}$ | $0.860$ | $8.0655\times10^{11}$ | $6.9330\times10^{11}$ |
-| $1.6022\times10^{-11}\ \mathrm{J}$ | $0.99999$ | $8.0655\times10^{13}$ | $8.0655\times10^{13}$ |
-| $1.6022\times10^{-10}\ \mathrm{J}$ | $1.000$ | $8.0655\times10^{14}$ | $8.0655\times10^{14}$ |
+| $511\ \mathrm{keV}$ | $0$ | $4.1215\times10^{11}$ | $0$ |
+| $1\ \mathrm{MeV}$ | $0.860$ | $8.0655\times10^{11}$ | $6.9330\times10^{11}$ |
+| $100\ \mathrm{MeV}$ | $0.99999$ | $8.0655\times10^{13}$ | $8.0655\times10^{13}$ |
+| $1\ \mathrm{GeV}$ | $1.000$ | $8.0655\times10^{14}$ | $8.0655\times10^{14}$ |
 
-The arithmetic check at $1.6022\times10^{-13}$ J: $(8.0655\times10^{11})^2=6.505\times10^{23}$, while $(6.9330\times10^{11})^2+(4.1215\times10^{11})^2=4.807\times10^{23}+1.699\times10^{23}=6.505\times10^{23}$. For a photon at $1.6022\times10^{-19}$ J both non-zero wave numbers are $8.0655\times10^{5}\ \mathrm{m^{-1}}$, with angular wave number $5.0677\times10^{6}\ \mathrm{m^{-1}}$. The electron's mass wave number is one wavelength per $2.426\times10^{-12}$ m, that is one radian of phase per $3.86\times10^{-13}$ m.
+The arithmetic check at $1\ \mathrm{MeV}$: $(8.0655\times10^{11})^2=6.505\times10^{23}$, while $(6.9330\times10^{11})^2+(4.1215\times10^{11})^2=4.807\times10^{23}+1.699\times10^{23}=6.505\times10^{23}$. For a photon at $1\ \mathrm{eV}$ both non-zero wave numbers are $8.0655\times10^{5}\ \mathrm{m^{-1}}$, with angular wave number $5.0677\times10^{6}\ \mathrm{m^{-1}}$. The electron's mass wave number is one wavelength per $2.426\times10^{-12}$ m, that is one radian of phase per $3.86\times10^{-13}$ m.
 
 ### 4. The mass wave number is a rest-frame scale, and it is not a size
 
@@ -66,19 +66,19 @@ The momentum wave number belongs to the state: it is the rate at which the phase
 
 The energy wave number is what the particle would have if massless: it is the clock's rate in the sense of the phase velocity, its inverse the distance light covers in one cycle, and it is the largest of the three because it is the hypotenuse. It is not independent — the box fixes it from the other two.
 
-The ladder converts energy and temperature alike, by $hc=1.986\,446\times10^{-25}\ \mathrm{J\,m}$ and $k_BT$:
+The ladder converts energy and temperature alike, by $hc=1.986\,2.78\times10^{-4}\ \mathrm{eV\,m}$ and $k_BT$:
 
 | energy | $\nu_t^{\prime}$ | temperature | $\nu_t^{\prime}$ |
 |---|---|---|---|
-| $1.6022\times10^{-22}\ \mathrm{J}$ | $8.066\times10^{2}\ \mathrm{m^{-1}}$ | $1\ \mathrm{K}$ | $69.49\ \mathrm{m^{-1}}$ |
-| $1.6022\times10^{-19}\ \mathrm{J}$ | $8.066\times10^{5}\ \mathrm{m^{-1}}$ | $2.725\ \mathrm{K}$ | $189.4\ \mathrm{m^{-1}}$ |
-| $1.6022\times10^{-16}\ \mathrm{J}$ | $8.066\times10^{8}\ \mathrm{m^{-1}}$ | $300\ \mathrm{K}$ | $2.085\times10^{4}\ \mathrm{m^{-1}}$ |
-| $1.6022\times10^{-13}\ \mathrm{J}$ | $8.066\times10^{11}\ \mathrm{m^{-1}}$ | $10^{9}\ \mathrm{K}$ | $6.949\times10^{10}\ \mathrm{m^{-1}}$ |
-| $1.6022\times10^{-10}\ \mathrm{J}$ | $8.066\times10^{14}\ \mathrm{m^{-1}}$ | | |
-| $1.6022\times10^{-7}\ \mathrm{J}$ | $8.066\times10^{17}\ \mathrm{m^{-1}}$ | | |
-| $1.955\times10^{9}\ \mathrm{J}$ | $9.847\times10^{33}\ \mathrm{m^{-1}}$ | | |
+| $1\times10^{-3}\ \mathrm{eV}$ | $8.066\times10^{2}\ \mathrm{m^{-1}}$ | $1\ \mathrm{K}$ | $69.49\ \mathrm{m^{-1}}$ |
+| $1\ \mathrm{eV}$ | $8.066\times10^{5}\ \mathrm{m^{-1}}$ | $2.725\ \mathrm{K}$ | $189.4\ \mathrm{m^{-1}}$ |
+| $1\ \mathrm{keV}$ | $8.066\times10^{8}\ \mathrm{m^{-1}}$ | $300\ \mathrm{K}$ | $2.085\times10^{4}\ \mathrm{m^{-1}}$ |
+| $1\ \mathrm{MeV}$ | $8.066\times10^{11}\ \mathrm{m^{-1}}$ | $10^{9}\ \mathrm{K}$ | $6.949\times10^{10}\ \mathrm{m^{-1}}$ |
+| $1\ \mathrm{GeV}$ | $8.066\times10^{14}\ \mathrm{m^{-1}}$ | | |
+| $1\ \mathrm{TeV}$ | $8.066\times10^{17}\ \mathrm{m^{-1}}$ | | |
+| $1.22\times10^{16}\ \mathrm{TeV}$ | $9.847\times10^{33}\ \mathrm{m^{-1}}$ | | |
 
-Three columns are the same column: the $1.6022\times10^{-19}$ J row is the $11605$ K row and the $1.78\times10^{-36}$ kg row, related by exact constants — and a wave number is a scale, not an extent.
+Three columns are the same column: the $1\ \mathrm{eV}$ row is the $11605$ K row and the $1.78\times10^{-36}$ kg row, related by exact constants — and a wave number is a scale, not an extent.
 
 ### 6. The criterion, the massless case, and the two historical relations
 

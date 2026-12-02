@@ -341,7 +341,7 @@ The framework supplies the transversality of the self-energy through the fixing 
 | $\Pi_{33}$, $\Pi_{3Y}$, $\Pi_{YY}$ | The $W_3W_3$, $W_3B$ and $BB$ self-energies, in terms of which $\Pi_{ZZ}$, $\Pi_{Z\gamma}$ and $\Pi_{\gamma\gamma}$ are written |
 | $q^2$ | The momentum transfer squared of the self-energy |
 | $M_W$, $M_Z$ | $80.377$ and $1.62557\times10^{-25}\ \mathrm{kg}$ |
-| $G_F$ | $4.544\times10^{14}\ \mathrm{J}^{-2}$ |
+| $G_F$ | $2.836\times10^{21}\ \mathrm{TeV}^{-2}$ |
 | $S$ | The $W_3$–$B$ mixing parameter |
 | $T$ | The custodial-breaking value parameter, $\alpha T=\rho-1$ |
 | $U$ | The custodial-breaking slope parameter |

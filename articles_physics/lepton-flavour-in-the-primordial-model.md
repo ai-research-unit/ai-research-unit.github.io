@@ -14,7 +14,7 @@ Two sentences that are easy to confuse, and the article keeps them apart.
 
 What the model does fix. The six leptoquarks, their charges, their mass, the equality of the two chiralities' coefficients, the group factor of one, the $\Delta F=0$ contact term that certainly exists, the selection rule that picks $K_L$ over $K_S$, and the fourth-power shape of the rate. What it does not fix is whether a lepton can change generation, because it has no generation to change.
 
-**Why the distinction matters.** The bound $M_X\gtrsim3.7\times10^{-5}$ J is quoted in the literature as the model's strongest statement. It is not a prediction and not a bound of this model: it is a two-generation channel with the mixing matrix set to one, and it should be quoted as an assumption.
+**Why the distinction matters.** The bound $M_X\gtrsim230\ \mathrm{TeV}$ is quoted in the literature as the model's strongest statement. It is not a prediction and not a bound of this model: it is a two-generation channel with the mixing matrix set to one, and it should be quoted as an assumption.
 
 ## What the Model Fixes
 
@@ -84,7 +84,7 @@ $$
 \Gamma(K_L\to\mu e)=\frac{g_4^{4}\,\lvert U_{de}U_{s\mu}\rvert^{2}f_K^{2}m_\mu^{2}m_K}{128\pi\,M_X^{4}} .
 $$
 
-At $M_X=4.01\times10^{-5}$ J with $|U_{de}U_{s\mu}|=1$ this is $3.5\times10^{-12}$, against a measured limit of $4.7\times10^{-12}$ — the corner of parameter space where the matrix is maximal sits at the limit. That is why the number $3.7\times10^{-5}$ J is quoted: it is the floor the maximal assumption produces, and it is a floor on an assumption.
+At $M_X=250\ \mathrm{TeV}$ with $|U_{de}U_{s\mu}|=1$ this is $3.5\times10^{-12}$, against a measured limit of $4.7\times10^{-12}$ — the corner of parameter space where the matrix is maximal sits at the limit. That is why the number $230\ \mathrm{TeV}$ is quoted: it is the floor the maximal assumption produces, and it is a floor on an assumption.
 
 If the matrix is the identity, every channel is zero. $K_L\to\mu e$, $K_S\to\mu e$, $\mu\to e\gamma$, $\mu\to eee$ and $\mu$–$e$ conversion would all vanish at tree level, and no kaon or muon measurement would constrain $M_X$ at all.
 

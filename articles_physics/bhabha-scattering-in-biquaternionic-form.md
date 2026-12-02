@@ -232,7 +232,7 @@ $$
 =\frac{\pi\alpha^2}{s}\left[u^2\left(\frac1s+\frac1t\right)^2+\left(\frac{t}{s}\right)^2+\left(\frac{s}{t}\right)^2\right].
 $$
 
-The formula is valid at collision energies well below the $Z$ mass scale, around $1.46\times10^{-8}\ \mathrm{J}$, where photon exchange dominates; above that energy the $Z$-boson contribution must be added, as in the electroweak treatment of the Møller companion. The bracket has the anatomy of the Møller case term for term — a $t$-channel square, an $s$-channel square and the interference — and the interference term $2u^2/(st)$ is negative because $st<0$.
+The formula is valid at collision energies well below the $Z$ mass scale, around $91.1\ \mathrm{GeV}$, where photon exchange dominates; above that energy the $Z$-boson contribution must be added, as in the electroweak treatment of the Møller companion. The bracket has the anatomy of the Møller case term for term — a $t$-channel square, an $s$-channel square and the interference — and the interference term $2u^2/(st)$ is negative because $st<0$.
 
 At small angles $t\to0^-$ and the $1/t^2$ term dominates. Its coefficient is $s^2+u^2$, and $u\to-s$, so $s^2+u^2\to2s^2$:
 
