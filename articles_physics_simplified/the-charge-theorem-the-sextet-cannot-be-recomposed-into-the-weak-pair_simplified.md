@@ -93,7 +93,7 @@ A bound state weighs at least the scale that binds it, $m_{\text{composite}}\gtr
 In this model the confinement scale is fixed by experiment: the sextet's own bound is
 
 $$
-M_X=M_{\mathrm{VR}}\ \gtrsim4.0\times10^{-5}\ \mathrm{J}=2.5\times10^{5}\ \mathrm{GeV}=250\ \mathrm{TeV},
+M_X\ \gtrsim4.0\times10^{-5}\ \mathrm{J}=2.5\times10^{5}\ \mathrm{GeV}=250\ \mathrm{TeV},
 $$
 
 from $K_L\to\mu e$ and not from proton decay, because $B$ moves in thirds and the leading operator is dimension nine. So any $\mathrm{SU}(4)$-bound object weighs hundreds of teraelectronvolts, while an $80.4$ GeV composite would need a confinement scale of order $80$ GeV — this model's is above that by at least three and a half decades, and it is not a parameter that can be dialled, since lowering it would put the sextet inside the reach of a kaon decay that has not been seen.

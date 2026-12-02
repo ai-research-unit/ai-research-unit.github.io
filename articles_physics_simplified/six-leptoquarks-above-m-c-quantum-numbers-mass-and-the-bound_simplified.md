@@ -64,9 +64,7 @@ $K_L\to\mu e$ is mediated at tree level by a leptoquark, with no loop suppressio
 | in gigaelectronvolts | $2.5\times10^{5}$ GeV |
 | in teraelectronvolts | $2.5\times10^{2}$ TeV |
 
-So the restructuring scale is not free and not low: the primordial force cannot break below two hundred and fifty teraelectronvolts, because a lighter sextet would have been seen in a kaon decay.
-
-And the bound is a statement about a coupling as much as about a mass: the rate scales as $g_{\text{eff}}^4/M_X^4$, where $g_{\text{eff}}$ collects the four external mixings, so a smaller mixing buys a smaller mass — the coefficient is uncertain by a factor of a few, and the honest reading is $M_X\gtrsim g_{\text{eff}}\times250$ TeV with $g_{\text{eff}}$ of order one for a generic generation structure.
+So the scale is not free and not low: the sextet cannot be lighter than about $2.7\times10^{2}$ TeV, because a lighter one would have been seen in a kaon decay. The coupling is fixed by the matching, $g_4=\sqrt{4\pi\alpha_4}=0.854$, and the sextet's mass is *not* the restructuring scale: $M_X=4g_4v_C=3.41\,v_C$. The three scales descend — $M_{\mathrm{VR}}=250$ TeV (from $\alpha_s$), $M_X=233$ TeV (the corpus's chosen point), $v_C=M_X/(4g_4)=68.2$ TeV. The bound carries one coefficient the corpus does not compute, the generation mixing $C$: $M_X>271\,C$ TeV. At unit mixing that is $271$ TeV; the corpus's adopted $233$ TeV is the $C=0.86$ reading, and the round $250$ TeV is $C=0.92$. One formula, three values of one coefficient.  And the bound is a statement about a coupling as much as about a mass: the rate scales as $g_{\text{eff}}^4/M_X^4$, where $g_{\text{eff}}$ collects the four external mixings, so a smaller mixing buys a smaller mass — the coefficient is uncertain by a factor of a few, and the honest reading is $M_X\gtrsim g_{\text{eff}}\times250$ TeV with $g_{\text{eff}}$ of order one for a generic generation structure.
 
 ### 5. Why proton decay does not bite
 

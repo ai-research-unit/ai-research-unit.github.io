@@ -111,13 +111,51 @@ The number, in the corpus's units and in the reader's.
 | quantity | value |
 | --- | --- |
 | bound on $M_X$, order-one generation matrix | $3.69\times10^{-5}$ J |
-| rounded value used throughout the corpus | $4.0\times10^{-5}$ J |
-| in gigaelectronvolts | $2.5\times10^{5}$ GeV |
-| in teraelectronvolts | $2.5\times10^{2}$ TeV |
+| in TeV | $2.5\times10^{2}$ TeV |
 
-So the restructuring scale is not free and not low. Whatever else the model does, the primordial force cannot break below two hundred and fifty teraelectronvolts, because a lighter sextet would have been seen in a kaon decay.
+So the scale is not free and not low. Whatever else the model does, the sextet cannot be lighter than roughly $2.7\times10^{2}$ TeV, because a lighter one would have been seen in a kaon decay.
 
-Why the bound is a statement about a coupling as much as about a mass. The rate scales as $g_{\text{eff}}^{4}/M_X^{4}$, where $g_{\text{eff}}$ collects the four external mixings. A smaller mixing buys a smaller mass, and the corpus is explicit that the coefficient is uncertain by a factor of a few. The honest reading is $M_X\gtrsim g_{\text{eff}}\times250$ TeV, with $g_{\text{eff}}$ of order one for a generic generation structure.
+**The chain, stated once, because the corpus's shorthand hides a factor of three.** The decay bounds the operator coefficient, not the mass:
+
+$$
+\mathcal L_{\text{eff}}\supset\frac{g_4^{2}}{2M_X^{2}}\bigl(\bar q\gamma q\bigr)\bigl(\bar\ell\gamma\ell\bigr)
+\quad\Longrightarrow\quad
+M_X>\frac{\Lambda\,g_4}{\sqrt2},\qquad \Lambda>449\ \mathrm{TeV}.
+$$
+
+The coupling is not free. The corpus fixes it by matching, $\alpha_4(M_{\mathrm{VR}})=\alpha_s(M_{\mathrm{VR}})=0.058$, so $g_4=\sqrt{4\pi\alpha_4}=0.854$ and
+
+$$
+M_X>271\ \mathrm{TeV}.
+$$
+
+The mass that follows carries one further coefficient the corpus does not compute, the generation mixing $C$:
+
+$$
+M_X>\frac{\Lambda\,g_4}{\sqrt2}\,C=271\,C\ \mathrm{TeV}.
+$$
+
+Three readings of one formula, and the corpus uses all three without always saying which: unit mixing $C=1$ gives $271$ TeV, the adopted point $233$ TeV is $C=0.86$, and the round $250$ TeV is $C=0.92$. They are not three bounds; they are one bound at three values of one uncomputed coefficient.
+
+**Then the mass relation does the rest, and this is where the corpus is wrong.** The sextet's mass is not the restructuring scale. It is produced by the condensate,
+
+$$
+M_X^{2}=16\,g_4^{2}v_C^{2}
+\quad\Longrightarrow\quad
+M_X=4g_4v_C=3.41\,v_C .
+$$
+
+The factor $3.41$ is $4g_4$ and it is not one. The corpus uses it correctly in one place — [The Lagrangian and the Sixteen Kinetic Term](the-lagrangian-and-the-sixteen-kinetic-term-and-yukawa-coupling.html) inverts the relation to get $v_C=M_X/(4g_4)=68.2$ TeV from $M_X=233$ TeV — and it keeps the scales distinct in its running articles, where $M_{\mathrm{VR}}=250$ TeV is the matching point and $M_X=2.33\times10^{5}$ GeV the subtraction point. What it does not do is state the ladder in one place, and one article collapses it. Corrected and put in order:
+
+| scale | relation | value | what sets it |
+| --- | --- | --- | --- |
+| $M_{\mathrm{VR}}$ | $\alpha_4=\alpha_s$ | $250$ TeV | the coupling |
+| $M_X$ | $4g_4v_C$ | $233$ TeV | the corpus's chosen point |
+| $v_C$ | $M_X/(4g_4)$ | $68.2$ TeV | follows from $M_X$ |
+
+Descending, $250>233>68.2$, and the factor $3.41$ sits between the last two.
+
+**What the factor exposes, and what it does not.** The three numbers sit in one sequence, not in a contradiction: $271$ TeV is the bound at unit mixing, $250$ at $C=0.92$, and $233$ at $C=0.86$. The corpus adopts the weakest of the three and calls it the experimental limit; that is a choice of how much mixing uncertainty to absorb, and at $C=0.86$ it is the honest reading. The sharp statement is therefore conditional and not an inconsistency: **at unit mixing the bound is $271$ TeV, and the corpus's $233$ TeV is the bound it gets by allowing the mixing to be $0.86$.** A reader who takes $C=1$ must take $M_X\ge271$ TeV and $v_C\ge79$ TeV; a reader who takes the corpus's $233$ TeV must take $C=0.86$. The two are the same formula and the corpus should always say which coefficient it is using.
 
 ## Why Proton Decay Does Not Bite
 
@@ -180,7 +218,7 @@ So the sextet's role in the story is exactly two things: it is what the restruct
 | the charge | $\tfrac12(\pm\tfrac43)$ | $\pm\tfrac23$ |
 | the mass | $(\Delta d)^{2}=(1-(-3))^{2}$, times the $\tfrac12M^{2}A^{2}$ factor | $M_X^{2}=16g_4^{2}v_C^{2}$ |
 | the mass above $M_{\mathrm{VR}}$ | no vacuum, unbroken symmetry | $0$, exact to every order |
-| the flavour bound | $3.69\times10^{-5}$ J, rounded | $2.5\times10^{2}$ TeV |
+| the flavour bound | $3.69\times10^{-5}$ J, times $g_4/\sqrt2$ | $2.7\times10^{2}$ TeV on $M_X$ |
 | the proton's dimension | three vertices, $\Delta B=\tfrac13$ each | $9$, rate $\propto M^{-10}$ |
 | the diquark's absence | $\pm\tfrac43$ against a $qq$ pair's $+\tfrac23$ | no coupling in the fifteen |
 | the diquark bound | $\tau\propto M_\Sigma^{4}$ | $10^{12}$ TeV, four orders above the flavour bound |
@@ -207,9 +245,9 @@ Matching dimensions is not matching physics. Six for six is a coincidence of dim
 
 **Mass.** $M_X^{2}=16g_4^{2}v_C^{2}$ with $Ξ_0=v_CD$; the $16$ is $(\Delta d)^{2}=(1-(-3))^{2}$ and not a fit, and there is no second heavy mass in the minimal content to compare it with.
 
-**Bound.** $K_L\to\mu e$ at tree level gives $M_X\gtrsim250$ TeV; proton decay is dimension nine and does not bite, unless a $(\mathbf6,\mathbf1,\mathbf1)$ is added, which would push the bound to $10^{12}$ TeV and make the sextet unseeable.
+**Bound.** $K_L\to\mu e$ at tree level gives $M_X\gtrsim271\,C$ TeV and $v_C\gtrsim(271\,C)/(4g_4)$ TeV, $C$ the generation mixing, with $g_4=0.854$ fixed by the matching; at $C=1$ these are $271$ and $79$ TeV, at the corpus's $C=0.86$ they are $233$ and $68$ TeV; proton decay is dimension nine and does not bite, unless a $(\mathbf6,\mathbf1,\mathbf1)$ is added, which would push the bound to $10^{12}$ TeV and make the sextet unseeable.
 
-**Verdict.** Constrained, not tested. And not the parent of the weak force: six charged directions cannot make four charged and two neutral, and $250$ TeV constituents cannot make an $80$ GeV composite.
+**Verdict.** Constrained, not tested. And not the parent of the weak force: six charged directions cannot make four charged and two neutral, and constituents at $2.7\times10^{2}$ TeV cannot make an $80$ GeV composite.
 
 ## Summary of Notation
 
@@ -217,7 +255,7 @@ Matching dimensions is not matching physics. Six for six is a coincidence of dim
 | --- | --- |
 | $\mathfrak m$ | the sextet, the off-diagonal block of the fifteen |
 | $X,\bar X$ | a leptoquark and its conjugate, $Q=\pm\tfrac23$ |
-| $M_X$ | the leptoquark mass, $4g_4 v_C$ |
+| $M_X$ | the leptoquark mass, $4g_4 v_C$, in TeV |
 | $v_C$ | the magnitude of the restructuring's condensate |
 | $g_4$ | the primordial coupling |
 | $\mathcal O^{(6)}$ | a dimension-six local operator produced by integrating the sextet out |

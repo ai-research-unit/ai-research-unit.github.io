@@ -59,7 +59,13 @@ $$
 
 fifteen above the restructuring and nine at $M_{\mathrm{VR}}$, and the nine are the kernel.
 
-The sextet is a bound and not a value, because $v_C$ is not fixed by the model; the bound is $250$ TeV and it is what makes the restructuring scale a measured quantity rather than a parameter.
+The sextet is a bound and not a value, because $v_C$ is not fixed by the model. The kaon null result bounds the operator coefficient, and the mass that follows carries one coefficient the corpus does not compute — the generation mixing,
+
+$$
+M_X>\frac{\Lambda\,g_4}{\sqrt2}\,C,\qquad \Lambda>449\ \mathrm{TeV},\quad g_4=0.854,
+$$
+
+so the number is $271\,C$ TeV. At unit mixing, $C=1$, the bound is $271$ TeV; the corpus's adopted $233$ TeV is the $C=0.86$ reading, and the round $250$ TeV is the $C=0.92$ reading. All three are the same formula at three values of one coefficient, and none is a bound on the matching scale, which the coupling fixes separately at about $250$ TeV through $\alpha_s$. [The Six Leptoquarks](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html) derives the three.
 
 And the couplings are the one item that needs an act of matching rather than a computation. That act is the subject of §*The Coupling at the Matching*, and it is where the corpus's one serious tension lives.
 
@@ -69,7 +75,7 @@ Two scales, and each has a different status.
 
 | scale | status | value |
 | --- | --- | --- |
-| $M_{\mathrm{VR}}$ | bounded below by $K_L\to\mu e$ | $\gtrsim250$ TeV |
+| $M_{\mathrm{VR}}$ | fixed by $\alpha_4=\alpha_s$ | $2.50\times10^{2}$ TeV |
 | $v$ | measured | $246$ GeV |
 
 The ordering is forced, and the reason is separation of sectors. The two vacua act on disjoint factors — $Ξ$ on the strong group, $H$ on the electroweak group — so neither can undo the other, and the order is fixed by the scales alone. One condition fixes the order: the field of each step must carry that step's index.
@@ -157,7 +163,7 @@ The corpus contains two distinct large scales, and they answer different questio
 | scale | what it is | how it is obtained |
 | --- | --- | --- |
 | $M_{\mathrm{VR}}\gtrsim250$ TeV | a floor on the restructuring | $K_L\to\mu e$, the sextet's own bound |
-| $\sim10^{13}$ GeV | where one coupling would reproduce the measured ones | the equal-coupling condition, which fails |
+| $\sim10^{13}$ TeV | where one coupling would reproduce the measured ones | the equal-coupling condition, which fails |
 
 They differ by a factor of about forty million, and both are correct. The first is a lower bound from a flavour-changing decay; the second is the scale a unification would prefer. A restructuring anywhere between them satisfies the flavour bound and misses the unification preference, which is exactly the tension the corpus records.
 
@@ -184,13 +190,13 @@ The two counts that are easy to confuse. The scalar content is a quartet-doublet
 | the group at $M_{\mathrm{VR}}$ | dimension $9+3+3$ | $15$, rank $5$ |
 | the massless count at $M_{\mathrm{VR}}$ | the nine, unsplit | $9$ |
 | the vector ledger | $15-6$ | $9$ |
-| the sextet's mass | $16g_4^{2}v_C^{2}$ with $Ξ_0=v_CD$ | bounded by $250$ TeV |
+| the sextet's mass | $16g_4^{2}v_C^{2}$ with $Ξ_0=v_CD$ | bounded by $271\,C$ TeV, $C$ the mixing |
 | the ordering | one breaking, then the Standard Model's | $M_{\mathrm{VR}}>v$ |
 | the hierarchy created by step one | $M_{\mathrm{VR}}/M_W$ at the floor | $3.1\times10^{3}$ |
 | the coupling condition | $\sin^{2}\theta_W=\frac38$ and $g_3=g_{B-L}$ | met four decades apart |
-| the two large scales | flavour floor against unification preference | $250$ TeV against $10^{13}$ GeV |
+| the two large scales | flavour floor against unification preference | $250$ TeV against $10^{13}$ TeV |
 | the confinement argument at the floor | $M_{\mathrm{VR}}/M_W$ | $3.5$ decades |
-| the confinement argument at $10^{13}$ GeV | $10^{13}/80.4$ | $11$ decades |
+| the confinement argument at $10^{13}$ TeV | $10^{13}/8.04\times10^{-20}$ | $11$ decades |
 | the photon | null direction of a rank-two matrix | massless, downstream |
 
 ## Distinctions That Are Easy to Lose

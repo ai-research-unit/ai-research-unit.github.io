@@ -46,6 +46,45 @@ One measured, one bounded, neither predicted. The distinction is the whole artic
 
 1.4 Why the difference matters for falsification. A bound can always be satisfied by raising the scale, and raising the scale is always allowed — up to the point where the hierarchy becomes unnatural. So a model whose only statements about its heavy scales are bounds is not easily falsified by them, and the corpus says so explicitly in its discussion of the null result. The falsifiable content is elsewhere: in the count, in the stabilisers, in the charges.
 
+## Which Force Is Operative Where
+
+A scale is only half a statement; the other half is which force the scale belongs to. Between $M_W$ and $M_{\mathrm{VR}}$ there is one boundary, and it separates the primordial force from the strong one. The table is the whole of it.
+
+| energy band | group | which force | what is heavy there |
+| --- | --- | --- | --- |
+| $Q\gg M_{\mathrm{VR}}$ | $\mathrm{SU}(4)$ | the primordial force, one coupling $g_4$, fifteen vector directions all massless | nothing: the sextet is massless and the fifteen are degenerate |
+| $M_W\ll Q<M_{\mathrm{VR}}$ | $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ | the strong force (unbroken $\mathrm{SU}(3)_c$) plus $B-L$ | the six leptoquarks at $M_X$, the six eaten directions gone |
+| $Q\lesssim M_W$ | $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ | the strong force and the electroweak force | $W$, $Z$, the fermion masses |
+
+Three readings, each of which the corpus needs stated somewhere.
+
+**The primordial force is not the strong force.** Above $M_{\mathrm{VR}}$ there is no $\mathrm{SU}(3)$ at all: $\mathrm{SU}(3)_c$ is the stabiliser that *forms* at the restructuring, so it exists below and not above. The one force above is $\mathrm{SU}(4)$ with one coupling, and the fifteen vectors are all massless and all degenerate. Calling it "strong" because its coupling is the one later matched to $\alpha_s$ is a name inherited from the phase below, not a property of the phase above.
+
+**It is not the electroweak force either.** Above $M_{\mathrm{VR}}$ there is no $\mathrm{SU}(2)_L$ and no separate hypercharge; those are assembled at and below the restructuring, not before it.
+
+**A temperature below $M_{\mathrm{VR}}$ is outside the primordial phase, however high it sounds.** At $T=1$ TeV the universe is a factor $250$ below the restructuring in temperature, so the primordial force has long since broken; what is operative is colour and the electroweak force. The primordial force is the operative force only for $T\gtrsim M_{\mathrm{VR}}$, and $M_{\mathrm{VR}}$ is bounded below by the kaon null result, not measured.
+
+## The Ladder, in TeV
+
+One table, one unit, descending. Every scale the model has, with what fixes it and what sits there.
+
+| scale | value | what fixes it | group at that scale | what is heavy |
+| --- | --- | --- | --- | --- |
+| $M_{\mathrm{P}}$ | $1.2\times10^{16}$ TeV | — | $\mathrm{SU}(4)$ | nothing: sixteen scalars at $\mu_{\Xi}$, fifteen vectors massless |
+| $M_{\mathrm{VR}}$ | $2.5\times10^{2}$ TeV | $\alpha_4=\alpha_s$ | $\mathrm{SU}(4)\to\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ | the breaking; no width |
+| $M_{X}$ | $2.33\times10^{2}$ TeV | $4g_4v_C$ | same | the six vectors |
+| $v_{C}$ | $6.8\times10^{1}$ TeV | $M_X/(4g_4)$ | same | the condensate's magnitude |
+| $M_{W}$ | $8.0\times10^{-2}$ TeV | measured | $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ | $W$, $Z$ |
+| $\Lambda_{\mathrm{QCD}}$ | $3\times10^{-4}$ TeV | measured | $\mathrm{SU}(3)_c$ | confinement |
+
+Three statements the table carries, and each is a correction of a reading that is easy to make.
+
+**The order is descending and the middle three are one order.** $M_{\mathrm{VR}}$, $M_X$ and $v_C$ are all within a factor of $3.7$ of each other, which is why the corpus's prose can treat them as one scale; they are not one scale, and the factor between the last two is $4g_4=3.41$, which is the one the mass relation carries.
+
+**The sextet sits below the matching scale.** $M_X=233$ TeV against $M_{\mathrm{VR}}=250$ TeV. That is the ordinary case — a condensate whose vectors are lighter than the scale at which the coupling was matched — and it is not a contradiction. It does mean the sextet's own coupling is evaluated slightly below its matching point.
+
+**The one tension, stated as a coefficient.** With $g_4=0.854$ the kaon gives $M_X>271\,C$ TeV, $C$ the generation mixing. Unit mixing is $271$ TeV; the adopted $233$ TeV is $C=0.86$, and the round $250$ TeV is $C=0.92$. The corpus's point is therefore inside the bound at $C=0.86$ and outside it at $C=1$ — one formula at two values of a coefficient the corpus does not compute, not three competing floors.
+
 ## $M_W$: Measured
 
 One equation, one number, no freedom.

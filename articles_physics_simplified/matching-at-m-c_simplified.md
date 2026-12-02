@@ -35,7 +35,7 @@ The nine massless vectors are exact in the same sense, and the count falls at $M
 
 | scale | status | value |
 | --- | --- | --- |
-| $M_{\mathrm{VR}}$ | bounded below by $K_L\to\mu e$ | $\gtrsim250$ TeV |
+| $M_{\mathrm{VR}}$ | fixed by $\alpha_4=\alpha_s$ | $2.50\times10^{2}$ TeV |
 | $v$ | measured | $246$ GeV |
 
 The ordering is forced, and the reason is separation of sectors: the two vacua act on disjoint factors — $\Xi$ on the strong group, $H$ on the electroweak group — so neither can undo the other, and the order is fixed by the scales alone. One condition fixes it: the field of each step must carry that step's index. (a) A field breaks a factor only if it transforms under it — with no index on the factor there is no generator to act on the vacuum, so nothing can be broken; $\Xi$ is a quartet of the $\mathbf{4}$ and a singlet under everything else, so it can break the strong group and nothing more, while $H$ is blind to the block and breaks the electroweak group, which is the Standard Model's step rather than this model's. (b) A field must be neutral under the factors broken earlier, or its vacuum tilts the previously fixed line and undoes the earlier step — $\Xi$ carries no electroweak index, so the vacuum that fixes the spatial line leaves the electroweak sector untouched.

@@ -59,7 +59,8 @@ V(\Xi)=\mu_{\Xi}\operatorname{tr}\Xi^{2}
 +\lambda_{1}\operatorname{tr}\Xi^{4}
 +\lambda_{2}\bigl(\operatorname{tr}\Xi^{2}\bigr)^{2}
 +\lambda_{3}\bigl(\operatorname{tr}\Xi\bigr)^{2}\operatorname{tr}\Xi^{2}
-+\lambda_{4}\bigl(\operatorname{tr}\Xi\bigr)^{4},
++\lambda_{4}\bigl(\operatorname{tr}\Xi\bigr)^{4}
++\lambda_{5}\operatorname{tr}\Xi^{3}\operatorname{tr}\Xi,
 $$
 
 with $\mu_{\Xi}>0$, $\mu_{s}>0$, and the quartic bounded. On the traceless slice the boundedness cone is $\lambda_{1}+\lambda_{2}\ge0$, $\lambda_{1}+4\lambda_{2}\ge0$; the trace channel adds its own two rows, and [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html) prints them. The two quadratic coefficients are positive and the potential is written without a constant, so
@@ -68,7 +69,7 @@ $$
 V(0)=0 .
 $$
 
-The display is a declared basis, and the declaration is stated rather than hidden. $\mathrm{SU}(4)$ invariance alone also admits the odd terms $\operatorname{tr}\Xi^{3}$, $\operatorname{tr}\Xi\operatorname{tr}\Xi^{2}$, $(\operatorname{tr}\Xi)^{3}$ and $\operatorname{tr}\Xi\operatorname{tr}\Xi^{3}$; the corpus sets them to zero by declaration and not by a symmetry, and no $\Xi\to-\Xi$ symmetry is imposed. The omission costs nothing here: every odd term has a vanishing first derivative at the origin and a vanishing second derivative there as well, so neither the stationarity of $\Xi=0$ nor the Hessian at it depends on the omission. What the odd terms can change is whether the origin is the *global* minimum, and that is the Primordial Potential's boundedness question, not this article's.
+The display is a declared basis, and the declaration is stated rather than hidden. $\mathrm{SU}(4)$ invariance alone also admits the odd terms $\operatorname{tr}\Xi^{3}$, $\operatorname{tr}\Xi\operatorname{tr}\Xi^{2}$, $(\operatorname{tr}\Xi)^{3}$ and $\operatorname{tr}\Xi\operatorname{tr}\Xi^{3}$; the corpus sets them to zero by declaration and not by a symmetry, and no $\Xi\to-\Xi$ symmetry is imposed. The omission costs nothing here: every odd term has a vanishing first derivative at the origin and a vanishing second derivative there as well, so neither the stationarity of $\Xi=0$ nor the Hessian at it depends on the omission. The fifth quartic is not odd and is not omitted: $\operatorname{tr}\Xi^{3}\operatorname{tr}\Xi$ has degree four, its two factors are odd and odd, and it is even under $\Xi\to-\Xi$, so no symmetry removes it and setting $\lambda_{5}=0$ is a second declaration. It costs nothing at the origin either, for the same reason; it is what decides the trace of the *condensate*, and the section below is where that matters. What the odd terms can change is whether the origin is the *global* minimum, and that is the Primordial Potential's boundedness question, not this article's.
 
 The minimum is at the origin, and the stationarity is one line.
 
@@ -238,14 +239,22 @@ It does not mean the algebra has no direction. The Hermitian $D$ is a value the 
 
 The algebra carries the direction, and the vacuum does not. $iD=\operatorname{diag}(-3i,i,i,i)$ is the traceless part of the sum of the three symmetric diagonal generators, and its Hermitian representative has $\operatorname{tr}D^{2}=12$. The potential is a function of the trace, so every direction in the fifteen is degenerate at $\mu_{\Xi}$; no direction is preferred, and the vacuum at the origin is invariant under all of $\mathrm{SU}(4)$.
 
-The direction becomes physical when the quadratic sign flips. At $M_{\mathrm{VR}}$ the coefficient $\mu_{\Xi}$ crosses zero and becomes negative; the origin becomes a maximum, and the minimum moves to a nonzero matrix. **Only that one coefficient flips.** The trace coefficient keeps its positive sign, and that sign is what keeps the vacuum traceless:
+The direction becomes physical when the quadratic sign flips. At $M_{\mathrm{VR}}$ the coefficient $\mu_{\Xi}$ crosses zero and becomes negative; the origin becomes a maximum, and the minimum moves to a nonzero matrix. **Only that one coefficient flips, and the flip alone does not fix the trace.** The trace coefficient keeps its positive sign:
 
 $$
 V_{\text{below VR}}\supset-\mu_{\Xi}\operatorname{tr}\Xi^{2}+\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)^{2},
-\qquad \mu_{\Xi}>0,\ \mu_{s}>0,
+\qquad \mu_{\Xi}>0,\ \mu_{s}>0 .
 $$
 
-so the fifteen are unstable and the trace is stable, and the matrix that condenses is $vD$ and not $vD$ plus a multiple of the identity. [The Broken Vacuum](the-broken-vacuum-the-matrix-direction-id-the-negative-minimum-and-the-classical-source.html) states the two blocks, the condition $\mu_{s}>\mu_{\Xi}/4$, and the reason the traceless vacuum is a consequence of a sign and not a constraint. The direction that the minimum takes is $D=\operatorname{diag}(-3,1,1,1)$, forced by the lepton-line declaration — the declaration that $e_t$ carries the lepton number — and the trace condition $\ell+3q=0$ up to scale; the companion article does the forcing. The sign flip is the event that switches on the classical source, and the companion article is the other side of it.
+What that sign buys at the origin is curvature in the trace direction, $8(\mu_{\Xi}+4\mu_{s})$, which stays positive for $\mu_{s}>\lvert\mu_{\Xi}\rvert/4$; so at the origin the fifteen are unstable and the trace is stable. What it does not buy is a traceless *condensate*, and the difference is one monomial. On $\Xi=t\mathbb 1+vD$ the fifth quartic contributes
+
+$$
+\lambda_{5}\operatorname{tr}\Xi^{3}\operatorname{tr}\Xi\ \longmapsto\ -96\,\lambda_{5}\,t\,v^{3},
+\qquad\text{so}\qquad
+\frac{\partial V}{\partial t}\bigg\rvert_{t=0}=-96\,(\lambda_{1}+\lambda_{5})\,v^{3},
+$$
+
+and the traceless point is stationary **only if** $\lambda_{5}=-\lambda_{1}$. With the corpus's own $\lambda_{5}=0$ the condensate carries a trace and the matrix that condenses is $vD$ plus a multiple of the identity; on the branch $\lambda_{5}=-\lambda_{1}$ it is $vD$ and nothing else. So the traceless vacuum is a *declaration about a coefficient*, not a consequence of the trace mass, and the sign of $\mu_{s}$ decides a different question: whether the traceless point is a minimum once it is stationary. That condition is $\mu_{s}\ge\mu_{\Xi}T$ with $T\le0.64$, not $\mu_{s}>\mu_{\Xi}/4$ — [The Trace Direction](the-trace-direction-of-the-condensate-above-m-vr-kappa-and-why-the-factor-three-is-not-exact.html) derives $T$, and [Five Quartics and Three Cubics](five-quartics-and-three-cubics-above-m-c-what-a-four-by-four-matrix-admits.html) is where the fifth quartic is counted. [The Broken Vacuum](the-broken-vacuum-the-matrix-direction-id-the-negative-minimum-and-the-classical-source.html) states the two blocks and the direction; the stationarity it attributes to the trace mass is the coefficient condition above. The direction that the minimum takes is $D=\operatorname{diag}(-3,1,1,1)$, forced by the lepton-line declaration — the declaration that $e_t$ carries the lepton number — and the trace condition $\ell+3q=0$ up to scale; the companion article does the forcing. The sign flip is the event that switches on the classical source, and the companion article is the other side of it.
 
 So the direction is not a choice above VR and not a gauge artefact below it. Above VR there is no direction to choose; below VR the direction is fixed by the declaration and the trace, and the magnitude is the only free number. The matrix is zero above and $vD$ below; nothing is selected above and $vD$ below. That is the whole of the transition, stated in the two objects the title asks for.
 
@@ -260,6 +269,7 @@ So the direction is not a choice above VR and not a gauge artefact below it. Abo
 | the stress | every term at the vacuum | $\Theta_{\imath\jmath}=0$ |
 | the trace | sum of the diagonal entries | $0$ |
 | the direction | $D$ Hermitian, $iD$ anti-Hermitian, $\operatorname{tr}D^{2}=12$ | $12$, an array; nothing selects it |
+| the fifth quartic | $\partial V/\partial t$ at $t=0$ on $t\mathbb 1+vD$ | $-96(\lambda_{1}+\lambda_{5})v^{3}$; zero iff $\lambda_{5}=-\lambda_{1}$ |
 | the anomaly coefficient | $b_{0}\alpha_{4}/2\pi$ with $b_{0}=34/3$, $\alpha_{4}=0.058$ | $0.105$ |
 | the QCD comparison | $b_{0}\alpha_{s}/2\pi$ at a GeV | $0.56$ |
 | the vacuum energy | the zero-point sum | not computed in the corpus |
@@ -291,7 +301,7 @@ Its stress is zero identically. $\Theta_{\imath\jmath}=\operatorname{tr}(D_{\ima
 
 Its source is purely quantum. The zero-point sum over the phase's degrees of freedom — fifteen gauge fields, eight Weyl fields, sixteen real scalars, bosons with a plus and fermions with a minus — is the vacuum energy above VR at one loop, and the corpus does not compute it. The trace anomaly is a quantum trace at nonzero $F$, not a vacuum source.
 
-**Its direction is none.** $D=\operatorname{diag}(-3,1,1,1)$ is a Hermitian direction the order parameter could take and the generator $iD=\operatorname{diag}(-3i,i,i,i)$ is in the algebra at $\operatorname{tr}D^{2}=12$; the vacuum at the origin is invariant under all of $\mathrm{SU}(4)$, so it selects neither. The direction becomes physical when the sign of $\mu_{\Xi}$ flips at $M_{\mathrm{VR}}$.
+**Its direction is none.** $D=\operatorname{diag}(-3,1,1,1)$ is a Hermitian direction the order parameter could take and the generator $iD=\operatorname{diag}(-3i,i,i,i)$ is in the algebra at $\operatorname{tr}D^{2}=12$; the vacuum at the origin is invariant under all of $\mathrm{SU}(4)$, so it selects neither. The direction becomes physical when the sign of $\mu_{\Xi}$ flips at $M_{\mathrm{VR}}$, and the condensate is traceless only on the branch where the fifth quartic is tuned, $\lambda_{5}=-\lambda_{1}$.
 
 The sharp difference from the broken vacuum is the classical source, not the anomaly. The broken vacuum carries $\Theta_{\imath\jmath}=-V_{\min}\eta_{\imath\jmath}\neq0$; the primordial vacuum carries $\Theta_{\imath\jmath}=0$ identically. The ledger's row is the statement; the prose's anomaly-versus-potential reading buried it, and this article restores it.
 
