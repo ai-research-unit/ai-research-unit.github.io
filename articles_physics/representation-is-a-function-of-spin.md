@@ -119,6 +119,10 @@ A second carrier for the same spin. If the algebra offered two inequivalent modu
 
 Where this is applied. The scalar row is applied in [The Higgs Mechanism in Biquaternionic Form](the-higgs-mechanism-in-biquaternionic-form.html) and in [Electroweak Symmetry Breaking: the Doublet, the Potential and the Vector-Boson Masses](electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html); the fermion row in [Chiral Fermions in the Biquaternion Framework](chiral-fermions-in-the-biquaternion-framework.html); the vector row in [The $W$, $Z$ and $W_R$ Bosons in Biquaternionic Form](the-w-and-z-bosons-in-biquaternionic-form.html). The carrier of the fermion is collected in [The Connection Carrier of the Material Sector: Why the Action Is One-Sided](the-connection-carrier-of-the-material-sector-why-the-action-is-one-sided.html).
 
+## Summary
+
+The compact group is $\mathrm{Spin}(3)=\mathrm{SU}(2)$, and the representation is fixed by the spin: the scalar is the central line $\mathbb{R}e_t$ (trivial), the fermion is a minimal left ideal $S_+\cong\mathbb{C}^2$ (spinor), and the connection is the vector part $\mathfrak{k}$ (adjoint). Only the vector row matches the Standard Model: the scalar cannot be a doublet, and the fermion cannot be chiral because left multiplication acts on both letters with the same matrix. The theorem is a statement about the algebra's carriers, not an argument that the framework is wrong.
+
 ## Summary of Notation
 
 | Symbol | Meaning |

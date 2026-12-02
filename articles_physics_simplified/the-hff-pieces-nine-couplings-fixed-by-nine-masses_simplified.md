@@ -31,7 +31,7 @@ $$
 \frac{g_{hff}}{m_f}=\frac1v\ \text{ for all nine}.
 $$
 
-In the order they are measured, the top quark's coupling is about $1$ in units of $m_t/v$ and the electron's about $3\times10^{-6}$: the ratio of the two couplings is the ratio of the two masses, and the ratio of either to $1/v$ is the mass.
+In the order they are measured, the top quark's coupling is about $1$ in units of $m_t/v$ and the electron's about $2.1\times10^{-6}$: the ratio of the two couplings is the ratio of the two masses, and the ratio of either to $1/v$ is the mass.
 
 The proportionality is not an accident of the normalisation: $v$ cancels between the mass and the coupling because both come from the same term evaluated at the same point, and a different expansion point would give a different $v$ in both, leaving the ratio unchanged.
 

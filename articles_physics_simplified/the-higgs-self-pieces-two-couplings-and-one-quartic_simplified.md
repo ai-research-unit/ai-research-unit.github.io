@@ -31,7 +31,7 @@ $$
 -\varpi_{\mathrm{cpl}}vh^3=-\frac{m_h^2}{2v}h^3,\qquad -\frac{\varpi_{\mathrm{cpl}}}{4}h^4=-\frac{m_h^2}{8v^2}h^4.
 $$
 
-One parameter, two coefficients, and the ratio fixed: the coefficient of $h^4$ over that of $h^3$ is $1/(2v)$, so a measurement of one is a measurement of the other given $v$ — the self-coupling analogue of the statement that the $hVV$ couplings are fixed by the masses.
+One parameter, two coefficients, and the ratio fixed: the coefficient of $h^4$ over that of $h^3$ is $1/(4v)$, so a measurement of one is a measurement of the other given $v$ — the self-coupling analogue of the statement that the $hVV$ couplings are fixed by the masses.
 
 ### 2. The factorials: Lagrangian coefficients become vertex couplings through $n!$
 
@@ -53,17 +53,17 @@ The dimensions of the two rows themselves: $h^3$ has dimension three and $h^4$ f
 ## Five-Sentence Summary
 
 1. Two rows, $h^3$ and $h^4$, come from the third and fourth terms of a degree-four potential and descend from the single parameter $\varpi_{\mathrm{cpl}}=m_h^2/(2v^2)$.
-2. Their Lagrangian coefficients are $m_h^2/(2v)$ and $m_h^2/(8v^2)$, in the fixed ratio $1/(2v)$, so one measurement fixes the other given $v$.
+2. Their Lagrangian coefficients are $m_h^2/(2v)$ and $m_h^2/(8v^2)$, in the fixed ratio $1/(4v)$, so one measurement fixes the other given $v$.
 3. The vertex couplings are $n!$ times the coefficients, giving $3m_h^2/v$ and $3m_h^2/v^2$, which is why the two readings look unequal.
 4. No $h^5$ exists because the potential stops at degree four and a dimension-five term would need a coefficient of dimension minus one.
 5. These are the hardest pieces to test, requiring double and triple Higgs production, and they follow from the form of the potential rather than from its parameters.
 
 ## One-Sentence Version
 
-The Higgs cubic and quartic are one parameter seen twice, with Lagrangian coefficients in the ratio $1/(2v)$ and vertex couplings $3m_h^2/v$ and $3m_h^2/v^2$, and no fifth power because the potential stops at degree four.
+The Higgs cubic and quartic are one parameter seen twice, with Lagrangian coefficients in the ratio $1/(4v)$ and vertex couplings $3m_h^2/v$ and $3m_h^2/v^2$, and no fifth power because the potential stops at degree four.
 
 ## What This Simplification Omits
 
 - The summary, notation table, further reading, the eight numbered checks, and the cross-references to the Higgs-kinetic, symmetry-breaking and nine-masses articles.
 
-Kept: the claim with both boxed displays; the testability remark; the standing; the full expansion with $\varpi_{\mathrm{cpl}}$; both term substitutions; the $1/(2v)$ ratio and its consequence; the $n!$ rule with $3!=6$ and $4!=24$; the different-kinds warning; the vertex-convention remark; both no-$h^5$ arguments including the non-polynomial form and the dimension count; the would-be cost; the no-ancestor comparison with the neutrino mass; the dimensions of the rows; and the row numbering.
+Kept: the claim with both boxed displays; the testability remark; the standing; the full expansion with $\varpi_{\mathrm{cpl}}$; both term substitutions; the $1/(4v)$ ratio and its consequence; the $n!$ rule with $3!=6$ and $4!=24$; the different-kinds warning; the vertex-convention remark; both no-$h^5$ arguments including the non-polynomial form and the dimension count; the would-be cost; the no-ancestor comparison with the neutrino mass; the dimensions of the rows; and the row numbering.

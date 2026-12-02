@@ -58,7 +58,7 @@ so with $m_h\simeq2.2328\times10^{-25}\ \mathrm{kg}$ and $v\simeq4.3893\times10^
 
 What the claim forbids: a quartic coupling tuned independently of the mass, since the same $\varpi_{\mathrm{cpl}}$ is both; a cubic coupling treated as a separate parameter, since the expansion of a quartic potential has no other cubic term; and a "Higgs mass" read as $\sqrt2\mu$ with $\mu$ chosen to fit.
 
-What it does not resolve: the same display gives a vacuum energy: the natural-unit $V(v)=-\varpi_{\mathrm{cpl}}v^4/4=-m_h^2v^2/8$, restored to $V(v)=-\frac{(m_hc^2)^2(vc^2)^2}{8\hbar^3c^3}\simeq-2.5\times10^{45}\ \mathrm{J\,m^{-3}}=-1.19\times10^{8}\ \mathrm{GeV^{4}}$, and nothing in the action makes it zero — more than fifty orders of magnitude above the observed vacuum energy density.
+What it does not resolve: the same display gives a vacuum energy: the natural-unit $V(v)=-\varpi_{\mathrm{cpl}}v^4/4=-m_h^2v^2/8$, restored to $V(v)=-\frac{(m_hc^2)^2(vc^2)^2}{8(h/(2\pi))^3c^3}\simeq-2.5\times10^{45}\ \mathrm{J\,m^{-3}}=-1.19\times10^{8}\ \mathrm{GeV^{4}}$, and nothing in the action makes it zero — more than fifty orders of magnitude above the observed vacuum energy density.
 
 ### 5. The current vanishes in the unitary chart and goes into the angles
 

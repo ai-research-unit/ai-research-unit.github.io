@@ -41,7 +41,7 @@ $$
 \frac{G_{\mathrm F}}{\sqrt2}=\frac{g^2}{8M_W^2}.
 $$
 
-What this article uses from that result is the coefficient and nothing else. The framework's companion article on Møller scattering uses the same elimination on the neutral current, and the parity-violating asymmetry computed there is the neutral counterpart of what follows. With the standard inputs $G_{\mathrm F}=2.836\times10^{21}\ \mathrm{TeV}$$^{-2}$ and $M_W=1.4328\times10^{-25}$ kg, the relation was verified to give $g=0.65283$, the accepted value to four figures, and it inverts to $v=(\sqrt2\,G_{\mathrm F})^{-1/2}=246.22\ \mathrm{GeV}$.
+What this article uses from that result is the coefficient and nothing else. The framework's companion article on Møller scattering uses the same elimination on the neutral current, and the parity-violating asymmetry computed there is the neutral counterpart of what follows. With the standard inputs $G_{\mathrm F}=11.6638\ \mathrm{TeV}^{-2}$ and $M_W=1.4328\times10^{-25}$ kg, the relation was verified to give $g=0.65283$, the accepted value to four figures, and it inverts to $v=(\sqrt2\,G_{\mathrm F})^{-1/2}=246.22\ \mathrm{GeV}$.
 
 **The current in the algebra's own generators.** The charged current is $\bar\Xi\,\vec e_+\,\Xi$ up to normalisation, and the factor $\sqrt2$ in the contact coefficient is not a convention that has to be looked up: with $\vec e_\pm=\tfrac12(\vec e_x\pm i\vec e_y)$ the ladder moves the neutral label by one unit, $[\vec e_z,\vec e_\pm]=\mp i\,\vec e_\pm$, and the normalisation the current needs is the one for which the pair has unit scalar part, $\mathrm{Sc}(\sqrt2\vec e_+\cdot\sqrt2\vec e_-)=2\cdot(-\tfrac12)=-1$, the sign being carried by the metric as everywhere in the corpus. So a current normalised to unit charge carries the $\sqrt2$ and the contact coefficient $G_{\mathrm F}/\sqrt2=g^2/(8M_W^2)$ follows from it. The group is the one the standard theory calls $SU(2)$, and in this algebra it is $\mathrm{SU}(2)=\mathrm{Spin}(3)$: the objects in the current are two elements of its triple, $\vec e_\pm$, and the $\sqrt2$ is their length. No matrix display of the group is used anywhere in the computation. The ladder and the naming are fixed in [The $W$, $Z$ and $W_R$ Bosons in Biquaternionic Form](the-w-and-z-bosons-in-biquaternionic-form.html).
 
@@ -243,7 +243,7 @@ What the framework does not supply is the coupling, the scale, the selection of 
 | $\tilde{Ξ}^{\dagger}iR_{\vec e_x}$ | Dirac adjoint |
 | $\mathcal{L}_{\mathrm{eff}}=-\frac{4G_{\mathrm F}}{\sqrt2}\sum_{\imath}\varepsilon_{\imath} J_{+,\imath} J_{-,\imath}$ | Four-fermion contact |
 | $G_{\mathrm F}/\sqrt2=g^2/(8M_W^2)$ | Contact coefficient |
-| $G_{\mathrm F}=2.836\times10^{21}\ \mathrm{TeV}$$^{-2}$ | Fermi constant |
+| $G_{\mathrm F}=11.6638\ \mathrm{TeV}^{-2}$ | Fermi constant |
 | $v=(\sqrt2\,G_{\mathrm F})^{-1/2}=246.22\ \mathrm{GeV}$ | Electroweak scale |
 | $g_V=T_3-2ϙ\sin^2\theta_W$, $g_A=T_3$ | Neutral current weights; the charged current has $g_V=g_A=1$ |
 | $\varsigma_{\mathrm{pty}}=iR_{\vec e_x}$ | Internal parity factor, $\varsigma_{\mathrm{pty}}^2=I_4$, $\varsigma_{\mathrm{pty,P}}P_R=P_L\varsigma_{\mathrm{pty}}$, $\varsigma_{\mathrm{pty}}\xi\varsigma_{\mathrm{pty}}=-\xi$ |

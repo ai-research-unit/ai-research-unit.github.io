@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The domain.** The Standard Model exists below VR only. $M_{\mathrm{VR}}$ is the energy of *Biquaternion Universe Vacuum Restructuring (VR)*: above it the group is $\mathrm{SU}(4)$ and the fifteen directions are massless, below it the group is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ and the forty-seven rows below are the theory. Every row here is a below-VR object, and no row of this census exists above VR.
+**The domain.** The Standard Model exists below VR only. $M_{\mathrm{VR}}$ is the energy of the vacuum restructuring (VR): above it the group is $\mathrm{SU}(4)$ and the fifteen directions are massless, below it the group is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ and the forty-seven rows below are the theory. Every row here is a below-VR object, and no row of this census exists above VR.
 
 **The claim.** The whole broken-phase Lagrangian is one expression, and every row of it carries a number in a table of forty-seven. Two further rows, the vector masses, sit outside it; six further structures, the gauge self-interactions, are vertices; and the numbers that multiply the rows are eighteen, or nineteen with the vacuum angle.
 

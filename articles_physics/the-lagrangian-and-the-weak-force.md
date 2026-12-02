@@ -47,7 +47,7 @@ The conventions are restated here so that every sign below is checkable from thi
 
 The current. $J_{+,\imath}=\bar{\tilde\Xi}_{\mathrm u}iR_{\vec e_z}\gamma_{\imath}(1-\gamma_5)\tilde\Xi_{\mathrm d}$, with $\mathrm u$ the upper and $\mathrm d$ the lower member of a doublet; $J_{-,\imath}=(J_{+,\imath})^{\dagger}$. The right multiplication by $\vec e_z$ is the corpus's chirality insertion, and the factor $(1-\gamma_5)$ is its component form.
 
-The $W$. $W_{\pm,\imath}$ are complex vector fields with mass $M_W=80.378\ \mathrm{GeV}$; the curvature is $W_{+,\imath\jmath}=\partial_{\imath} W_{+,\jmath}-\partial_{\jmath} W_{+,\imath}$. The coupling is $g$, and the Fermi constant is $G_F=2.836\times10^{21}\ \mathrm{TeV}$$^{-2}$.
+The $W$. $W_{\pm,\imath}$ are complex vector fields with mass $M_W=80.378\ \mathrm{GeV}$; the curvature is $W_{+,\imath\jmath}=\partial_{\imath} W_{+,\jmath}-\partial_{\jmath} W_{+,\imath}$. The coupling is $g$, and the Fermi constant is $G_F=11.6638\ \mathrm{TeV}^{-2}$.
 
 The sign convention. The mass term enters with a plus sign after the corpus's sign rule and the curvature term with $-\tfrac12$; the interaction term carries the minus of the coupling. Every sign below follows from that choice.
 

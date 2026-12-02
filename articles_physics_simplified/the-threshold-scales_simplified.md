@@ -22,7 +22,7 @@ What the article does not establish: no numerical value for $M_{\mathrm{VR}}$; t
 
 ### 1. Two scales, two statuses
 
-$M_{\mathrm{VR}}$ is the energy of *Biquaternion Universe Vacuum Restructuring (VR)*, the one event at which the gauge group changes from $\mathrm{SU}(4)$ to $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$; above it the primordial force holds and the fifteen directions are massless, below it the Standard Model holds — one energy and not two conventions, and the two regimes do not overlap.
+$M_{\mathrm{VR}}$ is the energy of the vacuum restructuring (VR), the one event at which the gauge group changes from $\mathrm{SU}(4)$ to $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$; above it the primordial force holds and the fifteen directions are massless, below it the Standard Model holds — one energy and not two conventions, and the two regimes do not overlap.
 
 A measured scale is a number with an error bar extracted from data through a relation the theory supplies, and $M_W$ is of this kind; a bounded scale is a one-sided statement — the scale is above some value because a process it would mediate has not been seen — and $M_{\mathrm{VR}}$ is of this kind; a predicted scale is a number with an error bar produced by an equation internal to the theory, and $M_{\mathrm{VR}}$ is not of this kind in the corpus's minimal content.
 

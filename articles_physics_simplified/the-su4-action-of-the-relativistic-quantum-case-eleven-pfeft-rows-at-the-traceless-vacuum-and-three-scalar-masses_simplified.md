@@ -90,7 +90,7 @@ $$
 
 Three distinct masses, one of them doubly degenerate, and one mixing angle: four numbers from six coefficients. $\lambda_4$ does not reach the Hessian at a traceless $P_0$, its second derivative carrying $(\operatorname{tr}\Xi)^2$; and $\mu_s$ and $\lambda_3$ reach it only through the single combination $\mu_s+12\lambda_3v^2$ — four numbers, exactly what three masses and one angle can hold.
 
-Two things this is not: it is not the vector spectrum, since the six heavy vectors' masses are $g_4^2(\rho_k-\rho_l)^2$ and come from row $3$'s weight, not from the Hessian; and it is not a prediction, since the six coefficients are free and the statement is which combinations of them the vacuum can see.
+Two things this is not: it is not the vector spectrum, since the six heavy vectors' masses are $g_4^2(\rho_k-\rho_l)^2$, with $v$ the condensate magnitude $v_C$, and come from row $3$'s weight, not from the Hessian; and it is not a prediction, since the six coefficients are free and the statement is which combinations of them the vacuum can see.
 
 ### 5. The two complete expressions and the one that is missing
 

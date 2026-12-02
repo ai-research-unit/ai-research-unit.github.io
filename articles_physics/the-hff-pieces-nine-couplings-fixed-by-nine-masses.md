@@ -44,7 +44,7 @@ $$
 g_{hff}=\frac{m_f}{v},\qquad \frac{g_{hff}}{m_f}=\frac1v\ \text{ for all nine}.
 $$
 
-The numbers, in the order they are measured. The top quark's coupling is about $1$ in units of $m_t/v$; the electron's is about $3\times10^{-6}$. The ratio of the two couplings is the ratio of the two masses, and the ratio of either to $1/v$ is the mass.
+The numbers, in the order they are measured. The top quark's coupling is about $1$ in units of $m_t/v$; the electron's is about $2.1\times10^{-6}$. The ratio of the two couplings is the ratio of the two masses, and the ratio of either to $1/v$ is the mass.
 
 Why the proportionality is not an accident of the normalisation. The $v$ cancels between the mass and the coupling because both come from the same term evaluated at the same point. A different expansion point would give a different $v$ in both and the ratio would be unchanged.
 
@@ -80,7 +80,7 @@ Why the count of parameters does not move. The nine masses are in the parameter 
 6. The Majorana case. No scalar in the bilinear, so no Higgs coupling even if admitted.
 7. The parameter count. Nine constants, reused, no new one.
 8. The largest coupling. $g_{htt}\approx1$ in units of $m_t/v$.
-9. The smallest. $g_{hee}\approx3\times10^{-6}$.
+9. The smallest. $g_{hee}\approx2.1\times10^{-6}$.
 10. The line's origin. One Yukawa term per species produces both its mass row and its coupling row.
 
 ## Summary

@@ -93,7 +93,7 @@ The one reading under which nine is correct. If the census counted only pieces w
 7. The axial divergence. $\sum_{\mu}\varepsilon_{\mu}\partial_{\mu}j_{A,f,\mu}=2im_f\bar{\tilde\Xi}_f\gamma_5\tilde\Xi_f$, nonzero exactly for the nine massive species.
 8. The equation of motion. $i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\tilde\Xi_f=0$ for the three neutrinos and $i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\tilde\Xi_f=m_f\tilde\Xi_f$ for the nine, which is the content of the twelve pieces alone.
 9. The parameter independence. The twelve pieces carry one coefficient between them, and it is not one of the eighteen.
-10. The corpus's writing. $\bar{\tilde\Xi}i\tilde\nabla_\Phi\tilde\Xi$ per Weyl field, forty-five of them, which is the same count as twelve Dirac species plus three left-handed neutrinos.
+10. The corpus's writing. $\bar{\tilde\Xi}i\tilde\nabla_\Phi\tilde\Xi$ per Weyl field, forty-five of them, which is the same count as twenty-one Dirac species — six quark flavours in three colours and three charged leptons — plus three left-handed neutrinos.
 
 ## Summary
 

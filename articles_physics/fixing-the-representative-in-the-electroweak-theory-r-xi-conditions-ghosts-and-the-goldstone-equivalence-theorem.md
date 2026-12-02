@@ -230,7 +230,7 @@ The third limit is not a representative in which one can compute loops: the vect
 
 ## What the Parameter Cannot Change
 
-The pole at $\Pi=M^2$ sits in the first term only, whose residue is $P_{\imath\jmath}$, and $P$ carries no $\zeta$. Verified: multiplying $D$ by $(\Pi-M^2)$ and subtracting $P$ leaves a deviation that vanishes linearly with the off-shellness, $1.4\times10^{-9}$ for $2M\epsilon=4.49\times10^{-10}\ \mathrm{eV}$$^{2}$. The physical pole's residue is $\zeta$-independent, and the $\zeta$-pole is somewhere else.
+The pole at $\Pi=M^2$ sits in the first term only, whose residue is $P_{\imath\jmath}$, and $P$ carries no $\zeta$. Verified: multiplying $D$ by $(\Pi-M^2)$ and subtracting $P$ leaves a deviation that vanishes linearly with the off-shellness, $1.4\times10^{-9}$ for $2M\epsilon=4.49\times10^{-10}\ \mathrm{eV}^{2}$. The physical pole's residue is $\zeta$-independent, and the $\zeta$-pole is somewhere else.
 
 For a conserved external current, $\sum_{\jmath} p_{\jmath} j_{\jmath}=0$, the longitudinal projector annihilates it, $L_{\imath\jmath}j_{\jmath}=0$, so
 

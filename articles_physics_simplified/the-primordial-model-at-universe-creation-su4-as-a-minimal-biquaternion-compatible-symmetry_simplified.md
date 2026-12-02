@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-primordial-model-at-universe-creation-su4-as-a-minimal-biquaternion-compatible-symmetry.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The primordial model is assumed at the level of universe creation. Its internal symmetry is the full special unitary group of a four-dimensional complex copy — the biquaternion operator algebra on that copy selects $\mathrm{SU}(4)$: fifteen generators, rank three, one gauge coupling. The model's field content is the algebra's three carriers — fifteen massless connections, eight Weyl fields, one Hermitian $4\times4$ scalar in sixteen real components. The model is a premise, not a derivation of nature. The word *minimal* in the title names the model's economy — one simple group, one gauge coupling, no second factor — not a smallest group.
+**Claim.** The primordial model is assumed at the level of universe creation. Its internal symmetry is the full special unitary group of a four-dimensional complex copy — the biquaternion operator algebra on that copy selects $\mathrm{SU}(4)$: fifteen generators, rank three, one gauge coupling. The model's field content is the algebra's three carriers — fifteen massless connections, eight Weyl fields, one Hermitian $4\times4$ scalar in sixteen real components. The model is a premise, not a derivation of nature. The hypothesis is that nature uses this structure; if it does, the universe began with this model. The word *minimal* in the title names the model's economy — one simple group, one gauge coupling, no second factor — not a smallest group.
 
 ## The Load-Bearing Ideas
 
@@ -37,11 +37,11 @@ $$
 12+3=15 .
 $$
 
-The twelve are the off-diagonal generators, two for each of the six unordered pairs: a real antisymmetric plane $A_{jk}$ and an imaginary symmetric plane $iS_{jk}$. The three are the traceless diagonal generators, the four diagonal cells minus the trace.
+The twelve are the off-diagonal generators, two for each of the six unordered pairs: a real antisymmetric plane $A_{jk}$ and an imaginary symmetric plane $iS_{jk}$. The three are the trace-zero diagonal generators, the four diagonal cells minus the trace.
 
 The selection is *the full unitary symmetry of the four-dimensional copy*, not *the smallest group with a four-dimensional irrep*. A proper subgroup uses a subalgebra of the fifteen and leaves operators unused. A subgroup can have a four-dimensional representation, but that is not the claim.
 
-Four conditions fix the group: the carrier is the biquaternion algebra read as $\mathbb{C}^{4}$; the group is unitary; its Lie algebra is the full anti-Hermitian part of the operator algebra $M_4(\mathbb{C})$, not a proper subalgebra; and the trace is removed. Three properties follow: the six real planes $A_{jk}$ span $\mathfrak{so}(4)$ inside the fifteen; the quartet is the faithful defining representation; and the rank is three and the dimension is fifteen. The content $\mathbf{4}\oplus\bar{\mathbf{4}}$ is a representation choice, and its cubic anomaly cancels by pairing. The four conditions have one solution, $\mathrm{SU}(4)$; this is a uniqueness theorem for the selection rule, not for nature.
+Three conditions fix the group: the carrier is the biquaternion algebra read as $\mathbb{C}^{4}$; its Lie algebra is the full anti-Hermitian part of the operator algebra $\operatorname{End}_{\mathbb{C}}(\mathbb{B})\cong M_4(\mathbb{C})$, not a proper subalgebra; and the trace is removed. Five properties follow: the group contains the Hermitian pair $X\mapsto U X U^{\dagger}$, which preserves both Hermitian sectors; the generators are derived, that is trace-zero matrices; the six real planes $A_{jk}$ span $\mathfrak{so}(4)$ inside the fifteen; the quartet is the faithful defining representation; and the rank is three and the dimension is fifteen. The content $\mathbf{4}\oplus\bar{\mathbf{4}}$ is a representation choice, and its cubic anomaly cancels by pairing. The three conditions have one solution, $\mathrm{SU}(4)$; this is a uniqueness theorem for the selection rule, not for nature.
 
 ### 5. The content at the creation scale
 
@@ -71,12 +71,8 @@ A second objection is that universe creation is not observable. The answer is th
 
 A third objection is that the Boyle–Farnsworth theorem forces a product group. The theorem is about a different object; *The Primordial Model: Four Lines...* records it and demotes it, and this article cites that demotion.
 
-## What the Article Does Not Claim
+## What Is Hypothesis and What Is Claim
 
-- That nature began with this model.
-- That $\mathrm{SU}(4)$ is the unique group of nature; the article claims uniqueness only for the selection rule.
-- That the model is renormalisable, complete or final.
-- That the coefficients are predicted.
-- That the Standard Model is derived.
-- That the number of generations is fixed.
-- That the creation event is computed.
+**The hypothesis.** The further claim, and it is a hypothesis, is that this structure is the one nature uses. If it is, nature began with this model; that is very possible, but the article cannot claim it as a result. The article claims the structure and its consequences; the realization by nature is the hypothesis.
+
+**What remains open.** The article does not prove the hypothesis; it does not claim that $\mathrm{SU}(4)$ is the unique group of nature, only the unique solution of the three conditions. It does not claim that the model is renormalisable, complete or final; it does not predict the coefficients or the number of generations; it does not derive the Standard Model; it does not compute the creation event.

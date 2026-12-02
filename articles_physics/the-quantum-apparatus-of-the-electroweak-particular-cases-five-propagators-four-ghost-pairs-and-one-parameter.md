@@ -17,7 +17,7 @@ $$
 
 **The scope.** The electroweak theory below $M_{\mathrm{VR}}$, in the physical basis $(W_1,W_2,W_3,B)$ rotated to $(W^\pm,Z,A)$, with the doublet's three Goldstones and the Higgs. The fermion propagators are the matter sector's and are not part of this gauge-and-scalar count.
 
-**Position.** The apparatus article of *Biquaternion Universe Electroweak Force: Particular Cases*. The derivation is the parent's; the count is this category's.
+**Position.** The apparatus article of the electroweak particular cases. The derivation is the parent's; the count is this category's.
 
 ## The Five Propagator Types
 
@@ -125,4 +125,4 @@ The electroweak apparatus is five propagator types, four ghost pairs and one par
 - [Fixing the Representative in the Electroweak Theory](fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem.html). The derivation of the fixing, the ghosts and the propagators.
 - [Electroweak Symmetry Breaking](electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html). The masses and the $12=12$ count.
 - [The Yang--Mills Path Integral and the Faddeev--Popov Procedure](the-yang-mills-path-integral-and-the-faddeev-popov-procedure-in-biquaternionic-form.html). The general ghost construction.
-- [Biquaternion Universe Electroweak Force: Particular Cases](../physics.html). The category.
+- [Biquaternion Universe Particle Standard Model](../physics.html). The category.

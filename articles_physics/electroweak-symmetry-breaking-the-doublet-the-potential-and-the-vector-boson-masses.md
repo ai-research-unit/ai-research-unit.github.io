@@ -515,7 +515,7 @@ The framework supplies the abelian mechanism whole and stops at three items: the
 | $g_{hWW}$, $g_{hZZ}$, $g_{hhh}$, $g_{hhhh}$ | Scalar couplings, fixed by the masses |
 | $\rho$ | $M_W^2/(M_Z^2\cos^2\theta_W)$, identically one for a doublet |
 | $\delta r$ | The correction to the tree-level mass relation, $0.0355$, computed from $\alpha(0)$ |
-| $G_F$ | $2.836\times10^{21}\ \mathrm{TeV}^{-2}$, fixing $v$ |
+| $G_F$ | $11.6638\ \mathrm{TeV}^{-2}$, fixing $v$ |
 | $\xi_a$ | The three would-be Goldstone fields |
 
 ## Further Reading

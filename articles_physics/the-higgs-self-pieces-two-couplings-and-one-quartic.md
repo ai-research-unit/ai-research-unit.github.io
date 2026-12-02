@@ -44,7 +44,7 @@ $$
 **One parameter, two coefficients.** The ratio of the two coefficients is fixed:
 
 $$
-\frac{\text{coefficient of }h^4}{\text{coefficient of }h^3}=\frac{1}{2v},
+\frac{\text{coefficient of }h^4}{\text{coefficient of }h^3}=\frac{1}{4v},
 $$
 
 so a measurement of one is a measurement of the other given $v$. This is the self-coupling analogue of the statement that the $hVV$ couplings are fixed by the masses.
@@ -75,7 +75,7 @@ What the list would look like with it. One more row, one more parameter, and a l
 
 1. The count. Two rows, the eleventh and twelfth of the forty-seven.
 2. The coefficients. $m_h^2/(2v)$ and $m_h^2/(8v^2)$, from $\varpi_{\mathrm{cpl}}v$ and $\varpi_{\mathrm{cpl}}/4$.
-3. The ratio. Coefficient of $h^4$ over coefficient of $h^3$ is $1/(2v)$.
+3. The ratio. Coefficient of $h^4$ over coefficient of $h^3$ is $1/(4v)$.
 4. The vertices. $3!\times m_h^2/(2v)=3m_h^2/v$ and $4!\times m_h^2/(8v^2)=3m_h^2/v^2$.
 5. The vertex ratio. $g_{hhhh}/g_{hhh}=1/v$.
 6. The dimension. $h^3$ has dimension three and $h^4$ four; the coefficients carry one unit and zero.

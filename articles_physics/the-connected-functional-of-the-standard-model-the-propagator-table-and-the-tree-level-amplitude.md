@@ -153,7 +153,7 @@ with the $\zeta$-dependent factor written on the $Z$'s longitudinal part. The ph
 1. **Five types, five denominators.** Massive vector $\Pi-M^{2}$, photon $\Pi$, Goldstone $\Pi-\zeta M^{2}$, ghost $\Pi-\zeta M^{2}$, scalar $\Pi-m_{h}^{2}$; the last two share the pole by construction. $\checkmark$
 2. **The neutral mixing has one massless eigenvalue.** $\det(M^{2})=0$ in the neutral block, so the photon is massless and its eigenvector is the weak rotation of $(W_{3},B)$. $\checkmark$
 3. **The Ward identity is about $Z$.** $\langle\delta\mathcal{O}\rangle+\langle\mathcal{O}\,\delta S\rangle=0$, linear in $Z$; the logarithm turns it into a relation among $W$'s derivatives with a source term. $\checkmark$
-4. **$G_{F}$ is $v$'s.** $g^{2}/8M_{W}^{2}=1/(\sqrt2\,v^{2})$, so $G_{F}$ carries no parameter of its own. $\checkmark$
+4. **$G_{F}$ is $v$'s.** $g^{2}/8M_{W}^{2}=1/(2v^{2})=G_{F}/\sqrt2$, so $G_{F}$ carries no parameter of its own. $\checkmark$
 5. **The equivalence theorem is a cancellation at the pole.** Both $\zeta$-dependent pieces are in $K^{-1}$'s longitudinal part; the contact term does not contribute at $\Pi=M^{2}$. $\checkmark$
 
 ## Summary

@@ -274,7 +274,7 @@ Why the statuses survive these gaps. The kernel, the rank, the charge theorem an
 | the pair channel | $\mathbf3\otimes\bar{\mathbf3}$ | $\mathbf1_0\oplus\mathbf8_0$, $9=1+8$ |
 | the frame count | $16$ components, $6$ local Lorentz | $10$ symmetric |
 | the contact's accuracy | $(q/M_W)^{2}$ at $99.99\ \mathrm{MeV}$ | $1.55\times10^{-6}$ |
-| the contact's coefficient | $g^{2}/(8M_W^{2})$ at $g=0.65283$ | $2\times10^{21}\ \mathrm{TeV}$$^{-2}$ |
+| the contact's coefficient | $g^{2}/(8M_W^{2})$ at $g=0.65283$ | $8.246\ \mathrm{TeV}^{-2}$ |
 | the neutral weight | $1-4\sin^{2}\theta_W$ at $0.23122$ | $0.0751$ |
 
 ## Summary

@@ -7,7 +7,7 @@
 
 **The claim.** The primordial model is assumed at the level of universe creation. It is the model in which the internal symmetry is the full special unitary group of a four-dimensional complex copy — the biquaternion operator algebra on that copy selects $\mathrm{SU}(4)$: fifteen generators, rank three, one gauge coupling. The model's field content is the algebra's three carriers — fifteen massless connections in the adjoint, eight Weyl fields in the fundamental and its conjugate, one Hermitian $4\times4$ scalar in sixteen real components — with the vacuum $\Xi=0$ and no gauge direction carrying a mass in this phase.
 
-**The status of the claim.** The model is a premise, not a derivation of nature. The article selects the group from the copy and the operator algebra; it does not prove that the universe began with this model, that $\mathrm{SU}(4)$ is the unique group of nature, or that the coefficients are fixed. The word *probably* belongs to the premise: the model is probably the simplest fill with this property. The group selection is a selection, not a uniqueness theorem about nature; the group is unique once the four selection conditions are stated.
+**The status of the claim.** The model is a premise, not a derivation of nature. The hypothesis is that nature uses this structure; if it does, the universe began with this model. The article selects the group from the copy and the operator algebra; it does not prove the hypothesis, that $\mathrm{SU}(4)$ is the unique group of nature, or that the coefficients are fixed. The word *probably* belongs to the premise: the model is probably the simplest fill with this property. The group selection is a selection, not a uniqueness theorem about nature; the group is unique once the three selection conditions are stated.
 
 **What the article does.** It states the assumption; separates the three field carriers from the internal quartet; derives the group; states the content; maps the category onto the generic architecture; and names the boundary at $M_{\mathrm{VR}}$. It cites the articles that prove the content counts and does not re-derive them.
 
@@ -22,9 +22,11 @@ The assumption has four parts.
 - **The unbroken phase.** The vacuum is $\Xi=0$, the group is exact, and the fifteen gauge directions are massless. No direction is eaten and no generator is broken.
 - **The creation scale.** The phase holds above $M_{\mathrm{VR}}$, the scale of *Biquaternion Universe Vacuum Restructuring (VR)*. Below it the model is no longer the description; the restructuring begins there, and the Standard Model follows.
 
-What the assumption does not include is equally important. It does not fix the coefficients. It does not fix the vacuum below $M_{\mathrm{VR}}$. It does not fix the number of generations. It does not assert that nature realizes the model. It does not supply a completion above the creation scale. Those are the model's open items, and the articles named in this one state them where they belong.
+What the assumption does not include is equally important. It does not fix the coefficients. It does not fix the vacuum below $M_{\mathrm{VR}}$. It does not fix the number of generations. It does not assert that nature realizes the model; that is the hypothesis, stated separately. It does not supply a completion above the creation scale. Those are the model's open items, and the articles named in this one state them where they belong.
 
 Why assume this model rather than another? The generic architecture needs a fill at the highest rung, and the primordial model is the simplest fill in which the symmetry is the full operator algebra of the four-line copy. *Simplest* is comparative here. It means one simple group, no second factor, no extra abelian direction, one gauge coupling, and the full algebra used. The title's *minimal* carries the same sense: it names the model's economy, not a smallest group. The group is the full operator algebra of the copy, not a proper subgroup. A product group or an extra factor would be less simple. The comparison is a judgement about the premise; it is not a theorem about nature.
+
+**Why the simplicity is quaternionic.** The carrier is not an abstract $\mathbb{C}^{4}$; it is the biquaternion algebra $\mathbb{B}$ read as a four-dimensional complex space. The operator algebra is $\operatorname{End}_{\mathbb{C}}(\mathbb{B})$, and the group is the exponential of its compact traceless part. The construction uses the algebra's own multiplication, whose two-sided Hermitian pair gives the sector stability; its own real antisymmetric planes, which give $\mathfrak{so}(4)\subset\mathfrak{su}(4)$; and the four-line copy, which gives the faithful defining representation. A group with the same dimension but a different carrier would not be the biquaternion group; a group with the same carrier but a proper subalgebra would not use the algebra's operators; a group with a larger carrier would not be the four-line copy. $\mathrm{SU}(4)$ is the simplest group in which the carrier, the operator algebra and the quaternion antisymmetry are the same object.
 
 ## The Three Carriers and the Internal Quartet
 
@@ -32,7 +34,7 @@ The algebra carries three field carriers. The line $\mathbb{R}e_t$ has dimension
 
 The four lines are not a fourth carrier. They are the internal quartet, a formal copy $\mathbb{C}^4$ on which the group acts. The distinction is the one *The Primordial Model: Four Lines, Fifteen Generators, One Declaration* draws between the algebra's elements and the endomorphisms of the copy. The algebra's elements act on a two-dimensional module; a $4\times4$ generator is an endomorphism of the copy, not an element of $\mathbb{B}$ acting by left multiplication. The copy inherits the canonical split and does not inherit the Lorentz action. The commutant theorem, in *The Primordial Model: Four Lines...*, §*The Carrier Is a Copy*, gives $\mathfrak{su}(2)$ as the ceiling of the intersection, which is exactly why the internal copy is separate. The three field carriers remain the algebra's; the quartet is the group's defining multiplet.
 
-Why a four-dimensional copy at all? The algebra has complex dimension four. A linear symmetry of its four coordinates is a subgroup of $\mathrm{GL}(4,\mathbb{C})$. Requiring the symmetry to preserve the Hermitian form gives $\mathrm{U}(4)$; removing the trace gives $\mathrm{SU}(4)$. The trace direction is removed because the model has one simple group and no extra abelian factor; a $\mathrm{U}(1)$ would be a second gauge coupling. The operator algebra of the copy is $\operatorname{End}_{\mathbb{C}}(\mathbb{C}^4)\cong M_4(\mathbb{C})$, and its compact traceless part is $\mathfrak{su}(4)$. The group is the symmetry of the copy, not a symmetry of the algebra's elements.
+Why a four-dimensional copy at all? The algebra has complex dimension four. A linear symmetry of its four coordinates is a subgroup of $\mathrm{GL}(4,\mathbb{C})$. Requiring the symmetry to preserve the Hermitian form gives $\mathrm{U}(4)$; removing the trace gives $\mathrm{SU}(4)$. The trace direction is removed because the model has one simple group and no extra abelian factor; a $\mathrm{U}(1)$ would be a second gauge coupling. The operator algebra of the copy is $\operatorname{End}_{\mathbb{C}}(\mathbb{B})\cong M_4(\mathbb{C})$, and its compact traceless part is $\mathfrak{su}(4)$. The group is the symmetry of the copy, not a symmetry of the algebra's elements.
 
 The two layers must be kept apart, because a sentence that mixes them is wrong even when both halves are right. Layer A is the algebra's elements; Layer B is the endomorphisms of a formal copy of the carrier. The generators live in Layer B. The algebra is not entered by them, and the group has an address: it acts on the copy. *The Symmetry Group SU(4) of the Primordial Model* states the distinction in full.
 
@@ -46,42 +48,45 @@ $$
 12+3=15 .
 $$
 
-The twelve are the off-diagonal generators, two for each of the six unordered pairs of distinct lines: a real antisymmetric plane $A_{jk}$ and an imaginary symmetric plane $iS_{jk}$. The three are the traceless diagonal generators, the four diagonal cells minus the trace. The model has one connection and one gauge coupling because the group is one simple factor.
+The twelve are the off-diagonal generators, two for each of the six unordered pairs of distinct lines: a real antisymmetric plane $A_{jk}$ and an imaginary symmetric plane $iS_{jk}$. The three are the trace-zero diagonal generators, the four diagonal cells minus the trace. The model has one connection and one gauge coupling because the group is one simple factor.
 
 ### What Fixes $\mathrm{SU}(4)$ and What Follows
 
-The group is fixed by four conditions. Three properties follow, and one representation choice is made. Neither the properties nor the choice are additional conditions.
+The group is fixed by three conditions. Five properties follow, and one representation choice is made. Neither the properties nor the choice are additional conditions.
 
 **The conditions.**
 
 | condition | what it fixes | warrant |
 |---|---|---|
 | the carrier is $\mathbb{B}$ read as a four-dimensional complex space | the module is $\mathbb{C}^{4}$, not $\mathbb{C}^{5}$ or $\mathbb{C}^{16}$ | the algebra's complex dimension and the four lines $(t,x,y,z)$ |
-| the group is unitary for the Hermitian form on the copy | a subgroup of $\mathrm{U}(4)$, not $\mathrm{GL}(4,\mathbb{C})$ | the norm and the compact phase |
-| the group's Lie algebra is the full anti-Hermitian part of $M_4(\mathbb{C})$ | no proper subalgebra | the connection carries all fifteen; a proper subalgebra leaves operators unused |
+| the group's Lie algebra is the full anti-Hermitian part of $\operatorname{End}_{\mathbb{C}}(\mathbb{B})$ | $\mathfrak{u}(4)$, not a proper subalgebra; unitarity is the anti-Hermitian condition | the connection carries all fifteen; a proper subalgebra leaves operators unused |
 | the trace direction is removed | $\mathrm{SU}(4)$, not $\mathrm{U}(4)$ | one simple group, one gauge coupling, no extra abelian factor |
 
 **The properties.**
 
 | property | what it states | warrant |
 |---|---|---|
+| the group contains the Hermitian pair $X\mapsto U X U^{\dagger}$, and that pair preserves both Hermitian sectors | $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ are mapped into themselves | *The Hermitian Pair of Operators Acting on Two Sides in $M_2(\mathbb{C})$* |
+| the fifteen generators are derived | they are trace-zero matrices, not merely anti-Hermitian | the trace removal; the corpus's rule for operators |
 | the six real antisymmetric planes $A_{jk}$ are in the group | $\mathfrak{so}(4)\subset\mathfrak{su}(4)$, dimension six, rank two | the algebra's antisymmetric part |
 | the quartet is the faithful defining representation | a faithful four-dimensional module | the four lines are one multiplet |
 | the rank is three and the dimension is fifteen | twelve off-diagonal plus three diagonal | four lines minus the trace |
 
 **The content is a representation choice, not a property of the group.** The quartet and its conjugate give the vector-like content $\mathbf{4}\oplus\bar{\mathbf{4}}$, whose cubic anomaly cancels by pairing.
 
-**The biquaternion compatibility is exact, and it is a specification, not a filter.** A group is biquaternion-compatible when it acts unitarily on the biquaternion carrier and its Lie algebra is the compact traceless part of the carrier's operator algebra. The carrier is the algebra $\mathbb{B}\cong M_2(\mathbb{C})$ read as a four-dimensional complex space. The operators on that carrier are $\operatorname{End}_{\mathbb{C}}(\mathbb{B})\cong M_4(\mathbb{C})$. The group is the exponential of the compact traceless part of that operator algebra. Full operator algebra here means the full anti-Hermitian part of $\operatorname{End}_{\mathbb{C}}(\mathbb{C}^{4})$; the group's Lie algebra is its traceless part. No generator is imported from a list of groups; the fifteen are the anti-Hermitian traceless endomorphisms of the biquaternion carrier. The compatibility is not a claim that $\mathrm{SU}(4)$ is the automorphism group of the algebra: the algebra's own compact group is $\mathrm{U}(2)$, and the group acts on a formal copy of the carrier. It is a claim about the operator algebra of the copy.
+**The biquaternion compatibility is exact, and it is a specification, not a filter.** A group is biquaternion-compatible when it acts on the biquaternion carrier and its Lie algebra is the compact traceless part of the carrier's operator algebra. The carrier is the algebra $\mathbb{B}\cong M_2(\mathbb{C})$ read as a four-dimensional complex space. The operators on that carrier are $\operatorname{End}_{\mathbb{C}}(\mathbb{B})\cong M_4(\mathbb{C})$. The group is the exponential of the compact traceless part of that operator algebra. Full operator algebra here means the full anti-Hermitian part of $\operatorname{End}_{\mathbb{C}}(\mathbb{B})$; the group's Lie algebra is its traceless part. No generator is imported from a list of groups; the fifteen are the anti-Hermitian derived generators of the biquaternion carrier. The compatibility is not a claim that $\mathrm{SU}(4)$ is the automorphism group of the algebra: the algebra's own compact group is $\mathrm{U}(2)$, and the group acts on a formal copy of the carrier. It is a claim about the operator algebra of the copy.
 
-**The antisymmetry is a property of the selected group, not a fifth condition.** It is the part of the fifteen that the real multiplication supplies. Each unordered pair of distinct lines carries a real antisymmetric plane $A_{jk}$ and an imaginary symmetric plane $iS_{jk}$. The six real planes span a real $\mathfrak{so}(4)$ of dimension six and rank two; the four-lines article identifies it as $\mathfrak{k}_L\oplus\mathfrak{k}_R$, and it is a subalgebra, not a second factor. The six imaginary planes and the three traceless diagonals complete the fifteen. A group that missed the antisymmetric six would not be the full operator algebra of the biquaternion carrier; the fact that it contains them is what makes the biquaternion structure visible inside the group.
+**The Hermitian pair preserves both sectors.** The operator $X\mapsto U X U^{\dagger}$, with $U$ unitary, lies in the group and maps both the informational sector $\mathbb{B}_{\Psi}$ and the material sector $\mathbb{B}_{\Phi}$ into themselves. This is the sector-stability property of *The Hermitian Pair of Operators Acting on Two Sides in $M_2(\mathbb{C})$*: the Hermitian pair is the only two-sided shape that preserves both sectors for every parameter, and a one-sided operator preserves a sector only for a real scalar. The property belongs to the Hermitian-pair subgroup, not to every element of the full group.
 
-**The operator condition is what excludes a proper subgroup.** A subgroup of $\mathrm{SU}(4)$ can act on four lines — $\mathrm{SU}(2)$ has the spin-$\tfrac32$ — but a representation is not the full operator algebra. The model's one connection carries all fifteen, so a proper subgroup would leave operators unused. The selection is the full compact traceless part of $M_4(\mathbb{C})$, not the smallest group with a four-dimensional representation.
+**The antisymmetry is a property of the selected group, not a fifth condition.** It is the part of the fifteen that the real multiplication supplies. Each unordered pair of distinct lines carries a real antisymmetric plane $A_{jk}$ and an imaginary symmetric plane $iS_{jk}$. The six real planes span a real $\mathfrak{so}(4)$ of dimension six and rank two; the four-lines article identifies it as $\mathfrak{k}_L\oplus\mathfrak{k}_R$, and it is a subalgebra, not a second factor. The six imaginary planes and the three trace-zero diagonal generators complete the fifteen. A group that missed the antisymmetric six would not be the full operator algebra of the biquaternion carrier; the fact that it contains them is what makes the biquaternion structure visible inside the group.
 
-**The trace condition is what excludes $\mathrm{U}(4)$.** The full unitary group of the copy is $\mathrm{U}(4)$, of dimension sixteen and rank four. Its Lie algebra splits as $\mathfrak{su}(4)\oplus\mathfrak{u}(1)$, the second factor being the trace. The model has one simple group and no abelian factor, and a $\mathrm{U}(1)$ would be a second gauge coupling. Removing the trace leaves $\mathfrak{su}(4)$, whose group is $\mathrm{SU}(4)$.
+**The operator condition is what excludes a proper subgroup.** A subgroup of $\mathrm{SU}(4)$ can act on four lines — $\mathrm{SU}(2)$ has the spin-$\tfrac32$ — but a representation is not the full operator algebra. The model's one connection carries all fifteen, so a proper subgroup would leave operators unused. The selection is the full compact traceless part of $\operatorname{End}_{\mathbb{C}}(\mathbb{B})$, not the smallest group with a four-dimensional representation.
 
-**The count is a property of the selected group.** The fifteen are twelve off-diagonal generators and three traceless diagonals. The twelve are two per unordered pair, a real antisymmetric plane and an imaginary symmetric plane. The rank is three, the dimension is fifteen, and $12+3=15$.
+**The trace condition is what excludes $\mathrm{U}(4)$.** The full unitary group of the copy is $\mathrm{U}(4)$, of dimension sixteen and rank four. Its Lie algebra splits as $\mathfrak{su}(4)\oplus\mathfrak{u}(1)$, the second factor being the trace. The model has one simple group and no abelian factor, and a $\mathrm{U}(1)$ would be a second gauge coupling. Removing the trace leaves $\mathfrak{su}(4)$, whose group is $\mathrm{SU}(4)$; its generators are derived, that is trace-zero matrices, and not merely anti-Hermitian ones.
 
-**What the conditions prove.** Given the four conditions, the group is $\mathrm{SU}(4)$. The antisymmetry, the faithful quartet and the rank are properties of the result; the content is the representation choice the group accepts. This is a uniqueness theorem for the selection rule, not for nature and not the Boyle–Farnsworth theorem. The conditions are the model's premise; the theorem is that the premise has one solution.
+**The count is a property of the selected group.** The fifteen are twelve off-diagonal generators and three trace-zero diagonal generators. The twelve are two per unordered pair, a real antisymmetric plane and an imaginary symmetric plane. The rank is three, the dimension is fifteen, and $12+3=15$.
+
+**What the conditions prove.** Given the three conditions, the group is $\mathrm{SU}(4)$. The Hermitian-pair sector stability, the derived generators, the antisymmetry, the faithful quartet and the rank are properties of the result; the content is the representation choice the group accepts. This is a uniqueness theorem for the selection rule, not for nature and not the Boyle–Farnsworth theorem. The conditions are the model's premise; the theorem is that the premise has one solution.
 
 **Why not a proper subgroup.** The operator condition in the table is the answer: a proper subgroup uses a subalgebra of the fifteen, and the model's connection carries all fifteen. A subgroup can have a four-dimensional representation, but a representation is not the full operator algebra; the selection is *the full unitary symmetry of the four-dimensional copy*, not *the smallest group with a four-dimensional irrep*.
 
@@ -89,7 +94,7 @@ The group is fixed by four conditions. Three properties follow, and one represen
 
 **The uniqueness theorem, demoted.** The Boyle–Farnsworth theorem forces a product group in a representation the corpus does not use. It is a theorem about a different object, and *The Primordial Model: Four Lines...*, §*The Uniqueness Result, Demoted*, records it and sets it aside. The present article repeats the demotion in one sentence: the theorem is neither evidence for this model nor evidence against it.
 
-**What the selection is not.** It is not a proof that nature uses $\mathrm{SU}(4)$. It is a proof that, given the four conditions in the table above — the carrier, unitarity, the full operator algebra and the removed trace — the group is $\mathrm{SU}(4)$. The antisymmetric six is a property of the result, not a condition. The premise that nature uses the model is the assumption of the article. The selection and the premise are different claims, and the article keeps them apart.
+**What the selection is not.** It is not a proof that nature uses $\mathrm{SU}(4)$. It is a proof that, given the three conditions in the table above — the carrier, the full anti-Hermitian part and the removed trace — the group is $\mathrm{SU}(4)$. The Hermitian pair, the derived generators, the antisymmetric six, the faithful quartet and the rank are properties of the result, not conditions. The premise that nature uses the model is the assumption of the article. The selection and the premise are different claims, and the article keeps them apart.
 
 ## The Content at the Creation Scale
 
@@ -113,7 +118,7 @@ The article's discipline is a three-row ledger.
 | selected | $\mathrm{SU}(4)$; the four-line copy; the three carriers; one gauge coupling | the carrier and the operator algebra |
 | computed | the generator table; the content; the census; the density; the action; the chain; the cases | the articles cited |
 
-The ledger answers the two questions a reader is entitled to ask. A reader who asks why the group is $\mathrm{SU}(4)$ is answered from the selected row: the copy is four-dimensional, the full operator algebra is $M_4(\mathbb{C})$, and the compact traceless part is $\mathfrak{su}(4)$. A reader who asks why the coefficients have their values is answered from the computed row: they do not have derived values; they are the model's free parameters, and the census counts them.
+The ledger answers the two questions a reader is entitled to ask. A reader who asks why the group is $\mathrm{SU}(4)$ is answered from the selected row: the copy is four-dimensional, the full operator algebra is $\operatorname{End}_{\mathbb{C}}(\mathbb{B})\cong M_4(\mathbb{C})$, and the compact traceless part is $\mathfrak{su}(4)$. A reader who asks why the coefficients have their values is answered from the computed row: they do not have derived values; they are the model's free parameters, and the census counts them.
 
 The ledger also states what the article does not do. It does not derive the algebra, the scale or the coefficients. It does not derive the content counts. It selects the group and states the content; the rest is the category's work.
 
@@ -160,22 +165,18 @@ The boundary is a scope, not a dynamical transition in this article. The article
 
 **The fifth objection.** *Probably the simplest* is a judgement, not a theorem. The answer is yes. The article marks it as a judgement about nature. The group selection is the part with a warrant; the premise is the part with a judgement. The two are not the same claim, and the article keeps them apart.
 
-## What the Article Does Not Claim
+## What Is Hypothesis and What Is Claim
 
-- It does not claim that nature began with this model.
-- It does not claim that $\mathrm{SU}(4)$ is the unique group of nature; it claims uniqueness only for the selection rule stated above.
-- It does not claim that the model is renormalisable, complete or the final theory.
-- It does not claim that the coefficients are predicted.
-- It does not claim that the Standard Model is derived from the model.
-- It does not claim that the number of generations is fixed.
-- It does not claim that the creation event is computed.
+**The hypothesis.** The further claim, and it is a hypothesis, is that this structure is the one nature uses. If it is, nature began with this model; that is very possible, but the article cannot claim it as a result. The article claims the structure and its consequences; the realization by nature is the hypothesis.
+
+**What remains open.** The article does not prove the hypothesis. It does not claim that $\mathrm{SU}(4)$ is the unique group of nature, only that it is the unique solution of the three conditions. It does not claim that the model is renormalisable, complete or final. It does not predict the coefficients or the number of generations. It does not derive the Standard Model. It does not compute the creation event.
 
 ## Summary
 
-1. **The model is assumed at the creation scale.** It is a premise, not a derivation of nature. The word *probably* marks the premise as a judgement.
+1. **The model is assumed at the creation scale.** It is a premise, not a derivation of nature; the hypothesis is that nature uses it, and that is very possible. The word *probably* marks the premise as a judgement.
 2. **The three field carriers are the algebra's.** The line, the plane and the vector part are the scalar, spinor and vector carriers; no group adds a fourth.
 3. **The four lines are the internal quartet.** They are a formal copy $\mathbb{C}^4$, the group's defining multiplet, not a fourth carrier. The generators are endomorphisms of the copy, not elements of the algebra.
-4. **The group is $\mathrm{SU}(4)$.** The full unitary group of the copy is $\mathrm{U}(4)$; removing the trace gives $\mathrm{SU}(4)$, dimension fifteen, rank three. The four conditions are the biquaternion carrier, unitarity, the full operator algebra and the removed trace. The properties are the antisymmetric six, the faithful quartet and the rank. The content is the anomaly-free representation choice. The selection is the full operator algebra, not the smallest group with a four-dimensional irrep.
+4. **The group is $\mathrm{SU}(4)$.** The full unitary group of the copy is $\mathrm{U}(4)$; removing the trace gives $\mathrm{SU}(4)$, dimension fifteen, rank three. The three conditions are the biquaternion carrier, the full anti-Hermitian part and the removed trace. The properties are the Hermitian-pair sector stability, the derived generators, the antisymmetric six, the faithful quartet and the rank. The content is the anomaly-free representation choice. The selection is the full operator algebra, not the smallest group with a four-dimensional irrep.
 5. **The content is the three carriers in the accepted representations.** Fifteen massless connections, eight Weyl fields, one Hermitian $4\times4$ scalar in sixteen real components, one gauge coupling. Above $M_{\mathrm{VR}}$ the gauge directions and the fermions are massless; the scalar has two mass parameters; the vacuum is $\Xi=0$.
 6. **The category is a fill of the generic architecture.** PMEFT is the effective theory layer, and the relativistic quantum articles are the model's own full chain, not a separate category. The particular cases remain separate.
 7. **The boundary is $M_{\mathrm{VR}}$.** Below it the restructuring begins and the Standard Model follows; this category does not describe the transition.
@@ -186,8 +187,8 @@ The boundary is a scope, not a dynamical transition in this article. The article
 |---|---|
 | $\mathbb{B}$ | the biquaternion algebra $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, complex dimension four, real dimension eight |
 | $\mathbb{C}^{4}$ | the internal quartet copy on which the group acts |
-| $M_4(\mathbb{C})$ | the operator algebra of the copy |
-| $\mathfrak{su}(4)$ | the compact traceless part of $M_4(\mathbb{C})$, dimension fifteen, rank three |
+| $M_4(\mathbb{C})=\operatorname{End}_{\mathbb{C}}(\mathbb{B})$ | the operator algebra of the copy |
+| $\mathfrak{su}(4)$ | the compact traceless part of $\operatorname{End}_{\mathbb{C}}(\mathbb{B})$, dimension fifteen, rank three |
 | $A_{jk}$ | the real antisymmetric plane on the pair of lines $j,k$ |
 | $iS_{jk}$ | the imaginary symmetric plane on the pair |
 | $\mathfrak{so}(4)$ | the real six-dimensional subalgebra spanned by the six $A_{jk}$, rank two |
@@ -208,3 +209,4 @@ The boundary is a scope, not a dynamical transition in this article. The article
 - [The Content Above $M_{\mathrm{VR}}$: Fifteen Connections, Eight Weyl Fields and One Hermitian Scalar](the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html) — the content counted.
 - [The Census Above $M_{\mathrm{VR}}$: Nineteen Structures, Eighteen Admissible and Eleven Written](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html) — the census of admissible structures.
 - [The Same Architecture Underlies Every Action-Based Model in the Corpus from the Lagrangian to the Fluid and the Thermal State](the-same-architecture-underlies-every-action-based-model-in-the-corpus-from-the-lagrangian-to-the-fluid-and-the-thermal-state.html) — the generic architecture this category fills.
+- [The Hermitian Pair of Operators Acting on Two Sides in $M_2(\mathbb{C})$](../articles_maths/the-hermitian-pair-of-operators-acting-on-two-sides-in-m2c.html) — the sector-preservation theorem behind the Hermitian-pair property.

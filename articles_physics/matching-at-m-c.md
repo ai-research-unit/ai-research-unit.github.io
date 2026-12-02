@@ -7,7 +7,7 @@
 
 **The layer.** This is the interface article. Everything in it is a statement about which quantities cross a scale and which do not, and its Layer-A content is one sentence: the vacuum is the same vacuum on both sides of the matching, so no eigenvalue moves.
 
-**The scale, defined once.** $M_{\mathrm{VR}}$ is the energy of *Biquaternion Universe Vacuum Restructuring (VR)*, and the event it names is a switch: above it the gauge group is $\mathrm{SU}(4)$ and the primordial force holds; at it the group is the left–right group $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$, of zero width; below it the group is $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ and the Standard Model holds. The two regimes do not overlap, and this article is the one place where both are written on the same page.
+**The scale, defined once.** $M_{\mathrm{VR}}$ is the energy of the vacuum restructuring (VR), and the event it names is a switch: above it the gauge group is $\mathrm{SU}(4)$ and the primordial force holds; at it the group is the left–right group $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$, of zero width; below it the group is $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ and the Standard Model holds. The two regimes do not overlap, and this article is the one place where both are written on the same page.
 
 **The question.** At what scale does the Primordial Model stop, what exactly is handed over at that scale, and where does each mass in the final spectrum come from?
 
@@ -167,7 +167,7 @@ The corpus contains two distinct large scales, and they answer different questio
 | scale | what it is | how it is obtained |
 | --- | --- | --- |
 | $M_{\mathrm{VR}}\gtrsim250$ TeV | a floor on the restructuring | $K_L\to\mu e$, the sextet's own bound |
-| $\sim10^{13}$ TeV | where one coupling would reproduce the measured ones | the equal-coupling condition, which fails |
+| $\sim10^{13}$ GeV | where one coupling would reproduce the measured ones | the equal-coupling condition, which fails |
 
 They differ by a factor of about forty million, and both are correct. The first is a lower bound from a flavour-changing decay; the second is the scale a unification would prefer. A restructuring anywhere between them satisfies the flavour bound and misses the unification preference, which is exactly the tension the corpus records.
 
@@ -198,9 +198,9 @@ The two counts that are easy to confuse. The scalar content is the matrix $\Xi$ 
 | the ordering | one breaking, then the Standard Model's | $M_{\mathrm{VR}}>v$ |
 | the hierarchy created by step one | $M_{\mathrm{VR}}/M_W$ at the floor | $3.1\times10^{3}$ |
 | the coupling condition | $\sin^{2}\theta_W=\frac38$ and $g_3=g_{B-L}$ | met four decades apart |
-| the two large scales | flavour floor against unification preference | $250$ TeV against $10^{13}$ TeV |
+| the two large scales | flavour floor against unification preference | $250$ TeV against $10^{13}$ GeV |
 | the confinement argument at the floor | $M_{\mathrm{VR}}/M_W$ | $3.5$ decades |
-| the confinement argument at $10^{13}$ TeV | $10^{13}/8.04\times10^{-20}$ | $11$ decades |
+| the confinement argument at $10^{13}$ GeV | $10^{13}\ \mathrm{GeV}/8.04\times10^{1}\ \mathrm{GeV}$ | $11$ decades |
 | the photon | null direction of a rank-two matrix | massless, downstream |
 
 ## Distinctions That Are Easy to Lose

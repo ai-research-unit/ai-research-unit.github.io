@@ -47,7 +47,7 @@ W_{\mathrm{tree}}=S[\phi_{\mathrm{cl}}]+\langle J,\phi_{\mathrm{cl}}\rangle,
 \phi_{\mathrm{cl}}\big|_{\tilde J=0}=v/\sqrt2 ,
 $$
 
-so the tree amplitude is a product of vertices and propagators along each topology — not a sum over loop orders. Three statements follow: the $s$-channel pole's residue is transverse, so the $\zeta$-dependent part does not contribute (the amplitude-level shadow of the Ward identity); $G_{F}=g^{2}/8M_{W}^{2}=1/(\sqrt2 v^{2})$ is $v$'s and not a new parameter; and the triple-Higgs coupling is $\lambda v$, a measurement of $\lambda$.
+so the tree amplitude is a product of vertices and propagators along each topology — not a sum over loop orders. Three statements follow: the $s$-channel pole's residue is transverse, so the $\zeta$-dependent part does not contribute (the amplitude-level shadow of the Ward identity); $G_{F}=1/(\sqrt2 v^{2})$ and $g^{2}/8M_{W}^{2}=1/(2v^{2})$, so $G_{F}$ is $v$'s and not a new parameter; and the triple-Higgs coupling is $\lambda v$, a measurement of $\lambda$.
 
 The worked process makes the table concrete: $e^{+}e^{-}\to\mu^{+}\mu^{-}$ above $M_{Z}$ has one photon and one $Z$ diagram, the $Z$'s longitudinal factor contracts with a conserved external current and vanishes, and the interference of the two is what the forward–backward asymmetry measures. The check is the low-energy limit: the $W$'s propagator gives $g^{2}/8M_{W}^{2}=G_{F}/\sqrt2$ with no angle in it, while the $Z$'s gives $(g^{2}+g'^{2})/8M_{Z}^{2}$ and equal only because $\rho=1$. A reduction that misses $G_{F}/\sqrt2$ has a coupling wrong; one that reaches it from the $Z$ alone has used $\rho=1$ without saying so.
 

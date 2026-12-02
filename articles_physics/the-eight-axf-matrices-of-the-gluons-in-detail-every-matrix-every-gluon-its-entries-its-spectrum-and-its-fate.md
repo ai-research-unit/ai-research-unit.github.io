@@ -270,6 +270,23 @@ Sixteen checks, and each is a line of arithmetic.
 
 What the sixteen do not show, and the article says so once. They do not show that a local $\mathrm{SU}(3)$ exists above $M_{\mathrm{VR}}$ — it does not; they do not build a three-dimensional module — the carrier's modules have even complex dimension; and they do not confine anything — confinement is imported. What they show is that the eight arrays are eight, that they close, that they are massless, and that the address of each is a pair of rows. The rest is the strong sector's business, and [Quantum Chromodynamics as the Residual of $\mathrm{SU}(4)$](quantum-chromodynamics-as-the-residual-of-su4.html) is where the business is stated.
 
+## Summary
+
+The eight gluon arrays are the six spatial planes and two of the three diagonal directions of the $3\times3$ spatial block: $9-1=8$ on the block, and $15-1-6=8$ in the quartet. All eight are anti-Hermitian, traceless, commute with $D=\operatorname{diag}(-3,1,1,1)$, and are therefore massless; each has spectrum $0,0,\pm i$. Their $28$ brackets close on the eight, $27$ are nonzero, and $[g_3,g_8]=0$ is the only zero. The ninth cell is not a ninth gluon: it is the trace direction, whose traceless part is the corner. The letters $r,g,b$ are addresses on the matrix, not charges, and the word colour names a basis, not an observable.
+
+## Summary of Notation
+
+| Symbol | Meaning |
+|---|---|
+| $A_{jk}=E_{jk}-E_{kj}$ | real turn of the $j$–$k$ plane |
+| $iS_{jk}=i(E_{jk}+E_{kj})$ | complex turn of the $j$–$k$ plane |
+| $d_2=i(E_{xx}-E_{yy})$, $d_3=i(E_{yy}-E_{zz})$ | the two Cartan directions |
+| $g_a$ | one of the eight gluon arrays |
+| $D=\operatorname{diag}(-3,1,1,1)$ | the vacuum direction |
+| $E_{ij}$ | matrix unit moving line $j$ into line $i$ |
+| $\mathfrak{su}(4)$ | the algebra whose directions the eight are |
+| $M_{\mathrm{VR}}$ | the scale above which no $\mathrm{SU}(3)$ factor exists |
+
 ## Further Reading
 
 - [The Fifteen AXF Matrices of the Bosons in Detail](the-15-axf-matrices-of-the-bosons-in-detail.html) — the article this one is the counterpart of: the fifteen, one at a time, with the $32v^{2}$ and the zero.

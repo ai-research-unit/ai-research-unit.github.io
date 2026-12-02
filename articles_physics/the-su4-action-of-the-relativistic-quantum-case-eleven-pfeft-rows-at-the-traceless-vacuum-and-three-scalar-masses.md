@@ -131,7 +131,7 @@ $$
 
 Three distinct masses, one of them doubly degenerate, and one mixing angle: four numbers from six coefficients. $\lambda_{4}$ does not reach the Hessian at a traceless $P_{0}$, its second derivative carrying $(\operatorname{tr}\Xi)^{2}$; and $\mu_{s}$ and $\lambda_{3}$ reach it only through the single combination $\mu_{s}+12\lambda_{3}v^{2}$. Four numbers, then, and exactly what three masses and one angle can hold.
 
-Two things this is not. It is not the vector spectrum: the six heavy vectors' masses are $g_{4}^{2}(\rho_{k}-\rho_{l})^{2}$ and come from row $3$'s weight, not from the Hessian. And it is not a prediction: the six coefficients are free, and the statement is which combinations of them the vacuum can see. [The fluid article](su4-fluid-equations-from-the-primordial-action.html)'s Appendix B derives the block symbolically in this basis, and the derivation is not repeated here.
+Two things this is not. It is not the vector spectrum: the six heavy vectors' masses are $g_{4}^{2}(\rho_{k}-\rho_{l})^{2}$ with $v$ the condensate magnitude $v_C$ of the mass-matrix article, and they come from row $3$'s weight, not from the Hessian. And it is not a prediction: the six coefficients are free, and the statement is which combinations of them the vacuum can see. [The fluid article](su4-fluid-equations-from-the-primordial-action.html)'s Appendix B derives the block symbolically in this basis, and the derivation is not repeated here.
 
 ## The Two Complete Expressions and the One That Is Missing
 
@@ -147,7 +147,7 @@ This case uses the PMEFT Lagrangian unchanged: eleven rows, seven vertex types, 
 
 What differs is a point of field space, a value and a set of variables. The vacuum is the traceless slice of the branch $\lambda_{1}<0$, $\langle\Xi\rangle=\operatorname{diag}(v,v,v,-3v)$, whose exact minimum carries a trace shift $c\,\mathbb 1$ that moves no splitting; the Yukawa is tied; and the variables are the polar chart, an exact reparametrisation with $16=4+12$.
 
-One number comes out of the choice: the Hessian of the same six coefficients at that vacuum gives three distinct scalar masses, one doubly degenerate, and one mixing angle — four numbers, because $\lambda_{4}$ is invisible at a traceless vacuum and $\mu_{s}$ and $\lambda_{3}$ enter only as $\mu_{s}+12\lambda_{3}v^{2}$. The vector masses are not among them: those are $g_{4}^{2}(\rho_{k}-\rho_{l})^{2}$ and belong to row $3$'s weight.
+One number comes out of the choice: the Hessian of the same six coefficients at that vacuum gives three distinct scalar masses, one doubly degenerate, and one mixing angle — four numbers, because $\lambda_{4}$ is invisible at a traceless vacuum and $\mu_{s}$ and $\lambda_{3}$ enter only as $\mu_{s}+12\lambda_{3}v^{2}$. The vector masses are not among them: those are $g_{4}^{2}(\rho_{k}-\rho_{l})^{2}$ with $v$ the condensate magnitude $v_C$, and belong to row $3$'s weight.
 
 The gauge is covariant although the phase is broken, because the chart's velocity is a covariant object; the price is $\zeta$ and the ghosts, one parameter and one sector, both declared fluid-empty.
 
@@ -159,7 +159,7 @@ The gauge is covariant although the phase is broken, because the chart's velocit
 | $\Xi$ | the Hermitian $4\times4$ scalar, sixteen real components |
 | $P=\operatorname{diag}(\rho_{k})$ | the eigenvalue matrix; the $\rho_{k}$ are signed eigenvalue labels, densities only on a $P\ge0$ branch |
 | $U_{\mathrm{frm}}$ | the frame of the polar decomposition; twelve physical parameters |
-| $v$ | the vacuum scale: $P_{0}=\operatorname{diag}(v,v,v,-3v)$ |
+| $v$ | the vacuum scale $v_C$: $P_{0}=\operatorname{diag}(v,v,v,-3v)$ |
 | $c$ | the trace shift of the exact minimum, $c\,\mathbb 1$; invisible to every splitting |
 | $\zeta$ | the gauge parameter of the fixing; cancels from observables, fluid-empty |
 | $\theta_{4}$ | the vacuum angle; total derivative, no row, no equation of motion |

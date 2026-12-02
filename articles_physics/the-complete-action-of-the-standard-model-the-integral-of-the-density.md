@@ -323,7 +323,7 @@ The density is the integrand and the action is the integral, and the difference 
 
 **One sentence.** The Standard Model's content is the density, and the Standard Model's physics is the action — the same forty-nine rows, raised to a phase by one integration.
 
-## Notation
+## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|

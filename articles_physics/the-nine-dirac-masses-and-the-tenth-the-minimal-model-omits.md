@@ -85,7 +85,7 @@ whose field content has dimension five: two lepton doublets and two scalars give
 ## Checks
 
 1. The count. Nine mass pieces, and each of the twelve species has one except the three neutrinos.
-2. The singular values. A complex $3\times3$ matrix has nine real parameters; diagonalisation leaves three non-negative singular values and six angles, and the angles are basis choices.
+2. The singular values. A complex $3\times3$ matrix has eighteen real parameters; diagonalisation leaves three non-negative singular values and fifteen angles and phases, and these are basis choices.
 3. The positivity. A singular value is non-negative, and a sign can be removed by a chiral rotation.
 4. The dimension of the mass term. $\bar{\tilde\Xi}\tilde\Xi$ has dimension three, and the coefficient $m_f$ carries one unit.
 5. The dimension of the ancestor. Two lepton doublets and two scalars give $3+2=5$, and one power of $\Lambda$ makes the operator dimension four.
