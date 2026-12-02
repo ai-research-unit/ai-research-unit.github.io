@@ -522,56 +522,186 @@ two scalar rows from that branch.</p>
 <p><strong>The invariant that step F tests.</strong> The integral is linear, so a case's counts are the counts of its surviving rows and
 nothing else. If a case reports a number Table 1 cannot produce, the case is wrong, not the table.</p>
 <h3 id="the-audit-from-the-origin-case-by-case">The audit from the origin, case by case</h3>
-<p><strong>Electrodynamics</strong></p>
-<ol>
-<li>Start from the complete density: $49$ rows, $53$ vertices, $19$ parameters.</li>
-<li>$[S]$ on the group: specialise to $\mathrm U(1)_{\mathrm{em}}$.</li>
-<li>Strike the colour rows: $1$, $25$. Two rows.</li>
-<li>Strike the heavy carriers: $3$, $4$, $48$, $49$. Four rows.</li>
-<li>Strike the scalar rows: $5$–$12$. Eight rows.</li>
-<li>Strike the neutrinos: $22$–$24$. Three rows.</li>
-<li>Strike the weak currents: $27$–$29$. Three rows.</li>
-<li>Strike the Yukawa couplings: $39$–$47$. Nine rows.</li>
-<li>Keep $20$ rows: $2$, $13$–$21$, $26$, $30$–$38$.</li>
-<li>Check: $2+4+8+3+3+9=29$ struck, $49-29=20$, $1+9+1+9=20$, parameters $19\to10$.</li>
-</ol>
-<p><strong>QED</strong></p>
-<ol>
-<li>Start from the complete density: $49$ rows.</li>
-<li>$[S]$ on the group: $49\to20$, electrodynamics.</li>
-<li>$[R]$ on the field list: restrict to the electron.</li>
-<li>Strike the six quark kinetics: $13$–$18$. Six rows.</li>
-<li>Strike the two heavy lepton kinetics: $20$, $21$. Two rows.</li>
-<li>Strike the six quark masses: $30$–$35$. Six rows.</li>
-<li>Strike the two heavy lepton masses: $37$, $38$. Two rows.</li>
-<li>Keep $4$ rows: $2$, $19$, $26$, $36$.</li>
-<li>Check: $6+2+6+2=16$ struck, $20-16=4$, parameters $19\to2$.</li>
-</ol>
-<p><strong>Force-free layer</strong></p>
-<ol>
-<li>Start from the complete density: $49$ rows.</li>
-<li>$[S]$ on the couplings: de-gauge along the ray that holds the masses, $g,g_{\mathrm Y},y_f,\varpi_{\mathrm{cpl}}\to0$, $v\to\infty$, with $gv$, $y_fv$, $\sqrt{\varpi_{\mathrm{cpl}}}\,v$ fixed.</li>
-<li>Strike the scalar self-couplings: $11$, $12$. Two rows.</li>
-<li>Strike the $hVV$ rows: $7$–$10$. Four rows.</li>
-<li>Strike the Yukawa couplings: $39$–$47$. Nine rows.</li>
-<li>Strike the gauge vertices: $25$–$29$. Five rows.</li>
-<li>Keep $29$ rows: $1$–$6$, $13$–$24$, $30$–$38$, $48$, $49$.</li>
-<li>Check: $2+4+9+5=20$ struck, $49-20=29$, parameters $19\to10$.</li>
-</ol>
-<p><strong>The Model</strong></p>
-<ol>
-<li>Start from the complete density: $49$ rows.</li>
-<li>$[S]$ on the group: $49\to20$.</li>
-<li>$[R]$ on the field list: $20\to4$, the QED baseline $2$, $19$, $26$, $36$.</li>
-<li>$[S]$ on the free layer: de-gauge along the ray, $49\to29$.</li>
-<li>$[U]$: union the QED baseline with two scalar rows of the free layer.</li>
-<li>Keep rows $2$, $19$, $36$ of the baseline.</li>
-<li>Absorb row $26$ into $D_\mu$.</li>
-<li>Import rows $5$, $6$ from the free layer.</li>
-<li>Restore row $12$ with a free coefficient.</li>
-<li>Check: $3+2+1=6$ rows, parameters $19\to4$.</li>
-</ol>
-<h2 id="3-case-1-electrodynamics-math292">3. Case 1 — Electrodynamics ($49\to20$)</h2>
+<p>The four cases do not share one home. Electrodynamics, QED and the free layer are cases of the Standard Model density in
+<em>Biquaternion Universe Particle Standard Model</em>. The Model is the three-carrier functional of <em>Biquaternion Universe
+Relativistic Quantum Theory (Second Quantisation)</em>; it is a case of the same density, but its home is the
+second-quantisation block, and its promotion is a later move of that block.</p>
+<p>The table lists the simplifications. A number is the order in which a case applies that simplification; a dash means
+the case does not use it.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Simplification</th>
+<th>Electrodynamics</th>
+<th>QED</th>
+<th>Force-free layer</th>
+<th>The Model</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Group to $\mathrm U(1)_{\mathrm{em}}$</td>
+<td>1</td>
+<td>1</td>
+<td>—</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Restrict the field list to the electron</td>
+<td>—</td>
+<td>2</td>
+<td>—</td>
+<td>2</td>
+</tr>
+<tr>
+<td>De-gauge along the mass-holding ray</td>
+<td>—</td>
+<td>—</td>
+<td>1</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Strike colour (1,25)</td>
+<td>2</td>
+<td>1</td>
+<td>—</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Strike heavy carriers (3,4,48,49)</td>
+<td>3</td>
+<td>1</td>
+<td>—</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Strike scalar (5–12)</td>
+<td>4</td>
+<td>1</td>
+<td>—</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Strike neutrinos (22–24)</td>
+<td>5</td>
+<td>1</td>
+<td>—</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Strike weak currents (27–29)</td>
+<td>6</td>
+<td>1</td>
+<td>—</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Strike Yukawa (39–47)</td>
+<td>7</td>
+<td>1</td>
+<td>4</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Strike quark kinetics (13–18)</td>
+<td>—</td>
+<td>3</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Strike heavy lepton kinetics (20,21)</td>
+<td>—</td>
+<td>4</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Strike quark masses (30–35)</td>
+<td>—</td>
+<td>5</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Strike heavy lepton masses (37,38)</td>
+<td>—</td>
+<td>6</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Strike scalar self-couplings (11,12)</td>
+<td>—</td>
+<td>—</td>
+<td>2</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Strike hVV (7–10)</td>
+<td>—</td>
+<td>—</td>
+<td>3</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Strike gauge vertices (25–29)</td>
+<td>—</td>
+<td>—</td>
+<td>5</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Union the QED baseline with two scalar rows</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Keep the baseline rows (2,19,36)</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Absorb row 26 into $D_\mu$</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Import rows 5,6</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>7</td>
+</tr>
+<tr>
+<td>Restore row 12</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>8</td>
+</tr>
+<tr>
+<td><strong>Rows kept</strong></td>
+<td><strong>20</strong></td>
+<td><strong>4</strong></td>
+<td><strong>29</strong></td>
+<td><strong>6</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>The group step is composite: for QED and the Model it is the whole electrodynamics reduction, so it includes the
+colour, heavy-carrier, scalar, neutrino, weak-current and Yukawa strikes. The coarse scalar strike and the two fine
+scalar strikes are alternatives: electrodynamics strikes rows $5$–$12$ in one step, the free layer strikes $7$–$12$ in
+two and keeps $5$ and $6$. The Model's steps 1–2 are the QED baseline, step 3 is the side branch, and step 4 is the
+join. Its functional is classical; the promotion of the second-quantisation block is a later move, adds no row,
+parameter or field, and is not part of this reduction.</p>
+<h2 id="3-case-1-electrodynamics-math200">3. Case 1 — Electrodynamics ($49\to20$)</h2>
 <p><strong>A. The move.</strong> $[S]$ specialisation of the group to its unbroken abelian factor, generated by $Q=T_3+Y$. The group
 is set, not approached: no value of a coupling performs this step, which is why the projection
 <a href="../articles_physics/the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html">proves the bound</a>
@@ -682,7 +812,7 @@ is primitive here, because $g$ and $\theta_W$ leave with the carriers and there 
 when the gluon and $W$ curvatures of rows $1$ and $4$, and the $Z$ of row $3$, are removed. The photon is massless not
 by a choice but because the only mass rows are $48$ and $49$ and both belong to fields the projection deleted; a photon
 mass would need a twentieth row, and there is none.</p>
-<h2 id="4-case-2-qed-math377">4. Case 2 — QED ($20\to4$)</h2>
+<h2 id="4-case-2-qed-math285">4. Case 2 — QED ($20\to4$)</h2>
 <p><strong>A. The move.</strong> $[R]$ restriction of the field list from nine charged fermions to one, the electron. No parameter is
 set to a value; the move cuts a discrete list.</p>
 <p><strong>B. The strike, sixteen rows.</strong></p>
@@ -747,7 +877,7 @@ repeated nine times, are printed once. No term in $\mathcal L_{\text{QED}}$ is a
 and none has changed its coefficient — which is exactly what distinguishes a restriction from a specialisation. It is
 also why the muon's anomalous moment is not refused here: the muon is not in the theory at all, and that is a statement
 about scope, not about accuracy.</p>
-<h2 id="5-case-3-the-model-math415">5. Case 3 — The Model ($4+2\to6$)</h2>
+<h2 id="5-case-3-the-model-math323">5. Case 3 — The Model ($4+2\to6$)</h2>
 <p><strong>A. The move.</strong> $[U]$ union, and this is the note's one constructive step. Its parents are not the same kind of object:
 electrodynamics supplies the charge and the field term; the force-free layer of §6 supplies the matter carriers with
 free masses and no coupling. The join is one covariant derivative,</p>
@@ -834,7 +964,7 @@ than an assumption.</p>
 mass stops being an image of a vacuum expectation value, because the Model has none — $m_{1/2}$ is free. And rows
 $39$–$47$ are impossible for the same reason: with no doublet and no $v$, a single scalar has no matrix to couple
 through. Nine named moves, not nine unfinished programmes.</p>
-<h2 id="6-side-branch-the-force-free-layer-math470">6. Side Branch — The Force-Free Layer ($49\to29$)</h2>
+<h2 id="6-side-branch-the-force-free-layer-math378">6. Side Branch — The Force-Free Layer ($49\to29$)</h2>
 <p><strong>A. The move.</strong> $[S]$ de-gauging, and it is a specialisation along a ray rather than a limit to a point: every coupling
 goes to zero while the masses are held,</p>
 <p>$$
@@ -941,7 +1071,7 @@ off — and it is not absent from the corpus either: it is a representative bran
 <p><strong>The $\theta$ line, $[A]$.</strong> In unitary gauge the QCD $\theta$ term multiplies no row. Do not fix the gauge and it
 becomes a row the census does not contain: $+\frac{\theta g_s^2}{32\pi^2}G\tilde G$. It is declared rather than derived,
 it is the tree's only addition, and it is why the large-coupling corner has one more row than the origin.</p>
-<h2 id="8-the-closure-math540">8. The Closure, $[C]$</h2>
+<h2 id="8-the-closure-math448">8. The Closure, $[C]$</h2>
 <p>A fluid is the same density in other variables plus one input. The change of variables is the polar substitution —
 density, phase, spin frame — exact wherever the field is invertible and applied identically at every node. The input is
 the equation of state $\varepsilon(\rho)$, which is not a row and not the output of any variation.</p>
