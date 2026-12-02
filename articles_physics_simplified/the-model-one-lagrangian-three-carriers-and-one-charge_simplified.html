@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Model: One Lagrangian, Three Carriers, and One Charge (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The whole model is five terms and four numbers: a gauge field, a Dirac fermion and a complex scalar, coupled through one covariant derivative with…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-model-one-lagrangian-three-carriers-and-one-charge-simplified"><strong>The Model: One Lagrangian, Three Carriers, and One Charge (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-model-one-lagrangian-three-carriers-and-one-charge.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The whole model is five terms and four numbers: a gauge field, a Dirac fermion and a complex scalar, coupled through <strong>one</strong> covariant derivative with <strong>one</strong> charge.</p>
+<p><strong>Symbols:</strong> $\tilde A_\Phi$ the photon; $\psi$ the fermion; $\tilde\Xi$ the scalar; $q$ the charge; $\tilde\nabla_{\mathrm{gco}}$ the covariant derivative.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-five-terms-and-nothing-else">1. Five terms, and nothing else</h3>
+<p>The functional is the photon's kinetic term, the fermion's kinetic and mass terms, and the scalar's kinetic, mass and quartic terms. There is no second gauge field, no second fermion, no Yukawa coupling and no Higgs potential beyond the quartic. Everything the model can do follows from these five.</p>
+<h3 id="2-one-derivative-therefore-one-charge">2. One derivative, therefore one charge</h3>
+<p>Both matter fields couple to the photon through the same covariant derivative $\tilde\nabla_\Phi+\frac{2\pi iq}{h}\tilde A_\Phi$. Because the derivative is one object, the charge in the fermion's vertex is the same number as the charge in the scalar's. Universality is a consequence of the construction, not a fine-tuning.</p>
+<h3 id="3-the-group-is-abelian">3. The group is abelian</h3>
+<p>The field strength is a single antisymmetrised derivative, so there is no three-photon or four-photon vertex. Every photon couples to matter or to a seagull and never to another photon. This one fact shapes every diagram in the model.</p>
+<h3 id="4-what-the-model-deliberately-leaves-out">4. What the model deliberately leaves out</h3>
+<p>A second species, a vector mass, colour, generations, mixing, CP violation, a Higgs mechanism, right-handed neutrinos, a $\theta$ term, and gravity. Nine absences, each of which removes a problem — and each of which removes a phenomenon.</p>
+<h3 id="5-the-counts-that-follow">5. The counts that follow</h3>
+<p>Three carriers, one charge, four parameters, two units, six on-shell modes, one internal group, and seven counterterms. Each of these counts is a consequence of the five terms, and each is a chapter of this category.</p>
+<h2 id="why-the-absences-are-the-point">Why the Absences Are the Point</h2>
+<p><strong>A smaller theory is a testable theory.</strong> With one charge and no generations there is nothing to tune. A prediction either follows or it does not. The model's loops are therefore predictions rather than fits, and the loops are where its content lives.</p>
+<p><strong>The absences are decisions, not oversights.</strong> Each missing structure has a cost that the corpus states. The missing vector mass means the massive branch is non-renormalisable. The missing Higgs means the fermion's mass has no explanation. The missing colour means the strong interaction is out of reach. A reader should read the absences as prices.</p>
+<p><strong>The scope is the claim.</strong> The model does not claim to be the Standard Model. It claims to be a consistent quantum theory of three carriers with one charge, and its interest is that this small theory can be written, quantised and computed entirely in one algebra.</p>
+<h2 id="what-this-does-not-show">What This Does Not Show</h2>
+<p>It does not show that the universe has three carriers. It does not derive the charge, the masses or the quartic from anything. It does not explain why the group is abelian, beyond noting that the algebra's centre is one-dimensional. And it does not reach the Standard Model's phenomena: nine structures are missing and nothing here supplies them.</p>
+<h2 id="the-nine-absences-listed">The Nine Absences, Listed</h2>
+<p><strong>A second species.</strong> No muon, no tau, no second generation. One fermion, one scalar.</p>
+<p><strong>A vector mass.</strong> The photon is massless, and the massive branch is a separate and non-renormalisable theory.</p>
+<p><strong>Colour.</strong> The group is $U(1)$, so there are no gluons and no confinement.</p>
+<p><strong>Generations and mixing.</strong> No CKM matrix, no neutrino mixing, no CP phase.</p>
+<p><strong>A Higgs mechanism.</strong> The scalar is charged and its potential has a quartic but no vacuum expectation value.</p>
+<p><strong>Right-handed neutrinos.</strong> There are no neutrinos at all in the minimal content.</p>
+<p><strong>A $\theta$ term.</strong> The functional has no CP-violating gauge term, so the strong CP problem does not arise.</p>
+<p><strong>Gravity.</strong> No metric, no curvature, no coupling to the stress tensor.</p>
+<p><strong>A second charge.</strong> One covariant derivative, one coupling, one electric charge.</p>
+<h2 id="how-the-loop-order-works">How the Loop Order Works</h2>
+<p><strong>One expansion parameter.</strong> Each loop brings $q^{2}/(16\pi^{2})$. There is no second coupling to organise, and the quartic does not enter the one-loop quantities the category computes.</p>
+<p><strong>One matter loop at a time.</strong> The abelian group forbids a photon self-coupling, so a diagram has at most one closed matter loop. Two-loop diagrams are one-loop diagrams with a dressed propagator.</p>
+<p><strong>Predictions, not fits.</strong> With four parameters and one expansion parameter, the one-loop coefficients are computed rather than adjusted. That is what the small count buys.</p>
+<p><strong>Where the expansion stops.</strong> At the Landau pole and at the critical field. Both are far away, and both are stated rather than hidden.</p>
+<h2 id="reading-order-in-this-category">Reading Order in This Category</h2>
+<p><strong>Start with the counts.</strong> Three carriers, one charge, four numbers, six modes. The counts are the model.</p>
+<p><strong>Then the brackets.</strong> The covariant bracket, the Dirac bracket and the promotion. That is where the statistics come from.</p>
+<p><strong>Then the diagrams.</strong> Propagators, vertex, rules, tree amplitudes. That is where the model becomes computable.</p>
+<p><strong>Then the loops.</strong> Vacuum polarisation, self-energy, anomaly, infrared, counterterms. That is where the model becomes predictive.</p>
+<p><strong>Then the limits.</strong> Running, effective action, Schwinger effect, truncation. That is where the model becomes honest about what it cannot do.</p>
+<h2 id="if-you-remember-one-thing">If You Remember One Thing</h2>
+<p>Five terms, one derivative, one charge. Everything else in this category — the brackets, the statistics, the loops, the running, the limits — is the consequence of that sentence.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

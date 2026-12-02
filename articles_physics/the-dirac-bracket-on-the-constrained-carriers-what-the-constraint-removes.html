@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Dirac Bracket on the Constrained Carriers: What the Constraint Removes — Biquaternion Universe</title>
+  <meta name="description" content="The claim. When a constraint set is second class, the Poisson bracket is inconsistent and must be replaced by the Dirac bracket. The Dirac bracket agrees…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-dirac-bracket-on-the-constrained-carriers-what-the-constraint-removes"><strong>The Dirac Bracket on the Constrained Carriers: What the Constraint Removes</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-dirac-bracket-on-the-constrained-carriers-what-the-constraint-removes_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> When a constraint set is second class, the Poisson bracket is inconsistent and must be replaced by the <strong>Dirac bracket</strong>. The Dirac bracket agrees with the Poisson bracket on the constraint surface, has vanishing brackets with the constraints everywhere, and — on the fermion — produces an antisymmetric matrix whose sign is the sign of the anticommutator after promotion. The constraint removes one redundant component, not one particle, and the sign it leaves behind is the entire difference between the two statistics.</p>
+<p><strong>Why the bracket must change.</strong> A second-class constraint is an equation that the bracket itself violates. If $\chi\approx0$ is a constraint but $\{\chi,\text{anything}\}\neq0$, then the bracket of an observable with $\chi$ is an equation that is not zero on the surface, and the algebra is not the algebra of the surface. The Dirac bracket is the unique modification that restores consistency and preserves the bracket's algebraic properties.</p>
+<p><strong>Why the photon does not need it.</strong> The photon's constraints are first class, so their bracket matrix is singular and cannot be inverted; the Dirac construction does not apply. The photon's constraints are removed by <em>gauge fixing</em>, not by a bracket modification. The difference between the two treatments is the difference between first and second class, and it is the same difference that separates the two statistics.</p>
+<p><strong>What the article computes.</strong> The Dirac bracket for the fermion, explicitly: the constraint matrix, its inverse, the projected bracket, and the sign. The sign is the article's real subject, because it is the one piece of the model that survives into the quantum theory as a <em>qualitative</em> difference rather than a numerical one.</p>
+<p><strong>Standing.</strong> The constraints of 1.3, in the Dirac–Bergmann form. The computation is standard; what the article adds is the identification of the sign with the fermionic sign, which the corpus's other articles assert and this one derives.</p>
+<h2 id="the-formula">The Formula</h2>
+<p><strong>The definition.</strong> Given second-class constraints $\chi_a$ with invertible matrix $C_{ab}=\{\chi_a,\chi_b\}$,</p>
+<p>$$
+\{F,G\}_{\mathrm D}=\{F,G\}-\{F,\chi_a\}\,(C^{-1})^{ab}\,\{\chi_b,G\} .
+$$</p>
+<p><strong>The three properties, each checked in one line.</strong></p>
+<p><em>Agreement on the surface.</em> If either $F$ or $G$ is a constraint, the first term is the bracket with a constraint, and the second subtracts exactly it. So $\{F,\chi_a\}_{\mathrm D}=0$ identically.</p>
+<p><em>Antisymmetry.</em> $C$ is antisymmetric, $C^{-1}$ is antisymmetric, and the two cross terms combine to give antisymmetry.</p>
+<p><em>Jacobi.</em> The subtracted term is a projector onto the constraint surface composed with $C^{-1}$, and the composition is a Poisson tensor on the surface; the Jacobi identity follows from the Poisson one.</p>
+<p><strong>What the formula does.</strong> It replaces the bracket by the bracket <em>pulled back</em> to the constraint surface. That is the geometric content: the Dirac bracket is the Poisson bracket of the reduced phase space, expressed in the coordinates of the unreduced one.</p>
+<p><strong>Why the formula is well defined.</strong> Because $C$ is invertible. That is the definition of second class, and it is the reason the construction is unavailable for first-class constraints: their $C$ is singular, and there is no $C^{-1}$ to subtract.</p>
+<h2 id="the-fermion-computed">The Fermion, Computed</h2>
+<p><strong>The constraint set.</strong> From 1.3: $\chi_1=\tilde\pi_{\bar\psi}\approx0$ and $\chi_2=\tilde\pi_\psi-i\bar\psi\gamma^{0}\approx0$. The two are the primary constraints; the secondary ones are the spatial Dirac equation and its conjugate, and the algorithm closes on a set of four.</p>
+<p><strong>The matrix.</strong> The nonvanishing brackets are between $\chi_1$ and $\chi_2$:</p>
+<p>$$
+\{\chi_1(\vec r),\chi_2(\vec r')\}=i\gamma^{0}\,\delta^{(3)}(\vec r-\vec r') ,
+$$</p>
+<p>so $C$ is block off-diagonal with blocks $\pm i\gamma^{0}\delta^{(3)}$.</p>
+<p><strong>The inverse.</strong> $\gamma^{0}$ is its own inverse ($(\gamma^{0})^{2}=1$), so</p>
+<p>$$
+(C^{-1})^{12}=-i\gamma^{0}\,\delta^{(3)}(\vec r-\vec r') .
+$$</p>
+<p>The inverse exists and is proportional to $\gamma^{0}$, which is the matrix that will appear in the promoted anticommutator.</p>
+<p><strong>The projected bracket.</strong> For two fermion fields,</p>
+<p>$$
+\{\psi(\vec r),\bar\psi(\vec r')\}_{\mathrm D}=-i\gamma^{0}\,\delta^{(3)}(\vec r-\vec r') ,
+$$</p>
+<p>which is the equal-time limit of the Dirac propagator $S(r-r')$ from 2.1. The bracket is now a matrix-valued delta function and not a scalar one.</p>
+<p><strong>What the $\gamma^{0}$ does.</strong> It is the statement that the fermion's canonical pair is not $(\psi,\bar\psi)$ with a scalar bracket but $(\psi,\psi^{\dagger})$ with a matrix one. The matrix structure is the spinor's, and it is what makes the promoted anticommutator matrix-valued rather than scalar.</p>
+<h2 id="the-sign">The Sign</h2>
+<p><strong>Where the sign enters.</strong> The promotion of 2.3 maps $\{\,,\,\}_{\mathrm D}\to\frac{1}{i\hbar}[\,,\,]_{\pm}$. The choice of $\pm$ is not free: the bracket's <em>symmetry</em> decides it. A bracket that is antisymmetric under exchange promotes to a commutator; a bracket that is symmetric under exchange promotes to an anticommutator.</p>
+<p><strong>Why the fermion's bracket is symmetric.</strong> The Dirac bracket of two Grassmann-valued fields is symmetric under the exchange of the two fields, because the Grassmann nature supplies a minus sign that the antisymmetry of $C^{-1}$ cancels. That is the sign that the constraint structure produces, and it is the reason the fermion's promotion gives an anticommutator.</p>
+<p><strong>Why the photon's and the scalar's are antisymmetric.</strong> Their fields are ordinary (commuting) numbers, no Grassmann sign is available, and the bracket's antisymmetry survives into the promotion as a commutator.</p>
+<p><strong>The chain, restated.</strong> First-order kinetic term $\Rightarrow$ singular Legendre transform $\Rightarrow$ second-class constraints $\Rightarrow$ Dirac bracket with a Grassmann-compatible symmetry $\Rightarrow$ anticommutator. Each arrow is a computation, and the article has now done all four.</p>
+<p><strong>What the sign is not.</strong> It is not a choice made at promotion. A reader who thinks one <em>chooses</em> the anticommutator for fermions has the logic backwards: the constraint structure chooses it, and the promotion follows. 2.3 states the promotion as a postulate but the postulate's <em>form</em> is fixed by this article.</p>
+<h2 id="what-the-constraint-removes">What the Constraint Removes</h2>
+<p><strong>The count.</strong> The four second-class constraints remove four of the eight real components of $(\psi,\bar\psi)$, leaving four. The Dirac equation then halves those four to two on shell. So the constraint removes a <em>redundancy</em>, and the equation removes a <em>degree of freedom</em>; the two removals are different in kind.</p>
+<p><strong>What it does not remove.</strong> It does not remove a particle, a polarisation, or a species. The fermion still has its two spin states and its antiparticle. A reader who says "the constraint removes the fermion's third component" has confused the Dirac spinor's four components with four particles; there is no third component to remove, only a redundant description of the same two.</p>
+<p><strong>Why the redundancy exists.</strong> Because the fermion's kinetic term is first order: a first-order equation for a four-component object has a two-dimensional solution space, and the canonical formalism, which is built for second-order equations, sees four components and needs two constraints to reduce them. The redundancy is the mismatch between the equation's order and the formalism's assumptions.</p>
+<h2 id="the-photon-for-contrast">The Photon, for Contrast</h2>
+<p><strong>Why no Dirac bracket.</strong> The photon's $C$ is singular, so $(C^{-1})$ does not exist and the formula does not apply. The photon's constraints are removed by choosing a gauge — a condition that intersects each gauge orbit once — and the resulting bracket is the Dirac bracket of the <em>gauge-fixed</em> system, which is a different construction.</p>
+<p><strong>What the gauge choice costs.</strong> A gauge choice breaks covariance. The Lorenz condition keeps it; the Coulomb condition does not. The price of either is that the bracket is defined only on the gauge slice, and the statement that physical amplitudes do not depend on the slice is 3.8's theorem.</p>
+<p><strong>Why the contrast matters.</strong> The photon's constraint is removed by a <em>choice</em> and the fermion's by a <em>computation</em>. The first introduces a gauge parameter; the second introduces a sign. Those are the two things the quantum theory inherits, and they are the two things 3.8 and 2.3 respectively handle.</p>
+<h2 id="the-calculation-written-out">The Calculation Written Out</h2>
+<p><strong>The fermion's constraint matrix.</strong> With $\chi_1=\tilde\pi_{\bar\psi}$ and $\chi_2=\tilde\pi_\psi-i\bar\psi\gamma^{0}$, the only nonvanishing bracket is $\{\chi_1(\vec r),\chi_2(\vec r')\}=i\gamma^{0}\delta^{(3)}(\vec r-\vec r')$. The matrix is $2\times2$ in the constraint index and $4\times4$ in spinor space, and its off-diagonal blocks are $\pm i\gamma^{0}\delta$.</p>
+<p><strong>The inverse.</strong> Because $(\gamma^{0})^{2}=1$, the inverse is $-i\gamma^{0}\delta$ on the opposite off-diagonal block. The inverse's existence is the second-class condition, and its proportionality to $\gamma^{0}$ is the seed of the anticommutator's matrix structure.</p>
+<p><strong>The projected bracket.</strong> Sandwiching the Poisson bracket of two fields between the projector and the inverse gives $\{\psi,\bar\psi\}_{\mathrm D}=-i\gamma^{0}\delta^{(3)}$. The bracket is a matrix-valued distribution, and its matrix is the same $\gamma^{0}$ the Hamiltonian contains.</p>
+<p><strong>The secondary constraints.</strong> Evolving $\chi_1$ and $\chi_2$ gives the spatial Dirac equation and its conjugate, which are second class with the primary ones. The four-constraint set's matrix is block diagonal, and its inverse is the four-block inverse of the primary part, so the projected bracket of the fields is unchanged.</p>
+<p><strong>The check against the propagator.</strong> The equal-time limit of the Dirac propagator's $S(r-r')$ is $-i\gamma^{0}\delta^{(3)}(\vec r-\vec r')$, which is the projected bracket. The agreement is not a coincidence: both are the inverse of the same operator, and the bracket is the operator's antisymmetric part on the equal-time surface.</p>
+<p><strong>The count.</strong> Eight real components, four constraints, four surviving. The four are the spinor's, and the Dirac equation halves them on shell. The constraint removes a redundancy and the equation a degree of freedom, and the two removals are independent.</p>
+<h2 id="where-the-sign-comes-from">Where the Sign Comes From</h2>
+<p><strong>The Grassmann sign.</strong> A Grassmann variable's bracket with another is symmetric under exchange, because exchanging two Grassmann objects costs two minus signs and the bracket's antisymmetry costs one. The net is a plus, and the bracket is symmetric.</p>
+<p><strong>The matrix's sign.</strong> The inverse $C^{-1}$ is antisymmetric in the constraint index and proportional to $\gamma^{0}$ in spinor space. The antisymmetry is the bracket's, and the $\gamma^{0}$ is the dynamics'. The two are separate, and only the first decides the statistics.</p>
+<p><strong>The promoted sign.</strong> A symmetric bracket promotes to an anticommutator, and an antisymmetric one to a commutator. The fermion's is symmetric, so its promotion is an anticommutator, and the sign is the bracket's and not the promotion's.</p>
+<p><strong>What would change the sign.</strong> A bosonic field with a symmetric bracket. The model has none, because its bosons' kinetic terms are second order and their fields commute. A theory with a <em>bosonic</em> Grassmann field would have one, and such a field is not a boson in the ordinary sense.</p>
+<h2 id="the-readers-objections">The Reader's Objections</h2>
+<p><strong>"Why can't the constraint simply be solved?"</strong> Because solving it — setting $\tilde\pi_{\bar\psi}=0$ — is not a projection onto the constraint surface in the bracket's sense. The Dirac bracket is the unique modification that makes the solved theory's bracket agree with the unsolved one's on the surface, and "substituting zero" does not do that.</p>
+<p><strong>"Why is the constraint's matrix invertible for the fermion and not the photon?"</strong> Because the fermion's constraint set is second class and the photon's is first class. The invertibility is the definition, and the difference is the kinetic term's order: first order for the fermion, second for the photon.</p>
+<p><strong>"Is the Dirac bracket unique?"</strong> Up to the choice of constraint basis, yes. A different basis changes $C$ and $C^{-1}$ by a similarity transformation, and the projected bracket is invariant. The uniqueness is the statement that the bracket is a property of the surface and not of the coordinates.</p>
+<p><strong>"Does the bracket depend on the gauge?"</strong> Not for the fermion, whose constraints leave no gauge freedom. For the photon the bracket is defined after a gauge choice, and 3.8's theorem is the statement that physical quantities do not depend on it.</p>
+<h2 id="the-bracket-and-the-constraint-surface">The Bracket and the Constraint Surface</h2>
+<p><strong>What survives.</strong> Observables that commute with the constraints keep their brackets; the others are not observables. The physical algebra is the constraint's commutant, and the reduction is the statement of that.</p>
+<p><strong>The fermion's case.</strong> Every bosonic bilinear commutes with the constraints, so every meson-like observable survives. The bracket's matrix structure is felt only by the fermion fields themselves.</p>
+<p><strong>The photon's case.</strong> Only gauge-invariant functionals commute with Gauss's law, so the physical algebra is the algebra of field strengths. The potential is not an observable, and the bracket of two potentials is a convention.</p>
+<p><strong>The reduction's order.</strong> Reduce first, then promote — or promote the Dirac bracket with the constraints already imposed. The two orders agree, and the agreement is the statement that the reduction and the quantisation commute.</p>
+<p><strong>The anomaly's warning.</strong> A constraint imposed after quantisation can be violated by an anomaly. The model's constraints are abelian and anomaly-free in the gauge sector, so the two orders agree without qualification.</p>
+<p><strong>The check.</strong> The reduced algebra's dimension must equal the mode count's (six modes, twelve phase-space dimensions). The count agrees, and the agreement is the reduction's arithmetic check.</p>
+<h2 id="summary">Summary</h2>
+<p>The Dirac bracket projects the Poisson bracket onto the second-class constraint surface. On the fermion it is a matrix-valued delta function proportional to $\gamma^{0}$, it is symmetric under exchange because of the Grassmann sign, and that symmetry is what makes the promotion give an anticommutator. The constraint removes a redundancy and not a particle. The photon's first-class constraint needs a gauge choice instead, and the gauge parameter is the price.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\chi_a$</td>
+<td>a constraint</td>
+</tr>
+<tr>
+<td>$C_{ab}=\{\chi_a,\chi_b\}$</td>
+<td>the constraint matrix</td>
+</tr>
+<tr>
+<td>$(C^{-1})^{ab}$</td>
+<td>its inverse, existing iff second class</td>
+</tr>
+<tr>
+<td>$\{F,G\}_{\mathrm D}$</td>
+<td>the Dirac bracket</td>
+</tr>
+<tr>
+<td>$\gamma^{0}$</td>
+<td>the matrix appearing in $C^{-1}$</td>
+</tr>
+<tr>
+<td>$S(r-r')$</td>
+<td>the Dirac propagator</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><em>The Constraints of the Three Carriers</em>, where the first- and second-class sets are derived.</li>
+<li><em>The Bracket from the Green Functions: Peierls on Three Carriers</em>, the covariant bracket the Dirac bracket refines.</li>
+<li><em>The Promotion: One Substitution, Two Statistics</em>, where the sign becomes a statistics.</li>
+<li><em>The Quantized Dirac Field in Biquaternionic Form</em>, the promoted anticommutator in its own article.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

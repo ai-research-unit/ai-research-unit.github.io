@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Constraints of the Three Carriers: Gauss, the Lorenz Condition, and the First-Order Pair (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The three carriers give one example of each constraint type: the photon&#x27;s constraints are first class, the fermion&#x27;s are second class, and the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-constraints-of-the-three-carriers-gauss-the-lorenz-condition-and-the-first-order-pair-simplified"><strong>The Constraints of the Three Carriers: Gauss, the Lorenz Condition, and the First-Order Pair (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-constraints-of-the-three-carriers-gauss-the-lorenz-condition-and-the-first-order-pair.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The three carriers give one example of each constraint type: the photon's constraints are <strong>first class</strong>, the fermion's are <strong>second class</strong>, and the scalar has <strong>none</strong>.</p>
+<p><strong>Symbols:</strong> $\tilde\pi$ a canonical momentum; $\chi$ a constraint; $C_{ab}=\{\chi_a,\chi_b\}$ the constraint matrix; "first class" = brackets vanish on the constraint surface; "second class" = the matrix is invertible.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-what-a-constraint-is">1. What a constraint is</h3>
+<p>A constraint is a relation among the canonical variables that must hold but that the Lagrangian does not solve for you. It arises because the map from velocities to momenta is not invertible: the Lagrangian is singular.</p>
+<h3 id="2-the-photons-pair">2. The photon's pair</h3>
+<p>The momentum conjugate to $A_0$ vanishes — that is the primary constraint. Requiring it to stay zero gives Gauss's law. The two are first class: their brackets with each other vanish on the surface, and they generate the gauge transformations.</p>
+<h3 id="3-why-first-class-needs-a-gauge-choice">3. Why first class needs a gauge choice</h3>
+<p>A first-class constraint does not reduce the physical degrees of freedom by itself; it signals a redundancy. To remove it you must also choose a condition — the Lorenz condition is the covariant choice — and only then do the two together become second class.</p>
+<h3 id="4-the-fermions-pair">4. The fermion's pair</h3>
+<p>The fermion's kinetic term is first order, so the momentum conjugate to $\psi$ is built from $\psi^{\dagger}$ and contains no time derivative. The map is singular, and the primary constraints are second class: their bracket matrix is invertible, proportional to $\gamma^{0}$.</p>
+<h3 id="5-why-the-fermion-has-no-gauge-freedom">5. Why the fermion has no gauge freedom</h3>
+<p>Because its constraints are second class. There is no redundancy to remove, so no gauge condition is needed and no gauge parameter appears in its propagator. The photon has one; the fermion does not.</p>
+<h3 id="6-the-scalar-is-unconstrained">6. The scalar is unconstrained</h3>
+<p>Its kinetic term is second order and its momentum map is invertible. It is the only carrier with no constraints, and that regularity is why it is the calibration case for everything else.</p>
+<h3 id="7-what-the-constraint-type-determines">7. What the constraint type determines</h3>
+<p>Whether you need a Dirac bracket (second class) or a gauge choice (first class), whether the propagator carries a gauge parameter, and whether the promotion produces a commutator or an anticommutator.</p>
+<h3 id="8-the-three-types-in-one-line-each">8. The three types, in one line each</h3>
+<p>First class: a redundancy, removed by a choice. Second class: an invertible matrix, removed by a bracket. None: a regular system, removed by nothing.</p>
+<h2 id="the-diracbergmann-algorithm-in-words">The Dirac–Bergmann Algorithm, in Words</h2>
+<p><strong>Step one.</strong> Compute the canonical momenta and find the primary constraints: the equations that do not determine a velocity.</p>
+<p><strong>Step two.</strong> Require each primary constraint to be preserved in time. The requirement either gives a new (secondary) constraint or fixes a Lagrange multiplier.</p>
+<p><strong>Step three.</strong> Repeat until the algorithm closes. The set of constraints you end with is the theory's constraint structure.</p>
+<p><strong>Step four.</strong> Classify: compute the bracket matrix. If it is invertible, the set is second class and the Dirac bracket exists. If it is singular, the set is first class and the singular vectors are the gauge generators.</p>
+<p><strong>The photon's run.</strong> Two constraints, first class, gauge freedom. <strong>The fermion's run.</strong> Four constraints, second class, no gauge freedom. <strong>The scalar's run.</strong> No constraints at all.</p>
+<h2 id="what-this-does-not-show">What This Does Not Show</h2>
+<p>It does not show that the constraint structure is unique: a different Lagrangian form for the same physics can have a different constraint set, and the physics is the same. It does not compute the brackets' values beyond the fermion's matrix. And it does not prove that the model's three cases exhaust Dirac's classification — they illustrate it, three cases out of three.</p>
+<h2 id="if-you-remember-one-thing">If You Remember One Thing</h2>
+<p>The photon's constraint is a redundancy you remove by choosing; the fermion's is a matrix you remove by inverting. That is the whole difference between the two statistics.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

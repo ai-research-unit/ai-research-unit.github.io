@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Scalar Loop: What a Second Matter Carrier Adds to the Photon — Biquaternion Universe</title>
+  <meta name="description" content="The claim. The scalar loop adds where the fermion adds, its seagull is required for transversality, and the only thing it changes about the photon is the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-scalar-loop-what-a-second-matter-carrier-adds-to-the-photon"><strong>The Scalar Loop: What a Second Matter Carrier Adds to the Photon</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-scalar-loop-what-a-second-matter-carrier-adds-to-the-photon_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> The scalar loop adds $-\tfrac13$ where the fermion adds $-\tfrac43$, its seagull is required for transversality, and the only thing it changes about the photon is the <strong>coefficient</strong> of the transverse structure. The tensor structure, the transversality, the counterterm and the renormalisability are unchanged.</p>
+<p><strong>Why the scalar needs its own article.</strong> Because its loop is the one place where the model differs from QED in a way a reader can compute in an afternoon. The fermion's loop is standard; the scalar's is the same diagram with a different vertex and an extra contact term, and the comparison is the article's content.</p>
+<p><strong>Why the seagull is the article's real subject.</strong> Because it is the term a reader forgets. A scalar loop computed with the three-point vertex alone is not transverse and not gauge-invariant; the seagull's contribution is what restores both. The article shows the cancellation explicitly, because 5.1 uses it and 6.3's coefficients depend on it.</p>
+<p><strong>What the article does not do.</strong> It does not recompute the fermion's loop (5.1 does), and it does not compute the scalar's self-energy (the corpus's scalar articles do). It isolates the scalar's contribution to $\Pi^{\mu\nu}$ and states what it adds.</p>
+<p><strong>Standing.</strong> The rules of 4.2, dimensional regularisation.</p>
+<h2 id="the-bubble">The Bubble</h2>
+<p><strong>The diagram.</strong> A photon splits into a scalar–antiscalar pair, which recombines. The loop carries two three-point vertices and two scalar propagators.</p>
+<p><strong>The value.</strong></p>
+<p>$$
+i\Pi^{\mu\nu}_{\text{bubble}}(k)=q^{2}\int\frac{\mathrm{d}^{4}p}{(2\pi)^{4}}\frac{(2p+k)^{\mu}(2p+k)^{\nu}}{(p^{2}-m_0^{2})((p+k)^{2}-m_0^{2})} ,
+$$</p>
+<p>with the loop sign $+1$ and the vertex factor $(-iq)^{2}=-q^{2}$ giving the overall $+q^{2}$ after the sign.</p>
+<p><strong>The tensor structure.</strong> The numerator's $(2p+k)^{\mu}(2p+k)^{\nu}$ is not transverse by itself. Contracting with $k_\mu$ gives $k\cdot(2p+k)(2p+k)^{\nu}$, and the integral of that is nonzero. So the bubble alone violates the Ward identity, and something must restore it.</p>
+<p><strong>Why the violation is not a mistake.</strong> It is the expected consequence of a momentum-dependent vertex. The fermion's vertex has no momentum dependence, so its loop is automatically transverse; the scalar's has, so its loop is not. The difference is structural, and the seagull is the structure that repairs it.</p>
+<h2 id="the-seagull">The Seagull</h2>
+<p><strong>The term.</strong> The second-order part of the covariant derivative's square:</p>
+<p>$$
+i\Pi^{\mu\nu}_{\text{seagull}}=2iq^{2}g^{\mu\nu}\int\frac{\mathrm{d}^{4}p}{(2\pi)^{4}}\frac{1}{p^{2}-m_0^{2}} .
+$$</p>
+<p><strong>Why the coefficient is $2iq^{2}$.</strong> The expansion of $(\tilde\nabla+\frac{2\pi iq}{h}\tilde A)^{2}$ gives a cross term $2\times\frac{2\pi iq}{h}\tilde A\tilde\nabla$ and a square term $(\frac{2\pi iq}{h})^{2}\tilde A^{2}$. The square term's coefficient is the seagull's, and the $2$ is the binomial's.</p>
+<p><strong>Why it is a tadpole.</strong> The seagull has one loop and no external momentum dependence: it is a closed scalar loop with two photon legs at one point. Its integral is the scalar's tadpole, and it is quadratically divergent.</p>
+<p><strong>Why a tadpole is allowed here.</strong> Because the scalar is massive and the tadpole is a mass renormalisation of the photon — except that the photon's mass is protected by transversality, and the seagull's tadpole is exactly the term that cancels the bubble's longitudinal part. The two divergences combine into a transverse one.</p>
+<h2 id="the-cancellation">The Cancellation</h2>
+<p><strong>The statement.</strong> $k_\mu\bigl(\Pi^{\mu\nu}_{\text{bubble}}+\Pi^{\mu\nu}_{\text{seagull}}\bigr)=0$.</p>
+<p><strong>The mechanism.</strong> The bubble's longitudinal part is proportional to $(p+k)^{2}-p^{2}$ in the numerator, which cancels one of the denominators. The remaining integral is the tadpole, and the seagull's coefficient is exactly what cancels it:</p>
+<p>$$
+k_\mu\Pi^{\mu\nu}_{\text{bubble}}=\frac{q^{2}}{2}\times(\text{tadpole})=-k_\mu\Pi^{\mu\nu}_{\text{seagull}} .
+$$</p>
+<p><strong>Why the factor $\tfrac12$ appears.</strong> It is the scalar bubble's symmetry factor. The two propagators in the loop are identical, and exchanging them gives the same diagram; the $\tfrac12$ is the automorphism. A reader who forgets it finds that the cancellation fails by a factor of two — which is 4.2's warning in action.</p>
+<p><strong>What the cancellation establishes.</strong> That the seagull is not optional. Without it the scalar's contribution is not transverse, the Ward identity fails, and the photon's mass counterterm would be required. The seagull's necessity is this article's central result.</p>
+<h2 id="the-coefficient">The Coefficient</h2>
+<p><strong>The transverse part.</strong> After the cancellation, the sum is proportional to $k^{\mu}k^{\nu}-k^{2}g^{\mu\nu}$, and the coefficient is</p>
+<p>$$
+\Pi^{\mu\nu}_{\text{scalar}}(k)=\frac{q^{2}}{2\pi^{2}}\bigl(k^{\mu}k^{\nu}-k^{2}g^{\mu\nu}\bigr)\Bigl(-\frac{1}{3}\Bigr)\ln\frac{\Lambda^{2}}{m_0^{2}}+\cdots
+$$</p>
+<p><strong>Why $-\tfrac13$ and not $+\tfrac13$.</strong> The loop sign is $+1$ and the trace factor is $+1$, so the sign is positive in the product; but the transverse projection's coefficient carries a minus from the integral's tensor algebra. The net is $-\tfrac13$, which is the same sign as the fermion's $-\tfrac43$. The two add.</p>
+<p><strong>Why the ratio is one quarter.</strong> The fermion's $-\tfrac43$ against the scalar's $-\tfrac13$ is $4:1$, and the four is the Dirac trace's four components. The scalar loop is the fermion loop with the spin sum replaced by one.</p>
+<p><strong>Why the mass appears only in the log.</strong> The coefficient is mass-independent; the mass sets the threshold's position and the finite part, not the divergence. The divergence is a short-distance effect, and short distances do not know the mass.</p>
+<h2 id="what-the-scalar-changes-and-what-it-does-not">What the Scalar Changes and What It Does Not</h2>
+<p><strong>The changes.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>property</th>
+<th>fermion alone</th>
+<th>with the scalar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>coefficient</td>
+<td>$-\tfrac43$</td>
+<td>$-\tfrac53$</td>
+</tr>
+<tr>
+<td>threshold</td>
+<td>$4m_{1/2}^{2}$</td>
+<td>also $4m_0^{2}$</td>
+</tr>
+<tr>
+<td>$\beta$ coefficient</td>
+<td>$\tfrac43$</td>
+<td>$\tfrac53$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The non-changes.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>property</th>
+<th>statement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>tensor structure</td>
+<td>$k^{\mu}k^{\nu}-k^{2}g^{\mu\nu}$, unchanged</td>
+</tr>
+<tr>
+<td>transversality</td>
+<td>by the Ward identity, unchanged</td>
+</tr>
+<tr>
+<td>counterterm</td>
+<td>$\delta Z_A$ only, unchanged</td>
+</tr>
+<tr>
+<td>renormalisability</td>
+<td>unchanged</td>
+</tr>
+<tr>
+<td>photon mass</td>
+<td>still protected</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the non-changes are the article's point.</strong> A second carrier changes a <em>number</em> and no <em>structure</em>. The model with three carriers is the model with two carriers plus a coefficient; the category does not have to re-derive the photon's properties because the scalar joined. That is the meaning of "a second matter carrier adds to the photon" and not "changes the photon".</p>
+<p><strong>What would change the structure.</strong> A second carrier with a different tensor structure — a spin-1 charged field, say — would add a different projector and could change the transversality's mechanism. The scalar does not, because its vertex's momentum dependence is the minimal one.</p>
+<h2 id="the-threshold">The Threshold</h2>
+<p><strong>The position.</strong> The scalar bubble has a branch point at $k^{2}=4m_0^{2}$, the pair-production threshold. Below it the log is real; above it the log has an imaginary part, and the imaginary part is the pair-production rate.</p>
+<p><strong>Why the imaginary part is physical.</strong> By the optical theorem, the imaginary part of the vacuum polarisation is the total cross section for the photon to produce scalars. The imaginary part's onset at $4m_0^{2}$ is the statement that the photon cannot produce a scalar pair below twice the scalar's mass.</p>
+<p><strong>Why the threshold matters for 6.2.</strong> The running's staircase has one tread per threshold, and the scalar's tread begins at $4m_0^{2}$. The two thresholds — the fermion's and the scalar's — are the two steps, and 6.2's three-tread staircase is their consequence.</p>
+<p><strong>What the threshold does not do.</strong> It does not change the coefficient. The coefficient is fixed at short distances, and the threshold is a long-distance feature. The distinction between the coefficient and the threshold is the distinction between the divergence and the finite part, and it is the article's last separation.</p>
+<h2 id="the-symmetry-factors-arithmetic">The Symmetry Factor's Arithmetic</h2>
+<p><strong>The factor's origin.</strong> The two scalar propagators in the bubble are identical fields, and exchanging them maps the diagram to itself. The automorphism group is $\mathbb{Z}_2$, and the factor is $1/2$.</p>
+<p><strong>The fermion's contrast.</strong> The fermion's two propagators carry spinor indices, and the exchange is accompanied by a transposition in the spinor space. The transposition is not a symmetry of the traceless part, and the factor is one.</p>
+<p><strong>The consequence.</strong> The scalar's bubble is half the naive value, and the seagull's cancellation's factor of two is the correction. A reader who omits the $\tfrac12$ finds a mismatch of exactly two, and 4.2's warning is the diagnosis.</p>
+<p><strong>The check.</strong> The summed result's transversality is the check: with the correct factor, $k_\mu(\Pi_{\text{bubble}}+\Pi_{\text{seagull}})=0$; with the wrong one, it is not. The check is exact and it is the article's sharpest test.</p>
+<p><strong>The quartic's factor.</strong> The four-scalar diagram's factor is the automorphism group's order, and for the $s$-, $t$- and $u$-channel sum the factors are one. The general rule is "divide by the automorphisms", and the rule's application is the article's procedure.</p>
+<p><strong>The lesson.</strong> Symmetry factors are not bookkeeping; they are the diagram's symmetry, and a wrong factor is a wrong physics. The scalar's bubble is the model's simplest example, and its $\tfrac12$ is the article's most quoted number.</p>
+<h2 id="the-threshold-in-the-running">The Threshold in the Running</h2>
+<p><strong>The step.</strong> Below $4m_0^{2}$ the scalar's loop contributes nothing to the running; above it contributes $\tfrac13$. The step is the article's second threshold.</p>
+<p><strong>The width.</strong> The step is not sharp. The imaginary part's onset is a square-root rise, and the real part's step is smoothed over a few times the threshold width. The smooth step is the exact running's shape.</p>
+<p><strong>The staircase's second tread.</strong> With both carriers active the coefficient is $\tfrac53$; between the thresholds it is the lighter carrier's contribution alone. The tread's height is the scalar's $\tfrac13$.</p>
+<p><strong>The measurement.</strong> A precision measurement of the coupling at two scales straddling $4m_0^{2}$ would see the tread. The model's prediction is the tread's height, conditional on the mass.</p>
+<p><strong>The comparison.</strong> QED's running has one tread; the model's has two. The second is the model's addition, and it is the only place the scalar's existence changes a measured quantity.</p>
+<p><strong>The check.</strong> The tread's height must equal the residue's contribution at the threshold, and it does by construction. The check is the consistency of the loop's finite part with its divergent part.</p>
+<h2 id="summary">Summary</h2>
+<p>The scalar bubble adds $-\tfrac13$ to the fermion's $-\tfrac43$, and the two add to $-\tfrac53$. The bubble alone is not transverse; the seagull, with its coefficient $2iq^{2}$ and its symmetry factor $\tfrac12$, restores transversality. The scalar changes the coefficient, the threshold and the beta function, and changes no structure. The threshold at $4m_0^{2}$ is 6.2's second step.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Pi^{\mu\nu}_{\text{bubble}}$</td>
+<td>the scalar's three-point loop</td>
+</tr>
+<tr>
+<td>$\Pi^{\mu\nu}_{\text{seagull}}$</td>
+<td>the scalar's contact term</td>
+</tr>
+<tr>
+<td>$m_0$</td>
+<td>the scalar mass</td>
+</tr>
+<tr>
+<td>$\tfrac12$</td>
+<td>the bubble's symmetry factor</td>
+</tr>
+<tr>
+<td>$4m_0^{2}$</td>
+<td>the pair threshold</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><em>Vacuum Polarisation for One Abelian Charge</em>, the fermion's contribution and the sum.</li>
+<li><em>The Feynman Rules of the Model</em>, the symmetry factor and the sign rules.</li>
+<li><em>The Running of the Charge and the Two Thresholds</em>, the coefficient's consequence.</li>
+<li><em>Scalar Electrodynamics at Tree Level: The Seagull and the Charge Sign</em>, the seagull at tree level.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

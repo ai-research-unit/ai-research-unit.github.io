@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Uehling Potential and the Lamb Shift (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The vacuum polarisation corrects the Coulomb potential — steepening it at short distances — and the correction is four times larger for the fermion…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-uehling-potential-and-the-lamb-shift-simplified"><strong>The Uehling Potential and the Lamb Shift (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-uehling-potential-and-the-lamb-shift.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The vacuum polarisation corrects the Coulomb potential — steepening it at short distances — and the correction is <strong>four times larger</strong> for the fermion than for the scalar.</p>
+<p><strong>Symbols:</strong> $V(r)$ the static potential; $\alpha$ the fine-structure constant; $m$ the loop's mass; $r_e$ the electron's classical radius.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-corrections-shape">1. The correction's shape</h3>
+<p>An integral over pair invariant masses, weighted by the propagator's exponential falloff. At distances short compared with the Compton wavelength it gives a logarithm; at long distances it is exponentially small.</p>
+<h3 id="2-why-it-steepens">2. Why it steepens</h3>
+<p>The effective charge is larger at short distances (the running's sign), so the potential is deeper than Coulomb's. "Screening" in the naive sense would flatten it; the model's sign is the opposite, and that is the point.</p>
+<h3 id="3-the-spin-factor">3. The spin factor</h3>
+<p>The fermion's integrand carries $1+1/(2u^{2})$; the scalar's carries $1$. At large $u$ they agree, which is why the coefficient is a quarter rather than something unrelated.</p>
+<h3 id="4-the-quarter-again">4. The quarter again</h3>
+<p>The scalar's contribution is a quarter of the fermion's, the same quarter as in the beta function and the Euler–Heisenberg coefficients.</p>
+<h3 id="5-the-lamb-shifts-three-parts">5. The Lamb shift's three parts</h3>
+<p>Uehling (negative), vertex correction (positive), anomalous magnetic moment (state-dependent). Their sum is the measured shift, and the Uehling part is about $-27$ MHz.</p>
+<h3 id="6-why-only-math8-states">6. Why only $s$-states</h3>
+<p>The correction's range is the Compton wavelength, and only $s$-wavefunctions have nonzero density at the origin. Higher $\ell$ are suppressed by $(mr)^{2\ell}$.</p>
+<h3 id="7-the-models-prediction">7. The model's prediction</h3>
+<p>The QED result plus the scalar's quarter, conditional on the scalar's mass. That conditional difference is the model's testable content.</p>
+<h3 id="8-what-is-not-a-prediction">8. What is not a prediction</h3>
+<p>The absolute shift, because the proton's charge radius enters. The Uehling term's coefficient is the clean part.</p>
+<h2 id="the-integral-in-words">The Integral, in Words</h2>
+<p><strong>The dispersion form.</strong> The correction is the real part of the vacuum polarisation, evaluated at spacelike momentum and Fourier-transformed to a potential.</p>
+<p><strong>The small-$r$ limit.</strong> A logarithm, with a coefficient fixed by the residue.</p>
+<p><strong>The large-$r$ limit.</strong> An exponential, with a range fixed by the lightest pair.</p>
+<p><strong>The check.</strong> The potential's short-distance derivative must reproduce the running's sign, and it does.</p>
+<h2 id="what-this-does-not-show">What This Does Not Show</h2>
+<p>It does not compute the vertex correction or the magnetic term, which belong to other articles. It does not predict the scalar's mass. And it does not claim that the Lamb shift measures the model rather than QED — the <em>difference</em> is the model's, and the difference is what the article isolates.</p>
+<h2 id="if-you-remember-one-thing">If You Remember One Thing</h2>
+<p>A quarter of a log, deepening the well. The second carrier adds a quarter to the Uehling term, and the quarter is the model's recurring number.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

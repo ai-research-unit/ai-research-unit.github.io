@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Euler–Heisenberg Action (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Integrating out both carriers gives two effective Lagrangian lines with the same shape, and the scalar&#x27;s line is exactly one quarter of the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-eulerheisenberg-action-simplified"><strong>The Euler–Heisenberg Action (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-euler-heisenberg-action.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Integrating out both carriers gives two effective Lagrangian lines with the same $7:4$ shape, and the scalar's line is exactly <strong>one quarter</strong> of the fermion's.</p>
+<p><strong>Symbols:</strong> $\mathcal{F}=\tfrac12(B^{2}-E^{2})$ and $\mathcal{G}=\vec E\cdot\vec B$ the two invariants; $\alpha=q^{2}/4\pi$; $E_c$ the critical field.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-why-an-effective-action">1. Why an effective action</h3>
+<p>The question — what does the vacuum do to light in a strong field? — is answered by integrating the loops out. The result is a local functional of the field strength, and its coefficients are predictions.</p>
+<h3 id="2-the-two-structures">2. The two structures</h3>
+<p>At dimension eight there are exactly two independent combinations: $\mathcal{F}^{2}$ and $\mathcal{G}^{2}$. The first changes the light speed; the second produces birefringence.</p>
+<h3 id="3-the-math7-ratio">3. The $7:4$ ratio</h3>
+<p>The $\mathcal{F}^{2}$ coefficient is four times a common factor and the $\mathcal{G}^{2}$ coefficient seven times. The numbers come from Dirac traces of four and six gamma matrices.</p>
+<h3 id="4-the-scalars-quarter">4. The scalar's quarter</h3>
+<p>No Dirac trace means the coefficients are a quarter of the fermion's. Same shape, quarter size — the third appearance of the same quarter in the category.</p>
+<h3 id="5-why-the-masses-differ-in-the-sum">5. Why the masses differ in the sum</h3>
+<p>Each line is suppressed by its own carrier's mass to the fourth power. The sum is a weighted combination, not a universal multiple of the fermion's line.</p>
+<h3 id="6-the-critical-field">6. The critical field</h3>
+<p>$E_c=m^{2}c^{3}/(q\hbar)$, about $1.3\times10^{18}$ V/m for the electron. The expansion's parameter is $E/E_c$, and at $E_c$ the effective action fails.</p>
+<h3 id="7-the-three-predictions">7. The three predictions</h3>
+<p>Light-by-light scattering, birefringence, and a field-dependent light speed. Two structures produce three effects, and each is a prediction with a computable coefficient.</p>
+<h3 id="8-why-the-effect-is-small">8. Why the effect is small</h3>
+<p>The coefficients carry $\alpha^{2}$ and inverse fourth powers of the mass. The effect is a precision measurement, not a tree-level one.</p>
+<h2 id="the-effective-action-in-words">The Effective Action, in Words</h2>
+<p><strong>The determinant.</strong> One-loop effective action = logarithm of the matter determinant in a constant field.</p>
+<p><strong>The proper-time integral.</strong> Its small-field expansion gives the series in $\mathcal{F}/B_c^{2}$ and $\mathcal{G}/B_c^{2}$.</p>
+<p><strong>The first terms.</strong> The dimension-eight ones, with coefficients from the traces.</p>
+<p><strong>The imaginary part.</strong> Above $E_c$ the effective action acquires an imaginary part, and that part is the pair-production rate. The real part describes the stable regime.</p>
+<h2 id="what-this-does-not-show">What This Does Not Show</h2>
+<p>It does not derive the full proper-time integral here — the calculation is standard and cited. It does not compute the light-by-light cross section. And it does not make the effective action exact: it is a low-energy expansion, and its failure at $E_c$ is part of its meaning.</p>
+<h2 id="if-you-remember-one-thing">If You Remember One Thing</h2>
+<p>Two structures, one shape, one quarter. The vacuum is birefringent because $\mathcal{G}^{2}$ exists, and the scalar doubles nothing because it weighs a quarter as much in the trace.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

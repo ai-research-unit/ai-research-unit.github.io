@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Four Numbers, Two Units, and the Fifth the Other Branch Needs (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The taken branch of the model has four parameters — two masses, one charge, one quartic — and two units — and. A fifth number, the vector mass, is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="four-numbers-two-units-and-the-fifth-the-other-branch-needs-simplified"><strong>Four Numbers, Two Units, and the Fifth the Other Branch Needs (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/four-numbers-two-units-and-the-fifth-the-other-branch-needs.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The taken branch of the model has <strong>four parameters</strong> — two masses, one charge, one quartic — and <strong>two units</strong> — $c$ and $h$. A fifth number, the vector mass, is what the branch not taken would add.</p>
+<p><strong>Symbols:</strong> $m_{1/2}$ the fermion mass; $m_0$ the scalar mass; $q$ the charge; $\varpi_{\mathrm{cpl}}$ the quartic; $c$ and $h$ the units; $m_1$ the absent vector mass.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-a-parameter-is-a-measurement-a-unit-is-a-convention">1. A parameter is a measurement; a unit is a convention</h3>
+<p>The charge and the two masses are numbers an experiment reports. The speed of light and Planck's constant are conventions for expressing measurements; changing them rescales every quantity and changes no prediction. Counting them separately is what keeps the parameter count honest.</p>
+<h3 id="2-why-the-quartic-counts-even-though-it-is-unmeasurable">2. Why the quartic counts even though it is unmeasurable</h3>
+<p>The quartic coupling is a genuine structure of the functional: it multiplies a term, it runs, it needs a counterterm. That no experiment can measure it is a fact about our reach, not about the count. A structural census counts structures.</p>
+<h3 id="3-why-the-two-masses-are-independent">3. Why the two masses are independent</h3>
+<p>Nothing in the algebra relates them. A relation would be a symmetry, and there is none connecting the fermion's mass to the scalar's. Their equality would be a coincidence, and the model does not assume coincidences.</p>
+<h3 id="4-why-the-charge-is-one-number-and-not-two">4. Why the charge is one number and not two</h3>
+<p>Because the covariant derivative is one object. One derivative, one charge, one coupling for both matter carriers. A theory with two derivatives would have two charges and a different count.</p>
+<h3 id="5-what-the-fifth-number-would-be">5. What the fifth number would be</h3>
+<p>In the massive branch a Proca mass $m_1$ would be a fifth parameter. It is not in the taken branch because the massless decision removes it: the gauge symmetry forbids a mass term, and the decision takes the symmetry seriously.</p>
+<h3 id="6-why-the-units-cannot-be-parameters">6. Why the units cannot be parameters</h3>
+<p>If $c$ were a parameter, changing it would change the theory. It does not: it changes the units in which the same theory is written. The same holds for $h$. Units are the language; parameters are the content.</p>
+<h3 id="7-what-the-count-buys">7. What the count buys</h3>
+<p>Predictivity. Four numbers against the Standard Model's eighteen means the model's loops are not fits. The running's coefficient, the anomaly's coefficient and the Euler–Heisenberg quarter are consequences, not adjustments.</p>
+<h3 id="8-what-the-count-costs">8. What the count costs</h3>
+<p>Scope. Every phenomenon that needs a Standard Model parameter is out of reach: no mixing angle, no CP phase, no Higgs mass, no Yukawa. The small count and the small scope are the same fact.</p>
+<h2 id="the-count-written-as-a-table">The Count, Written as a Table</h2>
+<p><strong>The four parameters.</strong> The fermion mass, the scalar mass, the charge, the quartic. Each multiplies a term of the functional and each is renormalised by its own counterterm.</p>
+<p><strong>The two units.</strong> The speed of light converts time to length; the action unit converts a phase to a number. Neither is predicted and neither is fitted.</p>
+<p><strong>The fifth.</strong> The vector mass, absent. Its absence is the massless branch's content, and its presence would make the model non-renormalisable (see the renormalisation limits article).</p>
+<h2 id="why-the-count-is-worth-an-article">Why the Count Is Worth an Article</h2>
+<p><strong>Because counts are where theories are compared.</strong> A theory's parameter count is the sharpest summary of its ambition. The model's four is not a smaller Standard Model; it is a different theory with a different claim, and the count states the claim.</p>
+<p><strong>Because counting is easy to get wrong.</strong> It is tempting to count the gauge-fixing parameter, or the renormalisation scale, or the units. None of them is a parameter of the model, and the article's job is to say why one at a time.</p>
+<h2 id="what-this-does-not-show">What This Does Not Show</h2>
+<p>It does not derive any of the four numbers. It does not explain why the quartic exists at all. It does not show that four is the minimum for a theory of this kind — only that four is what this functional has. And it does not tell you whether the model is true; a count is a census, not an argument.</p>
+<h2 id="if-you-remember-one-thing">If You Remember One Thing</h2>
+<p>Four measurements, two conventions, one missing mass. Everything else the model predicts is a function of those four.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

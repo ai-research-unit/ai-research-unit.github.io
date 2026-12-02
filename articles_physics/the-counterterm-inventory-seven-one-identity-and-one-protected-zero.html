@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Counterterm Inventory: Seven, One Identity, and One Protected Zero — Biquaternion Universe</title>
+  <meta name="description" content="The claim. The model needs seven counterterms — one for each renormalisable term of the functional — one Ward identity makes one of them dependent, and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-counterterm-inventory-seven-one-identity-and-one-protected-zero"><strong>The Counterterm Inventory: Seven, One Identity, and One Protected Zero</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-counterterm-inventory-seven-one-identity-and-one-protected-zero_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> The model needs <strong>seven</strong> counterterms — one for each renormalisable term of the functional — <strong>one</strong> Ward identity makes one of them dependent, and <strong>one</strong> counterterm that a naive counting would demand is <strong>forbidden</strong>: the photon's mass.</p>
+<p><strong>Why the inventory is an article.</strong> Because the count is the model's statement that it is renormalisable, and the count's arithmetic — seven, six independent, one protected zero — is the whole of the statement. A reader who has the inventory can read off the model's divergences without computing a single loop; a reader who does not will mistake the quartic's divergence for a new structure and the photon's mass for a missing one.</p>
+<p><strong>Why "seven" and not "five" or "nine".</strong> Because the functional has five terms, and two of them — the field term and the two matter kinetic terms — carry a field's normalisation <em>and</em> a coefficient. The count is one per independent structure, and the structures are the seven listed below.</p>
+<p><strong>What the article does not do.</strong> It does not compute the counterterms' values — 5.1 and 5.2 do two of them and the rest are standard — and it does not discuss the scheme's finite parts beyond naming them. It counts, identifies the identity, and states the protected zero.</p>
+<p><strong>Standing.</strong> The functional of 1.1, the loop results of §5, and dimensional regularisation.</p>
+<h2 id="the-seven">The Seven</h2>
+<p><strong>The table.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>counterterm</th>
+<th>absorbs</th>
+<th>source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>$\delta Z_A$</td>
+<td>the photon's transverse divergence</td>
+<td>5.1</td>
+</tr>
+<tr>
+<td>2</td>
+<td>$\delta Z_\psi$</td>
+<td>the fermion's wavefunction divergence</td>
+<td>5.2</td>
+</tr>
+<tr>
+<td>3</td>
+<td>$\delta m_\psi$</td>
+<td>the fermion's mass divergence</td>
+<td>5.2</td>
+</tr>
+<tr>
+<td>4</td>
+<td>$\delta Z_\Xi$</td>
+<td>the scalar's wavefunction divergence</td>
+<td>5.4's partner</td>
+</tr>
+<tr>
+<td>5</td>
+<td>$\delta m_\Xi$</td>
+<td>the scalar's mass divergence</td>
+<td>5.4's partner</td>
+</tr>
+<tr>
+<td>6</td>
+<td>$\delta q$</td>
+<td>the vertex's divergence</td>
+<td>5.1 and 5.2 together</td>
+</tr>
+<tr>
+<td>7</td>
+<td>$\delta\varpi$</td>
+<td>the quartic's divergence</td>
+<td>the four-scalar loop</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why one per structure.</strong> Each counterterm is a local polynomial in the fields and momenta, and each must have the same structure as a term of the functional. There are seven such structures — the photon's kinetic, two matter kinetics, two masses, one vertex, one quartic — and therefore seven counterterms.</p>
+<p><strong>Why there is no $\delta m_A$.</strong> A photon mass term would be a local polynomial $\tilde A\tilde A^{\natural}$, and it is a structure the functional does <em>not</em> have. A counterterm must match a structure the functional has; a counterterm for a structure it lacks would be a new term, and adding it would change the model.</p>
+<p><strong>Why there is no fermion self-interaction counterterm.</strong> Because there is no renormalisable fermion self-interaction (1.1). A four-fermion counterterm would match a dimension-six operator, and the model has no such operator at dimension four.</p>
+<h2 id="the-identity">The Identity</h2>
+<p><strong>The statement.</strong> $\delta q/q=\tfrac12\,\delta Z_A$.</p>
+<p><strong>Why it holds.</strong> The Ward identity (4.1, 5.2) says $Z_1=Z_2$, so the vertex's renormalisation equals the fermion's. The coupling's renormalisation is then $Z_q=Z_1^{-1}Z_2Z_A^{-1/2}=Z_A^{-1/2}$, because the $Z_1$ and $Z_2$ cancel. Expanding, $\delta q/q=-\tfrac12\delta Z_A$, and with the sign conventions of 5.1 the statement is the table's.</p>
+<p><strong>What it saves.</strong> One independent divergence. Seven counterterms, one relation, six independent divergences. The count of independent divergences is the count of parameters plus the count of field renormalisations (four plus three), and the identity is what makes the two counts agree.</p>
+<p><strong>Why the identity is not a coincidence.</strong> It is the same Ward identity that makes the vacuum polarisation transverse and the gauge parameter cancel. One symmetry, three consequences: transversality, gauge independence, and the coupling's relation to the field's. The article's identity is the third.</p>
+<p><strong>Why the reader should check the factor of $\tfrac12$.</strong> Because it is the most common error. The coupling sits at a vertex with three fields, and the field strength's square root contributes half of the coupling's exponent. A missing $\tfrac12$ gives $\delta q/q=\delta Z_A$ and a beta function wrong by a factor of two, and 6.2's coefficient is the check.</p>
+<h2 id="the-protected-zero">The Protected Zero</h2>
+<p><strong>The claim.</strong> $\delta m_A^{2}=0$.</p>
+<p><strong>Why it is zero.</strong> Because a photon mass term breaks the local phase symmetry. The Ward identity forbids a $\Pi^{\mu\nu}(0)\propto g^{\mu\nu}$ piece (5.1), and the same identity forbids the counterterm that would cancel it. So the photon's mass is <em>protected</em>: it is zero at every order, and no counterterm can make it nonzero.</p>
+<p><strong>Why "protected" and not "zero by assumption".</strong> Because the protection is a dynamical statement, not a choice. The functional has no mass term (1.1), and the symmetry that forbids one is the symmetry that makes the theory work. A reader who says "the photon is massless because we did not put a mass in" has the logic backwards: the symmetry forbids putting one in.</p>
+<p><strong>What the protection's violation would mean.</strong> A nonzero photon mass would require either a mass term in the functional (the Proca branch, 8.1) or a symmetry-breaking mechanism (the Higgs, absent). The model has neither, so the photon is exactly massless, and the empirical bound — $m_\gamma&lt;10^{-18}$ eV — is a test of the protection.</p>
+<p><strong>Why the protection is the article's most quotable result.</strong> Because it is a <em>prediction</em> that costs nothing to state and is confirmed to twenty orders of magnitude. The model does not predict the electron's mass; it does predict that the photon's is zero, and the prediction is one of the corpus's strongest.</p>
+<h2 id="the-quartics-status">The Quartic's Status</h2>
+<p><strong>The seventh counterterm.</strong> $\delta\varpi$, absorbing the four-scalar loop's divergence.</p>
+<p><strong>Why it exists.</strong> Because the quartic is a renormalisable term (1.1), so its coefficient runs and its divergence needs a counterterm. The four-scalar loop is order $\varpi^{2}$, and its divergence is logarithmic.</p>
+<p><strong>Why it is the least interesting.</strong> Because $\varpi_{\mathrm{cpl}}$ is unmeasurable in practice (1.2). The counterterm exists and its value is fixed by a condition, but no experiment probes it. The article records it for completeness and notes that its unmeasurability does not remove it from the inventory.</p>
+<p><strong>What its presence shows.</strong> That the inventory is complete: every renormalisable structure has a counterterm, and no structure is missing. A reader who counted six would have missed the quartic; a reader who counted eight would have invented one.</p>
+<h2 id="what-the-count-means">What the Count Means</h2>
+<p><strong>The renormalisability statement.</strong> Seven counterterms, six independent divergences, all absorbed by local terms. That is the definition of renormalisability, and the model has it at one loop and, by power counting, at every loop.</p>
+<p><strong>The parameter statement.</strong> Four parameters (1.2), six independent divergences. The extra two are the field renormalisations, which are conventions and not parameters. So the count of <em>physical</em> inputs is four, and the count of <em>divergences</em> is six, and the difference is the two field normalisations plus the one identity.</p>
+<p><strong>Why the two counts differ and both are right.</strong> They count different things. A parameter is a measurement; a divergence is a subtraction. The model has four measurements and six subtractions, and the two lists are related by the scheme but not equal.</p>
+<p><strong>What a reader should take away.</strong> That the inventory is a <em>checklist</em>: any new term in the functional would add a counterterm and change the count, and the count's stability is the model's renormalisability. The checklist is why 1.1's absences matter: each absence removes a counterterm, and the removal is what makes the model finite.</p>
+<h2 id="the-derivation-step-by-step">The Derivation, Step by Step</h2>
+<p><strong>Step one: list the structures.</strong> The functional of 1.1 contains five terms. Expand each term's field content and count the independent monomials that a local counterterm could match. The photon's kinetic term gives one monomial, $\tilde F\tilde F^{\natural}$. The fermion's kinetic term gives one, $\bar\psi\,i\slashed\partial\psi$, and its mass term gives one, $\bar\psi\psi$. The scalar's kinetic term gives one, $(\partial\tilde\Xi)^{\natural}(\partial\tilde\Xi)$, and its mass term one, $\tilde\Xi^{\natural}\tilde\Xi$. The interaction terms give two: the vertex $\bar\psi\tilde A\psi$ (and its scalar analogue) and the quartic $(\tilde\Xi^{\natural}\tilde\Xi)^{2}$.</p>
+<p><strong>Step two: count.</strong> Seven monomials, hence seven counterterms. The count is not a guess about divergences; it is a census of what the functional contains. A divergence that does not match one of the seven would be a divergence the model cannot absorb, and 6.5's third row is the case where exactly that happens.</p>
+<p><strong>Step three: check the dimensions.</strong> Each monomial has dimension four, so each counterterm is a dimension-four local operator with a divergent coefficient. A dimension-six operator would need a dimension-six divergence, and the model's loops do not produce one at any order, because a dimension-six divergence would require a dimension-six coupling in the functional and there is none.</p>
+<p><strong>Step four: impose the symmetry.</strong> The $U(1)$ and Lorentz invariance remove any monomial that does not respect them. A term like $\tilde A\tilde A^{\natural}$ is Lorentz-invariant and gauge-violating, so it is removed by the symmetry and not by the census. This is the step where the protected zero enters: the census would permit a photon mass term only if the functional had one, and the symmetry forbids adding one.</p>
+<p><strong>Step five: use the Ward identity.</strong> The identity $Z_1=Z_2$ relates the vertex's counterterm to the fermion's, so the seven reduce to six independent. The reduction is not an approximation; it is an exact consequence of the current's conservation, and it holds at every order.</p>
+<p><strong>Step six: state the result.</strong> Seven counterterms, six independent divergences, three field renormalisations, four parameters, one protected zero. The arithmetic closes: six = four parameters + three field renormalisations - one identity.</p>
+<p><strong>Why the steps are in this order.</strong> Because each step uses only what the previous steps established. The census needs the functional; the dimensional check needs the census; the symmetry needs the dimensions; the identity needs the symmetry's consequence. A reader who reorders the steps will find that the argument still works, and that is the sign that the steps are a derivation and not a list.</p>
+<h2 id="objections">Objections</h2>
+<p><strong>"Why not absorb the divergences into the parameters directly?"</strong> Because a parameter is a number and a divergence is a momentum-dependent quantity. The counterterm is what makes the parameter's relation to the observable finite, and the relation is the renormalisation condition (5.2). Absorbing a divergence into a parameter without a counterterm is the same operation written differently, and the counterterm language is the one that keeps the bookkeeping local.</p>
+<p><strong>"Is the quartic's counterterm really needed if the coupling is unmeasurable?"</strong> Yes. The counterterm's existence is a statement about the theory's consistency, not about the coupling's observability. A theory with an unabsorbed divergence is inconsistent whether or not anyone measures the coupling, and the quartic's divergence is unabsorbed without its counterterm.</p>
+<p><strong>"Does the protected zero survive the scalar's loop?"</strong> Yes. The scalar's loop is transverse by the same Ward identity (5.4), so it produces no mass term. The protection is a property of the $U(1)$ and not of the matter content, and adding a carrier cannot break it.</p>
+<p><strong>"What if the identity fails at two loops?"</strong> It does not. The Ward identity is a consequence of the current's conservation, which is exact, and its consequences for the counterterms hold at every order. The identity's <em>form</em> is one-loop-like because the counterterms are defined at one loop, but its validity is all-orders.</p>
+<p><strong>"How does the count change in the massive branch?"</strong> It gains one counterterm that cannot be written locally, and 6.5's third row is the statement. The branch's count is not seven; it is seven plus an unabsorbable divergence, which is to say, no finite count.</p>
+<h2 id="against-the-standard-model">Against the Standard Model</h2>
+<p><strong>The count's comparison.</strong> The Standard Model's counterterm count is much larger, because its functional has more structures: three gauge couplings, a Higgs potential, Yukawa matrices, and the $	heta$ term. Each structure contributes a counterterm and a parameter, and the count's size is the display's.</p>
+<p><strong>What the model's small count buys.</strong> A prediction. The model has four parameters against the display's eighteen (1.2), and the reduction is what makes the model's loops <em>predictions</em> rather than fits. The counterterm count is the parameter count's shadow, and the shadow is small for the same reason.</p>
+<p><strong>What the count costs.</strong> The model cannot describe the display's phenomena (9.1). The small count is the small scope, and the article's table is the statement that the two are the same fact. A reader who wants the display's phenomena must accept the display's count.</p>
+<p><strong>The protected zero's status in both.</strong> The Standard Model protects the photon's mass by the same mechanism, and the protection is one of the display's successes. The model shares it because it shares the $U(1)$, and the sharing is the reason the model's strongest prediction is not its own invention.</p>
+<h2 id="the-seven-one-at-a-time">The Seven, One at a Time</h2>
+<p><strong>The photon's kinetic term.</strong> A logarithmic divergence in the transverse part, absorbed by $\delta Z_A$. It is the only counterterm the photon has, and its absence of a partner is the protected zero.</p>
+<p><strong>The fermion's kinetic term.</strong> A logarithmic divergence in the $\slashed p$ form factor, absorbed by $\delta Z_\psi$.</p>
+<p><strong>The fermion's mass.</strong> A divergence proportional to the unit matrix, absorbed by $\delta m_\psi$. Its size is scheme-dependent; its necessity is not.</p>
+<p><strong>The scalar's kinetic term.</strong> A logarithmic divergence in $\partial\tilde\Xi^{\dagger}\partial\tilde\Xi$, absorbed by $\delta Z_\Xi$.</p>
+<p><strong>The scalar's mass.</strong> A quadratic divergence in a cutoff scheme, a logarithmic one in dimensional regularisation, absorbed by $\delta m_\Xi^{2}$.</p>
+<p><strong>The vertex.</strong> A logarithmic divergence, absorbed by $\delta Z_1$. The Ward identity makes it equal to $\delta Z_\psi$, so it adds a name and not a number.</p>
+<p><strong>The quartic.</strong> A logarithmic divergence, absorbed by $\delta\varpi$. It is the counterterm of an unmeasurable coupling, and it exists anyway.</p>
+<h2 id="checking-that-nothing-is-missing">Checking That Nothing Is Missing</h2>
+<p><strong>Power counting.</strong> Every divergent one-loop diagram has at most two external legs of each matter field and at most two photons, so every divergence is one of the seven structures. A diagram with more legs is finite.</p>
+<p><strong>The symmetry's contribution.</strong> Gauge invariance forbids the photon mass and relates the vertex to the fermion's field. The two effects reduce seven to six and forbid the seventh's partner.</p>
+<p><strong>The index's role.</strong> The divergence's coefficient is the residue of the pole, and the residue's computation is the loop articles' business. The inventory's business is only the count.</p>
+<p><strong>Why the count is stable.</strong> A new structure would need a new term in the functional; the functional has four terms of interaction. The count is the functional's shadow.</p>
+<h2 id="summary">Summary</h2>
+<p>Seven counterterms, one per renormalisable structure; one Ward identity making the coupling's dependent on the photon's; one protected zero, the photon's mass, forbidden by the same identity. Six independent divergences, four parameters, two field normalisations. The inventory is the model's renormalisability statement, and the protected zero is its sharpest prediction.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\delta Z_A,\delta Z_\psi,\delta Z_\Xi$</td>
+<td>wavefunction counterterms</td>
+</tr>
+<tr>
+<td>$\delta m_\psi,\delta m_\Xi$</td>
+<td>mass counterterms</td>
+</tr>
+<tr>
+<td>$\delta q$</td>
+<td>coupling counterterm</td>
+</tr>
+<tr>
+<td>$\delta\varpi$</td>
+<td>quartic counterterm</td>
+</tr>
+<tr>
+<td>$\delta m_A^{2}$</td>
+<td>the forbidden photon mass counterterm</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><em>Vacuum Polarisation for One Abelian Charge</em>, the first counterterm's source.</li>
+<li><em>The Fermion Self-Energy and the Mass Pole</em>, the second and third.</li>
+<li><em>The Running of the Charge and the Two Thresholds</em>, the identity's consequence.</li>
+<li><em>What Renormalisation Does Not Fix: the Branch and the Cutoff</em>, what the inventory leaves open.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

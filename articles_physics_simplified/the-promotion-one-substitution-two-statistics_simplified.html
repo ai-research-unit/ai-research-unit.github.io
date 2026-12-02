@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Promotion: One Substitution, Two Statistics (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Quantisation is one substitution — bracket to commutator over — applied to three brackets. It produces two statistics, not three, and the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-promotion-one-substitution-two-statistics-simplified"><strong>The Promotion: One Substitution, Two Statistics (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-promotion-one-substitution-two-statistics.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Quantisation is <strong>one substitution</strong> — bracket to commutator over $i\hbar$ — applied to three brackets. It produces <strong>two</strong> statistics, not three, and the substitution is a <strong>postulate</strong>.</p>
+<p><strong>Symbols:</strong> $\{\,,\,\}$ the classical bracket; $[\,,\,]$ the commutator; $[\,,\,]_{+}$ the anticommutator; $\hbar$ the action unit.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-one-rule-not-three">1. One rule, not three</h3>
+<p>The rule is $\{\,,\,\}\to\frac{1}{i\hbar}[\,,\,]$, with a sign that is read off the bracket's symmetry. The same rule, applied to three brackets, gives the whole quantum theory's algebra.</p>
+<h3 id="2-two-statistics-not-three">2. Two statistics, not three</h3>
+<p>The photon's and the scalar's brackets are antisymmetric, so their promotions are commutators. The fermion's is symmetric, so its promotion is an anticommutator. Three carriers, two symmetries, two statistics.</p>
+<h3 id="3-the-math6-is-fixed-by-the-limit">3. The $\hbar$ is fixed by the limit</h3>
+<p>The factor is fixed by requiring $[q,p]=i\hbar$ and by requiring the classical bracket to return as $\hbar\to0$. A different factor would rescale every operator and change the spectrum.</p>
+<h3 id="4-it-is-a-postulate">4. It is a postulate</h3>
+<p>Nothing in the functional forces the substitution. The bracket's algebraic properties admit infinitely many deformations, and one is chosen because the spectra work. The corpus says so in its own words, and this article keeps the word "postulate".</p>
+<h3 id="5-the-sign-is-the-brackets">5. The sign is the bracket's</h3>
+<p>The fermion's bracket is symmetric because its fields are Grassmann-valued, and a symmetric bracket promotes to an anticommutator. A reader who thinks the promotion "chooses" fermionic statistics has the logic backwards.</p>
+<h3 id="6-the-spinstatistics-theorems-role">6. The spin–statistics theorem's role</h3>
+<p>The theorem adds <em>necessity</em>: a half-integer-spin field quantised with a commutator would have an energy unbounded below. The bracket gives the form of the statistic; the theorem gives the reason it cannot be otherwise.</p>
+<h3 id="7-what-the-promotion-adds">7. What the promotion adds</h3>
+<p>A state space, operators, a vacuum, particles and an $S$-matrix. That is a great deal, and none of it is a parameter, a field or a symmetry.</p>
+<h3 id="8-what-it-does-not-add">8. What it does not add</h3>
+<p>No new number, no new carrier, no larger group. Four parameters before, four after; $U(1)$ before, $U(1)$ after. Structure changes; number does not.</p>
+<h2 id="the-substitution-in-words">The Substitution, in Words</h2>
+<p><strong>The map.</strong> Take the bracket of two observables, divide by $i\hbar$, and call the result a commutator. For Grassmann observables, replace the commutator by the anticommutator.</p>
+<p><strong>The consequence for modes.</strong> Each field's mode coefficients become ladder operators. The photon and the scalar get commutators; the fermion gets anticommutators for both its particle and its antiparticle modes.</p>
+<p><strong>The consequence for the vacuum.</strong> The state annihilated by all annihilation operators exists because the algebra is positive. Its uniqueness is the representation's irreducibility, not a separate assumption.</p>
+<p><strong>The check.</strong> The promoted algebra must reproduce the canonical commutator at equal times and must respect the bracket's symmetry. Both checks are structural, and both pass.</p>
+<h2 id="what-this-does-not-show">What This Does Not Show</h2>
+<p>It does not derive the substitution from anything more basic, and it does not explain <em>why</em> the world is quantum. It does not tell you which deformation nature uses — experiment does. And it does not solve the ordering problem: promoting bracket by bracket leaves products' ordering to a separate prescription.</p>
+<h2 id="if-you-remember-one-thing">If You Remember One Thing</h2>
+<p>One rule, two outcomes. The bracket's symmetry decides whether you get a commutator or an anticommutator, and the promotion itself decides nothing about statistics.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

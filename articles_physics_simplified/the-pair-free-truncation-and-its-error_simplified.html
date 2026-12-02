@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Pair-Free Truncation and Its Error (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Working in the one-pair-free sector gives the right amplitude to leading exponential order and the wrong rate, because the rate is a sum over…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-pair-free-truncation-and-its-error-simplified"><strong>The Pair-Free Truncation and Its Error (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-pair-free-truncation-and-its-error.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Working in the one-pair-free sector gives the right amplitude to leading exponential order and the <strong>wrong rate</strong>, because the rate is a sum over sectors the truncation drops.</p>
+<p><strong>Symbols:</strong> $P_1$ the one-pair-free projector; $e^{-\pi m^{2}/(qE)}$ the pair amplitude; the leakage $P_1U(1-P_1)UP_1$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-what-the-truncation-is">1. What the truncation is</h3>
+<p>Keep only the vacuum and the one-particle sector; drop every sector with a pair. The truncated evolution is $P_1UP_1$.</p>
+<h3 id="2-why-it-is-natural">2. Why it is natural</h3>
+<p>Because the pair amplitude is exponentially small, so the dropped sectors look negligible. The mistake is thinking small amplitude means small error in every quantity.</p>
+<h3 id="3-the-error">3. The error</h3>
+<p>The exact evolution differs by $P_1U(1-P_1)UP_1$: leave the sector and come back. Its size is the pair amplitude, so the truncation's error is of the same order as the effect it computes.</p>
+<h3 id="4-why-the-rate-is-out-of-reach">4. Why the rate is out of reach</h3>
+<p>A rate needs a sum over final states. The truncation has one final state, so it has no sum, so it has no rate. It can give an amplitude and not a probability per volume per time.</p>
+<h3 id="5-the-unitarity-failure">5. The unitarity failure</h3>
+<p>Leakage out of the kept sector means the truncated evolution is not unitary. That is the truncation's signature, and it is why the truncation cannot be trusted for probabilities.</p>
+<h3 id="6-where-it-is-correct">6. Where it is correct</h3>
+<p>For the transmitted amplitude to leading exponential order, and for the "pair creation" picture of the Klein paradox. Both are leading-order statements, and both are correct as such.</p>
+<h3 id="7-how-to-state-it-honestly">7. How to state it honestly</h3>
+<p>"The amplitude is $e^{-\pi m^{2}/(qE)}$ to leading order; the rate requires the sum over sectors." One sentence, two claims, one of them beyond the truncation.</p>
+<h3 id="8-why-the-corpus-contains-both">8. Why the corpus contains both</h3>
+<p>Because the older articles built the picture and the newer one computes the rate. They agree at leading order, and the article's job is to say where they agree and where they do not.</p>
+<h2 id="the-formal-statement-in-words">The Formal Statement, in Words</h2>
+<p><strong>The projector.</strong> $P_1$ onto the one-pair-free sector.</p>
+<p><strong>The difference.</strong> Exact minus truncated equals $P_1U(1-P_1)UP_1$.</p>
+<p><strong>The order.</strong> The leaving amplitude is exponential, so the difference is of that order.</p>
+<p><strong>The consequence.</strong> The truncation's error equals its answer's order. It is a leading-order method, not an approximation scheme with a controlled expansion.</p>
+<h2 id="what-this-does-not-show">What This Does Not Show</h2>
+<p>It does not say the older articles are wrong: their amplitudes are correct to leading order. It does not compute the next correction. And it does not replace the exact calculation — it explains why the exact one is needed for a rate.</p>
+<h2 id="if-you-remember-one-thing">If You Remember One Thing</h2>
+<p>Small amplitude, not small error. The truncation keeps the leading term of the amplitude and loses the sum that a rate requires.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

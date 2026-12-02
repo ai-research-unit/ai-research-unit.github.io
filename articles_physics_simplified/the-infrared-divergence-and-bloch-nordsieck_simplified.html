@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Infrared Divergence and Bloch–Nordsieck (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The virtual correction and the real emission have opposite infrared divergences, and their sum is finite. The cancellation is the statement that…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-infrared-divergence-and-blochnordsieck-simplified"><strong>The Infrared Divergence and Bloch–Nordsieck (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-infrared-divergence-and-bloch-nordsieck.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The virtual correction and the real emission have opposite infrared divergences, and their sum is finite. The cancellation is the statement that <strong>cross sections, not amplitudes, are the observables</strong>.</p>
+<p><strong>Symbols:</strong> $\epsilon_{\mathrm{IR}}$ the infrared regulator; $E_{\mathrm{res}}$ the detector's resolution; the eikonal factor $\sum_i q_i p_i\cdot\epsilon/(p_i\cdot k)$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-two-terms">1. The two terms</h3>
+<p>The one-loop vertex correction has a soft-photon divergence of one sign; the bremsstrahlung rate has the same divergence with the opposite sign. Neither is finite alone.</p>
+<h3 id="2-the-eikonal-factor">2. The eikonal factor</h3>
+<p>A soft photon cannot resolve the hard process, so its emission factorises: it depends only on the external charges and momenta. That universality is why the cancellation is exact rather than approximate.</p>
+<h3 id="3-the-cancellation">3. The cancellation</h3>
+<p>The virtual correction is the eikonal integrated over a loop; the real emission is the eikonal integrated over phase space. The two integrals are halves of one integral, and the sum is finite.</p>
+<h3 id="4-why-it-exponentiates">4. Why it exponentiates</h3>
+<p>For many soft photons the eikonal factors exponentiate, so the cancellation holds at every order. It is not a one-loop accident.</p>
+<h3 id="5-blochnordsieck">5. Bloch–Nordsieck</h3>
+<p>The theorem: any cross section that is inclusive over soft photons below a resolution energy is finite. The resolution is the detector's, not the theory's.</p>
+<h3 id="6-the-resolution-dependence">6. The resolution dependence</h3>
+<p>The finite answer depends logarithmically on $E_{\mathrm{res}}$. The dependence is a prediction — the coefficient is computable — and a different detector gives a different number related by the same formula.</p>
+<h3 id="7-why-the-model-has-no-collinear-problem">7. Why the model has no collinear problem</h3>
+<p>Because its matter is massive, and the masses cut off the collinear region. A massless theory would need a further cancellation.</p>
+<h3 id="8-what-this-says-about-tree-amplitudes">8. What this says about tree amplitudes</h3>
+<p>They are the leading term of a series whose corrections are the loops and the emissions. They are correct and incomplete, and the incompleteness is of order $q^{2}\ln$.</p>
+<h2 id="the-argument-in-words">The Argument, in Words</h2>
+<p><strong>Step one.</strong> Compute the virtual correction. Find its $1/\epsilon_{\mathrm{IR}}$ pole.</p>
+<p><strong>Step two.</strong> Compute the real emission. Find the same pole with the opposite sign.</p>
+<p><strong>Step three.</strong> Add them. The poles cancel and the logs combine.</p>
+<p><strong>Step four.</strong> Interpret. The sum is what a detector with resolution $E_{\mathrm{res}}$ measures, and the amplitude alone is not an observable.</p>
+<h2 id="what-this-does-not-show">What This Does Not Show</h2>
+<p>It does not make the amplitude finite — the amplitude is not an observable. It does not handle the collinear divergences of a massless theory. And it does not tell you the numerical cross section: that requires the hard process's calculation, and the article supplies only the structure.</p>
+<h2 id="if-you-remember-one-thing">If You Remember One Thing</h2>
+<p>Two infinities, one observable. The cancellation is exact because soft photons are universal, and the observable is inclusive because detectors are finite.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

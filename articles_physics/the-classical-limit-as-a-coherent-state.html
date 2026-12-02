@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Classical Limit as a Coherent State — Biquaternion Universe</title>
+  <meta name="description" content="The claim. The classical field is the expectation value of the quantised field in a coherent state, and the state is one in which the annihilation…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-classical-limit-as-a-coherent-state"><strong>The Classical Limit as a Coherent State</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-classical-limit-as-a-coherent-state_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> The classical field is the expectation value of the quantised field in a <strong>coherent state</strong>, and the state is one in which the annihilation operators' eigenvalues are the classical amplitudes. The limit $\hbar\to0$ is not a separate axiom; it is the statement that the coherent state's spread is $\sqrt{\hbar}$ and its mean is $O(1)$.</p>
+<p><strong>Why the article is the category's closing argument.</strong> Because the whole category has moved from the classical functional (1.1) to the quantised fields (§3) to the loops (§5), and the classical limit is the way back. If the limit did not reproduce the functional, the promotion would have changed the theory; the article shows that it does not.</p>
+<p><strong>Why a coherent state and not a number eigenstate.</strong> Because a number eigenstate has a definite particle number and an indefinite phase, and a classical field has a definite phase and an indefinite number. The coherent state is the one with the right trade-off, and it is the closest quantum state to a classical field.</p>
+<p><strong>What the article does not do.</strong> It does not derive the coherent state from the functional, and it does not discuss the classical limit of the <em>gravitational</em> sector (which the corpus's other blocks do). It constructs the state, shows the limit, and states what the limit preserves.</p>
+<p><strong>Standing.</strong> The quantised fields of §3, the promotion of 2.3, and the functional of 1.1.</p>
+<h2 id="the-coherent-state">The Coherent State</h2>
+<p><strong>The definition.</strong> For a mode with annihilation operator $a$, the coherent state $|\alpha\rangle$ satisfies $a|\alpha\rangle=\alpha|\alpha\rangle$, with $\alpha$ a complex number.</p>
+<p><strong>The construction.</strong></p>
+<p>$$
+|\alpha\rangle=e^{-|\alpha|^{2}/2}\sum_{n=0}^{\infty}\frac{\alpha^{n}}{\sqrt{n!}}|n\rangle .
+$$</p>
+<p><strong>Why the Poissonian weights.</strong> Because the state is the eigenstate of $a$, and expanding in number states gives the Poisson distribution with mean $|\alpha|^{2}$. The distribution's width is $\sqrt{|\alpha|^{2}}$, which is the state's spread.</p>
+<p><strong>Why the state is the classical one.</strong> Because its expectation values are the classical amplitudes and its uncertainties are minimal — the product $\Delta q\,\Delta p=\hbar/2$, the uncertainty principle's lower bound. No state is closer to a point in phase space, and the coherent state is the closest.</p>
+<p><strong>Why the phase is definite.</strong> Because $\alpha$ has a phase, and the state's expectation of the field oscillates with that phase. A number eigenstate's expectation is zero; the coherent state's is the classical oscillation.</p>
+<h2 id="the-fields-expectation">The Field's Expectation</h2>
+<p><strong>The statement.</strong></p>
+<p>$$
+\langle\alpha|\hat\phi(r)|\alpha\rangle=\phi_{\text{cl}}(r),
+$$</p>
+<p>with $\phi_{\text{cl}}$ the solution of the classical equation.</p>
+<p><strong>Why the expectation is the classical solution.</strong> Because the field operator is a sum of $a$ and $a^{\dagger}$, and in the coherent state $a\to\alpha$ and $a^{\dagger}\to\alpha^{*}$. The expectation is therefore the mode expansion with the classical amplitudes substituted, which is the classical solution.</p>
+<p><strong>Why the substitution is exact and not approximate.</strong> The coherent state is an eigenstate of $a$, so the substitution is an equality and not a mean-field approximation. The state's <em>fluctuations</em> are the quantum corrections, and they are separate from the mean.</p>
+<p><strong>Why the fluctuations are $\sqrt{\hbar}$.</strong> The state's width in $\phi$ is $\sqrt{\hbar/(2\omega)}$ per mode, which vanishes as $\hbar\to0$. The mean is $O(1)$, so the relative fluctuation is $\sqrt{\hbar}$, and the limit is the mean.</p>
+<h2 id="the-limit">The Limit</h2>
+<p><strong>The statement.</strong> As $\hbar\to0$ with the classical action fixed, the quantum theory's predictions reduce to the classical ones.</p>
+<p><strong>The mechanism.</strong> The path integral's saddle point is the classical solution, and the fluctuations around it are $\hbar$-suppressed. The coherent state is the saddle point's quantum representative, and the limit is the saddle-point approximation's exactness.</p>
+<p><strong>Why the limit is not a theorem about all states.</strong> A number eigenstate has no classical limit: its field expectation is zero and its fluctuations are $O(1)$. The limit is a statement about <em>coherent</em> states, and the article's scope is the states that have one.</p>
+<p><strong>Why the limit's existence is the promotion's consistency.</strong> If the limit did not exist, the promotion would have changed the theory's classical content, and the bracket-to-commutator map would not be a quantisation. The limit's existence is the map's defining property.</p>
+<h2 id="what-the-limit-preserves">What the Limit Preserves</h2>
+<p><strong>The equations of motion.</strong> The expectation obeys the classical equation to leading order in $\hbar$, because the saddle point does. The corpus's 1.1 functional's Euler–Lagrange equations are the limit's equations.</p>
+<p><strong>The symmetries.</strong> The $U(1)$ survives, and the coherent state's phase is the symmetry's parameter. The Ward identities are the symmetry's quantum consequences, and their classical limit is the current's conservation.</p>
+<p><strong>The parameters.</strong> The four numbers are the same. The limit does not change them, because the promotion did not (2.4).</p>
+<p><strong>The carriers.</strong> The three fields are the same. The limit does not merge them or split them.</p>
+<p><strong>What the limit does not preserve.</strong> The statistics. A coherent state of fermions does not exist in the ordinary sense — the fermionic coherent state is Grassmann-valued — and the classical limit of a fermion field is a Grassmann number, not a function. The article notes the exception and 9.2's ledger records it.</p>
+<h2 id="the-fermionic-exception">The Fermionic Exception</h2>
+<p><strong>The statement.</strong> The fermion's classical limit is a Grassmann-valued field, not a commuting function.</p>
+<p><strong>Why.</strong> Because the fermion's annihilation operators anticommute, and a coherent state's eigenvalue must anticommute with the operator. The eigenvalue is therefore Grassmann-valued, and the classical field is a Grassmann number.</p>
+<p><strong>What the exception means.</strong> The fermion has no ordinary classical limit. Its "classical" description is the Dirac equation's spinor solution, which is a <em>one-particle</em> object and not a field's expectation. The distinction is the same distinction as 7.5's truncation: the one-particle picture is not the field's classical limit.</p>
+<p><strong>Why the exception is not a defect.</strong> Because it is the statistics' consequence. A fermion field cannot have a commuting classical limit without violating the anticommutation, and the Grassmann limit is the correct one. The exception is the theory's consistency, not its failure.</p>
+<p><strong>What the bosons do.</strong> The photon and the scalar have ordinary coherent states, and their limits are the classical fields. The article's main construction applies to them, and the fermion is the exception that proves the rule.</p>
+<h2 id="why-this-closes-the-category">Why This Closes the Category</h2>
+<p><strong>The arc.</strong> The category began with a functional (1.1), promoted its brackets (2.3), built its quantised fields (§3), computed its loops (§5), and now returns to the functional via the coherent state. The return is the statement that the promotion was a <em>quantisation</em> and not a replacement.</p>
+<p><strong>The consistency.</strong> Every step of the arc is a computation, and the arc's closure is the statement that the computations agree. The coherent state's expectation is 1.1's solution; the loops' divergences are 6.1's counterterms; the running is 5.1's residue. The arc's closure is the category's self-consistency.</p>
+<p><strong>What the closure does not claim.</strong> It does not claim that the category is complete. The absences of 1.1 are still absent, the limits of 6.5 are still limits, and the display is still out of reach (9.1). The closure is the <em>internal</em> consistency of the model's scope, and the scope's boundaries are 6.5's table.</p>
+<p><strong>What a reader should take away.</strong> That the model is a consistent quantum theory of its three carriers, with a classical limit that reproduces its functional, and that its consistency is checkable at every step. The checkability is the category's claim, and the coherent state is its last check.</p>
+<h2 id="the-construction-written-out">The Construction, Written Out</h2>
+<p><strong>The displacement operator.</strong> $D(\alpha)=\exp(\alpha a^{\dagger}-\alpha^{*}a)$ is unitary, and $D^{\dagger}aD=a+\alpha$. The coherent state is $D(\alpha)|0\rangle$, and the displacement is the reason the state's mean field is the classical one.</p>
+<p><strong>The expectation of the field.</strong> With $\hat\phi=\sum_k(2\omega_k)^{-1/2}(a_k e^{ikx}+a_k^{\dagger}e^{-ikx})$, the expectation in $\prod_k|\alpha_k\rangle$ is the same sum with $\alpha_k$ in place of $a_k$. The substitution is exact, and the sum is the classical solution with the classical amplitudes.</p>
+<p><strong>The variance.</strong> The variance in $\hat\phi$ is $\sum_k(2\omega_k)^{-1}\hbar$, and it is independent of $\alpha$. The mean grows with $|\alpha|$ and the variance does not, so the relative fluctuation is $\hbar/(2\omega|\alpha|^{2})^{1/2}$ and it vanishes as $\hbar\to0$ at fixed classical amplitude.</p>
+<p><strong>The energy.</strong> The state's energy is $\sum_k\omega_k|\alpha_k|^{2}$ plus the zero-point sum, and the first term is the classical field's energy. The zero-point sum is the vacuum's, and the article's limit keeps the first and drops the second's relative size.</p>
+<p><strong>The phase.</strong> The state's phase advances as $e^{-i\omega t}$, and the field's expectation oscillates with it. The oscillation is the classical field's time dependence, and the phase's definiteness is the coherent state's.</p>
+<p><strong>The overcompleteness.</strong> The coherent states form an overcomplete basis, and the resolution of the identity is an integral over $\alpha$ with a Gaussian weight. The overcompleteness is the reason the states can represent every classical configuration, and the Gaussian weight is the measure.</p>
+<h2 id="the-readers-objections">The Reader's Objections</h2>
+<p><strong>"Why not a number eigenstate?"</strong> Because a number eigenstate's field expectation is zero, and a classical field is not zero. The number state has a definite particle count and an indefinite phase, and the classical field needs the opposite trade-off.</p>
+<p><strong>"Is the classical limit a theorem?"</strong> It is a theorem about coherent states, not about all states. A state with a macroscopic superposition has no classical limit in this sense, and the article's scope is the states that have one.</p>
+<p><strong>"Why is the fermion's limit Grassmann-valued?"</strong> Because the fermionic annihilation operators anticommute, and an eigenstate's eigenvalue must anticommute with them. The eigenvalue is therefore a Grassmann number, and the "classical" field is Grassmann-valued.</p>
+<p><strong>"Does the limit recover the loops' corrections?"</strong> No. The limit is $\hbar\to0$ at fixed classical action, and the loops are the $\hbar$-corrections. The limit recovers the tree-level functional, and the loops are the limit's beyond.</p>
+<p><strong>"Why does the limit matter for the category?"</strong> Because it is the consistency check on the promotion. If the promotion changed the classical theory, the limit would not recover the functional, and the category's arc would not close.</p>
+<h2 id="the-photons-coherent-state">The Photon's Coherent State</h2>
+<p><strong>The construction.</strong> A coherent state of the electromagnetic field is a product over modes of displaced vacua, one per polarisation. The displacement's magnitude is the mode's classical amplitude, and its phase is the field's phase.</p>
+<p><strong>The expectation.</strong> The electric and magnetic fields' expectations are the classical fields, and their commutators' expectations give the uncertainty relations. The state is as classical as a quantum state can be.</p>
+<p><strong>The polarisation.</strong> Each mode has two polarisations, and each gets its own displacement. A classical wave with definite polarisation is a product of two coherent states with a fixed relative phase.</p>
+<p><strong>The limit.</strong> Taking the displacement large at fixed $\hbar$ times the intensity gives the classical Maxwell field. The limit is the same as the scalar's, applied mode by mode.</p>
+<p><strong>The laser.</strong> A laser's output is the standard physical realisation: many photons in one mode with a definite phase, which is a coherent state. The classical limit is not a fiction; it is a laboratory condition.</p>
+<p><strong>The check.</strong> The expectation of Maxwell's equations in the coherent state is Maxwell's equations. That is the statement the limit must deliver, and it does.</p>
+<h2 id="summary">Summary</h2>
+<p>The classical field is the coherent state's expectation, the state's spread is $\sqrt{\hbar}$, and the limit is the mean. The limit preserves the equations, the symmetries, the parameters and the carriers; it does not preserve the statistics, and the fermion's limit is Grassmann-valued. The arc from functional to quantised fields and back is the category's self-consistency.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$|\alpha\rangle$</td>
+<td>the coherent state</td>
+</tr>
+<tr>
+<td>$a|\alpha\rangle=\alpha|\alpha\rangle$</td>
+<td>the eigenstate condition</td>
+</tr>
+<tr>
+<td>$\Delta q\,\Delta p=\hbar/2$</td>
+<td>the minimal uncertainty</td>
+</tr>
+<tr>
+<td>$\phi_{\text{cl}}$</td>
+<td>the classical field</td>
+</tr>
+<tr>
+<td>Grassmann number</td>
+<td>the fermionic classical limit</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><em>The Promotion: One Substitution, Two Statistics</em>, the map whose consistency this article checks.</li>
+<li><em>Fock Space and Creation/Annihilation Operators in Biquaternionic Form</em>, the states the coherent state is built from.</li>
+<li><em>Native and Imported: What the Algebra Supplies per Carrier</em>, the ledger the fermionic exception feeds.</li>
+<li><em>The Model: One Lagrangian, Three Carriers, and One Charge</em>, the functional the limit returns to.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

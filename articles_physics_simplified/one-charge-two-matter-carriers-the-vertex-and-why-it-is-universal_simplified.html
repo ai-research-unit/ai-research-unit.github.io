@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One Charge, Two Matter Carriers: The Vertex and Why It Is Universal (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The fermion&#x27;s vertex is and the scalar&#x27;s is, and the is the same number in both, because both come from one covariant derivative.">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="one-charge-two-matter-carriers-the-vertex-and-why-it-is-universal-simplified"><strong>One Charge, Two Matter Carriers: The Vertex and Why It Is Universal (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/one-charge-two-matter-carriers-the-vertex-and-why-it-is-universal.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The fermion's vertex is $-iq\gamma^{\mu}$ and the scalar's is $-iq(p+p')^{\mu}$, and the $q$ is <strong>the same number</strong> in both, because both come from one covariant derivative.</p>
+<p><strong>Symbols:</strong> $\gamma^{\mu}$ the Dirac matrices; $p,p'$ the scalar's momenta; $k$ the photon's momentum; $\epsilon$ its polarisation; $q$ the one charge.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-fermions-vertex">1. The fermion's vertex</h3>
+<p>Expanding the covariant derivative's action on the fermion gives a term $\bar\psi\tilde A\psi$. Written with gamma matrices it is $-iq\gamma^{\mu}$: a matrix, with no momentum dependence, because the fermion's kinetic term is first order.</p>
+<h3 id="2-the-scalars-vertex">2. The scalar's vertex</h3>
+<p>Expanding the derivative's square gives two cross terms. With the derivatives acting on the external legs, the vertex is $-iq(p+p')^{\mu}$: a momentum sum, because the scalar's kinetic term is second order.</p>
+<h3 id="3-the-seagull">3. The seagull</h3>
+<p>The same square produces a term quadratic in the photon, and its vertex is $+2iq^{2}g^{\mu\nu}$. It is not optional: without it the scalar's tree amplitude is not gauge-invariant.</p>
+<h3 id="4-why-the-charge-is-universal">4. Why the charge is universal</h3>
+<p>One derivative, one $q$. The vertex's charge, the current's charge and the derivative's charge are the same coefficient in the same functional. There is no step at which a second $q$ could enter.</p>
+<h3 id="5-why-universality-is-not-automatic">5. Why universality is not automatic</h3>
+<p>A theory with two independent covariant derivatives would have two charges and two vertices with different coefficients. The model's single derivative makes universality structural rather than fine-tuned.</p>
+<h3 id="6-what-universality-buys">6. What universality buys</h3>
+<p>The Ward identity, and through it the transversality of the vacuum polarisation, the cancellation of the gauge parameter, and the necessity of the seagull. One symmetry, three consequences.</p>
+<h3 id="7-what-would-break-it">7. What would break it</h3>
+<p>A Pauli term, $\bar\psi[\gamma^{\mu},\gamma^{\nu}]F_{\mu\nu}\psi$, with an independent coefficient. It would leave the electric coupling universal and make the magnetic moment a free parameter. The model has no such term at tree level; the loops generate the moment from the electric charge.</p>
+<h3 id="8-the-signs-rule">8. The sign's rule</h3>
+<p>An odd number of vertices in a rate leaves the sign of $q$; an even number in an amplitude cancels it. Pair creation is the case where the sign survives, and the charge's orientation becomes physical.</p>
+<h2 id="the-ward-identity-in-words">The Ward Identity, in Words</h2>
+<p><strong>The statement.</strong> Contract an amplitude with the photon's momentum and it vanishes.</p>
+<p><strong>The mechanism.</strong> At a fermion leg, the contraction gives $\slashed k$, which is the difference of the two propagators on either side. The difference telescopes along the line.</p>
+<p><strong>At a scalar leg.</strong> The contraction gives $p^{2}-p'^{2}$, the difference of the two denominators. The difference cancels one propagator, and the residual is the seagull's term.</p>
+<p><strong>The result.</strong> The identity holds diagram by diagram, and its consequence is that the electric charge is conserved at every vertex.</p>
+<h2 id="what-this-does-not-show">What This Does Not Show</h2>
+<p>It does not compute a cross section. It does not explain why there is one charge rather than three. And it does not make the magnetic moment computable at tree level — that requires the loops, and the loops' result is a prediction precisely because the tree-level coupling is universal.</p>
+<h2 id="if-you-remember-one-thing">If You Remember One Thing</h2>
+<p>Two vertices, one charge. The forms differ because the kinetic terms differ; the coefficient is one because the derivative is one.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

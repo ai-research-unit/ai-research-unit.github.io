@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Propagator Table and the Gauge Parameter: What an Amplitude May Depend On — Biquaternion Universe</title>
+  <meta name="description" content="The claim. The model has three propagators and one gauge parameter. Only the photon&#x27;s propagator carries the parameter, because only the photon&#x27;s…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-propagator-table-and-the-gauge-parameter-what-an-amplitude-may-depend-on"><strong>The Propagator Table and the Gauge Parameter: What an Amplitude May Depend On</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-propagator-table-and-the-gauge-parameter-what-an-amplitude-may-depend-on_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> The model has <strong>three propagators</strong> and <strong>one gauge parameter</strong>. Only the photon's propagator carries the parameter, because only the photon's constraint is first class (1.3). Every physical amplitude is independent of it, and the independence is a theorem — the Ward identity applied twice — and not a cancellation between diagrams.</p>
+<p><strong>Why the table is an article.</strong> The three propagators are the whole of the free quantum theory's bookkeeping. Every diagram in §4 and §5 is built from them, and every counterterm in 6.1 is read off their poles. A reader who has the table has the free theory; a reader who does not has three articles to reconcile.</p>
+<p><strong>Why the gauge parameter deserves its own section.</strong> Because it is the model's only <em>unphysical</em> number. It multiplies a row of the gauge-fixed functional, it appears in every photon propagator, and it cancels in every physical quantity. That combination — present everywhere, observable nowhere — is the exact content of a gauge symmetry, and the article uses the parameter to make the statement precise.</p>
+<p><strong>What the article does not do.</strong> It does not derive the propagators from the functional in full — each has its own canonical-quantisation article that does. It assembles them, states the poles and residues, and proves the cancellation theorem.</p>
+<p><strong>Standing.</strong> The free theory of §3, with the gauge choice of 1.3.</p>
+<h2 id="the-three-propagators">The Three Propagators</h2>
+<p><strong>The table.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>carrier</th>
+<th>propagator</th>
+<th>pole</th>
+<th>residue</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>photon</td>
+<td>$\dfrac{-i g_{\mu\nu}}{k^{2}+i0}+(\xi-1)\dfrac{i k_\mu k_\nu}{(k^{2}+i0)^{2}}$</td>
+<td>$k^{2}=0$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>fermion</td>
+<td>$\dfrac{i(\slashed p+m_{1/2}c)}{p^{2}-m_{1/2}^{2}c^{2}+i0}$</td>
+<td>$p^{2}=m_{1/2}^{2}c^{2}$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>scalar</td>
+<td>$\dfrac{i}{k^{2}-4\pi^{2}\nu_0^{2}+i0}$</td>
+<td>$k^{2}=4\pi^{2}\nu_0^{2}$</td>
+<td>$1$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the photon's has two pieces.</strong> The first is the transverse part, the part that propagates the two physical polarisations. The second is the gauge part, proportional to $k_\mu k_\nu$, and its coefficient $(\xi-1)$ is the parameter's seat. At $\xi=1$ — Feynman gauge — the second piece vanishes and the propagator is $-ig_{\mu\nu}/k^{2}$; at $\xi=0$ — Lorenz gauge — the second piece is $-ik_\mu k_\nu/k^{4}$ and the propagator is transverse.</p>
+<p><strong>Why the fermion's has a $\slashed p$ and a mass.</strong> The Dirac propagator is the inverse of $\slashed p-m$, and multiplying by $\slashed p+m$ over $\slashed p^{2}-m^{2}$ gives the table's form. The $\slashed p$ is the spinor structure; the $m$ is the chirality flip; both are needed for the numerator's completeness.</p>
+<p><strong>Why the scalar's is the simplest.</strong> No spin structure, no gauge part: the inverse of $k^{2}-m^{2}$ is the whole propagator. The scalar is the calibration case, and its simplicity is why it is the one the corpus uses to introduce the Feynman rules.</p>
+<p><strong>Why every residue is one.</strong> The residue at the pole is the wavefunction renormalisation at tree level, and at tree level it is one by the canonical normalisation of 2.3. The one-loop corrections change the residues, and 6.1's $\delta Z$'s are exactly those changes. The table's "1" is therefore the statement that the fields are canonically normalised and not that the residues are unrenormalised.</p>
+<h2 id="the-gauge-parameter">The Gauge Parameter</h2>
+<p><strong>Where it comes from.</strong> The first-class constraint of 1.3 leaves the gauge free, and fixing it requires a condition. The corpus's <em>Canonical Quantization of the Biquaternion Maxwell Field</em> uses the family</p>
+<p>$$
+\tilde\nabla_\Phi\tilde A_\Phi^{\natural}=\omega ,
+$$</p>
+<p>with $\omega$ a fixed function; the Feynman gauge is $\omega=0$ with a particular weighting, and the general $\xi$ is the weighting's parameter. The condition is a <em>choice</em>, and $\xi$ is the choice's label.</p>
+<p><strong>Why only the photon.</strong> The fermion's second-class constraint leaves no gauge freedom (2.2), and the scalar's regular transform leaves none either. So only the photon's propagator has a $\xi$, and the table's asymmetry is the constraint inventory's asymmetry.</p>
+<p><strong>What $\xi$ multiplies.</strong> Only the longitudinal part of the photon propagator. The transverse part is $\xi$-independent. So a diagram's $\xi$-dependence is entirely in its longitudinal-photon exchanges, and the theorem below says those cancel.</p>
+<p><strong>Why $\xi$ is not a parameter of 1.2's census.</strong> Because it multiplies no row of the <em>unfixed</em> functional; it appears only after the gauge is fixed, and it multiplies a gauge-fixing term that is not part of the model's action. The census counts the model's rows, and the gauge-fixing term is not one of them.</p>
+<h2 id="the-cancellation-theorem">The Cancellation Theorem</h2>
+<p><strong>The statement.</strong> For any physical amplitude $\mathcal{M}$, $\partial\mathcal{M}/\partial\xi=0$.</p>
+<p><strong>The proof, in two steps.</strong> Step one: the $\xi$-dependent part of every photon propagator is proportional to $k_\mu k_\nu$. Step two: the sum of all diagrams in which that propagator appears, contracted with $k_\mu$, vanishes by the Ward identity $k_\mu\mathcal{M}^{\mu}=0$ at each vertex the photon attaches to.</p>
+<p><strong>Why the two steps are enough.</strong> A diagram with $n$ photon propagators is a polynomial of degree $n$ in $(\xi-1)$. Each power of $(\xi-1)$ corresponds to choosing $k$ photon propagators to be longitudinal, and each such choice gives a factor $k_{\mu_1}\cdots k_{\mu_k}$ contracted into the rest of the diagram. The Ward identity kills each contraction, so each coefficient of $(\xi-1)^{k}$ vanishes, so the polynomial is zero.</p>
+<p><strong>Why the theorem is not a cancellation.</strong> A cancellation would be a sum of diagrams that happens to vanish; the theorem says each diagram's longitudinal part vanishes <em>by itself</em> once the Ward identity is used. The difference matters: a cancellation would require the full set of diagrams to be summed before the $\xi$-dependence disappeared, and the theorem says it disappears diagram by diagram.</p>
+<p><strong>What the Ward identity is here.</strong> The statement that the current is conserved (1.1's derivation). It is the model's $U(1)$ symmetry's consequence, and it is what makes the theorem hold. In a theory without a conserved current — the massive branch of 8.1 — the theorem fails, and the failure is the branch's cost.</p>
+<h2 id="the-poles-and-what-lives-at-them">The Poles and What Lives at Them</h2>
+<p><strong>The photon's pole at $k^{2}=0$.</strong> The residue is the transverse projector, and the pole's position is the statement that the photon is massless. A mass term would move the pole to $k^{2}=m_1^{2}$, and that is the massive branch's propagator: same structure, different pole.</p>
+<p><strong>The fermion's pole at $p^{2}=m_{1/2}^{2}c^{2}$.</strong> The residue is $\slashed p+m$, and on shell it is $2m$ times the spin sum. The pole's position defines the physical mass, and 5.2's self-energy article is the statement that the one-loop pole is the physical mass and the tree-level one is the parameter.</p>
+<p><strong>The scalar's pole at $k^{2}=4\pi^{2}\nu_0^{2}$.</strong> The residue is one, and the pole's position defines $m_0$. The scalar's self-energy is the same structure as the fermion's with the spin sum replaced by one.</p>
+<p><strong>Why the poles are the counterterms' homes.</strong> A counterterm is a local object, and a local object's momentum-space form is a polynomial. The propagators' poles are where the polynomials must cancel the divergences, and 6.1's list is the list of polynomials the three poles require.</p>
+<h2 id="what-an-amplitude-may-depend-on">What an Amplitude May Depend On</h2>
+<p><strong>The list.</strong> An amplitude may depend on the external momenta, on the masses, on $q$, on $\varpi_{\mathrm{cpl}}$ and on the renormalisation scale. It may not depend on $\xi$, on the gauge choice, or on the representation of the fields.</p>
+<p><strong>Why the list is short.</strong> Because the model has four parameters, two units and one gauge artefact. Everything an amplitude depends on is one of those or a kinematic variable, and the gauge artefact is the one item the theorem removes.</p>
+<p><strong>What the list does not include.</strong> It does not include a cutoff at physical values of the momenta — the renormalised amplitudes are cutoff-independent — and it does not include a second species, a colour index, or a generation label. Those are 1.1's absences, and they are absent from the amplitudes as they are from the functional.</p>
+<h2 id="the-calculation-written-out">The Calculation Written Out</h2>
+<p><strong>The photon's propagator.</strong> The gauge-fixed operator is $\Box g^{\mu\nu}-(1-1/\xi)\partial^{\mu}\partial^{\nu}$, and its momentum-space inverse is the table's two-piece expression. The transverse piece is the inverse on the divergence-free subspace; the longitudinal piece is the gauge artefact.</p>
+<p><strong>The fermion's propagator.</strong> Inverting $\slashed p-m$ over the spinor space gives $(\slashed p+m)/(p^{2}-m^{2})$, and the $i$ is the Feynman prescription's. The numerator's $\slashed p+m$ is the completeness relation of the two spin sums, and the denominator's pole is the mass shell.</p>
+<p><strong>The scalar's propagator.</strong> Inverting $p^{2}-m^{2}$ is the whole computation. The absence of a numerator is the statement that the scalar has no spin structure, and the pole's position is the mass shell's.</p>
+<p><strong>The dressing's effect.</strong> At one loop the photon's propagator gains $i\Pi^{\mu\nu}/k^{2}$ in the denominator's expansion, the fermion's gains $\Sigma$, and the scalar's gains $\Pi_0$. The dressed propagators' poles move, and 5.2's mass pole is the fermion's move.</p>
+<p><strong>The residues' meaning.</strong> A residue of one at tree level is the canonical normalisation. A residue different from one after loops is the field's anomalous dimension's statement, and 6.1's $\delta Z$'s are the differences.</p>
+<p><strong>The table's completeness.</strong> Every internal line of every diagram in §4 and §5 is one of the three. The table is the free theory, and the free theory is the diagrams' alphabet.</p>
+<h2 id="the-gauge-parameters-arithmetic">The Gauge Parameter's Arithmetic</h2>
+<p><strong>Where $\xi$ enters.</strong> Only in the longitudinal piece's coefficient. The transverse piece is $\xi$-free, so any $\xi$-dependence is in the longitudinal exchanges.</p>
+<p><strong>The Ward identity's application.</strong> Contracting a longitudinal propagator with the vertex gives $k_\mu\gamma^{\mu}=\slashed k$, which is the difference of two propagators. The difference telescopes, and the sum over attachments vanishes.</p>
+<p><strong>The counting.</strong> A diagram with $n$ photon propagators has $n+1$ coefficients in $(\xi-1)$, and the coefficient of $(\xi-1)^{m}$ is a sum of diagrams with $m$ longitudinal propagators. Each such sum vanishes by the identity, so the polynomial vanishes term by term.</p>
+<p><strong>What the term-by-term vanishing requires.</strong> That the external legs be on shell and that the current be conserved. Off shell and without conservation, the polynomial does not vanish, and the amplitude depends on $\xi$. The theorem's hypotheses are the model's structure, and the structure supplies them.</p>
+<p><strong>The physical reading.</strong> The gauge parameter is the choice of what to call "the photon's field". Different choices give different fields and the same photons, and the theorem is the statement that the difference is unobservable.</p>
+<h2 id="the-three-poles-in-detail">The Three Poles in Detail</h2>
+<p><strong>The photon's pole.</strong> At $k^{2}=0$, and its residue is the transverse projector. The pole's position is the masslessness; the residue's structure is the two polarisations. A mass term would move the pole to $m_1^{2}$ and add a third polarisation, and 8.1's branch is that theory.</p>
+<p><strong>The fermion's pole.</strong> At $p^{2}=m_{1/2}^{2}c^{2}$, and its residue is $\slashed p+m_{1/2}c$. On shell the residue is $2m$ times the spin sum, and the factor two is the spinor completeness's. The pole's width after loops is the decay rate, and the model's fermion has no decay channel at its own mass.</p>
+<p><strong>The scalar's pole.</strong> At $k^{2}=4\pi^{2}\nu_0^{2}$, with residue one. The scalar's pole is the simplest, and its residue's one is the statement that the scalar has no spin sum.</p>
+<p><strong>The poles' relation to the counterterms.</strong> Each pole's residue's divergence is a $\delta Z$, and each pole's position's divergence is a $\delta m$. The three poles give three $\delta Z$'s and two $\delta m$'s, and the missing third $\delta m$ is the protected zero.</p>
+<h2 id="the-readers-objections">The Reader's Objections</h2>
+<p><strong>"Why is the gauge parameter not a parameter of the model?"</strong> Because it multiplies a gauge-fixing term and not a term of the functional. The functional's parameter census (1.2) counts the functional's rows, and the gauge-fixing term is added to make the propagator invertible.</p>
+<p><strong>"Does the theorem hold for the massive branch?"</strong> No. The branch's current is not conserved, the Ward identity fails, and the longitudinal part survives. 6.5's third row is the failure's consequence, and the theorem's hypothesis is the model's $U(1)$.</p>
+<p><strong>"Why does the photon's propagator have a double pole at $\xi=0$?"</strong> Because the Lorenz-gauge propagator's longitudinal piece is $k_\mu k_\nu/k^{4}$, which is a double pole. The double pole is a gauge artefact, and the theorem is the statement that it cancels.</p>
+<p><strong>"Is the table the same as QED's?"</strong> The fermion's and the photon's are. The scalar's is QED's scalar electrodynamics' propagator, and the model's addition is that the scalar is a <em>carrier</em> and not a probe. The table is standard; the model's content is the use it makes of it.</p>
+<h2 id="the-dressed-propagators">The Dressed Propagators</h2>
+<p><strong>The resummation.</strong> Summing one-particle-irreducible insertions gives $i/(k^{2}-\Pi(k^{2}))$ for the photon, $i/(\slashed p-m-\Sigma(p))$ for the fermion and $i/(k^{2}-m_0^{2}-\Pi_0(k^{2}))$ for the scalar. The sum is geometric, and its denominator is the inverse propagator.</p>
+<p><strong>The pole shift.</strong> Each pole moves by the self-energy's value at the pole. The shift is the mass correction, and 5.2's pole condition is the fermion's case.</p>
+<p><strong>The width.</strong> Above a threshold the self-energy has an imaginary part, and the pole moves off the real axis. The imaginary part is the decay rate, and the model's carriers decay only into lighter carriers — which for the fermion means not at all.</p>
+<p><strong>The residue.</strong> The dressed propagator's residue at the pole is the field's $Z$. It is not one after loops, and the LSZ factors are its consequence.</p>
+<p><strong>The gauge dependence.</strong> The dressed photon propagator is gauge-dependent off shell and gauge-independent at the pole. The pole's position is physical; the residue's gauge dependence is a convention.</p>
+<p><strong>The check.</strong> The dressed propagator's pole must equal the physical mass computed from the self-energy's on-shell condition. The two computations agree, and the agreement is the resummation's validation.</p>
+<h2 id="summary">Summary</h2>
+<p>Three propagators, one gauge parameter, three poles, three unit residues. The parameter multiplies only the photon's longitudinal part, and the Ward identity kills that part diagram by diagram. Every amplitude depends on the momenta, the four parameters and the scale, and on nothing else. The table is the free theory and the poles are the counterterms' homes.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$g_{\mu\nu}$</td>
+<td>the metric</td>
+</tr>
+<tr>
+<td>$\slashed p=\gamma^{\mu}p_\mu$</td>
+<td>the Dirac slash</td>
+</tr>
+<tr>
+<td>$\xi$</td>
+<td>the gauge parameter</td>
+</tr>
+<tr>
+<td>$\nu_0,\nu_{1/2}$</td>
+<td>$m_0c/h$, $m_{1/2}c/h$</td>
+</tr>
+<tr>
+<td>$i0$</td>
+<td>the Feynman prescription</td>
+</tr>
+<tr>
+<td>residue</td>
+<td>the coefficient of $1/(p^{2}-m^{2})$ at the pole</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><em>Canonical Quantization of the Biquaternion Maxwell Field</em>, where the gauge-fixing family is derived.</li>
+<li><em>The Quantized Dirac Field in Biquaternionic Form</em> and <em>The Quantized Scalar Field in Biquaternionic Form</em>, the other two propagators.</li>
+<li><em>The Counterterm Inventory: Seven, One Identity, and One Protected Zero</em>, the poles' consequences.</li>
+<li><em>One Charge, Two Matter Carriers: The Vertex and Why It Is Universal</em>, the Ward identity at tree level.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Euler–Heisenberg Action — Biquaternion Universe</title>
+  <meta name="description" content="The claim. Integrating out both matter carriers gives two effective Lagrangian lines — the fermion&#x27;s Heisenberg–Euler line and the scalar&#x27;s, which is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-eulerheisenberg-action"><strong>The Euler–Heisenberg Action</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-euler-heisenberg-action_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> Integrating out both matter carriers gives <strong>two effective Lagrangian lines</strong> — the fermion's Heisenberg–Euler line and the scalar's, which is exactly <strong>one quarter</strong> of it — with the same $7:4$ shape in their two structures. The effective action is the model's statement about light in a strong field, and it is the first place the model's two carriers produce a <em>composite</em> prediction.</p>
+<p><strong>Why an effective action and not a cross section.</strong> Because the question — what does the vacuum do to light? — is answered by the effective Lagrangian. The loops are integrated out, the result is a local functional of $\tilde F$, and its coefficients are the model's predictions for birefringence and light-by-light scattering.</p>
+<p><strong>Why the quarter is the article's centre.</strong> Because it is the same quarter as 5.1's and 6.2's. The Dirac trace's four components against the scalar's one gives the fermion loop four times the scalar's contribution, coefficient by coefficient, and the Euler–Heisenberg line is where the ratio is most visible.</p>
+<p><strong>What the article does not do.</strong> It does not derive the full proper-time integral — the corpus's QED article has it — and it does not compute the light-by-light cross section. It states the two lines, the two structures, the coefficients, and the three predictions.</p>
+<p><strong>Standing.</strong> The loops of §5, the effective-action method, and the model's two carriers.</p>
+<h2 id="the-two-structures">The Two Structures</h2>
+<p><strong>The invariants.</strong> In terms of $\vec E$ and $\vec B$,</p>
+<p>$$
+\mathcal{F}=\tfrac12(B^{2}-E^{2}),\qquad
+\mathcal{G}=\vec E\cdot\vec B .
+$$</p>
+<p><strong>The two structures of the effective Lagrangian.</strong></p>
+<p><em>The $\mathcal{F}^{2}$ structure:</em> it gives a field-dependent light speed, because it modifies the coefficient of $B^{2}-E^{2}$.</p>
+<p><em>The $\mathcal{G}^{2}$ structure:</em> it gives birefringence, because it couples to the angle between $\vec E$ and $\vec B$ and therefore distinguishes polarisations.</p>
+<p><strong>Why there are two and not one.</strong> Because the effective Lagrangian is a function of the two invariants, and at dimension eight the two independent combinations are $\mathcal{F}^{2}$ and $\mathcal{G}^{2}$. The two are the two ways a fourth-rank tensor can be built from $\tilde F$, and the model's abelian structure makes them the whole list.</p>
+<p><strong>Why the ratio is $7:4$.</strong> The $\mathcal{F}^{2}$ coefficient is $7$ times a common factor and the $\mathcal{G}^{2}$ coefficient is $4$ times the same factor. The $7$ and the $4$ come from the Dirac trace's algebra, and they are the same for the scalar line up to the overall quarter.</p>
+<h2 id="the-fermions-line">The Fermion's Line</h2>
+<p><strong>The result.</strong></p>
+<p>$$
+\mathcal{L}_{\text{EH}}^{\text{fermion}}=\frac{2\alpha^{2}}{45m_{1/2}^{4}}\bigl(4\mathcal{F}^{2}+7\mathcal{G}^{2}\bigr)+\cdots
+$$</p>
+<p>in the corpus's units, with $\alpha=q^{2}/4\pi$.</p>
+<p><strong>Why the coefficients are $4$ and $7$ and not $1$ and $1$.</strong> Because the Dirac trace's algebra produces them. The trace of four $\gamma$'s gives the $4$, and the trace of six gives the $7$; the two are the two structures' weights, and their ratio is the model's prediction for the polarisation dependence of light-by-light scattering.</p>
+<p><strong>Why the mass is to the fourth power.</strong> Because the effective operator has dimension eight and the mass is the only scale. The $1/m^{4}$ is the statement that the operator is suppressed by the mass scale's fourth power, and the suppression is what makes the effect tiny at ordinary fields.</p>
+<p><strong>Why the factor is $\alpha^{2}$.</strong> Because the effective action comes from a loop with four photon legs, and each pair of legs contributes one $\alpha$. The $\alpha^{2}$ is the two-loop order's, and it is the reason the effect is a precision measurement and not a tree-level one.</p>
+<h2 id="the-scalars-line">The Scalar's Line</h2>
+<p><strong>The result.</strong></p>
+<p>$$
+\mathcal{L}_{\text{EH}}^{\text{scalar}}=\frac{\alpha^{2}}{90m_0^{4}}\bigl(4\mathcal{F}^{2}+7\mathcal{G}^{2}\bigr)+\cdots
+$$</p>
+<p><strong>Why it is exactly a quarter.</strong> The scalar's coefficients are the fermion's divided by four, because the scalar's loop has no Dirac trace and the fermion's has four components. The quarter is the same quarter as 5.1's.</p>
+<p><strong>Why the two lines have the same $7:4$ shape.</strong> Because the shape is the tensor algebra's, and the tensor algebra is the same for both carriers up to the trace. The scalar's loop is the fermion's with the trace replaced by one, and the replacement scales both coefficients equally.</p>
+<p><strong>Why the two lines have different masses.</strong> Because the suppression is by the carrier's own mass. The scalar's line is suppressed by $m_0^{4}$ and the fermion's by $m_{1/2}^{4}$, and the two suppressions are independent.</p>
+<p><strong>Why the sum is not simply the fermion's times $1.25$.</strong> Because the masses differ. If $m_0=m_{1/2}$ the sum would be $\tfrac54$ times the fermion's line; with different masses the sum is a weighted combination, and the weights are the two masses' fourth powers. The article states the sum's form and notes that the ratio is not universal.</p>
+<h2 id="the-critical-field">The Critical Field</h2>
+<p><strong>The definition.</strong> $E_c=m^{2}c^{3}/(q\hbar)\approx1.32\times10^{18}$ V/m for the electron.</p>
+<p><strong>Why the effective action fails at $E_c$.</strong> Because the expansion parameter is $(E/E_c)^{2}$, and at $E=E_c$ the expansion's terms are all of the same order. The effective action is a low-field expansion, and $E_c$ is where it breaks.</p>
+<p><strong>What happens above $E_c$.</strong> The vacuum becomes unstable (7.4), pairs are produced, and the effective action's real part acquires an imaginary part. The imaginary part is the pair-production rate, and its onset is the critical field's physical meaning.</p>
+<p><strong>Why the critical field is not a new parameter.</strong> It is built from $m$, $q$ and $\hbar$, all of which the model has. So the model predicts its value once the mass and charge are known, and the prediction is a consequence of the effective action's structure.</p>
+<h2 id="the-three-predictions">The Three Predictions</h2>
+<p><strong>Light-by-light scattering.</strong> The $\mathcal{F}^{2}$ and $\mathcal{G}^{2}$ terms give a four-photon vertex, and the vertex's cross section is the model's prediction. The prediction is small — the cross section is of order $\alpha^{4}/m^{8}$ — and it has not been measured at the model's masses.</p>
+<p><strong>Birefringence.</strong> The $\mathcal{G}^{2}$ term makes the vacuum birefringent in a magnetic field, with a phase difference proportional to $B^{2}/B_c^{2}$. The prediction is the model's most discussed, and the corpus's <em>Vacuum Birefringence</em> article is its detailed treatment.</p>
+<p><strong>The field-dependent light speed.</strong> The $\mathcal{F}^{2}$ term makes the light speed depend on the field's strength, and the dependence is the model's prediction for the propagation of light through a strong field.</p>
+<p><strong>Why three and not more.</strong> Because the effective Lagrangian has two structures and the two produce the three effects (the $\mathcal{F}^{2}$ gives the speed, the $\mathcal{G}^{2}$ gives the birefringence, and both give the scattering). The three are the two structures' observable faces.</p>
+<h2 id="what-the-effective-action-is-not">What the Effective Action Is Not</h2>
+<p><strong>It is not the full theory.</strong> It is the low-energy limit, and its expansion's failure at $E_c$ is the statement that the full theory is needed there. A reader who takes the effective action as exact will predict a light speed that is wrong at strong fields.</p>
+<p><strong>It is not a new parameter's home.</strong> The coefficients are fixed by $m$, $q$ and $\alpha$; no new number enters. The effective action is a <em>prediction</em>, and the prediction's content is that the coefficients are computable.</p>
+<p><strong>It is not the model's only composite prediction.</strong> The Uehling potential (6.4) is another, and the two are the same loops in different kinematic regimes. The article's last section is the statement of that unity.</p>
+<p><strong>What it is.</strong> The model's statement that light in a strong field sees the vacuum's two carriers, and that the carriers' contributions are in the ratio $4:1$ with the same $7:4$ shape. That statement is the effective action's whole content.</p>
+<h2 id="the-proper-time-integral-written-out">The Proper-Time Integral, Written Out</h2>
+<p><strong>The determinant.</strong> The one-loop effective action is $\Gamma=-i\ln\det(i\slashed D-m)$ for the fermion and $-i\ln\det(-D^{2}-m^{2})$ for the scalar. In a constant field the determinants are known exactly, and their proper-time representations are the integrals whose small-field expansions give the article's lines.</p>
+<p><strong>The field's invariants' appearance.</strong> The proper-time integral's heat kernel depends on the field through the two invariants $\mathcal{F}$ and $\mathcal{G}$, because those are the only scalars the field strength provides. The dependence is the reason the effective Lagrangian has exactly two structures at dimension eight.</p>
+<p><strong>The expansion.</strong> Expanding the heat kernel in powers of the field gives a series in $\mathcal{F}/B_c^{2}$ and $\mathcal{G}/B_c^{2}$, and the first nontrivial terms are the dimension-eight ones. The expansion's parameter is $E/E_c$, and the critical field is where it fails.</p>
+<p><strong>The coefficients' algebra.</strong> The $4$ and $7$ come from traces of four and six gamma matrices, and their ratio is the model's prediction. The scalar's line has the same ratio because the traces are replaced by one and the ratio is the tensor algebra's.</p>
+<p><strong>The scalar's factor.</strong> The scalar's determinant has no spinor trace, so its coefficients are the fermion's divided by four. The quarter is the same quarter as 5.1's, and the article's ratio is the third appearance of the same number.</p>
+<p><strong>The check against birefringence.</strong> The $\mathcal{G}^{2}$ term's coefficient predicts the birefringence's magnitude, and the prediction is the one the corpus's dedicated article compares with observation. The check is external to the category, and it is the effective action's empirical face.</p>
+<h2 id="the-readers-objections">The Reader's Objections</h2>
+<p><strong>"Why is the effective action's expansion in $E/E_c$ rather than in $q$?"</strong> Because the field is treated exactly and the loop is the expansion. The series is exact in $q$ (one loop) and in the field's powers (an expansion), and the two expansions are different.</p>
+<p><strong>"Does the scalar's line really have the same shape?"</strong> Yes, up to the overall quarter. The shape is the tensor algebra's and the quarter is the trace's, and the two are independent.</p>
+<p><strong>"Why is the sum not simply 1.25 times the fermion's line?"</strong> Because the masses differ. The weights are the inverse fourth powers of the two masses, so the sum's shape is a weighted combination and not a universal multiple.</p>
+<p><strong>"Is the effective action renormalisable?"</strong> It is the leading term of a non-renormalisable expansion. Each term has its own coefficient, and the coefficients are predictions. The expansion is the low-energy limit and not a fundamental Lagrangian.</p>
+<p><strong>"Why does the critical field matter?"</strong> Because it is where the expansion fails and the pair production begins. The effective action's real part describes the stable regime, and the imaginary part's onset is the instability.</p>
+<h2 id="the-light-by-light-cross-section">The Light-by-Light Cross Section</h2>
+<p><strong>The process.</strong> Two photons in, two photons out, through a matter loop. The effective action's quartic terms give the amplitude, and the amplitude's square gives the cross section.</p>
+<p><strong>The scaling.</strong> $\sigma\propto\alpha^{4}\omega^{6}/m^{8}$ at low energy: four couplings, six powers of the energy, eight inverse powers of the mass. The powers are the dimension-eight operator's, and the energy dependence is fixed by them.</p>
+<p><strong>The size.</strong> For optical photons the cross section is of order $10^{-30}\,\mathrm{cm}^{2}$ times $(\omega/m)^{6}$, which is why the effect was measured only with high-intensity lasers and why the measurement is a precision experiment.</p>
+<p><strong>The angular structure.</strong> The amplitude depends on the polarisations and the scattering angle through the two invariants. The $\mathcal{F}^{2}$ term gives an angle-independent piece; the $\mathcal{G}^{2}$ term gives the polarisation-dependent piece that birefringence probes.</p>
+<p><strong>The Delbrück comparison.</strong> Delbrück scattering is the same loop with a Coulomb field instead of a photon, and its amplitude is the effective action's $\mathcal{F}^{2}$ term in a static background. The two are the same physics at different photon numbers.</p>
+<p><strong>The check.</strong> The cross section's coefficient must be reproducible from the effective action's coefficients, and it is. The check ties the action's two lines to a measurable rate.</p>
+<h2 id="summary">Summary</h2>
+<p>Two lines, one quarter, one shape. The fermion's Euler–Heisenberg line has coefficients $4$ and $7$; the scalar's is exactly a quarter of it; and the ratio $7:4$ is the model's prediction for the polarisation dependence. The critical field is where the expansion fails, the three predictions are the two structures' faces, and no new parameter enters.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal{F}=\tfrac12(B^{2}-E^{2})$</td>
+<td>the first invariant</td>
+</tr>
+<tr>
+<td>$\mathcal{G}=\vec E\cdot\vec B$</td>
+<td>the second invariant</td>
+</tr>
+<tr>
+<td>$\alpha=q^{2}/4\pi$</td>
+<td>the fine-structure constant</td>
+</tr>
+<tr>
+<td>$E_c$</td>
+<td>the critical field</td>
+</tr>
+<tr>
+<td>$\mathcal{L}_{\text{EH}}$</td>
+<td>the effective Lagrangian</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><em>Vacuum Polarisation for One Abelian Charge</em>, the loop the effective action integrates out.</li>
+<li><em>The Running of the Charge and the Two Thresholds</em>, the same quarter in the beta function.</li>
+<li><em>The Uehling Potential and the Lamb Shift</em>, the same loops in the static limit.</li>
+<li><em>Vacuum Birefringence</em>, the $\mathcal{G}^{2}$ term's detailed treatment.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

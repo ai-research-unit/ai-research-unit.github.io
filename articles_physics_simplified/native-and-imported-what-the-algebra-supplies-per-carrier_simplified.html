@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Native and Imported: What the Algebra Supplies per Carrier (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The algebra supplies the module, the vacuum, the central imaginary unit and one fermionic mode. It supplies no bosonic ladder. Each carrier&#x27;s row…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="native-and-imported-what-the-algebra-supplies-per-carrier-simplified"><strong>Native and Imported: What the Algebra Supplies per Carrier (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/native-and-imported-what-the-algebra-supplies-per-carrier.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The algebra supplies the module, the vacuum, the central imaginary unit and <strong>one</strong> fermionic mode. It supplies <strong>no</strong> bosonic ladder. Each carrier's row in the ledger is either native or imported, and the ledger is the framework's honest claim.</p>
+<p><strong>Symbols:</strong> $\mathbb{B}_\Psi$ the algebra's Hermitian sector; $e_t$ the time-like idempotent; the centre $Z(\mathbb{B})$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-module-is-native">1. The module is native</h3>
+<p>The operators act on a module the algebra supplies. The photon's polarisations, the fermion's spins and the scalar's components are subspaces of its tensor powers. That is the algebra's largest contribution.</p>
+<h3 id="2-the-vacuum-is-native">2. The vacuum is native</h3>
+<p>It is a minimal idempotent's image, and the idempotent is an element of the algebra. A different idempotent would give a different Fock space, which is why the choice is the representation's.</p>
+<h3 id="3-the-imaginary-unit-is-native">3. The imaginary unit is native</h3>
+<p>$1/i\hbar$ needs a central $i$, and the centre supplies it. Because the $i$ is inside the algebra, the promotion is internal rather than imposed from outside.</p>
+<h3 id="4-the-one-fermionic-mode">4. The one fermionic mode</h3>
+<p>Exactly one combination of the algebra's nilpotent generators is a creation operator with square zero. Its statistics is native, and it is the only place where the algebra's structure is quantum rather than classical.</p>
+<h3 id="5-the-obstruction">5. The obstruction</h3>
+<p>No bosonic ladder exists inside the algebra. The commutator of two Hermitian elements would have to be central, and a nonzero central commutator is impossible. The bosonic ladders are imported.</p>
+<h3 id="6-why-the-asymmetry-is-a-result">6. Why the asymmetry is a result</h3>
+<p>Because it is a theorem, not a gap in the search. A framework that could not describe fermions at all would be useless; one mode is the existence proof that this one can.</p>
+<h3 id="7-what-is-imported">7. What is imported</h3>
+<p>The bosonic ladders, the canonical quantisation rule, the perturbation series, the renormalisation programme. Everything standard, and none of it disguised as native.</p>
+<h3 id="8-what-the-ledger-is-for">8. What the ledger is for</h3>
+<p>To tell a reader which claim is the framework's and which is standard quantum field theory's. Without the ledger, every claim looks equally native, and the framework's real content disappears.</p>
+<h2 id="the-ledger-row-by-row">The Ledger, Row by Row</h2>
+<p><strong>Photon.</strong> Module: native. Ladder: imported. Propagator: derived.</p>
+<p><strong>Fermion.</strong> Module: native. Spinor structure: native. Ladder: imported, with one native mode.</p>
+<p><strong>Scalar.</strong> Module: native. Ladder: imported. Propagator: derived.</p>
+<p><strong>Centre.</strong> Imaginary unit: native. Group: $U(1)$, which is the ceiling.</p>
+<h2 id="what-this-does-not-show">What This Does Not Show</h2>
+<p>It does not show that the framework is superfluous — the module and the one mode are real. It does not show that the framework is sufficient — the ladders are imported. And it does not decide whether the algebra is nature's; that is a question about the world, and the ledger is a question about the bookkeeping.</p>
+<h2 id="if-you-remember-one-thing">If You Remember One Thing</h2>
+<p>One mode native, the rest imported. The ledger's asymmetry is a theorem, and the theorem is the framework's most valuable result.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

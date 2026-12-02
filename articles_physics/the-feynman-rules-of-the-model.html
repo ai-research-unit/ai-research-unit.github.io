@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Feynman Rules of the Model — Biquaternion Universe</title>
+  <meta name="description" content="What this article is. The complete Feynman rules of the model in one table: three propagators, four vertices, four sign rules and three symmetry factors.…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-feynman-rules-of-the-model"><strong>The Feynman Rules of the Model</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-feynman-rules-of-the-model_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>What this article is.</strong> The complete Feynman rules of the model in one table: three propagators, four vertices, four sign rules and three symmetry factors. Every line cites the article that owns it, and every rule is a consequence of the functional of 1.1 and the promotion of 2.3. The article is the tool a reader needs before §5's calculations, and it is the checklist a reader needs after them.</p>
+<p><strong>Why the rules need an article.</strong> Because the model's four vertices are not the Standard Model's, and a reader who applies the Standard Model's rules will get the scalar's seagull wrong, the fermion's closed-loop sign wrong, and the abelian absence of photon self-couplings wrong. The three errors are the three places this model differs, and the table marks all three.</p>
+<p><strong>What is standard and what is not.</strong> The propagators are standard. The fermion–fermion–photon vertex is standard. The scalar–scalar–photon vertex, the seagull, the four-scalar vertex and the absence of photon self-couplings are the model's, and they are the article's content.</p>
+<p><strong>What the article does not do.</strong> It does not derive the rules from the functional in full — 3.8 and 4.1 do — and it does not compute a diagram. It states the rules, derives the symmetry factors, and gives the procedure and its check.</p>
+<p><strong>Standing.</strong> The free theory of §3, the vertices of 4.1, and the promotion of 2.3.</p>
+<h2 id="the-propagators">The Propagators</h2>
+<p><strong>The table.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>line</th>
+<th>rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>photon</td>
+<td>$\dfrac{-i g_{\mu\nu}}{k^{2}+i0}+(\xi-1)\dfrac{i k_\mu k_\nu}{(k^{2}+i0)^{2}}$</td>
+</tr>
+<tr>
+<td>fermion</td>
+<td>$\dfrac{i(\slashed p+m_{1/2}c)}{p^{2}-m_{1/2}^{2}c^{2}+i0}$</td>
+</tr>
+<tr>
+<td>scalar</td>
+<td>$\dfrac{i}{k^{2}-4\pi^{2}\nu_0^{2}+i0}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the photon's has the gauge part.</strong> Because the gauge is not fixed by the functional; the parameter $\xi$ labels the choice, and 3.8 proves it cancels. A calculation may set $\xi=1$ at the start, and the theorem guarantees the result is the same.</p>
+<p><strong>Why the fermion's numerator is $\slashed p+m$ and not $\slashed p-m$.</strong> The propagator is the inverse of $\slashed p-m$, and $(\slashed p-m)(\slashed p+m)=p^{2}-m^{2}$. The sign of the mass in the numerator is the inverse's, and it is the same sign that makes the pole at $p^{2}=m^{2}$.</p>
+<h2 id="the-vertices">The Vertices</h2>
+<p><strong>The table.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>vertex</th>
+<th>rule</th>
+<th>source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fermion–fermion–photon</td>
+<td>$-iq\gamma^{\mu}$</td>
+<td>4.1</td>
+</tr>
+<tr>
+<td>scalar–scalar–photon</td>
+<td>$-iq(p+p')^{\mu}$</td>
+<td>4.1, 4.6</td>
+</tr>
+<tr>
+<td>seagull, photon–photon–scalar–scalar</td>
+<td>$+2iq^{2}g^{\mu\nu}$</td>
+<td>4.1, 4.6</td>
+</tr>
+<tr>
+<td>four-scalar</td>
+<td>$-i\varpi_{\mathrm{cpl}}$ (with symmetry factor)</td>
+<td>1.1</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the seagull's coefficient is $2iq^{2}$.</strong> The expansion of the covariant derivative's square gives $(2\pi q/h)^{2}\tilde A^{2}\tilde\Xi^{2}$, and the $2$ is the binomial coefficient of the two cross terms. The factor is fixed by the gauge invariance of 4.6, and a different factor would make the tree amplitude non-invariant.</p>
+<p><strong>Why the four-scalar vertex has no momentum dependence.</strong> It comes from the quartic, which contains no derivative. Its rule is a constant, and its symmetry factor is the interesting part (below).</p>
+<p><strong>Why there is no three-photon and no four-photon vertex.</strong> The group is abelian: the field strength is $c\,\mathrm{Vect}((\tilde\nabla)^{\natural}\tilde A)$ and contains no $\tilde A^{3}$ or $\tilde A^{4}$ term. The absence is 1.1's abelian absence, and its consequence for diagrams is stated next.</p>
+<h2 id="the-signs-and-the-symmetry-factors">The Signs and the Symmetry Factors</h2>
+<p><strong>The four sign rules.</strong></p>
+<p><em>Closed fermion loop:</em> a factor $(-1)$, from the anticommutation needed to close the loop.</p>
+<p><em>Closed scalar loop:</em> a factor $(+1)$, because the scalar's fields commute.</p>
+<p><em>Fermion loop with a trace:</em> the $-1$ and the trace's $-4$ multiply to $+4$, which is why the fermion and scalar loops <em>add</em> in 5.1 rather than cancel.</p>
+<p><em>Fermion exchange:</em> a relative minus between diagrams differing by the exchange of two identical fermions, which is the Pauli principle at the level of amplitudes.</p>
+<p><strong>The three symmetry factors.</strong></p>
+<p><em>The scalar bubble:</em> $\tfrac12$, because the two propagators in the loop are identical and exchanging them gives the same diagram.</p>
+<p><em>The fermion bubble:</em> $1$, because the two propagators are distinguished by their spinor indices and the exchange is not a symmetry.</p>
+<p><em>The four-scalar vertex:</em> the factor is $4!$ divided by the number of ways the external legs attach, which for four distinct legs is $1$ and for two pairs is $\tfrac12$. The rule is stated as "divide by the automorphism group of the diagram", which is the general and correct form.</p>
+<p><strong>Why the symmetry factors are not optional.</strong> A bubble without its $\tfrac12$ is wrong by a factor of two, and the error propagates into 5.1's coefficient and 6.2's beta function. The factors are the diagram's automorphisms, and counting them is part of the calculation.</p>
+<h2 id="the-abelian-absence-and-its-consequence">The Abelian Absence and Its Consequence</h2>
+<p><strong>The absence.</strong> No three-photon and no four-photon vertices. Every photon in a diagram is attached to a matter line or to a seagull, and no photon couples to a photon.</p>
+<p><strong>The consequence.</strong> Every diagram has at most <strong>one closed matter loop</strong>. A two-loop diagram would need either a photon self-coupling (absent) or a second matter loop attached by a photon (which would need a photon–photon–matter coupling, also absent). So the model's loop expansion is a single-loop expansion in the matter sector, and the two-loop corrections are the diagrams with one loop and one extra exchange.</p>
+<p><strong>Why the consequence is a simplification.</strong> QCD's richness is largely the three-gluon vertex's. Its absence here means the model's loop structure is much simpler, and the simplification is the abelian move's consequence and not an approximation.</p>
+<p><strong>What the consequence does not forbid.</strong> It does not forbid multi-loop diagrams; it forbids multi-loop diagrams with more than one closed matter loop. A diagram with one matter loop and two photon exchanges is allowed, and it is a two-loop diagram.</p>
+<h2 id="the-procedure">The Procedure</h2>
+<p><strong>The steps.</strong></p>
+<ol>
+<li>Draw the diagrams at the desired order in $q$ and $\varpi_{\mathrm{cpl}}$.</li>
+<li>Assign a propagator to each internal line and a vertex rule to each vertex.</li>
+<li>Impose momentum conservation at each vertex.</li>
+<li>Integrate over each undetermined loop momentum.</li>
+<li>Apply the sign rules and the symmetry factors.</li>
+<li>Multiply by the external-leg spinors or polarisations and strip them to get $\mathcal{M}$.</li>
+</ol>
+<p><strong>Why the order is a double expansion.</strong> The model has two couplings, $q$ and $\varpi_{\mathrm{cpl}}$, and a diagram's order is a pair. §5's calculations are order $q^{2}$; §6's are order $q^{4}$; the four-scalar diagrams are order $\varpi_{\mathrm{cpl}}^{2}$ and are not computed in this category because they do not affect the charge's running at one loop.</p>
+<p><strong>What the procedure does not fix.</strong> The renormalisation scheme. The rules give the bare amplitudes; 6.1's counterterms subtract the divergences, and the scheme is the choice of what to subtract. The rules and the scheme are separate, and 6.1 is where the separation is stated.</p>
+<h2 id="the-check">The Check</h2>
+<p><strong>The tree-level check.</strong> Apply the rules to Compton scattering (4.3) and to Møller scattering (4.4), and compare with the corpus's articles. The rules must reproduce both, and the check is that the scalar's seagull and the fermion's $-1$ do not appear in those processes — they have one photon and no closed loop — so the check tests the propagators and the fermion vertex only.</p>
+<p><strong>The one-loop check.</strong> Apply the rules to vacuum polarisation (5.1) and compare with the coefficient $-\tfrac53$. The check tests the signs, the symmetry factors and the seagull's role in the scalar's contribution, and it is the first place all four sign rules are used at once.</p>
+<p><strong>What a failed check would mean.</strong> A wrong sign in the fermion loop would give $+\tfrac43-\tfrac13$ instead of $-\tfrac43-\tfrac13$, and the coefficient would be wrong by a factor of two at the fermion's term. The check's sensitivity is the reason 5.1 is written out in full.</p>
+<h2 id="worked-example-the-electrons-compton-scattering">Worked Example: the Electron's Compton Scattering</h2>
+<p><strong>The diagrams.</strong> Two, the $s$- and $u$-channel, each with two fermion propagators and two vertices. The rules give the amplitude directly, and 4.3's article is the calculation.</p>
+<p><strong>The spin sum.</strong> The amplitude's square is summed over the final and averaged over the initial spins, and the sum uses the completeness relation $\sum u\bar u=\slashed p+m$. The relation is the propagator's numerator's origin, and the two are the same object.</p>
+<p><strong>The cross section.</strong> The Klein–Nishina formula follows, and its low-energy limit is the Thomson cross section. The limit is the check that the rules reproduce the classical result.</p>
+<p><strong>The rule that does not appear.</strong> No seagull, because the fermion's kinetic term is first order. The absence is the article's contrast with the scalar's Compton scattering, and 4.6 is where the seagull appears.</p>
+<p><strong>The trace's role.</strong> The spin sum's trace produces the $\cos\theta$ dependence, and the trace's four-dimensionality is the reason the cross section has the form it does. The trace is the Dirac algebra's, and the rules' fermion line is its carrier.</p>
+<p><strong>The check's value.</strong> Reproducing the Klein–Nishina formula from the rules is the check that the propagators, the vertex and the spin sum are mutually consistent. A sign error in any of the three would break the formula, and the formula's agreement is the rules' validation.</p>
+<h2 id="worked-example-vacuum-polarisations-signs">Worked Example: Vacuum Polarisation's Signs</h2>
+<p><strong>The rules' use.</strong> Two vertices, two propagators, one loop, one symmetry factor of one. The trace's $-4$, the loop's $-1$, and the vertices' $(-iq)^{2}=-q^{2}$ give the overall sign, and the sign is the article's subject.</p>
+<p><strong>The scalar's comparison.</strong> The same diagram with the scalar's vertex and one symmetry factor of $\tfrac12$ gives $-\tfrac13$, and the comparison is the sign product's.</p>
+<p><strong>The seagull's absence in the fermion's case.</strong> The fermion's loop is transverse without a contact term, and the scalar's is not. The rules' difference is the vertices' momentum dependence, and the difference's consequence is 5.4's.</p>
+<p><strong>The renormalisation's entry.</strong> The rules give the bare amplitude; the counterterm's rule is the $-i\delta Z_A(k^{2}g^{\mu\nu}-k^{\mu}k^{\nu})$ insertion, and its coefficient is 6.1's. The rules and the counterterms are separate tables, and the article's procedure is the first table only.</p>
+<p><strong>The check's value.</strong> The $\tfrac53$ from the rules must equal 6.2's coefficient's source, and the equality is the two articles' consistency. A reader who computes the rules' result and 6.2's coefficient and finds them inconsistent has made an error in one of them, and the article's cross-reference is the diagnosis.</p>
+<p><strong>The rules' completeness.</strong> Three propagators, four vertices, four signs, three symmetry factors. Every diagram in §5 uses a subset, and no diagram uses a rule outside the table. The completeness is the article's claim.</p>
+<h2 id="why-there-is-no-two-loop-diagram">Why There Is No Two-Loop Diagram</h2>
+<p><strong>The counting.</strong> A two-loop diagram needs two closed loops. Each closed loop needs a photon to close it, and the photon's only self-coupling would be a three-photon vertex — which the abelian group forbids.</p>
+<p><strong>The consequence.</strong> A diagram can have one matter loop and any number of tree-level exchanges, or one loop inside another through a matter line. It cannot have two photon loops sharing a photon line.</p>
+<p><strong>The example.</strong> The two-loop vacuum polarisation is a fermion loop with a photon exchange inside it. It has one closed matter loop and no closed photon loop, and its divergence is captured by the same counterterms.</p>
+<p><strong>Why the display differs.</strong> QCD's three-gluon vertex closes photon-like loops, which is why its diagram count explodes and its colour factors are needed. The model's abelian absence keeps the counting linear.</p>
+<p><strong>The practical effect.</strong> The model's two-loop calculations are one-loop calculations with a dressed propagator. That is why the category can go as far as it does with only one-loop results.</p>
+<p><strong>The check.</strong> The degree-of-divergence counting must confirm the absence, and it does: a closed photon loop would need a vertex with three photons, and there is none.</p>
+<h2 id="summary">Summary</h2>
+<p>Three propagators, four vertices, four signs, three symmetry factors, one abelian absence. The rules are the functional's expansion plus the promotion's normalisation, and every rule is a consequence of one of them. The procedure is six steps, the order is a double expansion, and the check is vacuum polarisation at one loop.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal{M}$</td>
+<td>the invariant amplitude</td>
+</tr>
+<tr>
+<td>$g_{\mu\nu}$</td>
+<td>the metric</td>
+</tr>
+<tr>
+<td>$\xi$</td>
+<td>the gauge parameter</td>
+</tr>
+<tr>
+<td>$\varpi_{\mathrm{cpl}}$</td>
+<td>the quartic coupling</td>
+</tr>
+<tr>
+<td>$(-1)$</td>
+<td>the closed-fermion-loop sign</td>
+</tr>
+<tr>
+<td>$\tfrac12$</td>
+<td>the scalar-bubble symmetry factor</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><em>One Charge, Two Matter Carriers: The Vertex and Why It Is Universal</em>, the vertices' derivation.</li>
+<li><em>The Propagator Table and the Gauge Parameter</em>, the propagators' derivation.</li>
+<li><em>Vacuum Polarisation for One Abelian Charge</em>, the check.</li>
+<li><em>Scalar Electrodynamics at Tree Level: The Seagull and the Charge Sign</em>, the seagull in use.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

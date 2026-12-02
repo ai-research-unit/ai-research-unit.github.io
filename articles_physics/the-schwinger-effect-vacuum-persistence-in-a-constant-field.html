@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Schwinger Effect: Vacuum Persistence in a Constant Field — Biquaternion Universe</title>
+  <meta name="description" content="The claim. In a constant electric field the vacuum decays, and the fermion&#x27;s rate differs from the scalar&#x27;s by an alternating sign — the exclusion…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-schwinger-effect-vacuum-persistence-in-a-constant-field"><strong>The Schwinger Effect: Vacuum Persistence in a Constant Field</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-schwinger-effect-vacuum-persistence-in-a-constant-field_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> In a constant electric field the vacuum decays, and the fermion's rate differs from the scalar's by an <strong>alternating sign</strong> — the exclusion principle at the level of the vacuum. The decay is the model's most dramatic prediction, and it is the one place where the difference between the two matter carriers is not a coefficient but a <em>structure</em>.</p>
+<p><strong>Why the effect needs an operator field.</strong> Because the rate is a vacuum expectation, not a one-particle process. The corpus's older pair-creation articles scatter one wavefunction off a step and read off a transmission coefficient; that calculation cannot produce a rate, because a rate requires a vacuum that can decay. The Schwinger effect is the statement that the vacuum is unstable, and only the quantised theory has a vacuum.</p>
+<p><strong>Why the two carriers differ.</strong> Because the $n$-pair amplitude is symmetric for bosons and antisymmetric for fermions. The scalar's series is $\sum n^{-2}e^{-n\pi m_0^{2}/qE}$ with all terms positive; the fermion's is the same with $(-1)^{n+1}$, so its terms alternate. The alternation is the Pauli principle's signature, and it is the article's centre.</p>
+<p><strong>What the article does not do.</strong> It does not derive the rate from the proper-time integral in full — the derivation is sketched and cited — and it does not discuss the backreaction or the plasma's subsequent evolution. It states the two rates, the alternation, and the critical field.</p>
+<p><strong>Standing.</strong> The quantised fields of §3, the effective action of 6.3 (the rate is its imaginary part), and a constant field $\vec E$.</p>
+<h2 id="the-setup">The Setup</h2>
+<p><strong>The field.</strong> A constant electric field $\vec E$ in the $z$-direction, with the potential $\tilde A_0=-Ez$ in the $z$-direction's gauge.</p>
+<p><strong>The vacuum.</strong> The state annihilated by all $a$ and $b$. In the presence of the field the notion of "particle" is time-dependent, and the vacuum at early times is not the vacuum at late times. The overlap between the two is the persistence probability.</p>
+<p><strong>The rate.</strong> $\Gamma=-\ln|\langle0_{\text{out}}|0_{\text{in}}\rangle|^{2}/(VT)$, the decay rate per unit volume and time.</p>
+<p><strong>Why the definition needs both vacua.</strong> Because a constant field has no ground state with a conserved particle number: the field does work on any charge, and the work goes into pairs. The two vacua are the two asymptotically free regions, and their overlap's modulus is the persistence.</p>
+<h2 id="the-rate">The Rate</h2>
+<p><strong>The scalar's.</strong></p>
+<p>$$
+\Gamma_{\text{scalar}}=\frac{(qE)^{2}}{8\pi^{3}}\sum_{n=1}^{\infty}\frac{1}{n^{2}}\exp\Bigl(-\frac{n\pi m_0^{2}}{qE}\Bigr).
+$$</p>
+<p><strong>The fermion's.</strong></p>
+<p>$$
+\Gamma_{\text{fermion}}=\frac{(qE)^{2}}{8\pi^{3}}\sum_{n=1}^{\infty}\frac{(-1)^{n+1}}{n^{2}}\exp\Bigl(-\frac{n\pi m_{1/2}^{2}}{qE}\Bigr)\times 2 .
+$$</p>
+<p><strong>Why the $n$-th term is the $n$-pair amplitude.</strong> Because the proper-time integral's periodic structure gives a sum over windings, and the $n$-th winding is the amplitude for $n$ pairs. The $1/n^{2}$ is the winding's measure, and the exponential is the action of the $n$-pair configuration.</p>
+<p><strong>Why the exponential is $e^{-n\pi m^{2}/qE}$.</strong> Because the pair's action is the area swept in the $t$–$z$ plane, and the area's minimum is $\pi m^{2}/(qE)$. The exponential's smallness is the statement that pair creation is non-perturbative: it is $e^{-1/q}$, which no power series in $q$ can produce.</p>
+<p><strong>Why the fermion has a factor two.</strong> Because the fermion has two spin states and the scalar has one complex component's two real ones; the spin sum gives the two. The factor is the spin degeneracy and not a statistics sign.</p>
+<h2 id="the-alternation">The Alternation</h2>
+<p><strong>The observation.</strong> The scalar's series has all terms positive; the fermion's alternates.</p>
+<p><strong>Why the scalar's is positive.</strong> Because bosons add coherently: the $n$-pair amplitude is the $n$-th power of the one-pair amplitude, and the power is positive.</p>
+<p><strong>Why the fermion's alternates.</strong> Because fermions are Pauli-blocked: the $n$-pair intermediate state has a sign $(-1)^{n+1}$ from the anticommutation needed to arrange the pairs. The sign is the same sign that 2.2's Dirac bracket produces, appearing here as a <em>rate</em>'s structure.</p>
+<p><strong>Why the alternation is physical.</strong> Because the two series have different sums. The scalar's sum is $\pi^{2}/6$ times the prefactor in the small-field limit; the fermion's is $\pi^{2}/12$. The ratio is two, and the difference is the exclusion principle's contribution to the vacuum's instability.</p>
+<p><strong>Why the alternation is the article's sharpest statement.</strong> Because it is the one place where the two carriers' <em>statistics</em> — not their spin degeneracy, not their trace — changes an observable qualitatively. The vacuum persistence is a rate, and the rate's series' sign is statistics.</p>
+<h2 id="the-critical-field">The Critical Field</h2>
+<p><strong>The definition.</strong> $E_c=m^{2}c^{3}/(q\hbar)$, and for the electron $E_c\approx1.32\times10^{18}$ V/m.</p>
+<p><strong>Why $E_c$ is the scale.</strong> Because the exponential's argument is $\pi m^{2}/(qE)=\pi E_c/E$. At $E=E_c$ the one-pair term is $e^{-\pi}\approx0.043$, and the series converges slowly; below it, the exponential suppresses everything.</p>
+<p><strong>Why the field is not reachable in the laboratory.</strong> Because $E_c$ is four orders of magnitude above the strongest static fields. The effect is observed only in analogues — graphene, strong lasers' foci — and the article's numbers are the model's, not the laboratory's.</p>
+<p><strong>Why the effect is nevertheless a prediction.</strong> Because the rate's <em>form</em> is fixed by the model's structure: the exponential's argument, the prefactor's $q^{2}$, and the series' alternation are all consequences. A theory that did not have a quantised charged field could not produce the form, and the form's confirmation in analogues is a confirmation of the structure.</p>
+<h2 id="the-two-series-in-the-small-field-limit">The Two Series in the Small-Field Limit</h2>
+<p><strong>The scalar's sum.</strong> $\sum n^{-2}=\pi^{2}/6$, so $\Gamma_{\text{scalar}}\to\frac{\pi^{2}}{6}\frac{(qE)^{2}}{8\pi^{3}}e^{-\pi E_c/E}$.</p>
+<p><strong>The fermion's sum.</strong> $\sum(-1)^{n+1}n^{-2}=\pi^{2}/12$, so $\Gamma_{\text{fermion}}\to\frac{\pi^{2}}{12}\frac{(qE)^{2}}{8\pi^{3}}e^{-\pi E_c/E}\times2$.</p>
+<p><strong>Why the fermion's sum is half the scalar's.</strong> Because the alternating series' sum is half the positive one's. The identity is a standard one, and its physical content is the exclusion principle's suppression.</p>
+<p><strong>Why the factor of two restores parity.</strong> The fermion's spin degeneracy doubles its rate, and the alternation halves it, so the two effects cancel in the leading term. The cancellation is a coincidence of the two factors, and the article notes it rather than relying on it.</p>
+<p><strong>What happens at higher orders.</strong> The alternation's effect grows with $n$'s relative weight, so the fermion's rate's <em>corrections</em> differ from the scalar's even though the leading terms are equal. The article's statement is about the full series and not only the leading term.</p>
+<h2 id="what-the-rate-confirms">What the Rate Confirms</h2>
+<p><strong>The vacuum's instability.</strong> The rate is nonzero for any $E&gt;0$, and it is the statement that the vacuum is not the ground state in a constant field. The instability is the model's most direct consequence of the quantised charged field.</p>
+<p><strong>The pair creation's non-perturbative nature.</strong> The rate is $e^{-1/q}$, which is invisible to every order of perturbation theory. The model's perturbative expansion (§5) cannot see it, and the Schwinger effect is the statement that the theory has non-perturbative physics.</p>
+<p><strong>The statistics' observability.</strong> The alternation is a statistics effect in a rate. The article's claim is that statistics is not only a bookkeeping device for identical particles; it is a structure that changes a vacuum's decay.</p>
+<p><strong>What the rate does not confirm.</strong> It does not confirm the model's specific carrier content, because any charged scalar and any charged fermion would produce the same forms. The rate's <em>existence</em> is general; its <em>coefficients</em> are the model's.</p>
+<h2 id="the-proper-time-derivation-sketched">The Proper-Time Derivation, Sketched</h2>
+<p><strong>The starting point.</strong> The one-loop effective action in a constant field is the logarithm of the fermion determinant, $\Gamma=-i\ln\det(i\slashed D-m)$. The determinant's proper-time representation turns it into an integral over a Schwinger parameter $s$, and the field's presence makes the integral's trace a heat kernel on the field's spectrum.</p>
+<p><strong>The heat kernel's structure.</strong> In a constant field the kernel's trace is known exactly: the field's spectrum is a set of Landau levels, and the trace's sum is a theta function. The theta function's periodic structure is what produces the sum over windings, and the winding sum is the sum over $n$ in the rate.</p>
+<p><strong>The imaginary part.</strong> The proper-time integral's contour, rotated to the imaginary axis, passes a pole when the field exceeds the critical value; the pole's residue is the imaginary part, and the imaginary part is the rate. The rate's exponential is the residue's, and the exponential's argument is the minimum action.</p>
+<p><strong>The winding interpretation.</strong> The $n$-th winding is a classical configuration in which the pair's worldline wraps the Euclidean time circle $n$ times. The configuration's action is $n$ times the one-pair action, and the sum over windings is the sum over configurations. The interpretation is the reason the rate is a sum and not a single exponential.</p>
+<p><strong>The prefactor.</strong> The $(qE)^{2}/8\pi^{3}$ is the two-loop-order measure of the field's classical configuration, and its $q^{2}$ is the pair's coupling. The prefactor is the same for both carriers up to the spin degeneracy, and its mass-independence is the statement that the prefactor is kinematic.</p>
+<p><strong>The check against 6.3.</strong> The effective action's imaginary part must equal the rate, and the check is that the Euler–Heisenberg series' imaginary part reproduces the sum. The two calculations are the same determinant from two sides, and the check is the article's consistency condition.</p>
+<h2 id="the-readers-objections">The Reader's Objections</h2>
+<p><strong>"Why is the effect non-perturbative?"</strong> Because the rate is $e^{-\pi m^{2}/qE}$, and the exponential's expansion in $q$ is identically zero. A perturbative expansion in $q$ has no term of any order that reproduces the exponential, and the effect is invisible to every order of §5's series.</p>
+<p><strong>"Why does the fermion's series alternate?"</strong> Because each additional pair's intermediate state carries a sign $(-1)^{n+1}$ from the anticommutation needed to arrange the pairs. The sign is the exclusion principle's, and it is the same sign that 2.2's bracket produces.</p>
+<p><strong>"Is the scalar's rate really larger?"</strong> Its series' sum is larger by a factor of two in the small-field limit, before the spin degeneracy. With the degeneracy the leading terms agree, and the article's statement is about the series' structure and not only its first term.</p>
+<p><strong>"Why is the critical field so large?"</strong> Because it is built from the mass squared and the charge, and the electron's mass is small in energy units. The largeness is the electron's, and a heavier carrier would have a larger critical field.</p>
+<p><strong>"What happens to the created pairs?"</strong> They accelerate in the field, separate, and form a current that screens it. The backreaction is the plasma's evolution, and the article does not compute it. The rate is the production's leading term, and the screening is the next problem.</p>
+<h2 id="the-energy-budget">The Energy Budget</h2>
+<p><strong>The field's energy density.</strong> $\tfrac12E^{2}$ before pair creation. After a pair is created the field has done work $qE\cdot d$ over the separation $d$, and the pair's energy is $2m$ plus the field's work.</p>
+<p><strong>The tunnelling length.</strong> A pair must separate by $d=2m/(qE)$ before it is on shell. That distance is the barrier's width, and it is the length the virtual pair must stretch.</p>
+<p><strong>The barrier's height.</strong> The energy deficit at separation $d$ is $2m-qEd$, which vanishes at the tunnelling length. The Euclidean action is the integral of the deficit over the separation, and it evaluates to $\pi m^{2}/(qE)$.</p>
+<p><strong>The exponent's meaning.</strong> The action is the area under the deficit curve, and the area is $\pi m^{2}/(qE)$. The exponential's smallness is that area's largeness, which is the statement that the barrier is wide.</p>
+<p><strong>The pressure's anisotropy.</strong> The field's stress tensor is $\mathrm{diag}(\tfrac12E^{2},-\tfrac12E^{2},-\tfrac12E^{2},\tfrac12E^{2})$ in the field's frame. The pair creation reduces the longitudinal pressure, and the reduction is the field's energy going into pairs.</p>
+<p><strong>The backreaction's sign.</strong> The created pairs form a current opposing the field, so the field is screened. The screening is the Maxwell equation's source, and the article's rate is the source's leading term.</p>
+<p><strong>Why the budget matters.</strong> It shows that the effect is not a mathematical artefact: energy is conserved, the field pays for the pairs, and the tunnelling length is where the payment balances.</p>
+<h2 id="summary">Summary</h2>
+<p>A constant electric field makes the vacuum decay, with rate $\propto(qE)^{2}e^{-\pi m^{2}/qE}$. The scalar's series is positive and the fermion's alternates, the alternation is the Pauli principle's signature, and the critical field is the scale at which the exponential stops suppressing. The effect is non-perturbative, unreachable in static laboratory fields, and confirmed in analogues.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$E$</td>
+<td>the constant electric field</td>
+</tr>
+<tr>
+<td>$E_c=m^{2}c^{3}/(q\hbar)$</td>
+<td>the critical field</td>
+</tr>
+<tr>
+<td>$\Gamma$</td>
+<td>the decay rate per unit volume and time</td>
+</tr>
+<tr>
+<td>$n$</td>
+<td>the winding number, the number of pairs</td>
+</tr>
+<tr>
+<td>$(-1)^{n+1}$</td>
+<td>the fermionic alternation</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><em>The Euler–Heisenberg Action</em>, whose imaginary part is this rate.</li>
+<li><em>The Dirac Sea, Hole Theory and Antimatter in Biquaternionic Form</em>, the one-particle picture this article supersedes.</li>
+<li><em>Pair Creation in a Bounded Region in Biquaternionic Form</em>, the corpus's older, one-particle calculation.</li>
+<li><em>The Axial Anomaly with One Species</em>, the other place statistics changes a rate's structure.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

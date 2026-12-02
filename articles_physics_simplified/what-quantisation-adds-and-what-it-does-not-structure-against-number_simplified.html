@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What Quantisation Adds and What It Does Not: Structure Against Number (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Quantisation adds a state space, operators, a vacuum, particles and an -matrix. It adds no parameter, field, symmetry or Standard Model. The ledger…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="what-quantisation-adds-and-what-it-does-not-structure-against-number-simplified"><strong>What Quantisation Adds and What It Does Not: Structure Against Number (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/what-quantisation-adds-and-what-it-does-not-structure-against-number.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Quantisation adds a state space, operators, a vacuum, particles and an $S$-matrix. It adds <strong>no</strong> parameter, field, symmetry or Standard Model. The ledger has two columns, and both are short.</p>
+<p><strong>Symbols:</strong> "added" = no pre-quantum counterpart; "unchanged" = the same object before and after; $\mathbb{B}_\Psi$ the algebra's Hermitian sector.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-additions">1. The additions</h3>
+<p>Functions become operator-valued distributions; configurations become states; a configuration with zero field becomes a vacuum; a mode becomes a particle; a functional becomes an observable; a solution becomes a matrix element.</p>
+<h3 id="2-the-non-additions">2. The non-additions</h3>
+<p>The four parameters are the same four. The three carriers are the same three. The group is the same $U(1)$. The nine absences are still absent. Quantum theory changes the <em>category</em> of the objects, not their <em>inventory</em>.</p>
+<h3 id="3-the-algebras-positive-contribution">3. The algebra's positive contribution</h3>
+<p>The module the operators act on, the vacuum (a minimal idempotent's image), and the central imaginary unit that $1/i\hbar$ needs. Three genuine supplies, and none of them is a ladder.</p>
+<h3 id="4-the-obstruction">4. The obstruction</h3>
+<p>There is no oscillator pair inside the algebra with $[Q_1,Q_2]=i\hbar e_t$. The commutator of two Hermitian elements would have to be central, and a nonzero central commutator is impossible in the algebra's Hermitian sector. So the bosonic ladder must be imported.</p>
+<h3 id="5-the-one-native-fermionic-mode">5. The one native fermionic mode</h3>
+<p>Exactly one mode's creation operator is an element of the algebra, and it is fermionic: its square is zero. That is the algebra's one native quantum structure, and it is an existence proof, not a model of the electron.</p>
+<h3 id="6-the-math5-ceiling">6. The $U(1)$ ceiling</h3>
+<p>The promoted theory's internal group cannot exceed the centre's phase group. The ceiling is a theorem about the algebra's centre, and it is the reason the model cannot reach $\mathrm{SU}(2)\times\mathrm{SU}(3)$.</p>
+<h3 id="7-what-quantisation-does-not-fix">7. What quantisation does not fix</h3>
+<p>It does not fix a parameter, choose the branch, remove an absence, or make the loops finite. It makes the loops <em>exist</em>; the counterterms make them finite, and the limits remain.</p>
+<h3 id="8-why-the-ledger-is-the-categorys-honesty">8. Why the ledger is the category's honesty</h3>
+<p>It refutes both the overclaim ("the framework derives quantum field theory") and the underclaim ("it is just notation"). The correct sentence is narrower and checkable, and the ledger is that sentence.</p>
+<h2 id="the-ledger-in-two-lines">The Ledger, in Two Lines</h2>
+<p><strong>Added:</strong> state space, operators, vacuum, particles, observables, $S$-matrix, loops.</p>
+<p><strong>Unchanged:</strong> four parameters, three carriers, one $U(1)$, four dimensions, nine absences.</p>
+<h2 id="why-the-distinction-matters-for-predictions">Why the Distinction Matters for Predictions</h2>
+<p><strong>A prediction that uses imported structure</strong> is a prediction of standard quantum field theory applied to this functional. Its credibility is the standard theory's.</p>
+<p><strong>A prediction that uses native structure</strong> is the framework's own. The one native fermionic mode is the only such structure, and the ledger tells you so.</p>
+<p><strong>The reader's use of the ledger.</strong> When a claim is made about the framework, find its row. If the row says "unchanged", the claim is about the functional; if it says "added", the claim is about the quantisation. The two are different claims, and mixing them is the commonest error in the literature.</p>
+<h2 id="what-this-does-not-show">What This Does Not Show</h2>
+<p>It does not show that quantisation is unimportant — it is the largest step in the category. It does not show that the algebra supplies nothing; it supplies three things and one mode. And it does not decide whether the model is true; it decides what the model's claims are.</p>
+<h2 id="if-you-remember-one-thing">If You Remember One Thing</h2>
+<p>Quantisation changes what the fields <em>are</em>, not what they are <em>of</em>. The ledger is the sentence, and the two columns are its grammar.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
