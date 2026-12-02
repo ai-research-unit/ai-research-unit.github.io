@@ -3061,6 +3061,11 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <a href="articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.html">The Heavy Sector Below Its Threshold: Decoupling, Matching, and the One Loop</a>
 <!-- breaking exact and non-perturbative, decoupling truncated in powers of $E/M$, matching computed to finite loop order; which of the three is an approximation and which is not; the single restructuring at $M_{\mathrm{VR}}$ with one measured weak scale below it; and the failure of the minimal content to run correctly, reported here and computed in *The One Coupling That Returns the Standard Model*. -->
 
+#### The Energy Ladder in the Biquaternion Universe
+
+<a href="articles_physics/gauge-groups-at-each-energy-interval-of-the-biquaternion-model.html">Gauge Groups at Each Energy Interval of the Biquaternion Model</a>
+<!-- the ladder as one object rather than a sequence of thresholds: $\mathrm{SU}(4)$ above $M_{\mathrm{VR}}$, the left–right group at the point, the Standard Model's group between, $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ below; dimension $15\to15\to12\to9$ and rank $3\to5\to4\to3$ as separate ledgers; the zero width from rank monotonicity; six generators out and six in, vector fields $15\to21$; what the universe is made of in each band (nothing heavy above, a chiral deconfined plasma between, hadrons only below $\Lambda_{\mathrm{QCD}}$); the check that the point is real ($12$ massless, not $9$); the Goldstone census $20=9+11$; and the one import $\alpha_4=0.058$ against the one derivation $b_0=34/3$. -->
+
 ### The Force Content of the Model
 
 <!-- one connection, three statuses and one absence, argued from the tests rather than from the names: one $g_4$ in three kinetic terms as the content of the word *one*, with the transcription onto $\mathrm{SU}(4)$ stated as the price; the strong group as the kernel, $\operatorname{ad}(iD)$ with spectrum $0^9\oplus(\pm4i)^3$, $\mathrm{SU}(3)=\mathrm{Stab}_{\mathrm{SU}(4)}(e_t)$, the coupling matched to $g_4$ at $M_{\mathrm{VR}}$, $\theta_4$ free and redundant above it and not $\bar\theta$ below, with the correction that the degeneracy is into the spatial block *and* one abelian factor and the rank does not move; the two theorems that foreclose the debris reading, the rank lemma $5>3$ with the two maximal-rank rows that each spend three, and the charge theorem with every sextet member at $Q=\pm\frac23$ and the pair channel $\mathbf1_0\oplus\mathbf8_0$; the index that replaces debris, $\Xi\in(\mathbf4,\mathbf1,\mathbf2)$ with rank additive across factors and the doublet index named as the one postulate; the two senses of *residual*, group-theoretic for the strong group and effective for the contact, with $G_{\mathrm F}/\sqrt2=g^2/(8M_W^2)$ accurate to $1.55\times10^{-6}$ at $100$ MeV and the disanalogy with the nuclear force stated; gravity outside the connection, curvature not in the algebra, the frame carrier and the counting $16=10+6$ against a biquaternion's eight, the quadratic action present and the dynamics absent; the three objections answered, *gravity is a gauge theory*, *the others are geometry too*, and *the graviton is a spin-two force*; the ledger $3\to5\to4\to3$ and the correction that four is a low-energy bookkeeping; the five gaps; and sixteen checks. -->
@@ -4732,6 +4737,166 @@ and the tower above dimension four, which changes the value of the action and no
 
 <a href="articles_physics/the-area-law-of-entanglement-entropy-in-biquaternionic-form.html">The Area Law of Entanglement Entropy in Biquaternionic Form</a>
 <!-- the area law; why locality gives an area law; the discrete area law in the biquaternion chain; the area law in the field; the volume law and its suppression; the area law and strong subadditivity. -->
+
+## Biquaternion Universe Relativistic Quantum Theory (Second Quantisation)
+
+### Generalities
+
+<a href="articles_physics/the-model-one-lagrangian-three-carriers-and-one-charge.html">The Model: One Lagrangian, Three Carriers, and One Charge</a>
+<!-- the five-term functional; the three carriers and their spins, masses and charges; one abelian charge from one covariant derivative; the massless photon as a decision; the absences named as moves -->
+
+<a href="articles_physics/four-numbers-two-units-and-the-fifth-the-other-branch-needs.html">Four Numbers, Two Units, and the Fifth Number the Other Branch Needs</a>
+<!-- the parameter test: a number a row is multiplied by; four parameters and two units; the quartic as the fifth number; the three published fours as three branches; which branch this category counts -->
+
+### The Action
+
+<a href="articles_physics/the-constraints-of-the-three-carriers-gauss-the-lorenz-condition-and-the-first-order-pair.html">The Constraints of the Three Carriers: Gauss, the Lorenz Condition, and the First-Order Pair</a>
+<!-- the first-class pair of the photon and its two polarisations; the second-class constraint of the first-order fermion; the regular transform of the scalar; the inventory, with no $\hbar$ anywhere -->
+
+<a href="articles_physics/six-modes-the-degree-count-as-a-statement-about-phase-space.html">Six Modes: The Degree Count as a Statement About Phase Space</a>
+<!-- two plus two plus two; the count from the constraints and not from the field list; why the photon is two and not three; what the count predicts for the Fock spaces -->
+
+### The Promotion
+
+<a href="articles_physics/the-bracket-from-the-green-functions-peierls-on-three-carriers.html">The Bracket from the Green Functions: Peierls on Three Carriers</a>
+<!-- the retarded minus advanced kernel; why the Peierls bracket rather than the Poisson; the three carriers' brackets; the point at which the derivation stops -->
+
+<a href="articles_physics/the-dirac-bracket-on-the-constrained-carriers-what-the-constraint-removes.html">The Dirac Bracket on the Constrained Carriers: What the Constraint Removes</a>
+<!-- the projection onto the constraint surface; first class gauge-fixed and second class Dirac-bracketed; the fermion's sign and the two statistics; a degree of freedom and not a mode -->
+
+<a href="articles_physics/the-promotion-one-substitution-two-statistics.html">The Promotion: One Substitution, Two Statistics</a>
+<!-- the substitution and its postulate status; the corpus's own admission; one rule and three brackets; two statistics and not three; the sign from the constraint and not the rule -->
+
+<a href="articles_physics/what-quantisation-adds-and-what-it-does-not-structure-against-number.html">What Quantisation Adds and What It Does Not: Structure Against Number</a>
+<!-- the ledger of additions; no parameter, no field, no symmetry; what the algebra supplies and withholds; the $U(1)$ ceiling of the centre -->
+
+### The Free Theory
+
+<a href="articles_physics/canonical-quantization-of-the-biquaternion-maxwell-field.html">Canonical Quantization of the Biquaternion Maxwell Field</a>
+<!-- the Maxwell field's quantisation, reused from *Biquaternion Universe Electromagnetism* -->
+
+<a href="articles_physics/canonical-quantization-of-the-biquaternion-dirac-field.html">Canonical Quantization of the Biquaternion Dirac Field</a>
+<!-- the Dirac field's quantisation, reused from this category's parent -->
+
+<a href="articles_physics/canonical-quantization-of-the-biquaternion-klein-gordon-field.html">Canonical Quantization of the Biquaternion Klein–Gordon Field</a>
+<!-- the Klein–Gordon field's quantisation, reused -->
+
+<a href="articles_physics/the-quantized-dirac-field-in-biquaternionic-form.html">The Quantized Dirac Field in Biquaternionic Form</a>
+<!-- the field operator and its mode expansion, reused -->
+
+<a href="articles_physics/the-quantized-scalar-field-in-biquaternionic-form.html">The Quantized Scalar Field in Biquaternionic Form</a>
+<!-- the scalar's field operator and expansion, reused -->
+
+<a href="articles_physics/the-scalar-fock-space-in-biquaternionic-form.html">The Scalar Fock Space in Biquaternionic Form</a>
+<!-- the symmetric algebra and its occupation numbers, reused -->
+
+<a href="articles_physics/the-fermionic-fock-space-in-biquaternionic-form.html">The Fermionic Fock Space in Biquaternionic Form</a>
+<!-- the exterior algebra and its occupation numbers, reused -->
+
+<a href="articles_physics/the-propagator-table-and-the-gauge-parameter-what-an-amplitude-may-depend-on.html">The Propagator Table and the Gauge Parameter: What an Amplitude May Depend On</a>
+<!-- three propagators in one table; only the photon carries $\xi$; the cancellation theorem; the three poles; why the massive branch would break it -->
+
+### The Tree Amplitudes
+
+<a href="articles_physics/one-charge-two-matter-carriers-the-vertex-and-why-it-is-universal.html">One Charge, Two Matter Carriers: The Vertex and Why It Is Universal</a>
+<!-- the two vertices; the same $q$ from one derivative; the forced seagull; where the charge sign survives and where it does not -->
+
+<a href="articles_physics/the-feynman-rules-of-the-model.html">The Feynman Rules of the Model</a>
+<!-- three propagators, four vertices, the signs and the symmetry factors; the abelian absence of photon self-couplings; the use procedure and its check -->
+
+<a href="articles_physics/thomson-and-compton-scattering-the-biquaternion-polarization-algebra.html">Thomson and Compton Scattering: The Biquaternion Polarization Algebra</a>
+<!-- the fermion's light scattering, reused -->
+
+<a href="articles_physics/moller-scattering-in-biquaternionic-form.html">Møller Scattering in Biquaternionic Form</a>
+<!-- electron–electron scattering, reused -->
+
+<a href="articles_physics/bhabha-scattering-in-biquaternionic-form.html">Bhabha Scattering in Biquaternionic Form</a>
+<!-- electron–positron scattering, reused -->
+
+<a href="articles_physics/scalar-electrodynamics-at-tree-level-the-seagull-and-the-charge-sign.html">Scalar Electrodynamics at Tree Level: The Seagull and the Charge Sign</a>
+<!-- the scalar's two diagrams plus contact; gauge invariance without the seagull fails; the charge sign and its two destinations -->
+
+### The Loops
+
+<a href="articles_physics/vacuum-polarisation-for-one-abelian-charge.html">Vacuum Polarisation for One Abelian Charge</a>
+<!-- the two diagrams and their signs; both carriers screen; the coefficient $-\tfrac53$; transversality as the Ward identity; the transverse divergence -->
+
+<a href="articles_physics/the-fermion-self-energy-and-the-mass-pole.html">The Fermion Self-Energy and the Mass Pole</a>
+<!-- two form factors and two counterterms; the residue and the pole; why the condition is not a scheme -->
+
+<a href="articles_physics/the-anomalous-magnetic-moment-in-biquaternionic-form.html">The Anomalous Magnetic Moment in Biquaternionic Form</a>
+<!-- the other form factor, reused -->
+
+<a href="articles_physics/the-scalar-loop-what-a-second-matter-carrier-adds-to-the-photon.html">The Scalar Loop: What a Second Matter Carrier Adds to the Photon</a>
+<!-- the bubble and the seagull; one quarter of the fermion; only the coefficient moves; the second threshold -->
+
+<a href="articles_physics/the-axial-anomaly-with-one-species.html">The Axial Anomaly with One Species</a>
+<!-- the triangle; no cancellation with one species; the Fujikawa agreement; what the anomaly makes physical -->
+
+<a href="articles_physics/the-infrared-divergence-and-bloch-nordsieck.html">The Infrared Divergence and Bloch–Nordsieck</a>
+<!-- the two opposite logs; the resolution parameter; why a cross section is the observable; what this says about the tree amplitudes -->
+
+### Renormalisation
+
+<a href="articles_physics/the-counterterm-inventory-seven-one-identity-and-one-protected-zero.html">The Counterterm Inventory: Seven, One Identity, and One Protected Zero</a>
+<!-- one counterterm per renormalisable term; the Ward identity removing one from the independent count; the forbidden photon mass; the quartic's status -->
+
+<a href="articles_physics/the-running-of-the-charge-and-the-two-thresholds.html">The Running of the Charge and the Two Thresholds</a>
+<!-- $\tfrac43+\tfrac13=\tfrac53$; two thresholds and three treads; the sign and what it does not say; the comparison with QED -->
+
+<a href="articles_physics/the-euler-heisenberg-action.html">The Euler–Heisenberg Action</a>
+<!-- two lines and one quarter; the two structures and the ratio $7:4$; the scales; the three predictions and their status -->
+
+<a href="articles_physics/the-uehling-potential-and-the-lamb-shift.html">The Uehling Potential and the Lamb Shift</a>
+<!-- the short-range correction; the $s$-only selection rule; the $1057$ MHz and its split; why the model's scalar does not make the number -->
+
+<a href="articles_physics/what-renormalisation-does-not-fix-the-branch-and-the-cutoff.html">What Renormalisation Does Not Fix: the Branch and the Cutoff</a>
+<!-- the Landau pole; the quartic's triviality; the non-renormalisable branch; what is fixed and what is not -->
+
+### Pairs
+
+<a href="articles_physics/the-dirac-sea-hole-theory-and-antimatter-in-biquaternionic-form.html">The Dirac Sea, Hole Theory and Antimatter in Biquaternionic Form</a>
+<!-- the sea and the hole, reused -->
+
+<a href="articles_physics/the-klein-paradox-in-biquaternionic-form.html">The Klein Paradox in Biquaternionic Form</a>
+<!-- the step and its transmission, reused -->
+
+<a href="articles_physics/pair-creation-in-a-bounded-region-in-biquaternionic-form.html">Pair Creation in a Bounded Region in Biquaternionic Form</a>
+<!-- one-particle pair creation, reused -->
+
+<a href="articles_physics/the-schwinger-effect-vacuum-persistence-in-a-constant-field.html">The Schwinger Effect: Vacuum Persistence in a Constant Field</a>
+<!-- the two rates and the alternating series; why the sign alternates; the critical field and its four orders; what the rate confirms -->
+
+<a href="articles_physics/scalar-pair-creation-in-biquaternionic-form.html">Scalar Pair Creation in Biquaternionic Form</a>
+<!-- the scalar's pair creation, reused -->
+
+### The Branch Not Taken
+
+<a href="articles_physics/the-proca-equation-massive-spin-1-in-biquaternionic-form.html">The Proca Equation: Massive Spin 1 in Biquaternionic Form</a>
+<!-- the massive vector, reused as the branch this category does not take -->
+
+<a href="articles_physics/the-pair-free-truncation-and-its-error.html">The Pair-Free Truncation and Its Error</a>
+<!-- what the truncation keeps and drops; the error of order $\alpha$ and the error of 100 per cent; where it is legitimate -->
+
+<a href="articles_physics/the-classical-limit-as-a-coherent-state.html">The Classical Limit as a Coherent State</a>
+<!-- why $\hbar\to0$ is not the limit; the three properties of a coherent state; the boson–fermion asymmetry of the classical limit -->
+
+<a href="articles_physics/non-relativistic-approximation-of-quantum-theory-as-a-particular-case-of-the-smeft-lagrangian-the-tower-that-grows-and-the-deletion-that-loses-nothing.html">Non Relativistic Approximation of Quantum Theory as a Particular Case of the SMEFT Lagrangian: The Tower That Grows, and the Deletion That Loses Nothing</a>
+<!-- the non-relativistic limit, reused -->
+
+<a href="articles_physics/the-classical-origin-of-g-2-in-biquaternionic-form.html">The Classical Origin of g = 2 in Biquaternionic Form</a>
+<!-- the classical origin of the gyromagnetic ratio, reused -->
+
+### The Ledger
+
+<a href="articles_physics/relativistic-quantum-theory-as-a-particular-case-of-the-smeft-lagrangian-the-corner-with-nothing-cut-the-four-quadrants-and-the-union-of-two-parents.html">Relativistic Quantum Theory as a Particular Case of the SMEFT Lagrangian: The Corner With Nothing Cut, the Four Quadrants, and the Union of Two Parents</a>
+<!-- the parent article, reused for the absences and the derivation of the category -->
+
+<a href="articles_physics/native-and-imported-what-the-algebra-supplies-per-carrier.html">Native and Imported: What the Algebra Supplies per Carrier</a>
+<!-- the per-carrier ledger; the bosonic ladder as the obstruction; the one native fermionic mode; the answer to overclaim and underclaim -->
+
+<a href="articles_physics/the-empirical-status-of-the-biquaternion-framework.html">The Empirical Status of the Biquaternion Framework</a>
+<!-- the corpus's empirical ledger, reused -->
 
 ## Biquaternion Universe Non Relativistic Approximation of Quantum Theory
 
