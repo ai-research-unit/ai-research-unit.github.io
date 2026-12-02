@@ -78,7 +78,7 @@ a factor of four smaller at the Planck scale. So the corpus's longest extrapolat
 
 ## What Would Make the Meter Sharp
 
-**A second measurement.** One more $g^{2}$ at another scale turns the line into a two-point determination and tests $b_0$ rather than assuming it. [The running article](one-measurement-one-line-the-running-from-a-single-imported-coupling.html) notes that this is the only measurement that would discriminate the three rows of the table at all.
+**A second measurement.** One more $g^{2}$ at another scale turns the line into a two-point determination and tests $b_0$ rather than assuming it. [The running article](one-number-one-line-turning-a-single-imported-coupling-into-every-scale-in-the-phase.html) notes that this is the only measurement that would discriminate the three rows of the table at all.
 
 **A computed $b_1$.** The bracket collapses to a number: the two-loop coefficient for this content, which is a finite computation with the same machinery as $b_0$ and is not done anywhere in the corpus.
 
@@ -117,7 +117,7 @@ The two are comparable, so the meter is a diagnostic with a resolution about the
 - [The Primordial Coupling](the-primordial-coupling.html). The evaluation whose truncation this measures.
 - [The Scalar Loop and Its Seagull](the-scalar-loop-and-its-seagull-one-sixth-and-the-factor-of-four.html). How $T_Sn_s$ is fixed from the content, one real scalar at a time.
 - [The Second Coefficient](the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html). $b_1$'s status, and the missing primordial value.
-- [One Number, One Line](one-measurement-one-line-the-running-from-a-single-imported-coupling.html). The import's error, for comparison with the content's.
+- [One Number, One Line](one-number-one-line-turning-a-single-imported-coupling-into-every-scale-in-the-phase.html). The import's error, for comparison with the content's.
 - [The Symbols in the Running](the-symbols-in-the-running-g-mu-g-zero-and-where-the-four-pi-comes-from.html). Why $16\pi^{2}$ is the loop factor.
 
 ## A Remark on $\beta$ and $\alpha$

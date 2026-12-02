@@ -172,11 +172,11 @@ The statement "the state defines the time" is not a reinterpretation of a pre-ex
 
 The state is a KMS state with respect to the inverse of its own modular flow, at the modular inverse temperature. Concretely, with the orientation convention of the KMS and Tomita–Takesaki companion articles, in which the flow carrying the boundary relation is $\sigma_{-r'_t}$,
 $$
-F_{\tilde Q_2\tilde Q_1}(r'_t)=2\,\mathrm{Sc}\big(\tilde{Ϛ}_{\Psi}\,\tilde Q_2\,\alpha_{r'_{t}}(\tilde Q_1)\big),
+F_{\tilde Q_2\tilde Q_1}(t')=2\,\mathrm{Sc}\big(\tilde{Ϛ}_{\Psi}\,\tilde Q_2\,\alpha_{t'}(\tilde Q_1)\big),
 \qquad
-\alpha_{r'_{t}}\big(\tilde Q_1\big)=\tilde{Ϛ}_{\Psi}^{-ir'_t}\tilde Q_1\,\tilde{Ϛ}_{\Psi}^{\,ir'_t},
+\alpha_{t'}\big(\tilde Q_1\big)=\tilde{Ϛ}_{\Psi}^{-ir'_t}\tilde Q_1\,\tilde{Ϛ}_{\Psi}^{\,ir'_t},
 \qquad
-F_{\tilde Q_2\tilde Q_1}(r'_t+i)=F_{\tilde Q_1\tilde Q_2}(-r'_t),
+F_{\tilde Q_2\tilde Q_1}(r'_t+i)=F_{\tilde Q_1\tilde Q_2}(-t'),
 $$
 and the boundary relation was verified on the faithful state of the Reeh–Schlieder companion article, the two sides there agreeing to below $10^{-14}$. The modular flow and the KMS property are therefore two statements of the same fact — the state is thermal for $\sigma_{-r'_t}$ — and thermal time is the name of the modular flow.
 
@@ -251,7 +251,7 @@ The framework thus realizes thermal time in its inner, trivial case exactly, wit
 | $\tilde H_{\Psi,\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi}\in\mathbb{B}_{\Psi}$ | Modular Hamiltonian |
 | $\exp(-r'_t b\gamma)=\cos(br'_t)e_t-\sin(br'_t)\gamma$ | Unit-quaternion generator of the flow |
 | $T=\pi/b$ | Period of the finite flow |
-| $\alpha_{r'_{t}}(\tilde Q_1)=\tilde{Ϛ}_{\Psi}^{-ir'_t}\tilde Q_1\tilde{Ϛ}_{\Psi}^{ir'_t}$ | KMS orientation (companion convention) |
+| $\alpha_{t'}(\tilde Q_1)=\tilde{Ϛ}_{\Psi}^{-ir'_t}\tilde Q_1\tilde{Ϛ}_{\Psi}^{ir'_t}$ | KMS orientation (companion convention) |
 | $r'_t=is$ | Imaginary (material-sector) time; rotation becomes boost |
 
 ## Further Reading

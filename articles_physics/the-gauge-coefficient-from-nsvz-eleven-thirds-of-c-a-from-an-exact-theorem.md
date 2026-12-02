@@ -49,12 +49,12 @@ The subtraction is the whole derivation: the exact supersymmetric value *minus* 
 
 ## The Second Anchor: $\mathcal{N}=2$
 
-**The multiplet.** The $\mathcal{N}=2$ vector multiplet is one $\mathcal{N}=1$ vector plus one $\mathcal{N}=1$ chiral multiplet in the adjoint: one gauge field, one adjoint Weyl fermion, and one complex adjoint scalar. Its coefficient is known exactly, from the Seiberg–Witten solution's one-loop prepotential, to be $2C_A$.
+**The multiplet.** The $\mathcal{N}=2$ vector multiplet is one $\mathcal{N}=1$ vector plus one $\mathcal{N}=1$ chiral multiplet in the adjoint: one gauge field, **two** adjoint Weyl fermions, and one complex adjoint scalar. Its coefficient is known exactly, from the Seiberg–Witten solution's one-loop prepotential, to be $2C_A$.
 
 **The arithmetic, which tests the scalar.** Assembling from the pieces,
 
 $$
-b_{0}^{\mathcal{N}=2}=\frac{11}{3}C_A-\frac23C_A-\frac13C_A=\frac83C_A=2C_A\ \checkmark
+b_{0}^{\mathcal{N}=2}=\frac{11}{3}C_A-\frac43C_A-\frac13C_A=\frac63C_A=2C_A\ \checkmark
 $$
 
 where the $-\frac13C_A$ is the complex adjoint scalar's: $T_Sn_s=2C_A$, entry $-\frac16\cdot2C_A$. The check is not a check of $\frac{11}{3}$ alone — it uses all three numbers, and it fails if any one of them is wrong. Given $\frac{11}{3}$ from the $\mathcal{N}=1$ argument and $\frac43$ from the fermion integral, it *predicts* the scalar's $\frac13$, which [the scalar article](the-scalar-loop-and-its-seagull-one-sixth-and-the-factor-of-four.html) then obtains by an independent integral. Two exact theorems and two integrals over-determine three numbers, and the redundancy closes.
@@ -73,7 +73,7 @@ where the $-\frac13C_A$ is the complex adjoint scalar's: $T_Sn_s=2C_A$, entry $-
 
 1. **The subtraction.** $3C_A+\frac23C_A=\frac{11}{3}C_A$ ✓.
 2. **The adjoint Weyl.** $-\frac43\cdot\frac12C_A=-\frac23C_A$ ✓, and half a Dirac is the corpus's convention, verified against SYM.
-3. **$\mathcal{N}=2$.** $\frac{11}{3}-\frac23-\frac13=\frac83=2C_A$ ✓.
+3. **$\mathcal{N}=2$.** $\frac{11}{3}-\frac43-\frac13=\frac63=2C_A$ ✓, with the $-\frac43$ the two adjoint Weyls' and the $-\frac13$ the complex adjoint scalar's.
 4. **The pure-glue limit.** $C_A\to$ large makes the coefficient large and the phase more asymptotically free, as the formula says ✓.
 5. **The scheme.** Only the one-loop term of NSVZ is used, and one-loop coefficients are scheme-independent ✓.
 6. **Independence.** The fermion's $\frac43$ never mentions supersymmetry; the theorem never mentions a diagram ✓.

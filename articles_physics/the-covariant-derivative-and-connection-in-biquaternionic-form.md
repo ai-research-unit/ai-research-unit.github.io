@@ -305,7 +305,7 @@ $$
 \qquad \lambda:=i\kappa,\quad m_0:=2\pi\nu_m .
 $$
 
-**With the same charge on the two factors this is not real**, and the time index is why. Under $^{*}$ the derivative flips sign, $\bigl(\partial/\partial R_t\,\xi\bigr)^{*} = -\,\partial/\partial R_t\,\xi^{*}$, because $\partial/\partial R_t = -i\,\partial/\partial r'_t$ and the imaginary unit changes sign; the potential term does not flip, because $\lambda\,\tilde{A}_{\Phi}$ is fixed by $^{*}$ as §*The Covariant Square* records. So the factor on the conjugate field is neither the conjugate of the other factor nor its negative, and the pair fails to be a modulus.
+**With the same charge on the two factors this is not real**, and the time index is why. Under $^{*}$ the derivative flips sign, $\bigl(\partial/\partial R_t\,\xi\bigr)^{*} = -\,\partial/\partial R_t\,\xi^{*}$, because $\partial/\partial R_t = -i\,\partial/\partial r'_t$ and the imaginary unit changes sign; the potential term does not flip, because $\lambda\,\tilde{A}_{\Phi}$ is fixed by $^{*}$ as §*The Covariant Square and the Curvature Term* records. So the factor on the conjugate field is neither the conjugate of the other factor nor its negative, and the pair fails to be a modulus.
 
 **Flipping the charge on the conjugate factor repairs it.** Differentiating $\tilde\Xi^{*}$ with $-\lambda\,A_{\imath}$ rather than $+\lambda\,A_{\imath}$ turns the same display into
 

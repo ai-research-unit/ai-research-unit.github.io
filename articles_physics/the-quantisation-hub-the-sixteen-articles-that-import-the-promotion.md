@@ -7,7 +7,7 @@
 
 **What this page is.** The sixteen articles that turn the corpus's classical actions into a quantum field theory, in the order in which the operation is performed, and the map of the section they sit in — one row per article, at §*The Section, Row by Row*. Each of them imports the standard quantisation and applies it to the biquaternion form; none of them derives it. The page exists so that the import is visible as a list and not read as a derivation.
 
-The sixteen are not a block. They are distributed, because an import is bound to what it imports: the six canonical quantisations sit in the band of the field each one quantises, the ladder and the objects sit together at no particular carrier, and the group flow sits with the classical apparatus it continues. This page is the index of that distribution — the one place where the sixteen can be read in order — and every link below leads to the section that owns the article. A reader who wants the promotion as a section of the corpus starts at *The Promotion*, the fifth section of *Biquaternion Universe Action*, and continues into the five sections after it.
+The sixteen are not a block. They are distributed, because an import is bound to what it imports: the six canonical quantisations sit in the band of the field each one quantises, the ladder and the objects sit together at no particular carrier, and the group flow sits with the classical apparatus it continues. This page is the index of that distribution — the one place where the sixteen can be read in order — and every link below leads to the section that owns the article. A reader who wants the promotion as a section of the corpus starts at *The Promotion*, the fifth section of *Biquaternion Universe Particle Generic Model*, and continues into the five sections after it.
 
 **The order matters.** The bracket comes first, then the ladder, then the vacuum and the state space, then the objects built on them: the Wick theorem, the functional integral, the generating functional, the determinant, the S-matrix, LSZ, the spin–statistics theorem and the group flow. A reader who starts at the S-matrix will not know which of the sixteen carries the postulate.
 
@@ -33,7 +33,7 @@ Where each of the sixteen sits. The six quantisations are in the spin band of th
 
 - [The Wick Theorem in Biquaternionic Form](the-wick-theorem-in-biquaternionic-form.html)
 - [The Functional Integral in Biquaternionic Form](the-functional-integral-in-biquaternionic-form.html)
-- [The Effective Action: The Legendre Transform, the 1PI Correlators and the Quantum Equation of Motion](the-generating-functional-and-the-effective-action-in-biquaternionic-form.html)
+- [The Effective Action: The Legendre Transform, the 1PI Correlators and the Quantum Equation of Motion](the-effective-action-the-legendre-transform-the-1pi-correlators-and-the-quantum-equation-of-motion.html)
 - [The Functional Determinant in Biquaternionic Form](the-functional-determinant-in-biquaternionic-form.html)
 - [The S-Matrix in Biquaternionic Form](the-s-matrix-in-biquaternionic-form.html)
 - [The LSZ Reduction Formula in Biquaternionic Form](the-lsz-reduction-formula-in-biquaternionic-form.html)

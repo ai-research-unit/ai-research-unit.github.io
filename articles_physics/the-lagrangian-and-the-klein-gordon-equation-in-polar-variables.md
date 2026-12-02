@@ -27,7 +27,7 @@ Three results are established, and each is a computation.
 
 The relation to the four brackets. The bracket $\mathcal{A}_{\imath}$ is the natural variable: the Lagrangian is quadratic in it with an algebraic weight, and the eight parameter equations are its Jacobian image. The parameter equations are not a simpler form and are not a different system.
 
-**Scope.** The coefficient is the constant mass wave number $\nu_m$ throughout, as in the parent's §*The Equation in Polar Variables*, and §*The Potential Term* states the generalisation to a Hermitian coefficient in one line. The operator case, in which the coefficient varies in space and time, is the standard Madelung problem of the parent's non-relativistic limit and is not re-derived here.
+**Scope.** The coefficient is the constant mass wave number $\nu_m$ throughout, as in the parent's §*The Equation in Polar Variables*, and *The potential term* states the generalisation to a Hermitian coefficient in one line. The operator case, in which the coefficient varies in space and time, is the standard Madelung problem of the parent's non-relativistic limit and is not re-derived here.
 
 The formalism is that of *The Lagrangian and Hamiltonian Mechanics*, and the action principle is that of *The Non-Quantum Limit of the Action Principle and the Lagrangian*; this article applies the principle to the Klein–Gordon equation in its polar form.
 

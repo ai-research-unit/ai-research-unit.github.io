@@ -68,7 +68,7 @@ and the 1PI set inherits it coefficient by coefficient. The amplitude does not: 
 
 ## One-Sentence Version
 
-The second half of *Biquaternion Universe Action* is one chain of eight rungs from the action to the cross section, each rung a stated removal, indexed here in one column with an address for every row.
+The action block of *Biquaternion Universe Particle Generic Model* closes with one chain of eight rungs from the action to the cross section, each rung a stated removal, indexed here in one column with an address for every row.
 
 ## What This Simplification Omits
 

@@ -72,10 +72,10 @@ The discarded part is not the material sector: since $\tilde H_{\Psi}\in\mathbb{
 ### 5. Imaginary time: where the material sector enters
 
 $$
-Z=2\,\mathrm{Sc}\,\tilde Q(-i\beta),\qquad \tilde Q(r'_t)=\exp(-i\tilde H_{\Psi}r'_t),
+Z=2\,\mathrm{Sc}\,\tilde Q(-i\beta),\qquad \tilde Q(t')=\exp(-i\tilde H_{\Psi}t'),
 $$
 
-the analytic continuation $r'_t\to-i\beta$ of real-time evolution — not a convenience of the framework but the standard relationship between thermal weight and imaginary time, the same continuation that makes Matsubara formalism work. Here $\mathbb{B}_{\Phi}$ genuinely enters: the material sector's time coordinate is $ir'_t$, imaginary by construction, so the continuation is a displacement along that direction; the Minkowski time moves to $ir'_t=c\beta$, and the thermal circle of circumference $\beta$ lies along the time axis of $\mathbb{B}_{\Phi}$. The KMS companion's point accompanies this: the complexified time direction is the sum of $\mathbb{B}_{\Phi}$'s imaginary time and $\mathbb{B}_{\Psi}$'s real time, so $\mathbb{B}_{\Phi}\oplus i\mathbb{B}_{\Phi}=\mathbb{B}$.
+the analytic continuation $t'\to-i\beta$ of real-time evolution — not a convenience of the framework but the standard relationship between thermal weight and imaginary time, the same continuation that makes Matsubara formalism work. Here $\mathbb{B}_{\Phi}$ genuinely enters: the material sector's time coordinate is $i c t'$, imaginary by construction, so the continuation is a displacement along that direction; the Minkowski time moves to $i c t'=c\beta$, and the thermal circle of circumference $\beta$ lies along the time axis of $\mathbb{B}_{\Phi}$. The KMS companion's point accompanies this: the complexified time direction is the sum of $\mathbb{B}_{\Phi}$'s imaginary time and $\mathbb{B}_{\Psi}$'s real time, so $\mathbb{B}_{\Phi}\oplus i\mathbb{B}_{\Phi}=\mathbb{B}$.
 
 Two facts tie $Z$ to that structure, consistent with the KMS article rather than additional to it: the normalisation makes the modular Hamiltonian Hermitian,
 
@@ -83,7 +83,7 @@ $$
 H_{\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi}=\beta\tilde H_{\Psi}+(\log Z)e_t,
 $$
 
-$\log Z$ being precisely the additive real scalar that makes this true for the Gibbs state; and the KMS boundary relation $F_{AB}(r'_t+i\beta)=F_{BA}(-r'_t)$ is the imaginary-time statement whose finite-dimensional shadow is the Gibbs form used here — the partition function presupposes it and changes nothing in it. So the material sector enters as the direction and period of the thermal weight, not as a component of the thermal operator.
+$\log Z$ being precisely the additive real scalar that makes this true for the Gibbs state; and the KMS boundary relation $F_{AB}(t'+i\beta)=F_{BA}(-t')$ is the imaginary-time statement whose finite-dimensional shadow is the Gibbs form used here — the partition function presupposes it and changes nothing in it. So the material sector enters as the direction and period of the thermal weight, not as a component of the thermal operator.
 
 ### 6. No modification in the Hermitian case; and the biquaternion norm cannot be $Z$
 

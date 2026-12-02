@@ -11,7 +11,7 @@ And the input is never one density but a family. The density stage $0$ supplies 
 
 And the method stops in three places, each located. The quadratic part may not be invertible, and then there is no propagator until a representative is fixed. The series may be asymptotic, and then a fixed-order truncation is an approximation whose error grows past an optimal order. And the coupling may be large, and then the expansion parameter is of order one and the route says nothing. Each is a boundary and not a refutation: the method computes each order exactly and never computes the sum exactly, and a boundary that is known is a computation with a stated domain.
 
-Why it is worth stating once. The corpus already contains every part. The [functional integral](the-functional-integral-in-biquaternionic-form.html), the [generating functional](the-generating-functional-and-the-effective-action-in-biquaternionic-form.html), the [Wick theorem](the-wick-theorem-in-biquaternionic-form.html), the [$S$-matrix](the-s-matrix-in-biquaternionic-form.html) and the [LSZ reduction](the-lsz-reduction-formula-in-biquaternionic-form.html) each have their own article, their own derivation and their own declared gap, and [The Quantisation Hub](the-quantisation-hub-the-sixteen-articles-that-import-the-promotion.html) lists them in the order in which the operation is performed. The hub is the index of the parts. What no article states is the machine they compose: the split of one density into a quadratic and a polynomial part, the inversion of the first into the propagator, the expansion of the second into vertices, and the contraction of both into diagrams. That chain begins before the hub's list, at the density, and ends after it, at the amputated amplitude. A reader who begins at the $S$-matrix does not know that the vertex was fixed two stages earlier, in the split of the density. A reader who begins at the Gaussian does not know that its inverse is what the diagrams call the propagator.
+Why it is worth stating once. The corpus already contains every part. The [functional integral](the-functional-integral-in-biquaternionic-form.html), the [generating functional](the-effective-action-the-legendre-transform-the-1pi-correlators-and-the-quantum-equation-of-motion.html), the [Wick theorem](the-wick-theorem-in-biquaternionic-form.html), the [$S$-matrix](the-s-matrix-in-biquaternionic-form.html) and the [LSZ reduction](the-lsz-reduction-formula-in-biquaternionic-form.html) each have their own article, their own derivation and their own declared gap, and [The Quantisation Hub](the-quantisation-hub-the-sixteen-articles-that-import-the-promotion.html) lists them in the order in which the operation is performed. The hub is the index of the parts. What no article states is the machine they compose: the split of one density into a quadratic and a polynomial part, the inversion of the first into the propagator, the expansion of the second into vertices, and the contraction of both into diagrams. That chain begins before the hub's list, at the density, and ends after it, at the amputated amplitude. A reader who begins at the $S$-matrix does not know that the vertex was fixed two stages earlier, in the split of the density. A reader who begins at the Gaussian does not know that its inverse is what the diagrams call the propagator.
 
 The strongest objection, named at the start. *This is standard field theory, restated, and the algebra adds nothing.* The objection is right about derivation and wrong about content. This section derives nothing. The quantisation is a postulate of Dirac's, stated once in [The Lagrangian and the Second Quantisation](the-lagrangian-and-the-second-quantisation.html) and imported here. What the section adds is three things. It states the order. It states, at every stage, what the algebra fixes and what it merely transcribes. And it states the three places where the route fails, each with the object that repairs it, and the one operation that is not a failure. A method whose limits are located is a different object from a method whose limits are unstated.
 
@@ -19,7 +19,7 @@ A second objection, against the family. *If the density is a family, the theory 
 
 The classical counterpart, and the model for this section. [Five Steps from a Lagrangian to Fluid Equations](five-steps-from-a-lagrangian-to-fluid-equations.html) states the classical arrow once: five steps, one per slot, with each step's failure named. The five steps were extracted from five derivations written independently, and the extraction is what makes them a skeleton rather than an imposition. This section has the same shape for the quantum arrow: four stages, one per object, with the failures named in the sections that follow. The two sections are the two halves of one sentence — the same density can be read classically or quantumly, and the reading is an order.
 
-**Position.** The last section but one of *Biquaternion Universe Action*. It follows the promotion, because it uses the action quantum, which the reading order forbids earlier, and because it uses the commutator the promotion introduces. It precedes the two categories that apply it — the primordial and Standard-Model effective field theories — each of which is one member of the family written out in full.
+**Position.** The last section but one of the action block of *Biquaternion Universe Particle Generic Model*. It follows the promotion, because it uses the action quantum, which the reading order forbids earlier, and because it uses the commutator the promotion introduces. It precedes the two categories that apply it — the primordial and Standard-Model effective field theories — each of which is one member of the family written out in full.
 
 What it does not do. It does not re-derive the functional integral, the Wick theorem, the determinant, the $S$-matrix or the LSZ formula. Each has its article, cited at the stage that uses it. It does not claim that the corpus quantises: the import is stated. It adds no field, no coupling and no prediction.
 
@@ -66,10 +66,10 @@ Stage $4$ collects. The terms are the diagrams, and the diagrams are read by fou
 | stage | the job | the object built | the article that derives it |
 |---|---|---|---|
 | $0$ | state the truncation, group the list | $\mathcal L=\mathcal L_{2}+\mathcal L_{\ge3}$ | [The Action as Input](the-action-as-input-the-quadratic-part-the-interaction-part-and-the-truncation.html) |
-| $1$ | define what is computed | $Z[J]$ | [the Gaussian stage](the-feynman-rules-and-the-diagram-expansion-propagators-vertices-loops-and-symmetry-factors.html) |
-| $2$ | invert the quadratic part | $\Delta$, the propagator | [the Gaussian stage](the-feynman-rules-and-the-diagram-expansion-propagators-vertices-loops-and-symmetry-factors.html) |
-| $3$ | expand the polynomial part | one vertex per monomial | [the vertex stage](the-feynman-rules-and-the-diagram-expansion-propagators-vertices-loops-and-symmetry-factors.html) |
-| $4$ | contract and read | diagrams, the $S$-matrix | [The Feynman Rules and the Diagram Expansion](the-feynman-rules-and-the-diagram-expansion-propagators-vertices-loops-and-symmetry-factors.html) |
+| $1$ | define what is computed | $Z[J]$ | [the Gaussian stage](the-feynman-rules-and-the-diagram-expansion-from-the-gaussian-to-the-amputated-amplitude.html) |
+| $2$ | invert the quadratic part | $\Delta$, the propagator | [the Gaussian stage](the-feynman-rules-and-the-diagram-expansion-from-the-gaussian-to-the-amputated-amplitude.html) |
+| $3$ | expand the polynomial part | one vertex per monomial | [the vertex stage](the-feynman-rules-and-the-diagram-expansion-from-the-gaussian-to-the-amputated-amplitude.html) |
+| $4$ | contract and read | diagrams, the $S$-matrix | [The Feynman Rules and the Diagram Expansion](the-feynman-rules-and-the-diagram-expansion-from-the-gaussian-to-the-amputated-amplitude.html) |
 
 The stages form one order and not a preference. Stage $2$ follows stage $0$, because it inverts the part that stage $0$ isolated. Stage $3$ follows stage $2$, because it expands the exponential whose action on the Gaussian is now known. Stage $4$ follows stage $3$, because a contraction needs a series to contract. Any other order either inverts what is not there or expands what has not been defined.
 
@@ -89,7 +89,7 @@ The chain has no single canonical name, and the absence is why it is often mista
 
 The closest single label is *perturbative quantum field theory*, and the closest label for the manipulation is *path-integral perturbation theory*. The output is the *Feynman diagram expansion*. The section uses the first as the name of the method and the third as the name of its result.
 
-The loop expansion is not a second expansion. It groups the same diagrams by the number of closed loops instead of by the power of the coupling. The two groupings are different, and truncating at fixed loop order is not the same as truncating at fixed coupling order. [The Leading Order](the-leading-order-tree-diagrams-as-the-stationary-phase-of-the-path-integral.html) states where the equivalence holds and where it stops.
+The loop expansion is not a second expansion. It groups the same diagrams by the number of closed loops instead of by the power of the coupling. The two groupings are different, and truncating at fixed loop order is not the same as truncating at fixed coupling order. [The Leading Order](the-leading-order-tree-diagrams-as-the-stationary-phase-and-the-ladder-to-the-observables.html) states where the equivalence holds and where it stops.
 
 ## The Input Is an Effective Lagrangian
 
@@ -109,7 +109,7 @@ The stages are unchanged under the name, and this is the section's point. Nothin
 
 Two expansions are at work and they are not the same. The *series* is the expansion of the exponential in the coupling, and it is what stages $3$ and $4$ truncate. The *family* is the expansion of the density in the ratio of the observable's scale to the cutoff, and it is what stage $0$ truncates. A calculation that declares one and not the other is ordered in one direction only, and [the expansion parameter](the-action-as-input-the-quadratic-part-the-interaction-part-and-the-truncation.html) shows why the two orderings do not commute.
 
-The applications live outside this section, and the plan says where. Two categories carry a complete Lagrangian written at a stated label: *Biquaternion Universe Primordial Model Effective Field Theory* (PMEFT) and *Biquaternion Universe Standard Model Effective Field Theory* (SMEFT). They are read after this section, because each is one member of the family of §*The Family and Its Label* written out in full. This section states the method those two sections apply, and it takes no example from either.
+The applications live outside this section, and the plan says where. Two effective theories carry a complete Lagrangian written at a stated label: the primordial model's PMEFT and *Biquaternion Universe Particle Standard Model Effective Field Theory* (SMEFT). They are read after this section, because each is one member of the family of §*The Family and Its Label* written out in full. This section states the method those two sections apply, and it takes no example from either.
 
 ## Why the Split Is the Right Organisation
 
@@ -139,7 +139,7 @@ $$
 
 The label is part of the definition, not a cut imposed from outside. "The density" of an application is always "the family at this label, truncated at this degree". Symmetry and the field content fix which operators *may* appear; they do not fix how many, because the admitted set is infinite once derivatives are allowed. The label is what turns an infinite admissible set into a finite list, and it is the reason the list can be written at all.
 
-The coefficients depend on the label, and the dependence is not optional. A coefficient at one label absorbs the effect of the operators dropped at that label; a coefficient at another label absorbs a different set. The two are not the same number, and a coefficient quoted without its label is an incomplete statement. The translation between labels is performed by [Integrating Out, Matching and the Dictionary](integrating-out-and-matching-from-one-effective-field-theory-to-another.html); this article states that the translation is needed.
+The coefficients depend on the label, and the dependence is not optional. A coefficient at one label absorbs the effect of the operators dropped at that label; a coefficient at another label absorbs a different set. The two are not the same number, and a coefficient quoted without its label is an incomplete statement. The translation between labels is performed by [Integrating Out, Matching and the Dictionary](integrating-out-matching-and-the-dictionary-from-one-member-of-the-family-to-another.html); this article states that the translation is needed.
 
 ## The Name of the Family
 
@@ -147,7 +147,7 @@ The family has a name in the literature, and the name carries the theorem that l
 
 The name also settles something the corpus states stage by stage. A density written this way is not renormalisable in the old sense: once operators of every degree are admitted, the divergences do not close on a finite list, and each order in $1/\Lambda$ brings new coefficients. That is a property of the construction and not a defect of it. The count of coefficients at each order is the count of measurements the application must supply, and this is why §*The Three in One Table* does not file non-renormalisability among the method's boundaries.
 
-The label is therefore not a regularisation and must not be read as one. A regularisation is removed at the end of a computation; the label stays, because the coefficients depend on it and the observables do not. Removing it is the operation of running, stated in [Integrating Out, Matching and the Dictionary](integrating-out-and-matching-from-one-effective-field-theory-to-another.html), and it does not remove the family: it moves inside it.
+The label is therefore not a regularisation and must not be read as one. A regularisation is removed at the end of a computation; the label stays, because the coefficients depend on it and the observables do not. Removing it is the operation of running, stated in [Integrating Out, Matching and the Dictionary](integrating-out-matching-and-the-dictionary-from-one-member-of-the-family-to-another.html), and it does not remove the family: it moves inside it.
 
 ## What "the Same Theory at the Next Order" Means
 
@@ -157,7 +157,7 @@ The family is ordered, so the next member can be named, and the naming is by agr
 
 Three consequences, and each is used in a later article.
 
-- Agreement is a statement about observables, not about densities. Two densities that differ by an operator vanishing on the equations of motion agree at every order without being equal. This is why the family is an equivalence class of densities and not a set of them, and it is the content of [the dictionary](integrating-out-and-matching-from-one-effective-field-theory-to-another.html).
+- Agreement is a statement about observables, not about densities. Two densities that differ by an operator vanishing on the equations of motion agree at every order without being equal. This is why the family is an equivalence class of densities and not a set of them, and it is the content of [the dictionary](integrating-out-matching-and-the-dictionary-from-one-member-of-the-family-to-another.html).
 - Agreement is order by order. Advancing a member is not "adding a term"; it is "restoring a term whose effect was previously estimated as small". The estimate and the term are the same information read twice, and a reader who adds terms without updating the estimate has lost the error bar.
 - Agreement is transitive only within the claimed order. Two members that both agree with a third to order $k$ need not agree with each other to order $k+1$. The relation is an approximation, and approximations do not compose for free.
 
@@ -197,7 +197,7 @@ A member of the family is reached by one of two routes, and the corpus uses both
 
 The bottom-up route is licensed by the theorem of the previous section. The list is the symmetries', so nothing is missing from it except the numbers; a reader who writes the most general density and fits it to data is not guessing at the parent, and is not obliged to name one. What the route cannot do is predict a coefficient, and the count of coefficients is therefore the count of measurements the application must supply.
 
-The top-down route is [integrating out and matching](integrating-out-and-matching-from-one-effective-field-theory-to-another.html) performed in that order. It produces a number with a reason attached, and it is available only when a parent is. The two routes meet on the same member, and where they meet they must agree: a coefficient that no parent can produce is evidence that the parent is incomplete or that the measurement is wrong, and a coefficient that the data rejects is evidence that the parent is not the right one. The agreement is a check of both, and it is the strongest check the corpus has.
+The top-down route is [integrating out and matching](integrating-out-matching-and-the-dictionary-from-one-member-of-the-family-to-another.html) performed in that order. It produces a number with a reason attached, and it is available only when a parent is. The two routes meet on the same member, and where they meet they must agree: a coefficient that no parent can produce is evidence that the parent is incomplete or that the measurement is wrong, and a coefficient that the data rejects is evidence that the parent is not the right one. The agreement is a check of both, and it is the strongest check the corpus has.
 
 Neither route is more fundamental, and the difference is what each can be asked. A reader who wants a number asks the bottom-up route and pays a measurement. A reader who wants the origin of a number asks the top-down route and pays a parent. [Term Selection](the-action-as-input-the-quadratic-part-the-interaction-part-and-the-truncation.html) is the article that says which coefficients either route must supply, for a stated accuracy.
 
@@ -205,7 +205,7 @@ Neither route is more fundamental, and the difference is what each can be asked.
 
 The first trap is a truncation that is not closed under lowering the degree. If an operator of degree $d$ is retained, every operator of lower degree permitted by the same symmetry must be retained. A list that keeps a high-degree operator and drops a lower-degree one of the same symmetry class is not a member of the family, and its error estimate is meaningless. The check is a sort of the retained list, and it is trivial to perform.
 
-The second trap is a coefficient attributed to the wrong label. A number measured at one label, inserted into a density written at another, is wrong by the running — and the error is finite, not small. The count of coefficients and the count of measurements must be made at the *same* label; the running of [Integrating Out, Matching and the Dictionary](integrating-out-and-matching-from-one-effective-field-theory-to-another.html) is what moves between them.
+The second trap is a coefficient attributed to the wrong label. A number measured at one label, inserted into a density written at another, is wrong by the running — and the error is finite, not small. The count of coefficients and the count of measurements must be made at the *same* label; the running of [Integrating Out, Matching and the Dictionary](integrating-out-matching-and-the-dictionary-from-one-member-of-the-family-to-another.html) is what moves between them.
 
 ## What the Method Is Not
 
@@ -307,7 +307,7 @@ All three are properties of the method and not of the algebra. The corpus's cont
 
 | symbol | meaning |
 |---|---|
-| $\mathcal L$, $S$ | the density and the action, $S=\int\mathrm{d}^{4}r\,\mathcal L$ |
+| $\mathcal L$, $S$ | the density and the action, $S=\frac1c\int\mathrm{d}^{4}r_\Phi\,\mathcal L$ |
 | $\mathcal L_{2}$, $\mathcal L_{\ge3}$ | the quadratic part and the rest; the grouping is exact |
 | $Z[J]$ | the generating functional with source $J$ |
 | $\theta_{\mathrm{act}}$ | the action angle, $\frac{2\pi}{h}\mathrm{Re}\,S$ |
@@ -329,9 +329,9 @@ All three are properties of the method and not of the algebra. The corpus's cont
 ## Further Reading
 
 - [The Action as Input: The Quadratic Part, the Interaction Part, and the Truncation](the-action-as-input-the-quadratic-part-the-interaction-part-and-the-truncation.html), stage $0$, and the sense in which only the sum is physical.
-- [The Feynman Rules and the Diagram Expansion: From the Gaussian to the Amputated Amplitude](the-feynman-rules-and-the-diagram-expansion-propagators-vertices-loops-and-symmetry-factors.html), stages $1$ and $2$, and the inversion that defines the propagator.
-- [The Feynman Rules and the Diagram Expansion: From the Gaussian to the Amputated Amplitude](the-feynman-rules-and-the-diagram-expansion-propagators-vertices-loops-and-symmetry-factors.html), stage $3$, and the counting that makes one monomial one vertex.
-- [The Feynman Rules and the Diagram Expansion: Propagators, Vertices, Loops and Symmetry Factors](the-feynman-rules-and-the-diagram-expansion-propagators-vertices-loops-and-symmetry-factors.html), stage $4$, and the four reading instructions.
+- [The Feynman Rules and the Diagram Expansion: From the Gaussian to the Amputated Amplitude](the-feynman-rules-and-the-diagram-expansion-from-the-gaussian-to-the-amputated-amplitude.html), stages $1$ and $2$, and the inversion that defines the propagator.
+- [The Feynman Rules and the Diagram Expansion: From the Gaussian to the Amputated Amplitude](the-feynman-rules-and-the-diagram-expansion-from-the-gaussian-to-the-amputated-amplitude.html), stage $3$, and the counting that makes one monomial one vertex.
+- [The Feynman Rules and the Diagram Expansion: Propagators, Vertices, Loops and Symmetry Factors](the-feynman-rules-and-the-diagram-expansion-from-the-gaussian-to-the-amputated-amplitude.html), stage $4$, and the four reading instructions.
 - [Three Diagrams of the Primordial Model: The Kaon, the Proton Chain and a Gluon Exchange](three-diagrams-of-the-primordial-model-the-kaon-the-proton-chain-and-a-gluon-exchange.html), the method's diagrams drawn in the corpus's own strong sector.
 - [Fixing the Representative in the Electroweak Theory: $R_{\xi}$ Conditions, Ghosts and the Goldstone Equivalence Theorem](fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem.html), the first boundary and its repair.
 - [The Connection Path Integral in Biquaternionic Form](the-connection-path-integral-in-biquaternionic-form.html), the Faddeev–Popov identity and the ghost determinant.
@@ -340,6 +340,6 @@ All three are properties of the method and not of the algebra. The corpus's cont
 - [Power Counting on a Frame](power-counting-on-a-frame.html), the degrees that make the sort of the family computable.
 - [Ostrogradsky, or Why No Rung Goes Past Two Derivatives](ostrogradsky-or-why-no-rung-goes-past-two-derivatives.html), the corpus's rungs as truncations.
 - [Matching at $M_{\mathrm{VR}}$: Four Quantities Cross, and Every Mass Comes from the Vacuum That Made It](matching-at-m-c.html), the two-sided squeeze worked at the corpus's own threshold.
-- [Integrating Out, Matching and the Dictionary: From One Member of the Family to Another](integrating-out-and-matching-from-one-effective-field-theory-to-another.html), the three operations between members and the condition under which a transcription of this corpus is a rewriting.
+- [Integrating Out, Matching and the Dictionary: From One Member of the Family to Another](integrating-out-matching-and-the-dictionary-from-one-member-of-the-family-to-another.html), the three operations between members and the condition under which a transcription of this corpus is a rewriting.
 - [The Lagrangian and the Second Quantisation: From the Action to the Commutator](the-lagrangian-and-the-second-quantisation.html), the postulate this section imports.
 - [Five Steps from a Lagrangian to Fluid Equations](five-steps-from-a-lagrangian-to-fluid-equations.html), the classical counterpart, from which this section takes its shape.

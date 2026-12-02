@@ -29,7 +29,7 @@ $$
 E_a=\frac{\delta S}{\delta\xi_a},\qquad S=\int d^4r\;\mathcal L ,
 $$
 
-where $\delta/\delta\xi_a$ is the variational derivative. The question is not whether a solution can be found — every equation has solutions — but whether the equation is the stationarity condition of a functional.
+with $d^4r=d^4x=c\,d^4r_\Phi$ the older measure, so the $1/c$ of the frame action is carried by the measure; $\delta/\delta\xi_a$ is the variational derivative. The question is not whether a solution can be found — every equation has solutions — but whether the equation is the stationarity condition of a functional.
 
 Why it is a question with a definite answer. The variational derivative is not an arbitrary operation. Its linearisation is self-adjoint by construction, because it is the second variation of a number and mixed partials commute. So an equation that is a variational derivative inherits a symmetry of its own linearisation, and that symmetry is testable without knowing $\mathcal L$. This is the whole content of the theorem: the symmetry is necessary, and Helmholtz proved it sufficient.
 
@@ -190,7 +190,7 @@ Only the fourth is Helmholtz's veto. The second is gauge degeneracy, the third i
 
 ## What Each Filter Decides, in One Line Each
 
-Invariance decides which terms a density may contain. Its domain is finite by [the closure count](the-closure-of-the-term-list-dimension-locality-and-the-count-that-ends-the-search.html), its verdict is per term, and its output is a subspace — never a point, which is [the residue](which-terms-survive-invariance-as-a-linear-condition-on-a-density.html).
+Invariance decides which terms a density may contain. Its domain is finite by [the closure count](the-closure-of-the-term-list-dimension-locality-and-the-count-that-ends-the-search.html), its verdict is per term, and its output is a subspace — never a point, which is [the residue](which-terms-survive-and-what-invariance-cannot-decide-a-linear-condition-and-the-coefficients-it-leaves-open.html).
 
 Helmholtz decides whether a given equation has a density behind it at all. Its domain is one equation, its verdict is binary plus a multiplier grade, and its output is a theorem about the equation's structure.
 
@@ -262,8 +262,8 @@ The composition runs: carrier, pairing, count, invariance, residue, Helmholtz. E
 
 ## Further Reading
 
-- [Criterion for a Fluid Equation](criterion-for-a-fluid-equation-one-polar-coordinates-euler-lagrange-equation.html), the criterion this theorem grades.
-- [Which Terms Survive: Invariance as a Linear Condition on a Density](which-terms-survive-invariance-as-a-linear-condition-on-a-density.html), the first of the two filters.
+- [Criterion for a Fluid Equation](criterion-for-a-fluid-equation-one-polar-coordinates-euler-lagrange-equation-not-a-combination.html), the criterion this theorem grades.
+- [Which Terms Survive: Invariance as a Linear Condition on a Density](which-terms-survive-and-what-invariance-cannot-decide-a-linear-condition-and-the-coefficients-it-leaves-open.html), the first of the two filters.
 - [Viscosity and the Rayleigh Dissipation Function](viscosity-and-the-rayleigh-dissipation-function.html), the dissipation function the theorem separates from a density, and the case with no group at all.
 - [The Closed-Time-Path Action: One Action on Two Branches](the-closed-time-path-action-one-action-on-two-branches.html), where a dissipative equation acquires an action by being doubled.
 - [Ostrogradsky, or Why No Rung Goes Past Two Derivatives](ostrogradsky-or-why-no-rung-goes-past-two-derivatives.html), the stability test that the existence of an action does not supply.

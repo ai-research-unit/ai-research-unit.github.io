@@ -231,7 +231,7 @@ $$
 (\tilde\nabla_\Phi)^{\natural}\tilde\Sigma_{\Psi,\mathrm{sup}}=0,
 $$
 
-in the element spelling of §*The two stress equations*, which is the form the article carries throughout; the scalar and spatial slots of that one display are the two conservation laws. The normal component's equation is not a second condition: its element is the zero element at $T=0$, so the equation reads $0=0$ and constrains nothing.
+in the element spelling of the two stress equations above, which is the form the article carries throughout; the scalar and spatial slots of that one display are the two conservation laws. The normal component's equation is not a second condition: its element is the zero element at $T=0$, so the equation reads $0=0$ and constrains nothing.
 
 Third, the flow. $\tilde V_{\Phi,\mathrm{nrm}}$ becomes undefined — its defining density is zero, so the element it is built from is the zero element divided by zero — and the only surviving flow is the condensate's, $\tilde V_{\Phi,\mathrm{sup}}$, whose equation is the polar form's own with the quantum stress as its energy-momentum. The undefined normal flow is the correct limit and not a defect: a component with no density has no velocity, and the article says so rather than letting the reader divide.
 

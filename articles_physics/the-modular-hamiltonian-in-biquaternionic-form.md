@@ -151,7 +151,7 @@ $$
 \tilde H_{\Psi,\mathrm{modular}}=-2\log\tilde Q_H+\log\!\bigl(2\langle\tilde Q_H,\tilde Q_H\rangle_{*}\bigr)e_t,
 $$
 
-the last term being the central constant that a modular Hamiltonian always carries. The derivation is in *The General Polar Decomposition, the Amplitude and the Operator-to-State Map*, §*The Modular Reading*; it is repeated here because this article is where the flow is used.
+the last term being the central constant that a modular Hamiltonian always carries. The derivation is in *The General Polar Decomposition, the Amplitude and the Operator-to-State Map*, in its modular reading; it is repeated here because this article is where the flow is used.
 
 **The spectrum.** If $\tilde{Ϛ}_{\Psi}$ has eigenvalues $\eta_{\pm}$, then $\tilde Q_{\mathrm n}$ has eigenvalues $\sqrt{\eta_{\pm}}$ and $\tilde H_{\Psi,\mathrm{modular}}$ has eigenvalues $-\log\eta_{\pm}$. The amplitude's eigenvalues are the square roots of the Boltzmann weights; the modular Hamiltonian's are their logarithms. The factor $2$ is the exponent in $\tilde{Ϛ}_{\Psi}=\tilde Q_{\mathrm n}^{2}$: the state is the square of the amplitude.
 

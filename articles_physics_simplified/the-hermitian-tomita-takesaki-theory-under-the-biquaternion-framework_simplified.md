@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-hermitian-tomita-takesaki-theory-under-the-biquaternion-framework.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Tomita–Takesaki theory turns a cyclic and separating vector $\Omega$ on a von Neumann algebra $M$ into an anti-linear involution $S_0(A\Omega):=A^{*}\Omega$ (with $A^{*}$ the adjoint), whose polar decomposition $S=J\mathcal{M}_{\mathrm{mod}}^{1/2}$ produces a positive modular operator, an anti-unitary modular conjugation, and a canonical one-parameter automorphism group — and in the biquaternion algebra $\mathbb{B}\cong M_2(\mathbb{C})$ that Tomita operator is the framework's own Hermitian conjugation, so the construction is instantiated rather than merely resembled: the resulting modular flow is inner, implemented by $\tilde{Ϛ}_{\Psi}^{\,ir'_t}$ inside the algebra.
+**Claim.** Tomita–Takesaki theory turns a cyclic and separating vector $\Omega$ on a von Neumann algebra $M$ into an anti-linear involution $S_0(A\Omega):=A^{*}\Omega$ (with $A^{*}$ the adjoint), whose polar decomposition $S=J\mathcal{M}_{\mathrm{mod}}^{1/2}$ produces a positive modular operator, an anti-unitary modular conjugation, and a canonical one-parameter automorphism group — and in the biquaternion algebra $\mathbb{B}\cong M_2(\mathbb{C})$ that Tomita operator is the framework's own Hermitian conjugation, so the construction is instantiated rather than merely resembled: the resulting modular flow is inner, implemented by $\tilde{Ϛ}_{\Psi}^{\,it'}$ inside the algebra.
 
 ## The Load-Bearing Ideas
 
@@ -18,10 +18,10 @@ $$
 $\mathcal{M}_{\mathrm{mod}}$ the modular operator, $J$ the modular conjugation. The structural identities:
 
 $$
-S^{2}=1,\qquad J^{2}=1,\qquad J\mathcal{M}_{\mathrm{mod}}J\mathcal{M}_{\mathrm{mod}}=1,\qquad \mathcal{M}_{\mathrm{mod}}^{ir'_t}M\mathcal{M}_{\mathrm{mod}}^{ir'_t*}=M\quad(r'_t\in\mathbb{R}),
+S^{2}=1,\qquad J^{2}=1,\qquad J\mathcal{M}_{\mathrm{mod}}J\mathcal{M}_{\mathrm{mod}}=1,\qquad \mathcal{M}_{\mathrm{mod}}^{it'}M\mathcal{M}_{\mathrm{mod}}^{it'*}=M\quad(t'\in\mathbb{R}),
 $$
 
-the last being Tomita's theorem. With $\sigma_{r'_t}(A):=\mathcal{M}_{\mathrm{mod}}^{ir'_t}A\mathcal{M}_{\mathrm{mod}}^{ir'_t*}$, one has $\sigma_0=\mathrm{id}$ and $\sigma_{r'_t}\circ\sigma_s=\sigma_{r'_t+s}$, so $r'_t\mapsto\sigma_{r'_t}$ is the modular automorphism group of $(M,\Omega)$; and $JMJ=M_{\mathrm c}$ ($M_{\mathrm c}$ the commutant) says the modular conjugation identifies the algebra with its commutant. The content: from the pair $(M,\Omega)$ the theory recovers both a canonical flow and a canonical anti-isomorphism $M\cong M_{\mathrm c}$.
+the last being Tomita's theorem. With $\sigma_{t'}(A):=\mathcal{M}_{\mathrm{mod}}^{it'}A\mathcal{M}_{\mathrm{mod}}^{it'*}$, one has $\sigma_0=\mathrm{id}$ and $\sigma_{t'}\circ\sigma_s=\sigma_{t'+s}$, so $t'\mapsto\sigma_{t'}$ is the modular automorphism group of $(M,\Omega)$; and $JMJ=M_{\mathrm c}$ ($M_{\mathrm c}$ the commutant) says the modular conjugation identifies the algebra with its commutant. The content: from the pair $(M,\Omega)$ the theory recovers both a canonical flow and a canonical anti-isomorphism $M\cong M_{\mathrm c}$.
 
 ### 2. Anti-linearity conjugates the scalar imaginary
 
@@ -41,16 +41,16 @@ The failure is visible in $M_2(\mathbb{C})$ on $\mathbb{C}^{2}$: with $\Omega=(1
 
 ### 4. The modular flow is the KMS flow
 
-Theorem (Takesaki–Winnink): with $\omega$ a faithful normal state, modular group $\sigma_{r'_t}$ as above, and the inverse temperature normalised to $\beta=1$, $\omega$ satisfies the KMS condition with respect to $r'_t\mapsto\sigma_{-r'_t}$: for all $A,B\in M$,
+Theorem (Takesaki–Winnink): with $\omega$ a faithful normal state, modular group $\sigma_{t'}$ as above, and the inverse temperature normalised to $\beta=1$, $\omega$ satisfies the KMS condition with respect to $t'\mapsto\sigma_{-t'}$: for all $A,B\in M$,
 
 $$
-F_{AB}(r'_t):=\omega\bigl(A\,\sigma_{-r'_t}(B)\bigr)
+F_{AB}(t'):=\omega\bigl(A\,\sigma_{-t'}(B)\bigr)
 $$
 
-extends analytically to $0<\mathrm{Im}\,r'_t<1$ and on its boundary satisfies $F_{AB}(r'_t+i)=\omega(\sigma_{-r'_t}(B)A)=F_{BA}(-r'_t)$, the last by invariance of $\omega$ under the modular flow. $\beta=1$ is a choice of scale for the modular parameter; the inverse temperature is recovered by $r'_t\mapsto r'_t/\beta$ in the flow, the parent boundary relation being the same statement at width $\beta$. The modular Hamiltonian is the generator: with $H_{\mathrm{modular}}=-\log\rho$,
+extends analytically to $0<\mathrm{Im}\,t'<1$ and on its boundary satisfies $F_{AB}(t'+i)=\omega(\sigma_{-t'}(B)A)=F_{BA}(-t')$, the last by invariance of $\omega$ under the modular flow. $\beta=1$ is a choice of scale for the modular parameter; the inverse temperature is recovered by $t'\mapsto t'/\beta$ in the flow, the parent boundary relation being the same statement at width $\beta$. The modular Hamiltonian is the generator: with $H_{\mathrm{modular}}=-\log\rho$,
 
 $$
-\frac{d}{dr'_t}\sigma_{r'_t}(A)\Big|_{r'_t=0}=-i[H_{\mathrm{modular}},A],
+\frac{d}{dt'}\sigma_{t'}(A)\Big|_{t'=0}=-i[H_{\mathrm{modular}},A],
 $$
 
 so the parent's fact that $H_{\mathrm{modular}}$ is Hermitian, hence in $\mathbb{B}_{\Psi}$, is the statement that the flow has a $\mathbb{B}_{\Psi}$-valued generator. What this article adds is the operator $S$: the parent stated the KMS relation, and $S$ is the object whose polar decomposition produces the flow.
@@ -82,13 +82,13 @@ $$
 and the polar decomposition $S_0=J\mathcal{M}_{\mathrm{mod}}^{1/2}$ gives $J(\tilde Q_3)=e^{-\tilde H_{\Psi,\mathrm{modular}}/2}\tilde Q_3^{*}e^{\tilde H_{\Psi,\mathrm{modular}}/2}$. The modular flow is inner:
 
 $$
-\sigma_{r'_t}(\tilde Q_3)=\mathcal{M}_{\mathrm{mod}}^{ir'_t}\tilde Q_3\mathcal{M}_{\mathrm{mod}}^{ir'_t*}=e^{-ir'_t\tilde H_{\Psi,\mathrm{modular}}}\tilde Q_3\,e^{ir'_t\tilde H_{\Psi,\mathrm{modular}}},
+\sigma_{t'}(\tilde Q_3)=\mathcal{M}_{\mathrm{mod}}^{it'}\tilde Q_3\mathcal{M}_{\mathrm{mod}}^{it'*}=e^{-it'\tilde H_{\Psi,\mathrm{modular}}}\tilde Q_3\,e^{it'\tilde H_{\Psi,\mathrm{modular}}},
 $$
 
-implemented by the $*$-unitary $\tilde{Ϛ}_{\Psi}^{\,ir'_t}\in\mathbb{B}$; it preserves Hermitian conjugation, $\sigma_{r'_t}(\tilde Q_3^{*})=\sigma_{r'_t}(\tilde Q_3)^{\dagger}$, hence acts on $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ separately. With $\tilde H_{\Psi,\mathrm{modular}}:=-\log\tilde{Ϛ}_{\Psi}\in\mathbb{B}_{\Psi}$ and $\theta_{\mathrm{evo}}:=r'_t$ (the elapsed coordinate time, real),
+implemented by the $*$-unitary $\tilde{Ϛ}_{\Psi}^{\,it'}\in\mathbb{B}$; it preserves Hermitian conjugation, $\sigma_{t'}(\tilde Q_3^{*})=\sigma_{t'}(\tilde Q_3)^{\dagger}$, hence acts on $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ separately. With $\tilde H_{\Psi,\mathrm{modular}}:=-\log\tilde{Ϛ}_{\Psi}\in\mathbb{B}_{\Psi}$ and $\theta_{\mathrm{evo}}:=t'$ (the elapsed coordinate time, real),
 
 $$
-\sigma_{r'_t}(\tilde Q_3)=\exp(-i\theta_{\mathrm{evo}}\tilde H_{\Psi,\mathrm{modular}})\tilde Q_3\exp(i\theta_{\mathrm{evo}}\tilde H_{\Psi,\mathrm{modular}}),\qquad \frac{d}{dr'_t}\sigma_{r'_t}(\tilde Q_3)\Big|_{r'_t=0}=-i[\tilde H_{\Psi,\mathrm{modular}},\tilde Q_3].
+\sigma_{t'}(\tilde Q_3)=\exp(-i\theta_{\mathrm{evo}}\tilde H_{\Psi,\mathrm{modular}})\tilde Q_3\exp(i\theta_{\mathrm{evo}}\tilde H_{\Psi,\mathrm{modular}}),\qquad \frac{d}{dt'}\sigma_{t'}(\tilde Q_3)\Big|_{t'=0}=-i[\tilde H_{\Psi,\mathrm{modular}},\tilde Q_3].
 $$
 
 The identities were each verified in two independent ways — symbolically and numerically to machine precision — at a density chosen after the formulas rather than before them, so the realization is not an analogy: it is the theory instantiated in the algebra the framework already uses.
@@ -101,7 +101,7 @@ $$
 \tilde H_{\Psi,\mathrm{modular}}=a_0e_t+i\vec a\cdot\mathbf{e},\qquad a_0=-\tfrac12\log\tfrac{71}{400}=0.864392\ldots,\qquad \vec a=-\tfrac12\log\frac{\eta_{+}}{\eta_{-}}\vec u_s,
 $$
 
-with $\vec a=(-0.335401,-0.447202,0.223601)$ — the direction deliberately neither a basis axis nor the thermal direction. For this state the KMS relation was evaluated at several real $r'_t$ with generic operators: $F_{AB}(r'_t+i)$ agrees with $\omega(\sigma_{-r'_t}(B)A)$ and with $F_{BA}(-r'_t)$ to machine precision, as do the flow identities.
+with $\vec a=(-0.335401,-0.447202,0.223601)$ — the direction deliberately neither a basis axis nor the thermal direction. For this state the KMS relation was evaluated at several real $t'$ with generic operators: $F_{AB}(t'+i)$ agrees with $\omega(\sigma_{-t'}(B)A)$ and with $F_{BA}(-t')$ to machine precision, as do the flow identities.
 
 The physical case ties it to the parent: for the single fermionic mode with $\tilde H_{\Psi}=\omega\tilde\Pi_{\mathrm{id},-}$, $\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t-i\vec e_z)$, the thermal state at $\beta=1.2$, $\omega=0.9$ is $\tilde{Ϛ}_{\Psi}=\mathrm{diag}(0.746494,0.253506)$ in the $\vec e_z$ basis, and
 
@@ -118,33 +118,33 @@ ${}^{*}$ is not a choice made to fit the theory: it is the involution that defin
 But the state is not supplied: $S_0$ as a map is state-independent, while the polar decomposition is not — $\mathcal{M}_{\mathrm{mod}}$ and $J$ depend on $\tilde{Ϛ}_{\Psi}$ through the inner product. The framework's most distinguished state is the tracial one, $\tilde{Ϛ}_{\Psi}=\tfrac12e_t$ ($\vec s_{\Psi}=0$), for which
 
 $$
-\mathcal{M}_{\mathrm{mod}}=1,\qquad J=S_0={}^{*},\qquad \sigma_{r'_t}=\mathrm{id}:
+\mathcal{M}_{\mathrm{mod}}=1,\qquad J=S_0={}^{*},\qquad \sigma_{t'}=\mathrm{id}:
 $$
 
 the modular flow is trivial. A nontrivial flow needs a nontracial state; the natural family is the thermal states $\tilde{Ϛ}_{\Psi}=\exp(-\beta H)/2\,\mathrm{Sc}(\exp(-\beta H))$ with $\tilde H_{\Psi}\in\mathbb{B}_{\Psi}$, whose $\tilde H_{\Psi,\mathrm{modular}}$ generates the flow — but the algebra itself selects none. The framework supplies $S$, a family of states, and no dynamics that chooses among them: this is a gap, and it is left visible.
 
 ### 8. The type is I$_2$, so the modular flow is inner — and outer flow cannot occur
 
-$\mathbb{B}\cong M_2(\mathbb{C})$ is a finite factor of type I$_2$ and semifinite (it carries a trace), and in the model the flow is inner, implemented inside $\mathbb{B}$ with no object outside needed. That is the generic behaviour: for a semifinite factor the modular flow of any faithful normal state is inner for every $r'_t$. The non-semifinite cases are described by the Connes invariant $\delta:\mathbb{R}\to\operatorname{Out}(M)$, $r'_t\mapsto[\sigma_{r'_t}]$, whose kernel determines the type:
+$\mathbb{B}\cong M_2(\mathbb{C})$ is a finite factor of type I$_2$ and semifinite (it carries a trace), and in the model the flow is inner, implemented inside $\mathbb{B}$ with no object outside needed. That is the generic behaviour: for a semifinite factor the modular flow of any faithful normal state is inner for every $t'$. The non-semifinite cases are described by the Connes invariant $\delta:\mathbb{R}\to\operatorname{Out}(M)$, $t'\mapsto[\sigma_{t'}]$, whose kernel determines the type:
 
 | Kernel of $\delta$ | Type of $M$ | Modular flow |
 |---|---|---|
-| all of $\mathbb{R}$ | I, II (semifinite) | inner for every $r'_t$ |
+| all of $\mathbb{R}$ | I, II (semifinite) | inner for every $t'$ |
 | discrete subgroup generated by $x>0$ | III$_{\imath}$, $\digamma_{\mathrm{mod}}=\exp(-2\pi/x)$ | inner exactly on the subgroup |
 | dense proper subgroup | III$_0$ | inner on a dense set, outer elsewhere |
-| trivial, $\{0\}$ | III$_1$ | outer for every $r'_t\neq0$ |
+| trivial, $\{0\}$ | III$_1$ | outer for every $t'\neq0$ |
 
-The statement that the modular flow is inner *only* for type III$_1$ is the reverse of the classification: III$_1$ is outer at every nonzero $r'_t$, while it is the semifinite factors — type I, including the finite-dimensional $\mathbb{B}$, and type II — for which the flow is everywhere inner. The KMS connection does not depend on the type: the theorem holds for every type. What the type controls is whether the flow can be absorbed as an inner dynamics or is a genuinely new flow no algebra element implements. Because $\mathbb{B}$ is finite-dimensional it lies on the semifinite side, and the outer-flow phenomenon — the reason the theory is indispensable for type III factors — cannot occur inside $\mathbb{B}$; an outer modular flow would need an infinite-dimensional algebra, for instance a field algebra built on a $\mathbb{B}$-module. This is a second, structural gap.
+The statement that the modular flow is inner *only* for type III$_1$ is the reverse of the classification: III$_1$ is outer at every nonzero $t'$, while it is the semifinite factors — type I, including the finite-dimensional $\mathbb{B}$, and type II — for which the flow is everywhere inner. The KMS connection does not depend on the type: the theorem holds for every type. What the type controls is whether the flow can be absorbed as an inner dynamics or is a genuinely new flow no algebra element implements. Because $\mathbb{B}$ is finite-dimensional it lies on the semifinite side, and the outer-flow phenomenon — the reason the theory is indispensable for type III factors — cannot occur inside $\mathbb{B}$; an outer modular flow would need an infinite-dimensional algebra, for instance a field algebra built on a $\mathbb{B}$-module. This is a second, structural gap.
 
 ## What Is Established and What Is a Gap
 
 Established (theorem): the construction with $S$, $\mathcal{M}_{\mathrm{mod}}$, $J$, the identities $S^{2}=1$, $J^{2}=1$, $J\mathcal{M}_{\mathrm{mod}}J\mathcal{M}_{\mathrm{mod}}=1$, $JMJ=M_{\mathrm c}$ and the modular group; the equivalence of cyclic-and-separating with faithful in a GNS representation; Takesaki–Winnink at $\beta=1$; Connes' classification and the inner/outer behaviour.
 
-Established (recomputed here): $M=\mathbb{B}$ with the GNS inner product and $\Omega=e_t$ is an instance, $S_0={}^{*}$; the closed forms for $\mathcal{M}_{\mathrm{mod}}$, $\mathcal{M}_{\mathrm{mod}}^{1/2}$, $J$ and $\sigma_{r'_t}$; the seven identities including the generator relation and $JMJ=M_{\mathrm c}$; $\tilde H_{\Psi,\mathrm{modular}}\in\mathbb{B}_{\Psi}$ and the thermal single mode $\beta\tilde H_{\Psi}+(\log Z)e_t$; type I$_2$ with inner flow implemented by $\tilde{Ϛ}_{\Psi}^{\,ir'_t}$.
+Established (recomputed here): $M=\mathbb{B}$ with the GNS inner product and $\Omega=e_t$ is an instance, $S_0={}^{*}$; the closed forms for $\mathcal{M}_{\mathrm{mod}}$, $\mathcal{M}_{\mathrm{mod}}^{1/2}$, $J$ and $\sigma_{t'}$; the seven identities including the generator relation and $JMJ=M_{\mathrm c}$; $\tilde H_{\Psi,\mathrm{modular}}\in\mathbb{B}_{\Psi}$ and the thermal single mode $\beta\tilde H_{\Psi}+(\log Z)e_t$; type I$_2$ with inner flow implemented by $\tilde{Ϛ}_{\Psi}^{\,it'}$.
 
 Interpretation: that ${}^{*}$ is the natural Tomita operator, and that its coefficient conjugation is the origin of the anti-unitarity of $J$ and the conjugation of $i$.
 
-Gap: the framework admits a modular flow but does not select a state, and the tracial state gives $\sigma_{r'_t}=\mathrm{id}$; $\mathbb{B}$ is type I$_2$ and semifinite so the type-III outer flow lies outside it; the action of $J$ on the sector decomposition and the fermionic one-mode structure (parity $(-1)^{F}=i\vec e_z$) is not worked out; no empirical consequence is derived.
+Gap: the framework admits a modular flow but does not select a state, and the tracial state gives $\sigma_{t'}=\mathrm{id}$; $\mathbb{B}$ is type I$_2$ and semifinite so the type-III outer flow lies outside it; the action of $J$ on the sector decomposition and the fermionic one-mode structure (parity $(-1)^{F}=i\vec e_z$) is not worked out; no empirical consequence is derived.
 
 ## What the Article Does Not Claim
 

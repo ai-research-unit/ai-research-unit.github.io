@@ -56,7 +56,7 @@ a property of a particular two-level system, not the definition of $\beta$: a se
 What the trace over a loop gives and does not: $Z(\beta)=2\cosh\frac{\beta\omega}{2}$ is the sum of the two eigenvalues of the translation $U(-i\beta)$ — a trace of a translation, not of a periodic function; $U(-i\beta)$ is Hermitian positive and does not come back at $\tau=-i\beta$. What is periodic is the thermal correlation function, of period $\beta\frac{h}{2\pi}$, and the correct statement is the KMS one:
 
 $$
-F_{AB}\bigl(r'_t+i\beta\tfrac{h}{2\pi}\bigr)=F_{BA}(r'_t),
+F_{AB}\bigl(t'+i\beta\tfrac{h}{2\pi}\bigr)=F_{BA}(t'),\qquad t'=r'_t/c,
 $$
 
 closing the imaginary axis into a circle of circumference $\beta\frac{h}{2\pi}$ — the periodicity is a property of the state and holds at every temperature, while the free flow's periodicity is a property of the spectrum, at a different number.

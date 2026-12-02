@@ -5,9 +5,9 @@
 
 ## Introduction
 
-**The claim.** The algebra has three carriers and they are not on the same footing. One of them costs nothing: the real vector part $\mathfrak{k}\subset\mathbb{B}_{V}$, on which the algebra acts by conjugation, is there before any frame is chosen and stays the same subspace in every frame. The second costs one idempotent: the minimal left ideal $\mathbb{B}\tilde\Pi$ exists only once an axis is chosen, and the axis is a frame and not a datum. The third is the answer to a question about the first two: the centre is what the conjugation cannot move, and it is therefore named without any choice at all. The order in which the corpus can build its physics — the operator, then the state, then the invariant — is the order of what each carrier costs, and this article states the criterion, checks it on the three carriers, and reads the particle content in it.
+**The claim.** The algebra has three carriers — the line $\mathbb{R}e_t$, the plane $\Sigma(\vec u)=\mathbb{C}\tilde\Pi(\vec u)$, and the real vector part $\mathfrak{k}\subset\mathbb{B}_{V}$ — and three closures: the centre $\mathbb{C}e_t$, the spinor space $S_+$, and the material sector $\mathbb{B}_{\Phi}$. The objects this article ranks are the vector part (the spin-one carrier), the ideal (the closure of the spin-half carrier), and the centre (the closure of the spin-zero carrier), and they are not on the same footing. The vector part costs nothing: the algebra acts on it by conjugation, it is there before any frame is chosen, and it stays the same subspace in every frame. The ideal costs one idempotent: $\mathbb{B}\tilde\Pi$ exists only once an axis is chosen, and the axis is a frame and not a datum. The centre is the answer to a question about the first two: it is what the conjugation cannot move, and it is therefore named without any choice at all. The order in which the corpus can build its physics — the operator, then the state, then the invariant — is the order of what each object costs, and this article states the criterion, checks it on the three objects, and reads the particle content in it. The carrier/closure distinction is the hub's: the carrier dimensions are $1,2,3$ and the closure dimensions are $2,4,4$, and a statement about a carrier and a statement about its closure are different statements.
 
-**What is established.** Five things. First, the non-commutativity of $\mathbb{B}$ is located exactly on $\mathfrak{k}$: the commutator of two vector elements is a vector element, while the product of two is not, and those two facts together are what makes $\mathfrak{k}$ a Lie algebra that is not a subalgebra. Second, the adjoint action of a rotor on $\mathfrak{k}$ is a rotation with weights $+1$, $0$, $-1$, so the carrier has three states, and the third polarization of a massive vector is one of its dimensions rather than an extra ingredient. Third, the ideal is not canonical: conjugation by a rotor sends it to a different ideal of the same dimension, and the intersection of the two is smaller than either. Fourth, the centre is the commutant of the whole algebra, two real dimensions, one complex, fixed pointwise by every unit element. Fifth, the three dimensions are $3$, $2$, $1$, which are $2s+1$ at $s=1$, $\tfrac12$, $0$, so the arithmetic of the carriers and the arithmetic of the spins are the same arithmetic.
+**What is established.** Five things. First, the non-commutativity of $\mathbb{B}$ is located exactly on $\mathfrak{k}$: the commutator of two vector elements is a vector element, while the product of two is not, and those two facts together are what makes $\mathfrak{k}$ a Lie algebra that is not a subalgebra. Second, the adjoint action of a rotor on $\mathfrak{k}$ is a rotation with weights $+1$, $0$, $-1$, so the carrier has three states, and the third polarization of a massive vector is one of its dimensions rather than an extra ingredient. Third, the ideal is not canonical: conjugation by a rotor sends it to a different ideal of the same dimension, and the intersection of the two is smaller than either. Fourth, the centre is the commutant of the whole algebra, two real dimensions, one complex, fixed pointwise by every unit element. Fifth, the carrier dimensions are $1$, $2$, $3$, the closure dimensions are $2$, $4$, $4$, and the state counts are $1$, $2$, $3$, which are $2s+1$ at $s=0$, $\tfrac12$, $1$, so the arithmetic of the carriers and the arithmetic of the spins are the same arithmetic once the right column is read.
 
 What this article does not claim. It does not claim that the vector carrier is more important, or more numerous, or more fundamental in the sense of compositeness. The menu as it stands holds $67$ entries in the spin-one bands, $115$ in the spin-$\tfrac12$ bands and $110$ in the spin-zero bands. It does not claim that the adjoint carrier is a state: no amplitude lives on $\mathfrak{k}$, and a Hilbert space of vectors is not what the algebra offers. It does not claim that the algebra is built in time. What is ordered is not the algebra but the number of choices a statement costs, and that number is a fact about the algebra.
 
@@ -15,25 +15,27 @@ Why it stands here and not in Relativity. Relativity carries the three subspaces
 
 Why it follows the survey. The survey, in Relativity, fixes the catalogue: three carriers, no fourth, and the two repairs that the passage from a carrier to a subspace costs. What it does not do is rank them, and the ranking is what a reader needs before the first band, because each band writes its field on one of the three. One half of the question is Relativity's, the other half belongs to no sector, and this is where the second half is stated.
 
-## The Three Carriers and the Criterion
+## The Three Carriers, Their Closures and the Criterion
 
-The catalogue, from the companion article on tensor products. The three carriers are the centre, the ideals and the material sector's scalar-free part:
+The catalogue, from the companion article on tensor products. The three carriers are the line, the plane and the vector part, and their closures are the centre, the spinor space and the material sector:
 
 $$
-\mathbb{B}_{C}=\mathbb{C}e_t, \qquad S_{\pm}=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}, \qquad \mathbb{B}_{\Phi}=\mathbb{R}(ie_t)\oplus\mathfrak{k} .
+\mathbb{R}e_t\subset\mathbb{C}e_t,\qquad
+\Sigma(\vec u)=\mathbb{C}\tilde\Pi(\vec u)\subset S_+=\mathbb{B}\tilde\Pi,\qquad
+\mathfrak{k}=\mathbb{R}\vec e_x\oplus\mathbb{R}\vec e_y\oplus\mathbb{R}\vec e_z\subset\mathbb{B}_{\Phi}=\mathbb{R}(ie_t)\oplus\mathfrak{k}.
 $$
 
-| Carrier | Set | Action | Spin | Real dimension |
-|---|---|---|---|---|
-| centre | $\mathbb{C}e_t$ | conjugation; fixed | $0$ | $2$ |
-| ideals | $\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ | left multiplication | $\tfrac12$ | $4$ |
-| vector part | $\mathfrak{k}=\mathbb{R}\vec e_x\oplus\mathbb{R}\vec e_y\oplus\mathbb{R}\vec e_z\subset\mathbb{B}_{V}$ | conjugation | $1$ on $\mathfrak{k}$ | $3$ |
+| Carrier | Set | Carrier dim | Closure | Closure dim | Action | Spin |
+|---|---|---|---|---|---|---|
+| line | $\mathbb{R}e_t$ | $1$ | $\mathbb{C}e_t$ (centre) | $2$ | conjugation; fixed | $0$ |
+| plane | $\Sigma(\vec u)=\mathbb{C}\tilde\Pi(\vec u)$ | $2$ | $S_+=\mathbb{B}\tilde\Pi$ (spinor space) | $4$ | left multiplication | $\tfrac12$ |
+| vector part | $\mathfrak{k}$ | $3$ | $\mathbb{B}_{\Phi}$ (material sector) | $4$ | conjugation | $1$ on $\mathfrak{k}$ |
 
-**The criterion.** Ask of each carrier how much must be chosen before it can be named.
+**The criterion.** Ask of each carrier how much must be chosen before it and its closure can be named.
 
 - The vector part is named by the algebra alone. Conjugation preserves it, so a statement about it does not depend on which unit element performs the conjugation.
-- The ideal is named by an idempotent. Change the idempotent and the ideal changes, so a statement about it carries the frame that produced it.
-- The centre is named by a property with no free parameter: it is the set of elements that commute with everything. No choice can move it and no choice is needed to define it.
+- The plane is named by an idempotent. Change the idempotent and the plane changes; its closure, the ideal, carries the frame that produced it.
+- The line is named by the algebra alone; its closure, the centre, is named by a property with no free parameter: it is the set of elements that commute with everything. No choice can move it and no choice is needed to define it.
 
 Three answers: no choice, one choice, and the invariant of all choices. That is the order, and the rest of the article is the verification.
 
@@ -73,9 +75,9 @@ $$
 \tilde\Pi=\tfrac12\left(e_t+i\vec u\right),\qquad \vec u\cdot\vec u=1 ,
 $$
 
-with the axis taken along $\vec e_z$ for the check. It is idempotent, $\tilde\Pi^{2}=\tilde\Pi$, and the left ideal $\mathbb{B}\tilde\Pi$ is four real dimensions, two complex. **Left multiplication acts on it irreducibly**: the operators of left multiplication by the eight basis elements, written on a basis of the ideal, have a commutant of one complex dimension and no invariant subspace. That is the whole content of the spin-$\tfrac12$ carrier.
+with the axis taken along $\vec e_z$ for the check. It is idempotent, $\tilde\Pi^{2}=\tilde\Pi$, and the left ideal $\mathbb{B}\tilde\Pi$ is four real dimensions, two complex. **Left multiplication acts on it irreducibly**: the operators of left multiplication by the eight basis elements, written on a basis of the ideal, have a commutant of one complex dimension and no invariant subspace. That is the whole content of the spin-$\tfrac12$ carrier; the ideal is its closure, and the plane is the carrier.
 
-The dimension is $2\cdot\tfrac12+1$, and it is the reason there is no spin-one module. Every finite-dimensional module of $\mathbb{B}\cong M_2(\mathbb{C})$ is a direct sum of copies of the defining module, so its complex dimension is even. A three-dimensional module would need a unital algebra map $M_2(\mathbb{C})\to M_3(\mathbb{C})$; its image would be a unital simple subalgebra of $M_3(\mathbb{C})$, and the only one is $M_3(\mathbb{C})$ itself, of complex dimension nine. The counting argument the companion article gives — $1+2+3>4$ — is the same obstruction stated on the weights.
+The carrier has $2\cdot\tfrac12+1=2$ states, and its module is four real dimensions; the even dimension is the reason there is no spin-one module. Every finite-dimensional module of $\mathbb{B}\cong M_2(\mathbb{C})$ is a direct sum of copies of the defining module, so its complex dimension is even. A three-dimensional module would need a unital algebra map $M_2(\mathbb{C})\to M_3(\mathbb{C})$; its image would be a unital simple subalgebra of $M_3(\mathbb{C})$, and the only one is $M_3(\mathbb{C})$ itself, of complex dimension nine. The counting argument the companion article gives — $1+2+3>4$ — is the same obstruction stated on the weights.
 
 But conjugation does not preserve the ideal. Taking a rotor and conjugating the whole ideal gives another ideal of the same dimension, and the two are different subspaces: the span of the two has dimension eight, the whole algebra. So the ideal is not a property of the algebra; it is a property of the algebra together with a chosen axis. This is the proof of the sentence the corpus uses in its discussion of the state: the axis is a frame and not a datum.
 
@@ -87,7 +89,7 @@ The centre is the commutant, and its dimension was checked. Solving $[\tilde Q,\
 
 It is fixed pointwise by every unit element. Conjugation by a rotor or by a central phase leaves $e_t$ and $ie_t$ unchanged, element by element and not up to a rotation. So the centre is not a subspace that a frame rotates into itself, like $\mathfrak{k}$; it is a subspace that no frame touches at all. The distinction is the whole difference between spin one and spin zero in this framework.
 
-The dimension is $2\cdot 0+1$, one complex. A single state, no multiplet, no axis and no polarization: a scalar has one component in every frame, and that is what the count says.
+The state count is $2\cdot 0+1=1$, and the centre is one complex dimension. A single state, no multiplet, no axis and no polarization: a scalar has one component in every frame, and that is what the count says.
 
 What the physics does with it. The vacuum value of the corpus's scalar sector is central, $\langle\tilde\Xi\rangle=\langle\xi\rangle e_t$, and the local redundancy that produces the connection is a localization of the central phase. A scalar has one thing to say — a phase and a magnitude — and the centre is exactly the carrier that can say it and nothing else.
 
@@ -97,9 +99,9 @@ The ideal presupposes an element, and an element presupposes the decomposition. 
 
 The centre presupposes the action. It is defined as the commutant, that is, as the set of elements the adjoint action leaves alone. Its definition quotes the action of the first carrier.
 
-So the two later carriers are functions of the first: one is an orbit of a chosen point under it, the other is its fixed set. That is the dependency, and it is the reason the order is not a matter of taste.
+So the two later objects, the ideal and the centre, are functions of the first, the vector part: one is an orbit of a chosen point under it, the other is its fixed set. That is the dependency, and it is the reason the order is not a matter of taste.
 
-The limit of the statement. The three carriers are co-defined; the algebra is not assembled in time, and nothing here says that $\mathfrak{k}$ is logically prior to the centre in every possible presentation. What is ordered is the cost of a statement, and the cost is $0$, $1$, $0$-but-only-as-an-invariant. A presentation that begins with the scalar must first choose a frame in order to say that the scalar does not depend on it.
+The limit of the statement. The three objects are co-defined; the algebra is not assembled in time, and nothing here says that $\mathfrak{k}$ is logically prior to the centre in every possible presentation. What is ordered is the cost of a statement, and the cost is $0$, $1$, $0$-but-only-as-an-invariant. A presentation that begins with the scalar must first choose a frame in order to say that the scalar does not depend on it.
 
 ## The Physics in the Same Order
 
@@ -169,15 +171,15 @@ Is the menu's asymmetry a fact about the physics or about the writing? The scala
 
 ## Summary
 
-Three carriers and one order: the vector part, then the ideal, then the centre.
+Three carriers, three closures, and one order: the vector part, then the ideal, then the centre.
 
-The vector part is canonical. It is the set on which the algebra's non-commutativity lives, the commutator closes on it while the product does not, and conjugation by any unit element rotates it without moving it. Its three dimensions are $2\cdot1+1$, and the third polarization of a massive vector is one of them.
+The vector part is canonical. It is the set on which the algebra's non-commutativity lives, the commutator closes on it while the product does not, and conjugation by any unit element rotates it without moving it. Its real dimension is $3=2\cdot1+1$, and the third polarization of a massive vector is one of them.
 
-The ideal is a frame. It costs one idempotent, it is irreducible, its dimension is $2\cdot\tfrac12+1$, and conjugation sends it to a different ideal of the same dimension, so no statement about it is free of the axis that produced it.
+The ideal is a frame. It costs one idempotent, it is irreducible, its carrier (the plane) has dimension $2$, its closure has dimension $4$, and its state count is $2\cdot\tfrac12+1=2$; conjugation sends it to a different ideal of the same dimension, so no statement about it is free of the axis that produced it.
 
-The centre is the invariant of every frame. It is the commutant, two real dimensions, fixed pointwise, $2\cdot0+1$, and it is where the vacuum, the phase and the classical limit live.
+The centre is the invariant of every frame. It is the commutant, two real dimensions, fixed pointwise, and its state count is $2\cdot0+1=1$; it is where the vacuum, the phase and the classical limit live.
 
-The physics reads in the same order. Bosons are the vector carrier, fermions are the ideal, scalars are the centre or a rotor; the third polarization, the Goldstone bookkeeping at $4=4$ and the graviton's symmetric square are all statements about the first.
+The physics reads in the same order. Bosons are the vector part, fermions are the plane's closure, the ideal, and scalars are the line, whose closure is the centre; the third polarization, the Goldstone bookkeeping at $4=4$ and the graviton's symmetric square are all statements about the first.
 
 The order is a cost and not a rank. The thinnest band in the menu is the one that comes first.
 

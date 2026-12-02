@@ -159,13 +159,13 @@ The generator is the commutator with the modular Hamiltonian, which is the finit
 
 A cyclic and separating vector of a modular algebra is a KMS state, at inverse temperature one in the modular parameter, for the inverse of the modular flow — the orientation convention of the KMS and Tomita–Takesaki companion articles, in which it is $\sigma_{-r'_t}$ that carries the boundary relation. In the finite model this is a computation rather than an assertion. Let $\tilde Q_3,\tilde Q_1\in\mathbb{B}$ and let
 $$
-F_{\tilde Q_3\tilde Q_1}(r'_t)=2\,\mathrm{Sc}\big(\tilde{Ϛ}_{\Psi}\,\tilde Q_3\,\alpha_{r'_{t}}(\tilde Q_1)\big),
+F_{\tilde Q_3\tilde Q_1}(t')=2\,\mathrm{Sc}\big(\tilde{Ϛ}_{\Psi}\,\tilde Q_3\,\alpha_{t'}(\tilde Q_1)\big),
 \qquad
-\alpha_{r'_{t}}\big(\tilde Q_1\big)=\tilde{Ϛ}_{\Psi}^{-ir'_t}\tilde Q_1\,\tilde{Ϛ}_{\Psi}^{\,ir'_t},
+\alpha_{t'}\big(\tilde Q_1\big)=\tilde{Ϛ}_{\Psi}^{-ir'_t}\tilde Q_1\,\tilde{Ϛ}_{\Psi}^{\,ir'_t},
 $$
 the orientation convention of the KMS companion article, in which the correlation function is analytic in $0<\mathrm{Im}\,r'_t<1$ and its boundary values obey
 $$
-F_{\tilde Q_3\tilde Q_1}(r'_t+i)=F_{\tilde Q_1\tilde Q_3}(-r'_t).
+F_{\tilde Q_3\tilde Q_1}(r'_t+i)=F_{\tilde Q_1\tilde Q_3}(-t').
 $$
 This was checked on the faithful state with $\vec s_{\Psi}=(0.3,-0.2,0.5)$ and the Hermitian pair $\tilde Q_3=i \vec e_x$, $\tilde Q_1=i \vec e_y$, both in $\mathbb{B}_{\Psi}$: at $r'_t=0.4$ both sides are $-0.4668024589-0.4724537771\,i$, the difference between them being below $10^{-14}$. The finite model thus exhibits the whole chain — a cyclic and separating vector, a modular flow, and the KMS property — for the faithful states of the biquaternion algebra.
 

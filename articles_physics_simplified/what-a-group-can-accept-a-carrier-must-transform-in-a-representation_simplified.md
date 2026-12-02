@@ -16,11 +16,13 @@ A field is a section of a bundle associated to a representation: the carrier has
 | force | group | $n=1$: the line (spin $0$) | $n=2$: the plane (spin $\frac12$) | $n=3$: the vector part (spin $1$) |
 |---|---|---|---|---|
 | primordial | $\mathrm{SU}(4)$ | accepted, as a matrix | accepted, fundamental | accepted, adjoint |
-| strong | $\mathrm{SU}(3)$ | declined — no fundamental singlet | accepted, triplet | accepted, octet |
+| strong | $\mathrm{SU}(3)$ | declined as a coloured scalar — the singlet is not a gluon | accepted, triplet | accepted, octet |
 | electroweak | $\mathrm{SU}(2)\times\mathrm{U}(1)$ | accepted, doublet | accepted, but chiral | accepted |
-| electromagnetic | $\mathrm{U}(1)$ | declined | declined in the sector's own right | accepted |
+| electromagnetic | $\mathrm{U}(1)$ | external — the charged scalar is another sector's | external — the electron is another sector's | accepted |
 
 Gravity is not in the table: whether it is a force at all is a separate question, and if it is read as one its carrier is the frame and not an element.
+
+The verdicts are three: accepted, declined (no irreducible representation of that dimension and reality type), and external (the representation exists, but the field belongs to another sector's carrier). The electromagnetic scalar and spinor are external, not declined; the strong scalar is declined as a coloured object, while its colour-singlet actions are effective.
 
 Strong. The colour group's fundamental is the triplet (dimension $3$), the adjoint the octet (dimension $8$), the singlet dimension $1$; a colour-singlet scalar is not a coloured object at all, so there is no scalar gluon and the sector cannot carry a fundamental spin-$0$ field — its four spin-$0$ actions are therefore *effective*, the chiral field being a unit element and not a linear scalar, and a linear scalar cannot be coloured. The spin-$\frac12$ slot is not declined (the triplet accepts it); it is empty for a filing reason only, the quark term being written inside the QCD display $\sum_{f}\bar\Xi_{f}(i\gamma D-m_{f})\Xi_{f}$.
 

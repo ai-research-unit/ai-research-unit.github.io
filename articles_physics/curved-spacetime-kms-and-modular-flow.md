@@ -26,12 +26,12 @@ The KMS condition says that the thermal correlation functions extend analyticall
 $$
 F_{AB}(r'_t)=\omega_\beta\bigl(A\,\alpha_{r'_t}(B)\bigr),
 \qquad
-F_{AB}\ \text{analytic in}\ 0<\mathrm{Im}r'_t<\beta,
+F_{AB}\ \text{analytic in}\ 0<\mathrm{Im}r'_t<c\beta,
 \qquad
-F_{AB}(r'_t+i\beta)=F_{BA}(-r'_t).
+F_{AB}(r'_t+i c\beta)=F_{BA}(-r'_t).
 $$
 
-This is [The KMS Condition and the Biquaternion Framework](the-kms-condition-and-the-biquaternion-framework.html)'s statement, and the corpus's $\beta$ is $\beta=\frac{h}{2\pi k_B\,T}$, an imaginary-time circumference and therefore a length. Nothing in this article changes the statement; what it changes is what the width is a function of.
+This is [The KMS Condition and the Biquaternion Framework](the-kms-condition-and-the-biquaternion-framework.html)'s statement, and the corpus's $\beta=\frac{h}{2\pi k_B\,T}$ is a time and $c\beta$ the imaginary-time circumference, a length. Nothing in this article changes the statement; what it changes is what the width is a function of.
 
 ### Two widths, and why there are two
 
@@ -109,7 +109,7 @@ The KMS condition on the horizon is the identification of imaginary time with pe
 $$
 r'_t\sim r'_t+i\,\beta_H,
 \qquad
-\beta_H=\frac{h}{2\pi k_B\,T_H},
+\beta_H=\frac{c\,h}{2\pi k_B\,T_H},
 $$
 
 where the second display is the corpus's $\beta$ evaluated at the horizon temperature. So the covariant bookkeeping costs one thing and no more: the number that was a constant in flat space is evaluated at the horizon's temperature and then multiplied by the lapse for the observers. The rest of the KMS structure — the strip, the boundary condition, the Matsubara spectrum, the characterization of the thermal state — is unchanged, and this article does not restate it.
@@ -234,7 +234,7 @@ This is standard relativistic thermodynamics in the corpus's letters, with no fr
 | $i$ | Central scalar imaginary |
 | $r'_t$ | Temporal coordinate of the material sector, a length |
 | $\beta=\frac{h}{2\pi k_B\,T}$ | Inverse temperature, an imaginary-time circumference |
-| $\beta_H=\frac{h}{2\pi k_B\,T_H}$ | The flow's inverse temperature on the horizon |
+| $\beta_H=\frac{c\,h}{2\pi k_B\,T_H}$ | The flow's inverse temperature on the horizon, in length units |
 | $\beta(x)=\beta_H\,\ell(x)$ | The observer's local inverse temperature |
 | $\ell(x)$ | Lapse: proper time per unit Killing time; $0$ at the horizon, $1$ at infinity |
 | $T(x)=T_H/\ell(x)$ | The observer's local temperature, Tolman's law |

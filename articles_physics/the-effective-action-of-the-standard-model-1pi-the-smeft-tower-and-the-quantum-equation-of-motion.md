@@ -21,7 +21,7 @@ and the quantum equation of motion is $\delta\Gamma/\delta h_{c}=0$ — the stat
 
 **The scope.** Below $M_{\mathrm{VR}}$, at the broken vacuum, to one loop and to the first terms of the derivative expansion, with the tower truncated at dimension six where an example is needed.
 
-**Position.** The third article of the chain, after [the connected functional](the-connected-functional-of-the-standard-model-the-propagator-table-and-the-tree-level-amplitude.html). The general object is [The Effective Action](the-generating-functional-and-the-effective-action-in-biquaternionic-form.html)'s, the potential is [The Effective Potential and the Coleman–Weinberg Mechanism](the-effective-potential-and-the-coleman-weinberg-mechanism-in-biquaternionic-form.html)'s, and the tower is [the SMEFT particular case](a-particular-case-of-the-smeft-lagrangian-dimension-four-the-coupling-blind-tower-and-why-the-truncation-comes-first.html)'s.
+**Position.** The third article of the chain, after [the connected functional](the-connected-functional-of-the-standard-model-the-propagator-table-and-the-tree-level-amplitude.html). The general object is [The Effective Action](the-effective-action-the-legendre-transform-the-1pi-correlators-and-the-quantum-equation-of-motion.html)'s, the potential is [The Effective Potential and the Coleman–Weinberg Mechanism](the-effective-potential-and-the-coleman-weinberg-mechanism-in-biquaternionic-form.html)'s, and the tower is [the SMEFT particular case](a-particular-case-of-the-smeft-lagrangian-dimension-four-the-coupling-blind-tower-and-why-the-truncation-comes-first.html)'s.
 
 ## What $\Gamma$ Adds to the Density
 
@@ -186,5 +186,5 @@ The Standard Model's effective action is the density plus two independent series
 - [The Connected Functional of the Standard Model](the-connected-functional-of-the-standard-model-the-propagator-table-and-the-tree-level-amplitude.html), for the five propagators the loop runs on.
 - [The Effective Potential and the Coleman–Weinberg Mechanism](the-effective-potential-and-the-coleman-weinberg-mechanism-in-biquaternionic-form.html), for the potential and the radiative minimum.
 - [A Particular Case of the SMEFT Lagrangian](a-particular-case-of-the-smeft-lagrangian-dimension-four-the-coupling-blind-tower-and-why-the-truncation-comes-first.html), for the tower as the derivative series.
-- [The Effective Action](the-generating-functional-and-the-effective-action-in-biquaternionic-form.html), for the Legendre transform and the 1PI set.
+- [The Effective Action](the-effective-action-the-legendre-transform-the-1pi-correlators-and-the-quantum-equation-of-motion.html), for the Legendre transform and the 1PI set.
 - [The Conformal Anomaly](the-conformal-anomaly-in-biquaternionic-form.html), for the trace of the stress as $\Gamma$'s scale response.

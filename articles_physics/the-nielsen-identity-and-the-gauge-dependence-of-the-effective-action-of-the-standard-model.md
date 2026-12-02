@@ -21,7 +21,7 @@ the value at the stationary point is gauge-independent and the location is not.
 
 **The scope.** Below $M_{\mathrm{VR}}$, at the broken vacuum, one loop and the leading tower term, in the $R_{\xi}$ class with four parameters $\zeta_{W},\zeta_{Z},\zeta_{A},\zeta_{g}$ or one common $\zeta$.
 
-**Position.** The fifth and last article of the chain, after [the subtraction](the-subtraction-and-the-nineteen-parameters-what-the-counterterms-do-not-add.html). The background-field resolution is [the background-field article](the-background-field-method-the-split-the-background-covariant-derivative-and-the-invariant-effective-action.html)'s, and the fixing is [Fixing the Representative](fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem.html)'s.
+**Position.** The fifth and last article of the chain, after [the subtraction](the-subtraction-and-the-nineteen-parameters-what-the-counterterms-do-not-add.html). The background-field resolution is [the background-field article](the-background-field-method-the-split-the-background-covariant-derivative-and-the-gauge-invariant-effective-action.html)'s, and the fixing is [Fixing the Representative](fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem.html)'s.
 
 ## Why $\Gamma$ Is Gauge-Dependent
 
@@ -122,7 +122,7 @@ and the sum is over the three fields whose masses the fixing moves. Two of the t
 
 ## The Background-Field Route
 
-**The alternative, and what it buys.** If the fixing is imposed on the background field rather than on the fluctuating one, $\Gamma[\hat A]$ is invariant under the background gauge transformation — the symmetry is not broken by the fixing because the fixing is written in terms of a field that transforms. The invariance is [the background-field article](the-background-field-method-the-split-the-background-covariant-derivative-and-the-invariant-effective-action.html)'s, and it is what makes $\Gamma$ a gauge-invariant functional of one argument.
+**The alternative, and what it buys.** If the fixing is imposed on the background field rather than on the fluctuating one, $\Gamma[\hat A]$ is invariant under the background gauge transformation — the symmetry is not broken by the fixing because the fixing is written in terms of a field that transforms. The invariance is [the background-field article](the-background-field-method-the-split-the-background-covariant-derivative-and-the-gauge-invariant-effective-action.html)'s, and it is what makes $\Gamma$ a gauge-invariant functional of one argument.
 
 **What it costs.** The background-field effective action is not the same functional as the ordinary one: it is invariant but it computes the 1PI functions of the fluctuation in a special gauge, and the relation between the two is a gauge transformation at one loop and a more complicated statement beyond. The Ward identity $Z_{g}=Z_{B}^{-1/2}$ — the coupling's renormalisation equal to minus half the background field's — is the background-field method's one-loop gift, and it is why the method is used for the beta functions and not for the potential.
 
@@ -177,7 +177,7 @@ $\Gamma$ is gauge-dependent because the fixing is, and at the broken vacuum the 
 ## Further Reading
 
 - [The Effective Action of the Standard Model](the-effective-action-of-the-standard-model-1pi-the-smeft-tower-and-the-quantum-equation-of-motion.html), for the potential and the quantum equation of motion.
-- [The Background-Field Method](the-background-field-method-the-split-the-background-covariant-derivative-and-the-invariant-effective-action.html), for the invariant effective action and $Z_{g}=Z_{B}^{-1/2}$.
+- [The Background-Field Method](the-background-field-method-the-split-the-background-covariant-derivative-and-the-gauge-invariant-effective-action.html), for the invariant effective action and $Z_{g}=Z_{B}^{-1/2}$.
 - [Fixing the Representative in the Electroweak Theory](fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem.html), for the four parameters and the ghost sector.
 - [The Schwinger–Dyson Equations and the Ward–Takahashi Identities](the-schwinger-dyson-equations-and-the-ward-takahashi-identities-in-biquaternionic-form.html), for the identity the Nielsen form differentiates.
 - [The Effective Potential and the Coleman–Weinberg Mechanism](the-effective-potential-and-the-coleman-weinberg-mechanism-in-biquaternionic-form.html), for the potential whose gauge dependence this article bounds.

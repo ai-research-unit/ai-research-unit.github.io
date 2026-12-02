@@ -282,7 +282,7 @@ Noether's theorem itself, and the reason the current is a bivector contracted in
 
 **The current contains the connection.** The abelian current is built from $F$ alone. This one is bilinear and carries $\mathcal{A}_{c,\jmath}$ explicitly. That is not a defect of the formula; it is the statement that the connection is charged under the group it defines. A current built from $F$ alone cannot be the non-abelian current, because $F$ transforms in the adjoint and its square is a singlet.
 
-**Conservation is covariant.** The ordinary divergence $\sum_{\imath}\partial/\partial R_{\imath}j_{a,\imath}$ does not vanish, and the covariant one does, $\sum_{\imath}D_{\imath}j_{a,\imath}=0$. The difference is a term linear in the connection, and it is the same term that separates the covariant from the ordinary divergence in §*Covariant Conservation*. The identity of the two statements is not a coincidence: the current of the global symmetry is the source defined by the field equation, up to the sign and the normalisation conventions of the two derivations.
+**Conservation is covariant.** The ordinary divergence $\sum_{\imath}\partial/\partial R_{\imath}j_{a,\imath}$ does not vanish, and the covariant one does, $\sum_{\imath}D_{\imath}j_{a,\imath}=0$. The difference is a term linear in the connection, and it is the same term that separates the covariant from the ordinary divergence in §*Covariant Conservation of the Current*. The identity of the two statements is not a coincidence: the current of the global symmetry is the source defined by the field equation, up to the sign and the normalisation conventions of the two derivations.
 
 **Energy–momentum.** Translation invariance gives
 

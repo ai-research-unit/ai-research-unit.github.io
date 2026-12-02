@@ -62,7 +62,7 @@ An exact flow has no scheme dependence, because it is equivalent to the function
 
 ### 7. The filter on states
 
-A field redefinition does not touch the channel structure: the step stays completely positive and trace preserving, and relative entropy stays monotone under it. What changes with the scheme is the map, not the monotonicity. So quantities computed from a state are scheme-independent when the reference state is consistently redefined, while quantities computed from the action's coefficients are scheme-independent only when they are residues or signs. That is the sharpest form of the filter available here, and it is why [the companion article](../articles_physics/the-wilsonian-step-as-a-quantum-channel-fixed-points-are-isometries.html) and this one are one argument: the state's monotone is invariant, the action's coefficients are not.
+A field redefinition does not touch the channel structure: the step stays completely positive and trace preserving, and relative entropy stays monotone under it. What changes with the scheme is the map, not the monotonicity. So quantities computed from a state are scheme-independent when the reference state is consistently redefined, while quantities computed from the action's coefficients are scheme-independent only when they are residues or signs. That is the sharpest form of the filter available here, and it is why [the companion article](../articles_physics/wilsonian-blocking-as-a-quantum-channel-fixed-points-are-isometries-and-entropy-is-not-monotone-in-scale.html) and this one are one argument: the state's monotone is invariant, the action's coefficients are not.
 
 ## What the Article Does Not Claim
 

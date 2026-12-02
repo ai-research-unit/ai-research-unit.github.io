@@ -33,7 +33,7 @@ $$
 \delta\Bigl(m^2\sum_{\imath} A_{\imath} A_{\imath}\Bigr)=2m^2\sum_{\imath} A_{\imath}\bigl([A_{\imath},\alpha]+\partial_{\imath}\alpha\bigr),
 $$
 
-which vanishes for every $\alpha$ only if $m=0$. That is [the invariance filter](which-terms-survive-invariance-as-a-linear-condition-on-a-density.html) applied to this candidate; the answer is the same in every group, and this is the point.
+which vanishes for every $\alpha$ only if $m=0$. That is [the invariance filter](which-terms-survive-and-what-invariance-cannot-decide-a-linear-condition-and-the-coefficients-it-leaves-open.html) applied to this candidate; the answer is the same in every group, and this is the point.
 
 One qualification, and it is the reason the argument is about a *connection* and not about a *vector*. If $A$ were a tensor, the mass term would be admitted — that is Proca. The obstruction is not the mass; it is the inhomogeneous term in the transformation. Everything below is that sentence in four notations.
 
@@ -106,7 +106,7 @@ Proca is the contrast that makes it sharp: the same carrier, the same mass term,
 
 ## Further Reading
 
-- [Which Terms Survive: Invariance as a Linear Condition on a Density](which-terms-survive-invariance-as-a-linear-condition-on-a-density.html) — the filter this article instantiates four times.
+- [Which Terms Survive: Invariance as a Linear Condition on a Density](which-terms-survive-and-what-invariance-cannot-decide-a-linear-condition-and-the-coefficients-it-leaves-open.html) — the filter this article instantiates four times.
 - [The Lagrangian and Quantum Chromodynamics: The Triplet, the Octet and the Feynman Rules](the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules.html) — the gluon sentence.
 - [The Lagrangian and the Primordial Model](the-lagrangian-and-the-primordial-model.html) — "No mass for the fifteen."
 - [The Lagrangian and the Proca Equation](the-lagrangian-and-the-proca-equation.html) — the contrast: a tensor, not a connection.

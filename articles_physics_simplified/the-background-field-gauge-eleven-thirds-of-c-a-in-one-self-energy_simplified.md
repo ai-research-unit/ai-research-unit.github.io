@@ -26,7 +26,7 @@ Z_B=1-\frac{11}{3}C_A\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon},
 \qquad b_0=\frac{11}{3}C_A .
 $$
 
-The ghost's share is $\frac16C_A$ and the rest $\frac{21}{6}C_A$; the split is bookkeeping, the total is not.
+The ghost's share is $\frac13C_A$ and the rest $\frac{10}{3}C_A$; the background ghost's vertex and projection differ from the ordinary ones, where the ghost's share is $-\frac16C_A$. The split is bookkeeping, the total is not.
 
 ### 3. The reconciliation
 

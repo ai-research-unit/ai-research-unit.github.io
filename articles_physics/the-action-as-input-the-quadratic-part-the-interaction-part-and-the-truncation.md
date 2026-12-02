@@ -15,7 +15,7 @@ And the cut is made by a number that orders it. The diagram sum is a formal seri
 
 And the finite list is chosen, not given. Once derivatives are allowed, the terms a symmetry admits are infinite; a calculation keeps finitely many. The passage from the infinite list to the finite one is a decision, made from the accuracy the answer must reach, the scale at which the observable is measured, and the label at which the family is read. That decision is what makes the calculation an approximation with a stated error rather than a truncated formula with an unstated one: one inequality, keep the operator whose estimated contribution $\lvert g_i\rvert(Q/\Lambda)^{d_i-4}$ reaches the required accuracy.
 
-**The strongest objection.** *If the split is arbitrary, the diagrams are arbitrary.* The answer is the sentence above, read as a theorem of the method: a change of split changes which diagrams one draws and not what their sum is, because the sum is the density's. [The Leading Order](the-leading-order-tree-diagrams-as-the-stationary-phase-of-the-path-integral.html) makes the same point from the other side, where the sum of the tree diagrams is the solution of the equation the unsplit density defines.
+**The strongest objection.** *If the split is arbitrary, the diagrams are arbitrary.* The answer is the sentence above, read as a theorem of the method: a change of split changes which diagrams one draws and not what their sum is, because the sum is the density's. [The Leading Order](the-leading-order-tree-diagrams-as-the-stationary-phase-and-the-ladder-to-the-observables.html) makes the same point from the other side, where the sum of the tree diagrams is the solution of the equation the unsplit density defines.
 
 **Position.** The second article of the section *The Diagram and the Cross Section*, and stage $0$ of the chain that [the hub](the-lagrangian-method-from-a-truncated-effective-lagrangian-to-the-feynman-diagram.html) states. It carries three things the stage alone would not: the list and its filters, the grading that truncates the series the list generates, and the rule that prunes the list to a stated accuracy. The first is what stage $0$ writes; the other two decide what it is handed and how much of it is kept, and neither produces an object, which is why neither is a stage.
 
@@ -47,7 +47,7 @@ The classification is of the coefficients, and it has exactly three sources. Eve
 | required from outside invariance | a sign, fixed by positivity | the sign that makes the energy bounded below |
 | declared | a choice among survivors, labelled as a choice | the quartics of the primordial potential, with the odd-power one set to zero |
 
-A "collection" that skipped the classification would be a list of numbers with no ledger. [What Invariance Cannot Decide](which-terms-survive-invariance-as-a-linear-condition-on-a-density.html) is the article that keeps the three apart, and this stage inherits its verdicts rather than re-arguing them.
+A "collection" that skipped the classification would be a list of numbers with no ledger. [What Invariance Cannot Decide](which-terms-survive-and-what-invariance-cannot-decide-a-linear-condition-and-the-coefficients-it-leaves-open.html) is the article that keeps the three apart, and this stage inherits its verdicts rather than re-arguing them.
 
 ## The Filter That Is Not Applied
 
@@ -57,7 +57,7 @@ What replaces it is the degree bound, and the bound is a statement about accurac
 
 A renormalisable theory is then a special case of the family, not a different kind of density. It is the case in which the coefficients above the marginal degree are zero at the label in use and stay negligible at every scale the application reaches. That is a strong and useful accident, and it is an accident: nothing in the filters produces it. A census that stops at degree four is a choice of label, and a choice that must be declared as one.
 
-Nothing in the stages changes when the bound is raised. Stage $2$ inverts a quadratic operator and stage $3$ expands a polynomial; a list carrying operators of degree six is as finite as a list stopping at four, and the four stages treat the two identically. What changes is the counterterms: each order in the expansion brings the operators of that order, the list does not close at any finite degree, and it does not need to. That is the sense in which [Integrating Out, Matching and the Dictionary](integrating-out-and-matching-from-one-effective-field-theory-to-another.html) runs infinitely many coefficients rather than repairing a breakdown.
+Nothing in the stages changes when the bound is raised. Stage $2$ inverts a quadratic operator and stage $3$ expands a polynomial; a list carrying operators of degree six is as finite as a list stopping at four, and the four stages treat the two identically. What changes is the counterterms: each order in the expansion brings the operators of that order, the list does not close at any finite degree, and it does not need to. That is the sense in which [Integrating Out, Matching and the Dictionary](integrating-out-matching-and-the-dictionary-from-one-member-of-the-family-to-another.html) runs infinitely many coefficients rather than repairing a breakdown.
 
 ## The Grouping into Two Parts
 
@@ -80,7 +80,7 @@ The two groups that matter are $\mathcal L_{2}$ and $\mathcal L_{\ge3}$, and the
 
 The grouping is a reorganisation and not a truncation. Nothing is deleted. $\mathcal L_{2}+\mathcal L_{\ge3}$ is $\mathcal L$ minus a constant and a source, and a constant and a source are not physics at the level of the diagrams. If a term were dropped, a propagator or a vertex would be missing, and the missing object would show up as a wrong answer at the first order that needed it.
 
-The grouping is not the same as the expansion parameter. The split is by field degree; the expansion is by coupling. A quartic monomial is of degree four and of order one in its coupling, and the method uses the second number. This is the one place where a reader who thinks of "orders" as field degree goes wrong, and it is stated again in [the vertex stage](the-feynman-rules-and-the-diagram-expansion-propagators-vertices-loops-and-symmetry-factors.html).
+The grouping is not the same as the expansion parameter. The split is by field degree; the expansion is by coupling. A quartic monomial is of degree four and of order one in its coupling, and the method uses the second number. This is the one place where a reader who thinks of "orders" as field degree goes wrong, and it is stated again in [the vertex stage](the-feynman-rules-and-the-diagram-expansion-from-the-gaussian-to-the-amputated-amplitude.html).
 
 ## Only the Sum Is Physical
 
@@ -152,7 +152,7 @@ Two properties matter, and each is a statement of method.
 
 The grading of the list and the grading of the series are distinct, and the distinction is the section's. [Stage $0$](the-action-as-input-the-quadratic-part-the-interaction-part-and-the-truncation.html) grades the *list* by degree in the field, for the split. This article grades the *series* by power of the coupling, for the truncation. The first decides which diagrams exist; the second decides which are kept. Confusing the two produces the classic error of calling a change of split a change of order.
 
-The choice of grading is where the corpus's loop expansion and its coupling expansion part company. The loop number counts internal integrations; the coupling power counts vertices. They are different gradings of the same diagrams, and [the leading order](the-leading-order-tree-diagrams-as-the-stationary-phase-of-the-path-integral.html) states the one case in which they agree.
+The choice of grading is where the corpus's loop expansion and its coupling expansion part company. The loop number counts internal integrations; the coupling power counts vertices. They are different gradings of the same diagrams, and [the leading order](the-leading-order-tree-diagrams-as-the-stationary-phase-and-the-ladder-to-the-observables.html) states the one case in which they agree.
 
 ## The Ratio of Scales Is a Third Grading
 
@@ -275,7 +275,7 @@ so a coefficient quoted at a lower label has been reduced by the running and by 
 
 The estimate fails in three ways, and each is a statement about the application. When the ratio $Q/\Lambda$ is near one, no power suppresses anything, the rule keeps every term, and the list is not an approximation of anything. When a coefficient is small for no visible reason, the rule cuts a term that a measurement would need; the smallness is then either protected by a symmetry, in which case it is a fact and the rule is right, or it is a fine-tuning, in which case the selection is right and the model is the puzzle. When the generating sector is strongly coupled, the loop factor is $4\pi$ and not $1/16\pi^{2}$, and the two differ by $64\pi^{3}\approx2.0\times10^{3}$: an estimate that used the weak factor is wrong by three orders of magnitude.
 
-The estimate is the one place in the method where a number is assumed rather than derived. Every stage of the chain is exact at its order; the estimate is not an order, it is a size. A reader who wants the selection to be a theorem is asking for the coefficients to be computed, and computing them is what [matching](integrating-out-and-matching-from-one-effective-field-theory-to-another.html) does when a parent theory is available. Where no parent is available, the estimate is the only statement that can be made, and it is made explicitly.
+The estimate is the one place in the method where a number is assumed rather than derived. Every stage of the chain is exact at its order; the estimate is not an order, it is a size. A reader who wants the selection to be a theorem is asking for the coefficients to be computed, and computing them is what [matching](integrating-out-matching-and-the-dictionary-from-one-member-of-the-family-to-another.html) does when a parent theory is available. Where no parent is available, the estimate is the only statement that can be made, and it is made explicitly.
 
 ## Two Senses of the Word Relevant
 
@@ -308,7 +308,7 @@ The third row exists because the estimate has its own accuracy. A term whose est
 
 ## What the Selection Does Not Do
 
-It does not fix a value. A coefficient is measured, or computed from a parent by [matching](integrating-out-and-matching-from-one-effective-field-theory-to-another.html), or declared as a choice in the ledger of [What Invariance Cannot Decide](which-terms-survive-invariance-as-a-linear-condition-on-a-density.html). The selection says which coefficients are needed, never what they are.
+It does not fix a value. A coefficient is measured, or computed from a parent by [matching](integrating-out-matching-and-the-dictionary-from-one-member-of-the-family-to-another.html), or declared as a choice in the ledger of [What Invariance Cannot Decide](which-terms-survive-and-what-invariance-cannot-decide-a-linear-condition-and-the-coefficients-it-leaves-open.html). The selection says which coefficients are needed, never what they are.
 
 It does not choose the label. The label is the two-sided squeeze of [the family of actions](the-lagrangian-method-from-a-truncated-effective-lagrangian-to-the-feynman-diagram.html): high enough that the cut terms are small for the observables of interest, low enough that the retained coefficients can be measured. The selection takes the label and answers a narrower question at it.
 
@@ -374,10 +374,10 @@ Two senses of relevant must be kept apart: the operator that grows as the scale 
 ## Further Reading
 
 - [The Closure of the Term List: Dimension, Locality and the Count That Ends the Search](the-closure-of-the-term-list-dimension-locality-and-the-count-that-ends-the-search.html), the bound that makes the list finite.
-- [Which Terms Survive, and What Invariance Cannot Decide](which-terms-survive-invariance-as-a-linear-condition-on-a-density.html), the three sources of a coefficient.
+- [Which Terms Survive, and What Invariance Cannot Decide](which-terms-survive-and-what-invariance-cannot-decide-a-linear-condition-and-the-coefficients-it-leaves-open.html), the three sources of a coefficient.
 - [Power Counting on a Frame](power-counting-on-a-frame.html), the corpus's frame-parameter grading.
-- [The Leading Order: Tree Diagrams as the Stationary Phase, and the Ladder to the Observables](the-leading-order-tree-diagrams-as-the-stationary-phase-of-the-path-integral.html), the one case in which the loop grading and the coupling grading agree, and where the scale $Q$ of the question is defined.
+- [The Leading Order: Tree Diagrams as the Stationary Phase, and the Ladder to the Observables](the-leading-order-tree-diagrams-as-the-stationary-phase-and-the-ladder-to-the-observables.html), the one case in which the loop grading and the coupling grading agree, and where the scale $Q$ of the question is defined.
 - [The Lagrangian and the Interacting Scalar Field](the-lagrangian-and-the-interacting-scalar-field.html), the quartic this article expands, and the reason its coefficient is $\frac{\varpi_{\mathrm{cpl}}}{4}$.
 - [The Lagrangian and Quantum Electrodynamics](the-lagrangian-and-quantum-electrodynamics.html), the collection that stops at the classical action and says so.
-- [The Feynman Rules and the Diagram Expansion: From the Gaussian to the Amputated Amplitude](the-feynman-rules-and-the-diagram-expansion-propagators-vertices-loops-and-symmetry-factors.html), the stage that inverts what this one isolated.
+- [The Feynman Rules and the Diagram Expansion: From the Gaussian to the Amputated Amplitude](the-feynman-rules-and-the-diagram-expansion-from-the-gaussian-to-the-amputated-amplitude.html), the stage that inverts what this one isolated.
 - [Five Steps from a Lagrangian to Fluid Equations](five-steps-from-a-lagrangian-to-fluid-equations.html), the classical counterpart's step S1, where the same density is read as a fluid's two terms.

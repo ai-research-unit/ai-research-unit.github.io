@@ -7,16 +7,7 @@
 
 The first-order theory of [The Local Entropy Current](the-local-entropy-current.html) is not a theory of anything that propagates, and the corrections that make it one are Israel–Stewart's.
 
-
-$$
-\tau_{\Pi}\,\frac{d\Pi}{d\tau}+\Pi=-\zeta\,\theta,
-\qquad
-\tau_{\pi}\,\frac{d\pi_{k\jmath}}{d\tau}+\pi_{k\jmath}=-2\digamma_{\mathrm{vis}}\,\sigma_{\mathrm{sh},k\jmath},
-\qquad
-\tau_{q}\,\frac{dq_{\imath}}{d\tau}+q_{\imath}=-\kappa_{\mathrm{th}}\,\partial_{\imath} T ,
-$$
-
-the three relaxation equations for the bulk stress, the shear and the heat flux, with the three relaxation times as new transport coefficients. The article's claim is that these three displays replace three algebraic relations and change nothing else — the conservation laws, the equation of state and the entropy current of the earlier articles are untouched.
+The algebraic relations of the first-order theory become the three relaxation equations of §*The three relaxation equations* — one for the bulk stress, one for the shear and one for the heat flux, each with a relaxation time as a new transport coefficient. The article's claim is that these three equations replace three algebraic relations and change nothing else — the conservation laws, the equation of state and the entropy current of the earlier articles are untouched.
 
 Why the replacement is necessary, in one sentence. The first-order relations make the shear stress respond instantaneously to the shear, which makes the shear's equation parabolic, which makes a signal travel at infinite speed; the relaxation time gives the response an inertia and the equation a wave character, and the wave's speed is finite.
 

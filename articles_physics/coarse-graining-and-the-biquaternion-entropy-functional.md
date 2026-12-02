@@ -265,7 +265,7 @@ Four properties separate the two, and the reduction fails three of them.
 
 The two rows are the same number read in opposite directions, and together they are the whole of the matter: a reduction is not an operation that can only lose information, because what it discards may itself be carrying the information.
 
-The distinction is therefore not pedantic. Everything proved in this article concerns keeping a *description* and discarding a distinction within it. The reduction of a tensor factor discards a *system*, together with the ledger of where the entropy went — which is why a non-unital map that lowers entropy is called refrigeration above, and why the Wilsonian step, which is a reduction, needs a second law of its own. That law is stated in [the companion article](the-wilsonian-step-as-a-quantum-channel-fixed-points-are-isometries.html), in relative entropy rather than in entropy, and the reason it must be is the unitality condition named in this subsection.
+The distinction is therefore not pedantic. Everything proved in this article concerns keeping a *description* and discarding a distinction within it. The reduction of a tensor factor discards a *system*, together with the ledger of where the entropy went — which is why a non-unital map that lowers entropy is called refrigeration above, and why the Wilsonian step, which is a reduction, needs a second law of its own. That law is stated in [the companion article](wilsonian-blocking-as-a-quantum-channel-fixed-points-are-isometries-and-entropy-is-not-monotone-in-scale.html), in relative entropy rather than in entropy, and the reason it must be is the unitality condition named in this subsection.
 
 ### The Coarse-Grained Entropy
 

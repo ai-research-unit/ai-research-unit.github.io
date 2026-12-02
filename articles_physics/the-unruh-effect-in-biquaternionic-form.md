@@ -131,10 +131,10 @@ $$
 H_{\mathrm{modular}}=-\log\mathcal{M}_{\mathrm{mod}}, \qquad \mathcal{M}_{\mathrm{mod}}=\rho \ \ (\text{finite dimension}),
 $$
 
-so that $H_{\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi}$ is Hermitian and therefore lies in $\mathbb{B}_{\Psi}$. It states that the KMS correlation functions are analytic in the strip $0<\mathrm{Im}\,r'_t<\beta$ and satisfy
+so that $H_{\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi}$ is Hermitian and therefore lies in $\mathbb{B}_{\Psi}$. It states that the KMS correlation functions are analytic in the strip $0<\mathrm{Im}\,t'<\beta$ and satisfy
 
 $$
-F_{\tilde Q_2\tilde{Q}_1}(r'_t+i\beta) = F_{\tilde{Q}_1\tilde Q_2}(-r'_t),
+F_{\tilde Q_2\tilde{Q}_1}(t'+i\beta) = F_{\tilde{Q}_1\tilde Q_2}(-t'),
 $$
 
 and it records the imaginary time of $\mathbb{B}_{\Phi}$ as intrinsic.
@@ -362,7 +362,7 @@ the proper acceleration. This is the statement of the preceding section read on 
 
 ## The Statistics
 
-The Unruh temperature does not depend on the statistics of the field. The KMS boundary relation $F_{\tilde Q_2\tilde{Q}_1}(r'_t+i\beta)=F_{\tilde{Q}_1\tilde Q_2}(-r'_t)$ is the same for bosons and fermions; what differs is the **time-ordered** correlation function, which is antiperiodic for fermions and periodic for bosons, the parent's statement. The strip, and therefore the temperature, is the same. What changes for a fermionic field is the response of a detector and the sign structure of the Matsubara sum; that is the parent's fermionic twist, and it needs the $\mathbb{Z}/2$ grading that the parent records as absent from $\mathbb{B}$ in general and that the Fock-space article realizes only for a single mode. The thermal character of the accelerated vacuum is thus statistics-independent, and the framework's open grading question is orthogonal to the Unruh temperature.
+The Unruh temperature does not depend on the statistics of the field. The KMS boundary relation $F_{\tilde Q_2\tilde{Q}_1}(t'+i\beta)=F_{\tilde{Q}_1\tilde Q_2}(-t')$ is the same for bosons and fermions; what differs is the **time-ordered** correlation function, which is antiperiodic for fermions and periodic for bosons, the parent's statement. The strip, and therefore the temperature, is the same. What changes for a fermionic field is the response of a detector and the sign structure of the Matsubara sum; that is the parent's fermionic twist, and it needs the $\mathbb{Z}/2$ grading that the parent records as absent from $\mathbb{B}$ in general and that the Fock-space article realizes only for a single mode. The thermal character of the accelerated vacuum is thus statistics-independent, and the framework's open grading question is orthogonal to the Unruh temperature.
 
 ## What Is Established, What Is Interpretation, and the Gaps
 

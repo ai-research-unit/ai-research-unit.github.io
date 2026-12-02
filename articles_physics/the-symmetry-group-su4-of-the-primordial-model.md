@@ -5,7 +5,7 @@
 
 ## Introduction
 
-The category *Biquaternion Universe Primordial Model* is the top rung of the series: one compact group, fifteen generators, one coupling, and the quartet of four lines above the restructuring scale $M_{\mathrm{VR}}$. The question this article answers is the one the block raises in its first sentence: **which group does the category carry?**
+The category *Biquaternion Universe Particle Primordial Model* is the top rung of the series: one compact group, fifteen generators, one coupling, and the quartet of four lines above the restructuring scale $M_{\mathrm{VR}}$. The question this article answers is the one the block raises in its first sentence: **which group does the category carry?**
 
 $$
 \boxed{\ \mathrm{Sym}=\mathrm{SU}(4),\qquad \dim\mathfrak{su}(4)=15,\qquad \operatorname{rank}=3\ }

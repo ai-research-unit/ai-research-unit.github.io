@@ -118,7 +118,7 @@ The second flow therefore fails the rigidity condition in two of its families of
 
 ### The period, quoted
 
-The inverse temperature of this category is a length, and it is the circumference of the imaginary-time circle. Quoted from that article, without derivation:
+The inverse temperature of this category is a time; read in the length coordinate $r'_t$, the circumference of the imaginary-time circle is the length $c\beta$. Quoted from that article, without derivation:
 
 $$
 \beta=\frac{m\,c}{2\pi\nu_m\,k_B\,T},
@@ -128,7 +128,7 @@ $$
 
 The two displays are that article's, and its own check of the second was numerical at $T=2.725$, $300$ and $1000\,\mathrm{K}$, where the ratio of the material-sector circumference to $\beta c$ came out as $1$ to twelve decimal places. This article quotes the displays and the check and derives neither.
 
-The letter is not free. $\beta$ is the imaginary-time circumference and it carries the dimension of length, because $r'_t$ is a length in this corpus and the KMS shift is $r'_t\mapsto r'_t+i\beta$. The form in which the inverse temperature is the action quantum divided by $k_BT$, with no $c$, belongs to a description in which the temporal coordinate is a time; here the temporal coordinate is a length, and the factor $\frac{h}{2\pi}$ appears with the $c$ that converts the length into a time. A reader who omits that $c$ and writes the inverse temperature as the action over $k_BT$ has dropped the corpus's own $c$ and will find every subsequent display off by that factor. [The KMS Condition and the Biquaternion Framework](the-kms-condition-and-the-biquaternion-framework.html) states the same display and the same reading.
+The letter is not free. $\beta$ is the inverse temperature, a time; the imaginary-time circumference in the length coordinate $r'_t$ is $c\beta$, a length, because $r'_t$ is a length in this corpus and the KMS shift is $r'_t\mapsto r'_t+i c\beta$. The form in which the inverse temperature is the action quantum divided by $k_BT$, with no $c$, belongs to a description in which the temporal coordinate is a time; here the temporal coordinate is a length, so the circumference is $c\beta$ and the factor $\frac{h}{2\pi}$ appears with the $c$ that converts the length into a time. A reader who omits that $c$ and identifies the circumference with $\beta$ has dropped the corpus's own $c$ and will find every subsequent length display off by that factor. [The KMS Condition and the Biquaternion Framework](the-kms-condition-and-the-biquaternion-framework.html) states the same display and the same reading.
 
 ### Tolman's law, quoted
 

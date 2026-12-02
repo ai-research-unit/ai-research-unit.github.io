@@ -66,13 +66,13 @@ so $A$ and $S$ are Legendre conjugates in $\beta$ and $E$: from the first two, $
 
 ### 5. The KMS condition describes the same state, and holds the free energy
 
-With $\tilde Q_2,\tilde Q_1\in\mathbb{B}$ and thermal state $\omega_\beta$, the correlator $F_{\tilde Q_2\tilde Q_1}(r'_t)=\omega_\beta(\tilde Q_2\alpha_{r'_t}(\tilde Q_1))$ extends analytically to the strip $0<\mathrm{Im}\,r'_t<\beta$ and obeys
+With $\tilde Q_2,\tilde Q_1\in\mathbb{B}$ and thermal state $\omega_\beta$, the correlator $F_{\tilde Q_2\tilde Q_1}(t')=\omega_\beta(\tilde Q_2\alpha_{t'}(\tilde Q_1))$ extends analytically to the strip $0<\mathrm{Im}\,t'<\beta$ and obeys
 
 $$
-F_{\tilde Q_2\tilde Q_1}(r'_t+i\beta)=F_{\tilde Q_1\tilde Q_2}(-r'_t),
+F_{\tilde Q_2\tilde Q_1}(t'+i\beta)=F_{\tilde Q_1\tilde Q_2}(-t'),
 $$
 
-which by the Haag–Hugenholtz–Winnink theorem characterises the thermal state at inverse temperature $\beta$; the Gibbs state satisfies it, so the two are the same state, not two facts that happen to agree. The framework's contribution is the location: the analytic continuation is a shift in the complexified time plane whose imaginary direction is $\mathbb{B}_{\Phi}$'s time $ir'_t$ and whose real direction is $\mathbb{B}_{\Psi}$'s, and
+which by the Haag–Hugenholtz–Winnink theorem characterises the thermal state at inverse temperature $\beta$; the Gibbs state satisfies it, so the two are the same state, not two facts that happen to agree. The framework's contribution is the location: the analytic continuation is a shift in the complexified time plane whose imaginary direction is $\mathbb{B}_{\Phi}$'s time $i c t'$ and whose real direction is $\mathbb{B}_{\Psi}$'s, and
 
 $$
 H_{\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi,\beta}=\beta\tilde H_{\Psi}+(\log Z)e_t=\beta(\tilde H_{\Psi}-Fe_t)\in\mathbb{B}_{\Psi},

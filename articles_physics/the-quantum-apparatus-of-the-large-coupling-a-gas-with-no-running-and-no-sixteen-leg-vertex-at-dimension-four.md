@@ -17,7 +17,7 @@ $$
 
 **The scope.** Above $M_{\mathrm{VR}}$, at the non-perturbative corner, with $\pi_3(\mathrm{SU}(4))=\mathbb{Z}$, the Euclidean weight $e^{-2\pi/\alpha_4}$ and sixteen collective coordinates. **The coupling falls**, $b_0=34/3>0$, so the corner is not one where a strong-coupling expansion can start.
 
-**Position.** The apparatus article of *Biquaternion Universe Primordial Model Large-Coupling Corner*. The weight, the self-dual equation and the dilute gas are the three companion articles'; this one states why the apparatus slot is empty and what would fill it.
+**Position.** The apparatus article of *Biquaternion Universe Particle Primordial Model Large-Coupling Corner*. The weight, the self-dual equation and the dilute gas are the three companion articles'; this one states why the apparatus slot is empty and what would fill it.
 
 ## The Weight and the Moduli
 
@@ -94,4 +94,4 @@ The large-coupling apparatus is empty for two reasons: the measure needs the run
 - [The Large-Coupling Action Above $M_{\mathrm{VR}}$](the-large-coupling-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html). The weight and the moduli.
 - [The Self-Dual Field Equations Above $M_{\mathrm{VR}}$](the-self-dual-field-equations-above-m-c-the-bpst-transcription-and-the-sixteen-collective-coordinates.html). The BPST transcription and the imported step.
 - [The Dilute Instanton Gas Above $M_{\mathrm{VR}}$](the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html). The diluteness parameter.
-- [Biquaternion Universe Primordial Model Large-Coupling Corner](../physics.html). The category.
+- [Biquaternion Universe Particle Primordial Model Large-Coupling Corner](../physics.html). The category.

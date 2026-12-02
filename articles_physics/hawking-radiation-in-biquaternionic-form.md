@@ -176,7 +176,7 @@ with $\kappa_\omega=c/(2r_s)$ the surface gravity in the frequency normalization
 
 ### The Same KMS Statement in Different Coordinates
 
-The sibling article's result, in the notation of this series, is this. The Minkowski vacuum restricted to the right Rindler wedge $R=\{x>|r'_{t}|\}$ satisfies the KMS condition with respect to the boost flow at inverse temperature $\beta=2\pi c/a$ in the acceleration normalization, equivalently $\beta=2\pi/a_\omega$ with $a_\omega=a/c$ the frequency-normalized acceleration; the temperature is $T=\frac{h\,a}{4\pi \,\pi\,c\,k_{B}}$. The KMS condition is the parent's boundary relation $F_{\tilde Q_2\tilde Q_1}(r'_t+i\beta)=F_{\tilde Q_1\tilde Q_2}(-r'_t)$ with the strip $0<\mathrm{Im}\,r'_t<\beta$.
+The sibling article's result, in the notation of this series, is this. The Minkowski vacuum restricted to the right Rindler wedge $R=\{x>|r'_{t}|\}$ satisfies the KMS condition with respect to the boost flow at inverse temperature $\beta=2\pi c/a$ in the acceleration normalization, equivalently $\beta=2\pi/a_\omega$ with $a_\omega=a/c$ the frequency-normalized acceleration; the temperature is $T=\frac{h\,a}{4\pi \,\pi\,c\,k_{B}}$. The KMS condition is the parent's boundary relation $F_{\tilde Q_2\tilde Q_1}(t'+i\beta)=F_{\tilde Q_1\tilde Q_2}(-t')$ with the strip $0<\mathrm{Im}\,t'<\beta$.
 
 The Hawking statement is the same condition, stated on the same kind of flow. For the vacuum of a collapsing background — the **Unruh vacuum**, empty on past null infinity, or the **Hartle–Hawking vacuum**, regular on the horizon and thermal on both sides — restricted to the exterior region, the KMS condition holds with respect to the horizon-generating Killing flow $\partial/\partial r'_t$ at
 
@@ -207,9 +207,9 @@ which tends to $T_{\mathrm H}$ as $r\to r_s$. The Tolman temperature $T_{\mathrm
 The parent, *The KMS Condition and the Biquaternion Framework*, states the condition as
 
 $$
-F_{\tilde Q_2\tilde Q_1}(r'_t+i\beta) = F_{\tilde Q_1\tilde Q_2}(-r'_t),
+F_{\tilde Q_2\tilde Q_1}(t'+i\beta) = F_{\tilde Q_1\tilde Q_2}(-t'),
 \qquad
-0<\mathrm{Im}\,r'_t<\beta,
+0<\mathrm{Im}\,t'<\beta,
 \qquad
 \beta=\frac{h}{2\pi k_{B}\,T},
 $$
@@ -401,7 +401,7 @@ $$
 \exp(-2\pi\omega/\kappa)=\exp(-\frac{hf_{\mathrm{frq}}}{k_{B}\,T}),
 $$
 
-which is the **detailed-balance** relation of a thermal state and is the Fourier-space form of the KMS boundary relation $F(r'_t+i\beta)=F(-r'_t)$ at $\beta=\frac{h}{2\pi k_{B}\,T}$. So the chain is: the horizon's branch point gives the exponential; the exponential gives the squeezed state; the squeezed state gives the geometric distribution; the distribution is the KMS/Planck one. Every link after the first is recomputed above; the first is the standard horizon-mode computation, and its result is the same analytic fact the sibling article derived in the correlator language. Thermality has been shown at each step, not asserted at the end.
+which is the **detailed-balance** relation of a thermal state and is the Fourier-space form of the KMS boundary relation $F(t'+i\beta)=F(-t')$ at $\beta=\frac{h}{2\pi k_{B}\,T}$. So the chain is: the horizon's branch point gives the exponential; the exponential gives the squeezed state; the squeezed state gives the geometric distribution; the distribution is the KMS/Planck one. Every link after the first is recomputed above; the first is the standard horizon-mode computation, and its result is the same analytic fact the sibling article derived in the correlator language. Thermality has been shown at each step, not asserted at the end.
 
 ## The Hawking Temperature
 

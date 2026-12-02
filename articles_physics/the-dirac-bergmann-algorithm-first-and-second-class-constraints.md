@@ -132,7 +132,7 @@ The Dirac row is the one the fluid block calls degenerate. The corpus's corank f
 
 ## What the Fluid Calls These
 
-The closure test is the count. [The criterion article](criterion-for-a-fluid-equation-one-polar-coordinates-euler-lagrange-equation.html) distinguishes count closure — equations enough for coordinates — from rank closure — rates determined. Rank closure is the nondegeneracy of the Hessian, and its failure is a constraint. So the two closures are the regular and the singular case of one transform, and the Dirac–Bergmann algorithm is the singular case's bookkeeping.
+The closure test is the count. [The criterion article](criterion-for-a-fluid-equation-one-polar-coordinates-euler-lagrange-equation-not-a-combination.html) distinguishes count closure — equations enough for coordinates — from rank closure — rates determined. Rank closure is the nondegeneracy of the Hessian, and its failure is a constraint. So the two closures are the regular and the singular case of one transform, and the Dirac–Bergmann algorithm is the singular case's bookkeeping.
 
 The "family of fluids" is the gauge orbit. The criterion article says an under-determined set is a family of fluids and not a fluid. The family is the orbit of the redundancy, and its dimension is $2f$ per point in the formula above. A reader who wants a single fluid must fix the gauge, which is choosing one representative per orbit; a reader who wants the physics must take the invariants, which is the Dirac bracket's algebra.
 
@@ -185,6 +185,6 @@ It gives no transport equation, no gauge choice, no global statement and no quan
 - Kurt Sundermeyer, *Constrained Dynamics* (Springer, 1982), for the worked examples and the multiplier structure of the total Hamiltonian.
 - Steven Weinberg, *The Quantum Theory of Fields*, vol. I (Cambridge University Press, 1995), §5.9, for the Proca field, its constraint structure and the third polarization that the mass restores.
 - [Hamiltonian Field Theory in Biquaternionic Form](hamiltonian-field-theory-in-biquaternionic-form.html), for the regular transform and the two constrained fields this article takes up.
-- [Criterion for a Fluid Equation](criterion-for-a-fluid-equation-one-polar-coordinates-euler-lagrange-equation.html), for the closure test, the corank and the family of fluids that this article identifies with the count and the orbit.
+- [Criterion for a Fluid Equation](criterion-for-a-fluid-equation-one-polar-coordinates-euler-lagrange-equation-not-a-combination.html), for the closure test, the corank and the family of fluids that this article identifies with the count and the orbit.
 - [Two Filters That Never Meet: Invariance and Helmholtz's Conditions](two-filters-that-never-meet-invariance-and-helmholtz.html), for the question of an action, which is prior to the question of its constraints.
 - [Canonical Quantization of the Biquaternion Klein–Gordon Field](canonical-quantization-of-the-biquaternion-klein-gordon-field.html), for the quantisation that imports the Dirac bracket.

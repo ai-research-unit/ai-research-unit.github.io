@@ -188,7 +188,7 @@ It gives the basis the quantisation consumes. The Fock space is built on the one
 
 **It gives nothing dynamical.** No mass, no coupling, no representation assignment, no mechanism for a symmetry to break. The expansion is defined before any of those are chosen, and it is silent about which of its own labels the physical field occupies. The mass shell is read off the symbol, but the symbol contains the mass as a parameter; the expansion does not produce it.
 
-**And it is classical.** The modes are a basis of solutions of a classical equation. That the coefficients are operators acting on a Fock space is a further postulate, imported in §*The Postulate and the Ledger* below and audited there. This article stands before that subsection because the transform is taken of the equation and consumed by the apparatus; the reverse order has nothing to transform.
+**And it is classical.** The modes are a basis of solutions of a classical equation. That the coefficients are operators acting on a Fock space is a further postulate, imported in the postulate stated below below and audited there. This article stands before that subsection because the transform is taken of the equation and consumed by the apparatus; the reverse order has nothing to transform.
 
 ## Limits
 

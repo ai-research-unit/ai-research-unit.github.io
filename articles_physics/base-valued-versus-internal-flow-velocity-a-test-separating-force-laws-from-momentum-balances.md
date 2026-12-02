@@ -105,7 +105,7 @@ A balance buys a conservation law per point, and with it the whole field-theoret
 
 The honest asymmetry, which the article does not paper over. A force law determines a trajectory given initial data; a balance determines a field given initial data and boundary conditions. The two are different kinds of prediction, and a reader who asks "which rung predicts more" is asking a question with no answer until the comparison is made prediction by prediction. The article's claim is only about logical form.
 
-What a rung loses by being internal, stated as narrowly as the corpus states it. It loses the material derivative, and with it the acceleration slot as an equation for a rate. The six slots of a fluid survive — density, flow, pressure, vorticity, continuity, acceleration — but the acceleration slot's content is a balance's divergence and not a trajectory's rate. That is what [Criterion for a Fluid Equation](criterion-for-a-fluid-equation-one-polar-coordinates-euler-lagrange-equation.html) means by saying that the slots are read and not all varied, and it is why the matrix rung is a fluid and not a failure to be one.
+What a rung loses by being internal, stated as narrowly as the corpus states it. It loses the material derivative, and with it the acceleration slot as an equation for a rate. The six slots of a fluid survive — density, flow, pressure, vorticity, continuity, acceleration — but the acceleration slot's content is a balance's divergence and not a trajectory's rate. That is what [Criterion for a Fluid Equation](criterion-for-a-fluid-equation-one-polar-coordinates-euler-lagrange-equation-not-a-combination.html) means by saying that the slots are read and not all varied, and it is why the matrix rung is a fluid and not a failure to be one.
 
 ## The Corpus's Instance, Stated Plainly
 
@@ -205,6 +205,6 @@ The test is falsifiable in both directions and the article says how. An internal
 - [Five Steps from a Lagrangian to Fluid Equations](five-steps-from-a-lagrangian-to-fluid-equations.html), where this article is S5 and the test is the last of five steps.
 - [The Spare Derivative in the Polar Chart](the-spare-derivative-in-the-polar-chart.html), S4, which manufactures the acceleration slot that this article then sorts.
 - [The Primordial Force Law and the Two Wong Terms](the-primordial-force-law-and-the-two-wong-terms.html), the four differences, of which the velocity's provenance is the deepest.
-- [Criterion for a Fluid Equation](criterion-for-a-fluid-equation-one-polar-coordinates-euler-lagrange-equation.html), the six slots and the rank test, and the ladder table where the verdicts are recorded side by side.
+- [Criterion for a Fluid Equation](criterion-for-a-fluid-equation-one-polar-coordinates-euler-lagrange-equation-not-a-combination.html), the six slots and the rank test, and the ladder table where the verdicts are recorded side by side.
 - [The Spin-One Fluid](the-spin-one-fluid.html) and [The Spin-Half Fluid of the Biquaternion Dirac Field](the-spin-half-fluid-of-the-biquaternion-dirac-field.html), the frame rungs whose velocity is a direction and whose verdict is a law.
 - [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html), the base the test is stated on.

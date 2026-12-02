@@ -55,7 +55,7 @@ Second, the dimension count at the algebra's size. $\mathbb{B}\cong M_2(\mathbb{
 
 Third, the boundary is the algebra's and not the corpus's. The distinction matters for how the absence is reported. The corpus does not lack a spin-$\tfrac32$ article because nobody wrote one; it lacks a spin-$\tfrac32$ carrier, and the article it does have says so. That is the difference between a ceiling of reach and a ceiling of the object — the same distinction the sector hub draws between the sectors that differ by what the algebra carries and the one that differs by what the method reaches.
 
-One caution about the word *no fourth*.** The absence is of a **fundamental carrier. A spin-$2$ object exists as the symmetric square of the vector carrier, and that is where the corpus's linearised graviton sits: a composite, written on the frame and not on an element. A composite is not a carrier, and the roster is a list of carriers. The graviton's presence in the corpus is therefore not a counter-example to the count; it is the count being used correctly.
+One caution about the word **no fourth.** The absence is of a **fundamental carrier**. A spin-$2$ object exists as the symmetric square of the vector carrier, and that is where the corpus's linearised graviton sits: a composite, written on the frame and not on an element. A composite is not a carrier, and the roster is a list of carriers. The graviton's presence in the corpus is therefore not a counter-example to the count; it is the count being used correctly.
 
 ## Why the Roster Is the First Filter
 

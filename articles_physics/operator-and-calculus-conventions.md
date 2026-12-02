@@ -244,7 +244,7 @@ $$
 
 a scalar, the contraction of the derivative with the field in the sign vector $\varepsilon$. On the gradient it is $-i\frac{\partial Q_{\mathrm{f}t}}{\partial r'_t}-\vec\nabla_\Phi\cdot\vec Q_{\mathrm f}$, the time slot imaginary and the divergence real.
 
-The plain form is the contraction in the sense of §*A contraction is a form, never an index*: the derivative meets the field component of its own name, the time with the time and each space with its space, and the sign it carries is $\varepsilon_{\imath}$, which is why the time term enters with a plus and the three space terms with a minus. The sign vector is also the sign pattern, because the three space coefficients are real and the time coefficient imaginary.
+The plain form is the contraction in the sense of *A contraction is a form, never an index*: the derivative meets the field component of its own name, the time with the time and each space with its space, and the sign it carries is $\varepsilon_{\imath}$, which is why the time term enters with a plus and the three space terms with a minus. The sign vector is also the sign pattern, because the three space coefficients are real and the time coefficient imaginary.
 
 The norm. The norm is defined with the form, as that form at its two equal arguments:
 

@@ -61,7 +61,7 @@ the fluctuation–dissipation relation, $n_{\mathrm B}$ the Bose occupation. Che
 
 Centrality is the framework's point: $\coth(\beta\omega/2)$ is a central scalar, so the relation multiplies every component of the module structure identically — it is diagonal in the module and in the sector index; for a scalar biquaternion field the equilibrium CTP structure therefore factorizes into the two sectors, each carrying the same thermal factor, while for a spinor field the factor is still central but $G_{R}-G_{A}$ is a matrix, making the relation a matrix proportionality rather than a scalar one.
 
-Where the thermal factor comes from — the state, not the algebra: the KMS condition at inverse temperature $\beta$ — analyticity of $G$ in the strip $0<\mathrm{Im}\,r'_t<\beta$ and the boundary relation $G(r'_t+i\beta)=G(-r'_t)$ — is what forces the coefficient to be $\coth(\beta\omega/2)$. The framework houses the strip as the complexified material direction; the value of $\beta$ is an input, exactly as in the Matsubara article.
+Where the thermal factor comes from — the state, not the algebra: the KMS condition at inverse temperature $\beta$ — analyticity of $G$ in the strip $0<\mathrm{Im}\,t'<\beta$ and the boundary relation $G(t'+i\beta)=G(-t')$ — is what forces the coefficient to be $\coth(\beta\omega/2)$. The framework houses the strip as the complexified material direction; the value of $\beta$ is an input, exactly as in the Matsubara article.
 
 ### 4. Equivalence with Matsubara, and the thermal states of the companions
 

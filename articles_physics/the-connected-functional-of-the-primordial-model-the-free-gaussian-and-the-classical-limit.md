@@ -23,7 +23,7 @@ three kernels, no mixing between them, and the tree-level connected functional i
 
 **The scope.** Above $M_{\mathrm{VR}}$, at $\Xi=0$, at loop order zero for the second half of the article and at one loop only where the determinants are quoted. The propagators are cited and not recounted.
 
-**Position.** The second article of the pack, after [the generating functional](the-generating-functional-of-the-primordial-model-sources-for-the-quartet-the-eight-and-the-fifteen.html). The general statements are [the general article](the-generating-functional-the-source-the-vacuum-subtraction-and-the-taylor-expansion.html)'s — the logarithm, the connected correlators, the exponential formula — and the convexity is [the effective action](the-generating-functional-and-the-effective-action-in-biquaternionic-form.html)'s condition read on this potential.
+**Position.** The second article of the pack, after [the generating functional](the-generating-functional-of-the-primordial-model-sources-for-the-quartet-the-eight-and-the-fifteen.html). The general statements are [the general article](the-generating-functional-the-source-the-vacuum-subtraction-and-the-taylor-expansion.html)'s — the logarithm, the connected correlators, the exponential formula — and the convexity is [the effective action](the-effective-action-the-legendre-transform-the-1pi-correlators-and-the-quantum-equation-of-motion.html)'s condition read on this potential.
 
 ## The Gaussian About $\Xi=0$
 

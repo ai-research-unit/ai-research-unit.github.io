@@ -17,7 +17,7 @@ $$
 
 **The scope.** Above $M_{\mathrm{VR}}$, at loop order zero, with the full $\mathrm{SU}(4)$ Lagrangian and the vacuum $\Xi=0$. The tree masses are the sixteen scalar masses, fifteen at $m^2=\mu_{\Xi}$ and the trace at $m^2=\mu_{\Xi}+4\mu_s$; the connections and the fermions are massless at this vacuum.
 
-**Position.** The apparatus article of *Biquaternion Universe Primordial Model Tree Level*. The rules themselves are [the band's](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html); this article says why the section is a copy with a footnote.
+**Position.** The apparatus article of *Biquaternion Universe Particle Primordial Model Tree Level*. The rules themselves are [the band's](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html); this article says why the section is a copy with a footnote.
 
 ## What the Tree Corner Changes
 
@@ -102,5 +102,5 @@ The tree-level apparatus is the band's apparatus, and that is the section's cont
 
 - [The Tree-Level Action Above $M_{\mathrm{VR}}$](the-tree-level-action-above-m-c-eleven-rows-at-loop-order-zero-and-the-sixteen-tree-masses.html). The spectrum and the error bar.
 - [The Feynman Rules of the Primordial Model](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html). The rules this corner leaves unchanged.
-- [Biquaternion Universe Primordial Model Tree Level](../physics.html). The category.
+- [Biquaternion Universe Particle Primordial Model Tree Level](../physics.html). The category.
 - [The Coefficients Above $M_{\mathrm{VR}}$](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html). The one gauge parameter.

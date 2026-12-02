@@ -5,7 +5,7 @@
 
 ## Introduction
 
-The local complex structure of the framework attaches one number to the algebraic imaginary-time direction: the local speed of light $c=1/\sqrt{\epsilon\mu}$. The imaginary phase is the algebra's fixed $i$, the scale is $c$, and the map $r'_t\mapsto i r'_t\,e_t$ is what turns "the temporal direction is imaginary" into a statement about lengths. The positivity of $c$ is what makes it a rescaling of the imaginary axis rather than a rotation of it (*The Local Complex Structure and the Speed of Light*).
+The local complex structure of the framework attaches one number to the algebraic imaginary-time direction: the local speed of light $c=1/\sqrt{\epsilon\mu}$. The imaginary phase is the algebra's fixed $i$, the scale is $c$, and the map $t'\mapsto i c t'\,e_t$ is what turns "the temporal direction is imaginary" into a statement about lengths. The positivity of $c$ is what makes it a rescaling of the imaginary axis rather than a rotation of it (*The Local Complex Structure and the Speed of Light*).
 
 Thermodynamics attaches a second number to the same direction. The KMS condition says that the correlation functions of a thermal state at inverse temperature
 $$
@@ -25,9 +25,9 @@ Throughout, the algebra is $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ w
 
 Two ingredients of the local complex structure are used below, and it is worth separating them because the thermal structure will have an analogue of one and not of the other.
 
-**The phase.** The imaginary unit is the algebra's own $i$, central, with $i^2=-1$. It is the same at every point, and it is what supplies the minus sign of the Minkowski interval: the $i^2$ of $(i\,dr'_t)^2$ is the sign. Nothing physical follows from the phase alone.
+**The phase.** The imaginary unit is the algebra's own $i$, central, with $i^2=-1$. It is the same at every point, and it is what supplies the minus sign of the Minkowski interval: the $i^2$ of $(i c\,dt')^2$ is the sign. Nothing physical follows from the phase alone.
 
-**The scale.** The one free number is $c$. It is what makes the statement "the temporal direction is imaginary" dimensionally meaningful, because $i r'_t$ is a length and $r'_t$ is a time. It is local, $c=c(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$ in an inhomogeneous medium, and the structure is global only in the limit in which $c$ is constant. The metric it induces is $g=\mathrm{diag}(-c^2,1,1,1)$.
+**The scale.** The one free number is $c$. It is what makes the statement "the temporal direction is imaginary" dimensionally meaningful, because $i c t'$ is a length and $t'$ is a time. It is local, $c=c(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$ in an inhomogeneous medium, and the structure is global only in the limit in which $c$ is constant. The metric it induces is $g=\mathrm{diag}(-c^2,1,1,1)$.
 
 The formal shape to carry away is: a fixed algebraic direction, plus one real positive scale attached to it locally. The scale is real and positive so that it rescales the imaginary axis rather than rotating it; the structure is pointwise rather than holomorphic; and it requires a scale, since without one the statement "the temporal direction is imaginary" has no metric content.
 
@@ -35,9 +35,9 @@ The formal shape to carry away is: a fixed algebraic direction, plus one real po
 
 The KMS condition is a statement about the *same* algebraic direction, and its scale is $\beta$. Three facts fix the parallel.
 
-The direction is the algebraic one. The KMS strip is a strip in the *complex* time plane, and the direction along which the correlation functions are continued is the imaginary one — the direction of $i r'_t$ in the material sector, spanned by the coefficient $i r'_t$ that is imaginary by construction (*The KMS Condition and the Biquaternion Framework*). The shift $r'_t\mapsto r'_t+i\beta$ moves the real parameter along that algebraic direction.
+The direction is the algebraic one. The KMS strip is a strip in the *complex* time plane, and the direction along which the correlation functions are continued is the imaginary one — the direction of $i c t'$ in the material sector, spanned by the coefficient $i c t'$ that is imaginary by construction (*The KMS Condition and the Biquaternion Framework*). The shift $t'\mapsto t'+i\beta$ moves the real parameter along that algebraic direction.
 
-The period is $\beta$, and the length is $c\beta$. The imaginary-time direction is compact with circumference $\beta$ *in the coordinate $r'_t$*, so the thermal circle has circumference $c\beta=\frac{h\,c}{2\pi k_{B}\,T}$ in the material sector's units. The identity
+The period in the time coordinate $t'$ is $\beta$, and the length is $c\beta$. The imaginary-time direction is compact with circumference $\beta$ *in that time coordinate*, so the thermal circle has circumference $c\beta=\frac{h\,c}{2\pi k_{B}\,T}$ in the material sector's length units. The identity
 $$
 \boxed{\;c\beta=\frac{h\,c}{2\pi k_{B}\,T}\;}
 $$
@@ -59,7 +59,7 @@ The parallel is now precise, and so is its limit.
 
 The last row is the disanalogy, and it is decided by the role each constant plays in the algebra. The biquaternion norm on the material sector is $\langle\tilde{Q}\rangle_{\natural}=(i r'_{t})^2+r_x^2+r_y^2+r_z^2$, and the scale $c$ is what gives the temporal term a physical size; without a scale the form is a formal expression in mixed units. $c$ is therefore a scale of the **algebra**: the algebra cannot state its own quadratic form without one, and the corpus records the result that $c$ "must appear for the algebra to state its own quadratic form" (§*Physical Units* of *Physics Units and Common Elements Conventions*).
 
-$k_B$ is not of that kind. The imaginary-time direction exists without it; the algebra's $i$ and the material sector's $i r'_t$ are there whether or not any temperature is defined. $k_B$ enters only when an **energy is compared with a temperature**, that is, only on a state. The corpus's own formulation is that "$k_B$ must appear for a temperature to be a time", and that the algebra cannot produce it, because a dimensionful constant is invertible conversion and not a statement about the algebra.
+$k_B$ is not of that kind. The imaginary-time direction exists without it; the algebra's $i$ and the material sector's $i c t'$ are there whether or not any temperature is defined. $k_B$ enters only when an **energy is compared with a temperature**, that is, only on a state. The corpus's own formulation is that "$k_B$ must appear for a temperature to be a time", and that the algebra cannot produce it, because a dimensionful constant is invertible conversion and not a statement about the algebra.
 
 The consequence is the honest verdict on the open question: $k_B$ is a scale of the same kind as $c$ at the level of a scale attached to the algebraic imaginary-time direction, and not of the same kind at the level of the algebra. The scale of the local complex structure is data of the algebra; the scale of the thermal structure is data of a state. A local thermal structure exists, and it is a structure on the *field of states*, not on the manifold: a pointwise period, not a pointwise metric.
 
@@ -91,7 +91,7 @@ The thermal circle and the Matsubara direction. The compactness of the imaginary
 
 The thermal structure and the framework's Euclidean continuation are two readings of one direction, and neither needs the other. This is worth stating carefully, because the thermal partition function is usually reached by a Wick rotation.
 
-**The standard route, quoted.** The usual treatment continues the real time, $\tau=ir'_t$ with $r'_t=-i\tau$: the imaginary time coordinate $i r'_t$ becomes the real $c\tau$, and the Euclidean formulation of thermal field theory is the theory on the compactified rotated direction with period $\beta$ (*Interpretation of the Wick Rotation in the Biquaternion Universe*). The central rotation $r'_t\mapsto \exp(i\theta_{\mathrm{cen}})r'_t$ is the same generator read on the time coordinate (*Special Element Conventions*, §*The Central Map and Its Restrictions*). This is correct and standard.
+**The standard route, quoted.** The usual treatment continues the real time, $\tau=it'$ with $t'=-i\tau$: the imaginary time coordinate $i c t'$ becomes the real $c\tau$, and the Euclidean formulation of thermal field theory is the theory on the compactified rotated direction with period $\beta$ (*Interpretation of the Wick Rotation in the Biquaternion Universe*). The central rotation $t'\mapsto \exp(i\theta_{\mathrm{cen}})t'$ is the same generator read on the time coordinate (*Special Element Conventions*, §*The Central Map and Its Restrictions*). This is correct and standard.
 
 Here $\theta_{\mathrm{cen}}$ is the central phase: it is the argument of a unit complex number, so it is real.
 
@@ -103,7 +103,7 @@ The interpretation is that the thermal structure is the **compactification** of 
 
 **Established (physics).** The KMS condition and its strip of width $\beta=\frac{h}{2\pi k_{B}\,T}$; the compactness of the imaginary-time direction and the Matsubara frequencies; Tolman's law $T\sqrt{-g_{tt}}=\text{const}$ in a static metric; the Unruh and Hawking temperatures; the numerical identities $c\beta=\frac{h\,c}{2\pi k_{B}\,T}$ and $Tc=\text{const}$ on the framework's metric.
 
-**Established (algebra).** The local complex structure with its phase $i$ and its scale $c$; the material sector with the imaginary time coordinate $i r'_t$; the fact that the thermal direction is the same algebraic direction; the identity $\langle i\omega_n e_t+\vec p,\,i\omega_n e_t+\vec p\rangle_{*} = \langle -\omega_n e_t+\vec p\rangle_{\natural}$, so the material-sector and rotated thermal routes agree; the corpus's result that $c$ is required by the algebra and $k_B$ is not.
+**Established (algebra).** The local complex structure with its phase $i$ and its scale $c$; the material sector with the imaginary time coordinate $i c t'$; the fact that the thermal direction is the same algebraic direction; the identity $\langle i\omega_n e_t+\vec p,\,i\omega_n e_t+\vec p\rangle_{*} = \langle -\omega_n e_t+\vec p\rangle_{\natural}$, so the material-sector and rotated thermal routes agree; the corpus's result that $c$ is required by the algebra and $k_B$ is not.
 
 **Interpretation.** That the parallel is precise enough to be called a *local thermal structure*; that this structure lives on the field of states and not on the manifold; that the thermal structure is the compactification of the same direction the local complex structure leaves open; and that the disanalogy — algebra scale against state scale — is the answer to the open question.
 

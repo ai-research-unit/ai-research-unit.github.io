@@ -14,7 +14,7 @@ $$
 \tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L},\qquad (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R} ,
 $$
 
-which is the dynamics of *Operator and Calculus Conventions*, §*The Gradient*. Each member is first order and each acts from the left. The gradient is a left multiplication, so it acts inside one part; the mass term is the only term that names the other part, and it is the only coupling between the two. The free equation keeps one member and one field, $\tilde\nabla_\Phi\tilde{Ξ}=0$. The massive equation is the pair and not a one-field equation of first order, because $\tilde\nabla_\Phi^2$ is not a scalar: the scalar second-order operator of the algebra is $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$, and only that product is the wave operator.
+which is the dynamics of *Operator and Calculus Conventions*, *The gradient*. Each member is first order and each acts from the left. The gradient is a left multiplication, so it acts inside one part; the mass term is the only term that names the other part, and it is the only coupling between the two. The free equation keeps one member and one field, $\tilde\nabla_\Phi\tilde{Ξ}=0$. The massive equation is the pair and not a one-field equation of first order, because $\tilde\nabla_\Phi^2$ is not a scalar: the scalar second-order operator of the algebra is $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$, and only that product is the wave operator.
 
 **The two parts.** The field carries the chirality subscript of *Special Element Conventions*, §*The Chirality Convention*, and its two parts are read by the right action $\tilde Q\mapsto-i\tilde Q\vec e_z$: the value $-1$ written $L$ and the value $+1$ written $R$. A left multiplication keeps the value, a product takes the value of its right factor, a scalar multiple keeps the value, and a right multiplication by $\vec e_x$ or by $\vec e_y$ exchanges the two values. The gradient multiplies on the left and the reading on the right, so no derivative moves the value; the mass is a central coefficient multiplying on the left, and it moves none either. What the mass does is relate the two parts, and the pair is the statement of that relation.
 
@@ -22,7 +22,7 @@ which is the dynamics of *Operator and Calculus Conventions*, §*The Gradient*. 
 
 ## The Gradient and the Two Parts
 
-**The gradient.** It is the element-valued operator of *Operator and Calculus Conventions*, §*The Gradient*, and it is written out here once, because the exercise uses no other derivative:
+**The gradient.** It is the element-valued operator of *Operator and Calculus Conventions*, *The gradient*, and it is written out here once, because the exercise uses no other derivative:
 
 $$
 \tilde\nabla_\Phi=\sum_{\imath\in\{t,x,y,z\}}e_{\imath}\frac{\partial}{\partial R_{\imath}}

@@ -166,7 +166,7 @@ The stress is the companion's three-by-three block, and the identity is uncondit
 
 **The companion's bar against viscosity is an argument from the parity of the operator, and this equation does not have that parity.** There $\Box_\Phi$ is second order and even in $\partial_{t'}$, with a real coefficient, so the equation is invariant under $t'\to-t'$ and under complex conjugation separately; a viscous term is first order in time, odd under the reversal and of fixed sign, so no such term can appear. Here the first-order term *is* the leading term of the equation, and the parity argument, taken literally, has nothing to say.
 
-What survives is the reversibility, and it survives as an anti-linear involution. The equation is invariant under $t'\to-t'$ together with $i\to-i$, that is under $\mathcal{T}:\tilde\Xi(t')\mapsto\tilde\Xi^{*}(-t')$. The involution is anti-linear. A dissipative term is not invariant under it, so the fluid is non-dissipative — but the bar is now a bar in the complex structure and not a bar in the order of the operator.
+What survives is the reversibility, and it survives as an anti-linear involution. The equation is invariant under $t'\to-t'$ together with $i\to-i$, that is under $\mathcal{T}:\tilde\Xi(t')\mapsto\tilde\Xi^{*}(-r'_t)$. The involution is anti-linear. A dissipative term is not invariant under it, so the fluid is non-dissipative — but the bar is now a bar in the complex structure and not a bar in the order of the operator.
 
 A reader who says "the Schrödinger equation is first order in time, therefore the viscosity argument fails" has concluded that the fluid might be viscous, which it is not; a reader who says "the algebra bars viscosity at every rung" has transferred an argument that does not apply. The correct statement is the one above: the fluid is inviscid, and the reason is that the equation's only involution is anti-linear, which is a weaker structure than the scalar field's parity and is nevertheless enough to exclude a dissipation function. [Viscosity and the Rayleigh Dissipation Function](viscosity-and-the-rayleigh-dissipation-function.html) needs a term that is odd under reversal; there is none here, and none can be added without breaking the involution.
 
@@ -227,7 +227,7 @@ Three quantities of the companion are removed: the normalisation of the four-vel
 | $V$ | External potential; $V=0$ for the free field |
 | $\sigma_{Q,ij}=\frac{hc}{16\pi^{2}\nu_m}\rho_{\mathrm{num}}\partial_{i}\partial_{j}\ln\rho_{\mathrm{num}}$ | Quantum stress; $\partial_{j}\sigma_{Q,ij}=-\rho_{\mathrm{num}}\partial_{i}Q$ |
 | $\vec\omega=\vec\nabla_\Phi\times\vec v$ | Vorticity; zero identically |
-| $\mathcal{T}:\tilde\Xi(t')\mapsto\tilde\Xi^{*}(-t')$ | The anti-linear time reversal |
+| $\mathcal{T}:\tilde\Xi(t')\mapsto\tilde\Xi^{*}(-r'_t)$ | The anti-linear time reversal |
 | $\Delta_\Phi$, $\vec\nabla_\Phi$ | Laplacian and gradient on the material sector |
 | $\frac{h}{2\pi}$, $m$ | The action of one radian of phase, mass |
 | $\mathrm{Sc}(\tilde Q)$ | Scalar part |

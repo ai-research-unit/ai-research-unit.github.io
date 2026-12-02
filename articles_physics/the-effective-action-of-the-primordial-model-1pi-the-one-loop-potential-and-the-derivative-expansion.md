@@ -19,11 +19,11 @@ $$
 
 and the two series are the same object in two parameters: the loop series in $\frac{h}{2\pi}$, the derivative series in the number of derivatives. Dimension four is the first term of the second, which is why the eleven rows are not the whole of $\Gamma$ and are exactly its leading order.
 
-**Three statements the article defends.** The 1PI set at this rung is a set of fifteen-index objects whose normalisation is fixed once and is the machinery's, and the factor of four that appears in every trace is the one place the corpus can get the number wrong. The one-loop potential is $0.0570\lambda_{1}^{2}$ and is a ceiling, not the model's number. And the derivative expansion is what makes this category's two halves one chain: the tower above dimension four is not a rival of the eleven rows, it is the rest of $\Gamma$.
+**Three statements the article defends.** The 1PI set at this rung is a set of fifteen-index objects whose normalisation is fixed once and is the machinery's, and the factor of four that appears in every trace is the one place the corpus can get the number wrong. The one-loop potential is $0.0570\lambda_{1}^{2}$ and is a ceiling, not the model's number. And the derivative expansion is what makes the model and its effective theory one chain: the tower above dimension four is not a rival of the eleven rows, it is the rest of $\Gamma$.
 
 **The scope.** Above $M_{\mathrm{VR}}$, at $\Xi=0$ and at backgrounds proportional to the identity, one loop in $\frac{h}{2\pi}$ and the first terms of the derivative expansion.
 
-**Position.** The third article of the pack, after [the connected functional](the-connected-functional-of-the-primordial-model-the-free-gaussian-and-the-classical-limit.html). The general object is [The Effective Action](the-generating-functional-and-the-effective-action-in-biquaternionic-form.html)'s, the subtraction is [The Regulator and the Subtraction](the-regulator-and-the-subtraction-what-a-divergence-is-and-what-removing-it-costs.html)'s, and the background that makes the gauge sector silent is [the background-field article](the-background-field-method-the-split-the-background-covariant-derivative-and-the-invariant-effective-action.html)'s.
+**Position.** The third article of the pack, after [the connected functional](the-connected-functional-of-the-primordial-model-the-free-gaussian-and-the-classical-limit.html). The general object is [The Effective Action](the-effective-action-the-legendre-transform-the-1pi-correlators-and-the-quantum-equation-of-motion.html)'s, the subtraction is [The Regulator and the Subtraction](the-regulator-and-the-subtraction-what-a-divergence-is-and-what-removing-it-costs.html)'s, and the background that makes the gauge sector silent is [the background-field article](the-background-field-method-the-split-the-background-covariant-derivative-and-the-gauge-invariant-effective-action.html)'s.
 
 ## The 1PI Set, and the Normalisation Stated Once
 
@@ -33,7 +33,7 @@ and the two series are the same object in two parameters: the loop series in $\f
 
 **The trap, named.** A reader who computes the scalar block in the defining representation and forgets that the scalar is a $4\times4$ matrix will find a coefficient four times too small, and the error will look like a factor of four in the trace rather than what it is: the difference between a matrix field and a multiplet of four fields. The corpus's own way of saying it is that the eleven rows are seven scalar structures, and the potential alone is eleven of the nineteen candidates — a matrix of that size carries two quadratics, three cubics and five quartics where a doublet carries two monomials in all.
 
-**What the set is not.** It is not the set of connected correlators, which is $W$'s; the difference is the amputated external legs and the exclusion of the diagrams that fall apart at one line. And it is not a gauge-invariant object at a general background — the invariance statement is [the background-field article](the-background-field-method-the-split-the-background-covariant-derivative-and-the-invariant-effective-action.html)'s, and it holds for the background field and not for the fluctuating one.
+**What the set is not.** It is not the set of connected correlators, which is $W$'s; the difference is the amputated external legs and the exclusion of the diagrams that fall apart at one line. And it is not a gauge-invariant object at a general background — the invariance statement is [the background-field article](the-background-field-method-the-split-the-background-covariant-derivative-and-the-gauge-invariant-effective-action.html)'s, and it holds for the background field and not for the fluctuating one.
 
 ## $\Gamma^{(3)}$: Where the Factor of Four Is Not
 
@@ -90,7 +90,7 @@ so the matrix's coefficient is $0.0570\,\lambda_{1}^{2}$ and is **three** times 
 - **The tower is not an alternative to the census.** A dimension-six operator is not a row the census missed; it is a term of $\Gamma$ that the density's truncation drops. The census's rule — dimension four or below — is the statement that the classical density is the leading term of the derivative expansion, and the tower is the correction.
 - **The loop series and the derivative series are independent.** A term of dimension six can be produced at one loop or at tree level from a heavy field, and the two expansions do not order each other. That is why a reader cannot infer the loop order of a term from its dimension, and why the corpus keeps the two counts apart: eleven rows, seven vertex types, and separately the loop order.
 
-**What this makes the PMEFT category.** The category's own tower above dimension four and the effective action of this article are the same object read at two accuracies. The sentence is worth the section: *the eleven rows are $\Gamma$'s leading term, and the tower is $\Gamma$.* Nothing else in the corpus states it, and without it the two halves of this category are two lists.
+**What this makes the PMEFT layer.** The layer's own tower above dimension four and the effective action of this article are the same object read at two accuracies. The sentence is worth the section: *the eleven rows are $\Gamma$'s leading term, and the tower is $\Gamma$.* Nothing else in the corpus states it, and without it the model and its effective theory are two lists.
 
 ## The Trace Anomaly, Read on This Phase
 
@@ -145,7 +145,7 @@ the coefficient of the gauge density in the trace of the stress, and the coeffic
 
 ## Summary
 
-The effective action of the primordial phase is the classical density plus a loop series and a derivative series. Its 1PI set is normalised by the machinery's trace, with $\operatorname{tr}\mathbb 1=4$ the factor that a careless reader loses. The one-loop potential is $0.0570\lambda_{1}^{2}$ and is a ceiling; the fermion determinant subtracts and can flip the sign. The mean-field series is a large-$N$ truncation of the same object, not a rival. The derivative expansion makes the tower the rest of $\Gamma$, which is the sentence that joins this category's two halves. The trace anomaly is $0.1048$ in the gauge density. And the counterterm adds no row: the eleven-row span closes under the divergences, $b_{0}=\frac{34}{3}$ is scheme-independent while the fifteen constants are not, and the matching scale is $M_{\mathrm{VR}}$.
+The effective action of the primordial phase is the classical density plus a loop series and a derivative series. Its 1PI set is normalised by the machinery's trace, with $\operatorname{tr}\mathbb 1=4$ the factor that a careless reader loses. The one-loop potential is $0.0570\lambda_{1}^{2}$ and is a ceiling; the fermion determinant subtracts and can flip the sign. The mean-field series is a large-$N$ truncation of the same object, not a rival. The derivative expansion makes the tower the rest of $\Gamma$, which is the sentence that joins the model and its effective theory. The trace anomaly is $0.1048$ in the gauge density. And the counterterm adds no row: the eleven-row span closes under the divergences, $b_{0}=\frac{34}{3}$ is scheme-independent while the fifteen constants are not, and the matching scale is $M_{\mathrm{VR}}$.
 
 ## Summary of Notation
 
@@ -162,6 +162,6 @@ The effective action of the primordial phase is the classical density plus a loo
 - [The Connected Functional of the Primordial Model](the-connected-functional-of-the-primordial-model-the-free-gaussian-and-the-classical-limit.html), for the Gaussian and the classical limit.
 - [The One-Loop Effective Potential of the Scalar Matrix at Sixteen Real Components](the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components.html), for the $0.0570\lambda_{1}^{2}$ and its derivation.
 - [The Machinery Under the Primordial Action](the-machinery-under-the-primordial-action-trace-curvature-ghosts-and-one-loop.html), for the trace, the determinants and the ceiling.
-- [The Effective Action](the-generating-functional-and-the-effective-action-in-biquaternionic-form.html), for the Legendre transform and the 1PI set in general.
+- [The Effective Action](the-effective-action-the-legendre-transform-the-1pi-correlators-and-the-quantum-equation-of-motion.html), for the Legendre transform and the 1PI set in general.
 - [The Regulator and the Subtraction](the-regulator-and-the-subtraction-what-a-divergence-is-and-what-removing-it-costs.html), for what the subtraction is and what it costs.
 - [The Trace Anomaly](the-trace-anomaly-the-same-coefficient-read-as-a-quantum-trace.html), for the $0.1048$ and its normalisation.

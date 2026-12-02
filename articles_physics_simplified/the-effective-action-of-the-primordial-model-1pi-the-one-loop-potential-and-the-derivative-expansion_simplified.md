@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-effective-action-of-the-primordial-model-1pi-the-one-loop-potential-and-the-derivative-expansion.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The effective action of the primordial phase is the classical density plus two independent series — the loop series in $\frac{h}{2\pi}$ and the derivative series in $\partial$ — and the second is what joins this category's two halves: the eleven rows are $\Gamma$'s leading term and the tower above dimension four is the rest of $\Gamma$.
+**Claim.** The effective action of the primordial phase is the classical density plus two independent series — the loop series in $\frac{h}{2\pi}$ and the derivative series in $\partial$ — and the second is what joins the model and its effective theory: the eleven rows are $\Gamma$'s leading term and the tower above dimension four is the rest of $\Gamma$.
 
 ## The Load-Bearing Ideas
 

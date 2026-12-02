@@ -79,7 +79,7 @@ The refusal is a division of labour: mechanics here, statistics in the thermal c
 
 ## Further Reading
 
-- [Curie's Law for the Bloch Radius](curies-law-for-the-bloch-radius.html). The two-level curve the rung comment names, with the constant $J=\tfrac12$ fixes.
+- [Curie's Law for the Bloch Radius](curies-law-for-the-bloch-radius-expansion-error-and-saturation.html). The two-level curve the rung comment names, with the constant $J=\tfrac12$ fixes.
 - [The Classical Spinning Particle: The Bargmann–Michel–Telegdi Equation](the-classical-spinning-particle-the-bargmann-michel-telegdi-equation-in-biquaternionic-form.html). The precession law this article reads.
 - [The Free Spin-Half Thermodynamics](the-free-spin-half-thermodynamics-fermi-dirac-saturation-and-the-two-parameters-a-degenerate-gas-needs.html). The quantised band, where the occupation exists.
 - [The Classical Spin-One Thermodynamics](the-classical-spin-one-thermodynamics-a-stress-without-a-state.html). The neighbouring rung, with the same absence.

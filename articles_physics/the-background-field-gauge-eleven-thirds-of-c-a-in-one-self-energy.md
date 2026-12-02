@@ -40,7 +40,7 @@ Z_{B}=1-\frac{11}{3}C_A\frac{g^{2}}{16\pi^{2}}\frac{1}{\bar\epsilon},
 b_{0}=\frac{11}{3}C_A .
 $$
 
-The ghost's share of it is $\frac16C_A$ — [the gluon-and-ghost article](the-gluon-and-ghost-loops-the-transverse-projection-and-five-thirds-of-c-a.html) computes it — and the remaining $\frac{21}{6}C_A$ is the quantum-gluon loops' and the vertex's. As there, the split is bookkeeping while the total is not. The two numbers are the same $\frac{11}{3}$ that [the NSVZ article](the-gauge-coefficient-from-nsvz-eleven-thirds-of-c-a-from-an-exact-theorem.html) derives from the exact supersymmetric beta function, obtained now by a second, independent route.
+The ghost's share of it is $\frac13C_A$ — the background ghost's vertex and projection differ from the ordinary ones, where [the gluon-and-ghost article](the-gluon-and-ghost-loops-the-transverse-projection-and-five-thirds-of-c-a.html) computes $-\frac16C_A$ — and the remaining $\frac{10}{3}C_A$ is the quantum-gluon loops' and the vertex's. As there, the split is bookkeeping while the total is not. The two numbers are the same $\frac{11}{3}$ that [the NSVZ article](the-gauge-coefficient-from-nsvz-eleven-thirds-of-c-a-from-an-exact-theorem.html) derives from the exact supersymmetric beta function, obtained now by a second, independent route.
 
 **No gauge parameter.** The $\xi$-dependence cancels between the quantum-gluon and ghost loops by the background Ward identity, which is why the background computation can be done in any gauge and why the result is manifestly the invariant object. In the ordinary quantisation the same cancellation happens but only in the combination $Z_{1}Z_{3}^{-3/2}$, after the vertex is included.
 

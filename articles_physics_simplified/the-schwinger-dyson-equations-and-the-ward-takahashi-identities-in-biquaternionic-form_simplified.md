@@ -54,7 +54,7 @@ the free expectation solving the classical equation and the interaction contribu
 
 ### 4. The Ward–Takahashi identities, and the central phase as the canonical case
 
-For a derivation $Q$ generating a one-parameter group, $\delta\tilde\Xi=Q\tilde\Xi$, whose action is invariant in the local sense $QS=\int d^{4}r\,\langle\tilde\nabla_{\Phi},\tilde J_{\Phi}\rangle_{\natural}$ — a total divergence — replacing the generic variation by $Q$ in the working identity and using the invariance of the measure gives $\langle QF\rangle+\tfrac{2\pi i}{h}\langle F\int d^{4}r\langle\tilde\nabla_{\Phi},\tilde J_{\Phi}\rangle_{\natural}\rangle=0$; at $F=1$ the current is conserved inside the vacuum, and for $F$ a product of fields, with $Q=\int d^{4}r\,q(x)$, the identity holds locally as
+For a derivation $Q$ generating a one-parameter group, $\delta\tilde\Xi=Q\tilde\Xi$, whose action is invariant in the local sense $QS=\int d^{4}r\,\langle\tilde\nabla_{\Phi},\tilde J_{\Phi}\rangle_{\natural}$ with $d^{4}r=d^{4}x=c\,d^{4}r_{\Phi}$ the older measure — a total divergence — replacing the generic variation by $Q$ in the working identity and using the invariance of the measure gives $\langle QF\rangle+\tfrac{2\pi i}{h}\langle F\int d^{4}r\langle\tilde\nabla_{\Phi},\tilde J_{\Phi}\rangle_{\natural}\rangle=0$; at $F=1$ the current is conserved inside the vacuum, and for $F$ a product of fields, with $Q=\int d^{4}r\,q(x)$, the identity holds locally as
 
 $$
 \sum_{\imath}\varepsilon_{\imath}\frac{\partial}{\partial R_{\imath}}\bigl\langle j_{\imath}(r_{x})F\bigr\rangle=-\bigl\langle q(r_{x})F\bigr\rangle+\text{contact terms},

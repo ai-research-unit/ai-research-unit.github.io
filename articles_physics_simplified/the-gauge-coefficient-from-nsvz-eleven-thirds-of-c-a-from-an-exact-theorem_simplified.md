@@ -35,10 +35,10 @@ Three inputs, none of them a gluon diagram: an exact theorem, an exact additivit
 ### 4. The second anchor: $\mathcal{N}=2$
 
 $$
-b_{0}^{\mathcal{N}=2}=\frac{11}{3}C_A-\frac23C_A-\frac13C_A=\frac83C_A=2C_A\ \checkmark
+b_{0}^{\mathcal{N}=2}=\frac{11}{3}C_A-\frac43C_A-\frac13C_A=\frac63C_A=2C_A\ \checkmark
 $$
 
-The $-\frac13C_A$ is the complex adjoint scalar's. Given $\frac{11}{3}$ and $\frac43$, this *predicts* the scalar's $\frac13$, which an independent integral then confirms.
+The $-\frac43C_A$ is the two adjoint Weyls' and the $-\frac13C_A$ is the complex adjoint scalar's. Given $\frac{11}{3}$ and $\frac43$, this *predicts* the scalar's $\frac13$, which an independent integral then confirms.
 
 ### 5. Over-determination
 
