@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Case as a Named Deletion: The Row-Numbered Display and the Six-Step Audit (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A particular case is not a smaller theory written from scratch: it is a deletion performed on one printed expression that carries its reason with…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-case-as-a-named-deletion-the-row-numbered-display-and-the-six-step-audit-simplified"><strong>The Case as a Named Deletion: The Row-Numbered Display and the Six-Step Audit (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-case-as-a-named-deletion-the-row-numbered-display-and-the-six-step-audit.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> A particular case is not a smaller theory written from scratch: it is a deletion performed on one printed expression that carries its reason with it. The density is printed once with every row numbered, the deletion is named by a move label and recorded under an audit label, and the counts that follow are the counts of what survived.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-a-display-with-numbered-rows-small-enough-to-check">1. A display with numbered rows, small enough to check</h3>
+<p>$$
+\mathcal{L}=\underbrace{\tfrac12\partial_\mu\phi\,\partial_\mu\phi}_{(1)}
+\underbrace{{}-\tfrac12 m^{2}\phi^{2}}_{(2)}
+\underbrace{{}-\frac{\lambda}{4!}\phi^{4}}_{(3)}
+\underbrace{{}+J\phi}_{(4)}
+\underbrace{{}+\partial_\mu K_\mu}_{(5)} .
+$$</p>
+<p><strong>Five rows printed, four in the action; four parameters printed, three of them the model's.</strong> Row $(4)$ is a source — a probe, not a parameter. Row $(5)$ is a total derivative — a row of the density and not of the action.</p>
+<p><strong>The display is a specimen of the format, not a base.</strong> The standard model's display has forty-nine rows and the primordial model's has eleven; neither is obtained by adding rows to these five, and neither is a case of this theory. What transfers is the format and the audit, not the density.</p>
+<h3 id="2-every-row-is-of-one-of-three-kinds">2. Every row is of one of three kinds</h3>
+<p>An invariant of the group, an image of the vacuum, or a probe or total derivative. Striking the first changes the theory; striking the third changes only the notation.</p>
+<h3 id="3-row-surgery-is-deletion-plus-reason">3. Row surgery is deletion plus reason</h3>
+<p>Not a truncation, which owes an error bar; not a frame change; not a gauge choice. A deletion has one of four reasons: the symmetry forbids the row, the field is absent, the vacuum deletes it, or the coupling is set to zero.</p>
+<h3 id="4-two-alphabets-kept-apart-because-math0-would-collide-with-math1">4. Two alphabets, kept apart because <code>[A]</code> would collide with <code>A</code></h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>move labels</th>
+<th>audit labels</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>[S]</code> specialisation, <code>[R]</code> restriction, <code>[U]</code> unification, <code>[G]</code> gauge or frame, <code>[A]</code> addition, <code>[C]</code> closure</td>
+<td><code>(i)</code> move, <code>(ii)</code> strike, <code>(iii)</code> survivors, <code>(iv)</code> dictionary, <code>(v)</code> action, <code>(vi)</code> check</td>
+</tr>
+</tbody>
+</table></div>
+<p>Brackets say what was done; parentheses say where it is recorded.</p>
+<h3 id="5-the-check-is-arithmetic-and-it-is-the-whole-test">5. The check is arithmetic, and it is the whole test</h3>
+<p>The integral is linear, so a case's counts are the counts of its surviving rows. <strong>If a case reports a number the display cannot produce, the case is wrong, not the display.</strong> Step <code>(iv)</code> is where cases are faked — a dictionary that is not invertible is a second deletion — and step <code>(vi)</code> is where they are caught.</p>
+<h2 id="what-this-article-does-not-do">What This Article Does Not Do</h2>
+<p>It derives no model. The worked reductions live in the sections below, one per phase; this states the machinery at no group and with no model's numbers.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

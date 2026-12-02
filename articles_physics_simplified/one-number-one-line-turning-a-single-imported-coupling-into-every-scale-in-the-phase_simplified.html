@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One Number, One Line (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. One anchored value of the coupling plus fixes it at every other scale in the phase, exactly within the truncation: is a straight line in, and a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="one-number-one-line-simplified"><strong>One Number, One Line (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/one-number-one-line-turning-a-single-imported-coupling-into-every-scale-in-the-phase.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> One anchored value of the coupling plus $b_0$ fixes it at every other scale in the phase, exactly within the truncation: $\frac{1}{g^{2}(\mu)}=\frac{1}{g^{2}(\mu_0)}+\frac{b_0}{8\pi^{2}}\ln\frac{\mu}{\mu_0}$ is a straight line in $1/g^{2}$, and a point and a slope fix it. For the primordial phase the slope is $0.14354$ and the line runs from $1.370$ at $M_X$ to $5.904$ at $M_P$, giving $g_4^{2}(M_P)=0.169$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-reciprocal-is-the-linear-variable">1. The reciprocal is the linear variable</h3>
+<p>$g$ solves a nonlinear equation; $1/g^{2}$ solves a linear one, with slope $b_0/8\pi^{2}$. Two consequences follow immediately: the <em>slope</em> is exact at one loop and no measurement enters it, and the <em>absolute</em> error in $1/g^{2}$ is conserved along the line.</p>
+<p>Here $\mu_0$ is the <em>reference</em> scale — where the line is anchored, a choice — and $g(\mu_0)$ is the coupling there. Neither is the bare coupling $g_0$, which is constant in $\mu$, scheme-dependent and never measured. The zero subscript means "reference", not "bare".</p>
+<h3 id="2-the-corpuss-line">2. The corpus's line</h3>
+<p>$1/g_4^{2}(M_X)=1.370$, slope $0.14354$, $\ln(M_P/M_X)=\ln(5.24\times10^{13})=31.59$:</p>
+<p>$$
+0.14354\times31.59=4.534,\qquad 1/g_4^{2}(M_P)=5.904,\qquad g_4^{2}(M_P)=0.1694 .
+$$</p>
+<p>At $10^{7}\ \mathrm{GeV}$, inside the phase, the same line gives $1/g^{2}=1.910$ and $g^{2}=0.524$ — smaller at the higher scale, as $b_0&gt;0$ requires. Continued to $1\ \mathrm{TeV}$ it gives $1/g^{2}=0.587$ and $g^{2}=1.704$: correct arithmetic below the boundary, where the line has no referent. Read backwards it crosses zero at $17\ \mathrm{GeV}$.</p>
+<h3 id="3-what-one-imported-number-buys">3. What one imported number buys</h3>
+<p>The whole line and therefore every ratio, because the intercept cancels in $g^{2}(\mu_1)/g^{2}(\mu_2)$. Not a second independent number: a second measurement either confirms $b_0$ or shows the content or the truncation is wrong. And not the truth of the line outside the phase, where the group is different.</p>
+<p>For the primordial phase the anchor is not itself a measurement: $g_4^{2}(M_X)=0.730$ is $\alpha_s(M_Z)=0.1179$ run up three decades and then matched to the primordial coupling by hypothesis. One number in that chain is data, and it is about QCD.</p>
+<h3 id="4-the-error-ledger">4. The error ledger</h3>
+<p>A one-per-cent error on $g_4^{2}=0.730$ is $0.0137$ in $1/g^{2}$, conserved to the Planck scale, where it is $0.23$ per cent — the relative error <em>shrinks</em> as the scale rises. It is not the dominant error: a scalar-index doubling moves $1/g^{2}(M_P)$ by $0.267$, twenty times as much, and the two-loop omission adds $1.7$ to $7.4$ per cent.</p>
+<h3 id="5-what-limits-the-extrapolation">5. What limits the extrapolation</h3>
+<p>Not the distance: the logarithm is exact. The coefficient's truncation and the content's identity are the limits, which is why the Planck number is a computation of the line and not a prediction of the model.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>$\mu\,dg/d\mu=-b_0g^{3}/16\pi^{2}$ integrates to a straight line in $1/g^{2}$ with slope $b_0/8\pi^{2}=0.14354$ and one anchored intercept.</li>
+<li>For the primordial phase the line runs from $1.370$ at $M_X$ to $5.904$ at $M_P$, so $g_4^{2}(M_P)=0.169$; at $10^{7}\ \mathrm{GeV}$ the line gives $g_4^{2}=0.524$, and at $1\ \mathrm{TeV}$ — below the boundary — $1.70$.</li>
+<li>The slope is computed and the height imported: one number gives every ratio on the line and no more.</li>
+<li>The absolute error in $1/g^{2}$ is conserved, so the longest extrapolation is the most precise in relative terms — $0.23$ per cent at $M_P$ from one per cent at $M_X$.</li>
+<li>What limits the answer is the content and the truncation, not the decade count.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>A slope you compute and a height you import: the line follows, all the way to the Planck scale.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The $\mathrm{SU}(3)$ calibration, the full error ledger, and the derivation of the two solution forms.</li>
+<li>The check list is folded into the five ideas.</li>
+</ul>
+<p>Kept: the linear variable and both solution forms; the endpoint arithmetic; the monotonicity check at a TeV; the conserved absolute error with its numbers; the two dominant uncertainties.</p>
+<h2 id="a-remark-on-math58-and-math59">A Remark on $\beta$ and $\alpha$</h2>
+<p>The equation integrated above is written out, $\mu\,dg/d\mu=-b_0g^{3}/16\pi^{2}$, without a $\beta$: the object that is integrated is $1/g^{2}$, and the name of the derivative is not needed to integrate it.</p>
+<p>In $\alpha=g^{2}/4\pi$ the same line is $1/\alpha(\mu)=1/\alpha(\mu_0)+\frac{b_0}{2\pi}\ln(\mu/\mu_0)$, running from $17.21$ at $M_X$ to $74.19$ at $M_P$; the endpoint $g_4^{2}=0.169$ is $\alpha_4=0.0135$ and the matching value $0.730$ is $0.058$. Same slope in disguise, same pole, same errors.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

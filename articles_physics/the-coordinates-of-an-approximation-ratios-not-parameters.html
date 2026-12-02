@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Coordinates of an Approximation: Ratios, Not Parameters — Biquaternion Universe</title>
+  <meta name="description" content="The claim, and it is the article&#x27;s first sentence. The coordinates of an approximation are ratios, not parameters. A parameter is a number the theory must…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-coordinates-of-an-approximation-ratios-not-parameters"><strong>The Coordinates of an Approximation: Ratios, Not Parameters</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-coordinates-of-an-approximation-ratios-not-parameters_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim, and it is the article's first sentence.</strong> <em>The coordinates of an approximation are ratios, not parameters.</em> A parameter is a number the theory must be given; a coordinate of an approximation is a comparison between two things the theory already contains, and it is the comparison that can be small. Sending a parameter to zero is a specialisation and is exact; sending a ratio to zero is a limit and owes an error bar. Every confusion in this half of the section follows from mistaking one for the other.</p>
+<p><strong>Why "small" needs a ratio.</strong> A coupling of $0.3$ is neither small nor large until it is compared with something: with $1$, if the expansion is in powers of the coupling, or with a second coupling, if the expansion is in their ratio. A mass of $1\,\mathrm{GeV}$ is neither small nor large until it is compared with the energy in play. A quantity with dimensions cannot be small; only its ratio to a scale of the same dimensions can.</p>
+<p><strong>The consequence for the ledger.</strong> Each coordinate of an approximation contributes exactly one entry to the fifth column of <a href="the-ledger-of-a-case-rows-vertices-parameters-and-the-arithmetic-that-closes.html">the ledger</a>: the size of the first neglected term, measured in that ratio. A corner with no ratio is a case, not a corner.</p>
+<h2 id="the-six-coordinates">The Six Coordinates</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>coordinate</th>
+<th>the ratio</th>
+<th>small means</th>
+<th>what the corner keeps</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the action quantum</td>
+<td>$h/(2\pi)$ over the action of the configuration</td>
+<td>many action quanta per classical trajectory</td>
+<td>the classical path, with a phase</td>
+</tr>
+<tr>
+<td>the velocity</td>
+<td>$v/c$</td>
+<td>slow compared with the signal speed</td>
+<td>the leading order in $v/c$, with spin</td>
+</tr>
+<tr>
+<td>the momentum</td>
+<td>$p/\Lambda$</td>
+<td>soft compared with the cut-off</td>
+<td>a truncated display of bounded dimension</td>
+</tr>
+<tr>
+<td>the coupling</td>
+<td>$\alpha$, and $\alpha_s$ separately</td>
+<td>weak compared with $1$</td>
+<td>the loop expansion, term by term</td>
+</tr>
+<tr>
+<td>the multiplicity</td>
+<td>$1/N$ with the gradient ratio $\ell/L$</td>
+<td>many constituents, slowly varying</td>
+<td>a mean field, with a finite gradient correction</td>
+</tr>
+<tr>
+<td>the adiabatic ratio</td>
+<td>$h/(2\pi\,\partial S)$</td>
+<td>the phase varying slowly along the path</td>
+<td>a transported amplitude and a precessing spin</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The coupling column needs splitting, and that is the fix.</strong> $\alpha$ and $\alpha_s$ are not one coordinate. The electromagnetic coupling is small and the strong one is not, so a corner that expands in "the couplings" is undefined: it must name which, and the two corners it names are different corners with different domains.</p>
+<p><strong>The multiplicity column needs a second quantity.</strong> $1/N$ alone does not bound a gradient. The mean-field corner requires both many constituents and a slowly varying configuration, and the ratio that measures the second is the microscopic length over the scale on which the field varies. A corner that sends $1/N$ to zero and says nothing about $\ell/L$ has not specified its error bar.</p>
+<p><strong>The adiabatic column is a ratio of a length to a length.</strong> $h/(2\pi\partial S)$ compares the action quantum, $h/(2\pi)$ per radian, with the action's variation over one wavelength, $\partial S$; it is a statement about how many quanta fit in a wavelength and therefore how slowly the phase turns.</p>
+<h2 id="why-the-coordinates-are-not-one-parameter">Why the Coordinates Are Not One Parameter</h2>
+<p><strong>A fast particle at macroscopic action.</strong> An object with $v/c=0.999$ can have an action of many quanta, so the velocity coordinate and the action-quantum coordinate are independent, and a corner may sit deep in one and at the origin of the other. That is not a defect of the list; it is the reason the list has six entries and not one.</p>
+<p><strong>The general statement.</strong> The coordinates are six independent dials, and a corner is a point in the six-dimensional space, not a place on a line. Ordering the corners by "how approximate" they are is therefore meaningless: two corners can be incomparable, each deep in a different coordinate.</p>
+<h2 id="the-two-pairs-that-do-not-commute">The Two Pairs That Do Not Commute</h2>
+<p><strong>What non-commutation means here, and why it is the article's payoff.</strong> Two limits that do not commute give different answers depending on their order, so a corner is a <em>path</em> and not a point, and the path is part of the result. The corpus has two such pairs, and both differences are computable.</p>
+<p><strong>The first pair: the action quantum against the velocity.</strong> Taking $h/(2\pi)\to0$ first and then $v/c\to0$ gives a classical spinning particle with a spin–orbit coupling of one half — the Thomas half, which exists only in this order. Taking the limits the other way gives no precession at all and no half to find. The difference is not an error bar; it is a term one order produces and the other does not.</p>
+<p><strong>The second pair: the action quantum against the momentum.</strong> Taking the loop sum first and then the derivative cut gives $g=2\left(1+\alpha/2\pi+\cdots\right)$; taking the cut first gives $g=2$ exactly, because the cut deletes the very loop that supplies the correction. The anomalous moment is therefore a statement about the order of the two limits and not about either one alone.</p>
+<p><strong>The rule the pairs impose.</strong> A corner must be specified by its path, and a paper that names only its endpoint has left the answer undetermined. That is the sense in which the lattice is not a lattice of points.</p>
+<h2 id="building-a-lattice-for-another-model">Building a Lattice for Another Model</h2>
+<p><strong>What transfers.</strong> The six coordinates are structural: every model with a condensate has a velocity ratio and a mass ratio; every model with a cut-off has a momentum ratio; every model with more than one coupling has coupling ratios. A model with fewer of these has fewer coordinates and therefore a smaller lattice, not a different kind of lattice.</p>
+<p><strong>What does not transfer.</strong> The corners that expand in a ratio the model does not contain. A phase with one coupling and no condensate has no velocity ratio and no coupling ratio, so the velocity and mass corners do not exist there, and a case that claims one has invented a coordinate.</p>
+<p><strong>The recipe, in three lines.</strong> List the model's parameters and its scales; form every ratio among them that is dimensionless; discard the ratios that no field content can make small; and state, for each surviving ratio, the size of the first neglected term. The lattice is the list, and the model's own sections fill its corners.</p>
+<h2 id="summary">Summary</h2>
+<p>The coordinates of an approximation are ratios, not parameters. Six of them are used in this corpus: the action quantum, the velocity, the momentum over the cut-off, the couplings — with the electromagnetic and the strong ones kept apart — the multiplicity with its gradient, and the adiabatic ratio. Two pairs do not commute, and both differences are computable, so a corner is a path. A model with fewer ratios has a smaller lattice, not a different one.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$v/c$</td>
+<td>the velocity coordinate; slow against the signal speed</td>
+</tr>
+<tr>
+<td>$p/\Lambda$</td>
+<td>the momentum over the cut-off; soft against the truncation</td>
+</tr>
+<tr>
+<td>$\alpha$, $\alpha_s$</td>
+<td>the two coupling coordinates, kept apart</td>
+</tr>
+<tr>
+<td>$1/N$, $\ell/L$</td>
+<td>the multiplicity and the gradient ratio; both required for mean field</td>
+</tr>
+<tr>
+<td>$h/(2\pi\partial S)$</td>
+<td>the adiabatic ratio; quanta per wavelength</td>
+</tr>
+<tr>
+<td>path</td>
+<td>the order in which a corner's limits are taken</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html">The Approximation Lattice: Six Coordinates, Eight Corners</a>, the same coordinates worked into eight corners for one model.</li>
+<li><a href="classical-non-relativistic-planck-first-then-velocity.html">Classical Non-Relativistic: $h/(2\pi)\to0$ First, Then $v/c\to0$</a>, the first non-commuting pair performed in the order that keeps the Thomas half.</li>
+<li><a href="the-eight-corners-in-one-table.html">The Eight Corners in One Table</a>, the worked example that supplies the anomalous moment.</li>
+<li><a href="the-ledger-of-a-case-rows-vertices-parameters-and-the-arithmetic-that-closes.html">The Ledger of a Case</a>, where the fifth column these coordinates fill is defined.</li>
+<li><a href="when-a-limit-is-not-a-corner-one-sided-void-swallowed-and-reversed.html">When a Limit Is Not a Corner</a>, the four ways a coordinate can fail to define a corner.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

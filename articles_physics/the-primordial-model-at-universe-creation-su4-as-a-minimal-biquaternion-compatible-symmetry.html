@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Primordial Model at Universe Creation: $\mathrm{SU}(4)$ as a Minimal Biquaternion-Compatible Symmetry — Biquaternion Universe</title>
+  <meta name="description" content="The claim. The primordial model is assumed at the level of universe creation. It is the model in which the internal symmetry is the full unitary group of…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-primordial-model-at-universe-creation-math0-as-a-minimal-biquaternion-compatible-symmetry"><strong>The Primordial Model at Universe Creation: $\mathrm{SU}(4)$ as a Minimal Biquaternion-Compatible Symmetry</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-primordial-model-at-universe-creation-su4-as-a-minimal-biquaternion-compatible-symmetry_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> The primordial model is assumed at the level of universe creation. It is the model in which the internal symmetry is the full unitary group of a four-dimensional complex copy, and the biquaternion operator algebra on that copy selects $\mathrm{SU}(4)$: fifteen generators, rank three, one coupling. The model's field content is the algebra's three carriers — fifteen massless connections in the adjoint, eight Weyl fields in the fundamental and its conjugate, one Hermitian $4\times4$ scalar in sixteen real components — with the vacuum $\Xi=0$ and no gauge direction carrying a mass above $M_{\mathrm{VR}}$.</p>
+<p><strong>The status of the claim.</strong> The model is a premise, not a derivation of nature. The article selects the group from the copy and the operator algebra; it does not prove that the universe began with this model, that $\mathrm{SU}(4)$ is unique, or that the coefficients are fixed. The word <em>probably</em> belongs to the premise: the model is probably the simplest fill with this property. The group selection is a selection, not a uniqueness theorem.</p>
+<p><strong>What the article does.</strong> It states the assumption; separates the three field carriers from the internal quartet; derives the group; states the content; maps the category onto the generic architecture; and names the boundary at $M_{\mathrm{VR}}$. It cites the articles that prove the content counts and does not re-derive them.</p>
+<h2 id="the-assumption-at-universe-creation">The Assumption at Universe Creation</h2>
+<p>The model is assumed to describe the phase at the creation scale. The word <em>creation</em> names a scale and a premise, not an event this article computes. The article does not model the transition into the phase, the origin of the scale, or the history before it. It states what the phase is and what follows from it.</p>
+<p>The assumption has four parts.</p>
+<ul>
+<li><strong>The formalism.</strong> The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ is the algebra of the model. It has complex dimension four and real dimension eight.</li>
+<li><strong>One internal symmetry.</strong> The model has one simple internal group and one coupling. There is no second factor and no abelian direction of its own.</li>
+<li><strong>The unbroken phase.</strong> The vacuum is $\Xi=0$, the group is exact, and the fifteen gauge directions are massless. No direction is eaten and no generator is broken.</li>
+<li><strong>The creation scale.</strong> The phase holds above $M_{\mathrm{VR}}$, the scale of <em>Biquaternion Universe Vacuum Restructuring (VR)</em>. Below it the model is no longer the description; the restructuring and the Standard Model begin there.</li>
+</ul>
+<p>What the assumption does not include is equally important. It does not fix the coefficients. It does not fix the vacuum below $M_{\mathrm{VR}}$. It does not fix the number of generations. It does not assert that nature realizes the model. It does not supply a completion above the creation scale. Those are the model's open items, and the articles named in this one state them where they belong.</p>
+<p>Why assume this model rather than another? The generic architecture needs a fill at the highest rung, and the primordial model is the simplest fill in which the symmetry is the full operator algebra of the four-line copy. <em>Simplest</em> is comparative here. It means one simple group, no second factor, no extra abelian direction, one coupling, and the full algebra used. A product group or an extra factor would be less simple. The comparison is a judgement about the premise; it is not a theorem about nature.</p>
+<h2 id="the-three-carriers-and-the-internal-quartet">The Three Carriers and the Internal Quartet</h2>
+<p>The algebra carries three field carriers. The line $\mathbb{R}e_t$ has dimension one and spin zero; the plane $\Sigma(\vec u)$ has dimension two and spin one half; the vector part $\mathfrak{k}$ has dimension three and spin one. The roster is complete, and no group adds a fourth. The primordial model uses all three: the scalar as a Hermitian $4\times4$ matrix, the fermion as the fundamental $\mathbf{4}$ and its conjugate, and the connection as a one-form in the adjoint $\mathbf{15}$.</p>
+<p>The four lines are not a fourth carrier. They are the internal quartet, a formal copy $\mathbb{C}^4$ on which the group acts. The distinction is the one <em>The Primordial Model: Four Lines, Fifteen Generators, One Declaration</em> draws between the algebra's elements and the endomorphisms of the copy. The algebra's elements act on a two-dimensional module; a $4\times4$ generator is an endomorphism of the copy, not an element of $\mathbb{B}$ acting by left multiplication. The copy inherits the canonical split and does not inherit the Lorentz action. The commutant theorem, in <em>The Primordial Model: Four Lines...</em>, §<em>The Carrier Is a Copy</em>, gives $\mathfrak{su}(2)$ as the ceiling of the intersection, which is exactly why the internal copy is separate. The three field carriers remain the algebra's; the quartet is the group's defining multiplet.</p>
+<p>Why a four-dimensional copy at all? The algebra has complex dimension four. A linear symmetry of its four coordinates is a subgroup of $\mathrm{GL}(4,\mathbb{C})$. Requiring the symmetry to preserve the Hermitian form gives $\mathrm{U}(4)$; removing the trace gives $\mathrm{SU}(4)$. The trace direction is removed because the model has one simple group and no extra abelian factor; a $\mathrm{U}(1)$ would be a second coupling. The operator algebra of the copy is $\operatorname{End}_{\mathbb{C}}(\mathbb{C}^4)\cong M_4(\mathbb{C})$, and its compact traceless part is $\mathfrak{su}(4)$. The group is the symmetry of the copy, not a symmetry of the algebra's elements.</p>
+<p>The two layers must be kept apart, because a sentence that mixes them is wrong even when both halves are right. Layer A is the algebra's elements; Layer B is the endomorphisms of a formal copy of the carrier. The generators live in Layer B. The algebra is not entered by them, and the group has an address: it acts on the copy. <em>The Symmetry Group SU(4) of the Primordial Model</em> states the distinction in full.</p>
+<h2 id="the-selection-of-math27">The Selection of $\mathrm{SU}(4)$</h2>
+<p>The full unitary group of the copy is $\mathrm{U}(4)$; its traceless part is $\mathrm{SU}(4)$. The dimension is fifteen, and the count is the one the four-line copy forces.</p>
+<p>$$
+\dim_{\mathbb{R}}\mathfrak{su}(4)=4^{2}-1=15,\qquad
+\operatorname{rank}\mathfrak{su}(4)=4-1=3,\qquad
+12+3=15 .
+$$</p>
+<p>The twelve are the off-diagonal generators, one for each ordered pair of distinct lines. The three are the traceless diagonal generators, the four diagonal cells minus the trace. The model has one connection and one coupling because the group is one simple factor.</p>
+<p><strong>Why not a proper subgroup.</strong> A proper subgroup uses a subalgebra of the fifteen. The model's connection carries all fifteen, so a proper subgroup would leave operators unused. A subgroup can have a four-dimensional irreducible representation — $\mathrm{SU}(2)$ has the spin-$\tfrac32$ — but a four-dimensional irrep is not the claim. The claim is the full operator algebra of the copy, and a proper subgroup is not that algebra. The selection is therefore <em>the full unitary symmetry of the four-dimensional copy</em>, not <em>the smallest group with a four-dimensional irrep</em>. The distinction matters: the first statement is true, and the second is false.</p>
+<p><strong>Why not a larger group.</strong> $\mathrm{SU}(5)$ and $\mathrm{SO}(10)$ act on more than the four-line copy, and neither is the algebra's own operator group. The algebra's intrinsic compact group is $\mathrm{U}(2)$; a larger group is bought by enlarging the module, and <em>The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$</em>, §<em>The Unified Rungs</em>, states the cost: the group is no longer the algebra's own, unwanted commuting factors arrive, and the module dimension doubles. Containment is not a derivation. The model's copy is four-dimensional; a five- or ten-dimensional copy is a different premise.</p>
+<p><strong>The uniqueness theorem, demoted.</strong> The Boyle–Farnsworth theorem forces a product group in a representation the corpus does not use. It is a theorem about a different object, and <em>The Primordial Model: Four Lines...</em>, §<em>The Uniqueness Result, Demoted</em>, records it and sets it aside. The present article repeats the demotion in one sentence: the theorem is neither evidence for this model nor evidence against it.</p>
+<p><strong>What the selection is not.</strong> It is not a proof that nature uses $\mathrm{SU}(4)$. It is a proof that, given the four-dimensional copy and the requirement that the model use its full operator algebra, the group is $\mathrm{SU}(4)$. The premise that nature uses the model is the assumption of the article. The selection and the premise are different claims, and the article keeps them apart.</p>
+<h2 id="the-content-at-the-creation-scale">The Content at the Creation Scale</h2>
+<p>The content is the algebra's three carriers in the representations $\mathrm{SU}(4)$ accepts.</p>
+<ul>
+<li><strong>The connection.</strong> Fifteen massless vectors in the adjoint $\mathbf{15}$, one coupling $g_4$. The adjoint is the fifteen generators; the field is a one-form in that space.</li>
+<li><strong>The fermion.</strong> Eight Weyl fields, $\mathbf{4}+\bar{\mathbf{4}}$, four Dirac fermions. The content is vector-like and closed under charge conjugation; the $\mathrm{SU}(4)^{3}$ anomaly cancels by counting.</li>
+<li><strong>The scalar.</strong> One Hermitian $4\times4$ matrix $\Xi$, sixteen real components: fifteen traceless and one trace. The scalar is a matrix and not a quartet; that is the representation choice <em>What a Group Can Accept</em> records for this group.</li>
+</ul>
+<p>Above $M_{\mathrm{VR}}$ the fifteen connections are massless because a gauge mass is not admitted. The eight Weyl fields are massless because the one invariant bilinear $\bar\xi\xi$ has its coefficient set to zero. The scalar has two mass parameters, the traceless block at $\mu_{\Xi}$ and the trace at $\mu_{\Xi}+4\mu_{s}$; neither is a vacuum expectation, and the symmetric minimum at $\Xi=0$ is the ground state for $\mu_{\Xi}&gt;0$, $\mu_{s}&gt;0$. No direction of the adjoint is distinguished and no generator is broken.</p>
+<p>The counts are the content articles' work, not this article's. <em>The Content Above $M_{\mathrm{VR}}$</em> states the fifteen, the eight and the sixteen; <em>The Census Above $M_{\mathrm{VR}}$</em> states the ladder of admissible structures; <em>The Scalar's Two Indices</em> states the scalar count; <em>Classification of the Fermions</em> states the fermion count. This article uses them and cites them.</p>
+<h2 id="what-is-assumed-what-is-selected-what-is-computed">What Is Assumed, What Is Selected, What Is Computed</h2>
+<p>The article's discipline is a three-row ledger.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>tier</th>
+<th>items</th>
+<th>warrant</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>assumed</td>
+<td>the model at the creation scale; the algebra; the scale $M_{\mathrm{VR}}$</td>
+<td>the premise</td>
+</tr>
+<tr>
+<td>selected</td>
+<td>$\mathrm{SU}(4)$; the four-line copy; the three carriers; one coupling</td>
+<td>the carrier and the operator algebra</td>
+</tr>
+<tr>
+<td>computed</td>
+<td>the generator table; the content; the census; the density; the action; the chain; the cases</td>
+<td>the articles cited</td>
+</tr>
+</tbody>
+</table></div>
+<p>The ledger answers the two questions a reader is entitled to ask. A reader who asks why the group is $\mathrm{SU}(4)$ is answered from the selected row: the copy is four-dimensional, the full operator algebra is $M_4(\mathbb{C})$, and the compact traceless part is $\mathfrak{su}(4)$. A reader who asks why the coefficients have their values is answered from the computed row: they do not have derived values; they are the model's free parameters, and the census counts them.</p>
+<p>The ledger also states what the article does not do. It does not derive the algebra, the scale or the coefficients. It does not derive the content counts. It selects the group and states the content; the rest is the category's work.</p>
+<h2 id="the-category-as-a-fill-of-the-generic-architecture">The Category as a Fill of the Generic Architecture</h2>
+<p>The generic category states one architecture with sixteen sections. This category is a fill. The section order is the same, and no section name is invented.</p>
+<ol>
+<li><strong>Origin of the Model.</strong> The premise and the group selection, in this article.</li>
+<li><strong>What May Be an Integrand.</strong> The group, the three carriers, the representations, the content and the census.</li>
+<li><strong>The Density and the Action.</strong> The terms, the complete Lagrangian, the complete action and the full expression read whole.</li>
+<li><strong>From the Action to the Field Equation.</strong> The trace, the curvature and the Gauss laws' machinery.</li>
+<li><strong>From the Field Equation to the Force.</strong> The differentiated guidance equation and the two Wong terms.</li>
+<li><strong>The Promotion.</strong> The generic postulate, instantiated by the apparatus in <em>The Diagram and the Cross Section</em>.</li>
+<li><strong>The Chain.</strong> The generating and connected functionals.</li>
+<li><strong>The Diagram and the Cross Section.</strong> The Feynman rules, the fermion–connection vertex and LSZ.</li>
+<li><strong>The Regulator and the Subtraction.</strong> The generic regulator and the model's counterterm.</li>
+<li><strong>The One-Loop Coefficient.</strong> The coupling, $b_0$ and the running.</li>
+<li><strong>What the Coefficient Is For.</strong> No confinement above $M_{\mathrm{VR}}$.</li>
+<li><strong>The Effective Theory.</strong> The effective action and the one-loop potential.</li>
+<li><strong>The Gauge Promotion, the Anomaly and the Axioms.</strong> The instanton, the topological density and $\theta_4$.</li>
+<li><strong>From the Element to the Fluid Equations.</strong> The $\mathrm{SU}(4)$ fluid equations.</li>
+<li><strong>From the Fluid Equations to the Thermodynamic Equations.</strong> The primordial fluid's thermodynamics.</li>
+<li><strong>The Particular Cases and Approximations.</strong> The overview articles and the rule for the separate case categories.</li>
+</ol>
+<p>The effective field theory of the phase — PMEFT — is not a second category. It is the census and the density of Sections 2 and 3, and the chain of Sections 7, 8 and 12; the acronym remains the name of the effective theory. The worked action, field equation, force, apparatus, applications, fluid and thermodynamics are Sections 3 to 15. The separate particular-case categories remain: they are the detailed cases, and Section 16 holds their overview articles. Nothing is copied; each article has one address.</p>
+<p>A reader who wants the model reads Section 1 for the premise, Section 2 for the content, Section 3 for the density and action, Sections 4 and 5 for the equation and the force, Sections 6 to 8 for the quantum theory, Sections 9 to 13 for the corrections and the effective theory, Sections 14 and 15 for the fluid and the thermodynamics, and Section 16 for the cases.</p>
+<h2 id="the-boundary-at-math64">The Boundary at $M_{\mathrm{VR}}$</h2>
+<p>The category is above $M_{\mathrm{VR}}$ only. Below it the group is $\mathrm{SU}(3)_{c}\times\mathrm{U}(1)_{B-L}$ and the Standard Model begins. The fifteen separate into nine massless and six heavy; the weak factors arrive as an index and not as debris, because the rank cannot rise from three to five. The vacuum restructuring is <em>Biquaternion Universe Vacuum Restructuring (VR)</em>'s; this category does not describe the transition. There is no energy at which both the fifteen and the broken phase hold.</p>
+<p>The boundary is a scope, not a dynamical transition in this article. The article does not compute the restructuring; it states where the phase ends and cites the category that computes what follows. A statement that uses a vacuum, an eaten direction or a mass built from a condensate is a below-$M_{\mathrm{VR}}$ statement and belongs there.</p>
+<h2 id="objections">Objections</h2>
+<p><strong>The first objection.</strong> $\mathrm{SU}(4)$ is a choice, and a smaller group can act on four lines: $\mathrm{SU}(2)$ has a four-dimensional irreducible representation, and $\mathrm{SU}(3)$ has a three plus a singlet. The answer is that a four-dimensional irrep is not the claim. The model uses the full operator algebra of the copy, not one irreducible representation of a subgroup. A proper subgroup leaves most of the fifteen operators unused; the model's one connection carries all fifteen. The selection is the full unitary symmetry of the four-dimensional copy. The article states the distinction in those words.</p>
+<p><strong>The second objection.</strong> Universe creation is not observable, so the premise cannot be tested. The answer is that the premise is not a prediction; it is the model's starting point. The model's consequences — the content, the census, the running, the ratios, the fluid — are where it meets data. Falsification is at the level of consequences, not at the level of the premise. An article that treated the premise as a prediction would be claiming more than it can warrant.</p>
+<p><strong>The third objection.</strong> The Boyle–Farnsworth uniqueness theorem forces a product group. The answer is already written: the theorem is about a different object and is recorded, not used. <em>The Primordial Model: Four Lines...</em>, §<em>The Uniqueness Result, Demoted</em>, states why. The present article cites it and does not reopen it.</p>
+<p><strong>The fourth objection.</strong> The model does not explain the coefficients or the number of generations. The answer is that it does not claim to. The census counts the free coefficients and states which zeros are prohibitions and which are choices. The generation index is inert: the algebra does not fix its dimension, and the flavour articles state the limit. These are limits of the model, not defects hidden by the exposition.</p>
+<p><strong>The fifth objection.</strong> <em>Probably the simplest</em> is a judgement, not a theorem. The answer is yes. The article marks it as a judgement about nature. The group selection is the part with a warrant; the premise is the part with a judgement. The two are not the same claim, and the article keeps them apart.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim that nature began with this model.</li>
+<li>It does not claim that $\mathrm{SU}(4)$ is unique.</li>
+<li>It does not claim that the model is renormalisable, complete or the final theory.</li>
+<li>It does not claim that the coefficients are predicted.</li>
+<li>It does not claim that the Standard Model is derived from the model.</li>
+<li>It does not claim that the number of generations is fixed.</li>
+<li>It does not claim that the creation event is computed.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ol>
+<li><strong>The model is assumed at the creation scale.</strong> It is a premise, not a derivation of nature. The word <em>probably</em> marks the premise as a judgement.</li>
+<li><strong>The three field carriers are the algebra's.</strong> The line, the plane and the vector part are the scalar, spinor and vector carriers; no group adds a fourth.</li>
+<li><strong>The four lines are the internal quartet.</strong> They are a formal copy $\mathbb{C}^4$, the group's defining multiplet, not a fourth carrier. The generators are endomorphisms of the copy, not elements of the algebra.</li>
+<li><strong>The group is $\mathrm{SU}(4)$.</strong> The full unitary group of the copy is $\mathrm{U}(4)$; the traceless part is $\mathrm{SU}(4)$, dimension fifteen, rank three. The selection is the full operator algebra, not the smallest group with a four-dimensional irrep.</li>
+<li><strong>The content is the three carriers in the accepted representations.</strong> Fifteen massless connections, eight Weyl fields, one Hermitian $4\times4$ scalar in sixteen real components, one coupling. Above $M_{\mathrm{VR}}$ the gauge directions and the fermions are massless; the scalar has two mass parameters; the vacuum is $\Xi=0$.</li>
+<li><strong>The category is a fill of the generic architecture.</strong> PMEFT is the effective theory layer, and the relativistic quantum articles are the model's own full chain, not a separate category. The particular cases remain separate.</li>
+<li><strong>The boundary is $M_{\mathrm{VR}}$.</strong> Below it the restructuring and the Standard Model begin; this category does not describe the transition.</li>
+</ol>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}$</td>
+<td>the biquaternion algebra $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, complex dimension four, real dimension eight</td>
+</tr>
+<tr>
+<td>$\mathbb{C}^{4}$</td>
+<td>the internal quartet copy on which the group acts</td>
+</tr>
+<tr>
+<td>$M_4(\mathbb{C})$</td>
+<td>the operator algebra of the copy</td>
+</tr>
+<tr>
+<td>$\mathfrak{su}(4)$</td>
+<td>the compact traceless part of $M_4(\mathbb{C})$, dimension fifteen, rank three</td>
+</tr>
+<tr>
+<td>$\mathbf{4}$, $\bar{\mathbf{4}}$, $\mathbf{15}$</td>
+<td>the defining, conjugate and adjoint representations</td>
+</tr>
+<tr>
+<td>$\Xi$</td>
+<td>the Hermitian $4\times4$ scalar</td>
+</tr>
+<tr>
+<td>$g_4$</td>
+<td>the one coupling</td>
+</tr>
+<tr>
+<td>$M_{\mathrm{VR}}$</td>
+<td>the vacuum restructuring scale</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi}$, $\mu_{s}$</td>
+<td>the two scalar mass parameters</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-symmetry-group-su4-of-the-primordial-model.html">The Symmetry Group SU(4) of the Primordial Model</a> — the group, its fifteen generators and its rank.</li>
+<li><a href="the-primordial-model-four-lines-fifteen-generators-one-declaration.html">The Primordial Model: Four Lines, Fifteen Generators, One Declaration</a> — the copy, the declaration and the uniqueness theorem demoted.</li>
+<li><a href="the-carrier-roster-three-spins-and-no-fourth.html">The Carrier Roster: Three Spins and No Fourth</a> — the three field carriers and the closure distinction.</li>
+<li><a href="the-compact-sector-of-the-biquaternions-is-u2.html">The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$</a> — the intrinsic group and the cost of enlarging the module.</li>
+<li><a href="what-a-group-can-accept-a-carrier-must-transform-in-a-representation.html">What a Group Can Accept: A Carrier Must Transform in a Representation</a> — the acceptance table and the primordial scalar as a matrix.</li>
+<li><a href="the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html">The Content Above $M_{\mathrm{VR}}$: Fifteen Connections, Eight Weyl Fields and One Hermitian Scalar</a> — the content counted.</li>
+<li><a href="the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html">The Census Above $M_{\mathrm{VR}}$: Nineteen Structures, Eighteen Admissible and Eleven Written</a> — the census of admissible structures.</li>
+<li><a href="the-same-architecture-underlies-every-action-based-model-in-the-corpus-from-the-lagrangian-to-the-fluid-and-the-thermal-state.html">The Same Architecture Underlies Every Action-Based Model in the Corpus from the Lagrangian to the Fluid and the Thermal State</a> — the generic architecture this category fills.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

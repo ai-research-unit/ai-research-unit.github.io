@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gauge, Frame and Total Derivative: The Moves That Change No Theory — Biquaternion Universe</title>
+  <meta name="description" content="The claim. Two of the six moves change no theory: the gauge and the frame, [G], and the declared addition, [A]. The first is a choice of how the same…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="gauge-frame-and-total-derivative-the-moves-that-change-no-theory"><strong>Gauge, Frame and Total Derivative: The Moves That Change No Theory</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/gauge-frame-and-total-derivative-the-moves-that-change-no-theory_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> Two of the six moves change no theory: the gauge and the frame, <code>[G]</code>, and the declared addition, <code>[A]</code>. The first is a choice of how the same content is written; the second adds a line that no derivation produces. They are grouped because they are the two ways a display can change while the physics does not, and they are separated at the end of the article because only one of them is a choice.</p>
+<p><strong>The test, and it is falsifiable.</strong> <em>A reader who finds an observable depending on one of these moves has found a bookkeeping term.</em> That is the whole criterion, and it cuts both ways: a claimed gauge dependence in an observable is a mistake in the observable, and a claimed observable built out of a gauge parameter is a mistake in the claim.</p>
+<p><strong>Why the moves need an article of their own.</strong> They are mistaken for physics often enough that the mistake has a shape. A gauge-fixing parameter appears in a propagator and a reader concludes that the theory has one more parameter; a boundary term is dropped and a reader concludes that a total derivative is negligible; a $\theta$ line is written and a reader concludes that it was derived. Each of the three is answered here once, so that no case article has to answer it again.</p>
+<h2 id="the-gauge-math2">The Gauge, <code>[G]</code></h2>
+<p><strong>What a gauge choice does to the density.</strong> It adds a gauge-fixing row and, for a non-abelian group, a ghost row. Neither is an invariant of the group; both are artefacts of the quantisation, and both carry the gauge parameter $\zeta$.</p>
+<p><strong>Does <code>[G]</code> change a row count?</strong> It changes the <strong>ghost and gauge-fixing sector</strong>, and it changes it in two distinct ways. <em>A change of gauge within a group</em> changes the rows' coefficients and not their number: Landau, Feynman and $R_\xi$ gauges differ in what multiplies the fixing row, and the ghost sector's size is the group's dimension in every one of them. <em>A change of group</em> changes the number of ghost rows, because the ghost sector is sized by the adjoint, and a smaller group has a smaller adjoint. The <strong>physical sector does not change in either case</strong>: no invariant row is added, struck or rescaled, and the vertex census of the physical fields is untouched.</p>
+<p><strong>What this licenses.</strong> A case may be stated in any gauge, and the physical ledger it reports must be the same in all of them. A case that reports a different physical row count in two gauges has made an error in one of the two, and the comparison between them is the check.</p>
+<p><strong>The parameter that is not a parameter.</strong> $\zeta$ multiplies a row and no observable depends on it. It is therefore not in the parameter list, and a ledger that counts it has counted the gauge, not the theory. The corpus's displays are written in unitary gauge, where no ghost row appears and the would-be Goldstones are eaten into the longitudinal polarisations — which is why the ghost sector is invisible in the printed counts and reappears the moment a reader changes gauge.</p>
+<h2 id="the-frame-math4">The Frame, <code>[G]</code></h2>
+<p><strong>What a frame change does.</strong> $\partial\to\nabla$ and $\mathrm{d}^{4}r_\Phi\to\mathrm{d}^{4}r_\Phi\sqrt{|g|}$. The density is unchanged, because a density is a scalar; the measure is not, and the difference is a boundary term.</p>
+<p><strong>Why gravity is therefore not a corner.</strong> No ratio among the approximation coordinates switches a frame off. The frame is a rewriting, and a rewriting is not a regime: a theory in a curved frame has the same rows and the same parameters as the same theory in a flat one, plus a boundary term that is not a row of the density. The corpus treats the frame as a representative branch of the same display and not as a ninth corner, and that placement is a consequence of this article's distinction and not of convenience.</p>
+<p><strong>The boundary term is the whole content of the move.</strong> A total derivative integrates to a surface term. It can carry energy off the surface, it can be used to move a term between the density and its boundary, and it changes no equation of motion in the bulk. A reader who drops it silently has changed the boundary value problem, not the theory.</p>
+<h2 id="the-addition-math5">The Addition, <code>[A]</code></h2>
+<p><strong>What it is.</strong> A row that no derivation produces and the display must nevertheless contain. The corpus has exactly one: the $\theta$ line, which is a total derivative in one gauge and a row in another, and which is declared rather than derived.</p>
+<p><strong>Why it is not a case.</strong> A case deletes; an addition inserts. It is recorded under <code>[A]</code> precisely because a reader who audits the display's arithmetic will find a row the count does not explain, and the label is what explains it. An addition that is not labelled is indistinguishable from an error.</p>
+<p><strong>Why the label is not a licence to add freely.</strong> The test of <code>[A]</code> is that the row is topological or declared at the head of the theory: it must be a term whose coefficient no symmetry of the display fixes, and its absence must leave the physics unchanged except for the one effect it names. A row that fails either condition was derived and its author has mislabelled a derivation as an addition.</p>
+<h2 id="the-two-moves-in-one-table">The Two Moves in One Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>move</th>
+<th>what changes</th>
+<th>what does not</th>
+<th>the test</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>[G]</code>, a gauge within a group</td>
+<td>the fixing row's coefficient, the gauge parameter</td>
+<td>every physical row, every parameter</td>
+<td>no observable depends on $\zeta$</td>
+</tr>
+<tr>
+<td><code>[G]</code>, a change of group</td>
+<td>the size of the ghost sector</td>
+<td>the physical sector</td>
+<td>the two physical ledgers agree</td>
+</tr>
+<tr>
+<td><code>[G]</code>, the frame</td>
+<td>the measure, and a boundary term</td>
+<td>the density, every count</td>
+<td>the bulk equations are unchanged</td>
+</tr>
+<tr>
+<td><code>[A]</code></td>
+<td>one row, declared</td>
+<td>every derived count</td>
+<td>the row is topological or unfixed by symmetry</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Read the third column as the audit's protection.</strong> Each of these moves can be performed by accident — a normalisation that changes gauge, a measure dropped, a total derivative assumed negligible — and the third column is what catches the accident, because it is the part of the ledger that must not move.</p>
+<h2 id="summary">Summary</h2>
+<p>The gauge and the frame are choices and change no theory; the declared addition inserts one row and is labelled. The gauge can change the ghost sector's size, by changing the group, and cannot change the physical sector. The test of all three is that no observable depends on them. The corpus writes in unitary gauge, which is why the ghost sector is absent from its printed counts.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>[G]</code></td>
+<td>the gauge choice or the frame; a rewriting, not a regime</td>
+</tr>
+<tr>
+<td><code>[A]</code></td>
+<td>the declared addition; a row no derivation produces</td>
+</tr>
+<tr>
+<td>$\zeta$</td>
+<td>the gauge parameter; multiplies a row and no observable</td>
+</tr>
+<tr>
+<td>ghost sector</td>
+<td>rows sized by the adjoint, present away from unitary gauge</td>
+</tr>
+<tr>
+<td>boundary term</td>
+<td>the integral of a total derivative; not a row of the density</td>
+</tr>
+<tr>
+<td>unitary gauge</td>
+<td>the gauge of the corpus's displays; no ghost rows</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-case-as-a-named-deletion-the-row-numbered-display-and-the-six-step-audit.html">The Case as a Named Deletion</a>, where the moves are labelled and the audit is defined.</li>
+<li><a href="specialisation-restriction-and-unification-three-moves-that-change-the-theory-and-no-count.html">Specialisation, Restriction and Unification</a>, the three moves that do change the theory.</li>
+<li><a href="the-large-coupling-corner-the-non-perturbative-limit-and-what-it-refuses.html">The Large-Coupling Corner</a>, where the $\theta$ row is the reason the corner has one row more than the origin.</li>
+<li><a href="the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html">The Electromagnetic Projection</a>, a case that must be a specialisation because no value performs it.</li>
+<li><a href="ostrogradsky-or-why-no-rung-goes-past-two-derivatives.html">Ostrogradsky, or Why No Rung Goes Past Two Derivatives</a>, why the display's rows stop at second order regardless of frame.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

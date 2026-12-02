@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Coordinates of an Approximation: Ratios, Not Parameters (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The coordinates of an approximation are ratios, not parameters. A parameter is a number the theory is given; a coordinate is a comparison between…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-coordinates-of-an-approximation-ratios-not-parameters-simplified"><strong>The Coordinates of an Approximation: Ratios, Not Parameters (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-coordinates-of-an-approximation-ratios-not-parameters.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> <em>The coordinates of an approximation are ratios, not parameters.</em> A parameter is a number the theory is given; a coordinate is a comparison between two things it already contains, and only the comparison can be small. Sending a parameter to zero is exact; sending a ratio to zero is a limit and owes an error bar.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-small-requires-a-ratio">1. "Small" requires a ratio</h3>
+<p>A coupling of $0.3$ is neither small nor large until compared with $1$ or with a second coupling; a mass of $1\,\mathrm{GeV}$ until compared with the energy in play. A quantity with dimensions cannot be small.</p>
+<h3 id="2-the-six-coordinates">2. The six coordinates</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>coordinate</th>
+<th>the ratio</th>
+<th>small means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>action quantum</td>
+<td>$h/(2\pi)$ over the action</td>
+<td>many quanta per trajectory</td>
+</tr>
+<tr>
+<td>velocity</td>
+<td>$v/c$</td>
+<td>slow against the signal speed</td>
+</tr>
+<tr>
+<td>momentum</td>
+<td>$p/\Lambda$</td>
+<td>soft against the cut-off</td>
+</tr>
+<tr>
+<td>coupling</td>
+<td>$\alpha$, and $\alpha_s$ separately</td>
+<td>weak against $1$</td>
+</tr>
+<tr>
+<td>multiplicity</td>
+<td>$1/N$ with $\ell/L$</td>
+<td>many constituents, slowly varying</td>
+</tr>
+<tr>
+<td>adiabatic</td>
+<td>$h/(2\pi\partial S)$</td>
+<td>phase turning slowly along the path</td>
+</tr>
+</tbody>
+</table></div>
+<p>The coupling column must be split: $\alpha$ is small and $\alpha_s$ is not, so "expanding in the couplings" is undefined. The multiplicity column needs both $1/N$ and the gradient ratio, because $1/N$ alone bounds no gradient.</p>
+<h3 id="3-the-coordinates-are-independent-dials">3. The coordinates are independent dials</h3>
+<p>A particle can be fast ($v/c=0.999$) at macroscopic action, so a corner may sit deep in one coordinate and at the origin of another. Ordering corners by "how approximate" they are is therefore meaningless.</p>
+<h3 id="4-two-pairs-do-not-commute-and-both-differences-are-computable">4. Two pairs do not commute, and both differences are computable</h3>
+<ul>
+<li><strong>action quantum against velocity</strong>: $h/(2\pi)\to0$ then $v/c\to0$ gives the spin–orbit coupling of one half, the Thomas half; the other order gives no precession and no half.</li>
+<li><strong>action quantum against momentum</strong>: loops first give $g=2(1+\alpha/2\pi+\cdots)$; the cut first gives $g=2$ exactly.</li>
+</ul>
+<p><strong>A corner is a path, and the path is part of the result.</strong> Naming only the endpoint leaves the answer undetermined.</p>
+<h3 id="5-building-a-lattice-for-another-model">5. Building a lattice for another model</h3>
+<p>List its parameters and scales; form every dimensionless ratio among them; discard the ratios no field content can make small; state the first neglected term for each survivor. A model with fewer ratios has a smaller lattice, not a different one.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

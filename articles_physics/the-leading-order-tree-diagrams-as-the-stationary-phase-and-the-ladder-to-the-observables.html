@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Leading Order: Tree Diagrams as the Stationary Phase, and the Ladder to the Observables — Biquaternion Universe</title>
+  <meta name="description" content="The claim. The diagram series has a leading term, and the leading term is the field equation. Evaluating the path integral by stationary phase gives at…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-leading-order-tree-diagrams-as-the-stationary-phase-and-the-ladder-to-the-observables"><strong>The Leading Order: Tree Diagrams as the Stationary Phase, and the Ladder to the Observables</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-leading-order-tree-diagrams-as-the-stationary-phase-and-the-ladder-to-the-observables_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> The diagram series has a leading term, and the leading term is the field equation. Evaluating the path integral by stationary phase gives $\delta S=0$ at leading order; the Gaussian about the stationary point gives the determinant; and the expansion about that point reproduces the tree diagrams order by order in the coupling. The tree diagrams are the perturbative solution of the classical equation, and each loop is one power of the action quantum on top of it. The two routes — solve the equation, or draw the diagrams — are one computation organised two ways.</p>
+<p>And the series is not yet an observable. The method produces one object, the generating functional, and every observable is obtained from it by a fixed sequence of reductions. The sequence is the <em>ladder</em>: differentiate to obtain a correlator, amputate the external lines, put the external momenta on the shell, and read the residue. Each rung is a definite algebraic operation, and each discards something. The article states the ladder once, because the commonest error in reading a perturbative result is a comparison made at the wrong rung.</p>
+<p>Why the two halves belong in one article. They are the two ends of one chain and the chain is short: the tree series is what the stationary phase returns, and the ladder is what converts the series into a number. An article that stopped at the trees would stop at a formal series, and a formal series is not an observable; an article that began at the ladder would have nothing to reduce. The dependence that the ladder removes — the wave-function normalisation, the source, the off-shell continuation — is the dependence a reader must know is unphysical before he can interpret any number in the corpus, and the identification of trees with the classical solution is what tells him the series he is reducing came from a variation.</p>
+<p>Why the identification is not decorative. It tells a reader where to put a computation that solves an equation and where a computation that draws a diagram. A tree amplitude can be checked against a solution of the field equation, which is a different calculation with different error modes. And it tells a reader what the loop expansion is: the semiclassical expansion of one integral, not a second perturbation theory.</p>
+<p>The strongest objection, and the answer to each half. <em>Tree diagrams and the classical solution are different objects, because the classical solution is not a diagram.</em> The objection is right at finite coupling and wrong order by order. The classical solution is a series in the coupling; its $n$-th term is the sum of the tree diagrams with $n$ vertices; the two are equal term by term. What is not equal is the sum, because the sum need not converge. The article states the identification order by order and states the gap. And <em>the ladder is standard, and each of its rungs already has its own article</em>: it is standard, and the articles exist — <a href="the-functional-integral-in-biquaternionic-form.html">the functional integral</a>, <a href="the-effective-action-the-legendre-transform-the-1pi-correlators-and-the-quantum-equation-of-motion.html">the generating functional</a>, <a href="the-s-matrix-in-biquaternionic-form.html">the $S$-matrix</a> and <a href="the-lsz-reduction-formula-in-biquaternionic-form.html">the LSZ reduction</a>. What none of them states is the <em>order</em> — which subtraction happens at which rung, and which of the discarded quantities is unphysical and which is physical but unmeasured. This article states the order and adds no derivation to the four.</p>
+<p><strong>Position.</strong> After <a href="the-feynman-rules-and-the-diagram-expansion-from-the-gaussian-to-the-amputated-amplitude.html">stage $4$</a> in the section <a href="the-lagrangian-method-from-a-truncated-effective-lagrangian-to-the-feynman-diagram.html">The Diagram and the Cross Section</a>, and the section's last constructive article before <a href="integrating-out-matching-and-the-dictionary-from-one-member-of-the-family-to-another.html">the limits</a>. It ties the section back to the variation that produces the field equation, consumes the diagrams of stage $4$, and produces the quantities that the limits apply to.</p>
+<h2 id="the-stationary-phase">The Stationary Phase</h2>
+<p>The path integral is an oscillating integral with a large parameter, so its leading behaviour is its saddle. With the corpus's weight,</p>
+<p>$$
+Z[J]=\int\mathcal D\Xi\;\exp\Bigl(\frac{2\pi i}{h}S[\Xi]+\frac{2\pi i}{h}\int J\Xi\Bigr)
+=\int\mathcal D\Xi\;\exp\Bigl(\frac{2\pi i}{h}\bigl(S[\Xi]+\!\int J\Xi\bigr)\Bigr),
+$$</p>
+<p>the stationary points solve</p>
+<p>$$
+\frac{\delta S}{\delta\Xi}+J=0 ,
+$$</p>
+<p>which is the Euler–Lagrange equation with the source. At $J=0$ the condition is $\delta S=0$, the classical equation of the corpus's <a href="the-lagrangian-and-the-klein-gordon-equation.html">Klein–Gordon derivation</a>.</p>
+<p>The next order is the Gaussian about the saddle, and the next is the determinant of its second variation. Writing $\Xi=\Xi_{\mathrm{c}}+\eta$ and expanding,</p>
+<p>$$
+S[\Xi]=S[\Xi_{\mathrm{c}}]+\tfrac12\bigl\langle\eta,\,S^{(2)}[\Xi_{\mathrm{c}}]\,\eta\bigr\rangle+O(\eta^{3}),
+$$</p>
+<p>so the leading term is the classical action and the first correction is the determinant of $S^{(2)}$. That determinant is <a href="the-feynman-rules-and-the-diagram-expansion-from-the-gaussian-to-the-amputated-amplitude.html">stage $2$'s leftover</a>, and it is the one-loop term.</p>
+<p>The expansion parameter is $\frac{h}{2\pi}$, and this is where a factor is easily lost. The corpus's exponent is $\frac{2\pi}{h}S$, so a term of order $\bigl(\frac{h}{2\pi}\bigr)^{L}$ carries $L$ closed loops. Writing the parameter as $h$ alone is right up to the $2\pi$ and wrong by it in a comparison of numerical coefficients; the article therefore counts in $\frac{h}{2\pi}$ and calls it the action quantum.</p>
+<h2 id="the-tree-series-and-the-classical-solution">The Tree Series and the Classical Solution</h2>
+<p>Expand the classical field in the coupling and the equation solves itself order by order. With $S=S_{2}+gS_{\mathrm{int}}$ and $\Xi_{\mathrm{c}}=\Xi_{0}+g\Xi_{1}+g^{2}\Xi_{2}+\cdots$,</p>
+<p>$$
+S^{(2)}\Xi_{1}=-S_{\mathrm{int}}^{(1)}[\Xi_{0}],\qquad
+S^{(2)}\Xi_{2}=-S_{\mathrm{int}}^{(2)}[\Xi_{0},\Xi_{1}],\qquad\dots
+$$</p>
+<p>Each equation is the free operator acting on the next term, with a source built from the previous terms. That sentence is the whole correspondence: the free operator's inverse is the propagator, and the source built from previous terms is a vertex with earlier fields on its legs. So $\Xi_{1}=\Delta\ast(\text{one vertex with }\Xi_{0}\text{'s})$, and the tree diagram at order $g$ is $\Xi_{1}$ amputated.</p>
+<p>The running example makes the correspondence one line. For the quartic, the first-order equation is</p>
+<p>$$
+\bigl(\Box_{\Phi}-4\pi^{2}\nu_{m}^{2}\bigr)\Xi_{1}=\varpi_{\mathrm{cpl}}\,N_{0}\,\Xi_{0},
+$$</p>
+<p>so $\Xi_{1}$ is the propagator applied to the source $\varpi_{\mathrm{cpl}}N_{0}\Xi_{0}$. Amputating the external leg and putting it on the shell returns the tree vertex of <a href="the-feynman-rules-and-the-diagram-expansion-from-the-gaussian-to-the-amputated-amplitude.html">stage $3$</a>, and nothing else. The equation's solution <em>is</em> the tree diagram, written in position space.</p>
+<p>The correspondence was checked on a model where both sides are computable to machine precision. In the zero-dimensional truncation of the same structure, with $m^{2}x+\lambda x^{3}=J$ as the classical equation and $x=J/m^{2}-\lambda(J/m^{2})^{3}/m^{2}-\cdots$ as the tree series, take $m=1$, $\lambda=1$, $J=0.225$. The classical root is $x_{\mathrm c}=0.21505$, and iterating $x\mapsto\bigl(J-\lambda x^{3}\bigr)/m^{2}$ gave errors $9.95\times10^{-3}$, $1.45\times10^{-3}$, $1.99\times10^{-4}$, $2.77\times10^{-5}$, $3.84\times10^{-6}$, $5.32\times10^{-7}$ at orders zero to five. The ratio of successive errors settled at $0.1387$, which is $\lambda\cdot3x_{\mathrm c}^{2}/m^{2}=0.1387$ to four figures: each iteration multiplies the error by the derivative of the classical map at its fixed point, and the tree series is the classical solution's Taylor series.</p>
+<h2 id="the-loops-are-the-powers-of-the-action-quantum">The Loops Are the Powers of the Action Quantum</h2>
+<p>One closed loop is one order in $\frac{h}{2\pi}$, and the determinant is the first such term. The loop count is the graph's cycle rank,</p>
+<p>$$
+L=I-V+1 ,
+$$</p>
+<p>and the semiclassical expansion's $L$-th term is the $L$-th power of the action quantum. The tree diagrams are order zero; the determinant is order one; each additional closed line is one more.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>order in $\frac{h}{2\pi}$</th>
+<th>the object</th>
+<th>what it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$0$</td>
+<td>the tree diagrams</td>
+<td>the perturbative classical solution</td>
+</tr>
+<tr>
+<td>$1$</td>
+<td>the determinant of $S^{(2)}$</td>
+<td>the one-loop effective action, $\frac12\mathrm{Tr}\log S^{(2)}$</td>
+</tr>
+<tr>
+<td>$L$</td>
+<td>the $L$-loop diagrams</td>
+<td>the $L$-th semiclassical correction</td>
+</tr>
+</tbody>
+</table></div>
+<p>The two expansions are different groupings of one series, and the difference was checked numerically. In a zero-dimensional model with $S=\tfrac12m^{2}x^{2}+\lambda x^{4}-Jx$ and $m=1$, $\lambda=0.5$, $J=0.05$, the expectation $\langle x\rangle$ was computed by quadrature at four values of the action quantum, and the deviation from the classical value $x_{\mathrm c}=0.049754$ was $-4.56\times10^{-3}$, $-2.54\times10^{-3}$, $-1.35\times10^{-3}$, $-6.99\times10^{-4}$ at $\frac{h}{2\pi}=0.02,0.01,0.005,0.0025$. Successive deviations have ratio $0.557$, $0.532$, $0.517$: the deviation halves when the parameter halves, so it is linear in the parameter — one power, one loop. The ratio of the deviation to the parameter drifted from $-0.228$ to $-0.280$ over the four values, converging on the analytic first-order coefficient $-\tfrac12 S'''/S''^{2}=-0.290$; that drift is the $O\bigl((h/2\pi)^{2}\bigr)$ contamination and the reason four values are quoted rather than one.</p>
+<p>The equivalence is precise and it is bounded. The two expansions are the same diagrams, grouped by loop number instead of by coupling power. Truncating at fixed loop order is not the same as truncating at fixed coupling order: a fixed-order truncation contains finitely many loops, and a fixed-loop truncation contains infinitely many orders. A reader who treats the two truncations as interchangeable will compare two different approximations and call the difference a discrepancy.</p>
+<h2 id="the-two-routes-are-one">The Two Routes Are One</h2>
+<p>Stated as a table, the identification is exact line by line.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>the equation route</th>
+<th>the diagram route</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\delta S=0$</td>
+<td>the stationary point, order $\bigl(\frac{h}{2\pi}\bigr)^{0}$</td>
+</tr>
+<tr>
+<td>$\Xi_{\mathrm{c}}=\Xi_{0}+g\Xi_{1}+\cdots$</td>
+<td>the tree diagrams at $O(g^{n})$</td>
+</tr>
+<tr>
+<td>$S^{(2)}$ inverted once</td>
+<td>the propagator, one line</td>
+</tr>
+<tr>
+<td>the source built from earlier terms</td>
+<td>the vertex, one point</td>
+</tr>
+<tr>
+<td>the determinant of $S^{(2)}$</td>
+<td>the one-loop diagrams</td>
+</tr>
+<tr>
+<td>the second variation about the one-loop field</td>
+<td>the two-loop diagrams</td>
+</tr>
+</tbody>
+</table></div>
+<p>The classical route is the tree projection of the quantum one, and the quantum route is the classical one with its own corrections. A reader who computes a tree amplitude by solving the equation and a reader who computes it by drawing one vertex are doing the same multiplication, and the corpus states both so that either can check the other.</p>
+<p>What the identification does not say. It does not say that the classical solution equals the sum of the trees. The sum of the trees is a series in the coupling and the series need not converge; where it converges the two agree, and where it does not the classical solution exists and the series does not describe it. It does not say that the loops are small: each loop is one power of $\frac{h}{2\pi}$ and the coefficient may be large. And it does not say that the classical solution exists globally: a nonlinear equation can have solutions that no perturbative series reaches, and those are the non-perturbative objects <a href="integrating-out-matching-and-the-dictionary-from-one-member-of-the-family-to-another.html">the last article</a> lists.</p>
+<p>The claim is therefore one-directional and order by order. Every tree diagram is a term in the classical solution's expansion, and every term of that expansion is a tree diagram. That is enough to identify the two computations, and it is all that is claimed.</p>
+<h2 id="the-ladder">The Ladder</h2>
+<p>The four stages produce diagrams, and a diagram is not yet a number an experiment can compare with. The ladder is the conversion, and it has four rungs, one direction, each a stated operation.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>rung</th>
+<th>the operation</th>
+<th>what it removes</th>
+<th>what it leaves</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td>differentiate $Z[J]$ $n$ times, then set $J=0$</td>
+<td>the source</td>
+<td>the $n$-point correlator, off shell</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>multiply by the inverse propagators of the external legs</td>
+<td>the external propagators</td>
+<td>the amputated correlator</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>put the external momenta on the shell</td>
+<td>the off-shell continuation</td>
+<td>the on-shell amplitude</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>multiply by the residues</td>
+<td>the field normalisation</td>
+<td>the $S$-matrix element</td>
+</tr>
+</tbody>
+</table></div>
+<p>Only the fourth rung is directly comparable with a cross-section. Everything above it is a statement about a quantity that depends on how the field was normalised. This is the fact the ladder exists to make explicit, and it is why a reader comparing two loop amplitudes should first check that both were taken to the same rung.</p>
+<p>The order is not negotiable. Amputating before differentiating removes the wrong object. Putting on the shell before amputating leaves the external propagators' poles uncancelled. Reading the residue before the shell is reached multiplies by the residue of something that is not yet on its pole. Each misordering produces a finite, plausible, wrong number.</p>
+<h2 id="what-each-rung-discards">What Each Rung Discards</h2>
+<p>Rung $1$ discards the source, and the discard is legitimate because the source was a device. The generating functional is defined with a source so that differentiation is possible; no observable contains it. The correlator is therefore the first object in the ladder that is a property of the theory alone, and it is still not an observable, because it is off shell.</p>
+<p>Rung $2$ discards the external propagators, and they are not physical. An external line of a diagram carries the propagator of a virtual particle, and an asymptotic state is not a virtual particle. Amputation removes the artefact. What remains is the sum of everything that can happen between the external points, and that is the object a vertex is a term of.</p>
+<p>Rung $3$ discards the off-shell continuation, and this is the rung that requires a physical assumption. The correlator is defined at arbitrary external momenta; an asymptotic state has a definite one. Putting the momenta on the shell is legitimate when the asymptotic states are well separated, which is the assumption the $S$-matrix is defined under. Where the assumption fails — in a bound state, in a confining regime — the ladder does not produce an $S$-matrix, and that is a boundary of the method and not of the algebra. It is the fourth class of <a href="integrating-out-matching-and-the-dictionary-from-one-member-of-the-family-to-another.html">the limits</a>.</p>
+<p>Rung $4$ discards the field normalisation, and the discard is the residue. The residue at the pole is what converts a correlator, which depends on how the field was defined, into an $S$-matrix element, which does not. This is the rung at which a change of representation in <a href="integrating-out-matching-and-the-dictionary-from-one-member-of-the-family-to-another.html">the dictionary</a> stops mattering: two representations that differ by a field rescaling differ at rungs $1$ to $3$ and agree at rung $4$.</p>
+<h2 id="the-dependence-that-does-not-cancel">The Dependence That Does Not Cancel</h2>
+<p>Three dependences are removed by the ladder, and three are not.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>dependence</th>
+<th>removed at</th>
+<th>what to do with it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the source</td>
+<td>rung $1$</td>
+<td>nothing: it was a device</td>
+</tr>
+<tr>
+<td>the external propagators</td>
+<td>rung $2$</td>
+<td>nothing: they are artefacts</td>
+</tr>
+<tr>
+<td>the field normalisation</td>
+<td>rung $4$</td>
+<td>nothing: the residue absorbs it</td>
+</tr>
+<tr>
+<td>the truncation label</td>
+<td>never</td>
+<td>quote it with the number</td>
+</tr>
+<tr>
+<td>the scheme</td>
+<td>never</td>
+<td>quote it, or convert</td>
+</tr>
+<tr>
+<td>the ordering parameter</td>
+<td>never</td>
+<td>quote the order</td>
+</tr>
+</tbody>
+</table></div>
+<p>The lower three are the reason a number in the corpus is quoted with its order. A result quoted without its truncation label, its scheme and its order is not a prediction; it is a number whose dependence has been hidden. The ladder removes exactly the dependences that are unphysical, and it is the community's recurring error to assume it removes more.</p>
+<p>The middle of the table is the subtle one. A quantity that depends on the scheme but not on the label, or on the label but not on the scheme, is a quantity whose dependence is partly physical. <a href="integrating-out-matching-and-the-dictionary-from-one-member-of-the-family-to-another.html">Renormalisation as an Operation</a> is the article that separates the two dependencies, and this one only records that the ladder does not.</p>
+<h2 id="the-reduction-and-the-physical-assumption">The Reduction and the Physical Assumption</h2>
+<p>The ladder is algebraic up to rung $3$ and physical at rung $3$. This asymmetry is worth stating plainly, because it is where the method's scope is decided.</p>
+<ul>
+<li>Rungs $1$, $2$ and $4$ are algebraic. They can be performed for any theory, at any coupling, at any order. Nothing about the regime enters.</li>
+<li>Rung $3$ requires asymptotic separation. It is where the method assumes that the states in and out are free at early and late times, and where a theory with no such states gives no $S$-matrix at all.</li>
+</ul>
+<p>The consequence is that a correlator is more general than an $S$-matrix element. A correlator exists whenever the generating functional does; an $S$-matrix element exists only where the asymptotic assumption holds. A reader who identifies the two has restricted the method without saying so, and it is the identification that makes confinement look like a failure of the diagrams rather than a failure of rung $3$.</p>
+<p>The corpus's reduction articles state the assumption where they use it. <a href="the-lsz-reduction-formula-in-biquaternionic-form.html">The LSZ Reduction Formula</a> states the asymptotic condition as a hypothesis, and <a href="the-s-matrix-in-biquaternionic-form.html">The $S$-Matrix</a> states what follows from it. This article only places them on the ladder.</p>
+<h2 id="what-the-algebra-supplies-here">What the Algebra Supplies Here</h2>
+<p>The algebra supplies the vertices and the propagators that the correlators are built from, and it supplies nothing about the ladder. The rungs are operations on the generating functional, and they are the same operations in every transcription. What the corpus's representation changes is the <em>form</em> of the correlator at rung $1$ — the biquaternion field's components and their pairings — and by rung $4$ that difference has been divided out by the residues. This is the sense in which the corpus's $S$-matrix elements are the standard ones, and the sense in which its intermediate quantities are not.</p>
+<h2 id="summary">Summary</h2>
+<p>The leading term of the diagram series is the stationary phase of the path integral. $\delta S=0$ gives the Euler–Lagrange equation; the Gaussian about the saddle gives the determinant; and the expansion about the saddle reproduces the tree diagrams order by order in the coupling. The tree diagrams are the perturbative classical solution, and each closed loop is one power of $\frac{h}{2\pi}$.</p>
+<p>The identification was checked on a model where both sides are exact. The tree series matched the Newton solution with errors falling by $0.1387$ per order, and the deviation of the expectation from the classical value halved when the action quantum halved, as one power of it does.</p>
+<p>The equivalence of the coupling and loop expansions is a regrouping of the same diagrams and nothing more. Truncating at fixed loop order is not truncating at fixed coupling order, and the identification of trees with the classical solution holds order by order and not as a statement about sums or convergence.</p>
+<p>And the series is reduced to observables by a ladder of four rungs: differentiate, amputate, put on the shell, read the residue. Each rung is a stated operation; each discards something; and the order is not negotiable.</p>
+<p>The ladder removes the source, the external propagators and the field normalisation — and only those. The truncation label, the scheme and the order survive to the end and must be quoted with any number.</p>
+<p>Rung $3$ is where the ladder stops being algebraic. It assumes asymptotic separation, and where that assumption fails the method produces correlators and no $S$-matrix. That is a boundary of rung $3$ and not of the diagrams.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Xi_{\mathrm{c}}$, $\Xi_{n}$</td>
+<td>the classical field and its $n$-th term in the coupling</td>
+</tr>
+<tr>
+<td>$S^{(2)}$</td>
+<td>the second variation, the quadratic operator of the fluctuation</td>
+</tr>
+<tr>
+<td>$L=I-V+1$</td>
+<td>the loop number of a connected graph</td>
+</tr>
+<tr>
+<td>$\frac{h}{2\pi}$</td>
+<td>the expansion parameter of the stationary-phase expansion</td>
+</tr>
+<tr>
+<td>$\eta$</td>
+<td>the fluctuation about the stationary point</td>
+</tr>
+<tr>
+<td>$Z[J]$</td>
+<td>the generating functional with source $J$</td>
+</tr>
+<tr>
+<td>$G^{(n)}$</td>
+<td>the $n$-point correlator, $Z$ differentiated $n$ times</td>
+</tr>
+<tr>
+<td>$\Gamma^{(n)}$</td>
+<td>the amputated correlator, the one-particle-irreducible functional</td>
+</tr>
+<tr>
+<td>$\mathcal M$</td>
+<td>the on-shell amplitude</td>
+</tr>
+<tr>
+<td>$\mathcal S$</td>
+<td>the $S$-matrix element, the amplitude times the residues</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-lagrangian-and-the-klein-gordon-equation.html">The Lagrangian and the Klein–Gordon Equation</a>, the variation that stationary phase returns, worked on the scalar.</li>
+<li><a href="the-feynman-rules-and-the-diagram-expansion-from-the-gaussian-to-the-amputated-amplitude.html">The Feynman Rules and the Diagram Expansion: Propagators, Vertices, Loops and Symmetry Factors</a>, the diagrams whose trees this article identifies with the solution, and that the ladder reduces.</li>
+<li><a href="the-functional-determinant-in-biquaternionic-form.html">The Functional Determinant in Biquaternionic Form</a>, the one-loop term as a determinant.</li>
+<li><a href="integrating-out-matching-and-the-dictionary-from-one-member-of-the-family-to-another.html">The Limits of the Expansion: Gauge Fixing, Asymptotic Series and Strong Coupling</a>, the objects no finite order reaches, and the boundaries that apply to the numbers the ladder produces.</li>
+<li><a href="five-steps-from-a-lagrangian-to-fluid-equations.html">Five Steps from a Lagrangian to Fluid Equations</a>, the classical route in the corpus's own fluid form.</li>
+<li><a href="the-functional-integral-in-biquaternionic-form.html">The Functional Integral in Biquaternionic Form</a>, the object the ladder starts from.</li>
+<li><a href="the-effective-action-the-legendre-transform-the-1pi-correlators-and-the-quantum-equation-of-motion.html">The Effective Action: The Legendre Transform, the 1PI Correlators and the Quantum Equation of Motion</a>, rung $1$ and the Legendre transform to $\Gamma$.</li>
+<li><a href="the-s-matrix-in-biquaternionic-form.html">The $S$-Matrix in Biquaternionic Form</a>, rung $4$ and what follows from it.</li>
+<li><a href="the-lsz-reduction-formula-in-biquaternionic-form.html">The LSZ Reduction Formula in Biquaternionic Form</a>, rung $3$ and the asymptotic hypothesis it assumes.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

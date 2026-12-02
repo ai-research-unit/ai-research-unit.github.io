@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Exact Corners Every Model Has: Force-Free, Massless and the Closure That Adds No Row (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Three corners follow from the algebra and not from the numbers — force-free, massless, single-group — and the closure is a fourth case that adds no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-exact-corners-every-model-has-force-free-massless-and-the-closure-that-adds-no-row-simplified"><strong>The Exact Corners Every Model Has: Force-Free, Massless and the Closure That Adds No Row (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-exact-corners-every-model-has-force-free-massless-and-the-closure-that-adds-no-row.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Three corners follow from the algebra and not from the numbers — force-free, massless, single-group — and the closure is a fourth case that adds no row. All four are available before any parameter is known, so all four escape the error bar that every limit owes.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-three-corners-and-what-each-strikes">1. The three corners and what each strikes</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>corner</th>
+<th>row struck</th>
+<th>exact in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>force-free</td>
+<td>the source rows</td>
+<td>every model</td>
+</tr>
+<tr>
+<td>massless</td>
+<td>the rows that are images of the vacuum</td>
+<td>a phase with no condensate</td>
+</tr>
+<tr>
+<td>single-group</td>
+<td>the rows needing a second coupling</td>
+<td>a phase with one group</td>
+</tr>
+</tbody>
+</table></div>
+<p>Force-free leaves every invariant row standing: a source is a probe attached to the display, not part of it, so its removal changes no propagator, mass, coupling or vertex.</p>
+<h3 id="2-the-asymmetry-and-it-is-the-parameter-kind-rule-read-backwards">2. The asymmetry, and it is the parameter-kind rule read backwards</h3>
+<p>All three are structurally available; only force-free is exact in every model. A source is a probe and its absence is a deletion; a mass is an image and its absence is a statement about the phase. The same strike is exact in a phase without a condensate and a limit in a phase with one.</p>
+<h3 id="3-the-closure-adds-no-row-anywhere">3. The closure adds no row anywhere</h3>
+<p><code>[C]</code> is the polar substitution — density, phase, spin frame — plus one function, the equation of state $\varepsilon(\rho)$. It changes no parameter, no vertex, no row. Its entire content is a change of variables and one input that no variation supplies.</p>
+<h3 id="4-the-column-that-varies">4. The column that varies</h3>
+<p>$\varepsilon(\rho)$ is <strong>derived</strong> in a free theory, because nothing was deleted and the free theory fixes it; it is <strong>supplied</strong> in a corner whose own limit deleted the interaction the equation of state must store. One closure, every node, one column that varies — that is the whole layer.</p>
+<h3 id="5-the-test-for-admission">5. The test for admission</h3>
+<p>A corner belongs here if its deletion is licensed by structure — no source, no condensate, one group — and not by a value. A corner licensed by a value is a limit, owes an error bar, and belongs to the approximation half. That excludes the loop cut, the velocity cut, the derivative cut, the large-$N$ corner and the non-perturbative corner.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

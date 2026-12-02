@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Case as a Named Deletion: The Row-Numbered Display and the Six-Step Audit — Biquaternion Universe</title>
+  <meta name="description" content="The claim. A particular case is not a smaller theory written from scratch. It is a deletion performed on one printed expression, and the deletion is a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-case-as-a-named-deletion-the-row-numbered-display-and-the-six-step-audit"><strong>The Case as a Named Deletion: The Row-Numbered Display and the Six-Step Audit</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-case-as-a-named-deletion-the-row-numbered-display-and-the-six-step-audit_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> A particular case is not a smaller theory written from scratch. It is a deletion performed on one printed expression, and the deletion is a case only if it carries its reason with it. The corpus states the same density once, with every row numbered; a case names the rows it strikes, and the arithmetic that follows is the arithmetic of what survived. Two things therefore have to exist before any case can be written: a display whose rows are numbered, and a notation for the deletion.</p>
+<p><strong>Why the numbering is not decoration.</strong> A density is written as a sum, and a sum has parts. If the parts are not named, a deletion cannot be checked: a reader cannot tell whether an author dropped a term because a symmetry forbade it, because a field was absent, or because it was inconvenient. Numbering turns every removal into a claim with an address, and an address can be disputed.</p>
+<p><strong>The form of the answer.</strong></p>
+<p>$$
+\boxed{\;\text{a display with numbered rows}+\text{a named deletion with a reason}=\text{a case}\;}
+$$</p>
+<p><strong>What this article is not.</strong> It derives no model. The worked reductions are in the sections below, one per phase, and the internal note that performs them row by row belongs to the model and not to this article. What is stated here is the machinery those reductions use, at no group and with no model's numbers: the display, the operation, the two alphabets, and the audit that decides whether a reduction closes.</p>
+<h2 id="the-display-and-its-rows">The Display and Its Rows</h2>
+<p>A model's complete density is written once, as a sum of parts, with the count printed under each part:</p>
+<p>$$
+\mathcal{L}=\underbrace{\tfrac12\partial_\mu\phi\,\partial_\mu\phi}_{(1)}
+\underbrace{{}-\tfrac12 m^{2}\phi^{2}}_{(2)}
+\underbrace{{}-\frac{\lambda}{4!}\phi^{4}}_{(3)}
+\underbrace{{}+J\phi}_{(4)}
+\underbrace{{}+\partial_\mu K_\mu}_{(5)} .
+$$</p>
+<p>Five rows, and the display is small deliberately: every structural fact below is visible in it and none of them is hidden by a flavour sum or a gauge index.</p>
+<p><strong>What this display is, and what it is not.</strong> It is a specimen of the format, not a base from which the corpus's models descend. The standard model's display has forty-nine rows — gauge curvatures, chiral fermions, a scalar sector with a condensate — and the primordial model's has eleven; <strong>neither is obtained by adding rows to the five above, and neither is a case of the theory written here.</strong> What transfers is the format and the audit, not the density. A reader who can run these five lines on this display can run them on any display, because the six moves and the six steps below mention no field, no group and no mass.</p>
+<p><strong>Three kinds of row, and the third is the one that gets forgotten.</strong> Rows $(1)$ to $(3)$ are invariants of the declared symmetry. Row $(4)$ is a source: not an invariant of the theory but a probe attached to it, and its coefficient is not a parameter of the model. Row $(5)$ is a total derivative: a row of the density and not of the action, because the integral of a divergence is a boundary term. The arithmetic therefore separates at once — <strong>five rows printed, four in the action; four parameters printed, three of them the model's.</strong></p>
+<p><strong>The rule this display teaches, and every model's display obeys it.</strong> A row is either (a) an invariant of the group, (b) an image of the vacuum, or (c) a probe or a total derivative. Rows of kind (a) are the theory; rows of kind (b) exist only after a condensate and are not invariants of the unbroken group; rows of kind (c) are not the theory at all. A case that strikes a kind (a) row has changed the theory. A case that strikes a kind (c) row has changed only the notation. That distinction is the whole of the next two articles.</p>
+<h2 id="row-surgery">Row Surgery</h2>
+<p><strong>Definition.</strong> <em>Row surgery</em> is the operation that deletes a named row, or a named group of rows, from a printed display and carries the reason for the deletion in the same statement. The name is the internal note's, and it is used here because the operation needs one: it is not a limit, not a substitution and not a change of variables, and calling it "dropping a term" hides the fact that something must justify the drop.</p>
+<p><strong>What row surgery is not.</strong> It is not truncation. A truncation discards an infinite series and owes an error bar; a deletion removes a term the smaller theory does not contain at all, and owes a reason instead. It is not a change of frame: a density is a scalar, and a deleted row does not return in another frame. It is not a gauge choice: the gauge-fixed and ghost rows of a display depend on the gauge, and a case is stated in a gauge or it is not stated.</p>
+<p><strong>Why every deletion needs a reason, in one sentence.</strong> Rows are not independent — a symmetry that forbids one row usually forbids a family — so a deletion that strikes one member and keeps its siblings is either a mistake or an assumption, and the reader is entitled to know which.</p>
+<p><strong>The four reasons a deletion can have.</strong> <em>The symmetry forbids the row</em>: the group declared at the head of the display does not admit the invariant, so the row was never there to delete. <em>The field is absent</em>: the row needs a carrier the model does not contain, and this is a restriction of the field list, not of the symmetry. <em>The vacuum deletes it</em>: the row is an image of a condensate, and in a phase without one it has no source. <em>The coupling is set to zero</em>: the row is admitted and its coefficient is fixed, and this is the only reason that leaves the operator in place while removing its effect.</p>
+<h2 id="the-two-alphabets">The Two Alphabets</h2>
+<p>Two kinds of label are used in every article of this section, and they are kept apart on purpose.</p>
+<p><strong>The move labels, in brackets.</strong> <code>[S]</code> specialisation: a group fixed to a subgroup, or a constant fixed to a value. <code>[R]</code> restriction: the field list cut, every surviving parameter keeping its value. <code>[U]</code> unification: two coefficients declared one, so that a parameter count falls without a row being deleted. <code>[G]</code> gauge or frame: a choice, not a change. <code>[A]</code> addition: a row declared rather than derived. <code>[C]</code> closure: the fluid reading, which adds no row anywhere.</p>
+<p><strong>The audit labels, in parentheses.</strong> <code>(i)</code> the move. <code>(ii)</code> the strike, with row numbers and a reason for each group. <code>(iii)</code> the survivors, in the general notation. <code>(iv)</code> the dictionary, the substitution that compacts them. <code>(v)</code> the action, the integral of the result. <code>(vi)</code> the check, the counts and the arithmetic.</p>
+<p><strong>Why two alphabets.</strong> <code>[A]</code> is a move and would collide with an audit step <code>A</code>, and a reader who meets <code>[A]</code> twice with two meanings will mis-attribute a deletion. Brackets name what was done; parentheses name where in the argument it is recorded. The two never share a symbol.</p>
+<h2 id="the-six-steps">The Six Steps</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>What is named</th>
+<th>Why it must be stated</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>(i)</code></td>
+<td>the move, from the six above</td>
+<td>the move decides which rows <em>may</em> be struck</td>
+</tr>
+<tr>
+<td><code>(ii)</code></td>
+<td>the row numbers deleted, with a reason for each group</td>
+<td>a deletion without a reason is an assumption</td>
+</tr>
+<tr>
+<td><code>(iii)</code></td>
+<td>the survivors in the general notation</td>
+<td>this is the particular Lagrangian, before it is rewritten</td>
+</tr>
+<tr>
+<td><code>(iv)</code></td>
+<td>the dictionary that compacts the survivors</td>
+<td>a rewrite, and a change of variables only</td>
+</tr>
+<tr>
+<td><code>(v)</code></td>
+<td>the action, the integral of the result</td>
+<td>the integral is linear and changes no count</td>
+</tr>
+<tr>
+<td><code>(vi)</code></td>
+<td>rows, vertices, parameters, and the arithmetic</td>
+<td>a reduction that does not close is not a case</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Step <code>(iv)</code> is where cases are usually faked.</strong> A dictionary that is not a change of variables — one that silently drops a row, or reintroduces one — is a second deletion wearing the clothes of a rewrite. The test is that a dictionary is invertible on the survivors.</p>
+<p><strong>Step <code>(vi)</code> is where they are caught.</strong> The integral is linear, so a case's counts are the counts of its surviving rows and nothing else. If a case reports a number the display cannot produce, the case is wrong, not the display. That sentence is the audit's whole content, and it is why the display must be printed before the case is argued.</p>
+<h2 id="the-invariant-the-check-tests">The Invariant the Check Tests</h2>
+<p>Applied to the toy display, the audit is one line per case:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>case</th>
+<th><code>(i)</code></th>
+<th><code>(ii)</code></th>
+<th>rows</th>
+<th>parameters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the display</td>
+<td>—</td>
+<td>none</td>
+<td>$5$ printed, $4$ in the action</td>
+<td>$4$ printed, $3$ of the model's</td>
+</tr>
+<tr>
+<td>source-free</td>
+<td><code>[S]</code></td>
+<td>$(4)$</td>
+<td>$4$ printed, $3$ in the action</td>
+<td>$3$ printed, $2$ of the model's</td>
+</tr>
+<tr>
+<td>massless</td>
+<td><code>[S]</code></td>
+<td>$(2)$</td>
+<td>$4$ printed, $3$ in the action</td>
+<td>$3$</td>
+</tr>
+<tr>
+<td>free</td>
+<td><code>[S]</code></td>
+<td>$(2),(3)$</td>
+<td>$3$ printed, $2$ in the action</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>total derivative dropped</td>
+<td><code>[G]</code></td>
+<td>$(5)$</td>
+<td>$4$ printed, $4$ in the action</td>
+<td>$3$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The last line is the test of the test. Dropping $(5)$ changes no count of the action, because $(5)$ was never in the action: a case that reported a smaller display for it would have reported an arithmetic and not a theory. <strong>A reader who can reproduce these five lines can audit any reduction in this corpus</strong> — on that model's own display. The five lines are not extended to forty-nine; they are performed again, with the same labels, on the display the model prints.</p>
+<h2 id="summary">Summary</h2>
+<p>A case is a deletion with an address. The display is printed with numbered rows, the deletion is named by move label and recorded under an audit label, and the counts that follow are the counts of the survivors. Two alphabets keep the moves and the audit apart. The check is arithmetic, and it fails whenever a case reports a number the display cannot produce.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>[S]</code>, <code>[R]</code>, <code>[U]</code>, <code>[G]</code>, <code>[A]</code>, <code>[C]</code></td>
+<td>the six moves: specialisation, restriction, unification, gauge or frame, addition, closure</td>
+</tr>
+<tr>
+<td><code>(i)</code>–<code>(vi)</code></td>
+<td>the six audit steps: move, strike, survivors, dictionary, action, check</td>
+</tr>
+<tr>
+<td>row</td>
+<td>one printed part of the density, with an address</td>
+</tr>
+<tr>
+<td>row surgery</td>
+<td>deleting a named row and carrying its reason in the same statement</td>
+</tr>
+<tr>
+<td>kind (a), (b), (c)</td>
+<td>invariant of the group; image of the vacuum; probe or total derivative</td>
+</tr>
+<tr>
+<td>dictionary</td>
+<td>an invertible change of variables applied to the survivors</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html">The Complete Lagrangian Density of the Standard Model</a>, the printed display this article's machinery is applied to, with forty-seven rows.</li>
+<li><a href="particular-cases-and-approximations-in-the-primordial-phase-and-what-the-standard-model-adds.html">Particular Cases and Approximations in the Primordial Phase, and What the Standard Model Adds</a>, the phase with eleven rows, where the same audit is shorter.</li>
+<li><a href="the-complete-action-of-a-model-the-integral-of-any-density.html">The Complete Action of a Model</a>, where step <code>(v)</code> is stated for a general density.</li>
+<li><a href="the-closure-of-the-term-list-dimension-locality-and-the-count-that-ends-the-search.html">The Closure of the Term List</a>, why the display's row count is finite in the first place.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

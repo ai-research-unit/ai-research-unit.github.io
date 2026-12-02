@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Ledger of a Case: Rows, Vertices, Parameters and the Arithmetic That Closes — Biquaternion Universe</title>
+  <meta name="description" content="The claim. Every case reports the same four columns, and the columns are not independent: rows generate vertices, vertices generate the interaction count…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-ledger-of-a-case-rows-vertices-parameters-and-the-arithmetic-that-closes"><strong>The Ledger of a Case: Rows, Vertices, Parameters and the Arithmetic That Closes</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-ledger-of-a-case-rows-vertices-parameters-and-the-arithmetic-that-closes_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> Every case reports the same four columns, and the columns are not independent: rows generate vertices, vertices generate the interaction count, and parameters are counted from the rows that carry them. A case whose four columns do not close is not a case. The ledger is therefore not a summary of the work; it is the test of the work.</p>
+<p><strong>Why one shape and not one per model.</strong> The columns are structural. A model with forty-nine rows and a model with eleven differ in the numbers, not in the arithmetic, and a reader who has learned the arithmetic on the small display can check the large one line by line. That is why this article states the shape once, at no group, and why the worked ledgers below are applications of it rather than definitions of it.</p>
+<h2 id="the-four-columns">The Four Columns</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>column</th>
+<th>counted from</th>
+<th>what it answers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>rows</td>
+<td>the printed display</td>
+<td>how many parts the density has, and how many survive into the action</td>
+</tr>
+<tr>
+<td>vertices</td>
+<td>the surviving rows' structure</td>
+<td>how many ways the fields can meet</td>
+</tr>
+<tr>
+<td>parameters</td>
+<td>the coefficients of the surviving rows</td>
+<td>how many numbers the theory must be given</td>
+</tr>
+<tr>
+<td>input</td>
+<td>the closure's supplied function</td>
+<td>what the reading needs and no variation supplies</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Rows, and the two counts that are always reported.</strong> A display prints some rows that are not in the action, because a total derivative integrates away. The ledger therefore reports both: rows printed, and rows in the action. A case that reports only one of the two has hidden a boundary term.</p>
+<p><strong>Vertices, and why they are not the row count.</strong> A row can generate more than one vertex — a quartic gauge structure generates three- and four-point meetings of the same fields — and a row can generate none, if it is quadratic in every field. The vertex count is a property of the operators, and it is the column that catches a deletion performed badly: strike a carrier and the vertices that used it vanish, which is more than the rows' count suggests.</p>
+<p><strong>Parameters, and the three kinds that must be separated.</strong> <em>Of the model</em>: the coefficients a theory must be given. <em>Of the probe</em>: a source's coefficient, which is not a parameter. <em>Of the gauge</em>: $\zeta$, which multiplies a row and no observable. A ledger that adds the three reports a number that is neither the theory's nor checkable.</p>
+<p><strong>Input, and why it is a column.</strong> The closure supplies one function, and in a free theory it is derived while in a corner whose limit deleted the interaction it is supplied. The column exists so that a reader can see at a glance which nodes have been given something and which have computed it.</p>
+<h2 id="the-arithmetic-that-closes">The Arithmetic That Closes</h2>
+<p><strong>The four checks, in the order they should be performed.</strong> <em>First, the row total</em>: the rows' sum over their groups must equal the printed count, and the printed count minus the total derivatives must equal the count in the action. <em>Second, the vertex total</em>: the count must be reproducible from the surviving operators, not carried over from the larger display. <em>Third, the parameters</em>: the count must equal the number of independent coefficients of the surviving rows, with the probe and the gauge excluded. <em>Fourth, the closure</em>: every node must have an entry in the input column, derived or supplied, and the entry must say which.</p>
+<p><strong>What a failure looks like, and it is always one of four.</strong> A row total that misses a total derivative by exactly the number of total derivatives present. A vertex total larger than the operators can produce, which means a deleted row's vertices were kept. A parameter total that includes the gauge parameter, which is always exactly one too many. A closure column with an empty cell, which means the reading was done without its only input.</p>
+<p><strong>Why the checks are arithmetic and not judgment.</strong> Each of the four is a number a reader can recompute from the display in front of them. That is the property that makes the ledger an audit rather than a claim, and it is why the corpus's worked reductions print the arithmetic rather than the result alone.</p>
+<h2 id="the-bridge-to-an-approximation">The Bridge to an Approximation</h2>
+<p><strong>The ledger of an approximation is the ledger of a case plus one column.</strong> An approximation strikes nothing and deletes nothing; it discards a series and truncates a display, and the amount discarded is a correction with a size. Its ledger therefore carries the four columns above plus an error column, and the error column is not optional: a corner without it is a case that has been mislabelled.</p>
+<p><strong>What the error column contains.</strong> The size of the first neglected term, stated in the same units as the correction it qualifies, and the domain in which that size is small. The next article supplies the coordinate theory that decides what the neglected term is; the article after it supplies the column and its failure modes.</p>
+<p><strong>Why the two halves of this section must be joined here.</strong> A reader who takes the exact half alone will conclude that a case is always checkable by arithmetic; a reader who takes the approximation half alone will conclude that a regime is always a matter of judgment. Both are wrong, and the joining sentence is this one: <strong>an approximation is audited by the same four columns, and its honesty is confined to the fifth.</strong></p>
+<h2 id="summary">Summary</h2>
+<p>Four columns — rows, vertices, parameters, input — and four checks. Rows report printed and in-action; vertices are computed from the surviving operators; parameters exclude the probe and the gauge; the closure column must be filled, derived or supplied. An approximation adds a fifth column, the error, and the four checks are unchanged.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>rows printed, rows in action</td>
+<td>the two row counts a ledger always reports</td>
+</tr>
+<tr>
+<td>vertex count</td>
+<td>meetings generated by the surviving operators, recomputed and not carried over</td>
+</tr>
+<tr>
+<td>parameter of the model, of the probe, of the gauge</td>
+<td>the three kinds a ledger must separate</td>
+</tr>
+<tr>
+<td>input column</td>
+<td>the closure's function, derived or supplied</td>
+</tr>
+<tr>
+<td>error column</td>
+<td>the fifth column, present only for an approximation</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-case-as-a-named-deletion-the-row-numbered-display-and-the-six-step-audit.html">The Case as a Named Deletion</a>, where step <code>(vi)</code> is defined and the toy ledger is worked.</li>
+<li><a href="the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html">The Complete Lagrangian Density of the Standard Model</a>, a forty-seven-row ledger, worked.</li>
+<li><a href="the-eight-corners-in-one-table.html">The Eight Corners in One Table</a>, the ledger of eight approximations, with the fifth column filled.</li>
+<li><a href="the-coordinates-of-an-approximation-ratios-not-parameters.html">The Coordinates of an Approximation</a>, what the error column's first term is measured in.</li>
+<li><a href="when-a-limit-is-not-a-corner-one-sided-void-swallowed-and-reversed.html">When a Limit Is Not a Corner</a>, the four ways the fifth column fails.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

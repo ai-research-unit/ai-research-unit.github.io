@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wilsonian Blocking as a Quantum Channel: Fixed Points Are Isometries and Entropy Is Not Monotone in Scale — Biquaternion Universe</title>
+  <meta name="description" content="Integrating out a shell of modes is an operation on the state, not only on the action. This article takes that reading literally. The Wilsonian step is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="wilsonian-blocking-as-a-quantum-channel-fixed-points-are-isometries-and-entropy-is-not-monotone-in-scale"><strong>Wilsonian Blocking as a Quantum Channel: Fixed Points Are Isometries and Entropy Is Not Monotone in Scale</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/wilsonian-blocking-as-a-quantum-channel-fixed-points-are-isometries-and-entropy-is-not-monotone-in-scale_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p>Integrating out a shell of modes is an operation on the <strong>state</strong>, not only on the action. This article takes that reading literally. The Wilsonian step is written as a map on the states of a chain of modes, its properties as a quantum channel are established, and the two statements that follow are compared with the two statements the corpus already makes about coarse-graining.</p>
+<p>The comparison is the point, because the corpus has already taken a position and the position is narrower than it looks. <a href="coarse-graining-and-the-biquaternion-entropy-functional.html">The coarse-graining article</a> defines a coarse-graining as a conditional expectation — completely positive, scalar-part preserving, idempotent, unital — and proves that its entropy never decreases. <a href="covariant-qubit-channels.html">The covariant-channel article</a> reads the unitality of a channel as the direction of an arrow: unital maps contract the Bloch ball, so purity cannot increase and entropy cannot decrease. Both results are correct, and <strong>neither applies to the Wilsonian step</strong>, because the step is not unital. The second law the corpus prints is a statement about one kind of forgetting, and the renormalization group performs the other kind.</p>
+<p>The finding is stated at the outset, in the shape the parents use.</p>
+<ul>
+<li><strong>What the algebra supplies.</strong> The exact calculus. Complete positivity, the Kraus form, the Choi rank, Stinespring dilation, the partial trace over a factor of $\mathbb{B}^{\otimes N}$, and the monotonicity of relative entropy are all established in the corpus, and every one of them is used below without re-derivation. The step is a map of a shape the corpus already writes: a reduction followed by a unitary.</li>
+<li><strong>What it does not supply, and what is therefore imported.</strong> The interacting fixed point. The statement that a fixed point's step is an isometry is a theorem about a theory with a scale-invariant vacuum, and the corpus has no action, so no such vacuum. The theorem is quoted from the source and checked here only on the finite chain, where the objects are the corpus's own.</li>
+<li><strong>The gap, left visible.</strong> The construction is exact on a finite chain of modes and stops there. In the continuum the reduction the article is built on does not exist, because a local algebra of a quantum field theory is a type III factor, which carries no trace and no density matrix — the corpus says so itself, in <a href="relative-entropy-and-the-biquaternion-framework.html">the relative-entropy article</a>. What survives the continuum is relative entropy, and that is the second half of the article.</li>
+</ul>
+<p>The article proceeds as follows. The two kinds of coarse-graining are separated and tabulated. The step is written as a completely positive map and its four properties established. The second law of the corpus is shown not to apply, with two states that settle the matter in opposite directions. The monotone that does apply is stated, and the fixed-point theorem is derived from purity preservation rather than quoted as a formula. The boundary of the construction is then located at the type III algebra, and the thermal failure is stated as the open end.</p>
+<h2 id="the-two-kinds-of-coarse-graining">The Two Kinds of Coarse-Graining</h2>
+<p><strong>A conditional expectation keeps a description and discards a distinction within it.</strong> It is a map $Ξ:\mathbb{B}_{\Psi}\to\mathbb{B}_{\Psi}$ that is linear, completely positive, scalar-part preserving, idempotent and unital, and its image is a commutative subalgebra — the algebra of the quantities the description retains. Its canonical case is the fully dephasing map along an axis, whose image is the diameter of the Bloch ball. Everything the coarse-graining article proves is about this map.</p>
+<p><strong>A reduction keeps a subsystem and discards the rest.</strong> On a chain of $N$ modes the algebra is $\mathbb{B}^{\otimes N}\cong M_{2^N}(\mathbb{C})$, a state is a positive element of trace one, and the reduction over the modes above $m$ is the partial trace</p>
+<p>$$
+\tilde{Ϛ}_{&lt;m} = \mathrm{Tr}_{&gt;m}\,\tilde{Ϛ},
+\qquad
+\mathrm{Tr}_{&gt;m}\big(\mathrm{I}^{\otimes N}\big) = 2^{N-m}\,\mathrm{I}^{\otimes m},
+$$</p>
+<p>normalised so that $\mathrm{Tr}$ is $2\,\mathrm{Sc}$ on one factor. This is the map of <a href="the-area-law-of-entanglement-entropy-in-biquaternionic-form.html">the area-law article</a> and of <a href="exercise-entanglement-entropy-and-the-partial-trace.html">the entanglement exercise</a>.</p>
+<p><strong>The two differ in three of the four defining properties</strong>, and the differences are not technical.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>property</th>
+<th>conditional expectation</th>
+<th>reduction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>completely positive</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>trace preserving</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>idempotent</td>
+<td>yes: $Ξ\circΞ=Ξ$</td>
+<td>no: the second application reduces a different factor</td>
+</tr>
+<tr>
+<td>unital</td>
+<td>yes: $Ξ(e_t)=e_t$</td>
+<td>no: $\mathrm{Tr}_{&gt;m}(\mathrm{I}^{\otimes N})=2^{N-m}\mathrm{I}^{\otimes m}$</td>
+</tr>
+<tr>
+<td>image</td>
+<td>a commutative subalgebra</td>
+<td>a full matrix algebra $M_{2^m}(\mathbb{C})$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The reduction is the map with the larger image and the weaker structure. It keeps all of the non-commuting content of the surviving modes and throws away the modes themselves; the conditional expectation does the opposite, keeping the modes and making them classical.</p>
+<h2 id="the-step-as-a-completely-positive-map">The Step as a Completely Positive Map</h2>
+<p><strong>The Wilsonian step.</strong> Integrate out the modes between two scales, then rescale the momenta, the fields and the coordinates so that the retained modes are described in the original units. The first operation is a reduction, the second is a unitary on the retained factor, and the composition is</p>
+<p>$$
+Ξ_{\ell} = \mathcal{U}_{\ell}\circ\mathrm{Tr}_{&gt;m},
+\qquad
+\ell = \log\frac{\Lambda}{k},
+$$</p>
+<p>where $\ell$ is the RG time of <a href="the-renormalization-group-in-biquaternionic-form.html">the renormalization-group article</a> and increases toward the infrared. The scale is the cut: the modes below $m$ are the retained ones, the modes above are the shell. On a chain the scale is an integer and $\ell$ is not continuous; nothing below depends on that, and the discrete reading is the honest one for the corpus's lattice.</p>
+<p><strong>It is completely positive and trace preserving.</strong> In the Kraus form the reduction is</p>
+<p>$$
+\mathrm{Tr}_{&gt;m}(\tilde{Ϛ}) = \sum_{j=1}^{2^{N-m}} \big(\mathrm{I}^{\otimes m}\otimes\langle j|\big)\,\tilde{Ϛ}\,\big(\mathrm{I}^{\otimes m}\otimes|j\rangle\big),
+$$</p>
+<p>a sum of $2^{N-m}$ conjugations, so it is completely positive by the Choi–Kraus theorem; and the normalisation $\sum_j(\mathrm{I}\otimes|j\rangle)(\mathrm{I}\otimes\langle j|)=\mathrm{I}^{\otimes N}$ makes it trace preserving. The composition with the unitary is a composition of two channels, hence a channel. <strong>The Choi rank of the step is $2^{N-m}$</strong>, the number of modes discarded, and that number is the reason the step is irreversible in the sense of <a href="quantum-channels-and-the-reversible-irreversible-dichotomy.html">the channels article</a>: a Kraus rank above one is exactly the loss of invertibility.</p>
+<p><strong>It is not idempotent.</strong> Applying $Ξ_\ell$ twice reduces two different sets of modes, and the composition is the reduction over a larger set followed by two unitaries, which is not the reduction over either. There is no image to which a second application could return, because the image is a state on $m$ modes and the next step needs a state on $N$ modes to reduce.</p>
+<p><strong>It is not unital.</strong> The reduction multiplies the identity by $2^{N-m}$, so the maximally mixed state of the chain is not sent to the maximally mixed state of the retained modes. This is the single property that decides everything below, and it is the one property the corpus's second law presupposes.</p>
+<p><strong>The scalar-part convention is the only place a normalisation enters.</strong> With $\mathrm{Tr}$ read as $2\,\mathrm{Sc}$ on one factor, every statement above is exact; with $\mathrm{Tr}$ read as $\mathrm{Sc}$, the same statements carry a factor $2^{N-m}$ on the identity and the same conclusions. No result depends on which is chosen, and the article uses the trace throughout.</p>
+<h2 id="why-the-second-law-of-the-corpus-does-not-apply">Why the Second Law of the Corpus Does Not Apply</h2>
+<p><strong>The proof of the corpus's second law has one premise.</strong> It runs: a unital completely positive map is a contraction of the Bloch ball by the Kadison–Schwarz inequality; the entropy is a decreasing function of the radius; hence the entropy of the image is not less than the entropy of the state. The first step needs $Ξ(e_t)=e_t$. The reduction does not satisfy it, so the chain of implications does not begin.</p>
+<p><strong>Nor is there a substitute in the same direction.</strong> A reduction can raise the entropy of what it keeps and it can lower it, and the two examples are one number.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>state</th>
+<th style="text-align: right;">$\mathcal{S}$ of the whole</th>
+<th>state after $\mathrm{Tr}_{&gt;1}$</th>
+<th style="text-align: right;">$\mathcal{S}$ of the part</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the singlet $(\lvert00\rangle-\lvert11\rangle)/\sqrt2$</td>
+<td style="text-align: right;">$0$</td>
+<td>$\tfrac12\mathrm{I}$</td>
+<td style="text-align: right;">$\log 2 = 0.6931$</td>
+</tr>
+<tr>
+<td>$\lvert0\rangle\langle0\rvert\otimes\tfrac12\mathrm{I}$</td>
+<td style="text-align: right;">$\log 2 = 0.6931$</td>
+<td>$\lvert0\rangle\langle0\rvert$</td>
+<td style="text-align: right;">$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first row is the one every reader expects: the discarded mode was carrying the correlation, and what remains is maximally mixed. The second row is the one that matters: the discarded mode was carrying the <em>mixedness</em>, and what remains is pure. Discarding modes is not an operation that can only lose information, because the information may be in the part that is thrown away.</p>
+<p><strong>The corpus already has the vocabulary for the second row and not for the first.</strong> In the coarse-graining article a non-unital map that lowers the entropy of a state is called <strong>refrigeration</strong>: it exports the entropy to an environment and keeps no ledger of the export. The Wilsonian step is exactly such a map. The modes above the cut are the environment, the entropy they carry is the ledger, and the corpus's own remark that the ledger is the subject of <a href="landauers-principle-and-the-material-informational-exchange-in-biquaternionic-form.html">the Landauer article</a> and <a href="maxwells-demon-and-the-informational-sector-in-biquaternionic-form.html">the demon article</a> applies here without modification.</p>
+<p><strong>The moral is a scoping and not a defect.</strong> The two laws are about different forgettings. A conditional expectation forgets a distinction inside a description one has chosen to keep; it cannot lose that description's information, because it never loses the description. A reduction forgets the description itself, and with it the account of where the information went. The corpus proved the first law; this article is about the second map, and the second law for it is not an inequality in entropy.</p>
+<h2 id="the-monotone-that-survives-relative-entropy">The Monotone That Survives: Relative Entropy</h2>
+<p><strong>The data-processing inequality.</strong> For a completely positive trace-preserving map and any two states,</p>
+<p>$$
+\mathcal{S}\!\left(\tilde{Ϛ}\big\|\tilde{σ}\right) \;\ge\; \mathcal{S}\!\left(Ξ(\tilde{Ϛ})\big\|Ξ(\tilde{σ})\right),
+$$</p>
+<p>the statement that no physical process can make two states more distinguishable. It needs no unitality and no idempotency. It holds for the reduction, for the step, and for every channel in the corpus, and it is the content of <a href="relative-entropy-and-the-biquaternion-framework.html">the relative-entropy article</a>.</p>
+<p><strong>This is the second law along the scale, and it is a statement about a pair.</strong> The entropy of a single state is not monotone under the step, as the two rows above show; the <em>relative</em> entropy of a state against a reference state is. The reference is the physical input that the naive statement omits. In the Wilsonian setting the reference is the fixed point, or the vacuum, or the state the flow is approaching, and the monotonicity says that the flow cannot make the state more distinguishable from it as the scale is lowered. That is a statement an experiment could in principle test, and it is the only monotone statement available.</p>
+<p><strong>Why the corpus's second law is the special case.</strong> A conditional expectation is unital, and for a unital map the entropy of a state against the maximally mixed reference is the negative of the entropy, so the monotonicity of relative entropy against that one reference becomes the monotonicity of entropy. The corpus's law is the special case of the data-processing inequality in which the reference is fixed and unitality holds. Seen from this article the corpus's law is exact and narrow, which is the right thing for a law to be.</p>
+<h2 id="the-fixed-point-purity-of-the-reduced-vacuum">The Fixed Point: Purity of the Reduced Vacuum</h2>
+<p><strong>The statement.</strong> At a fixed point the step leaves the state invariant, $\Xi_\ell(\tilde{Ϛ}_*) = \tilde{Ϛ}_*$. If the state is pure, then a completely positive map sends it to a pure state, and a channel preserves purity on a state if and only if it acts as an isometry on that state's support. So <strong>at a fixed point the Wilsonian step is an isometry on the vacuum</strong>, and its image on the retained modes is pure.</p>
+<p><strong>Read as a statement about entanglement.</strong> The image is the state of the retained modes alone. Purity of that image says the vacuum carries no entanglement across the cut, and this for every cut, because the fixed point is a fixed point at every scale. <strong>The inter-scale entanglement of a fixed-point vacuum vanishes, however strongly the theory is coupled.</strong> That is the content of the imported theorem, and it is a statement about the state rather than about the couplings.</p>
+<p><strong>Why this is not the corpus's definition of a fixed point.</strong> The renormalization-group article defines a fixed point as a simultaneous zero of the beta functions, $\beta_i(g^*)=0$, and classifies directions by the eigenvalues of $\partial\beta_i/\partial g_j$. That is a statement about the couplings. The isometry statement is a statement about the state. The two are logically independent — a flow can have a zero of its beta functions and an entangled vacuum, or a disentangled vacuum and no zero — and where they disagree the disagreement is a fact about the theory, not a defect in either definition.</p>
+<p><strong>The contrapositive is the useful form.</strong> If the vacuum carries entanglement across a cut, the step is not an isometry there, and the flow is non-trivial at that scale. <strong>Inter-scale entanglement is a diagnostic of the flow</strong>, and it is a diagnostic that can be computed without knowing the beta functions. The corpus cannot yet compute it, for want of an interacting vacuum; what it can do is state what would be computed.</p>
+<p><strong>Two things the derivation does not need.</strong> It does not need the beta functions, and it does not need the action beyond the existence of the vacuum. It needs only that the step be a channel and that the fixed-point state be pure. That is why the statement transfers to any setting in which the Wilsonian step is a reduction followed by a unitary, and why it fails in exactly one setting: a state that is not pure.</p>
+<h2 id="where-the-construction-stops-type-iii-and-the-continuum">Where the Construction Stops: Type III and the Continuum</h2>
+<p><strong>The chain is finite, and the finiteness is doing work.</strong> The reduction exists because the algebra is a finite tensor product of matrix algebras, each carrying a trace and each with a well-defined dimension. Remove the lattice and the object disappears: the local algebra of a quantum field theory is a type III factor, which has no trace, no density matrix, and no partial trace, and the corpus records exactly this in the relative-entropy article. There is no state $\tilde{Ϛ}_{&lt;m}$ to write down, so there is no reduction to call a channel.</p>
+<p><strong>What survives is the second half of the argument.</strong> Relative entropy on a type III factor is defined, by the Araki formula, and the data-processing inequality holds for it. So the monotone statement survives the continuum and the entropy statement does not. The article's two halves therefore have different domains of validity, and the boundary between them is the presence of a trace:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>finite chain</th>
+<th>continuum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the reduction $\mathrm{Tr}_{&gt;m}$</td>
+<td>exists</td>
+<td>does not exist (type III, no trace)</td>
+</tr>
+<tr>
+<td>entropy of a subsystem</td>
+<td>exists</td>
+<td>does not exist (no density matrix)</td>
+</tr>
+<tr>
+<td>relative entropy</td>
+<td>exists</td>
+<td>exists (Araki)</td>
+</tr>
+<tr>
+<td>the data-processing inequality</td>
+<td>holds</td>
+<td>holds</td>
+</tr>
+<tr>
+<td>the isometry statement</td>
+<td>holds</td>
+<td>holds, stated in relative entropy</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>This is not a limitation of the framework; it is a limitation of the quantity.</strong> Every treatment of entanglement entropy in quantum field theory meets it, and the standard response is the one the corpus already gives: use relative entropy where the entropy is not defined. The article's contribution is to say that the Wilsonian step inherits exactly this boundary, and that the corpus's own finite lattice is on the safe side of it.</p>
+<h2 id="what-the-algebra-supplies-and-what-it-does-not">What the Algebra Supplies and What It Does Not</h2>
+<p><strong>Supplied, and used without re-derivation.</strong></p>
+<ul>
+<li><strong>The two kinds of map.</strong> The conditional expectation and its four properties are the coarse-graining article's; the partial trace over a factor and its normalisation are the area-law article's; complete positivity, Kraus rank and Stinespring dilation are the channels article's.</li>
+<li><strong>The monotone.</strong> Monotonicity of relative entropy under every channel is the relative-entropy article's, and it is the only monotone statement in the article that is not quoted from outside.</li>
+<li><strong>The arrow, in the case where it holds.</strong> Unitality as the direction of the arrow is the covariant-channel article's, and it is what makes the failure of the arrow for the step a statement rather than a gap.</li>
+<li><strong>The diagnostic's vocabulary.</strong> "Entanglement across a cut" is the area-law article's; the finite chain of modes is the entanglement exercise's.</li>
+</ul>
+<p><strong>Not supplied, and imported.</strong></p>
+<ul>
+<li><strong>The step itself.</strong> That integrating out a shell is a reduction followed by a unitary is the standard Wilsonian construction, and the corpus records in the renormalization-group article that its regulator is an input it does not derive.</li>
+<li><strong>The fixed-point vacuum.</strong> The isometry theorem presupposes a scale-invariant pure state. The corpus has no interacting vacuum, so the theorem is quoted and its finite-chain form is what is established here.</li>
+<li><strong>The mode factorisation.</strong> That the modes form a tensor product is the translation-character decomposition of <a href="the-mode-expansion-peter-weyl-the-fourier-transform-and-the-character-expansion.html">the mode-expansion article</a>, which is an import at the group level and an assumption at the level of the interacting theory.</li>
+</ul>
+<p><strong>What is interpretation.</strong> Reading the RG scale as the cut of a tensor factor is a choice. The corpus's renormalization-group article makes the scale a central scalar and notes that the flow acts on central coefficients without rotating sectors; this article makes the same scale a place to cut a chain. The two readings are consistent and neither is forced. The claim that the framework "explains" why entropy is not monotone in scale is not made: the failure is a property of the reduction, and the reduction is standard.</p>
+<h2 id="the-thermal-state-and-the-missing-isometry">The Thermal State and the Missing Isometry</h2>
+<p><strong>The theorem fails at finite temperature, and it fails for one reason.</strong> A thermal state is not pure. The step is still a channel, the relative entropy is still monotone, and the entropy of the retained modes still has no monotonicity; what is lost is the isometry, because purity preservation was the hypothesis. So the sharp statement — the vacuum of a fixed point carries no inter-scale entanglement — has no thermal analogue in the form derived above.</p>
+<p><strong>The corpus is unusually well placed to ask the thermal question.</strong> It owns the KMS condition, the modular Hamiltonian, the thermal circle and the modular flow, and the statement that fails is precisely a statement about a state that a modular Hamiltonian would have to repair. The question the article ends on is therefore well posed and unanswered: <strong>is there a modular Hamiltonian whose flow supplies the isometry that purity supplied, so that a KMS state at a fixed point is still disentangled across scales?</strong> Nothing in the source literature settles it, and the corpus's modular machinery is the natural place to look.</p>
+<p><strong>A weaker statement survives and is worth recording.</strong> The data-processing inequality holds for the KMS state, because it holds for every state. So the flow cannot make a thermal state more distinguishable from the reference it is flowing toward. That is the thermal second law along the scale, and it is exact. What is missing is only the sharp, entropy-free form.</p>
+<h2 id="open-questions">Open Questions</h2>
+<ol>
+<li>
+<p><strong>The modular isometry.</strong> Is there a condition on a KMS state, expressed through its modular Hamiltonian, under which the Wilsonian step is an isometry? The corpus's modular articles supply the objects and not the condition.</p>
+</li>
+<li>
+<p><strong>The interacting mode factorisation.</strong> Does the tensor-factor structure of the free theory survive in an interacting vacuum, or is the factorisation an artefact of the free lattice? The area-law article's discreteness is a choice, and this article inherits it.</p>
+</li>
+<li>
+<p><strong>The diagnostic, computed.</strong> Can the inter-scale entanglement of the corpus's own free vacuum be computed on a small chain, and does it vanish where the beta functions vanish? A four-mode chain would settle whether the diagnostic is empty or not.</p>
+</li>
+<li>
+<p><strong>The relation to the two sectors.</strong> The step is a reduction over modes and says nothing about the material and informational sectors. Whether a reduction can be defined sector by sector, and whether the answer bears on the question of two scales $\Lambda_+\ne\Lambda_-$, is not addressed here.</p>
+</li>
+<li>
+<p><strong>Empirical content.</strong> As everywhere in the framework, the question is whether any of this distinguishes the framework from standard quantum field theory. The channel structure is standard; the vocabulary is the framework's; the diagnostic is a standard quantity under another name.</p>
+</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>Integrating out a shell of modes is a map on states. On a chain of $N$ modes with algebra $\mathbb{B}^{\otimes N}\cong M_{2^N}(\mathbb{C})$, the step is a reduction followed by a unitary,</p>
+<p>$$
+Ξ_{\ell} = \mathcal{U}_{\ell}\circ\mathrm{Tr}_{&gt;m},
+\qquad
+\mathrm{Tr}_{&gt;m}\big(\mathrm{I}^{\otimes N}\big) = 2^{N-m}\,\mathrm{I}^{\otimes m},
+$$</p>
+<p>completely positive and trace preserving, with Choi rank $2^{N-m}$. It is neither idempotent nor unital, and it is for that reason a different map from the conditional expectation on which the corpus proved its second law. The second law does not apply: a reduction can raise the entropy of what it keeps — the singlet has $\mathcal{S}=0$ and reduces to $\mathcal{S}=\log 2=0.6931$ — and it can lower it, since $\lvert0\rangle\langle0\rvert\otimes\tfrac12\mathrm{I}$ has $\mathcal{S}=\log 2$ and reduces to $\mathcal{S}=0$. In the corpus's vocabulary the step is refrigeration, exporting entropy to the modes it discards and keeping no ledger.</p>
+<p>The monotone that survives is relative entropy, by the data-processing inequality, and it needs no unitality. The corpus's second law is the special case of it in which the map is unital and the reference is the maximally mixed state. At a fixed point the step leaves the state invariant, so a pure fixed-point state is carried to a pure state, so the step is an isometry and <strong>the fixed-point vacuum carries no entanglement across any cut</strong>. That is a statement about the state, logically independent of the beta functions, and its contrapositive is a diagnostic: inter-scale entanglement is what a non-trivial flow looks like from the state's side.</p>
+<p>Two boundaries are left visible. The construction is exact on a finite chain and stops at the type III algebra of the continuum, where there is no trace and no reduction — the relative-entropy half survives, the entropy half does not. And the isometry statement fails at finite temperature, because a KMS state is not pure; whether its modular Hamiltonian supplies the missing isometry is the open question the article ends on.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$</td>
+<td>Biquaternion algebra, $\cong M_2(\mathbb{C})$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}^{\otimes N} \cong M_{2^N}(\mathbb{C})$</td>
+<td>Chain of $N$ modes</td>
+</tr>
+<tr>
+<td>$\tilde{Ϛ}$</td>
+<td>A state; positive, $\mathrm{Tr}\,\tilde{Ϛ}=1$</td>
+</tr>
+<tr>
+<td>$\mathrm{Tr}$</td>
+<td>Trace; $2\,\mathrm{Sc}$ on one factor, $2^N\mathrm{Sc}$ on the chain</td>
+</tr>
+<tr>
+<td>$\mathrm{Tr}_{&gt;m}$</td>
+<td>Partial trace over the modes above $m$; the reduction</td>
+</tr>
+<tr>
+<td>$Ξ$</td>
+<td>A state map; $Ξ_\ell$ the Wilsonian step at RG time $\ell$</td>
+</tr>
+<tr>
+<td>$\mathcal{U}_\ell$</td>
+<td>The unitary part of the step: momentum, field and coordinate rescaling</td>
+</tr>
+<tr>
+<td>$\ell = \log(\Lambda/k)$</td>
+<td>RG time; increases toward the infrared</td>
+</tr>
+<tr>
+<td>$2^{N-m}$</td>
+<td>Dimension of the discarded factor; the Choi rank of the step</td>
+</tr>
+<tr>
+<td>$\mathcal{S}(\tilde{Ϛ})$</td>
+<td>Entropy, $-\mathrm{Tr}(\tilde{Ϛ}\log\tilde{Ϛ})$</td>
+</tr>
+<tr>
+<td>$\mathcal{S}(\tilde{Ϛ}\|\tilde{σ})$</td>
+<td>Relative entropy; monotone under every channel</td>
+</tr>
+<tr>
+<td>$\log 2 = 0.6931$</td>
+<td>The one number in the two examples</td>
+</tr>
+<tr>
+<td>KMS</td>
+<td>Kubo–Martin–Schwinger condition; the thermal state is not pure</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>J. Cardy, <em>Scaling and Renormalization in Statistical Physics</em> (Cambridge, 1996), for the blocking transformation as a map on configurations and for the Kadanoff picture the title uses.</li>
+<li>K. G. Wilson and J. Kogut, "The renormalization group and the $\epsilon$ expansion," <em>Physics Reports</em> <strong>12</strong> (1974) 75–199, for the mode-shell step in the form transcribed here.</li>
+<li>M. B. Hastings, "An area law for one-dimensional quantum systems," <em>Journal of Statistical Mechanics</em> (2007) P08024, for the entanglement reading of a blocking step and the bond-dimension bound.</li>
+<li>M. Ohya and D. Petz, <em>Quantum Entropy and Its Use</em> (Springer, 1993), for the data-processing inequality, the monotonicity of relative entropy, and the role of unitality.</li>
+<li>D. Petz, "Monotonicity of quantum relative entropy revisited," <em>Reviews in Mathematical Physics</em> <strong>15</strong> (2003) 79–91, for the precise statement of the monotone used above.</li>
+<li>E. Witten, "Notes on some entanglement properties of quantum field theory," <em>Reviews of Modern Physics</em> <strong>90</strong> (2018) 045003, for the type III obstruction to a subsystem entropy in the continuum and for relative entropy as the replacement.</li>
+<li>R. Haag, <em>Local Quantum Physics</em> (Springer, 1996), for the local algebras and the absence of a trace.</li>
+<li>Companion articles: <a href="coarse-graining-and-the-biquaternion-entropy-functional.html">Coarse-Graining and the Biquaternion Entropy Functional</a>; <a href="quantum-channels-and-the-reversible-irreversible-dichotomy.html">Quantum Channels and the Reversible/Irreversible Dichotomy</a>; <a href="covariant-qubit-channels.html">Covariant Qubit Channels</a>; <a href="relative-entropy-and-the-biquaternion-framework.html">Relative Entropy and the Biquaternion Framework</a>; <a href="the-area-law-of-entanglement-entropy-in-biquaternionic-form.html">The Area Law of Entanglement Entropy in Biquaternionic Form</a>; <a href="the-renormalization-group-in-biquaternionic-form.html">The Renormalization Group in Biquaternionic Form</a>; <a href="the-kms-condition-and-the-biquaternion-framework.html">The KMS Condition and the Biquaternion Framework</a>.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

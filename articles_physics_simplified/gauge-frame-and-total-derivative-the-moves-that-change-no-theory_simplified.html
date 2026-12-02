@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gauge, Frame and Total Derivative: The Moves That Change No Theory (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The gauge and the frame, [G], and the declared addition, [A], are the two ways a display changes while the physics does not. The test is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="gauge-frame-and-total-derivative-the-moves-that-change-no-theory-simplified"><strong>Gauge, Frame and Total Derivative: The Moves That Change No Theory (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/gauge-frame-and-total-derivative-the-moves-that-change-no-theory.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The gauge and the frame, <code>[G]</code>, and the declared addition, <code>[A]</code>, are the two ways a display changes while the physics does not. The test is falsifiable: <strong>a reader who finds an observable depending on one of them has found a bookkeeping term.</strong></p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-gauge-changes-the-ghost-sector-and-two-different-ways">1. The gauge changes the ghost sector, and two different ways</h3>
+<p><em>A change of gauge within a group</em> changes the fixing row's coefficient and not its number. <em>A change of group</em> changes the number of ghost rows, because the ghost sector is sized by the adjoint. <strong>The physical sector changes in neither case</strong> — no invariant row is added, struck or rescaled.</p>
+<h3 id="2-the-gauge-parameter-is-not-a-parameter">2. The gauge parameter is not a parameter</h3>
+<p>$\zeta$ multiplies a row and no observable depends on it, so it is not in the parameter list. A ledger that counts it has counted the gauge. The corpus writes in unitary gauge, where no ghost row appears and the Goldstones are eaten — which is why the ghost sector is invisible in the printed counts and returns the moment a reader changes gauge.</p>
+<h3 id="3-the-frame-is-a-rewriting-not-a-regime">3. The frame is a rewriting, not a regime</h3>
+<p>$\partial\to\nabla$ and $\mathrm{d}^{4}r_\Phi\to\mathrm{d}^{4}r_\Phi\sqrt{|g|}$: the density is a scalar and does not change; the measure does, and the difference is a boundary term. <strong>No ratio among the approximation coordinates switches a frame off</strong>, which is why gravity is a representative branch and not a ninth corner.</p>
+<h3 id="4-the-addition-is-declared-not-derived">4. The addition is declared, not derived</h3>
+<p>The corpus has exactly one: the $\theta$ line, a total derivative in one gauge and a row in another. <code>[A]</code> is labelled because a reader auditing the arithmetic will find a row the count does not explain. An addition that fails to be topological or unfixed by symmetry was a derivation mislabelled.</p>
+<h3 id="5-the-protection-column">5. The protection column</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>move</th>
+<th>what changes</th>
+<th>what must not</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge within a group</td>
+<td>the fixing coefficient, $\zeta$</td>
+<td>every physical row</td>
+</tr>
+<tr>
+<td>change of group</td>
+<td>the ghost sector's size</td>
+<td>the physical sector</td>
+</tr>
+<tr>
+<td>frame</td>
+<td>the measure, a boundary term</td>
+<td>the density, every count</td>
+</tr>
+<tr>
+<td><code>[A]</code></td>
+<td>one declared row</td>
+<td>every derived count</td>
+</tr>
+</tbody>
+</table></div>
+<p>Each of these can be performed by accident, and the third column is what catches the accident.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

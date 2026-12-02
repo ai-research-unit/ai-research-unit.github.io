@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Specialisation, Restriction and Unification: Three Moves That Change the Theory and No Count (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Three moves change the theory without being limits: specialisation fixes a group or a constant, restriction cuts the field list, unification merges…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="specialisation-restriction-and-unification-three-moves-that-change-the-theory-and-no-count-simplified"><strong>Specialisation, Restriction and Unification: Three Moves That Change the Theory and No Count (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/specialisation-restriction-and-unification-three-moves-that-change-the-theory-and-no-count.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Three moves change the theory without being limits: specialisation fixes a group or a constant, restriction cuts the field list, unification merges two coefficients. Each is exact, each licenses a different strike, and a reader who cannot name which one an author used cannot check the result.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-a-mass-is-compared-a-coupling-is-set">1. A mass is compared; a coupling is set</h3>
+<p>A mass is an energy, so a limit of it leaves a ratio $m/E$ to expand in and describes a regime. A coupling is dimensionless, so fixing it at zero leaves no ratio at all and the smaller display is <strong>exact</strong>.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>what fixing it does</th>
+<th>what remains</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>mass</td>
+<td>compares it with the scale</td>
+<td>a ratio, and a regime</td>
+</tr>
+<tr>
+<td>coupling</td>
+<td>removes an operator's effect</td>
+<td>an exact smaller display, operator still written</td>
+</tr>
+<tr>
+<td>ratio of couplings</td>
+<td>removes a mixing</td>
+<td>exact, if a second coupling exists</td>
+</tr>
+<tr>
+<td>cut-off</td>
+<td>divides the domain</td>
+<td>a truncated display and an error bar</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="2-specialisation-has-two-grades">2. Specialisation has two grades</h3>
+<p><em>Grade one</em>: a constant fixed inside a row — the row survives, both counts are unchanged, the theory changes. <em>Grade two</em>: the group fixed to a subgroup — the rows it forbids are struck and the parameters fall with them. A coupling limit cannot reach grade two, because a value cannot perform a group-theoretic operation.</p>
+<h3 id="3-restriction-cuts-the-field-list-and-nothing-else">3. Restriction cuts the field list and nothing else</h3>
+<p>Every row needing the removed field goes, with its vertices; surviving values are untouched. The failure mode is an <strong>orphan</strong>: a row kept after its carrier was cut, invisible unless the vertex census is recomputed.</p>
+<h3 id="4-unification-is-the-only-move-that-lowers-a-parameter-count-without-deleting-a-row">4. Unification is the only move that lowers a parameter count without deleting a row</h3>
+<p><code>[S]</code> grade two and <code>[R]</code> lower the count by removing rows, which carry their parameters out. <code>[U]</code> lowers it by an equation between coefficients that remain: the display is the same length and the theory is smaller. A case that lowers a parameter count with every row standing is a unification or an error.</p>
+<h3 id="5-the-licence-table">5. The licence table</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>move</th>
+<th>rows deleted</th>
+<th>parameters</th>
+<th>exact</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>[S]</code> grade one</td>
+<td>none</td>
+<td>none</td>
+<td>yes</td>
+</tr>
+<tr>
+<td><code>[S]</code> grade two</td>
+<td>those the subgroup forbids</td>
+<td>those they carried</td>
+<td>yes</td>
+</tr>
+<tr>
+<td><code>[R]</code></td>
+<td>every row needing the removed field</td>
+<td>the removed field's own</td>
+<td>yes</td>
+</tr>
+<tr>
+<td><code>[U]</code></td>
+<td>none</td>
+<td>the merged coefficients, less one</td>
+<td>yes</td>
+</tr>
+</tbody>
+</table></div>
+<p>A case that does more than its licence is a second move reported as one.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

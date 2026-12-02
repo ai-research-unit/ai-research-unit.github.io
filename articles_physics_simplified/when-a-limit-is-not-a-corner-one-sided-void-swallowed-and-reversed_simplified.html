@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>When a Limit Is Not a Corner: One-Sided, Void, Swallowed and Reversed (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The Discipline of a Limit states the four obligations of a limit that works. This article states the four ways a limit fails to be a corner at all…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="when-a-limit-is-not-a-corner-one-sided-void-swallowed-and-reversed-simplified"><strong>When a Limit Is Not a Corner: One-Sided, Void, Swallowed and Reversed (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/when-a-limit-is-not-a-corner-one-sided-void-swallowed-and-reversed.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> <a href="the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html">The Discipline of a Limit</a> states the four obligations of a limit that works. This article states the four ways a limit fails to be a corner at all — and none of them is a degree of inaccuracy: each is a reason the result is not a result.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-one-sided-the-limit-exists-in-one-direction-only">1. One-sided: the limit exists in one direction only</h3>
+<p>A ratio is usually positive, so the other side is never checked. The failure appears where the sign is physical — a chemical potential against a temperature, an energy against a gap, a coupling against its critical value. <strong>The corner owes its domain as an interval, plus the behaviour at the boundary.</strong></p>
+<h3 id="2-void-no-limit-or-the-ratio-is-of-order-one-everywhere">2. Void: no limit, or the ratio is of order one everywhere</h3>
+<p>Two forms. The limit does not exist; or it exists formally but the ratio is of order one throughout the domain of interest, so the first term is not dominant. The strong-coupling corner is the worked case: it is reached by <em>not</em> taking a limit, and the failure of the expansion is stated as the corner's content. <strong>A corner whose first term is not dominant is the origin with a mislabelled error bar.</strong></p>
+<h3 id="3-swallowed-the-error-bar-exceeds-the-correction">3. Swallowed: the error bar exceeds the correction</h3>
+<p>The neglected term is larger than, or comparable to, the kept one. The corner then says nothing the origin does not, and nothing it predicts can be tested. <strong>A correction smaller than its own error is a null result and must be reported as one.</strong></p>
+<h3 id="4-reversed-the-limit-flips-the-sign-of-the-effect">4. Reversed: the limit flips the sign of the effect</h3>
+<p>The sharpest case is the anomaly: a current conserved by the classical variation and not by the regularised determinant, with a coefficient that is fixed and not adjustable. The classical corner gives the opposite sign and no error bar warns of it. The second form is an order of limits that reverses an effect, as the Thomas half and the anomalous moment do.</p>
+<h3 id="5-the-table-with-the-ledger-signature-of-each">5. The table, with the ledger signature of each</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>failure</th>
+<th>ledger shows</th>
+<th>repair</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>one-sided</td>
+<td>a prediction valid on one side only</td>
+<td>state the interval</td>
+</tr>
+<tr>
+<td>void</td>
+<td>the first term is not dominant</td>
+<td>state the failure as the content, or withdraw</td>
+</tr>
+<tr>
+<td>swallowed</td>
+<td>fifth column larger than fourth</td>
+<td>report the null result, or go deeper</td>
+</tr>
+<tr>
+<td>reversed</td>
+<td>the check disagrees with a known case</td>
+<td>name the path, bound the domain</td>
+</tr>
+</tbody>
+</table></div>
+<p>An author who satisfies the four obligations and still falls into one of these has written a complete account of something that is not a corner.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

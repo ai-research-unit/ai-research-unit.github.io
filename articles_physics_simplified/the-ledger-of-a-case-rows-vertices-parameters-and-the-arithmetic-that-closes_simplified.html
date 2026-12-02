@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Ledger of a Case: Rows, Vertices, Parameters and the Arithmetic That Closes (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Every case reports four columns — rows, vertices, parameters, input — and they are not independent. A case whose four columns do not close is not a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-ledger-of-a-case-rows-vertices-parameters-and-the-arithmetic-that-closes-simplified"><strong>The Ledger of a Case: Rows, Vertices, Parameters and the Arithmetic That Closes (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-ledger-of-a-case-rows-vertices-parameters-and-the-arithmetic-that-closes.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Every case reports four columns — rows, vertices, parameters, input — and they are not independent. A case whose four columns do not close is not a case, so the ledger is the test of the work and not a summary of it.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-four-columns">1. The four columns</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>column</th>
+<th>counted from</th>
+<th>what it answers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>rows</td>
+<td>the printed display</td>
+<td>printed, and in the action</td>
+</tr>
+<tr>
+<td>vertices</td>
+<td>the surviving operators</td>
+<td>how the fields can meet</td>
+</tr>
+<tr>
+<td>parameters</td>
+<td>the surviving coefficients</td>
+<td>how many numbers the theory is given</td>
+</tr>
+<tr>
+<td>input</td>
+<td>the closure's function</td>
+<td>what the reading needs and no variation supplies</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="2-rows-are-always-two-counts">2. Rows are always two counts</h3>
+<p>A total derivative is a row of the density and not of the action. A ledger that reports one count has hidden a boundary term.</p>
+<h3 id="3-vertices-are-recomputed-never-carried-over">3. Vertices are recomputed, never carried over</h3>
+<p>A row can generate several vertices, or none. The vertex column is what catches a deletion performed badly: strike a carrier and more disappears than the rows' count suggests.</p>
+<h3 id="4-parameters-come-in-three-kinds-that-must-be-separated">4. Parameters come in three kinds that must be separated</h3>
+<p>Of the model; of the probe (a source); of the gauge ($\zeta$, which multiplies a row and no observable). Adding the three gives a number that is neither the theory's nor checkable — and counting the gauge parameter is always exactly one too many.</p>
+<h3 id="5-four-checks-and-each-failure-has-a-signature">5. Four checks, and each failure has a signature</h3>
+<p>Row total missing exactly the total derivatives; vertex total larger than the operators can produce; parameter total one too many; an empty cell in the closure column. All four are numbers a reader recomputes from the display, which is what makes this an audit rather than a claim.</p>
+<h3 id="6-the-bridge-to-an-approximation">6. The bridge to an approximation</h3>
+<p><strong>The ledger of an approximation is the ledger of a case plus a fifth column, the error.</strong> An approximation strikes nothing; it truncates a series, and the amount discarded has a size. The next article says what that size is measured in; the one after says how the column fails.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

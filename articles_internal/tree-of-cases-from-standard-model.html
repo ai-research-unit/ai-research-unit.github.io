@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reducing the Complete Standard Model Density to Its Cases: The Full Expression, the Row Surgery, and the Four Particular Lagrangians — Biquaternion Universe</title>
+  <meta name="description" content="Internal working note. Not an article: no menu links it and no sitemap lists it. Every case below is obtained by deleting named rows from one printed…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="reducing-the-complete-standard-model-density-to-its-cases-the-full-expression-the-row-surgery-and-the-four-particular-lagrangians"><strong>Reducing the Complete Standard Model Density to Its Cases: The Full Expression, the Row Surgery, and the Four Particular Lagrangians</strong></h1>
+<blockquote>
+<p>Internal working note. Not an article: no menu links it and no sitemap lists it. Every case below is obtained by
+deleting named rows from one printed expression, and the deletions are performed in the open so that a reader can
+check them.
+<strong>The general form of this note is public</strong>, as <code>### The Particular Cases and Approximations</code> in
+<em>Biquaternion Universe Particle Generic Model</em>: the two alphabets (<code>[S]</code> <code>[R]</code> <code>[U]</code> <code>[G]</code> <code>[A]</code> <code>[C]</code> and
+<code>(i)</code>–<code>(vi)</code>), the four-column ledger, and the coordinates of an approximation. This note is the
+standard-model instance of that machinery and keeps the row-by-row arithmetic the public section states
+in general.</p>
+</blockquote>
+<h2 id="1-the-object-to-be-reduced">1. The Object to Be Reduced</h2>
+<p>The complete density is written once,
+<a href="../articles_physics/the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html">as eight lines with the number of every row printed under the piece it counts</a>.</p>
+<p>$$
+\begin{aligned}
+\mathcal{L}^{(4)}_{\mathrm{SM}}={}&amp;
+\underbrace{-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}}_{1}
+\underbrace{{}-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}W_{a,\mu\nu}W_{a,\mu\nu}}_{4}
+\underbrace{{}-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}B_{\mu\nu} B_{\mu\nu}}_{2,\;3}\\[3pt]
+&amp;{}+\underbrace{\tfrac12\,\partial_\mu h\,\partial_\mu h}_{5}
+\underbrace{{}-\tfrac12m_h^2h^2}_{6}
+\underbrace{{}-\frac{m_h^2}{2v}h^3}_{11}
+\underbrace{{}-\frac{m_h^2}{8v^2}h^4}_{12}\\[3pt]
+&amp;{}+\underbrace{\tfrac12M_W^2W_{+,\mu} W^{-\mu}}_{48}
+\underbrace{{}+\tfrac12M_Z^2Z_\mu Z_\mu}_{49}\\[3pt]
+&amp;{}+\underbrace{\frac{2M_W^2}{v}h\,W_{+,\mu} W^{-\mu}}_{7}
+\underbrace{{}+\frac{M_Z^2}{v}h\,Z_\mu Z_\mu}_{8}
+\underbrace{{}+\frac{M_W^2}{v^2}h^2W_{+,\mu} W^{-\mu}}_{9}
+\underbrace{{}+\frac{M_Z^2}{2v^2}h^2Z_\mu Z_\mu}_{10}\\[3pt]
+&amp;{}+\underbrace{\sum_{f}\bar{\tilde\Xi}_f\,i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\tilde\Xi_f}_{13\text{–}24}
+\underbrace{{}-\sum_{f}m_f\bar{\tilde\Xi}_f\tilde\Xi_f}_{30\text{–}38}
+\underbrace{{}-\sum_{f}\frac{m_f}{v}h\,\bar{\tilde\Xi}_f\tilde\Xi_f}_{39\text{–}47}\\[3pt]
+&amp;{}-\underbrace{g_s\,\bar q\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\sum_{a}G_{a,\mu}T_aq}_{25}
+\underbrace{{}-e\,\bar{\tilde\Xi}\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}A_{\mu}Q\tilde\Xi}_{26}\\[3pt]
+&amp;{}-\underbrace{\frac{g}{\sqrt2}\,\bar u_L\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}W_{+,\mu}V_{\mathrm{CKM}}d_L}_{27}
+\underbrace{{}-\frac{g}{\sqrt2}\,\bar\nu_L\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}W_{+,\mu}e_L}_{28}
++\mathrm{h.c.}\\[3pt]
+&amp;{}-\underbrace{\frac{g}{\cos\theta_W}\,\bar{\tilde\Xi}\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}Z_{\mu}\Bigl(T_3\frac{1-\gamma_5}{2}-Q\sin^2\theta_W\Bigr)\tilde\Xi}_{29}.
+\end{aligned}
+$$</p>
+<p>Four things about this object govern every reduction below.</p>
+<p><strong>The three sums are the only compression.</strong> Rows $13$–$24$ are twelve separate kinetic terms, $30$–$38$ nine separate
+masses, $39$–$47$ nine separate Yukawa couplings. Each is printed $\sum_f$ because the members differ only in $m_f$ and
+in the field. Every other piece of the expression is one row.</p>
+<p><strong>Rows $48$ and $49$ are outside the forty-seven.</strong> They are not invariants of the unbroken group; they are the images
+of the vacuum. That is why the arithmetic of the density is $47+2=49$ and the arithmetic of the invariants is $47$.</p>
+<p><strong>The counts, and the four rules that produce them.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Statement</th>
+<th>Gives</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1+1+2$</td>
+<td>one row per curvature, three for the electroweak ones</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>$1+1+2+2+2$</td>
+<td>the scalar's eight rows</td>
+<td>$8$</td>
+</tr>
+<tr>
+<td>$12+5$</td>
+<td>twelve kinetics and five interactions</td>
+<td>$17$</td>
+</tr>
+<tr>
+<td>$9+9$</td>
+<td>nine masses and nine $h\bar ff$</td>
+<td>$18$</td>
+</tr>
+<tr>
+<td>$+6$</td>
+<td>two triple and four quartic gauge structures</td>
+<td>$53$ vertices</td>
+</tr>
+<tr>
+<td>$-27$</td>
+<td>the three flavour sums folded</td>
+<td>$20$ blocks</td>
+</tr>
+</tbody>
+</table></div>
+<p>$4+8+17+18=47$; $47+2=49$; $47+6=53$; $47-11-8-8=20$; $18+1=19$.</p>
+<p><strong>The nineteenth parameter multiplies no row.</strong> Eighteen constants carry the forty-seven rows; $\theta_{\mathrm{QCD}}$
+is the nineteenth and appears in no term of the display, because in unitary gauge its row is a total derivative. Every
+parameter count below is a count of <em>these</em> nineteen, and this is the one that behaves differently from the rest.</p>
+<h3 id="table-1-the-forty-nine-rows-and-the-node-that-keeps-each">Table 1 — The forty-nine rows and the node that keeps each</h3>
+<p>This table is the reduction performed once, in advance. Every case below is a column of it.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Piece</th>
+<th>Constant</th>
+<th>Kept by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td>gluon kinetic</td>
+<td>$1$</td>
+<td>free only</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>photon kinetic</td>
+<td>$1$</td>
+<td>em, QED, Model, free</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>$Z$ kinetic</td>
+<td>$1$</td>
+<td>free only</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>$W$ kinetic</td>
+<td>$1$</td>
+<td>free only</td>
+</tr>
+<tr>
+<td>$5$</td>
+<td>$h$ kinetic</td>
+<td>$1$</td>
+<td>Model, free</td>
+</tr>
+<tr>
+<td>$6$</td>
+<td>$h$ mass</td>
+<td>$m_h$</td>
+<td>Model, free</td>
+</tr>
+<tr>
+<td>$7$</td>
+<td>$hWW$</td>
+<td>$g$</td>
+<td>—</td>
+</tr>
+<tr>
+<td>$8$</td>
+<td>$hZZ$</td>
+<td>$g,g_{\mathrm Y}$</td>
+<td>—</td>
+</tr>
+<tr>
+<td>$9$</td>
+<td>$hhWW$</td>
+<td>$g$</td>
+<td>—</td>
+</tr>
+<tr>
+<td>$10$</td>
+<td>$hhZZ$</td>
+<td>$g,g_{\mathrm Y}$</td>
+<td>—</td>
+</tr>
+<tr>
+<td>$11$</td>
+<td>$h^3$</td>
+<td>$m_h,v$</td>
+<td>—</td>
+</tr>
+<tr>
+<td>$12$</td>
+<td>$h^4$</td>
+<td>$m_h,v$</td>
+<td>Model, coefficient freed</td>
+</tr>
+<tr>
+<td>$13$</td>
+<td>$u$ kinetic</td>
+<td>$1$</td>
+<td>em, free</td>
+</tr>
+<tr>
+<td>$14$</td>
+<td>$c$ kinetic</td>
+<td>$1$</td>
+<td>em, free</td>
+</tr>
+<tr>
+<td>$15$</td>
+<td>$t$ kinetic</td>
+<td>$1$</td>
+<td>em, free</td>
+</tr>
+<tr>
+<td>$16$</td>
+<td>$d$ kinetic</td>
+<td>$1$</td>
+<td>em, free</td>
+</tr>
+<tr>
+<td>$17$</td>
+<td>$s$ kinetic</td>
+<td>$1$</td>
+<td>em, free</td>
+</tr>
+<tr>
+<td>$18$</td>
+<td>$b$ kinetic</td>
+<td>$1$</td>
+<td>em, free</td>
+</tr>
+<tr>
+<td>$19$</td>
+<td>$e$ kinetic</td>
+<td>$1$</td>
+<td>em, QED, Model, free</td>
+</tr>
+<tr>
+<td>$20$</td>
+<td>$\mu$ kinetic</td>
+<td>$1$</td>
+<td>em, free</td>
+</tr>
+<tr>
+<td>$21$</td>
+<td>$\tau$ kinetic</td>
+<td>$1$</td>
+<td>em, free</td>
+</tr>
+<tr>
+<td>$22$</td>
+<td>$\nu_e$ kinetic</td>
+<td>$1$</td>
+<td>free only</td>
+</tr>
+<tr>
+<td>$23$</td>
+<td>$\nu_\mu$ kinetic</td>
+<td>$1$</td>
+<td>free only</td>
+</tr>
+<tr>
+<td>$24$</td>
+<td>$\nu_\tau$ kinetic</td>
+<td>$1$</td>
+<td>free only</td>
+</tr>
+<tr>
+<td>$25$</td>
+<td>QCD</td>
+<td>$g_s$</td>
+<td>—</td>
+</tr>
+<tr>
+<td>$26$</td>
+<td>QED vertex</td>
+<td>$e$</td>
+<td>em, QED (in $D$ for the Model)</td>
+</tr>
+<tr>
+<td>$27$</td>
+<td>charged current, quarks</td>
+<td>$g,V_{\mathrm{CKM}}$</td>
+<td>—</td>
+</tr>
+<tr>
+<td>$28$</td>
+<td>charged current, leptons</td>
+<td>$g$</td>
+<td>—</td>
+</tr>
+<tr>
+<td>$29$</td>
+<td>neutral current</td>
+<td>$g,\theta_W$</td>
+<td>—</td>
+</tr>
+<tr>
+<td>$30$</td>
+<td>mass of $u$</td>
+<td>$m_u$</td>
+<td>em, free</td>
+</tr>
+<tr>
+<td>$31$</td>
+<td>mass of $c$</td>
+<td>$m_c$</td>
+<td>em, free</td>
+</tr>
+<tr>
+<td>$32$</td>
+<td>mass of $t$</td>
+<td>$m_t$</td>
+<td>em, free</td>
+</tr>
+<tr>
+<td>$33$</td>
+<td>mass of $d$</td>
+<td>$m_d$</td>
+<td>em, free</td>
+</tr>
+<tr>
+<td>$34$</td>
+<td>mass of $s$</td>
+<td>$m_s$</td>
+<td>em, free</td>
+</tr>
+<tr>
+<td>$35$</td>
+<td>mass of $b$</td>
+<td>$m_b$</td>
+<td>em, free</td>
+</tr>
+<tr>
+<td>$36$</td>
+<td>mass of $e$</td>
+<td>$m_e$</td>
+<td>em, QED, Model, free</td>
+</tr>
+<tr>
+<td>$37$</td>
+<td>mass of $\mu$</td>
+<td>$m_\mu$</td>
+<td>em, free</td>
+</tr>
+<tr>
+<td>$38$</td>
+<td>mass of $\tau$</td>
+<td>$m_\tau$</td>
+<td>em, free</td>
+</tr>
+<tr>
+<td>$39$</td>
+<td>$h\bar uu$</td>
+<td>$m_u$</td>
+<td>—</td>
+</tr>
+<tr>
+<td>$40$</td>
+<td>$h\bar cc$</td>
+<td>$m_c$</td>
+<td>—</td>
+</tr>
+<tr>
+<td>$41$</td>
+<td>$h\bar tt$</td>
+<td>$m_t$</td>
+<td>—</td>
+</tr>
+<tr>
+<td>$42$</td>
+<td>$h\bar dd$</td>
+<td>$m_d$</td>
+<td>—</td>
+</tr>
+<tr>
+<td>$43$</td>
+<td>$h\bar ss$</td>
+<td>$m_s$</td>
+<td>—</td>
+</tr>
+<tr>
+<td>$44$</td>
+<td>$h\bar bb$</td>
+<td>$m_b$</td>
+<td>—</td>
+</tr>
+<tr>
+<td>$45$</td>
+<td>$h\bar ee$</td>
+<td>$m_e$</td>
+<td>—</td>
+</tr>
+<tr>
+<td>$46$</td>
+<td>$h\bar\mu\mu$</td>
+<td>$m_\mu$</td>
+<td>—</td>
+</tr>
+<tr>
+<td>$47$</td>
+<td>$h\bar\tau\tau$</td>
+<td>$m_\tau$</td>
+<td>—</td>
+</tr>
+<tr>
+<td>$48$</td>
+<td>$W$ mass</td>
+<td>$g,v$</td>
+<td>free only</td>
+</tr>
+<tr>
+<td>$49$</td>
+<td>$Z$ mass</td>
+<td>$g,g_{\mathrm Y},v$</td>
+<td>free only</td>
+</tr>
+</tbody>
+</table></div>
+<p>Read the last column downward and the tree appears: twenty for electrodynamics, four for QED, six for the Model,
+twenty-nine for the free layer, and no two columns equal.</p>
+<h2 id="2-how-a-case-is-built-from-table-1">2. How a Case Is Built From Table 1</h2>
+<p>Every case below is produced by the same six steps, printed under the same six labels. The labels are the audit.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>What is named</th>
+<th>Why it must be stated</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>A. The move</strong></td>
+<td>which of $[S]$, $[R]$, $[U]$, $[G]$, $[A]$ acts</td>
+<td>the move decides which rows <em>may</em> be struck</td>
+</tr>
+<tr>
+<td><strong>B. The strike</strong></td>
+<td>the row numbers deleted, with the reason for each group</td>
+<td>a deletion without a reason is an assumption</td>
+</tr>
+<tr>
+<td><strong>C. The survivors</strong></td>
+<td>the surviving rows written in the general notation</td>
+<td>this is the particular Lagrangian, before it is rewritten</td>
+</tr>
+<tr>
+<td><strong>D. The dictionary</strong></td>
+<td>the substitution that compacts the survivors</td>
+<td>a rewrite, and a change of variables only</td>
+</tr>
+<tr>
+<td><strong>E. The action</strong></td>
+<td>$\frac{1}{c}\int\mathrm{d}^{4}r_\Phi$ of the result</td>
+<td>the integral is linear and changes no count</td>
+</tr>
+<tr>
+<td><strong>F. The check</strong></td>
+<td>rows, vertices, parameters, and the arithmetic</td>
+<td>a reduction that does not close is not a case</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The invariant that step F tests.</strong> The integral is linear, so a case's counts are the counts of its surviving rows and
+nothing else. If a case reports a number Table 1 cannot produce, the case is wrong, not the table.</p>
+<h2 id="3-case-1-electrodynamics-math188">3. Case 1 — Electrodynamics ($49\to20$)</h2>
+<p><strong>A. The move.</strong> $[S]$ specialisation of the group to its unbroken abelian factor, generated by $Q=T_3+Y$. The group
+is set, not approached: no value of a coupling performs this step, which is why the projection
+<a href="../articles_physics/the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html">proves the bound</a>
+$e=gg_{\mathrm Y}/\sqrt{g^2+g_{\mathrm Y}^2}\le\min(g,g_{\mathrm Y})$ — every path in coupling space that removes a
+carrier removes the charge with it.</p>
+<p><strong>B. The strike, twenty-nine rows.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Rows</th>
+<th>What they are</th>
+<th>Why each goes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td>gluon kinetic</td>
+<td>colour is not in $\mathrm{U}(1)_{\mathrm{em}}$</td>
+</tr>
+<tr>
+<td>$3$, $4$</td>
+<td>$Z$ and $W$ kinetic</td>
+<td>the carriers are outside the surviving group</td>
+</tr>
+<tr>
+<td>$5$, $6$</td>
+<td>$h$ kinetic, $h$ mass</td>
+<td>no scalar survives the projection</td>
+</tr>
+<tr>
+<td>$7$–$10$</td>
+<td>$hWW$, $hZZ$, $hhWW$, $hhZZ$</td>
+<td>each carries two heavy vectors</td>
+</tr>
+<tr>
+<td>$11$, $12$</td>
+<td>$h^3$, $h^4$</td>
+<td>the scalar's self-couplings, with no scalar</td>
+</tr>
+<tr>
+<td>$22$–$24$</td>
+<td>neutrino kinetic</td>
+<td>neutral and massless here: nothing to couple to</td>
+</tr>
+<tr>
+<td>$25$</td>
+<td>QCD vertex</td>
+<td>no colour</td>
+</tr>
+<tr>
+<td>$27$–$29$</td>
+<td>charged and neutral currents</td>
+<td>$W$ and $Z$ are gone</td>
+</tr>
+<tr>
+<td>$39$–$47$</td>
+<td>nine $h\bar ff$</td>
+<td>no scalar to couple</td>
+</tr>
+<tr>
+<td>$48$, $49$</td>
+<td>$W$ and $Z$ masses</td>
+<td>the carriers are gone</td>
+</tr>
+</tbody>
+</table></div>
+<p>$1+2+2+4+2+3+1+3+9+2=29$.</p>
+<p><strong>C. The survivors, in the general notation.</strong> Twenty rows, written as they appear in §1.</p>
+<p>$$
+\mathcal L^{(4)}_{\mathrm{SM}}\Big|_{\text{em}}=
+\underbrace{-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}B_{\mu\nu}B_{\mu\nu}
+-\tfrac14\sum_{a=1}^{3}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}W_{a,\mu\nu}W_{a,\mu\nu}}_{2,\;3,\;4}
+\underbrace{{}+\sum_{f\in\{u,c,t,d,s,b,e,\mu,\tau\}}\bar{\tilde\Xi}_f\,i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\tilde\Xi_f}_{13\text{–}21}
+$$</p>
+<p>$$
+\underbrace{{}-e\,\bar{\tilde\Xi}\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}A_{\mu}Q\tilde\Xi}_{26}
+\underbrace{{}-\sum_{f}m_f\bar{\tilde\Xi}_f\tilde\Xi_f}_{30\text{–}38}.
+$$</p>
+<p>The three rows $2$, $3$, $4$ are kept <em>as a block</em> and this is the case's one subtlety: in the broken-phase basis they
+are the curvatures of $B$, $W^{1}$, $W^{2}$ and $W^{3}$, and they do not correspond one-to-one to $A$, $Z$ and $W^{\pm}$.
+The projection keeps one combination of them, which is why step D is not optional here.</p>
+<p>The twelve kinetics of $13$–$24$ lose their three neutrinos; the nine masses of $30$–$38$ keep all nine names, because
+all nine remaining fermions are charged; and rows $39$–$47$ are gone utterly — which is why the surviving fermions have
+mass but no Yukawa coupling, the mass now being a parameter rather than an image of $v$.</p>
+<p><strong>D. The dictionary.</strong> The neutral pair rotates:</p>
+<p>$$
+A_\mu=c_W B_\mu+s_W W_{3,\mu},\qquad Z_\mu=-s_W B_\mu+c_W W_{3,\mu},\qquad
+c_W=\frac{g}{\sqrt{g^{2}+g_{\mathrm Y}^{2}}},
+$$</p>
+<p>$$
+F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu,\qquad e=g\,s_W=\frac{gg_{\mathrm Y}}{\sqrt{g^{2}+g_{\mathrm Y}^{2}}}.
+$$</p>
+<p>The projection keeps $A$ and <strong>discards the orthogonal combination</strong>, $Z$. That single sentence contains the case: rows
+$2$ and $3$ are not two independent fields after the rotation, they are one massless combination and one massive one,
+and the massive one leaves with row $49$.</p>
+<p><strong>E. The action.</strong> $S_{\mathrm{em}}=\frac{1}{c}\int\mathrm{d}^{4}r_\Phi\,\mathcal L_{\mathrm{em}}$, with</p>
+<p>$$
+\mathcal L_{\mathrm{em}}
+=-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}F_{\mu\nu}F_{\mu\nu}
++\sum_{f}\bar{\tilde\Xi}_f\,i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\tilde\Xi_f
+-e\,\bar{\tilde\Xi}\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}A_{\mu}Q\tilde\Xi
+-\sum_{f}m_f\bar{\tilde\Xi}_f\tilde\Xi_f ,
+$$</p>
+<p>the sum now over the nine charged fermions only.</p>
+<p><strong>F. The check.</strong> Rows: $1+9+1+9=20$. Vertices: $1$ — row $26$ alone, because with no structure constants there is no
+gauge self-interaction and light-by-light has no dimension-four term. Parameters: $19\to10$, namely $e$ and the nine
+masses. $g,g_{\mathrm Y},g_s,\theta_W$ and the four mixing numbers go with the carriers; $v$ and $\lambda$ go with the
+vacuum; $\theta_{\mathrm{QCD}}$ goes with colour. $e$ is not lost but <em>derived</em>: it is the surviving combination of $g$
+and $g_{\mathrm Y}$.</p>
+<p><strong>What this case explains that a list of numbers does not.</strong> Maxwell's linearity is not assumed — it is what remains
+when the non-abelian curvatures of rows $1$, $3$ and $4$ are removed. The photon is massless not by a choice but because
+the only mass rows are $48$ and $49$ and both belong to fields the projection deleted; a photon mass would need a
+twentieth row, and there is none.</p>
+<h2 id="4-case-2-qed-math272">4. Case 2 — QED ($20\to4$)</h2>
+<p><strong>A. The move.</strong> $[R]$ restriction of the field list from nine charged fermions to one, the electron. No parameter is
+set to a value; the move cuts a discrete list.</p>
+<p><strong>B. The strike, sixteen rows.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Rows</th>
+<th>What they are</th>
+<th>Why each goes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$13$–$18$</td>
+<td>$u,c,t,d,s,b$ kinetic</td>
+<td>six species not kept</td>
+</tr>
+<tr>
+<td>$20$, $21$</td>
+<td>$\mu$, $\tau$ kinetic</td>
+<td>two species not kept</td>
+</tr>
+<tr>
+<td>$30$–$35$</td>
+<td>six quark masses</td>
+<td>with their kinetics</td>
+</tr>
+<tr>
+<td>$37$, $38$</td>
+<td>$m_\mu$, $m_\tau$</td>
+<td>with their kinetics</td>
+</tr>
+</tbody>
+</table></div>
+<p>$8+8=16$, and $20-16=4$.</p>
+<p><strong>C. The survivors.</strong></p>
+<p>$$
+\mathcal L^{(4)}_{\mathrm{SM}}\Big|_{\text{QED}}=
+\underbrace{-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}F_{\mu\nu}F_{\mu\nu}}_{2}
+\underbrace{{}+\bar{\tilde\Xi}_e\,i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\tilde\Xi_e}_{19}
+\underbrace{{}-e\,\bar{\tilde\Xi}_e\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}A_{\mu}Q\tilde\Xi_e}_{26}
+\underbrace{{}-m_e\bar{\tilde\Xi}_e\tilde\Xi_e}_{36}.
+$$</p>
+<p>The arithmetic $1+(1+1)+1$ is the case's structure: one curvature, one kinetic with its mass, one vertex.</p>
+<p><strong>D. The dictionary.</strong> Nothing new. The charge operator is now a number, $Q=-1$, and the covariant derivative
+$D_\mu=\partial_\mu-ieA_\mu$ is the compact form of rows $19$ and $26$ taken together.</p>
+<p><strong>E. The action.</strong> $S_{\text{QED}}=\frac{1}{c}\int\mathrm{d}^{4}r_\Phi\,\mathcal L_{\text{QED}}$.</p>
+<p><strong>F. The check.</strong> Rows $4$, vertices $1$, parameters $2$ — $e$ and $m_e$. The corpus's headline "nineteen to four"
+counts something else, and separating the two is the point of this step:</p>
+<p>$$
+\underbrace{19}_{\text{the display}}\longrightarrow
+\underbrace{2}_{\text{kept: }e,\;m_e}+\underbrace{2}_{\text{freed: }m_h,\;M_V}=4 .
+$$</p>
+<p>The two freed constants are not survivors of the nineteen. The display's $m_h$ is an image of $\lambda v^2$ and its
+vector mass an image of $gv$; with $v$ and $\lambda$ deleted, those two numbers lose their parent and become free. They
+appear in the case as the free scalar and the free vector, which is why the corpus's "four" is the count for
+<strong>relativistic quantum theory with one carrier per spin</strong>, not for QED alone. Written with one carrier of each spin —
+photon, Proca field, Dirac field, real scalar — the same density is the corpus's $\mathcal L_{\text{RQT}}$, and it is
+that object, not two-parameter QED, whose cast the Model borrows.</p>
+<p><strong>What this case explains.</strong> The restriction's only visible effect is on multiplicity: the same three structures,
+repeated nine times, are printed once. No term in $\mathcal L_{\text{QED}}$ is absent from $\mathcal L_{\mathrm{em}}$,
+and none has changed its coefficient — which is exactly what distinguishes a restriction from a specialisation. It is
+also why the muon's anomalous moment is not refused here: the muon is not in the theory at all, and that is a statement
+about scope, not about accuracy.</p>
+<h2 id="5-case-3-the-model-math310">5. Case 3 — The Model ($4+2\to6$)</h2>
+<p><strong>A. The move.</strong> $[U]$ union, and this is the note's one constructive step. Its parents are not the same kind of object:
+electrodynamics supplies the charge and the field term; the force-free layer of §6 supplies the matter carriers with
+free masses and no coupling. The join is one covariant derivative,</p>
+<p>$$
+\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+\frac{2\pi iq}{h}\tilde A_\Phi ,
+$$</p>
+<p>and the number $q$ in it is the case's single charge.</p>
+<p><strong>B. The strike — and what replaces it.</strong> A union is not expressible as strikes alone, so the case is stated as four
+operations on the QED baseline.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Operation</th>
+<th>Rows</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>keep</td>
+<td>$2$, $19$, $36$</td>
+<td>the photon, the fermion's kinetic and mass</td>
+</tr>
+<tr>
+<td>import from the free layer</td>
+<td>$5$, $6$</td>
+<td>the scalar's kinetic and mass, free</td>
+</tr>
+<tr>
+<td>restore with a freed coefficient</td>
+<td>$12$</td>
+<td>the quartic, no longer tied to $m_h^2/8v^2$</td>
+</tr>
+<tr>
+<td>absorb</td>
+<td>$26$</td>
+<td>the single vertex becomes two vertex <em>types</em> inside $D$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why rows $5$, $6$ and $12$ cannot come from a descent.</strong> They are not in QED's frontier and cannot be: QED has no
+scalar at all. A descent from electrodynamics can only delete, and no amount of deletion manufactures a scalar. The free
+layer has one — the real $h$ of rows $5$ and $6$ — and the Model takes it, keeps the free mass, and puts the charge on
+it. That is the mechanical reason the Model has two parents.</p>
+<p><strong>Why the quartic is restored and not inherited.</strong> Row $12$ in the display is $-\frac{m_h^2}{8v^2}h^4$, a coefficient
+tied to the vacuum. The free layer sends $\varpi_{\mathrm{cpl}}\to0$ at fixed $\sqrt{\varpi_{\mathrm{cpl}}}\,v$, so in
+that parent the quartic has vanished while the mass survives. Neither parent's frontier contains a quartic with a free
+coefficient, which is what $\varpi_{\mathrm{cpl}}$ is. It is the union's own declaration.</p>
+<p><strong>C. The survivors, in the general notation.</strong> With $D_\mu=\partial_\mu+\frac{2\pi iq}{h}A_\mu$,</p>
+<p>$$
+\mathcal L_{\text{Model}}=
+\underbrace{-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}F_{\mu\nu}F_{\mu\nu}}_{2}
+\underbrace{{}+\bar\psi\Bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m_{1/2}\Bigr)\psi}_{19,\;36}
+\underbrace{{}+(D_\mu\tilde\Xi)^{\natural}(D_\mu\tilde\Xi)}_{5,\;\text{gauged}}
+\underbrace{{}-m_0^{2}\tilde\Xi^{\natural}\tilde\Xi}_{6}
+\underbrace{{}-\tfrac{\varpi_{\mathrm{cpl}}}{4}\bigl(\mathrm{Sc}(\tilde\Xi^{\natural}\tilde\Xi)\bigr)^{2}}_{12,\;\text{freed}}.
+$$</p>
+<p><strong>D. The dictionary, and the one place the notations differ.</strong> The census writes $h$ and $\tilde\Xi_f$; the Model's own
+article writes $\tilde\Xi$ and $\psi$, and takes the scalar part of a biquaternionic product:</p>
+<p>$$
+h\longleftrightarrow\tilde\Xi\ (\text{a charged singlet}),\qquad
+\tilde\Xi_f\longleftrightarrow\psi,\qquad
+m_h\longleftrightarrow m_0,\qquad m_f\longleftrightarrow m_{1/2},
+$$</p>
+<p>$$
+S_{\text{Model}}=\int\mathrm{d}^{4}r\;\mathrm{Sc}\Bigl[-\tfrac14\tilde F\tilde F^{\natural}
++\bar\psi\bigl(i\tilde\nabla_{\mathrm{gco},\Phi}-2\pi\nu_{1/2}\bigr)\psi
++(\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi)^{\natural}(\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi)
+-4\pi^{2}\nu_0^{2}\tilde\Xi^{\natural}\tilde\Xi
+-\tfrac{\varpi_{\mathrm{cpl}}}{4}\bigl(\mathrm{Sc}(\tilde\Xi^{\natural}\tilde\Xi)\bigr)^{2}\Bigr].
+$$</p>
+<p><strong>E. The action.</strong> $S_{\text{Model}}$ above; in the census's coordinates, $S=\frac{1}{c}\int\mathrm{d}^{4}r_\Phi\,
+\mathcal L_{\text{Model}}$ with $\mathcal L_{\text{Model}}$ of step C.</p>
+<p><strong>F. The check.</strong> Six rows, five terms, three carriers, one charge, four numbers. Rows: $2,19,36,5,6,12$. Terms:
+Maxwell, Dirac, $|D\tilde\Xi|^2$, the scalar mass, the quartic. <strong>Five terms against six rows</strong> because rows $19$ and
+$36$ are one Dirac term, while rows $5$ and $12$ are separate structures — the term count groups, the row count does
+not.</p>
+<p>The vertices, and where they come from. Row $26$ in the display is one abelian vertex. In the Model the same coupling
+sits inside $D_\mu$, and because $D$ now acts on a second carrier it yields <strong>two</strong> scalar vertices the display never
+had at this order: the scalar–photon vertex at $q^{1}$ and the seagull at $q^{2}$. Expanding $D$ gives orders $q^{0}$,
+$q^{1}$, $q^{2}$ and nothing higher — the definition of minimal coupling, and here a consequence of the union rather
+than an assumption.</p>
+<p><strong>What the union costs.</strong> The vector mass goes: rows $48$ and $49$ are absent, so the photon is massless. The fermion
+mass stops being an image of a vacuum expectation value, because the Model has none — $m_{1/2}$ is free. And rows
+$39$–$47$ are impossible for the same reason: with no doublet and no $v$, a single scalar has no matrix to couple
+through. Nine named moves, not nine unfinished programmes.</p>
+<h2 id="6-side-branch-the-force-free-layer-math365">6. Side Branch — The Force-Free Layer ($49\to29$)</h2>
+<p><strong>A. The move.</strong> $[S]$ de-gauging, and it is a specialisation along a ray rather than a limit to a point: every coupling
+goes to zero while the masses are held,</p>
+<p>$$
+g,\,g_{\mathrm Y},\,y_f,\,\varpi_{\mathrm{cpl}}\to0,\qquad v\to\infty,\qquad
+gv,\;y_fv,\;\sqrt{\varpi_{\mathrm{cpl}}}\,v\ \text{fixed}.
+$$</p>
+<p>The ray is the whole step. The naive limit at fixed $v$ sends every mass to zero and produces a theory the corpus does
+not use.</p>
+<p><strong>B. The strike, twenty rows — and four whole lines.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Line</th>
+<th>Rows in it</th>
+<th>Struck</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$2$</td>
+<td>$5,6,11,12$</td>
+<td>$11$, $12$</td>
+<td>the self-couplings carry $v^{-1}$ and $v^{-2}$</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>$7$–$10$</td>
+<td>all four</td>
+<td>each is linear in a coupling</td>
+</tr>
+<tr>
+<td>$5$</td>
+<td>$13$–$24$, $30$–$47$</td>
+<td>$39$–$47$</td>
+<td>the Yukawa rows are linear in $v^{-1}$</td>
+</tr>
+<tr>
+<td>$6$</td>
+<td>$25,26$</td>
+<td>both</td>
+<td>$g_s$ and $e$ are zero</td>
+</tr>
+<tr>
+<td>$7$</td>
+<td>$27,28$</td>
+<td>both</td>
+<td>$g$ is zero</td>
+</tr>
+<tr>
+<td>$8$</td>
+<td>$29$</td>
+<td>it</td>
+<td>$g$ is zero</td>
+</tr>
+</tbody>
+</table></div>
+<p>$2+4+9+2+2+1=20$, and $49-20=29$.</p>
+<p><strong>C. The survivors, in the general notation.</strong> Twenty-nine rows, and the four surviving lines are the four free
+Lagrangian types.</p>
+<p>$$
+\mathcal L_{\mathrm{free}}=
+\underbrace{-\tfrac14\sum_{a=1}^{4}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}F_{a,\mu\nu}F_{a,\mu\nu}}_{1\text{–}4}
+\underbrace{{}+\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2}_{5,\;6}
+\underbrace{{}+\sum_{f}\bar{\tilde\Xi}_f\Bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}-m_f\Bigr)\tilde\Xi_f}_{13\text{–}24,\;30\text{–}38}
+\underbrace{{}+\tfrac12M_W^2W_{+,\mu}W^{-\mu}+\tfrac12M_Z^2Z_\mu Z_\mu}_{48,\;49}.
+$$</p>
+<p><strong>D. The dictionary — and this is where the physics of the case sits.</strong> With the couplings gone, three rewrites happen
+at once and not one of them is a term's deletion:</p>
+<ul>
+<li>the covariant derivative becomes the plain one, so rows $13$–$24$ lose their gauge pieces and keep their kinetics —
+  which is why the twelve kinetics survive <em>as free</em> terms rather than as interactions with a zero in front;</li>
+<li>the four curvatures lose their $AAA$ and $AAAA$ pieces, because those carried $g_s$ or $g$; a non-abelian curvature
+  becomes a Maxwell one, and the six gauge vertices inside row $1$ vanish without any row being struck;</li>
+<li>$M_W$ and $M_Z$ stay at their held values, which is the one thing the ray exists to preserve.</li>
+</ul>
+<p><strong>E. The action.</strong> $S_{\mathrm{free}}=\frac{1}{c}\int\mathrm{d}^{4}r_\Phi\,\mathcal L_{\mathrm{free}}$.</p>
+<p><strong>F. The check.</strong> Rows $4+2+12+9+2=29$. Vertices $0$. Blocks $20\to10$ as $29-11-8$: the three flavour sums fold and the
+nine $h\bar ff$ rows are gone, leaving the four curvatures, the two scalar rows, the two Proca rows, one folded kinetic
+and one folded mass. Parameters $19\to10$, and the ten are the masses:</p>
+<p>$$
+\underbrace{19}_{\text{display}}\longrightarrow\underbrace{10}_{\text{masses}}+\underbrace{9}_{\text{gone}} .
+$$</p>
+<p>$v$ goes to infinity; $g_s,e$ go to zero; the four mixing numbers are removed as a redundancy, since no surviving vertex
+sees them; $\theta_W$ does not vanish but stops being free, fixed by $\cos\theta_W=M_W/M_Z$; $\theta_{\mathrm{QCD}}$
+keeps the status it already had, a coefficient on nothing.</p>
+<p><strong>Why this is a side branch and not a rung.</strong> De-gauging acts on the origin, not on the projection: it retains twelve
+vectors and twelve fermions where electrodynamics had already discarded nine of each. The two nodes are therefore
+siblings, and the free layer's service to the tree is to hold the one thing the chain cannot manufacture — a charged
+scalar with a free mass. That is the object §5 imports.</p>
+<p><strong>The second step, stated and not counted.</strong> The layer has twelve vectors and twelve fermions; the <em>force-free category</em>
+has one per spin. The step between them is a field-content truncation plus the dictionary. It removes copies of fields,
+not couplings, so the parameter count is already final at ten and only the multiplicity falls.</p>
+<h2 id="7-the-three-moves-that-change-no-theory">7. The Three Moves That Change No Theory</h2>
+<p>Each is exact, each leaves every count untouched, and each is mistaken for physics often enough to be listed.</p>
+<p><strong>The gauge choice, $[G]$.</strong> The origin is in unitary gauge: no ghost row appears, the would-be Goldstones are eaten
+into the longitudinal polarisations of $W$ and $Z$, and the $\theta$ term is a total derivative that integrates away.
+Away from unitary gauge — Landau, $R_\xi$, Feynman — ghost rows return and the gauge parameter $\zeta$ multiplies a row
+of the gauge-fixing term. $\zeta$ multiplies a row and no observable depends on it: a reader who finds one has found a
+bookkeeping term.</p>
+<p><strong>The frame, $[G]$.</strong> $\partial\to\nabla$ and $\mathrm{d}^{4}r_\Phi\to\mathrm{d}^{4}r_\Phi\sqrt{|g|}$. The density is
+unchanged and the measure is not. Gravity therefore is not one of the eight corners — no ratio among the six switches it
+off — and it is not absent from the corpus either: it is a representative branch, and it brings a boundary term.</p>
+<p><strong>The $\theta$ line, $[A]$.</strong> In unitary gauge the QCD $\theta$ term multiplies no row. Do not fix the gauge and it
+becomes a row the census does not contain: $+\frac{\theta g_s^2}{32\pi^2}G\tilde G$. It is declared rather than derived,
+it is the tree's only addition, and it is why the large-coupling corner has one more row than the origin.</p>
+<h2 id="8-the-closure-math435">8. The Closure, $[C]$</h2>
+<p>A fluid is the same density in other variables plus one input. The change of variables is the polar substitution —
+density, phase, spin frame — exact wherever the field is invertible and applied identically at every node. The input is
+the equation of state $\varepsilon(\rho)$, which is not a row and not the output of any variation.</p>
+<p>So the closure adds no row anywhere, and every node has a fluid reading and a thermodynamics: the corpus runs
+<a href="../articles_physics/five-steps-from-a-lagrangian-to-fluid-equations.html">one five-step derivation</a> at the scalar,
+spinor, vector and matrix rungs alike.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Node</th>
+<th>$\varepsilon(\rho)$</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>force-free layer</td>
+<td>derived</td>
+<td>nothing was deleted, so the free theory fixes it</td>
+</tr>
+<tr>
+<td>electrodynamics</td>
+<td>derived</td>
+<td>same</td>
+</tr>
+<tr>
+<td>QED</td>
+<td>derived</td>
+<td>same</td>
+</tr>
+<tr>
+<td>the Model</td>
+<td>derived</td>
+<td>same</td>
+</tr>
+<tr>
+<td>mean-field corner</td>
+<td><strong>supplied</strong></td>
+<td>the limit has deleted the interaction the equation of state must store</td>
+</tr>
+</tbody>
+</table></div>
+<p>One closure, five nodes, one column that varies. That is the whole content of the layer.</p>
+<h2 id="9-the-eight-approximations">9. The Eight Approximations</h2>
+<p>The eight are <strong>the origin plus seven moves</strong>, and the first is the origin itself — which is why a list of seven is
+always missing one.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Corner</th>
+<th>Coordinates moved</th>
+<th>Result</th>
+<th>Error</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>the origin</td>
+<td>none</td>
+<td>the eight-line density</td>
+<td>the measurement's</td>
+</tr>
+<tr>
+<td>2</td>
+<td>classical limit</td>
+<td>$h/2\pi\to0$</td>
+<td>classical fields; Dirac as a spinning particle</td>
+<td>$\alpha/\pi$</td>
+</tr>
+<tr>
+<td>3</td>
+<td>classical non-relativistic</td>
+<td>$h/2\pi\to0$, then $v/c\to0$</td>
+<td>Newton with spin; Pauli; Schrödinger</td>
+<td>$10^{-3}$ loop, $10^{-5}$ kinetic</td>
+</tr>
+<tr>
+<td>4</td>
+<td>non-relativistic</td>
+<td>$v/c\to0$</td>
+<td>NRQED</td>
+<td>$(Z\alpha)^{2}$, beaten by $e^{-2mr}$</td>
+</tr>
+<tr>
+<td>5</td>
+<td>adiabatic</td>
+<td>$h/2\pi\to0$, $\partial S$ large</td>
+<td>Hamilton–Jacobi with BMT; WKB; eikonal</td>
+<td>$\sim Z\alpha$</td>
+</tr>
+<tr>
+<td>6</td>
+<td>derivative cut</td>
+<td>$p/\Lambda\to0$</td>
+<td>Fermi theory; the $d\le4$ display</td>
+<td>$m_\mu^2/M_W^2=1.7\times10^{-6}$</td>
+</tr>
+<tr>
+<td>7</td>
+<td>mean field</td>
+<td>$1/N\to0$, small gradients</td>
+<td>the relativistic spin fluid</td>
+<td>$(\ell/L)^{2}$; $1/N=1/3$</td>
+</tr>
+<tr>
+<td>8</td>
+<td>large coupling</td>
+<td>$\alpha_s$ large</td>
+<td>instantons; confinement</td>
+<td>none in general</td>
+</tr>
+</tbody>
+</table></div>
+<p>Six coordinates move these, and they are not one parameter: $h/2\pi$, $v/c$, $p/\Lambda$, $\alpha$ with $\alpha_s$,
+$1/N$ with the gradient ratio, and $h/(2\pi\partial S)$. A muon at $\gamma=29.3$ has $v/c=0.99942$ while $h/2\pi$ is as
+small as ever.</p>
+<p><strong>Two pairs do not commute, and both differences are computable.</strong> $h/2\pi$ against $v/c$ is the Thomas term: classical
+first gives spin–orbit $\tfrac12$; the other order gives no precession and no $\tfrac12$ to find. $h/2\pi$ against
+$p/\Lambda$ is the anomalous moment: loops first give $g=2(1+\alpha/2\pi+\cdots)$; the other order gives $g=2$ exactly.
+A corner is a path, and the path is part of the result.</p>
+<h2 id="10-the-ledger">10. The Ledger</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Node</th>
+<th>Move</th>
+<th>Rows</th>
+<th>Vertices</th>
+<th>Parameters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the origin</td>
+<td>—</td>
+<td>$49$</td>
+<td>$53$</td>
+<td>$19$</td>
+</tr>
+<tr>
+<td>electrodynamics</td>
+<td>$[S]$</td>
+<td>$20$</td>
+<td>$1$</td>
+<td>$10$</td>
+</tr>
+<tr>
+<td>QED</td>
+<td>$[R]$</td>
+<td>$4$</td>
+<td>$1$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>the Model</td>
+<td>$[U]$</td>
+<td>$6$</td>
+<td>$3$ types</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>force-free layer</td>
+<td>$[S]$</td>
+<td>$29$</td>
+<td>$0$</td>
+<td>$10$</td>
+</tr>
+<tr>
+<td>unitary gauge</td>
+<td>$[G]$</td>
+<td>$49$</td>
+<td>$53$</td>
+<td>$19$</td>
+</tr>
+<tr>
+<td>the frame</td>
+<td>$[G]$</td>
+<td>$49$</td>
+<td>$53$</td>
+<td>$19$</td>
+</tr>
+<tr>
+<td>the $\theta$ line</td>
+<td>$[A]$</td>
+<td>$+1$</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>the closure</td>
+<td>$[C]$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Checks a reader can repeat.</strong> $1+9+1+9=20$. $8+8=16$ and $20-16=4$. $4+2+1=6$. $2+4+9+2+2+1=20$ and $49-20=29$.
+$4+8+17+18=47$, $47+2=49$, $47+6=53$, $47-11-8-8=20$, $18+1=19$. $19\to2+2$ for the restriction. $8=1+7$ for the
+corners. Exactly one addition; the closure adds nothing anywhere; the Model's quartic is restored by a union and not
+added by a descent.</p>
+<h2 id="11-summary">11. Summary</h2>
+<p>One expression, indexed to forty-nine rows. Four particular Lagrangians, each obtained by naming the rows it keeps:</p>
+<ul>
+<li><strong>electrodynamics</strong>, twenty rows, by projecting the group and discarding the orthogonal neutral combination;</li>
+<li><strong>QED</strong>, four rows, by striking eight kinetics and eight masses;</li>
+<li><strong>the Model</strong>, six rows, by importing two scalar rows from the side branch and restoring one quartic;</li>
+<li><strong>the free layer</strong>, twenty-nine rows, by striking twenty along a ray that holds the masses.</li>
+</ul>
+<p>Each is a change in the row list and nothing else. The integral is linear, so each case's action is the same eight-line
+object with the struck rows absent — which is why the ledger closes in five independent ways, and why a case that
+reports a number Table 1 cannot produce is an error rather than a discovery.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html">The Complete Lagrangian Density of the Standard Model</a>. The census of §1, row by row.</li>
+<li><a href="../articles_physics/the-complete-action-of-the-standard-model-the-integral-of-the-density.html">The Complete Action of the Standard Model</a>. The integral, and why the counts pass through it.</li>
+<li><a href="../articles_physics/the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html">The Electromagnetic Projection</a>. §3, with the bound that blocks a limit.</li>
+<li><a href="../articles_physics/relativistic-quantum-theory-nineteen-parameters-to-four-and-the-fields-that-do-not-survive.html">Relativistic Quantum Theory: Nineteen to Four</a>. §4, and the $19\to2+2$ decomposition.</li>
+<li><a href="../articles_physics/the-model-one-lagrangian-three-carriers-and-one-charge.html">The Model: One Lagrangian, Three Carriers, and One Charge</a>. §5, in the biquaternionic notation.</li>
+<li><a href="../articles_physics/the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html">De-Gauging: Nineteen to Ten</a>. §6, line by line.</li>
+<li><a href="../articles_physics/the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html">The Approximation Lattice</a>. §9, and the two non-commuting pairs.</li>
+<li><a href="../articles_physics/five-steps-from-a-lagrangian-to-fluid-equations.html">Five Steps from a Lagrangian to Fluid Equations</a>. §8, at every rung.</li>
+<li><a href="how-the-model-of-three-carriers-was-assembled-the-chain-the-two-parents-and-the-integral.html">How the Model of Three Carriers Was Assembled</a>. §5's union, worked in full.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

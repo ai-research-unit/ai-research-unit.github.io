@@ -74,7 +74,7 @@
 <p>----&gt; <a href="../articles_physics/conceptual-conventions.html">Full version of this article</a></p>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-<p><strong>Claim.</strong> A concept is used in this corpus only when two conditions hold together — it must be consistent with mathematics, and no result of experiment may contradict it — and a concept that passes is then used either as preferred, when the algebra already contains it, or as unpreferred, when it is a working tool that brings something the algebra does not contain and is admitted only where the article declares the missing piece.</p>
+<p><strong>Claim.</strong> A concept is used in this corpus only when two conditions hold together — it must be consistent with mathematics, and no result of experiment may contradict it — and a concept that passes is then used either as preferred, when the algebra already contains it, or as unpreferred, when it is a working tool that brings something the algebra does not contain and is admitted only where the article declares the missing piece. One word is the exception: <em>gauge</em> is preferred in the single sense fixed below, the choice of how the same physics is written.</p>
 <h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
 <h3 id="1-both-conditions-bite">1. Both conditions bite</h3>
 <p>These articles make physical claims, so neither condition can be met by silence: a concept that is mathematically inconsistent produces a wrong equation, and a concept a measurement contradicts produces a wrong prediction. There is no third shelter in which the question becomes purely mathematical.</p>
@@ -91,7 +91,7 @@
 <tbody>
 <tr>
 <td>What it is</td>
-<td>the algebra, its display and its two sectors, written down</td>
+<td>the algebra, its display and its two sectors, written down, and one word admitted in a single sense</td>
 <td>a working tool that brings a chosen frame, a basis other than the multiplication table, a root, or a piece of the algebra printed as though it were the whole</td>
 </tr>
 <tr>
@@ -101,18 +101,19 @@
 </tr>
 <tr>
 <td>Status</td>
-<td>written with no comment at all</td>
+<td>written with no comment at all, except the one word whose single sense is fixed once</td>
 <td>not false; written with the defect named</td>
 </tr>
 </tbody>
 </table></div>
 <p>The prose of the corpus argues one claim from the start, in short active sentences carrying one idea each, every claim with a warrant — a proof, a check, or a stated reading of the conventions.</p>
-<h3 id="3-the-four-preferred-concepts">3. The four preferred concepts</h3>
+<h3 id="3-the-preferred-concepts">3. The preferred concepts</h3>
 <ul>
 <li>Biquaternions. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with units $e_t=1\otimes1$, $\vec e_x$, $\vec e_y$, $\vec e_z$, and an element $\tilde Q=Q_te_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$ with $Q_{\imath}=q_{\imath}+iq'_{\imath}$ (the scalar imaginary $i$ and real parts $q_{\imath}$, $q'_{\imath}$), that is eight real coordinates. One product fixes the rest, $e_{\imath}e_{\jmath}=\sum_\rho\varepsilon_{\imath\jmath\rho}e_\rho$ with $\varepsilon_{\imath\jmath\rho}\in\{0,+1,-1\}$ (the structure constants). No complex number appears in the table, because $i$ is central and carried by the coefficients; no matrix, column, ideal or projector appears in the definition.</li>
 <li>The two sectors. The anti-Hermitian subspace $\mathbb{B}_\Phi$ (the material sector) carries the four-vectors and the interval; the Hermitian subspace $\mathbb{B}_\Psi$ (the informational sector) carries the observables, the states and the spin generators. The algebra supplies the subspaces and their forms; identifying a subspace with a physical role is the programme's step, stated at every use.</li>
 <li>The unit metric of $\mathbb{B}$. The quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}=Q_t^2+Q_x^2+Q_y^2+Q_z^2$ (${}^{\natural}$ keeping the scalar and negating the three vectors), all four coefficients $+1$, so the metric is the unit metric $\delta_{\mu\nu}=(1,1,1,1)$: on real coefficients the ordinary Euclidean metric, positive definite, no direction singled out by a sign. The metric is the same on both sectors: with $Q_t=iq'_t$ the time square is negative because $i^{2}=-1$, and the interval is $-r_t^{\prime\,2}+r_x^2+r_y^2+r_z^2$. Nothing is absorbed — the $i$ stays in the coefficient and there is one metric.</li>
 <li>The $4\times4$ AXF matrices. An element is four complex coordinates and left multiplication by it is an operator on that space; the AXF matrices represent that operator in the four-unit basis, $L_{\mathrm{axf}}(\tilde Q)_{\imath\jmath}=[\tilde Qe_{\jmath}]_{\imath}$. Their entries are the multiplication table, so the display adds no datum — no axis and no metric — and no other basis keeps them this sparse.</li>
+<li>The word <em>gauge</em>. A gauge is the choice of how the same physics is written — the rule that picks one of the equivalent descriptions, in practice the gauge-fixing condition with its parameter $\xi$. This is the only meaning the word keeps; in particular, the other meanings are not kept. It does not name the group, the connection, the transformation or the invariance; those keep their plain names — the group, the connection $A_\mu$, the local frame rotation, local frame independence. The frame it chooses is the local frame, and the choice itself is the choice of frame. A quantity is gauge-independent when changing the writing does not change it: $b_0$ is, $Z_3$ is not, and $Z_g=Z_1Z_3^{-3/2}$ is. The rotor reading fits this algebra: a rotor for the transformation, a rotor-valued connection for the field. The word is not avoided; it is used wherever the choice is meant.</li>
 </ul>
 <h3 id="4-the-unpreferred-concepts-and-their-defects">4. The unpreferred concepts and their defects</h3>
 <ul>
@@ -120,7 +121,6 @@
 <li>The gamma matrices $\gamma_\mu$: the five basis operators carry a preferred frame, and with it a preferred axis, unnamed; the frame is a defect.</li>
 <li>A Clifford algebra as a foundation: it starts from a quadratic form, so a metric is imposed on the algebra before the algebra is read. The biquaternion algebra carries its own form, $\tilde Q\tilde Q^{\natural}=\sum_\mu Q_\mu^2$, and the sector fixes the signs; a metric supplied from outside is a preferred datum. (The identification with $\mathrm{Cl}_{3,0}$ is exact, and it brings an inertia and a second simple factor that the algebra does not have.)</li>
 <li>The Wick rotation, $r'_t\mapsto-i\tau$: the series uses one name for two operations. The contour rotation $r'_t\mapsto-i\tau$ continues the material coordinate off the real axis, and at real $\tau$ its source is not a point of $\mathbb{B}_\Phi$ — it is not a map between the subspaces. The relabelling of one coefficient, $ir'_t\mapsto\tau$, is the map $W=\mathrm{diag}(-i,1,1,1)$; it carries a point of $\mathbb{B}_\Phi$ to a point of $\mathbb{B}_H$, the inertia from $(3,1)$ to $(4,0)$, and the light cone away. That second operation is a change of the reality condition on one continued field, $\flat\to\bar{\cdot}$ with $\flat=\bar{\cdot}\circ W^{2}$, and not an identification of two objects: $\mathbb{B}_H$ is closed under multiplication and $\mathbb{B}_\Phi$ is not, so no ring map carries one onto the other.</li>
-<li>The word <em>gauge</em>: it names five different objects at once. Write the plain name — local frame for the choice of frame, local frame rotation for the transformation, connection for the field $A_\mu$, local frame independence for the invariance, choice of frame for the fixing. The rotor reading fits this algebra: a rotor for the transformation, a rotor-valued connection for the field. The word stays only where a transcribed result arrives with it.</li>
 </ul>
 <h3 id="5-the-line-letters-and-the-word-colour">5. The line letters and the word <em>colour</em></h3>
 <p>The letters $r,g,b$ and the phrase "four colours" read as though a property existed and as though four of them made a group. Neither is true here. Above $M_{\mathrm{VR}}$ (the scale at which the group structure changes) the group is one simple factor, $\mathrm{SU}(4)$, acting on a quartet of lines; a letter names one of those lines, and a cell label $i\bar j$ names the two lines a direction connects. No $\mathrm{SU}(3)$ is made local above $M_{\mathrm{VR}}$, so there is no strong group for a letter to be a charge of. Below $M_{\mathrm{VR}}$ an $\mathrm{SU}(3)$ factor exists and the eight directions of the $3\times3$ block are its connections, but even there the letters are coordinates on its adjoint, not charges: they rotate under a local transformation, so no invariant operator reads one off.</p>
@@ -131,8 +131,8 @@
 <ol>
 <li>A concept enters the corpus only if it is consistent with mathematics and no measurement contradicts it, and both conditions bite because the articles make physical claims.</li>
 <li>The conditions do not demand derivation: they ask whether a concept is a sound and a safe object, while the derived-arena/imported-dynamics ledger classifies claims instead.</li>
-<li>Four concepts are preferred because the algebra contains them whole: the biquaternion algebra with eight real coordinates and structure constants in $\{0,+1,-1\}$, the two sectors, the unit metric $\delta_{\mu\nu}=(1,1,1,1)$ on which $i^{2}=-1$ alone makes the time square negative, and the $4\times4$ AXF display that adds no datum.</li>
-<li>The unpreferred concepts — Pauli matrices, gamma matrices, Clifford as foundation, the Wick rotation, the word <em>gauge</em> — are working tools, each admitted only with its defect declared once.</li>
+<li>Four concepts are preferred because the algebra contains them whole: the biquaternion algebra with eight real coordinates and structure constants in $\{0,+1,-1\}$, the two sectors, the unit metric $\delta_{\mu\nu}=(1,1,1,1)$ on which $i^{2}=-1$ alone makes the time square negative, and the $4\times4$ AXF display that adds no datum. One word is preferred in one sense: <em>gauge</em>, the choice of how the same physics is written, and the other meanings are not kept.</li>
+<li>The unpreferred concepts — Pauli matrices, gamma matrices, Clifford as foundation, the Wick rotation — are working tools, each admitted only with its defect declared once.</li>
 <li>The line letters are coordinates, not properties: above $M_{\mathrm{VR}}$ there is one $\mathrm{SU}(4)$ on four lines with no local $\mathrm{SU}(3)$, confinement leaves only singlets so no detector returns the property, and the measurements fix the count three.</li>
 </ol>
 <h2 id="one-sentence-version">One-Sentence Version</h2>
@@ -141,7 +141,7 @@
 <ul>
 <li>The Further Reading and the article's own summary of itself; the full prose of the two spatial entries and the remaining rhetorical framing of the introduction.</li>
 </ul>
-<p>Kept: both conditions and the no-third-shelter argument; the derivation-versus-transcription distinction; the preferred/unpreferred split with the not-false qualification; the four preferred concepts with the eight real coordinates, the structure constants, $\delta_{\mu\nu}$, $i^{2}=-1$, the interval $-r_t^{\prime\,2}+r_x^2+r_y^2+r_z^2$ and the AXF formula; the Pauli, gamma and Clifford defects; the two Wick operations with $W=\mathrm{diag}(-i,1,1,1)$ and $(3,1)\to(4,0)$; the five plain names for <em>gauge</em>; and the line-letter test with $M_{\mathrm{VR}}$, $\mathrm{SU}(4)$, the count three, the confinement half and the retirement of <em>colour</em>.</p>
+<p>Kept: both conditions and the no-third-shelter argument; the derivation-versus-transcription distinction; the preferred/unpreferred split with the not-false qualification; the four preferred concepts with the eight real coordinates, the structure constants, $\delta_{\mu\nu}$, $i^{2}=-1$, the interval $-r_t^{\prime\,2}+r_x^2+r_y^2+r_z^2$ and the AXF formula; the Pauli, gamma and Clifford defects; the two Wick operations with $W=\mathrm{diag}(-i,1,1,1)$ and $(3,1)\to(4,0)$; the preferred <em>gauge</em> in its one sense and the plain names for the objects it used to cover; and the line-letter test with $M_{\mathrm{VR}}$, $\mathrm{SU}(4)$, the count three, the confinement half and the retirement of <em>colour</em>.</p>
       </div>
     </main>
   </div>

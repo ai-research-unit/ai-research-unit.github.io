@@ -84,7 +84,7 @@
 <p>$$
 S=\int d^4r\;\mathcal{L}, \qquad \mathcal{L}\in\mathbb{R},
 $$</p>
-<p>with $d^4r$ the measure of the frame article and $\mathcal{L}$ a real scalar function. <strong>A biquaternion carries eight real numbers</strong>, so a candidate density that is an element and not a scalar is eight densities at once, and nothing in the theory says how to add them. Only the scalar part, and only its real part, survives the requirement, and that is why the corpus writes every Lagrangian as a scalar part or a trace and never as a bare element.</p>
+<p>with $d^4r=d^4x=c\,d^4r_\Phi$ the older measure, so the frame article's $1/c$ is carried by the measure, and $\mathcal{L}$ a real scalar function. <strong>A biquaternion carries eight real numbers</strong>, so a candidate density that is an element and not a scalar is eight densities at once, and nothing in the theory says how to add them. Only the scalar part, and only its real part, survives the requirement, and that is why the corpus writes every Lagrangian as a scalar part or a trace and never as a bare element.</p>
 <p>It must be invariant, because a local transformation is a redundancy and not a change. If $\tilde Q(R)$ is a group element that depends on the point, then the field's representative moves,</p>
 <p>$$
 F_{\imath\jmath}\longmapsto F_{\imath\jmath,\mathrm g}=\tilde QF_{\imath\jmath}\tilde Q^{-1},
@@ -114,7 +114,7 @@ $$</p>
 <p>$$
 \mathcal{L}=-\tfrac12\operatorname{tr}\Bigl(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\Bigr)
 $$</p>
-<p>is non-negative. The minus sign is not a convention independent of the field's Hermiticity: it is the sign that turns the square of an anti-Hermitian object into a positive number. The summation here is the Euclidean one, with $\delta_{\imath\jmath}$; the Minkowski contraction carries $\varepsilon_{\imath}=(1,-1,-1,-1)$ and is indefinite, and §<em>Where positivity is a statement at all</em> says what survives there. Read the paragraph above as the Euclidean statement it is.</p>
+<p>is non-negative. The minus sign is not a convention independent of the field's Hermiticity: it is the sign that turns the square of an anti-Hermitian object into a positive number. The summation here is the Euclidean one, with $\delta_{\imath\jmath}$; the Minkowski contraction carries $\varepsilon_{\imath}=(1,-1,-1,-1)$ and is indefinite, and the paragraph <em>Where positivity is a statement at all</em> says what survives there. Read the paragraph above as the Euclidean statement it is.</p>
 <p>The same number in the other convention. Two symbols are needed, one per Hermiticity type. Write $F_{\mathrm{aH},\imath\jmath}$ for the anti-Hermitian curvature used above, and let $t_a$ be Hermitian generators with real coefficients $F_{a,\imath\jmath}$, so that</p>
 <p>$$
 \mathbb{F}_{\imath\jmath}:=\sum_a F_{a,\imath\jmath}\,t_a=i\,F_{\mathrm{aH},\imath\jmath}
@@ -188,7 +188,7 @@ $$</p>
 <p>The sign is a second trap in the same place, and it is a trap about which form is being used. The printed arrays are anti-Hermitian, so $\operatorname{tr}(G_a^2)=-n_a&lt;0$. Two statements follow, and they are not the same statement.</p>
 <ul>
 <li><em>The element form is right as it stands.</em> With $F=\sum_aF_aG_a$ anti-Hermitian, $\operatorname{tr}(F^2)&lt;0$, so $-\tfrac12\operatorname{tr}(F^2)&gt;0$. The minus in the element form is doing its job.</li>
-<li><em>The component form is wrong as it stands.</em> $-\tfrac14\sum_aF_aF_a$ is what $-\tfrac12\operatorname{tr}(F^2)$ becomes after expanding on anti-Hermitian $G_a$, and it is negative, because the expansion produces $\operatorname{tr}(G_aG_b)=-n_a\delta_{ab}$ on the printed arrays and not $+\tfrac12\delta_{ab}$: with $G_a^{\dagger}=-G_a$ the norm is $n_a=\operatorname{tr}(G_a^{\dagger}G_a)=-\operatorname{tr}(G_a^2)$, so $-\tfrac12\operatorname{tr}(F^2)=+\tfrac12\sum_an_aF_a^2&gt;0$, while $-\tfrac14\sum_aF_a^2&lt;0$. It is the coefficient form that is built for Hermitian $t_a$.</li>
+<li><em>The component form is wrong as it stands.</em> $-\tfrac14\sum_aF_aF_a$ is the coefficient form built for Hermitian $t_a$ with $\operatorname{tr}(t_at_b)=\tfrac12\delta_{ab}$, not for the printed anti-Hermitian $G_a$. On the printed arrays the expansion produces $\operatorname{tr}(G_aG_b)=-n_a\delta_{ab}$ and not $+\tfrac12\delta_{ab}$: with $G_a^{\dagger}=-G_a$ the norm is $n_a=\operatorname{tr}(G_a^{\dagger}G_a)=-\operatorname{tr}(G_a^2)$, so $-\tfrac12\operatorname{tr}(F^2)=+\tfrac12\sum_an_aF_a^2&gt;0$, while $-\tfrac14\sum_aF_a^2&lt;0$.</li>
 </ul>
 <p>So "the density on $G_a$ has the wrong sign" is true of $- \tfrac14\sum_aF_aF_a$ and false of $-\tfrac12\operatorname{tr}(F^2)$. The repair is one of two moves: flip the printed sign in the component form, or carry the $i$ and use the Hermitian $t_a=iG_a/\sqrt{2n_a}$, which is what the rescaled basis above does. Both repairs are the same factor of $i$ that §<em>Reality, and Where the Sign Comes From</em> isolates. The same table fixes the norm and the sign because both are read from $\operatorname{tr}(G_a^{\dagger}G_b)$ — but the table fixes them for the component form, and the element form needs no repair at all.</p>
 <p>Why the off-diagonal entries need a rotation and not a rescaling. A norm fixes an array's length and says nothing about its angle, so two arrays can each be correctly normalised and still fail to be transverse. The corpus's basis has exactly two such pairs, and both pair the corner with a spatial diagonal; the rotation that removes them is part of the normalisation. The general statement: orthonormality is a condition on the Gram matrix, and a diagonal rescaling can only fix its diagonal.</p>
@@ -281,12 +281,12 @@ $$</p>
 <td>5</td>
 <td>invariance, and the residue it leaves</td>
 <td>which candidates survive, and what survives undecided</td>
-<td><a href="which-terms-survive-invariance-as-a-linear-condition-on-a-density.html">Which Terms Survive, and What Invariance Cannot Decide</a>, and its sharpest instance, <a href="one-obstruction-four-groups-the-gauge-mass-that-is-never-admitted.html">One Obstruction, Four Groups</a></td>
+<td><a href="which-terms-survive-and-what-invariance-cannot-decide-a-linear-condition-and-the-coefficients-it-leaves-open.html">Which Terms Survive, and What Invariance Cannot Decide</a>, and its sharpest instance, <a href="one-obstruction-four-groups-the-gauge-mass-that-is-never-admitted.html">One Obstruction, Four Groups</a></td>
 </tr>
 </tbody>
 </table></div>
 <p>And two bounds that are not in the sequence at all. <a href="two-filters-that-never-meet-invariance-and-helmholtz.html">Two Filters That Never Meet: Invariance and Helmholtz's Conditions</a> asks of the <em>equation</em> what every filter above asks of the <em>term</em>, and its hypothesis mentions no group; it states why the two do not constrain each other, with the four grades of the inverse problem kept apart. <a href="ostrogradsky-or-why-no-rung-goes-past-two-derivatives.html">Ostrogradsky, or Why No Rung Goes Past Two Derivatives</a> is the bound on the <em>density's</em> order: past one derivative the Hamiltonian is linear and the energy unbounded, so the derivative count in the density is the test and not the order of the equation.</p>
-<p>What this article hands forward, in one sentence. The pairing decides whether a density is a <em>scalar</em>; it does not decide whether a term is <em>allowed</em>, because a term can be perfectly integrable and still not be invariant — and that is <a href="which-terms-survive-invariance-as-a-linear-condition-on-a-density.html">the next filter but one</a>'s question. The two questions are different, and the corpus's phrases for them have been running together.</p>
+<p>What this article hands forward, in one sentence. The pairing decides whether a density is a <em>scalar</em>; it does not decide whether a term is <em>allowed</em>, because a term can be perfectly integrable and still not be invariant — and that is <a href="which-terms-survive-and-what-invariance-cannot-decide-a-linear-condition-and-the-coefficients-it-leaves-open.html">the next filter but one</a>'s question. The two questions are different, and the corpus's phrases for them have been running together.</p>
 <p>Where the article stood before the section existed. It was the first entry inside the section now named <em>The Density and the Action</em>, and the reason it is now its own section's hub is that every claim here is a precondition of writing a Lagrangian rather than a property of one. Nothing in the article changed when it moved except this section, which exists to say what it is the hub of.</p>
 <h2 id="summary">Summary</h2>
 <p>The density an action integrates must be a real scalar, invariant under the local transformation, and of one sign. One functional supplies all three, the matrix trace, and cyclicity is the whole of the invariance: the square of the curvature is invariant under $F\mapsto\tilde QF\tilde Q^{-1}$ exactly because $\operatorname{tr}(XY)=\operatorname{tr}(YX)$, and a pairing that is not cyclic has no invariant square.</p>
@@ -353,7 +353,7 @@ $$</p>
 </tr>
 <tr>
 <td>$\mathcal L$</td>
-<td>The density; $-\tfrac12\operatorname{tr}(\sum FF)$, equal to $-\tfrac14\sum_aF_aF_a$</td>
+<td>The density; $-\tfrac12\operatorname{tr}(\sum FF)$, equal to $-\tfrac14\sum_aF_aF_a$ in the Hermitian-normalised basis $t_a$</td>
 </tr>
 <tr>
 <td>$d^4r$</td>
