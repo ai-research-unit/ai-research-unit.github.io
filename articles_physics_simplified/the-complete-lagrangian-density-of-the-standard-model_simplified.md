@@ -1,0 +1,160 @@
+# __The Complete Lagrangian Density of the Standard Model (simplified)__
+
+----> <a href="../articles_physics/the-complete-lagrangian-density-of-the-standard-model.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+**Claim.** The complete broken-phase Lagrangian density is five terms:
+
+$$
+\mathcal L
+=\mathcal L_{1}
++\mathcal L_{1/2}
++\mathcal L_{1/2\otimes0}
++\mathcal L_{0}
++\mathcal L_{1,\mathrm{top}}.
+$$
+
+The five terms are the five blocks. $\mathcal L_1$ is the spin-1 term, the gauge kinetic term with the gauge self-interactions inside its curvatures. $\mathcal L_{1/2}$ is the spin-1/2 term, the fermion kinetic term with the gauge interactions inside $D_\mu$. $\mathcal L_{1/2\otimes0}$ is the spin-1/2–spin-0 interaction term, the Yukawa term. $\mathcal L_0$ is the spin-0 term, the Higgs kinetic term, the vector masses and the Higgs potential. $\mathcal L_{1,\mathrm{top}}$ is the spin-1 topological term, the $\theta_{\mathrm{QCD}}$ term. The first four are the spin blocks; the fifth is the topological term.
+
+## The Load-Bearing Ideas
+
+### 1. The five blocks
+
+| Symbol | Name | Spin | Content |
+|---|---|---|---|
+| $\mathcal L_1$ | spin-1 term | $1$ | gauge kinetic and the six gauge self-interactions |
+| $\mathcal L_{1/2}$ | spin-1/2 term | $1/2$ | fermion kinetic and gauge interactions inside $D_\mu$ |
+| $\mathcal L_{1/2\otimes0}$ | spin-1/2–spin-0 interaction term | $1/2\otimes0$ | nine masses and nine $h\bar ff$ terms |
+| $\mathcal L_0$ | spin-0 term | $0$ | Higgs kinetic, vector masses, Higgs potential |
+| $\mathcal L_{1,\mathrm{top}}$ | spin-1 topological term | $1$ (top) | $\theta_{\mathrm{QCD}}$, a total derivative |
+
+The gauge interaction is inside the spin-1/2 term: with $D_\mu$ it is already in the fermion kinetic term, and written separately it is the gauge-interaction rewriting. The six gauge self-interactions are inside the gauge curvatures. Neither is a sixth term.
+
+### 2. The five writings
+
+The writings are not rival theories. They are the same density in different variables, different gauges and different groupings. Each shows one thing and hides another.
+
+| Writing | Shows | Hides |
+|---|---|---|
+| compact | the five terms and the symmetry content | the three gauge factors, the physical masses and the vertices |
+| unbroken gauge basis | the three gauge factors and the fermion representations | the physical vector masses and $A,Z,W_\pm$ |
+| unitary gauge | the physical scalar and the absence of Goldstones | the gauge symmetry and the Goldstone origin of the masses |
+| gauge vertices expanded | every triple and quartic vertex | the compactness of the curvature |
+| mass eigenbasis | the physical masses and the $W/Z/\gamma$ separation | the gauge symmetry and the flavour origin of the Yukawa couplings |
+
+### 3. The compact writing
+
+$$
+\begin{aligned}
+\mathcal L_{1}&=-\tfrac14\sum_a\sum_{\mu\nu}F_{a,\mu\nu}F_{a,\mu\nu},\\
+\mathcal L_{1/2}&=\sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f,\\
+\mathcal L_{1/2\otimes0}&=
+-\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)+\mathrm{h.c.},\\
+\mathcal L_{0}&=\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
+\mathcal L_{1,\mathrm{top}}&=\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu},
+\end{aligned}
+$$
+with
+$$
+D_\mu=\partial_\mu+ig_s\sum_aT_aG_{a,\mu}+ig\sum_a\tau_aW_{a,\mu}+ig_YYB_\mu,
+\qquad
+\lambda=\frac{m_h^2}{2v^2}.
+$$
+
+The gauge interaction is already inside $D_\mu$. Written separately it is
+$$
+\mathcal L_{1/2}^{\mathrm{gi}}
+=-\sum_f\sum_\mu\bar\psi_f\gamma_\mu\left(g_s\sum_aG_{a,\mu}T_a+g\sum_aW_{a,\mu}\tau_a+g_YB_\mu Y\right)\psi_f,
+$$
+which is the same term as vertices and not a sixth block.
+
+### 4. The unbroken gauge basis
+
+The three gauge factors are written separately:
+$$
+\begin{aligned}
+\mathcal L_{1}={}&
+-\tfrac14\sum_a\sum_{\mu\nu}G_{a,\mu\nu}G_{a,\mu\nu}
+-\tfrac14\sum_a\sum_{\mu\nu}W_{a,\mu\nu}W_{a,\mu\nu}
+-\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu},\\
+\mathcal L_{1/2}={}&
+\sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f,\\
+\mathcal L_{1/2\otimes0}={}&
+-\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)+\mathrm{h.c.},\\
+\mathcal L_{0}={}&
+\sum_\mu(D_\mu H)^\dagger(D_\mu H)
+-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
+\mathcal L_{1,\mathrm{top}}={}&
+\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}.
+\end{aligned}
+$$
+The curvatures contain the gauge self-interactions, so no triple or quartic vertex is written separately. The writing shows the three gauge factors and the fermion representations; it hides the physical vector masses and the separation into $A$, $Z$ and $W_\pm$.
+
+### 5. Unitary gauge
+
+$$
+\begin{aligned}
+\mathcal L_{1}={}&
+-\tfrac14\sum_a\sum_{\mu\nu}G_{a,\mu\nu}G_{a,\mu\nu}
+-\tfrac14\sum_a\sum_{\mu\nu}W_{a,\mu\nu}W_{a,\mu\nu}
+-\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu},\\
+\mathcal L_{1/2}={}&
+\sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f,\\
+\mathcal L_{1/2\otimes0}={}&
+-\sum_f m_f\bar\psi_f\psi_f-\sum_f\tfrac{m_f}{v}h\,\bar\psi_f\psi_f,\\
+\mathcal L_{0}={}&
+\sum_\mu\tfrac12\partial_\mu h\,\partial_\mu h
++\sum_\mu\tfrac{g^2}{8}(v+h)^2\left(W_{1,\mu}W_{1,\mu}+W_{2,\mu}W_{2,\mu}\right)
++\sum_\mu\tfrac18(v+h)^2\left(gW_{3,\mu}-g_YB_\mu\right)^2\\
+&-\tfrac12m_h^2h^2-\tfrac{m_h^2}{2v}h^3-\tfrac{m_h^2}{8v^2}h^4,\\
+\mathcal L_{1,\mathrm{top}}={}&
+\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}.
+\end{aligned}
+$$
+The Goldstones are absent. The vector masses are the constant terms of the two $(v+h)^2$ squares, and expanding those squares gives the $hVV$ and $hhVV$ couplings. The writing shows the physical scalar; it hides the gauge symmetry and the Goldstone origin of the masses.
+
+### 6. The mass eigenbasis
+
+$$
+\begin{aligned}
+\mathcal L_{1}={}&
+-\tfrac14\sum_a\sum_{\mu\nu}G_{a,\mu\nu}G_{a,\mu\nu}
+-\tfrac14\sum_{\mu\nu}F_{\mu\nu}F_{\mu\nu}
+-\tfrac14\sum_{\mu\nu}Z_{\mu\nu}Z_{\mu\nu}
+-\tfrac12\sum_{\mu\nu}W^+_{\mu\nu}W^-_{\mu\nu},\\
+\mathcal L_{1/2}={}&
+\sum_i\sum_\mu\bar\psi_i\,i\gamma_\mu D_\mu\psi_i,\\
+\mathcal L_{1/2\otimes0}={}&
+-\sum_f m_f\bar\psi_f\psi_f-\sum_f\frac{m_f}{v}h\,\bar\psi_f\psi_f,\\
+\mathcal L_{0}={}&
+\sum_\mu\tfrac12\partial_\mu h\,\partial_\mu h
++\sum_\mu M_W^2W^+_\mu W^-_\mu
++\sum_\mu\tfrac12M_Z^2Z_\mu Z_\mu\\
+&+\sum_\mu\tfrac{2M_W^2}{v}h\,W^+_\mu W^-_\mu
++\sum_\mu\tfrac{M_Z^2}{v}h\,Z_\mu Z_\mu
++\sum_\mu\tfrac{M_W^2}{v^2}h^2W^+_\mu W^-_\mu
++\sum_\mu\tfrac{M_Z^2}{2v^2}h^2Z_\mu Z_\mu\\
+&-\tfrac12m_h^2h^2-\tfrac{m_h^2}{2v}h^3-\tfrac{m_h^2}{8v^2}h^4,\\
+\mathcal L_{1,\mathrm{top}}={}&
+\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}.
+\end{aligned}
+$$
+This writing shows the physical masses and the $W/Z/\gamma$ separation; it hides the gauge symmetry and the flavour origin of the Yukawa couplings.
+
+## Five-Sentence Summary
+
+1. The complete broken-phase Lagrangian is five blocks: the spin-1, spin-1/2, spin-1/2–spin-0, spin-0 and spin-1 topological terms.
+2. The gauge interaction is inside the spin-1/2 block through $D_\mu$, and the gauge self-interactions are inside the spin-1 curvatures, so neither is a sixth block.
+3. The same five blocks are written compactly, in the unbroken gauge basis, in unitary gauge, with the gauge vertices expanded, and in the mass eigenbasis.
+4. Each writing is exact and none is a different theory; they differ by field basis, gauge choice, grouping and total derivatives.
+5. The compact writing shows the symmetry, the unitary and mass writings show the physical spectrum, and the map between them is what the alternative writings exhibit.
+
+## One-Sentence Version
+
+The complete broken-phase Lagrangian density is five blocks — spin-1, spin-1/2, spin-1/2–spin-0, spin-0 and spin-1 topological — and the five standard writings are alternative views of those same blocks, each showing what the others hide.
+
+## What This Simplification Omits
+
+- The introduction's scope statement, the index convention, the full expanded gauge-vertex writing, the invariance and non-rewriting sections, the counting conventions, the summary table and the further reading.
+
+Kept: the five-term claim with every block named; the five-block table; the gauge-interaction and self-interaction placements; the five-writing table with what each shows and hides; the compact, unbroken, unitary and mass-eigenbasis displays; and the summary.

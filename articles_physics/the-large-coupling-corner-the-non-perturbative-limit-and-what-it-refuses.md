@@ -26,7 +26,7 @@ $$
 +\sum_f\bar q_f\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m_f\bigr)q_f .
 $$
 
-The $\theta$ line is the addition, and its status is the corner's sharpest statement. In the broken phase's unitary gauge it multiplies no piece, which is why [the census](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) records it as a parameter and not a row. Here it multiplies $G\tilde G$, a total derivative whose integral is an integer, so it contributes $e^{i\theta n}$ to each $n$-instanton sector and nothing to any order of perturbation theory.
+The $\theta$ line is the addition, and its status is the corner's sharpest statement. In the broken phase's unitary gauge it multiplies no piece, which is why [the census](the-complete-lagrangian-density-of-the-standard-model.html) records it as a parameter and not a row. Here it multiplies $G\tilde G$, a total derivative whose integral is an integer, so it contributes $e^{i\theta n}$ to each $n$-instanton sector and nothing to any order of perturbation theory.
 
 The deleted set is empty, and every difficulty of the corner follows from that. With no term discarded there is no first neglected term, no order at which a series could be stopped, and no radius in the lattice's sense: this is not an approximation of the general display but the display read at a coupling where its own expansion has no small parameter. It is the one corner whose Lagrangian is the general one verbatim, and the one whose error bar does not exist.
 
@@ -74,7 +74,7 @@ The arithmetic shows how little control there is. At one loop with $n_f=5$ and $
 
 Four refusals, and the second is the one that matters for this section.
 
-**No Feynman expansion.** There is no diagrammatic series, so the vertex count of fifty-three is meaningless here. A reader who carries [the tally](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) into this corner has carried an object that does not exist in it.
+**No Feynman expansion.** There is no diagrammatic series, so the vertex count of fifty-three is meaningless here. A reader who carries [the tally](the-complete-lagrangian-density-of-the-standard-model.html) into this corner has carried an object that does not exist in it.
 
 No controlled error in general. The three exceptions above are exceptions. A generic strong-coupling question has no error bar, and the honest answer is "unknown" rather than a number with a guess attached.
 

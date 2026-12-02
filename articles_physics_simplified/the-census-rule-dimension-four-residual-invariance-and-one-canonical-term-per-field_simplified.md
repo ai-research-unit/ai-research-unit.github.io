@@ -40,7 +40,7 @@ $$
 \underbrace{4}_{\text{curvatures}}+\underbrace{8}_{\text{scalar}}+\underbrace{17}_{\text{fermion kinetic and interactions}}+\underbrace{18}_{\text{Yukawa}}=47.
 $$
 
-The blocks: four curvatures — gluon, photon, $Z$, $W$; eight scalar rows — kinetic, mass, $hWW$, $hZZ$, $hhWW$, $hhZZ$, $h^3$, $h^4$; seventeen fermion rows — twelve kinetics, QCD, QED, two charged currents, neutral current; and eighteen Yukawa rows — nine masses and nine $h\bar ff$.
+The row groups: four curvatures — gluon, photon, $Z$, $W$; eight scalar rows — kinetic, mass, $hWW$, $hZZ$, $hhWW$, $hhZZ$, $h^3$, $h^4$; seventeen fermion rows — twelve kinetics, QCD, QED, two charged currents, neutral current; and eighteen Yukawa rows — nine masses and nine $h\bar ff$.
 
 The two rows the summation excludes: the $W$ and $Z$ masses are not invariants of the unbroken group, exist only after the vacuum is chosen, and are counted separately — so the row count is $47+2=49$. The forty-seven counts rows with an ancestor term; the forty-nine counts rows.
 
@@ -51,11 +51,13 @@ The two rows the summation excludes: the $W$ and $Z$ masses are not invariants o
 | pieces | $47$ | how many monomials with distinct field content and coefficient |
 | rows | $49$ | how many monomials including the two Proca masses |
 | vertices | $53$ | how many Feynman rules at tree level |
-| blocks | $20$ | how many structures once the flavour sums are folded |
+| folded row groups | $20$ | how many structures once the flavour sums are folded |
 | constants | $18$ | how many numbers carry the rows |
 | parameters | $19$ | how many numbers the theory has |
 
-They do not contradict each other because they count different objects — a monomial, a vertex, a structure with a sum inside it — and the list has three purposes, to enumerate terms, to draw diagrams and to count parameters. The piece count is smaller than the vertex count because six structures are vertices and not pieces, each a monomial in the field strength rather than in the fields: a vertex is what a diagram uses, a piece is what a Lagrangian writes. The block count is smaller because a block is a piece with its colour and flavour sums folded — twelve kinetic rows are one block since they share a coefficient and a tensor structure, likewise nine masses and nine $h\bar ff$; the folding is $47-11-8-8=20$. Vertices come from $47+6=53$; constants are eighteen, and nineteen with the vacuum angle.
+They do not contradict each other because they count different objects — a monomial, a vertex, a row group with a sum inside it — and the list has three purposes, to enumerate terms, to draw diagrams and to count parameters. The piece count is smaller than the vertex count because six structures are vertices and not pieces, each a monomial in the field strength rather than in the fields: a vertex is what a diagram uses, a piece is what a Lagrangian writes. The folded-row count is smaller because a folded row group is a piece with its colour and flavour sums folded — twelve kinetic rows are one group since they share a coefficient and a tensor structure, likewise nine masses and nine $h\bar ff$; the folding is $47-11-8-8=20$.
+
+The five spin blocks are a different grouping. $\mathcal L_1$ (the four curvatures), $\mathcal L_{1/2}$ (the fermion kinetics and five gauge-interaction rows), $\mathcal L_{1/2\otimes0}$ (nine masses and nine $h\bar ff$), $\mathcal L_0$ (the eight scalar rows plus the two Proca rows) and $\mathcal L_{1,\mathrm{top}}$ ($\theta_{\mathrm{QCD}}$, no row) carry $4+17+18+8=47$, and $49$ with the Proca rows. The twenty folded row groups are not these five: the first folds flavour sums, the second groups by spin. Vertices come from $47+6=53$; constants are eighteen, and nineteen with the vacuum angle.
 
 ### 5. What the count is not
 
@@ -66,12 +68,12 @@ It is not a count of measurements: the nineteen parameters are nineteen measurem
 1. A piece is admissible only if it is a Lorentz scalar, invariant under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, of dimension at most four, and built from broken-phase fields — the fourth condition being what makes the list a single list.
 2. Four conventions fix the counting, and the one folding gauge self-interactions into the curvatures is what makes the piece count $47$ rather than $53$.
 3. The pieces sum as $4+8+17+18=47$, add two Proca masses for $49$ rows, and unfold into six more vertices for $53$.
-4. Folding flavour and colour sums gives $20$ blocks, eighteen constants and nineteen parameters — different questions asked of one list.
+4. Folding flavour and colour sums gives $20$ folded row groups, eighteen constants and nineteen parameters — different questions asked of one list; the five spin blocks are a different grouping of the same rows.
 5. Residual invariance alone would admit a Majorana mass, so a second criterion is required: every piece must descend from an invariant of the unbroken group or its vacuum, and the count is neither a count of measurements nor a derivation.
 
 ## One-Sentence Version
 
-The rule is four conditions — scalar, residual invariance, dimension four, broken-phase fields — and applying it under four stated conventions gives $47=4+8+17+18$ pieces, $49$ rows, $53$ vertices, $20$ blocks and nineteen parameters.
+The rule is four conditions — scalar, residual invariance, dimension four, broken-phase fields — and applying it under four stated conventions gives $47=4+8+17+18$ pieces, $49$ rows, $53$ vertices, $20$ folded row groups, five spin blocks and nineteen parameters.
 
 ## What This Simplification Omits
 

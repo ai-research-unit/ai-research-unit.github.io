@@ -23,6 +23,8 @@ $$
 
 **The standing.** The free Dirac equation and its bilinears are the corpus's, in [The Dirac Equation in Biquaternionic Form](the-dirac-equation-in-biquaternionic-form.html). This article writes the twelve pieces in the mass basis, states the one structural difference between the nine and the three, and counts the currents they define.
 
+**The block.** These twelve rows are $\mathcal L_{1/2}$ in [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html).
+
 ## The Twelve Pieces
 
 **One line, twelve rows.**

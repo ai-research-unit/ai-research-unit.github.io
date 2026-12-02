@@ -21,7 +21,9 @@ $$
 
 Why one row and not twelve. The twelve species share one coefficient and one operator structure; they differ only in the two numbers $T_3$ and $Q$. A row is a term with a definite field content and a definite coefficient, and the coefficient here is the common $g/\cos\theta_W$. The species dependence is carried by the quantum numbers inside the sum.
 
-**The standing.** The piece is standard and the corpus's own line is $\frac{\sin\theta_{\mathrm W}}{\cos\theta_{\mathrm W}}QdP_\gamma+\frac{1}{\cos\theta_{\mathrm W}}T_3dZ$ in [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html). This article derives the $1/\cos\theta_W$, tabulates the two couplings, and separates the two zeros from the one near-zero.
+**The standing.** The piece is standard and the corpus's own line is $\frac{\sin\theta_{\mathrm W}}{\cos\theta_{\mathrm W}}QdP_\gamma+\frac{1}{\cos\theta_{\mathrm W}}T_3dZ$ in [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html). This article derives the $1/\cos\theta_W$, tabulates the two couplings, and separates the two zeros from the one near-zero.
+
+**The block.** This row is one of the five gauge-interaction rows inside $\mathcal L_{1/2}$ in [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html).
 
 ## The Piece and Its Coefficient
 

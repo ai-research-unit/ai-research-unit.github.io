@@ -103,7 +103,7 @@ A case is a deletion with an address. The display is printed with numbered rows,
 
 ## Further Reading
 
-- [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html), the printed display this article's machinery is applied to, with forty-seven rows.
+- [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html), the printed display this article's machinery is applied to, with forty-seven rows.
 - [Particular Cases and Approximations in the Primordial Phase, and What the Standard Model Adds](particular-cases-and-approximations-in-the-primordial-phase-and-what-the-standard-model-adds.html), the phase with eleven rows, where the same audit is shorter.
 - [The Complete Action of a Model](the-complete-action-of-a-model-the-integral-of-any-density.html), where step `(v)` is stated for a general density.
 - [The Closure of the Term List](the-closure-of-the-term-list-dimension-locality-and-the-count-that-ends-the-search.html), why the display's row count is finite in the first place.

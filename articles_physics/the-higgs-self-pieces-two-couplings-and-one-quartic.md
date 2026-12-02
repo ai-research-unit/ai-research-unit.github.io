@@ -23,6 +23,8 @@ Why these are the two hardest pieces to test. The cubic and quartic self-couplin
 
 **The standing.** The expansion is the one of [The Higgs Kinetic and Mass Pieces](the-higgs-kinetic-and-mass-pieces-and-the-tadpole-condition-that-fixes-v.html), and the corpus's own couplings $g_{hhh}=3M_H^2/v$ and $g_{hhhh}=3M_H^2/v^2$ are printed in [Electroweak Symmetry Breaking](electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html).
 
+**The block.** These two rows are part of $\mathcal L_0$ in [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html).
+
 ## The Two Pieces
 
 From one expansion, two rows.

@@ -306,4 +306,4 @@ And the census is not a derivation. It enumerates what a declared set of fields 
 - [The Feynman Rules of the Primordial Model](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html). The interaction types at working size, and the two bases' normalisations.
 - [The Closure of the Term List](the-closure-of-the-term-list-dimension-locality-and-the-count-that-ends-the-search.html). Why the candidate space is finite, and the three reasons a row can fail.
 - [One Obstruction, Four Groups](one-obstruction-four-groups-the-gauge-mass-that-is-never-admitted.html). Why no vector mass row exists.
-- [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html). The other side of the vacuum, counted by the same rule.
+- [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html). The other side of the vacuum, counted by the same rule.

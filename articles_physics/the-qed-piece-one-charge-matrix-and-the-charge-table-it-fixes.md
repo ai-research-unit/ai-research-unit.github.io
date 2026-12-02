@@ -17,6 +17,8 @@ Why one row and not twelve. The piece is one monomial with one coupling and one 
 
 **The standing.** The piece is standard and the charge assignment is the content's. What this article adds is the statement that the matrix fixes the table, that the table has no free entry once the hypercharges are fixed, and that the row therefore costs one constant and not twelve.
 
+**The block.** This row is one of the five gauge-interaction rows inside $\mathcal L_{1/2}$ in [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html).
+
 ## The Piece
 
 **Written out.**

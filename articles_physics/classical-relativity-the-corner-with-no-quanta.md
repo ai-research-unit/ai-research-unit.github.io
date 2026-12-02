@@ -31,7 +31,7 @@ $$
 \begin{aligned}
 \mathcal L_{\mathrm{class}}={}&
 -\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}W_{a,\mu\nu}W_{a,\mu\nu}-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}B_{\mu\nu} B_{\mu\nu}
-+\tfrac12M_W^2\sum_{\mu}\varepsilon_{\mu}W_{+,\mu}W_{-,\mu}+\tfrac12M_Z^2Z_\mu Z_\mu\\
++M_W^2\sum_{\mu}\varepsilon_{\mu}W_{+,\mu}W_{-,\mu}+\tfrac12M_Z^2Z_\mu Z_\mu\\
 &+\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2-\frac{m_h^2}{2v}h^3-\frac{m_h^2}{8v^2}h^4
 +\frac{2M_W^2}{v}h\,W_{+}W_{-}+\frac{M_Z^2}{v}h\,ZZ+\cdots\\
 &+\sum_f\bar{\tilde\Xi}_f\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m_f\bigr)\tilde\Xi_f-\sum_f\frac{m_f}{v}h\,\bar{\tilde\Xi}_f\tilde\Xi_f
@@ -63,7 +63,7 @@ The arrow has three branches, and each starts at a row of the eight lines.
 
 The curvature rows are classical actions. $-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}$ is a function of $c$-number fields, and varying it gives the Yang–Mills equation $\sum_{\mu}\varepsilon_{\mu}D_{\mu}G_{a,\mu\nu}=j_{a,\nu}$ with no reference to $\frac{h}{2\pi}$. What the limit removes is not the equation but its corrections: the vacuum polarisation, the running of $g_s$, the $\mathrm{U}(1)$ anomaly, and the loop-induced vertices.
 
-The massive vectors keep their Proca form. $-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}W_{a,\mu\nu}W_{a,\mu\nu}+\tfrac12M_W^2\sum_{\mu}\varepsilon_{\mu}W_{+,\mu}W_{-,\mu}$ is the Proca Lagrangian, and its equation is $\sum_{\mu}\varepsilon_{\mu}\partial_{\mu}W_{\mu\nu}+M_W^2W_{\nu}=j_{\nu}$, hence $\sum_{\nu}\varepsilon_{\nu}\partial_{\nu}W_{\nu}=0$: four degrees of freedom, three of them physical. The mass term is a row of the list and it is not removed here, which is the statement that this corner is not the symmetric phase.
+The massive vectors keep their Proca form. $-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}W_{a,\mu\nu}W_{a,\mu\nu}+M_W^2\sum_{\mu}\varepsilon_{\mu}W_{+,\mu}W_{-,\mu}$ is the Proca Lagrangian, and its equation is $\sum_{\mu}\varepsilon_{\mu}\partial_{\mu}W_{\mu\nu}+M_W^2W_{\nu}=j_{\nu}$, hence $\sum_{\nu}\varepsilon_{\nu}\partial_{\nu}W_{\nu}=0$: four degrees of freedom, three of them physical. The mass term is a row of the list and it is not removed here, which is the statement that this corner is not the symmetric phase.
 
 **One consequence worth stating.** In this corner the $W$ and $Z$ are ordinary massive vector fields with three polarisations each, and the Goldstone modes are already inside the longitudinal polarisation. Nothing in the corner remembers that they came from a doublet, which is why [The Unitary-Gauge Image](the-unitary-gauge-image-the-lineage-of-every-piece-and-where-the-three-goldstones-went.html) assigns them no ancestor term.
 
@@ -133,7 +133,7 @@ Two numbers, and they differ by a factor of twenty. For an electroweak observabl
 
 ## Summary
 
-Setting $h\to0$ and moving nothing else turns the eight-line Lagrangian into the classical field equations of its sectors: Yang–Mills and Proca for the gauge fields, a nonlinear Klein–Gordon equation for the real scalar, and the Dirac equation read as a classical spinning particle with $g=2$ exactly.
+Setting $h\to0$ and moving nothing else turns the eight-line Lagrangian into the classical field equations of its sectors — the eight-line display is the mass-eigenbasis writing of the five spin blocks, and the limit acts on each block separately: Yang–Mills and Proca for the gauge fields, a nonlinear Klein–Gordon equation for the real scalar, and the Dirac equation read as a classical spinning particle with $g=2$ exactly.
 
 The corner is relativistic in full. It keeps Lorentz invariance, spin and its BMT precession, antiparticles, and every tree-level width. It loses every loop: the anomalous moment, the running, the vacuum polarisation, the Lamb shift, and the whole of $h\to\gamma\gamma$.
 

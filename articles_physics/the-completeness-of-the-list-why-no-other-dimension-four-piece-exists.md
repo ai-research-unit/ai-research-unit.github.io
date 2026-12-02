@@ -122,7 +122,7 @@ The distinction has a measurable consequence. A forbidden term is absent at ever
 5. The neutrino row against the Weinberg operator. The dimension-five operator is the only ancestor, and it requires a right-handed neutrino or an inverse scale; either way it is absent from a renormalisable symmetric phase.
 6. The $hF\tilde F$ row against the CP-odd inventory. The three CP-odd dimension-four objects of the unbroken group are all total derivatives, so the family has no ancestor.
 7. The four-fermion row. Every monomial has dimension six, since $4\times\tfrac32=6$.
-8. Consistency with the assembly. The six ancestors of [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) are all dimension four, and every admitted row of this article's tables is an image of one of them.
+8. Consistency with the assembly. The six ancestor terms of [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html) are all dimension four, and every admitted row of this article's tables is an image of one of them. The six regroup into the five spin blocks: the gluon and electroweak curvatures into $\mathcal L_1$, the scalar into $\mathcal L_0$, the fermion kinetic term into $\mathcal L_{1/2}$, the Yukawa term into $\mathcal L_{1/2\otimes0}$, and the topological term into $\mathcal L_{1,\mathrm{top}}$.
 
 ## Summary
 

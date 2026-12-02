@@ -15,6 +15,8 @@ $$
 
 A list that gives a field a coupling to a current and no free term is not a Lagrangian, and the count of kinetic pieces is the count of fields, not the count of masses.
 
+**The block.** These twelve rows are $\mathcal L_{1/2}$ in [The Complete Lagrangian Density of the Standard Model](../articles_physics/the-complete-lagrangian-density-of-the-standard-model.html).
+
 ## The Load-Bearing Ideas
 
 ### 1. One line, twelve rows

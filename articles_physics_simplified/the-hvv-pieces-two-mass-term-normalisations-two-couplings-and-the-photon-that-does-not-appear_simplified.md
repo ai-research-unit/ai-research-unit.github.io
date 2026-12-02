@@ -17,6 +17,8 @@ $$
 
 This is the one place in the category where a normalisation convention creates an apparent physical discrepancy: writing the $ZZ$ term with the conventional $\tfrac12$ puts a factor of two into the coupling so both couplings read $2M_V^2/v$, while writing it without the $\tfrac12$ takes the factor out so the coefficients read $2$ and $1$.
 
+**The block.** These two rows are part of $\mathcal L_0$ in [The Complete Lagrangian Density of the Standard Model](../articles_physics/the-complete-lagrangian-density-of-the-standard-model.html).
+
 ## The Load-Bearing Ideas
 
 ### 1. The one line they come from

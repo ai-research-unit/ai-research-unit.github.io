@@ -212,5 +212,5 @@ The Standard Model's generating functional is one integral over four carriers, w
 - [The Generating Functional: The Source, the Vacuum Subtraction and the Taylor Expansion](the-generating-functional-the-source-the-vacuum-subtraction-and-the-taylor-expansion.html), the general statement.
 - [Fixing the Representative in the Electroweak Theory](fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem.html), for $R_{\xi}$, the ghosts and the equivalence theorem.
 - [Anomalies and Anomaly Cancellation](anomalies-and-anomaly-cancellation.html), for the chiral measure and the four conditions.
-- [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html), for the rows and the parameter count.
+- [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html), for the rows and the parameter count.
 - [Electroweak Symmetry Breaking](electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html), for $v$ and the three mass relations.

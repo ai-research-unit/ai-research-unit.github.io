@@ -23,6 +23,8 @@ $$
 
 **The standing.** The nine masses are standard, and the diagonalisation that produces them is [The Yukawa Sector of the Primordial Model](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html). What this article adds is the exact status of the tenth, stated as two tests so that a reader can see which one fails.
 
+**The block.** These nine rows are the mass half of $\mathcal L_{1/2\otimes0}$ in [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html); the other nine are the $h\bar ff$ pieces.
+
 ## The Nine Pieces
 
 **Written out, one per species.**

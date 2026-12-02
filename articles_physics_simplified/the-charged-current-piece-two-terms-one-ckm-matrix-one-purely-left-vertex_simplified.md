@@ -13,6 +13,8 @@ two rows, one coupling $\frac{g}{\sqrt2}$, and one mixing matrix in the quark ro
 
 Two and not one because a single piece would need one coefficient for both currents and one mixing matrix for both, and neither is available: the quark current is a colour triplet and the lepton current a colour singlet, they couple to the same vector but are different operators, and the sum of two operators with one coefficient is two rows.
 
+**The block.** These two rows are among the five gauge-interaction rows inside $\mathcal L_{1/2}$ in [The Complete Lagrangian Density of the Standard Model](../articles_physics/the-complete-lagrangian-density-of-the-standard-model.html).
+
 ## The Load-Bearing Ideas
 
 ### 1. The coupling and the $V-A$ structure

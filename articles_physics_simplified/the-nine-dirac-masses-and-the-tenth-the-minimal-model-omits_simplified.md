@@ -13,6 +13,8 @@ nine mass pieces, and the tenth has no dimension-four ancestor.
 
 Why the reason matters: the usual sentence is "the neutrino mass is dimension five and therefore forbidden", which is true of the *ancestor* and false of the broken-phase term — $\tfrac12m_\nu\bar\nu^c_L\nu_L$ has dimension three and is invariant under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, so a list built on residual symmetry alone would contain it; what excludes it is descent.
 
+**The block.** These nine rows are the mass half of $\mathcal L_{1/2\otimes0}$ in [The Complete Lagrangian Density of the Standard Model](../articles_physics/the-complete-lagrangian-density-of-the-standard-model.html); the other nine are the $h\bar ff$ pieces.
+
 ## The Load-Bearing Ideas
 
 ### 1. The nine pieces, one per species

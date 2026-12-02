@@ -13,6 +13,8 @@ so the coupling is not a new number but the mass divided by $v$ (the vacuum valu
 
 This is the statement to test: a reader can check the top quark's mass in one table and the Higgs-to-top coupling in another, and the two numbers must stand in the ratio $1/v$ — no other piece of the list makes a prediction of this kind at tree level, because no other piece ties a coupling to a mass without a new constant.
 
+**The block.** These nine rows are the Yukawa half of $\mathcal L_{1/2\otimes0}$ in [The Complete Lagrangian Density of the Standard Model](../articles_physics/the-complete-lagrangian-density-of-the-standard-model.html); the other nine are the Dirac masses.
+
 ## The Load-Bearing Ideas
 
 ### 1. One line, two pieces

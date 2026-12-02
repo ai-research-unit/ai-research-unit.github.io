@@ -59,7 +59,7 @@ Four columns — rows, vertices, parameters, input — and four checks. Rows rep
 ## Further Reading
 
 - [The Case as a Named Deletion](the-case-as-a-named-deletion-the-row-numbered-display-and-the-six-step-audit.html), where step `(vi)` is defined and the toy ledger is worked.
-- [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html), a forty-seven-row ledger, worked.
+- [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html), a forty-seven-row ledger, worked.
 - [The Eight Corners in One Table](the-eight-corners-in-one-table.html), the ledger of eight approximations, with the fifth column filled.
 - [The Coordinates of an Approximation](the-coordinates-of-an-approximation-ratios-not-parameters.html), what the error column's first term is measured in.
 - [When a Limit Is Not a Corner](when-a-limit-is-not-a-corner-one-sided-void-swallowed-and-reversed.html), the four ways the fifth column fails.

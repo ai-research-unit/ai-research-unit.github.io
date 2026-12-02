@@ -5,7 +5,9 @@
 
 ## Introduction
 
-**The claim.** Replacing the ordinary derivative by the covariant one is the operation that produces every interaction in the list. Applied to the broken content it produces five blocks and nothing else: QCD, QED, the charged current, the neutral current, and the scalar's derivative block. The five blocks contain nine rows, and the other thirty-eight rows of the forty-seven come from the field strengths, the fermion kinetic terms, the potential and the Yukawa terms.
+**The claim.** Replacing the ordinary derivative by the covariant one is the operation that produces every interaction in the list. Applied to the broken content it produces five derivative blocks and nothing else: QCD, QED, the charged current, the neutral current, and the scalar's derivative block. The five derivative blocks contain nine rows, and the other thirty-eight rows of the forty-seven come from the field strengths, the fermion kinetic terms, the potential and the Yukawa terms.
+
+**Two fives, not one.** The five here are *derivative* blocks: they are the channels the replacement opens, and they cut across the density's spin blocks. The density's five spin blocks are $\mathcal L_1$, $\mathcal L_{1/2}$, $\mathcal L_{1/2\otimes0}$, $\mathcal L_0$ and $\mathcal L_{1,\mathrm{top}}$, defined in [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html). QCD, QED, the charged current and the neutral current sit inside $\mathcal L_{1/2}$; the scalar's derivative rows sit inside $\mathcal L_0$. The two counts answer different questions and neither replaces the other.
 
 **The answer.**
 
@@ -15,27 +17,27 @@ $$
 
 Why the five and not four. The scalar's derivative block is the fifth, and it is the one a reader is most likely to forget: $|D_\mu H|^2$ produces the two $hVV$ rows and the two $hhVV$ rows, and those four rows are interactions in exactly the sense the other five are. A count that names only QCD, QED and the two weak currents is counting the derivative on the fermions and forgetting it on the scalar.
 
-**The standing.** The replacement is standard. The corpus's own version is the line $\partial\to\partial+igA$ in [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html). What this article adds is the enumeration of what the replacement produces, and the statement of what it does not.
+**The standing.** The replacement is standard. The corpus's own version is the line $\partial\to\partial+igA$ in [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html). What this article adds is the enumeration of what the replacement produces, and the statement of what it does not.
 
 ## One Derivative, One Connection per Factor
 
 The replacement, before and after the rotation.
 
 $$
-\partial_\mu\;\longrightarrow\;D_\mu=\partial_\mu-ig_s\sum_{a}G_{a,\mu}T_{a}-ig\sum_{a}W_{a,\mu}T_{a}-ig_{\mathrm Y}B_\mu Y ,
+\partial_\mu\;\longrightarrow\;D_\mu=\partial_\mu+ig_s\sum_{a}G_{a,\mu}T_{a}+ig\sum_{a}W_{a,\mu}T_{a}+ig_{\mathrm Y}B_\mu Y ,
 $$
 
 and in the mass basis, with $W^3=\cos\theta_WZ+\sin\theta_WA$ and $B=-\sin\theta_WZ+\cos\theta_WA$,
 
 $$
-D_\mu=\partial_\mu-ig_s\sum_{a}G_{a,\mu}T_{a}-ieQA_\mu-i\frac{g}{\cos\theta_W}\Bigl(T_3-Q\sin^2\theta_W\Bigr)Z_\mu-i\frac{g}{\sqrt2}\bigl(T_+W_{+,\mu}+T_-W_{-,\mu}\bigr).
+D_\mu=\partial_\mu+ig_s\sum_{a}G_{a,\mu}T_{a}+ieQA_\mu+i\frac{g}{\cos\theta_W}\Bigl(T_3-Q\sin^2\theta_W\Bigr)Z_\mu+i\frac{g}{\sqrt2}\bigl(T_+W_{+,\mu}+T_-W_{-,\mu}\bigr).
 $$
 
 Each term in the derivative is one block. Colour gives QCD, charge gives QED, the ladder gives the charged current, the diagonal combination gives the neutral current. The scalar carries the same derivative and its block is the fifth.
 
 The two couplings that are one. $e=g\sin\theta_W$ and $g_{\mathrm Y}=g\cos\theta_W$ are not extra entries: they are the two unbroken couplings written in the rotated basis, and the replacement is the same replacement. [The Coefficients the List Carries](the-coefficients-the-list-carries-eighteen-constants-and-the-one-that-multiplies-no-piece.html) states the map.
 
-## The Five Blocks
+## The Five Derivative Blocks
 
 Block by block, with the rows it produces.
 
@@ -78,11 +80,11 @@ Every other row of the forty-seven comes from a different ancestor. The four fie
 
 The count in one line. $47=38+9$, where the thirty-eight are $4+12+1+1+1+1+9+9$: four curvatures, twelve fermion kinetics, the $h$ kinetic, the $h$ mass, the two self-pieces, nine masses and nine $h\bar ff$.
 
-A reader who wants a sixth block will find it in a different derivative. A second scalar doublet would give a charged-current block on the scalars; a right-handed neutrino would give a neutral-current block on it; a colour-octet fermion would give a different QCD representation. The five blocks are five because the content has five kinds of charge carrier.
+A reader who wants a sixth derivative block will find it in a different derivative. A second scalar doublet would give a charged-current block on the scalars; a right-handed neutrino would give a neutral-current block on it; a colour-octet fermion would give a different QCD representation. The five derivative blocks are five because the content has five kinds of charge carrier.
 
 ## Checks
 
-1. The block count. Five: QCD, QED, charged current, neutral current, scalar derivative.
+1. The derivative-block count. Five: QCD, QED, charged current, neutral current, scalar derivative.
 2. The row count. $1+1+2+1+4=9$.
 3. The complement. $47-9=38$, and the thirty-eight are accounted for by the other four ancestors.
 4. The charged current. Two rows, because the quark term carries $V_{\mathrm{CKM}}$ and the lepton term does not.
@@ -95,11 +97,11 @@ A reader who wants a sixth block will find it in a different derivative. A secon
 
 ## Summary
 
-The replacement of the derivative by the covariant derivative produces five blocks: QCD from colour, QED from charge, the charged current from the ladder, the neutral current from the diagonal combination, and the scalar's four rows from $|D_\mu H|^2$. It produces nine rows, and the other thirty-eight rows of the forty-seven come from the field strengths, the fermion kinetic terms, the potential and the Yukawa terms.
+The replacement of the derivative by the covariant derivative produces five derivative blocks: QCD from colour, QED from charge, the charged current from the ladder, the neutral current from the diagonal combination, and the scalar's four rows from $|D_\mu H|^2$. It produces nine rows, and the other thirty-eight rows of the forty-seven come from the field strengths, the fermion kinetic terms, the potential and the Yukawa terms.
 
 The absences are statements about quantum numbers. The gluon carries colour and no charge, so it does not couple to the photon or the $Z$. The neutrino carries no charge, so it does not couple to the photon. The right-handed fields carry no weak isospin, so the charged current is purely left-handed. The neutral generators are diagonal in the mass basis, so there is no flavour-changing neutral current.
 
-A sixth block would need a sixth kind of charge carrier, and the content does not have one.
+A sixth derivative block would need a sixth kind of charge carrier, and the content does not have one.
 
 ## Summary of Notation
 
@@ -108,7 +110,7 @@ A sixth block would need a sixth kind of charge carrier, and the content does no
 | $D_\mu$ | The covariant derivative, with one connection per gauge factor |
 | $T_a$ | The colour generators, $a=1,\dots,8$ |
 | $T_\pm$ | The weak ladder operators |
-| five blocks | QCD, QED, charged current, neutral current, scalar derivative |
+| five derivative blocks | QCD, QED, charged current, neutral current, scalar derivative |
 | $47=38+9$ | Pieces with and without the replacement |
 
 ## Further Reading

@@ -17,6 +17,8 @@ Why eight and not six. A count that begins at the electroweak sector finds six: 
 
 **The standing.** All eight are standard, and the corpus's own derivations are [The Lagrangian and Quantum Chromodynamics](the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules.html) for the gluon pair and [The Lagrangian and the W and Z Bosons](the-lagrangian-and-the-w-and-z-bosons.html) for the electroweak six. What this article adds is the statement that the eight are one family, with one tensor structure for the triples and one for the quartics, and that no coefficient is free.
 
+**The block.** These structures are the gauge self-interactions inside $\mathcal L_1$: they are vertices within the four curvatures, not rows of their own, in [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html).
+
 ## The Gluon Pair
 
 **Three gluons, one constant.**
@@ -140,4 +142,4 @@ The eight structures do not add rows to the list. They group into four families,
 - [The Lagrangian and the W and Z Bosons](the-lagrangian-and-the-w-and-z-bosons.html). The electroweak triple and quartic, derived.
 - [The Four Field Strengths](the-four-field-strengths-one-kinetic-piece-per-gauge-field.html). The pieces these structures live in.
 - [The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators](the-compact-sector-of-the-biquaternions-is-u2.html). Why the colour factor is written externally.
-- [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html). The counts, with the rule that produces each.
+- [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html). The counts, with the rule that produces each.

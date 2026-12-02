@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The claim.** Every row of the broken-phase list is the image of something on the unbroken side, and the image is of two kinds. Forty-seven rows descend from one of the five invariant pieces of the symmetric Lagrangian. Two rows — the two vector masses — descend from nothing: their ancestor is the vacuum value itself. The three scalar fields that are missing from the broken content are the longitudinal polarisations of the three massive vectors, and the field count falls by three while the degree-of-freedom count does not move.
+**The claim.** Every row of the broken-phase list is the image of something on the unbroken side, and the image is of two kinds. Forty-seven rows descend from one of the five row-bearing ancestor terms of the symmetric Lagrangian; with the topological term there are six ancestor terms, and they regroup into the five spin blocks. Two rows — the two vector masses — descend from nothing: their ancestor is the vacuum value itself. The three scalar fields that are missing from the broken content are the longitudinal polarisations of the three massive vectors, and the field count falls by three while the degree-of-freedom count does not move.
 
 **The answer.**
 
@@ -27,11 +27,11 @@ The count that is conserved is the degree-of-freedom count. Before, twelve massl
 
 The apparent mismatch of eight and twelve. A reader who counts eight gluons plus four scalars on the unbroken side, and twelve vectors plus one scalar on the broken side, will find twelve against thirteen. The error is on the unbroken side: the electroweak connections are four fields before the breaking as well, named $W_1,W_2,W_3,B$, and they are massless. The correct unbroken count is twelve vectors and four scalars, which is sixteen.
 
-## The Five Invariant Pieces
+## The Six Ancestor Terms and the Five Blocks
 
-Everything with an ancestor comes from one of five terms.
+Everything with an ancestor comes from one of six terms.
 
-| # | Invariant piece | What it is | Rows in the forty-seven |
+| # | Ancestor term | What it is | Rows in the forty-seven |
 |---|---|---|---|
 | A | $-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}$ | the gluon curvature | $1$ |
 | B | $-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}W_{a,\mu\nu}W_{a,\mu\nu}-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}B_{\mu\nu} B_{\mu\nu}$ | the electroweak curvatures | $3$ |
@@ -40,7 +40,17 @@ Everything with an ancestor comes from one of five terms.
 | E | $-\bar QHY_dd-\bar Q\tilde HY_uu-\bar LHY_ee+\mathrm{h.c.}$ | the Yukawa term | $18$ |
 | — | $\theta_{\mathrm{QCD}}G\tilde G$ | the topological term | $0$ |
 
-The arithmetic of the five. $4+8+17+18+0=47$. The topological term contributes nothing, because it is a total derivative and produces no vertex; it is one of the nineteen parameters and none of the pieces.
+The six ancestor terms regroup into the five spin blocks:
+
+| Block | Ancestors | Rows |
+|---|---|---|
+| $\mathcal L_1$ | A and B | $4$ |
+| $\mathcal L_{1/2}$ | D | $17$ |
+| $\mathcal L_{1/2\otimes0}$ | E | $18$ |
+| $\mathcal L_0$ | C | $8$ |
+| $\mathcal L_{1,\mathrm{top}}$ | — | $0$ |
+
+The arithmetic of the six. $4+8+17+18+0=47$. The topological term contributes nothing, because it is a total derivative and produces no vertex; it is one of the nineteen parameters and none of the pieces. In the five-block grouping it is not absent: it is $\mathcal L_{1,\mathrm{top}}$, the block with no row.
 
 Why the curvatures give three rows and not four. The photon, the $Z$ and the charged pair are four fields but three kinetic structures: the neutral pair is diagonalised by one rotation and each diagonal entry is one row, while the charged pair is one row for the pair. [The Four Field Strengths](the-four-field-strengths-one-kinetic-piece-per-gauge-field.html) states the row per field.
 
@@ -163,7 +173,7 @@ The mixing matrix has no relation of this kind. It is what is left of the two Yu
 
 ## Summary
 
-Forty-seven rows of the broken list descend from the five invariant pieces: one from the gluon curvature, three from the electroweak curvatures, eight from the scalar, seventeen from the fermion kinetic term, eighteen from the Yukawa term, and none from the topological term.
+Forty-seven rows of the broken list descend from the six ancestor terms, five of which carry rows: one from the gluon curvature, three from the electroweak curvatures, eight from the scalar, seventeen from the fermion kinetic term, eighteen from the Yukawa term, and none from the topological term.
 
 Two rows descend from no term. The $W$ and $Z$ masses are not invariants of the unbroken group; they are the images of the vacuum value, and that is exactly what calling Proca the representative of the condensate means. The forty-seven and the forty-nine are both correct counts of different objects.
 
@@ -177,7 +187,7 @@ The three fields missing from the broken content are the Goldstones. They are re
 |---|---|
 | $H$ | The scalar doublet, in the unitary chart $(0,(v+h)/\sqrt2)$ |
 | $G_{\pm}$, $G^0$ | The three Goldstone fields, set to zero in unitary gauge |
-| A–E | The five invariant pieces, as in the table above |
+| A–E | The five row-bearing ancestor terms, as in the table above; with the topological term they make six ancestor terms for five spin blocks |
 | $47$, $49$ | Rows with an ancestor term, and rows |
 | $53$ | Vertices, $47+6$ |
 | $16\to13$ | The bosonic field count across the rotation |

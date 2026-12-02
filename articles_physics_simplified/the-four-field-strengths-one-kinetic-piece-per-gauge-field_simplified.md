@@ -11,6 +11,8 @@ $$
 
 (each product summed with the metric weight $\varepsilon=(1,-1,-1,-1)$ and summed over repeated indices, where $\varepsilon$ carries the signature and $G_{a,\mu\nu}$, $F_{\mu\nu}$, $Z_{\mu\nu}$, $W_{\pm,\mu\nu}$ are the four curvatures). All four pieces are standard; this article writes the mass-basis pieces and states the one structural difference between them.
 
+**The block.** These four rows are $\mathcal L_1$, the spin-1 block, in [The Complete Lagrangian Density of the Standard Model](../articles_physics/the-complete-lagrangian-density-of-the-standard-model.html).
+
 ## The Load-Bearing Ideas
 
 ### 1. Conventions: weight, covariant derivative, sign

@@ -23,6 +23,8 @@ Why this is the statement to test. A reader can check the mass of the top quark 
 
 **The standing.** The nine pieces are standard, and the corpus's Yukawa sector is [The Yukawa Sector of the Primordial Model](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html). This article derives the proportionality, states why there is no tenth piece, and counts what the nine cost.
 
+**The block.** These nine rows are the Yukawa half of $\mathcal L_{1/2\otimes0}$ in [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html); the other nine are the Dirac masses.
+
 ## The Nine Pieces
 
 From the invariant term to the broken one.

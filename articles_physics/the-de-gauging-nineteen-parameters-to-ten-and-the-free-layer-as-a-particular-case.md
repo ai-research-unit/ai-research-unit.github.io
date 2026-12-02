@@ -5,14 +5,14 @@
 
 ## Introduction
 
-**The claim.** [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) is the general case: forty-nine rows, fifty-three vertices, twenty blocks, nineteen parameters. [The Approximation Lattice](the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html) reaches its eight corners by moving six expansion coordinates, and every one of those moves preserves the parameter count. *Biquaternion Universe Force-Free* is reached by a move of a different kind — de-gauging, every coupling set to zero along the one ray that holds the masses — and that move does not preserve the count. It takes nineteen parameters to ten. The free layer is therefore a particular case of the general display, and not a corner of the lattice beside it.
+**The claim.** [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html) is the general case: forty-nine rows, fifty-three vertices, twenty folded row groups, five spin blocks, nineteen parameters. [The Approximation Lattice](the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html) reaches its eight corners by moving six expansion coordinates, and every one of those moves preserves the parameter count. *Biquaternion Universe Force-Free* is reached by a move of a different kind — de-gauging, every coupling set to zero along the one ray that holds the masses — and that move does not preserve the count. It takes nineteen parameters to ten. The free layer is therefore a particular case of the general display, and not a corner of the lattice beside it.
 
 The general case has a name, and the name carries an order. The display is the dimension-four term of the SMEFT Lagrangian, so the sentence above is exact only once its order is printed: the free layer is a particular case of **SMEFT at its leading order**, reached by the ray from $\mathcal L^{(4)}$ and not from the tower. [A Particular Case of the SMEFT Lagrangian](a-particular-case-of-the-smeft-lagrangian-dimension-four-the-coupling-blind-tower-and-why-the-truncation-comes-first.html) states why the order is load-bearing — the tower above dimension four is blind to the couplings, so the truncation has to be taken first — and this article uses that result without restating it. "Particular case of the general display" and "particular case of SMEFT" are the same claim at two levels of naming, and the second is the one a reader arriving from the SMEFT category needs.
 
 **The answer.**
 
 $$
-\boxed{\;\kappa\to0\ \text{along}\ v\to\infty:\qquad 49\to29\ \text{rows},\quad 53\to0\ \text{vertices},\quad 20\to10\ \text{blocks},\quad 19\to10\ \text{parameters}\;}
+\boxed{\;\kappa\to0\ \text{along}\ v\to\infty:\qquad 49\to29\ \text{rows},\quad 53\to0\ \text{vertices},\quad 20\to10\ \text{folded rows},\quad 5\to4\ \text{spin blocks},\quad 19\to10\ \text{parameters}\;}
 $$
 
 **The one-line statement.** Four of the eight lines survive, and they are the four free Lagrangian *types*. The display that the ray leaves is not yet the category — it keeps the Standard Model's field multiplicities — so the article closes the gap with two further steps that change no parameter.
@@ -94,9 +94,11 @@ The survivors are $4+2+12+9+2=29$ and the casualties are $6+5+9=20$. The two add
 
 The vertices do not merely shrink; they are the rows. The six gauge structures counted inside the curvatures are the $AAA$ and $AAAA$ terms, whose coefficients are $g_s$, $g$ and $g^2$, and the ray sends all six to zero. Every other vertex of the list was already a row — $hVV$ and $hhVV$ at rows $7$–$10$, $h^3$ and $h^4$ at $11$–$12$, $fAf$ at $25$–$29$, $h\bar ff$ at $39$–$47$ — and every one of those dies with its row. So the fifty-three is zero in the layer, and what remains is two-point only. A list with no three-point and no four-point structure is precisely a free list, and that is the structural content of the word *free*.
 
-**The blocks follow.** Twenty blocks are $47-27$, the three folded sums costing $11+8+8$. The ray deletes the nine $h\bar ff$ rows outright, so the nine blocks they carried go with them, and the survivors fold as $29-11-8=10$. **Twenty becomes ten**, and the ten are the four curvatures, the two scalar rows, the two Proca rows, one folded fermion kinetic and one folded fermion mass — which is to say, the free list written as compactly as the general one.
+**The folded rows follow.** Twenty folded row groups are $47-27$, the three folded sums costing $11+8+8$. The ray deletes the nine $h\bar ff$ rows outright, so the nine groups they carried go with them, and the survivors fold as $29-11-8=10$. **Twenty becomes ten**, and the ten are the four curvatures, the two scalar rows, the two Proca rows, one folded fermion kinetic and one folded fermion mass — which is to say, the free list written as compactly as the general one.
 
-**One count, four movements.** Rows, vertices, blocks and parameters all change, and they change together. That is the signature of a specialisation and the reason no expansion coordinate can mimic it: an expansion leaves all four fixed.
+**The five spin blocks follow.** $\mathcal L_1$ survives as four free curvatures, $\mathcal L_{1/2}$ as twelve free fermion kinetics, $\mathcal L_{1/2\otimes0}$ as the nine masses (the nine $h\bar ff$ rows are gone), and $\mathcal L_0$ as the $h$ kinetic and mass terms plus the two Proca masses (the $hVV$, $hhVV$, $h^3$ and $h^4$ rows are gone). $\mathcal L_{1,\mathrm{top}}$ goes with $g_s$. Five blocks become four.
+
+**One count, five movements.** Rows, vertices, folded row groups, spin blocks and parameters all change, and they change together. That is the signature of a specialisation and the reason no expansion coordinate can mimic it: an expansion leaves all five fixed.
 
 ## The Lagrangian of the Layer
 
@@ -107,7 +109,7 @@ $$
 -\tfrac14\sum_{a}\varepsilon_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}F_{a,\mu\nu}F_{a,\mu\nu}
 +\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2
 +\sum_f\bar{\tilde\Xi}_f\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}-m_f\bigr)\tilde\Xi_f
-+\tfrac12M_W^2W_{+,\mu} W^{-\mu}+\tfrac12M_Z^2Z_\mu Z_\mu
++M_W^2W_{+,\mu} W^{-\mu}+\tfrac12M_Z^2Z_\mu Z_\mu
 $$
 
 Four kinds of term and no vertex. The first is the four curvatures of rows $1$–$4$, each now a free Maxwell term because the $AAA$ and $AAAA$ pieces inside them carried $g_s$ or $g$ and are gone. The second is rows $5$ and $6$. The third is rows $13$–$24$ with the covariant derivative replaced by the plain one, together with the nine mass rows $30$–$38$, which carry no derivative and pass through unchanged. The fourth is rows $48$ and $49$ at their held masses.
@@ -255,7 +257,7 @@ This places the layer beside [Case 8](the-large-coupling-corner-the-non-perturba
 6. The rows. $29$ survive, $20$ die, and the sum is $49$.
 7. The rates. $\mathcal{O}(1/v)$ for $hVV$, $h^3$ and $h\bar ff$; $\mathcal{O}(1/v^2)$ for $hhVV$ and $h^4$; $\mathcal{O}(g)$ for the five gauge-fermion rows.
 8. The vertices. $53\to0$, and what remains is two-point only.
-9. The blocks. $20\to10$, as $29-11-8$.
+9. The folded rows. $20\to10$, as $29-11-8$. The spin blocks go $5\to4$, as $\mathcal L_{1,\mathrm{top}}$ goes with $g_s$.
 10. The lines. Four of eight survive and they are the four free Lagrangian types; the scalar line is inclusion, the display's real $h$ being a particular case of the category's $\mathbb B$-valued field.
 11. The parameters. $19\to10$, and the ten are the masses; $v$ and the eight dimensionless entries do not survive as free parameters.
 12. The three dimensionless cases, kept apart. $\theta_W$ survives determined by $\cos\theta_W=M_W/M_Z$; the four mixing parameters are removed by rephasing, the vertex they rotate being gone; $\theta_{\mathrm{QCD}}$ survives multiplying nothing.
@@ -267,7 +269,7 @@ This places the layer beside [Case 8](the-large-coupling-corner-the-non-perturba
 
 ## Summary
 
-The general display has forty-nine rows, fifty-three vertices, twenty blocks and nineteen parameters. Six expansion coordinates reach the eight corners of the lattice, and every one of them keeps nineteen. The force-free layer is reached by a move of another kind — de-gauging, the couplings to zero along the ray that holds the masses by sending the vacuum value to infinity — and the move changes the count on purpose: $49\to29$ rows, $53\to0$ vertices, $20\to10$ blocks, $19\to10$ parameters.
+The general display has forty-nine rows, fifty-three vertices, twenty folded row groups, five spin blocks and nineteen parameters. Six expansion coordinates reach the eight corners of the lattice, and every one of them keeps nineteen. The force-free layer is reached by a move of another kind — de-gauging, the couplings to zero along the ray that holds the masses by sending the vacuum value to infinity — and the move changes the count on purpose: $49\to29$ rows, $53\to0$ vertices, $20\to10$ folded rows, $5\to4$ spin blocks, $19\to10$ parameters.
 
 The survivors are the four of the eight lines whose coefficients are ones and masses, and they are exactly the four free Lagrangian types the category is built on: curvatures to electromagnetism, the scalar's first two rows to Klein–Gordon, the two Proca rows to spin one, the surviving part of line five to spin half. No free Lagrangian type is missing and no surviving line is unaccounted for, with one qualification: the display's scalar is real and the category's is $\mathbb B$-valued, so on that line the correspondence is inclusion and runs from the display into the category.
 
@@ -295,7 +297,7 @@ The layer is a particular case of the general display and not a corner beside it
 
 ## Further Reading
 
-- [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html). The general case this article specialises.
+- [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html). The general case this article specialises.
 - [A Particular Case of the SMEFT Lagrangian](a-particular-case-of-the-smeft-lagrangian-dimension-four-the-coupling-blind-tower-and-why-the-truncation-comes-first.html). The general case's name and order, and why the truncation is taken before the ray.
 - [The Approximation Lattice](the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html). The six expansions, and why they leave the count at nineteen.
 - [The Coefficients the List Carries](the-coefficients-the-list-carries-eighteen-constants-and-the-one-that-multiplies-no-piece.html). The trichotomy $10+1+8$ that the ray acts on.

@@ -60,7 +60,7 @@ $$
 =\frac{\theta_{\mathrm{vac}}}{8\pi^2}\int\mathrm{Tr}\bigl(F\wedge F\bigr)\;},
 $$
 
-so that $S_\theta=\theta_{\mathrm{vac}}\,Ϙ$ with the charge normalisation used here, since $\int\sum_{\imath,\jmath,a}F_{\imath\jmath a}F_{\mathrm{dual},\imath\jmath a}=4\int\mathrm{Tr}(F\wedge F)=32\pi^2Ϙ$. It is a total derivative,
+so that $S_\theta=\theta_{\mathrm{vac}}\,Ϙ$ with the charge normalisation used here, since $\int\sum_{\imath,\jmath,a}F_{\imath\jmath a}F_{\mathrm{dual},\imath\jmath a}=4\int\mathrm{Tr}(F\wedge F)=32\pi^2Ϙ$. In the five-block decomposition of the Standard Model density this term is $\mathcal L_{1,\mathrm{top}}$, the block with no row. It is a total derivative,
 
 $$
 \sum_{\imath,\jmath,a}F_{\imath\jmath a}F_{\mathrm{dual},\imath\jmath a}

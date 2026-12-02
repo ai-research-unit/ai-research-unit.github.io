@@ -13,6 +13,8 @@ with the eight generators entering through the matrix $T_a$, the three colours t
 
 One row and not eighteen because a reader who multiplies six flavours by three colours is counting the components of the sum; the piece is the monomial, and the sums over flavour and colour are inside it.
 
+**The block.** This row is one of the five gauge-interaction rows inside $\mathcal L_{1/2}$ in [The Complete Lagrangian Density of the Standard Model](../articles_physics/the-complete-lagrangian-density-of-the-standard-model.html).
+
 ## The Load-Bearing Ideas
 
 ### 1. The piece, with the sums explicit

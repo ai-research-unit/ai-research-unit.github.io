@@ -180,4 +180,4 @@ That is the honest summary of the approximation lattice: the precision of a pred
 - [The Discipline of a Limit](the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html). The four requirements, corner by corner.
 - [Local and Low Energy: The Derivative Cut](local-and-low-energy-the-derivative-cut.html). Case 6, which supplies the matching coefficients the others use.
 - [The Large-Coupling Corner](the-large-coupling-corner-the-non-perturbative-limit-and-what-it-refuses.html). Case 8, and why its error bar is missing.
-- [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html). Case 1, the origin of every arrow.
+- [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html). Case 1, the origin of every arrow.

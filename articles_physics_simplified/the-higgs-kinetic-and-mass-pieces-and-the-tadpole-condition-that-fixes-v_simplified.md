@@ -17,6 +17,8 @@ $$
 
 A term linear in $h$ is a dimension-three invariant and would be in the list if present; it is absent not by accident of the potential but because the expansion point is the minimum — a reader who expands about any other point gets a tadpole piece and a different mass.
 
+**The block.** These two rows are part of $\mathcal L_0$ in [The Complete Lagrangian Density of the Standard Model](../articles_physics/the-complete-lagrangian-density-of-the-standard-model.html).
+
 ## The Load-Bearing Ideas
 
 ### 1. The two pieces, and their coefficients

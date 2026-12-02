@@ -17,6 +17,8 @@ $$
 
 The qualification matters: the corpus argues that a mass term for a connection is never an invariant term, and that argument is correct and not contradicted here — what changes is the representative, since the same theory written around the vacuum has a mass term in it, and the term is the residue of a piece that is invariant.
 
+**The block.** These two rows are the constant level of $\mathcal L_0$ in [The Complete Lagrangian Density of the Standard Model](../articles_physics/the-complete-lagrangian-density-of-the-standard-model.html); they lie outside its table of forty-seven and are its rows $48$ and $49$.
+
 ## The Load-Bearing Ideas
 
 ### 1. The two pieces, and the factor of two

@@ -17,6 +17,8 @@ $$
 
 These are the two hardest pieces to test: the cubic and quartic self-couplings enter no tree-level process that the measurements of the last decades have isolated, and their extraction needs double and triple Higgs production — they are in the list because the potential has degree four and the expansion is exhaustive, and their presence is a prediction of the form of the potential rather than of its parameters.
 
+**The block.** These two rows are part of $\mathcal L_0$ in [The Complete Lagrangian Density of the Standard Model](../articles_physics/the-complete-lagrangian-density-of-the-standard-model.html).
+
 ## The Load-Bearing Ideas
 
 ### 1. From one expansion, two rows

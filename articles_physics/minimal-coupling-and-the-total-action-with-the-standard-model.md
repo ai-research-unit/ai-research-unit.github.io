@@ -253,7 +253,7 @@ What the substitution does not fix is four curvature couplings and one ambiguity
 - [Conservation as a Consequence](conservation-as-a-consequence.html), for why the assembled source needs no conservation postulate.
 - [Power Counting on a Frame](power-counting-on-a-frame.html), for the thirteen-entry menu, the four curvature couplings, and the suppression argument.
 - [The Exact Gravitational Action](the-exact-gravitational-action-the-functional-the-boundary-term-and-the-variation.html), for the absent first term and the Gibbons–Hawking–York boundary term.
-- [The Content Above $M_{\mathrm{VR}}$](the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html) and [The Census in One Display](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html), for the field content and its forty-seven rows.
+- [The Content Above $M_{\mathrm{VR}}$](the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html) and [The Census in One Display](the-complete-lagrangian-density-of-the-standard-model.html), for the field content and its forty-seven rows.
 - [The Minimal Coupling in Biquaternionic Form](the-minimal-coupling-in-biquaternionic-form.html), for the same device applied to a gauge connection rather than to the frame.
 - [Torsion, Contorsion and the Spin Connection in Biquaternionic Form](torsion-contorsion-and-the-spin-connection-in-biquaternionic-form.html), for the connection this article uses and does not derive.
 - [Spin-Half Energy–Momentum Tensor](the-spin-half-energy-momentum-tensor.html), for the Belinfante relation whose factor and sign the Dirac sector article verifies.

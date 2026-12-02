@@ -121,7 +121,16 @@ REDIRECTS = {
         "stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form",
     # the census article's slug caught up with the title it was given
     ("physics", "the-census-in-one-display-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters"):
-        "the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters",
+        "the-complete-lagrangian-density-of-the-standard-model",
+    # the density's slug caught up with the five-term title
+    ("physics", "the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters"):
+        "the-complete-lagrangian-density-of-the-standard-model",
+    ("physics_simplified", "the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters_simplified"):
+        "the-complete-lagrangian-density-of-the-standard-model_simplified",
+    ("physics", "the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-five-spin-blocks-and-nineteen-parameters"):
+        "the-complete-lagrangian-density-of-the-standard-model",
+    ("physics_simplified", "the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-five-spin-blocks-and-nineteen-parameters_simplified"):
+        "the-complete-lagrangian-density-of-the-standard-model_simplified",
 }
 
 REDIRECT_STUB = """<!DOCTYPE html>

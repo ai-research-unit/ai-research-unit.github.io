@@ -28,7 +28,7 @@ In an $R_\xi$ gauge the list would contain gauge-fixing terms, the Goldstones an
 
 ### 2. The theta term
 
-$\theta_{\mathrm{QCD}}\sum_aG_{a,\mu\nu}\tilde G_{a,\mu\nu}$ (summed with the metric weight) is a dimension-four invariant of the unbroken group, and it has no row because $G\tilde G$ is a total derivative, $\partial_\mu K_\mu$ with $K$ the Chern–Simons current, so it contributes no vertex at any order of the tree expansion — a total derivative changes no equation of motion and no Feynman rule.
+$\theta_{\mathrm{QCD}}\sum_aG_{a,\mu\nu}\tilde G_{a,\mu\nu}$ (summed with the metric weight) is a dimension-four invariant of the unbroken group. It is omitted from the row count, not from the five-block decomposition: it is $\mathcal L_{1,\mathrm{top}}$, the block with no row. It has no row because $G\tilde G$ is a total derivative, $\partial_\mu K_\mu$ with $K$ the Chern–Simons current, so it contributes no vertex at any order of the tree expansion — a total derivative changes no equation of motion and no Feynman rule.
 
 It is nevertheless a parameter: the measure of the fermion path integral is not invariant under the chiral rotation that would remove $\theta_{\mathrm{QCD}}$, so it is not removable by a field redefinition that leaves the rest of the list fixed — its effect is a neutron electric dipole moment, and the smallness of that moment is the strong CP problem. The distinction in one line: absent as a piece, present as a parameter — the list of forty-seven is a list of vertices, and the list of nineteen is a list of numbers.
 

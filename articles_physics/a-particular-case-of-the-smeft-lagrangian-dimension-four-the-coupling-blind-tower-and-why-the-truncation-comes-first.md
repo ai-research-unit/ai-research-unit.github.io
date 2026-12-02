@@ -39,7 +39,7 @@ $$
 
 The three ingredients are fixed and only the third is new. The field content is the broken phase's: twelve gauge fields, one real scalar, twelve species in twenty-four chiral slots, as §*The Broken-Phase Content* of the SMEFT category enumerates them. The symmetry is what survives the vacuum, $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, together with the Lorentz group. The new ingredient is that no restriction is placed on the mass dimension of the operators built from those fields — every Lorentz scalar, invariant under the residual group, of any dimension, with a coefficient of its own.
 
-The first term is the display, exactly. The census's four conditions are: a Lorentz scalar, invariant under the residual group, built from the broken-phase fields, and **of dimension at most four**. The fourth condition is the truncation, and with it the enumeration returns forty-seven invariant rows, two further Proca rows, fifty-three vertices, twenty blocks, eighteen constants — nineteen parameters with the vacuum angle — which is the content of *The Complete Lagrangian*. Remove the fourth condition and the same enumeration runs on for ever: one operator at dimension five, fifty-nine at dimension six in the standard one-generation count, and no last row.
+The first term is the display, exactly. The census's four conditions are: a Lorentz scalar, invariant under the residual group, built from the broken-phase fields, and **of dimension at most four**. The fourth condition is the truncation, and with it the enumeration returns forty-seven invariant rows, two further Proca rows, fifty-three vertices, twenty folded row groups, eighteen constants — nineteen parameters with the vacuum angle — which is the content of *The Complete Lagrangian*. Remove the fourth condition and the same enumeration runs on for ever: one operator at dimension five, fifty-nine at dimension six in the standard one-generation count, and no last row.
 
 So the relation between the two categories is a relation between a term and a series. The SMEFT category is the corpus's enumeration of SMEFT; *The Complete Lagrangian* is its leading term; and the statement "the theory has nineteen parameters" is a statement about that term and about nothing else.
 
@@ -157,7 +157,7 @@ The table also answers a question the category raises by keeping silent. Its Gen
 
 ## What It Does Not Change
 
-The de-gauging article's arithmetic is untouched, because all of it is at dimension four. $49\to29$ rows, $53\to0$ vertices, $20\to10$ blocks, $19\to10$ parameters: every one of those counts is taken on the display, and the display is $\mathcal L^{(4)}$. Naming the general case does not move a number.
+The de-gauging article's arithmetic is untouched, because all of it is at dimension four. $49\to29$ rows, $53\to0$ vertices, $20\to10$ folded rows, $5\to4$ spin blocks, $19\to10$ parameters: every one of those counts is taken on the display, and the display is $\mathcal L^{(4)}$. Naming the general case does not move a number.
 
 **The lattice is untouched.** Six coordinates, eight corners, two non-commutations: the sixth coordinate *is* the derivative cut, so the lattice already contained the operation whose priority this article establishes. What is new is not a coordinate but an ordering constraint between a coordinate and a specialisation, and the lattice's own arithmetic is indifferent to it.
 
@@ -203,7 +203,7 @@ So the chain is $\mathcal L_{\mathrm{SMEFT}}\to\mathcal L^{(4)}\to\mathcal L_{\m
 ## Further Reading
 
 - [De-Gauging: Nineteen Parameters to Ten](the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html). The middle arrow, its ray, and the row-by-row arithmetic.
-- [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html). $\mathcal L^{(4)}$ written once, with every row numbered.
+- [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html). $\mathcal L^{(4)}$ written once, with every row numbered.
 - [The Census Rule](the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html). The fourth condition, which is the truncation.
 - [Local and Low Energy: The Derivative Cut](local-and-low-energy-the-derivative-cut.html). The leading arrow, and the statement that the category is written at its leading order.
 - [The Coefficients the List Carries](the-coefficients-the-list-carries-eighteen-constants-and-the-one-that-multiplies-no-piece.html). The trichotomy $10+1+8$ that the seventeen-to-ten count uses.

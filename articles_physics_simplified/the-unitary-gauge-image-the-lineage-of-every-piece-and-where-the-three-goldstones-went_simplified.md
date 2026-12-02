@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-unitary-gauge-image-the-lineage-of-every-piece-and-where-the-three-goldstones-went.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Every row of the broken-phase list is the image of something on the unbroken side, and the image is of two kinds: forty-seven rows descend from one of the five invariant pieces of the symmetric Lagrangian, while two rows — the two vector masses — descend from nothing, since their ancestor is the vacuum value itself; and the three scalar fields missing from the broken content are the longitudinal polarisations of the three massive vectors.
+**Claim.** Every row of the broken-phase list is the image of something on the unbroken side, and the image is of two kinds: forty-seven rows descend from one of the five row-bearing ancestor terms of the symmetric Lagrangian (six ancestor terms with the topological one), while two rows — the two vector masses — descend from nothing, since their ancestor is the vacuum value itself; and the three scalar fields missing from the broken content are the longitudinal polarisations of the three massive vectors.
 
 $$
 47=4+8+17+18,\qquad 49=47+2,\qquad 53=47+6.
@@ -21,9 +21,9 @@ The count that is conserved is the degree-of-freedom count: before, twelve massl
 
 The apparent mismatch of eight and twelve has its error on the unbroken side: the electroweak connections are four fields before the breaking as well, named $W_1,W_2,W_3,B$, and they are massless — the correct unbroken count is twelve vectors and four scalars.
 
-### 2. The five invariant pieces, and the arithmetic
+### 2. The six ancestor terms, the five blocks, and the arithmetic
 
-| # | Invariant piece | What it is | Rows in the forty-seven |
+| # | Ancestor term | What it is | Rows in the forty-seven |
 |---|---|---|---|
 | A | $-\tfrac14 G_{a,\mu\nu}G_{a,\mu\nu}$ summed | the gluon curvature | $1$ |
 | B | $-\tfrac14 W_{a,\mu\nu}W_{a,\mu\nu}-\tfrac14 B_{\mu\nu}B_{\mu\nu}$ summed | the electroweak curvatures | $3$ |
@@ -32,7 +32,7 @@ The apparent mismatch of eight and twelve has its error on the unbroken side: th
 | E | $-\bar QHY_dd-\bar Q\tilde HY_uu-\bar LHY_ee+\mathrm{h.c.}$ | the Yukawa term | $18$ |
 | — | $\theta_{\mathrm{QCD}}G\tilde G$ | the topological term | $0$ |
 
-The arithmetic of the five is $4+8+17+18+0=47$: the topological term contributes nothing because it is a total derivative and produces no vertex — it is one of the nineteen parameters and none of the pieces. The curvatures give three rows and not four because the photon, the $Z$ and the charged pair are four fields but three kinetic structures: the neutral pair is diagonalised by one rotation and each diagonal entry is one row, while the charged pair is one row for the pair.
+The six ancestor terms regroup into the five spin blocks: $\mathcal L_1$ (A and B, four rows), $\mathcal L_{1/2}$ (D, seventeen rows), $\mathcal L_{1/2\otimes0}$ (E, eighteen rows), $\mathcal L_0$ (C, eight rows) and $\mathcal L_{1,\mathrm{top}}$ (the topological term, no row). The arithmetic of the six is $4+8+17+18+0=47$: the topological term contributes nothing because it is a total derivative and produces no vertex — it is one of the nineteen parameters and none of the pieces, and in the five-block grouping it is the block with no row. The curvatures give three rows and not four because the photon, the $Z$ and the charged pair are four fields but three kinetic structures: the neutral pair is diagonalised by one rotation and each diagonal entry is one row, while the charged pair is one row for the pair.
 
 The row list follows the ancestors exactly: A gives the gluon kinetic row; B the photon, $Z$ and $W$ kinetic rows; C the $h$ kinetic, $h$ mass, $hWW$, $hZZ$, $hhWW$, $hhZZ$, $h^3$ and $h^4$ rows; D the twelve species kinetics, QCD, QED, the two charged currents and the neutral current; and E the nine masses and the nine $h\bar ff$ rows.
 
@@ -66,7 +66,7 @@ The mixing matrix has no relation of this kind: it is what is left of the two Yu
 
 ## Five-Sentence Summary
 
-1. Forty-seven rows descend from five invariant pieces, $4+8+17+18+0=47$, with the topological term contributing nothing because it is a total derivative.
+1. Forty-seven rows descend from six ancestor terms, five of which carry rows, $4+8+17+18+0=47$, with the topological term contributing nothing because it is a total derivative; the six regroup into the five spin blocks.
 2. The two vector masses descend from the vacuum value and not from a term, since a fixed vector mass is not an invariant of the unbroken group, giving $47+2=49$ rows.
 3. The field count drops by three while $24+4=28$ becomes $16+2+9+1=28$, because the three Goldstones become the third polarisations of $W_+$, $W_-$ and $Z$ under the choice that sets them to zero.
 4. No piece is built from the Goldstones, which carry no colour or charge, and an $R_\xi$ gauge keeps them as two descriptions of one degree of freedom rather than a different list.
@@ -74,7 +74,7 @@ The mixing matrix has no relation of this kind: it is what is left of the two Yu
 
 ## One-Sentence Version
 
-Every broken-phase row is the image of one of five symmetric invariants except the two vector masses, whose ancestor is the vacuum, and the three fields lost from the content reappear as longitudinal polarisations — a rotation in field space that adds and loses nothing.
+Every broken-phase row is the image of one of six ancestor terms except the two vector masses, whose ancestor is the vacuum, and the three fields lost from the content reappear as longitudinal polarisations — a rotation in field space that adds and loses nothing.
 
 ## What This Simplification Omits
 

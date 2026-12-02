@@ -23,6 +23,8 @@ Why the two coefficients look unequal in one reading and equal in the other. Thi
 
 **The standing.** Both pieces are standard and the corpus's own table is [Electroweak Symmetry Breaking](electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html), which prints $g_{hWW}=2M_W^2/v$ and $g_{hZZ}=2M_Z^2/v$. This article derives both from one line and shows why the photon is absent.
 
+**The block.** These two rows are part of $\mathcal L_0$ in [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html).
+
 ## The One Line They Come From
 
 The scalar kinetic term in the unitary chart.

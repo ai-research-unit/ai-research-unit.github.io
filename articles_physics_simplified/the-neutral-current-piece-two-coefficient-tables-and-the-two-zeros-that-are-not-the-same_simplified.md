@@ -17,6 +17,8 @@ $$
 
 One row and not twelve because the species share one coefficient and one operator structure and differ only in the two numbers $T_3$ (weak isospin) and $Q$ (charge): a row is a term with definite field content and definite coefficient, the coefficient here being the common $g/\cos\theta_W$, and the species dependence carried by the quantum numbers inside the sum.
 
+**The block.** This row is one of the five gauge-interaction rows inside $\mathcal L_{1/2}$ in [The Complete Lagrangian Density of the Standard Model](../articles_physics/the-complete-lagrangian-density-of-the-standard-model.html).
+
 ## The Load-Bearing Ideas
 
 ### 1. Where $1/\cos\theta_W$ comes from

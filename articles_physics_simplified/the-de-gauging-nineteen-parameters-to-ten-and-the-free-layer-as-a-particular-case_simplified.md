@@ -75,7 +75,7 @@ De-gauging composes with the six coordinates rather than replacing them — each
 
 1. De-gauging is a specialisation rather than a corner: it changes the parameter count, which no expansion coordinate can do.
 2. The limit must be a ray — couplings to zero with $v$ to infinity at fixed $gv$, $y_fv$ and $\sqrt{\varpi_{\mathrm{cpl}}}\,v$ — because at fixed $v$ the masses would vanish with the couplings.
-3. The ray keeps twenty-nine rows and kills twenty, zeroes fifty-three vertices, and reduces twenty blocks to ten.
+3. The ray keeps twenty-nine rows and kills twenty, zeroes fifty-three vertices, reduces twenty folded row groups to ten, and reduces the five spin blocks to four.
 4. Four of the eight lines survive, and they are exactly the four free Lagrangian types, with the real scalar a particular case of the category's $\mathbb{B}$-valued Klein–Gordon field.
 5. Nineteen parameters become ten masses, with $\theta_W$ surviving as a determined ratio, the mixing removed as redundancy, and $\theta_{\mathrm{QCD}}$ multiplying nothing.
 

@@ -35,7 +35,7 @@ $$
 
 ## Nineteen at Every Scale
 
-**The count, restated with its rungs.** Forty-seven rows inside the list, forty-nine numbered, fifty-three vertices, twenty blocks, eighteen constants and nineteen parameters of which one multiplies no row. The arithmetic closes as $4+8+17+18=47$, $47+2=49$, $47+6=53$, $47-11-8-8=20$, $18+1=19$. None of these numbers is affected by a loop: a loop is not a row, and a counterterm is a row's coefficient.
+**The count, restated with its rungs.** Forty-seven rows inside the list, forty-nine numbered, fifty-three vertices, twenty folded row groups, eighteen constants and nineteen parameters of which one multiplies no row. The arithmetic closes as $4+8+17+18=47$, $47+2=49$, $47+6=53$, $47-11-8-8=20$, $18+1=19$. None of these numbers is affected by a loop: a loop is not a row, and a counterterm is a row's coefficient.
 
 **What does move.** Every one of the eighteen constants acquires a scale dependence, and the fields acquire anomalous dimensions. The gauge couplings run with their $b_{0}$'s — $b_{0}=7$ for $\mathrm{SU}(3)$ at six flavours, $11-\tfrac23\times6$ — the quartic and the Yukawas run with their own coefficients, and the masses run with the mass anomalous dimension, which is not the field's.
 
@@ -147,5 +147,5 @@ The counterterm is an element of the same span as the density, so a subtraction 
 - [The Effective Action of the Standard Model](the-effective-action-of-the-standard-model-1pi-the-smeft-tower-and-the-quantum-equation-of-motion.html), for the two series.
 - [The Regulator and the Subtraction](the-regulator-and-the-subtraction-what-a-divergence-is-and-what-removing-it-costs.html), for what a divergence is and what removing it costs.
 - [The Second Coefficient](the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html), for the scheme independence at one and two loops.
-- [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html), for the counts.
+- [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html), for the counts.
 - [Anomalies and Anomaly Cancellation](anomalies-and-anomaly-cancellation.html), for the $\theta$ term and its topological immunity.

@@ -125,7 +125,7 @@ The left is the census's ladder: eleven written, six declared zero, one removed 
 
 The fixing and the ghosts carry one parameter between them, and it is not physical. $\zeta$ cancels from every observable, and the ghost's interactions belong to $\zeta$'s row and not to the eleven.
 
-The broken phase's complete Lagrangian omits both, and is right to. [That expression](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) is written in unitary gauge, which exists there because the Goldstones are eaten and the physical field basis is available. A phase with no vacuum has no such basis, so an unbroken Lagrangian carries the fixing and its ghosts or it cannot be used; and this is the one line on which the two complete expressions differ.
+The broken phase's complete Lagrangian omits both, and is right to. [That expression](the-complete-lagrangian-density-of-the-standard-model.html) is written in unitary gauge, which exists there because the Goldstones are eaten and the physical field basis is available. A phase with no vacuum has no such basis, so an unbroken Lagrangian carries the fixing and its ghosts or it cannot be used; and this is the one line on which the two complete expressions differ.
 
 **$\theta_{4}$ carries no row.** The structure it multiplies is a total derivative, so the fourth condition removed it before the row count began, and the angle survives as a parameter of the theory with no piece in the expression. [The census](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html) states the removal; this article states the consequence for the ledger.
 

@@ -27,7 +27,7 @@ What a reader would see in another gauge. In an $R_\xi$ gauge the list would con
 
 ## The Theta Term
 
-**What it is.** $\theta_{\mathrm{QCD}}\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}$, a dimension-four invariant of the unbroken group.
+**What it is.** $\theta_{\mathrm{QCD}}\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}$, a dimension-four invariant of the unbroken group. It is omitted from the row count, not from the five-block decomposition: it is $\mathcal L_{1,\mathrm{top}}$, the block with no row.
 
 Why it has no row. $G\tilde G$ is a total derivative, $\partial_\mu K_\mu$ with $K$ the Chern–Simons current, so it contributes no vertex at any order of the tree expansion. A total derivative changes no equation of motion and no Feynman rule.
 

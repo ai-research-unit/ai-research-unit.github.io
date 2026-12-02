@@ -63,7 +63,7 @@ V(\omicron_{\mathrm{pot}})=-\mu^2\,\omicron_{\mathrm{pot}}^{\dagger}\omicron_{\m
 \digamma_{\mathrm{qtc}}>0 ,
 $$
 
-with the two parameters of the table of [The Standard Model: Content, Quantum Numbers and the Nineteen Parameters](the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.html). Only $\omicron_{\mathrm{pot}}^\dagger\omicron_{\mathrm{pot}}$ can appear: any other invariant would need more than one power of the doublet in a way the group does not allow, and the audit of [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) checks that.
+with the two parameters of the table of [The Standard Model: Content, Quantum Numbers and the Nineteen Parameters](the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.html). Only $\omicron_{\mathrm{pot}}^\dagger\omicron_{\mathrm{pot}}$ can appear: any other invariant would need more than one power of the doublet in a way the group does not allow, and the audit of [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html) checks that.
 
 Why the sign of $\mu^2$ is written this way. A positive $\mu^2$ makes the origin a maximum and pushes the minimum away from it. A negative $\mu^2$ would make the origin the minimum, the vacuum would be $\langle\omicron_{\mathrm{pot}}\rangle=0$, and the group would be unbroken. The sign is the difference between a theory with masses and a theory without.
 

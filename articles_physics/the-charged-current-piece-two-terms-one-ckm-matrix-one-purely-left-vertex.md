@@ -23,6 +23,8 @@ Why two and not one. A single piece would need one coefficient for both currents
 
 **The standing.** Both pieces are standard, the corpus's own form is $\rho W_{+,\tilde\mu}d\tilde q$ and its conjugate in The Weak Interaction in Biquaternionic Form, and the mixing matrix is [The CKM Matrix and CP Violation](the-ckm-matrix-and-cp-violation-in-biquaternionic-form.html). What this article explains is why the matrix appears in one row and not in the other.
 
+**The block.** These two rows are among the five gauge-interaction rows inside $\mathcal L_{1/2}$ in [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html).
+
 ## The Two Pieces
 
 **Written out.**

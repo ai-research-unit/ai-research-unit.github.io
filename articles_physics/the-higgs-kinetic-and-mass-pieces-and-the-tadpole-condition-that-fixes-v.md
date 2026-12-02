@@ -23,6 +23,8 @@ Why a condition and not a piece. A term linear in $h$ is a dimension-three invar
 
 **The standing.** Both pieces and the condition are standard. The corpus's treatment is [The Lagrangian and the Higgs Field](the-lagrangian-and-the-higgs-field.html) for the potential and the radial variable, and [Electroweak Symmetry Breaking](electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html) for the expansion that gives the vectors their masses.
 
+**The block.** These two rows are part of $\mathcal L_0$ in [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html).
+
 ## The Two Pieces
 
 **The kinetic piece.**

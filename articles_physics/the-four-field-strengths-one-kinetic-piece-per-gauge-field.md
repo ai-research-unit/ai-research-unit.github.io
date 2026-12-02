@@ -17,9 +17,11 @@ Why four and not two. A reader who expects a Yang–Mills term for the gluons an
 
 **The standing.** All four pieces are standard. The corpus's own derivation of the connection action is [The Lagrangian and the Electroweak Theory](the-lagrangian-and-the-electroweak-theory.html) and [The Lagrangian and Quantum Chromodynamics](the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules.html); this article writes the four mass-basis pieces and states the one structural difference between them.
 
+**The block.** These four rows are $\mathcal L_1$, the spin-1 block, in [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html).
+
 ## Conventions
 
-The metric and the indices. The standard reference writes these pieces with $g_{\mu\nu}=(1,-1,-1,-1)$ and one index raised. The corpus writes the same pieces with every index low and the weight written out, $\sum_{\mu}\varepsilon_{\mu}X_{\mu}Y_{\mu}$ with $\varepsilon=(1,-1,-1,-1)$; the dictionary is that one line, and it is stated in [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html).
+The metric and the indices. The standard reference writes these pieces with $g_{\mu\nu}=(1,-1,-1,-1)$ and one index raised. The corpus writes the same pieces with every index low and the weight written out, $\sum_{\mu}\varepsilon_{\mu}X_{\mu}Y_{\mu}$ with $\varepsilon=(1,-1,-1,-1)$; the dictionary is that one line, and it is stated in [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html).
 
 The covariant derivative on the charged field. On $W_{+,\mu}$,
 

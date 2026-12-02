@@ -13,7 +13,7 @@ $$
 \boxed{\;S\equiv\frac{1}{c}\int_{\Omega}d^{4}r_{\Phi}\;\mathcal L,\qquad [S]=\text{action}=[h]=\left[\frac{h}{2\pi}\right]=ML^{2}T^{-1}\;}
 $$
 
-Three statements, and the article is their explanation. The integral is linear, so every count of the density survives it: the terms, the vertices, the blocks and the parameters are counts of the integrand, and not one of them is a count of the integration. The dimension is fixed twice over — by the density, which is an energy per volume, and by the measure, which is four lengths with the conversion $1/c$ beside them — so the product carries the dimension of $h$, and the ratio $2\pi S/h$ is a pure number. And the integral is not a convenience: the functional, the variational principle, the phase and the boundary data exist only after it, and the density has none of them.
+Three statements, and the article is their explanation. The integral is linear, so every count of the density survives it: the terms, the vertices, the spin blocks, the folded row groups and the parameters are counts of the integrand, and not one of them is a count of the integration. The dimension is fixed twice over — by the density, which is an energy per volume, and by the measure, which is four lengths with the conversion $1/c$ beside them — so the product carries the dimension of $h$, and the ratio $2\pi S/h$ is a pure number. And the integral is not a convenience: the functional, the variational principle, the phase and the boundary data exist only after it, and the density has none of them.
 
 **Where the result sits.** The action written here is the general one. It becomes $S_{\mathrm{SM}}$ when the density is the Standard-Model one and $S_{\mathrm{PM}}$ when it is the primordial one, and the two model articles are instances of this article and not rivals to it: each writes its own rows, states its own count, and takes the measure, the conversion, the dimension and the recipe from here.
 
@@ -251,7 +251,7 @@ The list is short, and it is the list a reader most often gets wrong.
 |---|---|
 | the number of terms | it is linear, and linear maps preserve finite sums (§*The Expression*) |
 | the number of vertices | a vertex is a piece of a row, and the integral of a row is one integral whatever is expanded inside it |
-| the number of blocks | a block is a group of rows closed under a symmetry, and the grouping is the density's |
+| the number of spin blocks and folded row groups | a spin block groups rows by spin, a folded row group folds the flavour sums; both groupings are the density's |
 | the number of parameters | a parameter is a coefficient, and no coefficient is touched |
 | the dimensions of the rows | they are read from the row and the density's own dimension |
 | the equation of motion's order | one integration by parts per derivative in the density, and the density's order is unchanged |
@@ -287,13 +287,13 @@ The convergence is not claimed. A tower is asymptotic in the corpus's usage, as 
 
 The same integral, two densities, and the counts that differ because the models differ.
 
-**The Standard Model.** With $\mathcal L^{(4)}_{\mathrm{SM}}$ the broken-phase density of [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html),
+**The Standard Model.** With $\mathcal L^{(4)}_{\mathrm{SM}}$ the broken-phase density of [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html),
 
 $$
 S_{\mathrm{SM}}=\frac{1}{c}\int_{\Omega}d^{4}r_{\Phi}\;\mathcal L^{(4)}_{\mathrm{SM}},
 $$
 
-an integral of eight lines, forty-nine rows, fifty-three vertices, twenty blocks and nineteen parameters. Every one of those numbers is the density's, and the integral changes none of them; what it supplies is the functional, the variational principle that returns the field equations, the phase whose ratio to $h$ is a pure number, and the boundary term of §*Boundary Terms and the Zero*. The article that works the instance through, check by check, is [The Complete Action of the Standard Model](the-complete-action-of-the-standard-model-the-integral-of-the-density.html).
+an integral of eight lines, forty-nine rows, fifty-three vertices, five spin blocks, twenty folded row groups and nineteen parameters. Every one of those numbers is the density's, and the integral changes none of them; what it supplies is the functional, the variational principle that returns the field equations, the phase whose ratio to $h$ is a pure number, and the boundary term of §*Boundary Terms and the Zero*. The article that works the instance through, check by check, is [The Complete Action of the Standard Model](the-complete-action-of-the-standard-model-the-integral-of-the-density.html).
 
 **The primordial model.** With $\mathcal L^{(4)}_{\mathrm{PMEFT}}$ the density above $M_{\mathrm{VR}}$ of [The Complete Lagrangian Density of the Primordial Model](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html),
 
@@ -329,7 +329,7 @@ $$
 
 1. The integral is taken over four lengths and divided by $c$ once, because $r'_{t}=ct'$ is a length and the seconds enter in front. The older writing $\int d^{4}x\,\mathcal L$ is the same number with the conversion inside the measure.
 2. The dimension is fixed by three factors, $TL^{-1}\cdot ML^{-1}T^{-2}\cdot L^{4}=ML^{2}T^{-1}$, and the identity $[S]=[h]=[h/2\pi]$ makes both $2\pi S/h$ and $S/(h/2\pi)$ pure numbers.
-3. The integral is linear, so every count of the density survives it: terms, vertices, blocks and parameters are counts of the integrand.
+3. The integral is linear, so every count of the density survives it: terms, vertices, spin blocks, folded row groups and parameters are counts of the integrand.
 4. The integral adds five things and no row: a functional, a variational principle, a phase, additivity over regions, and boundary data.
 5. A total derivative moves the value on a finite region and never the equation, so an action determines its density only up to a divergence, and its zero is declared and not derived.
 6. A topological density is the exception that fixes its own zero, because its integral is an integer and its coefficient is therefore a parameter.
@@ -358,7 +358,7 @@ $$
 - [The Lagrangian of a Model](the-lagrangian-of-a-model-four-declarations-fix-one-density.html) — the density's four declarations, the shape every density has, and the Euler–Lagrange equation whose surface term §*What the Integral Adds* repeats.
 - [The Invariant Density](the-invariant-density-which-pairing-the-action-can-integrate.html) — which pairing the density is written on, and why the integral receives a real scalar and never an element.
 - [The Complete Action of the Standard Model](the-complete-action-of-the-standard-model-the-integral-of-the-density.html) and [The Complete Action of the Primordial Model](the-complete-action-of-the-primordial-model-the-integral-of-the-density.html) — the two instances worked through in full, each with its own rows and its own five checks.
-- [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) and [The Complete Lagrangian Density of the Primordial Model](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) — the two densities this article integrates.
+- [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html) and [The Complete Lagrangian Density of the Primordial Model](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) — the two densities this article integrates.
 - [The Three Scales](the-three-scales-c-hbar-and-k-b-as-the-three-continuations.html) — the two constants of the display and the third, $k_B$, which belongs to the thermal weight.
 - [The Limits of the Expansion](integrating-out-matching-and-the-dictionary-from-one-member-of-the-family-to-another.html) — why the tower above the truncation is asymptotic and what that means for its integral.
 - [Minimal Coupling and the Total Action with the Standard Model](minimal-coupling-and-the-total-action-with-the-standard-model.html) — the same integral with $\sqrt{|g|}$ in the measure.

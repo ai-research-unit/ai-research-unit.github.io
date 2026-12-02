@@ -17,6 +17,8 @@ Why one row and not eighteen. A reader who multiplies six flavours by three colo
 
 **The standing.** The piece is standard, and the corpus's own treatment of the colour factor is in [The Gluon, an Octet Outside the Biquaternion Algebra](the-gluon-an-octet-outside-the-biquaternion-algebra.html). What this article adds is its place in the census: one row, one constant, and the reasons the row cannot be split.
 
+**The block.** This row is one of the five gauge-interaction rows inside $\mathcal L_{1/2}$ in [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html).
+
 ## The Piece
 
 Written out, with the sums explicit.

@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The claim.** [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html) writes the complete Lagrangian in eight lines. That expression is one point in a space of theories, and every calculable statement in physics is a different point, reached from it by shrinking one or more of six independent expansion parameters. A limit is legitimate when three things are said before the result: which coordinates were moved, how far, and what error the movement incurred.
+**The claim.** [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html) writes the complete Lagrangian as five spin blocks and, in the mass eigenbasis, as eight lines. That expression is one point in a space of theories, and every calculable statement in physics is a different point, reached from it by shrinking one or more of six independent expansion parameters. A limit is legitimate when three things are said before the result: which coordinates were moved, how far, and what error the movement incurred.
 
 **The answer.**
 
@@ -19,14 +19,14 @@ Why a lattice and not a list. Approximations are usually presented as a list —
 
 ## The Origin, Written Out
 
-Every corner below writes the same expression with a named part deleted, so the expression is printed here once. It is [the census](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html)'s display, eight lines and forty-nine rows, and the row numbers are that article's.
+Every corner below writes the same expression with a named part deleted, so the mass-eigenbasis expression is printed here once. It is [the census](the-complete-lagrangian-density-of-the-standard-model.html)'s display, eight lines and forty-nine rows, and the row numbers are that article's. The five-block compact writing is the same density and the same corners.
 
 $$
 \begin{aligned}
 \mathcal L^{(4)}={}&
 -\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}W_{a,\mu\nu}W_{a,\mu\nu}-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}B_{\mu\nu} B_{\mu\nu}\\
 &+\tfrac12\,\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2-\frac{m_h^2}{2v}h^3-\frac{m_h^2}{8v^2}h^4\\
-&+\tfrac12M_W^2W_{+,\mu} W^{-\mu}+\tfrac12M_Z^2Z_\mu Z_\mu\\
+&+M_W^2W_{+,\mu} W^{-\mu}+\tfrac12M_Z^2Z_\mu Z_\mu\\
 &+\frac{2M_W^2}{v}h\,W_{+,\mu} W^{-\mu}+\frac{M_Z^2}{v}h\,\sum_{\mu}\varepsilon_{\mu}Z_{\mu}Z_{\mu}+\frac{M_W^2}{v^2}h^2W_{+,\mu} W^{-\mu}+\frac{M_Z^2}{2v^2}h^2\sum_{\mu}\varepsilon_{\mu}Z_{\mu}Z_{\mu}\\
 &+\sum_f\bar{\tilde\Xi}_f\,i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\tilde\Xi_f-\sum_fm_f\bar{\tilde\Xi}_f\tilde\Xi_f-\sum_f\frac{m_f}{v}h\,\bar{\tilde\Xi}_f\tilde\Xi_f\\
 &-g_s\,\bar q\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\sum_{a}G_{a,\mu}T_aq-e\,\bar{\tilde\Xi}\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}A_{\mu}Q\tilde\Xi\\
@@ -145,7 +145,7 @@ The rest of this section is one article per corner, each with the four requireme
 ## Further Reading
 
 - [The Discipline of a Limit](the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html). The four requirements, applied to every corner.
-- [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html). The origin: the eight-line Lagrangian.
+- [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html). The origin: the eight-line Lagrangian.
 - [The Eight Corners in One Table](the-eight-corners-in-one-table.html). The whole lattice on one page, with errors.
 - [Thomas Precession as a Biquaternion Rotor Effect](thomas-precession-as-a-biquaternion-rotor-effect.html). The first non-commutation, computed.
 - [The Non-Relativistic Limit of Relativistic Mechanics](the-non-relativistic-limit-of-relativistic-mechanics-in-biquaternionic-form.html). The second coordinate, in the corpus's variables.

@@ -23,6 +23,8 @@ $$
 
 **The standing.** The Proca term, its equation and its three polarisations are standard. The corpus's own reading is [The Lagrangian and the W and Z Bosons](the-lagrangian-and-the-w-and-z-bosons.html), and the expansion that produces the two masses is [Electroweak Symmetry Breaking](electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html). This article's subject is the status of the two rows, not their derivation.
 
+**The block.** These two rows are the constant level of $\mathcal L_0$ in [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html); they lie outside its table of forty-seven and are its rows $48$ and $49$.
+
 ## The Two Pieces
 
 **Written out.**
@@ -43,7 +45,7 @@ The resolution, restated in one line. The mass term is not in the invariant Lagr
 
 The two statements are one statement. In a general gauge the mass term is accompanied by the mixing term $M_W\partial_\mu G_{+}W^{-\mu}$ and by the Goldstone's own kinetic term, and the combination is invariant. In unitary gauge the mixing term and the Goldstone are gone and the mass term stands alone, which is why it looks like a Proca term added by hand.
 
-What a reader should not conclude. That the two rows are exceptions to the audit of [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html). The audit is of the unbroken expression, where these two rows do not appear. The broken expression has them because it is a different basis for the same function.
+What a reader should not conclude. That the two rows are exceptions to the audit of [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html). The audit is of the unbroken expression, where these two rows do not appear. The broken expression has them because it is a different basis for the same function.
 
 ## The Proca Equation and the Constraint
 
