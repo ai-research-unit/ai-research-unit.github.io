@@ -21,7 +21,7 @@ $$
 $$
 \boxed{\;
 m_{\text{composite}}\ \gtrsim\ \Lambda_{\text{confine}}=M_{\mathrm{VR}}\gtrsim250\ \mathrm{TeV}
-\quad\Longrightarrow\quad \text{no }80\ \mathrm{GeV}\text{ composite} ;
+\quad\Longrightarrow\quad \text{no }1.426\,13\times10^{-25}\ \mathrm{kg}\text{ composite} ;
 \;}
 $$
 
@@ -184,7 +184,7 @@ $$
 
 from $K_L\to\mu e$ and not from proton decay, because $B$ moves in thirds and the leading operator is dimension nine.
 
-So any $\mathrm{SU}(4)$-bound object weighs hundreds of teraelectronvolts. An $80.4\ \mathrm{GeV}$ composite would need a confinement scale of order $80\ \mathrm{GeV}$; this model's confinement scale is above that by at least three and a half decades, and it is not a parameter that can be dialled — lowering it would put the sextet inside the reach of a kaon decay that has not been seen.
+So any $\mathrm{SU}(4)$-bound object weighs hundreds of teraelectronvolts. A $1.433\,26\times10^{-25}\ \mathrm{kg}$ composite would need a confinement scale of order $1.426\,13\times10^{-25}\ \mathrm{kg}$; this model's confinement scale is above that by at least three and a half decades, and it is not a parameter that can be dialled — lowering it would put the sextet inside the reach of a kaon decay that has not been seen.
 
 Two numbers, because the scale has a floor and a preference.
 
@@ -246,7 +246,7 @@ Six for six is a coincidence of dimension. It says nothing about charge, spin, t
 
 **The angle.** Read as a mixing the identities impose $45^\circ$, against the measured $28.7^\circ$; a factor $2.16$ that no adjustment can remove.
 
-**The size.** A bound state weighs at least its confinement scale, and that scale is $250$ TeV. An $80$ GeV composite is at least three and a half decades out of reach.
+**The size.** A bound state weighs at least its confinement scale, and that scale is $250$ TeV. A $1.426\,13\times10^{-25}$ kg composite is at least three and a half decades out of reach.
 
 **The verdict.** The sextet is the parent of the strong force and the object the flavour bound measures. It is not the parent of the weak force, and the reason is arithmetic.
 

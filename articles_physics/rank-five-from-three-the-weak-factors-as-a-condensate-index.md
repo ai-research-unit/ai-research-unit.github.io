@@ -237,7 +237,7 @@ The temptation, stated in its strongest form. The sextet is six generators and t
 Both theorems that close it are proved in [The Charge Theorem](the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html), with the mass table and the six bracket identities beside them, and repeating the proofs here would be repeating them for the third time in the corpus. In one line each:
 
 - Charge. Every sextet member has $Q=\pm\tfrac23$, so two of them bind to $Q\in\{0,\pm\tfrac43\}$ and never to $\pm1$; the $\mathrm{SU}(4)$ singlet is neutral identically. Six neutral vectors and no charged one, against the observed four charged and two neutral.
-- Size. A bound state weighs at least its confinement scale, and here that scale is $M_{\mathrm{VR}}\gtrsim250$ TeV, so an $80$ GeV composite is out by more than three orders of magnitude.
+- Size. A bound state weighs at least its confinement scale, and here that scale is $M_{\mathrm{VR}}\gtrsim250$ TeV, so a $1.426\,13\times10^{-25}$ kg composite is out by more than three orders of magnitude.
 
 Two theorems and not one, because they are independent. A repair of the charge problem leaves the mass problem, and the other way round. A route closed twice is closed in a way that a better calculation cannot reopen, which is what makes this a closure rather than an objection — and the point that matters *here* is only that the route is closed before the arrival is spent on it.
 
@@ -266,7 +266,7 @@ It does not fix the order of the two events. Whether the index appears *with* th
 | their joint closure | brackets generate all fifteen | simple, so both cannot be exact |
 | the sextet's charges | $Q=\pm\frac23$ | sums give $\{0,\pm\frac43\}$, never $\pm1$ |
 | the singlet channel | $\mathbf3\otimes\bar{\mathbf3}=\mathbf1_0\oplus\mathbf8_0$ | neutral identically |
-| the confinement scale | $M_{\mathrm{VR}}\gtrsim250$ TeV | $\gg80$ GeV |
+| the confinement scale | $M_{\mathrm{VR}}\gtrsim250$ TeV | $\gg1.426\,13\times10^{-25}$ kg |
 | the energy ledger | $m_W\sim gv$, $v=246$ GeV | from $v$, not from $M_{\mathrm{VR}}$ |
 
 ## Distinctions That Are Easy to Lose

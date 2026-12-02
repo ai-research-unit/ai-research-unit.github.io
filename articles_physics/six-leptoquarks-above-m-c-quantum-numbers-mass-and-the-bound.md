@@ -247,7 +247,7 @@ Matching dimensions is not matching physics. Six for six is a coincidence of dim
 
 **Bound.** $K_L\to\mu e$ at tree level gives $M_X\gtrsim271\,C$ TeV and $v_C\gtrsim(271\,C)/(4g_4)$ TeV, $C$ the generation mixing, with $g_4=0.854$ fixed by the matching; at $C=1$ these are $271$ and $79$ TeV, at the corpus's $C=0.86$ they are $233$ and $68$ TeV; proton decay is dimension nine and does not bite, unless a $(\mathbf6,\mathbf1,\mathbf1)$ is added, which would push the bound to $10^{12}$ TeV and make the sextet unseeable.
 
-**Verdict.** Constrained, not tested. And not the parent of the weak force: six charged directions cannot make four charged and two neutral, and constituents at $2.7\times10^{2}$ TeV cannot make an $80$ GeV composite.
+**Verdict.** Constrained, not tested. And not the parent of the weak force: six charged directions cannot make four charged and two neutral, and constituents at $2.7\times10^{2}$ TeV cannot make a $1.426\,13\times10^{-25}$ kg composite.
 
 ## Summary of Notation
 

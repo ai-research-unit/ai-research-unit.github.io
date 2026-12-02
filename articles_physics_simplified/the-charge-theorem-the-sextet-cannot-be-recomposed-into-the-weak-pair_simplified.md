@@ -3,14 +3,14 @@
 ----> <a href="../articles_physics/the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The sextet fails twice over, on quantum numbers and on size: every member has $Q=\pm\tfrac23$, so any strong-singlet built from sextets has charge an even integer and $Q=\pm1$ is unreachable; and a bound state cannot be lighter than the scale that binds it, which is $M_{\mathrm{VR}}\gtrsim250$ TeV, so no $80$ GeV composite exists.
+**Claim.** The sextet fails twice over, on quantum numbers and on size: every member has $Q=\pm\tfrac23$, so any strong-singlet built from sextets has charge an even integer and $Q=\pm1$ is unreachable; and a bound state cannot be lighter than the scale that binds it, which is $M_{\mathrm{VR}}\gtrsim250$ TeV, so no $1.426\,13\times10^{-25}$ kg composite exists.
 
 $$
 Q=\pm\tfrac23\ \text{on every member}\quad\Longrightarrow\quad \text{singlets have }Q\in2\mathbb{Z}\quad\Longrightarrow\quad Q=\pm1\text{ is unreachable}
 $$
 
 $$
-m_{\text{composite}}\ \gtrsim\ \Lambda_{\text{confine}}=M_{\mathrm{VR}}\gtrsim250\ \mathrm{TeV}\quad\Longrightarrow\quad \text{no }80\ \mathrm{GeV}\text{ composite}
+m_{\text{composite}}\ \gtrsim\ \Lambda_{\text{confine}}=M_{\mathrm{VR}}\gtrsim250\ \mathrm{TeV}\quad\Longrightarrow\quad \text{no }1.426\,13\times10^{-25}\ \mathrm{kg}\text{ composite}
 $$
 
 The first failure needs no dynamics at all — it is a count on charges that stays true at every coupling; the second needs one line of dimensional analysis.
@@ -96,7 +96,7 @@ $$
 M_X\ \gtrsim4.0\times10^{-5}\ \mathrm{J}=2.5\times10^{5}\ \mathrm{GeV}=250\ \mathrm{TeV},
 $$
 
-from $K_L\to\mu e$ and not from proton decay, because $B$ moves in thirds and the leading operator is dimension nine. So any $\mathrm{SU}(4)$-bound object weighs hundreds of teraelectronvolts, while an $80.4$ GeV composite would need a confinement scale of order $80$ GeV — this model's is above that by at least three and a half decades, and it is not a parameter that can be dialled, since lowering it would put the sextet inside the reach of a kaon decay that has not been seen.
+from $K_L\to\mu e$ and not from proton decay, because $B$ moves in thirds and the leading operator is dimension nine. So any $\mathrm{SU}(4)$-bound object weighs hundreds of teraelectronvolts, while a $1.433\,26\times10^{-25}$ kg composite would need a confinement scale of order $1.426\,13\times10^{-25}$ kg — this model's is above that by at least three and a half decades, and it is not a parameter that can be dialled, since lowering it would put the sextet inside the reach of a kaon decay that has not been seen.
 
 | where $M_{\mathrm{VR}}$ sits | $M_{\mathrm{VR}}/M_W$ | decades |
 | --- | --- | --- |
@@ -111,7 +111,7 @@ Both close the route, and the floor is the number quoted above, because the floo
 2. Hence the weakest channel, $\mathbf3\otimes\bar{\mathbf3}=\mathbf1_0\oplus\mathbf8_0$, gives six neutral vectors from two chiralities and no charged one.
 3. The six exact identities are a $45^\circ$ basis rotation of exact algebra, whose halves each mix a $32v^2$ state with a $0$ state, so they are not mass eigenstates.
 4. Reading them as the electroweak mixing would fix $\sin^2\theta=0.5$ against the measured $0.23122$, wrong by a factor $2.16$.
-5. The confinement scale is at least $250$ TeV, so a bound state above it cannot be an $80.4$ GeV composite.
+5. The confinement scale is at least $250$ TeV, so a bound state above it cannot be a $1.433\,26\times10^{-25}$ kg composite.
 
 ## One-Sentence Version
 
@@ -121,4 +121,4 @@ The sextet fails as a weak pair both arithmetically, since singlets it builds ca
 
 - The checks table, the "distinctions easy to lose" list, the summary, the notation table and further reading; the position paragraphs.
 
-Kept: both boxed closures; the index-structure origin of the charges; the theorem with the $n-m=3k$ proof; the parity argument; the independence from coupling, scale, basis and vacuum; the $\mathbf3\otimes\bar{\mathbf3}$ channel; the identically neutral singlet; the three spin states; the two-chirality six-neutral count; the all-channels-closed argument; all six identity displays; the three consequences including the $\mathfrak{so}(4)$ remark; the mass table with $32v^2$ and $0$; the $2\times2$ mass matrix with eigenvalues $64v^2$ and $0$; the degenerate-mixing argument; the $45^\circ$ with $0.5$ and $2.16$ against $0.23122$; the falsified reading; the bound-state argument with QCD's $776$ and $330$ MeV; the $4.0\times10^{-5}$ J $=250$ TeV bound from $K_L\to\mu e$ with dimension nine; the $80.4$ GeV comparison; and the two-row decades table with $22$'s provenance.
+Kept: both boxed closures; the index-structure origin of the charges; the theorem with the $n-m=3k$ proof; the parity argument; the independence from coupling, scale, basis and vacuum; the $\mathbf3\otimes\bar{\mathbf3}$ channel; the identically neutral singlet; the three spin states; the two-chirality six-neutral count; the all-channels-closed argument; all six identity displays; the three consequences including the $\mathfrak{so}(4)$ remark; the mass table with $32v^2$ and $0$; the $2\times2$ mass matrix with eigenvalues $64v^2$ and $0$; the degenerate-mixing argument; the $45^\circ$ with $0.5$ and $2.16$ against $0.23122$; the falsified reading; the bound-state argument with QCD's $1.383\times10^{-27}$ kg and $5.883\times10^{-28}$ kg; the $4.0\times10^{-5}$ J $=250$ TeV bound from $K_L\to\mu e$ with dimension nine; the $1.433\,26\times10^{-25}$ kg comparison; and the two-row decades table with $22$'s provenance.

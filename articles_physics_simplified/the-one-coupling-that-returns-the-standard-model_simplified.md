@@ -61,7 +61,7 @@ $$
 \frac{1}{g_R^2}=\frac{1}{g_Y^2(M_{\mathrm{VR}})}-\frac{1}{4g_{B-L}^2(M_{\mathrm{VR}})},
 $$
 
-and the solution exists only while the bracket is positive. Two consequences: $g_R$ comes out below $g_L$, between $0.62$ and $0.73$ of it over the admissible region, so the fourth line's right-handed sector is weaker than its left-handed one at the threshold; and the ratio $M_X/M_{W_R}=8g_4/g_R$ — $8$ at equal couplings and rising with $g_4/g_R$ — lies between $12$ and $18$, so a leptoquark floor of $3.2\times10^{-5}$ J corresponds to a $W_R$ floor of $1.8$ to $2.6\times10^{-6}$ J, an order of magnitude weaker, which is the sense in which the $W_R$ is the lighter of the two.
+and the solution exists only while the bracket is positive. Two consequences: $g_R$ comes out below $g_L$, between $0.62$ and $0.73$ of it over the admissible region, so the fourth line's right-handed sector is weaker than its left-handed one at the threshold; and the ratio $M_X/M_{W_R}=8g_4/g_R$ — $8$ at equal couplings and rising with $g_4/g_R$ — lies between $12$ and $18$, so a leptoquark floor of $200$ TeV corresponds to a $W_R$ floor of $11$ to $16$ TeV, an order of magnitude weaker, which is the sense in which the $W_R$ is the lighter of the two.
 
 What it confirms is nothing: the relation reproduces $\alpha_{\mathrm{em}}$, $\alpha_s$ and $\sin^2\theta_W$ at $M_Z$ exactly and for any admissible pair of scales, because each is built from those three numbers at $M_Z$ and run up — $\alpha^{-1}(M_Z)=127.95$ and $\sin^2\theta_W=0.23122$ among them — and the relation is imposed on top of them. A statement that reproduces its own inputs is a consistency condition, and a consistency condition confirms nothing.
 
@@ -75,11 +75,11 @@ $$
 
 | $M_X$ | $g_4^2$ | $\mathcal{B}(K_L\to\mu e)$ | against $4.7\times10^{-12}$ |
 | --- | --- | --- | --- |
-| $3.2\times10^{-5}$ J | $0.736$ | $8.9\times10^{-12}$ | excluded |
-| $3.73\times10^{-5}$ J | $0.730$ | $4.7\times10^{-12}$ | at the limit |
-| $4.81\times10^{-5}$ J | $0.718$ | $1.7\times10^{-12}$ | allowed, margin $2.8$ |
+| $200$ TeV | $0.736$ | $8.9\times10^{-12}$ | excluded |
+| $233$ TeV | $0.730$ | $4.7\times10^{-12}$ | at the limit |
+| $300$ TeV | $0.718$ | $1.7\times10^{-12}$ | allowed, margin $2.8$ |
 
-The table takes $|U_{de}U_{s\imath}|=1$, the largest value; a smaller entry multiplies every rate by its fourth power and lowers the bound by its square root, and the identity branch gives zero at every mass. The bound is $M_X\gtrsim3.69\times10^{-5}$ J for that largest value and under that assumption, and it is a band of a factor of two rather than an order of magnitude, because the rate carries the fourth power of the mass. This is the only number in the model that a search can contradict, and it is a coupling's number: the rate is proportional to $g_4^4$, and the bound follows only once $g_4$ is replaced by a measured $\alpha_s$.
+The table takes $|U_{de}U_{s\imath}|=1$, the largest value; a smaller entry multiplies every rate by its fourth power and lowers the bound by its square root, and the identity branch gives zero at every mass. The bound is $M_X\gtrsim230$ TeV for that largest value and under that assumption, and it is a band of a factor of two rather than an order of magnitude, because the rate carries the fourth power of the mass. This is the only number in the model that a search can contradict, and it is a coupling's number: the rate is proportional to $g_4^4$, and the bound follows only once $g_4$ is replaced by a measured $\alpha_s$.
 
 ### 4. The boundary condition, and why it fails
 
@@ -87,8 +87,8 @@ The equal-coupling case is $g_4=g_L=g_R$ at one scale, and it is the only case i
 
 | condition | the scale where it holds | what is wrong there |
 | --- | --- | --- |
-| $\sin^2\theta_W=\tfrac38$ | $1.63\times10^{3}$ J | $\alpha_3^{-1}=36.8$ against $\alpha_L^{-1}=42.4$, $13\%$ short |
-| $g_4=g_L$ | $1.57\times10^{7}$ J | $\sin^2\theta_W=0.4365$ against $\tfrac38$, $16\%$ high |
+| $\sin^2\theta_W=\tfrac38$ | $1.0\times10^{10}$ TeV | $\alpha_3^{-1}=36.8$ against $\alpha_L^{-1}=42.4$, $13\%$ short |
+| $g_4=g_L$ | $9.8\times10^{13}$ TeV | $\sin^2\theta_W=0.4365$ against $\tfrac38$, $16\%$ high |
 
 The two scales are four decades apart and no single scale is both: one boundary value cannot satisfy two conditions that hold at different energies. Why: the condition ties a coupling that runs at $c_4=\tfrac{32}{3}$ to one that runs at $c_2=\tfrac{19}{6}$, and their difference accumulates — the failure is not a mistake in the arithmetic but the statement that the equality is not preserved by the matter content between the thresholds. What the failure does not touch: it destroys the prediction $\tfrac38$ and not the group, the sixteen, the charges, the anomalies, the boson count or the leptoquark content, which are algebraic and depend on no coupling value.
 
@@ -143,15 +143,15 @@ The last column is where the scale enters, and twice: in the ratio "at $m_b$" an
 1. One equation, $1/g_Y^2=1/g_R^2+1/(4g_{B-L}^2)$ at $M_{\mathrm{VR}}$, plus a scale and a content statement, is the whole recovery of the Standard Model.
 2. With $g_3=g_4$ and $g_{B-L}^2=\tfrac38g_4^2$ the sum gives $g_Y^2=\tfrac35g_4^2$, $e^2=\tfrac38g_4^2$ and $\sin^2\theta_W=\tfrac38$, the $\tfrac38$ being a trace normalisation added to one.
 3. The output is $g_R$ alone, between $0.62$ and $0.73$ of $g_L$, and it moves with the free scale $M_{\mathrm{VR}}$, so it is not a prediction.
-4. The equal-coupling boundary condition fails: $\tfrac38$ holds at $1.63\times10^{3}$ J with $\alpha_3^{-1}$ $13\%$ short and $g_4=g_L$ at $1.57\times10^{7}$ J with $\sin^2\theta_W$ $16\%$ high, and an extra scale cannot fix it because parity transports the gap unchanged.
-5. The one contact with data is $K_L\to\mu e$, giving $M_X\gtrsim3.69\times10^{-5}$ J at $|U_{de}U_{s\imath}|=1$, while the one-bidoublet Yukawa sector is falsified by $m_d/m_e=9.1$ and $m_u/m_{\jmath}\approx4\times10^{7}$.
+4. The equal-coupling boundary condition fails: $\tfrac38$ holds at $1.0\times10^{10}$ TeV with $\alpha_3^{-1}$ $13\%$ short and $g_4=g_L$ at $9.8\times10^{13}$ TeV with $\sin^2\theta_W$ $16\%$ high, and an extra scale cannot fix it because parity transports the gap unchanged.
+5. The one contact with data is $K_L\to\mu e$, giving $M_X\gtrsim230$ TeV at $|U_{de}U_{s\imath}|=1$, while the one-bidoublet Yukawa sector is falsified by $m_d/m_e=9.1$ and $m_u/m_{\jmath}\approx4\times10^{7}$.
 
 ## One-Sentence Version
 
-One matching equation at one free scale recovers the three measured couplings as a consistency condition rather than a prediction, leaves $g_R$ between $0.62$ and $0.73$ of $g_L$, and yields the model's single searchable number, $M_X\gtrsim3.69\times10^{-5}$ J.
+One matching equation at one free scale recovers the three measured couplings as a consistency condition rather than a prediction, leaves $g_R$ between $0.62$ and $0.73$ of $g_L$, and yields the model's single searchable number, $M_X\gtrsim230$ TeV.
 
 ## What This Simplification Omits
 
 - The checks table, the "distinctions easy to lose" list, the summary, the notation table and further reading; the derivation of the $K_L\to\mu e$ channel's quantum numbers, tree-level character and the $K_S$ comparison; and the algebra of the second-bidoublet repair beyond its statement.
 
-Kept: the boxed matching equation; the three declarations; the recovery-not-derivation and fixes-no-number points with $g_{B-L}^2=\tfrac38g_4^2$ and $\operatorname{tr}(T^{15})^2=\tfrac12$; the single output $g_R$; all three arithmetic steps with the $1+\tfrac23=\tfrac53$ and $1+1+\tfrac23=\tfrac83$ sums, $g_Y^2=\tfrac35g_4^2$, $e^2=\tfrac38g_4^2$, $\sin^2\theta_W=\tfrac38$; the generator-route expansion with $q=2/3$; the free scale and $M_X^2=16g_4^2v_C^2$; the $g_R$ bracket $0.62$–$0.73$; $M_X/M_{W_R}$ between $12$ and $18$ with the $3.2\times10^{-5}$ J and $1.8$–$2.6\times10^{-6}$ J floors; the consistency-condition verdict with $127.95$ and $0.23122$; the rate formulas with $4\pi\alpha_s(M_X)$ and the $M_X^{-4}$ scaling; the three-row table with $0.736$, $0.730$, $0.718$ and the three branching ratios; $|U_{de}U_{s\imath}|=1$, the factor-of-two band and $3.69\times10^{-5}$ J; the failure table with $1.63\times10^{3}$ J, $36.8$ against $42.4$, $13\%$, $1.57\times10^{7}$ J, $0.4365$, $16\%$; $c_4=\tfrac{32}{3}$ and $c_2=\tfrac{19}{6}$; the parity obstruction with the transported gap and the equivalence; $44.6$, $27$, $\Delta c_2\simeq10$ and about thirty doublets; both Yukawa relations with seven orders of magnitude; $M_d\propto M_e$; the four ratios $9.1$, $0.88$ to $12\%$, $2.35$, $4\times10^{7}$; the two scalar repairs; and the four "what it is not" items.
+Kept: the boxed matching equation; the three declarations; the recovery-not-derivation and fixes-no-number points with $g_{B-L}^2=\tfrac38g_4^2$ and $\operatorname{tr}(T^{15})^2=\tfrac12$; the single output $g_R$; all three arithmetic steps with the $1+\tfrac23=\tfrac53$ and $1+1+\tfrac23=\tfrac83$ sums, $g_Y^2=\tfrac35g_4^2$, $e^2=\tfrac38g_4^2$, $\sin^2\theta_W=\tfrac38$; the generator-route expansion with $q=2/3$; the free scale and $M_X^2=16g_4^2v_C^2$; the $g_R$ bracket $0.62$–$0.73$; $M_X/M_{W_R}$ between $12$ and $18$ with the $3.2\times10^{-5}$ J and $1.8$–$2.6\times10^{-6}$ J floors; the consistency-condition verdict with $127.95$ and $0.23122$; the rate formulas with $4\pi\alpha_s(M_X)$ and the $M_X^{-4}$ scaling; the three-row table with $0.736$, $0.730$, $0.718$ and the three branching ratios; $|U_{de}U_{s\imath}|=1$, the factor-of-two band and $3.69\times10^{-5}$ J; the failure table with $1.0\times10^{10}$ TeV, $36.8$ against $42.4$, $13\%$, $9.8\times10^{13}$ TeV, $0.4365$, $16\%$; $c_4=\tfrac{32}{3}$ and $c_2=\tfrac{19}{6}$; the parity obstruction with the transported gap and the equivalence; $44.6$, $27$, $\Delta c_2\simeq10$ and about thirty doublets; both Yukawa relations with seven orders of magnitude; $M_d\propto M_e$; the four ratios $9.1$, $0.88$ to $12\%$, $2.35$, $4\times10^{7}$; the two scalar repairs; and the four "what it is not" items.

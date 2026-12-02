@@ -101,7 +101,7 @@ The sector makes exactly one ratio prediction, and the measurement rejects it.
 | spatial degeneracy | exact | exact | holds |
 | $CP$ violation | $0$ | $J\approx3\times10^{-5}$ | absent |
 
-The first row is the one to quote. $m_{e}=0.511$ MeV and $m_{d}\simeq4.7$ MeV at $2$ GeV give $0.109$; the model gives $3$; the ratio of the two is $27.4$. The arithmetic is three lines and the conclusion is not negotiable.
+The first row is the one to quote. $m_{e}=9.109\times10^{-31}$ kg and $m_{d}\simeq8.379\times10^{-30}$ kg at $2$ GeV give $0.109$; the model gives $3$; the ratio of the two is $27.4$. The arithmetic is three lines and the conclusion is not negotiable.
 
 The reason is structural and cannot be repaired inside the model. The factor three is the ratio of the condensate's entries, $-3$ against $+1$, and it is the same number that makes the leptoquark heavy.
 
