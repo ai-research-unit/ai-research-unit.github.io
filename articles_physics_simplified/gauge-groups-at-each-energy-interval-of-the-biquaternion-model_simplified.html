@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gauge Groups at Each Energy Interval of the Biquaternion Model (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The scale axis carries four gauge groups but only three bands. Above the restructuring energy the group is. At it is momentarily, and that group…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="gauge-groups-at-each-energy-interval-of-the-biquaternion-model-simplified"><strong>Gauge Groups at Each Energy Interval of the Biquaternion Model (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/gauge-groups-at-each-energy-interval-of-the-biquaternion-model.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The scale axis carries four gauge groups but only three bands. Above the restructuring energy $M_{\mathrm{VR}}$ the group is $\mathrm{SU}(4)$. At $M_{\mathrm{VR}}$ it is momentarily $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$, and that group has zero width. Between $M_{\mathrm{VR}}$ and the weak scale it is the Standard Model's group. Below the weak scale it is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$.</p>
+<p><strong>Four counts.</strong> <em>Dimension</em> is the number of generators, so the number of vector fields a group supplies. <em>Rank</em> is the number of charges it can carry. <em>Gapless</em> means massless; <em>gapped</em> means massive.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>energy band</th>
+<th>group</th>
+<th>dim</th>
+<th>rank</th>
+<th>gapless</th>
+<th>gapped</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$Q&gt;M_{\mathrm{VR}}$</td>
+<td>$\mathrm{SU}(4)$</td>
+<td>$15$</td>
+<td>$3$</td>
+<td>$15$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$Q=M_{\mathrm{VR}}$ (a point)</td>
+<td>3-2-2-1</td>
+<td>$15$</td>
+<td>$5$</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>$M_{\mathrm{VR}}&gt;Q&gt;M_{W}$</td>
+<td>3-2-1</td>
+<td>$12$</td>
+<td>$4$</td>
+<td>$12$</td>
+<td>$9$</td>
+</tr>
+<tr>
+<td>$M_{W}&gt;Q$</td>
+<td>3-1</td>
+<td>$9$</td>
+<td>$3$</td>
+<td>$9$</td>
+<td>$12$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The labels are 3-2-2-1 for $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$, 3-2-1 for the Standard Model's group, and 3-1 for colour times electromagnetism.</p>
+<p><strong>Above $M_{\mathrm{VR}}$: one group, one coupling.</strong> $\mathrm{SU}(4)$ is simple, of dimension fifteen and rank three, with $\alpha_4=0.058$ at the boundary and $b_0=34/3$. All fifteen vectors are massless and degenerate. Sixteen real scalars sit at the origin, so the vacuum has no classical trace and no source but the quantum one. Nothing is heavy, so nothing decouples. There is no confinement: the coupling reaches order one only at $29\ \mathrm{GeV}$, four decades below a phase that no longer exists there. No hadrons, no atoms, no stable composite. $B-L$ is a charge; baryon number is not.</p>
+<p><strong>At $M_{\mathrm{VR}}$: a point, not a band.</strong> A scalar takes the vacuum $v_C\operatorname{diag}(-3,1,1,1)$, with $v_C=68.2\ \mathrm{TeV}$. The group is 3-2-2-1: dimension $8+1+3+3=15$, rank $2+1+1+1=5$. Its width is zero because rank cannot rise inside an algebra and cannot fall without a breaking: the band above has rank three, the band below has rank four, so the step up to five and the step down are one event. Six generators leave as the sextet, at $M_X=4g_4v_C=233\ \mathrm{TeV}$; six arrive as the weak pair. Vector fields rise from fifteen to twenty-one while the dimension stays at fifteen. Nine generators are broken, so nine Goldstones are eaten: six from the matrix, three from a right-handed doublet that is stage content and leaves $b_0$ alone. $T_{3R}$ and $B-L$ are lost here; hypercharge survives as the mixture $Y=\tfrac12(B-L)+T_{3R}$, and $Z_R$ is heavy.</p>
+<p><strong>Between $M_{\mathrm{VR}}$ and $M_W$: the Standard Model with $\mathrm{SU}(2)_L$ restored.</strong> Dimension twelve, rank four. Twelve massless vectors — eight gluons, three weak, one hypercharge — and nine heavy: the sextet at $233\ \mathrm{TeV}$ and the right triplet. Fermions are chiral here for the first time: left doublets, right singlets. The couplings are matched at the boundary, and the natural condition $\sin^{2}\theta_W=\tfrac38$ fails, because the measured couplings meet four decades apart. The universe is a deconfined plasma with unbroken electroweak symmetry: no fermion masses, no photon, no hadrons. The proton is stable because the sextet carries $B-L=\pm\tfrac43$ and cannot couple two quarks.</p>
+<p><strong>Below $M_W$: what is left.</strong> Dimension nine, rank three. Nine massless — eight gluons and the photon — and twelve heavy: the sextet, the right triplet, $W^{\pm}$ and $Z$. Colour confines at $\Lambda_{\mathrm{QCD}}\approx300\ \mathrm{MeV}$; hadrons form, then nuclei and atoms. $T_{3L}$ and $Y$ are lost at $v=246\ \mathrm{GeV}$; the electric and strong charges survive. The model adds nothing to this band.</p>
+<p><strong>The two ledgers.</strong> Dimension $15\to15\to12\to9$. Rank $3\to5\to4\to3$. Massless vectors $15\to12\to12\to9$. Vector fields $15\to21\to21\to21$.</p>
+<p><strong>The check.</strong> Treat the point as a band and the massless count below it comes out nine — fifteen minus the six eaten. The true count is twelve. The difference is three, the weak left that arrives and stays massless.</p>
+<p><strong>The one import and the one derivation.</strong> $\alpha_4=0.058$ is imported by matching; every number descends from it. $b_0=34/3$ is derived from the content: gauge minus eight Weyl minus one real adjoint scalar. Nothing in the model fixes $M_{\mathrm{VR}}$ or explains the ratio $M_{\mathrm{VR}}/v$.</p>
+<p><strong>If you remember one thing.</strong> Three bands and one transition; the transition is a point because the group it passes through has a rank no band could hold; and the two numbers to keep apart are the dimension, which holds at fifteen across the transition, and the rank, which rises to five and falls again.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
