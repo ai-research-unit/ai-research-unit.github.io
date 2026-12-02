@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Migration Note: The Chain After the Action at the Relativistic Quantum Rung — One Pack of Four, and Why Not a Doubled Category — Biquaternion Universe</title>
+  <meta name="description" content="What this file is. A migration note in the sense of migration-SU.md and migration-QFT.md: it decides a structural question, states what would move, names…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="migration-note-the-chain-after-the-action-at-the-relativistic-quantum-rung-one-pack-of-four-and-why-not-a-doubled-category"><strong>Migration Note: The Chain After the Action at the Relativistic Quantum Rung — One Pack of Four, and Why Not a Doubled Category</strong></h1>
+<p><em>What this file is.</em> A migration note in the sense of <code>migration-SU.md</code> and <code>migration-QFT.md</code>: it decides a structural question, states what would move, names the files that would be created, and gives what each new file must prove. It contains no article text.</p>
+<p><em>What it answers.</em> The question left open by the analysis of <em>Relativistic Quantum Theory as a Particular Case of the SMEFT Lagrangian</em>: if the action is replaced by the chain that follows it — the generating functional, the connected functional, the effective action, the subtraction, the Nielsen identity — what does the relativistic quantum category get? And the two shapes the question was asked in: a <strong>doubled category</strong>, one second-quantised copy for each category; or <strong>per-band correction articles</strong>, named as such, inside every category.</p>
+<p><em>The answer in one sentence.</em> Neither: the chain is a <strong>rung</strong> and not a corner, so it is written once per model that owns a density, in a named subsection of that model's own category, sized by the number of obstructions the model has that no other model has — which for this category is four articles, not five and not a category.</p>
+<p><em>What it does not do.</em> It does not edit <code>physics.md</code>, either menu, or any article. It does not build. It creates no link from a live menu, because a link to a file that does not yet exist is a broken link and the build reads the menu for its sitemap.</p>
+<hr />
+<h2 id="0-status">0. Status</h2>
+<p><strong>Proposal. Nothing is executed.</strong> This note was written 2026-12-02 in analysis mode. It requires approval before §7's steps are run, and it is bound by the project rules: no menu edit, no plan edit, no build file edit, and no change to the category structure without that approval.</p>
+<p><strong>Written against the state of the corpus on 2026-12-02.</strong> The menu holds <strong>26</strong> categories; the relativistic quantum category holds <strong>134</strong> articles in five subsections — 10 generalities, 22 spin-1, 52 spin-½, 30 spin-0, 20 informational; and two chain packs exist, of four and five articles, in <em>Biquaternion Universe Primordial Model</em> and <em>Biquaternion Universe SMEFT</em>. Those three counts are the note's constants. If any of them has moved, §4's arithmetic is stale and the note is stale with it.</p>
+<h2 id="1-the-three-shapes-the-two-arguments-that-separate-them-and-the-case-for-the-one-not-recommended">1. The Three Shapes, the Two Arguments That Separate Them, and the Case for the One Not Recommended</h2>
+<p><strong>The three shapes the question admits.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>shape</th>
+<th>what it creates</th>
+<th>what it costs</th>
+<th>verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>A</strong> a doubled category per category</td>
+<td>26 categories become 52; each double holds the same five rungs applied to a different integrand</td>
+<td>the five general rungs — the source, the Gaussian, the Legendre transform, the counterterm's locality, the gauge identity — restated once per double; every double's <em>general</em> article is a copy</td>
+<td>not recommended</td>
+</tr>
+<tr>
+<td><strong>B</strong> a "second-quantised corrections" article per band</td>
+<td>12 bands in the four corner categories alone, before the model categories are counted</td>
+<td>the <em>general</em> machinery rests in twelve places and drifts — but the carrier's own loop content is genuinely per-band, and §10 recovers exactly that part as a narrower shape <strong>B′</strong></td>
+<td>B refused as stated; <strong>B′ adopted — §10</strong></td>
+</tr>
+<tr>
+<td><strong>C</strong> one pack per model, inside that model's category, sized by its obstructions</td>
+<td>four articles here, and the same shape wherever a model owns a density</td>
+<td>nothing duplicated: the general rungs are cited from <em>Biquaternion Universe Action</em>, §6 and §11</td>
+<td><strong>recommended, on two arguments — §1</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why A costs what it costs.</strong> A double is not a category; it is the same category with a different beginning. Everything the chain adds is a <em>statement about the integral over a density</em>, and the integral does not know which corner of the approximation lattice the density sits in. The SMEFT double and the primordial double would differ in their rosters and their loop terms and agree in the five general articles that both would cite — nine articles of substance behind a difference of one, whichever shape is chosen. Twenty-six doubles would buy twenty-six beginnings and one body.</p>
+<p><strong>Why B as stated costs more than it looks, and what of it survives.</strong> A chain rung is not a property of a band. The regulator is a property of the <em>counting</em>; the Legendre transform is a property of the <em>source</em>; the counterterm's locality is a property of the <em>measure</em>. A spin-0 band and a spin-1 band of the same model have the same regulator and the same subtraction, and writing them twice invites the two copies to drift. <strong>But the loop is not like that.</strong> The supertrace is over the carrier's module, so its power, its sign and its operator change with the band, and an article about them cannot be written anywhere but in the band. §10 states the test that separates the two cases, and §12 lists the four articles that pass it. There is one place in the corpus where the rung sits inside a band's article rather than beside it — the one-loop determinant, one line inside the force-free Proca <em>quantum apparatus</em> — and it is safe there for a reason that does not generalise: that band is its own model, so the line has nothing to agree with.</p>
+<p><strong>The corpus decides nothing, and this note must not pretend otherwise.</strong> The menus are reading orders, edited by plan; a subsection is a place a plan put it; a count is a date. <em>The Chain After the Action of the Primordial Model</em> holding four articles is therefore <strong>not evidence</strong> for four, and the absence of a doubled category in the menu is <strong>not an argument</strong> against one. Both facts are descriptions of the corpus as it was written, and a corpus that is rewritten every week for a week's reasons can carry no authority about next week's structure. Every shape below is available; the three verdicts must be earned by arguments that would survive a menu with none of these subsections in it. An earlier draft of this note made the precedent do the work, and that was a category error: it read a record of past writing as a decision, when the corpus is exactly as flexible as the tools that edit it.</p>
+<p><strong>The argument for C, then, without the precedent.</strong> Two, and each is a statement about the objects and not about the menu.</p>
+<p><em>The first is collapse under the citation rule.</em> The corpus's disciplinary rule — one claim, one address, and every other mention a citation — is not a convention this note may lean on; it is the rule that makes the corpus readable, and it is the rule shape A violates <em>in either of its two possible forms</em>. If a doubled category restates the five general constructions, the double carries five copies that can drift, and a disagreement between two copies is a defect with no owner. If instead the double cites them from <em>Biquaternion Universe Action</em> §6 and §11, then the double holds only the model-specific articles — which is the definition of a pack, and shape A has become shape C with a heavier address. There is no third form: a doubled category is either a copy or a pack wearing a category's name.</p>
+<p><em>The second is address, and it is the one that matters for a reader.</em> A menu is a reading order; that is what the file is for. The chain is a chain — a reader who has finished the action's field equation wants the next rung, in the order the rungs come. An address inside the model's own category puts the next rung where the reading already is. An address in a separate category puts it one navigation away from the equation it corrects, and the reader who needs the correction is precisely the reader who has not yet learned that the second category exists. This is not an argument from what the corpus contains; it is an argument from what a reader does.</p>
+<p><strong>The strongest case for A, stated fairly, because a one-sided note is a note that will be overruled by surprise.</strong> A doubled category buys exactly one thing, and it is real: <strong>self-containment</strong>. A reader who works inside a corner never leaves it — the corner's vacuum, its fields, its parameters, its propagators and its corrected equations are all in one place, in the corner's own letters, with no jump to a category about a different model. If a corner is read as a <em>theory in its own right</em> — a reader arriving at Relativistic Quantum Theory and never opening the SMEFT category — then a double is the right shape and a pack is a suspended sentence.</p>
+<p><strong>What decides between the two, therefore, is one question about the reader and not about the corpus: does a reader arrive at this corner from above, or from outside?</strong> Relativistic Quantum Theory is reached, in the corpus's own account, by a <em>restriction</em> of the Standard Model — the corner article is in the SMEFT category and arrives here by cutting fields — so its reader has already been in the category above and has already read, or skimmed, the chain that sits there. For that reader the double's self-containment is a second copy of something already passed. If the corpus ever publishes a standalone entry to this corner — a reading path that begins at the electron and never mentions the twelve fermions — the answer inverts, and this note should be rewritten rather than overruled.</p>
+<p><strong>What follows, stated honestly.</strong> C is a recommendation with two arguments behind it and no authority behind it. If a later plan wants A, it may have A, and §8 is correspondingly a statement about costs and not about permissions.</p>
+<p>A note on the word <em>double</em>, because it is the word the question used and it is the wrong word for the right instinct. The corpus does hold a real double, and it sits one rung higher: <em>Biquaternion Universe Action</em> §5, <em>The Promotion</em>, is where a classical field becomes an operator and the mode expansion becomes a Fock space. That double is a section of the action category — a fact about where a plan put it, not a ruling — and it is not this one. The chain begins <strong>after</strong> the promotion — it assumes the functional integral exists and asks what its Legendre transforms are — so a "second-quantised category" would name the wrong rung twice: it would suggest the corner is being quantised for the first time, and it would place the chain before the integral it starts from.</p>
+<h2 id="2-the-sizing-rule-and-why-it-is-argued-here-rather-than-cited">2. The Sizing Rule, and Why It Is Argued Here Rather Than Cited</h2>
+<p><strong>What the two heads say, as a fact about the text and not as authority.</strong> Each member of a pack does exactly one of three things: it <strong>instantiates</strong> a general rung in this model's carriers; it <strong>cites</strong> an object that already exists in the band; or it <strong>closes</strong> an obstruction this rung has and no other model has.</p>
+<p><strong>What follows from the rule, and it is the whole sizing argument.</strong> A pack's length is not the number of rungs. There are five rungs and the primordial pack has four articles, because its counterterm is a section of the third — a subtraction adds no structure, it moves the values of eleven rows and never the list. The SM pack has five because two of its members close something: the twentieth parameter, and the gauge dependence of $\Gamma$ with four parameters to depend on.</p>
+<p>$$
+\boxed{\;\text{pack size}\;=\;\text{rungs it must instantiate}\;+\;\text{obstructions it alone can close}\;}
+$$</p>
+<p><strong>The general rungs are cited, not rewritten, and this is §1's collapse argument in the corpus's own words.</strong> Both pack heads open by naming <em>Biquaternion Universe Action</em> §6 (<em>The Chain</em>) and §11 (<em>The Gauge Promotion, the Anomaly and the Axioms</em>) as the general statements and declaring that the pack cites them. That sentence is not a decision the note inherits; it is a <em>demonstration</em> that the model-specific content of a chain band is small enough to be carried by citation, which is what makes a doubled category have nothing to put in it.</p>
+<p><strong>The counterterm may be folded, and the reason is structural.</strong> <em>The Subtraction and the Nineteen Parameters</em> is an article in the SM band and a <strong>section</strong> of the primordial band's third article, and the difference is not a stylistic one: a subtraction at a rung that has nothing to subtract <em>adds no structure</em> — it moves the values of a span's coefficients and never the list. That is why folding is legitimate, and §5 uses it; it is not a licence borrowed from a sibling file.</p>
+<h2 id="3-what-the-chain-does-to-this-categorys-three-layers">3. What the Chain Does to This Category's Three Layers</h2>
+<p><strong>Why this section exists.</strong> The question that produced this note asked for three things — new partial differential equations, a new fluid, a new thermodynamics — and the pack must be justified by what it changes in each of the category's three layers, which are the three layers the category already has: the field equation slot, the fluid slot, the thermodynamic slot, repeated per band.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>layer</th>
+<th>what the chain adds</th>
+<th>is it new to the corpus?</th>
+<th>member</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the equation</td>
+<td>the dimension-four operator keeps its form and its coefficients move; the tower adds operators at $d\ge5$; the axial anomaly adds a source to the chiral current</td>
+<td>partly: the anomalous moment, the Euler–Heisenberg nonlinearity and the running masses are absent; the tower is <em>The Truncated Fluid</em>'s and transfers</td>
+<td>C3</td>
+</tr>
+<tr>
+<td>the fluid</td>
+<td>the density is read from $\tilde\Xi_{\mathrm{cl}}$ and not from $\tilde\Xi$; the gradient expansion and the operator count are one expansion, so the Korteweg stress is the first entry the fluid feels; the spin current is not conserved</td>
+<td>the first is new; the second transfers from <em>The Truncated Fluid</em>; the third is new and is the pack's live claim</td>
+<td>C3, C4</td>
+</tr>
+<tr>
+<td>the thermodynamics</td>
+<td>$\Gamma_\beta$ is one functional per band; its value is $-pV_0$; the four parameters run; the trace anomaly gives $\varepsilon-3p\ne0$</td>
+<td>the functional is <em>The Free-Energy Functional at Finite Temperature</em>'s and is column-general, so the pack cites it; the running and the anomaly value are new</td>
+<td>C3, C4</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The one sentence that is genuinely new physics, and it is one line.</strong> The corpus proves that the Frenkel condition is automatic — a rotation cannot produce a temporal component, so $\mathrm{Sc}(\tilde S_\Psi)=0\Leftrightarrow\mathcal F$ — and that proof is classical. The chain adds $\partial_\mu j_5^\mu=(e^{2}/8\pi^{2})F_{\mu\nu}\tilde F^{\mu\nu}$ for the spin-½ band, so the rotor's equation acquires a source and the equivalence fails at one loop. Neither <em>Spin Conservation and the Frenkel Condition</em> nor <em>Spin Fluid Physics in Biquaternionic Form</em> mentions the anomaly; both were checked. That is the pack's sharpest claim and the first thing a reviewer should attack, because a corpus sentence that is exact classically and false quantum-mechanically is worth more than a new article.</p>
+<p><strong>Numbers that survive, quoted once.</strong> $\alpha/2\pi=0.0011614$ is the one-loop anomalous moment, so the Pauli term is the $d=5$ operator with the largest coefficient in this theory. $\alpha/6\pi=3.871\times10^{-4}$ is the trace-anomaly coefficient of one Dirac fermion, and it is the same number as $\beta(e)/(2e)=e^{2}/24\pi^{2}$ — the identity that makes the conformal equation of state and the running one statement. The first nonlinear term in the photon's equation is Euler–Heisenberg's, and it is $d=8$: <strong>two orders above the tower's first entry</strong>, which is why this category's tower is short enough to write out and the Standard Model's is not.</p>
+<h2 id="4-sizing-how-many-obstructions-this-category-has-that-no-other-model-has">4. Sizing: How Many Obstructions This Category Has That No Other Model Has</h2>
+<p><strong>The three questions that size a pack.</strong> They are the three properties the general rungs care about, and each one, answered yes, multiplies the roster or the loop terms.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>question</th>
+<th>why it sizes the pack</th>
+<th>SM</th>
+<th>primordial</th>
+<th><strong>here</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>is the group non-abelian?</td>
+<td>ghosts, Slavnov–Taylor, a $\theta$ that cannot be rotated away, instantons</td>
+<td>yes</td>
+<td>yes</td>
+<td><strong>no</strong></td>
+</tr>
+<tr>
+<td>is the symmetry broken?</td>
+<td>Goldstones, five propagator types, four gauge parameters for the identity to depend on</td>
+<td>yes</td>
+<td>no</td>
+<td><strong>no</strong></td>
+</tr>
+<tr>
+<td>is more than one species charged under the running?</td>
+<td>thresholds, mixing, a running that has structure</td>
+<td>yes</td>
+<td>no</td>
+<td><strong>no</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Three noes, and what each removes.</strong></p>
+<p><em>No ghosts.</em> The abelian Faddeev–Popov determinant is field-independent, and the corpus states it in the force-free Proca apparatus — <em>the ghost a field-independent constant</em>. So the ghost sector contributes a vacuum constant and no correlator. The generating functional has no ghost roster to write.</p>
+<p><em>No angle.</em> $\theta_{\mathrm{EM}}F\tilde F$ is a total derivative in the abelian case and a chiral rotation removes it. The SM pack's second article spends a paragraph on the angle that <em>cannot</em> be removed here; this pack's contrast is one sentence, and it is a sentence worth having because it is the reason the same construction gives two different answers.</p>
+<p><em>No second parameter.</em> The Nielsen identity confines the gauge dependence of $\Gamma$ to the equation of motion, and its content is a dependence on the gauge parameters. With one abelian parameter there is one, and the identity reduces to the ordinary Ward identity — <strong>except</strong> at the Proca mass, where the corpus's own ledger says the mass is <em>free</em>, borrowed from rows 48–49 with its ancestry cut. There the identity is not trivial: it is the statement that the mass is a value and the Stueckelberg phase is the location. That is this category's one genuine obstruction.</p>
+<p><strong>So the count is four.</strong> Three rungs instantiated — the generating functional, the connected functional, the effective action — and one member carrying both of the pack's closures, the stable four and the Proca mass, with the subtraction folded in as a section under the licence of §2. Four is the primordial pack's size and one less than the SM's, which is the ordering the three questions predict: this category is as unbroken as the primordial one and as abelian as neither.</p>
+<p><strong>What this refuses, in numbers.</strong> Shape A would add 26 categories and, at five rungs each, 130 articles against the 9 that exist. Shape B would add 12 articles in the corner categories and duplicate the regulator twelve times. This shape adds 4 to 134, which is $+3\%$, and the two existing packs of 4 and 5 remain the corpus's whole expenditure on the chain.</p>
+<h2 id="5-the-pack-of-four-article-by-article">5. The Pack of Four, Article by Article</h2>
+<p><strong>Placement.</strong> A subsection <em>The Chain After the Action of Relativistic Quantum Theory</em>, after the three bands and before <em>Focus on informational aspects</em>. It is a level over the three bands, not a fourth band — its articles take the three bands' carriers as given — and the last position is the reading-order argument of §1 made concrete: the chain is read when the bands have been read. <strong>The subsection holds four of the nine articles; §10 and §12 add the other five, and they sit in their bands and in generalities rather than here.</strong></p>
+<h3 id="c1-the-generating-functional-the-roster-and-the-angle-that-leaves">C1 — the generating functional: the roster, and the angle that leaves</h3>
+<p><strong>Title.</strong> <em>The Generating Functional of Relativistic Quantum Theory: Sources for the Four Carriers, the Absent Ghost and the Angle a Chiral Rotation Removes.</em></p>
+<p><strong>What it must prove.</strong> The roster: one source per carrier and why the count is four and not five — no fixing, no ghost, no Goldstone. The measure: the affine measure on the connection and why the abelian gauge orbit needs no Faddeev–Popov insertion to be written, only to be inverted. The angle: $\theta_{\mathrm{EM}}F\tilde F$ as a total derivative, the rotation that removes it, and the contrast with the SM pack's angle stated in one sentence and not re-derived. The one determinant that is not a constant: the Proca's, $(\Box_\Phi-k_m^{2})^{3}(-k_m^{2})$, cited from the force-free band rather than recomputed. And the pack's opening sentence: what the chain is, that the general rung is §6's, and that this article instantiates it.</p>
+<p><strong>What it does not do.</strong> It does not write a path integral the band has not already written. The spin-0, spin-1 and spin-½ bands each hold one; the article's subject is the <em>roster</em>, which is the object the three path integrals do not have in common.</p>
+<h3 id="c2-the-connected-functional-the-table-and-the-two-types-of-the-massive-vector">C2 — the connected functional: the table, and the two types of the massive vector</h3>
+<p><strong>Title.</strong> <em>The Connected Functional of Relativistic Quantum Theory: The Propagator Table and the Two Types of the Massive Vector.</em></p>
+<p><strong>What it must prove.</strong> $W$ as the sum of the four free Gaussians, one per carrier, with the kernel block diagonal because no admissible two-point row pairs two carriers — the same argument the primordial pack makes, and here it is shorter because there are four blocks and not three multiplets. The table: the scalar's one inverse, the Dirac's one, the Proca's two — transverse and longitudinal, $1/(k^{2}-k_m^{2})$ and $1/k_m^{2}$ — and the photon's one in a stated gauge. $W_{\mathrm{tree}}=S[\tilde\Xi_{\mathrm{cl}}]+\langle J,\tilde\Xi_{\mathrm{cl}}\rangle$, so $\Gamma$'s tree part is $S$ and the loop series starts at one loop. Stability read as convexity. And the sentence that this is why the category's four field equations are the classical limit of one functional and not four independent axioms.</p>
+<p><strong>The claim that is specific to this category.</strong> The longitudinal propagator does not fall off — $1/k_m^{2}$, a constant — and that is the tree-level face of the same fact the fourth member closes: a massive abelian vector carries a mode whose propagator is not a propagator, and the theory is only complete with the scalar that supplies it.</p>
+<h3 id="c3-the-effective-action-the-corrected-equations-and-the-one-sourced-current">C3 — the effective action: the corrected equations, and the one sourced current</h3>
+<p><strong>Title.</strong> <em>The Effective Action of Relativistic Quantum Theory: 1PI, the Corrected Equations and the Axial Anomaly.</em></p>
+<p><strong>What it must prove.</strong> $\Gamma$ as the Legendre transform, the loop series in $\frac{h}{2\pi}$ and the derivative series as two expansions of one object, so the four dimension-four operators are the leading term and the tower is $\Gamma$. The quantum equation of motion $\delta\Gamma/\delta\tilde\Xi_{\mathrm{cl}}=0$ and the four corrections it carries: the Pauli term with $\alpha/2\pi$, the Euler–Heisenberg nonlinearity at $d=8$, the running masses, and the Proca's completion. The anomaly: $\partial_\mu j_5^\mu=(e^{2}/8\pi^{2})F\tilde F$, that it is the one current the chain does not conserve, and that the rotor's equation therefore acquires a source — the sentence §3 isolates. The trace anomaly and the equation of state it forces, $\varepsilon-3p=(\beta/2e)F^{2}$ with $\beta/2e=\alpha/6\pi$.</p>
+<p><strong>What it must not do.</strong> It must not claim a new independent dimension-four equation. There is none: the four operators keep their form, and the article says so in the place a reader will look for a fifth.</p>
+<h3 id="c4-the-subtraction-and-the-identity-four-that-do-not-move-and-a-mass-that-is-a-value">C4 — the subtraction and the identity: four that do not move, and a mass that is a value</h3>
+<p><strong>Title.</strong> <em>The Subtraction and the Four Parameters: What the Counterterms Do Not Add, and the One Parameter the Identity Has.</em></p>
+<p><strong>What it must prove.</strong> The closure: every divergence is a row of the same span, so the subtraction moves the four constants and cannot add a fifth — the SM pack's fourth article with nineteen replaced by four, and the argument is the same argument. The running: four functions of $\mu$ — two of them the units $h$ and $c$, which do not run, and two the theory's own, $e$ and $m_e$, which run with the one species that is present and with no threshold above it, which is the third question's answer in one clause. That is the parameter ledger's answer to "does the chain add a parameter": it does not. The identity, as a final section: one abelian parameter, the Ward identity as its degenerate case, and the Proca mass as the case that is not degenerate, where the Stueckelberg phase is the location and the mass is the value.</p>
+<p><strong>Why the identity is a section and not a fifth article.</strong> Because with one parameter there is one sentence, and an article whose title promises a gauge dependence and delivers a Ward identity is a title the body does not meet. The SM pack's fifth article exists because four parameters make the dependence a structure; here it is a remark with one exception, and the exception is the fourth member's own subject.</p>
+<h2 id="6-naming-why-not-second-quantised">6. Naming: Why Not "Second-Quantised"</h2>
+<p><strong>The word is wrong three times over, and the note records each.</strong></p>
+<p><em>It names the wrong rung.</em> Second quantisation is <em>The Promotion</em>, <em>Biquaternion Universe Action</em> §5, where a classical field becomes an operator and the mode expansion becomes a Fock space. The chain starts at §6, assumes the integral exists, and asks what its Legendre transforms are. A pack called <em>second-quantised</em> would sit one rung above the rung it is named for.</p>
+<p><em>It implies a claim the category denies.</em> <em>Relativistic Quantum Theory: Nineteen Parameters to Four</em> establishes that this category is reached by a <strong>restriction</strong> and not by a limit, and that nothing in it is quantised again. "Second-quantised RQT" reads as "RQT was classical", which is the one thing the nineteen-to-four article spent its length denying.</p>
+<p><em>It breaks the house rule for titles.</em> A title names an object and a result. <em>Second-Quantised Corrections</em> names a process and an adjective, and <em>corrections</em> is a claim about size where half the pack's content is exact — the four that do not move, the longitudinal propagator, the equivalence that fails at one loop.</p>
+<p><strong>What to call it instead.</strong> The two existing packs are called <em>The Chain After the Action of …</em>, and this one takes the same name with its own model. Inside the pack, the individual titles follow the SM pack's pattern word for word, which is what makes the two readable side by side: the generating functional and its roster, the connected functional and its table, the effective action and its object, the subtraction and its count.</p>
+<p><strong>What the internal file is called, and why it differs.</strong> <code>migration-second-quantized.md</code>, because the question was asked in those words and a note that renames its own subject before answering is a note a reader cannot find. The filename is the question; §6 is the answer; no article takes the word.</p>
+<h2 id="7-what-changes-in-the-menus-and-in-what-order">7. What Changes in the Menus, and in What Order</h2>
+<p><strong>Nothing is changed until approval.</strong> The order below is the order of execution, and each step is checkable against a count. <strong>§12 supersedes the four-article count of this table</strong>: §5 sizes the chain band, and §10–§12 add the four per-band articles and the ledger, so the category reads 143 and not 138. The steps below are otherwise unchanged.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>step</th>
+<th>action</th>
+<th>check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>write R1–R9 in <code>articles_physics/</code>, each with its <code>articles_physics_simplified/</code> mirror</td>
+<td>nine files in each collection; word counts recorded</td>
+</tr>
+<tr>
+<td>2</td>
+<td>add the chain subsection's head comment and four entries, plus R5–R8's four placements and R9's, to <code>physics.md</code></td>
+<td>the category reads 143; the chain subsection sums 4; no slug repeats</td>
+</tr>
+<tr>
+<td>3</td>
+<td>mirror the same ten insertions in <code>physics_simplified.md</code></td>
+<td>both menus carry 143; the whole-file totals move by nine in each</td>
+</tr>
+<tr>
+<td>4</td>
+<td>add one pointer comment per band's <em>quantum apparatus</em> slot — three in <code>physics.md</code>, three in the simplified menu — saying the corrected equation is C3's and not the slot's</td>
+<td>no new article; the pointer is a comment, as the two propagator slots' were</td>
+</tr>
+<tr>
+<td>5</td>
+<td>add the pointer from the three <em>Thermodynamic equations and their solutions</em> slots to $\Gamma_\beta$'s value in C3</td>
+<td>the thermal slots name one functional and do not restate it</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What step 4 is for.</strong> The corpus's rule after <code>migration-QFT.md</code> is that a slot either holds an article or carries a cross-reference, and never silently loses its subject. When a band's quantum apparatus is superseded at one loop, the slot must say by whom.</p>
+<p><strong>What step 5 does not do.</strong> It does not add a thermodynamics article. $\Gamma_\beta$ is <em>The Free-Energy Functional at Finite Temperature</em>'s and is column-general; the pack supplies its value at this category's carriers and its running, which is C3 and C4's business. A fifth article restating the functional would be shape A in miniature.</p>
+<h2 id="8-what-this-does-not-license">8. What This Does Not License</h2>
+<p><strong>It does not forbid a doubled category; it prices one.</strong> §1's two arguments would have to be answered, not overruled by a menu edit, and the burden is on the argument for a double to name something it can hold that a pack cannot — a rung the model-specific articles do not reach. If such a thing is named, the note's recommendation loses and the double is correct.</p>
+<p><strong>It does not license a per-band article, and the test is one question.</strong> A band that wants its own chain article is claiming to be a model: it must have its own vacuum and its own parameter list, or the article will restate a rung that belongs to the model above it. Force-Free passes and carries its rung as a line; the four corner categories do not pass, because each is a restriction of a model whose chain exists elsewhere.</p>
+<p><strong>It does not license a new parameter.</strong> The count is four before the chain and four after. The subtraction moves the values, the running makes them functions, and the tower's coefficients are the tower's. A twentieth parameter at the SM rung and a fifth here are the same error, and both are refused by the same argument.</p>
+<p><strong>It does not license a claim of new ontology.</strong> The chain corrects coefficients and adds operators. It does not make the field a different object, does not change the polar word's bijection, and does not touch the singular sets. The fluid remains a chart; the chart's boundary remains where it was.</p>
+<p><strong>It does not license the pack's own claim until it is checked.</strong> §3's anomaly sentence contradicts a corpus sentence that is stated as an equivalence. It is the pack's strongest content and its least certain. C3 must either prove it or withdraw it, and it may not be softened into "the anomaly may affect the spin current".</p>
+<h2 id="9-open-questions">9. Open Questions</h2>
+<ol>
+<li>
+<p><strong>Does the axial anomaly actually break the Frenkel equivalence, or only the conservation law?</strong> $\mathrm{Sc}(\tilde S_\Psi)=0$ is a statement about the <em>rotor</em>, and $\partial_\mu j_5^\mu\ne0$ is a statement about the <em>bilinear</em>. The two are equated classically by the corpus's own display. Whether the equation survives as "the rotor's equation with a source" or fails as "no rotor equation at all" is the first thing C3 must settle, and it may need a fifth article if the answer is the second.</p>
+</li>
+<li>
+<p><strong>Is the Proca mass really the one non-degenerate case of the identity here, or is the Stueckelberg completion a different theory?</strong> The corpus says the free layer's Proca mass is "exactly this form with the ancestry cut". A completion that restores the ancestry is a change of field content, and whether the Nielsen identity is a statement about the mass or about the completion is not settled anywhere in the corpus.</p>
+</li>
+<li>
+<p><strong>Does the Korteweg stress transfer to the Dirac band at the same order?</strong> <em>The Truncated Fluid</em> proves the coincidence of the fluid's gradient expansion and the operator count at the matrix rung. The proof uses the chart's exactness, which the spinor rung also has — but the spinor's chart is a bilinear reading, and the corpus marks that as unsettled in <em>Five Steps</em>' fourth open question. The transfer may be blocked by the same gap.</p>
+</li>
+<li>
+<p><strong>Is there a second pack for the non-relativistic corners, or does the chain stop at the relativistic rung?</strong> The non-relativistic categories are limits of this one, and a limit of a corrected object is the corrected object's limit — so the pack should transfer by expansion rather than by rewriting. Whether the transfer is exact at the order the corpus keeps is not stated, and it decides whether the corpus gains one pack or four.</p>
+</li>
+<li>
+<p><strong>What is the pack's error bar?</strong> The corner article establishes that this category's error bar is the measurement's and not a ratio's, because nothing is truncated. The pack truncates: the tower at $d=6$, the loop at one. So the pack <em>introduces</em> an error bar into a category that had none, and the note's honest position is that this is the largest structural consequence of the whole exercise — and it is C3's to state, not this note's.</p>
+</li>
+</ol>
+<h2 id="10-the-per-band-expansion-done-right">10. The Per-Band Expansion, Done Right</h2>
+<p><strong>The earlier objection was to the wrong thing, and this section repairs it.</strong> §1 refused shape B because a per-band article duplicates the <em>general</em> rungs — the source, the Legendre transform, the regulator, the identity. That refusal stands. But it does not touch what is genuinely per-band: <strong>the carrier's own loop content</strong>. The supertrace is taken over the carrier's module, so the operator, its determinant's power, the sign of the loop and the number of physical polarizations all change with the band. A per-band article is legitimate if and only if its content would change when the carrier changes.</p>
+<p><strong>The test.</strong> Ask whether the article's central display survives a change of band. If it does, the article is restating a general rung and must be a citation. If it does not, the article has a subject that exists nowhere else.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>spin-0</th>
+<th>spin-½</th>
+<th>spin-1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the fluctuation operator $\hat K$</td>
+<td>$\Box_\Phi-m^{2}-V''$</td>
+<td>$i\tilde\nabla_\Phi-m-e\tilde A$</td>
+<td>the Proca operator on four components</td>
+</tr>
+<tr>
+<td>$\mathrm{STr}\log\hat K$</td>
+<td>over $1$ component, sign $+$</td>
+<td>over $2$ Weyl, sign $-$</td>
+<td>over $3$ transverse $+$ $1$ longitudinal</td>
+</tr>
+<tr>
+<td>what the loop corrects</td>
+<td>$\lambda$'s running; the CW potential</td>
+<td>vacuum polarization, $a_e$, the anomaly</td>
+<td>the vector mass</td>
+</tr>
+<tr>
+<td>the measurement it faces</td>
+<td>the scalar's own self-coupling; no QED measurement</td>
+<td>the Lamb shift, $a_e$, $\alpha$'s running</td>
+<td>the photon-mass bound; no direct Proca measurement</td>
+</tr>
+<tr>
+<td>the corpus's existing address</td>
+<td>the free-energy functional's scalar column; the one-loop potential of the matrix</td>
+<td><em>The Anomalous Magnetic Moment</em> — transcribed, with the divergence explicitly <strong>not</strong> removed</td>
+<td>the force-free Proca apparatus, one line</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The fourth row is the section's finding.</strong> The two bands that carry a measurement the corpus has not written — the spin-½ band's vacuum polarization and the spin-1 band's Euler–Heisenberg term — are also the two bands whose loop the corpus has never instantiated at this rung. That coincidence is not an accident: an article is written when someone wants to compute something, and nobody has needed the Uehling potential yet.</p>
+<p><strong>What the per-band articles are not allowed to do.</strong> They may not restate $\Gamma$'s definition, the Legendre transform, the regulator table or the identity. Each opens by citing R3 or R4 and then does its own trace. An article that opens by explaining what a 1PI functional is has failed the test in this section's first paragraph.</p>
+<h2 id="11-the-experimental-status-in-three-tiers">11. The Experimental Status, in Three Tiers</h2>
+<p><strong>Why this section is in a migration note.</strong> The question "is any of this proven" decides how the pack is written, not whether it is written: an article whose subject is measured to ten digits must say so, and an article whose subject is bounded and not measured must say that instead. The corpus's own discipline is that a claim carries its warrant; a chain article that does not state its experimental standing is a chain article without a warrant.</p>
+<h3 id="tier-1-that-the-field-is-quantized-at-all">Tier 1 — that the field is quantized at all</h3>
+<p><strong>The Casimir effect, and it is the only <em>pure</em> test.</strong> The force between two neutral plates in vacuum is zero for a classical field and non-zero for a quantized one; there is no classical limit that reproduces it. Measured: Lamoreaux (1997) at the $5\%$ level, Mohideen–Roy (1998) at $1\%$, Decca and collaborators (2003) at $0.5\%$ at $100\,\mathrm{nm}$. The <strong>dynamical</strong> Casimir effect — photons created from the vacuum by a time-dependent boundary — was observed in a superconducting SQUID circuit (Wilson et al., <em>Nature</em> 2011), which is a more direct statement still: the vacuum is a state that a boundary can shake photons out of.</p>
+<p><strong>The rest of tier 1.</strong> Spontaneous emission and the Purcell effect; the Lamb shift's existence (1947); the $1S$–$2S$ interval in hydrogen at $4\times10^{-15}$ (Parthey et al. 2011). These establish that the field's modes carry zero-point energy and that the vacuum is a state with structure.</p>
+<p><strong>Grade: established.</strong> Second quantization in the strict sense — the Promotion — is not a hypothesis. It is the best-tested structural claim in physics, and the Casimir force is the test that no classical competitor survives.</p>
+<h3 id="tier-2-that-the-one-loop-chain-is-right">Tier 2 — that the one-loop chain is right</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>measurement</th>
+<th>value and precision</th>
+<th>the chain object it tests</th>
+<th>can this category own it?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$a_e$</td>
+<td>$0.001\,159\,652\,180\,59(13)$; $1.1\times10^{-10}$ relative (Fan et al., <em>PRL</em> 130, 071801, 2023)</td>
+<td>the one-loop vertex; the Ward identity that makes it finite</td>
+<td><strong>yes</strong> — but the corpus's article transcribes the integral and says it does not remove the divergence</td>
+</tr>
+<tr>
+<td>the Lamb shift</td>
+<td>$1947$; hydrogen $1S$–$2S$ at $4\times10^{-15}$; muonic hydrogen (Pohl 2010) and the radius puzzle</td>
+<td>vacuum polarization and self-energy together</td>
+<td><strong>yes</strong> — and the corpus has no article</td>
+</tr>
+<tr>
+<td>$\alpha$'s running</td>
+<td>$\Delta\alpha(M_Z)$ at the $2\%$ level, LEP</td>
+<td>the fermion loop's transverse part</td>
+<td><strong>partly</strong> — one species, so no threshold above $2m_e$</td>
+</tr>
+<tr>
+<td>$\gamma\gamma\to\gamma\gamma$</td>
+<td>ATLAS, Pb+Pb $5.02\,\mathrm{TeV}$, $5.2\sigma$ (2017)</td>
+<td>the $d=8$ Euler–Heisenberg term of $\Gamma$</td>
+<td><strong>yes</strong> — and the corpus has no article</td>
+</tr>
+<tr>
+<td>$\pi^0\to\gamma\gamma$</td>
+<td>width to $1.5\%$ (PrimEx)</td>
+<td>the axial anomaly</td>
+<td><strong>no</strong> — no pions; the corner article already refuses every hadron</td>
+</tr>
+<tr>
+<td>muon $g-2$</td>
+<td>Fermilab; the discrepancy has moved with the lattice's HVP</td>
+<td>the same vertex, second generation</td>
+<td><strong>no</strong> — the muon is not in this theory</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Grade: established, for the terms this category keeps.</strong> The one-loop chain is verified at $10^{-10}$ on the electron's moment. That is not a consistency check; it is the most precise agreement between a computed and a measured number in physics, and it is a computation of $\Gamma$'s one-loop term.</p>
+<h3 id="tier-3-the-tower-the-closure-and-the-gauge-dependence">Tier 3 — the tower, the closure, and the gauge dependence</h3>
+<p><strong>Three different standings, and the corpus must keep them apart.</strong></p>
+<p><em>The tower's first entry is not speculative — it is measured, and the measurement is $a_e$.</em> The $d=5$ Pauli operator $\bar e\sigma^{\mu\nu}eF_{\mu\nu}$ has coefficient $a_e/4m_e$, so the number $1.1\times10^{-10}$ is the coefficient's uncertainty. The tower's leading photon entry is measured too: $F^{4}$ at $d=8$ is the term ATLAS's light-by-light cross section tests. <strong>So two entries of a tower usually described as "new physics above a cutoff" are already in a table of measurements.</strong> What is bounded and not measured is the $d=6$ four-fermion block: contact-interaction fits put $\Lambda$ in the multi-TeV range, and no experiment has resolved a coefficient.</p>
+<p><em>The closure is not directly measurable at all.</em> That the counterterms are rows of the same span — that the subtraction cannot add a twentieth parameter — is a statement about the <em>space</em> of operators, not about a number. Its test is indirect and statistical: a fit with more parameters would fit better, and the fact that the Standard Model's nineteen (four here) suffice across a decade of measurements is the evidence that the span is the right one. That is a weaker warrant than $a_e$'s, and the article must say so.</p>
+<p><em>The gauge dependence of $\Gamma$ is not measurable, ever, and this is a theorem and not a limitation.</em> $\Gamma$ is off shell; a gauge parameter is not a physical quantity; the Nielsen identity says the dependence cancels in the equation of motion. So no experiment can test "the gauge dependence" — only its corollary, that the $S$-matrix is gauge-invariant, which is tested by every cross section ever measured. An article that promises an experimental test of the identity has misunderstood it.</p>
+<p><strong>The one-sentence ledger.</strong> Second quantization is proven; the one loop is proven to ten digits; the tower is measured in two entries and bounded in the rest; the closure and the gauge dependence are not measurable, and the corpus should say so rather than implying a test.</p>
+<h2 id="12-the-articles-to-write">12. The Articles to Write</h2>
+<p><strong>Nine, in four groups.</strong> The four chain articles are §5's and are restated here only with their new addresses; the five that follow are this section's, and each passes §10's test.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>title</th>
+<th>slot</th>
+<th>what it must prove</th>
+<th>warrant</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>R1</strong></td>
+<td><em>The Generating Functional of Relativistic Quantum Theory: Sources for the Four Carriers, the Absent Ghost and the Angle a Chiral Rotation Removes</em></td>
+<td>new subsection, first</td>
+<td>the roster is four; the abelian determinant is field-independent; $\theta_{\mathrm{EM}}F\tilde F$ is removable</td>
+<td>§5, C1</td>
+</tr>
+<tr>
+<td><strong>R2</strong></td>
+<td><em>The Connected Functional of Relativistic Quantum Theory: The Propagator Table and the Two Types of the Massive Vector</em></td>
+<td>second</td>
+<td>four blocks, one diagonal kernel; the longitudinal propagator is a constant</td>
+<td>§5, C2</td>
+</tr>
+<tr>
+<td><strong>R3</strong></td>
+<td><em>The Effective Action of Relativistic Quantum Theory: 1PI, the Corrected Equations and the Axial Anomaly</em></td>
+<td>third</td>
+<td>the loop and derivative series are one expansion; the four operators keep their form; the anomaly sources the chiral current</td>
+<td>§5, C3; <strong>tier 2</strong></td>
+</tr>
+<tr>
+<td><strong>R4</strong></td>
+<td><em>The Subtraction and the Four Parameters: What the Counterterms Do Not Add, and the One Parameter the Identity Has</em></td>
+<td>fourth</td>
+<td>the divergence is a row of the same span; the count stays four; the Proca mass is a value and the Stueckelberg phase the location</td>
+<td>§5, C4; <strong>tier 3</strong></td>
+</tr>
+<tr>
+<td><strong>R5</strong></td>
+<td><em>The Ward Identity in the Biquaternion Dirac Band: Why $a_e$ Is Finite and Why $\alpha$ Is Not Derived</em></td>
+<td>spin-½, <em>quantum apparatus</em>, after the quantized field</td>
+<td>the identity in the algebra's own objects; the divergence's cancellation; the sentence the existing $a_e$ article explicitly leaves open</td>
+<td><strong>closes a named gap</strong>: <em>The Anomalous Magnetic Moment</em> says in its own list that it does not remove the divergence</td>
+</tr>
+<tr>
+<td><strong>R6</strong></td>
+<td><em>The Uehling Potential and the Lamb Shift in the Biquaternion Dirac Band: Vacuum Polarization as a Short-Distance Correction to the Coulomb Field</em></td>
+<td>spin-½, <em>applications</em>, after the hydrogen atom</td>
+<td>the loop's transverse part as a modification of the static potential; the shift's sign and order; the measurement at $4\times10^{-15}$ in hydrogen and the muonic discrepancy</td>
+<td><strong>tier 2</strong>; the corpus has no article and the corner table claims the result</td>
+</tr>
+<tr>
+<td><strong>R7</strong></td>
+<td><em>The Euler–Heisenberg Action and Light-by-Light in Biquaternionic Form: The $d=8$ Operator, Vacuum Birefringence and the Cross Section ATLAS Measured</em></td>
+<td>spin-1, <em>quantum apparatus</em>, after the Casimir article</td>
+<td>the determinant of the Dirac operator in a slow field; the $F^{4}$ structure and its two invariants; the birefringence the corpus's own nonlinear Maxwell would or would not show</td>
+<td><strong>tier 2/3</strong>; the corpus has no article and the claim is measured at $5.2\sigma$</td>
+</tr>
+<tr>
+<td><strong>R8</strong></td>
+<td><em>The Proca Self-Energy and the Running of the Vector Mass: The One Free Parameter the Chain Moves</em></td>
+<td>spin-1, <em>neighbouring objects</em></td>
+<td>the self-energy's transverse and longitudinal parts; why the mass runs and the photon's does not; the bound that stands in for a measurement</td>
+<td><strong>tier 3</strong>; the corpus's ledger calls the Proca mass <em>free</em></td>
+</tr>
+<tr>
+<td><strong>R9</strong></td>
+<td><em>What This Category Is Measured Against: The Five Tests It Owns, the Two It Must Refuse, and the One It Cannot Have</em></td>
+<td>generalities, last</td>
+<td>the tier table of §11 in the corpus's own letters, with the precision of each and the object each tests; the two refusals named as scope and not as inaccuracy</td>
+<td>§11; a ledger article, and the first of its kind in the corpus</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Order of writing, and why.</strong> R3 and R4 first: they close the two gaps the corpus names about itself — the $a_e$ article's unremoved divergence and the parameter count. R5 next, because it is the missing lemma those two cite. Then R6 and R7, the two measurement-facing articles. Then R1 and R2, the roster and the table, which are the easiest and the most conventional. R8 last of the physics, R9 last of all, because an empirical ledger written before the articles it grades will grade nothing.</p>
+<p><strong>What the nine do not include, and the reasons are the corpus's own.</strong> No article on $\pi^0\to\gamma\gamma$: no pions. No article on the muon: not in the theory. No article on the trace anomaly's measurement: there is none in QED — the anomaly is measured in QCD's condensate and in condensed matter's Weyl semimetals, and both are outside this category. No article on vacuum birefringence alone: it is R7's last section, because the astrophysical claim is contested and does not deserve a title of its own.</p>
+<p><strong>One refusal recorded, because it is the tempting one.</strong> A tenth article — <em>The Experimental Basis of Second Quantization</em> — would be a survey of tier 1 and would duplicate R9's first section at three times the length. The corpus does not need a history of the Casimir measurement; it needs one table saying what this category is answerable to.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
