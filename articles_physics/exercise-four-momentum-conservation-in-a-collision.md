@@ -243,13 +243,13 @@ E_{1,\rm thr} = \frac{\left(\sum_{f\ge3}m_f\right)^2 - m_1^2 - m_2^2}{2m_2}\,c^2
 \qquad
 T_{\mathrm{kin},1,\rm thr} = E_{1,\rm thr} - m_1c^2 .
 $$
-For $p+p\to p+p+\pi_{0}$, with $m_p = 1.6726\times10^{-27}$ kg and $m_\pi = 2.4063\times10^{-28}$ kg, the final mass sum is $2m_p+m_\pi = 2.0115\ \mathrm{GeV}$$/c^2$, so
+For $p+p\to p+p+\pi_{0}$, with $m_p = 1.6726\times10^{-27}$ kg and $m_\pi = 2.4063\times10^{-28}$ kg, the final mass sum is $2m_p+m_\pi = 3.5859\times10^{-27}\ \mathrm{kg}$, so
 $$
-E_{1,\rm thr} = 1.95135\times10^{-10}\ \text{J},
+E_{1,\rm thr} = 1217.9\ \mathrm{MeV},
 \qquad
-T_{\mathrm{kin},1,\rm thr} = 4.48070\times10^{-11}\ \text{J}.
+T_{\mathrm{kin},1,\rm thr} = 279.66\ \mathrm{MeV}.
 $$
-A projectile kinetic energy of $200\ \mathrm{MeV}$ is below threshold ($\sqrt{s} = 1.974\ \mathrm{GeV}$ $< 2.0115\ \mathrm{GeV}$), and one of $300\ \mathrm{MeV}$ is above it ($\sqrt{s} = 2.021\ \mathrm{GeV}$); the threshold lies at the computed $279.66\ \mathrm{MeV}$, as a direct evaluation of $s(T_{\mathrm{kin},1})$ confirms.
+A projectile kinetic energy of $200\ \mathrm{MeV}$ is below threshold ($\sqrt{s} = 1.974\ \mathrm{GeV}$ $< \left(\sum_f m_f\right)c^{2} = 2.0115\ \mathrm{GeV}$), and one of $300\ \mathrm{MeV}$ is above it ($\sqrt{s} = 2.021\ \mathrm{GeV}$); the threshold lies at the computed $279.66\ \mathrm{MeV}$, as a direct evaluation of $s(T_{\mathrm{kin},1})$ confirms.
 
 **Solution (c).** In a symmetric collider the two initial bodies have equal and opposite momenta, so the laboratory *is* the COM frame and $s = (2E)^2 = 4E^2$, $E$ being the total energy of each beam. The threshold is therefore
 $$

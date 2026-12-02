@@ -311,7 +311,7 @@ The piece $\frac{1}{M}p_{\imath}$ contracted with a vertex is, by the Ward ident
 Without a scalar, the amplitude for $W_LW_L\to W_LW_L$ grows as $s/v^2$. The $J=0$ partial wave is $a_0=s/(16\pi v^2)$, and the unitarity bound $\lvert a_0\rvert\le\frac12$ is saturated at
 
 $$
-\sqrt{s}=\sqrt{8\pi}\,v=1.97\times10^{-7}\ \text{J} .
+\sqrt{s}=\sqrt{8\pi}\,v=1.23\ \mathrm{TeV} .
 $$
 
 With the scalar present, the $s/v^2$ growth cancels against the scalar exchange and the residual is of order $M_H^2/v^2$. The $1.23\ \mathrm{TeV}$ is therefore the energy at which the sector must either show its scalar or show something else.

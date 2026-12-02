@@ -95,7 +95,7 @@ $$
 s=(m_1^{2}+m_2^{2})c^{4}+2E_1m_2c^{2},\qquad E_{1,\rm thr}=\frac{\bigl(\sum_{f\ge3}m_f\bigr)^{2}-m_1^{2}-m_2^{2}}{2m_2}c^{2},\qquad T_{\mathrm{kin},1,\rm thr}=E_{1,\rm thr}-m_1c^{2}.
 $$
 
-For $p+p\to p+p+\pi_0$, with $m_p=1.6726\times10^{-27}$ kg and $m_\pi=2.4063\times10^{-28}$ kg so that $2m_p+m_\pi=2.0115\ \mathrm{GeV}/c^{2}$:
+For $p+p\to p+p+\pi_0$, with $m_p=1.6726\times10^{-27}$ kg and $m_\pi=2.4063\times10^{-28}$ kg so that $2m_p+m_\pi=3.5859\times10^{-27}\ \mathrm{kg}$:
 
 | quantity | fixed target | symmetric collider |
 |---|---|---|

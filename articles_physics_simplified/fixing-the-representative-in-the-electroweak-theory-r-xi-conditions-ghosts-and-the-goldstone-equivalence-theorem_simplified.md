@@ -110,7 +110,7 @@ with the correction's size at $E/M=2$ being $1.34\times10^{-1}$ against $1.25\ti
 Without a scalar, the amplitude for $W_LW_L\to W_LW_L$ grows as $s/v^2$, the $J=0$ partial wave is $a_0=s/(16\pi v^2)$, and the unitarity bound $|a_0|\le\tfrac12$ is saturated at
 
 $$
-\sqrt{s}=\sqrt{8\pi}\,v=1.97\times10^{-7}\ \text{J},
+\sqrt{s}=\sqrt{8\pi}\,v=1.23\ \mathrm{TeV},
 $$
 
 with $\sqrt{16\pi}\,v=1.75\ \mathrm{TeV}$ for the bound $|a_0|\le1$ — the two differ by $\sqrt2$, the difference between the two conventions for the partial-wave bound. With the scalar present the $s/v^2$ growth cancels against scalar exchange and the residual is of order $M_H^2/v^2$, so $1.23\ \mathrm{TeV}$ is the energy at which the sector must show its scalar or show something else. The theorem is the dynamical counterpart of the count $12=12$: the three eaten components become the three longitudinal polarisations, and at high energy the eaten Goldstone and the longitudinal polarisation are the same object.
