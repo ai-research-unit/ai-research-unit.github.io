@@ -73,32 +73,30 @@
         <h1 id="study-of-the-standard-model-lagrangian-the-five-spin-blocks-their-alternative-writings-and-what-each-writing-shows"><strong>Study of the Standard Model Lagrangian: The Five Spin Blocks, Their Alternative Writings, and What Each Writing Shows</strong></h1>
 <blockquote>
 <p>Internal study. Not an article: no menu links it and no sitemap lists it. The purpose is to start from the five-block
-decomposition of the Standard Model Lagrangian, detail each block, and show the alternative writings of each block.
-The row numbers are the corpus's, not a physics standard; see §12.</p>
+decomposition of the Standard Model Lagrangian, detail each block, and show the alternative writings of each block.</p>
 </blockquote>
 <h2 id="1-scope">1. Scope</h2>
 <p>The study starts from the decomposition
 $$
 \mathcal L
 =\mathcal L_{1}
-+\mathcal L_{0}
 +\mathcal L_{1/2}
-+\mathcal L_{0\otimes1/2}
++\mathcal L_{1/2\otimes0}
++\mathcal L_{0}
 +\mathcal L_{1,\mathrm{top}},
 $$
 and then takes each block in turn, gives its alternative writings, and explains what each writing shows and hides.
 The names are:
 $\mathcal L_{1}$ is the spin-1 term;
-$\mathcal L_{0}$ the spin-0 term;
 $\mathcal L_{1/2}$ the spin-1/2 term;
-$\mathcal L_{0\otimes1/2}$ the spin-0–spin-1/2 interaction term;
+$\mathcal L_{1/2\otimes0}$ the spin-1/2–spin-0 interaction term;
+$\mathcal L_{0}$ the spin-0 term;
 $\mathcal L_{1,\mathrm{top}}$ the spin-1 topological term.
-The five terms are the five rows of §2; the first four are the row blocks covering the $49$ rows, the fifth is
-$\mathcal L_{1,\mathrm{top}}$. §4–§8 detail them in order. The decomposition is the one to propagate.</p>
+The five terms are the five blocks of §2; the first four are the spin blocks, the fifth is $\mathcal L_{1,\mathrm{top}}$. §4–§8 detail them in order. The decomposition is the one to propagate.</p>
 <p>The question is not which writing is correct. They are the same theory. The question is what each writing makes
 visible.</p>
 <h2 id="2-the-five-block-decomposition">2. The five-block decomposition</h2>
-<p>The five terms of the decomposition are the five rows of the table:</p>
+<p>The five terms of the decomposition are the five blocks of the table:</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -106,9 +104,9 @@ visible.</p>
 <th>Name</th>
 <th>Spin</th>
 <th>Section</th>
-<th>Rows</th>
-<th>Count</th>
 <th>Content</th>
+<th>Strong content</th>
+<th>Electroweak content</th>
 </tr>
 </thead>
 <tbody>
@@ -117,61 +115,51 @@ visible.</p>
 <td>spin-1 term</td>
 <td>$1$</td>
 <td>§4</td>
-<td>$1$–$4$</td>
-<td>$4$</td>
 <td>gauge kinetic and the six gauge self-interactions</td>
-</tr>
-<tr>
-<td>$\mathcal L_{0}$</td>
-<td>spin-0 term</td>
-<td>$0$</td>
-<td>§5</td>
-<td>$5$–$12$, $48$, $49$</td>
-<td>$10$</td>
-<td>Higgs kinetic, vector masses, Higgs potential</td>
+<td>gluon kinetic + gluon self-interactions</td>
+<td>$W,B$ kinetic + self-interactions</td>
 </tr>
 <tr>
 <td>$\mathcal L_{1/2}$</td>
 <td>spin-1/2 term</td>
 <td>$1/2$</td>
-<td>§6</td>
-<td>$13$–$29$</td>
-<td>$17$</td>
+<td>§5</td>
 <td>fermion kinetic and gauge interactions inside $D_\mu$</td>
+<td>quark kinetic with colour</td>
+<td>quark and lepton kinetic with $SU(2)\times U(1)$</td>
 </tr>
 <tr>
-<td>$\mathcal L_{0\otimes1/2}$</td>
-<td>spin-0–spin-1/2 interaction term</td>
-<td>$0\otimes1/2$</td>
+<td>$\mathcal L_{1/2\otimes0}$</td>
+<td>spin-1/2–spin-0 interaction term</td>
+<td>$1/2\otimes0$</td>
+<td>§6</td>
+<td>nine masses and nine $h\bar ff$ terms</td>
+<td>none at tree level</td>
+<td>Yukawa couplings</td>
+</tr>
+<tr>
+<td>$\mathcal L_{0}$</td>
+<td>spin-0 term</td>
+<td>$0$</td>
 <td>§7</td>
-<td>$30$–$38$, $39$–$47$</td>
-<td>$18$</td>
-<td>nine masses and nine $h\bar ff$ rows</td>
+<td>Higgs kinetic, vector masses, Higgs potential</td>
+<td>none</td>
+<td>Higgs kinetic, potential, vector masses</td>
 </tr>
 <tr>
 <td>$\mathcal L_{1,\mathrm{top}}$</td>
 <td>spin-1 topological term</td>
 <td>$1$ (top)</td>
 <td>§8</td>
-<td>not a row</td>
-<td>—</td>
-<td>total derivative</td>
-</tr>
-<tr>
-<td><strong>total rows</strong></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td><strong>$49$</strong></td>
-<td></td>
+<td>topological term</td>
+<td>$G\tilde G$, i.e. $\theta_{\mathrm{QCD}}$</td>
+<td>none, unless electroweak $\theta$ terms are added</td>
 </tr>
 </tbody>
 </table></div>
-<p>The row count is $4+10+17+18=49$. The first four rows are the row blocks; the fifth is $\mathcal L_{1,\mathrm{top}}$, which
-multiplies no displayed row and is written separately in §8. Rows $25$–$29$ are inside the spin-1/2 term: with
-$D_\mu$ they are already in the fermion kinetic term, and written separately they are the gauge-interaction vertices.
-The six gauge self-interactions are inside rows $1$–$4$.</p>
+<p>The gauge interaction is inside the spin-1/2 term: with $D_\mu$ it is already in the fermion kinetic term, and
+written separately it is the gauge-interaction rewriting. The six gauge self-interactions are inside the gauge
+curvatures.</p>
 <p><strong>Index convention.</strong> All Lorentz indices are lower. In the formulas below, $\sum_\mu$ is shorthand for
 $\sum_\mu\varepsilon_\mu$, and $\sum_{\mu\nu}$ for $\sum_\mu\varepsilon_\mu\sum_\nu\varepsilon_\nu$. The sums are written
 explicitly in every contracted block; no contravariant Lorentz index is used. Group indices are lower as well, and
@@ -183,20 +171,20 @@ These are the target forms; §4–§8 then take each block and derive its writin
 <p>$$
 \mathcal L
 =\mathcal L_{1}
-+\mathcal L_{0}
 +\mathcal L_{1/2}
-+\mathcal L_{0\otimes1/2}
++\mathcal L_{1/2\otimes0}
++\mathcal L_{0}
 +\mathcal L_{1,\mathrm{top}},
 $$
 with
 $$
 \begin{aligned}
 \mathcal L_{1}&amp;=-\tfrac14\sum_a\sum_{\mu\nu}F_{a,\mu\nu}F_{a,\mu\nu},\\
-\mathcal L_{0}&amp;=\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
 \mathcal L_{1/2}&amp;=\sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f,\\
-\mathcal L_{0\otimes1/2}&amp;=
+\mathcal L_{1/2\otimes0}&amp;=
 -\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)\\
 &amp;\quad-\sum_{u,d,e}\left(y_u^*\bar u_R\tilde H^\dagger Q_L+y_d^*\bar d_R H^\dagger Q_L+y_e^*\bar e_R H^\dagger L_L\right),\\
+\mathcal L_{0}&amp;=\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
 \mathcal L_{1,\mathrm{top}}&amp;=\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}.
 \end{aligned}
 $$</p>
@@ -211,21 +199,36 @@ $$
 -\mathcal L_{1/2}(\partial)
 =-\sum_f\sum_\mu\bar\psi_f\gamma_\mu\left(g_s\sum_aG_{a,\mu}T_a+g\sum_aW_{a,\mu}\tau_a+g_YB_\mu Y\right)\psi_f.
 $$
-Here $\mathcal L_{1/2}(\partial)$ is the same block with $D_\mu$ replaced by $\partial_\mu$. It is the same rows written as vertices. Using $D_\mu$ shows that the split between the fermion kinetic term and the
+Here $\mathcal L_{1/2}(\partial)$ is the same block with $D_\mu$ replaced by $\partial_\mu$. It is the same term written as vertices. Using $D_\mu$ shows that the split between the fermion kinetic term and the
 gauge interaction is artificial: the gauge interaction is already inside $D_\mu$. The five-block table therefore
-counts the gauge-interaction rows $25$–$29$ inside the spin-1/2 term.</p>
+places the gauge interaction inside the spin-1/2 term.</p>
 <h3 id="32-unbroken-gauge-basis">3.2 Unbroken gauge basis</h3>
 <p>$$
 \begin{aligned}
-\mathcal L={}&amp;
+\mathcal L_{1}={}&amp;
 -\tfrac14\sum_a\sum_{\mu\nu}G_{a,\mu\nu}G_{a,\mu\nu}
 -\tfrac14\sum_a\sum_{\mu\nu}W_{a,\mu\nu}W_{a,\mu\nu}
--\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu}\\
-&amp;+\sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f
-+\sum_\mu(D_\mu H)^\dagger(D_\mu H)
--\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2
-+\mathcal L_{0\otimes1/2}+\mathcal L_{1,\mathrm{top}}.
+-\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu},\\
+\mathcal L_{1/2}={}&amp;
+\sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f,\\
+\mathcal L_{1/2\otimes0}={}&amp;
+-\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)\\
+&amp;-\sum_{u,d,e}\left(y_u^*\bar u_R\tilde H^\dagger Q_L+y_d^*\bar d_R H^\dagger Q_L+y_e^*\bar e_R H^\dagger L_L\right),\\
+\mathcal L_{0}={}&amp;
+\sum_\mu(D_\mu H)^\dagger(D_\mu H)
+-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
+\mathcal L_{1,\mathrm{top}}={}&amp;
+\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu},
 \end{aligned}
+$$
+and
+$$
+\mathcal L
+=\mathcal L_{1}
++\mathcal L_{1/2}
++\mathcal L_{1/2\otimes0}
++\mathcal L_{0}
++\mathcal L_{1,\mathrm{top}}.
 $$</p>
 <p>This separates the three gauge factors. The curvatures contain the gauge self-interactions, so the triple and quartic
 vertices are not written separately. The covariant derivative is
@@ -239,14 +242,29 @@ $$</p>
 <h3 id="33-gauge-vertices-expanded">3.3 Gauge vertices expanded</h3>
 <p>$$
 \begin{aligned}
-\mathcal L={}&amp;
+\mathcal L_{1}={}&amp;
 \mathcal L_G^{\mathrm{exp}}+\mathcal L_W^{\mathrm{exp}}
--\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu}\\
-&amp;+\sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f
-+\sum_\mu(D_\mu H)^\dagger(D_\mu H)
--\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2
-+\mathcal L_{0\otimes1/2}+\mathcal L_{1,\mathrm{top}},
+-\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu},\\
+\mathcal L_{1/2}={}&amp;
+\sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f,\\
+\mathcal L_{1/2\otimes0}={}&amp;
+-\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)\\
+&amp;-\sum_{u,d,e}\left(y_u^*\bar u_R\tilde H^\dagger Q_L+y_d^*\bar d_R H^\dagger Q_L+y_e^*\bar e_R H^\dagger L_L\right),\\
+\mathcal L_{0}={}&amp;
+\sum_\mu(D_\mu H)^\dagger(D_\mu H)
+-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
+\mathcal L_{1,\mathrm{top}}={}&amp;
+\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu},
 \end{aligned}
+$$
+and
+$$
+\mathcal L
+=\mathcal L_{1}
++\mathcal L_{1/2}
++\mathcal L_{1/2\otimes0}
++\mathcal L_{0}
++\mathcal L_{1,\mathrm{top}},
 $$
 with
 $$
@@ -262,23 +280,37 @@ This is the full unbroken-basis writing with every gauge vertex visible.</p>
 <h3 id="34-unitary-gauge-unbroken-gauge-basis">3.4 Unitary gauge, unbroken gauge basis</h3>
 <p>$$
 \begin{aligned}
-\mathcal L={}&amp;
+\mathcal L_{1}={}&amp;
 -\tfrac14\sum_a\sum_{\mu\nu}G_{a,\mu\nu}G_{a,\mu\nu}
 -\tfrac14\sum_a\sum_{\mu\nu}W_{a,\mu\nu}W_{a,\mu\nu}
--\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu}\\
-&amp;+\sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f
-+\sum_\mu\tfrac12\partial_\mu h\,\partial_\mu h\\
-&amp;+\sum_\mu\tfrac{g^2}{4}(v+h)^2\left(W_{1,\mu}W_{1,\mu}+W_{2,\mu}W_{2,\mu}\right)
+-\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu},\\
+\mathcal L_{1/2}={}&amp;
+\sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f,\\
+\mathcal L_{1/2\otimes0}={}&amp;
+-\sum_f m_f\bar\psi_f\psi_f-\sum_f\tfrac{m_f}{v}h\,\bar\psi_f\psi_f,\\
+\mathcal L_{0}={}&amp;
+\sum_\mu\tfrac12\partial_\mu h\,\partial_\mu h
++\sum_\mu\tfrac{g^2}{4}(v+h)^2\left(W_{1,\mu}W_{1,\mu}+W_{2,\mu}W_{2,\mu}\right)
 +\sum_\mu\tfrac14(v+h)^2\left(gW_{3,\mu}-g_YB_\mu\right)^2\\
-&amp;-\tfrac12m_h^2h^2-\tfrac{m_h^2}{2v}h^3-\tfrac{m_h^2}{8v^2}h^4
--\sum_f m_f\bar\psi_f\psi_f-\sum_f\tfrac{m_f}{v}h\,\bar\psi_f\psi_f+\mathcal L_{1,\mathrm{top}}.
+&amp;-\tfrac12m_h^2h^2-\tfrac{m_h^2}{2v}h^3-\tfrac{m_h^2}{8v^2}h^4,\\
+\mathcal L_{1,\mathrm{top}}={}&amp;
+\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu},
 \end{aligned}
+$$
+and
+$$
+\mathcal L
+=\mathcal L_{1}
++\mathcal L_{1/2}
++\mathcal L_{1/2\otimes0}
++\mathcal L_{0}
++\mathcal L_{1,\mathrm{top}}.
 $$</p>
 <p>This is unitary gauge with the gauge sector still in the unbroken basis. The Goldstones are absent. The vector masses are
 the constant terms of the two $(v+h)^2$ squares; expanding them gives the $W$ and $Z$ masses and the $hVV$ and $hhVV$
 couplings. The gauge curvatures still contain the gauge self-interactions.</p>
-<h2 id="4-the-spin-1-term-math75">4. The spin-1 term: $\mathcal L_{1}$</h2>
-<p>Rows $1$–$4$, plus the six gauge self-interactions inside the curvatures.</p>
+<h2 id="4-the-spin-1-term-math57">4. The spin-1 term: $\mathcal L_{1}$</h2>
+<p>The gauge curvatures and their six self-interactions.</p>
 <h3 id="41-writing-a-curvatures">4.1 Writing A — curvatures</h3>
 <p>$$
 \mathcal L_{1}^{\mathrm A}
@@ -328,9 +360,74 @@ $$
 and the same expansion for $W_{a,\mu}$ with $g$ and the $\mathrm{SU}(2)$ structure constants. The first term is the
 kinetic term; the second is the triple vertex; the third is the quartic vertex. In the Standard Model the six
 structures are two triple ($WW\gamma$, $WWZ$) and four quartic ($WWWW$, $WWZZ$, $WWZ\gamma$, $WW\gamma\gamma$).</p>
-<h2 id="5-the-spin-0-term-math98">5. The spin-0 term: $\mathcal L_{0}$</h2>
-<p>Rows $5$–$12$, $48$ and $49$: Higgs kinetic, vector masses, Higgs potential.</p>
-<h3 id="51-writing-a-covariant-form">5.1 Writing A — covariant form</h3>
+<h2 id="5-the-spin-12-term-math78">5. The spin-1/2 term: $\mathcal L_{1/2}$</h2>
+<h3 id="51-writing-a-flavour-sum">5.1 Writing A — flavour sum</h3>
+<p>$$
+\mathcal L_{1/2}^{\mathrm A}
+=\sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f.
+$$</p>
+<p>This is compact and flavour-blind. It says that every fermion has the same kinetic term and the same covariant
+derivative; the flavour information is in the masses and the mixings, not here.</p>
+<h3 id="52-writing-b-twelve-explicit-fields">5.2 Writing B — twelve explicit fields</h3>
+<p>$$
+\mathcal L_{1/2}^{\mathrm B}
+=\sum_{i=1}^{12}\sum_\mu\bar\psi_i\,i\gamma_\mu D_\mu\psi_i,
+\qquad
+\{\psi_i\}_{i=1}^{12}=\{u,c,t,d,s,b,e,\mu,\tau,\nu_e,\nu_\mu,\nu_\tau\}.
+$$</p>
+<p>This is the same sum with the twelve fields named. It makes the field content visible and the flavour symmetry of the
+kinetic term explicit. The gauge interaction is already inside $D_\mu$; the separate gauge-interaction rewriting is the
+difference $\mathcal L(D)-\mathcal L(\partial)$, i.e. the same term written as vertices.</p>
+<h3 id="53-gauge-interaction-rewriting">5.3 Gauge-interaction rewriting</h3>
+<p>The gauge interaction is not a separate block; it is the gauge-interaction part of the spin-1/2 term. With $D_\mu$ they are already inside §5.1; written separately they are:</p>
+<p><strong>Writing A — separate vertices.</strong></p>
+<p>$$
+\mathcal L_{1/2}^{\mathrm{gi}}^{\mathrm A}
+=-\sum_f\sum_\mu\bar\psi_f\gamma_\mu\left(g_s\sum_aG_{a,\mu}T_a+g\sum_aW_{a,\mu}\tau_a+g_YB_\mu Y\right)\psi_f.
+$$</p>
+<p>This shows the five interaction vertices: QCD, QED, the quark charged current, the lepton charged current and
+the neutral current. In the mass basis the same terms are written with $A_\mu$, $Z_\mu$ and $W_{\pm,\mu}$, and the CKM
+appears in the quark charged current.</p>
+<p><strong>Writing B — covariant-derivative difference.</strong></p>
+<p>$$
+\mathcal L_{1/2}^{\mathrm{gi}}^{\mathrm B}
+=\sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f
+-\sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu\partial_\mu\psi_f.
+$$</p>
+<p>This is the same terms regrouped: the gauge interactions are what remains when the plain kinetic term is subtracted from
+the covariant one. It makes the gauge principle visible; it hides the individual vertices.</p>
+<h2 id="6-the-spin-12spin-0-interaction-term-math89">6. The spin-1/2–spin-0 interaction term: $\mathcal L_{1/2\otimes0}$</h2>
+<p>Nine masses and nine $h\bar ff$ terms.</p>
+<h3 id="61-writing-a-explicit-chiral-yukawa">6.1 Writing A — explicit chiral Yukawa</h3>
+<p>$$
+\begin{aligned}
+\mathcal L_{1/2\otimes0}^{\mathrm A}={}&amp;
+-\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)\\
+&amp;-\sum_{u,d,e}\left(y_u^*\bar u_R\tilde H^\dagger Q_L+y_d^*\bar d_R H^\dagger Q_L+y_e^*\bar e_R H^\dagger L_L\right),
+\qquad
+\tilde H=i\tau_2H^*.
+\end{aligned}
+$$</p>
+<p>This is the origin of the masses. The second line is the Hermitian conjugate written out; no $+\mathrm{h.c.}$ shorthand
+is used for the Yukawa. Nine Yukawa couplings produce the nine masses and the nine $h\bar ff$ terms; the eighteen terms are
+not independent.</p>
+<h3 id="62-writing-b-masses-and-higgs-couplings">6.2 Writing B — masses and Higgs couplings</h3>
+<p>$$
+\mathcal L_{1/2\otimes0}^{\mathrm B}
+=-\sum_f m_f\bar\psi_f\psi_f
+-\sum_f\frac{m_f}{v}h\,\bar\psi_f\psi_f,
+\qquad
+m_f=\frac{y_fv}{\sqrt2}.
+$$</p>
+<p>This makes the physical masses and the $h\bar ff$ couplings visible. It hides the Yukawa origin and the flavour
+structure.</p>
+<h3 id="63-writing-c-flavour-basis-versus-mass-basis">6.3 Writing C — flavour basis versus mass basis</h3>
+<p>In the flavour basis the mass matrix is not diagonal and the charged current is; in the mass basis the mass matrix is
+diagonal and the CKM matrix sits in the charged current. The CKM is therefore not a new block; it is a placement inside
+this one.</p>
+<h2 id="7-the-spin-0-term-math96">7. The spin-0 term: $\mathcal L_{0}$</h2>
+<p>Higgs kinetic, vector masses, Higgs potential.</p>
+<h3 id="71-writing-a-covariant-form">7.1 Writing A — covariant form</h3>
 <p>$$
 \mathcal L_{0}^{\mathrm A}
 =\sum_\mu(D_\mu H)^\dagger(D_\mu H)
@@ -338,9 +435,9 @@ structures are two triple ($WW\gamma$, $WWZ$) and four quartic ($WWWW$, $WWZZ$, 
 \qquad
 D_\mu H=\left(\partial_\mu+ig\sum_a\tau_aW_{a,\mu}+\tfrac{i}{2}g_YB_\mu\right)H.
 $$</p>
-<p>This is the gauge-covariant writing. It contains the $h$ kinetic term, the $hVV$ and $hhVV$ rows, the $W$ and $Z$
+<p>This is the gauge-covariant writing. It contains the $h$ kinetic term, the $hVV$ and $hhVV$ terms, the $W$ and $Z$
 masses, the $h$ mass, $h^3$ and $h^4$, all with coefficients fixed by $g,g_Y,v,\lambda$.</p>
-<h3 id="52-writing-b-unitary-gauge-unbroken-basis">5.2 Writing B — unitary gauge, unbroken basis</h3>
+<h3 id="72-writing-b-unitary-gauge-unbroken-basis">7.2 Writing B — unitary gauge, unbroken basis</h3>
 <p>$$
 \begin{aligned}
 \mathcal L_{0}^{\mathrm B}={}&amp;
@@ -353,7 +450,7 @@ $$</p>
 <p>This is unitary gauge with the gauge sector still in the unbroken basis. The Goldstones are absent. The vector masses are
 the constant terms of the two $(v+h)^2$ squares; expanding them gives the $W$ and $Z$ masses and the $hVV$ and $hhVV$
 couplings.</p>
-<h3 id="53-writing-c-unitary-gauge-mass-eigenbasis">5.3 Writing C — unitary gauge, mass eigenbasis</h3>
+<h3 id="73-writing-c-unitary-gauge-mass-eigenbasis">7.3 Writing C — unitary gauge, mass eigenbasis</h3>
 <p>$$
 \begin{aligned}
 \mathcal L_{0}^{\mathrm C}={}&amp;
@@ -371,74 +468,7 @@ M_W=\tfrac{gv}{2},\quad M_Z=\tfrac{\sqrt{g^2+g_Y^2}\,v}{2}.
 $$</p>
 <p>This makes the physical $h$ kinetic term, the $hVV$ and $hhVV$ couplings, the vector masses, the $h$ mass, $h^3$ and
 $h^4$ visible. It hides the gauge covariance and the Goldstones.</p>
-<h2 id="6-the-spin-12-term-math126">6. The spin-1/2 term: $\mathcal L_{1/2}$</h2>
-<p>Rows $13$–$24$.</p>
-<h3 id="61-writing-a-flavour-sum">6.1 Writing A — flavour sum</h3>
-<p>$$
-\mathcal L_{1/2}^{\mathrm A}
-=\sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f.
-$$</p>
-<p>This is compact and flavour-blind. It says that every fermion has the same kinetic term and the same covariant
-derivative; the flavour information is in the masses and the mixings, not here.</p>
-<h3 id="62-writing-b-twelve-explicit-rows">6.2 Writing B — twelve explicit rows</h3>
-<p>$$
-\mathcal L_{1/2}^{\mathrm B}
-=\sum_{i=1}^{12}\sum_\mu\bar\psi_i\,i\gamma_\mu D_\mu\psi_i,
-\qquad
-\{\psi_i\}_{i=1}^{12}=\{u,c,t,d,s,b,e,\mu,\tau,\nu_e,\nu_\mu,\nu_\tau\}.
-$$</p>
-<p>This is the same sum with the twelve fields named. It makes the field content visible and the flavour symmetry of the
-kinetic term explicit. The gauge interaction is already inside $D_\mu$; the separate gauge-interaction rewriting is the
-difference $\mathcal L(D)-\mathcal L(\partial)$, i.e. the same rows written as vertices.</p>
-<h3 id="63-gauge-interaction-rewriting-rows-math133math134">6.3 Gauge-interaction rewriting: rows $25$–$29$</h3>
-<p>Rows $25$–$29$ are not a separate block; they are the gauge-interaction part of the spin-1/2 term. With $D_\mu$ they are already inside §6.1; written separately they are:</p>
-<p><strong>Writing A — separate vertices.</strong></p>
-<p>$$
-\mathcal L_{1/2}^{\mathrm{gi}}^{\mathrm A}
-=-\sum_f\sum_\mu\bar\psi_f\gamma_\mu\left(g_s\sum_aG_{a,\mu}T_a+g\sum_aW_{a,\mu}\tau_a+g_YB_\mu Y\right)\psi_f.
-$$</p>
-<p>This shows the five interaction rows as vertices: QCD, QED, the quark charged current, the lepton charged current and
-the neutral current. In the mass basis the same rows are written with $A_\mu$, $Z_\mu$ and $W_{\pm,\mu}$, and the CKM
-appears in the quark charged current.</p>
-<p><strong>Writing B — covariant-derivative difference.</strong></p>
-<p>$$
-\mathcal L_{1/2}^{\mathrm{gi}}^{\mathrm B}
-=\sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f
--\sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu\partial_\mu\psi_f.
-$$</p>
-<p>This is the same rows regrouped: the gauge interactions are what remains when the plain kinetic term is subtracted from
-the covariant one. It makes the gauge principle visible; it hides the individual vertices.</p>
-<h2 id="7-the-spin-0spin-12-interaction-term-math143">7. The spin-0–spin-1/2 interaction term: $\mathcal L_{0\otimes1/2}$</h2>
-<p>Rows $30$–$38$ and $39$–$47$: nine masses and nine $h\bar ff$ rows.</p>
-<h3 id="71-writing-a-explicit-chiral-yukawa">7.1 Writing A — explicit chiral Yukawa</h3>
-<p>$$
-\begin{aligned}
-\mathcal L_{0\otimes1/2}^{\mathrm A}={}&amp;
--\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)\\
-&amp;-\sum_{u,d,e}\left(y_u^*\bar u_R\tilde H^\dagger Q_L+y_d^*\bar d_R H^\dagger Q_L+y_e^*\bar e_R H^\dagger L_L\right),
-\qquad
-\tilde H=i\tau_2H^*.
-\end{aligned}
-$$</p>
-<p>This is the origin of the masses. The second line is the Hermitian conjugate written out; no $+\mathrm{h.c.}$ shorthand
-is used for the Yukawa. Nine Yukawa couplings produce the nine masses and the nine $h\bar ff$ rows; the eighteen rows are
-not independent.</p>
-<h3 id="72-writing-b-masses-and-higgs-couplings">7.2 Writing B — masses and Higgs couplings</h3>
-<p>$$
-\mathcal L_{0\otimes1/2}^{\mathrm B}
-=-\sum_f m_f\bar\psi_f\psi_f
--\sum_f\frac{m_f}{v}h\,\bar\psi_f\psi_f,
-\qquad
-m_f=\frac{y_fv}{\sqrt2}.
-$$</p>
-<p>This makes the physical masses and the $h\bar ff$ couplings visible. It hides the Yukawa origin and the flavour
-structure.</p>
-<h3 id="73-writing-c-flavour-basis-versus-mass-basis">7.3 Writing C — flavour basis versus mass basis</h3>
-<p>In the flavour basis the mass matrix is not diagonal and the charged current is; in the mass basis the mass matrix is
-diagonal and the CKM matrix sits in the charged current. The CKM is therefore not a new block; it is a placement inside
-this one.</p>
-<h2 id="8-the-spin-1-topological-term-math154">8. The spin-1 topological term: $\mathcal L_{1,\mathrm{top}}$</h2>
-<p>Not a row.</p>
+<h2 id="8-the-spin-1-topological-term-math120">8. The spin-1 topological term: $\mathcal L_{1,\mathrm{top}}$</h2>
 <h3 id="81-writing-a-total-derivative">8.1 Writing A — total derivative</h3>
 <p>$$
 \mathcal L_{1,\mathrm{top}}
@@ -448,50 +478,15 @@ this one.</p>
 \int\mathrm{d}^4x\,\mathcal L_{1,\mathrm{top}}=0
 $$
 in perturbation theory. In unitary gauge the term integrates away; the article counts $\theta_{\mathrm{QCD}}$ as the
-nineteenth parameter even though it multiplies no displayed row.</p>
-<h3 id="82-writing-b-explicit-row">8.2 Writing B — explicit row</h3>
+nineteenth parameter.</p>
+<h3 id="82-writing-b-explicit-term">8.2 Writing B — explicit term</h3>
 <p>$$
 \mathcal L_{1,\mathrm{top}}
 =+\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}.
 $$</p>
-<p>Away from unitary gauge, or on a gauge field with nontrivial topology, the term is a row. This writing makes the
+<p>Away from unitary gauge, or on a gauge field with nontrivial topology, the term is present. This writing makes the
 CP-violating parameter visible; it hides the total-derivative character.</p>
-<h2 id="9-the-forty-nine-rows-inside-the-four-row-blocks">9. The forty-nine rows inside the four row blocks</h2>
-<p>The full density, with the row index, is
-$$
-\begin{aligned}
-\mathcal{L}^{(4)}_{\mathrm{SM}}={}&amp;
-\underbrace{-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}}_{1}
-\underbrace{{}-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}W_{a,\mu\nu}W_{a,\mu\nu}}_{4}
-\underbrace{{}-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}B_{\mu\nu} B_{\mu\nu}}_{2,\;3}\\[3pt]
-&amp;{}+\underbrace{\tfrac12\sum_{\mu}\varepsilon_{\mu}\partial_\mu h\,\partial_\mu h}_{5}
-\underbrace{{}-\tfrac12m_h^2h^2}_{6}
-\underbrace{{}-\frac{m_h^2}{2v}h^3}_{11}
-\underbrace{{}-\frac{m_h^2}{8v^2}h^4}_{12}\\[3pt]
-&amp;{}+\underbrace{\tfrac12M_W^2\sum_{\mu}\varepsilon_{\mu}W_{+,\mu} W_{-,\mu}}_{48}
-\underbrace{{}+\tfrac12M_Z^2\sum_{\mu}\varepsilon_{\mu}Z_\mu Z_\mu}_{49}\\[3pt]
-&amp;{}+\underbrace{\frac{2M_W^2}{v}h\sum_{\mu}\varepsilon_{\mu}W_{+,\mu} W_{-,\mu}}_{7}
-\underbrace{{}+\frac{M_Z^2}{v}h\sum_{\mu}\varepsilon_{\mu}Z_\mu Z_\mu}_{8}
-\underbrace{{}+\frac{M_W^2}{v^2}h^2\sum_{\mu}\varepsilon_{\mu}W_{+,\mu} W_{-,\mu}}_{9}
-\underbrace{{}+\frac{M_Z^2}{2v^2}h^2\sum_{\mu}\varepsilon_{\mu}Z_\mu Z_\mu}_{10}\\[3pt]
-&amp;{}+\underbrace{\sum_{f}\bar{\tilde\Xi}_f\,i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\tilde\Xi_f}_{13\text{–}24}
-\underbrace{{}-\sum_{f}m_f\bar{\tilde\Xi}_f\tilde\Xi_f}_{30\text{–}38}
-\underbrace{{}-\sum_{f}\frac{m_f}{v}h\,\bar{\tilde\Xi}_f\tilde\Xi_f}_{39\text{–}47}\\[3pt]
-&amp;{}-\underbrace{g_s\,\bar q\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\sum_{a}G_{a,\mu}T_aq}_{25}
-\underbrace{{}-e\,\bar{\tilde\Xi}\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}A_{\mu}Q\tilde\Xi}_{26}\\[3pt]
-&amp;{}-\underbrace{\frac{g}{\sqrt2}\,\bar u_L\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}W_{+,\mu}V_{\mathrm{CKM}}d_L}_{27}
-\underbrace{{}-\frac{g}{\sqrt2}\,\bar\nu_L\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}W_{+,\mu}e_L}_{28}
-+\mathrm{h.c.}\\[3pt]
-&amp;{}-\underbrace{\frac{g}{\cos\theta_W}\,\bar{\tilde\Xi}\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}Z_{\mu}\Bigl(T_3\frac{1-\gamma_5}{2}-Q\sin^2\theta_W\Bigr)\tilde\Xi}_{29}.
-\end{aligned}
-$$</p>
-<p>The counts are $49$ rows, $53$ vertices and $19$ parameters. Rows $48$ and $49$ are the vector masses; rows $1$–$47$ are
-the dimension-four terms. Rows $25$–$29$ are the gauge-interaction part of the spin-1/2 term: written with $D_\mu$
-they are inside rows $13$–$29$; written separately they are the five rows displayed. The six gauge structures inside rows $1$–$4$ are counted separately as vertices; the $\theta$
-term multiplies no displayed row.</p>
-<p>The $\mathrm{h.c.}$ in the charged-current rows $27$ and $28$ is the $W^-$ conjugate of the $W^+$ current. It is not a
-Yukawa $\mathrm{h.c.}$; the spin-0–spin-1/2 interaction term is written explicitly in §7.1.</p>
-<h2 id="10-what-is-invariant">10. What is invariant</h2>
+<h2 id="9-what-is-invariant">9. What is invariant</h2>
 <p>The rewritings change the expression, not the theory. The invariant content is:</p>
 <ul>
 <li>the gauge group $\mathrm{SU}(3)\times\mathrm{SU}(2)\times\mathrm U(1)$ and the representations;</li>
@@ -503,31 +498,25 @@ Yukawa $\mathrm{h.c.}$; the spin-0–spin-1/2 interaction term is written explic
 <ul>
 <li><strong>field basis:</strong> $B,W_a$ versus $A,Z,W_\pm$; flavour versus mass; Higgs doublet versus $h$ and Goldstones;</li>
 <li><strong>gauge choice:</strong> unitary versus $R_\xi$; ghosts and Goldstones appear or disappear;</li>
-<li><strong>grouping:</strong> a sum versus explicit rows; a curvature versus expanded vertices; a covariant derivative versus
+<li><strong>grouping:</strong> a sum versus explicit terms; a curvature versus expanded vertices; a covariant derivative versus
   separate vertices;</li>
 <li><strong>total derivative:</strong> the $\theta$ term;</li>
 <li><strong>integration by parts and field redefinitions:</strong> the same $S$-matrix, a different density.</li>
 </ul>
-<h2 id="11-what-is-not-a-rewriting">11. What is not a rewriting</h2>
+<h2 id="10-what-is-not-a-rewriting">10. What is not a rewriting</h2>
 <p>Adding right-handed neutrinos, a second Higgs doublet, a dark sector, or higher-dimension operators changes the field
 content or the dimension of the theory. Those are different models, not different writings of this density. The same
 applies to a different gauge group or a different representation assignment.</p>
-<h2 id="12-counting-conventions">12. Counting conventions</h2>
-<p>A parameter is a number that multiplies a row, except $\theta_{\mathrm{QCD}}$, which multiplies no displayed row and is
-counted separately. The nine fermion masses and the four CKM numbers are parameters; the vector masses are images of
-$g,g_Y,v$ and are not. The ledger's vertex count is the row count plus the six gauge structures, $47+6=53$; it is a
-term count, not the usual count of connected three- and four-point functions.</p>
-<p>The row numbers $1$–$49$ are the corpus's own index, defined by the article <em>The Complete Lagrangian Density of the
-Standard Model</em>. They are not a physics standard: there is no official $1$–$49$ numbering of Standard Model terms.
-Different groupings, bases, gauges and field contents give different lists. The numbering is a bookkeeping device for
-this census.</p>
-<h2 id="13-summary">13. Summary</h2>
+<h2 id="11-counting-conventions">11. Counting conventions</h2>
+<p>A parameter is a number that multiplies a term, except $\theta_{\mathrm{QCD}}$, which is counted separately. The nine
+fermion masses and the four CKM numbers are parameters; the vector masses are images of $g,g_Y,v$ and are not. The
+vertex count is $53$; it is a term count, not the usual count of connected three- and four-point functions.</p>
+<h2 id="12-summary">12. Summary</h2>
 <div class="table-scroll"><table>
 <thead>
 <tr>
 <th>Block</th>
 <th>Name</th>
-<th>Rows</th>
 <th>Compact writing</th>
 <th>Expanded writing</th>
 </tr>
@@ -536,41 +525,36 @@ this census.</p>
 <tr>
 <td>$\mathcal L_{1}$</td>
 <td>spin-1 term</td>
-<td>$1$–$4$</td>
 <td>$-\tfrac14\sum F^2$</td>
 <td>mass eigenstates or expanded vertices</td>
 </tr>
 <tr>
+<td>$\mathcal L_{1/2}$</td>
+<td>spin-1/2 term</td>
+<td>$\sum_f\sum_\mu\bar\psi i\gamma_\mu D_\mu\psi$</td>
+<td>twelve kinetic terms plus five gauge-interaction terms</td>
+</tr>
+<tr>
 <td>$\mathcal L_{0}$</td>
 <td>spin-0 term</td>
-<td>$5$–$12,48,49$</td>
 <td>$\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda(H^\dagger H-v^2/2)^2$</td>
 <td>$h$ kinetic, $hVV$, $hhVV$, $M_V^2VV$, $h$ mass, $h^3$, $h^4$</td>
 </tr>
 <tr>
-<td>$\mathcal L_{1/2}$</td>
-<td>spin-1/2 term</td>
-<td>$13$–$29$</td>
-<td>$\sum_f\sum_\mu\bar\psi i\gamma_\mu D_\mu\psi$</td>
-<td>twelve kinetic rows plus five gauge-interaction rows</td>
-</tr>
-<tr>
-<td>$\mathcal L_{0\otimes1/2}$</td>
-<td>spin-0–spin-1/2 interaction term</td>
-<td>$30$–$38,39$–$47$</td>
+<td>$\mathcal L_{1/2\otimes0}$</td>
+<td>spin-1/2–spin-0 interaction term</td>
 <td>explicit chiral Yukawa</td>
 <td>masses and $h\bar ff$</td>
 </tr>
 <tr>
 <td>$\mathcal L_{1,\mathrm{top}}$</td>
 <td>spin-1 topological term</td>
-<td>not a row</td>
 <td>total derivative</td>
 <td>explicit $G\tilde G$</td>
 </tr>
 </tbody>
 </table></div>
-<p>The density is one object. The decomposition is five blocks: four row blocks plus the $\theta$ term. Each block has a compact writing
+<p>The density is one object. The decomposition is five blocks: four spin blocks plus the $\theta$ term. Each block has a compact writing
 that shows the symmetry and an expanded writing that shows the physical terms. The study is the map between them.</p>
       </div>
     </main>
