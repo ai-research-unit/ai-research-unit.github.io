@@ -46,7 +46,7 @@ With $\Xi=\Xi_0+\delta\Xi$ and $\Xi_0=v_CD$, the Yukawa term becomes a mass term
 
 So a lepton and a down-type quark have masses in the ratio $3:1$, which is $m_e=3m_d$ **with no identification to make**: one coefficient multiplies all four lines and the ratio is the ratio of two diagonal entries of $D$. The one condition is a traceless condensate, which the potential supplies only for $\lambda_{5}=-\lambda_{1}$; otherwise the ratio is a one-parameter function of the trace. An earlier reading needed the lepton and the down quark to sit in the same copy of a doubled content; at $\mathbf4\oplus\bar{\mathbf4}$ there is no copy, so the prediction is forced.
 
-The number: with $m_d=4.67\ \mathrm{MeV}$ and $m_e=0.511\ \mathrm{MeV}$ at the scales where they are quoted,
+The number: with $m_d=8.33\times10^{-30}\ \mathrm{kg}$ and $m_e=9.109\times10^{-31}\ \mathrm{kg}$ at the scales where they are quoted (the conversion is $1\ \mathrm{MeV}=1.782\,661\,921\times10^{-30}\ \mathrm{kg}$),
 
 $$
 \frac{3m_d}{m_e}=\frac{3\times4.67}{0.511}=27.4,

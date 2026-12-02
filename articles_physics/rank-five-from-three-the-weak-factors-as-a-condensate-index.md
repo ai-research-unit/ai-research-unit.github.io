@@ -205,7 +205,7 @@ So the construction adds one line to the ledger and removes a question the corpu
 
 The honest size of the postulate. It is a choice of representation in a sector where the corpus has no guidance. **It is not a small choice** — a $(\mathbf 4,\mathbf 1,\mathbf 1)$ would break $\mathrm{SU}(4)$ and produce no index at all — but it is the smallest choice available, and it is the only one that both breaks the primordial force and carries a two-dimensional internal space.
 
-## The Mass Ledger: Where the Weak Masses Actually Come From
+## The Energy Ledger: Where the Weak Energies Actually Come From
 
 This section exists because the natural objection to a "born" group is that it has no scale. It has one, and the corpus supplies it.
 
@@ -221,7 +221,7 @@ $$
 M_{\mathrm{VR}}\ >\ v .
 $$
 
-| scale | what happens | who gets mass |
+| scale | what happens | who gets an energy |
 | --- | --- | --- |
 | $M_{\mathrm{VR}}\gtrsim250\ \mathrm{TeV}$ | $\mathrm{SU}(4)$ breaks, sextet eaten, the strong group and $B-L$ survive | the six leptoquarks |
 | $v=246\ \mathrm{GeV}$ | electroweak breaking | $W$, $Z$ |
@@ -267,7 +267,7 @@ It does not fix the order of the two events. Whether the index appears *with* th
 | the sextet's charges | $Q=\pm\frac23$ | sums give $\{0,\pm\frac43\}$, never $\pm1$ |
 | the singlet channel | $\mathbf3\otimes\bar{\mathbf3}=\mathbf1_0\oplus\mathbf8_0$ | neutral identically |
 | the confinement scale | $M_{\mathrm{VR}}\gtrsim250$ TeV | $\gg80$ GeV |
-| the mass ledger | $m_W\sim gv$, $v=246$ GeV | from $v$, not from $M_{\mathrm{VR}}$ |
+| the energy ledger | $m_W\sim gv$, $v=246$ GeV | from $v$, not from $M_{\mathrm{VR}}$ |
 
 ## Distinctions That Are Easy to Lose
 
@@ -279,7 +279,7 @@ The index is not the debris. The weak force is born from a representation the co
 
 Postulating an index is not postulating a sector. The corpus already declares its scalar content underivable; the construction spends that same debt and no other (*The Price*).
 
-The weak masses are not all at $M_{\mathrm{VR}}$. The right half is at $M_{\mathrm{VR}}$ and the left at $v$; the corpus already says so, and the construction only has to not contradict it (*The Mass Ledger*).
+The weak energies are not all at $M_{\mathrm{VR}}$. The right half is at $M_{\mathrm{VR}}$ and the left at $v$; the corpus already says so, and the construction only has to not contradict it (*The Energy Ledger*).
 
 Two theorems are not one theorem twice. Charge closes the composite by quantum numbers, the confinement scale closes it by size; both are proved in *The Charge Theorem*, and this article only spends the conclusion (*The Other Route*).
 
@@ -293,7 +293,7 @@ The mechanism is one object with three indices. $Ξ\in(\mathbf{15}\oplus\mathbf1
 
 The sextet cannot do it, twice over. Charge: $Q=\pm\tfrac23$ sums to $\{0,\pm\tfrac43\}$ and never to $\pm1$, and the singlet is neutral identically. Mass: a bound state weighs at least its confinement scale, and that scale is $250$ TeV. Both proofs are [The Charge Theorem](the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html)'s. Neither closure can be repaired by dynamics.
 
-The price is one postulate, paid in a currency the corpus already spends, and the mass ledger stays the corpus's: $M_{\mathrm{VR}}>v$, with the sextet at $M_{\mathrm{VR}}$ and $W$ at $v$.
+The price is one postulate, paid in a currency the corpus already spends, and the energy ledger stays the corpus's: $M_{\mathrm{VR}}>v$, with the sextet at $M_{\mathrm{VR}}$ and $W$ at $v$.
 
 ## Summary of Notation
 

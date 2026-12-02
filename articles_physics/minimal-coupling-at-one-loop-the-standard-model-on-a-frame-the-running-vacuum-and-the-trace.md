@@ -161,10 +161,12 @@ The last row is the phase distinction read at one loop, and it sharpens the pare
 **What the determinant gives instead.** With the quartic divergence absorbed by $\Lambda$ and the quadratic one by $1/G$ — the same two absorptions the primordial article records — the finite remainder is
 
 $$
-\rho_{\Lambda}^{(1)}=\frac{1}{64\pi^{2}}\sum_{i}n_{i}\,m_{i}^{4}\left(\ln\frac{m_{i}^{2}}{\mu^{2}}-c_{i}\right),
+\rho_{\Lambda}^{(1)}=\frac{1}{64\pi^{2}}\sum_{i}n_{i}\,E_{i}^{4}\left(\ln\frac{E_{i}^{2}}{\mu^{2}}-c_{i}\right),
 $$
 
-and the sum is dominated by the heaviest field, which is the top: $n_{t}=12$ for colour times spin, $m_{t}=173\ \mathrm{GeV}$, and with the logarithm of order one,
+with $E_{i}=m_{i}c^{2}$ the rest energy of field $i$. Written on the rest energy, every factor inside the bracket and every power of the prefactor is an energy, which is what the display needs; written on the mass alone it would be a statement that $c=1$.
+
+and the sum is dominated by the heaviest field, which is the top: $n_{t}=12$ for colour times spin, with rest energy $E_{t}=m_{t}c^{2}=173\ \mathrm{GeV}$ — the mass itself is $m_{t}=3.08\times10^{-25}\ \mathrm{kg}$ — and with the logarithm of order one,
 
 $$
 \rho_{\Lambda}^{(1)}\approx\frac{12}{64\pi^{2}}\left(173\right)^{4}\approx1.7\times10^{7}\ \mathrm{GeV^{4}},
@@ -200,7 +202,7 @@ The pattern is the primordial article's: everything structural survives, and eve
 5. **$a=\frac{418}{45}$**: $4+88+744=836$ and $836/90=\frac{418}{45}$, exact — in the corpus's $\frac{1}{90}$ normalisation, which is four times Duff's $\frac{1}{360}$, so the literature's $a$ for this content is $\frac{209}{90}$ and $a/c$ is the same either way. $\checkmark$
 6. **$c=\frac{49}{30}$**: $4+48+144=196$ and $196/120=\frac{49}{30}$, exact. $\checkmark$
 7. **The beta function vanishes at the conformal point**: $\beta_{\xi}\propto\left(\xi-\frac16\right)$, so $\beta_{\xi}\left(\frac16\right)=0$. $\checkmark$
-8. **The vacuum-energy number**: $\frac{12}{64\pi^{2}}\left(173\right)^{4}=1.7\times10^{7}\ \mathrm{GeV^{4}}$ with the bracket $\left(\ln\left(m_{t}^{2}/\mu^{2}\right)-\frac32\right)$ at one, and $1.7\times10^{7}/2.5\times10^{-47}=6.8\times10^{53}$; the bracket is of order one for any subtraction point within a decade of the top mass or below, and the figure quoted is that convention. $\checkmark$
+8. **The vacuum-energy number**: $\frac{12}{64\pi^{2}}\left(173\right)^{4}=1.7\times10^{7}\ \mathrm{GeV^{4}}$ with the bracket $\left(\ln\left(E_{t}^{2}/\mu^{2}\right)-\frac32\right)$ at one, and $1.7\times10^{7}/2.5\times10^{-47}=6.8\times10^{53}$; the bracket is of order one for any subtraction point within a decade of the top mass or below, and the figure quoted is that convention. $\checkmark$
 
 ## Summary
 

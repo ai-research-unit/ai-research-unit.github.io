@@ -153,7 +153,7 @@ The one prediction and the one failure are the same equation.
 |---|---|---|
 | the measured scale | $v=(\sqrt2G_F)^{-1/2}$ | one number, one error bar |
 | the bound on $M_{\mathrm{VR}}$ | $K_L\to\mu e$ at tree level, $1/M_X^{2}$ | a floor, no loop suppression |
-| the sextet's mass | $M_X^{2}=16g_4^{2}v_C^{2}$ | one vacuum, one scale |
+| the sextet's energy | $M_X^{2}=16g_4^{2}v_C^{2}$ | one vacuum, one scale |
 | the thresholds | one rank-one vacuum, stabiliser of dimension $12$ | massless vectors $15\to12\to9$: one threshold |
 | the prediction | $g_3=g_{B-L}=g_4$ at $M_{\mathrm{VR}}$ | fails for the minimal content |
 
@@ -187,7 +187,7 @@ Four routes to a value. A discovery, the unification condition, the seesaw inver
 |---|---|
 | $M_{\mathrm{VR}}$, $M_W$ | the strong and electroweak scales |
 | $v$, $v_C$ | the electroweak and the $\mathrm{SU}(4)$-breaking vacuum values |
-| $M_X$ | the leptoquark mass, at $M_{\mathrm{VR}}$ |
+| $M_X$ | the leptoquark energy, at $M_{\mathrm{VR}}$ |
 | $g_4$, $g_3$, $g_{B-L}$ | the primordial coupling and the two it becomes at $M_{\mathrm{VR}}$ |
 | $G_F$ | the Fermi constant, the source of $v$ |
 | $y_\nu$ | the Dirac Yukawa of the neutrino, the uncertainty in the seesaw inversion |

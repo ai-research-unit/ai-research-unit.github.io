@@ -174,7 +174,7 @@ $$
 m_{\text{composite}}\ \gtrsim\ \Lambda_{\text{confine}} .
 $$
 
-This is not a dynamical preference; it is what a bound state is. In QCD the lightest vector is $776\ \mathrm{MeV}$ against constituents of about $330\ \mathrm{MeV}$ each, a ratio of $1.18$: the confinement scale is what the mass is made of.
+This is not a dynamical preference; it is what a bound state is. In QCD the lightest vector is $1.383\times10^{-27}\ \mathrm{kg}$ against constituents of about $5.88\times10^{-28}\ \mathrm{kg}$ each, a ratio of $1.18$: the confinement scale is what the mass is made of.
 
 In this model the confinement scale is fixed by experiment. The sextet's own bound is
 

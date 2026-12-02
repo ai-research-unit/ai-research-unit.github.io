@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/matching-at-m-c.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The vacuum is the same vacuum on both sides of the matching, so no eigenvalue moves: what crosses $M_{\mathrm{VR}}$ is a group and a spectrum — $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$, rank $3$, nine massless vectors — and every mass in the final spectrum sits at the scale of the vacuum that produced it.
+**Claim.** The vacuum is the same vacuum on both sides of the matching, so no eigenvalue moves: what crosses $M_{\mathrm{VR}}$ is a group and a spectrum — $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$, rank $3$, nine massless vectors — and every energy level in the final spectrum sits at the scale of the vacuum that produced it.
 
 $$
 M_{\mathrm{VR}}>v,\qquad M_{\mathrm{VR}}\gtrsim250\ \mathrm{TeV},\qquad v=246\ \mathrm{GeV}
@@ -64,16 +64,16 @@ The corpus's condition and its failure, stated once: the natural boundary condit
 
 What the migration does about it: nothing, and that is the correct amount — the failure is a statement about unification, about whether one coupling at one scale can reproduce three measured ones, and the migration is a statement about origins; a construction that births a group does not have to unify its couplings, and pretending otherwise would be the overreach that makes a reframing look like a solution. What changes is only what the failure is a failure of: before, of the model's premise that $\mathrm{SU}(4)$ is the whole structure; after, the same premise with the electroweak couplings below $M_{\mathrm{VR}}$ being the Standard Model's — the failure remains exactly as computed.
 
-### 4. Where the masses come from
+### 4. Where the energy levels come from
 
-| mass | formula | scale | who supplies it |
+| energy level | formula | scale | who supplies it |
 | --- | --- | --- | --- |
 | the six leptoquarks | $M_X^2=16g_4^2v_C^2$ | $M_{\mathrm{VR}}$ | the quartet index of $\Xi$ |
 | $W,Z$ | $\sim g\,v$ | $v$ | the electroweak vacuum |
 | the photon | $0$ | — | the null direction of a rank-two matrix |
 | the gluons | $0$ | — | the strong group is a stabiliser |
 
-Every mass is at the scale of the vacuum that produced it, and no mass is at a scale it did not come from; the one row at $M_{\mathrm{VR}}$ is the quartet index of $\Xi$, which makes the sextet heavy. The two zeros are not accidents and not fine tuning: the photon is the null direction of a sum of two rank-one matrices, and the gluons are the directions the first vacuum annihilates — both structural, both computed, both untouched by the migration. And nothing in the ledger is a composite, needs a binding energy, or is a difference of large numbers.
+Every energy level is at the scale of the vacuum that produced it, and no level is at a scale it did not come from; the one row at $M_{\mathrm{VR}}$ is the quartet index of $\Xi$, which makes the sextet heavy. The two zeros are not accidents and not fine tuning: the photon is the null direction of a sum of two rank-one matrices, and the gluons are the directions the first vacuum annihilates — both structural, both computed, both untouched by the migration. And nothing in the ledger is a composite, needs a binding energy, or is a difference of large numbers.
 
 ### 5. What is not passed down, and two numbers that must not be confused
 
@@ -92,7 +92,7 @@ They differ by a factor of about forty million, and both are correct: the first 
 2. The same vacuum line that produces the group makes the sextet heavy at $32v_C^2$, so the group and the six masses are one event and the stage has no width.
 3. The ordering $M_{\mathrm{VR}}>v$ follows from the multiplet list, since each step's field must carry that step's index and be neutral under earlier factors.
 4. One mega coupling must reproduce $g_3$ and $g_{B-L}$, and the equal-coupling condition fails by four decades: $1.0\times10^{13}$ GeV against $9.8\times10^{16}$ GeV.
-5. Every mass sits at its own vacuum's scale, with the photon and gluons structurally massless, and the unification scale of $\sim10^{13}$ GeV is not the flavour floor of $250$ TeV.
+5. Every energy level sits at its own vacuum's scale, with the photon and gluons structurally massless, and the unification scale of $\sim10^{13}$ GeV is not the flavour floor of $250$ TeV.
 
 ## One-Sentence Version
 
@@ -102,4 +102,4 @@ At $M_{\mathrm{VR}}$ a group and a spectrum cross while the couplings are only m
 
 - The checks table, the "distinctions easy to lose" list, the summary, the notation table, the "what this section rests on" table and further reading; the provenance list of cited proofs.
 
-Kept: both boxes; the "not established" coupling caveat; the interface table with rank $3$; the exactness and no-width paragraphs; the $15\to9$ count with $32v_C^2$ and the $250$ TeV bound; the two-scale table; conditions (a) and (b); the ordering-as-description paragraph; the budget displays $15\to12\to9$ and $3\to5\to4\to3$; the $15-6=9$ arithmetic; the rank-three-on-both-sides statement; the $4.0\times10^{-5}$ J, $80.4$ GeV and $3.1\times10^3$ ratio; the $g_4\to(g_3,g_{B-L})$ display; the $\sin^2\theta_W=\tfrac38$ condition with $1.63\times10^3$ J, $1.57\times10^7$ J, $1.0\times10^{13}$ GeV and $9.8\times10^{16}$ GeV; the "nothing, and correctly" verdict; the mass-origin table; the two zeros; the three absences; the two-scale table with the forty-million factor; and the three-and-a-half against eleven decades rule.
+Kept: both boxes; the "not established" coupling caveat; the interface table with rank $3$; the exactness and no-width paragraphs; the $15\to9$ count with $32v_C^2$ and the $250$ TeV bound; the two-scale table; conditions (a) and (b); the ordering-as-description paragraph; the budget displays $15\to12\to9$ and $3\to5\to4\to3$; the $15-6=9$ arithmetic; the rank-three-on-both-sides statement; the $4.0\times10^{-5}$ J, $80.4$ GeV and $3.1\times10^3$ ratio; the $g_4\to(g_3,g_{B-L})$ display; the $\sin^2\theta_W=\tfrac38$ condition with $1.63\times10^3$ J, $1.57\times10^7$ J, $1.0\times10^{13}$ GeV and $9.8\times10^{16}$ GeV; the "nothing, and correctly" verdict; the energy-origin table; the two zeros; the three absences; the two-scale table with the forty-million factor; and the three-and-a-half against eleven decades rule.

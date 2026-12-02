@@ -127,18 +127,18 @@ What the migration does about it: nothing, and that is the correct amount. The f
 
 What the migration does change, and it is worth being precise. Before, the coupling failure was a failure of the model's *premise* — the premise being that $\mathrm{SU}(4)$ is the whole structure. After, the premise is that $\mathrm{SU}(4)$ is the whole structure, and the electroweak couplings below $M_{\mathrm{VR}}$ are the Standard Model's. The failure remains exactly as computed; what changes is what it is a failure of.
 
-## Where the Masses Come From
+## Where the Energy Levels Come From
 
 The full ledger, and this is the table the article exists for.
 
-| mass | formula | scale | who supplies it |
+| energy level | formula | scale | who supplies it |
 | --- | --- | --- | --- |
 | the six leptoquarks | $M_X^{2}=16g_4^{2}v_C^{2}$ | $M_{\mathrm{VR}}$ | the quartet index of $Ξ$ |
 | $W,Z$ | $\sim g\,v$ | $v$ | the electroweak vacuum |
 | the photon | $0$ | — | the null direction of a rank-two matrix |
 | the gluons | $0$ | — | the strong group is a stabiliser |
 
-Read the column of scales. Every mass is at the scale of the vacuum that produced it, and no mass is at a scale it did not come from. The one row at $M_{\mathrm{VR}}$ is the quartet index of $Ξ$: it makes the sextet heavy.
+Read the column of scales. Every energy level is at the scale of the vacuum that produced it, and no level is at a scale it did not come from. The one row at $M_{\mathrm{VR}}$ is the quartet index of $Ξ$: it makes the sextet heavy.
 
 **Read the two zeros.** They are not accidents and they are not fine tuning: the photon is the null direction of a sum of two rank-one matrices, and the gluons are the directions the first vacuum annihilates. Both are structural, both are computed, and both survive the migration untouched.
 
@@ -190,7 +190,7 @@ The two counts that are easy to confuse. The scalar content is a quartet-doublet
 | the group at $M_{\mathrm{VR}}$ | dimension $9+3+3$ | $15$, rank $5$ |
 | the massless count at $M_{\mathrm{VR}}$ | the nine, unsplit | $9$ |
 | the vector ledger | $15-6$ | $9$ |
-| the sextet's mass | $16g_4^{2}v_C^{2}$ with $Ξ_0=v_CD$ | bounded by $271\,C$ TeV, $C$ the mixing |
+| the sextet's energy | $16g_4^{2}v_C^{2}$ with $Ξ_0=v_CD$ | bounded by $271\,C$ TeV, $C$ the mixing |
 | the ordering | one breaking, then the Standard Model's | $M_{\mathrm{VR}}>v$ |
 | the hierarchy created by step one | $M_{\mathrm{VR}}/M_W$ at the floor | $3.1\times10^{3}$ |
 | the coupling condition | $\sin^{2}\theta_W=\frac38$ and $g_3=g_{B-L}$ | met four decades apart |
@@ -207,7 +207,7 @@ A floor is not a prediction. $M_{\mathrm{VR}}\gtrsim250$ TeV says where the rest
 
 Created at $M_{\mathrm{VR}}$ is not passed down at $M_{\mathrm{VR}}$. The group factor and the nine vectors stand (*What Is Not Passed Down*).
 
-The mass ledger is not a hierarchy problem. Every mass is at its own vacuum's scale, and no mass is a difference of large numbers (*Where the Masses Come From*).
+The energy ledger is not a hierarchy problem. Every energy level is at its own vacuum's scale, and no level is a difference of large numbers (*Where the Energy Levels Come From*).
 
 ## Summary
 

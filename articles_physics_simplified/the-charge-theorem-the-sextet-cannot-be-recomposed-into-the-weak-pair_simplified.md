@@ -88,7 +88,7 @@ What this falsifies and what it does not: it falsifies the reading that the six 
 
 ### 6. The second closure: confinement scale
 
-A bound state weighs at least the scale that binds it, $m_{\text{composite}}\gtrsim\Lambda_{\text{confine}}$; this is not a dynamical preference but what a bound state is — in QCD the lightest vector is $776$ MeV against constituents of about $330$ MeV each, a ratio of $1.18$, the confinement scale being what the mass is made of.
+A bound state weighs at least the scale that binds it, $m_{\text{composite}}\gtrsim\Lambda_{\text{confine}}$; this is not a dynamical preference but what a bound state is — in QCD the lightest vector is $1.38\times10^{-27}$ kg against constituents of about $5.9\times10^{-28}$ kg each, a ratio of $1.18$, the confinement scale being what the mass is made of.
 
 In this model the confinement scale is fixed by experiment: the sextet's own bound is
 

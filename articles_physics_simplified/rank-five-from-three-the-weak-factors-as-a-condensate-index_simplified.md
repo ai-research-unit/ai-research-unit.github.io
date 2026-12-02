@@ -100,7 +100,7 @@ whereas for any $\mathfrak{h}\subseteq\mathfrak{su}(4)$ the same sum is capped a
 
 One check that the endpoint is a group and not a list: the four factors are pairwise commuting and each closed under brackets, so the product is a group of dimension $9+3+3=15$ and rank $5$ — its dimension equals $\mathfrak{su}(4)$'s and its rank exceeds it, and equal dimension with greater rank is possible exactly because the two are not related by inclusion.
 
-### 6. The price: one postulate, and what the mass ledger says
+### 6. The price: one postulate, and what the energy ledger says
 
 What is postulated is that the restructuring's condensate is a $(\mathbf{4},\mathbf{1},\mathbf{2})$; nothing in the fifteen forces that representation. It is cheap in this corpus specifically because the scalar sector is the one place in the frame with no algebraic guidance at all, so the postulate spends a currency the corpus already spends — the restructuring does not open a new debt, it names an existing one as the birth certificate of the weak force.
 
@@ -112,7 +112,7 @@ $$
 M_X\sim g_4\,v_C,\qquad m_W\sim g\,v,\qquad v=246\ \mathrm{GeV},
 $$
 
-| scale | what happens | who gets mass |
+| scale | what happens | who gets an energy |
 | --- | --- | --- |
 | $M_{\mathrm{VR}}\gtrsim250\ \mathrm{TeV}$ | $\mathrm{SU}(4)$ breaks, sextet eaten, the strong group and $B-L$ survive | the six leptoquarks |
 | $v=246\ \mathrm{GeV}$ | electroweak breaking | $W$, $Z$ |
@@ -131,7 +131,7 @@ Four boundaries, one line each: it does not derive the weak force — it derives
 2. So the weak factors cannot be inside the primordial force, and must arrive beside it at the restructuring.
 3. The object doing the breaking, a $(\mathbf{4},\mathbf{1},\mathbf{2})$ scalar, carries the two indices: the $\mathrm{SU}(4)$ one breaks $15\to9$ and eats the sextet, the $\mathbf{2}$ one announces the weak factor.
 4. The ranks add across independent factors as $3+1+1=5$, a certificate that the factors are separate, at equal dimension $15$ and greater rank.
-5. The one postulate is the doublet representation, the weak masses come from $v=246$ GeV rather than $M_{\mathrm{VR}}$, and the composite route is closed twice over by charge and by size.
+5. The one postulate is the doublet representation, the weak energies come from $v=246$ GeV rather than $M_{\mathrm{VR}}$, and the composite route is closed twice over by charge and by size.
 
 ## One-Sentence Version
 

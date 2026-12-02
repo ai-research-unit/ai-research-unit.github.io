@@ -205,7 +205,7 @@ $$
 
 where the singlet is neutral identically — three spin states, all $Q=0$, no charged vector at all. Six neutral states is the opposite of four charged and two neutral.
 
-**The mass.** A bound state weighs at least its confinement scale, and the confinement scale here is the restructuring scale, $250$ TeV. An $80$ GeV composite cannot be built from constituents a thousand times heavier.
+**The energy.** A bound state sits at least at its confinement scale, and the confinement scale here is the restructuring scale, $250$ TeV. A composite of mass $1.4\times10^{-25}$ kg cannot be built from constituents a thousand times heavier.
 
 So the sextet's role in the story is exactly two things: it is what the restructuring eats, and it is what the flavour bound measures. It is not the parent of the weak force. That role belongs to the index of the object that did the eating, and it is the subject of the next article.
 
@@ -255,7 +255,7 @@ Matching dimensions is not matching physics. Six for six is a coincidence of dim
 | --- | --- |
 | $\mathfrak m$ | the sextet, the off-diagonal block of the fifteen |
 | $X,\bar X$ | a leptoquark and its conjugate, $Q=\pm\tfrac23$ |
-| $M_X$ | the leptoquark mass, $4g_4 v_C$, in TeV |
+| $M_X$ | the leptoquark energy, $4g_4 v_C$, in TeV |
 | $v_C$ | the magnitude of the restructuring's condensate |
 | $g_4$ | the primordial coupling |
 | $\mathcal O^{(6)}$ | a dimension-six local operator produced by integrating the sextet out |

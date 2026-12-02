@@ -103,7 +103,7 @@ $$
 
 the same convention QCD's article uses, so that the number $\tfrac{34}{3}$ below can be set beside $11-\tfrac23N_f$ without a conversion.
 
-**The mass scale.** $M_X^{2}=16g_4^{2}v_C^{2}$ with $Ξ_0=v_CD$, and $M_X\gtrsim3.7\times10^{-5}\ \mathrm{J}$, which is $2.3\times10^{5}\ \mathrm{GeV}$ or $230\ \mathrm{TeV}$; the conversion is $1\ \mathrm{J}=6.24\times10^{9}\ \mathrm{GeV}$ and it is used once, here. **Every number below uses $M_X=3.73\times10^{-5}\ \mathrm{J}$**, the row of the coupling article's table that sits at the $K_L\to\mu e$ limit, and the choice is the conservative one: a larger $M_X$ gives a smaller $\alpha_4$ and a weaker phase.
+**The energy scale.** $M_X^{2}=16g_4^{2}v_C^{2}$ with $Ξ_0=v_CD$, and $M_X\gtrsim3.7\times10^{-5}\ \mathrm{J}$, which is $2.3\times10^{5}\ \mathrm{GeV}$ or $230\ \mathrm{TeV}$; the conversion is $1\ \mathrm{J}=6.24\times10^{9}\ \mathrm{GeV}$ and it is used once, here. **Every number below uses $M_X=3.73\times10^{-5}\ \mathrm{J}$**, the row of the coupling article's table that sits at the $K_L\to\mu e$ limit, and the choice is the conservative one: a larger $M_X$ gives a smaller $\alpha_4$ and a weaker phase.
 
 **The scale above.** $M_{P}=1.22\times10^{19}\ \mathrm{GeV}$ is used only as a far end at which to evaluate the solution. No claim is made that the primordial phase survives to it, and §*The Pole Below the Transition* says what would end it.
 
@@ -117,7 +117,7 @@ $$
 \mu_0=M_X=2.33\times10^{5}\ \mathrm{GeV}\;(=3.73\times10^{-5}\ \mathrm{J}),
 $$
 
-because $M_X$ is where the model's own phenomenology lives: it is the mass appearing in $M_X^{2}=16g_4^{2}v_C^{2}$, and it is bounded below by the $K_L\to\mu e$ rate, $M_X\gtrsim2.3\times10^{5}\ \mathrm{GeV}$ — the row of the coupling article's table that sits at the experimental limit, and the conservative row, since a larger $M_X$ gives a smaller $\alpha_4$. Any other scale in the phase would serve equally well as an anchor; $M_{\mathrm{VR}}$ would be the more natural one, and the paragraph on the $M_X$–$M_{\mathrm{VR}}$ interval below shows the difference is a fraction of a per cent.
+because $M_X$ is where the model's own phenomenology lives: it is the energy appearing in $M_X^{2}=16g_4^{2}v_C^{2}$, and it is bounded below by the $K_L\to\mu e$ rate, $M_X\gtrsim2.3\times10^{5}\ \mathrm{GeV}$ — the row of the coupling article's table that sits at the experimental limit, and the conservative row, since a larger $M_X$ gives a smaller $\alpha_4$. Any other scale in the phase would serve equally well as an anchor; $M_{\mathrm{VR}}$ would be the more natural one, and the paragraph on the $M_X$–$M_{\mathrm{VR}}$ interval below shows the difference is a fraction of a per cent.
 
 **$g_4(\mu_0)$ is a measured number of QCD, run up and then matched.** It is not measured at $M_X$, and nothing has ever been measured at $M_X$. The chain has four steps and only the first is data:
 

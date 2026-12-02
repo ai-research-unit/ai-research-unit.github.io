@@ -106,7 +106,7 @@ So a lepton and a down-type quark have masses in the ratio $3:1$, which is the s
 
 That is a stronger statement than the one the corpus used to make here, and it is worth naming the difference. An earlier reading put the lepton and the down quark in the same copy of a doubled content and *identified* them; the identification was a weak point. With the content at $\mathbf4\oplus\bar{\mathbf4}$ there is no copy, so the identification is not needed and the prediction is forced.
 
-**The number.** With $m_{d}=4.67\ \mathrm{MeV}$ and $m_{e}=0.511\ \mathrm{MeV}$ at the scales where they are quoted,
+**The number.** With $m_{d}=8.33\times10^{-30}\ \mathrm{kg}$ and $m_{e}=9.109\times10^{-31}\ \mathrm{kg}$ at the scales where they are quoted (the conversion is $1\ \mathrm{MeV}=1.782\,661\,921\times10^{-30}\ \mathrm{kg}$),
 
 $$
 \frac{3m_{d}}{m_{e}}=\frac{3\times4.67}{0.511}=27.4 .

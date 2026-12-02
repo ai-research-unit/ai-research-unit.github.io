@@ -110,7 +110,7 @@ $$
 Q=\frac{1+\rho_2+\rho_3}{\left(1+\sqrt{\rho_2}+\sqrt{\rho_3}\right)^{2}}=\frac{2}{3}.
 $$
 
-With the PDG masses $m_e=0.510\,998\,95$ MeV, $m_\mu=105.658\,375\,5$ MeV and $m_\tau=1776.86$ MeV, the two ratios, their roots and the ratio are
+With the PDG masses $m_e=9.109\,383\,702\times10^{-31}\ \mathrm{kg}$, $m_\mu=1.883\,531\,627\times10^{-28}\ \mathrm{kg}$ and $m_\tau=3.167\,540\,662\times10^{-27}\ \mathrm{kg}$ (the conversion is $1\ \mathrm{MeV}=1.782\,661\,921\times10^{-30}\ \mathrm{kg}$), the two ratios, their roots and the ratio are
 
 | quantity | value |
 |---|---|

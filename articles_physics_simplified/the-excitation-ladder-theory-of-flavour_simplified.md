@@ -58,7 +58,7 @@ $$
 Q=\frac{1+\rho_2+\rho_3}{\left(1+\sqrt{\rho_2}+\sqrt{\rho_3}\right)^2}=\frac23,
 $$
 
-with the PDG masses $m_e=0.510\,998\,95\ \mathrm{MeV}$, $m_\mu=105.658\,375\,5\ \mathrm{MeV}$ and $m_\tau=1776.86\ \mathrm{MeV}$ giving $\rho_2=206.768\,28$, $\sqrt{\rho_2}=14.379\,44$, $\rho_3=3477.228\,28$, $\sqrt{\rho_3}=58.968\,03$, $1+\rho_2+\rho_3=3684.996\,56$, $(1+\sqrt{\rho_2}+\sqrt{\rho_3})^2=5527.545\,88$ and $Q=0.666\,660\,51$. The measured $Q$ falls below $\tfrac23$ by $6.2\times10^{-6}$ in absolute value, which is $9.2$ parts per million of $\tfrac23$, on two measured ratios; nothing in the display carries a unit.
+with the PDG masses $m_e=9.109\,383\,702\times10^{-31}\ \mathrm{kg}$, $m_\mu=1.883\,531\,627\times10^{-28}\ \mathrm{kg}$ and $m_\tau=3.167\,540\,662\times10^{-27}\ \mathrm{kg}$ giving $\rho_2=206.768\,28$, $\sqrt{\rho_2}=14.379\,44$, $\rho_3=3477.228\,28$, $\sqrt{\rho_3}=58.968\,03$, $1+\rho_2+\rho_3=3684.996\,56$, $(1+\sqrt{\rho_2}+\sqrt{\rho_3})^2=5527.545\,88$ and $Q=0.666\,660\,51$. The measured $Q$ falls below $\tfrac23$ by $6.2\times10^{-6}$ in absolute value, which is $9.2$ parts per million of $\tfrac23$, on two measured ratios; nothing in the display carries a unit.
 
 Written in the ladder's own variable, $Q=\tfrac13(1+(\sigma/\mu)^2)$ with $\mu$ the mean of the three $\sqrt{\rho_i}$ and $\sigma$ their standard deviation — an identity, not a fit — so $Q=\tfrac23$ is exactly the statement $\sigma/\mu=1$: the three roots are as spread as their own mean. The measured spread is $0.999\,990\,8$, not $1$ by $9\times10^{-6}$, and the same number read as an angle, $\arccos(1/\sqrt{3Q})$, is $44.9997^\circ$.
 
