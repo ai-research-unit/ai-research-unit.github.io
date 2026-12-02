@@ -48,7 +48,7 @@ The slope, checked from the numbers: between $5\ \mathrm{GeV}$ and $30\ \mathrm{
 
 Running down from $\alpha_s(M_Z)=0.1179$ with the flavour number changed at each threshold — $m_t=3.079\times10^{-25}$ kg, $m_b=7.453\times10^{-27}$ kg, $m_c=2.264\times10^{-27}$ kg — and matching $\alpha_s$ continuously:
 
-| $Q$ (J) | $N_f$ | $1/\alpha_s$, one loop | $\alpha_s$, one loop | $\alpha_s$, two loops |
+| $Q$ (GeV) | $N_f$ | $1/\alpha_s$, one loop | $\alpha_s$, one loop | $\alpha_s$, two loops |
 |---|---|---|---|---|
 | $1.5$ | $4$ | $3.361$ | $0.2975$ | $0.3403$ |
 | $5$ | $5$ | $4.939$ | $0.2025$ | $0.2120$ |

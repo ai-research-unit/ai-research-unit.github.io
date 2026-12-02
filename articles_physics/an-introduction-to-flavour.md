@@ -223,15 +223,15 @@ That is the empirical shape of the tripling, and it matches *Why the Index Is In
 
 Because the three columns couple identically, the $Z$ must decay into $e^+e^-$, $\mu_{+}\mu_{-}$ and $\tau_{+}\tau_{-}$ at the same rate. Measured at LEP:
 
-| channel | width (J) | ratio to the electron channel |
+| channel | width (MeV) | ratio to the electron channel |
 |---|---|---|
-| $Z\to e^+e^-$ | $1.3456\times10^{-11}$ | $1$ |
-| $Z\to\mu^+\mu_{-}$ | $1.3457\times10^{-11}$ | $1.00011$ |
-| $Z\to\tau^+\tau_{-}$ | $1.3472\times10^{-11}$ | $1.00121$ |
+| $Z\to e^+e^-$ | $83.986$ | $1$ |
+| $Z\to\mu^+\mu_{-}$ | $83.992$ | $1.00007$ |
+| $Z\to\tau^+\tau_{-}$ | $84.086$ | $1.00119$ |
 
 Two parts in a thousand, on a quantity the model says is exactly equal. The residual is understood as mass-dependent radiation, so the agreement is complete.
 
-One precision note about the table. The quantities LEP measures directly are ratios of partial widths, and the widths in joules are extracted from those ratios under the assumption of the standard model's own couplings. The ratio column is therefore the test and the width column is the presentation, and a table that printed only the widths would hide which number was measured.
+One precision note about the table. The quantities LEP measures directly are ratios of partial widths, and the widths in MeV are extracted from those ratios under the assumption of the standard model's own couplings. The ratio column is therefore the test and the width column is the presentation, and a table that printed only the widths would hide which number was measured.
 
 This is the model's only sharp prediction in this sector, and it is a prediction of sameness rather than of a number. It deserves the emphasis because it is easy to mistake for a triviality. A model in which the three columns coupled differently would pass every other test in this article and fail this one.
 

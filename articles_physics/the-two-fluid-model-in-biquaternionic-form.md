@@ -199,7 +199,7 @@ $$
 
 the AC case. The frequency is fixed by the chemical potential difference and by nothing else, and it is the cleanest experimental mark that the two components are two states of one field rather than two fluids.
 
-A number, for scale. With a chemical potential difference of $9.999\times10^{-4}\ \mathrm{eV}$, $\omega_{\mathrm{Jsn}}=1.5193\times10^{12}\,\mathrm{s^{-1}}$, using $h=6.626\,070\,15\times10^{-34}\,\mathrm{J\,s}$. At $9.999\times10^{-7}\ \mathrm{eV}$ the frequency is $1.5193\times10^{9}\,\mathrm{s^{-1}}$ and at $9.999\times10^{-10}\ \mathrm{eV}$ it is $1.5193\times10^{6}\,\mathrm{s^{-1}}$; the three span the range from microwave to radio, which is why the effect is measured electrically.
+A number, for scale. With a chemical potential difference of $9.999\times10^{-4}\ \mathrm{eV}$, $\omega_{\mathrm{Jsn}}=1.5193\times10^{12}\,\mathrm{s^{-1}}$, using $h=4.135\,667\,696\times10^{-15}\ \mathrm{eV\,s}$. At $9.999\times10^{-7}\ \mathrm{eV}$ the frequency is $1.5193\times10^{9}\,\mathrm{s^{-1}}$ and at $9.999\times10^{-10}\ \mathrm{eV}$ it is $1.5193\times10^{6}\,\mathrm{s^{-1}}$; the three span the range from microwave to radio, which is why the effect is measured electrically.
 
 ### What the coupling does to the entropy
 

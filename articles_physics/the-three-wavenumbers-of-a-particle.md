@@ -271,7 +271,7 @@ The second is the box with the sign of the Minkowski form, and the division by $
 
 ## The Values
 
-The conversion is the one constant that turns an energy into a wave number, $h\\,c=1.986\\,446\\times10^{-25}\\ \\mathrm{J\\,m}$: a wave number in $\\mathrm{m^{-1}}$ is the corresponding quantity in $\\mathrm{J}$ divided by $1.986\\,446\\times10^{-25}$, that quantity being $mc^2$ for $\\nu_m$, $pc$ for $\\nu_{\\Phi}$ and $E$ for $\\nu_t^{\\prime}$. The particle masses are the CODATA 2018 values; $\\frac{h}{2\\pi}$ and $c$ are exact, and have been since the 2019 redefinition of the SI, so every uncertainty in the tables below comes from a mass.
+The conversion is the one constant that turns an energy into a wave number, $h\\,c=1.239\\,842\times10^{-6}\\ \\mathrm{eV\\,m}$: a wave number in $\\mathrm{m^{-1}}$ is the corresponding quantity in $\\mathrm{eV}$ divided by $1.239\\,842\times10^{-6}$, that quantity being $mc^2$ for $\\nu_m$, $pc$ for $\\nu_{\\Phi}$ and $E$ for $\\nu_t^{\\prime}$. The particle masses are the CODATA 2018 values; $\\frac{h}{2\\pi}$ and $c$ are exact, and have been since the 2019 redefinition of the SI, so every uncertainty in the tables below comes from a mass.
 
 At rest. The energy wave number equals the mass wave number, and the momentum wave number vanishes.
 
@@ -799,7 +799,7 @@ Why name it anyway. Because the same number appears in four unrelated places —
 
 ## The Ladder
 
-One column of energies, one column of wave numbers. The conversion $h\\,c=1.986\\,446\\times10^{-25}\\ \\mathrm{J\\,m}$ gives a wave number for every energy, and the same table read with $k_BT$ in place of $E$ gives a wave number for every temperature.
+One column of energies, one column of wave numbers. The conversion $h\\,c=1.239\\,842\times10^{-6}\\ \\mathrm{eV\\,m}$ gives a wave number for every energy, and the same table read with $k_BT$ in place of $E$ gives a wave number for every temperature.
 
 | energy | $\nu_t^{\prime}$ | temperature | $\nu_t^{\prime}$ |
 |---|---|---|---|
@@ -1044,7 +1044,7 @@ The history is two relations and one measurement. Compton's shift, $\Delta\lambd
 | $E_c =\frac{2\pi c^{3}\,m^{2}}{h\,e}$ | The pair-creation field, $1.32\times10^{18}\ \mathrm{V\,m^{-1}}$ for the electron |
 | $a_0\,\nu_{m_e} = \frac{1}{2\pi\alpha}=21.81$ | The Bohr radius in wave numbers, and the inverse fine-structure constant over $2\pi$ |
 | $\nu_T =\frac{p_T}{h}$ | The thermal wave number, whose cube sets the degeneracy criterion $n/\nu_T^{3}\sim1$ |
-| $\frac{h}{2\pi}\,c= 3.161\,3.29\times10^{-5}\ \mathrm{eV\,m}$ | The conversion between an energy and a wave number |
+| $\frac{h}{2\pi}\,c= 1.973\,270\times10^{-7}\ \mathrm{eV\,m}$ | The conversion between an energy and a wave number |
 | $\Omega = \nu_t^{\prime}-\nu_m$ | The excess wave number; the part of the energy wave number above the mass side, $\Omega=\sqrt{\nu_{\Phi}^{2}+\nu_m^{2}}-\nu_m=\nu_{\Phi}^{2}/2\nu_m-\cdots$ |
 | $\nu_{\Phi}^{2}=2\nu_m\Omega+\Omega^{2}$ | The triangle with its origin moved to the mass side; exact, one term linear in the excess and one quadratic |
 | $\digamma_{\mathrm{nr}} = \frac{\Omega}{2\nu_m}=\frac{\gamma-1}{2}$ | The ratio of the quadratic term to the linear one; the small parameter of the limit, with $-\digamma_{\mathrm{nr}}/(1+\digamma_{\mathrm{nr}})$ the error of the truncation |

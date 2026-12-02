@@ -277,7 +277,7 @@ and the **maximum** is $\theta = \pi$. For $\gamma \gg 1$, $\theta_{\min} \appro
 
 **Statement.** Evaluate the two-body formulas for $K_{+} \to \pi_{+}\pi_{0}$, and for the limits $\pi_{0} \to \gamma\gamma$ (two massless daughters) and $\pi_{+} \to \mu_{+} \xi_{\mathrm{neu},\imath}$ (one massless daughter). Compare with the non-relativistic approximation.
 
-**Solution.** We use the standard masses $m_{K_{+}} = 8.8006\times10^{-28}$ kg, $m_{\pi_{+}} = 2.4881\times10^{-28}$ kg, $m_{\pi_{0}} = 2.4062\times10^{-28}$ kg, $m_\mu = 1.8835\times10^{-28}$ kg, and quote energies in joules and momenta in kg m s$^{-1}$, the invertibles every display below carries.
+**Solution.** We use the standard masses $m_{K_{+}} = 8.8006\times10^{-28}$ kg, $m_{\pi_{+}} = 2.4881\times10^{-28}$ kg, $m_{\pi_{0}} = 2.4062\times10^{-28}$ kg, $m_\mu = 1.8835\times10^{-28}$ kg, and quote energies in MeV and momenta in kg m s$^{-1}$, the invertibles every display below carries.
 
 For $K_{+} \to \pi_{+}\pi_{0}$, with $M = m_{K_{+}}$, $m_1 = m_{\pi_{+}}$, $m_2 = m_{\pi_{0}}$:
 $$

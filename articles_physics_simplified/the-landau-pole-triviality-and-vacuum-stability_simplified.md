@@ -11,7 +11,7 @@
 | Can a fundamental scalar be both weakly coupled and UV-complete? | $\varpi_{\mathrm{cpl}}(\mu)$ | An upper bound on $m_H$ | $2.567\times10^{-25}$ kg at the Planck scale |
 | What is the fate of the vacuum? | $\varpi_{\mathrm{cpl}}(\mu)$ | A lifetime | Metastable, $10^{649}$ times the age |
 
-Every equation below is standard; the framework's contribution is confined to one section and consists of two structural statements and one gap. Units: a mass is in kilograms, a cutoff or running scale in joules, and the two are never mixed.
+Every equation below is standard; the framework's contribution is confined to one section and consists of two structural statements and one gap. Units: a mass is in kilograms, a cutoff or running scale in GeV, and the two are never mixed.
 
 One methodological warning governs everything. The fate of $\varpi_{\mathrm{cpl}}$ is decided by a difference of terms of order one, so the answer is a precision statement needing two- and three-loop running and a careful pole-to-$\overline{\mathrm{MS}}$ conversion of the top mass. A one-loop estimate gets the sign right and the scale wrong, sometimes by many orders of magnitude.
 

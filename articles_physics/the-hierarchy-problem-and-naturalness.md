@@ -15,7 +15,7 @@ Three claims are refused at the outset.
 - The framework has no solution. It does not, and section *What the Algebra Says* gives the exact reason.
 - Naturalness is not a theorem. It is a heuristic with one success and at least one conspicuous failure, and section *Naturalness Is Not a Theorem* states both.
 
-**Units.** A mass in this article is written in kilograms. A cutoff, a compositeness scale and a running scale stay in joules: those are energies, and the joule is their unit.
+**Units.** A mass in this article is written in kilograms. A cutoff, a compositeness scale and a running scale are written in GeV: those are energies, and the corpus quotes energies in GeV.
 
 Four claims are then established, each with a number.
 

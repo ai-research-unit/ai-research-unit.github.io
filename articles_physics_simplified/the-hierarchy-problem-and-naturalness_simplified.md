@@ -7,7 +7,7 @@
 
 Three claims are refused at the outset. The quadratic divergence is not the problem: it is a regulator artefact — in dimensional regularisation the Standard Model has no quadratic divergence in the scalar mass at all, because no invariant dimension-two operator other than the $\mu^{2}$ term itself exists. The framework has no solution, and the reason is exact. Naturalness is not a theorem: it is a heuristic with one success and at least one conspicuous failure.
 
-Units: a mass is written in kilograms; a cutoff, a compositeness scale and a running scale stay in joules, since they are energies.
+Units: a mass is written in kilograms; a cutoff, a compositeness scale and a running scale are written in GeV, since they are energies and the corpus quotes energies in GeV.
 
 ## The Load-Bearing Ideas
 

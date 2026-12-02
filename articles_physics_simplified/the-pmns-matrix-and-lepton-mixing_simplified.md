@@ -46,7 +46,7 @@ The matrix assembled from the four parameters satisfies $\max|(UU^{\dagger}-1)_{
 
 A flavour eigenstate is a superposition of mass eigenstates, each accumulating its own phase $e^{-iE_it}$, so $P(\jmath_\alpha\to\jmath_\beta)=\delta_{\alpha\beta}-4\sum_{i>j}\mathrm{Re}(U_{\alpha i}U^*_{\beta i}U^*_{\alpha j}U_{\beta j})\sin^2\frac{\delta m^2_{ij}L}{4E}+2\sum_{i>j}\mathrm{Im}(\cdots)\sin\frac{\delta m^2_{ij}L}{2E}$; the $\sin^2$ term conserves CP, the $\sin$ term does not, and its coefficient is the Jarlskog invariant up to signs.
 
-The phase is $\frac{2\pi\delta m^2c^3}{4h}\frac{L}{E}=6.388\times10^{58}\frac{\delta m^2[\mathrm{kg^2}]\,L[\mathrm{m}]}{E[\mathrm{J}]}$.
+The phase is $\frac{2\pi\delta m^2c^3}{4h}\frac{L}{E}=3.987\times10^{68}\frac{\delta m^2[\mathrm{kg^2}]\,L[\mathrm{m}]}{E[\mathrm{GeV}]}$.
 
 | Experiment | $L$ | $E$ | $\delta m^2$ | Phase | Oscillation length |
 |---|---|---|---|---|---|

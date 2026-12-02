@@ -103,7 +103,7 @@ $$
 
 the same convention QCD's article uses, so that the number $\tfrac{34}{3}$ below can be set beside $11-\tfrac23N_f$ without a conversion.
 
-**The energy scale.** $M_X^{2}=16g_4^{2}v_C^{2}$ with $Ξ_0=v_CD$, and $M_X\gtrsim230\ \mathrm{TeV}$, which is $2.3\times10^{5}\ \mathrm{GeV}$ or $230\ \mathrm{TeV}$; the conversion is $6.24\times10^{9}\ \mathrm{GeV}$ per joule, and it is used once, here. **Every number below uses $M_X=233\ \mathrm{TeV}$**, the row of the coupling article's table that sits at the $K_L\to\mu e$ limit, and the choice is the conservative one: a larger $M_X$ gives a smaller $\alpha_4$ and a weaker phase.
+**The energy scale.** $M_X^{2}=16g_4^{2}v_C^{2}$ with $Ξ_0=v_CD$, and $M_X\gtrsim230\ \mathrm{TeV}$; the conversion is $6.24\times10^{9}\ \mathrm{GeV}$ per joule, and it is used once, here. **Every number below uses $M_X=233\ \mathrm{TeV}$**, the row of the coupling article's table that sits at the $K_L\to\mu e$ limit, and the choice is the conservative one: a larger $M_X$ gives a smaller $\alpha_4$ and a weaker phase.
 
 **The scale above.** $M_{P}=1.22\times10^{19}\ \mathrm{GeV}$ is used only as a far end at which to evaluate the solution. No claim is made that the primordial phase survives to it, and §*The Pole Below the Transition* says what would end it.
 

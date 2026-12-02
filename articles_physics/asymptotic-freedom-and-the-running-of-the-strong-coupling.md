@@ -104,11 +104,11 @@ against $b_0/2\pi=7.667/6.283=1.220$. The agreement is not a coincidence and not
 
 ## The Strength at Every Scale
 
-A mass in this article is written in kilograms; a scale, a cutoff and $\Lambda$ stay in joules, because those are energies.
+A mass in this article is written in kilograms; a scale, a cutoff and $\Lambda$ are written in GeV, because those are energies and the corpus quotes energies in GeV.
 
 The table. Running down from $\alpha_s(M_Z)=0.1179$ with the flavour number changed at each threshold — $m_t=3.079\times10^{-25}\ \mathrm{kg}$, $m_b=7.453\times10^{-27}\ \mathrm{kg}$, $m_c=2.264\times10^{-27}\ \mathrm{kg}$ — and matching $\alpha_s$ continuously at each, which is the leading-order matching condition:
 
-| $Q$ (J) | $N_f$ | $1/\alpha_s$, one loop | $\alpha_s$, one loop | $\alpha_s$, two loops |
+| $Q$ (GeV) | $N_f$ | $1/\alpha_s$, one loop | $\alpha_s$, one loop | $\alpha_s$, two loops |
 |---|---|---|---|---|
 | $1.5$ | $4$ | $3.361$ | $0.2975$ | $0.3403$ |
 | $2$ | $4$ | $3.743$ | $0.2672$ | $0.2959$ |
@@ -145,7 +145,7 @@ $$
 
 The numbers.
 
-| $N_f$ | $\Lambda$ (J) | Where it is defined |
+| $N_f$ | $\Lambda$ (MeV) | Where it is defined |
 |---|---|---|
 | $6$ | $42$ | Above the top mass |
 | $5$ | $87$ | Between $m_b$ and $m_t$ |

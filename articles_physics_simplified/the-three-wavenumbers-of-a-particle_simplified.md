@@ -29,7 +29,7 @@ That box is the whole geometry: a right triangle with hypotenuse $\nu_t^{\prime}
 
 ### 3. The values
 
-The conversion constant is $hc=1.986\,2.78\times10^{-4}\ \mathrm{eV\,m}$: a wave number in $\mathrm{m^{-1}}$ is the corresponding energy in J divided by that number.
+The conversion constant is $hc=1.239\,842\times10^{-6}\ \mathrm{eV\,m}$: a wave number in $\mathrm{m^{-1}}$ is the corresponding energy in eV divided by that number.
 
 | particle | $mc^2$ | $\nu_m$ | $1/(2\pi\nu_m)$ |
 |---|---|---|---|
@@ -66,7 +66,7 @@ The momentum wave number belongs to the state: it is the rate at which the phase
 
 The energy wave number is what the particle would have if massless: it is the clock's rate in the sense of the phase velocity, its inverse the distance light covers in one cycle, and it is the largest of the three because it is the hypotenuse. It is not independent — the box fixes it from the other two.
 
-The ladder converts energy and temperature alike, by $hc=1.986\,2.78\times10^{-4}\ \mathrm{eV\,m}$ and $k_BT$:
+The ladder converts energy and temperature alike, by $hc=1.239\,842\times10^{-6}\ \mathrm{eV\,m}$ and $k_BT$:
 
 | energy | $\nu_t^{\prime}$ | temperature | $\nu_t^{\prime}$ |
 |---|---|---|---|

@@ -132,7 +132,7 @@ $$
 \Gamma\bigl(Z\to f\bar f\bigr)=\frac{G_FM_Z^3}{6\sqrt2\,\pi}\bigl(g_{Vf}^2+g_{Af}^2\bigr)N_c\Bigl(1+\frac{\alpha_s}{\pi}+\cdots\Bigr),
 $$
 
-with $N_c=3$ for quarks and the QCD bracket absent for leptons; a reader taking $g_V$ and $g_A$ from a source with the doubled normalisation will find every width off by a factor four. The computed and measured widths in joules pair as follows: neutrino $2.658\times10^{-11}$ against $2.676\times10^{-11}$; $e^+e^-$ $1.336\times10^{-11}$ against $1.344\times10^{-11}$; $u\bar u$ and $c\bar c$ each $4.744\times10^{-11}$ against $4.791\times10^{-11}$; $d\bar d$ and $s\bar s$ each $6.116\times10^{-11}$, not measured separately; $b\bar b$ $6.116\times10^{-11}$ against $6.040\times10^{-11}$; hadrons total $2.783\times10^{-10}$ against $2.795\times10^{-10}$; invisible $7.972\times10^{-11}$ against $7.995\times10^{-11}$.
+with $N_c=3$ for quarks and the QCD bracket absent for leptons; a reader taking $g_V$ and $g_A$ from a source with the doubled normalisation will find every width off by a factor four. The computed and measured widths in MeV pair as follows: neutrino $165.9$ against $167.0$; $e^+e^-$ $83.39$ against $83.89$; $u\bar u$ and $c\bar c$ each $296.1$ against $299.0$; $d\bar d$ and $s\bar s$ each $381.7$, not measured separately; $b\bar b$ $381.7$ against $377.0$; hadrons total $1737$ against $1745$; invisible $497.6$ against $499.0$.
 
 ### 6. What the neutral current measures that the charged current cannot
 
@@ -150,7 +150,7 @@ An angle is a ratio, and a ratio can be derived from a structure even when the n
 
 1. The angle is the rotation that makes the photon pure charge, $\tan\theta_W=g_{\mathrm{Y}}/g$, giving $\sin^2\theta_W=g_{\mathrm{Y}}^2/(g^2+g_{\mathrm{Y}}^2)$ and $g_Z^2=g^2+g_{\mathrm{Y}}^2$, so the square is bookkeeping and the angle is a ratio of two couplings, not a third.
 2. The chiral couplings are $g_L=T_3-Q\sin^2\theta_W$ and $g_R=-Q\sin^2\theta_W$, with $g_V=T_3-2Q\sin^2\theta_W$ and $g_A=T_3$ exactly, so the neutrino's coupling is angle-free and the electron's vector coupling is $-0.0376$, small because $\sin^2\theta_W$ sits near $\tfrac14$.
-3. The low-energy contact strength is $4G_F/\sqrt2$; on the pole the computed widths match the measured ones, from $2.658$ against $167\ \mathrm{MeV}$ for neutrinos to $2.783$ against $1.745\ \mathrm{GeV}$ for hadrons.
+3. The low-energy contact strength is $4G_F/\sqrt2$; on the pole the computed widths match the measured ones, from $165.9\ \mathrm{MeV}$ against $167\ \mathrm{MeV}$ for neutrinos to $1.737\ \mathrm{GeV}$ against $1.745\ \mathrm{GeV}$ for hadrons.
 4. The three angles $0.22305$, $0.23122$, $0.23148$ differ by the radiative corrections, with $\kappa_{\mathrm{OS}}=0.9647$ a partly cancelled running effect and $\kappa_{\mathrm{eff}}=1.0011$ a top-dominated mixing effect thirty times smaller, so every number must carry its scheme.
 5. The framework supplies the arena — a two-dimensional neutral space — but not the metric, the embedding, or a chiral abelian factor, so the row stands as *no route yet*.
 

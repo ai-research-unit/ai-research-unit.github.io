@@ -15,7 +15,7 @@ m_H\le2.567\times10^{-25}\ \text{kg},\qquad
 \tau_{\text{vac}}=10^{649}\,t_{U}\;}
 $$
 
-**Units.** A mass in this article is written in kilograms. A cutoff, a running scale and a decay rate stay in joules, because those quantities are energies and the joule is their unit. The two are never mixed: a mass is a mass and a joule value is an energy.
+**Units.** A mass in this article is written in kilograms. A cutoff, a running scale and a decay rate are written in GeV, because those quantities are energies and the corpus quotes energies in GeV. The two are never mixed: a mass is a mass and a GeV value is an energy.
 
 **The three questions.**
 
@@ -265,7 +265,7 @@ The comparison with the age of the universe. The decay rate per unit volume is o
 | Quantity | Value |
 |---|---|
 | $e^{S_E}$ | $10^{816}$ |
-| $H_0^{-4}$ (the age, in J$^{-4}$) | $1.5\times10^{206}$ |
+| $H_0^{-4}$ (the age, in GeV$^{-4}$) | $9.9\times10^{166}$ |
 | Margin | $10^{649}$ |
 
 **The reading.** The tunnelling exponent exceeds the threshold by a factor of about $4$, and in a quantity that appears in an exponent that factor becomes $649$ orders of magnitude in the rate. So the vacuum is metastable with an enormous margin. "The electroweak vacuum is unstable" is, taken literally, false; "the electroweak vacuum is not the global minimum" is true; and the difference between the two sentences is $10^{649}$.

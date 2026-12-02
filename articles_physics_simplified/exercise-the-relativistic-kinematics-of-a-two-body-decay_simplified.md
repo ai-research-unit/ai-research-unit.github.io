@@ -121,10 +121,10 @@ and the maximum is $\pi$; for $\gamma\gg1$, $\theta_{\min}\approx2/\gamma$, the 
 
 With $m_{K_+}=8.8006\times10^{-28}$ kg, $m_{\pi_+}=2.4881\times10^{-28}$ kg, $m_{\pi_0}=2.4062\times10^{-28}$ kg and $m_\mu=1.8835\times10^{-28}$ kg:
 
-| decay | $Q$ (J) | $p^{*}c$ exact (J) | $p^{*}c$ from $\sqrt{2\mu Q}$ (J) | error | partition error |
+| decay | $Q$ (MeV) | $p^{*}c$ exact (MeV) | $p^{*}c$ from $\sqrt{2\mu Q}$ (MeV) | error | partition error |
 |---|---|---|---|---|---|
-| $K_+\to\pi_+\pi_0$ | $3.51085\times10^{-11}$ | $3.28667\times10^{-11}$ | $2.77839\times10^{-11}$ | $15.46\%$ | $0.75\%$ |
-| $\Lambda\to p\pi_-$ | $6.06272\times10^{-12}$ | $1.61146\times10^{-11}$ | $1.53634\times10^{-11}$ | $4.66\%$ | $8.9\%$ |
+| $K_+\to\pi_+\pi_0$ | $219.130$ | $205.138$ | $173.413$ | $15.46\%$ | $0.75\%$ |
+| $\Lambda\to p\pi_-$ | $37.8405$ | $100.579$ | $95.8908$ | $4.66\%$ | $8.9\%$ |
 
 For $K_+\to\pi_+\pi_0$: $E_{\pi_+}^{*}=248.12\ \mathrm{MeV}$, $E_{\pi_0}^{*}=245.56\ \mathrm{MeV}$, summing to $493.68\ \mathrm{MeV}$ $=Mc^{2}$; $v_{\pi_+}^{*}/c=0.826783$ and $v_{\pi_0}^{*}/c=0.835384$; the kinetic energies $108.55\ \mathrm{MeV}$ and $110.58\ \mathrm{MeV}$ sum to $Q=219.13\ \mathrm{MeV}$, and the mass-shell residual vanishes to round-off. With $\mu=m_1m_2/(m_1+m_2)=68.618\ \mathrm{MeV}$ the approximation $\sqrt{2\mu Q}$ is low by $15.46\%$, and the partition $T_{\mathrm{kin},1}/Q=0.495348$ stands against $m_2/(m_1+m_2)=0.491634$, an error of $0.75\%$ — the momentum formula fails because $Q/(m_1+m_2)\approx0.80$, far from the non-relativistic regime.
 
