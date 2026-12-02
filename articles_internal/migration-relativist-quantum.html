@@ -1,0 +1,1127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Migration Note: The Quantised Relativistic Quantum Theory — A Category Built on One Action, Its Spine, Its Roster, and the Four Decisions It Forces — Biquaternion Universe</title>
+  <meta name="description" content="What this file is. A migration note in the sense of migration-QFT.md, migration-SU.md, migration-second-quantized.md and migration-wilsonian.md: it…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="migration-note-the-quantised-relativistic-quantum-theory-a-category-built-on-one-action-its-spine-its-roster-and-the-four-decisions-it-forces"><strong>Migration Note: The Quantised Relativistic Quantum Theory — A Category Built on One Action, Its Spine, Its Roster, and the Four Decisions It Forces</strong></h1>
+<p><em>What this file is.</em> A migration note in the sense of <code>migration-QFT.md</code>, <code>migration-SU.md</code>, <code>migration-second-quantized.md</code> and <code>migration-wilsonian.md</code>: it decides a structural question, states what would move, names the files that would be created, and gives what each new file must prove. It contains no article text.</p>
+<p><em>What it answers.</em> The request to write a new category — a quantised sibling of <em>Biquaternion Universe Relativistic Quantum Theory</em>, built on the single action of <em>Relativistic Quantum Theory as a Particular Case of the SMEFT Lagrangian</em> rather than on the 134-article stack the current category carries. The question has two halves: <strong>what is in it</strong>, and <strong>what it is called</strong>.</p>
+<p><em>The answer in one sentence.</em> The category is the <strong>promotion applied once to one action with one abelian charge and two charged matter carriers</strong>, written as a chain of nine sections; it holds 46 slots, of which 27 are new, 5 are rewritten, 10 are reused and 4 are cited from other categories; and it is called <em>Relativistic Quantum Theory (Second Quantisation)</em> only if its first line states the action it quantises, because the name claims a rung and the content is one corner.</p>
+<p><em>What it does not do.</em> It does not edit <code>physics.md</code>, either menu, <code>PLAN.md</code>, or any article. It does not build. It creates no link from a live menu, because a link to a file that does not yet exist is a broken link and the build reads the menu for its sitemap. It does not create an agent file.</p>
+<hr />
+<h2 id="0-status">0. Status</h2>
+<p><strong>Proposal. Nothing is executed.</strong> Written 2026-12-02 in analysis mode, in response to a design review that approved the spine and withheld approval of the copy. The four blocking items of that review are answered in §3, §4, §5 and §9; the audit it asked for is §8; the staging it asked for is §11.</p>
+<p><strong>Written against the state of the corpus on 2026-12-02.</strong> The menu holds 26 categories. <em>Biquaternion Universe Relativistic Quantum Theory</em> holds 134 articles in five subsections — 10 generalities, 22 spin-1, 52 spin-½, 30 spin-0, 20 informational. The parent article, <em>Relativistic Quantum Theory as a Particular Case of the SMEFT Lagrangian</em>, holds 224 lines and six sections. <code>migration-second-quantized.md</code> already proposes a pack of nine articles for the chain that follows the action at this rung. Those four counts are this note's constants; if any has moved, §7's arithmetic is stale.</p>
+<p><strong>The relation to <code>migration-second-quantized.md</code>, stated before anything else, because two notes that both claim the same files are worse than one.</strong> That note sizes a <strong>chain pack</strong> — the generating functional, the connected functional, the effective action, the subtraction, the Nielsen identity, plus four per-band loop articles and a ledger — and places it <em>inside</em> the existing category, <strong>after</strong> the promotion, citing <em>Biquaternion Universe Action</em> §6 and §11. This note proposes something that note explicitly refused (its §1, shape A): a <strong>category</strong>, not a pack. The two cannot both be executed as written.</p>
+<p><strong>The resolution this note recommends, article by article, because a vague supersession is how two notes both get executed.</strong> Of that note's nine: <strong>five dissolve</strong>, and four of the five dissolve into citations rather than into articles. R1–R4 (the generating functional, the connected functional, the effective action, the subtraction) are <em>general</em> constructions, and this category cites them from <em>Biquaternion Universe Action</em> §6 exactly as the pack itself proposed — it does not restate them. What survives of that group is the one thing that is model-specific: the <strong>inventory of counterterms</strong>, which is 6.1 here and is R4's model-specific half. R5 (the Ward identity) is not a separate article here either: it becomes the load-bearing lemma of 5.1 and 6.1, because in this category the identity is used three times and a free-standing article would be cited three times for one sentence. <strong>Four survive with new addresses:</strong> R6 → 6.4, R7 → 6.3, R8 → 8.1, R9 → 9.3.</p>
+<p><strong>So this note supersedes that note's <em>placement</em> and keeps its <em>findings</em>.</strong> What it supersedes is the location: a pack inside a category that no longer carries the quantisation would be an orphan, because the reader who needs the Uehling potential is now in this category and not there. What it keeps is every physical claim. And what it refuses is that note's shape: a category, not a pack, because the object being described is now a theory and not a correction to a theory.</p>
+<hr />
+<h2 id="1-the-diagnosis-why-134-articles-and-what-a-topic-cut-removes">1. The Diagnosis: Why 134 Articles, and What a Topic Cut Removes</h2>
+<p><strong>The current category is not too long. It is three categories that share a vocabulary.</strong> The count is the symptom; the disease is that three subjects were filed together because each uses the biquaternion Dirac element and each is "relativistic and quantum". A reader who wants the quantised electron must pass the hydrogen atom, the Bell basis and the free spin-½ thermodynamics, none of which is about a quantum field.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>what the 134 articles actually are</th>
+<th>count</th>
+<th>is it this category's subject?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>one-particle relativistic quantum mechanics</strong> — hydrogen, Foldy–Wouthuysen, Zitterbewegung, the Dirac oscillator, external field, the Klein step as a one-particle scattering problem, the electron</td>
+<td>~26</td>
+<td>no: no field operator, no Fock space, fixed particle number</td>
+</tr>
+<tr>
+<td><strong>the classical action and its field equation</strong> — the Lagrangians, the coupled equations, polar variables, momentum space, the fluid readings</td>
+<td>~34</td>
+<td>no: these are the <em>input</em> to a promotion, and the promotion is not here</td>
+</tr>
+<tr>
+<td><strong>the quantum apparatus</strong> — the canonical quantisations, the field operators, the Fock spaces, the propagators, the path integrals</td>
+<td>~22</td>
+<td>yes</td>
+</tr>
+<tr>
+<td><strong>the applications</strong> — Compton, Møller, Bhabha, $a_e$, pair creation</td>
+<td>~12</td>
+<td>yes</td>
+</tr>
+<tr>
+<td><strong>quantum information</strong> — the Bell basis, teleportation, GHZ, monogamy, the area law, entanglement entropy</td>
+<td>20</td>
+<td>no: a different category's subject, filed here because the tensor product is $\mathbb{B}\otimes\mathbb{B}$</td>
+</tr>
+<tr>
+<td><strong>neighbouring objects and representations</strong> — Hestenes, Daviau, Parra, triality, the chiral algebra</td>
+<td>~14</td>
+<td>no: they belong beside the spin-½ band, wherever that band lives</td>
+</tr>
+<tr>
+<td><strong>the chain after the action</strong> — the four-article pack</td>
+<td>4</td>
+<td>no: it sits one rung above this one</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The cut rule, stated once so every later disagreement has an address.</strong> An article belongs to this category if it <strong>uses a field operator, a Fock space or a matrix element</strong>, or if it states a fact about the <em>action that produces them</em>. It does not belong if its subject is a wavefunction, a fluid, a density matrix on a fixed number of particles, or a representation of the algebra. The rule is grammatical, not topical: this category is the one that speaks in operators.</p>
+<p><strong>What the cut buys, and it is the whole argument for the project.</strong> Three carriers become three <em>instances of each step</em> instead of three blocks. The reader meets the Peierls bracket once, the promotion once, the mode expansion once, the vertex once. In the current category the same four steps are described three times, in three notations, with the Proca case differing from the scalar case in a way a reader cannot see because the two are sixty articles apart.</p>
+<p><strong>What the cut costs.</strong> Self-containment is lost: a reader who wants "the electron" now needs the one-particle category for the hydrogen atom and this one for the scattering. That cost is real and it is the cost the current category was buying off. It is acceptable only if the one-particle category keeps the name and the two are adjacent in the reading order — which is §5's argument.</p>
+<hr />
+<h2 id="2-the-object-one-action-and-the-question-it-does-not-answer">2. The Object: One Action, and the Question It Does Not Answer</h2>
+<p><strong>The action, in the corpus's own letters.</strong> Minimal coupling $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+\frac{2\pi i q}{h}\tilde A_\Phi$, the field strength $\tilde F=(\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi-\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$, and</p>
+<p>$$
+S=\int\mathrm{d}^{4}r\;\mathrm{Sc}\Bigl[-\tfrac14\tilde F\tilde F^{\natural}
++\bar\psi\,(i\tilde\nabla_{\mathrm{gco},\Phi}-2\pi\nu_{1/2})\psi
++(\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi)^{\natural}(\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi)-4\pi^{2}\nu_0^{2}\tilde\Xi^{\natural}\tilde\Xi
+-\tfrac{\varpi_{\mathrm{cpl}}}{4}\bigl(\mathrm{Sc}(\tilde\Xi^{\natural}\tilde\Xi)\bigr)^{2}\Bigr].
+$$</p>
+<p>This is the parent article's Case 1 with its three carriers, written with the covariant derivative made explicit and the quartic retained. The corpus has every one of these five terms in an article of its own; nothing in the action is new. What is new is the demand that the category be <strong>about this object</strong> rather than about three carriers that happen to share a notation.</p>
+<p><strong>The question the action does not answer, and the reason this note has a §3.</strong> The vector appears twice: once as the gauge field in $\tilde F$ and the covariant derivative, and once — in the parent article's account — as a <em>carrier with a mass</em> $m_1$ and a charge of its own. Those are two different theories. A massless abelian gauge field is the photon; a charged massive vector is a Proca field, and an abelian Proca field charged under its own $U(1)$ is not a gauge theory at all. The parent article asserts both in the same section and does not choose. The choice decides the parameter count, the renormalisability, the empirical claims and the roster. It is §3.</p>
+<hr />
+<h2 id="3-decision-one-the-branch-which-settles-the-parameter-count">3. Decision One: The Branch, Which Settles the Parameter Count</h2>
+<p><strong>The two coherent scopes, and there is no third.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th><strong>Scope M</strong> — massive vector included</th>
+<th><strong>Scope B</strong> — photon massless, recommended</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the vector</td>
+<td>Proca, three polarisations, mass $m_1$ free</td>
+<td>Maxwell, two polarisations, no mass term</td>
+</tr>
+<tr>
+<td>numbers</td>
+<td>$m_0,\ m_{1/2},\ m_1,\ q,\ \varpi$ — <strong>five</strong></td>
+<td>$m_0,\ m_{1/2},\ q,\ \varpi$ — <strong>four</strong></td>
+</tr>
+<tr>
+<td>units</td>
+<td>$h,\ c$</td>
+<td>$h,\ c$</td>
+</tr>
+<tr>
+<td>Ward identity</td>
+<td>absent: $q_\mu\Pi^{\mu\nu}\neq0$, the longitudinal mode is sourced</td>
+<td>present: $q_\mu\Pi^{\mu\nu}=0$, the photon mass is protected at zero</td>
+</tr>
+<tr>
+<td>renormalisability</td>
+<td>no: needs Stueckelberg or Higgs, hence a cutoff and an EFT ledger</td>
+<td>yes, at every order, with the quartic marginal</td>
+</tr>
+<tr>
+<td>$a_e$ and the Lamb shift</td>
+<td>not this theory's measurements</td>
+<td>this theory's, to $1.1\times10^{-13}$ and $4\times10^{-15}$</td>
+</tr>
+<tr>
+<td>the photon-mass bound</td>
+<td>$m_\gamma&lt;10^{-18}\,\mathrm{eV}$ makes the branch empirically dead as stated</td>
+<td>not applicable</td>
+</tr>
+<tr>
+<td>what it can honestly claim</td>
+<td>a model, with a cutoff it must name</td>
+<td>quantum electrodynamics, with two matter carriers</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Recommendation: Scope B, and the note is written for it.</strong> Four reasons, each independent.</p>
+<p><em>The empirical ledger becomes true.</em> Scope M cannot own $a_e$ to thirteen digits, because the number is a measurement of the <em>massless</em> theory's vertex. A category whose §9 claims the measurements of QED while its §2 carries a Proca mass is a category that grades itself on another theory's results. That is the same defect the parent article already has, in one section.</p>
+<p><em>The Ward identity exists, so the loop section has a spine.</em> Half of §5 and all of §6 are statements that hold because $q_\mu\Pi^{\mu\nu}=0$. In Scope M they do not hold, and every one of those articles would have to open by saying so and then proceed as if it did not matter.</p>
+<p><em>The quartic becomes marginal and the count becomes derivable.</em> In Scope B the four numbers are exactly the four renormalisable parameters, and §9's counterterm inventory <em>derives</em> that count rather than asserting it. In Scope M the fifth number is a relevant coupling with a cutoff, and the count "four" in the parent article is simply an error.</p>
+<p><em>The cost is one article, not a section.</em> The Proca material the corpus already has — the canonical quantisation with its three polarisations, the singular massless limit of the off-shell propagator, the second-class constraint — is not discarded. It becomes <strong>8.1</strong>, one article whose subject is precisely the branch not taken, and it is the most interesting article in §8.</p>
+<p><strong>What Scope B gives up, said plainly.</strong> The parent article's claim that the category is "the electromagnetic projection extended from its one charged carrier to the free layer's three" is <em>narrowed</em>: the three carriers become the photon, the fermion and the scalar, and the "third charged carrier" is the one that costs renormalisability. The parent article must be corrected, not merely cited (§13, C1). That correction is the price of the whole project and it should be paid first, because every downstream count depends on it.</p>
+<p><strong>Why the count of four in the parent article is not wrong but under-specified.</strong> The parent's four are $m_0,m_{1/2},m_1,q$; this category's four are $m_0,m_{1/2},q,\varpi$. Each is the other with one number exchanged, and each is a <em>degenerate case of the other's five</em>:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>count</th>
+<th>member set</th>
+<th>what it silently sets to zero</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the parent article's four</td>
+<td>$m_0,\ m_{1/2},\ m_1,\ q$</td>
+<td>$\varpi_{\mathrm{cpl}}=0$ — the scalar is free</td>
+</tr>
+<tr>
+<td>this category's four</td>
+<td>$m_0,\ m_{1/2},\ q,\ \varpi$</td>
+<td>$m_1=0$ — the vector is the photon</td>
+</tr>
+<tr>
+<td>the free theory's three</td>
+<td>$m_{1/2},\ q,\ m_0$</td>
+<td>$\varpi=0$, and the scalar's mass is its own</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>So "four parameters" is true twice and means something different each time.</strong> The honest sentence, and the one 1.2 must prove: <em>the action carries five numbers and each published count of four is a branch with one of them removed.</em> That sentence also disposes of the review's first objection, which is correct: $\varpi_{\mathrm{cpl}}$ is a parameter by the corpus's own test — <em>a parameter is a number a row is multiplied by</em> — since the quartic is a row and $\varpi_{\mathrm{cpl}}$ multiplies it. <code>articles_physics/the-lagrangian-and-the-interacting-scalar-field.md:18</code> calls it "a real number with the dimensions that make $\varpi_{\mathrm{cpl}}N$ a squared wave number", which settles it: it is free, not conventional.</p>
+<hr />
+<h2 id="4-decision-two-the-constraints-belong-to-the-action-the-bracket-to-the-promotion">4. Decision Two: The Constraints Belong to the Action, the Bracket to the Promotion</h2>
+<p><strong>The review's fifth objection is right and the fix is structural, not editorial.</strong> A constraint analysis is a statement about the <em>classical</em> action: which momenta are not invertible, which relations hold without equations of motion, how many degrees of freedom survive. Putting it in the promotion section makes a reader meet secondary constraints and first-class algebra before seeing a single mode.</p>
+<p><strong>The split, and the test that draws it.</strong> A statement belongs to §1 if it can be made without $\hbar$ and without an operator; it belongs to §2 if it needs the substitution. Under that test:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>statement</th>
+<th>section</th>
+<th>why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\pi_0\approx0$ for the vector; Gauss's law as the secondary constraint; the first-class pair becoming second-class with a mass</td>
+<td>§1, article 1.3</td>
+<td>pure constraint analysis on the action</td>
+</tr>
+<tr>
+<td>the scalar's Legendre transform is regular; the Dirac pair is first order and its momentum is constrained</td>
+<td>§1, article 1.3</td>
+<td>the same analysis, and the corpus's KG article says the transform is regular <em>unlike</em> the other two</td>
+</tr>
+<tr>
+<td>the degree count: two per vector mode, two per fermion, one per scalar, six in total</td>
+<td>§1, article 1.4</td>
+<td>a phase-space count, no $\hbar$</td>
+</tr>
+<tr>
+<td>the Peierls bracket from the Green functions</td>
+<td>§2, article 2.1</td>
+<td>needs the advanced and retarded Green functions, which are classical, but its <em>use</em> is the promotion</td>
+</tr>
+<tr>
+<td>the Dirac bracket on the constrained pair, and why it changes the bracket rather than the count</td>
+<td>§2, article 2.2</td>
+<td>it is the bracket that is promoted</td>
+</tr>
+<tr>
+<td>the substitution $\{\,,\,\}\to\frac{1}{i\hbar}[\,,\,]$ and the statistics it forces</td>
+<td>§2, articles 2.3–2.4</td>
+<td>the promotion itself</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What this buys.</strong> §1 becomes four articles a reader can follow with no quantum mechanics at all, ending on the sentence "six modes, and here is why". §2 becomes four articles whose subject is a single step. The reader who already knows the classical theory can skip §1 entirely; the reader who does not can read it without being ambushed. Neither was possible in the old ordering.</p>
+<hr />
+<h2 id="5-decision-three-the-name-and-the-ban-on-case-1-in-titles">5. Decision Three: The Name, and the Ban on "Case 1" in Titles</h2>
+<p><strong>The name must do two jobs and only one name does both.</strong> It must tell a reader arriving from the one-particle category that this is the <em>next rung of what they just read</em>, and it must not claim to be a general treatment of quantised relativistic fields, which it is not.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>candidate</th>
+<th>what it does right</th>
+<th>what it costs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Relativistic Quantum Theory (Second Quantisation)</strong> — recommended</td>
+<td>names the rung and the operation; the reader arrives and knows he is continuing</td>
+<td>over-claims unless the first line scopes it: this is the quantisation of <em>one</em> action, not of relativistic quantum theory in general</td>
+</tr>
+<tr>
+<td><em>Quantised Electrodynamics</em></td>
+<td>names the object exactly: one charge, two matter carriers</td>
+<td>"electrodynamics" is a smaller claim than the reader expects, and the corpus already has an article called <em>The Lagrangian and Quantum Electrodynamics</em>, so the word would be doing two jobs</td>
+</tr>
+<tr>
+<td><em>The Quantised Case-1 Theory</em></td>
+<td>names the object exactly and ties it to the parent article</td>
+<td>"Case 1" is a lattice coordinate, not an object; it is internal shorthand and a reader cannot guess it</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Recommendation: the first, with a scoping sentence as the category's head comment.</strong> The argument is the reading order and not the physics. The reader who finishes the hydrogen atom in the one-particle category is <em>already inside</em> relativistic quantum theory; a category that called itself something else would be a subject change, and a subject change is exactly the defect the current 134-article category has. The scoping sentence is what makes the name honest:</p>
+<blockquote>
+<p>One action, one abelian charge, two charged matter carriers — the fermion and the scalar — and the photon that couples them. Not the quantisation of relativistic quantum theory in general: the weak, strong and gravitational sectors are elsewhere and the category says so in its last section.</p>
+</blockquote>
+<p><strong>And the ban the review asks for.</strong> No article title in this category contains "Case 1", "the corner", "the lattice", or any other coordinate of the approximation scheme. Those words are load-bearing in <em>The Approximation Lattice</em> and in the parent article; in a title they are a private reference. The model is called <strong>the model</strong> in titles, and "Case 1" appears once, in the first paragraph of 1.1, with its definition and a link to the parent article. The review's second objection is therefore adopted in full, and it also removes the awkwardness of my own earlier draft's title <em>The Case-1 Action</em>.</p>
+<hr />
+<h2 id="6-the-spine-in-nine-sections">6. The Spine, in Nine Sections</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>§</th>
+<th>section</th>
+<th>slots</th>
+<th>the reader's question it answers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>The Action</strong></td>
+<td>4</td>
+<td>what is the object, what are its numbers, and how many modes does it have?</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>The Promotion</strong></td>
+<td>4</td>
+<td>what is the one step that turns it into a quantum theory, and what forces it?</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>The Free Theory</strong></td>
+<td>8</td>
+<td>what are the particles, and what does a propagator look like here?</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>The Vertex and the Tree Level</strong></td>
+<td>6</td>
+<td>what does one charge do to two carriers, at lowest order?</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>The Loops</strong></td>
+<td>6</td>
+<td>what does the vacuum do back?</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Renormalisation</strong></td>
+<td>5</td>
+<td>what is absorbed, into what, and what is protected?</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>The Pair and the Strong Field</strong></td>
+<td>5</td>
+<td>what happens when the field makes particles?</td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>The Limits and the Branch Not Taken</strong></td>
+<td>5</td>
+<td>where does this theory end, and what is on the other side?</td>
+</tr>
+<tr>
+<td>9</td>
+<td><strong>The Ledger</strong></td>
+<td>3</td>
+<td>what does it claim, what does it import, and what is it measured against?</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the order is forced and not a preference.</strong> Each section's objects are the previous section's inputs: §1's action gives §2's bracket, §2's bracket gives §3's Fock space, §3's Fock space gives §4's asymptotic states, §4's amplitudes give §5's loop integrals, §5's divergences give §6's counterterms, §6's finite theory gives §7's strong-field statements (which are meaningless without a renormalised current), and §6's renormalised parameters give §8's limits. §9 grades the rest. There is no section that can be moved without leaving a forward reference.</p>
+<p><strong>Why the branch article sits in §8 and not in §1.</strong> A reader cannot be asked to choose a theory before seeing what the choice buys. The Proca material is therefore placed where the reader already knows what a Ward identity is and can see exactly what its loss costs — and 8.1 opens by citing 6.5, which is the article that states the failure in advance.</p>
+<hr />
+<h2 id="7-the-roster-46-slots-27-new-5-rewritten-10-reused-4-cited">7. The Roster: 46 Slots, 27 New, 5 Rewritten, 10 Reused, 4 Cited</h2>
+<p><strong>How to read the tables.</strong> <em>New</em> means the file does not exist. <em>Rewrite</em> means the file exists and its subject is right but its notation, its ordering or its scope statement is not. <em>Reuse</em> means it can be moved in as it stands, with at most a pointer added. <em>Cite</em> means the article stays where it is and this category points at it, because its subject is general to the corpus and not to this model.</p>
+<h3 id="1-the-action-4-slots-4-new">§1 The Action — 4 slots, 4 new</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>title</th>
+<th>status</th>
+<th>what it must prove</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.1</td>
+<td><em>The Model: One Lagrangian, Three Carriers and One Charge</em></td>
+<td>new</td>
+<td>the five terms, the three carriers, the one $U(1)$; that every term already has an article and none is new; and that "Case 1" is a coordinate of the lattice and not a theory</td>
+</tr>
+<tr>
+<td>1.2</td>
+<td><em>Four Numbers, Two Units, and the Fifth Number the Other Branch Needs</em></td>
+<td>new</td>
+<td>the count by the corpus's own test (a parameter is a number a row is multiplied by); that $\varpi_{\mathrm{cpl}}$ is free and not a convention; that every published "four" is a branch; and that $h$ and $c$ multiply no row</td>
+</tr>
+<tr>
+<td>1.3</td>
+<td><em>The Constraints of the Three Carriers: Gauss, the Lorenz Condition and the First-Order Pair</em></td>
+<td>new</td>
+<td>the constraint inventory with no $\hbar$ anywhere; that the vector's pair is first-class and the scalar's transform is regular; the count of constraints per carrier</td>
+</tr>
+<tr>
+<td>1.4</td>
+<td><em>Six Modes: The Degree Count as a Statement About Phase Space</em></td>
+<td>new</td>
+<td>two plus two plus one, and where the sixth comes from; that the count is a property of the action and a prediction of the quantised theory, and that the two agree</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="2-the-promotion-4-slots-4-new">§2 The Promotion — 4 slots, 4 new</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>title</th>
+<th>status</th>
+<th>what it must prove</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2.1</td>
+<td><em>The Bracket from the Green Functions: Peierls on Three Carriers</em></td>
+<td>new</td>
+<td>the Peierls bracket is the classical antecedent of the commutator; the advanced-minus-retarded structure; that it is derivable from the action and therefore the one part of quantisation the corpus does derive</td>
+</tr>
+<tr>
+<td>2.2</td>
+<td><em>The Dirac Bracket on the Constrained Carriers: What the Constraint Removes</em></td>
+<td>new</td>
+<td>that the constrained pair's bracket is the Dirac bracket and not the Poisson bracket; that the constraint removes a degree of freedom and not a mode; the sign that the second-class structure forces</td>
+</tr>
+<tr>
+<td>2.3</td>
+<td><em>The Promotion: One Substitution, Two Statistics</em></td>
+<td>new</td>
+<td>that one substitution is applied to three carriers; that it yields two statistics and not three, the vector and the scalar both bosonic; and that the substitution is a postulate with no derivation in the corpus</td>
+</tr>
+<tr>
+<td>2.4</td>
+<td><em>What Quantisation Adds and What It Does Not: Structure Against Number</em></td>
+<td>new</td>
+<td>it adds a state space, operators and a Fock space; it adds no parameter; and the algebra supplies the module the operators act on and not the ladder</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="3-the-free-theory-8-slots-1-new-3-rewrites-3-reuse-1-cite">§3 The Free Theory — 8 slots, 1 new, 3 rewrites, 3 reuse, 1 cite</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>title</th>
+<th>status</th>
+<th>what it must prove</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3.1</td>
+<td><em>Canonical Quantization of the Biquaternion Maxwell Field</em></td>
+<td>cite (move optional)</td>
+<td>the Gupta–Bleuler construction and the two physical polarisations; it lives in <em>Electromagnetism</em> and this category cites it — see §12 for the cost of moving it</td>
+</tr>
+<tr>
+<td>3.2</td>
+<td><em>Canonical Quantization of the Biquaternion Dirac Field</em></td>
+<td>rewrite</td>
+<td>the second-class constraint on the momentum, the anticommutator, the mode algebra; rewritten to open by citing 2.2 rather than re-deriving the constraint</td>
+</tr>
+<tr>
+<td>3.3</td>
+<td><em>Canonical Quantization of the Biquaternion Klein–Gordon Field</em></td>
+<td>reuse</td>
+<td>the regular Legendre transform, the commutator, the two charges; already fits, and it already states that this sector receives nothing algebraic from $\mathbb{B}$</td>
+</tr>
+<tr>
+<td>3.4</td>
+<td><em>The Quantised Dirac Field in Biquaternionic Form</em></td>
+<td>rewrite</td>
+<td>what the operator field <em>is</em>; rewritten to drop the spin-sum duplication with 3.2 and to state the one-particle truncation explicitly</td>
+</tr>
+<tr>
+<td>3.5</td>
+<td><em>The Quantised Scalar Field in Biquaternionic Form</em></td>
+<td>rewrite</td>
+<td>as 3.4, for the central-valued field</td>
+</tr>
+<tr>
+<td>3.6</td>
+<td><em>The Scalar Fock Space in Biquaternionic Form</em></td>
+<td>reuse</td>
+<td>the symmetric algebra on the module; the bosonic obstruction to a native ladder</td>
+</tr>
+<tr>
+<td>3.7</td>
+<td><em>The Fermionic Fock Space in Biquaternionic Form</em></td>
+<td>reuse</td>
+<td>the exterior algebra; the one native fermionic mode and no more</td>
+</tr>
+<tr>
+<td>3.8</td>
+<td><em>The Propagator Table and the Gauge Parameter: What an Amplitude May Depend On</em></td>
+<td>new</td>
+<td>three propagators in one notation; the $\xi$-dependent part of the photon propagator and the theorem that it cancels in a physical amplitude; that the cancellation is what makes 4.1's vertex well defined</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="4-the-vertex-and-the-tree-level-6-slots-3-new-3-reuse">§4 The Vertex and the Tree Level — 6 slots, 3 new, 3 reuse</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>title</th>
+<th>status</th>
+<th>what it must prove</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4.1</td>
+<td><em>One Charge, Two Matter Carriers: The Vertex and Why It Is Universal</em></td>
+<td>new</td>
+<td>one vertex per matter carrier and the same $q$ in both; that the seagull is forced by the covariant derivative and not added; the charge-sign bookkeeping that 4.6 and 7.5 both depend on</td>
+</tr>
+<tr>
+<td>4.2</td>
+<td><em>The Feynman Rules of the Model</em></td>
+<td>new</td>
+<td>three propagators, four vertices, the symmetry factors; one table, no derivation, every line citing the article that owns it</td>
+</tr>
+<tr>
+<td>4.3</td>
+<td><em>Thomson and Compton Scattering: The Biquaternion Polarization Algebra</em></td>
+<td>reuse</td>
+<td>the two diagrams and the polarisation algebra; add one sentence naming the massless branch it already assumes</td>
+</tr>
+<tr>
+<td>4.4</td>
+<td><em>Møller Scattering in Biquaternionic Form</em></td>
+<td>reuse</td>
+<td>the $t$- and $u$-channel amplitude and the identical-particle sign</td>
+</tr>
+<tr>
+<td>4.5</td>
+<td><em>Bhabha Scattering in Biquaternionic Form</em></td>
+<td>reuse</td>
+<td>the $s$-channel annihilation term and the crossing relation to 4.4</td>
+</tr>
+<tr>
+<td>4.6</td>
+<td><em>Scalar Electrodynamics at Tree Level: The Seagull and the Charge Sign</em></td>
+<td>new</td>
+<td>the $\xi$–$\xi$–$A$ and $\xi$–$\xi$–$A$–$A$ vertices and the sign that distinguishes the scalar's charge from the fermion's; that this is the article the corpus is missing and the one that makes "two carriers" more than a slogan</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>The annihilation channel is not a slot.</em> It is <em>Crossing: One Amplitude, Four Processes</em> in <em>Biquaternion Universe Action</em> §6, and 4.4 and 4.5 both cite it. Writing a fourth article for the crossed channel would restate a general theorem in one model's letters, which is the duplication this whole project exists to remove.</p>
+<h3 id="5-the-loops-6-slots-5-new-1-reuse">§5 The Loops — 6 slots, 5 new, 1 reuse</h3>
+<p><em>The object every article here stands on is cited, not restated.</em> The functional integral, the generator and the effective action are <em>Biquaternion Universe Action</em> §6's; 5.1 is the first article of the category that uses $\Gamma$ and the first that must say so in one sentence.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>title</th>
+<th>status</th>
+<th>what it must prove</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5.1</td>
+<td><em>Vacuum Polarisation for One Abelian Charge</em></td>
+<td>new</td>
+<td>transversality from the Ward identity and not from a diagrammatic accident; the fermion loop's $-4/3$ and the scalar loop's $+1/3$; the sign difference as the statement that a scalar and a fermion screen differently</td>
+</tr>
+<tr>
+<td>5.2</td>
+<td><em>The Fermion Self-Energy and the Mass Pole</em></td>
+<td>new</td>
+<td>the pole's residue is the wavefunction renormalisation; that the mass counterterm is fixed by the pole's location and not by a convention</td>
+</tr>
+<tr>
+<td>5.3</td>
+<td><em>The Anomalous Magnetic Moment in Biquaternionic Form</em></td>
+<td>reuse</td>
+<td>$F_1$ and $F_2$; keep its own ledger, which says the divergence is transcribed and not removed — and note that 6.1 is the article that removes it</td>
+</tr>
+<tr>
+<td>5.4</td>
+<td><em>The Scalar Loop: What a Second Matter Carrier Adds to the Photon</em></td>
+<td>new</td>
+<td>that a second charged carrier changes $\beta$ and not the structure; the counting of degrees of freedom in the loop</td>
+</tr>
+<tr>
+<td>5.5</td>
+<td><em>The Axial Anomaly with One Species</em></td>
+<td>new</td>
+<td>the triangle and why the anomaly survives renormalisation; that with one species the coefficient is the free one and no cancellation is available</td>
+</tr>
+<tr>
+<td>5.6</td>
+<td><em>The Infrared Divergence and Bloch–Nordsieck</em></td>
+<td>new</td>
+<td>that the divergence cancels between the virtual and the real correction; that a cross section is the only infrared-finite object, and hence what 4.3–4.5 actually compute</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="6-renormalisation-5-slots-5-new">§6 Renormalisation — 5 slots, 5 new</h3>
+<p><em>The subtraction's general theory is cited; only its model-specific residue is here.</em> That residue is one object — the inventory of what must be subtracted from this action and what is protected — and 6.1 is the article that counts it.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>title</th>
+<th>status</th>
+<th>what it must prove</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>6.1</td>
+<td><em>The Counterterm Inventory: Seven, One Identity and One Protected Zero</em></td>
+<td>new</td>
+<td>seven counterterms, three of them field redefinitions and four of them the parameters; the Ward identity that ties the charge's counterterm to the fermion's $Z$; the photon mass protected at zero. §9 states the arithmetic</td>
+</tr>
+<tr>
+<td>6.2</td>
+<td><em>The Running of the Charge and the Two Thresholds</em></td>
+<td>new</td>
+<td>one coefficient, the fermion's and the scalar's contributions, and the thresholds at $2m_{1/2}$ and $2m_0$; that no third threshold exists because there is no third carrier</td>
+</tr>
+<tr>
+<td>6.3</td>
+<td><em>The Euler–Heisenberg Action</em></td>
+<td>new</td>
+<td>the determinant in a slowly varying field; the $F^4$ structure and its two invariants; vacuum birefringence as a prediction with a measured cross section behind it</td>
+</tr>
+<tr>
+<td>6.4</td>
+<td><em>The Uehling Potential and the Lamb Shift</em></td>
+<td>new</td>
+<td>the loop's transverse part as a short-distance correction to the Coulomb field; the sign and the order; the hydrogen measurement at $4\times10^{-15}$</td>
+</tr>
+<tr>
+<td>6.5</td>
+<td><em>What Renormalisation Does Not Fix: The Branch and the Cutoff</em></td>
+<td>new</td>
+<td>that the massless branch needs no cutoff; what the massive branch would need; and that this sentence is the boundary of the category and not a defect of it</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="7-the-pair-and-the-strong-field-5-slots-1-new-2-rewrites-2-reuse">§7 The Pair and the Strong Field — 5 slots, 1 new, 2 rewrites, 2 reuse</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>title</th>
+<th>status</th>
+<th>what it must prove</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>7.1</td>
+<td><em>The Dirac Sea, Hole Theory and Antimatter in Biquaternionic Form</em></td>
+<td>reuse</td>
+<td>the sea as a bookkeeping device and not an ontology; that the Fock space of §3 makes it unnecessary and the corpus says so</td>
+</tr>
+<tr>
+<td>7.2</td>
+<td><em>The Klein Step: The Bogoliubov Reading</em></td>
+<td>rewrite</td>
+<td>the step's transmission as a Bogoliubov coefficient between the in and out vacua, with the field operator; the existing article is a one-particle scattering calculation and says so in its own introduction, so it must either be rewritten here or kept beside as a first-quantised neighbour</td>
+</tr>
+<tr>
+<td>7.3</td>
+<td><em>Pair Creation in a Bounded Region: The Field-Operator Reading</em></td>
+<td>rewrite</td>
+<td>the same, for the level crossing; the existing article is also one-particle and its threshold calculation survives, its interpretation does not</td>
+</tr>
+<tr>
+<td>7.4</td>
+<td><em>The Schwinger Effect: Vacuum Persistence in a Constant Field</em></td>
+<td>new</td>
+<td>$\mathrm{Im}\,\Gamma$ as the pair-production rate; that the rate is non-perturbative in $q$ and therefore invisible to §5; the critical field and its number</td>
+</tr>
+<tr>
+<td>7.5</td>
+<td><em>Scalar Pair Creation in Biquaternionic Form</em></td>
+<td>reuse</td>
+<td>the bosonic enhancement and the Bogoliubov transformation it already writes</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="8-the-limits-and-the-branch-not-taken-5-slots-3-new-1-reuse-1-cite">§8 The Limits and the Branch Not Taken — 5 slots, 3 new, 1 reuse, 1 cite</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>title</th>
+<th>status</th>
+<th>what it must prove</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8.1</td>
+<td><em>The Massive Vector: The Branch This Category Does Not Take</em></td>
+<td>new</td>
+<td>the Proca quantisation with three polarisations, cited from the old spin-1 band rather than restated; the singular massless limit of the off-shell propagator; the price — no Ward identity, a cutoff, a Stueckelberg field — and the photon-mass bound that closes the branch empirically</td>
+</tr>
+<tr>
+<td>8.2</td>
+<td><em>The Pair-Free Truncation and Its Error</em></td>
+<td>new</td>
+<td>that a wavefunction is a truncation of the Fock space to one particle; the error, of order the pair fraction; that this is the exact sense in which the one-particle category is a limit of this one</td>
+</tr>
+<tr>
+<td>8.3</td>
+<td><em>The Classical Limit as a Coherent State</em></td>
+<td>new</td>
+<td>the field expectation value as a $c$-number; that this is a different limit from 8.2 and takes a different parameter to zero; the two must not be confused</td>
+</tr>
+<tr>
+<td>8.4</td>
+<td><em>NRQED: The Velocity Cut and the Pair It Forgets</em></td>
+<td>cite</td>
+<td>the non-relativistic reduction, in <em>Non Relativistic Approximation of Quantum Theory</em>; cited because it is that category's subject and this one only needs the pointer</td>
+</tr>
+<tr>
+<td>8.5</td>
+<td><em>The Classical Origin of $g=2$</em></td>
+<td>reuse</td>
+<td>the tree-level value the anomaly corrects; placed here as the neighbouring object that shows what 5.3 is a correction to</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="9-the-ledger-3-slots-1-new-2-cites">§9 The Ledger — 3 slots, 1 new, 2 cites</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>title</th>
+<th>status</th>
+<th>what it must prove</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>9.1</td>
+<td><em>The Absences: Weak, Colour, Generations, Spin 2</em></td>
+<td>cite (extract)</td>
+<td>the parent article's §<em>What the Category Cannot Do</em>, cited; each absence traced to a named move and not to an unfinished programme</td>
+</tr>
+<tr>
+<td>9.2</td>
+<td><em>Native and Imported: What the Algebra Supplies per Carrier</em></td>
+<td>new</td>
+<td>per carrier: the module, the vacuum idempotent, the fermionic mode, the grading; and the negative — no native bosonic ladder, no Fock space in $\mathbb{B}$, no native vertex</td>
+</tr>
+<tr>
+<td>9.3</td>
+<td><em>The Empirical Status of the Model</em></td>
+<td>cite</td>
+<td>the tier table: what is measured, to what precision, and which object of this category each measurement tests</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The arithmetic.</strong> 4 + 4 + 8 + 6 + 6 + 5 + 5 + 5 + 3 = <strong>46 slots</strong>. Of these, <strong>27 new</strong>, <strong>5 rewritten</strong>, <strong>10 reused</strong>, <strong>4 cited</strong>. Files the category holds: <strong>42</strong>. And the two totals agree with the header because the header was computed from this table, not the other way round.</p>
+<hr />
+<h2 id="8-the-audit-the-review-asked-for-eighteen-files-six-verdicts">8. The Audit the Review Asked For: Eighteen Files, Six Verdicts</h2>
+<p><strong>The rule the audit applies.</strong> "Exists" is not a verdict. The three questions asked of every candidate are: <em>does it use an operator?</em> <em>does its notation match §2's promotion?</em> <em>does its scope statement name a branch?</em> A file that fails the second is a rewrite; one that fails the third is a rewrite even if its physics is right; one that fails the first is not this category's.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>file</th>
+<th>lines</th>
+<th>verdict</th>
+<th>the reason, and what changes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>canonical-quantization-of-the-biquaternion-dirac-field.md</code></td>
+<td>597</td>
+<td><strong>rewrite</strong></td>
+<td>right subject, wrong opening: it derives the second-class constraint that 2.2 now owns. Cut §2 to a citation and spend the length on the mode algebra</td>
+</tr>
+<tr>
+<td><code>canonical-quantization-of-the-biquaternion-klein-gordon-field.md</code></td>
+<td>325</td>
+<td><strong>reuse</strong></td>
+<td>fits as written; it already states the bosonic obstruction and the centrality as the sector's whole framework content. Add one pointer to 1.3</td>
+</tr>
+<tr>
+<td><code>canonical-quantization-of-the-biquaternion-proca-field.md</code></td>
+<td>348</td>
+<td><strong>reassign to 8.1</strong></td>
+<td>its subject is the branch not taken. Its three-polarisation theorem and its singular massless limit are exactly what 8.1 needs; it must not sit among the free-theory slots where a reader takes it for the photon</td>
+</tr>
+<tr>
+<td><code>canonical-quantization-of-the-biquaternion-maxwell-field.md</code></td>
+<td>—</td>
+<td><strong>cite, move optional</strong></td>
+<td>lives in <em>Electromagnetism</em> at <code>physics.md:4170</code>. §12 discusses the move</td>
+</tr>
+<tr>
+<td><code>the-quantized-dirac-field-in-biquaternionic-form.md</code></td>
+<td>—</td>
+<td><strong>rewrite</strong></td>
+<td>opens by summarising its parent at length, which will now duplicate 3.2 twice over. Reduce to the question it alone asks: what the operator field <em>is</em></td>
+</tr>
+<tr>
+<td><code>the-quantized-scalar-field-in-biquaternionic-form.md</code></td>
+<td>—</td>
+<td><strong>rewrite</strong></td>
+<td>same, for the scalar</td>
+</tr>
+<tr>
+<td><code>fock-space-and-creation-annihilation-operators-in-biquaternionic-form.md</code></td>
+<td>—</td>
+<td><strong>split</strong></td>
+<td>it is two articles in one: the state space (3.6, 3.7) and the trace argument against a bosonic ladder (9.2). The corpus already has 3.6 and 3.7 as separate files, so the general article becomes 9.2's source and stops being a slot</td>
+</tr>
+<tr>
+<td><code>the-fermionic-fock-space-in-biquaternionic-form.md</code></td>
+<td>—</td>
+<td><strong>reuse</strong></td>
+<td>fits</td>
+</tr>
+<tr>
+<td><code>the-scalar-fock-space-in-biquaternionic-form.md</code></td>
+<td>—</td>
+<td><strong>reuse</strong></td>
+<td>fits</td>
+</tr>
+<tr>
+<td><code>thomson-and-compton-scattering-the-biquaternion-polarization-algebra.md</code></td>
+<td>602</td>
+<td><strong>reuse + one sentence</strong></td>
+<td>it assumes the massless photon without saying so. One sentence names the branch</td>
+</tr>
+<tr>
+<td><code>moller-scattering-in-biquaternionic-form.md</code></td>
+<td>434</td>
+<td><strong>reuse</strong></td>
+<td>fits; check that its spin sums match 3.4's conventions</td>
+</tr>
+<tr>
+<td><code>bhabha-scattering-in-biquaternionic-form.md</code></td>
+<td>407</td>
+<td><strong>reuse</strong></td>
+<td>fits; add the pointer to <em>Crossing</em></td>
+</tr>
+<tr>
+<td><code>the-anomalous-magnetic-moment-in-biquaternionic-form.md</code></td>
+<td>264</td>
+<td><strong>reuse</strong></td>
+<td>fits, and its self-accounting is the model for 9.2's honesty. Note that 6.1 removes the divergence it leaves standing</td>
+</tr>
+<tr>
+<td><code>the-vacuum-polarization-transversality-and-the-four-diagrams.md</code></td>
+<td>133</td>
+<td><strong>not reusable</strong></td>
+<td>it is a <strong>non-abelian</strong> article: colour indices $a,b$, $C_A$, ghosts, the $-\frac53C_A$ coefficient. This category has one abelian charge and no ghosts. 5.1 is a new article, and the old one stays in <em>Strong Force</em> where its subject lives</td>
+</tr>
+<tr>
+<td><code>the-klein-paradox-in-biquaternionic-form.md</code></td>
+<td>—</td>
+<td><strong>rewrite or reclassify</strong></td>
+<td>its own introduction says the framework "does not resolve the paradox — no one-particle equation can". It is a first-quantised article. Either 7.2 rewrites it around the field operator or it stays in the one-particle category and 7.2 cites it as the classical shadow</td>
+</tr>
+<tr>
+<td><code>pair-creation-in-a-bounded-region-in-biquaternionic-form.md</code></td>
+<td>—</td>
+<td><strong>rewrite or reclassify</strong></td>
+<td>same verdict, same reason: the threshold calculation is one-particle and survives; the interpretation needs 7.3</td>
+</tr>
+<tr>
+<td><code>the-dirac-sea-hole-theory-and-antimatter-in-biquaternionic-form.md</code></td>
+<td>—</td>
+<td><strong>reuse</strong></td>
+<td>fits</td>
+</tr>
+<tr>
+<td><code>scalar-pair-creation-in-biquaternionic-form.md</code></td>
+<td>—</td>
+<td><strong>reuse</strong></td>
+<td>fits; it already uses the Bogoliubov transformation, which 7.2 and 7.3 should imitate</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The audit's finding, stated as a claim about the corpus.</strong> Of eighteen candidates, <strong>six need rewriting and one is unusable</strong>. The two that fail hardest — the vacuum polarisation article and the pair-creation articles — fail for <em>different</em> reasons: one because its scope is a different theory, two because their scope is a different rung. A plan that counted slots instead of auditing files would have imported a non-abelian article into an abelian category and two first-quantised articles into a second-quantised one, and both errors would have been invisible in the menu.</p>
+<p><strong>And the finding that matters for the review's fourth objection.</strong> The six rewrites are not cosmetic. Each is caused by the new spine: 3.2 and 3.4 because §2 now owns the constraint, 7.2 and 7.3 because §2's field operator changes what may be claimed, 3.1 and 4.3 because the branch must be named. A rewrite caused by the spine is a rewrite the spine has earned.</p>
+<hr />
+<h2 id="9-the-counterterm-count-corrected">9. The Counterterm Count, Corrected</h2>
+<p><strong>The review's sixth objection is right and the fix is not a retitle but an arithmetic.</strong> "Four counterterms for four parameters" collapses two different things: the renormalisation of a <strong>field</strong> and the renormalisation of a <strong>number</strong>. A field redefinition is not a parameter; it is the statement that the field's normalisation was never observable.</p>
+<p><strong>The inventory.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>counterterm</th>
+<th>what it renormalises</th>
+<th>absorbed by</th>
+<th>count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\delta Z_A$</td>
+<td>the photon's wavefunction</td>
+<td>a field redefinition</td>
+<td>a field, not a number</td>
+</tr>
+<tr>
+<td>$\delta Z_\psi$</td>
+<td>the fermion's wavefunction</td>
+<td>a field redefinition</td>
+<td>a field</td>
+</tr>
+<tr>
+<td>$\delta Z_\xi$</td>
+<td>the scalar's wavefunction</td>
+<td>a field redefinition</td>
+<td>a field</td>
+</tr>
+<tr>
+<td>$\delta m_\psi$</td>
+<td>the fermion's mass</td>
+<td><strong>the parameter</strong> $m_{1/2}$</td>
+<td>a number</td>
+</tr>
+<tr>
+<td>$\delta m_\xi^{2}$</td>
+<td>the scalar's mass</td>
+<td><strong>the parameter</strong> $m_0$</td>
+<td>a number</td>
+</tr>
+<tr>
+<td>$\delta q$</td>
+<td>the charge</td>
+<td><strong>the parameter</strong> $q$, tied to $\delta Z_\psi$ by the Ward identity</td>
+<td>a number</td>
+</tr>
+<tr>
+<td>$\delta\varpi$</td>
+<td>the quartic</td>
+<td><strong>the parameter</strong> $\varpi_{\mathrm{cpl}}$</td>
+<td>a number</td>
+</tr>
+<tr>
+<td>$\delta m_A^{2}$</td>
+<td>a photon mass</td>
+<td><strong>nothing</strong>: protected at zero by the Ward identity</td>
+<td>a protected zero</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The three sentences 6.1 must prove.</strong> <em>Seven counterterms, not four</em>: three fields and four numbers, and the seventh is the quartic that the parent article's count omits along with the coupling itself. <em>One identity</em>: the Ward identity ties $\delta q$ to $\delta Z_\psi$, so the charge's renormalisation is not independent — and with two matter carriers it ties $\delta q$ to $\delta Z_\xi$ as well, which forces the two matter fields' wavefunction renormalisations to agree at the scale where the charge is defined. That is a real, checkable constraint and it is the sharpest statement the category can make about its own "one charge". <em>One protected zero</em>: $\delta m_A^{2}=0$ is not a fine-tuning but a consequence, and it is the reason §3's photon has two polarisations at every order rather than three.</p>
+<p><strong>Why the parameter count survives at four.</strong> Seven counterterms, four numbers, three field redefinitions, one identity, one protected zero. The four numbers are the four parameters; the rest are absorbed into things that were never observables. So the count is not asserted and then protected by hand — it is <em>derived</em> from the inventory, which is a stronger claim than the parent article makes and the one 6.1 exists to establish.</p>
+<p><strong>What the review's seventh objection changes here.</strong> Nothing in 6.2, 6.3 or 6.4, because Scope B's vector is massless and its Ward identity holds everywhere. Everything in 8.1, which is where the massive branch states what it loses. The consistency rule for the whole category is therefore one sentence, and it goes in the category's head comment: <em>every article that uses transversality says which branch it is in; the branch is the massless one throughout §§3–7, and the massive one only in 8.1.</em></p>
+<hr />
+<h2 id="10-what-leaves-and-where-it-goes">10. What Leaves, and Where It Goes</h2>
+<p><strong>Nothing is deleted.</strong> The 134 articles of the old category are redistributed, and the category itself survives with a smaller and truer subject: the one-particle relativistic quantum mechanics.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>destination</th>
+<th>what goes there</th>
+<th>count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>this category</strong></td>
+<td>the 42 files of §7 that are new, rewritten or reused</td>
+<td>42</td>
+</tr>
+<tr>
+<td><strong>the old category, keeping its name</strong></td>
+<td>the one-particle articles: hydrogen, Foldy–Wouthuysen, Zitterbewegung, the Dirac oscillator, the external-field article, the electron, the polar-variable and momentum-space variants, the neighbouring representations</td>
+<td>~72</td>
+</tr>
+<tr>
+<td><strong>an informational category</strong></td>
+<td>the 20 articles of <em>Focus on informational aspects</em></td>
+<td>20 — <strong>deferred</strong>: where they go is a separate migration and this note does not decide it</td>
+</tr>
+<tr>
+<td><strong>the chain pack of <code>migration-second-quantized.md</code></strong></td>
+<td>nothing, in its original placement: R1–R4 dissolve into citations of <em>Biquaternion Universe Action</em> §6, R5 into 5.1 and 6.1, and R6–R9 survive as 6.4, 6.3, 8.1 and 9.3. §0 maps the nine</td>
+<td>0 files remain there; <strong>the plan decision</strong> is whether the four general chain articles move into this category</td>
+</tr>
+<tr>
+<td><strong>untouched elsewhere</strong></td>
+<td>the Maxwell quantisation (in <em>Electromagnetism</em>), <em>Crossing</em>, NRQED, the absences extract, the empirical-status article</td>
+<td>the four cites of §7</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The check, and its honest status.</strong> $42 + 72 + 20 = 134$. The 42 is §7's arithmetic and is firm. The 20 is a menu count. The 72 is a <strong>remainder</strong>, and it is the weakest number in this note: it depends on per-file decisions in §8 and on the four chain articles staying. It is written as a remainder precisely so that it cannot be mistaken for an audit. If any file's disposition changes, the 72 moves and nothing else does.</p>
+<p><strong>What must not happen.</strong> The one-particle articles must not be orphaned into a category called "Relativistic Quantum Theory" that no longer contains the quantisation, without a head comment saying so. If the old name stays and the content narrows, the first line of the old category must read: <em>the one-particle theory; its quantisation is the adjacent category.</em> Otherwise a reader will conclude the corpus lost its quantum field theory, which is precisely the misreading <code>articles_internal/internal-note-on-quantum-field-theory-in-the-corpus.md</code> was written to correct.</p>
+<hr />
+<h2 id="11-staging-three-gates-and-the-checks-at-each">11. Staging: Three Gates, and the Checks at Each</h2>
+<p><strong>The review's eighth objection is the correct one and it governs the whole plan.</strong> Twenty-seven new articles is not a writing task, it is a project with a failure mode: the corpus accumulates half-finished articles, the menu cannot link them, and the category is unreadable until the last one lands. The staging below makes each stage a <em>readable</em> category, not a fragment of one.</p>
+<h3 id="stage-1-the-action-the-promotion-the-free-theory-the-tree-level-22-slots">Stage 1 — the action, the promotion, the free theory, the tree level (22 slots)</h3>
+<p>12 new (1.1–1.4, 2.1–2.4, 3.8, 4.1, 4.2, 4.6), 3 rewrites (3.2, 3.4, 3.5), 6 reused, 1 cited.</p>
+<p><strong>Why this stage is first.</strong> It is the only stage whose output a reader can use without any later article: the free theory plus the tree amplitudes is a working theory, and every later section corrects it. It is also the stage that fixes the notation every later article inherits, so a mistake here is cheap to fix and expensive to discover later.</p>
+<p><strong>The gate.</strong> A reader can state the four numbers, derive the six modes from the action, name the two statistics, and compute one tree amplitude. If any of the four fails, the stage is not done. The specific check: 1.2's count and 1.4's mode count must agree with 3.3, 3.6 and 3.7's mode expansions — six modes, and the Fock spaces' occupation numbers must reproduce them.</p>
+<h3 id="stage-2-the-loops-and-the-renormalisation-11-slots">Stage 2 — the loops and the renormalisation (11 slots)</h3>
+<p>10 new (5.1, 5.2, 5.4–5.6, 6.1–6.5), 1 reused (5.3).</p>
+<p><strong>Why this stage is second and not concurrent.</strong> Every article here is a correction to a Stage-1 object, and every one needs the propagators of 3.8 to be final. Writing 6.1 before 3.8 is how a corpus ends up with two conventions for the photon propagator.</p>
+<p><strong>The gate.</strong> The Ward identity holds in the letters 5.1 uses; $a_e$ is finite and equals the transcribed value; the counterterm inventory of §9 closes — seven, one identity, one protected zero — and the parameter count comes out four without being imposed. The specific check: 6.1's arithmetic must reproduce 1.2's count, or one of the two is wrong.</p>
+<h3 id="stage-3-the-pair-the-limits-the-ledger-13-slots">Stage 3 — the pair, the limits, the ledger (13 slots)</h3>
+<p>5 new (7.4, 8.1–8.3, 9.2), 2 rewrites (7.2, 7.3), 3 reused (7.1, 7.5, 8.5), 3 cited (8.4, 9.1, 9.3).</p>
+<p><strong>Why last.</strong> It is the stage that can be <em>omitted without breaking the category</em>, and a plan should always put the omissible work last. A category with Stages 1 and 2 and no Stage 3 is a QFT with no strong-field section: incomplete, not incoherent.</p>
+<p><strong>The gate.</strong> Every measurement named in 9.3 is a measurement of an object this category actually computes, at the precision the article reports; 8.1's price is stated in the same units as 6.5's boundary; and 9.2's negatives match the articles' own admissions, not the note's summary of them.</p>
+<p><strong>Stage totals, checked against §7.</strong> $22 + 11 + 13 = 46$; $12 + 10 + 5 = 27$ new; $3 + 0 + 2 = 5$ rewritten; $6 + 1 + 3 = 10$ reused; $1 + 0 + 3 = 4$ cited. Both rows agree with §7's table.</p>
+<h3 id="the-per-stage-mechanics-which-do-not-change-between-stages">The per-stage mechanics, which do not change between stages</h3>
+<ol>
+<li>Write the new files in <code>articles_physics/</code>, each with its <code>articles_physics_simplified/</code> mirror.</li>
+<li>Rewrite the files marked <em>rewrite</em>, in place, with the same filenames — never a new file with a suffix.</li>
+<li>Only after the files exist, edit the menu: the category header, the nine section headers, and one entry per slot. A menu entry for a missing file is a broken link.</li>
+<li>Mirror every insertion in <code>physics_simplified.md</code>.</li>
+<li>At the end of each stage, run the check the gate names, and record the counts.</li>
+</ol>
+<p><strong>And the rule that is not a mechanic.</strong> No stage edits the parent article's physics claims except C1 of §13, and C1 must be done before Stage 1, because every count downstream — including 1.2's — cites it.</p>
+<hr />
+<h2 id="12-the-two-structural-costs-named">12. The Two Structural Costs, Named</h2>
+<p><strong>Cost one: the Maxwell quantisation is in another category.</strong> The photon's canonical quantisation is the free theory's first article and it lives at <code>physics.md:4170</code>, in <em>Biquaternion Universe Electromagnetism</em>. Two options, and the note recommends the second.</p>
+<p><em>Move it.</em> The category becomes self-contained and <em>Electromagnetism</em> loses the article that its own programme needs. The corpus's rule is one claim, one address; a move is a legitimate application of it, but the address that loses the article must be given a pointer, and the EM category's spine would then begin with a cross-reference.</p>
+<p><em>Cite it.</em> The category's §3 opens with "the photon's quantisation is Maxwell's, in the adjacent category", and a reader follows one link. The cost is that §3 is not self-contained; the benefit is that no other category is disturbed and the move can be made later without rewriting anything. <strong>Recommended</strong>, because it is reversible and because the EM category's dependence is the stronger one.</p>
+<p><strong>Cost two: the chain is cited and not owned, and the category is therefore not self-contained at §4 and §6.</strong> The generating functional, the connected functional and the effective action live in <em>Biquaternion Universe Action</em> §6, and §4.2's Feynman rules and §5's loop integrals both stand on them. The alternative — restating the Legendre transforms in the model's letters — is what <code>migration-second-quantized.md</code>'s pack did, and its own §1 collapse argument is the reason not to: three restatements of one Legendre transform can drift, and a disagreement between two copies is a defect with no owner.</p>
+<p><strong>What that costs, and it is not nothing.</strong> A reader who opens §5 meets $\Gamma$ as a cited object rather than a constructed one. The mitigation is one sentence at the head of §5, and it must be a sentence and not a section: <em>the functional integral, the generator and the effective action are <em>Biquaternion Universe Action</em> §6's; this category uses them and adds only what one abelian charge and two matter carriers make different.</em> That sentence is the whole of §6's claim to independence, and if it is not enough then the right answer is to move R1–R3 into this category, not to rewrite them here.</p>
+<p><strong>What this note does not claim.</strong> It does not claim the category is cheaper than the pack. It claims that a category is the right shape <em>if and only if</em> the plan wants the quantised theory to be a subject rather than a correction to the one-particle category. That is a decision about the reading order and it belongs to the plan, not to this note.</p>
+<hr />
+<h2 id="13-the-corrections-this-note-finds-in-existing-files">13. The Corrections This Note Finds in Existing Files</h2>
+<p><strong>These are findings, not edits.</strong> None is applied.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>file</th>
+<th>the claim that fails</th>
+<th>the correction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>C1</strong></td>
+<td><code>relativistic-quantum-theory-as-a-particular-case-of-the-smeft-lagrangian-...md</code> §<em>Four Numbers and Two Units</em></td>
+<td>"The nineteen become four: $m_0$, $m_{1/2}$, $m_1$, $e$"</td>
+<td>the quartic coupling $\varpi_{\mathrm{cpl}}$ is a fifth number by the corpus's own test, and the four listed are the $\varpi=0$ branch. The section must say which branch it counts</td>
+</tr>
+<tr>
+<td><strong>C2</strong></td>
+<td>the same article, §<em>What the Category Cannot Do</em></td>
+<td>"the quantisation is this category's own contribution" alongside "this category's vector is a single abelian Proca field"</td>
+<td>a charged massive abelian vector is not renormalisable and has no Ward identity, so it cannot be the carrier of the category's QED block. The article asserts the two in one section; one of them must go</td>
+</tr>
+<tr>
+<td><strong>C3</strong></td>
+<td>the same article, §<em>Two Parents, Not One</em></td>
+<td>"one substitution applied to three different carriers"</td>
+<td>the substitution is one; the <em>renormalisability</em> is not uniform across the three, and the section presents the three as equidistant in every respect but mass provenance</td>
+</tr>
+<tr>
+<td><strong>C4</strong></td>
+<td><code>the-klein-paradox-in-biquaternionic-form.md</code> and <code>pair-creation-in-a-bounded-region-in-biquaternionic-form.md</code></td>
+<td>both are filed under <em>The applications</em> of a quantum category</td>
+<td>both are one-particle calculations and both say so. They are either rewritten at the operator level or reclassified; the menu currently implies a claim neither article makes</td>
+</tr>
+<tr>
+<td><strong>C5</strong></td>
+<td><code>the-vacuum-polarization-transversality-and-the-four-diagrams.md</code></td>
+<td>filed as the gauge field's one-loop self-energy without a scope sentence</td>
+<td>it is non-abelian with ghosts; it is correct where it is and wrong for an abelian category. Not an erratum, and the reason 5.1 cannot reuse it</td>
+</tr>
+<tr>
+<td><strong>C6</strong></td>
+<td><code>internal-note-on-quantum-field-theory-in-the-corpus.md</code> §<em>The map</em> and §<em>The verdict</em></td>
+<td>the second-quantised set is counted as 66, then 69, then 65</td>
+<td>the additive count is 24 + 40 + 5 = 69; the other two figures are stale. A documentation error in a note whose whole subject is counting</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>C2 is the one that matters.</strong> C1 is arithmetic, C4 and C5 are scope labels, C6 is bookkeeping. C2 is a contradiction inside one section of the article this whole project is built on, and it is the reason §3 had to be written before the roster could be.</p>
+<hr />
+<h2 id="14-open-questions-and-what-this-note-does-not-license">14. Open Questions, and What This Note Does Not License</h2>
+<p><strong>Five questions the note cannot answer and does not pretend to.</strong></p>
+<ol>
+<li><strong>Does the old category keep its name?</strong> §10 recommends yes, with a head comment. If it is renamed <em>One-Particle Relativistic Quantum Theory</em>, the corpus gains a name that says what the category now is, and loses the continuity of a well-known address. The plan decides; the note only insists that whichever is chosen, the first line states the relation.</li>
+<li><strong>Do the twenty informational articles get their own category?</strong> Not this note's business, and it must not become this note's business by accident. §10 counts them as leaving and stops there.</li>
+<li><strong>Pack or category — <code>migration-second-quantized.md</code> or this?</strong> §0 states the supersession and §12 restates the argument. Two notes, one decision, and the decision is the plan's.</li>
+<li><strong>Is the Klein step rewritten or reclassified?</strong> §8 gives both verdicts because the right one depends on a judgment about what the corpus owes a reader who arrives from the one-particle category. Rewriting is more work and a better category; reclassifying is honest and leaves a hole.</li>
+<li><strong>Does the model get a name of its own?</strong> The menu's model categories are <em>Primordial Model</em> and <em>SMEFT</em>. This object is neither; it is a corner of the second. If it acquires a name — <em>the electromagnetic model</em>, say — every title that says "the model" becomes checkable against it. Until then, "the model" is a placeholder and §5's ban on "Case 1" is doing the work a name would do.</li>
+</ol>
+<p><strong>What this note does not license.</strong></p>
+<ul>
+<li>It does not license writing any of the 27 new articles before C1 and C2 are resolved, because 1.2's count quotes C1 and the whole branch decision rests on C2.</li>
+<li>It does not license a menu edit in any stage before that stage's files exist.</li>
+<li>It does not license touching the 72 remaining one-particle articles; their disposition is a second migration and this note deliberately does not size it.</li>
+<li>It does not license a claim that the category is "the" second quantisation of relativistic quantum theory. It is the second quantisation of one action, and §5's scoping sentence is the only thing standing between the name and an over-claim.</li>
+<li>It does not license the word "derived" anywhere in §2 or §6. The bracket is derived; the promotion is not; the counterterm count is derived <em>from</em> the promotion and not from the algebra.</li>
+</ul>
+<p><strong>One refusal, recorded because it is the tempting one.</strong> A tenth section — <em>The Algebra's Contribution, Carrier by Carrier</em> — would be the most interesting section in the category and is refused here: 9.2 already carries it, in three paragraphs, and a section would restate the ledger at four times the length. The corpus does not need a second inventory of what $\mathbb{B}$ does not supply; it needs one, at the end, where a reader can compare it against the absences.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
