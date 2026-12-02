@@ -271,7 +271,7 @@ The second is the box with the sign of the Minkowski form, and the division by $
 
 ## The Values
 
-The conversion is the one constant that turns an energy into a wave number, $h\\,c=1.239\\,842\times10^{-6}\\ \\mathrm{eV\\,m}$: a wave number in $\\mathrm{m^{-1}}$ is the corresponding quantity in $\\mathrm{eV}$ divided by $1.239\\,842\times10^{-6}$, that quantity being $mc^2$ for $\\nu_m$, $pc$ for $\\nu_{\\Phi}$ and $E$ for $\\nu_t^{\\prime}$. The particle masses are the CODATA 2018 values; $\\frac{h}{2\\pi}$ and $c$ are exact, and have been since the 2019 redefinition of the SI, so every uncertainty in the tables below comes from a mass.
+The conversion is the one constant that turns an energy into a wave number, $h\,c=1.239\,842\times10^{-6}\ \mathrm{eV\,m}$: a wave number in $\mathrm{m^{-1}}$ is the corresponding quantity in $\mathrm{eV}$ divided by $1.239\,842\times10^{-6}$, that quantity being $mc^2$ for $\nu_m$, $pc$ for $\nu_{\Phi}$ and $E$ for $\nu_t^{\prime}$. The particle masses are the CODATA 2018 values; $\frac{h}{2\pi}$ and $c$ are exact, and have been since the 2019 redefinition of the SI, so every uncertainty in the tables below comes from a mass.
 
 At rest. The energy wave number equals the mass wave number, and the momentum wave number vanishes.
 
@@ -799,7 +799,7 @@ Why name it anyway. Because the same number appears in four unrelated places —
 
 ## The Ladder
 
-One column of energies, one column of wave numbers. The conversion $h\\,c=1.239\\,842\times10^{-6}\\ \\mathrm{eV\\,m}$ gives a wave number for every energy, and the same table read with $k_BT$ in place of $E$ gives a wave number for every temperature.
+One column of energies, one column of wave numbers. The conversion $h\,c=1.239\,842\times10^{-6}\ \mathrm{eV\,m}$ gives a wave number for every energy, and the same table read with $k_BT$ in place of $E$ gives a wave number for every temperature.
 
 | energy | $\nu_t^{\prime}$ | temperature | $\nu_t^{\prime}$ |
 |---|---|---|---|
