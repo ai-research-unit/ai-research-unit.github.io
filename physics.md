@@ -2926,13 +2926,24 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      [the fluid article's](articles_physics/the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html),
      and this section is the thermodynamic reading of the same sentence. -->
 
-## Biquaternion Universe Vacuum Restructuring (VR)
+## Biquaternion Universe Particle Standard Model
+
+<!-- **The Standard Model is one category, below VR.** Its first section is the vacuum restructuring,
+     read in ten steps; its fourth and fifth sections are the strong and electroweak forces, the two
+     things that remain of the primordial force; the remaining sections are the integrand, density,
+     action, chain, diagram, regulator, one-loop, effective theory, gauge identity, fluid,
+     thermodynamics and particular cases. **The forces are sections, not categories**: their census
+     is in the force sections, and their worked articles stand at the later rungs where the Generic
+     architecture puts them. **No article is rewritten by the move**: each entry keeps its address
+     and its comment. -->
+
+### Origin of the Model: The Vacuum Restructuring of the Primordial Model
 
 <!-- **VR is an energy, and the switch happens at it.** $M_{\mathrm{VR}}$ is that energy: above it the
      gauge group is $\mathrm{SU}(4)$ with fifteen massless directions, below it the group is
      $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$. **The primordial force exists above VR only; the
      Standard Model exists below VR only**, and the two statements are one statement about one energy,
-     not two boundary conventions. This category is the switch itself: every mass, every eaten direction
+     not two boundary conventions. This section is the switch itself: every mass, every eaten direction
      and every $32v^{2}$ in the corpus is produced here, and none of them exists on either side of it
      before it is taken.
      Then the restructuring, and the name settled before it is used: one vacuum at one scale restructures
@@ -2948,12 +2959,9 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      index that arrives with the doublet; then the matching, the mass matrix, the one coupling and the
      thresholds, which end the restructuring at the heavy sector; and closes on the force content of the
      model, the leptoquark sector at work and the Goldstone mode. What the restructuring returns is assembled
-     and audited against its own parameters in *Biquaternion Universe Particle Standard Model Effective Field
-     Theory (SMEFT)*, which stands after the sectors because the census counts them. The rule that
-     governs which articles may print a number stands at the head of that category, in the tests the
-     boundary imposes on a value. -->
-
-### From the Primordial Model to the Standard Model
+     and audited in the SMEFT sections of this category, which stand after the two forces because the
+     census counts them. The rule that governs which articles may print a number stands at the head of
+     that section group, in the tests the boundary imposes on a value. -->
 
 <!-- one restructuring at M_{\mathrm{VR}}: the SU(4) group breaks into the four-factor group, which
      has no width, and the Standard Model is what remains below that scale once the heavy fields are
@@ -2961,54 +2969,46 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      *Action in the Biquaternion Universe*, the first section of the category *Biquaternion Universe
      Particle Generic Model* above. -->
 
-#### The Restructuring: One Vacuum, Four Factors, One Scale
+#### The Restructuring of the Vacuum
+
+<!-- the restructuring read in ten steps: the vocabulary, the symmetric frame, the breaking, the
+     scalar content, the charge theorem, charge quantisation, the six leptoquarks, the rank-five
+     route, the rank-five stage, and the matching. -->
 
 <a href="articles_physics/the-centraliser-the-complement-and-the-index-dimension-and-rank.html">The Centraliser, the Complement, and the Index: Dimension Falls at a Breaking, Rank Rises at an Arrival</a>
 <!-- the vocabulary of the restructuring, one verb per object: survives for a subalgebra the vacuum annihilates, breaks for a complement it does not commute with, arrives for a factor borne by an index; rank monotone downwards inside an algebra and additive across factors, with the ledger $3\to3$ at the breaking and $3\to5$ at the birth; the obstruction in its sharpest form, conjugation preserving brackets and therefore the dimension of the closure, with $\dim[\mathfrak m,\mathfrak m]=9$ against $\dim[\mathfrak{so}(4),\mathfrak{so}(4)]=6$, so no $g$ carries the sextet to the weak pair; the four dimensions that describe the relation, span $12$, intersection $4=\operatorname{span}\{A_{xy},A_{xz},A_{yz},iD\}$, joint closure $15$, defect $3$; why six keeps appearing, $9+6=9+3+3=15$ and closure as the whole difference; what an index is and why only a multiplet can carry a factor; and where the word "emergent" came from and why it was replaced, with the three-word table; ten checks. -->
-
 <a href="articles_physics/the-symmetric-diagonal-frame-of-the-fifteen.html">The Symmetric Diagonal Frame of the Fifteen: Rank Three, and the Fourth Line the Eight Lacks</a>
 <!-- the three diagonal generators chosen symmetric in the three vector units, $M_j=E_{jj}-E_{tt}$ with $G_j=iM_j$, closed under the six permutations of $x,y,z$ and of rank three, with the trace direction not a member of the frame but its sum, $\sum_jM_j=D$ with coefficient $+1$, so that below $M_{\mathrm{VR}}$ the lepton line appears as a recombination and not as a distinguished element; the obliqueness of the frame, Gram $2$ on the diagonal and $1$ off it, and its orthogonal sibling $A_j=W_{jj}=\sum_kM_k-2M_j$ with Gram $4\,\mathbb1$, the integer matrix $J-2\mathbb1$ between the two and the trace form diagonal only on the second; **why the construction needs a line outside the permutation**, the $-1$ on $\epsilon_t$ being what makes the triple traceless, so that in $\mathfrak{su}(3)$ the democratic triple $(1,1,-2)$ and its permutations sum to zero and have rank two, and the orthogonality of a size-three orbit reducing to $(v_t-3\beta)(v_t+\beta)=0$, whose two families are $A$ and $(3,-5,1,1)$; **why the eight cannot repeat it**, two independent proofs, by characters $\mathbf8=\mathbf1\oplus\mathbf1'\oplus3\cdot\mathbf2$ against $\mathbf{15}=4\cdot\mathbf1\oplus\mathbf1'\oplus5\cdot\mathbf2$ so that a permuted set of eight would be a single orbit and $S_3$ has no orbit of size eight, and by the diagonal alone, the invariant subspace being one-dimensional against four, with the orbit ledger $6+3+3+3=15$ matching $4\cdot\mathbf1\oplus\mathbf1'\oplus5\cdot\mathbf2$ exactly; what is broken and what is not, the representation intact and the frame moving in two steps from $S_3$ to $S_2$ when $D$ takes the invariant line, with no Goldstone boson because $S_3$ is not gauged; the twelve off-diagonal arrays and their sign, $A_{bc}\mapsto-A_{bc}$ under the transposition of its own pair, so that a fully symmetric fifteen exists only after the complex recombination $(1+i)E_{bc}-(1-i)E_{cb}$; the normalisation, $n_a=2$ for all fifteen in the frame and $\operatorname{tr}(t_{15}t_{15})=\tfrac12$ with $t_{15}=\tfrac{1}{\sqrt6}\sum_jt_j$, one rotation needed and nothing else changing, $|D|^{2}=12$, the spectrum $0^{9}\oplus(\pm4i)^{3}$, $32v^{2}$ and $M_X^{2}$ untouched; and fourteen checks. -->
-
 <a href="articles_physics/the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html">The Restructuring of the Primordial Model: $\mathrm{SU}(4)\to\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ and the Mass of the Six Leptoquarks</a>
 <!-- the restructuring as one line of spectral theory: the vacuum $iD=\operatorname{diag}(-3,1,1,1)$ forced by the lepton-line declaration and the trace condition up to scale; $\operatorname{ad}(iD)$ with spectrum $0^9\oplus(\pm4i)^3$ and therefore $15=9+3+3$; the kernel $\mathfrak{u}(3)=\mathfrak{su}(3)_c\oplus\mathfrak{u}(1)_{B-L}$, dimension nine; the $\pm4i$ eigenspace as the leptoquark sextet $\mathbf3_{+4/3}\oplus\bar{\mathbf3}_{-4/3}$ with $Q=\pm\frac23$; six of the scalar's sixteen real components eaten by the sextet, ten remaining, and six more eaten later by the weak factors, $16=6+10$, $8=6+2$, $15=9+6$; the mass matrix $M^2=2v^2[D,[D,\cdot]]=\operatorname{diag}(32v^2\,\text{six},\ 0\,\text{nine})$ and why $32=2(1-(-3))^2$; six planes heavy, nine directions massless, no cross terms, $M_X^2=\frac12g_4^2v_C^2$ as the physical normalisation; the nine as the centraliser, eight gluons and $B'$; the rank $3\to3$ and what that single line forbids; four rows of what breaks, what survives, what becomes heavy and what does not move; fourteen checks. -->
-
 <a href="articles_physics/the-scalar-content-one-matrix-and-ten-survivors.html">The Scalar Content: One Matrix, Sixteen Components, Six Eaten and Ten Survivors</a>
 <!-- the census, counted once: $\Xi\in\mathbf{15}\oplus\mathbf1$ as a Hermitian $4\times4$ with $16$ real components, the six of the $\mathbf3\oplus\bar{\mathbf3}$ block eaten at $M_{\mathrm{VR}}$ and $10$ surviving (an octet, a singlet and the radial mode), so $16=6+10$; the representation argument that forces the matrix index, since $\bar\xi\Xi\xi$ needs $\Xi\in\bar{\mathbf4}\otimes\mathbf4$ and $\mathbf4\otimes\mathbf4=\mathbf6\oplus\mathbf{10}$; why the electroweak doublet $H$ is a separate field and cannot be a component of a matrix on the triplet; why no field carries both weak indices, which is why the charged block is diagonal and $\rho=1$ at tree level; and the price the sixteen costs. -->
-
 <a href="articles_physics/the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html">The Charge Theorem: The Sextet Cannot Be Recomposed Into the Weak Pair</a>
 <!-- the negative half, two theorems and no construction: the charge theorem, $Q=\pm\frac23$ on every member, $n-m\in3\mathbb Z$ from singlet neutrality, hence $Q=2k$ and $Q=\pm1$ unavailable, with the parity route agreeing; the best channel computed, $\mathbf3_{+4/3}\otimes\bar{\mathbf3}_{-4/3}=\mathbf1_0\oplus\mathbf8_0$, the singlet neutral identically, $J=1$ giving three neutral states per chirality and six in all; what the six identities do show, that the weak arrays are in $\mathfrak{su}(4)$ and that each is half leptoquark and half spatial, and what they do not; the mass table that separates an identity from a particle, $32v^2$ against $0$, with the block $32v^2[[1,1],[1,1]]$ and eigenvalues $64v^2,0$; the $45^\circ$ the identities would impose against $\sin^2\theta_W=0.23122$, a factor $2.16$; the confinement-scale closure with both numbers, $3.5$ decades at the flavour floor and $11$ at the unification preference; and the two things the identities are good for; fourteen checks. -->
-
 <a href="articles_physics/charge-quantisation-from-the-fourth-line-one-trace-one-third.html">Charge Quantisation from the Fourth Line: One Trace, One Third</a>
 <!-- a chain of five quotations, each taken word for word from the subsection on $B'$ in the detail matrices article and each followed by what it forces: the trace $\ell+3q=0$ with $\ell=-3q$ and the corner forced once the shape is declared, the corner entry $-3$ as the count of spatial lines that sets the quantum $e/(N-1)$ and is attained by the down quark, $B-L=\tfrac13D$ with the seven-state charge table from the two isospin directions plus $\tfrac16D$, the proton-electron cancellation as two cancellations and the mixed row that vanishes term by term, $[iD,\Xi_0]=0$ giving $B-L$ exact at every scale and the lattice unable to move, and the exponential $e^{i\theta}\operatorname{diag}(e^{-4i\theta},1,1,1)$ whose relative phase is $N\theta$ and which is central four times a turn; the two extra inputs named once, the identification (A) and the hypercharge combination written as one isospin direction plus half of $B-L$; the three normalisations $iD$, $\tfrac13D$, $D/\sqrt{24}$ derived from the quoted norm $12$; the comparison of assumptions rather than of reach, with the Standard Model's system solved on its own content and the gain named as parsimony; the four-row table of what is explained; sixteen checks. -->
-
 <a href="articles_physics/six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html">Six Leptoquarks Above $M_{\mathrm{VR}}$: Quantum Numbers, the Mass Ratio, and the Bound From $K_L\to\mu e$</a>
 <!-- the sextet as the off-diagonal block, **massless above $M_{\mathrm{VR}}$ and made heavy only by the condensate** — the phase stated in the introduction because it is the fact a reader is likeliest to invert; then in three registers: spectral, dynamical and effective, which is what "integrated out" means and which wrong reading each register excludes; the integrating-out formula and the suppression $(M_W/M_X)^2=1.0\times10^{-7}$; the quantum numbers forced by the index structure, $B-L=\pm\frac43$ and $Q=\pm\frac23$; $M_X^2=\frac12g_4^2v_C^2$ against $M_{W_R}^2=\frac14g_R^2v_C^2$, hence $M_X/M_{W_R}=\sqrt2\,g_4/g_R$ with the $\sqrt2$ as the group's and the ratio as free; the $K_L\to\mu e$ bound $3.69\times10^{-5}$ J rounded to $4.0\times10^{-5}$ J, that is $2.5\times10^2$ TeV; proton decay as dimension nine with rate $\propto M_X^{-10}$ and the diquark fork, absent in the fifteen and worth $10^{12}$ TeV if added; two independent reasons the six are not seen; and the four reasons the six cannot be the weak pair, with the pair channel $\mathbf3\otimes\bar{\mathbf3}=\mathbf1_0\oplus\mathbf8_0$; ten checks. -->
-
 <a href="articles_physics/rank-five-from-three-the-weak-factors-as-a-condensate-index.html">Rank Five From Three: The Weak Factors as a Condensate Index, and Two Theorems Against the Composite Route</a>
 <!-- the construction, with its three statements in three statuses: a subalgebra never outranks its algebra (theorem), the sextet cannot make the weak pair (theorem, twice), the restructuring's scalar carries a doublet index (the one postulate); the three deliverables of a restructuring and which of them are free; the rank ledger $2+1+1+1=5$ against an opening balance of $3$ and the two maximal-rank ways of spending three; the lemma and its consequence that no breaking reaches rank five; wall and door, and why the door is the story; the mechanism as one object with two indices, $\Xi\in(\mathbf4,\mathbf1,\mathbf2)$, the $\mathrm{SU}(4)$ index breaking and the $\mathbf2$ index birthing, in a five-row table; the additivity certificate, ranks adding across factors and never across an inclusion, with equal dimension and greater rank as the proof; the price as one postulate in a currency the corpus already spends, and the five things not postulated; the mass ledger $M_{\mathrm{VR}}\gg v$ with the right-handed weak masses from $v_C$ and the left-handed from $v$, one vacuum breaking both; the two theorems that close the composite route, charge and confinement scale, proved in *The Charge Theorem* and only spent here; and four boundaries the construction does not cross; eleven checks. -->
-
 <a href="articles_physics/the-rank-five-stage-the-left-right-group-at-m-vr-its-zero-width-and-the-scalar-census-it-costs.html">The Rank-Five Stage: The Left–Right Group at $M_{\mathrm{VR}}$, Its Zero Width, and the Scalar Census It Costs</a>
 <!-- the one rung the corpus passes through without dwelling on: $G_{\mathrm{int}}=\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$, dimension $8+1+3+3=15$ equal to $\mathfrak{su}(4)$'s and rank $2+1+1+1=5$ two more, the standard 3-2-2-1 left–right group and not Pati–Salam ($21$) and not 3-2-1-1 (a second abelian); zero width derived rather than asserted, from the interval's rank four and the lemma that a rank does not fall without a breaking, so the raising and the lowering are one event and the argument survives the failure of the corpus's stated mechanism; the three realisations with their costs, a field with the right index, a right factor that is not gauged, or a rank-five interval the Standard Model excludes; the three ledgers kept apart, dimension $15\to15\to12\to9$, massless vectors $15\to12\to12\to9$ and vector fields $15\to21$, with twelve and not nine massless at the scale; the six-for-six swap, six out as the sextet at $32v^{2}=16g_{4}^{2}v_C^{2}$ and six in as the two weak triplets, and why the sextet cannot be the pair (charge and closure); the content at the rung, $(\mathbf4,\mathbf2,\mathbf1)\oplus(\bar{\mathbf4},\mathbf1,\mathbf2)$ per generation, sixteen Weyl and four weak doublets, $Q=T_{3L}+\tfrac12(B-L)$ with $B-L$ a cell number, and Witten parity even only given $\mathbf4\to\mathbf3+\mathbf1$ — a check of the content and not of $\mathrm{SU}(4)$; the lemma that no subalgebra outranks $\mathfrak{su}(4)$ and the index as the only object that can carry a factor in; a section on what an arrival would have to be, since no gauge factor arrives in ordinary field theory, so the stage is named and licensed by one postulate and the observables are the same under either reading; the interval kept apart from the stage, 3-2-1 of dimension $12$ and rank $4$, one abelian mixture of $B-L$ and $T_{3R}$ with $Z_R$ heavy, and hypercharge as $B-L$'s direction rotated by the right-handed mixing; twelve names with verdicts, the Left–Right stage in prose and the rank-five rung when a number is quoted, and why not "instant"; and the census as the article's main result, nine broken generators meaning nine Goldstones so the matrix's $16=6+10$ is a cut and not the stage's total, the three which the matrix cannot supply because a $(\mathbf4,\mathbf1,\mathbf2)$ is a $4\times2$ whose stabiliser is $\mathrm{SU}(3)$ at rank one and at most $\mathrm{U}(2)$ at rank two and never $\mathrm{U}(3)$, so that reading loses $B-L$, the sextet's uniqueness and $M_X^2$, with the census then conditional on three options, $20=9+11$ under the only consistent one, the potential and depth rebuilt if $\Xi$ were a $(\mathbf4,\mathbf1,\mathbf2)$ and why that is a different theory, and an earlier $16=6+3+7$ withdrawn; plus three sentences corrected and located in *Matching at $M_{\mathrm{VR}}$*, dimension nine against twelve as a label and not a count, no rank falling at any rung of $M_{\mathrm{VR}}$, and twelve vectors not nine massless at the scale; twenty checks. -->
-
 <a href="articles_physics/matching-at-m-c.html">Matching at $M_{\mathrm{VR}}$: Four Quantities Cross, and Every Mass Comes from the Vacuum That Made It</a>
 <!-- the interface article: four quantities crossing the boundary, the group $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ exact at rank five and dimension fifteen, the twelve massless vectors at $M_{\mathrm{VR}}$ — nine of the kernel and the three weak left — and the nine heavy ones as a bound rather than a value — six leptoquarks, $W_R^{\pm}$ and $Z_R$, all at the one restructuring; the couplings to be matched, $g_4\to(g_3,g_{B-L})$; the single scale $M_{\mathrm{VR}}\gtrsim250$ TeV at the floor of $K_L\to\mu e$, with $v$ the only other scale, and why the would-be unified $10^{13}$ GeV is a preference and not a threshold; the mass ledger, every mass at its own vacuum's scale, and the two structural zeros; the three absences, the weak group born at the matching, the photon formed after it, the angle computed after it; the two large scales that must not be confused, the flavour floor and the unification preference; and the receipt for the nine surviving articles, seven untouched and two with one paragraph; thirteen checks. -->
 
-#### The vacuum
+#### The Vacuum, the Masses and the Thresholds
+
+<!-- the vacuum the breaking leaves, the eight mass and threshold articles that follow it, and
+     the energy ladder that places the intervals. -->
 
 <a href="articles_physics/the-broken-vacuum-the-matrix-direction-id-the-negative-minimum-and-the-classical-source.html">The Broken Vacuum: The Matrix Direction $iD$, the Negative Minimum and the Classical Source</a>
 <!-- the broken vacuum read from the matrix side: $\langle\Xi\rangle=vD$ with $D=\operatorname{diag}(-3,1,1,1)$ the Hermitian order-parameter direction and $iD=\operatorname{diag}(-3i,i,i,i)$ the anti-Hermitian generator direction, the two kept apart throughout, forced by the lepton-line declaration and the trace condition $\ell+3q=0$, with $v$ free and the sign unobservable; the potential's declared basis stated, the three odd terms carrying a factor $\operatorname{tr}\Xi$ vanishing on the traceless hyperplane and $\operatorname{tr}\Xi^{3}$ not vanishing there, so that with it absent the shape is decided by $\lambda_{1}$ alone; the quadratic written correctly with one sign flipped, $-\mu_{\digamma_{\mathrm{qtc}}}^{2}\operatorname{tr}\Xi^{2}+\mu_{s}(\operatorname{tr}\Xi)^{2}$, so that only the traceless block condenses and the positive trace coefficient holds $\operatorname{tr}\Xi=0$ in the branch $\mu_{s}>\mu_{\digamma_{\mathrm{qtc}}}^{2}/4$, the depth $V_{\min}^{(\Xi)}=-\mu_{\digamma_{\mathrm{qtc}}}^{4}/(4c)$ with $c=\tfrac{7}{12}\lambda_{1}+\lambda_{2}>0$ in the branch $\lambda_{1}<0$, and the Standard Model Higgs depth $V_{\min}^{(H)}=-M_{H}^{2}v^{2}/8\simeq-2.5\times10^{45}\ \mathrm{J\,m^{-3}}$; the stress $\Theta_{\imath\jmath}=-V_{\min}\eta_{\imath\jmath}\neq0$, with $\Theta_{00}=V_{\min}<0$, $\Theta_{\imath\imath}=-V_{\min}>0$, $\rho=V_{\min}$, $p=-V_{\min}$, $w=-1$ and trace $-4V_{\min}>0$; the two matrices kept apart, the internal vacuum matrix $vD$ with its direction and the spacetime stress matrix proportional to the metric, so that the direction is in the spectrum $0^{9}\oplus(\pm4i)^{3}$ and not in the isotropic background stress; the two condensations kept apart, the matrix $\Xi$ at $M_{\mathrm{VR}}$ and the doublet $H$ at $v$; the ledger row restored to the centre, the broken vacuum carries a classical source and the primordial vacuum carries none, so the sharp difference is not QCD-anomaly-versus-potential but classical source versus no classical source, with the correction that the QCD anomaly is quantum and not the classical trace of the vacuum; and the cosmological-constant problem stated as the zero-point sum plus a definite negative classical term, not as a cancellation the model supplies. -->
-
-#### Masses, Couplings and the Thresholds
-
 <a href="articles_physics/the-mass-matrix-of-the-fifteen-connections.html">The Mass Matrix of the Fifteen Connections: A Nine-Dimensional Kernel and Six Leptoquarks at $32v^{2}$</a>
 <!-- the fifteen sorted by the quantum numbers of the vacuum into nine the vacuum does not move and six leptoquark, $9+6=15$, a split that is exact because every vacuum is a singlet of definite charge; the spatial block zero, a stabiliser statement; the $B-L$ row zero for the second reason, the vacuum being its own direction, so the kernel is the nine of $\mathfrak{u}(3)$; the leptoquark block $32v_C^2$ six times, $2\cdot4^2$ with $4=1-(-3)$; $\operatorname{ad}(iD)=0^9\oplus(-4i)^3\oplus(+4i)^3$; why the weak directions have no row, $W$, $Z$, $Z_R$ and the photon arriving at $M_{\mathrm{VR}}$ with the doublet index; what the article does not do; eight checks. -->
-
 <a href="articles_physics/classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy.html">Classification of the Bosons in the Primordial Model: One Grid, Fifteen Generators, Nine Massless and Six Heavy</a>
 <!-- the boson side of the classification, one name in every cell: the $4\times4$ grid over $t,x,y,z$ with $B'$ in the corner, $X^{\alpha}$ and $\bar X^{\alpha}$ in the mixed band and $g_1\dots g_8$ in the spatial block; the blocks $1+6+9$ as cells, one trace removed for the generators, which is $15=9+6$ as a picture; the corner forced by tracelessness, which is charge quantisation in one line; the spectrum stated for both phases, **all fifteen massless above $M_{\mathrm{VR}}$ — the sextet's zero exact, not approximate — and $15=9+6$ below it**, the nine massless for one reason and the six at $32v^{2}$; and the names held on deposit, since no $\mathrm{SU}(3)$ is made local above $M_{\mathrm{VR}}$, so the eight are the six spatial–spatial off-diagonals plus the two spatial diagonals, the branching $15=\mathbf 8_0\oplus\mathbf 3_{+4/3}\oplus\bar{\mathbf3}_{-4/3}\oplus\mathbf1_0$ is the partition of a fixed fifteen, and "six lost and two gained" is a true count with a false picture, with the $8v^{2}$ of the coherent $\mathfrak{so}(4)$ arrays named as an artefact and not a mass; twenty-five checks. -->
-
 <a href="articles_physics/the-15-axf-matrices-of-the-bosons-in-detail.html">The Fifteen AXF Matrices of the Bosons in Detail: Every Matrix, Every Boson, Its Entries, Its Spectrum and Its Fate</a>
 <!-- the fifteen arrays one at a time, fifteen subsections, every title naming the boson before the array: its display, its cells, its spectrum and its fate; the twelve plane arrays and the two spatial diagonals of two cells at norm $2$ and spectrum $0,0,\pm i$, the corner $iD=\operatorname{diag}(-3i,i,i,i)$ at norm $12$; the exponentials, a real rotation of the quartet or a unitary with unit-modulus eigenvalues; the mass form $m^{2}(X)=v^{2}\operatorname{tr}(X^{\dagger}[D,[D,X]])$ and its two values $32v^{2}$ and $0$; sixteen checks. -->
-
 <a href="articles_physics/the-su4-action-of-the-relativistic-quantum-case-eleven-pfeft-rows-at-the-traceless-vacuum-and-three-scalar-masses.html">The $\mathrm{SU}(4)$ Action of the Relativistic Quantum Case: Eleven PMEFT Rows at the Traceless Vacuum and Three Scalar Masses</a>
 <!-- the Lagrangian settled before anything is derived from it: the seven-term display written and each
      of PMEFT's eleven rows located in it, with a row-by-row ledger in which six of the eight entries are
@@ -3038,25 +3038,21 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      with the phase between them written nowhere, which is why this case is read from the PMEFT display —
      legitimate because an action does not depend on a vacuum — and why the covariant gauge is kept
      although the phase is broken, the price being $\zeta$ and a ghost sector both declared fluid-empty. -->
-
 <a href="articles_physics/the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html">The Yukawa Sector of the Primordial Model: One Number and Its Modulus</a>
 <!-- one operator, one matrix, two masses, no phase: $\mathcal{L}_{Y}=y_{\alpha\beta}\bar\xi^{\alpha\dagger}\Xi\xi^{\beta}$ with $y$ a $2\times2$ complex matrix on the copy index and nothing else, invariant because $\bar{\mathbf4}\otimes\mathbf4=\mathbf{15}\oplus\mathbf1$ contains the identity; **the parameter count** $8-2-2-2=2$, rephasing and one $\mathrm{U}(2)$ rotation removing six and leaving the two eigenvalues; the mass matrix $M=y_{\alpha\beta}vD_{\imath}\delta_{\imath\jmath}$ diagonal in the quartet index and proportional to $y$ in the copy index, hence **the factor three** $m_{\ell}=3m_{q}$ because the condensate is $v\operatorname{diag}(-3,1,1,1)$, and the exact block degeneracy because the three spatial lines share the entry $+v$; four distinct masses from two numbers, $3v|y_{1}|$, $v|y_{1}|$, $3v|y_{2}|$, $v|y_{2}|$; **bi-unitary diagonalisation with no residue**, since $W^{\dagger}W=\mathbb 1$ and the phase a second matrix would leave has nothing to multiply, so $CP$ is conserved exactly and $J=\operatorname{Im}\det[y y^{\dagger},y y^{\dagger}]=0$; **the one ratio prediction** $m_{e}/m_{d}=3$ against the measured $0.109$, wrong by $27.4$, and the structural reason it cannot be repaired, the same $-3$ that makes the leptoquark heavy; the Dirac neutrino at $3v|y_{1}|$ with no Majorana term because $\mathbf4\otimes\mathbf4\not\supset\mathbf1$; **what the sector does not do**, no three generations, no loop, no running, no hadronic input; thirteen checks. -->
-
 <a href="articles_physics/the-one-coupling-that-returns-the-standard-model.html">The One Coupling That Returns the Standard Model: One Equation, One Scale, One Content Statement</a>
 <!-- the single coupling statement of the category, and the only one: the matching $1/g_Y^2=1/g_R^2+1/(4g_{B-L}^2)$ at $M_{\mathrm{VR}}$, the trace identity $g_{B-L}^2=\tfrac38g_4^2$, the denominators $1,1,\tfrac23$ summing to $\tfrac83$, the angle $\tfrac38$ at the threshold, one scale bounded below by $K_L\to\mu e$, one content statement below it; the boundary condition and its failure at two scales four decades apart; the parity freeze that blocks a third scale; the register of the coupling claims removed from the other articles of the category and where each one went. -->
-
 <a href="articles_physics/the-threshold-scales.html">The Threshold Scales: One Restructuring, the Bound from $K_L\to\mu e$, and Four Routes to a Value</a>
 <!-- one restructuring at $M_{\mathrm{VR}}$ bounded from below by $K_L\to\mu e$, one measured weak scale, the would-be unified $10^{13}$ GeV and why it is not a threshold; the two objects that would turn a bound into a value: the leptoquark search, and a scalar census that fixes $v_C$. -->
-
 <a href="articles_physics/the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.html">The Heavy Sector Below Its Threshold: Decoupling, Matching, and the One Loop</a>
 <!-- breaking exact and non-perturbative, decoupling truncated in powers of $E/M$, matching computed to finite loop order; which of the three is an approximation and which is not; the single restructuring at $M_{\mathrm{VR}}$ with one measured weak scale below it; and the failure of the minimal content to run correctly, reported here and computed in *The One Coupling That Returns the Standard Model*. -->
-
-#### The Energy Ladder in the Biquaternion Universe
-
 <a href="articles_physics/gauge-groups-at-each-energy-interval-of-the-biquaternion-model.html">Gauge Groups at Each Energy Interval of the Biquaternion Model</a>
 <!-- the ladder as one object rather than a sequence of thresholds: $\mathrm{SU}(4)$ above $M_{\mathrm{VR}}$, the left–right group at the point, the Standard Model's group between, $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ below; dimension $15\to15\to12\to9$ and rank $3\to5\to4\to3$ as separate ledgers; the zero width from rank monotonicity; six generators out and six in, vector fields $15\to21$; what the universe is made of in each band (nothing heavy above, a chiral deconfined plasma between, hadrons only below $\Lambda_{\mathrm{QCD}}$); the check that the point is real ($12$ massless, not $9$); the Goldstone census $20=9+11$; and the one import $\alpha_4=0.058$ against the one derivation $b_0=34/3$. -->
 
-### The Force Content of the Model
+#### The Force Content, the Leptoquarks and the Inheritance
+
+<!-- the force content of the primordial model, the leptoquark sector at work, the Goldstone
+     mode, and what the two sectors inherit below the restructuring. -->
 
 <!-- one connection, three statuses and one absence, argued from the tests rather than from the names: one $g_4$ in three kinetic terms as the content of the word *one*, with the transcription onto $\mathrm{SU}(4)$ stated as the price; the strong group as the kernel, $\operatorname{ad}(iD)$ with spectrum $0^9\oplus(\pm4i)^3$, $\mathrm{SU}(3)=\mathrm{Stab}_{\mathrm{SU}(4)}(e_t)$, the coupling matched to $g_4$ at $M_{\mathrm{VR}}$, $\theta_4$ free and redundant above it and not $\bar\theta$ below, with the correction that the degeneracy is into the spatial block *and* one abelian factor and the rank does not move; the two theorems that foreclose the debris reading, the rank lemma $5>3$ with the two maximal-rank rows that each spend three, and the charge theorem with every sextet member at $Q=\pm\frac23$ and the pair channel $\mathbf1_0\oplus\mathbf8_0$; the index that replaces debris, $\Xi\in(\mathbf4,\mathbf1,\mathbf2)$ with rank additive across factors and the doublet index named as the one postulate; the two senses of *residual*, group-theoretic for the strong group and effective for the contact, with $G_{\mathrm F}/\sqrt2=g^2/(8M_W^2)$ accurate to $1.55\times10^{-6}$ at $100$ MeV and the disanalogy with the nuclear force stated; gravity outside the connection, curvature not in the algebra, the frame carrier and the counting $16=10+6$ against a biquaternion's eight, the quadratic action present and the dynamics absent; the three objections answered, *gravity is a gauge theory*, *the others are geometry too*, and *the graviton is a spin-two force*; the ledger $3\to5\to4\to3$ and the correction that four is a low-energy bookkeeping; the five gaps; and sixteen checks. -->
 
@@ -3069,19 +3065,12 @@ theorem on the sextet; the doublet index as the one postulate the reading needs;
 why the weak force fits only the effective one, with the numerical agreement stated; gravity outside the
 connection, curvature not in the algebra, and the counting $16=10+6$ against a biquaternion's eight; the three
 objections answered; the ledger $3\to5\to4\to3$, the five gaps and the sixteen checks. -->
-
-### The Leptoquark Sector at Work
-
 <!-- the two entries that use the six heavy directions as propagating states: both need the vacuum $iD$ and the mass $M_X^{2}=8g_4^{2}v^{2}$, so both sit below $M_{\mathrm{VR}}$ and neither is a statement about the unbroken phase. -->
 
 <a href="articles_physics/lepton-flavour-in-the-primordial-model.html">Lepton Flavour in the Primordial Model: No Generator Joins Two Lines</a>
 <!-- why there is no flavour change, and why this model has no lepton flavour to change: the lepton is the temporal line $\mathbb C e_t$, the strong group is the eight generators of $\mathfrak{su}(3)$ that fix that line and rotate the spatial triple $B_V$, and of the fifteen generators of $\mathfrak{su}(4)$ none turns the lepton into a lepton, eight annihilating it, one phasing it and six taking it into the triple, so the space of generators acting inside the lepton line is one-dimensional and one dimension cannot make a second lepton; **what the model fixes about the operator**, equal chirality coefficients from one coupling, group factor one because both vertices sit on one spatial line, $M_X^{2}=8g_4^{2}v^{2}$ so the coefficient is $1/(16v^{2})$, and the $\Delta F=0$ shift of order $1/(8g_4^{2})$; **the matrix that would have to turn it**, and why this model has one matrix aligned with itself, hence $U=\mathbb 1$, no phase, and $m_{\ell}=3m_{q}$ falsified by $27$, so the channel $K_L\to\mu e$ is undecided and the quoted $M_X$ floor is an assumption with the mixing set to one; the $K_L$ selection rule and the $|\epsilon_K|^{2}$ suppression of the $K_S$ residue; the $M_X^{-4}$ shape that survives every assumption; thirteen checks. -->
-
 <a href="articles_physics/three-diagrams-of-the-primordial-model-the-kaon-the-proton-chain-and-a-gluon-exchange.html">Three Diagrams of the Primordial Model: The Kaon, the Proton Chain, and a Gluon Exchange</a>
 <!-- three diagrams, each exercising one part of the rules and each yielding a different kind of answer: **$K_L\to\mu e$** at tree level, two mixed-plane vertices joined by one heavy propagator, $d^{a}\to e^{-}$ and $s^{a}\to\mu^{-}$ on the same spatial line, hence the group factor one and not three because the propagator is diagonal in the triplet index and there is no sum to make, the rate $3.5\times10^{-12}$ at $M_X=4.01\times10^{-5}$ J against the measured $4.7\times10^{-12}$, with the assumption about the generation matrix named and not hidden; **the proton chain**, three mixed-plane vertices on three distinct spatial lines contracted with $\epsilon_{abc}$, no diquark coupling because the fifteen's triplets carry $\pm\tfrac43$ and a $qq$ pair carries $+\tfrac23$, the power $M_X^{-10}$ from the dimension-nine operator against $M_X^{-4}$ for dimension six, and the conclusion that the connection sector is not bounded by proton stability; **the gluon exchange**, the eight corner arrays, the one Gram-matrix rotation $c_{2}=d_{2}+d_{3}$ and $c_{3}=d_{2}-d_{3}$, the sum of squares $-\tfrac43$, the completeness relation and $C_F=\tfrac43$ computed from the printed matrices rather than quoted; one coupling, so no ratio of couplings enters anywhere, and the only mass scale is $M_X^{2}=8g_4^{2}v^{2}$; fifteen checks. -->
-
-### The Goldstone Mode
-
 <!-- the one theorem the breaking is measured by, stated where the breaking is: the symmetry and its spontaneous
      failure, the potential and the vacuum manifold, the order parameter, and the count of massless modes as the
      dimension of the manifold minus the dimension of the surviving group. The sector counts the modes it needs —
@@ -3092,186 +3081,26 @@ objections answered; the ledger $3\to5\to4\to3$, the five gaps and the sixteen c
 
 <a href="articles_physics/goldstones-theorem-in-biquaternionic-form.html">Goldstone's Theorem in Biquaternionic Form</a>
 <!-- the symmetry and its spontaneous breaking; the potential, the vacuum manifold and the order parameter; the Goldstone mode and the mass matrix; the Goldstone current and the decay constant; the theorem and its proof; counting the Goldstone bosons and the coset; the effective Lagrangian and the soft limit. -->
-
-### What the Sectors Inherit
-
 <a href="articles_physics/the-quantum-numbers-below-the-breaking-the-strong-group-b-l-weak-isospin-and-the-electric-charge.html">The Quantum Numbers Below the Restructuring: The Strong Group, $B-L$, Weak Isospin and the Electric Charge</a>
 <!-- the charges read off the same list the mass matrix gives, by one criterion: a generator that annihilates the vacuum is conserved and its boson is massless. the table of six charges with the scale at which each is lost; the strong group exact at every scale and $Q$ exact below $v$; $T_{3R}$ and $B-L$ lost at $M_{\mathrm{VR}}$, $T_{3L}$ and $Y$ at $v$; $B-L$ kept as a fixed eigenvalue while its charge goes, because the lepton-line vev carries $B-L=-1$, and $B$ surviving in its place by accident of the content; $L$ broken at dimension three by the right-handed neutrino's mass, which is the seesaw's licence; the proton stable because the leptoquarks carry $B-L=\pm\tfrac43$ and no diquark vertex is available; the anomaly of $B-L$ vanishing, so $B+L$ is erased by sphalerons and $B-L$ is not; the three distinctions a reader loses first, conserved against realised, made local against broken against accidental, broken against violated. -->
-
 <a href="articles_physics/the-algebras-of-the-two-sectors-the-strong-group-on-three-dimensions-weak-isospin-on-two-the-photon-on-one.html">The Algebras of the Two Sectors: The Strong Group on Three Dimensions, Weak Isospin on Two, the Photon on One</a>
 <!-- which algebra and which module each sector is built in once the chain has run, the strong group in $\mathrm{End}(\mathbb C^3)$ and the weak factor on the doublet lines, the address each residual algebra has in $\mathrm{End}_{\mathbb C}(\mathbb B)$, and what the reduction loses, so that the two sector sections open with the algebra they need already named. -->
-
 <a href="articles_physics/the-connection-below-the-breaking.html">The Connection Below the Restructuring: Three Pieces, Three Couplings, and One Relation from Orthogonality</a>
 <!-- the frame's one covariant derivative rewritten after each step, the fifteen, the three and the three separating into the pieces the residual groups keep, with every coupling left symbolic and no value printed; the one exact relation $1/g_{\mathrm Y}^2=1/g_R^2+1/(2g_{B-L})^2$, whose factor of two is the $\tfrac12$ of $Y=T_{3R}+\tfrac12(B-L)$ read through the orthogonality of the fields; the coupling count $1\to4\to3\to2$ and the single step at $M_{\mathrm{VR}}$; and what each piece multiplies stated, so that the strong and electroweak sections inherit their notation instead of inventing it. -->
 
-## Biquaternion Universe Strong Force
-
-<!-- the strong sector as the residual of the group above $M_{\mathrm{VR}}$, and the sector where the algebra meets
-     its wall: the instanton, the ADHM datum and the theta angle, the modular group, and the statement
-     that the algebra reaches $\mathrm{SU}(2)$ and not $\mathrm{SU}(3)$; then the carrier census of
-     quantum chromodynamics — the octet at spin one, with the coordinate reading of its eight line
-     labels and the ninth slot that $B-L$ occupies, the nucleon and the hadronic spectrum at spin one
-     half, the pion, the Skyrme soliton and the axion at spin zero — and closes on confinement read as
-     an information channel. What the block imports rather than
-     derives is stated article by article: three lines, the beta coefficient and the parton densities
-     are data, and the block says so.
-
-     **The worked articles are one category on**: the QCD Lagrangian, the path integral with its two
-     regulators, the running, the parton model and the jets, the four hadronic articles, and the four
-     spin-zero Lagrangians with the three solutions they produce all sit in *Biquaternion Universe Strong
-     Force: Particular Cases*, placed after the effective field theory block, so that the strong sector's
-     actions stand beside the primordial and the electroweak ones and not inside a carrier census.
-     **This category states the census** — which group, which octet, which eight matrices, which three
-     lines — and the census is what makes a Lagrangian mean anything. **Nothing is rewritten by the
-     split**: each entry keeps its address and its comment. -->
-
-### Generalities
-
-<a href="articles_physics/the-symmetry-group-su3-of-the-strong-force.html">The Symmetry Group SU(3) of the Strong Force</a>
-<!-- which group the category carries, answered as $\mathrm{SU}(3)$ of dimension eight and rank two; the eight as six roots plus two Cartan, the two being the nonzero differences of the three diagonal frame; the group as the stabiliser of a line in the rung above, so the descent from fifteen to eight removes seven directions, six that move the line and its phase, and is a containment and not an analogy; the two layers stated plainly, no generator an element of $\mathbb{B}$ and each a sum of two or three Conway words, hence an endomorphism of the carrier copy, so the group has an address and the algebra is not entered; why eight equals eight is a coincidence of counting, since $\mathbb{B}$'s compact part is $\mathrm{U}(2)$ of dimension four with a two-dimensional module while $\mathfrak{su}(3)$ needs a complex three; the triplet and the octet, the colour lines as coordinates and not charges, and the ninth slot, since the breaking supplies $\mathfrak{u}(3)=\mathfrak{su}(3)\oplus\mathfrak{u}(1)_{B-L}$ and the rank stays at three; and the boundary, three colour lines, the beta coefficient and the parton densities imported as data, confinement read as a loss of partonic information and not derived as a mechanism, asymptotic freedom transcribed, and no value. -->
-
-<a href="articles_physics/instantons-and-solitons-in-biquaternionic-form.html">Instantons and Solitons in Biquaternionic Form</a>
-<!-- two sign patterns, two kinds of localised solution; the topological charge and its density; the density as a total derivative; self-duality in the Euclidean case; whether the framework's invariants supply the density; the BPST instanton and its equation of motion; solitons and what stability requires. -->
-
-<a href="articles_physics/the-adhm-construction-and-biquaternion-instanton-data.html">The ADHM Construction and Biquaternion Instanton Data</a>
-<!-- self-duality as a quaternionic equation; the ADHM equations; the dimension of the moduli space; the minimal datum and the BPST instanton; the twistor construction and the quaternionic geometry. -->
-
-<a href="articles_physics/the-semiclassical-expansion-and-the-instanton-gas-in-biquaternionic-form.html">The Semiclassical Expansion and the Instanton Gas in Biquaternionic Form</a>
-<!-- the Euclidean path integral and steepest descent; the one-instanton measure and collective coordinates; the theta vacuum and the sum over sectors; the dilute instanton gas; the one-loop prefactor and dimensional transmutation. -->
-
-<a href="articles_physics/the-theta-parameter-and-strong-cp-in-biquaternionic-form.html">The Theta Parameter and Strong CP in Biquaternionic Form</a>
-<!-- the theta term and its density, written in cells with the gammas confined to the closing Gamma Formulation and the two Dirac equations stated there; periodicity and the theta vacuum; strong CP and the value of theta; the chiral rotation and the invariance of the physical parameter. -->
-
-<a href="articles_physics/electric-magnetic-duality-and-the-modular-group-in-biquaternionic-form.html">Electric–Magnetic Duality and the Modular Group in Biquaternionic Form</a>
-<!-- duality of the free field and its internal character; the complex coupling and the modular group; the charge lattice and the quantisation condition; the modular action on the charge lattice; the biquaternion reading, continuous duality and a discrete group. -->
-
-<a href="articles_physics/quantum-chromodynamics-as-the-residual-of-su4.html">Quantum Chromodynamics as the Residual of $\mathrm{SU}(4)$: The $\mathrm{SU}(3)$ Wall, Restated</a>
-<!-- what the framework already reaches; the strong group and why nothing derives a three; confinement and the absent mechanism; the chiral-fermion issue; the running strength and asymptotic freedom, as data; the ledger; the object each row needs. -->
-
-<a href="articles_physics/the-theta-vacuum-in-biquaternionic-form.html">The Theta Vacuum in Biquaternionic Form</a>
-<!-- the topological charge and the $\theta$ term; the $\theta$ vacuum and the central phase; the angle as the phase of a determinant; periodicity and the parity reading; the index, the eta invariant and the central integer; the partition function and the topological susceptibility. -->
-
-### Spin 1
-
-#### The content
-
-<a href="articles_physics/the-gluon-an-octet-outside-the-biquaternion-algebra.html">The Gluon: An Octet Outside the Biquaternion Algebra</a>
-<!-- the gluon in standard quantum chromodynamics; what the framework reaches, the free constituent; the obstructions to the octet; the enlarged carrier and the price of embedding, the connection potential $\mathcal{A}_\mu=g_sG^a_\mu\lambda_a/2$ as a $3\times3$ traceless anti-Hermitian block of $M_2(\mathbb{B})\cong M_4(\mathbb{C})$, and the explicit biquaternion closed forms of the embedded $\mathrm{SU}(3)$ elements; the boundary of the category. -->
-
-<a href="articles_physics/the-eight-axf-matrices-of-the-gluons-in-detail-every-matrix-every-gluon-its-entries-its-spectrum-and-its-fate.html">The Eight AXF Matrices of the Gluons in Detail: Every Matrix, Every Gluon, Its Entries, Its Spectrum and Its Fate</a>
-<!-- the strong-force counterpart of *The Fifteen AXF Matrices of the Bosons in Detail*, and one of the three articles where the retired word is discussed: the eight arrays of the $3\times3$ block one at a time, six planes in three pairs and two Cartan directions, with the address of each ($r\bar g$ and $g\bar r$ as the two signs of one entry, the two Cartans as differences of rows with the third left out); the entries, the spectrum $0,0,\pm i$ on all eight, the exponentials, and the mass $0$ at every step because $[g_a,D]=0$; the eight close, all $28$ brackets in the span, $27$ nonzero, $[g_4,g_5]=2(g_3+g_8)$ the one two-term entry, and $\operatorname{tr}(d_2d_3)=+1$ the one Gram entry that is not a delta; the ninth cell is not a ninth gluon, $\operatorname{diag}(0,1,1,1)=\tfrac34\mathbb 1+\tfrac14D$; and the letters read on the matrices with the three tests and the empirical ground. -->
-
-<a href="articles_physics/the-three-lines-in-su3-a-coordinate-label-on-the-eight-not-a-charge.html">The Three Lines in $\mathrm{SU}(3)$: A Coordinate Label on the Eight, Not a Charge</a>
-<!-- what a line letter means below $M_{\mathrm{VR}}$, the second half of the pair whose first half is *The Three Lines in $\mathrm{SU}(4)$*: why the residual is $\mathrm{SU}(3)$ and not $\mathrm{SO}(3)$, since two diagonal bosons require rank two and a rank-one group has one; the strong group never broken, $[D,X]=0$ on the spatial block, so the eight are exact zeros of the mass matrix; the nine slots of $3\otimes\bar3=8\oplus1$ printed before anything is subtracted, six off-diagonal and three diagonal with the trace excluded, so $9\to8$ is the same arithmetic as the companion article's $16\to15$ applied one size down; the two diagonal gluons as a space and not a pair, the left-invariant statement being that the lepton-line entry is $-3ia$ so the spatial-block Cartan is exactly the span of $d_2,d_3$, with $d_2=i\lambda_3^{\mathrm{emb}}$ exactly, $d_3$ a unit combination of both, equal individual norms and therefore no rescaling, and a Gram $\begin{pmatrix}2&-1\\-1&2\end{pmatrix}$ of determinant $3$ whose eigenvalues $1$ and $3$ say the pair is a basis but a sheared one, the corpus itself calling $\operatorname{tr}(d_2d_3)=+1$ the array form of the statement that a line basis is a choice and the algebra is not; the ninth slot occupied rather than empty, since $\operatorname{diag}(0,1,1,1)-\tfrac34\mathbb 1=\tfrac14D$ identifies the singlet with the corner, which is why fifteen generators and not sixteen, with the three properties that separate the singlet from the octet and the reason a ninth gluon would be the same error as a fourth weak boson; the labels still coordinates, the group now made local, so $C_F=4/3$, $C_A=3$ and $T_R=\tfrac12$ are measurable against the letters that are not; the rank ledger $3=3$, correcting "the rank drops" as true of the simple factor and false of the algebra; fifteen checks. -->
-
-### Spin 1/2
-
-#### The content
-
-<a href="articles_physics/the-spin-charge-hilbert-space-and-the-su3-supermultiplets-in-biquaternionic-form.html">The Spin–Charge Hilbert Space and the SU(3) Supermultiplets in Biquaternionic Form</a>
-<!-- the abstract Hilbert space and the von Neumann condition; Pauli's spin doubling and the spin multiplets $\mathcal{H}_S^{2s+1}\otimes\mathcal{H}_\infty$; Heisenberg's and Kemmer's charge multiplets; the spin–charge space $\mathcal{H}_S\otimes\mathcal{H}_Q\otimes\mathcal{H}_\infty$ and a state vector's label; superselection rules and coherent subspaces; symmetry as rays, the unitary/antiunitary dichotomy from the automorphisms of $\mathbb{C}$, and the central extension; the biquaternion reading — the spin factor is the framework's own, the charge factor lies beyond the localisation ceiling, the infinite-dimensional factor is unconstructed. -->
-
-<a href="articles_physics/su3-representations-and-the-gell-mann-okubo-mass-formula-in-biquaternionic-form.html">SU(3) Representations and the Gell-Mann–Okubo Mass Formula in Biquaternionic Form</a>
-<!-- the irreducible representations as traceless bisymmetric tensors of degree $N(p,q)=\frac12(p+1)(q+1)(p+q+2)$; the Okubo basis and the three $\mathfrak{su}(2)$ subalgebras I, U, V; the admissibility condition $p-q\equiv0\pmod3$; the octet reduction $\Xi_3\oplus\Xi_2\oplus\Xi_2^{*}\oplus\Xi_0$; the Zeeman analogy and the Gell-Mann–Okubo formula with its hypercharge and charge splittings; the baryon-octet relation checked against the PDG at $0.58\%$; $m_0$ identified with the spin–mass formula — recorded as external to the biquaternion algebra, which the localisation ceiling keeps at $\mathrm{SU}(2)$. -->
-
-### Focus on informational aspects
-
-<a href="articles_physics/confinement-and-the-loss-of-partonic-information-in-biquaternionic-form.html">Confinement and the Loss of Partonic Information in Biquaternionic Form</a>
-<!-- confinement and the order parameter; the parton labels and their loss; the parton picture as an ultraviolet description; confinement as an effectively idempotent channel; the mass gap and the correlation length; what the framework can and cannot state; the bag as a linear boundary condition, the one-sided and two-sided Dirac equations, and the reduction to a boundary equation. -->
-
-## Biquaternion Universe Electroweak Force
-
-<!-- the electroweak sector built from the group that survives the restructuring: the algebra
-     $\mathfrak{su}(2)\oplus\mathfrak{u}(1)$, the hypercharge and the parity lock, the mixing angle that
-     makes the photon pure charge, the oblique parameters that count what a heavy sector does to the
-     neutral currents, the chiral wall, and the group read as a spin group, so that the representation a
-     field carries is fixed by its spin; then the carrier census — the weak spectrum the restructuring
-     leaves, three neutrals of rank two and a charged pair with $\rho=1$, the $W$, the $Z$ and $W_R$ at
-     spin one with the representative fixing and the Stueckelberg route to the mass, the chiral fermions
-     with the anomaly and the flavour matrices at spin one half, the Higgs doublet and the custodial
-     symmetry at spin zero — and closes on the restructuring read as an erasure of information.
-
-     **The worked articles are one category on**: the four vector Lagrangians with the Higgs block, the
-     three spin-one field equations, the Majorana equation, the two spin-zero solutions, and the seven
-     flavour and anomaly articles all sit in *Biquaternion Universe Electroweak Force: Particular Cases*,
-     placed after the effective field theory block. **This category states the census** — the group and
-     its hypercharge, the mixing angle, the weak spectrum the restructuring leaves, the chiral fermions
-     and the doublet — and the worked articles follow it. **Nothing is rewritten by the split**: each
-     entry keeps its address and its comment. -->
-
-### Generalities
-
-<a href="articles_physics/the-symmetry-group-su2l-times-u1y-of-the-electroweak-force.html">The Symmetry Group SU(2)_L × U(1)_Y of the Electroweak Force</a>
-<!-- which group the category carries, answered as $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ of dimension four and rank two; three weak-isospin generators and one hypercharge, the rung of the arithmetic being the non-abelian three while the abelian factor rides along, which is why the block calls this rung the weak factors in the plural; the algebra's own compact group $\mathrm{U}(2)$ and the two factors as its two normalisations, related by the parity lock $q\equiv2j\pmod 2$ which is the kernel of the exponential and not an equality of groups; the rank arithmetic, two here against the endpoint's five, so the factors arrive as an index on the condensate and not as fragments of the fifteen; the doublet and the hypercharge with $Q=Y+T_3$; the mixing fixed by $g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$ and the unbroken direction the electric charge, with the three neutral states carrying three denominators; and the boundary, the hypercharge assignment imported from four anomaly conditions leaving three rays with the discrete choice made by measured charges, no value for the mixing angle, the chiral wall at its sharpest since the algebra's left action is vector-like, the factors not being debris, and no new arena. -->
-
-<a href="articles_physics/the-fourth-generator-the-abelian-factor-on-the-ladder.html">The Fourth Generator: The Abelian Factor on the Ladder, and Why the Chain Is Not Broken</a>
-<!-- the article that owns the exception, because the electroweak category carries four generators where the ladder carries three and a reader is entitled to ask whether the rung is a rung at all; the answer, that the ladder is a chain of simple groups and its arithmetic $3+5+7=15$ is exact about simple groups and silent about abelian ones, since an abelian factor has dimension one, rank one, no roots and no increment in $2n-1$; four is not $n^{2}-1$ and the group has a one-dimensional centre, so the electroweak group is neither a rung's count nor a rung's kind; the two ledgers, the rung and the category, with the naming asymmetry that two categories are named by their simple rung and one by its pair, the strong block booking $B-L$ as the ninth slot while the electroweak block books $Y$ as a factor, both correct; the three reasons the abelian factor is not a rung, the rank that cannot rise so it cannot be debris, the algebra whose own group is the quotient $\mathrm{U}(2)=(\mathrm{SU}(2)\times\mathrm{U}(1))/\mathbb{Z}_2$ and not the product with the parity lock $q\equiv2j\pmod 2$ as the difference, and the breaking after which the abelian direction's fate is to survive as $\mathrm{U}(1)_{\mathrm{em}}$, the intersection of the chain's three stabilisers generated by the one direction satisfying all three; the second abelian factor, $B-L$ costing no rank because $iD=T_x+T_y+T_z$ replaces the third Cartan while $Y$ costs one, so that rank rises $3\to5$ while the generator count falls $15\to13$; the rank coincidence that $\operatorname{rank}(\mathrm{SU}(2)\times\mathrm{U}(1))=\operatorname{rank}\mathfrak{su}(3)$ and why rank is not the ladder's coordinate; and the three falsifiers that would break the ladder, a rank that rises, a simple electroweak group, a chain that branches, none of which holds. -->
-
-<a href="articles_physics/the-electroweak-symmetry-group-and-the-hypercharge-assignment.html">The Electroweak Symmetry Group and the Hypercharge Assignment: The Group and the Derived $Y$</a>
-<!-- the group and its two normalisations, with the algebra $\mathfrak{su}(2)\oplus\mathfrak{u}(1)$ and the distinction from $\mathrm{U}(2)$; the three labels and $Ϙ=Y+T_3$; the seven-row hypercharge table with $T_3$, $Y$, $Ϙ$ and $Y_W=2Y$; the triangle coefficient and the three lemmas by which $SU(2)^3$, $SU(3)^3$ and the mixed conditions vanish identically; the four surviving conditions written both in the left-handed and in the right-handed convention; the $3\times5$ matrix, its rank three and the two-dimensional solution space spanned by $(1,1,1,-3,-6)$ and $(0,1,-1,0,0)$; the cubic collapsing to $18p(9p^2-q^2)=18p(3p-q)(3p+q)$ and the three rays, with the third excluded because both doublets would be half-integrally charged; the overall scale as a convention traded against $g_{\mathrm Y}$; the Witten condition and the count $N_c+1=4$; $Y_{\tilde\omicron_{\mathrm{hgs}}}=\pm\tfrac12$ from Yukawa invariance and the chain content $\to$ anomalies $\to$ charges $\to$ scalar; and why the framework's central phase is vector-like and so cannot be $Y$. -->
-
-<a href="articles_physics/the-weinberg-angle-and-the-three-neutral-states.html">The Weinberg Angle and the Three Neutral States: One Mixture, Three Denominators</a>
-<!-- the two neutral currents $J^3$ and $J^Y$ before mixing; the single condition that fixes the angle, $g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, i.e. the rotation that makes the photon pure charge, with $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the proof in three lines that the $Z$ bracket is $\sqrt{g^2+g_{\mathrm Y}^2}(J^3-\sin^2\theta_WJ^Q)$ and that the square is $g_{\mathrm Y}^2/(g^2+g_{\mathrm Y}^2)$, so the $\sin^2$ is a residue and not a convention; the chiral decomposition $g_L=T_3-Q\sin^2$, $g_R=-Q\sin^2$, $g_V=T_3-2Q\sin^2$, $g_A=T_3$ exact, and the four-row table of $T_3$, $Q$, $g_L$, $g_R$, $g_V$, $g_A$, $A_f$ at $0.23122$; the electron's $g_V=-0.0376$, seven per cent of its $g_A$, and the near-cancellation at $\sin^2=\tfrac14$; the contact interaction $4G_F/\sqrt2$ and neutrino–electron scattering; the Paschos–Wolfenstein ratio of differences $R^-=g_L^2-g_R^2=\tfrac12-\sin^2\theta_W$, with the $\tfrac59\sin^4$ terms cancelling exactly and worth $0.0297$, eleven per cent of $R^-$, and the parton distributions cancelling because both excesses carry the same valence difference; Gargamelle 1973; the three angles $0.22305$, $0.23122$, $0.23148$ with $\kappa_{\mathrm{OS}}=0.9647$ and $\kappa_{\mathrm{eff}}=1.0011$, the product test $\sin^2\cos^2=0.17330$ against $0.17776$ and the Jacobian $c^2/(c^2-s^2)=1.40$ turning $2.5$ into $3.5$ per cent, with the relation to $\Delta r$ labelled as a rewriting; the $Z$ pole with eight widths to half a per cent, $N_\nu=499.0/165.9=2.984$ angle-free because the neutrino's $Z$ coupling has no $Q$, the asymmetries $A_{FB}$ and $A_{LR}$ with the $b$ and $A_{LR}$ residuals at $2.6$ and $1.8$ standard deviations and the three-sigma tension, and $R_\ell$, $R_b$, $R_c$; what the neutral current measures that the charged one cannot; the agenda's *no route yet* row, the missing pair rather than the missing number, the arena without the metric, and the three things absent. -->
-
-<a href="articles_physics/the-electroweak-pair-in-the-biquaternion-framework-the-quotient-and-the-parity-lock.html">The Electroweak Pair in the Biquaternion Framework: The Quotient and the Parity Lock</a>
-<!-- the electroweak part of the Standard Model audit, given its own place; the algebra shared and the group not shared, $\mathfrak{u}(2)$ against $SU(2)\times\mathrm{U}(1)$; the quotient $\mathrm{U}(2)=(SU(2)\times\mathrm{U}(1))/\mathbb{Z}_2$ and the kernel lattice $L=\pi i m\,e_t+\pi n\,\vec U$ with $m\equiv n\pmod 2$; the parity lock $q\equiv 2j\pmod 2$ read on representations, which the product does not impose; the observed hypercharge table checked at $q=6Y$, with the equivalence to charge in thirds and the statement that the lock is met and not derived; the two normalisations free and unrelated, so the mixing angle is no framework number; the pair's ledger; three refused inferences. -->
-
-<a href="articles_physics/su2l-times-su2r-two-sides-six-generators-one-group.html">$\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$: Two Sides, Six Generators, One Group</a>
-<!-- the group as the compact form of the doubled complex algebra, dimension six and rank two, the double cover of $SO(4)$ and the spin group of four dimensions, with $s=\tfrac12$ per factor and $0\oplus1$ for the pair; the two one-sided families of the vector part, $L(\mathfrak{k})\oplus R(\mathfrak{k})=\mathfrak{so}(4)$ at the element level for free, commuting because they act on the two ends, and split into the self-dual and anti-self-dual halves by the sign of the bracket; the sandwich and the tie, $g_R=g_L^{*}$ giving the Lorentz group against the untied $\mathrm{Spin}(4)$; the two modules, the carrier for spacetime and the tensor factors for the internal factors, and the naming rule that decides which; the four roles, spacetime rotations, the chiral symmetry of the strong sector, the custodial symmetry giving $\rho=1$, and the local left-right symmetry, which is not observed and whose comparison with the observed spectrum is the Standard Model audit's section on why only one side is made local; the cost ledger, two $SU(2)$'s and a circle free against $SU(3)$ for a layer and $SO(10)$ unavailable; what would settle it; and thirteen checks. -->
-
-<a href="articles_physics/electroweak-theory-in-the-biquaternion-framework-the-u2-reach-and-the-chiral-wall.html">Electroweak Theory in the Biquaternion Framework: The U(2) Reach and the Chiral Wall</a>
-<!-- what the framework already reaches; the chiral-fermion obstacle, an algebra is not a chiral connection theory; weak hypercharge, nothing derives it; the scalar sector and symmetry breaking; fixing and the physical content of an orbit; the ledger; the object each row needs. -->
-
-<a href="articles_physics/the-extension-of-the-central-phase-the-centre-bounds-the-symmetry-group.html">The Extension of the Central Phase: The Centre Bounds the Symmetry Group</a>
-<!-- the extension problem: the framework's continuous symmetry is the central phase $e^{i\theta}e_0\cong U(1)$, central, compact and global, and the minimal-coupling principle asks for its local version and a connection; why the connection fails, the Lie algebra of the phase being the one-dimensional span of the central $ie_0$ so a connection valued in it is central, couples to nothing and collapses the covariant derivative to the ordinary one; the group structure of the slice $U(2)=(SU(2)\times U(1))/\mathbb{Z}_2$ with the abelian factor the central phase, the $SU(2)$ the real-quaternion triple and the $\mathbb{Z}_2$ the double cover; the precise scope of the cap, the centre fixing the abelian factor at $U(1)$ because it is the whole uniform symmetry while the size of the group is fixed by the four-dimensional anti-Hermitian sector, and the enlargement changing the algebra and not its centre, every matrix algebra over $\mathbb{C}$ having centre the scalars; two readings stated and neither chosen, that the central extension is the whole extension, and that the central phase is the trace of a local structure the algebra does not contain, so the ceiling is a constructive programme. physical readings. -->
-
-<a href="articles_physics/representation-is-a-function-of-spin.html">Representation Is a Function of Spin</a>
-<!-- the claim that the symmetry group is the spin group, so the representation a field carries is fixed by its spin and cannot be chosen; the group $\mathfrak{su}(2)\oplus\mathfrak{u}(1)$ and the three carriers, the line $\mathbb{R}e_t$ for spin zero, the minimal left ideal $S_+\cong\mathbb{C}^2$ for spin half and the vector part $\mathfrak{k}$ for spin one; the correspondence table against what the model needs; the scalar row, the carrier being the centre and hence trivial, so no doublet and no non-abelian breaking, while the abelian mechanism survives; the fermion row, left multiplication keeping the letter and acting identically on both values, so no chiral non-abelian action, with the abelian charge element $b$ as the exception; the vector row, the adjoint matching so that the kinematics and self-couplings are Yang-Mills; and what would break the theorem, a group commuting with the Lorentz action or a second module for one spin, neither present. -->
-
-<a href="articles_physics/the-connection-carrier-of-the-material-sector-why-the-action-is-one-sided.html">The Connection Carrier of the Material Sector: Why the Action Is One-Sided</a>
-<!-- the carrier collected in the physics part: why it is a minimal left ideal, closed under the action and irreducible by minimality, of complex dimension two, and why one side and not two, since a right multiplication does not preserve a left ideal; the first result, the left family multiplicative in its parameter, $L_a\circ L_b=L_{ab}$, so the coupling composes; the second, the single operator not an endomorphism, $L_a(xy)=axy$ against $L_a(x)L_a(y)=axay$, so the representative action is a module action and not an automorphism, which is the technical form of the sector's central claim and the reason the geometric reading follows; the third, the left action restricted to the spin group being the spin representation on a minimal left ideal; the trace discriminator, conjugation against the left product in multiplicativity, trace, star and Hermiticity, with the measured residual $2\times10^{-15}$ for conjugation and a generically nonzero trace for the left product; what the carrier supplies, a vector-like module and no chiral one; and the pointer argument for filing the three results where a physics reader looks. -->
-
-<a href="articles_physics/electroweak-precision-observables-the-oblique-parameters-s-t-u.html">Electroweak Precision Observables: the Oblique Parameters $S$, $T$, $U$</a>
-<!-- **the count $8-2-3=3$**: four self-energy functions with value and slope, two values killed by electromagnetic local invariance, three absorbed by $\alpha$, $G_F$, $M_Z$, and the three survivors as a dimension and not a convention; **transversality as article 7's Ward identity**, $\Pi^{\mu\nu}_{\gamma\gamma}=P^{\mu\nu}\Pi_{\gamma\gamma}$, so that the longitudinal projector is absent identically and the same $P$ that makes the propagator invertible makes the self-energy transverse; $\alpha T=\rho-1$, so that **the custodial article's $\rho$ is $T$'s numerator**, with $T=0.05$ giving $\rho-1=3.6\times10^{-4}$ and the zeros of $T$ and $U$ as the value and the derivative of one relation $\Pi_{WW}(q^2)=\Pi_{W^3W^3}(q^2)$; **$S$ read as the $W^3$--$B$ mixing coefficient**, whence a vector-like singlet, a hypercharge-only state and an exactly degenerate doublet all sit at zero, and the parameters measure multiplet structure and not particle count; the Veltman bracket with **two limits of different kind** — $m_1^2$ for a hierarchy, $(\Delta m^2)^2/(3m^2)$ for a near-degenerate pair, so that the popular $\Delta\rho\simeq N_cG_F\Delta m^2/(8\sqrt2\pi^2)$ overestimates by two orders of magnitude, and the five-row table of exact values beside it, the top--bottom $T=1.27$ sitting *inside* the reference; the measured $0.00\pm0.07$, $0.05\pm0.06$, $0.02\pm0.06$ with **an $S$--$T$ correlation near $+0.9$**, so that the uncertainties cannot be combined in quadrature; **the pre-2012 Higgs bound** from $dS/d\ln M_H=1/(6\pi)$, the one precision prediction that came true; **the scheme, quantified** — $4s_W^2c_W^2/\alpha$ is $91.0$ or $97.4$, a $7$ per cent shift on $S$ — and the oblique truncation named as a hypothesis with a date on it. -->
-
-### Spin 1
-
-#### The content
-
-<a href="articles_physics/fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem.html">Fixing the Representative in the Electroweak Theory: $R_\xi$ Conditions, Ghosts and the Goldstone Equivalence Theorem</a>
-<!-- the parameter named: the corpus writes $\zeta$, the title keeps $R_\xi$, and $\xi^a$ stays the Goldstone where article 4 put it; **the zero mode of the quadratic kernel as the orbit**, $v=(p_\mu,iM)$ with $\lVert Kv\rVert/\lVert v\rVert=4.6\times10^{-16}$, so that the mixing the functional cancels and the flat direction it lifts are one object; the massless kernel $\Pi\delta+p_\mu p_\nu$ singular and the massive one invertible, because a mass term is the representative condition that removes the flat direction; **one functional, two jobs** — the cross term $+M\xi\partial\cdot A$ cancelling $-M\xi\partial\cdot A$ and the $\xi^2$ term supplying $\zeta M^2$ — with the three-row table; $M_{\xi^\pm}=\sqrt\zeta M_W$, $M_{\xi^0}=\sqrt\zeta M_Z$, a seven-row table, degenerate with the vectors at $\zeta=1$, and the statement that this mass is a coordinate; the ghosts from $\det M$ with **the neutral $2\times2$ block of rank one**, eigenvalues $0$ and $\zeta M_Z^2$, the zero eigenvalue being the photon's ghost and therefore the statement that $\mathrm{U}(1)_{\mathrm{em}}$ is unbroken; **three weights** (measure $\det M$, statistics $-1$ per closed loop, ghost number $\pm1$); **one propagator formula**, $\frac{P}{\Pi-M^2}+\frac{\zeta L}{\Pi-\zeta M^2}$, verified against $K=(\Pi-M^2)\delta+(\frac1\zeta-1)p_\mu p_\nu$ to $2.2\times10^{-16}$, with the five-row table of propagators and poles; **the three limits from one formula** — Feynman–'t Hooft at $\zeta=1$, Landau at $\zeta=0$, the Proca propagator at $\zeta\to\infty$, the last verified to the order of the off-shellness; **what $\zeta$ cannot change**, the residue at the physical pole being $P_{\mu\nu}$ and carrying no $\zeta$, and a conserved current drifting by $4.5\times10^{-16}$ across five representatives while an unconserved one drifts by $0.78$; **power counting**, every $R_\xi$ propagator falling as $1/\Pi$ so that $D\le4$ independently of $L$, against the unitary representative where one internal vector line adds $2$; and **the equivalence theorem** from $\epsilon_L^\mu=p^\mu/M+O(M^2/E^2)$, with the deviation table, the residual $M^2/2E^2$, and unitarity saturated at $\sqrt{8\pi}\,v=1.23$ TeV. Last section: **the agenda's fixing row discharged at the level of the procedure** and its electroweak instantiation transcribed, because the group, the representation and the scalar are still *no route yet*; $\zeta$ is a coordinate and is not derivable in principle. -->
-
-<a href="articles_physics/the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html">The Weak Sector Below $M_{\mathrm{VR}}$: Three Neutrals of Rank Two, a Charged Pair, and $\rho=1$ at Tree Level</a>
-<!-- the weak sector as one ledger: seven vector fields under five names, six of them arriving with the doublet index and none of them a generator, plus $B'$, the model's own fifteenth direction, $W^3_L$, $W^3_R$, $B'$ and $W^\pm_L$, $W^\pm_R$; the neutral $3\times3$ matrix $v_C^{2}a_1a_1^{\mathsf T}+v^{2}a_2a_2^{\mathsf T}$ with $|a_1|^2=|a_2|^2=\tfrac58$ and $a_1\cdot a_2=-\tfrac38$, rank two because two rank-one terms are all there is, hence exactly one null direction $a_1\times a_2\propto(1,1,\sqrt{2/3})$, the photon, and the two masses $\tfrac25g^{2}v^{2}$ as the Schur complement and $\tfrac58g^{2}v_C^{2}$ as $|a_1|^{2}$; the charged block diagonal, $M_W=\tfrac12g_Lv$ and $M_{W_R}=\tfrac12g_Rv_C$, no off-diagonal because no scalar carries both weak indices; the two halves joined in $\rho=M_W^2/(M_Z^2\cos^2\theta_W)=1$ exactly at tree level, and the ratio $M_X^2/M_{W_R}^2=2g_4^2/g_R^2$; the bidoublet kept as a labelled extension with its own numbers, the determinant $(\tfrac14g_Lg_R)^{2}(\kappa^{2}-\kappa'^{2})^{2}$, $\pi/4$ at equal couplings at every $\beta$, and $\rho=1-\sin2\beta=0.8013$ at $\beta=0.1$ against $1.00038\pm0.00020$ measured, which is why the minimal content has none of it; what the article does not do; eighteen checks. -->
-
-### Spin 1/2
-
-#### The content
-
-<a href="articles_physics/chiral-fermions-in-the-biquaternion-framework.html">Chiral Fermions in the Biquaternion Framework</a>
-<!-- the two chiral halves and the projectors; chiral local symmetry on the Dirac module; what the centre supplies, a vector-like abelian sector; the mass term and the real structure; an external reading of the Majorana condition and the spacetime signs, the verified real-symmetric transform, the printed slips and the non-Hermitian claim kept in its own (2+2) sector; chirality is not the sector split; what the framework supplies, transcribes and does not supply. -->
-
-<a href="articles_physics/the-neutrino-and-majorana-fermions-in-biquaternionic-form.html">The Neutrino and Majorana Fermions in Biquaternionic Form</a>
-<!-- Dirac, Weyl and Majorana, the three notions; the two Dirac equations, the chiral pair in the algebra and the pair operator on the module, and the separate $\flat$-equation; the cell frame and the signs; charge conjugation as a real structure on the spinor module, its cell, its frame dependence, and the two operator readings of it, commuting on functions and anticommuting on symbols; the Majorana condition and the mass term, the propagated constraint, the self-conjugate field against the non-self-conjugate mode, and the bilinears; which conjugation of the algebra is charge conjugation; whether the material/informational split helps or obstructs; what the framework does and does not derive; the gamma formulation of the frame cells. -->
-
-### Focus on informational aspects
-
-<a href="articles_physics/the-higgs-mechanism-as-an-erasure-of-information-in-biquaternionic-form.html">The Higgs Mechanism as an Erasure of Information in Biquaternionic Form</a>
-<!-- the symmetric phase and the information in its vacuum; the flat directions of the potential; the erasure as the elimination of a representative direction; where the information goes, the longitudinal mode and the mass; the symmetry-breaking map as a channel; the vacuum as a stable record. -->
-
-## Biquaternion Universe Particle Standard Model Effective Field Theory (SMEFT)
+### What May Be an Integrand
 
 <!-- **The Standard Model is below VR and below VR only.** $M_{\mathrm{VR}}$ is the energy of
-     *Biquaternion Universe Vacuum Restructuring (VR)*, which stands above this category: above it the
+     *Biquaternion Universe Vacuum Restructuring (VR)*, which is the first section of this category: above it the
      group is $\mathrm{SU}(4)$ and the primordial force holds, below it the group is
-     $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ and this category counts what survives. **No row of
+     $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ and this section counts what survives. **No row of
      this census exists above VR**, and no primordial row exists below it: the two censuses are the two
      sides of one energy and not two descriptions of one regime. **The census is the input to a chain and not the
-     end of one**: the subsection *The Chain After the Action of the Standard Model*, below, carries this density
+     end of one**: the chain sections below carry this density
      through $Z$, $W$ and $\Gamma$ to the $S$-matrix, and its five members inherit the primordial pack's rule.
      The two chains meet at $M_{\mathrm{VR}}$, where each one's last matching is the other's first condition. -->
 
-<!-- the category the restructuring returns: the Standard Model's broken phase enumerated as a census
+<!-- the section the restructuring returns: the Standard Model's broken phase enumerated as a census
      instead of quoted. The content after the vacuum $iD$: twelve gauge fields, one real scalar, twelve
      species in twenty-four field slots. The rule that decides what is admissible — a Lorentz scalar, invariant
      under the residual group, of dimension at most four, and built from the fields the broken phase
@@ -3279,12 +3108,12 @@ objections answered; the ledger $3\to5\to4\to3$, the five gaps and the sixteen c
      further Proca rows outside them, fifty-three vertices, twenty blocks, eighteen constants and
      nineteen parameters, one of which multiplies no piece. The method is enumeration and not derivation:
      physical particles first, then the free kinetic and mass terms, then the minimal interactions, and
-     no symmetric-phase derivation anywhere, since the symmetric side belongs to *Biquaternion Universe
-     Vacuum Restructuring* and this category only reads what that restructuring leaves. What the
-     category refuses to claim is that the enumeration derives the Standard Model from $\mathbb{B}$; it
+     no symmetric-phase derivation anywhere, since the symmetric side belongs to *Origin of the Model* and this section only reads what that
+     restructuring leaves. What this
+     section refuses to claim is that the enumeration derives the Standard Model from $\mathbb{B}$; it
      does not, and the corpus's $\mathrm{U}(2)$ ceiling is where that question is answered. -->
 
-### The Boundary and the Register
+#### The Boundary and the Register
 
 <a href="articles_physics/the-data-boundary.html">The Data Boundary: Two Claims, Sixteen Measured Strengths, and a Deletion Test</a>
 <!-- the register that makes every number in this category checkable: the three categories defined by one test — does the sentence survive the deletion of every value; the claim register, two articles, the first the part's own coupling statement and the second the angle in the electroweak part; the data register with the quantity each article prints and why the number is data; the structural remainder named as a rule and not as a list; the five tests a new article must pass before it may print a value; and the four abuses the boundary forbids, of which the sharpest is that the low-energy limit is shared with the Standard Model while a coupling statement is not. -->
@@ -3292,7 +3121,7 @@ objections answered; the ledger $3\to5\to4\to3$, the five gaps and the sixteen c
 <a href="articles_physics/the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.html">The Standard Model: Content, Quantum Numbers and the Nineteen Parameters</a>
 <!-- the values register of the whole corpus, and the content this category enumerates: the group $SU(3)\times SU(2)_L\times\mathrm{U}(1)_Y$ and the three measured strengths, as data; the five multiplets with $T_3$, $Y$ and $Ϙ=Y+T_3$, counted $15=6+3+3+2+1$; the twelve vector bosons and the degree-of-freedom check $24+4=16+2+9+1$; the scalar doublet and its components; the four anomaly conditions solved, three rays of hypercharge assignment of which one carries the observed charges; the nineteen parameters with scheme and scale on every row — the table the rest of the corpus defers to; the count $9+4+3+1+1+1$ and the regrouping $3+1+2+13$; the neutrino and axion variants $26$, $27$, $18$; and the count of what the algebra fixes, which is none. -->
 
-### The Census
+#### The Census
 
 <a href="articles_physics/the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html">The Census Rule: Dimension Four, Residual Invariance, and One Canonical Term per Field</a>
 <!-- the criterion, four conditions, and the four counting conventions, each with the number it changes:
@@ -3328,7 +3157,12 @@ of two diagonalisations. -->
 rows with no ancestor term, and the field-count bookkeeping $16\to13$. The statement that a rotation in
 field space adds and loses nothing, and where the three Goldstones went. -->
 
-### The Free Parts
+### The Density and the Action
+
+<!-- the density block: the free parts, the covariant pieces, the scalar and Yukawa blocks,
+     the complete Lagrangian, the audit and the complete action. -->
+
+#### The Free Parts
 
 <a href="articles_physics/the-four-field-strengths-one-kinetic-piece-per-gauge-field.html">The Four Field Strengths: One Kinetic Piece per Gauge Field</a>
 <!-- four curvatures and four kinetic rows with canonical coefficients; why $Z$ and $A$ each get one and
@@ -3359,7 +3193,7 @@ mixing matrix, none of which the minimal model has. Why the price is quoted and 
 $v$ is derived from $\mu^2$ and $\varpi_{\mathrm{cpl}}$ and not added to them, and why the tadpole is a
 condition on the vacuum rather than a piece. -->
 
-### The Pieces the Covariant Derivative Produces
+#### The Pieces the Covariant Derivative Produces
 
 <a href="articles_physics/the-replacement-of-the-derivative-five-blocks-and-nothing-else.html">The Replacement $\partial\to D$: Five Blocks and Nothing Else</a>
 <!-- five blocks: QCD, QED, the charged current, the neutral current and the scalar's derivative block,
@@ -3385,7 +3219,7 @@ right-handed partner exists in the content. -->
 $\cos^2+\sin^2=1$; the photon zero as definitional and the missing right-handed partner as content;
 the electron's $-0.038$ as a near-zero and not a zero. -->
 
-### The Scalar Sector
+#### The Scalar Sector
 
 <a href="articles_physics/the-hvv-pieces-two-mass-term-normalisations-two-couplings-and-the-photon-that-does-not-appear.html">The $hVV$ Pieces: Two Mass-Term Normalisations, Two Couplings, and the Photon That Does Not Appear</a>
 <!-- the coefficients $2M_W^2/v$ and $M_Z^2/v$, with the factor of two stated; the $\tfrac12$ convention
@@ -3396,24 +3230,13 @@ the photon being the combination that annihilates the vacuum. -->
 <!-- the two remaining scalar rows, $h^3$ and $h^4$, both fixed by $m_h$ and $v$; why their couplings are
 not new parameters, and that neither is measured yet. -->
 
-### The Yukawa Block
+#### The Yukawa Block
 
 <a href="articles_physics/the-hff-pieces-nine-couplings-fixed-by-nine-masses.html">The $h\bar ff$ Pieces: Nine Couplings Fixed by Nine Masses</a>
 <!-- nine rows, one per mass, with $g_{hff}=m_f/v$; why the coupling is not a new number, and why the
 nine masses fix eighteen rows between them. -->
 
-### The Boundary of the List
-
-<a href="articles_physics/the-loop-induced-pieces-the-tree-level-census-omits.html">The Loop-Induced Pieces the Tree-Level Census Omits: $h\gamma\gamma$, $hgg$, $hZ\gamma$</a>
-<!-- three dimension-five operators, outside the census by the dimension-four cut and generated by loops
-of fields that are inside it. Why no new constant appears, and why the tower above dimension four is
-infinite. -->
-
-<a href="articles_physics/what-the-list-omits-ghosts-the-theta-term-neutrino-mass-and-gravity.html">What the List Omits: Ghosts, the Theta Term, Neutrino Mass and Gravity</a>
-<!-- four omissions, each with the reason the list supplies: the ghosts of a general gauge, the vacuum
-angle, the Majorana mass, and gravity. Absent as pieces, and in one case present as a parameter. -->
-
-### The Complete Lagrangian Density of the Standard Model
+#### The Complete Lagrangian Density
 
 <a href="articles_physics/the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-twenty-blocks-and-nineteen-parameters.html">The Complete Lagrangian Density of the Standard Model: Forty-Seven Terms, Fifty-Three Vertices, Twenty Blocks and Nineteen Parameters</a>
 <!-- the numbered table, rows $1$ to $47$, with the two Proca rows as $48$ and $49$; the four counting
@@ -3423,12 +3246,14 @@ counting on the display itself; the map from each line to its rows; the map from
 the category to the lines that carry it, so that no argued piece is left out; and the statement of what is
 deliberately absent (no gauge fixing, no ghosts, no $\theta$ term, no higher-dimension operator). -->
 
+#### The Audit
+
 <a href="articles_physics/the-audit-every-constant-against-every-piece.html">The Audit: Every Constant Against Every Piece</a>
 <!-- the same content as *The Coefficients*, read by rows instead of by columns: all forty-nine rows
 against the numbers that fix them, seventeen canonical and thirty-two parameter rows, and the one number
 that fixes no row. -->
 
-### The Complete Action of the Standard Model
+#### The Complete Action
 
 <a href="articles_physics/the-complete-action-of-the-standard-model-the-integral-of-the-density.html">The Complete Action of the Standard Model: The Integral of the Density</a>
 <!-- the density raised to an integral: $S\equiv\frac{1}{c}\int d^{4}r_{\Phi}\,\mathcal L$ over a region $\Omega$, with $d^{4}r_{\Phi}$ the four coordinates of the material four-position $\tilde R_\Phi$, subscripted with the sector's letter and $r'_{t}=c\,t'$ a length, and why $[S]=\text{action}=\left[\frac{h}{2\pi}\right]=[h]$;
@@ -3439,7 +3264,159 @@ the vacuum angle as the one parameter with no row, whose integral is $\theta_{\m
 and the tower above dimension four, which changes the value of the action and not its dimension.
 **The general statements it uses — the definition, the measure, the dimensional identity, the boundary and the zero — are *The Complete Action of a Model*'s, and this article cites them rather than repeating them**: what is kept here is the integrand, the row-by-row dimension check against this model's own fields, and the model's own angle. -->
 
-### The Chain After the Action of the Standard Model
+### The Strong Force
+
+<!-- the strong sector as the residual of the group above $M_{\mathrm{VR}}$, and the sector where the algebra meets
+     its wall: the instanton, the ADHM datum and the theta angle, the modular group, and the statement
+     that the algebra reaches $\mathrm{SU}(2)$ and not $\mathrm{SU}(3)$; then the carrier census of
+     quantum chromodynamics — the octet at spin one, with the coordinate reading of its eight line
+     labels and the ninth slot that $B-L$ occupies, the nucleon and the hadronic spectrum at spin one
+     half, the pion, the Skyrme soliton and the axion at spin zero — and closes on confinement read as
+     an information channel. What the block imports rather than
+     derives is stated article by article: three lines, the beta coefficient and the parton densities
+     are data, and the block says so.
+     -->
+
+<!-- the strong sector's worked articles, distributed to the Generic rungs below: the QCD
+     Lagrangian and the four spin-zero Lagrangians in *The Particular Cases and Approximations*,
+     the regulator and the applications in *The Diagram and the Cross Section*, the fluid
+     and the thermodynamics in their own sections. The parent section says what the sector is;
+     the worked articles stand where the Generic architecture puts them. Nothing is rewritten:
+     each entry keeps its address and its comment. -->
+
+#### Generalities
+
+<a href="articles_physics/the-symmetry-group-su3-of-the-strong-force.html">The Symmetry Group SU(3) of the Strong Force</a>
+<!-- which group the category carries, answered as $\mathrm{SU}(3)$ of dimension eight and rank two; the eight as six roots plus two Cartan, the two being the nonzero differences of the three diagonal frame; the group as the stabiliser of a line in the rung above, so the descent from fifteen to eight removes seven directions, six that move the line and its phase, and is a containment and not an analogy; the two layers stated plainly, no generator an element of $\mathbb{B}$ and each a sum of two or three Conway words, hence an endomorphism of the carrier copy, so the group has an address and the algebra is not entered; why eight equals eight is a coincidence of counting, since $\mathbb{B}$'s compact part is $\mathrm{U}(2)$ of dimension four with a two-dimensional module while $\mathfrak{su}(3)$ needs a complex three; the triplet and the octet, the colour lines as coordinates and not charges, and the ninth slot, since the breaking supplies $\mathfrak{u}(3)=\mathfrak{su}(3)\oplus\mathfrak{u}(1)_{B-L}$ and the rank stays at three; and the boundary, three colour lines, the beta coefficient and the parton densities imported as data, confinement read as a loss of partonic information and not derived as a mechanism, asymptotic freedom transcribed, and no value. -->
+
+<a href="articles_physics/instantons-and-solitons-in-biquaternionic-form.html">Instantons and Solitons in Biquaternionic Form</a>
+<!-- two sign patterns, two kinds of localised solution; the topological charge and its density; the density as a total derivative; self-duality in the Euclidean case; whether the framework's invariants supply the density; the BPST instanton and its equation of motion; solitons and what stability requires. -->
+
+<a href="articles_physics/the-adhm-construction-and-biquaternion-instanton-data.html">The ADHM Construction and Biquaternion Instanton Data</a>
+<!-- self-duality as a quaternionic equation; the ADHM equations; the dimension of the moduli space; the minimal datum and the BPST instanton; the twistor construction and the quaternionic geometry. -->
+
+<a href="articles_physics/the-semiclassical-expansion-and-the-instanton-gas-in-biquaternionic-form.html">The Semiclassical Expansion and the Instanton Gas in Biquaternionic Form</a>
+<!-- the Euclidean path integral and steepest descent; the one-instanton measure and collective coordinates; the theta vacuum and the sum over sectors; the dilute instanton gas; the one-loop prefactor and dimensional transmutation. -->
+
+<a href="articles_physics/the-theta-parameter-and-strong-cp-in-biquaternionic-form.html">The Theta Parameter and Strong CP in Biquaternionic Form</a>
+<!-- the theta term and its density, written in cells with the gammas confined to the closing Gamma Formulation and the two Dirac equations stated there; periodicity and the theta vacuum; strong CP and the value of theta; the chiral rotation and the invariance of the physical parameter. -->
+
+<a href="articles_physics/electric-magnetic-duality-and-the-modular-group-in-biquaternionic-form.html">Electric–Magnetic Duality and the Modular Group in Biquaternionic Form</a>
+<!-- duality of the free field and its internal character; the complex coupling and the modular group; the charge lattice and the quantisation condition; the modular action on the charge lattice; the biquaternion reading, continuous duality and a discrete group. -->
+
+<a href="articles_physics/quantum-chromodynamics-as-the-residual-of-su4.html">Quantum Chromodynamics as the Residual of $\mathrm{SU}(4)$: The $\mathrm{SU}(3)$ Wall, Restated</a>
+<!-- what the framework already reaches; the strong group and why nothing derives a three; confinement and the absent mechanism; the chiral-fermion issue; the running strength and asymptotic freedom, as data; the ledger; the object each row needs. -->
+
+<a href="articles_physics/the-theta-vacuum-in-biquaternionic-form.html">The Theta Vacuum in Biquaternionic Form</a>
+<!-- the topological charge and the $\theta$ term; the $\theta$ vacuum and the central phase; the angle as the phase of a determinant; periodicity and the parity reading; the index, the eta invariant and the central integer; the partition function and the topological susceptibility. -->
+
+#### Spin 1: The Content
+
+<a href="articles_physics/the-gluon-an-octet-outside-the-biquaternion-algebra.html">The Gluon: An Octet Outside the Biquaternion Algebra</a>
+<!-- the gluon in standard quantum chromodynamics; what the framework reaches, the free constituent; the obstructions to the octet; the enlarged carrier and the price of embedding, the connection potential $\mathcal{A}_\mu=g_sG^a_\mu\lambda_a/2$ as a $3\times3$ traceless anti-Hermitian block of $M_2(\mathbb{B})\cong M_4(\mathbb{C})$, and the explicit biquaternion closed forms of the embedded $\mathrm{SU}(3)$ elements; the boundary of the category. -->
+
+<a href="articles_physics/the-eight-axf-matrices-of-the-gluons-in-detail-every-matrix-every-gluon-its-entries-its-spectrum-and-its-fate.html">The Eight AXF Matrices of the Gluons in Detail: Every Matrix, Every Gluon, Its Entries, Its Spectrum and Its Fate</a>
+<!-- the strong-force counterpart of *The Fifteen AXF Matrices of the Bosons in Detail*, and one of the three articles where the retired word is discussed: the eight arrays of the $3\times3$ block one at a time, six planes in three pairs and two Cartan directions, with the address of each ($r\bar g$ and $g\bar r$ as the two signs of one entry, the two Cartans as differences of rows with the third left out); the entries, the spectrum $0,0,\pm i$ on all eight, the exponentials, and the mass $0$ at every step because $[g_a,D]=0$; the eight close, all $28$ brackets in the span, $27$ nonzero, $[g_4,g_5]=2(g_3+g_8)$ the one two-term entry, and $\operatorname{tr}(d_2d_3)=+1$ the one Gram entry that is not a delta; the ninth cell is not a ninth gluon, $\operatorname{diag}(0,1,1,1)=\tfrac34\mathbb 1+\tfrac14D$; and the letters read on the matrices with the three tests and the empirical ground. -->
+
+<a href="articles_physics/the-three-lines-in-su3-a-coordinate-label-on-the-eight-not-a-charge.html">The Three Lines in $\mathrm{SU}(3)$: A Coordinate Label on the Eight, Not a Charge</a>
+<!-- what a line letter means below $M_{\mathrm{VR}}$, the second half of the pair whose first half is *The Three Lines in $\mathrm{SU}(4)$*: why the residual is $\mathrm{SU}(3)$ and not $\mathrm{SO}(3)$, since two diagonal bosons require rank two and a rank-one group has one; the strong group never broken, $[D,X]=0$ on the spatial block, so the eight are exact zeros of the mass matrix; the nine slots of $3\otimes\bar3=8\oplus1$ printed before anything is subtracted, six off-diagonal and three diagonal with the trace excluded, so $9\to8$ is the same arithmetic as the companion article's $16\to15$ applied one size down; the two diagonal gluons as a space and not a pair, the left-invariant statement being that the lepton-line entry is $-3ia$ so the spatial-block Cartan is exactly the span of $d_2,d_3$, with $d_2=i\lambda_3^{\mathrm{emb}}$ exactly, $d_3$ a unit combination of both, equal individual norms and therefore no rescaling, and a Gram $\begin{pmatrix}2&-1\\-1&2\end{pmatrix}$ of determinant $3$ whose eigenvalues $1$ and $3$ say the pair is a basis but a sheared one, the corpus itself calling $\operatorname{tr}(d_2d_3)=+1$ the array form of the statement that a line basis is a choice and the algebra is not; the ninth slot occupied rather than empty, since $\operatorname{diag}(0,1,1,1)-\tfrac34\mathbb 1=\tfrac14D$ identifies the singlet with the corner, which is why fifteen generators and not sixteen, with the three properties that separate the singlet from the octet and the reason a ninth gluon would be the same error as a fourth weak boson; the labels still coordinates, the group now made local, so $C_F=4/3$, $C_A=3$ and $T_R=\tfrac12$ are measurable against the letters that are not; the rank ledger $3=3$, correcting "the rank drops" as true of the simple factor and false of the algebra; fifteen checks. -->
+
+#### Spin 1/2: The Content
+
+<a href="articles_physics/the-spin-charge-hilbert-space-and-the-su3-supermultiplets-in-biquaternionic-form.html">The Spin–Charge Hilbert Space and the SU(3) Supermultiplets in Biquaternionic Form</a>
+<!-- the abstract Hilbert space and the von Neumann condition; Pauli's spin doubling and the spin multiplets $\mathcal{H}_S^{2s+1}\otimes\mathcal{H}_\infty$; Heisenberg's and Kemmer's charge multiplets; the spin–charge space $\mathcal{H}_S\otimes\mathcal{H}_Q\otimes\mathcal{H}_\infty$ and a state vector's label; superselection rules and coherent subspaces; symmetry as rays, the unitary/antiunitary dichotomy from the automorphisms of $\mathbb{C}$, and the central extension; the biquaternion reading — the spin factor is the framework's own, the charge factor lies beyond the localisation ceiling, the infinite-dimensional factor is unconstructed. -->
+
+<a href="articles_physics/su3-representations-and-the-gell-mann-okubo-mass-formula-in-biquaternionic-form.html">SU(3) Representations and the Gell-Mann–Okubo Mass Formula in Biquaternionic Form</a>
+<!-- the irreducible representations as traceless bisymmetric tensors of degree $N(p,q)=\frac12(p+1)(q+1)(p+q+2)$; the Okubo basis and the three $\mathfrak{su}(2)$ subalgebras I, U, V; the admissibility condition $p-q\equiv0\pmod3$; the octet reduction $\Xi_3\oplus\Xi_2\oplus\Xi_2^{*}\oplus\Xi_0$; the Zeeman analogy and the Gell-Mann–Okubo formula with its hypercharge and charge splittings; the baryon-octet relation checked against the PDG at $0.58\%$; $m_0$ identified with the spin–mass formula — recorded as external to the biquaternion algebra, which the localisation ceiling keeps at $\mathrm{SU}(2)$. -->
+
+#### Focus on informational aspects
+
+<a href="articles_physics/confinement-and-the-loss-of-partonic-information-in-biquaternionic-form.html">Confinement and the Loss of Partonic Information in Biquaternionic Form</a>
+<!-- confinement and the order parameter; the parton labels and their loss; the parton picture as an ultraviolet description; confinement as an effectively idempotent channel; the mass gap and the correlation length; what the framework can and cannot state; the bag as a linear boundary condition, the one-sided and two-sided Dirac equations, and the reduction to a boundary equation. -->
+
+### The Electroweak Force
+
+<!-- the electroweak sector built from the group that survives the restructuring: the algebra
+     $\mathfrak{su}(2)\oplus\mathfrak{u}(1)$, the hypercharge and the parity lock, the mixing angle that
+     makes the photon pure charge, the oblique parameters that count what a heavy sector does to the
+     neutral currents, the chiral wall, and the group read as a spin group, so that the representation a
+     field carries is fixed by its spin; then the carrier census — the weak spectrum the restructuring
+     leaves, three neutrals of rank two and a charged pair with $\rho=1$, the $W$, the $Z$ and $W_R$ at
+     spin one with the representative fixing and the Stueckelberg route to the mass, the chiral fermions
+     with the anomaly and the flavour matrices at spin one half, the Higgs doublet and the custodial
+     symmetry at spin zero — and closes on the restructuring read as an erasure of information.
+     -->
+
+<!-- the electroweak sector's worked articles, distributed to the Generic rungs below: the
+     four vector Lagrangians, the Higgs block, the action group and the field equations in
+     *The Particular Cases and Approximations*; the regulator and the applications in *The Diagram
+     and the Cross Section*; the fluid and the thermodynamics in their own sections. The parent
+     section says what the sector is; the worked articles stand where the Generic architecture
+     puts them. Nothing is rewritten: each entry keeps its address and its comment. -->
+
+#### Generalities
+
+<a href="articles_physics/the-symmetry-group-su2l-times-u1y-of-the-electroweak-force.html">The Symmetry Group SU(2)_L × U(1)_Y of the Electroweak Force</a>
+<!-- which group the category carries, answered as $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ of dimension four and rank two; three weak-isospin generators and one hypercharge, the rung of the arithmetic being the non-abelian three while the abelian factor rides along, which is why the block calls this rung the weak factors in the plural; the algebra's own compact group $\mathrm{U}(2)$ and the two factors as its two normalisations, related by the parity lock $q\equiv2j\pmod 2$ which is the kernel of the exponential and not an equality of groups; the rank arithmetic, two here against the endpoint's five, so the factors arrive as an index on the condensate and not as fragments of the fifteen; the doublet and the hypercharge with $Q=Y+T_3$; the mixing fixed by $g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$ and the unbroken direction the electric charge, with the three neutral states carrying three denominators; and the boundary, the hypercharge assignment imported from four anomaly conditions leaving three rays with the discrete choice made by measured charges, no value for the mixing angle, the chiral wall at its sharpest since the algebra's left action is vector-like, the factors not being debris, and no new arena. -->
+
+<a href="articles_physics/the-fourth-generator-the-abelian-factor-on-the-ladder.html">The Fourth Generator: The Abelian Factor on the Ladder, and Why the Chain Is Not Broken</a>
+<!-- the article that owns the exception, because the electroweak category carries four generators where the ladder carries three and a reader is entitled to ask whether the rung is a rung at all; the answer, that the ladder is a chain of simple groups and its arithmetic $3+5+7=15$ is exact about simple groups and silent about abelian ones, since an abelian factor has dimension one, rank one, no roots and no increment in $2n-1$; four is not $n^{2}-1$ and the group has a one-dimensional centre, so the electroweak group is neither a rung's count nor a rung's kind; the two ledgers, the rung and the category, with the naming asymmetry that two categories are named by their simple rung and one by its pair, the strong block booking $B-L$ as the ninth slot while the electroweak block books $Y$ as a factor, both correct; the three reasons the abelian factor is not a rung, the rank that cannot rise so it cannot be debris, the algebra whose own group is the quotient $\mathrm{U}(2)=(\mathrm{SU}(2)\times\mathrm{U}(1))/\mathbb{Z}_2$ and not the product with the parity lock $q\equiv2j\pmod 2$ as the difference, and the breaking after which the abelian direction's fate is to survive as $\mathrm{U}(1)_{\mathrm{em}}$, the intersection of the chain's three stabilisers generated by the one direction satisfying all three; the second abelian factor, $B-L$ costing no rank because $iD=T_x+T_y+T_z$ replaces the third Cartan while $Y$ costs one, so that rank rises $3\to5$ while the generator count falls $15\to13$; the rank coincidence that $\operatorname{rank}(\mathrm{SU}(2)\times\mathrm{U}(1))=\operatorname{rank}\mathfrak{su}(3)$ and why rank is not the ladder's coordinate; and the three falsifiers that would break the ladder, a rank that rises, a simple electroweak group, a chain that branches, none of which holds. -->
+
+<a href="articles_physics/the-electroweak-symmetry-group-and-the-hypercharge-assignment.html">The Electroweak Symmetry Group and the Hypercharge Assignment: The Group and the Derived $Y$</a>
+<!-- the group and its two normalisations, with the algebra $\mathfrak{su}(2)\oplus\mathfrak{u}(1)$ and the distinction from $\mathrm{U}(2)$; the three labels and $Ϙ=Y+T_3$; the seven-row hypercharge table with $T_3$, $Y$, $Ϙ$ and $Y_W=2Y$; the triangle coefficient and the three lemmas by which $SU(2)^3$, $SU(3)^3$ and the mixed conditions vanish identically; the four surviving conditions written both in the left-handed and in the right-handed convention; the $3\times5$ matrix, its rank three and the two-dimensional solution space spanned by $(1,1,1,-3,-6)$ and $(0,1,-1,0,0)$; the cubic collapsing to $18p(9p^2-q^2)=18p(3p-q)(3p+q)$ and the three rays, with the third excluded because both doublets would be half-integrally charged; the overall scale as a convention traded against $g_{\mathrm Y}$; the Witten condition and the count $N_c+1=4$; $Y_{\tilde\omicron_{\mathrm{hgs}}}=\pm\tfrac12$ from Yukawa invariance and the chain content $\to$ anomalies $\to$ charges $\to$ scalar; and why the framework's central phase is vector-like and so cannot be $Y$. -->
+
+<a href="articles_physics/the-weinberg-angle-and-the-three-neutral-states.html">The Weinberg Angle and the Three Neutral States: One Mixture, Three Denominators</a>
+<!-- the two neutral currents $J^3$ and $J^Y$ before mixing; the single condition that fixes the angle, $g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, i.e. the rotation that makes the photon pure charge, with $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$; the proof in three lines that the $Z$ bracket is $\sqrt{g^2+g_{\mathrm Y}^2}(J^3-\sin^2\theta_WJ^Q)$ and that the square is $g_{\mathrm Y}^2/(g^2+g_{\mathrm Y}^2)$, so the $\sin^2$ is a residue and not a convention; the chiral decomposition $g_L=T_3-Q\sin^2$, $g_R=-Q\sin^2$, $g_V=T_3-2Q\sin^2$, $g_A=T_3$ exact, and the four-row table of $T_3$, $Q$, $g_L$, $g_R$, $g_V$, $g_A$, $A_f$ at $0.23122$; the electron's $g_V=-0.0376$, seven per cent of its $g_A$, and the near-cancellation at $\sin^2=\tfrac14$; the contact interaction $4G_F/\sqrt2$ and neutrino–electron scattering; the Paschos–Wolfenstein ratio of differences $R^-=g_L^2-g_R^2=\tfrac12-\sin^2\theta_W$, with the $\tfrac59\sin^4$ terms cancelling exactly and worth $0.0297$, eleven per cent of $R^-$, and the parton distributions cancelling because both excesses carry the same valence difference; Gargamelle 1973; the three angles $0.22305$, $0.23122$, $0.23148$ with $\kappa_{\mathrm{OS}}=0.9647$ and $\kappa_{\mathrm{eff}}=1.0011$, the product test $\sin^2\cos^2=0.17330$ against $0.17776$ and the Jacobian $c^2/(c^2-s^2)=1.40$ turning $2.5$ into $3.5$ per cent, with the relation to $\Delta r$ labelled as a rewriting; the $Z$ pole with eight widths to half a per cent, $N_\nu=499.0/165.9=2.984$ angle-free because the neutrino's $Z$ coupling has no $Q$, the asymmetries $A_{FB}$ and $A_{LR}$ with the $b$ and $A_{LR}$ residuals at $2.6$ and $1.8$ standard deviations and the three-sigma tension, and $R_\ell$, $R_b$, $R_c$; what the neutral current measures that the charged one cannot; the agenda's *no route yet* row, the missing pair rather than the missing number, the arena without the metric, and the three things absent. -->
+
+<a href="articles_physics/the-electroweak-pair-in-the-biquaternion-framework-the-quotient-and-the-parity-lock.html">The Electroweak Pair in the Biquaternion Framework: The Quotient and the Parity Lock</a>
+<!-- the electroweak part of the Standard Model audit, given its own place; the algebra shared and the group not shared, $\mathfrak{u}(2)$ against $SU(2)\times\mathrm{U}(1)$; the quotient $\mathrm{U}(2)=(SU(2)\times\mathrm{U}(1))/\mathbb{Z}_2$ and the kernel lattice $L=\pi i m\,e_t+\pi n\,\vec U$ with $m\equiv n\pmod 2$; the parity lock $q\equiv 2j\pmod 2$ read on representations, which the product does not impose; the observed hypercharge table checked at $q=6Y$, with the equivalence to charge in thirds and the statement that the lock is met and not derived; the two normalisations free and unrelated, so the mixing angle is no framework number; the pair's ledger; three refused inferences. -->
+
+<a href="articles_physics/su2l-times-su2r-two-sides-six-generators-one-group.html">$\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$: Two Sides, Six Generators, One Group</a>
+<!-- the group as the compact form of the doubled complex algebra, dimension six and rank two, the double cover of $SO(4)$ and the spin group of four dimensions, with $s=\tfrac12$ per factor and $0\oplus1$ for the pair; the two one-sided families of the vector part, $L(\mathfrak{k})\oplus R(\mathfrak{k})=\mathfrak{so}(4)$ at the element level for free, commuting because they act on the two ends, and split into the self-dual and anti-self-dual halves by the sign of the bracket; the sandwich and the tie, $g_R=g_L^{*}$ giving the Lorentz group against the untied $\mathrm{Spin}(4)$; the two modules, the carrier for spacetime and the tensor factors for the internal factors, and the naming rule that decides which; the four roles, spacetime rotations, the chiral symmetry of the strong sector, the custodial symmetry giving $\rho=1$, and the local left-right symmetry, which is not observed and whose comparison with the observed spectrum is the Standard Model audit's section on why only one side is made local; the cost ledger, two $SU(2)$'s and a circle free against $SU(3)$ for a layer and $SO(10)$ unavailable; what would settle it; and thirteen checks. -->
+
+<a href="articles_physics/electroweak-theory-in-the-biquaternion-framework-the-u2-reach-and-the-chiral-wall.html">Electroweak Theory in the Biquaternion Framework: The U(2) Reach and the Chiral Wall</a>
+<!-- what the framework already reaches; the chiral-fermion obstacle, an algebra is not a chiral connection theory; weak hypercharge, nothing derives it; the scalar sector and symmetry breaking; fixing and the physical content of an orbit; the ledger; the object each row needs. -->
+
+<a href="articles_physics/the-extension-of-the-central-phase-the-centre-bounds-the-symmetry-group.html">The Extension of the Central Phase: The Centre Bounds the Symmetry Group</a>
+<!-- the extension problem: the framework's continuous symmetry is the central phase $e^{i\theta}e_0\cong U(1)$, central, compact and global, and the minimal-coupling principle asks for its local version and a connection; why the connection fails, the Lie algebra of the phase being the one-dimensional span of the central $ie_0$ so a connection valued in it is central, couples to nothing and collapses the covariant derivative to the ordinary one; the group structure of the slice $U(2)=(SU(2)\times U(1))/\mathbb{Z}_2$ with the abelian factor the central phase, the $SU(2)$ the real-quaternion triple and the $\mathbb{Z}_2$ the double cover; the precise scope of the cap, the centre fixing the abelian factor at $U(1)$ because it is the whole uniform symmetry while the size of the group is fixed by the four-dimensional anti-Hermitian sector, and the enlargement changing the algebra and not its centre, every matrix algebra over $\mathbb{C}$ having centre the scalars; two readings stated and neither chosen, that the central extension is the whole extension, and that the central phase is the trace of a local structure the algebra does not contain, so the ceiling is a constructive programme. physical readings. -->
+
+<a href="articles_physics/representation-is-a-function-of-spin.html">Representation Is a Function of Spin</a>
+<!-- the claim that the symmetry group is the spin group, so the representation a field carries is fixed by its spin and cannot be chosen; the group $\mathfrak{su}(2)\oplus\mathfrak{u}(1)$ and the three carriers, the line $\mathbb{R}e_t$ for spin zero, the minimal left ideal $S_+\cong\mathbb{C}^2$ for spin half and the vector part $\mathfrak{k}$ for spin one; the correspondence table against what the model needs; the scalar row, the carrier being the centre and hence trivial, so no doublet and no non-abelian breaking, while the abelian mechanism survives; the fermion row, left multiplication keeping the letter and acting identically on both values, so no chiral non-abelian action, with the abelian charge element $b$ as the exception; the vector row, the adjoint matching so that the kinematics and self-couplings are Yang-Mills; and what would break the theorem, a group commuting with the Lorentz action or a second module for one spin, neither present. -->
+
+<a href="articles_physics/the-connection-carrier-of-the-material-sector-why-the-action-is-one-sided.html">The Connection Carrier of the Material Sector: Why the Action Is One-Sided</a>
+<!-- the carrier collected in the physics part: why it is a minimal left ideal, closed under the action and irreducible by minimality, of complex dimension two, and why one side and not two, since a right multiplication does not preserve a left ideal; the first result, the left family multiplicative in its parameter, $L_a\circ L_b=L_{ab}$, so the coupling composes; the second, the single operator not an endomorphism, $L_a(xy)=axy$ against $L_a(x)L_a(y)=axay$, so the representative action is a module action and not an automorphism, which is the technical form of the sector's central claim and the reason the geometric reading follows; the third, the left action restricted to the spin group being the spin representation on a minimal left ideal; the trace discriminator, conjugation against the left product in multiplicativity, trace, star and Hermiticity, with the measured residual $2\times10^{-15}$ for conjugation and a generically nonzero trace for the left product; what the carrier supplies, a vector-like module and no chiral one; and the pointer argument for filing the three results where a physics reader looks. -->
+
+<a href="articles_physics/electroweak-precision-observables-the-oblique-parameters-s-t-u.html">Electroweak Precision Observables: the Oblique Parameters $S$, $T$, $U$</a>
+<!-- **the count $8-2-3=3$**: four self-energy functions with value and slope, two values killed by electromagnetic local invariance, three absorbed by $\alpha$, $G_F$, $M_Z$, and the three survivors as a dimension and not a convention; **transversality as article 7's Ward identity**, $\Pi^{\mu\nu}_{\gamma\gamma}=P^{\mu\nu}\Pi_{\gamma\gamma}$, so that the longitudinal projector is absent identically and the same $P$ that makes the propagator invertible makes the self-energy transverse; $\alpha T=\rho-1$, so that **the custodial article's $\rho$ is $T$'s numerator**, with $T=0.05$ giving $\rho-1=3.6\times10^{-4}$ and the zeros of $T$ and $U$ as the value and the derivative of one relation $\Pi_{WW}(q^2)=\Pi_{W^3W^3}(q^2)$; **$S$ read as the $W^3$--$B$ mixing coefficient**, whence a vector-like singlet, a hypercharge-only state and an exactly degenerate doublet all sit at zero, and the parameters measure multiplet structure and not particle count; the Veltman bracket with **two limits of different kind** — $m_1^2$ for a hierarchy, $(\Delta m^2)^2/(3m^2)$ for a near-degenerate pair, so that the popular $\Delta\rho\simeq N_cG_F\Delta m^2/(8\sqrt2\pi^2)$ overestimates by two orders of magnitude, and the five-row table of exact values beside it, the top--bottom $T=1.27$ sitting *inside* the reference; the measured $0.00\pm0.07$, $0.05\pm0.06$, $0.02\pm0.06$ with **an $S$--$T$ correlation near $+0.9$**, so that the uncertainties cannot be combined in quadrature; **the pre-2012 Higgs bound** from $dS/d\ln M_H=1/(6\pi)$, the one precision prediction that came true; **the scheme, quantified** — $4s_W^2c_W^2/\alpha$ is $91.0$ or $97.4$, a $7$ per cent shift on $S$ — and the oblique truncation named as a hypothesis with a date on it. -->
+
+#### Spin 1: The Content
+
+<a href="articles_physics/fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem.html">Fixing the Representative in the Electroweak Theory: $R_\xi$ Conditions, Ghosts and the Goldstone Equivalence Theorem</a>
+<!-- the parameter named: the corpus writes $\zeta$, the title keeps $R_\xi$, and $\xi^a$ stays the Goldstone where article 4 put it; **the zero mode of the quadratic kernel as the orbit**, $v=(p_\mu,iM)$ with $\lVert Kv\rVert/\lVert v\rVert=4.6\times10^{-16}$, so that the mixing the functional cancels and the flat direction it lifts are one object; the massless kernel $\Pi\delta+p_\mu p_\nu$ singular and the massive one invertible, because a mass term is the representative condition that removes the flat direction; **one functional, two jobs** — the cross term $+M\xi\partial\cdot A$ cancelling $-M\xi\partial\cdot A$ and the $\xi^2$ term supplying $\zeta M^2$ — with the three-row table; $M_{\xi^\pm}=\sqrt\zeta M_W$, $M_{\xi^0}=\sqrt\zeta M_Z$, a seven-row table, degenerate with the vectors at $\zeta=1$, and the statement that this mass is a coordinate; the ghosts from $\det M$ with **the neutral $2\times2$ block of rank one**, eigenvalues $0$ and $\zeta M_Z^2$, the zero eigenvalue being the photon's ghost and therefore the statement that $\mathrm{U}(1)_{\mathrm{em}}$ is unbroken; **three weights** (measure $\det M$, statistics $-1$ per closed loop, ghost number $\pm1$); **one propagator formula**, $\frac{P}{\Pi-M^2}+\frac{\zeta L}{\Pi-\zeta M^2}$, verified against $K=(\Pi-M^2)\delta+(\frac1\zeta-1)p_\mu p_\nu$ to $2.2\times10^{-16}$, with the five-row table of propagators and poles; **the three limits from one formula** — Feynman–'t Hooft at $\zeta=1$, Landau at $\zeta=0$, the Proca propagator at $\zeta\to\infty$, the last verified to the order of the off-shellness; **what $\zeta$ cannot change**, the residue at the physical pole being $P_{\mu\nu}$ and carrying no $\zeta$, and a conserved current drifting by $4.5\times10^{-16}$ across five representatives while an unconserved one drifts by $0.78$; **power counting**, every $R_\xi$ propagator falling as $1/\Pi$ so that $D\le4$ independently of $L$, against the unitary representative where one internal vector line adds $2$; and **the equivalence theorem** from $\epsilon_L^\mu=p^\mu/M+O(M^2/E^2)$, with the deviation table, the residual $M^2/2E^2$, and unitarity saturated at $\sqrt{8\pi}\,v=1.23$ TeV. Last section: **the agenda's fixing row discharged at the level of the procedure** and its electroweak instantiation transcribed, because the group, the representation and the scalar are still *no route yet*; $\zeta$ is a coordinate and is not derivable in principle. -->
+
+<a href="articles_physics/the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html">The Weak Sector Below $M_{\mathrm{VR}}$: Three Neutrals of Rank Two, a Charged Pair, and $\rho=1$ at Tree Level</a>
+<!-- the weak sector as one ledger: seven vector fields under five names, six of them arriving with the doublet index and none of them a generator, plus $B'$, the model's own fifteenth direction, $W^3_L$, $W^3_R$, $B'$ and $W^\pm_L$, $W^\pm_R$; the neutral $3\times3$ matrix $v_C^{2}a_1a_1^{\mathsf T}+v^{2}a_2a_2^{\mathsf T}$ with $|a_1|^2=|a_2|^2=\tfrac58$ and $a_1\cdot a_2=-\tfrac38$, rank two because two rank-one terms are all there is, hence exactly one null direction $a_1\times a_2\propto(1,1,\sqrt{2/3})$, the photon, and the two masses $\tfrac25g^{2}v^{2}$ as the Schur complement and $\tfrac58g^{2}v_C^{2}$ as $|a_1|^{2}$; the charged block diagonal, $M_W=\tfrac12g_Lv$ and $M_{W_R}=\tfrac12g_Rv_C$, no off-diagonal because no scalar carries both weak indices; the two halves joined in $\rho=M_W^2/(M_Z^2\cos^2\theta_W)=1$ exactly at tree level, and the ratio $M_X^2/M_{W_R}^2=2g_4^2/g_R^2$; the bidoublet kept as a labelled extension with its own numbers, the determinant $(\tfrac14g_Lg_R)^{2}(\kappa^{2}-\kappa'^{2})^{2}$, $\pi/4$ at equal couplings at every $\beta$, and $\rho=1-\sin2\beta=0.8013$ at $\beta=0.1$ against $1.00038\pm0.00020$ measured, which is why the minimal content has none of it; what the article does not do; eighteen checks. -->
+
+#### Spin 1/2: The Content
+
+<a href="articles_physics/chiral-fermions-in-the-biquaternion-framework.html">Chiral Fermions in the Biquaternion Framework</a>
+<!-- the two chiral halves and the projectors; chiral local symmetry on the Dirac module; what the centre supplies, a vector-like abelian sector; the mass term and the real structure; an external reading of the Majorana condition and the spacetime signs, the verified real-symmetric transform, the printed slips and the non-Hermitian claim kept in its own (2+2) sector; chirality is not the sector split; what the framework supplies, transcribes and does not supply. -->
+
+<a href="articles_physics/the-neutrino-and-majorana-fermions-in-biquaternionic-form.html">The Neutrino and Majorana Fermions in Biquaternionic Form</a>
+<!-- Dirac, Weyl and Majorana, the three notions; the two Dirac equations, the chiral pair in the algebra and the pair operator on the module, and the separate $\flat$-equation; the cell frame and the signs; charge conjugation as a real structure on the spinor module, its cell, its frame dependence, and the two operator readings of it, commuting on functions and anticommuting on symbols; the Majorana condition and the mass term, the propagated constraint, the self-conjugate field against the non-self-conjugate mode, and the bilinears; which conjugation of the algebra is charge conjugation; whether the material/informational split helps or obstructs; what the framework does and does not derive; the gamma formulation of the frame cells. -->
+
+#### Focus on informational aspects
+
+<a href="articles_physics/the-higgs-mechanism-as-an-erasure-of-information-in-biquaternionic-form.html">The Higgs Mechanism as an Erasure of Information in Biquaternionic Form</a>
+<!-- the symmetric phase and the information in its vacuum; the flat directions of the potential; the erasure as the elimination of a representative direction; where the information goes, the longitudinal mode and the mass; the symmetry-breaking map as a channel; the vacuum as a stable record. -->
+
+### The Promotion
+
+<!-- the five chain articles are distributed across the chain sections: the generating
+     functional here, the connected functional in *The Chain*, the effective action in *The
+     One-Loop Coefficient*, the subtraction in *The Regulator and the Subtraction*, and the
+     Nielsen identity in *The Gauge Promotion, the Anomaly and the Axioms*. The comment below
+     introduces the pack. -->
 
 <!-- **the same chain, one rung over, and the harder rung of the two.** The primordial pack's four articles take the
      action into the quantum theory at a symmetric vacuum with three carriers; this pack's five do it at a broken one
@@ -3456,6 +3433,8 @@ and the tower above dimension four, which changes the value of the action and no
      it does not cross $M_{\mathrm{VR}}$ — above it the group, the vacuum and the fields are the primordial block's —
      and it does not derive the Standard Model's spectrum, which the corpus transcribes and says so. -->
 
+#### The Generating Functional
+
 <a href="articles_physics/the-generating-functional-of-the-standard-model-sources-fixing-the-ghosts-and-the-angle.html">The Generating Functional of the Standard Model: Sources, Fixing, the Ghosts and the Angle</a>
 <!-- step 6 instantiated over the forty-nine rows: the roster of four carriers with a source on each, the chiral
      split of the twenty-four slots and why a vector-like source loses the correlators the anomaly is about; the
@@ -3463,6 +3442,10 @@ and the tower above dimension four, which changes the value of the action and no
      ghost determinants; $\theta_{\mathrm{QCD}}=\theta n$ as a phase per winding that no source probes and that the
      anomalous axial rotation cannot remove here; the four cancellation conditions, transcribed and not derived; and
      $\langle H\rangle=v/\sqrt2$ as an expansion point and not a gauge choice. -->
+
+### The Chain
+
+#### The Connected Functional
 
 <a href="articles_physics/the-connected-functional-of-the-standard-model-the-propagator-table-and-the-tree-level-amplitude.html">The Connected Functional of the Standard Model: The Propagator Table and the Tree-Level Amplitude</a>
 <!-- $W$ instantiated: one kernel with five types — massive vector, photon, Goldstone, ghost, physical scalar — and
@@ -3472,13 +3455,80 @@ and the tower above dimension four, which changes the value of the action and no
      and the triple-Higgs coupling $\lambda v$ following; and the Goldstone equivalence theorem as the cancellation of
      the $\zeta$-dependent parts at the pole. -->
 
-<a href="articles_physics/the-effective-action-of-the-standard-model-1pi-the-smeft-tower-and-the-quantum-equation-of-motion.html">The Effective Action of the Standard Model: 1PI, the SMEFT Tower and the Quantum Equation of Motion</a>
-<!-- $\Gamma$ instantiated, and the pack's one joining sentence: the SMEFT tower and the loop expansion are two
-     expansions of one object in two independent parameters, so the tower **is** the derivative series of $\Gamma$ and
-     neither series orders the other; the effective potential at constant field, with the vacuum's position,
-     curvature and stability its properties and not the classical potential's; the quantum equation of motion
-     $\delta\Gamma/\delta h_{c}=0$, which makes $v$ an output and $V_{\mathrm{eff}}''$ the mass; and the flow of
-     $\Gamma$ as the running, with the count fixed at nineteen and the trace anomaly read as the scale response. -->
+### The Diagram and the Cross Section
+
+<!-- the two forces' quantum apparatus and applications, Strong first and Electroweak second. -->
+
+#### The Quantum Apparatus
+
+<!-- four at spin one, and the four that make the sector computable: the Yang–Mills path integral with the
+     Faddeev–Popov determinant and its ghosts, the lattice regulator with the plaquette action, the area
+     law and the continuum limit, the continuum construction of that same limit as a subsequential limit
+     of correlations when no measure exists, and the Wilson loop with its holonomy and its Gaussian average.
+     **Nothing at spin zero or spin one half**: no sigma-model loop is written, and the hadronic articles
+     in *The applications* are bound-state statements and not loop computations. -->
+
+<a href="articles_physics/the-yang-mills-path-integral-and-the-faddeev-popov-procedure-in-biquaternionic-form.html">The Yang–Mills Path Integral and the Faddeev–Popov Procedure in Biquaternionic Form</a>
+<!-- the non-abelian action and its orbit; fixing and the Faddeev–Popov determinant; the ghost fields and the Grassmann envelope; the propagator and representative-parameter independence; the quantum Yang–Mills equation; representative slicing and the Gribov ambiguity. -->
+<a href="articles_physics/lattice-connection-theory-and-the-biquaternion-path-integral.html">Lattice Connection Theory and the Biquaternion Path Integral</a>
+<!-- why a regulator; the lattice carrier; the plaquette and the Wilson action; the lattice path integral; strong coupling, the area law and confinement; the continuum limit and the running coupling.  The algebra's own orders are read as a discrete spacetime lattice, the real slice Euclidean and the complex order lightlike. -->
+<a href="articles_physics/continuum-yang-mills-without-a-measure-correlations-reconstruction-and-the-subsequential-limit.html">Continuum Yang–Mills Without a Measure: Correlation Functions, Reconstruction, and the Subsequential Limit</a>
+<!-- why the formal integral fails, four independent reasons, and the abelian case as the one that escapes the first two; the observables as gauge-invariant local polynomials of weight two, three, four, with the trace as twice the scalar part and the quotient by the Bianchi relations; the Wilson regulator, where the normalized Haar measure on the compact link is the one measure that exists; the ultraviolet limit at fixed volume with $\beta/\log a^{-1}\to 11C_g/24\pi^{2}$, the counterterms and the convergence away from coincidences; the coefficient identified with the corpus's $b_0$, $b_0=16\pi^{2}b_0^{\mathrm{assessment}}$ at $22/3$ for $SU(2)$ and $11$ for $SU(3)$, and the two running laws shown to be one equation; the free-field control, the symbol converging as $a^{2}$ and the one-dimensional propagator at five spacings; the infinite-volume limit by Arzelà–Ascoli from boundedness and equicontinuity, one subsequence for every observable, and no uniqueness; the non-commutation of the two limits shown at $T=0.8$ in the mean-field magnet, $\pm0.7104118$ against a symmetric mixture of zero; reconstruction as what replaces the measure, and the measure as what reconstruction does not give; and the carrier, the unit quaternions and the trace, against everything imported. -->
+<a href="articles_physics/wilson-loops-in-biquaternionic-form.html">Wilson Loops in Biquaternionic Form</a>
+<!-- the holonomy of the connection; local invariance and Stokes' theorem; the small loop and the field strength; the Gaussian average of the loop; the Aharonov–Bohm phase; the non-abelian loop and the surface; the loop as an observable; the loop equation. -->
+<a href="articles_physics/the-quantum-apparatus-of-the-electroweak-particular-cases-five-propagators-four-ghost-pairs-and-one-parameter.html">The Quantum Apparatus of the Electroweak Particular Cases: Five Propagators, Four Ghost Pairs and One Parameter</a>
+<!-- the loop apparatus of a broken phase, counted once: **five propagator types** (massive vector, photon, Goldstone, ghost, physical scalar), **four ghost pairs**, four gauge parameters or one common $\zeta$, and the Goldstone equivalence theorem. The fixing and the $R_\xi$ conditions are [*Fixing the Representative*](articles_physics/fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem.html)'s; this section is the inventory, not a second derivation. -->
+
+#### The Applications
+
+<!-- seven, in two blocks: three at spin one — the running of the coupling with $b_0=11-\tfrac23N_f$, the
+     parton model with deep inelastic scattering, and the jets with their infrared structure — and four
+     at spin one half — the chiral condensate and dynamical breaking, the neutron, hadron structure as a
+     bound-state problem, and the proton. **The first three say in as many words that they are standard
+     input transcribed**; the four hadronic ones state what the framework reaches and what it does not. -->
+
+<!-- nine, in two blocks: seven at spin one half — the anomaly and its cancellation, the Fujikawa method, the
+     seesaw, the electric dipole moment, the CKM matrix, the PMNS matrix, and meson mixing with the
+     unitarity triangle — and two at spin zero, the Coleman–Weinberg potential and custodial symmetry with
+     $\rho$. **The seven are the flavour and anomaly block**, which is where this sector's arithmetic
+     lives; the two are a loop and a consequence of a symmetry's accidental survival. -->
+
+<a href="articles_physics/asymptotic-freedom-and-the-running-of-the-strong-coupling.html">Asymptotic Freedom and the Running of the Strong Coupling: One Coefficient, One Line, One Scale</a>
+<!-- standard input, transcribed, and data rather than a claim of the model: $b_0=11-\tfrac23N_f$ from $C_A=3$ and $T_R=\tfrac12$ handed over by the QCD article, with the gluon-plus-ghost total kept as one line and the Dirac--Weyl counting shown to agree exactly; the sign as antiscreening, named as a picture and not as the calculation; the solution, $1/\alpha_s$ a straight line in $\ln\mu$ with slope $b_0/2\pi$ verified at $1.220$ from the article's own numbers; ten rows from $1.5$ GeV to $10$ TeV at one and two loops, with the flavour number changed at $m_t$, $m_b$, $m_c$, and the warning that using three flavours at $2$ GeV instead of four gives $0.332$ for $0.267$; $\Lambda=\mu e^{-2\pi/b_0\alpha_s}$, scale-invariant to five digits at three scales, with $\Lambda_6=42$, $\Lambda_5=87$, $\Lambda_4=119$, $\Lambda_3=142$ MeV, and the parameter count that trades a dimensionless coupling for a dimensionful scale; what $\Lambda$ is not, since $b_0$ and $b_1$ are scheme-independent and $b_2$ is not, and $\delta\alpha_s=0.0009$ becomes $5.3$ per cent in $\Lambda$; where the expansion dies, $\alpha_s=1$ at $285$ MeV and $0.267$ against $0.296$ against $0.30$ at $2$ GeV; the edge at $N_f=16.5$ and the conformal window; two routes to one number, $0.267$ down and $0.124$ up; the trace anomaly, $T^\mu_{\ \mu}=-(b_0\alpha_s/8\pi)G^2$, which is why the proton is $938$ MeV and ninety-nine per cent of it is strong-field energy. -->
+<a href="articles_physics/the-parton-model-and-deep-inelastic-scattering.html">The Parton Model and Deep Inelastic Scattering</a>
+<!-- standard input, transcribed, and the one article in the series that imports functions rather than numbers. kinematics $Q^2=-q^2$, $x=Q^2/2p\cdot q$, $Q^2=2MExy$, with $x$ shown to be a fraction of null momentum and therefore invariant under the collinear boost; the two-structure decomposition of $W_{\mu\nu}$ and the count that gives exactly two; Bjorken scaling as dimensional analysis, and its slow failure as the discovery of a scale; the impulse approximation named as three assumptions with their costs; Callan--Gross derived in three lines from the Dirac trace, $q^\mu W_{\mu\nu}=0$ using $q\cdot k=Q^2/2$, $q\cdot l=-Q^2/2$, $k\cdot l=Q^2/2$, with the scalar contrast that gives $F_1=0$ and makes the ratio a spin measurement; $R\approx0.18$ as an $\alpha_s$ correction; the densities as fitted functions, with the momentum and baryon-number sum rules holding and Gottfried failing at $0.235\pm0.026$, which measures $\int(\bar d-\bar u)=0.147\pm0.039$; the gluon invisible at leading order and reached three ways; DGLAP with $P_{qq}=C_F(1+z^2)/(1-z)_+$, its moment eigenvalues $A_n=C_F[\tfrac32-\tfrac1n-\tfrac1{n+1}-2H_{n-1}]$ checked against four-million-point quadrature to $2\times10^{-6}$, $A_1=0$ exactly as number conservation, $A_2=-16/9$, and the exponents $d_2=16/75$, $d_3=1/3$, with every moment falling and the higher ones falling faster, so the distribution softens while the measured small-$x$ rise is the singlet and gluon sector left to the mixing matrix; and Gross--Llewellyn Smith $3(1-\alpha_s/\pi)=2.777$ against $2.50\pm0.08$, the cleanest determination of the strong strength because the first moment carries no density uncertainty. -->
+<a href="articles_physics/jets-the-qcd-cross-section-and-the-infrared-structure.html">Jets, the QCD Cross Section and the Infrared Structure</a>
+<!-- standard input, and the one article whose own perturbative terms are individually infinite. the ratio $R=3\sum Q_f^2[1+\alpha_s/\pi+\dots]$ as a staircase $2$, $10/3$, $11/3$, $5$ at the quark thresholds, with the corrections evaluated at 34 GeV and $M_Z$ and the point that $R$ is a blunt instrument — a four per cent correction makes a two per cent measurement a $\delta\alpha_s$ of $0.06$, and inverting $R=3.9$ against $R_0=11/3$ gives $0.20$ where the running demands $0.14$, so $R$ counts lines rather than measuring the strength; jets as definitions, with the fixed-cone versus sequential distinction and the generalised $k_T$ distance; the three-jet rate $\frac{2\alpha_sC_F}{\pi}\ln^2(1/y)$ tabulated at four resolutions up to $1.53$ at $y=0.02$, where a rate above one is not a rate and the truncation is invalid rather than imprecise; the soft ($dE/E$) and collinear ($d\theta/\theta$) divergences as the volume of the region where $n$ and $n+1$ partons are indistinguishable; Bloch--Nordsieck and KLN as the statement that a hard process is never observed in isolation, with the $+1$ in $1+\alpha_s/\pi$ identified as what is left after two infinities are subtracted; the splitting functions with their sum rules computed, $\int P_{qq}=0$ exactly, $\int zP_{qq}=-16/9$, $\int zP_{gq}=+16/9$, $\int P_{qg}=1/3$, and $\int z[P_{qq}+P_{gq}]=0$ to $10^{-16}$ as energy conservation that no one imposed; the eikonal and the double logarithm, $W=0.84$ at $M_Z$ with $Q_0=5$ GeV, so the expansion parameter is $\alpha_s\ln^2$ and is of order one; the Sudakov form factor with the two-jets fraction falling from $0.93$ at $40$ GeV to $0.43$ at $5$ GeV, and the table showing that improving one logarithm to $\ln(Q/\Lambda)$ moves the exponent from $0.84$ to $1.78$, a factor of two that is the size of the leading correction; the shower as that exponent plus a random number generator, ordered in angle for coherence; hadronisation at $0.5$ GeV$/Q$, ten per cent at $M_Z$ and seventy per cent at $14$ GeV; and infrared safety as the criterion that decides whether an observable has a perturbative expansion at all. -->
+<a href="articles_physics/the-chiral-condensate-and-dynamical-symmetry-breaking-in-biquaternionic-form.html">The Chiral Condensate and Dynamical Symmetry Breaking in Biquaternionic Form</a>
+<!-- the chiral symmetry of the linear mass term; the condensate as an order parameter; the gap equation and the critical coupling; the effective potential and the physical mass shell; Goldstone counting and where the pion lives. -->
+<a href="articles_physics/the-neutron-in-biquaternionic-form.html">The Neutron in Biquaternionic Form</a>
+<!-- the neutron as a spin-half biquaternion field; neutrality and the charge operator; composite character, no strong group, no confinement, no constituents; the magnetic moment, a neutral field with a non-zero moment; derived, represented, outside; the gaps named. -->
+<a href="articles_physics/hadron-structure-from-qcd-the-bound-state-problem.html">Hadron Structure from QCD: the Bound-State Problem</a>
+<!-- standard input, and the one article in the stage about the number perturbation theory cannot reach. the counting problem — $2m_u+m_d=9.0$ MeV, $0.96\%$ of the mass, the constituent mass $156$ times the current mass so $99.4\%$ of it is binding renamed — plus the counter-example that does have a Lagrangian home, $m_n-m_p=1.2933$ MeV, a $0.138\%$ effect resolved by the lattice; the mass as the matrix element of the trace, with the decomposition $\sigma_{\pi N}\approx45$ MeV and $\sigma_s\approx40$ MeV giving $9\%$ from quark mass terms and $91\%$ from the gluon and the anomaly, and the gap between the $1\%$ of the masses and the $9\%$ of the matrix elements identified as the condensate, $\sigma_{\pi N}/(m_u+m_d)=6.4$; the non-analyticity, $\Lambda=\mu e^{-2\pi/b_0\alpha_s}$ giving $212$, $195$, $167$ MeV at three running pairs, and the table showing the coefficient needed to imitate $e^{-c/\alpha_s}$ with $\alpha_s^{10}$ growing from $1.7\times10^{4}$ to $9.3\times10^{6}$ as $\alpha_s$ falls from $0.30$ to $0.10$, so the Taylor series is identically zero and no finite order can produce the mass; the chiral limit, with GOR reproduced at $-\langle\bar qq\rangle^{1/3}=286.8$ MeV and the nucleon moving only to $0.88$ GeV, a $6\%$ movement that measures $\sigma_{\pi N}$; the four routes tabulated with the constituent model labelled circular; the lattice in four steps with an error budget that sums to about $1\%$; the spin decomposition $\tfrac12=\tfrac12(0.32)+0.09+0.25$ with $L_q$ marked a subtraction rather than a measurement, and the EMC episode recorded as a category error about a term of a sum rule; the Bjorken sum rule as the spin analogue of Gross--Llewellyn Smith, its three corrections $0.076$, $0.021$, $0.009$ and the prediction $0.190$ against a measured $0.192\pm0.004$; and three grades of answer, of which the numerical and the structural are achieved and the analytic is not expected because long-distance QCD has no small parameter. -->
+<a href="articles_physics/the-proton-in-biquaternionic-form.html">The Proton in Biquaternionic Form</a>
+<!-- the proton as a spin-half biquaternion Dirac field; the charge operator on the field; which generator carries the electric charge; what the framework does not supply, compositeness and the strong group; spin, statistics and the magnetic moment. -->
+<a href="articles_physics/anomalies-and-anomaly-cancellation.html">Anomalies and Anomaly Cancellation: Four Conditions Become None</a>
+<!-- the classical symmetry and its quantum failure; the axial anomaly; the triangle coefficient and the group factors; connection anomaly cancellation on the Standard Model spectrum; the anomaly as a topological density; the non-abelian anomaly and its consistency; the 't Hooft vertex and the $U(1)_A$ problem. -->
+<a href="articles_physics/the-fujikawa-method-and-the-path-integral-anomaly-in-biquaternionic-form.html">The Fujikawa Method and the Path-Integral Anomaly in Biquaternionic Form</a>
+<!-- the measure and the chiral rotation; the Jacobian and the heat-kernel regulator; the regulator and the symmetry it preserves; comparison with the diagrammatic derivation; the coefficient, the density and the framework; the integrated form and the index. -->
+<a href="articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.html">The Seesaw Mechanism and Majorana Mass in Biquaternionic Form</a>
+<!-- the two kinds of mass and why the seesaw needs both; the type-I seesaw, mass matrix and diagonalisation; the biquaternion form of the seesaw; the Majorana condition and the counting of states; why the light neutrino cannot be massive at the renormalisable level; the Weinberg operator and the scale. -->
+<a href="articles_physics/the-electric-dipole-moment-and-the-biquaternion-anti-hermitian-structure.html">The Electric Dipole Moment and the Biquaternion Anti-Hermitian Structure</a>
+<!-- the EDM operator and its discrete symmetries; the anti-Hermitian structure of $\sigma^{\mu\nu}\gamma_5$; the nonrelativistic reduction; the discrete symmetries of the insertions; the form factors and the two coefficients; CP violation and the origin of the phase; the bounds and the scales they probe. -->
+<a href="articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.html">The CKM Matrix and CP Violation in Biquaternionic Form</a>
+<!-- the CKM matrix as a flavour-factor operator; the parameter count and the CP phase; why the CP phase is not central; the mass matrices and the origin of the mixing; the Jarlskog invariant and the condition for CP violation; the Wolfenstein parametrisation, the unitarity triangle and the data. -->
+<a href="articles_physics/the-pmns-matrix-and-lepton-mixing.html">The PMNS Matrix and Lepton Mixing</a>
+<!-- standard input, and the lepton counterpart of the CKM article with numbers that have nothing in common with it. the matrix as $U_e^{\dagger}U_\nu$ and the same placement on the flavour factor; the parameter count as a test of the neutrino's nature, four if Dirac against six if Majorana, with the two extra phases multiplying columns and cancelling in every oscillation probability; the measured angles $33.4^\circ$, $8.58^\circ$, $49.0^\circ$ with $\delta_{\mathrm{CP}}\approx-130^\circ$, the $|U|$ matrix and its unitarity checked at $1.1\times10^{-16}$; why neutrinos oscillate, with the phase $1.267\,\Delta m^2L/E$ computed for T2K at $89.6^\circ$ by design, NOvA, KamLAND and the solar case at $2.8\times10^{6}$ radians, the vacuum average $\bar P_{ee}=0.578$ and the matter limit $|U_{e2}|^2=0.296$, both measured; the Jarlskog invariant $J=-0.026$ at the fit phase and $\pm0.033$ at maximal, with the ratio $850$ to the quark sector given as the article's central number and left unexplained; the three historical patterns tabulated with their verdicts, and the 2012 measurement of $\sin^2\theta_{13}=0.022$ recorded as a falsification of exact tribimaximality rather than a small correction to it; the ordering with its two mass sums $59$ and $101$ meV against a cosmological bound of $120$ meV, and the three frontiers; the Majorana phases invisible in oscillation to $10^{-16}$ and visible only in $|m_{\beta\beta}|$, whose normal range $1.4$--$3.7$ meV is out of reach while the inverted $19$--$49$ meV is not, so a signal would say Majorana and inverted at once; and CP violation in the lepton sector with the refusal of the leptogenesis inference. -->
+<a href="articles_physics/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test.html">Meson Mixing, Rare Decays and the Unitarity Triangle as a Closure Test</a>
+<!-- standard input, and the one article in the corpus that exhibits a consistency check instead of a list of inputs. the two-level system with $\Delta m=2|M_{12}|$, $x=\Delta m/\Gamma$ and $\chi=x^2/2(1+x^2)$ computed for three systems — $\Delta m/m$ spanning $7.0\times10^{-15}$ to $2.2\times10^{-12}$, $\chi_d=0.186$ and $\chi_s=0.4993$ against a ceiling of $0.5$, so the $B_s$ forgets its flavour before it decays; GIM stated as an identity rather than a trick, the constant term cancelling because $VV^{\dagger}=1$ and the survivor proportional to the failure of the mass operator to be central on the flavour factor, which is the article's one framework-level contribution to the physics; the charm prediction read backwards out of $\Delta m_K$ in 1974 giving $m_c\approx1.5$ GeV against the current mass $1.27$ GeV, with the $D$ meson's $1.87$ GeV identified as the wrong quantity to compare and the link made to the current/constituent distinction of the hadron article; the kaon system with $|\varepsilon_K|=2.228\times10^{-3}$ proportional to the triangle's height, and $\varepsilon'/\varepsilon$ recorded as the one number that does not close, measured $1.66\times10^{-3}$ against a lattice $1.4\times10^{-4}$; the two $B$ systems with $\Delta m_{B_s}/\Delta m_{B_d}=35.06$ giving $|V_{ts}/V_{td}|=4.83$ and hence $R_t$ without any tree decay; rare decays $b\to s\gamma$ at $0.988$ of prediction and $B_s\to\mu\mu$ at $0.913$, plus the 2014--2021 $b\to s\ell\ell$ anomalies and their 2022 dissolution as the argument for the corpus's number-first discipline; the triangle with $R_b=0.3866$, $R_t=0.9117$, angles $91.6^\circ$, $22.7^\circ$, $65.7^\circ$, area $0.1762$ by Heron and $0.1762$ by $\bar\eta/2$; and the closure test proper — five measurements by four kinds of physics, $R_t$ from loops at $0.914$ against $0.9117$ from the fit, $\sin2\beta=0.7128$ against $0.699\pm0.017$, the law of cosines checked to four decimals as an arithmetic identity and explicitly distinguished from the physical test; then what closure proves (self-consistency) and does not (uniqueness, or the origin of the four Wolfenstein parameters). -->
+<a href="articles_physics/the-effective-potential-and-the-coleman-weinberg-mechanism-in-biquaternionic-form.html">The Effective Potential and the Coleman–Weinberg Mechanism in Biquaternionic Form</a>
+<!-- the invariant potential and its symmetry; the effective action, the constant field and the effective potential; the one-loop correction; the Coleman–Weinberg mechanism; renormalization-scale dependence. -->
+<a href="articles_physics/custodial-symmetry-and-the-rho-parameter.html">Custodial Symmetry and the Rho Parameter: From Accidental to Local</a>
+<!-- the custodial symmetry of a scalar sector; the custodial action in the biquaternion algebra; the mass matrices and the value of $\rho$; custodial symmetry and the chiral Lagrangian; empirical status. -->
+
+### The Regulator and the Subtraction
+
+#### The Subtraction
 
 <a href="articles_physics/the-subtraction-and-the-nineteen-parameters-what-the-counterterms-do-not-add.html">The Subtraction and the Nineteen Parameters: What the Counterterms Do Not Add</a>
 <!-- the first closure: the closure argument of *What May Be an Integrand* applied to the quantum theory, so the
@@ -3488,6 +3538,39 @@ and the tower above dimension four, which changes the value of the action and no
      distinction that answers the reader's question — a tower coefficient is finite and new, a counterterm is
      divergent and old, and there is no third possibility. -->
 
+### The One-Loop Coefficient
+
+#### The Effective Action
+
+<a href="articles_physics/the-effective-action-of-the-standard-model-1pi-the-smeft-tower-and-the-quantum-equation-of-motion.html">The Effective Action of the Standard Model: 1PI, the SMEFT Tower and the Quantum Equation of Motion</a>
+<!-- $\Gamma$ instantiated, and the pack's one joining sentence: the SMEFT tower and the loop expansion are two
+     expansions of one object in two independent parameters, so the tower **is** the derivative series of $\Gamma$ and
+     neither series orders the other; the effective potential at constant field, with the vacuum's position,
+     curvature and stability its properties and not the classical potential's; the quantum equation of motion
+     $\delta\Gamma/\delta h_{c}=0$, which makes $v$ an output and $V_{\mathrm{eff}}''$ the mass; and the flow of
+     $\Gamma$ as the running, with the count fixed at nineteen and the trace anomaly read as the scale response. -->
+
+### What the Coefficient Is For
+
+<!-- comment-only: the coefficient's purpose is stated by the effective action in the previous
+     section; no separate article. -->
+
+### The Effective Theory
+
+#### The Boundary of the List
+
+<a href="articles_physics/the-loop-induced-pieces-the-tree-level-census-omits.html">The Loop-Induced Pieces the Tree-Level Census Omits: $h\gamma\gamma$, $hgg$, $hZ\gamma$</a>
+<!-- three dimension-five operators, outside the census by the dimension-four cut and generated by loops
+of fields that are inside it. Why no new constant appears, and why the tower above dimension four is
+infinite. -->
+<a href="articles_physics/what-the-list-omits-ghosts-the-theta-term-neutrino-mass-and-gravity.html">What the List Omits: Ghosts, the Theta Term, Neutrino Mass and Gravity</a>
+<!-- four omissions, each with the reason the list supplies: the ghosts of a general gauge, the vacuum
+angle, the Majorana mass, and gravity. Absent as pieces, and in one case present as a parameter. -->
+
+### The Gauge Promotion, the Anomaly and the Axioms
+
+#### The Nielsen Identity
+
 <a href="articles_physics/the-nielsen-identity-and-the-gauge-dependence-of-the-effective-action-of-the-standard-model.html">The Nielsen Identity and the Gauge Dependence of the Effective Action of the Standard Model</a>
 <!-- the second closure, and the reason this rung is step 14's hardest: $\Gamma$ is gauge-dependent and only here are
      there four parameters for it to depend on; $\zeta\,\partial_{\zeta}\Gamma=\mathcal{F}\,\delta\Gamma/\delta\phi_{c}$,
@@ -3496,12 +3579,49 @@ and the tower above dimension four, which changes the value of the action and no
      poles, residues and cross sections — at the cost of the potential's value being its only invariant reading; and
      the background-field route, invariant by construction at the price of computing a different functional. -->
 
+#### The Anomaly
+
+<!-- comment-only: the anomaly articles stand in *The Diagram and the Cross Section* and in
+     the Electroweak Generalities; this group states the gauge identity's consequence. -->
+
+### From the Element to the Fluid Equations
+
+#### The Strong Force: The Fluid
+
+<a href="articles_physics/the-su3-block-fluid-of-the-chiral-condensate-three-densities-eight-vorticities-and-six-constraints.html">The $\mathrm{SU}(3)$ Block Fluid of the Chiral Condensate: Three Densities, Eight Vorticities and Six Constraints</a>
+<!-- the block restriction of the primordial fluid: $4=\mathbf1\oplus\mathbf3$, three density labels from $\Xi_{3}$, a $\mathrm{U}(3)$ frame, eight vorticities, and the six constraints the frozen off-block costs. The chiral condensate is the block's trace; the equation of state is the restricted potential. -->
+
+#### The Electroweak Force: The Fluid
+
+<a href="articles_physics/the-electroweak-fluid-of-the-scalar-doublet-one-modulus-three-goldstone-directions-and-four-vorticities.html">The Electroweak Fluid of the Scalar Doublet: One Modulus, Three Goldstone Directions and Four Vorticities</a>
+<!-- the doublet's exact polar chart: $4=1+3$, one modulus and three Goldstone directions; the four connections are the vorticities; the flow is the phase and is pure gauge, so the physical fluid is one density with no independent velocity. -->
+
+### From the Fluid Equations to the Thermodynamic Equations
+
+#### The Strong Force: The Thermodynamics
+
+<a href="articles_physics/the-strong-sector-thermodynamics-a-condensate-without-a-chart-and-a-closure-that-waits-on-the-fluid.html">The Strong Sector's Thermodynamics: The Block Chart, the Trace Anomaly and the Free Energy That Waits</a>
+<!-- the article above, and it stands behind the fluid slot's chart. **A closure needs a density, a flow and a pressure**; the
+     block chart supplies the first two and not the third, because the finite-temperature free energy below $M_{\mathrm{VR}}$
+     is not computed. **So the thermal slot's gap is the free energy and not the chart**: what a condensed sector would give,
+     a number density and a pressure with a baryon chemical potential, is named and not computed. The rung and its three tests
+     are stated once, in *From the Fluid Equations to the Thermodynamic Equations* above. -->
+
+#### The Electroweak Force: The Thermodynamics
+
+<a href="articles_physics/the-electroweak-thermodynamics-a-condensate-without-a-chart-and-the-pair-the-sector-does-not-write.html">The Electroweak Sector's Thermodynamics: The Doublet Chart, the Two Charges and the Free Energy the Sector Does Not Write</a>
+<!-- the article above, and its reason is the free energy's and not a second one. **This case has a condensate and a fluid chart** —
+     the doublet's one modulus and three Goldstone directions — **but not a finite-temperature potential**: the density is the
+     modulus and the flow is pure gauge, and the pressure is the free energy's derivative. **The closure therefore waits on the
+     free energy and not on the fluid**, since the three tests are the master section's and are not restated per band. -->
+
 ### The Particular Cases and Approximations
+
+#### The Standard Model Lattice
 
 <!-- **the machinery is stated once above**, in *The Particular Cases and Approximations* of *Biquaternion Universe
      Particle Generic Model*: the two alphabets, the six audit steps and the four-column ledger. This section applies it with
      the phase's own numbers and does not restate it. -->
-
 
 <a href="articles_physics/particular-cases-and-approximations-in-the-primordial-phase-and-what-the-standard-model-adds.html">Particular Cases and Approximations in the Primordial Phase, and What the Standard Model Adds</a>
 <!-- **the section's opening, because the corners that follow assume their moves are available and they are not all
@@ -3522,59 +3642,34 @@ and the tower above dimension four, which changes the value of the action and no
      premised derivative cut, in the two-invariant mean-field reduction and in the removable vacuum angle, where the
      strong $CP$ problem is created by the restructuring rather than inherited. **And the two sections are named for what
      they are**: one a descent that removes pieces of content, the other a set of subtractions from a fixed display. -->
-
 <a href="articles_physics/the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html">The Approximation Lattice: Six Coordinates, Eight Corners, and Why the Limits Do Not Commute</a>
 <!-- the complete Lagrangian as the origin of a six-dimensional lattice — loop order, $v/c$, $p/\Lambda$, coupling, $1/N$ with the gradient, and the adiabatic ratio — with the values of each; why six and not one; and the two pairs of limits that do not commute, the Thomas precession as the commutator of the loop cut with the velocity cut and the anomalous moment as the commutator of the derivative cut with the loop cut. -->
-
 <a href="articles_physics/the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html">De-Gauging: Nineteen Parameters to Ten, and the Free Layer as a Particular Case</a>
 <!-- the axis the six coordinates do not cover: an expansion keeps the parameter count and a specialisation changes it, so de-gauging is not a corner of the lattice but the arrow from the general display to *Biquaternion Universe Force-Free*; the general case's name, that the display is $\mathcal L^{(4)}$, the leading term of the SMEFT Lagrangian, so the free layer is a particular case of SMEFT at that order and not of its tower; the naive limit and why it fails, since at fixed $v$ it sends $M_W$, $m_f$ and $m_h$ to zero and yields a massless theory and not the free Proca layer; the ray that holds the masses, $g,g_{\mathrm Y},y_f,\varpi_{\mathrm{cpl}}\to0$ with $v\to\infty$ at fixed $gv$, $y_fv$, $\sqrt{\varpi_{\mathrm{cpl}}}\,v$, and why the order of $g$ and $v$ is the whole result; the row-by-row run giving $29$ survivors against $20$ casualties with each coefficient's rate, $\mathcal{O}(1/v)$ for $hVV$, $h^3$ and $h\bar ff$, $\mathcal{O}(1/v^2)$ for $hhVV$ and $h^4$, $\mathcal{O}(g)$ for the five gauge–fermion rows; the free Lagrangian the surviving rows assemble, $\mathcal L_{\mathrm{free}}=-\tfrac14\sum F^2+\tfrac12(\partial h)^2-\tfrac12m_h^2h^2+\bar{\tilde\Xi}_f(i\slashed\partial-m_f)\tilde\Xi_f+\tfrac12M_W^2W^2+\tfrac12M_Z^2Z^2$, and the four free equations it varies to, split nine massless generators against three Proca; the four-link chain $\mathcal L_{\mathrm{SMEFT}}\to\mathcal L^{(4)}\to\mathcal L_{\mathrm{free}}\supsetneq\mathcal L_{\text{Force-Free}}$ with each arrow labelled remove, change, preserve, and the field-content truncation that closes the last gap; the four counts that move together, $49\to29$ rows, $53\to0$ vertices with only two-point structure left, $20\to10$ blocks as $29-11-8$, and $19\to10$ parameters; the four of the eight lines that survive and their identification with the four free Lagrangian types, curvatures to electromagnetism, rows $5$ and $6$ to Klein–Gordon on a real scalar, rows $48$ and $49$ to Proca, the surviving part of line five to Dirac, which answers why the category has four and not five, with the scalar line an inclusion rather than an identity; the corpus's own trichotomy $10+1+8$ and the nine that go, with $\theta_W$ surviving as the determined ratio $M_W/M_Z$, the four mixing parameters removed by rephasing, and $\theta_{\mathrm{QCD}}$ multiplying nothing; the twelve mass numbers from ten parameters, the two vector masses standing as independent Proca masses instead of as images of $g$ and $v$; the composition with each corner, cases $1$ to $7$ giving free particulars at Case 2 as the canonical one, $3$ and $4$ as the layer's non-relativistic faces, $6$ well defined and empty because $G_F\propto g^2/M_W^2$, $7$ the one that keeps $p=\varepsilon/3$, and case $8$ excluded because it has no expansion to compose with; and the failures with the radius, no binding since $13.6$ eV is $\alpha^2m_e$, no width, no running, no anomaly, no condensate since $v\to\infty$, $\mathrm{SU}(1)$ at zero generators, and no error bar because the quantity that would set one is the one set to zero. -->
-
 <a href="articles_physics/the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html">The Electromagnetic Projection: Nineteen Parameters to Ten, and Why No Coupling Limit Reaches the Photon</a>
 <!-- the second specialisation, and the one the ray cannot make: the charge is bounded by the couplings it is made of, $e=g g_{\mathrm Y}/\sqrt{g^2+g_{\mathrm Y}^2}\le\min(g,g_{\mathrm Y})$, so de-gauging forces $e\to0$ and its Maxwell field is free in the exact sense that nothing is charged, which is what separates *Biquaternion Universe Electromagnetism* from the free layer; the converse, that holding $e\ne0$ holds at least part of the gauge structure and so no coupling limit removes the other carriers; the move, a projection of the group onto its unbroken abelian factor, $Q=T_3+Y$, plus a decoupling of $W$, $Z$ and $h$ with error $(E/M)^2$, of which only the projection changes the count; the photon's masslessness as the absence of a row rather than an imposed condition, since rows $48$ and $49$ are both heavy; the rows that survive, twenty as $1+9+1+9$ — row $2$ the curvature, rows $13$–$21$ nine charged kinetic terms, row $26$ the single abelian vertex, rows $30$–$38$ nine masses — against twenty-nine casualties tabulated with what each discard buys, and the $20$/$29$ exchange with the free layer's counts flagged as arithmetic and not a duality; Maxwell's linearity derived from the absence of structure constants, with the six gauge self-interaction structures exactly what the projection removes, so superposition is exact and light-by-light is dimension eight; the count $19\to10$ as nine masses and $e$, with the same cardinality as the free layer and disjoint content; three fates of $\theta_W$, free in the display, determined by $M_W/M_Z$ in the free layer, absent here because no $Z$ survives, and the opposite promotion of $e$ from derived to primitive; the composition with each corner, Cases $2$–$5$ and $7$ as the classical, static, eikonal and fluid faces, Case $6$ not optional because the decoupling is its own mechanism so the sector is effective twice over at $p/\Lambda$ and $E/M_W$, and Case $8$ the reason the category has a section on media; and the failures, no $hAA$ row because a massless photon has no mass term for $(v+h)^2$ to multiply, no weak current or parity violation, no charge quantisation, no monopole since $\mathrm{d}F=0$ is exact, no running at tree level, and no dimension-four self-interaction because $F^3$ vanishes and $F^4$ is dimension eight, which is where the category's nonlinear and non-commutative articles fall outside the display. -->
-
 <a href="articles_physics/the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html">The Discipline of a Limit: Truncation, Error Bar, Arrow and Check</a>
 <!-- the four requirements a corner must satisfy — the truncation with the size of the first neglected term, the explicit derivation from the eight-line Lagrangian, an independently known result reproduced, and the effect the corner provably cannot produce — with the error budget that adds independent coordinates in quadrature, the three techniques for drawing an arrow, and a failure ledger covering all seven corners. -->
-
 <a href="articles_physics/relativistic-quantum-theory-nineteen-parameters-to-four-and-the-fields-that-do-not-survive.html">Relativistic Quantum Theory: Nineteen Parameters to Four, and the Fields That Do Not Survive</a>
 <!-- the third kind of move, neither an expansion nor a specialisation but a restriction, the field list cut while every surviving parameter keeps its value, and the section's only move that is not a limit, since the species are discrete and no coupling interpolates between twelve fermions and one; Case $1$ reconciled, because Case $1$ is a statement about the two expansions and not about the content; the row ledger against the census, five rows kept with their constants (the photon kinetic, the scalar kinetic, one fermion kinetic, the QED vertex, one fermion mass), three borrowed with freed constants (the scalar mass, whose display constant is an image of $\lambda v^2$, and the two Proca rows, which are images of the vacuum and not invariant operators at all), and forty-one absent with the reason for each, $5+3+41=49$, so that the natural guess of twenty rows is wrong by fifteen; the parameter ledger, $19\to2+2=4$, and the warning that only two of the four were among the nineteen, $e$ promoted from derived to primitive and $m_e$ kept, against $m_h$ and the vector mass which were never display parameters; $\theta_W$ losing not its carrier but its meaning, one neutral connection leaving no angle to define; and $h$ and $c$ as units and not parameters, since a parameter is a number a row is multiplied by and neither multiplies a row; the error bar, the measurement's and not a ratio's, with the scope that no precision recovers and the rule that an error bar says how far a number may be wrong while a scope says which numbers exist; the four requirements of the discipline translated for a case with no truncation, each numerical statement replaced by a list, and the category's checks being the other corners computed inside it as neighbouring objects; the chain of four arrows and why its order is forced, the derivative cut first because the tower is blind to the couplings, the projection second because $e\le\min(g,g_{\mathrm Y})$ blocks every coupling limit, and the two restrictions last and commuting so that the category is a product of its reductions; and what it reproduces at Cases $2$, $3$, $4$, $5$ and $7$ against what it refuses at $6$ and $8$. -->
-
 <a href="articles_physics/classical-relativity-the-corner-with-no-quanta.html">Classical Relativity: The Corner with No Quanta</a>
 <!-- case 2: the loop cut alone; Yang–Mills and Proca for the gauge fields, a nonlinear Klein–Gordon equation for the real scalar, the Dirac equation read as a classical spinning particle with $g=2$ exactly; Lorentz invariance, spin, antiparticles and tree-level widths all kept; the error $\alpha/\pi$ against $\alpha_s/\pi$, and the two numbers differ by a factor of twenty. -->
-
 <a href="articles_physics/classical-non-relativistic-planck-first-then-velocity.html">Classical Non-Relativistic: $h\to0$ First, Then $v/c\to0$</a>
 <!-- case 3: Newton with a spin and the Thomas factor of one half, which exists only in this order; the two readings of one expansion, as a classical spinning particle and as the Pauli equation; the Bohr spectrum and the $j$-dependent fine structure reproduced; the Lamb shift absent at every order, which is why the fine structure is called partial; the budget where the omitted loop is a hundred times larger than the term kept beyond leading order. -->
-
 <a href="articles_physics/quantum-non-relativistic-velocity-alone-and-the-terms-that-survive.html">Quantum Non-Relativistic: $v/c\to0$ Alone, and the Terms That Survive</a>
 <!-- case 4: NRQED, with three routes to the same operator list and coefficients fixed by matching; the Lamb shift, the hyperfine splitting and the anomalous moment to twelve digits; pairs, positronium and the running above $2m_e$ absent; the proton radius as an input, and the exponential $e^{-2mr}$ that explains why this is the most accurate corner in physics while its expansion parameter is $Z\alpha$. -->
-
 <a href="articles_physics/wkb-and-eikonal-the-adiabatic-corner.html">WKB and Eikonal: The Adiabatic Corner and the Spin That Precesses</a>
 <!-- case 5: the loop cut with the adiabatic ratio, giving one phase carried along one trajectory, the amplitude transported by the current, and the spin precessed by BMT; Bohr–Sommerfeld in its two exact cases and the Born amplitude recovered from the eikonal phase; tunnelling beyond all orders; the error as the curvature of the action, of order $Z\alpha$ in hydrogen. -->
-
 <a href="articles_physics/local-and-low-energy-the-derivative-cut.html">Local and Low Energy: The Derivative Cut and the Fermi Theory</a>
 <!-- case 6, and the corner this whole category is written in: $p/\Lambda\to0$ produces the eight lines, so the census condition $d\le4$ is a truncation and the category is an effective field theory at its leading order; the Fermi constant from the $W$ propagator at low momentum; the tower of dimension five and six and why its size justifies the cut; no $W$ resonance, no resummed logarithm, no loop-induced vertex, and no parameter value. -->
-
 <a href="articles_physics/mean-field-the-large-n-corner-and-the-fluid-that-comes-out.html">Mean Field: The Large-$N$ Corner and the Fluid That Comes Out</a>
 <!-- case 7: $1/N$ with the gradient, giving five fluid variables per point in place of a field's infinity; continuity exact, Euler once the quantum potential is dropped, and the spin transported by BMT; quantised circulation $h/m$ surviving as a topological statement; interference, the discrete spectrum, tunnelling and fluctuations all absent, and $1/N=1/3$ a warning rather than an error bar. -->
-
 <a href="articles_physics/the-large-coupling-corner-the-non-perturbative-limit-and-what-it-refuses.html">The Large-Coupling Corner: The Non-Perturbative Limit and What It Refuses</a>
 <!-- case 8, reached by not taking a limit at all: the instanton weight $e^{-2\pi/\alpha_s}$, the $\theta$ angle that stops being a total derivative, confinement, and the chiral condensate; error bars only by symmetry, by a lattice spacing or by large $N$, and none in general; dimensional transmutation as a scale that is not a nineteenth parameter; and the appeal to the $\eta'$ mass and the hadronic vacuum polarisation. -->
-
 <a href="articles_physics/the-eight-corners-in-one-table.html">The Eight Corners in One Table</a>
 <!-- the section on one page: eight rows of coordinates, theory, check, error and failure; three structural lessons, that the lattice is not a line, that the errors are of four different kinds, and that the corners are used together; the hydrogen spectrum assembled from four corners and limited by the proton radius; the muon anomalous moment assembled from four corners and limited by the one corner with no error bar. -->
 
-## Biquaternion Universe Strong Force: Particular Cases
-
-<!-- the strong sector's worked articles, gathered out of the carrier census one category above: the QCD
-     Lagrangian, the apparatus that regulates it, the three applications that are standard input
-     transcribed, the four hadronic articles at spin one half, and the four spin-zero Lagrangians with
-     the three solutions they produce. **The rule is the primordial case's rule**: the parent category
-     says what the sector *is* — its group, its octet, its eight matrices, its three lines — and every
-     article that writes a Lagrangian, varies it, regulates it or applies it stands here. **A case is a
-     choice made inside the general display**, and in this sector the choice is which field the action
-     is written on: the octet, the triplet, the nucleon, or the Goldstone direction. **Nothing is
-     rewritten by the move**: each entry keeps its address and its comment. -->
-
-### The action
+#### The Strong Force: The Action
 
 <!-- five: the QCD Lagrangian at spin one, which is the transcribed standard input the whole sector rests
      on, and the four spin-zero ones in the order their fields are counted — the nonlinear sigma model,
@@ -3583,20 +3678,16 @@ and the tower above dimension four, which changes the value of the action and no
 
 <a href="articles_physics/the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules.html">The Lagrangian and Quantum Chromodynamics: The Triplet, the Octet and the Feynman Rules</a>
 <!-- standard input, transcribed. why three lines: the $R$ staircase $2$, $10/3$, $11/3$, $5$ and the $\pi^0$ and $Z$ widths, but the exact number from the rank of the antisymmetric invariant — a baryon is built from $N_c$ triplets by $\epsilon$, and the $\Delta^{++}$ with symmetric spin-flavour forces three slots; the triplet, the antitriplet and the octet, with $\mathbf{3}\otimes\bar{\mathbf{3}}=\mathbf{1}\oplus\mathbf{8}$ and $\mathbf{3}^{\otimes3}=\mathbf{1}\oplus\mathbf{8}\oplus\mathbf{8}\oplus\mathbf{10}$, and no diquark singlet because $\mathbf{3}\otimes\mathbf{3}$ has none; $T^a=\lambda^a/2$, $T_R=1/2$ as a normalisation that $g_s$ can absorb, $C_F=4/3$, $C_A=3$, $C_A/C_F=9/4$ as the margin of antiscreening; the four pieces — representative, quark, fixing with $\zeta$, ghosts in the adjoint — plus the $\theta$ term named and deferred; $[D_\mu,D_\nu]=-ig_sG^a_{\mu\nu}T^a$ as the identity that ties the commutator sign to the sign of the coupling; the Feynman rules derived, not quoted: the quark vertex $+ig_s\gamma^\mu T^a$, the three-gluon rule $g_sf^{abc}[(p_1-p_2)_\rho\delta_{\mu\nu}+\ldots]$ with no explicit $i$ because its term carries one derivative, the four-gluon rule with $i$, and the ghost vertex $g_sf^{abc}p^\mu$; the Ward identity $p_1^\alpha\Gamma_{\alpha\beta\gamma}=g_sf^{abc}[\Pi_{\beta\gamma}(p_2)-\Pi_{\beta\gamma}(p_3)]$; $b_0=11-2N_f/3$ handed to the running article; and every algebra identity checked from explicit Gell-Mann matrices, the largest residual $1.3\times10^{-15}$. -->
-
 <a href="articles_physics/the-lagrangian-and-the-nonlinear-sigma-model.html">The Lagrangian and the Nonlinear Sigma Model</a>
 <!-- the derivative series $\mathcal{L}=\mathcal{L}_2+\mathcal{L}_4+\cdots$ with every term proportional to a power of $X=\sum_\mu\partial_\mu\vartheta\partial_\mu\vartheta$ and none of $\vartheta$ alone, so the shift symmetry is the masslessness; the variation and the two-derivative free equation; the pairing a real gradient norm, the coefficients a tower of matching data, $f$ a measured scale; no constraint, since the symmetry is nonlinearly realized and not made local; the Adler zero as a derivative count in each vertex, not a cancellation between diagrams; the current $j_\mu=f\partial_\mu\vartheta$ with the decay constant as its normalization; the truncation $p/\Lambda$ with $\Lambda$ the radial mass; and the boundary, the kinetic term the algebra's and the coefficients imported. -->
-
 <a href="articles_physics/the-chiral-theory-and-the-lagrangian-the-pion-and-the-decay-constant.html">The Chiral Theory and the Lagrangian: The Pion and the Decay Constant</a>
 <!-- chiral symmetry and its breaking; the pion as an adjoint of the material sector; the chiral Lagrangian; pion mass and the Gell-Mann–Oakes–Renner relation; currents, the decay constant and the soft limit. -->
-
 <a href="articles_physics/the-lagrangian-and-the-skyrme-model.html">The Lagrangian and the Skyrme Model</a>
 <!-- the two terms as one functional, $\tfrac{f^2}{2}\mathrm{Sc}(\bar j_\mu j_\mu)+\tfrac{1}{16e^2}\mathrm{Sc}([j_\mu,j_\nu][j_\mu,j_\nu])$ on the flat current; the variation and the field equation; the pairing real and the four-derivative term's sign fixed by the positivity of the energy; the constraint that Derrick's argument imposes on the terms, an energy with both a two- and a four-derivative piece having a finite minimum where a single power cannot; the soliton whose charge is a winding number and whose size is the geometric mean of the two scales; the chiral and winding currents; and the boundary, the norms the algebra's and $f$, $e$ imported. -->
-
 <a href="articles_physics/the-lagrangian-and-the-axion.html">The Lagrangian and the Axion</a>
 <!-- kinetic term, periodic potential and the anomalous coupling $aF\tilde F/f_a$, which is a total derivative; the variation giving $\Box_\Phi a+V'(a)=g_s^2F\tilde F/(32\pi^2f_a)$; the shift consistent because the topological charge is an integer, so $\delta S=2\pi\varrho$ and the path integral is unchanged; the potential periodic by the same argument, hence a cosine and not a parabola, and generated by the instantons the coupling counts; the mass $m_a=\Lambda^2/f_a$ tied to the coupling $1/f_a$; the Peccei–Quinn current's divergence as the source of the equation; and the boundary, the periodic central field the algebra's and $f_a$, $\Lambda^4$ imported. -->
 
-### The field equation and its solutions
+#### The Strong Force: The Field Equation
 
 <!-- three, all at spin zero and each the solution of one Lagrangian above: the sigma model's flat-connection
      equations and their conserved currents, the Skyrme soliton with Derrick's theorem and its winding
@@ -3606,90 +3697,12 @@ and the tower above dimension four, which changes the value of the action and no
 
 <a href="articles_physics/the-nonlinear-sigma-model-in-biquaternionic-form.html">The Nonlinear Sigma Model in Biquaternionic Form</a>
 <!-- the nonlinear realisation of a broken symmetry; from the linear model to the nonlinear one; the biquaternion target, the unit real quaternions; symmetries, currents and the flat connection; the abelian target, the compact phase and the axion; power counting and the effective-field-theory reading. -->
-
 <a href="articles_physics/the-skyrme-model-and-the-topological-baryon-in-biquaternionic-form.html">The Skyrme Model and the Topological Baryon in Biquaternionic Form</a>
 <!-- the Skyrme field and the Skyrme term; Derrick's theorem and the need for a fourth-order term; the topological current and the winding number; the hedgehog, the soliton and the nucleon. -->
-
 <a href="articles_physics/the-axion-and-the-peccei-quinn-mechanism-in-biquaternionic-form.html">The Axion and the Peccei–Quinn Mechanism in Biquaternionic Form</a>
 <!-- the strong CP problem and the theta parameter; the Peccei–Quinn symmetry as the central phase; the axion potential and its mass; the anomalous coupling and the shift symmetry. -->
 
-### The quantum apparatus
-
-<!-- four at spin one, and the four that make the sector computable: the Yang–Mills path integral with the
-     Faddeev–Popov determinant and its ghosts, the lattice regulator with the plaquette action, the area
-     law and the continuum limit, the continuum construction of that same limit as a subsequential limit
-     of correlations when no measure exists, and the Wilson loop with its holonomy and its Gaussian average.
-     **Nothing at spin zero or spin one half**: no sigma-model loop is written, and the hadronic articles
-     in *The applications* are bound-state statements and not loop computations. -->
-
-<a href="articles_physics/the-yang-mills-path-integral-and-the-faddeev-popov-procedure-in-biquaternionic-form.html">The Yang–Mills Path Integral and the Faddeev–Popov Procedure in Biquaternionic Form</a>
-<!-- the non-abelian action and its orbit; fixing and the Faddeev–Popov determinant; the ghost fields and the Grassmann envelope; the propagator and representative-parameter independence; the quantum Yang–Mills equation; representative slicing and the Gribov ambiguity. -->
-
-<a href="articles_physics/lattice-connection-theory-and-the-biquaternion-path-integral.html">Lattice Connection Theory and the Biquaternion Path Integral</a>
-<!-- why a regulator; the lattice carrier; the plaquette and the Wilson action; the lattice path integral; strong coupling, the area law and confinement; the continuum limit and the running coupling.  The algebra's own orders are read as a discrete spacetime lattice, the real slice Euclidean and the complex order lightlike. -->
-
-<a href="articles_physics/continuum-yang-mills-without-a-measure-correlations-reconstruction-and-the-subsequential-limit.html">Continuum Yang–Mills Without a Measure: Correlation Functions, Reconstruction, and the Subsequential Limit</a>
-<!-- why the formal integral fails, four independent reasons, and the abelian case as the one that escapes the first two; the observables as gauge-invariant local polynomials of weight two, three, four, with the trace as twice the scalar part and the quotient by the Bianchi relations; the Wilson regulator, where the normalized Haar measure on the compact link is the one measure that exists; the ultraviolet limit at fixed volume with $\beta/\log a^{-1}\to 11C_g/24\pi^{2}$, the counterterms and the convergence away from coincidences; the coefficient identified with the corpus's $b_0$, $b_0=16\pi^{2}b_0^{\mathrm{assessment}}$ at $22/3$ for $SU(2)$ and $11$ for $SU(3)$, and the two running laws shown to be one equation; the free-field control, the symbol converging as $a^{2}$ and the one-dimensional propagator at five spacings; the infinite-volume limit by Arzelà–Ascoli from boundedness and equicontinuity, one subsequence for every observable, and no uniqueness; the non-commutation of the two limits shown at $T=0.8$ in the mean-field magnet, $\pm0.7104118$ against a symmetric mixture of zero; reconstruction as what replaces the measure, and the measure as what reconstruction does not give; and the carrier, the unit quaternions and the trace, against everything imported. -->
-
-<a href="articles_physics/wilson-loops-in-biquaternionic-form.html">Wilson Loops in Biquaternionic Form</a>
-<!-- the holonomy of the connection; local invariance and Stokes' theorem; the small loop and the field strength; the Gaussian average of the loop; the Aharonov–Bohm phase; the non-abelian loop and the surface; the loop as an observable; the loop equation. -->
-
-### The applications
-
-<!-- seven, in two blocks: three at spin one — the running of the coupling with $b_0=11-\tfrac23N_f$, the
-     parton model with deep inelastic scattering, and the jets with their infrared structure — and four
-     at spin one half — the chiral condensate and dynamical breaking, the neutron, hadron structure as a
-     bound-state problem, and the proton. **The first three say in as many words that they are standard
-     input transcribed**; the four hadronic ones state what the framework reaches and what it does not. -->
-
-<a href="articles_physics/asymptotic-freedom-and-the-running-of-the-strong-coupling.html">Asymptotic Freedom and the Running of the Strong Coupling: One Coefficient, One Line, One Scale</a>
-<!-- standard input, transcribed, and data rather than a claim of the model: $b_0=11-\tfrac23N_f$ from $C_A=3$ and $T_R=\tfrac12$ handed over by the QCD article, with the gluon-plus-ghost total kept as one line and the Dirac--Weyl counting shown to agree exactly; the sign as antiscreening, named as a picture and not as the calculation; the solution, $1/\alpha_s$ a straight line in $\ln\mu$ with slope $b_0/2\pi$ verified at $1.220$ from the article's own numbers; ten rows from $1.5$ GeV to $10$ TeV at one and two loops, with the flavour number changed at $m_t$, $m_b$, $m_c$, and the warning that using three flavours at $2$ GeV instead of four gives $0.332$ for $0.267$; $\Lambda=\mu e^{-2\pi/b_0\alpha_s}$, scale-invariant to five digits at three scales, with $\Lambda_6=42$, $\Lambda_5=87$, $\Lambda_4=119$, $\Lambda_3=142$ MeV, and the parameter count that trades a dimensionless coupling for a dimensionful scale; what $\Lambda$ is not, since $b_0$ and $b_1$ are scheme-independent and $b_2$ is not, and $\delta\alpha_s=0.0009$ becomes $5.3$ per cent in $\Lambda$; where the expansion dies, $\alpha_s=1$ at $285$ MeV and $0.267$ against $0.296$ against $0.30$ at $2$ GeV; the edge at $N_f=16.5$ and the conformal window; two routes to one number, $0.267$ down and $0.124$ up; the trace anomaly, $T^\mu_{\ \mu}=-(b_0\alpha_s/8\pi)G^2$, which is why the proton is $938$ MeV and ninety-nine per cent of it is strong-field energy. -->
-
-<a href="articles_physics/the-parton-model-and-deep-inelastic-scattering.html">The Parton Model and Deep Inelastic Scattering</a>
-<!-- standard input, transcribed, and the one article in the series that imports functions rather than numbers. kinematics $Q^2=-q^2$, $x=Q^2/2p\cdot q$, $Q^2=2MExy$, with $x$ shown to be a fraction of null momentum and therefore invariant under the collinear boost; the two-structure decomposition of $W_{\mu\nu}$ and the count that gives exactly two; Bjorken scaling as dimensional analysis, and its slow failure as the discovery of a scale; the impulse approximation named as three assumptions with their costs; Callan--Gross derived in three lines from the Dirac trace, $q^\mu W_{\mu\nu}=0$ using $q\cdot k=Q^2/2$, $q\cdot l=-Q^2/2$, $k\cdot l=Q^2/2$, with the scalar contrast that gives $F_1=0$ and makes the ratio a spin measurement; $R\approx0.18$ as an $\alpha_s$ correction; the densities as fitted functions, with the momentum and baryon-number sum rules holding and Gottfried failing at $0.235\pm0.026$, which measures $\int(\bar d-\bar u)=0.147\pm0.039$; the gluon invisible at leading order and reached three ways; DGLAP with $P_{qq}=C_F(1+z^2)/(1-z)_+$, its moment eigenvalues $A_n=C_F[\tfrac32-\tfrac1n-\tfrac1{n+1}-2H_{n-1}]$ checked against four-million-point quadrature to $2\times10^{-6}$, $A_1=0$ exactly as number conservation, $A_2=-16/9$, and the exponents $d_2=16/75$, $d_3=1/3$, with every moment falling and the higher ones falling faster, so the distribution softens while the measured small-$x$ rise is the singlet and gluon sector left to the mixing matrix; and Gross--Llewellyn Smith $3(1-\alpha_s/\pi)=2.777$ against $2.50\pm0.08$, the cleanest determination of the strong strength because the first moment carries no density uncertainty. -->
-
-<a href="articles_physics/jets-the-qcd-cross-section-and-the-infrared-structure.html">Jets, the QCD Cross Section and the Infrared Structure</a>
-<!-- standard input, and the one article whose own perturbative terms are individually infinite. the ratio $R=3\sum Q_f^2[1+\alpha_s/\pi+\dots]$ as a staircase $2$, $10/3$, $11/3$, $5$ at the quark thresholds, with the corrections evaluated at 34 GeV and $M_Z$ and the point that $R$ is a blunt instrument — a four per cent correction makes a two per cent measurement a $\delta\alpha_s$ of $0.06$, and inverting $R=3.9$ against $R_0=11/3$ gives $0.20$ where the running demands $0.14$, so $R$ counts lines rather than measuring the strength; jets as definitions, with the fixed-cone versus sequential distinction and the generalised $k_T$ distance; the three-jet rate $\frac{2\alpha_sC_F}{\pi}\ln^2(1/y)$ tabulated at four resolutions up to $1.53$ at $y=0.02$, where a rate above one is not a rate and the truncation is invalid rather than imprecise; the soft ($dE/E$) and collinear ($d\theta/\theta$) divergences as the volume of the region where $n$ and $n+1$ partons are indistinguishable; Bloch--Nordsieck and KLN as the statement that a hard process is never observed in isolation, with the $+1$ in $1+\alpha_s/\pi$ identified as what is left after two infinities are subtracted; the splitting functions with their sum rules computed, $\int P_{qq}=0$ exactly, $\int zP_{qq}=-16/9$, $\int zP_{gq}=+16/9$, $\int P_{qg}=1/3$, and $\int z[P_{qq}+P_{gq}]=0$ to $10^{-16}$ as energy conservation that no one imposed; the eikonal and the double logarithm, $W=0.84$ at $M_Z$ with $Q_0=5$ GeV, so the expansion parameter is $\alpha_s\ln^2$ and is of order one; the Sudakov form factor with the two-jets fraction falling from $0.93$ at $40$ GeV to $0.43$ at $5$ GeV, and the table showing that improving one logarithm to $\ln(Q/\Lambda)$ moves the exponent from $0.84$ to $1.78$, a factor of two that is the size of the leading correction; the shower as that exponent plus a random number generator, ordered in angle for coherence; hadronisation at $0.5$ GeV$/Q$, ten per cent at $M_Z$ and seventy per cent at $14$ GeV; and infrared safety as the criterion that decides whether an observable has a perturbative expansion at all. -->
-
-<a href="articles_physics/the-chiral-condensate-and-dynamical-symmetry-breaking-in-biquaternionic-form.html">The Chiral Condensate and Dynamical Symmetry Breaking in Biquaternionic Form</a>
-<!-- the chiral symmetry of the linear mass term; the condensate as an order parameter; the gap equation and the critical coupling; the effective potential and the physical mass shell; Goldstone counting and where the pion lives. -->
-
-<a href="articles_physics/the-neutron-in-biquaternionic-form.html">The Neutron in Biquaternionic Form</a>
-<!-- the neutron as a spin-half biquaternion field; neutrality and the charge operator; composite character, no strong group, no confinement, no constituents; the magnetic moment, a neutral field with a non-zero moment; derived, represented, outside; the gaps named. -->
-
-<a href="articles_physics/hadron-structure-from-qcd-the-bound-state-problem.html">Hadron Structure from QCD: the Bound-State Problem</a>
-<!-- standard input, and the one article in the stage about the number perturbation theory cannot reach. the counting problem — $2m_u+m_d=9.0$ MeV, $0.96\%$ of the mass, the constituent mass $156$ times the current mass so $99.4\%$ of it is binding renamed — plus the counter-example that does have a Lagrangian home, $m_n-m_p=1.2933$ MeV, a $0.138\%$ effect resolved by the lattice; the mass as the matrix element of the trace, with the decomposition $\sigma_{\pi N}\approx45$ MeV and $\sigma_s\approx40$ MeV giving $9\%$ from quark mass terms and $91\%$ from the gluon and the anomaly, and the gap between the $1\%$ of the masses and the $9\%$ of the matrix elements identified as the condensate, $\sigma_{\pi N}/(m_u+m_d)=6.4$; the non-analyticity, $\Lambda=\mu e^{-2\pi/b_0\alpha_s}$ giving $212$, $195$, $167$ MeV at three running pairs, and the table showing the coefficient needed to imitate $e^{-c/\alpha_s}$ with $\alpha_s^{10}$ growing from $1.7\times10^{4}$ to $9.3\times10^{6}$ as $\alpha_s$ falls from $0.30$ to $0.10$, so the Taylor series is identically zero and no finite order can produce the mass; the chiral limit, with GOR reproduced at $-\langle\bar qq\rangle^{1/3}=286.8$ MeV and the nucleon moving only to $0.88$ GeV, a $6\%$ movement that measures $\sigma_{\pi N}$; the four routes tabulated with the constituent model labelled circular; the lattice in four steps with an error budget that sums to about $1\%$; the spin decomposition $\tfrac12=\tfrac12(0.32)+0.09+0.25$ with $L_q$ marked a subtraction rather than a measurement, and the EMC episode recorded as a category error about a term of a sum rule; the Bjorken sum rule as the spin analogue of Gross--Llewellyn Smith, its three corrections $0.076$, $0.021$, $0.009$ and the prediction $0.190$ against a measured $0.192\pm0.004$; and three grades of answer, of which the numerical and the structural are achieved and the analytic is not expected because long-distance QCD has no small parameter. -->
-
-<a href="articles_physics/the-proton-in-biquaternionic-form.html">The Proton in Biquaternionic Form</a>
-<!-- the proton as a spin-half biquaternion Dirac field; the charge operator on the field; which generator carries the electric charge; what the framework does not supply, compositeness and the strong group; spin, statistics and the magnetic moment. -->
-
-### The fluid's equations and their solutions
-
-<a href="articles_physics/the-su3-block-fluid-of-the-chiral-condensate-three-densities-eight-vorticities-and-six-constraints.html">The $\mathrm{SU}(3)$ Block Fluid of the Chiral Condensate: Three Densities, Eight Vorticities and Six Constraints</a>
-<!-- the block restriction of the primordial fluid: $4=\mathbf1\oplus\mathbf3$, three density labels from $\Xi_{3}$, a $\mathrm{U}(3)$ frame, eight vorticities, and the six constraints the frozen off-block costs. The chiral condensate is the block's trace; the equation of state is the restricted potential. -->
-
-### The Thermodynamic equations and their solutions
-
-<a href="articles_physics/the-strong-sector-thermodynamics-a-condensate-without-a-chart-and-a-closure-that-waits-on-the-fluid.html">The Strong Sector's Thermodynamics: The Block Chart, the Trace Anomaly and the Free Energy That Waits</a>
-<!-- the article above, and it stands behind the fluid slot's chart. **A closure needs a density, a flow and a pressure**; the
-     block chart supplies the first two and not the third, because the finite-temperature free energy below $M_{\mathrm{VR}}$
-     is not computed. **So the thermal slot's gap is the free energy and not the chart**: what a condensed sector would give,
-     a number density and a pressure with a baryon chemical potential, is named and not computed. The rung and its three tests
-     are stated once, in *From the Fluid Equations to the Thermodynamic Equations* above. -->
-
-## Biquaternion Universe Electroweak Force: Particular Cases
-
-<!-- the electroweak sector's worked articles, gathered out of the carrier census one category above: the
-     four vector Lagrangians and the Higgs block, the three spin-one field equations with the Majorana
-     equation and the two scalar solutions, and the seven articles on anomalies and flavour. **The rule
-     is the primordial case's rule**: the parent category says what the sector *is* — its group, its
-     hypercharge, its mixing angle, the spectrum the restructuring leaves — and every article that
-     writes an action, solves it, or computes an observable from it stands here. **The choice a case
-     makes in this sector is a phase and a representative**: which of the two displays the action is
-     written in, and which fixing the propagator is read from. **Nothing is rewritten by the move**:
-     each entry keeps its address and its comment. -->
-
-### The action
+#### The Electroweak Force: The Action
 
 <!-- five: four at spin one — the $W$ and $Z$ with their two curvatures, the weak force's charged current,
      the Stueckelberg route to an invariant mass term, and the electroweak theory in its unbroken and
@@ -3699,20 +3712,16 @@ and the tower above dimension four, which changes the value of the action and no
 
 <a href="articles_physics/the-lagrangian-and-the-w-and-z-bosons.html">The Lagrangian and the W and Z Bosons</a>
 <!-- two curvatures plus one scalar's covariant kinetic term and potential, with no mass term allowed; the variation giving the Yang–Mills equations with the scalar current as source, and the divergence condition that a hand-written mass would break; the mass matrix from the vacuum, $M_W=gv/2$ and $M_Z=M_W/\cos\theta_W$ as its nonzero eigenvalues and the photon as its zero eigenvalue; $\rho=1$ from one doublet of isospin $\tfrac12$; the four Gauss laws and the five physical modes; the electromagnetic current as the unbroken combination; and the boundary, the $\mathrm{U}(1)$ line exact and the $\mathrm{SU}(2)$ lines transcribed. -->
-
 <a href="articles_physics/the-lagrangian-and-the-weak-force.html">The Lagrangian and the Weak Force</a>
 <!-- the charged-current action and its variation, solving for $W$ and expanding the propagator at $q^2/M_W^2$, which is an exact Gaussian elimination followed by a momentum expansion; the contact $-\tfrac{4G_F}{\sqrt2}J^+J^-$ with $G_F/\sqrt2=g^2/8M_W^2$; the $V-A$ vertex as the algebra's chirality projection and therefore exact, the mass and the coupling imported; the contact's expansion scale, its unitarity bound $4\pi M_W/g$ and the window between them; the current as the ladder Noether current with its axial anomaly; and the boundary, the vertex carried and the mass not. -->
-
 <a href="articles_physics/the-lagrangian-and-the-stueckelberg-mechanism.html">The Lagrangian and the Stueckelberg Mechanism</a>
 <!-- the mass term made invariant by a field, $S=\int d^4r\,[\tfrac12\mathrm{Re}\,\mathrm{Sc}(\tilde F\tilde F)-\tfrac12\mu^2\langle\tilde A_\Phi-\tilde\nabla_\Phi\xi/\mu\rangle_\natural]$, invariant under $A_\mu\mapsto A_\mu+\partial_\mu\Lambda$, $\xi\mapsto\xi+\mu\Lambda$; the invariance because the field strength cannot see the gradient of a scalar, $\mathrm{Vect}(\tilde\nabla_\Phi\tilde\nabla_\Phi^{\natural}\xi)=0$; the two variations giving the Proca equation and the deformed Lorenz condition, the second the divergence of the first; three modes in every representative, one scalar and no ghost because the abelian determinant is field independent; a field added and no parameter; and the ledger, the mechanism a rewriting and not a new theory. -->
-
 <a href="articles_physics/the-lagrangian-and-the-electroweak-theory.html">The Lagrangian and the Electroweak Theory</a>
 <!-- the $SU(2)\times U(1)$ action in two phases; the unbroken and unitary displays; the four Gauss constraints and the count eight-plus-four to nine-plus-two-plus-one; $m_W=gv/2$ and $m_Z=\sqrt{g^{2}+g'^{2}}v/2$ as couplings times a vacuum value; $Q=T^{3}+Y/2$; what a quantisation would add and the corpus does not. -->
-
 <a href="articles_physics/the-lagrangian-and-the-higgs-field.html">The Lagrangian and the Higgs Field</a>
 <!-- the scalar block of the electroweak action with the connection removed; the potential as a function of one variable and the circle of minima; the four real components split into one curved and three flat directions with the $O(4)\to O(3)$ count of $4-1=3$; the variation $\Box\omicron_{\mathrm{hgs}}=\mu^{2}\omicron_{\mathrm{hgs}}-2\varpi_{\mathrm{cpl}}(\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}})\omicron_{\mathrm{hgs}}$, its radial reading and its unitary reading $\Box h+m_h^{2}h+3\lambda vh^{2}+\lambda h^{3}=0$; the mass as the curvature $m_h^{2}=2\lambda v^{2}$ with $g_{hhh}=6\lambda v=3m_h^{2}/v$, $g_{hhhh}=6\lambda=3m_h^{2}/v^{2}$ and the fixed ratio $1/v$, one number measured three times; the hypercharge current vanishing on the radial direction so that the eaten Goldstones carry it and the $Z$ inherits it; the vacuum energy $-m_h^{2}v^{2}/8$ as a number the potential produces and nothing removes; what the family adds, $\lambda$ alone, and what it does not reach, the loop-corrected potential, the running, the two bounds and the value of $m_h$ itself. -->
 
-### The field equation and its solutions
+#### The Electroweak Force: The Field Equation
 
 <!-- six, in three blocks: three at spin one — the $W$, $Z$ and $W_R$, the weak force's $V-A$ current and
      four-fermion contact, and the Stueckelberg field; one at spin one half, the Majorana equation in its
@@ -3722,74 +3731,17 @@ and the tower above dimension four, which changes the value of the action and no
 
 <a href="articles_physics/the-w-and-z-bosons-in-biquaternionic-form.html">The $W$, $Z$ and $W_R$ Bosons in Biquaternionic Form</a>
 <!-- the standard electroweak vector bosons; the charged and neutral directions in the algebra; mass generation and what the framework reaches; the currents and the vector-like obstruction; the representative self-couplings. -->
-
 <a href="articles_physics/the-weak-force-in-biquaternionic-form.html">The Weak Force in Biquaternionic Form</a>
 <!-- the process, the four-fermion contact and its accuracy; the $V-A$ current; the vector and axial vertices as cells; the chiral vertex as a single cell with informational left multiplier and Peirce-nilpotent right multiplier; the square identity $(\Gamma_\mu(g_V-g_A\chi))^2=g_{\mu\mu}(g_V^2-g_A^2)I_4$ and the criterion that the vertex is null exactly at $|g_A|=|g_V|$; parity reversing the axial weight $g_A\mapsto-g_A$, with maximal violation at $|g_A|=|g_V|$; the neutral current off the null point at $|g_A/g_V|=13.3$; two adjacent weak vertices vanishing for every index pair, which is the chirality flip the pion ratio measures; the muon lifetime and the pion ratio recomputed; what the coupling, the left-only selection, the generations and the mixing import. -->
-
 <a href="articles_physics/the-stueckelberg-mechanism-in-biquaternionic-form.html">The Stueckelberg Mechanism in Biquaternionic Form</a>
 <!-- the Proca obstruction; the shift field and the invariant mass term; fixing and the degree-of-freedom count; the relation to the abelian Higgs; the algebra's reading. -->
-
 <a href="articles_physics/the-majorana-equation-in-biquaternionic-form.html">The Majorana Equation in Biquaternionic Form</a>
 <!-- the equation and its three forms: the charge-conjugate form and the verified charge-conjugation cell, the real form in $\mathrm{Cl}_{3,1}\cong M_4(\mathbb{R})$ with purely real generators, and the two-component form with the antilinear mass term; the two-component Weyl operators with $W_RW_L=\Box$; the charge-conjugation eigenstates, the four-real-dimensional Majorana and ELKO sectors, and the common mass shell; solutions and the counting of states; what the algebra supplies, transcribes and does not supply. -->
-
 <a href="articles_physics/the-higgs-mechanism-in-biquaternionic-form.html">The Higgs Mechanism in Biquaternionic Form</a>
 <!-- the scalar, the phase and the covariant derivative; the potential and the non-zero vacuum; the mass from the scalar kinetic term; the would-be Goldstone mode and the count; what the framework does not supply, the non-abelian and electroweak case; and the two external readings that do not use the framework's central scalar — masses as eigenvalues, and the volume element of $\mathrm{Cl}(3)$ as the chirality-flipping element. -->
-
 <a href="articles_physics/electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html">Electroweak Symmetry Breaking: the Doublet, the Potential and the Vector-Boson Masses</a>
 <!-- the three requirements on the scalar and why a doublet meets them; the potential and the three-sphere of minima; the alignment $Q\langle\omicron_{\mathrm{pot}}\rangle=0$ as the reason the photon stays massless; the four actions of the generators on the vacuum; the $4\times4$ mass matrix and its eigenvalues $g^2v^2/4$ twice, $0$ and $(g^2+g_{\mathrm Y}^2)v^2/4$, with the neutral determinant vanishing identically; the trace sum rule $2M_W^2+M_Z^2=\tfrac{v^2}{4}(3g^2+g_{\mathrm Y}^2)$; the mixing angle as the diagonalising angle; the count $12=12$ with the table of which component was eaten; the unitary representative and the couplings $g_{hWW}$, $g_{hZZ}$, $g_{hhh}$, $g_{hhhh}$ fixed by the masses; the numbers by three routes, $80.24/91.51$ from $g,g_{\mathrm Y},v$ and $79.83$ or $80.94$ for $M_W$ from $\alpha,G_F,M_Z$ according to which $\alpha$, with $\Delta r=0.0355$ decomposed as $+0.071$ running and $-0.033$ loops; $\Gamma(W\to e\nu)=227$ MeV against $223$; $\rho=1$ as an identity, the general multiplet formula, and custodial symmetry; the equivalence theorem and the $1.2$ TeV unitarity bound; and the three items the framework does not supply, the group, the representation and the hypercharge, with the singlet obstruction stated. -->
 
-### The quantum apparatus
-
-<a href="articles_physics/the-quantum-apparatus-of-the-electroweak-particular-cases-five-propagators-four-ghost-pairs-and-one-parameter.html">The Quantum Apparatus of the Electroweak Particular Cases: Five Propagators, Four Ghost Pairs and One Parameter</a>
-<!-- the loop apparatus of a broken phase, counted once: **five propagator types** (massive vector, photon, Goldstone, ghost, physical scalar), **four ghost pairs**, four gauge parameters or one common $\zeta$, and the Goldstone equivalence theorem. The fixing and the $R_\xi$ conditions are [*Fixing the Representative*](articles_physics/fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem.html)'s; this section is the inventory, not a second derivation. -->
-
-### The applications
-
-<!-- nine, in two blocks: seven at spin one half — the anomaly and its cancellation, the Fujikawa method, the
-     seesaw, the electric dipole moment, the CKM matrix, the PMNS matrix, and meson mixing with the
-     unitarity triangle — and two at spin zero, the Coleman–Weinberg potential and custodial symmetry with
-     $\rho$. **The seven are the flavour and anomaly block**, which is where this sector's arithmetic
-     lives; the two are a loop and a consequence of a symmetry's accidental survival. -->
-
-<a href="articles_physics/anomalies-and-anomaly-cancellation.html">Anomalies and Anomaly Cancellation: Four Conditions Become None</a>
-<!-- the classical symmetry and its quantum failure; the axial anomaly; the triangle coefficient and the group factors; connection anomaly cancellation on the Standard Model spectrum; the anomaly as a topological density; the non-abelian anomaly and its consistency; the 't Hooft vertex and the $U(1)_A$ problem. -->
-
-<a href="articles_physics/the-fujikawa-method-and-the-path-integral-anomaly-in-biquaternionic-form.html">The Fujikawa Method and the Path-Integral Anomaly in Biquaternionic Form</a>
-<!-- the measure and the chiral rotation; the Jacobian and the heat-kernel regulator; the regulator and the symmetry it preserves; comparison with the diagrammatic derivation; the coefficient, the density and the framework; the integrated form and the index. -->
-
-<a href="articles_physics/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.html">The Seesaw Mechanism and Majorana Mass in Biquaternionic Form</a>
-<!-- the two kinds of mass and why the seesaw needs both; the type-I seesaw, mass matrix and diagonalisation; the biquaternion form of the seesaw; the Majorana condition and the counting of states; why the light neutrino cannot be massive at the renormalisable level; the Weinberg operator and the scale. -->
-
-<a href="articles_physics/the-electric-dipole-moment-and-the-biquaternion-anti-hermitian-structure.html">The Electric Dipole Moment and the Biquaternion Anti-Hermitian Structure</a>
-<!-- the EDM operator and its discrete symmetries; the anti-Hermitian structure of $\sigma^{\mu\nu}\gamma_5$; the nonrelativistic reduction; the discrete symmetries of the insertions; the form factors and the two coefficients; CP violation and the origin of the phase; the bounds and the scales they probe. -->
-
-<a href="articles_physics/the-ckm-matrix-and-cp-violation-in-biquaternionic-form.html">The CKM Matrix and CP Violation in Biquaternionic Form</a>
-<!-- the CKM matrix as a flavour-factor operator; the parameter count and the CP phase; why the CP phase is not central; the mass matrices and the origin of the mixing; the Jarlskog invariant and the condition for CP violation; the Wolfenstein parametrisation, the unitarity triangle and the data. -->
-
-<a href="articles_physics/the-pmns-matrix-and-lepton-mixing.html">The PMNS Matrix and Lepton Mixing</a>
-<!-- standard input, and the lepton counterpart of the CKM article with numbers that have nothing in common with it. the matrix as $U_e^{\dagger}U_\nu$ and the same placement on the flavour factor; the parameter count as a test of the neutrino's nature, four if Dirac against six if Majorana, with the two extra phases multiplying columns and cancelling in every oscillation probability; the measured angles $33.4^\circ$, $8.58^\circ$, $49.0^\circ$ with $\delta_{\mathrm{CP}}\approx-130^\circ$, the $|U|$ matrix and its unitarity checked at $1.1\times10^{-16}$; why neutrinos oscillate, with the phase $1.267\,\Delta m^2L/E$ computed for T2K at $89.6^\circ$ by design, NOvA, KamLAND and the solar case at $2.8\times10^{6}$ radians, the vacuum average $\bar P_{ee}=0.578$ and the matter limit $|U_{e2}|^2=0.296$, both measured; the Jarlskog invariant $J=-0.026$ at the fit phase and $\pm0.033$ at maximal, with the ratio $850$ to the quark sector given as the article's central number and left unexplained; the three historical patterns tabulated with their verdicts, and the 2012 measurement of $\sin^2\theta_{13}=0.022$ recorded as a falsification of exact tribimaximality rather than a small correction to it; the ordering with its two mass sums $59$ and $101$ meV against a cosmological bound of $120$ meV, and the three frontiers; the Majorana phases invisible in oscillation to $10^{-16}$ and visible only in $|m_{\beta\beta}|$, whose normal range $1.4$--$3.7$ meV is out of reach while the inverted $19$--$49$ meV is not, so a signal would say Majorana and inverted at once; and CP violation in the lepton sector with the refusal of the leptogenesis inference. -->
-
-<a href="articles_physics/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test.html">Meson Mixing, Rare Decays and the Unitarity Triangle as a Closure Test</a>
-<!-- standard input, and the one article in the corpus that exhibits a consistency check instead of a list of inputs. the two-level system with $\Delta m=2|M_{12}|$, $x=\Delta m/\Gamma$ and $\chi=x^2/2(1+x^2)$ computed for three systems — $\Delta m/m$ spanning $7.0\times10^{-15}$ to $2.2\times10^{-12}$, $\chi_d=0.186$ and $\chi_s=0.4993$ against a ceiling of $0.5$, so the $B_s$ forgets its flavour before it decays; GIM stated as an identity rather than a trick, the constant term cancelling because $VV^{\dagger}=1$ and the survivor proportional to the failure of the mass operator to be central on the flavour factor, which is the article's one framework-level contribution to the physics; the charm prediction read backwards out of $\Delta m_K$ in 1974 giving $m_c\approx1.5$ GeV against the current mass $1.27$ GeV, with the $D$ meson's $1.87$ GeV identified as the wrong quantity to compare and the link made to the current/constituent distinction of the hadron article; the kaon system with $|\varepsilon_K|=2.228\times10^{-3}$ proportional to the triangle's height, and $\varepsilon'/\varepsilon$ recorded as the one number that does not close, measured $1.66\times10^{-3}$ against a lattice $1.4\times10^{-4}$; the two $B$ systems with $\Delta m_{B_s}/\Delta m_{B_d}=35.06$ giving $|V_{ts}/V_{td}|=4.83$ and hence $R_t$ without any tree decay; rare decays $b\to s\gamma$ at $0.988$ of prediction and $B_s\to\mu\mu$ at $0.913$, plus the 2014--2021 $b\to s\ell\ell$ anomalies and their 2022 dissolution as the argument for the corpus's number-first discipline; the triangle with $R_b=0.3866$, $R_t=0.9117$, angles $91.6^\circ$, $22.7^\circ$, $65.7^\circ$, area $0.1762$ by Heron and $0.1762$ by $\bar\eta/2$; and the closure test proper — five measurements by four kinds of physics, $R_t$ from loops at $0.914$ against $0.9117$ from the fit, $\sin2\beta=0.7128$ against $0.699\pm0.017$, the law of cosines checked to four decimals as an arithmetic identity and explicitly distinguished from the physical test; then what closure proves (self-consistency) and does not (uniqueness, or the origin of the four Wolfenstein parameters). -->
-
-<a href="articles_physics/the-effective-potential-and-the-coleman-weinberg-mechanism-in-biquaternionic-form.html">The Effective Potential and the Coleman–Weinberg Mechanism in Biquaternionic Form</a>
-<!-- the invariant potential and its symmetry; the effective action, the constant field and the effective potential; the one-loop correction; the Coleman–Weinberg mechanism; renormalization-scale dependence. -->
-
-<a href="articles_physics/custodial-symmetry-and-the-rho-parameter.html">Custodial Symmetry and the Rho Parameter: From Accidental to Local</a>
-<!-- the custodial symmetry of a scalar sector; the custodial action in the biquaternion algebra; the mass matrices and the value of $\rho$; custodial symmetry and the chiral Lagrangian; empirical status. -->
-
-### The fluid's equations and their solutions
-
-<a href="articles_physics/the-electroweak-fluid-of-the-scalar-doublet-one-modulus-three-goldstone-directions-and-four-vorticities.html">The Electroweak Fluid of the Scalar Doublet: One Modulus, Three Goldstone Directions and Four Vorticities</a>
-<!-- the doublet's exact polar chart: $4=1+3$, one modulus and three Goldstone directions; the four connections are the vorticities; the flow is the phase and is pure gauge, so the physical fluid is one density with no independent velocity. -->
-
-### The Thermodynamic equations and their solutions
-
-<a href="articles_physics/the-electroweak-thermodynamics-a-condensate-without-a-chart-and-the-pair-the-sector-does-not-write.html">The Electroweak Sector's Thermodynamics: The Doublet Chart, the Two Charges and the Free Energy the Sector Does Not Write</a>
-<!-- the article above, and its reason is the free energy's and not a second one. **This case has a condensate and a fluid chart** —
-     the doublet's one modulus and three Goldstone directions — **but not a finite-temperature potential**: the density is the
-     modulus and the flow is pure gauge, and the pressure is the free energy's derivative. **The closure therefore waits on the
-     free energy and not on the fluid**, since the three tests are the master section's and are not restated per band. -->
 
 ## Biquaternion Universe Force-Free
 

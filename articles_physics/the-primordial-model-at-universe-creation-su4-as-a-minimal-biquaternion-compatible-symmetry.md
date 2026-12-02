@@ -48,32 +48,40 @@ $$
 
 The twelve are the off-diagonal generators, two for each of the six unordered pairs of distinct lines: a real antisymmetric plane $A_{jk}$ and an imaginary symmetric plane $iS_{jk}$. The three are the traceless diagonal generators, the four diagonal cells minus the trace. The model has one connection and one gauge coupling because the group is one simple factor.
 
-### The Conditions That Single Out $\mathrm{SU}(4)$
+### What Fixes $\mathrm{SU}(4)$ and What Follows
 
-The group is unique once the first four conditions are stated. They are not independent; the first four are the carrier, the unitarity, the operator algebra and the removed trace; the fifth is the antisymmetry; the last three are the faithful quartet, the count and the content.
+The group is fixed by four conditions. Three properties follow, and one representation choice is made. Neither the properties nor the choice are additional conditions.
+
+**The conditions.**
 
 | condition | what it fixes | warrant |
 |---|---|---|
 | the carrier is $\mathbb{B}$ read as a four-dimensional complex space | the module is $\mathbb{C}^{4}$, not $\mathbb{C}^{5}$ or $\mathbb{C}^{16}$ | the algebra's complex dimension and the four lines $(t,x,y,z)$ |
 | the group is unitary for the Hermitian form on the copy | a subgroup of $\mathrm{U}(4)$, not $\mathrm{GL}(4,\mathbb{C})$ | the norm and the compact phase |
-| the group's Lie algebra is the full anti-Hermitian part of $M_4(\mathbb{C})$ | no proper subgroup | the connection carries all fifteen; a proper subgroup leaves operators unused |
+| the group's Lie algebra is the full anti-Hermitian part of $M_4(\mathbb{C})$ | no proper subalgebra | the connection carries all fifteen; a proper subalgebra leaves operators unused |
 | the trace direction is removed | $\mathrm{SU}(4)$, not $\mathrm{U}(4)$ | one simple group, one gauge coupling, no extra abelian factor |
+
+**The properties.**
+
+| property | what it states | warrant |
+|---|---|---|
 | the six real antisymmetric planes $A_{jk}$ are in the group | $\mathfrak{so}(4)\subset\mathfrak{su}(4)$, dimension six, rank two | the algebra's antisymmetric part |
-| the quartet is the defining representation | a faithful four-dimensional module | the four lines are one multiplet |
+| the quartet is the faithful defining representation | a faithful four-dimensional module | the four lines are one multiplet |
 | the rank is three and the dimension is fifteen | twelve off-diagonal plus three diagonal | four lines minus the trace |
-| the content is $\mathbf{4}\oplus\bar{\mathbf{4}}$ | the cubic anomaly cancels by pairing | the quartet and its conjugate |
+
+**The content is a representation choice, not a property of the group.** The quartet and its conjugate give the vector-like content $\mathbf{4}\oplus\bar{\mathbf{4}}$, whose cubic anomaly cancels by pairing.
 
 **The biquaternion compatibility is exact, and it is a specification, not a filter.** A group is biquaternion-compatible when it acts unitarily on the biquaternion carrier and its Lie algebra is the compact traceless part of the carrier's operator algebra. The carrier is the algebra $\mathbb{B}\cong M_2(\mathbb{C})$ read as a four-dimensional complex space. The operators on that carrier are $\operatorname{End}_{\mathbb{C}}(\mathbb{B})\cong M_4(\mathbb{C})$. The group is the exponential of the compact traceless part of that operator algebra. Full operator algebra here means the full anti-Hermitian part of $\operatorname{End}_{\mathbb{C}}(\mathbb{C}^{4})$; the group's Lie algebra is its traceless part. No generator is imported from a list of groups; the fifteen are the anti-Hermitian traceless endomorphisms of the biquaternion carrier. The compatibility is not a claim that $\mathrm{SU}(4)$ is the automorphism group of the algebra: the algebra's own compact group is $\mathrm{U}(2)$, and the group acts on a formal copy of the carrier. It is a claim about the operator algebra of the copy.
 
-**The antisymmetry is the part of the fifteen that the real multiplication supplies.** Each unordered pair of distinct lines carries a real antisymmetric plane $A_{jk}$ and an imaginary symmetric plane $iS_{jk}$. The six real planes span a real $\mathfrak{so}(4)$ of dimension six and rank two; the four-lines article identifies it as $\mathfrak{k}_L\oplus\mathfrak{k}_R$, and it is a subalgebra, not a second factor. The six imaginary planes and the three traceless diagonals complete the fifteen. A group that missed the antisymmetric six would not be the full operator algebra of the biquaternion carrier; the condition that it contains them is what makes the biquaternion structure visible inside the group.
+**The antisymmetry is a property of the selected group, not a fifth condition.** It is the part of the fifteen that the real multiplication supplies. Each unordered pair of distinct lines carries a real antisymmetric plane $A_{jk}$ and an imaginary symmetric plane $iS_{jk}$. The six real planes span a real $\mathfrak{so}(4)$ of dimension six and rank two; the four-lines article identifies it as $\mathfrak{k}_L\oplus\mathfrak{k}_R$, and it is a subalgebra, not a second factor. The six imaginary planes and the three traceless diagonals complete the fifteen. A group that missed the antisymmetric six would not be the full operator algebra of the biquaternion carrier; the condition that it contains them is what makes the biquaternion structure visible inside the group.
 
 **The operator condition is what excludes a proper subgroup.** A subgroup of $\mathrm{SU}(4)$ can act on four lines — $\mathrm{SU}(2)$ has the spin-$\tfrac32$ — but a representation is not the full operator algebra. The model's one connection carries all fifteen, so a proper subgroup would leave operators unused. The selection is the full compact traceless part of $M_4(\mathbb{C})$, not the smallest group with a four-dimensional representation.
 
 **The trace condition is what excludes $\mathrm{U}(4)$.** The full unitary group of the copy is $\mathrm{U}(4)$, of dimension sixteen and rank four. Its Lie algebra splits as $\mathfrak{su}(4)\oplus\mathfrak{u}(1)$, the second factor being the trace. The model has one simple group and no abelian factor, and a $\mathrm{U}(1)$ would be a second gauge coupling. Removing the trace leaves $\mathfrak{su}(4)$, whose group is $\mathrm{SU}(4)$.
 
-**The count and the content are a consequence and a representation choice.** The fifteen are twelve off-diagonal generators and three traceless diagonals. The twelve are two per unordered pair, a real antisymmetric plane and an imaginary symmetric plane. The rank is three, the dimension is fifteen, and $12+3=15$. The quartet and its conjugate give the vector-like content $\mathbf{4}\oplus\bar{\mathbf{4}}$, whose cubic anomaly cancels by pairing.
+**The count is a property of the selected group.** The fifteen are twelve off-diagonal generators and three traceless diagonals. The twelve are two per unordered pair, a real antisymmetric plane and an imaginary symmetric plane. The rank is three, the dimension is fifteen, and $12+3=15$.
 
-**What the conditions prove.** Given the first four conditions, the group is $\mathrm{SU}(4)$; the antisymmetry is a check that the algebra's real part sits inside, and the count is a consequence. The content is the representation choice the group accepts. This is a uniqueness theorem for the selection rule, not for nature and not the Boyle–Farnsworth theorem. The conditions are the model's premise; the theorem is that the premise has one solution.
+**What the conditions prove.** Given the four conditions, the group is $\mathrm{SU}(4)$. The antisymmetry, the faithful quartet and the rank are properties of the result; the content is the representation choice the group accepts. This is a uniqueness theorem for the selection rule, not for nature and not the Boyle–Farnsworth theorem. The conditions are the model's premise; the theorem is that the premise has one solution.
 
 **Why not a proper subgroup.** The operator condition in the table is the answer: a proper subgroup uses a subalgebra of the fifteen, and the model's connection carries all fifteen. A subgroup can have a four-dimensional representation, but a representation is not the full operator algebra; the selection is *the full unitary symmetry of the four-dimensional copy*, not *the smallest group with a four-dimensional irrep*.
 
