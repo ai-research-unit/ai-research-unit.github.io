@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spin 1: The Vector Carrier, Its Action and Its Three States (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The spin-one carrier is the real vector part, of dimension, acted on by conjugation, with closure the material sector, of dimension. It is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="spin-1-the-vector-carrier-its-action-and-its-three-states-simplified"><strong>Spin 1: The Vector Carrier, Its Action and Its Three States (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/spin-1-the-vector-carrier-its-action-and-its-three-states.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The spin-one carrier is the real vector part $\mathfrak{k}=\mathbb{R}\vec e_x\oplus\mathbb{R}\vec e_y\oplus\mathbb{R}\vec e_z$, of dimension $3$, acted on by conjugation, with closure the material sector $\mathbb{B}_{\Phi}=\mathbb{R}(ie_t)\oplus\mathfrak{k}$, of dimension $4$. It is canonical — no idempotent, axis or frame is needed — and the algebra's non-commutativity is located exactly on it: the commutator closes on $\mathfrak{k}$, the product fails on the three squares, and the adjoint action gives the carrier weights $+1$, $0$, $-1$, hence three states.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-carrier-and-closure-are-different-objects">1. Carrier and closure are different objects</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>set</th>
+<th style="text-align: right;">real dimension</th>
+<th style="text-align: right;">spin</th>
+<th>action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the carrier</td>
+<td>$\mathfrak{k}=\mathbb{R}\vec e_x\oplus\mathbb{R}\vec e_y\oplus\mathbb{R}\vec e_z$</td>
+<td style="text-align: right;">$3$</td>
+<td style="text-align: right;">$1$</td>
+<td>conjugation</td>
+</tr>
+<tr>
+<td>its closure</td>
+<td>$\mathbb{B}_{\Phi}=\mathbb{R}(ie_t)\oplus\mathfrak{k}$</td>
+<td style="text-align: right;">$4$</td>
+<td style="text-align: right;">—</td>
+<td>the material sector</td>
+</tr>
+</tbody>
+</table></div>
+<p>The dimension $3$ is the carrier's representation-space dimension: $2s+1=3$ at $s=1$. The closure is the smallest real subspace containing $\mathfrak{k}$ that is invariant under the whole rotation group, and it carries the central direction $ie_t$ as well as the three vector directions. The central direction is the temporal slot of the material sector, not a fourth vector state.</p>
+<h3 id="2-the-non-commutativity-lives-exactly-on-the-vector-part">2. The non-commutativity lives exactly on the vector part</h3>
+<p>Two vector units do not commute:</p>
+<p>$$
+[\vec e_x,\vec e_y]=2\vec e_z .
+$$</p>
+<p>The bracket of any two elements of $\mathfrak{k}$ stays in $\mathfrak{k}$, so $\mathfrak{k}$ is a Lie algebra under the commutator. The product does not stay in $\mathfrak{k}$: the three squares $\vec e_x^{2}=\vec e_y^{2}=\vec e_z^{2}=-e_t$ land on the Hermitian scalar, while the six other products stay inside. So $\mathfrak{k}$ is a Lie algebra that is not an associative subalgebra, and the three failures are the three squares. The centre commutes with everything, so the failure is located only on the vector part.</p>
+<h3 id="3-the-adjoint-action-gives-the-three-states">3. The adjoint action gives the three states</h3>
+<p>A unit rotor acts on the material sector by conjugation, and on $\mathfrak{k}$ this is a rotation. The trace of the map is $1+2\cos\theta$, the determinant is $1$, and the axis is fixed, so the spectrum is $1$, $e^{i\theta}$, $e^{-i\theta}$ — weights $+1$, $0$, $-1$. The inner derivation $\mathrm{ad}_{\vec e_z}$ has eigenvalues $-2i$, $+2i$, $0$, and the one-parameter group it generates is that rotation. The algebra needs no imported $\mathrm{SU}(2)$: three of its own elements have the rotation algebra as their bracket.</p>
+<p>The third polarization is not added by hand. A massive vector has three independent polarization directions, and the carrier has three dimensions; the third state is a dimension of the carrier, not an extra ingredient.</p>
+<h3 id="4-the-generic-model-fixes-the-carrier-not-the-sector">4. The generic model fixes the carrier, not the sector</h3>
+<p>The generic model fixes the carrier, its dimension, its action, its closure and its three states. It does not fix:</p>
+<ul>
+<li>the group — a group may accept the vector or decline it;</li>
+<li>the action — Proca, Maxwell or a connection are all readings of the same carrier;</li>
+<li>the mass — the Proca mass is an input, not a carrier statement;</li>
+<li>the coupling — a carrier is a carrier whether or not it is gauged.</li>
+</ul>
+<p>The absence of a fourth carrier is a roster statement. The tensor products return the three carriers plus the symmetric square of the vector carrier, where a spin-two composite lives; a composite is not a carrier, and the graviton is the count being used correctly.</p>
+<h2 id="the-strongest-objection">The Strongest Objection</h2>
+<p><strong>"Why call it spin one before a group is chosen?"</strong> Because spin here is the carrier's dimension and action, not a representation of a chosen group. The carrier's dimension is fixed by the algebra, and $2s+1=\dim_{\mathbb{R}}$ reads $s=1$. The group then decides whether it accepts a vector of that dimension; that is a second filter, not the definition of the carrier. The order is roster first, group second.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not choose a group, a mass, an action or a coupling.</li>
+<li>It does not classify particles, and it does not re-derive the carrier, whose definition is <em>Biquaternion Universe Relativity</em>'s.</li>
+<li>It does not claim that the vector part is more fundamental than the other two carriers; the roster has three, and this article states one.</li>
+<li>It does not claim that the third polarization is a separate field; it is a dimension of the carrier.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The spin-one carrier is the real vector part $\mathfrak{k}$, of dimension $3$, acted on by conjugation, with closure the material sector $\mathbb{B}_{\Phi}$, of dimension $4$.</li>
+<li>The algebra's non-commutativity is located exactly on $\mathfrak{k}$: the commutator closes, the product fails on the three squares.</li>
+<li>The adjoint action rotates $\mathfrak{k}$ with weights $+1$, $0$, $-1$, so the carrier has three states and the third polarization is a dimension.</li>
+<li>The generic model fixes the carrier and not the group, the action, the mass or the coupling.</li>
+<li>A sector decides whether it accepts a vector; the Primordial Model's fifteen connections are one such fill.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The spin-one carrier is the canonical vector part $\mathfrak{k}$, of dimension $3$ and closure dimension $4$, whose conjugation action gives three states and whose non-commutativity is the algebra's own.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The fuller discussion of the carrier/closure distinction, the derivation of the adjoint spectrum, the comparison with the other two carriers, the sector reading and the further reading.</li>
+</ul>
+<p>Kept: the carrier table, the bracket and the three squares, the adjoint weights and the three states, the generic-model disclaimers, and the no-fourth caveat.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

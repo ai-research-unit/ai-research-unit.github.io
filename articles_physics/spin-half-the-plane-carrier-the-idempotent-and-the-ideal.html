@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spin 1/2: The Plane Carrier, the Idempotent and the Ideal — Biquaternion Universe</title>
+  <meta name="description" content="of real dimension, acted on by left multiplication by the circle about, and its closure is the spinor space, of real dimension, which then closes into the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="spin-12-the-plane-carrier-the-idempotent-and-the-ideal"><strong>Spin 1/2: The Plane Carrier, the Idempotent and the Ideal</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/spin-half-the-plane-carrier-the-idempotent-and-the-ideal_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> The spin-half carrier is the plane</p>
+<p>$$
+\Sigma(\vec u)=\mathbb{C}\tilde\Pi(\vec u),
+\qquad
+\tilde\Pi(\vec u)=\tfrac12\left(e_t+i\vec u\right),
+\qquad
+\vec u\cdot\vec u=1,
+$$</p>
+<p>of real dimension $2$, acted on by left multiplication by the circle about $\vec u$, and its closure is the spinor space $S_+=\mathbb{B}\tilde\Pi(\vec u)$, of real dimension $4$, which then closes into the bispinor space of dimension $8$. The plane is named by an idempotent, and the idempotent carries an axis: the axis is a frame and not a datum. Left multiplication acts irreducibly on the ideal, and the ideal is the closure, not the carrier. The carrier has two states; the closure has four real dimensions; and the distinction between a state and an operator is the distinction between the ideal and the algebra.</p>
+<p><strong>What the article does.</strong> It states the carrier, its action, its closure, the idempotent and the axis, the irreducibility, and the two states. It keeps the carrier apart from its closure and states what the generic model fixes and what it leaves to a sector. It does not choose a group, a mass, a Yukawa matrix, a copy index or a particle content. The roster is <a href="the-carrier-roster-three-spins-and-no-fourth.html">The Carrier Roster</a>; the order of the three carriers is <a href="particle-spins-in-the-biquaternion-algebra-three-carriers-their-meaning-and-their-order.html">Particle Spins in the Biquaternion Algebra</a>; the group's acceptance is <a href="what-a-group-can-accept-a-carrier-must-transform-in-a-representation.html">What a Group Can Accept</a>.</p>
+<p><strong>The scope.</strong> The article is at no rung and at no group. It states the carrier that every sector draws from, before any sector says whether it accepts a spinor.</p>
+<h2 id="the-carrier-and-its-closure">The Carrier and Its Closure</h2>
+<p>The carrier and its closure are two different objects:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>set</th>
+<th style="text-align: right;">real dimension</th>
+<th style="text-align: right;">spin</th>
+<th>action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the carrier</td>
+<td>$\Sigma(\vec u)=\mathbb{C}\tilde\Pi(\vec u)$</td>
+<td style="text-align: right;">$2$</td>
+<td style="text-align: right;">$\tfrac12$</td>
+<td>left multiplication by the circle about $\vec u$</td>
+</tr>
+<tr>
+<td>its closure</td>
+<td>$S_+=\mathbb{B}\tilde\Pi(\vec u)$</td>
+<td style="text-align: right;">$4$</td>
+<td style="text-align: right;">—</td>
+<td>the spinor space</td>
+</tr>
+<tr>
+<td>the next closure</td>
+<td>the bispinor space</td>
+<td style="text-align: right;">$8$</td>
+<td style="text-align: right;">—</td>
+<td>the pair of ideals</td>
+</tr>
+</tbody>
+</table></div>
+<p>The carrier dimension is $2$, and $2s+1=2$ at $s=\tfrac12$. The closure is the smallest real subspace containing the plane that is closed under left multiplication by the whole algebra, and it is not the carrier: the plane is two real dimensions, the spinor space is four, and the bispinor space is eight. A statement about the plane and a statement about the ideal are different statements.</p>
+<p>The action is left multiplication by the circle about the plane's own axis, $\tilde\Xi\mapsto\tilde g\tilde\Xi$ with $\tilde g$ in that circle. It is not the conjugation that acts on the vector part and not the trivial action that acts on the line. The plane is a carrier only for that circle: left multiplication by a transverse axis sends the plane out of itself, which is why no real two-dimensional subspace is invariant under the whole rotation group and why the closure exists.</p>
+<h2 id="the-idempotent-and-the-axis">The Idempotent and the Axis</h2>
+<p>The idempotent</p>
+<p>$$
+\tilde\Pi(\vec u)=\tfrac12\left(e_t+i\vec u\right)
+$$</p>
+<p>satisfies $\tilde\Pi^{2}=\tilde\Pi$, and the left ideal $\mathbb{B}\tilde\Pi$ is four real dimensions, two complex. The idempotent is not a property of the algebra alone: it carries the axis $\vec u$, and a different axis gives a different idempotent and a different plane. Conjugation by a rotor sends the ideal to a different ideal of the same dimension, and the span of the two is the whole algebra. So the ideal is a property of the algebra together with a chosen axis; the axis is a frame and not a datum.</p>
+<p>The plane itself is the carrier, and the ideal is its closure. The carrier is named by the idempotent, and the idempotent costs one choice. The line and the vector part cost no choice; the plane costs one. That cost is the reason the three carriers are ordered as they are in <a href="particle-spins-in-the-biquaternion-algebra-three-carriers-their-meaning-and-their-order.html">Particle Spins in the Biquaternion Algebra</a>.</p>
+<h2 id="irreducibility-and-the-two-states">Irreducibility and the Two States</h2>
+<p>Left multiplication acts irreducibly on the ideal: the operators of left multiplication by the eight basis elements, written on a basis of the ideal, have a commutant of one complex dimension and no invariant subspace. That is the whole content of the spin-half carrier; the ideal is its closure, and the plane is the carrier.</p>
+<p>The carrier has $2\cdot\tfrac12+1=2$ states, and its module is four real dimensions. The even dimension is the reason there is no spin-one module: every finite-dimensional module of $\mathbb{B}\cong M_2(\mathbb{C})$ is a direct sum of copies of the defining module, so its complex dimension is even. A three-dimensional module would need a unital algebra map $M_2(\mathbb{C})\to M_3(\mathbb{C})$; its image would be a unital simple subalgebra of $M_3(\mathbb{C})$, and the only one is $M_3(\mathbb{C})$ itself, of complex dimension nine. The counting argument $1+2+3&gt;4$ is the same obstruction stated on the weights.</p>
+<p>The distinction between a state and an operator is the distinction between the ideal and the algebra. An operator statement is a statement about $\mathfrak{k}$ or about the algebra, and it can be made without choosing anything. A state statement needs the ideal, because an amplitude is a component, and a component is a coefficient in a basis of an ideal. The cost of a state is one idempotent, and it is paid once per frame.</p>
+<h2 id="what-the-generic-model-fixes-and-what-it-does-not">What the Generic Model Fixes and What It Does Not</h2>
+<p>The generic model fixes the carrier, its dimension, its action, its closure, the idempotent and the two states. It does not fix five things:</p>
+<ul>
+<li><strong>The group.</strong> A group may accept the spinor or decline it; the acceptance is a representation-theoretic fact about the group.</li>
+<li><strong>The mass.</strong> A fermion mass is a coefficient in the Yukawa sector, not a carrier statement; the carrier supplies the two states and not their splitting.</li>
+<li><strong>The Yukawa matrix.</strong> The matrix lives on the copy index, and the copy index is a commutant, not a carrier direction.</li>
+<li><strong>The copy index.</strong> A generation index multiplies the module and is inert under every generator; the carrier does not fix its dimension.</li>
+<li><strong>The particle content.</strong> The carrier is a slot; whether a sector writes one Weyl field or eight is the sector's business.</li>
+</ul>
+<p>The absence of a fourth carrier is a roster statement, and the spin-half closure is the reason the spin-one module cannot be three-dimensional. The bispinor space is a closure of the closure, not a fourth carrier.</p>
+<h2 id="the-sector-reading">The Sector Reading</h2>
+<p>The spin-half carrier read as a field is the fermion. In the Primordial Model the eight Weyl fields are the fill of this carrier at the group $\mathrm{SU}(4)$; the classification, the masslessness and the Yukawa block are the Primordial category's work. This article states only the carrier they fill.</p>
+<p>The same carrier supplies the fermions of every other sector, and the same two states. The sector differences are in the group's acceptance and in the mass and Yukawa terms, not in the carrier's dimension or action.</p>
+<h2 id="summary">Summary</h2>
+<p>The spin-half carrier is the plane $\Sigma(\vec u)$, of real dimension $2$, acted on by left multiplication by the circle about $\vec u$, with closure the spinor space $S_+$, of dimension $4$, and then the bispinor space, of dimension $8$. The plane is named by an idempotent, and the axis is a frame. Left multiplication is irreducible on the ideal; the carrier has two states; the ideal is the closure, not the carrier. The generic model fixes the carrier and not the group, the mass, the Yukawa matrix, the copy index or the particle content.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-carrier-roster-three-spins-and-no-fourth.html">The Carrier Roster: Three Spins and No Fourth</a>. The roster and the carrier/closure distinction.</li>
+<li><a href="particle-spins-in-the-biquaternion-algebra-three-carriers-their-meaning-and-their-order.html">Particle Spins in the Biquaternion Algebra: Three Carriers, Their Meaning and Their Order</a>. The order of the three carriers and the state/operator distinction.</li>
+<li><a href="the-spin-half-bispinor-spaces.html">The Spin-Half Bispinor Spaces</a>. The carrier's definition in <em>Biquaternion Universe Relativity</em>.</li>
+<li><a href="classification-of-the-fermions-in-the-primordial-model-eight-weyl-fields-closed-under-c-and-cp.html">Classification of the Fermions in the Primordial Model</a> and <a href="the-eight-weyl-fields-above-m-c.html">The Eight Weyl Fields Above $M_{\mathrm{VR}}$</a>. The Primordial fill of the spinor carrier.</li>
+<li><a href="fermion-masslessness-above-m-vr-one-coefficient-set-to-zero-four-dirac-masses-and-one-ratio-preserved.html">Fermion Masslessness Above $M_{\mathrm{VR}}$</a> and <a href="the-yukawa-block-above-m-c-two-matrices-eight-numbers-and-no-phase.html">The Yukawa Block Above $M_{\mathrm{VR}}$</a>. The fermion mass and Yukawa fill.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

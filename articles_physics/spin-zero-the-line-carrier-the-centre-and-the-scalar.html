@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spin 0: The Line Carrier, the Centre and the Scalar — Biquaternion Universe</title>
+  <meta name="description" content="The claim. The spin-zero carrier is the line, of real dimension, acted on trivially, and its closure is the centre, of real dimension. The line is the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="spin-0-the-line-carrier-the-centre-and-the-scalar"><strong>Spin 0: The Line Carrier, the Centre and the Scalar</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/spin-zero-the-line-carrier-the-centre-and-the-scalar_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> The spin-zero carrier is the line $\mathbb{R}e_t$, of real dimension $1$, acted on trivially, and its closure is the centre $\mathbb{B}_C=\mathbb{C}e_t$, of real dimension $2$. The line is the carrier; the centre is its closure. The centre is the commutant of the whole algebra, fixed pointwise by every unit element, and it is the answer to a question about the other two carriers: it is what conjugation cannot move, and it is therefore named without any choice at all. The carrier has one state; a scalar has one complex component in every frame, and that is what the count says.</p>
+<p><strong>What the article does.</strong> It states the carrier, its action, its closure, the commutant and the one state. It keeps the line apart from the centre and states what the generic model fixes and what it leaves to a sector. It does not choose a group, a potential, a mass, a vacuum or a coupling, and it does not classify scalars. The roster is <a href="the-carrier-roster-three-spins-and-no-fourth.html">The Carrier Roster</a>; the order of the three carriers is <a href="particle-spins-in-the-biquaternion-algebra-three-carriers-their-meaning-and-their-order.html">Particle Spins in the Biquaternion Algebra</a>; the group's acceptance is <a href="what-a-group-can-accept-a-carrier-must-transform-in-a-representation.html">What a Group Can Accept</a>.</p>
+<p><strong>The scope.</strong> The article is at no rung and at no group. It states the carrier that every sector draws from, before any sector says whether it accepts a scalar.</p>
+<h2 id="the-carrier-and-its-closure">The Carrier and Its Closure</h2>
+<p>The carrier and its closure are two different objects:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>set</th>
+<th style="text-align: right;">real dimension</th>
+<th style="text-align: right;">spin</th>
+<th>action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the carrier</td>
+<td>$\mathbb{R}e_t$</td>
+<td style="text-align: right;">$1$</td>
+<td style="text-align: right;">$0$</td>
+<td>trivial</td>
+</tr>
+<tr>
+<td>its closure</td>
+<td>$\mathbb{B}_C=\mathbb{C}e_t$</td>
+<td style="text-align: right;">$2$</td>
+<td style="text-align: right;">—</td>
+<td>the centre</td>
+</tr>
+</tbody>
+</table></div>
+<p>The carrier dimension is $1$, and $2s+1=1$ at $s=0$. The closure is the smallest complex subspace containing the line, and it is not the carrier: the line is one real dimension, the centre is two, and the extra direction is $ie_t$. A statement about the line and a statement about the centre are different statements.</p>
+<p>The action is trivial. Conjugation by a rotor or by a central phase leaves $e_t$ and $ie_t$ unchanged, element by element and not up to a rotation. The line is not a subspace that a frame rotates into itself, like the vector part; it is a subspace that no frame touches at all. That is the whole difference between spin zero and spin one in this framework.</p>
+<h2 id="the-commutant-and-the-fixed-line">The Commutant and the Fixed Line</h2>
+<p>The centre is the commutant:</p>
+<p>$$
+\mathbb{B}_C=\{X\in\mathbb{B}\mid [X,\tilde Q]=0\ \text{for every}\ \tilde Q\in\mathbb{B}\}.
+$$</p>
+<p>Solving $[\tilde Q,\tilde X]=0$ for all eight basis elements $\tilde X$ leaves exactly two real dimensions, spanned by $e_t$ and $ie_t$. The computation is the definition read in a basis: the centre is two real dimensions, one complex.</p>
+<p>It is fixed pointwise by every unit element. Conjugation by a rotor or by a central phase leaves $e_t$ and $ie_t$ unchanged, element by element. So the centre is not a subspace that a frame rotates into itself; it is a subspace that no frame touches at all. The distinction is the whole difference between spin zero and spin one.</p>
+<p>The carrier is the line, and the centre is its closure. The line is named by the algebra alone; the centre is named by a property with no free parameter, the set of elements that commute with everything. No choice can move it and no choice is needed to define it.</p>
+<h2 id="one-state-and-the-scalar">One State and the Scalar</h2>
+<p>The state count is $2\cdot0+1=1$, and the centre is one complex dimension. A single state, no multiplet, no axis and no polarization: a scalar has one complex component in every frame, and that is what the count says.</p>
+<p>What the physics does with it. The vacuum value of the corpus's scalar sector is central, $\langle\tilde\Xi\rangle=\langle\xi\rangle e_t$, and the local redundancy that produces the connection is a localization of the central phase. A scalar has one thing to say — a phase and a magnitude — and the centre is exactly the carrier that can say it and nothing else.</p>
+<p>The scalar can be read as an invariant or as a rotor. As an invariant, it is a function on the frame with values in the centre; as a rotor, it is the magnitude and phase that multiply the other carriers. The carrier is the same one state in both readings; the difference is the sector's choice of how to write it.</p>
+<h2 id="what-the-generic-model-fixes-and-what-it-does-not">What the Generic Model Fixes and What It Does Not</h2>
+<p>The generic model fixes the carrier, its dimension, its trivial action, its closure and its one state. It does not fix five things:</p>
+<ul>
+<li><strong>The group.</strong> A group may accept the scalar or decline it; the acceptance is a representation-theoretic fact about the group.</li>
+<li><strong>The potential.</strong> A potential is a choice of terms on the scalar, not a carrier statement; the symmetric minimum at the origin is a model's input.</li>
+<li><strong>The mass.</strong> A scalar mass is a coefficient in the potential, not a carrier statement.</li>
+<li><strong>The vacuum.</strong> Whether the scalar takes a vacuum value is a model's decision; the carrier supplies the central direction and not its value.</li>
+<li><strong>The coupling.</strong> A scalar may be gauged or not; a carrier is a carrier whether or not it is gauged.</li>
+</ul>
+<p>The absence of a fourth carrier is a roster statement. The centre is a closure of the line, not a fourth carrier; the line and the centre are two objects, and the carrier is the line.</p>
+<h2 id="the-sector-reading">The Sector Reading</h2>
+<p>The spin-zero carrier read as a field is the scalar. In the Primordial Model the Hermitian $4\times4$ matrix $\Xi$ is the model's scalar field; its spacetime carrier is this one state, and its sixteen real components are internal indices, fifteen traceless and one trace. The potential, the vacuum and the two mass parameters are the Primordial category's work; this article states only the carrier they fill.</p>
+<p>The same carrier supplies the scalars of every other sector, and the same one state. The sector differences are in the group's acceptance and in the potential and mass terms, not in the carrier's dimension or action.</p>
+<h2 id="summary">Summary</h2>
+<p>The spin-zero carrier is the line $\mathbb{R}e_t$, of real dimension $1$, acted on trivially, with closure the centre $\mathbb{B}_C=\mathbb{C}e_t$, of dimension $2$. The centre is the commutant, fixed pointwise by every unit element; the line is the carrier, the centre is its closure. The carrier has one state; a scalar has one complex component in every frame. The generic model fixes the carrier and not the group, the potential, the mass, the vacuum or the coupling.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-carrier-roster-three-spins-and-no-fourth.html">The Carrier Roster: Three Spins and No Fourth</a>. The roster and the carrier/closure distinction.</li>
+<li><a href="particle-spins-in-the-biquaternion-algebra-three-carriers-their-meaning-and-their-order.html">Particle Spins in the Biquaternion Algebra: Three Carriers, Their Meaning and Their Order</a>. The order of the three carriers and the centre as the invariant of the other two.</li>
+<li><a href="the-spin-zero-centre-subspace.html">The Spin-Zero Centre Subspace</a>. The carrier's definition in <em>Biquaternion Universe Relativity</em>.</li>
+<li><a href="the-scalars-two-indices-and-the-count-sixteen.html">The Scalar's Two Indices: One Trace and the Count Sixteen</a>. The Primordial fill of the scalar carrier.</li>
+<li><a href="the-primordial-potential-one-symmetric-minimum-above-m-c.html">The Primordial Potential</a> and <a href="the-primordial-vacuum-zero-classical-trace-zero-stress-and-a-purely-quantum-source.html">The Primordial Vacuum</a>. The potential and vacuum fill.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
