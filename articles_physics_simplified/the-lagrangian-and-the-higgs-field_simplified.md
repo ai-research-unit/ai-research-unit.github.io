@@ -5,7 +5,7 @@
 
 **Claim.** The scalar's potential is a function of one variable, $r=\sqrt{2\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}}}$, so one number — the quartic coupling $\varpi_{\mathrm{cpl}}$ — fixes the mass as its curvature and both self-couplings as its third and fourth derivatives, and three measurements are therefore one parameter with no freedom left in their ratios.
 
-**Symbols:** $\omicron_{\mathrm{hgs}}=\frac{1}{\sqrt2}\binom{\xi_{\mathrm{pot},1}+i\xi_{\mathrm{pot},2}}{\xi_{\mathrm{pot},3}+i\xi_{\mathrm{pot},4}}$ the complex doublet with four real components $\xi_{\mathrm{pot},A}$, $r$ the radial field with $\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}}=r^2/2$, $\mu^2>0$ the mass-squared parameter (not a mass), $\varpi_{\mathrm{cpl}}>0$ the quartic coupling, $v$ the vacuum value with $v^2=\mu^2/\varpi_{\mathrm{cpl}}$ and $v\simeq246.22\ \mathrm{GeV}$, $h$ the physical scalar with $\omicron_{\mathrm{hgs}}=\frac{1}{\sqrt2}\binom{0}{v+h}$, and $m_h\simeq125.25\ \mathrm{GeV}$ its mass.
+**Symbols:** $\omicron_{\mathrm{hgs}}=\frac{1}{\sqrt2}\binom{\xi_{\mathrm{pot},1}+i\xi_{\mathrm{pot},2}}{\xi_{\mathrm{pot},3}+i\xi_{\mathrm{pot},4}}$ the complex doublet with four real components $\xi_{\mathrm{pot},A}$, $r$ the radial field with $\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}}=r^2/2$, $\mu^2>0$ the mass-squared parameter (not a mass), $\varpi_{\mathrm{cpl}}>0$ the quartic coupling, $v$ the vacuum value with $v^2=\mu^2/\varpi_{\mathrm{cpl}}$ and $v\simeq4.3893\times10^{-25}\ \mathrm{kg}$, $h$ the physical scalar with $\omicron_{\mathrm{hgs}}=\frac{1}{\sqrt2}\binom{0}{v+h}$, and $m_h\simeq2.2328\times10^{-25}\ \mathrm{kg}$ its mass, that is $m_hc^{2}\simeq125.25\ \mathrm{GeV}$.
 
 The scalar block of the electroweak action, with the connections removed:
 
@@ -54,11 +54,11 @@ $$
 g_{hhh}=6\varpi_{\mathrm{cpl}}v=\frac{3m_h^2}{v},\qquad g_{hhhh}=6\varpi_{\mathrm{cpl}}=\frac{3m_h^2}{v^2},\qquad \frac{g_{hhhh}}{g_{hhh}}=\frac1v,
 $$
 
-so with $m_h\simeq125.25\ \mathrm{GeV}$ and $v\simeq246.22\ \mathrm{GeV}$: $\varpi_{\mathrm{cpl}}=m_h^2/2v^2\simeq0.129$, $g_{hhh}\simeq191\ \mathrm{GeV}$ and $g_{hhhh}\simeq0.78$. The ratio is a number with the dimensions of an inverse energy and no free parameter.
+so with $m_h\simeq2.2328\times10^{-25}\ \mathrm{kg}$ and $v\simeq4.3893\times10^{-25}\ \mathrm{kg}$: $\varpi_{\mathrm{cpl}}=m_h^2/2v^2\simeq0.129$, $g_{hhh}\simeq3.407\times10^{-25}\ \mathrm{kg}$ and $g_{hhhh}\simeq0.78$. The ratio is a number with the dimensions of an inverse mass and no free parameter.
 
 What the claim forbids: a quartic coupling tuned independently of the mass, since the same $\varpi_{\mathrm{cpl}}$ is both; a cubic coupling treated as a separate parameter, since the expansion of a quartic potential has no other cubic term; and a "Higgs mass" read as $\sqrt2\mu$ with $\mu$ chosen to fit.
 
-What it does not resolve: the same display gives a vacuum energy, $V(v)=-\varpi_{\mathrm{cpl}}v^4/4=-m_h^2v^2/8\simeq-1.20\times10^{8}\ \mathrm{GeV^{4}}$, and nothing in the action makes it zero — more than fifty orders of magnitude above the observed vacuum energy density.
+What it does not resolve: the same display gives a vacuum energy: the natural-unit $V(v)=-\varpi_{\mathrm{cpl}}v^4/4=-m_h^2v^2/8$, restored to $V(v)=-\frac{(m_hc^2)^2(vc^2)^2}{8\hbar^3c^3}\simeq-2.5\times10^{45}\ \mathrm{J\,m^{-3}}=-1.19\times10^{8}\ \mathrm{GeV^{4}}$, and nothing in the action makes it zero — more than fifty orders of magnitude above the observed vacuum energy density.
 
 ### 5. The current vanishes in the unitary chart and goes into the angles
 
@@ -79,7 +79,7 @@ Not reached, and not by this family either: the loop-corrected potential, where 
 1. The scalar action is the Klein–Gordon action for a complex doublet with a quartic potential whose sign decides whether the origin is a minimum or a maximum.
 2. With $\mu^2>0$ the minimum is the three-sphere $r=v$, $O(4)$ breaks to $O(3)$, and the three flat directions are the would-be Goldstones.
 3. The variation gives $\Box r=\mu^2r-\varpi_{\mathrm{cpl}}r^3$, an anharmonic oscillator whose expanded form fixes the $h^3$ and $h^4$ coefficients with no freedom.
-4. One parameter gives three measurements — $m_h^2=2\varpi_{\mathrm{cpl}}v^2$, $g_{hhh}=3m_h^2/v\simeq191\ \mathrm{GeV}$ and $g_{hhhh}=3m_h^2/v^2\simeq0.78$ — so the ratios are predictions, while the vacuum energy $V(v)\simeq-1.20\times10^{8}\ \mathrm{GeV^{4}}$ remains unexplained.
+4. One parameter gives three measurements — $m_h^2=2\varpi_{\mathrm{cpl}}v^2$, $g_{hhh}=3m_h^2/v\simeq3.407\times10^{-25}\ \mathrm{kg}$ and $g_{hhhh}=3m_h^2/v^2\simeq0.78$ — so the ratios are predictions, while the vacuum energy $V(v)\simeq-1.19\times10^{8}\ \mathrm{GeV^{4}}$ remains unexplained.
 5. A stationary point is not a constraint, the hypercharge current vanishes in the unitary chart because it has moved into the angles, and the article's gap is quantisation rather than the classical action.
 
 ## One-Sentence Version

@@ -156,7 +156,7 @@ The window is narrow.
 | Criterion | $\Lambda$ | Physical statement |
 |---|---|---|
 | $\delta m_H^2=m_H^2/10$ | $315\ \mathrm{GeV}$ | Uncomfortably close to $m_H$ |
-| $\delta m_H^2=m_H^2$ | $999\ \mathrm{GeV}$ | The stability edge |
+| $\delta m_H^2=m_H^2$ | $\Lambda_{\mathrm{stable}}c^{2}=999\ \mathrm{GeV}$, that is $\Lambda_{\mathrm{stable}}=1.78\times10^{-24}\ \mathrm{kg}$ | The stability edge |
 | $\delta m_H^2=10\,m_H^2$ | $3.15\ \mathrm{TeV}$ | One part in ten tuning |
 | $\delta m_H^2=100\,m_H^2$ | $9.99\ \mathrm{TeV}$ | One part in a hundred |
 
@@ -360,7 +360,7 @@ The table gives each item and its provenance.
 | The divergence-against-sensitivity distinction | This article's argument; the dim-reg statement imported |
 | $\delta m_H^2=3.76\times10^{23}\ \mathrm{TeV}$$^2$ at $M_{\mathrm{Pl}}$ | Computed here |
 | The tuning table, $10^{32}$ at $M_{\mathrm{Pl}}$ | Computed here |
-| $\Lambda_{\mathrm{stable}}=999\ \mathrm{GeV}$ $=8.0\,m_H$ | Computed here |
+| $\Lambda_{\mathrm{stable}}c^{2}=999\ \mathrm{GeV}$ $=8.0\,m_Hc^{2}$, i.e. $\Lambda_{\mathrm{stable}}=8.0\,m_H$ | Computed here |
 | Chiral and representative protection of fermion and vector masses | Imported |
 | The MSSM bound $m_h\le M_Z$ | Imported; the number $1.6258\times10^{-25}$ kg quoted |
 | The stop-tuning table | Computed here |
@@ -377,7 +377,7 @@ The Higgs mass is the only dimensionful parameter with no symmetry to protect it
 
 The divergence is a convention — dimensional regularisation gives no quadratic term at all — but the sensitivity is not. It is a statement about heavy states, and it produces the tuning: $\Lambda=1\ \mathrm{TeV}$ costs nothing, $10\ \mathrm{TeV}$ costs one part in a hundred, $M_{\mathrm{Pl}}$ costs one part in $3.0\times10^{32}$.
 
-Radiative stability requires new physics within $8.0$ Higgs masses, that is $999\ \mathrm{GeV}$ or $4.05\,v$, and the LHC's null results have closed that window for states with Standard-Model-like couplings.
+Radiative stability requires new physics within $8.0$ Higgs masses, that is $\Lambda_{\mathrm{stable}}c^{2}=999\ \mathrm{GeV}$ or $\Lambda_{\mathrm{stable}}=4.05\,v$, and the LHC's null results have closed that window for states with Standard-Model-like couplings.
 
 Fermion and connection masses are protected because a symmetry forbids the mass term and hence its correction. The scalar has no such symmetry, and that is the whole content of the problem.
 
