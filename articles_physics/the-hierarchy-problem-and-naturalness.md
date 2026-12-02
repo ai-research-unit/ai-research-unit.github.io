@@ -73,7 +73,7 @@ The cutoff reappears in one place. If gravity is included, the Planck scale is a
 With the total coefficient $2.489$,
 
 $$
-\delta m_H^2=\frac{2.489}{16\pi^2}\left(1.22\times10^{19}\right)^2=2.35\times10^{30}\ \mathrm{TeV^{2}} ,
+\delta m_H^2=\frac{2.489}{16\pi^2}\left(1.22\times10^{19}\right)^2=2.35\times10^{36}\ \mathrm{GeV^{2}} ,
 $$
 
 against $m_H^2/2=7.83\times10^{3}\ \mathrm{GeV^{2}}$. The ratio is $3.0\times10^{32}$.
@@ -90,15 +90,15 @@ $$
 
 The tuning scales with $\Lambda^2$.
 
-| $\Lambda$ | $\Lambda^2$ (J$^2$) | $\delta m_H^2$ (J$^2$) | $\delta m_H^2/m_H^2$ | $1/\mathcal{T}_{\mathrm{tune}}$ |
+| $\Lambda$ | $\Lambda^2$ (GeV$^2$) | $\delta m_H^2$ (GeV$^2$) | $\delta m_H^2/m_H^2$ | $1/\mathcal{T}_{\mathrm{tune}}$ |
 |---|---|---|---|---|
-| $1\ \mathrm{TeV}$ | $2.57\times10^{-14}$ | $4.06\times10^{-16}$ | $1.01$ | $0.99$ |
-| $2\ \mathrm{TeV}$ | $1.03\times10^{-13}$ | $1.62\times10^{-15}$ | $4.03$ | $0.25$ |
-| $5\ \mathrm{TeV}$ | $6.42\times10^{-13}$ | $1.01\times10^{-14}$ | $25.2$ | $0.040$ |
-| $10\ \mathrm{TeV}$ | $2.57\times10^{-12}$ | $4.06\times10^{-14}$ | $101$ | $9.9\times10^{-3}$ |
-| $100\ \mathrm{TeV}$ | $2.57\times10^{-10}$ | $4.06\times10^{-12}$ | $1.01\times10^{4}$ | $9.9\times10^{-5}$ |
-| $1\times10^{8}\ \mathrm{TeV}$ | $2.57\times10^{2}$ | $4.06\times10^{0}$ | $1.01\times10^{16}$ | $9.9\times10^{-17}$ |
-| $M_{\mathrm{Pl}}$ | $3.83\times10^{18}$ | $6.03\times10^{16}$ | $1.50\times10^{32}$ | $6.7\times10^{-33}$ |
+| $1\ \mathrm{TeV}$ | $1.00\times10^{6}$ | $1.58\times10^{4}$ | $1.01$ | $0.99$ |
+| $2\ \mathrm{TeV}$ | $4.01\times10^{6}$ | $6.31\times10^{4}$ | $4.03$ | $0.25$ |
+| $5\ \mathrm{TeV}$ | $2.50\times10^{7}$ | $3.93\times10^{5}$ | $25.2$ | $0.040$ |
+| $10\ \mathrm{TeV}$ | $1.00\times10^{8}$ | $1.58\times10^{6}$ | $101$ | $9.9\times10^{-3}$ |
+| $100\ \mathrm{TeV}$ | $1.00\times10^{10}$ | $1.58\times10^{8}$ | $1.01\times10^{4}$ | $9.9\times10^{-5}$ |
+| $1\times10^{8}\ \mathrm{TeV}$ | $1.00\times10^{22}$ | $1.58\times10^{20}$ | $1.01\times10^{16}$ | $9.9\times10^{-17}$ |
+| $M_{\mathrm{Pl}}$ | $1.49\times10^{38}$ | $2.35\times10^{36}$ | $1.50\times10^{32}$ | $6.7\times10^{-33}$ |
 
 The first row is the statement that new physics at $1\ \mathrm{TeV}$ costs nothing: the shift is the same size as the mass. The fourth row is the statement that new physics at $10\ \mathrm{TeV}$ costs one part in a hundred. The seventh is one part in $3\times10^{32}$.
 
@@ -196,13 +196,13 @@ so the shift vanishes exactly when supersymmetry is unbroken. Breaking it at sca
 
 The numbers are these, and there are two problems.
 
-| $m_{\tilde t}$ (kg) | $\delta m_H^2$ (J$^2$) | $\mathcal{T}_{\mathrm{tune}}$ | $1/\mathcal{T}_{\mathrm{tune}}$ |
+| $m_{\tilde t}$ (kg) | $\delta m_H^2$ (GeV$^2$) | $\mathcal{T}_{\mathrm{tune}}$ | $1/\mathcal{T}_{\mathrm{tune}}$ |
 |---|---|---|---|
-| $8.915\times10^{-25}$ | $3.59\times10^{-16}$ | $0.89$ | $1.12$ |
-| $1.337\times10^{-24}$ | $6.98\times10^{-16}$ | $1.74$ | $0.58$ |
-| $1.782\times10^{-24}$ | $1.10\times10^{-15}$ | $2.75$ | $0.36$ |
-| $3.565\times10^{-24}$ | $3.08\times10^{-15}$ | $7.69$ | $0.13$ |
-| $8.915\times10^{-24}$ | $8.32\times10^{-15}$ | $20.7$ | $0.048$ |
+| $8.915\times10^{-25}$ | $1.40\times10^{4}$ | $0.89$ | $1.12$ |
+| $1.337\times10^{-24}$ | $2.72\times10^{4}$ | $1.74$ | $0.58$ |
+| $1.782\times10^{-24}$ | $4.29\times10^{4}$ | $2.75$ | $0.36$ |
+| $3.565\times10^{-24}$ | $1.20\times10^{5}$ | $7.69$ | $0.13$ |
+| $8.915\times10^{-24}$ | $3.24\times10^{5}$ | $20.7$ | $0.048$ |
 
 So a stop below $1.78\times10^{-24}\ \mathrm{kg}$, that is a supersymmetry-breaking scale of $1\ \mathrm{TeV}$, keeps the tuning under $30\%$, and a stop at $8.90\times10^{-24}\ \mathrm{kg}$ costs a factor of twenty. The LHC's stop searches reach about $1.34$–$2.34\times10^{-24}\ \mathrm{kg}$, at scales of $1.2$–$1.3\ \mathrm{TeV}$, in favourable topologies and have found nothing, so the natural region is excluded for the simplest models.
 
