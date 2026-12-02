@@ -2859,7 +2859,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      architecture puts them. **No article is rewritten by the move**: each entry keeps its address
      and its comment. -->
 
-### Origin of the Model: The Vacuum Restructuring of the Primordial Model
+### Biquaternion Universe Particle Primordial Model
 
 <!-- **VR is an energy, and the switch happens at it.** $M_{\mathrm{VR}}$ is that energy: above it the
      gauge group is $\mathrm{SU}(4)$ with fifteen massless directions, below it the group is
