@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-primordial-model-at-universe-creation-su4-as-a-minimal-biquaternion-compatible-symmetry.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The primordial model is assumed at the level of universe creation. Its internal symmetry is the full unitary group of a four-dimensional complex copy, and the biquaternion operator algebra on that copy selects $\mathrm{SU}(4)$: fifteen generators, rank three, one coupling. The model's field content is the algebra's three carriers — fifteen massless connections, eight Weyl fields, one Hermitian $4\times4$ scalar in sixteen real components. The model is a premise, not a derivation of nature.
+**Claim.** The primordial model is assumed at the level of universe creation. Its internal symmetry is the full special unitary group of a four-dimensional complex copy — the biquaternion operator algebra on that copy selects $\mathrm{SU}(4)$: fifteen generators, rank three, one gauge coupling. The model's field content is the algebra's three carriers — fifteen massless connections, eight Weyl fields, one Hermitian $4\times4$ scalar in sixteen real components. The model is a premise, not a derivation of nature. The word *minimal* in the title names the model's economy — one simple group, one gauge coupling, no second factor — not a smallest group.
 
 ## The Load-Bearing Ideas
 
@@ -11,7 +11,7 @@
 
 The primordial model describes the phase at the creation scale. The word *creation* names a scale and a premise, not an event the article computes. The article does not model the transition into the phase or the history before it.
 
-The assumption has four parts: the biquaternion algebra is the formalism; the model has one simple internal group and one coupling; the phase is unbroken with vacuum $\Xi=0$; and the phase holds above $M_{\mathrm{VR}}$. It does not fix the coefficients, the vacuum below $M_{\mathrm{VR}}$, the number of generations or the realization by nature.
+The assumption has four parts: the biquaternion algebra is the formalism; the model has one simple internal group and one gauge coupling; the phase is unbroken with vacuum $\Xi=0$; and the phase holds above $M_{\mathrm{VR}}$. It does not fix the coefficients, the vacuum below $M_{\mathrm{VR}}$, the number of generations or the realization by nature.
 
 *Probably the simplest* is a judgement about the premise. It is not a theorem about nature.
 
@@ -37,29 +37,31 @@ $$
 12+3=15 .
 $$
 
-The twelve are the off-diagonal generators, one for each ordered pair of distinct lines. The three are the traceless diagonal generators, the four diagonal cells minus the trace.
+The twelve are the off-diagonal generators, two for each of the six unordered pairs: a real antisymmetric plane $A_{jk}$ and an imaginary symmetric plane $iS_{jk}$. The three are the traceless diagonal generators, the four diagonal cells minus the trace.
 
-The selection is *the full unitary symmetry of the four-dimensional copy*, not *the smallest group with a four-dimensional irrep*. A proper subgroup uses a subalgebra of the fifteen and leaves operators unused. A subgroup can have a four-dimensional irreducible representation, but that is not the claim. The first statement is true; the second is false.
+The selection is *the full unitary symmetry of the four-dimensional copy*, not *the smallest group with a four-dimensional irrep*. A proper subgroup uses a subalgebra of the fifteen and leaves operators unused. A subgroup can have a four-dimensional representation, but that is not the claim.
+
+Four conditions fix the group: the carrier is the biquaternion algebra read as $\mathbb{C}^{4}$; the group is unitary; its Lie algebra is the full anti-Hermitian part of the operator algebra $M_4(\mathbb{C})$, not a proper subalgebra; and the trace is removed. A fifth condition checks the antisymmetry: the six real planes $A_{jk}$ span $\mathfrak{so}(4)$ inside the fifteen. The quartet is the faithful defining representation; the rank is three and the dimension is fifteen; the quartet and its conjugate are the vector-like content $\mathbf{4}\oplus\bar{\mathbf{4}}$, and the cubic anomaly cancels by pairing. The four conditions, with the antisymmetry check, have one solution, $\mathrm{SU}(4)$; this is a uniqueness theorem for the selection rule, not for nature.
 
 ### 5. The content at the creation scale
 
 The content is the three carriers in the representations $\mathrm{SU}(4)$ accepts:
 
-- fifteen massless connections in the adjoint $\mathbf{15}$, one coupling $g_4$;
+- fifteen massless connections in the adjoint $\mathbf{15}$, one gauge coupling $g_4$;
 - eight Weyl fields, $\mathbf{4}+\bar{\mathbf{4}}$, four Dirac fermions, anomaly-free by counting;
 - one Hermitian $4\times4$ scalar $\Xi$, sixteen real components, fifteen traceless and one trace.
 
-Above $M_{\mathrm{VR}}$ the fifteen connections are massless because a gauge mass is not admitted. The eight Weyl fields are massless because the one invariant bilinear has its coefficient set to zero. The scalar has two mass parameters, at $\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}$; neither is a vacuum expectation. The vacuum is $\Xi=0$, no direction is eaten and no generator is broken.
+Above $M_{\mathrm{VR}}$ the fifteen connections are massless because a gauge mass is not admitted. The eight Weyl fields are massless because the invariant bilinear $\bar\xi\xi$, whose coefficient matrix is set to zero, is the only fermion mass the phase admits. The scalar has two mass parameters, at $\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}$; neither is a vacuum expectation. The vacuum is $\Xi=0$, no direction is eaten and no generator is broken.
 
 ### 6. The category is a fill of the generic architecture
 
-The category's sixteen sections are the generic architecture's sections, in the same order. The worked action, field equation, force, apparatus, applications, fluid and thermodynamics are in this category. The separate particular-case categories hold the approximations.
+The category's sixteen sections are the generic category's sections, in the same order; the dependency structure beneath them is the architecture's eleven stages. The worked action, field equation, force, apparatus, applications, fluid and thermodynamics are in this category. The separate particular-case categories hold the approximations.
 
 The effective field theory of the phase — PMEFT — is not a second category. It is the census and the density of Sections 2 and 3, and the chain of Sections 7, 8 and 12. The acronym remains the name of the effective theory.
 
 ### 7. The boundary at $M_{\mathrm{VR}}$
 
-The category is above $M_{\mathrm{VR}}$ only. Below it the group is $\mathrm{SU}(3)_{c}\times\mathrm{U}(1)_{B-L}$ and the Standard Model begins. The fifteen separate into nine massless and six heavy; the weak factors arrive as an index, because the rank cannot rise from three to five. The vacuum restructuring is a separate category. There is no energy at which both the fifteen and the broken phase hold.
+The category is above $M_{\mathrm{VR}}$ only. Below it the unbroken part of the fifteen is $\mathrm{SU}(3)_{c}\times\mathrm{U}(1)_{B-L}$, and the fifteen separate into nine massless and six heavy. The weak factors arrive as an index, because the rank cannot rise from three to five; the Standard Model begins below that arrival. The vacuum restructuring is a separate category. There is no energy at which both the fifteen and the broken phase hold.
 
 ## The Strongest Objection
 
@@ -72,7 +74,7 @@ A third objection is that the Boyle–Farnsworth theorem forces a product group.
 ## What the Article Does Not Claim
 
 - That nature began with this model.
-- That $\mathrm{SU}(4)$ is unique.
+- That $\mathrm{SU}(4)$ is the unique group of nature; the article claims uniqueness only for the selection rule.
 - That the model is renormalisable, complete or final.
 - That the coefficients are predicted.
 - That the Standard Model is derived.

@@ -233,9 +233,9 @@ One interaction, four phases, and one frame.
 | stage | what is present | rank | coupling |
 | --- | --- | --- | --- |
 | above $M_{\mathrm{VR}}$ | $\mathrm{SU}(4)$, fifteen directions, all massless | $3$ | $g_4$ |
-| at $M_{\mathrm{VR}}$ | $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$, nine massless; the weak pair arrives; the sextet and the right vectors heavy | $5$, no width | $g_4$ matched |
-| between $M_W$ and $v$ | $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, the weak vectors heavy | $3$ conserved | $g_4$ run |
-| below $M_W$ | the same, plus the four-fermion contact | $3$ | $G_{\mathrm F}$ from $g$ and $M_W$ |
+| at $M_{\mathrm{VR}}$ (point) | $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$, twelve massless — nine kernel and three left; the sextet and the right triplet heavy | $5$, no width | $g_4$ inherited by the strong and $B-L$; $g_L,g_R$ arrive |
+| $M_{\mathrm{VR}}>Q>v$ | $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$, twelve massless | $4$ | $g_4$ run into $g_3,g_L,g_Y$ |
+| below $v$ | $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, nine massless, plus the four-fermion contact below $M_W$ | $3$ | $e$ from $g$ and $g_Y$ |
 | all scales | the frame and the metric | — | not fixed by the algebra |
 
 The rank chain reads $3\to5\to4\to3$. Three above, five at the arrival, four once the right factor is broken in the same vacuum, three at the bottom. The two middle numbers are the two different operations: rank rises at an arrival and falls inside a breaking.

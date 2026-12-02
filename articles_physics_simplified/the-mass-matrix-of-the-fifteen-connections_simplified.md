@@ -33,7 +33,7 @@ The eight adjoint directions are massless at every scale, exactly, for two reaso
 
 ### 3. The $B-L$ direction: the ninth zero
 
-The corner is the vacuum's own direction, and its mass term vanishes identically: $D$ is the $B-L$ generator up to normalisation, so the mass functional $2v^2\langle[D,[D,A]],A\rangle$ at $A=D$ is $2v^2\langle[D,[D,D]],D\rangle=0$. The ninth zero is not a stabiliser accident but the statement that $B'$ is the direction the vacuum points along. $B'$ is massless at $M_{\mathrm{VR}}$ and acquires a mass only through the mixing that forms the photon, below the restructuring: its masslessness here is not a claim about the low-energy spectrum, but the statement that the fifteen have nine zeros at the restructuring.
+The corner is the vacuum's own direction, and its mass term vanishes identically: $D$ is the $B-L$ generator up to normalisation, so the mass functional $2v^2\langle[D,[D,A]],A\rangle$ at $A=D$ is $2v^2\langle[D,[D,D]],D\rangle=0$. The ninth zero is not a stabiliser accident but the statement that $B'$ is the direction the vacuum points along. It is a zero of the fifteen's mass matrix; it is not the photon. At the same scale the stage doublet $\Delta_R$ breaks $B-L$ and mixes $B'$ with $T_{3R}$, so $B'$ is not a mass eigenstate below $M_{\mathrm{VR}}$; the photon is the null direction of that two-by-two block.
 
 ### 4. The leptoquark block: six at $32v^{2}$
 
@@ -51,7 +51,7 @@ $$
 \underbrace{9}_{\mathfrak{u}(3)}=\text{massless},\qquad \underbrace{6}_{\text{leptoquark}}=\text{massive},\qquad 9+6=15 .
 $$
 
-The nine is $\mathfrak{u}(3)$, the stabiliser of the vacuum, unbroken because no vacuum of the chain breaks it — one object, counted once, whose partition into an octet and an abelian direction takes the frame $D$ and is written below $M_{\mathrm{VR}}$ only. The six are one scale, one eigenvalue, one reason: exactly the set of planes the lepton line crosses, each with the same difference $1-(-3)$. The matrix has six nonzero eigenvalues, all $32v^{2}$, and nine zeros, so its own rank is six — a count of the directions that acquire mass; the rank of the algebra is a different number and does not move, $3\to3$, and the matrix has no other eigenvalue in the minimal content because no other direction exists.
+The nine is $\mathfrak{u}(3)$, the stabiliser of the matrix vacuum — one object, counted once, whose partition into an octet and an abelian direction takes the frame $D$ and is written below $M_{\mathrm{VR}}$ only. The stage then breaks its abelian $B-L$ direction, leaving $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$; the nine's zeros are the fifteen's, not the interval's twelve. The six are one scale, one eigenvalue, one reason: exactly the set of planes the lepton line crosses, each with the same difference $1-(-3)$. The matrix has six nonzero eigenvalues, all $32v^{2}$, and nine zeros, so its own rank is six — a count of the directions that acquire mass; the rank of the algebra is a different number and does move: $3\to5$ at the stage, $5\to4$ in the interval, because the weak factors arrive and the right one is broken at the same scale. The matrix has no other eigenvalue in the minimal content because no other direction exists.
 
 ## What the Article Does Not Do
 

@@ -27,7 +27,7 @@ Why the distinction has teeth: if breaking were an approximation, the low-energy
 
 The statement: take a renormalisable theory with a heavy field of mass $M$ and a light sector; at energies $E\ll M$ every Green's function of light fields is reproduced, to any fixed order in $E/M$, by a local Lagrangian built from light fields only, with coefficients depending on $M$ and on the heavy couplings.
 
-The form: the coefficients are $c_n/M^{n-4}$ for an operator of dimension $n$ — dimension six gives $1/M^2$, the four-fermion terms left by the leptoquarks, and dimension five gives $1/M$, the Majorana mass of the neutrino from the right doublet's vacuum at $M_{\mathrm{VR}}$. The caveat: decoupling as stated requires that the heavy mass comes from a vacuum and not from a hierarchy of couplings, and here it does, since every heavy mass is a coupling times a vacuum value — a theory whose heavy mass came from a small coupling at a high scale would not decouple in this form, and that is the trap the phrase "the heavy fields decouple" hides.
+The form: the coefficients are $c_n/M^{n-4}$ for an operator of dimension $n$ — dimension six gives $1/M^2$, the four-fermion terms left by the leptoquarks, and dimension five gives $1/M$, the Majorana mass of the neutrino from the stage doublet $\Delta_R$'s vacuum at $M_{\mathrm{VR}}$. The caveat: decoupling as stated requires that the heavy mass comes from a vacuum and not from a hierarchy of couplings, and here it does, since every heavy mass is a coupling times a vacuum value — a theory whose heavy mass came from a small coupling at a high scale would not decouple in this form, and that is the trap the phrase "the heavy fields decouple" hides.
 
 The third scale is different in kind: at $M_W$ the removed fields are the $W$, the $Z$ and the top, and their masses are not all much greater than the energies of interest — the top is heavier than the $W$ by a factor of two — so the expansion in $E/M$ converges slowly and the top is often kept; the practice is a truncation with a small parameter, not a breaking.
 
@@ -35,19 +35,25 @@ The third scale is different in kind: at $M_W$ the removed fields are the $W$, t
 
 | threshold | what leaves | what remains of it | status of the removal |
 | --- | --- | --- | --- |
-| $M_{\mathrm{VR}}$ | six leptoquarks, the non-singlet components of $\Xi$; $\nu_R$'s Majorana mass | four-fermion operators with $\Delta B=\Delta L=\pm1$; the dimension-five operator for neutrino mass; the $1/M_{\mathrm{VR}}^2$ corrections to $W$ couplings | one breaking at one scale, truncated effects |
+| $M_{\mathrm{VR}}$ | six leptoquarks, the non-singlet components of $\Xi$; $W_R^{\pm}$, $Z_R$; the stage doublet $\Delta_R$; $\nu_R$'s Majorana mass | four-fermion operators with $\Delta B=\Delta L=\pm1$; the dimension-five operator for neutrino mass; the $1/M_{\mathrm{VR}}^2$ corrections to $W$ couplings | one threshold, several removals, truncated effects |
 | $M_W$ | $W_\pm$, $Z$, the top, the Higgses | the four-fermion charged-current and neutral-current operators of the Fermi theory | exact breaking, slowly converging truncation |
 
-The leptoquarks leave and their exchange becomes contact interactions; the same vacuum removes the six leptoquarks, and the neutrino's Majorana mass becomes a dimension-five operator — the seesaw; the bound on $M_{\mathrm{VR}}$ is the bound on those coefficients, and the diquark channel is the one that would give proton decay, with a suppression that makes it harmless.
+The leptoquarks leave and their exchange becomes contact interactions; the same threshold removes the six leptoquarks, the three right vectors and the stage doublet, and the neutrino's Majorana mass becomes a dimension-five operator — the seesaw; the bound on $M_{\mathrm{VR}}$ is the bound on those coefficients, and the diquark channel is the one that would give proton decay, with a suppression that makes it harmless.
 
-Why one removal and not two: the leptoquarks and the Majorana mass leave at $M_{\mathrm{VR}}$ and not at a scale of their own, because the vacuum that gives them their mass is the vacuum that breaks the strong group — a reader who expects two removals will look for a second threshold the content does not have. And the order of the thresholds is the order of the chain: the removals are nested, what leaves at $M_{\mathrm{VR}}$ being gone at $v$ too, and the description at $v$ is built from what survived the first removal — which is why the chain reads as a descent and not as two parallel truncations.
+Why one threshold and not two: the leptoquarks, the right vectors, the stage doublet and the Majorana mass all leave at $M_{\mathrm{VR}}$ and not at scales of their own, because the vacuum that gives them their mass is the vacuum that breaks the strong group — a reader who expects a second threshold will look for one the content does not have. And the order of the thresholds is the order of the chain: the removals are nested, what leaves at $M_{\mathrm{VR}}$ being gone at $v$ too, and the description at $v$ is built from what survived the first removal — which is why the chain reads as a descent and not as two parallel truncations.
 
 ### 4. Matching: tree level and one loop
 
-At tree level the couplings are equated at the threshold: at $M_{\mathrm{VR}}$ the single $\mathrm{SU}(4)$ coupling becomes two, the strong one and the $B-L$ one, both equal to $g_4$,
+At tree level the couplings are equated at the threshold: at $M_{\mathrm{VR}}$ the single $\mathrm{SU}(4)$ coupling matches the strong one and the $B-L$ one, both equal to $g_4$,
 
 $$
-g_s(M_{\mathrm{VR}})=g_4(M_{\mathrm{VR}}),\qquad g_{B-L}(M_{\mathrm{VR}})=g_4(M_{\mathrm{VR}}),\qquad g(M_{\mathrm{VR}})=g_L(M_{\mathrm{VR}}),
+g_s(M_{\mathrm{VR}})=g_4(M_{\mathrm{VR}}),\qquad g_{B-L}(M_{\mathrm{VR}})=g_4(M_{\mathrm{VR}}),
+$$
+
+and the weak couplings are the stage's own; under the corpus's unification assumption they also equal $g_4$,
+
+$$
+g_L(M_{\mathrm{VR}})=g_4(M_{\mathrm{VR}}),\qquad g_R(M_{\mathrm{VR}})=g_4(M_{\mathrm{VR}}),
 $$
 
 and at the same scale the two neutral couplings combine into hypercharge by the orthogonality relation — both steps are at $M_{\mathrm{VR}}$, the group factor and the hypercharge factor being made by the same vacuum; no correction, no logarithm: at tree level a coupling passes through a threshold unchanged.
@@ -86,7 +92,7 @@ Why the minimal content is the hardest case: it has the fewest fields above $M_W
 
 1. The breaking is exact — the group below a scale is the stabiliser — while the truncation that removes heavy fields is approximate, costing powers of $E/M$.
 2. Decoupling states that light-field Green's functions are reproduced by a local Lagrangian with coefficients $c_n/M^{n-4}$, valid here because every heavy mass comes from a vacuum rather than a coupling hierarchy.
-3. One removal at $M_{\mathrm{VR}}$ leaves four-fermion operators, the dimension-five neutrino mass and $1/M_{\mathrm{VR}}^2$ corrections, and one at $M_W$ leaves the Fermi operators, with the truncation slow there because the top is only twice the $W$.
+3. One threshold at $M_{\mathrm{VR}}$ removes the leptoquarks, the right vectors, the stage doublet and the neutrino's heavy mass, leaving four-fermion operators, the dimension-five neutrino mass and $1/M_{\mathrm{VR}}^2$ corrections; $M_W$ removes the $W$, $Z$, top and Higgses, leaving the Fermi operators, with the truncation slow there because the top is only twice the $W$.
 4. Matching equates couplings at the thresholds, with a finite one-loop shift $\Delta_i$ and not a logarithm, and the prediction is the composition of running, matching and running.
 5. The minimal content fails on the slopes, which is a content error rather than a truncation error, and no value of $M_{\mathrm{VR}}$ repairs it.
 

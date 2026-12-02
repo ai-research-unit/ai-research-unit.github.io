@@ -173,8 +173,9 @@ The honest sentence: the model's silence about the graviton is not evidence abou
 | stage | what is present | rank | coupling |
 | --- | --- | --- | --- |
 | above $M_{\mathrm{VR}}$ | $\mathrm{SU}(4)$, fifteen directions, all massless | $3$ | $g_4$ |
-| at $M_{\mathrm{VR}}$ | $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$, nine massless; the weak pair arrives; the sextet and the right vectors heavy | $5$, no width | $g_4$ matched |
-| between $M_W$ and $v$ | $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, the weak vectors heavy | $3$ conserved | $g_4$ run |
+| at $M_{\mathrm{VR}}$ | $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$, twelve massless — nine kernel and three left; the sextet and the right vectors heavy | $5$, no width | $g_3,g_{B-L}$ inherit $g_4$; $g_L,g_R$ arrive |
+| $M_{\mathrm{VR}}>Q>v$ | $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$, twelve massless; the weak vectors still massless | $4$ | $g_4$ run into $g_3,g_L,g_Y$ |
+| between $v$ and $M_W$ | $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, the weak vectors heavy | $3$ conserved | $e$ from $g$ and $g_Y$ |
 | below $M_W$ | the same, plus the four-fermion contact | $3$ | $G_{\mathrm{F}}$ from $g$ and $M_W$ |
 | all scales | the frame and the metric | — | not fixed by the algebra |
 

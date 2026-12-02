@@ -16,6 +16,8 @@ $$
 \;}
 $$
 
+This is the matrix's census. The stage doublet $\Delta_R$ adds four real components, so nine are eaten at $M_{\mathrm{VR}}$ in total and the stage's massless count is twelve. With the electroweak doublet $H$ the full census is $24=12+12$.
+
 The count starts at fifteen and stops at sixteen. $\dim\mathrm{SU}(4)=4^{2}-1=15$, and the traceless Hermitian $4\times4$ has exactly that many real entries. The dimension is the algebra's and the space is not: $\mathfrak{su}(4)$ is the traceless *anti-Hermitian* matrices — the generators $K$ of the corpus carry $K^{\dagger}=-K$ — and the traceless Hermitian matrices are $i\mathfrak{su}(4)$, reached by multiplying by $i$. The scalar is what sits in the second space, because $U\Xi U^{\dagger}$ is Hermitian whenever $\Xi$ is, and the derivation $[K,\cdot]$ of an anti-Hermitian $K$ is what keeps it there. The trace is one more real number, and the scalar may carry it, so the content is $\mathbf{15}\oplus\mathbf1$ and the count is $15+1=16$. **No further doubling is available**: the matrix is Hermitian, so its off-diagonal entries are not independent complex numbers, and no index is made local that would multiply them.
 
 The trace is a mode and not a constraint. No condition is imposed on $Ξ$, and the count below is taken at the field's sixteen and not at the vacuum's fifteen. Tracelessness belongs to the vacuum and not to the field: $UΞ U^{\dagger}$ leaves $\operatorname{tr}Ξ$ alone, so the trace is a symmetry singlet and a dynamical degree of freedom, and *The Primordial Potential* puts the minimum at $\operatorname{tr}Ξ=0$ by giving that mode a positive quadratic coefficient. The tempting wrong count is "fifteen generators, so fifteen scalar directions", and it confuses the algebra with the field: a generator is traceless because $\mathfrak{su}(4)$ removes the trace, and that removal says nothing about a boson that is not a generator.
@@ -36,7 +38,7 @@ One Hermitian $4\times4$, and its sixteen is the algebra's.
 | the trace | $1$ | the singlet, $\mathbf1$ |
 | $Ξ$ | $\mathbf{16}$ | $\mathbf{15}\oplus\mathbf1$ |
 
-Why Hermitian and not general complex. The scalar's kinetic term is $\operatorname{tr}(D_{\imath}Ξ)^{\dagger}(D_{\imath}Ξ)$, and its potential is built from $Ξ^{\dagger}Ξ$. A general complex matrix would carry a phase per entry that no term in the action depends on, so those phases are not dynamical and are removed by the same argument that removes a would-be Goldstone of an not made local symmetry. The physical field is the Hermitian one, and its count is the algebra's count.
+Why Hermitian and not general complex. The scalar's kinetic term is $\operatorname{tr}(D_{\imath}Ξ)^{\dagger}(D_{\imath}Ξ)$, and its potential is built from $Ξ^{\dagger}Ξ$. A general complex matrix would carry a phase per entry that no term in the action depends on, so those phases are not dynamical and are removed by the same argument that removes a would-be Goldstone of a symmetry not made local. The physical field is the Hermitian one, and its count is the algebra's count.
 
 **Why not a quartet.** The mass operator decides it:
 
@@ -104,7 +106,7 @@ $$
 
 The ten split as eight octet, one singlet, one radial. No other scalar exists in the content at this scale, and any count that reports a different total has doubled an index that no generator acts on.
 
-The doublet is a different field. The electroweak doublet $H$ that the weak sector uses is blind to the block, four real components, three of them eaten at $v$ and one the Higgs. It is not part of this matrix and it is not counted here; it is counted in [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html).
+The doublets are different fields. The stage doublet $\Delta_R\in(\mathbf4,\mathbf1,\mathbf2)$ carries the right index, four real components, three of them eaten at $M_{\mathrm{VR}}$ and one a radial mode; it is not part of this matrix. The electroweak doublet $H$ that the weak sector uses is blind to the block, four real components, three of them eaten at $v$ and one the Higgs; it is not part of this matrix either. Neither is counted here; they are counted in [The Rank-Five Stage](the-rank-five-stage-the-left-right-group-at-m-vr-its-zero-width-and-the-scalar-census-it-costs.html) and [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html).
 
 Why the doublet cannot be a component of $Ξ$. $Ξ$ carries two indices and no left index, so its survivors are octets and singlets, and a singlet is neutral under the left factor. The standard Higgs mechanism needs a field that transforms under the left factor and carries hypercharge, and no component of a spatial matrix does.
 
@@ -112,7 +114,7 @@ Why the doublet cannot be a component of $Ξ$. $Ξ$ carries two indices and no l
 
 The number is a liability and it is stated before the article's checks.
 
-- *A octet of eight real scalars.* It survives $M_{\mathrm{VR}}$ and couples to two gluons through the kinetic term. Its mass is the condensate's scale times a quartic coefficient, so it is heavy by construction; the model cannot say why beyond that, because the only scale available is $M_{\mathrm{VR}}$.
+- *An octet of eight real scalars.* It survives $M_{\mathrm{VR}}$ and couples to two gluons through the kinetic term. Its mass is the condensate's scale times a quartic coefficient, so it is heavy by construction; the model cannot say why beyond that, because the only scale available is $M_{\mathrm{VR}}$.
 - *One extra singlet.* It mixes with the doublet below $v$, so the lightest neutral scalar is a mixture and not $H$ alone. The corpus's "one doublet that waits" describes the breaking correctly and the spectrum only approximately.
 - *Proton decay.* The dangerous block is the $\mathbf3\oplus\bar{\mathbf3}$, and it is eaten at $M_{\mathrm{VR}}$. The octet adds loop-level channels, and none is computed here.
 
@@ -125,9 +127,9 @@ What a smaller sector would need. A singlet scalar would decouple from the stron
 | the dimension of the algebra | $4^{2}-1$ | $15$ |
 | the count of $Ξ$ | $15+1$ | $16$ real |
 | the blocks | $8+6+1+1$ | $16$ |
-| the eaten count at $M_{\mathrm{VR}}$ | six of the $\mathbf3\oplus\bar{\mathbf3}$ | $6$ |
+| the matrix's eaten count at $M_{\mathrm{VR}}$ | six of the $\mathbf3\oplus\bar{\mathbf3}$ | $6$ |
 | the same from generators | $15-9$ | $6$ |
-| the massless vectors at $M_{\mathrm{VR}}$ | $15-6$ | $9=\dim\mathfrak{u}(3)$ |
+| the fifteen's massless vectors at $M_{\mathrm{VR}}$ | $15-6$ | $9=\dim\mathfrak{u}(3)$; the stage's twelve $=9+3$ |
 | the survivors | $16-6$ | $10$ |
 | the block sum | $8+1+1$ | $10$ |
 | the Yukawa | $\bar{\mathbf4}\otimes(\mathbf{15}\oplus\mathbf1)\otimes\mathbf4\supset\mathbf1$ | one contraction per block, so two operators |

@@ -72,11 +72,11 @@ One table, one unit, descending. Every scale the model has, with what fixes it a
 | scale | value | what fixes it | group at that scale | what is heavy |
 | --- | --- | --- | --- | --- |
 | $M_{\mathrm{P}}$ | $1.2\times10^{16}$ TeV | — | $\mathrm{SU}(4)$ | nothing: sixteen scalars at $\mu_{\Xi}$, fifteen vectors massless |
-| $M_{\mathrm{VR}}$ | $2.5\times10^{2}$ TeV | $\alpha_4=\alpha_s$ | $\mathrm{SU}(4)\to\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ | the breaking; no width |
-| $M_{X}$ | $2.33\times10^{2}$ TeV | $4g_4v_C$ | same | the six vectors |
-| $v_{C}$ | $6.8\times10^{1}$ TeV | $M_X/(4g_4)$ | same | the condensate's magnitude |
-| $M_{W}$ | $8.0\times10^{-2}$ TeV | measured | $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ | $W$, $Z$ |
-| $\Lambda_{\mathrm{QCD}}$ | $3\times10^{-4}$ TeV | measured | $\mathrm{SU}(3)_c$ | confinement |
+| $M_{\mathrm{VR}}$ | $2.5\times10^{2}$ TeV | $\alpha_4=\alpha_s$ | $\mathrm{SU}(4)\to3\text{-}2\text{-}2\text{-}1$ at the point; $3\text{-}2\text{-}1$ below | the breaking; no width |
+| $M_{X}$ | $2.33\times10^{2}$ TeV | $4g_4v_C$ | $3\text{-}2\text{-}1$ | the six vectors |
+| $v_{C}$ | $6.8\times10^{1}$ TeV | $M_X/(4g_4)$ | $3\text{-}2\text{-}1$ | the condensate's magnitude |
+| $M_{W}$ | $8.0\times10^{-2}$ TeV | measured | $3\text{-}2\text{-}1$ at the scale; $3\text{-}1_{\mathrm{em}}$ below | $W$, $Z$ |
+| $\Lambda_{\mathrm{QCD}}$ | $3\times10^{-4}$ TeV | measured | $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ | confinement |
 
 Three statements the table carries, and each is a correction of a reading that is easy to make.
 
@@ -114,11 +114,11 @@ A tree-level flavour-changing decay is the whole bound.
 
 One vacuum, one breaking, two factors at once. Argued in full in [The Matching at $M_{\mathrm{VR}}$](matching-at-m-c.html); restated here because it changes what "the scales" means.
 
-**5.1 The rank-one vacuum.** $Ξ$'s vacuum is a line in the carrier, and the model breaks once, at one scale. Above $M_{\mathrm{VR}}$ there is one factor, $\mathrm{SU}(4)$, of rank three and dimension fifteen; below it there are two, $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$, of dimension twelve and the same rank.
+**5.1 The rank-one vacuum.** $Ξ$'s vacuum is a line in the carrier, and the model breaks once, at one scale. Above $M_{\mathrm{VR}}$ there is one factor, $\mathrm{SU}(4)$, of rank three and dimension fifteen; at the point there is the rank-five four-factor group; below it there is $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$, of dimension twelve and rank four.
 
-5.2 The consequence for counting. One threshold, two groups: $\mathrm{SU}(4)$ above, the spatial block times $B-L$ below. The massless vectors read $15\to9$: fifteen above the restructuring, before the vacuum forms; nine below, the kernel of $\operatorname{ad}(iD)$. **The arrow is $15-6$**: six of the fifteen become heavy at $32v_C^{2}$, and no vector arrives.
+5.2 The consequence for counting. One restructuring, one point and one interval: $\mathrm{SU}(4)$ above, $3$-$2$-$2$-$1$ at the point, $3$-$2$-$1$ below. The massless vectors read $15\to12\to12\to9$: fifteen above, twelve at the point (nine of the kernel and three of $\mathrm{SU}(2)_L$), twelve in the interval, nine below $v$. Six of the fifteen become heavy at $32v_C^{2}$, and three right vectors become heavy at the same scale.
 
-5.3 The consequence for the bounds. The bound on $M_{\mathrm{VR}}$ is a bound on $M_X$, and the minimal content has no second heavy vector to bound.
+5.3 The consequence for the bounds. The bound on $M_{\mathrm{VR}}$ is a bound on $M_X$, and the minimal content has no second heavy *scale* to bound. The right triplet $W_R^\pm,Z_R$ sits at $M_{\mathrm{VR}}$ itself, so the same bound covers it up to the coupling ratio $M_X/M_{W_R}=8g_4/g_R$.
 
 ## What Would Fix a Scale Rather Than Bound It
 
@@ -155,7 +155,7 @@ The one prediction and the one failure are the same equation.
 | the measured scale | $v=(\sqrt2G_F)^{-1/2}$ | one number, one error bar |
 | the bound on $M_{\mathrm{VR}}$ | $K_L\to\mu e$ at tree level, $1/M_X^{2}$ | a floor, no loop suppression |
 | the sextet's energy | $M_X^{2}=16g_4^{2}v_C^{2}$ | one vacuum, one scale |
-| the thresholds | one rank-one vacuum, stabiliser of dimension $12$ | massless vectors $15\to12\to9$: one threshold |
+| the thresholds | one rank-one vacuum, stage rank $5$, interval rank $4$ | massless vectors $15\to12\to12\to9$: one restructuring |
 | the prediction | $g_3=g_{B-L}=g_4$ at $M_{\mathrm{VR}}$ | fails for the minimal content |
 
 ## Distinctions That Are Easy to Lose
@@ -174,9 +174,9 @@ The one prediction and the one failure are the same equation.
 
 **$M_{\mathrm{VR}}$.** Bounded below by $K_L\to\mu e$ at tree level, $M_X\gtrsim250\ \mathrm{TeV}$ for order-one couplings, with a band of a factor of a few.
 
-**No second heavy vector.** The minimal content has the sextet and nothing else, so there is no second mass to bound.
+**No second heavy scale.** The minimal content has the sextet and the right triplet at $M_{\mathrm{VR}}$, but no second scale of its own; a bound on $M_X$ covers both up to the coupling ratio.
 
-**One threshold.** One rank-one vacuum is one breaking, so the four-factor group lives at $M_{\mathrm{VR}}$ with no width and the Standard Model below it is the same theory with the right sector integrated out.
+**One restructuring.** One rank-one vacuum is one breaking, so the four-factor group lives at $M_{\mathrm{VR}}$ with no width and the Standard Model below it is the same theory with the right sector integrated out.
 
 Four routes to a value. A discovery, the unification condition, the seesaw inversion, a second scalar. Only the second is an internal prediction, and it fails.
 

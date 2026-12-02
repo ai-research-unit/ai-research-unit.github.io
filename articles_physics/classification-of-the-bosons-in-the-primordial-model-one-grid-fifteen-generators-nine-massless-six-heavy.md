@@ -28,13 +28,15 @@ $$
 \;}
 $$
 
-That box is the spectrum *below* $M_{\mathrm{VR}}$, and the article states the phase above it before using either. In the unbroken phase every one of the fifteen vectors is massless, the six leptoquarks among them; the six are not born heavy, they are made heavy. In one line, and this is the sentence a reader should carry away:
+That box is the fifteen's spectrum at the first breaking, not the spectrum of the interval. The article states the phase above it before using either. In the unbroken phase every one of the fifteen vectors is massless, the six leptoquarks among them; the six are not born heavy, they are made heavy. In one line, and this is the sentence a reader should carry away:
 
 $$
 \boxed{\;
 \text{above }M_{\mathrm{VR}}:\ 15\ \text{massless vectors, the sextet included};
 \qquad
-\text{below }M_{\mathrm{VR}}:\ 9\ \text{massless}+6\ \text{at }32v^{2} .
+\text{at }M_{\mathrm{VR}}:\ 9\ \text{massless}+6\ \text{at }32v^{2};
+\qquad
+\text{below }M_{\mathrm{VR}}:\ 12\ \text{massless} .
 \;}
 $$
 
@@ -58,7 +60,7 @@ One grid of sixteen cells. One trace removed, fifteen generators. **Three blocks
 
 Where the numbers come from, in one line each. The dimension comes from the cells: $16-1$, because the trace is removed. **The rank comes from the torus**: $iD$ and the two spatial diagonals. The six comes from the mixed band: the $t$ row and column off the corner, six cells, six generators, two per plane.
 
-**What the rank controls.** The number of fields that stay massless when the group breaks is the dimension of the stabiliser, and a direction in the torus keeps the torus: **the rank does not move, $3\to3$**. After the restructuring the surviving algebra is $\mathfrak{u}(3)$ — one object, of dimension $9$ and rank three. So nine directions are massless and six are heavy, and the nine is exactly that algebra's dimension. That is the whole relation between the numbers, and it is stated once here because every later count uses it.
+**What the rank controls.** The number of fields that stay massless when the group breaks is the dimension of the stabiliser, and a direction in the torus keeps the torus: **the first breaking's rank does not move, $3\to3$**. At the first breaking the surviving algebra is $\mathfrak{u}(3)$ — one object, of dimension $9$ and rank three. So nine of the fifteen are massless and six are heavy, and the nine is exactly that algebra's dimension. The stage then adds the three massless left vectors, so the stage's count is twelve; the interval has twelve and the bottom nine. That is the whole relation between the numbers, and it is stated once here because every later count uses it.
 
 The rank is why two weak factors cannot be a subgroup. $\operatorname{rank}\mathfrak{su}(4)=3$ and the four-factor phase needs five. **A subalgebra never outranks its algebra**, and this article's spectrum is the reason that sentence is not abstract: three is all the diagonal room there is.
 
@@ -159,7 +161,7 @@ $$
 
 Read the branching together with the grid and the arithmetic is the one worth stating carefully. Six of the twelve off-diagonal directions are spatial–spatial and six are mixed; the octet takes the first six plus the two spatial diagonals, and the sextet takes the last six. Nothing is created and nothing is destroyed: it is the same fifteen, and the restructuring moves six of them from massless to $32v^{2}$.
 
-So "six are lost and two are gained" is a true count and a false picture. True: the octet is $6+2$ rather than eight off-diagonal, and the six mixed directions lie outside it. False in three ways: the six mixed directions were never in the octet — they are the mixed band, and they remain directions of the same algebra; the two diagonals were always two of the fifteen, and no direction joins anything; and the count of vectors does not move at all, fifteen massless above $M_{\mathrm{VR}}$ against nine and six below. What does change for the two diagonals is their status: below $M_{\mathrm{VR}}$ they are two of the eight connections of an unbroken factor, and above it they are two Cartan directions of a simple group. That is a change of what a boson belongs to, and not a change in what exists.
+So "six are lost and two are gained" is a true count and a false picture. True: the octet is $6+2$ rather than eight off-diagonal, and the six mixed directions lie outside it. False in three ways: the six mixed directions were never in the octet — they are the mixed band, and they remain directions of the same algebra; the two diagonals were always two of the fifteen, and no direction joins anything; and the count of the fifteen's directions does not move at all, fifteen massless above $M_{\mathrm{VR}}$ against nine and six at the first breaking. The stage is a separate ledger: it adds six weak fields, three massless and three heavy, so the full vector count rises from fifteen to twenty-one while the massless count is twelve. What does change for the two diagonals is their status: below $M_{\mathrm{VR}}$ they are two of the eight connections of an unbroken factor, and above it they are two Cartan directions of a simple group. That is a change of what a boson belongs to, and not a change in what exists.
 
 And this is why the grid's $r\bar g$ is a cell label and not a charge label. Cell $(x,y)$ means *moves the $y$ line into the $x$ line*: the entry names two lines, not two charges. Below $M_{\mathrm{VR}}$ the same entry reads as the triplet–antitriplet pair of a gluon, and that reading is available only there.
 
@@ -204,7 +206,7 @@ $$
 \underbrace{9}_{\text{massless}}+\underbrace{3+3}_{6\ \text{heavy}}=15 .
 $$
 
-Two zeros and one reason. The gluons and $B'$ are massless because no vacuum of this model breaks the strong group or $B-L$: the condensate that does the breaking carries $B-L=0$ on the spatial block and its action on the $(t,t)$ direction is the one it uses to eat the sextet. Everything that ever gives $B'$ a mass happens downstream, when a second vacuum mixes it with directions this model does not have. A spectrum that gave two different reasons for the two zeros would be wrong about one of them, and the honest statement is that both zeros are the same zero: the symmetric phase has fifteen massless fields and the restructuring gives mass to exactly six.
+Two zeros and one reason, within the fifteen. The gluons and $B'$ are massless because the matrix vacuum breaks neither the strong group nor $B-L$: the condensate carries $B-L=0$ on the spatial block and its action on the $(t,t)$ direction is the one it uses to eat the sextet. $B'$ does not stay massless: the stage doublet $\Delta_R$ breaks $B-L$ at the same scale and mixes $B'$ with $T_{3R}$, so the ninth zero of the fifteen is not a zero of the stage. The statement here is the fifteen's ledger: the symmetric phase has fifteen massless fields and the matrix breaking gives mass to exactly six.
 
 The only non-singlet massive states. The six leptoquarks are the only non-singlet massive states in the theory. **The strong group is never broken**, so the objects that carry the strong charge and mass at once are exactly the six that mix the lepton line with the spatial lines.
 
@@ -241,7 +243,7 @@ so with the normalisation $\operatorname{tr}(X^{\dagger}Y)=2\delta$, exactly hal
 - $T_{L,a}$ and $T_{R,a}$ have the same mixed half, so $T_{L,a}-T_{R,a}$ is pure spatial and no band direction is owed to either of them;
 - the six composites therefore span only three of the six band directions. A redundant basis reads the six twice; it adds nothing to the fifteen.
 
-The qualifier matters, and it is where the corpus changes register. Inside $\mathfrak{su}(4)$ the composites are not new directions, and the algebra stays fifteen-dimensional. At $M_{\mathrm{VR}}$ they are new fields all the same, six redundant directions born with the copy index while the six leptoquarks acquire mass — [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html). So the count of massless vectors does not fall at the restructuring: six leave the kernel of $\operatorname{ad}(iD)$ and six arrive beside it.
+The qualifier matters, and it is where the corpus changes register. Inside $\mathfrak{su}(4)$ the composites are not new directions, and the algebra stays fifteen-dimensional. At $M_{\mathrm{VR}}$ the six weak directions arrive with the stage doublet while the six leptoquarks acquire mass — [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html). Three of the arrivals are left and massless, three are right and heavy at the same scale. So the full vector count rises from fifteen to twenty-one, while the massless count falls from fifteen to twelve: six leave the kernel of $\operatorname{ad}(iD)$ and only three arrive massless.
 
 What is left of the sentence, and it is the useful part. Three of the six are the weak isospin the Standard Model keeps, and three belong to a factor the Standard Model does not keep, one direction of which is the raw material of hypercharge. That sentence is about the four-factor phase, not about the fifteen, and it is stated in [The Algebra of the Two Sectors](the-algebras-of-the-two-sectors-the-strong-group-on-three-dimensions-weak-isospin-on-two-the-photon-on-one.html).
 
@@ -298,7 +300,7 @@ A scalar is a field whose value is a vector in a representation, not a direction
 
 Six of $Ξ$'s sixteen components are eaten by the sextet. The condensate is $\langleΞ\rangle=v\operatorname{diag}(-3,1,1,1)$ in the Hermitian matrix, and the six leptoquarks that acquire $32v^{2}$ acquire it by eating the six components that point along their own planes. The count is forced by the coset: $15-9=6$, one real component per broken generator. An eaten component has no name of its own: it is the third polarisation of the boson that ate it, which is why the eaten six reappear on the connection grid and not in the scalar list.
 
-The other ten components of $Ξ$ survive here. One is the radial mode of the condensate, at $2\lambda v^{2}$; the other nine are the components orthogonal to the vacuum in the Hermitian matrix, and they are the ones the Higgs sector below $M_{\mathrm{VR}}$ is built from. [The Scalar Content](the-scalar-content-one-matrix-and-ten-survivors.html) is the census of that ledger. The corpus's one caveat stands and governs this article too: the scalar content is the one place in the frame with no algebraic guidance at all.
+The other ten components of $Ξ$ survive here. One is the radial mode of the condensate, at $2\lambda v^{2}$; the other nine are an octet and a singlet, orthogonal to the vacuum in the Hermitian matrix. They are not the Higgs sector. The Higgs sector is the separate doublet $H$, whose three components are eaten at $v$ and whose radial mode is the Higgs. With the stage doublet $\Delta_R$ the $M_{\mathrm{VR}}$ census is $16+4=20=9+11$; with $H$ it is $24=12+12$. [The Scalar Content](the-scalar-content-one-matrix-and-ten-survivors.html) is the census of the matrix's ledger. The corpus's one caveat stands and governs this article too: the scalar content is the one place in the frame with no algebraic guidance at all.
 
 The word to avoid is "the Higgs coupling". This model leaves the connection coupling symbolic and predicts none of it, fixes no scalar multiplet, and has no coupling claim in this sector to patch. A sentence such as "the minimal sector gives $m_d=m_e$" imports the Pati–Salam literature's condition into a model whose ledger refuses it.
 
@@ -344,7 +346,7 @@ Not in this article at all. The values of the coupling; the masses of the $W$ an
 | the sextet's charge | $\tfrac12\bigl(\tfrac13-(-1)\bigr)$ | $\pm\tfrac23$ |
 | the gluons | $6$ off-diagonal $+\,2$ Cartan | $8$ |
 | the mass eigenvalue | $2\bigl(-3-1\bigr)^{2}$ | $32$ |
-| the massless count | the nine, unsplit | $9$ |
+| the massless count of the fifteen | the nine, unsplit | $9$ |
 | the sextet's mass above $M_{\mathrm{VR}}$ | no vacuum, unbroken symmetry | $0$ |
 | the massless count above $M_{\mathrm{VR}}$ | all fifteen | $15$ |
 | the heavy count | $3+3$ | $6$ |
@@ -354,13 +356,13 @@ Not in this article at all. The values of the coupling; the masses of the $W$ an
 | the block that does not | $8$ | $8$ |
 | the eaten components of $Ξ$ | one per heavy generator | $6$ |
 | the rank | maximal torus | $3$ |
-| the surviving algebra after the restructuring | $\mathfrak u(3)$ | $9=\dim$ |
+| the surviving algebra after the first breaking | $\mathfrak u(3)$ | $9=\dim$ |
 | the heavy count as the complement | $15-9$ | $6$ |
 | the six $\mathfrak{so}(4)$ arrays on the grid | each half mixed, half spatial | no cells |
 | the off-diagonal and diagonal split | $12+3$ | $15$, the same in both phases |
-| the branching below $M_{\mathrm{VR}}$ | $\mathbf 8_0\oplus\mathbf 3_{+4/3}\oplus\bar{\mathbf3}_{-4/3}\oplus\mathbf1_0$ | $9+6=15$ |
+| the branching at the first breaking | $\mathbf 8_0\oplus\mathbf 3_{+4/3}\oplus\bar{\mathbf3}_{-4/3}\oplus\mathbf1_0$ | $9+6=15$ |
 | the octet's composition | six spatial planes $+$ two Cartan | $8$ |
-| the vector count across the restructuring | $15$ massless, then $9+6$ | $15$, unchanged |
+| the vector count in the fifteen's ledger | $15$ massless, then $9+6$ | $15$, unchanged; the stage adds six fields |
 | the Cartan charge of a diagonal direction | $[H,H']=0$ | $0$ |
 
 The neutral sector's checks are not here, because the neutral sector is not here. The mixing of three neutral directions, its rank two and its null direction belong to [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html), which is a statement about the four-factor phase.
@@ -375,9 +377,9 @@ A name is not a direction. The six $\mathfrak{so}(4)$ arrays are names on a rota
 
 A name is not a charge. *Gluon* names a boson of the $\mathrm{SU}(3)$ factor, and that factor is made local only below $M_{\mathrm{VR}}$; above it the same eight are directions of $\mathfrak{su}(4)$, named by the lines they move. The label $r\bar g$ on a cell is an index statement in both phases and a triplet–antitriplet statement in one.
 
-Massless is not unbroken forever. The nine are massless in this model; $B'$ acquires a mass downstream, and the gluons never do.
+Massless is not unbroken forever. The nine are massless as directions of the fifteen; $B'$ mixes with $T_{3R}$ at the stage and does not stay massless, and the gluons never do.
 
-Fifteen, and not twenty-one at this scale. The four particles $W_{\pm}$, $Z$ and $Z_R$ are not in this model, and their masslessness here is not a claim of this article.
+Fifteen, and not twenty-one in the fifteen's ledger. The four particles $W_{\pm}$, $Z$ and $Z_R$ are not cells of the fifteen; they arrive at the stage, and their masslessness here is not a claim of this article.
 
 ## Summary
 
@@ -385,9 +387,9 @@ One grid, sixteen cells, fifteen generators, three blocks. Six leptoquarks in th
 
 The corner is forced and that is charge quantisation. $B-L=\tfrac13\operatorname{diag}(-3,1,1,1)$, with $-3$ equal to minus the trace over the triplet index, and the vanishing trace is the same statement.
 
-The spectrum is nine and six below $M_{\mathrm{VR}}$, and fifteen and zero above it. Eight gluons and $B'$ massless, six leptoquarks at $32v^{2}$, once the condensate exists. Before it, the count is fifteen massless and not nine, the six leptoquarks included, and **two zeros with one reason**: the symmetric phase has fifteen massless fields and the restructuring gives mass to exactly six.
+The fifteen's spectrum is nine and six at the first breaking, and fifteen and zero above it. Eight gluons and $B'$ massless, six leptoquarks at $32v^{2}$, once the condensate exists. Before it, the count is fifteen massless and not nine, the six leptoquarks included, and **two zeros with one reason**: the symmetric phase has fifteen massless fields and the matrix breaking gives mass to exactly six. The stage then adds six weak fields, three massless and three heavy, so the full massless count is twelve.
 
-And the names belong to the second phase. *Gluon* names a boson of an unbroken $\mathrm{SU}(3)$ factor, which exists only below $M_{\mathrm{VR}}$; above it the eight are the six spatial–spatial off-diagonals and the two spatial diagonals, named by what they connect and not by a group. The octet is $6+2$, nothing is created at the restructuring, and the one thing that changes for the two diagonals is which group they belong to.
+And the names belong to the second phase. *Gluon* names a boson of an unbroken $\mathrm{SU}(3)$ factor, which exists only below $M_{\mathrm{VR}}$; above it the eight are the six spatial–spatial off-diagonals and the two spatial diagonals, named by what they connect and not by a group. The octet is $6+2$, nothing is created in the fifteen's ledger at the first breaking, and the one thing that changes for the two diagonals is which group they belong to. The stage's six weak fields are a separate ledger.
 
 The photon, the $Z$, the $W$'s and the $Z_R$ are absent, and their absence is the frame. They need two weak factors, three neutral directions, a second vacuum and a mixing angle — all of them born at the restructuring, none of them a cell of this grid.
 

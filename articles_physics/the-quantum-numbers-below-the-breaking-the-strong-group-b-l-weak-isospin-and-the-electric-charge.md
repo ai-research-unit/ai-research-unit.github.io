@@ -38,13 +38,13 @@ What the article does not establish. No dynamics and no decay rate. The proton's
 
 One condition, four equivalent statements, one proof.
 
-**1.1 The statement.** Let $Q$ be a symmetry generator and $Ξ_0$ the vacuum. Then $Q$ generates a symmetry of the vacuum if and only if $QΞ_0=0$.
+**1.1 The statement.** Let $Q$ be a symmetry generator and $\Xi_0$ the vacuum. For the matrix field, which transforms in the adjoint, $Q$ generates a symmetry of the vacuum if and only if $[Q,\Xi_0]=0$. For a field in a fundamental representation, the same statement is $Q\phi_0=0$. The two forms are one criterion written for the object that carries the vacuum.
 
-**1.2 The proof.** A symmetry of the vacuum means $e^{i\theta Q}Ξ_0=Ξ_0$ for all $\theta$, which for infinitesimal $\theta$ is $QΞ_0=0$. Conversely $QΞ_0=0$ integrates to the finite statement.
+**1.2 The proof.** A matrix field transforms as $\Xi\mapsto e^{i\theta Q}\Xi e^{-i\theta Q}$, so for infinitesimal $\theta$ the change is $i\theta[Q,\Xi_0]$; the vacuum is invariant if and only if $[Q,\Xi_0]=0$. A vector transforms as $\phi\mapsto e^{i\theta Q}\phi$, so its condition is $Q\phi_0=0$.
 
-1.3 The equivalence with masslessness. The mass matrix is $M^{2}_{XY}=\operatorname{tr}([X,Ξ_0]^\dagger[Y,Ξ_0])$, so $QΞ_0=0$ is exactly the vanishing of the row and column of $Q$. Same equation, two readings: a conserved charge and a massless boson.
+1.3 The equivalence with masslessness. The mass matrix is $M^{2}_{XY}=\operatorname{tr}([X,\Xi_0]^\dagger[Y,\Xi_0])$, so $[Q,\Xi_0]=0$ is exactly the vanishing of the row and column of $Q$. Same equation, two readings: a conserved charge and a massless boson.
 
-1.4 The converse, and its warning. A charge that does not annihilate the vacuum is not conserved. That is a strong statement: it says the corresponding current has a divergence proportional to the Goldstone field, and the charge is not a well-defined operator on the physical Hilbert space. The charge is not "approximately conserved"; it is not defined.
+1.4 The converse, and its warning. A charge whose generator does not leave the vacuum invariant is not conserved. That is a strong statement: it says the corresponding current has a divergence proportional to the Goldstone field, and the charge is not a well-defined operator on the physical Hilbert space. The charge is not "approximately conserved"; it is not defined.
 
 1.5 What the criterion does not cover. It applies to symmetry charges, and it is silent about global symmetries that are not made local. Those are discussed in §*The Charges That Are Merely Accidental*, and their status is different in kind.
 
@@ -56,7 +56,7 @@ One condition, four equivalent statements, one proof.
 |---|---|---|---|---|---|
 | electric, $Q$ | $T_{3L}+Y$ | below $M_W$ only | at every scale below $M_W$ | never below $M_W$ | it annihilates both vevs |
 | the strong charge | $\mathfrak{su}(3)$ | at every scale | at every scale | never | $X e_t=0$ |
-| $B-L$ | the surviving $\mathrm{SU}(4)$ Cartan | as a direction of $\mathrm{SU}(4)$ above $M_{\mathrm{VR}}$ | no | $M_{\mathrm{VR}}$ | the lepton line carries $B-L=-1$, so $[B-L,Ξ_0]\neq0$ |
+| $B-L$ | the surviving $\mathrm{SU}(4)$ Cartan | as a direction of $\mathrm{SU}(4)$ above $M_{\mathrm{VR}}$ | no | $M_{\mathrm{VR}}$ | the matrix vacuum has $[B-L,\Xi_0]=0$; the stage doublet lies on the lepton line with $B-L=-1$, so $[B-L,\Delta_R]=-\Delta_R\neq0$ |
 | $T_{3R}$ | $\sigma^{3}/2$ | above $M_{\mathrm{VR}}$ | no | $M_{\mathrm{VR}}$ | the right line is a $T_{3R}$ eigenstate, not an eigenstate of the other two |
 | $Y$ | $T_{3R}+\tfrac12(B-L)$ | above $M_W$ | no | $M_W$ | the left line breaks it |
 | $T_{3L}$ | $\tau^{3}/2$ | above $M_W$ | no | $M_W$ | the left line is a $T_{3L}$ eigenstate |
@@ -85,7 +85,7 @@ The charge that is the article's hardest case, because its number never moves wh
 
 4.1 Inside $\mathrm{SU}(4)$ it is a direction; the $M_{\mathrm{VR}}$ step promotes it to a factor with no interval attached. $B-L$ is a Cartan generator of the simple group and carries no coupling of its own, so there is no scale above $M_{\mathrm{VR}}$ at which it is a separate local symmetry. The spatial half of the restructuring leaves it in the residual group, $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R\times\mathrm{U}(1)_{B-L}$ at rank five and dimension fifteen ([Matching at $M_{\mathrm{VR}}$](matching-at-m-c.html)). That group has no interval of scales: the doublet half of the same vacuum breaks it at once (§4.2), so the factor is a statement about the residual algebra and never about a range of energies.
 
-4.2 The restructuring does two things to it, and they must be told apart. The spatial part of the vacuum, $iD$, commutes with $B-L$: the corner is in the stabiliser, so the six generators that become heavy do not include it, and the sextet's $\pm\tfrac43$ are eigenvalues of a generator the $M_{\mathrm{VR}}$ step leaves alone. The doublet part of the same vacuum does not commute with it. That vacuum lies on the lepton line, where $B-L=-1$ and $T_{3R}=+\tfrac12$, so $[B-L,Ξ_0]=-Ξ_0\neq0$. By the criterion of §*The Criterion*, $B-L$ is not conserved below $M_{\mathrm{VR}}$ — and by §1.4 it is not approximately conserved either: it is not defined.
+4.2 The restructuring does two things to it, and they must be told apart. The spatial part of the vacuum, $iD$, commutes with $B-L$: the corner is in the stabiliser, so the six generators that become heavy do not include it, and the sextet's $\pm\tfrac43$ are eigenvalues of a generator the $M_{\mathrm{VR}}$ step leaves alone. The matrix vacuum therefore preserves $B-L$, $[B-L,\Xi_0]=0$. The stage doublet is the object that does not. Its vacuum $\Delta_R=(0,v_R)$ lies on the lepton line, where $B-L=-1$ and $T_{3R}=+\tfrac12$, so $[B-L,\Delta_R]=-\Delta_R\neq0$. By the criterion of §*The Criterion*, $B-L$ is not conserved below $M_{\mathrm{VR}}$ — and by §1.4 it is not approximately conserved either: it is not defined.
 
 4.3 What does annihilate the vacuum is hypercharge. $Y=T_{3R}+\tfrac12(B-L)$ gives $\tfrac12-\tfrac12=0$ on that line, so $Y$ is the unbroken direction and $B-L$ alone is not. Below $M_{\mathrm{VR}}$ the exact symmetry charges are the strong charge, $Y$, and — below $v$ — $Q$. The charge that survives in $B-L$'s place does so by accident: $B$, because the renormalisable Lagrangian contains no operator that violates it once the leptoquarks are gone (§*The Charges That Are Merely Accidental*).
 

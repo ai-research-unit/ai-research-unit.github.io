@@ -6,7 +6,7 @@
 ## Introduction
 
 The model fixing conditions fifteen directions, and the matrix that gives them mass has two blocks. The kernel's nine directions stay massless — $\mathfrak{u}(3)$, one object, not an octet beside an abelian direction;
-six leptoquark directions take $32v^{2}$ at the restructuring. $9+6=15$.
+six leptoquark directions take $32v^{2}$ at the restructuring. $9+6=15$. This is the fifteen's ledger. The stage adds three left vectors at the same scale, so the stage's massless count is twelve; the interval then has twelve and the bottom nine.
 
 **The model.** One model, the Primordial Model, set out in [The Primordial Model: Four Lines, Fifteen Generators, Rank
 Three](the-primordial-model-four-lines-fifteen-generators-one-declaration.html). Its connection content is the fifteen generators of $\mathfrak{su}(4)$ and
@@ -70,9 +70,7 @@ The corner is the vacuum's own direction, and its mass term vanishes identically
 normalisation, so the mass functional $2v^{2}\langle[D,[D,A]],A\rangle$ at $A=D$ is $2v^{2}\langle[D,[D,D]],D\rangle=0$. The ninth zero is not a
 stabiliser accident but the statement that $B'$ is the direction the vacuum points along.
 
-What happens to it later. $B'$ is massless at $M_{\mathrm{VR}}$ and it acquires a mass only through the mixing that forms the photon, which is below the restructuring and
-is [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html)'s computation. Its masslessness here is not a claim about the
-low-energy spectrum; it is the statement that the fifteen have nine zeros at the restructuring.
+What happens to it later. $B'$ is massless *as a direction of the fifteen* at $M_{\mathrm{VR}}$, but it does not stay massless. The stage doublet $\Delta_R$ breaks $\mathrm{SU}(2)_R$ in the same vacuum, and $B'$ mixes with $T_{3R}$: the massless combination is hypercharge, while the orthogonal combination is $Z_R$ with $M_{Z_R}^{2}=\tfrac58g^{2}v_C^{2}$. The photon is the later null direction after $H$ breaks hypercharge. Its masslessness here is not a claim about the low-energy spectrum; it is the statement that the fifteen have nine zeros at the restructuring. The computation is [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html)'s.
 
 ## The Leptoquark Block: Six at $32v^{2}$
 
@@ -102,12 +100,12 @@ $$
 \qquad 9+6=15 .
 $$
 
-**The nine.** The kernel is $\mathfrak{u}(3)$, the stabiliser of the vacuum, and it is unbroken because no vacuum of the chain breaks it. The nine is one object, counted once; partitioning it into an octet and an abelian direction takes the frame $D$ and is written below $M_{\mathrm{VR}}$ only.
+**The nine.** The kernel is $\mathfrak{u}(3)$, the stabiliser of the matrix vacuum, and the first breaking does not break it. $B-L$ is broken by the stage doublet $\Delta_R$ at the same scale, so the nine are unbroken only as directions of the fifteen. The nine is one object of the first breaking, counted once; partitioning it into an octet and an abelian direction takes the frame $D$ and is written below $M_{\mathrm{VR}}$ only.
 
 **The six.** One scale, one eigenvalue, one reason: the sextet is exactly the set of planes the lepton line crosses, and every one of them crosses it with the
 same difference $1-(-3)$.
 
-The eigenvalues, and the two ranks that must not be confused. The matrix has six nonzero eigenvalues, all $32v^{2}$, and nine zeros, so its own rank is six — that is a count of the directions that acquire mass. The rank of the algebra is a different number and it does not move, $3\to3$, and the matrix has no other eigenvalue in the minimal content, because no other direction exists.
+The eigenvalues, and the two ranks that must not be confused. The matrix has six nonzero eigenvalues, all $32v^{2}$, and nine zeros, so its own rank is six — that is a count of the directions that acquire mass. The rank of the algebra is a different number and it does not move under the first breaking, $3\to3$; the stage raises it to five and the interval has four, because the weak factors arrive and the right one is broken at the same scale. The matrix has no other eigenvalue in the minimal content, because no other direction exists.
 
 ## What the Article Does Not Do
 
@@ -140,12 +138,12 @@ Eight recomputations, at tree level.
 
 **Two blocks.** The kernel's nine directions massless, leptoquark $6$ at $32v^{2}$; $9+6=15$, one scale, one list of fields.
 
-**Nine zeros, one reason.** The kernel is $\mathfrak{u}(3)$, the stabiliser of the vacuum, and no vacuum of the chain breaks it, so every direction in the nine commutes with the vacuum by definition. The rank of the algebra does not move, $3\to3$, and the kernel is the nine-dimensional $\mathfrak{u}(3)$.
+**Nine zeros, one reason.** The kernel is $\mathfrak{u}(3)$, the stabiliser of the matrix vacuum. The first breaking does not break it, so every direction in the nine commutes with that vacuum by definition. $B-L$ is broken by the stage doublet at the same scale, and the nine then mix into hypercharge. The rank of the algebra does not move under the first breaking, $3\to3$; the stage raises it to five and the interval has four.
 
-**The split is exact.** Every vacuum of the chain is a singlet of definite charge, so no mass crosses a block at any order.
+**The first split is exact.** $\Xi$'s vacuum is a singlet of definite charge, so no mass crosses between the kernel and the sextet at any order. The stage's $B'$–$T_{3R}$ mixing is a separate block at the same scale.
 
 The weak directions are absent, and their absence is the model. $W_{\pm}$, $Z$, $Z_R$ and the photon are not cells of this matrix: they arrive at $M_{\mathrm{VR}}$
-with the doublet index of the condensate, and their masses are the weak sector's computation, not this one's.
+with the right index of the stage doublet $\Delta_R$, and their masses are the weak sector's computation, not this one's.
 
 ## Summary of Notation
 

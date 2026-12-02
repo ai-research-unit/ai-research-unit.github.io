@@ -165,7 +165,7 @@ Five absences, each with the article where it is supplied.
 | real equations | one per real component | $16$ |
 | on-shell real scalars above $M_{\mathrm{VR}}$ | $16-0$ | $16$ |
 | the vector mass matrix | a Gram matrix of $[t_{a},D]$ | rank $6$ |
-| massless vectors at $M_{\mathrm{VR}}$ | $15-\operatorname{rank}$ | $9$ |
+| the fifteen's massless vectors at $M_{\mathrm{VR}}$ | $15-\operatorname{rank}$ | $9$; the stage's twelve $=9+3$ |
 | the kernel | $\ker\operatorname{ad}(D)$, closed by Jacobi | a subalgebra |
 | the trace normalisation | corner direction, trace norm $12$ | coefficient fixed, no parameter |
 

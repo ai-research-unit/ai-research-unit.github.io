@@ -28,7 +28,7 @@ $$
 \;}
 $$
 
-So the matching is a matching of a group and a spectrum, not of a Lagrangian. The vacuum restructuring leaves behind a sector, a set of masses at the scale, and one coupling to be matched. The left–right group is the group at $M_{\mathrm{VR}}$ and it has no width: the same vacuum that produces it makes the right-handed bosons heavy, so below $M_{\mathrm{VR}}$ the description is the Standard Model's.
+So the matching is a matching of a group and a spectrum, not of a Lagrangian. The vacuum restructuring leaves behind a sector, a set of masses at the scale, and four couplings to be matched. The left–right group is the group at $M_{\mathrm{VR}}$ and it has no width: the same vacuum that produces it makes the right-handed bosons heavy, so below $M_{\mathrm{VR}}$ the description is the Standard Model's.
 
 **What this article establishes.** The four quantities that cross the boundary; the ordering of the two scales and why it is the only ordering available; the sense in which the left–right group is a stage of zero width rather than a second threshold; the fate of the mega coupling at the matching, including the tension the corpus already records and which the migration does not repair; the origin of every mass in the final spectrum; and the list of things that are *not* passed down, which is where the corpus's neutral sector and its mixing matrix stand.
 

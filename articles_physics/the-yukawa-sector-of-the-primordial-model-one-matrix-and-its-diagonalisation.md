@@ -20,7 +20,7 @@ The honest verdict, stated first. $m_{e}=3m_{d}$ is wrong by a factor $27$, so t
 
 A Dirac mass needs a field and its conjugate of the same charge, and the eight supply them in pairs. So a mass term $m\bar\xi\xi$ is allowed by the local symmetry — **and it is not written.** The reason is a choice of the model's ledger and not a theorem: $Ξ$ is what gives the eight their masses, and a bare mass would be a second source that the ledger does not carry.
 
-The consequence is the one that matters downstream. Every fermion is massless while the scalar vanishes, the mass ratios are set by the diagonal alone, and there is no see-saw, because there is no gauge-singlet mass to give a right-handed neutrino.
+The consequence is the one that matters downstream. Every fermion is massless while the scalar vanishes, the mass ratios are set by the diagonal alone, and there is no see-saw within the matrix content, because the matrix gives no gauge-singlet mass to a right-handed neutrino. With the stage doublet $\Delta_R$ the heavy sector's Majorana term exists, and the see-saw is that sector's, not this one's.
 
 What replaces the usual "no mass term" argument. In the Standard Model the mass term is forbidden because $\bar Q_L H d_R$ and $\bar Q_L\tilde H u_R$ are the only renormalisable options. Here the argument is different and weaker: the term is allowed and omitted, and the article says so rather than pretending the group forbids it.
 
@@ -111,9 +111,9 @@ What a remedy would have to add, stated as a requirement and not as a promise. A
 
 ## Neutrinos
 
-The neutrino is a Dirac fermion here and its mass is tied to the up quark's. The lepton line of the conjugate quartet at $B-L=+1$ is the right-handed neutrino's slot, so the neutrino gets a Dirac mass $3v|y|$ and no Majorana mass: a Majorana term would need $\xi\xi$, which is not invariant, because $\mathbf4\otimes\mathbf4$ does not contain a singlet.
+The neutrino is a Dirac fermion here and its mass is tied to the up quark's. The lepton line of the conjugate quartet at $B-L=+1$ is the right-handed neutrino's slot, so the neutrino gets a Dirac mass $3v|y|$ and no Majorana mass from $\Xi$: a term $\Xi\xi\xi$ would need $\mathbf4\otimes\mathbf4\supset\mathbf1$, which fails. The stage doublet $\Delta_R$ can supply the singlet; that is the heavy sector's operator, not this matrix's.
 
-There is no see-saw and no light neutrino. $m_{\nu}=3m_{u}$ is the sector's statement, and the measurement makes it the sector's worst failure. The corpus's position is that the fault is in the number of condensates and not in the group, which is the same diagnosis the lepton–quark ratio receives.
+There is no see-saw within the matrix content and no light neutrino from it. $m_{\nu}=3m_{u}$ is the sector's statement, and the measurement makes it the sector's worst failure. The corpus's position is that the fault is in the number of condensates and not in the group, which is the same diagnosis the lepton–quark ratio receives. With $\Delta_R$ the see-saw exists at $M_{\mathrm{VR}}$; this article does not compute it, and the heavy sector's Majorana mass is the term that changes the neutrino's fate.
 
 **What is not claimed.** No PMNS matrix, no mass ordering, no absolute scale: **all three need structure this model does not contain**.
 
@@ -141,7 +141,7 @@ No loop and no running. The masses above are tree-level and defined at the scale
 | $m_{e}/m_{d}$ predicted | $3$ | $3$ |
 | $m_{e}/m_{d}$ measured | $0.511/4.7$ | $0.109$ |
 | disagreement | $3/0.109$ | $27.4$ |
-| Majorana term | $\mathbf4\otimes\mathbf4\not\supset\mathbf1$ | forbidden |
+| Majorana term from $\Xi$ | $\mathbf4\otimes\mathbf4\not\supset\mathbf1$ | forbidden; $\Delta_R\nu_R\nu_R$ is the stage's separate operator |
 
 ## Summary
 
@@ -151,6 +151,8 @@ The factor three is the sector's only prediction, and $m_{e}=3m_{d}$ is wrong by
 
 $CP$ is conserved exactly, because one number cannot disagree with itself. A phase needs two numbers, the model has one, and the observed $CP$ violation is therefore not in this sector.
 
+No see-saw in this sector. The matrix's operator gives a Dirac mass only. With the stage doublet $\Delta_R$ the heavy sector supplies $\nu_R\nu_R\Delta_R$, and the see-saw is that sector's computation.
+
 ## Summary of Notation
 
 | symbol | meaning |
@@ -158,6 +160,7 @@ $CP$ is conserved exactly, because one number cannot disagree with itself. A pha
 | $y$ | the Yukawa coupling, one complex number on the quartet contraction |
 | $\xi_{\alpha}$, $\bar\xi_{\alpha}$ | the eight Weyl fields, quartet index $\alpha\in\{t,r,g,b\}$ |
 | $Ξ$ | the Hermitian $4\times4$ scalar, $\mathbf{15}\oplus\mathbf1$, $16$ real components |
+| $\Delta_R$ | the stage doublet $(\mathbf4,\mathbf1,\mathbf2)$; its vacuum supplies the $\nu_R$ Majorana mass |
 | $D=\operatorname{diag}(-3,1,1,1)$ | the diagonal the scalar takes |
 | $v$ | its scale, $v^{2}=-\mu^{2}/2\lambda$ |
 | $|y|$ | the one physical parameter after rephasing |

@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** One grid of sixteen cells holds the fifteen connections of $\mathrm{SU}(4)$ — six leptoquarks, eight gluons and one $B-L$ boson — and the restructuring leaves nine massless and gives exactly six the mass $32v^{2}$.
+**Claim.** One grid of sixteen cells holds the fifteen connections of $\mathrm{SU}(4)$ — six leptoquarks, eight gluons and one $B-L$ boson — and the restructuring leaves nine of the fifteen massless and gives exactly six the mass $32v^{2}$. The stage adds three massless left vectors, so its count is twelve.
 
 $$
 \underbrace{6}_{\text{leptoquark sextet}}+\underbrace{8}_{\text{gluons}}+\underbrace{1}_{B-L}=15,\qquad 16\ \text{cells}-1\ \text{trace}=15\ \text{bosons}
@@ -12,10 +12,10 @@ $$
 15=9+6,\qquad 9=\underbrace{8}_{\text{gluons}}+\underbrace{1}_{B'},\qquad 6=\underbrace{6}_{\text{leptoquarks}}
 $$
 $$
-\text{above }M_{\mathrm{VR}}:\ 15\ \text{massless vectors, the sextet included};\qquad \text{below }M_{\mathrm{VR}}:\ 9\ \text{massless}+6\ \text{at }32v^{2}
+\text{above }M_{\mathrm{VR}}:\ 15\ \text{massless vectors, the sextet included};\qquad \text{at }M_{\mathrm{VR}}:\ 9\ \text{massless}+6\ \text{at }32v^{2};\qquad \text{below }M_{\mathrm{VR}}:\ 12\ \text{massless}
 $$
 
-The second box is the spectrum *below* $M_{\mathrm{VR}}$, and the article states the phase above it first: in the unbroken phase every one of the fifteen vectors is massless, the six leptoquarks among them — the six are not born heavy, they are made heavy. The zero above $M_{\mathrm{VR}}$ is exact and not a truncation: with no condensate there is no direction for the mass form $M^2=2v^2[D,[D,\cdot\,]]$ to act on, so it is the zero operator on all fifteen, and an unbroken local symmetry forbids a vector mass at every order, so no loop restores one. A reader who quotes "nine massless" for the $\mathrm{SU}(4)$ phase has quoted the broken phase's number.
+The second box is the fifteen's spectrum *at the first breaking*, not the interval's, and the article states the phase above it first: in the unbroken phase every one of the fifteen vectors is massless, the six leptoquarks among them — the six are not born heavy, they are made heavy. The stage then adds three massless left vectors, so the interval has twelve. The zero above $M_{\mathrm{VR}}$ is exact and not a truncation: with no condensate there is no direction for the mass form $M^2=2v^2[D,[D,\cdot\,]]$ to act on, so it is the zero operator on all fifteen, and an unbroken local symmetry forbids a vector mass at every order, so no loop restores one. A reader who quotes "nine massless" for the $\mathrm{SU}(4)$ phase has quoted the broken phase's number.
 
 This is one model — the Primordial Model — and not the Standard Model's particle list: it is the boson content of one group, on one grid, with one declaration. There is no $2\times2$ grid because there is no weak factor, and the neutral mixing that produces the photon needs two more neutral directions and a second vacuum; the photon, the $Z$, the $W$'s and the $Z_R$ arrive at $M_{\mathrm{VR}}$.
 
@@ -109,7 +109,7 @@ where the four is the difference of the two $B-L$ eigenvalues of the vacuum, $-3
 | $X_r,X_g,X_b$ | $3$ | $\mathbf{3}$ | $+\tfrac23$ | $32v^{2}$ | $M_{\mathrm{VR}}$ | the $t$ column, below the corner |
 | $\bar X_r,\bar X_g,\bar X_b$ | $3$ | $\bar{\mathbf{3}}$ | $-\tfrac23$ | $32v^{2}$ | $M_{\mathrm{VR}}$ | the $t$ row, right of the corner |
 
-The total, counted twice: by particle the rows sum to $9+3+3=15$; by fate they sum to $9$ massless plus $3+3$ heavy. Two zeros and one reason: the gluons and $B'$ are massless because no vacuum of this model breaks the strong group or $B-L$ — the condensate carries $B-L=0$ on the spatial block and its action on the $(t,t)$ direction is the one it uses to eat the sextet — and everything that ever gives $B'$ a mass happens downstream, when a second vacuum mixes it with directions this model does not have. A spectrum that gave two different reasons for the two zeros would be wrong about one of them: both zeros are the same zero. And the six leptoquarks are the only non-singlet massive states in the theory, since the strong group is never broken, so the objects carrying strong charge and mass at once are exactly the six that mix the lepton line with the spatial lines.
+The total, counted twice: by particle the rows sum to $9+3+3=15$; by fate they sum to $9$ massless plus $3+3$ heavy. Two zeros and one reason, within the fifteen: the gluons and $B'$ are massless because the matrix vacuum breaks neither the strong group nor $B-L$ — the condensate carries $B-L=0$ on the spatial block and its action on the $(t,t)$ direction is the one it uses to eat the sextet — but $B'$ does not stay massless: the stage doublet $\Delta_R$ breaks $B-L$ at the same scale and mixes $B'$ with $T_{3R}$. A spectrum that gave two different reasons for the two zeros would be wrong about one of them: both zeros are the same zero. And the six leptoquarks are the only non-singlet massive states in the theory, since the strong group is never broken, so the objects carrying strong charge and mass at once are exactly the six that mix the lepton line with the spatial lines.
 
 ### 7. The nine generators touching the $t$ index
 
@@ -142,13 +142,13 @@ Robust, in the sense that no choice of basis or declaration changes it: the dime
 
 1. One grid of sixteen cells holds fifteen generators: six mixed-band leptoquarks, eight gluons, and three Cartan directions whose sum is $B'$, with the sixteenth cell removed by tracelessness.
 2. Above $M_{\mathrm{VR}}$ all fifteen are massless, the sextet included, because no condensate exists for the mass form to act on.
-3. Below $M_{\mathrm{VR}}$ the split is $15=9+6$: the spatial block and $B'$ stay massless, the sextet takes $32v^{2}=2\cdot4^{2}$ with eigenvalue difference $1-(-3)=4$.
+3. At the first breaking the split of the fifteen is $15=9+6$: the spatial block and $B'$ stay massless, the sextet takes $32v^{2}=2\cdot4^{2}$ with eigenvalue difference $1-(-3)=4$. The stage adds three massless left vectors, so the interval has twelve.
 4. The corner entry $-3$ is forced by the vanishing trace, which is charge quantisation read off the grid, and the sextet's charges are $\pm\tfrac23$ with $B-L=\pm\tfrac43$.
 5. The nine generators touching $t$ are three that carry it out, three that carry into it and three that read it, while the eight gluons do not touch it.
 
 ## One-Sentence Version
 
-Fifteen connections on one $4\times4$ grid split below $M_{\mathrm{VR}}$ into nine massless — eight gluons and $B'$ — and six leptoquarks at $32v^{2}$, with the corner entry $-3$ forced by tracelessness.
+Fifteen connections on one $4\times4$ grid split at the first breaking into nine massless — eight gluons and $B'$ — and six leptoquarks at $32v^{2}$, with the corner entry $-3$ forced by tracelessness; the stage adds three massless left vectors, for twelve in the interval.
 
 ## What This Simplification Omits
 

@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The question.** The chain removes twelve connections and a scalar sector at two thresholds. Is the removal exact, or is it an approximation? What happens to the effects of the fields that are removed, and what is computed when one says "the couplings are matched at one loop"?
+**The question.** The chain removes nine connections and a scalar sector at two thresholds. Is the removal exact, or is it an approximation? What happens to the effects of the fields that are removed, and what is computed when one says "the couplings are matched at one loop"?
 
 **The answer.**
 
@@ -55,12 +55,12 @@ An inventory, with the operator each removal leaves behind.
 
 | threshold | what leaves | what remains of it | status of the removal |
 |---|---|---|---|
-| $M_{\mathrm{VR}}$ | six leptoquarks, the non-singlet components of $Ξ$; $\nu_R$'s Majorana mass | four-fermion operators with $\Delta B=\Delta L=\pm1$; the dimension-five operator for neutrino mass; the $1/M_{\mathrm{VR}}^{2}$ corrections to $W$ couplings | one breaking at one scale, truncated effects |
+| $M_{\mathrm{VR}}$ | six leptoquarks, the non-singlet components of $Ξ$; $W_R^{\pm}$, $Z_R$; the stage doublet $\Delta_R$; $\nu_R$'s Majorana mass | four-fermion operators with $\Delta B=\Delta L=\pm1$; the dimension-five operator for neutrino mass; the $1/M_{\mathrm{VR}}^{2}$ corrections to $W$ couplings | one threshold, several removals, truncated effects |
 | $M_W$ | $W_{\pm}$, $Z$, the top, the Higgses | the four-fermion charged-current and neutral-current operators of the Fermi theory | exact breaking, slowly converging truncation |
 
-**3.1 The restructuring.** The leptoquarks leave and their exchange becomes contact interactions. The same vacuum removes the six leptoquarks, and the neutrino's Majorana mass becomes a dimension-five operator — the seesaw. The bound on $M_{\mathrm{VR}}$ is the bound on those coefficients, and the diquark channel is the one that would give proton decay — with a suppression that makes it harmless, as [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html) shows.
+**3.1 The restructuring.** The leptoquarks leave and their exchange becomes contact interactions. The same threshold removes the six leptoquarks, the three right vectors and the stage doublet, and the neutrino's Majorana mass becomes a dimension-five operator — the seesaw. The bound on $M_{\mathrm{VR}}$ is the bound on those coefficients, and the diquark channel is the one that would give proton decay — with a suppression that makes it harmless, as [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html) shows.
 
-3.2 Why one removal and not two. The leptoquarks and the Majorana mass leave at $M_{\mathrm{VR}}$ and not at a scale of their own, because the vacuum that gives them their mass is the vacuum that breaks the strong group. A reader who expects two removals will look for a second threshold that the content does not have.
+3.2 Why one threshold and not two. The leptoquarks, the right vectors, the stage doublet and the Majorana mass all leave at $M_{\mathrm{VR}}$ and not at scales of their own, because the vacuum that gives them their mass is the vacuum that breaks the strong group. A reader who expects a second threshold will look for one that the content does not have.
 
 **3.3 The electroweak threshold.** The bosons leave and the theory becomes Fermi's. The removal is the most familiar and the least clean, because the top is close in mass.
 
@@ -70,15 +70,23 @@ An inventory, with the operator each removal leaves behind.
 
 Where the two descriptions are made to agree. Three statements of increasing precision.
 
-**4.1 Tree level.** The couplings are equated at the threshold. At $M_{\mathrm{VR}}$ the single $\mathrm{SU}(4)$ coupling becomes two, the strong one and the $B-L$ one, both equal to $g_4$:
+**4.1 Tree level.** The couplings are equated at the threshold. At $M_{\mathrm{VR}}$ the single $\mathrm{SU}(4)$ coupling matches the strong one and the $B-L$ one, both equal to $g_4$:
 
 $$
 g_s(M_{\mathrm{VR}})=g_4(M_{\mathrm{VR}}),
 \qquad
-g_{B-L}(M_{\mathrm{VR}})=g_4(M_{\mathrm{VR}}),
-\qquad
-g(M_{\mathrm{VR}})=g_L(M_{\mathrm{VR}}).
+g_{B-L}(M_{\mathrm{VR}})=g_4(M_{\mathrm{VR}}).
 $$
+
+The weak couplings are the stage's own. Under the unification assumption of §4.5 they also equal $g_4$:
+
+$$
+g_L(M_{\mathrm{VR}})=g_4(M_{\mathrm{VR}}),
+\qquad
+g_R(M_{\mathrm{VR}})=g_4(M_{\mathrm{VR}}).
+$$
+
+The first two equations are matching; the last two are the assumption.
 
 At the same scale the two neutral couplings combine into hypercharge by the orthogonality relation of [The Connection Below the Restructuring: Three Pieces, Three Couplings, and One Relation from Orthogonality](the-connection-below-the-breaking.html). Both steps are at $M_{\mathrm{VR}}$: the group factor and the hypercharge factor are made by the same vacuum. No correction, no logarithm: at tree level a coupling passes through a threshold unchanged.
 
@@ -154,7 +162,7 @@ The error budget, stated before the result. A prediction without an error estima
 
 **Decoupling.** Removed fields become local operators of dimension five (the right vacuum) and six (the sextet), both at $M_{\mathrm{VR}}$.
 
-**Two thresholds.** $M_{\mathrm{VR}}$: the leptoquarks, the Majorana mass. $M_W$: $W$, $Z$, the top.
+**Two thresholds.** $M_{\mathrm{VR}}$: the leptoquarks, the right vectors, the stage doublet, the Majorana mass. $M_W$: $W$, $Z$, the top.
 
 **Matching.** Tree level equalities; one-loop finite shifts; logarithms cancel.
 
