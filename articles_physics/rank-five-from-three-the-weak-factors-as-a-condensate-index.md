@@ -13,13 +13,13 @@
 
 $$
 \boxed{\;
-\text{the primordial force breaks; the object that breaks it carries a doublet index;}
+\text{the primordial force breaks on a matrix; a stage doublet carries the right index;}
 \;}
 $$
 
 $$
 \boxed{\;
-\text{the doublet index is the weak force: it arrives with the breaking, not out of it.}
+\text{the right index is the weak force: it arrives with the breaking, not out of it.}
 \;}
 $$
 
@@ -29,11 +29,11 @@ Three statements carry the construction, and they have three different statuses.
 | --- | --- | --- |
 | a subalgebra never has larger rank than its algebra | theorem | §*The Lemma* |
 | the sextet cannot make the weak pair | theorem, twice over | [The Charge Theorem](the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html); §*The Other Route, Closed Elsewhere* |
-| the restructuring's scalar carries a doublet index | postulate | §*The Price* |
+| the restructuring's stage doublet carries a right index | postulate | §*The Price* |
 
-**What this article establishes.** That rank five is unreachable from rank three inside $\mathfrak{su}(4)$, hence that the weak factors must arrive beside the primordial force rather than emerge from it; that the object doing the breaking carries an index, and that an index is exactly the kind of object that can arrive beside; that the resulting ledger is $3+1+1=5$ with one sense of rank and no composite spectrum; and that the weak bosons' masses come from later vacua, so no mass hierarchy problem is created.
+**What this article establishes.** That rank five is unreachable from rank three inside $\mathfrak{su}(4)$, hence that the weak factors must arrive beside the primordial force rather than emerge from it; that the matrix that breaks $\mathrm{SU}(4)$ and the doublet that carries the right index are separate fields at one scale; that an index is exactly the kind of object that can arrive beside; that the resulting ledger is $3+1+1=5$ with one sense of rank and no composite spectrum; and that the weak bosons' masses come from later vacua, so no mass hierarchy problem is created.
 
-**Not established.** Why the condensate carries a doublet index at all. That is a postulate, and it is the only one. Why the index splits into two chiral factors rather than a single one. That is a second assumption, inherited from the corpus rather than invented here. And the dynamics of the condensation itself, which the corpus does not derive for any sector.
+**Not established.** Why a stage doublet carries a right index at all. That is a postulate, and it is the only one. Why the index splits into two chiral factors rather than a single one. That is a second assumption, inherited from the corpus rather than invented here. And the dynamics of the condensation itself, which the corpus does not derive for any sector.
 
 What this article is not. It is not a derivation of the weak force from $\mathrm{SU}(4)$. It is a proof that the weak force cannot come from inside $\mathrm{SU}(4)$, together with a construction in which it comes from the outside at the restructuring. The difference between those two sentences is the whole content of the migration.
 
@@ -133,25 +133,26 @@ This inversion changes the direction of the argument and it is worth stating slo
 
 The second is not rhetoric. The first sentence of the second version is a theorem, and it constrains the construction: whatever bears the weak force must be an object that can arrive, which is to say not a subalgebra and not a subset of the fifteen. Among the objects a restructuring possesses — a vacuum, a condensate, a scalar multiplet, a set of couplings — only the scalar multiplet has indices, and only an index can bring in a factor. That is why the mechanism is the index and not the debris.
 
-## The Mechanism: The Condensate That Carries a Doublet
+## The Mechanism: A Matrix and a Stage Doublet
 
-The object that does the breaking, and the corpus already has it.
-
-$$
-Ξ\in(\mathbf 4,\mathbf 1,\mathbf 2),\qquad 4\cdot1\cdot2=8\ \text{complex},\qquad 16\ \text{real components}.
-$$
-
-It has two kinds of index, and each does one job.
-
-**The $\mathrm{SU}(4)$ index breaks.** A vacuum along the lepton line, $Ξ\propto(1,0,0,0)$, breaks
+The object that does the breaking is a matrix; the object that carries the right index is a stage doublet. Both exist at the same scale.
 
 $$
-\mathrm{SU}(4)\ \longrightarrow\ \mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L},\qquad 15\to9,
+Ξ\in\mathbf{15}\oplus\mathbf1,\qquad 16\ \text{real},\qquad
+\Delta_R\in(\mathbf4,\mathbf1,\mathbf2),\qquad 4\ \text{real}.
 $$
 
-and the six generators that leave are eaten. They are the sextet, and the corpus proves it twice over: the adjoint mass matrix puts $32v^{2}$ on the six planes through the lepton line and $0$ on the nine that avoid it, and $\operatorname{ad}(iD)$ has the sextet as its $\pm4i$ eigenspace.
+The two fields do two jobs, and neither can do the other's.
 
-**The copy index births.** A scalar that must be a doublet to do its job is a scalar whose condensation simultaneously announces a two-dimensional internal space. **That space is the weak factor**: it is not a fragment of the primordial force, it is a property of the object that killed it.
+**The $\mathrm{SU}(4)$ index breaks.** The matrix $Ξ$ takes a vacuum along the lepton line, $Ξ_0=v_CD$ with $D=\operatorname{diag}(-3,1,1,1)$. This breaks
+
+$$
+\mathrm{SU}(4)\ \longrightarrow\ \mathrm{U}(3)=\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L},\qquad 15\to9,
+$$
+
+and the six generators that leave are eaten. They are the sextet, and the corpus proves it twice over: the adjoint mass matrix puts $32v^{2}$ on the six planes through the lepton line and $0$ on the nine that avoid it, and $\operatorname{ad}(iD)$ has the sextet as its $\pm4i$ eigenspace. A $4\times2$ cannot do this: its stabiliser is $\mathrm{SU}(3)$ at rank one and at most $\mathrm{U}(2)$ at rank two, so $B-L$ and the nine-dimensional kernel are lost. [The Rank-Five Stage](the-rank-five-stage-the-left-right-group-at-m-vr-its-zero-width-and-the-scalar-census-it-costs.html) proves that.
+
+**The right index births and breaks.** $\Delta_R$ carries the $\mathrm{SU}(2)_R$ index that does not exist above $M_{\mathrm{VR}}$. Its vacuum $(0,v_R)$ breaks $\mathrm{SU}(2)_R\to\mathrm{U}(1)$ at the same scale, and the two broken generators plus the abelian mixing supply the three Goldstones the matrix cannot supply. **That index is the weak force**: it is not a fragment of the primordial force, it is a property of the stage field that arrives beside it.
 
 The whole story in one table.
 
@@ -159,13 +160,15 @@ The whole story in one table.
 | --- | --- | --- |
 | $\mathrm{SU}(4)$ condenses along the lepton line | the $\mathrm{SU}(4)$ index of $Ξ$ | $3$ |
 | six leptoquarks eaten, the strong group and $B-L$ survive | the stabiliser of that line | $2+1$ |
-| a two-dimensional internal space appears | the $\mathbf 2$ index of $Ξ$ | $1$ |
-| its chiral half is the second weak factor | the copy structure of the condensate | $1$ |
+| a two-dimensional internal space appears | the $\mathrm{SU}(2)_R$ index of $\Delta_R$ | $1$ |
+| its chiral half is the second weak factor | the copy structure of the stage doublet | $1$ |
 | endpoint | $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ | $\mathbf{3+1+1=5}$ |
+
+The census makes the split explicit. The matrix supplies $16=6+10$ by itself; adding the four real components of $\Delta_R$ gives $20=9+11$, with nine eaten at $M_{\mathrm{VR}}$ and eleven surviving. Without the doublet the stage has no agent for $\mathrm{SU}(2)_R$; with it the rank-five group is broken at its own scale. The doublet carries an index the group above $M_{\mathrm{VR}}$ does not have, so it is stage content and leaves $b_0=34/3$ unchanged.
 
 Note what the table does not say. It does not say the sextet becomes anything. The sextet is eaten and its mass goes up, not down — the charge theorem and the confinement-scale theorem below are two independent reasons nothing else was possible.
 
-Note also the ordering of the two events. The breaking is done by the $\mathrm{SU}(4)$ index, which is a dynamical statement; the birth is done by the copy index, which is a representational one. The breaking and the birth are one event with two aspects, and the aspects are ranked: the breaking is the physics, the birth is the bookkeeping of a representation that the physics required.
+Note also the ordering of the two events. The breaking is done by the $\mathrm{SU}(4)$ index of $Ξ$, which is a dynamical statement; the birth is done by the right index of $\Delta_R$, which is a representational one. The breaking and the birth are one event at one scale, and the aspects are ranked: the breaking is the physics, the birth is the bookkeeping of a representation that the physics required.
 
 ## The Ranks Add Because the Factors Are Independent
 
@@ -187,7 +190,7 @@ One check that the endpoint is a group and not a list. The four factors are pair
 
 ## The Price: One Postulate, in the Corpus's Own Currency
 
-**What is postulated.** That the restructuring's condensate is a $(\mathbf 4,\mathbf 1,\mathbf 2)$. Nothing in the fifteen forces that representation.
+**What is postulated.** That the stage doublet is a $(\mathbf 4,\mathbf 1,\mathbf 2)$. The matrix $\Xi$ is forced by the Yukawa operator; the doublet's representation is the postulate. Nothing in the fifteen forces it.
 
 Why it is cheap in this corpus specifically. The scalar sector article says it without hedging: *the corpus cannot derive the scalar content: the scalar sector is the one place in the frame with no algebraic guidance at all.* So the postulate spends a currency the corpus already spends. The restructuring does not open a new debt; it names an existing one as the birth certificate of the weak force.
 
@@ -203,13 +206,13 @@ What is not postulated, and this list is the reason the construction is worth ha
 
 So the construction adds one line to the ledger and removes a question the corpus could not answer: why the weak force exists at all.
 
-The honest size of the postulate. It is a choice of representation in a sector where the corpus has no guidance. **It is not a small choice** — a $(\mathbf 4,\mathbf 1,\mathbf 1)$ would break $\mathrm{SU}(4)$ and produce no index at all — but it is the smallest choice available, and it is the only one that both breaks the primordial force and carries a two-dimensional internal space.
+The honest size of the postulate. It is a choice of representation in a sector where the corpus has no guidance. **It is not a small choice** — a $(\mathbf 4,\mathbf 1,\mathbf 1)$ would carry no right index and produce no factor at all — but it is the smallest choice available, and it is the only one that gives the arriving factor a field to ride in on. The $\mathrm{SU}(4)$ breaking is done by the matrix and does not depend on it.
 
 ## The Energy Ledger: Where the Weak Energies Actually Come From
 
 This section exists because the natural objection to a "born" group is that it has no scale. It has one, and the corpus supplies it.
 
-The weak bosons get their masses from the two indices of one field, and the two are given at different scales.
+The weak bosons get their masses from the two stage fields, and the two are given at different scales.
 
 $$
 M_X\sim g_4\,v_C,\qquad m_{W}\sim g\,v,\qquad v=246\ \mathrm{GeV},
@@ -228,7 +231,7 @@ $$
 
 The arrival brings in the group and the first vacuum kills the right half of it. No object is built from parts a thousand times heavier than itself, and the left half waits for its own vacuum.
 
-The corpus states the same thing in the mass-matrix article, and it is worth repeating because it is the strongest textual support the construction has: each of the six halves is one spatial plane plus or minus one leptoquark plane, so no one of them is a particle; and the weak vectors arrive with the doublet index, taking their masses from the vacuum of that index and not from the spatial one. That is precisely the mass ledger of this section, written before the construction existed.
+The corpus states the same thing in the mass-matrix article, and it is worth repeating because it is the strongest textual support the construction has: each of the six halves is one spatial plane plus or minus one leptoquark plane, so no one of them is a particle; and the weak vectors arrive with the right index of $\Delta_R$, taking their masses from the vacuum of that index and not from the spatial one. That is precisely the mass ledger of this section, written before the construction existed.
 
 ## The Other Route, Closed Elsewhere
 
@@ -275,7 +278,7 @@ Rank is not dimension. The endpoint has $\mathrm{SU}(4)$'s dimension and a large
 
 An arrival is not a metaphor. It is the name for a factor that enters beside the algebra rather than inside it, and entering beside is the only option once the lemma is granted (*Two Readings of One Barrier*).
 
-The index is not the debris. The weak force is born from a representation the condensate carries, not from what the condensate ate (*The Mechanism*).
+The index is not the debris. The weak force is born from a representation the stage doublet carries, not from what the matrix ate (*The Mechanism*).
 
 Postulating an index is not postulating a sector. The corpus already declares its scalar content underivable; the construction spends that same debt and no other (*The Price*).
 
@@ -285,11 +288,11 @@ Two theorems are not one theorem twice. Charge closes the composite by quantum n
 
 ## Summary
 
-The weak force can be born at the restructuring, and the birth certificate is the doublet index of the object that breaks the primordial force.
+The weak force can be born at the restructuring, and the birth certificate is the right index of the stage doublet that arrives with the breaking.
 
 The rank lemma is why it must be so. $\operatorname{rank}\mathfrak{su}(4)=3$, the endpoint costs $5$, and a subalgebra never outranks its algebra. So the weak factors are not pieces of $\mathrm{SU}(4)$; they arrive beside it — which is what "arrival" means here, and what $3+1+1=5$ certifies.
 
-The mechanism is one object with three indices. $Ξ\in(\mathbf{15}\oplus\mathbf1)$: the pair of indices breaks $\mathrm{SU}(4)$ and eats the sextet, the $\mathbf 2$ index is the weak force. The breaking and the birth are one event with two aspects.
+The mechanism is two fields at one scale. $Ξ\in(\mathbf{15}\oplus\mathbf1)$ breaks $\mathrm{SU}(4)$ and eats the sextet; $\Delta_R\in(\mathbf4,\mathbf1,\mathbf2)$ carries the right index, breaks $\mathrm{SU}(2)_R$, and supplies the three missing Goldstones. The breaking and the birth are one event with two aspects. The census is $20=9+11$ with the doublet, or $16=6+10$ without it.
 
 The sextet cannot do it, twice over. Charge: $Q=\pm\tfrac23$ sums to $\{0,\pm\tfrac43\}$ and never to $\pm1$, and the singlet is neutral identically. Mass: a bound state weighs at least its confinement scale, and that scale is $250$ TeV. Both proofs are [The Charge Theorem](the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html)'s. Neither closure can be repaired by dynamics.
 
@@ -302,7 +305,8 @@ The price is one postulate, paid in a currency the corpus already spends, and th
 | $\mathfrak{su}(4)$ | the primordial force, dimension $15$, rank $3$ |
 | $\mathfrak m$ | the leptoquark sextet, $\mathbf3_{+4/3}\oplus\bar{\mathbf3}_{-4/3}$, $Q=\pm\frac23$ |
 | $iD$ | the condensate $\operatorname{diag}(-3,1,1,1)$; $\operatorname{ad}(iD)$ has spectrum $0^{9},(\pm4i)^{3}$ |
-| $Ξ$ | the restructuring's scalar, $(\mathbf{15}\oplus\mathbf1)$, $16$ real components |
+| $Ξ$ | the restructuring's scalar, a Hermitian $4\times4$ in $(\mathbf{15}\oplus\mathbf1)$, $16$ real components |
+| $\Delta_R$ | the stage doublet, $(\mathbf4,\mathbf1,\mathbf2)$, $4$ real components; it carries the right index and breaks $\mathrm{SU}(2)_R$ |
 | $M_{\mathrm{VR}}$ | the first breaking scale, $\gtrsim250$ TeV from $K_L\to\mu e$ |
 | $v_C,v$ | the restructuring and electroweak vacuum values, $v=246$ GeV |
 | $\Lambda_{\text{confine}}$ | the scale a bound state weighs at least, $=M_{\mathrm{VR}}$ here |

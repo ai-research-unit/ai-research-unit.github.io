@@ -36,7 +36,7 @@ Where the order comes from. [The Matching at $M_{\mathrm{VR}}$](matching-at-m-c.
 
 One measured, one bounded, neither predicted. The distinction is the whole article.
 
-**1.0 The symbol.** $M_{\mathrm{VR}}$ is the energy of *Biquaternion Universe Vacuum Restructuring (VR)*, the one event at which the gauge group changes from $\mathrm{SU}(4)$ to $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$. Above it the primordial force holds and the fifteen directions are massless; below it the Standard Model holds. It is one energy and not two conventions, and the two regimes do not overlap.
+**1.0 The symbol.** $M_{\mathrm{VR}}$ is the energy of *Biquaternion Universe Vacuum Restructuring (VR)*, the one event at which the gauge group changes from $\mathrm{SU}(4)$ to $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ at a point, and then to $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ below it. Above it the primordial force holds and the fifteen directions are massless; below it the Standard Model holds. It is one energy and not two conventions, and the two regimes do not overlap.
 
 1.1 What a measured scale is. A number with an error bar, extracted from data through a relation the theory supplies. $M_W$ is of this kind, and the relation is the Fermi constant.
 
@@ -48,13 +48,14 @@ One measured, one bounded, neither predicted. The distinction is the whole artic
 
 ## Which Force Is Operative Where
 
-A scale is only half a statement; the other half is which force the scale belongs to. Between $M_W$ and $M_{\mathrm{VR}}$ there is one boundary, and it separates the primordial force from the strong one. The table is the whole of it.
+A scale is only half a statement; the other half is which force the scale belongs to. Between $M_W$ and $M_{\mathrm{VR}}$ there is one interval and one point, and they carry different groups. The table is the whole of it.
 
 | energy band | group | which force | what is heavy there |
 | --- | --- | --- | --- |
 | $Q\gg M_{\mathrm{VR}}$ | $\mathrm{SU}(4)$ | the primordial force, one coupling $g_4$, fifteen vector directions all massless | nothing: the sextet is massless and the fifteen are degenerate |
-| $M_W\ll Q<M_{\mathrm{VR}}$ | $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ | the strong force (unbroken $\mathrm{SU}(3)_c$) plus $B-L$ | the six leptoquarks at $M_X$, the six eaten directions gone |
-| $Q\lesssim M_W$ | $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ | the strong force and the electroweak force | $W$, $Z$, the fermion masses |
+| $Q=M_{\mathrm{VR}}$ (point) | $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ | the left–right stage, rank five, zero width | the six leptoquarks at $M_X$ and the right triplet at $M_{\mathrm{VR}}$ |
+| $M_W\ll Q<M_{\mathrm{VR}}$ | $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ | the strong force and the electroweak force, with $\mathrm{SU}(2)_L$ unbroken | the sextet at $M_X$, the right triplet at $M_{\mathrm{VR}}$ |
+| $Q\lesssim M_W$ | $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ | the strong force and electromagnetism | $W$, $Z$, the fermion masses |
 
 Three readings, each of which the corpus needs stated somewhere.
 

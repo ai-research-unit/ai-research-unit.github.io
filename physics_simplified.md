@@ -488,7 +488,7 @@
 
 ## Biquaternion Universe Particle Generic Model
 
-<!-- **The layer that holds at every scale, at no group and at no carrier.** The category answers one question — what
+<!-- **The layer that holds at every scale, at no group and at no sector.** The category answers one question — what
      may be an integrand, what follows from a density, and what the equation that follows from it means — and it
      answers it once, before any force is named. **The map precedes the work but is not one of its blocks**: section 1
      states the architecture and the slots a model fills. Two blocks then divide the work and neither is a preface to the
@@ -506,7 +506,8 @@
      block, and a thermal state is not definable without it, so the reading block follows that promotion and no entry
      in either block re-derives a commutator. **The category precedes the particular forces for the same reason**: every
      sector below applies this apparatus and none of them supplies it.
-     **No carrier appears here.** The charge, the spin and the equation of each rung are stated where that carrier is,
+     **No carrier's charge or equation appears here.** The roster and the three carrier articles state each carrier's
+     dimension, action and closure; the charge and the equation of each rung are stated where that carrier is,
      and each band's own fluid slot declines this chart for one carrier and stays with that carrier. The ordinary
      equations, the ones with no element of the algebra and no field at all, are *The fluid's equations and their
      solutions* in *Biquaternion Universe Non Relativistic Non Quantum Approximation*, and this category does not
@@ -540,11 +541,12 @@
      $\mathrm{SU}(3)$ that vanishes identically for $\mathrm{SU}(2)$. SECOND: **whether a Lagrangian exists at all for a
      given carrier is decided by Helmholtz's conditions, which do not know about groups.** A non-variational equation is
      non-variational in every sector, and the viscous term — which has no group anywhere near it — is the proof. **The two
-     claims are independent and the section keeps them apart**: the roster and the group articles answer the
-     first, the density and Helmholtz articles answer the second, and the surviving-terms articles supply
-     the machinery that links them. Neither claim is a preface to the other, and a reader who
+     claims are independent and the section keeps them apart**: the roster, the three carrier articles and the
+     group articles answer the first, the density and Helmholtz articles answer the second, and the
+     surviving-terms articles supply the machinery that links them. Neither claim is a preface to the other, and a reader who
      takes the section as one argument has missed the point of it.
      The filters then run before a density is written, each one's domain supplied by the one before it.
+     The roster is the catalogue; the three carrier articles state the line, the plane and the vector part once each.
      *The Invariant Density* is the hub and the third filter: the three requirements on a density, cyclicity as the whole
      of the invariance of a square, and the pairing read off the transformation law of the field rather than chosen.
      *The Carrier Roster* is the first filter and the only one that can be applied before a group is chosen: three
@@ -581,10 +583,25 @@
      Force*; those articles are cited and not moved, because a filter article must state its subject before any rung
      exists, **and because the category that defines an object is not the category that puts it to work**. -->
 
-#### The Three Carriers: Spin 1, Spin 1/2, Spin 0
+#### The Roster
 
 <a href="articles_physics_simplified/the-carrier-roster-three-spins-and-no-fourth_simplified.html">The Carrier Roster: Three Spins and No Fourth, Fixed Before Any Group Acts (simplified)</a>
 <!-- the three carriers named before any force exists — the centre at dimension $1$ and spin $0$ under conjugation, the minimal left ideals at dimension $2$ and spin $\tfrac12$ under left multiplication, the material sector at dimension $3$ and spin $1$; the completion argued three ways, the tensor products closing on the three plus the symmetric square, the dimension count at $M_2(\mathbb{C})$, and the boundary being the object's rather than the method's; the caution that a composite is not a carrier, which is why the linearised graviton does not violate the count; why the roster is the first filter and why its order before the group is what makes a sector's spin content a subset of three; what it fixes and what it hands forward, availability and not use, action, mass or coupling. -->
+
+#### Spin 1: The Vector Carrier
+
+<a href="articles_physics_simplified/spin-1-the-vector-carrier-its-action-and-its-three-states_simplified.html">Spin 1: The Vector Carrier, Its Action and Its Three States (simplified)</a>
+<!-- the vector carrier $\mathfrak{k}$, dimension three, conjugation, closure the material sector $\mathbb{B}_{\Phi}$ dimension four; the non-commutativity, the adjoint weights $+1$, $0$, $-1$ and the three states; what the generic model fixes and what the sector fills. -->
+
+#### Spin 1/2: The Plane Carrier
+
+<a href="articles_physics_simplified/spin-half-the-plane-carrier-the-idempotent-and-the-ideal_simplified.html">Spin 1/2: The Plane Carrier, the Idempotent and the Ideal (simplified)</a>
+<!-- the plane $\Sigma(\vec u)$, dimension two, left multiplication by the circle, closure $S_+$ dimension four and bispinor dimension eight; the idempotent and the axis, the irreducible ideal, the two states, and the state/operator distinction. -->
+
+#### Spin 0: The Line Carrier
+
+<a href="articles_physics_simplified/spin-zero-the-line-carrier-the-centre-and-the-scalar_simplified.html">Spin 0: The Line Carrier, the Centre and the Scalar (simplified)</a>
+<!-- the line $\mathbb{R}e_t$, dimension one, trivial action, closure the centre $\mathbb{C}e_t$ dimension two; the commutant, the fixed pointwise property, the one state, and the scalar reading. -->
 
 #### The General Filters
 
