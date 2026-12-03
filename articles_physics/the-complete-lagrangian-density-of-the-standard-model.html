@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Complete Lagrangian Density of the Standard Model — Biquaternion Universe</title>
-  <meta name="description" content="The claim. The complete broken-phase Lagrangian density is five terms:">
+  <meta name="description" content="The assembly. The complete density is the regrouped contributions of the strong and electroweak forces, assembled in §The Assembly from the Two Forces…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -75,7 +75,8 @@
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 <h2 id="introduction">Introduction</h2>
-<p><strong>The claim.</strong> The complete broken-phase Lagrangian density is five terms:</p>
+<p><strong>The assembly.</strong> The complete density is the regrouped contributions of the strong and electroweak forces, assembled in §<em>The Assembly from the Two Forces</em> below: the strong force supplies the colour curvature and the quark current, the electroweak force supplies the two curvatures, the chiral currents, the Yukawa block and the scalar block.</p>
+<p><strong>The result.</strong> The complete broken-phase Lagrangian density is five terms:</p>
 <p>$$
 \mathcal L
 =\mathcal L_{1}
@@ -145,6 +146,57 @@ $$</p>
 </table></div>
 <p>The gauge interaction is inside the spin-1/2 term. With $D_\mu$ it is already in the fermion kinetic term. Written separately it is the gauge-interaction rewriting. The six gauge self-interactions are inside the gauge curvatures.</p>
 <p><strong>Index convention.</strong> All Lorentz indices are lower. In the formulas below, $\sum_\mu$ is shorthand for $\sum_\mu\varepsilon_\mu$, and $\sum_{\mu\nu}$ for $\sum_\mu\varepsilon_\mu\sum_\nu\varepsilon_\nu$. The sums are written explicitly in every contracted block; no contravariant Lorentz index is used. Group indices are lower as well, and repeated group indices are summed explicitly.</p>
+<h2 id="the-assembly-from-the-two-forces">The Assembly from the Two Forces</h2>
+<p><strong>The density is assembled from the two forces.</strong> Below $M_{\mathrm{VR}}$ the group has two factors, and each contributes the terms its connection and its matter representations allow. The strong force contributes a curvature and a quark current; the electroweak force contributes two curvatures, the chiral fermion currents, the Yukawa block and the scalar block. The five blocks are the regrouping of those contributions by spin.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>block</th>
+<th>strong force $\mathrm{SU}(3)_c$</th>
+<th>electroweak force $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal L_1$</td>
+<td>$-\tfrac14\sum_a\sum_{\mu\nu}G_{a,\mu\nu}G_{a,\mu\nu}$</td>
+<td>$-\tfrac14\sum_a\sum_{\mu\nu}W_{a,\mu\nu}W_{a,\mu\nu}-\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu}$</td>
+</tr>
+<tr>
+<td>$\mathcal L_{1/2}$</td>
+<td>quark kinetic with $g_sT_aG_{a,\mu}$</td>
+<td>quark and lepton kinetic with $g\tau_aW_{a,\mu}+g_YYB_\mu$</td>
+</tr>
+<tr>
+<td>$\mathcal L_{1/2\otimes0}$</td>
+<td>none at tree level</td>
+<td>$-\sum_{u,d,e}(y_u\bar Q_L\tilde H u_R+\dots)+\mathrm{h.c.}$</td>
+</tr>
+<tr>
+<td>$\mathcal L_0$</td>
+<td>none</td>
+<td>$\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda(H^\dagger H-v^2/2)^2$</td>
+</tr>
+<tr>
+<td>$\mathcal L_{1,\mathrm{top}}$</td>
+<td>$\frac{\theta g_s^2}{32\pi^2}\sum G\tilde G$</td>
+<td>none, unless electroweak theta terms are added</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The sum is one density.</strong> Write the strong part $\mathcal L^{s}$ and the electroweak part $\mathcal L^{ew}$. Then
+$$
+\mathcal L=\mathcal L^{s}+\mathcal L^{ew},
+$$
+and the five blocks are
+$$
+\mathcal L_1=\mathcal L_1^{s}+\mathcal L_1^{ew},\quad
+\mathcal L_{1/2}=\mathcal L_{1/2}^{s}+\mathcal L_{1/2}^{ew},\quad
+\mathcal L_{1/2\otimes0}=\mathcal L_{1/2\otimes0}^{ew},\quad
+\mathcal L_0=\mathcal L_0^{ew},\quad
+\mathcal L_{1,\mathrm{top}}=\mathcal L_{1,\mathrm{top}}^{s}.
+$$
+The quark kinetic term carries both connections, so the split of $\mathcal L_{1/2}$ is a bookkeeping split of one covariant derivative; the gauge-invariant object is the sum. The table is a ledger of where each term comes from, not a partition into two theories: the quark kinetic term carries both connections, and the gauge-invariant object is the one covariant derivative, not either cell alone.</p>
 <h2 id="the-compact-writing">The Compact Writing</h2>
 <p>$$
 \mathcal L
@@ -396,7 +448,7 @@ The fermion covariant derivative contains $G,A,Z,W_\pm$; the charged current con
 </tr>
 </tbody>
 </table></div>
-<p>The density is one object. The decomposition is five blocks: four spin blocks plus the $\theta$ term. Each block has a compact writing that shows the symmetry and an expanded writing that shows the physical terms. The writings are the map between them.</p>
+<p>The density is one object. The decomposition is five blocks: four spin blocks plus the $\theta$ term. <strong>The assembly is two forces</strong>: the strong force supplies the colour curvature and the quark current, the electroweak force supplies the two curvatures, the chiral currents, the Yukawa block and the scalar block, and the five blocks are their regrouping by spin. Each block has a compact writing that shows the symmetry and an expanded writing that shows the physical terms. The writings are the map between them.</p>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
 <li><a href="the-unitary-gauge-image-the-lineage-of-every-piece-and-where-the-three-goldstones-went.html">The Unitary-Gauge Image</a>. The same five blocks in unitary gauge, and where the three Goldstones go.</li>
