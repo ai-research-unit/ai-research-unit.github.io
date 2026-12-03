@@ -267,6 +267,22 @@ charge sees only the vector combination.</p>
 <p><strong>What the anomaly does to the algebra.</strong> The axial charge is not conserved, so its commutator with the Hamiltonian is
 the integrated anomaly, a c-number. The algebra still closes, and the closure is the statement that the anomaly shifts
 the divergence by a fixed multiple of $F\tilde F$ and changes no commutator among the currents.</p>
+<p><strong>The axial current has its own momentum-space Gordon decomposition, and it is the vector one with the two slots exchanged.</strong> This is the one place where the vector and axial currents differ <em>structurally</em> rather than by a coefficient, and the difference is a single minus sign.</p>
+<p>Write $p$ and $p_2$ for the incoming and outgoing momenta, so that the average $(p+p_2)_\imath/2$ and the transfer $(p_2-p)_\imath$ are the two independent momenta available. The vector identity reads</p>
+<p>$$
+\bar w_2\,e_{\imath}\,w\,\vec e_{\mathrm{spt}(\imath)}
+=\frac{(p+p_2)_{\imath}}{2mc}\,\bar w_2\,w
++\frac{i}{mc}\sum_{\jmath}\varepsilon_{\jmath}\,(p_2-p)_{\jmath}\,\bar w_2\,\Sigma_{\imath\jmath}w,
+$$</p>
+<p>with the <strong>average momentum in the convection slot</strong> and the <strong>transfer in the spin slot</strong> — the textbook Gordon form, and the statement that the convection term is what the two momenta agree about while the spin term is what they disagree about. The axial companion is the same product with the chirality basis operator attached, $\tilde Q\mapsto-i\tilde Q\vec e_z$, and it reads</p>
+<p>$$
+\bar w_2\,e_{\imath}\,w\,\vec e_z\vec e_{\mathrm{spt}(\imath)}
+=\frac{(p_2-p)_{\imath}}{2mc}\,\bar w_2\bigl(-i\,w\,\vec e_z\bigr)
++\frac{i}{mc}\sum_{\jmath}\varepsilon_{\jmath}\,(p_2+p)_{\jmath}\,\bar w_2\bigl(-i\,\Sigma_{\imath\jmath}w\,\vec e_z\bigr),
+$$</p>
+<p>where the roles have <strong>swapped</strong>: the transfer now sits in the convection slot and the average in the spin slot.</p>
+<p><strong>Why the swap, and why it is not an extra fact.</strong> The axial vertex is a <em>real</em> action: the two imaginary units multiply to $+1$, $(ie_\imath)\cdot(-i)=e_\imath$, so unlike the vector vertex it carries no $i$ at all. The chirality basis operator then acts by exchanging the value, and <strong>exchanging the value reverses the sign of the weight part of a product and leaves the bivector part alone</strong> — because the two units $\vec e_x,\vec e_y$ exchange the value while their products are $\pm e_t,\pm\vec e_z$ and keep it. The convection term is the weight part and the spin term is the bivector part; so the operator puts a minus on one and not the other, and exchanging the two momenta is what that asymmetry looks like in the identity. <strong>The slot exchange is the axial vertex's reality read as a sign.</strong></p>
+<p>That is worth stating in an article about current algebra because it is a statement about the currents' <em>structure</em>, not about their coupling: the vector and axial currents differ in the Gordon split by which momentum multiplies which slot, and the difference is fixed by the algebra's weight/bivector grading rather than by a choice.</p>
 <h2 id="the-polar-chart">The Polar Chart</h2>
 <p>$$
 \rho_Q=ϙ\,\psi^{\natural}\psi=ϙ\,n,
@@ -394,7 +410,7 @@ is one.</p>
 <li><a href="the-vector-ward-identity-and-why-the-charge-is-not-renormalised.html">The Vector Ward Identity</a>. The identity the algebra encodes.</li>
 <li><a href="the-gauge-identity-the-anomaly-and-the-axioms-of-electrodynamics.html">The Gauge Identity and the Axioms</a>. The anomaly beside the algebra.</li>
 <li><a href="the-electrodynamic-fluid-three-charts-and-the-multi-fluid-rule.html">The Electrodynamic Fluid</a>. The polar chart in full.</li>
-<li><a href="the-axial-anomaly-with-one-species.html">The Axial Anomaly with One Species</a>. The divergence's coefficient.</li>
+<li><a href="anomalies-and-anomaly-cancellation.html">The Axial Anomaly with One Species</a>. The divergence's coefficient.</li>
 <li><a href="goldstones-theorem-in-biquaternionic-form.html">Goldstone's Theorem</a>. The axial algebra's consequence.</li>
 <li><a href="the-qed-piece-one-charge-matrix-and-the-charge-table-it-fixes.html">The QED Piece</a>. Where the charges come from.</li>
 </ul>

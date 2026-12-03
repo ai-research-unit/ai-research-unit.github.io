@@ -226,6 +226,26 @@ $$</p>
 <li><strong>The saddle point is a rotor.</strong> Larmor precession is conjugation by a time-dependent unit real quaternion, the classical limit of the quantum evolution.</li>
 </ul>
 <p><strong>What the algebra does not supply.</strong> The Hamiltonian, the magnetic field and the initial and final states are external data. The path integral is a representation of the dynamics, not a substitute for the dynamics.</p>
+<h3 id="why-the-phases-imaginary-unit-must-be-central-and-a-quaternion-unit-cannot-serve">Why the Phase's Imaginary Unit Must Be Central, and a Quaternion Unit Cannot Serve</h3>
+<p><strong>A path contributes a phase, and the phase needs a root of $-1$ to be written. The algebra has two kinds of root and only one kind works, for three reasons that a spin path integral makes concrete.</strong></p>
+<p>The roots of $-1$ in $\mathbb{B}$ are $\pm i$ on the one hand and the unit pure real quaternions $\vec u$ (of which $\vec e_x,\vec e_y,\vec e_z$ are the coordinate cases) on the other. Writing the weight of a path with a non-central root $J=\vec u$ gives $\exp(\frac{2\pi J S}{h})$, a unit real quaternion.</p>
+<p><strong>First, the generator need not be anti-Hermitian, so the evolution need not preserve the norm.</strong> With $i$ the generator $-\frac{2\pi i H}{h}$ is anti-Hermitian and the flow is $*$-unitary. With $J$ it is anti-Hermitian only if $J$ commutes with $\tilde H_\Psi$. Take $J=\vec e_z$ and $\tilde H_\Psi=i\vec e_x$: then using $\vec e_z\vec e_x=\vec e_y$,</p>
+<p>$$
+J\tilde H_\Psi=\vec e_z(i\vec e_x)=i\,\vec e_y,
+$$</p>
+<p>which is Hermitian, not anti-Hermitian, since $(i\vec e_y)^{*}=i\vec e_y$. At the time where the exponent is $-\tfrac{i\pi}{2}\vec e_y$,</p>
+<p>$$
+\tilde U_{\mathrm{lor}}{}^{*}\tilde U_{\mathrm{lor}}=\exp(-i\pi\vec e_y)=\cosh(\pi)\,e_t-i\sinh(\pi)\,\vec e_y\neq e_t,
+$$</p>
+<p>so the norm is not preserved — and $\cosh\pi\approx11.59$ is not a small error.</p>
+<p><strong>Second, and this is the one specific to the path integral: the phase is not global.</strong> A path is supposed to contribute <em>one</em> phase, shared by every component of the state. A non-central root produces a <strong>relative</strong> phase instead. Even where a fixed $J$ does give a $*$-unitary one-parameter group — as $J=\vec e_z$ does — the phase is not shared by the two spin components. Under $\vec e_\imath\mapsto-i\sigma_\imath$ the rotation by a real angle $\theta$ about that axis maps to</p>
+<p>$$
+\exp(\vec e_z\theta)\;\longmapsto\;\cos\theta\,I_2-i\sin\theta\,\sigma_3
+=\operatorname{diag}\bigl(e^{-i\theta},\,e^{+i\theta}\bigr),
+$$</p>
+<p>which multiplies the two components by <strong>opposite</strong> phases. That is a spin rotation, not a phase: it moves the state on the Bloch sphere instead of leaving it in its ray. A genuinely global phase must be central, and in the centre the roots of $-1$ are exactly $\pm i$ — the choice is not a freedom but the only option.</p>
+<p><strong>Third, the choice would be extra input.</strong> The central imaginary is supplied by the algebra: $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ contains $\mathbb{C}$ by construction. A real non-central root is a <em>point of the Bloch sphere</em>, so using one fixes a preferred spin axis that the algebra does not supply — the same observation Adler's quaternionic quantum mechanics makes when it has to choose a complex structure as additional input.</p>
+<p><strong>An honest qualification, so the argument is not overstated.</strong> A <em>fixed</em> non-central root does not destroy interference: two paths with phases $\exp(\frac{2\pi J S_1}{h})$ and $\exp(\frac{2\pi J S_2}{h})$ still combine to $2\cos(\frac{\delta S}{h/2\pi})$ times a unit element of the plane $\operatorname{span}\{e_t,J\}$. What fails is <strong>canonicity and uniformity</strong> — the phase lives in a chosen complex plane rather than in the centre, the amplitude is a quaternion rather than a complex number, and the plane is an extra input. The reason the failure matters more here than in the Schrödinger equation is the one the second argument gives: in a path integral the phase is summed over <em>all</em> paths, and a per-path phase that is really a spin rotation is not a phase the sum can be taken of.</p>
 <h2 id="open-questions">Open Questions</h2>
 <ol>
 <li>

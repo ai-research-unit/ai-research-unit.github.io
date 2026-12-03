@@ -166,6 +166,117 @@ $$</p>
 <p>It is fixed pointwise by every unit element. Conjugation by a rotor or by a central phase leaves $e_t$ and $ie_t$ unchanged, element by element and not up to a rotation. So the centre is not a subspace that a frame rotates into itself, like $\mathfrak{k}$; it is a subspace that no frame touches at all. The distinction is the whole difference between spin one and spin zero in this framework.</p>
 <p>The state count is $2\cdot 0+1=1$, and the centre is one complex dimension. A single state, no multiplet, no axis and no polarization: a scalar has one component in every frame, and that is what the count says.</p>
 <p>What the physics does with it. The vacuum value of the corpus's scalar sector is central, $\langle\tilde\Xi\rangle=\langle\xi\rangle e_t$, and the local redundancy that produces the connection is a localization of the central phase. A scalar has one thing to say — a phase and a magnitude — and the centre is exactly the carrier that can say it and nothing else.</p>
+<h2 id="the-multiplicity-is-the-price-of-the-frame">The Multiplicity Is the Price of the Frame</h2>
+<p><strong>The three carriers differ in number, not only in cost.</strong> The traceless Hermitian part $V=\ker\operatorname{tr}$ is <strong>one</strong> subspace; the centre $\mathbb{C}e_t$ is <strong>one</strong> line; the spinor carrier is a <strong>left ideal</strong> $\mathbb{B}\tilde\Pi(\vec u)$, and there is <strong>one for every idempotent</strong> — a two-sphere's worth, one per frame. So the catalogue is not three objects of one kind:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>carrier</th>
+<th>spin</th>
+<th>how many</th>
+<th>what it costs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$V=\ker\operatorname{tr}$</td>
+<td>$1$</td>
+<td><strong>one</strong></td>
+<td>nothing</td>
+</tr>
+<tr>
+<td>$\mathbb{C}e_t$</td>
+<td>$0$</td>
+<td><strong>one</strong></td>
+<td>nothing (and it is trivial)</td>
+</tr>
+<tr>
+<td>$\mathbb{B}\tilde\Pi(\vec u)$</td>
+<td>$\tfrac12$</td>
+<td><strong>a sphere of them</strong></td>
+<td>one idempotent, i.e. an axis</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The inverse relation.</strong> <strong>What costs nothing is unique; what costs a frame comes in a sphere of copies.</strong> The vector part is canonical — no parameter enters its definition — and there is exactly one. The ideal needs an axis, and the axis is a point of $S^2$, so there are as many spinor carriers as there are frames. <strong>The two facts are the same fact</strong>: an object picked out by the algebra alone is a single object, and an object picked out up to a choice carries the choice as a parameter.</p>
+<p><strong>This is why module membership tracks integrality.</strong> Integer spin is realised on the <strong>adjoint action of the material sector</strong> $\mathbb{B}_\Phi$: the weight is internal, read off the commutator, and no frame enters. Half-integer spin is realised on the <strong>ideal</strong>, and the ideal is a frame. <strong>A spin-one field does not need an axis to be written down; a spinor does.</strong> The asymmetry is not a convention of the corpus — it is the multiplicity column above.</p>
+<p><strong>And one asymmetry the reader should not miss.</strong> Integer spin has a carrier and <strong>no state module</strong>: the adjoint is where operators live, not where amplitudes live, and §<em>What the Order Does Not Say</em> below keeps that boundary. Only the half-integer carrier carries states. <strong>A framework that is honest about this says: three carriers, one of which is a sphere of frames, and only those frames carry amplitudes.</strong></p>
+<p><strong>Where the ladder stops being algebraic.</strong> The multiplet's raising and lowering operators are inner derivations and therefore elements of the algebra; the mode operators of a quantised integer-spin field are not. Whether some completion makes the two the same kind of object is open, and the question is stated at the end of this article rather than answered here.</p>
+<h2 id="spin-is-the-casimir-label-and-the-arrow-is-a-shadow">Spin Is the Casimir Label, and the Arrow Is a Shadow</h2>
+<p><strong>The definition, stated so that it cannot be read as a picture.</strong> Spin is the highest weight $s$ of the rotation action on a carrier, defined by the Casimir</p>
+<p>$$
+\tilde S_{\Psi}^{2}=\frac{h^{2}}{4\pi^{2}}\,s(s+1)\,e_{t}.
+$$</p>
+<p>On an irreducible carrier the Casimir is a <strong>scalar</strong>, so $s$ is one number for the whole carrier and the number of states is $2s+1$. Two consequences follow immediately and are worth separating from the arithmetic: <strong>$s$ is a label of the carrier, not a property of a state</strong>, and <strong>a direction cannot be its definition</strong>, since at $s=0$ the axis labels nothing.</p>
+<p><strong>The arrow, and the size of its error.</strong> A coherent state of maximal spin along a unit vector $\vec u$ has</p>
+<p>$$
+\langle\vec S\rangle=\frac{h}{2\pi}\,s\,\vec u,
+\qquad
+\langle\vec S^{2}\rangle=\frac{h^{2}}{4\pi^{2}}\,s(s+1),
+$$</p>
+<p>so the expectation is a vector of length $\frac{h}{2\pi}s$ while the Casimir's length is $\frac{h}{2\pi}\sqrt{s(s+1)}$. <strong>The two agree only as $s\gg1$</strong>, and the disagreement is largest where the corpus works:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$s$</th>
+<th>$\langle|\vec S|\rangle$</th>
+<th>Casimir $|\vec S|$</th>
+<th>ratio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tfrac12$</td>
+<td>$0.500\,h/2\pi$</td>
+<td>$0.866\,h/2\pi$</td>
+<td>$0.577$</td>
+</tr>
+<tr>
+<td>$1$</td>
+<td>$1.000$</td>
+<td>$1.414$</td>
+<td>$0.707$</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>$2.000$</td>
+<td>$2.449$</td>
+<td>$0.816$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>At spin one half the arrow is 58 per cent of the spin.</strong> A picture that draws spin as a little vector is therefore not merely imprecise — it is wrong by a factor that no scheme removes, and it is wrong <strong>most</strong> for the carrier that carries the electron. The vector is a <strong>shadow</strong> of the representation, cast only by the coherent states, and the shadow is faithful only in the classical band. This is why the corpus writes the spin as an element of the informational sector with a magnitude $h/4\pi$ per unit of $\hat s$ and never as a classical angular momentum: the magnitude is exact, the direction is a state label, and the classical vector is the $s\to\infty$ limit of a pair of different numbers.</p>
+<p><strong>Spin is not a length either, in the naive sense.</strong> $\langle\vec S^{2}\rangle=\frac{h^{2}}{4\pi^{2}}s(s+1)$ is not the square of $\langle|\vec S|\rangle$; the gap is the variance, and it is a representation-theoretic fact, not an uncertainty of measurement. <strong>The spin of a carrier is one number; the spin of a state is a direction; the classical spin is neither</strong>, and the three are related by a limit and not by an identity.</p>
+<h2 id="why-these-two-structures-and-not-another-pair">Why These Two Structures and Not Another Pair</h2>
+<p><strong>The two lists, and the reason there are two.</strong> The product of $\mathbb{B}$ induces two actions of the rotation group, of <strong>different kinds</strong>:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>structure</th>
+<th>carriers</th>
+<th>dimensions</th>
+<th>spins</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>left multiplication (an algebra homomorphism)</td>
+<td>$S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$</td>
+<td>$2+2$</td>
+<td>$\tfrac12$</td>
+</tr>
+<tr>
+<td>conjugation (a Lie-algebra action, differential of the adjoint)</td>
+<td>$Z=\mathbb{C}e_t$, $V=\ker\operatorname{tr}$</td>
+<td>$1$, $3$</td>
+<td>$0$, $1$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Left multiplication is a homomorphism and gives the defining action — the structure of a <strong>matter field</strong>. Conjugation is not a homomorphism; its differential is the Lie bracket, and it gives the adjoint — the structure of a <strong>vector field</strong>. <strong>A single action cannot contain both</strong>, and the reason is arithmetic rather than interpretive:</p>
+<p><strong>$1+2+3=6$ states, and $\dim_{\mathbb{C}}\mathbb{B}=4$.</strong> Distinct irreducible submodules intersect trivially, so their dimensions add; no action on $\mathbb{B}$ can hold all three carriers. <strong>The two-list answer is forced by the dimension count</strong>, and a reader who wants one list is asking for six states in a four-dimensional space.</p>
+<p><strong>Why these two actions and not another pair.</strong> They are the two the product supplies <strong>without a choice</strong>. The right action is the mirror of the left and returns the same list; any other action needs extra data — a form, a grading, a chosen idempotent beyond the one the ideal already costs — and is therefore not carried by the algebra alone. <strong>This is the same criterion as the order's</strong>: what the algebra supplies for free is native, what needs an extra structure is imported, and the catalogue of carriers is native in exactly this sense.</p>
+<p><strong>What this does and does not settle.</strong> It settles that there are exactly three values and that they cannot come from one action; it does <strong>not</strong> settle that nature uses only these, and it does not privilege the vector. The measured list — $0$, $\tfrac12$, $1$ and nothing else — is a fact the algebra <strong>accommodates exactly</strong>; whether the accommodation is a prediction is the question §<em>What the Framework Does Not Say</em> answers in the negative.</p>
 <h2 id="the-order-is-a-dependency-stated-in-one-place">The Order Is a Dependency, Stated in One Place</h2>
 <p>The ideal presupposes an element, and an element presupposes the decomposition. $\tilde\Pi$ is an element of $\mathbb{B}$; naming it requires the algebra, and the algebra is understood through the conjugacy decomposition into centre and vector part. An axis is a direction in $\mathfrak{k}$, so the choice that produces the ideal is a choice made on the spin-one carrier.</p>
 <p>The centre presupposes the action. It is defined as the commutant, that is, as the set of elements the adjoint action leaves alone. Its definition quotes the action of the first carrier.</p>
@@ -189,7 +300,7 @@ $$</p>
 <p>Three scalars, three different relations to the centre. The Higgs doublet is imported with its representation, and its role in the corpus's own bookkeeping is the sharpest statement of the order: the connection gains a longitudinal mode and the scalar loses one, so the count balances at $4=4$. The scalar's degree of freedom becomes a state of the vector, which is the order of the carriers performed on a single field.</p>
 <p>The pion is a rotor. The chiral field is a unit quaternion and the chiral Lagrangian is built from its derivatives; the diagonal case $g_L=g_R=g_V$ is the adjoint action, so the pion's own action on the vector part is the conjugation that defines spin one. The strong sector's scalar is a group element acting on $\mathfrak{k}$, not an element of the centre, and the framework's one natively constructed scalar is therefore written on the spin-one carrier.</p>
 <p>The axion and the sigma belong to the same two families: a phase of the centre and a radial mode of the rotor. No scalar in the corpus is a fourth kind of object; each is either an invariant or a rotation.</p>
-<h3 id="above-spin-math137-and-spin-two">Above: spin $\tfrac32$ and spin two</h3>
+<h3 id="above-spin-math195-and-spin-two">Above: spin $\tfrac32$ and spin two</h3>
 <p>The Rarita–Schwinger field is a module tensored with a vector index, with a constraint that removes the lower spin, and its equation is imported. Spin two is the symmetric square of the vector. Both live outside the base algebra for the same reason: a tensor product is not a subcarrier, and the closure of the three carriers is a statement about $\mathbb{B}$ alone.</p>
 <h2 id="what-the-order-does-not-say">What the Order Does Not Say</h2>
 <p>It does not rank the carriers by quantity. $69$ spin-one entries, $115$ spin-$\tfrac12$ entries, $110$ spin-zero entries and $14$ other-spin entries in the menu, counted band by band. The thinnest band is the one the order puts last, and the first band is neither the thickest nor the thinnest.</p>
@@ -260,10 +371,10 @@ $$</p>
 <li><a href="rotor-spin-pair-and-carrier-a-survey-of-the-closure-block.html">Rotor, Spin, Pair and Carrier: A Survey of the Closure Block</a>, for the catalogue, the closures and the proof that a fourth carrier does not exist.</li>
 <li><a href="the-spin-zero-centre-subspace.html">Introduction to the Spin-Zero Centre Subspace</a>, <a href="the-spin-half-bispinor-spaces.html">Introduction to the Spin-Half Bispinors Spaces</a> and <a href="the-spin-one-anti-hermitian-subspace.html">Introduction to the Spin-One Anti-Hermitian Subspace</a>, for the three carriers each read on its own.</li>
 <li><a href="../articles_internal/archives/higher-spin-from-tensor-products-the-three-carriers-and-the-absence-of-a-fourth.html">Higher Spin from Tensor Products: The Three Carriers and the Absence of a Fourth</a>, for the isotypic decomposition behind the catalogue.</li>
-<li><a href="the-determination-of-the-possible-spins-in-biquaternionic-form.html">The Determination of the Possible Spins in Biquaternionic Form</a>, for the same three values read as Casimir labels.</li>
-<li><a href="the-centre-of-the-biquaternion-algebra-as-the-classical-sector.html">The Centre of the Biquaternion Algebra as the Classical Sector</a>, for the commutant and the superselection structure.</li>
+<li>§<em>Spin Is the Casimir Label, and the Arrow Is a Shadow</em> and §<em>Why These Two Structures and Not Another Pair</em>, above, for the same three values read as Casimir labels and for the dimension count that forces two lists.</li>
+<li><a href="the-informational-sector-composition-entanglement-and-entropy.html">The Centre of the Biquaternion Algebra as the Classical Sector</a>, for the commutant and the superselection structure.</li>
 <li><a href="spin-zero-and-the-centre-why-the-scalar-field-lies-outside-the-state-module.html">Spin Zero and the Centre: Why the Scalar Field Lies Outside the State Module</a>, for the spin-zero carrier's exclusion from the amplitude space.</li>
-<li><a href="integer-spin-quantization-and-the-adjoint-action-on-the-material-sector-in-biquaternionic-form.html">Integer Spin Quantization and the Adjoint Action on the Material Sector</a>, for the quantization of the adjoint carrier.</li>
+<li><a href="particle-spins-in-the-biquaternion-algebra-three-carriers-their-meaning-and-their-order.html">Integer Spin Quantization and the Adjoint Action on the Material Sector</a>, for the quantization of the adjoint carrier.</li>
 <li><a href="the-third-polarization-and-the-self-dual-split-of-the-massive-field-strength.html">The Third Polarization and the Self-Dual Split of the Massive Field Strength</a>, for the longitudinal mode and the two helicities.</li>
 <li><a href="../articles_internal/archives/Charged-Proca/canonical-quantization-of-the-biquaternion-proca-field.html">Canonical Quantization of the Biquaternion Proca Field</a>, for the three polarizations as oscillators.</li>
 <li><a href="the-covariant-derivative-and-connection-in-biquaternionic-form.html">The Covariant Derivative and Connection in Biquaternionic Form</a>, for the connection as the carrier's field.</li>
