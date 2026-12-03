@@ -16,7 +16,7 @@ A physical state is a class of the BRST cohomology at ghost number zero — the 
 ### 3. The anomaly
 
 $$
-\sum_\imath\frac{\partial j^5_\imath}{\partial R_\imath}
+\sum_{\imath}\frac{\partial j^5_{\imath}}{\partial R_{\imath}}
 =\frac{g_s^2N_f}{16\pi^2}\sum_{a,\imath,\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}.
 $$
 
@@ -31,5 +31,20 @@ Only $\bar\theta=\theta_{\mathrm{QCD}}+\arg\det M_q$ is physical. The neutron el
 ### 6. The axioms, and the two stops
 Osterwalder–Schrader: verified order by order perturbatively, and non-perturbatively only as a lattice limit. The construction stops at the Gribov horizon and at the continuum limit.
 
+### 7. The Ward identity and its replacement
+$k^{\imath}\Gamma_{a,\imath}=g_sT_a[S^{-1}(p)-S^{-1}(p-k)]+$ ghost, and $k^{\imath}\Gamma^{3g}=g_sf_{abc}[\Pi(k_2)-\Pi(k_3)]$. The ghost term is the price of the non-abelian transformation, and the identities force $Z_1=Z_3$, hence one coupling.
+
+### 8. The triangle, computed
+$\partial_{\imath} j^5_{\imath}=(g_s^2N_f/16\pi^2)G\tilde G+2\sum_fm_f\bar qi\gamma_5q$. Adler–Bardeen: the coefficient is exact at one loop. The vector current's triangle vanishes, so the colour current has no anomaly.
+
+### 9. The $\mathrm{U}(1)$ problem and the $\eta'$
+The anomaly breaks the axial $\mathrm{U}(1)$, so there is no ninth Goldstone. Witten–Veneziano gives $m_{\eta'}^2=(2N_f/f_\pi^2)\chi_t$, which with $\chi_t\approx(180\ \mathrm{MeV})^4$ gives $950\ \mathrm{MeV}$ against $958$ measured.
+
+### 10. The theta angle, in numbers
+$|\bar\theta|<10^{-10}$ from the neutron's electric dipole moment bound. Either a mechanism outside the category (the axion) sets it to zero, or the initial condition is fine-tuned; the article adopts neither.
+
+### 11. The axioms, condition by condition
+Analyticity, invariance, reflection positivity, clustering, and the mass gap. Perturbatively all five; non-perturbatively the reconstruction and the gap are open — which is why the lattice, and not a theorem, describes the non-perturbative sector.
+
 ## The One-Line Version
-Identity, anomaly, axioms: three readings of one triangle coefficient, meeting at an angle the theory cannot fix.
+Identity, anomaly, axioms: three readings of one triangle coefficient, meeting at an angle the theory cannot fix. And the three statements are one computation read three ways: the identity protects the coupling's uniqueness, the anomaly fixes the $\eta'$'s mass and the theta angle's physics.

@@ -17,7 +17,7 @@ A slot is a term a spin supports at dimension four:
 
 | field | engineering dimension | the slots at dimension four |
 |---|---|---|
-| $A_\imath$, the connection | $1$ | one: $F^{2}$ |
+| $A_{\imath}$, the connection | $1$ | one: $F^{2}$ |
 | $\psi$, Dirac | $\tfrac32$ | two: $\bar\psi\,\partial\!\!\!/\psi$, and $\bar\psi\psi$ with a dimension-one coefficient |
 | $\Xi$, scalar | $1$ | three: $(D\Xi)^{\natural}(D\Xi)$, $\Xi^{\natural}\Xi$ with a squared coefficient, $(\Xi^{\natural}\Xi)^{2}$ |
 
@@ -25,7 +25,7 @@ Terms are products whose dimensions sum to four, a derivative carrying one. $A^{
 
 ### 3. The structures, and why the vertex is not a fifth kind
 
-Each slot is filled by its unique invariant. $F_{\imath\jmath}F_{\imath\jmath}$ is the only invariant square; $\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$ is the total derivative the next article removes. The kinetic term is $\bar\psi\gamma_\imath D_\imath\psi$ with $D_\imath=\partial_\imath+\frac{2\pi iϙ}{h}QA_\imath$ — the only place the matrix is read as a matrix. The mass is $\bar\psi\psi$ with coefficient $m_fc$; $\bar\psi\gamma_5\psi$ is removed by a chiral rotation. The scalar's three carry $1$, $\mu^{2}$ and $\lambda$, the two quartic contractions being one structure. The vertex is the kinetic term's expansion: multiplying out $D$ gives the free term plus one term linear in $A$, so its coefficient is the charge the kinetic term already carries, counted separately for the diagram slot. The count of structures does not change, because there is one gauge field and one charge matrix; a non-abelian group would have one vertex per generator and self-couplings on top.
+Each slot is filled by its unique invariant. $F_{\imath\jmath}F_{\imath\jmath}$ is the only invariant square; $\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$ is the total derivative the next article removes. The kinetic term is $\bar\psi\gamma_{\imath} D_{\imath}\psi$ with $D_{\imath}=\partial_{\imath}+\frac{2\pi iϙ}{h}QA_{\imath}$ — the only place the matrix is read as a matrix. The mass is $\bar\psi\psi$ with coefficient $m_fc$; $\bar\psi\gamma_5\psi$ is removed by a chiral rotation. The scalar's three carry $1$, $\mu^{2}$ and $\lambda$, the two quartic contractions being one structure. The vertex is the kinetic term's expansion: multiplying out $D$ gives the free term plus one term linear in $A$, so its coefficient is the charge the kinetic term already carries, counted separately for the diagram slot. The count of structures does not change, because there is one gauge field and one charge matrix; a non-abelian group would have one vertex per generator and self-couplings on top.
 
 ### 4. The charge matrix and the two sums
 

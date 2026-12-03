@@ -26,5 +26,23 @@ The coefficient of the counterterm, of $\ln\mu$, and of the running are one numb
 ### 4. The Gribov question as a question
 Faddeev–Popov assumed the representative condition cuts each orbit once. It does not, for large fields. Nothing perturbative is spoiled — the boundary is beyond the loop expansion's reach — but the claim that the gauge-fixed integral *is* the theory is. The lattice avoids the question by not fixing.
 
+### 5. Dimensional regularisation, in practice
+$d=4-2\epsilon$, two integrals, poles in $\epsilon$. The $1/d$ from the loop momentum's trace matters when it multiplies a pole, and $\gamma_5$ has no consistent $d$-dimensional definition — which is why the one-loop coefficient, which contains no $\gamma_5$, is the category's safest number.
+
+### 6. The counterterms, enumerated
+$Z_3$ (gluon), $Z_2$ (quark), $Z_m$ (mass), $Z_{g_s}$ (coupling), and the vertex constants $Z_1$, $Z_1^{3g}$, $Z_1^{4g}$. The Slavnov–Taylor identities force the vertex constants to equal the wavefunction ones, so there is one coupling.
+
+### 7. The identity, written
+$k^{\imath}\Gamma_{a,\imath}=g_sT_a[S^{-1}(p)-S^{-1}(p-k)]+$ ghost, and $k^{\imath}\Gamma^{3g}=g_sf_{abc}[\Pi(k_2)-\Pi(k_3)]$. The longitudinal parts are fixed by the inverse propagators; the ghost term is what restores what the non-abelian structure would break.
+
+### 8. Scheme dependence
+$\overline{\mathrm{MS}}$, momentum subtraction, the $V$ scheme, the lattice's. The scheme changes the finite parts and the conversion constant; it does not change $b_0$, and $\Lambda$ must be quoted with its scheme and its flavour number.
+
+### 9. The regulator and the axioms
+The lattice satisfies reflection positivity exactly at finite spacing; the continuum satisfies the axioms order by order. Chiral symmetry at finite spacing is the hard trade, and each fermion formulation preserves a different subset.
+
+### 10. Where the article stops
+At the Gribov horizon and at the continuum limit. Perturbation theory is well defined in four schemes; the non-perturbative definition is the lattice's; the two agree where both apply.
+
 ## The One-Line Version
-Four schemes and none complete; the Ward identity's work done by ghosts; the beta function a residue; Gribov a large-field question.
+Four schemes and none complete; the Ward identity's work done by ghosts; the beta function a residue; Gribov a large-field question. And the subtraction is not a technicality: the scheme fixes what "the coupling" means, the identities fix that there is one of it, and the lattice is the only non-perturbative definition the category has.

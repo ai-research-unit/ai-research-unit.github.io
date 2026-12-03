@@ -184,27 +184,27 @@ census rule reads, and it is worth seeing once in the category itself.
 
 | object | dimension | consequence |
 |---|---|---|
-| $A_\imath$ | $1$ | only $F^{2}$ reaches four; $A^{2}$ is two, $A^{4}$ is four but not invariant |
+| $A_{\imath}$ | $1$ | only $F^{2}$ reaches four; $A^{2}$ is two, $A^{4}$ is four but not invariant |
 | $\psi_f$ | $\tfrac32$ | a bilinear is three, so exactly one derivative or one mass is available |
 | $\Xi$ | $1$ | a bilinear is two, so two derivatives or a squared mass; a quartic is four |
-| $\partial_\imath$ | $1$ | each derivative spends one unit |
+| $\partial_{\imath}$ | $1$ | each derivative spends one unit |
 | $F_{\imath\jmath}$ | $2$ | two of them make four, and no more fit |
 
 **Why the fermion is the awkward one.** Its dimension is a half-integer, so no product of fermion bilinears alone can
-reach four: $(\bar\psi\psi)^{2}$ is six and $(\bar\psi\gamma_\imath\psi)^{2}$ is six. The fermion can only appear in
+reach four: $(\bar\psi\psi)^{2}$ is six and $(\bar\psi\gamma_{\imath}\psi)^{2}$ is six. The fermion can only appear in
 pairs $\bar\psi\ldots\psi$, and the ellipsis must have dimension one — one derivative, one mass, or one power of a
 scalar. That is the structural reason the fermion's list is two rows long and not more, and the reason the four-fermion
 operators sit at dimension six rather than four.
 
 **Why the photon has one row.** Its dimension is one and its index is one. To make a scalar, the index must be
-contracted with another index, and the only objects carrying one are $\partial_\imath$ and $A_\imath$. The first
+contracted with another index, and the only objects carrying one are $\partial_{\imath}$ and $A_{\imath}$. The first
 gives $A^{2}$ at dimension two (a mass) and $A\partial A$ at dimension three (gauge dependent); the second derivative
-gives $F^{2}$ at four. Since $A_\imath$ enters the matter sector only through the product
-$\frac{2\piϙ}{h}A_\imath$, whose dimension is one, the same count applies to the interaction: one curvature squared
+gives $F^{2}$ at four. Since $A_{\imath}$ enters the matter sector only through the product
+$\frac{2\piϙ}{h}A_{\imath}$, whose dimension is one, the same count applies to the interaction: one curvature squared
 and nothing else.
 
 **What the count forecloses before any symmetry argument.** $A^{3}$ is dimension three, $A^{5}$ is five, and there
-is no dimension-three or dimension-five scalar built from $A_\imath$ alone with a free index contracted properly
+is no dimension-three or dimension-five scalar built from $A_{\imath}$ alone with a free index contracted properly
 except through $F$ or $\partial\cdot A$. The group argument then removes what the count allowed, and the two filters
 — dimension and gauge — are applied in that order in the census rule.
 
@@ -213,12 +213,12 @@ except through $F$ or $\partial\cdot A$. The group argument then removes what th
 The one interaction of the category is the derivative's expansion, and expanding it twice is worth doing because the
 second expansion is the seagull and the seagull is where a naive count goes wrong.
 
-**The first expansion.** With $D_\imath=\partial_\imath+\frac{2\pi iϙ}{h}A_\imath$ and the charge matrix inserted,
+**The first expansion.** With $D_{\imath}=\partial_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$ and the charge matrix inserted,
 
 $$
-\bar\psi_f\,i\gamma_\imath D_\imath\psi_f
-=\bar\psi_f\,i\gamma_\imath\partial_\imath\psi_f
--\frac{2\piϙ}{h}\bar\psi_f\gamma_\imath A_\imath Q_f\psi_f ,
+\bar\psi_f\,i\gamma_{\imath} D_{\imath}\psi_f
+=\bar\psi_f\,i\gamma_{\imath}\partial_{\imath}\psi_f
+-\frac{2\piϙ}{h}\bar\psi_f\gamma_{\imath} A_{\imath} Q_f\psi_f ,
 $$
 
 so the vertex's coefficient is $\frac{2\piϙ}{h}Q_f$, and its sign is fixed by the sign inside the derivative. The
@@ -228,13 +228,13 @@ vertex is a three-point structure: one photon, one fermion, one antifermion.
 structures rather than one:
 
 $$
-(D_\imath\Xi)^{\natural}(D_\imath\Xi)
-=(\partial_\imath\Xi)^{\natural}(\partial_\imath\Xi)
-+\frac{2\piϙ}{h}A_\imath\bigl[\Xi^{\natural}i\overleftrightarrow{\partial}_\imath\Xi\bigr]
-+\Bigl(\frac{2\piϙ}{h}\Bigr)^{2}A_\imath A_\imath\,\Xi^{\natural}\Xi ,
+(D_{\imath}\Xi)^{\natural}(D_{\imath}\Xi)
+=(\partial_{\imath}\Xi)^{\natural}(\partial_{\imath}\Xi)
++\frac{2\piϙ}{h}A_{\imath}\bigl[\Xi^{\natural}i\overleftrightarrow{\partial}_{\imath}\Xi\bigr]
++\Bigl(\frac{2\piϙ}{h}\Bigr)^{2}A_{\imath} A_{\imath}\,\Xi^{\natural}\Xi ,
 $$
 
-with $\Xi^{\natural}i\overleftrightarrow{\partial}_\imath\Xi=\Xi^{\natural}i\partial_\imath\Xi-(\partial_\imath
+with $\Xi^{\natural}i\overleftrightarrow{\partial}_{\imath}\Xi=\Xi^{\natural}i\partial_{\imath}\Xi-(\partial_{\imath}
 \Xi^{\natural})i\Xi$. The middle term is the scalar's three-point vertex, with a momentum factor where the fermion's
 has none; the last is the **seagull**, a four-point structure with two photons and no derivative.
 
@@ -304,7 +304,7 @@ the category is.
 
 **One number.** Setting $ϙ=0$ removes the vertex, the current and the covariant derivative's second term, and leaves
 the Maxwell and Dirac kinetic terms, the masses and the scalar's three. The rows that remain are the same rows; the
-coefficients are the same coefficients; the only thing that changes is that $A_\imath$ no longer appears anywhere
+coefficients are the same coefficients; the only thing that changes is that $A_{\imath}$ no longer appears anywhere
 except in its own curvature.
 
 **What survives the deletion.** The photon, the fermions, the scalar, the nine masses, the scalar's two parameters and

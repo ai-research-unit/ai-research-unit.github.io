@@ -54,7 +54,7 @@ With $ϙ^2=4\pi\alpha$ the anomaly coefficient is $\alpha/(4\pi)=1/(137.036\time
 
 **The vector and axial currents differ structurally, not just by a coefficient**, and the difference is one sign. In momentum space, with average $(p+p_2)/2$ and transfer $p_2-p$, the vector Gordon identity puts the **average in the convection slot** and the **transfer in the spin slot**: convection is what the two momenta agree about, spin what they disagree about. The axial companion puts them the **other way round** — transfer in convection, average in spin.
 
-**Why, without an extra fact.** The axial vertex is a *real* action: $(ie_\imath)\cdot(-i)=e_\imath$, so it carries no $i$. The chirality basis operator then exchanges the value, and exchanging the value **reverses the weight part and leaves the bivector part alone** (the units $\vec e_x,\vec e_y$ exchange the value; their products $\pm e_t,\pm\vec e_z$ keep it). Convection is the weight part, spin the bivector part; so the operator puts a minus on one and not the other, and the slot exchange is that asymmetry read as a sign.
+**Why, without an extra fact.** The axial vertex is a *real* action: $(ie_{\imath})\cdot(-i)=e_{\imath}$, so it carries no $i$. The chirality basis operator then exchanges the value, and exchanging the value **reverses the weight part and leaves the bivector part alone** (the units $\vec e_x,\vec e_y$ exchange the value; their products $\pm e_t,\pm\vec e_z$ keep it). Convection is the weight part, spin the bivector part; so the operator puts a minus on one and not the other, and the slot exchange is that asymmetry read as a sign.
 
 ### 6. The polar chart
 

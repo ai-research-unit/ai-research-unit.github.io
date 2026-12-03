@@ -15,7 +15,7 @@ of an antisymmetric superpotential, fixes both without changing the conserved ch
 
 $$
 \boxed{\;
-J_\imath=-\frac{\partial\mathcal L_{\mathrm{em}}}{\partial A_\imath},
+J_{\imath}=-\frac{\partial\mathcal L_{\mathrm{em}}}{\partial A_{\imath}},
 \qquad
 T_{\imath\jmath}=F_{\imath\alpha}F_{\jmath\alpha}-\tfrac14\delta_{\imath\jmath}F^{2}
 +T^{\text{matter}}_{\imath\jmath},
@@ -39,31 +39,31 @@ $\Xi\mapsto e^{2\pi iϙ\theta/h}\Xi$. The Noether current of a symmetry acting o
 of the connection it couples to, is
 
 $$
-J_\imath=\frac{\partial\mathcal L_{\mathrm{em}}}{\partial(\partial_\imath\varsigma)}\,\delta\varsigma
-=-\frac{\partial\mathcal L_{\mathrm{em}}}{\partial A_\imath}
-=\frac{2\piϙ}{h}\sum_f\bar\psi_f\gamma_\imath Q_f\psi_f ,
+J_{\imath}=\frac{\partial\mathcal L_{\mathrm{em}}}{\partial(\partial_{\imath}\varsigma)}\,\delta\varsigma
+=-\frac{\partial\mathcal L_{\mathrm{em}}}{\partial A_{\imath}}
+=\frac{2\piϙ}{h}\sum_f\bar\psi_f\gamma_{\imath} Q_f\psi_f ,
 $$
 
-the last equality because $A_\imath$ appears only through $D_\imath=\partial_\imath+\frac{2\pi iϙ}{h}QA_\imath$, so
-$\partial\mathcal L_{\mathrm{em}}/\partial A_\imath=-\frac{2\piϙ}{h}Q\bar\psi\gamma_\imath\psi$, the $i$ of the
+the last equality because $A_{\imath}$ appears only through $D_{\imath}=\partial_{\imath}+\frac{2\pi iϙ}{h}QA_{\imath}$, so
+$\partial\mathcal L_{\mathrm{em}}/\partial A_{\imath}=-\frac{2\piϙ}{h}Q\bar\psi\gamma_{\imath}\psi$, the $i$ of the
 kinetic term cancelling the $i$ inside the covariant derivative. The scalar, when present, adds its own term, $ϙ\,\Xi^{\natural}i\overleftrightarrow{\partial}
-_\imath\Xi$.
+_{\imath}\Xi$.
 
-**Why it is the source.** The field equation of the connection is $\partial_\jmath F_{\jmath\imath}=J_\imath$: the
+**Why it is the source.** The field equation of the connection is $\partial_{\jmath} F_{\jmath\imath}=J_{\imath}$: the
 current the theorem produces is exactly the right-hand side of Maxwell's equation, not a different object that happens
 to be conserved. That is the content of the statement that the gauge field couples to the Noether current of the
 symmetry that the gauge field exists to make local.
 
 **Why it is conserved identically.** Two proofs, and they are different statements.
 
-*From the field equation.* Taking the divergence of $\partial_\jmath F_{\jmath\imath}=J_\imath$ gives
-$\partial_\imath J_\imath=\partial_\imath\partial_\jmath F_{\jmath\imath}=0$, because $\partial_\imath\partial_\jmath$
+*From the field equation.* Taking the divergence of $\partial_{\jmath} F_{\jmath\imath}=J_{\imath}$ gives
+$\partial_{\imath} J_{\imath}=\partial_{\imath}\partial_{\jmath} F_{\jmath\imath}=0$, because $\partial_{\imath}\partial_{\jmath}$
 is symmetric and $F$ antisymmetric. This proof uses the field equation.
 
 *From the second Noether theorem.* The local phase symmetry is a redundancy of the description: the transformation
 with $\alpha(x)$ is a symmetry of the action for every function $\alpha$, and the theorem says that a symmetry whose
 parameter is an arbitrary function gives an identity among the equations of motion, not a conservation law on shell.
-The identity is $\partial_\imath\bigl(\partial\mathcal L/\partial A_\imath\bigr)\equiv0$, holding off shell. The two
+The identity is $\partial_{\imath}\bigl(\partial\mathcal L/\partial A_{\imath}\bigr)\equiv0$, holding off shell. The two
 statements agree on shell, and the second is stronger: it says the current's conservation is not a consequence of
 Maxwell's equation but of the structure that makes Maxwell's equation gauge invariant.
 
@@ -77,24 +77,24 @@ $ϙ=-e$ gives the sign that makes the electron's charge negative and the proton'
 
 $$
 T^{\text{can}}_{\imath\jmath}
-=\frac{\partial\mathcal L}{\partial(\partial_\imath\phi)}\,\partial_\jmath\phi-\delta_{\imath\jmath}\mathcal L ,
+=\frac{\partial\mathcal L}{\partial(\partial_{\imath}\phi)}\,\partial_{\jmath}\phi-\delta_{\imath\jmath}\mathcal L ,
 $$
 
 summed over every field $\phi$. For the Maxwell field alone,
 
 $$
-T^{\text{can}}_{\imath\jmath}=-F_{\imath\alpha}\partial_\jmath A_\alpha+\tfrac14\delta_{\imath\jmath}F^{2}.
+T^{\text{can}}_{\imath\jmath}=-F_{\imath\alpha}\partial_{\jmath} A_\alpha+\tfrac14\delta_{\imath\jmath}F^{2}.
 $$
 
-**The two defects.** It is not symmetric — $F_{\imath\alpha}\partial_\jmath A_\alpha$ is not symmetric in
+**The two defects.** It is not symmetric — $F_{\imath\alpha}\partial_{\jmath} A_\alpha$ is not symmetric in
 $\imath\jmath$ — and it is not gauge invariant. The second defect is easy to see: under
 $A_\alpha\mapsto A_\alpha+\partial_\alpha\Lambda$,
 
 $$
 \delta T^{\text{can}}_{\imath\jmath}
-=-F_{\imath\alpha}\partial_\jmath\partial_\alpha\Lambda
-=-\partial_\alpha\bigl(F_{\imath\alpha}\partial_\jmath\Lambda\bigr)
-+\bigl(\partial_\alpha F_{\imath\alpha}\bigr)\partial_\jmath\Lambda ,
+=-F_{\imath\alpha}\partial_{\jmath}\partial_\alpha\Lambda
+=-\partial_\alpha\bigl(F_{\imath\alpha}\partial_{\jmath}\Lambda\bigr)
++\bigl(\partial_\alpha F_{\imath\alpha}\bigr)\partial_{\jmath}\Lambda ,
 $$
 
 a total derivative plus a term proportional to the field equation. So the *integrated* momentum is gauge invariant
@@ -121,12 +121,12 @@ T_{\imath\jmath}=T^{\text{can}}_{\imath\jmath}
 \Sigma_{\alpha\imath\jmath}=-\Sigma_{\imath\alpha\jmath}.
 $$
 
-Because $\Sigma$ is antisymmetric in its first two indices, $\partial_\jmath T_{\imath\jmath}=\partial_\jmath
+Because $\Sigma$ is antisymmetric in its first two indices, $\partial_{\jmath} T_{\imath\jmath}=\partial_{\jmath}
 T^{\text{can}}_{\imath\jmath}$: the divergence of the improvement vanishes identically, so the conserved densities are
 unchanged. What changes is the distribution of the stress, and the change is exactly what is needed to make it
 symmetric and gauge invariant.
 
-**The result for Maxwell.** With $\Sigma_{\alpha\imath\jmath}=F_{\alpha\imath}A_\jmath$ (antisymmetrised in
+**The result for Maxwell.** With $\Sigma_{\alpha\imath\jmath}=F_{\alpha\imath}A_{\jmath}$ (antisymmetrised in
 $\alpha\imath$, which is what $F$ supplies),
 
 $$
@@ -158,7 +158,7 @@ the gauge. Three readers, one answer.
 **The freedom that survives.** The improvement is not unique: any superpotential with the right antisymmetry may be
 added. The freedom is fixed by three conditions — symmetry, gauge invariance, and the vanishing of the trace for the
 Maxwell field — and what remains after them is a conformal improvement, a term proportional to
-$(\partial_\imath\partial_\jmath-\delta_{\imath\jmath}\Box)$ of a scalar. For Maxwell no such scalar exists, so the
+$(\partial_{\imath}\partial_{\jmath}-\delta_{\imath\jmath}\Box)$ of a scalar. For Maxwell no such scalar exists, so the
 tensor is unique; for a scalar field the conformal term is the one that makes the massless scalar's tensor traceless.
 
 ## The Trace
@@ -196,8 +196,8 @@ a consistency condition and not a coincidence, and it is checked by computing bo
 
 ## The Matter's Stress
 
-**The fermion's canonical tensor.** $T^{\text{can}}_{\imath\jmath}=\tfrac{i}{2}\bigl(\bar\psi\gamma_\imath
-\partial_\jmath\psi-\partial_\jmath\bar\psi\gamma_\imath\psi\bigr)-\delta_{\imath\jmath}\mathcal L$ is not
+**The fermion's canonical tensor.** $T^{\text{can}}_{\imath\jmath}=\tfrac{i}{2}\bigl(\bar\psi\gamma_{\imath}
+\partial_{\jmath}\psi-\partial_{\jmath}\bar\psi\gamma_{\imath}\psi\bigr)-\delta_{\imath\jmath}\mathcal L$ is not
 symmetric either; the Belinfante improvement with the spin current of the spinor makes it symmetric, and the result is
 the standard symmetric tensor whose $T_{00}$ is $\psi^{\dagger}H\psi$.
 
@@ -206,8 +206,8 @@ pressure and a shear. A spin fluid adds a couple stress, and the Frenkel conditi
 current is divergence-free in the right sense. The Korteweg stress of a density gradient is constitutive and not
 bookkeeping, and the article records it here because it is the one place where the fluid's stress is not the field's.
 
-**The conservation law.** $\partial_\jmath T_{\imath\jmath}=F_{\imath\alpha}\partial_\jmath F_{\jmath\alpha}
--\tfrac12F_{\alpha\beta}\partial_\imath F_{\alpha\beta}$. Using $\partial_\jmath F_{\jmath\alpha}=J_\alpha$ and the
+**The conservation law.** $\partial_{\jmath} T_{\imath\jmath}=F_{\imath\alpha}\partial_{\jmath} F_{\jmath\alpha}
+-\tfrac12F_{\alpha\beta}\partial_{\imath} F_{\alpha\beta}$. Using $\partial_{\jmath} F_{\jmath\alpha}=J_\alpha$ and the
 Bianchi identity, the right-hand side is $F_{\imath\alpha}J_\alpha$: the divergence of the field's stress equals minus
 the force density on the matter, and the total — field plus matter — is conserved. That is the balance the force slot
 uses, and it is the same identity as the Lorentz force written as a divergence.
@@ -219,10 +219,10 @@ Noether current of a symmetry, and each fails in a different way.
 
 | current | symmetry | classical conservation | quantum fate |
 |---|---|---|---|
-| $J_\imath$ | local phase | $\partial_\imath J_\imath=0$, identically | exact |
-| $J^{5}_\imath$ | chiral phase, $m_f=0$ | $\partial_\imath J^{5}_\imath=\frac{2m_f}{h}\bar\psi i\gamma_5\psi$ | anomalous: $+ϙ^{2}F\tilde F/(16\pi^{2})$ |
-| $T_{\imath\jmath}$ | translations | $\partial_\jmath T_{\imath\jmath}=0$ | exact |
-| $D_\imath=x_\jmath T_{\jmath\imath}$ | dilations, $m_f=0$ | $\partial_\imath D_\imath=T_{\mu\mu}=0$ | anomalous: $+\beta F^{2}/(2ϙ)$ |
+| $J_{\imath}$ | local phase | $\partial_{\imath} J_{\imath}=0$, identically | exact |
+| $J^{5}_{\imath}$ | chiral phase, $m_f=0$ | $\partial_{\imath} J^{5}_{\imath}=\frac{2m_f}{h}\bar\psi i\gamma_5\psi$ | anomalous: $+ϙ^{2}F\tilde F/(16\pi^{2})$ |
+| $T_{\imath\jmath}$ | translations | $\partial_{\jmath} T_{\imath\jmath}=0$ | exact |
+| $D_{\imath}=x_{\jmath} T_{\jmath\imath}$ | dilations, $m_f=0$ | $\partial_{\imath} D_{\imath}=T_{\mu\mu}=0$ | anomalous: $+\beta F^{2}/(2ϙ)$ |
 
 **Why the vector current is exact.** Its conservation is the one the field equation gives identically, and no regulator
 can spoil it because no regulator breaks the local phase. The exactness is what the Ward identity states, and
@@ -245,8 +245,8 @@ category would have no charge to call its own.
 
 ## Checks
 
-1. The phase current. $J_\imath=-\partial\mathcal L/\partial A_\imath=\frac{2\piϙ}{h}\sum_f\bar\psi_f\gamma_\imath Q_f\psi_f$.
-2. The source. $\partial_\jmath F_{\jmath\imath}=J_\imath$: the theorem's current is Maxwell's right-hand side.
+1. The phase current. $J_{\imath}=-\partial\mathcal L/\partial A_{\imath}=\frac{2\piϙ}{h}\sum_f\bar\psi_f\gamma_{\imath} Q_f\psi_f$.
+2. The source. $\partial_{\jmath} F_{\jmath\imath}=J_{\imath}$: the theorem's current is Maxwell's right-hand side.
 3. Conservation, two ways. Field equation plus antisymmetry; second Noether off shell.
 4. The canonical tensor. Asymmetric, gauge-dependent; the change is a total derivative plus a field-equation term.
 5. The one defect. $T^{\text{can}}_{[\imath\jmath]}=-\tfrac12\partial_\alpha\Sigma_{\alpha\imath\jmath}$.
@@ -257,7 +257,7 @@ category would have no charge to call its own.
 10. The trace. $\delta_{\imath\imath}=4$ gives $F^{2}-F^{2}=0$.
 11. The fermion's trace. $m_f\bar\psi_f\psi_f$; zero for $m_f=0$ classically.
 12. The quantum trace. $\beta/(2ϙ)F^{2}$, coefficient $\alpha/(6\pi)$ per species.
-13. The balance. $\partial_\jmath T_{\imath\jmath}=-F_{\imath\alpha}J_\alpha$; total conserved.
+13. The balance. $\partial_{\jmath} T_{\imath\jmath}=-F_{\imath\alpha}J_\alpha$; total conserved.
 14. The freedom. A conformal superpotential survives; for Maxwell none exists.
 
 ## Summary
@@ -275,7 +275,7 @@ decomposes, and the quantity whose trace measures the breaking of scale invarian
 
 | symbol | meaning |
 |---|---|
-| $J_\imath$ | the phase current, the Maxwell source |
+| $J_{\imath}$ | the phase current, the Maxwell source |
 | $T_{\imath\jmath}$ | the stress tensor |
 | $T^{\text{can}}$ | the canonical tensor, before improvement |
 | $\Sigma_{\alpha\imath\jmath}$ | the superpotential, antisymmetric in $\alpha\imath$ |

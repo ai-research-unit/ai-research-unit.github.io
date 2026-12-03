@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The question.** Maxwell's theory has four components of $A_\imath$ and two physical polarisations. Where do the
+**The question.** Maxwell's theory has four components of $A_{\imath}$ and two physical polarisations. Where do the
 other two go? The answer is not "they are gauged away" as a slogan: it is a constrained Hamiltonian system with two
 first-class constraints, and the count $4-2=2$ is arithmetic once the constraints are known.
 
@@ -16,7 +16,7 @@ directions, and
 
 $$
 \boxed{\;
-\Pi_\imath=\frac{\partial\mathcal L}{\partial(\partial_0A_\imath)}=-F_{0\imath},
+\Pi_{\imath}=\frac{\partial\mathcal L}{\partial(\partial_0A_{\imath})}=-F_{0\imath},
 \qquad
 \Pi_0\approx0,
 \qquad
@@ -37,11 +37,11 @@ And it does not treat the fermion's second-class structure beyond the one line i
 
 ## The Canonical Momenta
 
-With the density $\mathcal L=-\tfrac14F^{2}+\bar\psi(i\gamma_\imath D_\imath-mc)\psi$ and the metric
+With the density $\mathcal L=-\tfrac14F^{2}+\bar\psi(i\gamma_{\imath} D_{\imath}-mc)\psi$ and the metric
 $\delta_{\imath\jmath}$,
 
 $$
-\Pi_\imath=\frac{\partial\mathcal L}{\partial(\partial_0A_\imath)}=-F_{0\imath},
+\Pi_{\imath}=\frac{\partial\mathcal L}{\partial(\partial_0A_{\imath})}=-F_{0\imath},
 $$
 
 so $\Pi_i=E_i$ — the canonical momentum of the vector potential is the electric field, with a sign fixed by the
@@ -57,7 +57,7 @@ vanishing is not a gauge choice; it is the statement that the density does not d
 **The Legendre transform.** The Hamiltonian density is
 
 $$
-\mathcal H=\Pi_\imath\partial_0A_\imath-\mathcal L
+\mathcal H=\Pi_{\imath}\partial_0A_{\imath}-\mathcal L
 =\tfrac12\bigl(\Pi_i\Pi_i+B_iB_i\bigr)-A_0\bigl(\partial_i\Pi_i-j_0\bigr),
 $$
 
@@ -118,7 +118,7 @@ freedom rather than a set of second-class constraints that would remove variable
 
 ## The Count
 
-**The arithmetic.** Four components of $A_\imath$, each with a momentum, give eight phase-space dimensions. Each
+**The arithmetic.** Four components of $A_{\imath}$, each with a momentum, give eight phase-space dimensions. Each
 first-class constraint removes two — one for the constraint and one for the gauge direction it generates — so
 $8-2\cdot2=4$ phase-space dimensions remain, which is two configuration-space degrees of freedom:
 
@@ -232,7 +232,7 @@ The degree-of-freedom count is gauge invariant; the bookkeeping is not. Three ga
 | gauge | the condition | the free fields | the count | what is left over |
 |---|---|---|---|---|
 | Coulomb | $\partial_iA_i=0$ | $\vec A$ transverse, $A_0$ solved | $2$ | a residual time-independent $\beta$ |
-| Lorenz | $\partial_\imath A_\imath=0$ | four $A_\imath$, one scalar mode | $4-2$ | a residual harmonic $\Lambda$ |
+| Lorenz | $\partial_{\imath} A_{\imath}=0$ | four $A_{\imath}$, one scalar mode | $4-2$ | a residual harmonic $\Lambda$ |
 | axial | $A_3=0$ | $A_0,A_1,A_2$ with one constraint | $3-1$ | a residual line-dependent $\Lambda$ |
 
 **Why all three give two.** In the Coulomb gauge the constraint $G$ is solved for $A_0$ and the transversality is a
@@ -250,7 +250,7 @@ gauge parameter $\xi$ read as a bookkeeping device: $\xi$ interpolates between t
 observable depends on it.
 
 **The one count that is not two.** On a space with a nontrivial boundary or a nontrivial topology the count can change:
-a compact direction supports a Wilson line, which is a physical zero mode of $A_\imath$ and not a gauge artefact. The
+a compact direction supports a Wilson line, which is a physical zero mode of $A_{\imath}$ and not a gauge artefact. The
 corpus's category is on a frame with the trivial topology, so the count is two and the exception is named rather than
 hidden.
 
@@ -298,7 +298,7 @@ promotion slot's.
 
 | symbol | meaning |
 |---|---|
-| $\Pi_\imath$ | the canonical momentum, $\Pi_i=E_i$, $\Pi_0=0$ |
+| $\Pi_{\imath}$ | the canonical momentum, $\Pi_i=E_i$, $\Pi_0=0$ |
 | $G$ | $\partial_i\Pi_i-j_0$, Gauss's law as a constraint |
 | $\approx$ | equality on the constraint surface |
 | $C[\alpha,\beta]$ | the smeared first-class constraint |

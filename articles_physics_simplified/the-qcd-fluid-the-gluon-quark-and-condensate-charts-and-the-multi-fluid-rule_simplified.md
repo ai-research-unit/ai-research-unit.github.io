@@ -8,7 +8,7 @@
 ## The Load-Bearing Ideas
 
 ### 1. The gluon chart
-Three currents: energy, momentum and colour. A compressibility, because $\Theta^\imath_\imath=(\beta_{g_s}/2g_s)\sum GG$ does not vanish — the fluid's reading of the trace anomaly. Two transverse modes and no longitudinal one, which is what "massless" means in fluid language.
+Three currents: energy, momentum and colour. A compressibility, because $\Theta^{\imath}_{\imath}=(\beta_{g_s}/2g_s)\sum GG$ does not vanish — the fluid's reading of the trace anomaly. Two transverse modes and no longitudinal one, which is what "massless" means in fluid language.
 
 ### 2. The colour charge precesses
 The colour current is *covariantly* conserved, not conserved: a fluid element's colour changes as it moves, by precession in the adjoint.
@@ -25,5 +25,20 @@ Superposition would be three independent currents. The rule says the equations a
 ### 6. No closure here
 Closure needs an equation of state; that is the thermodynamic article's, and the pressure is the one thing the charts do not supply.
 
+### 7. The element-to-fluid construction, applied
+One chart per carrier: currents become fluxes, densities and flows become the fluid's variables. The construction is first-quantised — no occupation numbers — and the closure that makes it a substance is supplied later.
+
+### 8. The gluon chart, written
+$T_{\imath\jmath}$ with a trace, and the colour current. Energy-momentum is not conserved alone: $\partial_{\imath} T_{\imath\jmath}=g_sG_{\imath\jmath}j_{\imath}$ exchanges with the quark chart, and the colour current is covariantly conserved.
+
+### 9. The quark chart, written
+Particle current, axial current, energy-momentum with covariant derivatives. The colour connection adds no torque to the spin, because the colour acts on the triplet index and the spin on the spinor index — they commute.
+
+### 10. The condensate chart, counted
+Three densities on the diagonal, eight vorticities off it, six constraints from the off-block source vanishing. The chart is the block's, and the constraints are the price of the restriction.
+
+### 11. The multi-fluid rule, and why superposition fails
+One connection couples the three charts, so the stress tensors cannot simply be added: they are not separately conserved. The total is conserved, the rule says when the three charts unify into one fluid, and superposition fails structurally.
+
 ## The One-Line Version
-A vector fluid with a compressibility, a Dirac fluid whose frame the colour connection leaves untorqued, and a block with the group's counts — coupled, not added.
+A vector fluid with a compressibility, a Dirac fluid whose frame the colour connection leaves untorqued, and a block with the group's counts — coupled, not added. And the three charts are coupled through one connection, which is why "one fluid" is a limit and not an assumption.

@@ -391,7 +391,7 @@ The fourth is physical. Nothing here is a new prediction. The article records a 
 9. **The correspondence.** $\ker N\cong\ker(D_3-\alpha)\times\ker(D_3+\alpha)$, the bijection being the explicit matrix $C$.
 10. **The lossless variables.** At $\sigma_*=0$, $\alpha=2\pi\nu_\Phi$ and $b=iZ$, so $\Xi\propto\tilde E_\Phi+i\tilde H$ and $\tilde\Xi\propto\tilde E_\Phi-i\tilde H$, the two circular combinations of the chiral reduction at $\beta=0$.
 11. **The Beltrami limit.** On a pure vector $(D_3\mp\alpha)\vec f=0$ reads $\mathrm{rot}\,\vec f=\pm\alpha\vec f$ together with $\mathrm{div}\,\vec f=0$, so $(12)$ is the pair of Beltrami equations of the ordinary medium.
-12. **The rotated null-set.** $\mathcal{R}_\imath=\mathcal{X}_{1,k}\oplus\mathcal{X}_{2,k}=B_1^{-1}(\ker N)\oplus B_2^{-1}(\ker N)$ with $Q_x+Q_y=I$, $Q_i^2=Q_i$ and $Q_xQ_y=Q_yQ_x=0$: the Helmholtz null-set is two rotated copies of the Maxwell null-set.
+12. **The rotated null-set.** $\mathcal{R}_{\imath}=\mathcal{X}_{1,k}\oplus\mathcal{X}_{2,k}=B_1^{-1}(\ker N)\oplus B_2^{-1}(\ker N)$ with $Q_x+Q_y=I$, $Q_i^2=Q_i$ and $Q_xQ_y=Q_yQ_x=0$: the Helmholtz null-set is two rotated copies of the Maxwell null-set.
 13. **The kernel identity.** $(\Delta_\Phi+\alpha^2)\mathrm{Sd}_\alpha=\delta$ and $\mathcal{V}_{\mathrm{vek},\pm\alpha}=-(D_3\mp\alpha)\mathrm{Sd}_\alpha$ give $(D_3\pm\alpha)\mathcal{V}_{\mathrm{vek},\pm\alpha}=-(D_3\pm\alpha)(D_3\mp\alpha)\mathrm{Sd}_\alpha=(\Delta_\Phi+\alpha^2)\mathrm{Sd}_\alpha=\delta$.
 14. **The Cauchy formula.** $f=\mathcal{V}_{\mathrm{vek},N}[f]+\mathcal{T}_NN[f]$ in $\Omega$, and $f=\mathcal{V}_{\mathrm{vek},N}[f]$ whenever $N[f]=0$: the boundary values determine the field.
 

@@ -25,5 +25,20 @@ The informative quantity is $\Delta=(\epsilon-3p)/T^4$: zero for a conformal gas
 ### 6. The named gap
 Density and flow come from the block chart; pressure does not. Pressure is a response of the partition function to a change of volume, and the category has no partition function of its own.
 
+### 7. The pressure, at leading order and beyond
+Stefan–Boltzmann $p=\tfrac{\pi^2T^4}{90}(16+\tfrac78\cdot4N_cN_f)$, corrected by $-\tfrac{15}{4}\alpha_s/\pi$ and a non-analytic $\alpha_s^{3/2}$ from plasmon screening. Below $T\approx3T_c$ the expansion stops and the lattice takes over.
+
+### 8. The Polyakov loop
+$L=\tfrac1{N_c}\mathrm{Tr}\,\mathcal P e^{ig_s\int_0^{1/T}G_4}$: the free energy of a static colour source. It vanishes when confined, is nonzero when deconfined, and the centre $\mathbb Z_3$ multiplies it by a cube root.
+
+### 9. The transition, in numbers
+$T_c=156.5\pm1.5\ \mathrm{MeV}$ from two coincident susceptibilities; a crossover of width about $20\ \mathrm{MeV}$; the condensate halves at $T_c$; the trace anomaly peaks just above it.
+
+### 10. The equation of state, in numbers
+$p/T^4$ runs from the pion gas's $0.33$ to the Stefan–Boltzmann $4.7$, with no analytic formula in between. The speed of sound dips to about $0.15$ at $T_c$ — the softest point, measured through flow harmonics.
+
+### 11. Transport
+$\eta/s$ is computed perturbatively at order $1/(g_s^4\ln g_s)$ and measured near the conjectured $1/4\pi$; the bulk viscosity is nonzero because the trace anomaly is; the second-order coefficients are not computed.
+
 ## The One-Line Version
-A temperature closes the fluid; the plasma is its high-temperature face, the crossover its disappearance, and the pressure the quantity it cannot compute.
+A temperature closes the fluid; the plasma is its high-temperature face, the crossover its disappearance, and the pressure the quantity it cannot compute. And the transition is a crossover with two coincident parameters, whose thermodynamics the lattice supplies and the fluid article's conservation laws consume.

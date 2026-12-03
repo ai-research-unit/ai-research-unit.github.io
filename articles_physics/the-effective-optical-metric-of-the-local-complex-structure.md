@@ -113,7 +113,7 @@ Read further, the conformal factor is a **dilaton** shape: the scene at each poi
 ## Checks
 
 1. **The interval.** $(i\,dr'_t)^2+dr_x^2+dr_y^2+dr_z^2=i^2d{r'_t}^2+d\vec r^2=-d{r'_t}^2+d\vec r^2$: one minus among four terms, inertia $(3,1)$.
-2. **The rest metric.** At $v_\imath=(i,0,0,0)$ with $v_\imath v_\imath=-1$, $g_{\mathrm{J},tt}=1+(1-1/n^2)(-1)=1/n^2$, so the Gordon interval is $-(1/n^2)d{r'_t}^2+d\vec r^2$.
+2. **The rest metric.** At $v_{\imath}=(i,0,0,0)$ with $v_{\imath} v_{\imath}=-1$, $g_{\mathrm{J},tt}=1+(1-1/n^2)(-1)=1/n^2$, so the Gordon interval is $-(1/n^2)d{r'_t}^2+d\vec r^2$.
 3. **The cone.** $-(d{r'_t}^2/n^2)+d\vec r^2=0$ gives $|d\vec r/dr'_t|=1/n=c$, the medium's coordinate light speed.
 4. **The agreement.** With $n=c_0/c$, $c_0^2/n^2=c^2$; the framework's interval and Gordon's are the same quadratic form at $n=1.00$, $1.50$, $2.00$ and $3.30$, to $10^{-14}$ or better.
 5. **The scale identity.** $n=c_0/c=1/c$ at $c_0=1$, equivalently $c=1/n$: the algebra's single scale is the index.

@@ -23,7 +23,7 @@ The quark is split into Dirac fields because, with $\mathrm{SU}(2)$ projected aw
 
 $$
 \mathcal L_{\mathrm{QCD}}=-\tfrac14\sum_{a,\imath,\jmath}G_{a,\imath\jmath}G_{a,\imath\jmath}
-+\sum_f\bar q_f\Big(-i\sum_\imath\varepsilon_\imath\gamma_\imath D_\imath-m_f\Big)q_f
++\sum_f\bar q_f\Big(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath} D_{\imath}-m_f\Big)q_f
 +\frac{\theta_{\mathrm{QCD}}g_s^2}{32\pi^2}\sum_{a,\imath,\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}.
 $$
 
@@ -40,5 +40,23 @@ $g_s$; six quark masses; $\theta_{\mathrm{QCD}}$. The gauge principle fixes mini
 ### 5. Completeness, and what it is not
 Complete at dimension four; not complete as a theory. The tower is infinite and is the effective-theory section's business.
 
+### 6. The census rule, row by row
+A term survives if it is a Lorentz scalar, invariant under the residual group, of dimension four, and a monomial in the fields. Each of the parent's terms is tested against the four filters, and the ones that survive are the four pieces of the density.
+
+### 7. Why the count is eight
+A massless vector has four components, one constraint and one gauge freedom, so two physical polarisations, times eight adjoint colours. Eight is a count of states and not a parameter.
+
+### 8. The triplet and the antitriplet
+The quark and the antiquark are independent rows: the triplet $3$ and the conjugate $\bar 3$. Charge conjugation exchanges them, and the density's Dirac term is invariant because the conjugate spinor's row is the conjugate representation's.
+
+### 9. Six flavour fields, and what mixing became
+The parent's flavour structure is reduced to six Dirac fields with six masses. Mixing is a matrix of masses, and the projection leaves it diagonal at this order; the off-diagonal entries are dimension-four in the parent and absent here.
+
+### 10. The list written as an algebra
+Each term is a trace over colour of a product of fields: $G^2$ is a trace of the curvature squared, the Dirac term a trace of the spinor bilinear, the mass term a trace of the bilinear with the mass matrix. The traces are the bookkeeping and the coefficients are the couplings.
+
+### 11. What a scalar would add
+A colour-triplet scalar could couple as $\bar qSq$ and as $SG\bar G$; neither term is in this category because there is no scalar row. The comparison is the clearest statement of what the projection deleted.
+
 ## The One-Line Version
-The category's content is the parent's content with every uncoloured row deleted; the list of terms is four pieces long; and the colour index that organises them is imported.
+The category's content is the parent's content with every uncoloured row deleted; the list of terms is four pieces long; and the colour index that organises them is imported. And the list's completeness is a statement about four filters, not about taste: everything that passes them is in, and everything that fails them is out.

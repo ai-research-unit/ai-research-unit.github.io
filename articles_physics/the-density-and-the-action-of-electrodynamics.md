@@ -64,8 +64,8 @@ term. Each absence is the fields slot's theorem, and the density is the list wri
 The density above is written in components. In the algebra it is shorter, and the shortness is worth one section
 because it shows which two invariants the curvature has and why only one of them is in the density.
 
-**The field strength.** The connection is $\tilde A_{\Phi}=\sum_\imath A_\imath e_\imath$, and the curvature is
-$\tilde F_{\imath\jmath}=\partial_\imath A_\jmath-\partial_\jmath A_\imath$, which is the antisymmetric part of the
+**The field strength.** The connection is $\tilde A_{\Phi}=\sum_{\imath} A_{\imath} e_{\imath}$, and the curvature is
+$\tilde F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$, which is the antisymmetric part of the
 gradient of $\tilde A_{\Phi}$ with no commutator — the structure constants are zero, so this is the abelian case of
 the general curvature and not a special writing of it.
 
@@ -84,7 +84,7 @@ line is a convention-dependent factor of $4$. The first is the invariant that th
 invariant it omits, and the omission is the $\theta$ angle's.
 
 **Why the second is omitted.** Three reasons that agree. It is a total derivative,
-$\partial_\imath(\epsilon_{\imath\jmath\rho\sigma}A_\jmath\partial_\rho A_\sigma)$, so it contributes nothing to the
+$\partial_{\imath}(\epsilon_{\imath\jmath\rho\sigma}A_{\jmath}\partial_\rho A_\sigma)$, so it contributes nothing to the
 equation of motion. Its integral is the instanton number, so on the trivial bundle of this category it multiplies
 zero. And it is parity-odd, so a nonzero coefficient would be a parity-violating coupling of the photon to the
 vacuum, which nothing in the content supplies. [The Completeness of the Abelian List](the-completeness-of-the-abelian-list-why-no-other-dimension-four-piece-exists.html)
@@ -108,7 +108,7 @@ most useful single object, because most confusions about the category come from 
 
 | coefficient | value | status | why |
 |---|---|---|---|
-| the curvature's, $-\tfrac14$ | fixed | normalisation | the residue of rescaling $A_\imath$, fixed by the positivity of the energy |
+| the curvature's, $-\tfrac14$ | fixed | normalisation | the residue of rescaling $A_{\imath}$, fixed by the positivity of the energy |
 | the kinetic terms' | fixed | normalisation | the residue of rescaling $\psi_f$, fixed by the canonical anticommutator |
 | $m_fc$ | measured | parameter | nine numbers, one per charged species |
 | $ϙ$ | measured | parameter | one number; primitive in this category, derived in the display |
@@ -116,7 +116,7 @@ most useful single object, because most confusions about the category come from 
 | $\theta$ | omitted | boundary datum | a total derivative; unobservable in perturbation theory |
 
 **Why the normalisations are not parameters.** A coefficient fixed by a normalisation is fixed by a statement about
-what the field *is*: the canonical momentum of $A_\imath$ is $\vec E$, and the canonical anticommutator of $\psi_f$ is
+what the field *is*: the canonical momentum of $A_{\imath}$ is $\vec E$, and the canonical anticommutator of $\psi_f$ is
 $h/2\pi$ times a delta function. Change the normalisation and the coefficient changes and the physics does not,
 which is the definition of a convention. The $\tfrac14$ is the one that looks like a parameter and is not.
 
@@ -140,13 +140,13 @@ $$
 
 so $a=1$ is exactly the statement that the field's energy is $\tfrac12(\vec E^{2}+\vec B^{2})$ with no leftover factor.
 
-**The rescaling that moves $a$.** Send $A_\imath\mapsto\lambda A_\imath$. Then $F\mapsto\lambda F$ and the curvature
+**The rescaling that moves $a$.** Send $A_{\imath}\mapsto\lambda A_{\imath}$. Then $F\mapsto\lambda F$ and the curvature
 term becomes $-\tfrac{a\lambda^{2}}{4}F^{2}$; to restore $a=1$ one sends $a\mapsto a/\lambda^{2}$. But the covariant
-derivative contains $\kappa A_\imath$ with $\kappa=2\piϙ/h$, and $A_\imath$ appearing only in that product means the
+derivative contains $\kappa A_{\imath}$ with $\kappa=2\piϙ/h$, and $A_{\imath}$ appearing only in that product means the
 same rescaling sends $\kappa\mapsto\kappa/\lambda$. So
 
 $$
-A_\imath\mapsto\lambda A_\imath,\qquad
+A_{\imath}\mapsto\lambda A_{\imath},\qquad
 a\mapsto a/\lambda^{2},\qquad
 \kappa\mapsto\kappa/\lambda,
 \qquad
@@ -169,7 +169,7 @@ has one parameter and the matter sector has its masses and nothing else.
 
 ## What the Density Does Not Contain
 
-**The gauge-fixing term.** $-\frac{1}{2\xi}(\partial_\imath A_\imath)^{2}$ is not in the density. It is added when a
+**The gauge-fixing term.** $-\frac{1}{2\xi}(\partial_{\imath} A_{\imath})^{2}$ is not in the density. It is added when a
 propagator is needed, it is $s$-exact, and no observable depends on $\xi$. A reader who finds the photon propagator
 carrying $\xi$ has found the fixing term and not the density.
 

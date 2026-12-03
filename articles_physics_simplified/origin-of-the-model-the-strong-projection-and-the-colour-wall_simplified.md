@@ -63,8 +63,8 @@ confinement, not the value of $\theta$.
 
 ### 7. The conventions that matter
 
-Unit metric $(1,1,1,1)$ with $\sum_\imath X_\imath Y_\imath=-X\cdot Y$; every index low, every contraction weighted by
-$\varepsilon_\imath$ with $\varepsilon_t=+1$; $T_a=\digamma_{\mathrm{gmn},a}/2$ and
+Unit metric $(1,1,1,1)$ with $\sum_{\imath} X_{\imath} Y_{\imath}=-X\cdot Y$; every index low, every contraction weighted by
+$\varepsilon_{\imath}$ with $\varepsilon_t=+1$; $T_a=\digamma_{\mathrm{gmn},a}/2$ and
 $\mathrm{Tr}(T_aT_b)=\tfrac12\delta_{ab}$; gauge parameter $\zeta$; theta normalised so that
 $\int\sum F F_{\mathrm{dual}}=32\pi^2\varkappa$ with $\varkappa$ an integer; and
 $\beta_{g_s}=-g_s^3b_0/(16\pi^2)$ with $b_0=11-\tfrac23N_f$.
@@ -75,7 +75,22 @@ A derivation of three colours; a derivation of the octet or the triplet; a mecha
 $\theta_{\mathrm{QCD}}$; a derivation of the QCD scale; the dynamics that forms the condensate; colour inside the
 algebra. These are the boundary, not gaps in the writing.
 
+### 8. What the projection is, in numbers
+Nineteen parameters of the parent become eight: one coupling, six quark masses, one angle. The count is arithmetic — the carriers the projection keeps are the gluon (adjoint, $8$) and the quark (triplet, $3$), and each mass is a row of the parent reduced to a number.
+
+### 9. The dictionary's reach
+The dictionary reaches the density, the field equation and the gauge identity. It does not reach the spectrum or confinement, and the article says which of its sentences are translations and which are debts.
+
+### 10. The wall's two obstructions, tested
+First obstruction: the parent's scalar and the extra vector have no colour-singlet partners, so they are deleted rather than screened. Second: the parent's parameters are continuous, the child's count $N_c=3$ is discrete, and a projection cannot produce a discrete number from a continuous one without a stabiliser argument.
+
+### 11. What the category owes its neighbours
+The count of three is owed to the primordial group; the confinement mechanism is owed to nobody, and the article records the debt as unpaid rather than disguised.
+
+### 12. Why the wall is a wall and not a door
+Because the projection is a deletion, and a deletion cannot be inverted. A reader who wants the parent back must add rows by hand, and adding a row is building a different theory.
+
 ## The One-Line Version
 
 The category can write the connection, the curvature and the equation of motion for any group it is handed; it cannot
-hand itself the group. That is why every page that prints a colour index marks it as imported.
+hand itself the group. That is why every page that prints a colour index marks it as imported. And the wall is a deletion, so the category's contents are exactly what survives it: eight carriers, four vertices, and no scalar.

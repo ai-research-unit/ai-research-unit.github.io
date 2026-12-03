@@ -23,7 +23,7 @@ it moves through.
 **The momentum's.** With $Q_a$ the colour charge and $G_{a,\imath\jmath}$ the field,
 
 $$
-\frac{\mathrm dp_\imath}{\mathrm d\tau}=g_s\,Q_a\,G_{a,\imath\jmath}u^\jmath ,
+\frac{\mathrm dp_{\imath}}{\mathrm d\tau}=g_s\,Q_a\,G_{a,\imath\jmath}u^{\jmath} ,
 $$
 
 which is the Lorentz force with the generator index summed against the charge instead of a fixed matrix element.
@@ -31,7 +31,7 @@ which is the Lorentz force with the generator index summed against the charge in
 **The charge's.**
 
 $$
-\frac{\mathrm dQ_a}{\mathrm d\tau}=-g_s\,f_{abc}\,u^\imath G_{b,\imath}\,Q_c .
+\frac{\mathrm dQ_a}{\mathrm d\tau}=-g_s\,f_{abc}\,u^{\imath} G_{b,\imath}\,Q_c .
 $$
 
 This is the Wong equation. The charge is not constant; it rotates in the adjoint under the field it traverses, and
@@ -70,6 +70,260 @@ rather than conserved — the statement the fluid section makes in Eulerian form
 It does not derive confinement, and it does not describe a string. It does not quantise the colour charge: $Q_a$ is a
 classical vector, and its quantisation — a generator acting on a finite-dimensional representation — is the promotion's
 business. And it does not treat the radiation a coloured particle emits, which is the diagram section's.
+
+## The Wong Equation, Derived from the Guidance Equation
+
+**The starting point.** The guidance equation of the framework assigns a velocity to a configuration, and for a
+particle carrying an internal vector the velocity's parallel transport must be the one the connection defines. The
+derivation is two steps: write the worldline's tangent as $u^{\imath}=\mathrm dx^{\imath}/\mathrm d\tau$, and require that
+the internal vector's transport around the worldline be parallel with respect to the same connection that acts on the
+field.
+
+**The momentum equation.** Requiring the worldline to be an extremum of the action with the internal vector held to
+its parallel transport gives
+
+$$
+\frac{\mathrm d p_{a,\imath}}{\mathrm d\tau}=g_s\,Q_a\,G_{a,\imath\jmath}u^{\jmath} ,
+$$
+
+with $p_{a,\imath}$ the momentum conjugate to the worldline's position and $Q_a$ the internal vector. The right side is
+the Lorentz force with the colour matrix replaced by the vector $Q_a$: the force is $g_sQ_a$ contracted with the field,
+and the contraction over $a$ is what makes the force a colour-singlet object even though $Q$ and $G$ are octets.
+
+**The charge equation.** Requiring the internal vector's transport to be parallel,
+
+$$
+\frac{\mathrm d Q_a}{\mathrm d\tau}=-g_s\,f_{abc}\,u^{\imath} G_{b,\imath}Q_c ,
+$$
+
+which is Wong's equation. The sign is fixed by the convention for the covariant derivative in the triplet, and the
+structure constants are the same ones the field equation uses.
+
+**Why the two equations are one statement.** The pair is the statement that the worldline's phase space is the
+cotangent bundle of the configuration space *times* the internal vector's orbit, with the connection acting on both
+factors. Splitting the statement into a momentum equation and a charge equation is a choice of coordinates on that
+space, and the split is the one that makes the abelian limit transparent.
+
+**The Hamiltonian form.** With the canonical momentum $\pi_{\imath}=p_{\imath}+g_sQ_aG_{a,\imath}$ and the Poisson
+bracket $\{Q_a,Q_b\}=f_{abc}Q_c$, the two equations are Hamilton's equations for
+$H=\tfrac12\bigl(\pi_{\imath}-g_sQ_aG_{a,\imath}\bigr)^2$. The bracket is the Lie–Poisson bracket of the colour algebra,
+and it is the classical limit of the commutator the promotion article substitutes. A reader who wants to see the
+correspondence principle at work should compare this bracket with the quantum one; the substitution is
+$\{\cdot,\cdot\}\mapsto\frac1i[\cdot,\cdot]$ and nothing else changes.
+
+**What the derivation does not use.** It does not use the Yang–Mills equation. The worldline's dynamics is a statement
+about a test particle in a prescribed field, and the field's own equation is a separate statement. The two are
+consistent because the colour current the particle carries is the source the field equation needs, and the consistency
+is the statement that the total colour current is covariantly conserved.
+
+## The Casimir, and Why the Charge Lives on a Sphere
+
+**The invariant.** $\sum_aQ_aQ_a$ is invariant along the trajectory: its derivative is
+$2Q_a\dot Q_a=-2g_sf_{abc}Q_aQ_cu^{\imath} G_{b,\imath}$, which vanishes because $f_{abc}$ is antisymmetric in $a,c$
+while $Q_aQ_c$ is symmetric. So the charge's magnitude is a constant of motion and only its direction changes.
+
+**The geometry.** For $\mathrm{SU}(2)$ the space $\sum_aQ_aQ_a=\text{const}$ is a two-sphere and the precession is a
+rotation on it, with angular velocity proportional to the field's component along the charge. For $\mathrm{SU}(3)$ the
+orbit is four-dimensional — the flag manifold $\mathrm{SU}(3)/\mathrm{U}(1)^2$ — and the precession is a motion on it.
+
+**Why the sphere matters.** It says that colour is a *direction* and not a *magnitude*, which is the classical shadow
+of the statement that the colour charge of a state is fixed by its representation and only the basis can change. A
+quark's colour is one of three labels; the classical vector's direction is the continuous label that replaces the
+discrete one in the classical limit.
+
+**What the Casimir's value means.** For the triplet, $\sum_aQ_aQ_a=C_F=\tfrac43$ in the normalisation of the density
+article; for the adjoint, $C_A=3$. A classical particle carrying the triplet's Casimir is a particle whose charge
+vector has length $\sqrt{4/3}$, and the value is fixed by the representation rather than by the trajectory.
+
+**The precession frequency.** In a field of strength $G$ the angular velocity is $g_sG$, the same order as the
+Larmor frequency of a magnetic moment in a magnetic field. The analogy is exact for $\mathrm{SU}(2)$: the colour
+precession is a Larmor precession with the colour algebra in place of the rotation algebra.
+
+## The Probe Limit, in the Quantum Theory
+
+**What the limit is.** The field is prescribed and the trajectory does not backreact. Classically this is a
+well-defined approximation: solve the field equation once, then solve the worldline equations in that field.
+
+**What it costs in the quantum theory.** A prescribed field is a coherent state of the gauge field, and a trajectory
+in it is a solution of the classical equations of motion for the particle. Both are classical objects. The
+approximation therefore discards precisely the quantum effects that make the strong sector what it is: the field's
+fluctuations, the pair creation that screens a colour charge, and the confinement that removes the asymptotic states.
+
+**Where the approximation is still right.** In a hard process, the early part of a trajectory — the part before the
+parton has radiated enough to become a jet — is a trajectory in a background, and the precession is a small correction
+to it. The category uses the equation there and says so.
+
+**The formal statement of the failure.** The expansion parameter of the probe limit is the ratio of the backreaction
+to the background, which at strong coupling is of order one. There is no regime in which the parameter is small for a
+confined particle, because a confined particle has no asymptotic trajectory at all.
+
+**What survives in the plasma.** In a quark–gluon plasma the relevant object is a hard parton traversing a medium, and
+the precession is one of the channels by which it loses colour coherence. The energy loss is the dominant effect and
+the colour rotation is a subleading one, but both are computed in the same framework, and the framework's parameter is
+the medium's temperature rather than the vacuum's confinement scale.
+
+## The Classical Limit of a Quantum Colour Charge
+
+**The correspondence.** A quantum colour charge is an operator $Q_a$ in the triplet, obeying $[Q_a,Q_b]=if_{abc}Q_c$.
+The classical vector of the Wong equation is its expectation value in a state, and the bracket's classical limit is the
+Poisson bracket used above. The correspondence is the standard one and the only subtlety is that the classical vector
+can point anywhere while the quantum charge takes three discrete values.
+
+**What the classical vector cannot represent.** A superposition of colours. A quark in a state
+$\alpha|r\rangle+\beta|g\rangle$ has an expectation value $\langle Q\rangle$ that is a vector, but the state is not a
+mixture and the vector does not capture the interference. The classical equation is therefore an equation for
+expectation values and not for states.
+
+**Why the framework's guidance equation is classical anyway.** Because it assigns trajectories to configurations, and
+a trajectory is a classical object. The colour precession is the statement that the internal vector's direction is
+part of the configuration, and its dynamics is the parallel transport the connection defines.
+
+**The one place the discretness shows.** In the Casimir: the classical vector's length is $\sqrt{C_2}$ with $C_2$ the
+representation's Casimir, so the classical theory has a continuum of directions but a fixed length per
+representation. The length is the quantum number that survives the limit.
+
+**The comparison with spin.** The structure is exactly the spin's: a quantum spin has discrete eigenvalues and a
+classical limit that is a vector on a sphere precessing in a magnetic field. Wong's equation is the colour analogue of
+the Bloch equation, and the analogy is worth stating because it tells the reader what to expect: precession, a
+conserved magnitude, and no classical counterpart of the discrete spectrum.
+
+## The SU(3) Case, with the Gell-Mann Matrices
+
+**The structure constants.** With $T_a=\tfrac12\lambda_a$ the eight Gell-Mann matrices, $f_{abc}$ is totally
+antisymmetric and $d_{abc}$ totally symmetric; the algebra is $[T_a,T_b]=if_{abc}T_c$ and the anticommutator is
+$\{T_a,T_b\}=\tfrac13\delta_{ab}+d_{abc}T_c$.
+
+**The precession, component by component.** With $Q_a$ real and $(\dot Q)_a=-g_sf_{abc}u^{\imath} G_{b,\imath}Q_c$, the
+matrix $M_{ac}=f_{abc}u^{\imath} G_{b,\imath}$ is antisymmetric in the adjoint's metric, so the flow preserves
+$\sum_aQ_aQ_a$ and the precession is a rotation with angular velocity's magnitude $g_s|G|$.
+
+**Why the adjoint and not the triplet.** The charge vector is in the adjoint because the classical colour charge is the
+generator's expectation value: a state in the triplet has $\langle T_a\rangle$ in the adjoint. The precession is
+therefore a motion on the adjoint orbit, which for $\mathrm{SU}(3)$ is four-dimensional.
+
+**The two invariants.** The adjoint orbit is fixed by two Casimirs, $\sum_aQ_aQ_a$ and $d_{abc}Q_aQ_bQ_c$, so the motion
+is on a two-parameter family of four-dimensional orbits. A reader who expects a sphere has the $\mathrm{SU}(2)$ case in
+mind and the $\mathrm{SU}(3)$ case has one more invariant.
+
+**The abelian subgroup.** A charge aligned with a Cartan generator commutes with the Cartan subalgebra and precesses
+only under the off-diagonal components of the field. The statement is the classical counterpart of the statement that a
+colour state in a weight direction is rotated only by the raising and lowering generators.
+
+**What the algebra fixes and what it does not.** The algebra fixes the precession's form and the invariants; it does
+not fix the trajectory, which requires the field's value along the worldline. The classical equation is a differential
+equation and its solution is the field's.
+
+## The Larmor Analogy, Stated Precisely
+
+**The correspondence.** For $\mathrm{SU}(2)$ the equation $\dot Q_a=-g_s\varepsilon_{abc}u^{\imath} G_{b,\imath}Q_c$ is
+$\dot{\vec Q}=g_s\vec Q\times\vec B_{\text{eff}}$ with $\vec B_{\text{eff}}=u^{\imath}\vec G_{\imath}$. The Larmor
+precession's equation has the same form with the magnetic field replaced by the colour field's projection.
+
+**Where the analogy holds.** In the conservation of $|\vec Q|$, in the frequency $g_s|B_{\text{eff}}|$, and in the
+transverse-plane motion. Three statements, and each is exact for $\mathrm{SU}(2)$.
+
+**Where it fails.** The colour field's components do not commute, so the effective field at different times along the
+worldline does not compose by vector addition; the rotation generated by $G_{b,\imath}$ at one time and $G_{c,\jmath}$
+at another gives a commutator term. The analogy is exact locally and not globally.
+
+**The order of magnitude.** In a field of strength corresponding to a gluon density $n$, $g_s|G|\sim g_s\sqrt n$, and the
+precession length is $\sim1/(g_s\sqrt n)$. In a plasma with $n\sim T^3$ and $g_s\sim1$, the length is of order
+$1/T$: the precession is fast compared with the medium's macroscopic scales.
+
+**What the analogy is used for.** Estimating the colour decoherence of a hard parton in a medium, and estimating the
+precession in a strong background. Both estimates use the $\mathrm{SU}(2)$ formula and both state the commutator's
+correction as subleading.
+
+**Why it is worth stating.** Because it tells a reader what to expect: a rotation, a conserved magnitude, and a
+frequency set by the field. The reader who expects a force along the field has confused the colour charge with an
+electric one, and the Larmor analogy is the shortest correction.
+
+## Where the Equation Is Used in the Category
+
+**In the plasma.** A hard parton's colour vector precesses as it traverses the medium, and the precession is one channel
+of colour decoherence. The energy loss is the dominant effect and the precession is the subleading one; both are used in
+the jet-quenching computations.
+
+**In a strong background.** An instanton or a sphaleron is a background with a nonzero field, and a particle's
+trajectory in it has the precession. The use is in the semiclassical treatment of the fermion's zero modes, where the
+charge's rotation is the classical shadow of the spin's.
+
+**In the derivation of the fluid's colour current.** The Eulerian form of the colour current's covariant conservation is
+the Wong equation coarse-grained, and the fluid article's statement that the colour charge is transported and not
+conserved is the same statement.
+
+**Where it is not used.** In the computation of any cross section. The S-matrix is computed with the Feynman rules, and
+the worldline equation is a classical approximation that the rules do not need.
+
+**What its absence would cost.** The category would lose the classical picture of a coloured particle's motion, and with
+it the language in which the plasma's colour decoherence and the fluid's colour transport are phrased. The loss is
+conceptual and not numerical.
+
+**The honest summary.** The equation is a classical approximation, exact in the probe limit and valid early in a
+trajectory. Its uses are where a classical coloured particle is a good description, and its failures are where
+confinement makes a coloured particle not a description at all.
+
+## Checks
+
+**The Casimir's conservation.** $\mathrm d(Q_aQ_a)/\mathrm d\tau=0$ follows from the antisymmetry of $f_{abc}$. The
+check is one line and it is the only exact statement of the section.
+
+**The abelian limit.** $f_{abc}=0$ gives $\dot Q_a=0$ and $\dot p_{\imath}=g_sQ_aG_{a,\imath\jmath}u^{\jmath}$, which is
+the Lorentz force with a constant charge. Setting $Q_a\to q$ and $G\to A$ gives the electromagnetic equation.
+
+**The dimension check.** $[Q]=0$, $[G_{\imath\jmath}]=2$, $[u]=0$, so both sides of the momentum equation have
+dimension one; $[f]=0$ and $[G]=1$, so both sides of the charge equation have dimension one. The equations are
+consistent with the density's assignments.
+
+**The bracket check.** $\{Q_a,Q_b\}=f_{abc}Q_c$ reproduces the algebra, and the Jacobi identity for the bracket is
+the Jacobi identity for the structure constants. The classical algebra is the quantum algebra's, without $\hbar$.
+
+**The sign check.** Reversing the sign of $g_s$ reverses both the precession's direction and the force, so the
+trajectory is unchanged. The check is that the two reversals cancel, and the article's convention section fixes which
+sign is called positive.
+
+**The consistency check with the field equation.** The current the particle carries,
+$j_{a,\imath}=g_sQ_au_{\imath}\delta^{(3)}(\vec x-\vec x(\tau))$, is the source of the field equation, and its
+covariant divergence vanishes on the trajectory by the charge equation. The two sections are therefore consistent, and
+the consistency is the statement that the worldline equations and the field equations are two halves of one system.
+
+**The algebra check.** $[T_a,T_b]=if_{abc}T_c$ and $\{T_a,T_b\}=\tfrac13\delta_{ab}+d_{abc}T_c$ with the Gell-Mann
+matrices. The two identities fix every coefficient in the section.
+
+**The invariant check.** $\dot Q_aQ_a=0$ and $\dot d_{abc}Q_aQ_bQ_c=0$ along the flow, because $f$ is antisymmetric and
+the contractions are symmetric. Two invariants for the adjoint orbit.
+
+**The orbit-dimension check.** $\mathrm{SU}(3)$'s adjoint orbit through a generic point is four-dimensional, fixed by two
+Casimirs; the $\mathrm{SU}(2)$ orbit is two-dimensional and fixed by one. The dimensions are the article's geometry.
+
+**The frequency check.** $g_s|B_{\text{eff}}|$ has dimension one, matching the worldline's proper time. The check is
+dimensional and it fixes the precession length's scaling $1/(g_s\sqrt n)$.
+
+**The commutator check.** Two rotations about field components at different times differ from their composition by a
+term of order $g_s^2[G,G]$. The term is the analogy's failure and its coefficient is the structure constant's.
+
+**The consistency check with the fluid article.** The coarse-grained equation is the fluid's colour current's covariant
+conservation, and the two statements agree when the fluid's velocity is identified with the worldline's tangent. The
+check is the identification's dimension.
+
+## Summary of Notation
+
+| Symbol | Meaning |
+|---|---|
+| $Q_a$ | the classical colour charge vector |
+| $G_{a,\imath\jmath}$ | the field strength |
+| $u^{\imath}$ | the worldline's tangent |
+| $\tau$ | proper time |
+| $f_{abc}$ | structure constants |
+| $C_2$, $C_F$, $C_A$ | Casimirs |
+| $g_s$ | the strong coupling |
+| $\pi_{\imath}$ | canonical momentum |
+| Symbol | Meaning |
+|---|---|
+| $\lambda_a$ | Gell-Mann matrices |
+| $f_{abc}$, $d_{abc}$ | antisymmetric and symmetric tensors |
+| $C_2$ | quadratic Casimir |
+| $B_{\text{eff}}$ | $u^{\imath} G_{a,\imath}$ |
 
 ## Summary
 

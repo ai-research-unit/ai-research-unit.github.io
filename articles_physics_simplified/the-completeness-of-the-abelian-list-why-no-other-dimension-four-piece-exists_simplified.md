@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-completeness-of-the-abelian-list-why-no-other-dimension-four-piece-exists.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Every local, gauge-invariant, Lorentz-invariant dimension-four structure of the abelian content is one of seven — $F^{2}$, $F\tilde F$, $\bar\psi i\gamma_\imath D_\imath\psi$, $\bar\psi\psi$, $(D_\imath\Xi)^{\natural}(D_\imath\Xi)$, $\Xi^{\natural}\Xi$, $(\mathrm{Sc}\,\Xi^{\natural}\Xi)^{2}$ — and six are the list, the seventh a total derivative whose coefficient is the omitted $\theta$; no eighth exists because charge, dimension and Lorentz character exhaust the blocks and the redundancies remove only duplicates. Completeness is what turns the fields slot from a selection into a statement that can be checked: an omission becomes a claim about charge, dimension or Lorentz character, and a reader can test it by counting.
+**Claim.** Every local, gauge-invariant, Lorentz-invariant dimension-four structure of the abelian content is one of seven — $F^{2}$, $F\tilde F$, $\bar\psi i\gamma_{\imath} D_{\imath}\psi$, $\bar\psi\psi$, $(D_{\imath}\Xi)^{\natural}(D_{\imath}\Xi)$, $\Xi^{\natural}\Xi$, $(\mathrm{Sc}\,\Xi^{\natural}\Xi)^{2}$ — and six are the list, the seventh a total derivative whose coefficient is the omitted $\theta$; no eighth exists because charge, dimension and Lorentz character exhaust the blocks and the redundancies remove only duplicates. Completeness is what turns the fields slot from a selection into a statement that can be checked: an omission becomes a claim about charge, dimension or Lorentz character, and a reader can test it by counting.
 
 ## The Load-Bearing Ideas
 
@@ -21,11 +21,11 @@ Connection only: $A^{2}$ is a mass, forbidden by gauge invariance (the shift mov
 
 ### 4. The redundancies
 
-Integration by parts: $F\tilde F=\partial_\imath K^{\imath}$, with
+Integration by parts: $F\tilde F=\partial_{\imath} K^{\imath}$, with
 $$
-K^{\imath}=4\,\epsilon^{\imath\jmath\rho\sigma}A_\jmath\,\partial_\rho A_\sigma,
+K^{\imath}=4\,\epsilon^{\imath\jmath\rho\sigma}A_{\jmath}\,\partial_\rho A_\sigma,
 $$
-the two-line proof using $F=2\partial A$ and the antisymmetry of $\epsilon$ to kill the $\partial\partial$ term. The identity is worth checking once by hand, because it is the only place in the enumeration where a total derivative hides a structure: the product rule splits the contraction into a term with both derivatives on $A$ and a term with one derivative on each, the first is symmetric in the pair of indices that $\epsilon$ carries and therefore vanishes, and the second is the divergence of the current. The current is not gauge invariant and does not need to be, since it is a potential for a gauge-invariant total derivative and only its boundary term survives. A total derivative vanishes in the variation with fields fixed on the boundary, so its coefficient is the unobservable $\theta$. The equations of motion, $D_\imath F_{\imath\jmath}=j_\jmath$ and $i\gamma_\imath D_\imath\psi=m\psi$, remove on-shell structures, so a complete list is a list of inequivalent rows. Off shell the two are different monomials; on shell they are the same number, and the action is only ever asked for its on-shell variation. The Bianchi identity removes derivative-of-$F$ structures, and Fierz reduces nothing at dimension four.
+the two-line proof using $F=2\partial A$ and the antisymmetry of $\epsilon$ to kill the $\partial\partial$ term. The identity is worth checking once by hand, because it is the only place in the enumeration where a total derivative hides a structure: the product rule splits the contraction into a term with both derivatives on $A$ and a term with one derivative on each, the first is symmetric in the pair of indices that $\epsilon$ carries and therefore vanishes, and the second is the divergence of the current. The current is not gauge invariant and does not need to be, since it is a potential for a gauge-invariant total derivative and only its boundary term survives. A total derivative vanishes in the variation with fields fixed on the boundary, so its coefficient is the unobservable $\theta$. The equations of motion, $D_{\imath} F_{\imath\jmath}=j_{\jmath}$ and $i\gamma_{\imath} D_{\imath}\psi=m\psi$, remove on-shell structures, so a complete list is a list of inequivalent rows. Off shell the two are different monomials; on shell they are the same number, and the action is only ever asked for its on-shell variation. The Bianchi identity removes derivative-of-$F$ structures, and Fierz reduces nothing at dimension four.
 
 ### 5. No eighth, the loophole, the tower
 

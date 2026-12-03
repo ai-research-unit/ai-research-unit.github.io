@@ -9,13 +9,13 @@
 
 ### 1. The momenta and the Legendre transform
 
-With $\mathcal L=-\tfrac14F^{2}+\bar\psi(i\gamma_\imath D_\imath-mc)\psi$ and the unit metric,
+With $\mathcal L=-\tfrac14F^{2}+\bar\psi(i\gamma_{\imath} D_{\imath}-mc)\psi$ and the unit metric,
 $$
-\Pi_\imath=\frac{\partial\mathcal L}{\partial(\partial_0A_\imath)}=-F_{0\imath},
+\Pi_{\imath}=\frac{\partial\mathcal L}{\partial(\partial_0A_{\imath})}=-F_{0\imath},
 $$
 so $\Pi_i=E_i$. For the temporal component $\Pi_0=0$, because $\partial_0A_0$ appears nowhere: $F_{00}=0$ and $F_{0i}$ contains only spatial derivatives of $A_0$. The vanishing is not a gauge choice; it says the density does not depend on the velocity of $A_0$, so $A_0$ is not a dynamical variable at all. The physical reading is that $A_0$ is a Lagrange multiplier whose equation is Gauss's law, and Gauss's law says the electric field's divergence is fixed by the charge distribution at the same instant, so the field has two radiative degrees of freedom and one constrained one, the Coulomb field, which is not a wave. The Legendre transform gives
 $$
-\mathcal H=\Pi_\imath\partial_0A_\imath-\mathcal L=\tfrac12(\Pi_i\Pi_i+B_iB_i)-A_0(\partial_i\Pi_i-j_0),
+\mathcal H=\Pi_{\imath}\partial_0A_{\imath}-\mathcal L=\tfrac12(\Pi_i\Pi_i+B_iB_i)-A_0(\partial_i\Pi_i-j_0),
 $$
 and $A_0$ multiplies $G$ and appears nowhere else, so varying with respect to it returns $G=0$. For the Dirac field $\Pi_\psi=i\psi^{\dagger}$ is not independent of the field: that is a primary second-class constraint, solved by the Dirac bracket, which is the anticommutator. The second-class structure is why the fermion's anticommutator is not the naive Poisson bracket of a second-order theory, and why the count of its components has to be done separately from the vector's.
 
@@ -33,7 +33,7 @@ using the spatial field equation and then current conservation. The chain theref
 
 ### 3. First class and the count
 
-The brackets of $C_1=\Pi_0$, $C_2=G$ vanish on the surface, $\{\Pi_0,\Pi_0\}=\{\Pi_0,G\}=\{G,G\}=0$, because $G$ contains no $A_0$ and depends on $A_i$ only through $\Pi_i$, which commutes with itself. First-class constraints generate gauge transformations, which is why the theory has a gauge freedom rather than variables removed physically. Four components of $A_\imath$, each with a momentum, give eight phase-space dimensions; each first-class constraint removes two, one for the constraint and one for the gauge direction it generates, so
+The brackets of $C_1=\Pi_0$, $C_2=G$ vanish on the surface, $\{\Pi_0,\Pi_0\}=\{\Pi_0,G\}=\{G,G\}=0$, because $G$ contains no $A_0$ and depends on $A_i$ only through $\Pi_i$, which commutes with itself. First-class constraints generate gauge transformations, which is why the theory has a gauge freedom rather than variables removed physically. Four components of $A_{\imath}$, each with a momentum, give eight phase-space dimensions; each first-class constraint removes two, one for the constraint and one for the gauge direction it generates, so
 $$
 \mathrm{DOF}=\tfrac12(2\cdot4-2\cdot2)=\tfrac12(8-4)=2.
 $$

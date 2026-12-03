@@ -27,14 +27,14 @@ Taking $G=\bar w/(z+r)$ with $r=\sqrt{w\bar w+z^2}=\sqrt{r_x^2+r_y^2+r_z^2}$ —
 
 ### 5. A complex duality-pure field carries no energy, and that is not a contradiction
 
-Imposing $\vec H=i\vec E$ kills every bilinear combination, the invariant and the stress alike: $E_jE_j+H_jH_j=E_jE_j-E_jE_j=0$, $\vec E\times\vec H=i\vec E\times\vec E=0$, and every entry of the bilinear stress $E_jE_\imath+H_jH_\imath=0$, vanishing component by component rather than only in trace — checked at the Coulomb solution and at a generic complex self-dual field to $5.5\times10^{-17}$.
+Imposing $\vec H=i\vec E$ kills every bilinear combination, the invariant and the stress alike: $E_jE_j+H_jH_j=E_jE_j-E_jE_j=0$, $\vec E\times\vec H=i\vec E\times\vec E=0$, and every entry of the bilinear stress $E_jE_{\imath}+H_jH_{\imath}=0$, vanishing component by component rather than only in trace — checked at the Coulomb solution and at a generic complex self-dual field to $5.5\times10^{-17}$.
 
 | object | built with | at a duality-pure complex field |
 | --- | --- | --- |
 | bilinear | no conjugation | vanishes identically |
 | sesquilinear | Hermitian conjugation | the energy of the real field |
 
-The corpus's energy–momentum tensor is the sesquilinear one, $\Pi_{\imath\jmath}=\tfrac12\operatorname{Sc}(\tilde F\mathcal E_\imath\tilde F^*\mathcal E_\jmath)$, built from the Hermitian form, so it is the energy of a real field; the vanishing bilinear is the statement that a duality-pure complex field has no energy of its own. Energy returns when the complex field is split into real and imaginary parts, the corpus's material–informational division: $\vec E=\vec E_r+i\vec E_i$ and $\vec H=\vec H_r+i\vec H_i$ give $\frac12(\epsilon|\vec E|^2+\mu|\vec H|^2)=\frac12(\epsilon|\vec E_r|^2+\mu|\vec H_r|^2)+\frac12(\epsilon|\vec E_i|^2+\mu|\vec H_i|^2)$, each part a real Maxwell field obeying the ordinary conservation laws — at the Coulomb solution $0.182+0.182=0.364$ in the units of the article.
+The corpus's energy–momentum tensor is the sesquilinear one, $\Pi_{\imath\jmath}=\tfrac12\operatorname{Sc}(\tilde F\mathcal E_{\imath}\tilde F^*\mathcal E_{\jmath})$, built from the Hermitian form, so it is the energy of a real field; the vanishing bilinear is the statement that a duality-pure complex field has no energy of its own. Energy returns when the complex field is split into real and imaginary parts, the corpus's material–informational division: $\vec E=\vec E_r+i\vec E_i$ and $\vec H=\vec H_r+i\vec H_i$ give $\frac12(\epsilon|\vec E|^2+\mu|\vec H|^2)=\frac12(\epsilon|\vec E_r|^2+\mu|\vec H_r|^2)+\frac12(\epsilon|\vec E_i|^2+\mu|\vec H_i|^2)$, each part a real Maxwell field obeying the ordinary conservation laws — at the Coulomb solution $0.182+0.182=0.364$ in the units of the article.
 
 ### 6. The elementary charge is the unique normalisation
 

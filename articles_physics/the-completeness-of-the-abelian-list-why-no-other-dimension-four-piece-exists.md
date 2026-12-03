@@ -14,8 +14,8 @@ built from the abelian content is one of seven:
 
 $$
 \boxed{\;
-\bigl\{\,F^{2},\ \ F\tilde F,\ \ \bar\psi\,i\gamma_\imath D_\imath\psi,\ \ \bar\psi\psi,\ \
-(D_\imath\Xi)^{\natural}(D_\imath\Xi),\ \ \Xi^{\natural}\Xi,\ \ (\mathrm{Sc}\,\Xi^{\natural}\Xi)^{2}\,\bigr\}
+\bigl\{\,F^{2},\ \ F\tilde F,\ \ \bar\psi\,i\gamma_{\imath} D_{\imath}\psi,\ \ \bar\psi\psi,\ \
+(D_{\imath}\Xi)^{\natural}(D_{\imath}\Xi),\ \ \Xi^{\natural}\Xi,\ \ (\mathrm{Sc}\,\Xi^{\natural}\Xi)^{2}\,\bigr\}
 \;}
 $$
 
@@ -39,14 +39,14 @@ survived the filters.
 
 ## The Strategy
 
-**The blocks.** $A_\imath$, $F_{\imath\jmath}=\partial_\imath A_\jmath-\partial_\jmath A_\imath$, $\psi_f$,
-$\bar\psi_f$, $\Xi$, $\Xi^{\natural}$, $D_\imath=\partial_\imath+\frac{2\pi iϙ}{h}QA_\imath$, the constants, and the
+**The blocks.** $A_{\imath}$, $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$, $\psi_f$,
+$\bar\psi_f$, $\Xi$, $\Xi^{\natural}$, $D_{\imath}=\partial_{\imath}+\frac{2\pi iϙ}{h}QA_{\imath}$, the constants, and the
 algebra's own objects: the product, the conjugation $\natural$, the scalar part $\mathrm{Sc}$, and the norm. A
 structure is a polynomial in the blocks with constant coefficients.
 
 **The four constraints.** *Locality*: a polynomial in the fields and finitely many of their derivatives, evaluated at
 one point. *Gauge invariance*: invariant under $\psi\mapsto e^{iϙ Q\alpha}\psi$,
-$\Xi\mapsto e^{iϙ\alpha}\Xi$, $A_\imath\mapsto A_\imath+\partial_\imath\alpha$. *Lorentz invariance*: a scalar
+$\Xi\mapsto e^{iϙ\alpha}\Xi$, $A_{\imath}\mapsto A_{\imath}+\partial_{\imath}\alpha$. *Lorentz invariance*: a scalar
 under the algebra's action, which for the four-vector means every free index contracted. *Dimension*: four, counting
 $[A]=[\Xi]=1$, $[\psi]=\tfrac32$, $[\partial]=1$.
 
@@ -70,16 +70,16 @@ and therefore leaves room for at most one derivative.
 
 ### No fermions, the connection only
 
-**Zero derivatives.** $A_\imath A_\imath$ has dimension two — a mass for the photon, forbidden by gauge invariance:
-under the shift it moves by $2A_\imath\partial_\imath\alpha+(\partial\alpha)^{2}$, which is neither zero nor a total
-derivative. $A_\imath A_\imath A_\imath$ has dimension three and is odd under the reflection
+**Zero derivatives.** $A_{\imath} A_{\imath}$ has dimension two — a mass for the photon, forbidden by gauge invariance:
+under the shift it moves by $2A_{\imath}\partial_{\imath}\alpha+(\partial\alpha)^{2}$, which is neither zero nor a total
+derivative. $A_{\imath} A_{\imath} A_{\imath}$ has dimension three and is odd under the reflection
 $A_0\mapsto-A_0$, $\vec A\mapsto\vec A$ that the abelian phase does not forbid; in a theory with no parity
 violation it cannot appear, and in this category there is none. $A^{4}$ has dimension four and is not invariant: the
 shift produces cubic and quartic terms in $\partial\alpha$.
 
-**One derivative.** $A_\imath\partial_\jmath A_\jmath$ is not a scalar unless contracted, and the only contractions
-are $\partial_\imath A_\imath$ (dimension two, and gauge-dependent: it shifts by $\Box\alpha$) and
-$A_\imath\partial_\imath A_\jmath$ (not a scalar). Nothing survives.
+**One derivative.** $A_{\imath}\partial_{\jmath} A_{\jmath}$ is not a scalar unless contracted, and the only contractions
+are $\partial_{\imath} A_{\imath}$ (dimension two, and gauge-dependent: it shifts by $\Box\alpha$) and
+$A_{\imath}\partial_{\imath} A_{\jmath}$ (not a scalar). Nothing survives.
 
 **Two derivatives.** Two structures, and they are $F^{2}$ and $F\tilde F$:
 
@@ -89,14 +89,14 @@ F_{\imath\jmath}F_{\imath\jmath},\qquad
 $$
 
 Every other two-derivative contraction of $A$ is either $F^{2}$ rewritten (because $\partial A\partial A$ splits into
-the antisymmetric part, which is $F^{2}/4$, and the symmetric part, which is $\partial_\imath A_\jmath\partial_\imath
-A_\jmath$ and is not invariant on its own but combines with $(\partial\cdot A)^{2}$ into a total derivative plus
+the antisymmetric part, which is $F^{2}/4$, and the symmetric part, which is $\partial_{\imath} A_{\jmath}\partial_{\imath}
+A_{\jmath}$ and is not invariant on its own but combines with $(\partial\cdot A)^{2}$ into a total derivative plus
 $F^{2}$), or a gauge-dependent quantity. The split is worth writing, because it is where a naive count goes wrong:
 
 $$
-\partial_\imath A_\jmath\,\partial_\imath A_\jmath
-=\tfrac14F_{\imath\jmath}F_{\imath\jmath}+\tfrac12\partial_\imath A_\jmath\,\partial_\jmath A_\imath
-+\tfrac12\partial_\imath A_\jmath\,\partial_\imath A_\jmath-\tfrac12\partial_\imath A_\jmath\,\partial_\jmath A_\imath,
+\partial_{\imath} A_{\jmath}\,\partial_{\imath} A_{\jmath}
+=\tfrac14F_{\imath\jmath}F_{\imath\jmath}+\tfrac12\partial_{\imath} A_{\jmath}\,\partial_{\jmath} A_{\imath}
++\tfrac12\partial_{\imath} A_{\jmath}\,\partial_{\imath} A_{\jmath}-\tfrac12\partial_{\imath} A_{\jmath}\,\partial_{\jmath} A_{\imath},
 $$
 
 and the last two terms are a total derivative plus a term proportional to $(\partial\cdot A)$ times a divergence. So
@@ -108,7 +108,7 @@ the two-derivative sector is two structures and no more.
 
 With $\psi$ and $\bar\psi$ the dimension is three, so exactly one more unit is available.
 
-**One derivative.** $\bar\psi\,i\gamma_\imath D_\imath\psi$ — the kinetic term. It is the only one: the derivative
+**One derivative.** $\bar\psi\,i\gamma_{\imath} D_{\imath}\psi$ — the kinetic term. It is the only one: the derivative
 must be contracted with a gamma matrix to be a Lorentz scalar, and the contraction is unique up to a total derivative
 and the equations of motion.
 
@@ -131,7 +131,7 @@ nothing to reduce.
 
 ### The scalar
 
-**Two derivatives.** $(D_\imath\Xi)^{\natural}(D_\imath\Xi)$ — the kinetic term, with the charge inside the
+**Two derivatives.** $(D_{\imath}\Xi)^{\natural}(D_{\imath}\Xi)$ — the kinetic term, with the charge inside the
 covariant derivative.
 
 **No derivative, dimension two.** $\Xi^{\natural}\Xi$ with coefficient $\mu^{2}$ — the mass. It is the only
@@ -164,25 +164,25 @@ scalar structures, no mixed. The list is the seven minus $F\tilde F$.
 **Integration by parts, and the one that matters.** The abelian Chern–Simons current is
 
 $$
-K^{\imath}=4\,\epsilon^{\imath\jmath\rho\sigma}A_\jmath\,\partial_\rho A_\sigma,
+K^{\imath}=4\,\epsilon^{\imath\jmath\rho\sigma}A_{\jmath}\,\partial_\rho A_\sigma,
 \qquad
-F\tilde F=\partial_\imath K^{\imath},
+F\tilde F=\partial_{\imath} K^{\imath},
 $$
 
 which follows in two lines: writing $F=2\partial A$ and using the antisymmetry of $\epsilon$,
 
 $$
 \epsilon^{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}
-=4\,\epsilon^{\imath\jmath\rho\sigma}\partial_\imath A_\jmath\,\partial_\rho A_\sigma
-=4\,\partial_\imath\bigl(\epsilon^{\imath\jmath\rho\sigma}A_\jmath\partial_\rho A_\sigma\bigr),
+=4\,\epsilon^{\imath\jmath\rho\sigma}\partial_{\imath} A_{\jmath}\,\partial_\rho A_\sigma
+=4\,\partial_{\imath}\bigl(\epsilon^{\imath\jmath\rho\sigma}A_{\jmath}\partial_\rho A_\sigma\bigr),
 $$
 
-the second equality because the term with the derivatives on $A_\jmath$ carries $\partial_\imath\partial_\rho$, which
+the second equality because the term with the derivatives on $A_{\jmath}$ carries $\partial_{\imath}\partial_\rho$, which
 is symmetric, against $\epsilon^{\imath\jmath\rho\sigma}$, which is antisymmetric, and therefore vanishes. A total
 derivative contributes nothing to the variation with the fields fixed on the boundary, so its coefficient is
 unobservable in perturbation theory and is a boundary datum — the $\theta$ angle, and the projection omits it.
 
-**The equations of motion.** $D_\imath F_{\imath\jmath}=j_\jmath$ and $i\gamma_\imath D_\imath\psi=m\psi$ remove the
+**The equations of motion.** $D_{\imath} F_{\imath\jmath}=j_{\jmath}$ and $i\gamma_{\imath} D_{\imath}\psi=m\psi$ remove the
 structures that vanish on shell. The count that matters is the on-shell one: two structures differing by a term
 proportional to a field equation describe the same physics, and a complete list is a list of *inequivalent* rows.
 
@@ -244,7 +244,7 @@ mistaken for emptiness:
 | dimension | the first structures | coefficient |
 |---|---|---|
 | $5$ | $\bar\psi\sigma_{\imath\jmath}F_{\imath\jmath}\psi$; $(\Xi^{\natural}\Xi)^{2}$ times a derivative | $1/\Lambda$ |
-| $6$ | $(\bar\psi\gamma_\imath\psi)^{2}$ and its Fierz relatives; $F^{3}$-type | $1/\Lambda^{2}$ |
+| $6$ | $(\bar\psi\gamma_{\imath}\psi)^{2}$ and its Fierz relatives; $F^{3}$-type | $1/\Lambda^{2}$ |
 | $8$ | $F^{4}$, $(F\tilde F)^{2}$ | $1/\Lambda^{4}$ |
 
 **Why $F^{3}$ is absent even here.** In four dimensions a wedge product of three two-forms is a six-form, and there
@@ -259,7 +259,7 @@ choice statable — one can say exactly what is being dropped.
 ## Checks
 
 1. The structures. Seven; six are the list, $F\tilde F$ the total derivative.
-2. The total derivative. $F\tilde F=\partial_\imath K^{\imath}$ with $K^{\imath}=4\epsilon^{\imath\jmath\rho\sigma}A_\jmath\partial_\rho A_\sigma$.
+2. The total derivative. $F\tilde F=\partial_{\imath} K^{\imath}$ with $K^{\imath}=4\epsilon^{\imath\jmath\rho\sigma}A_{\jmath}\partial_\rho A_\sigma$.
 3. The gauge-forbidden. $A^{2}$ (mass), $A^{4}$ (shift), the cubic scalar.
 4. The dimension-five. $\bar\psi\sigma F\psi$; $(\Xi^{\natural}\Xi)$ times a derivative.
 5. The dimension-six. The four-fermion operators.
@@ -286,8 +286,8 @@ has no monopole and its field strength is exact.
 | symbol | meaning |
 |---|---|
 | $F\tilde F$ | $\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$, the total derivative |
-| $K^{\imath}$ | the abelian Chern–Simons current, $4\epsilon^{\imath\jmath\rho\sigma}A_\jmath\partial_\rho A_\sigma$ |
-| $D_\imath$ | the covariant derivative |
+| $K^{\imath}$ | the abelian Chern–Simons current, $4\epsilon^{\imath\jmath\rho\sigma}A_{\jmath}\partial_\rho A_\sigma$ |
+| $D_{\imath}$ | the covariant derivative |
 | $\Xi$ | the optional charged scalar |
 | $\theta$ | the coefficient of $F\tilde F$ |
 | $\Lambda$ | the scale of the tower's coefficients |

@@ -190,7 +190,7 @@ the divergence by a fixed multiple of $F\tilde F$ and changes no commutator amon
 
 **The axial current has its own momentum-space Gordon decomposition, and it is the vector one with the two slots exchanged.** This is the one place where the vector and axial currents differ *structurally* rather than by a coefficient, and the difference is a single minus sign.
 
-Write $p$ and $p_2$ for the incoming and outgoing momenta, so that the average $(p+p_2)_\imath/2$ and the transfer $(p_2-p)_\imath$ are the two independent momenta available. The vector identity reads
+Write $p$ and $p_2$ for the incoming and outgoing momenta, so that the average $(p+p_2)_{\imath}/2$ and the transfer $(p_2-p)_{\imath}$ are the two independent momenta available. The vector identity reads
 
 $$
 \bar w_2\,e_{\imath}\,w\,\vec e_{\mathrm{spt}(\imath)}
@@ -208,7 +208,7 @@ $$
 
 where the roles have **swapped**: the transfer now sits in the convection slot and the average in the spin slot.
 
-**Why the swap, and why it is not an extra fact.** The axial vertex is a *real* action: the two imaginary units multiply to $+1$, $(ie_\imath)\cdot(-i)=e_\imath$, so unlike the vector vertex it carries no $i$ at all. The chirality basis operator then acts by exchanging the value, and **exchanging the value reverses the sign of the weight part of a product and leaves the bivector part alone** — because the two units $\vec e_x,\vec e_y$ exchange the value while their products are $\pm e_t,\pm\vec e_z$ and keep it. The convection term is the weight part and the spin term is the bivector part; so the operator puts a minus on one and not the other, and exchanging the two momenta is what that asymmetry looks like in the identity. **The slot exchange is the axial vertex's reality read as a sign.**
+**Why the swap, and why it is not an extra fact.** The axial vertex is a *real* action: the two imaginary units multiply to $+1$, $(ie_{\imath})\cdot(-i)=e_{\imath}$, so unlike the vector vertex it carries no $i$ at all. The chirality basis operator then acts by exchanging the value, and **exchanging the value reverses the sign of the weight part of a product and leaves the bivector part alone** — because the two units $\vec e_x,\vec e_y$ exchange the value while their products are $\pm e_t,\pm\vec e_z$ and keep it. The convection term is the weight part and the spin term is the bivector part; so the operator puts a minus on one and not the other, and exchanging the two momenta is what that asymmetry looks like in the identity. **The slot exchange is the axial vertex's reality read as a sign.**
 
 That is worth stating in an article about current algebra because it is a statement about the currents' *structure*, not about their coupling: the vector and axial currents differ in the Gordon split by which momentum multiplies which slot, and the difference is fixed by the algebra's weight/bivector grading rather than by a choice.
 

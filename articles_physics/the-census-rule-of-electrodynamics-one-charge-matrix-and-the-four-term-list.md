@@ -58,7 +58,7 @@ dimensions of the fields:
 
 | field | engineering dimension | the slots at dimension four |
 |---|---|---|
-| $A_\imath$, the connection | $1$ | one: $F^{2}$, built from two derivatives of $A$ |
+| $A_{\imath}$, the connection | $1$ | one: $F^{2}$, built from two derivatives of $A$ |
 | $\psi$, Dirac | $\tfrac32$ | two: $\bar\psi\,\partial\!\!\!/\psi$, and $\bar\psi\psi$ with a coefficient of dimension one |
 | $\Xi$, scalar | $1$ | three: $(D\Xi)^{\natural}(D\Xi)$, $\Xi^{\natural}\Xi$ with a squared coefficient, $(\Xi^{\natural}\Xi)^{2}$ |
 
@@ -71,7 +71,7 @@ derivatives or two masses, and a quartic is dimension four with no derivative at
 
 **Why the connection has only one slot.** $A^{2}$ is dimension two, and a dimension-two term for a vector is a mass,
 which gauge invariance forbids — this is the article's first use of uniqueness: the only dimension-two invariant
-built from $A$ alone is $A_\imath A_\imath$, and the shift $A_\imath\mapsto A_\imath+\partial_\imath\alpha$ moves it by
+built from $A$ alone is $A_{\imath} A_{\imath}$, and the shift $A_{\imath}\mapsto A_{\imath}+\partial_{\imath}\alpha$ moves it by
 a term no boundary condition removes. $A^{3}$ is dimension three; $A^{4}$ is dimension four and not invariant,
 because the shift produces cubic and quartic terms in $\partial\alpha$. So the vector's only dimension-four slot is
 the curvature squared, and the slot is one.
@@ -90,8 +90,8 @@ Each slot is filled by the unique invariant it admits, with the charge matrix in
 indices contracted give a scalar, and the other contraction, $\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}
 F_{\rho\sigma}$, is the total derivative the completeness article removes.
 
-**The fermion's kinetic term.** $\bar\psi\,\gamma_\imath D_\imath\psi$ with
-$D_\imath=\partial_\imath+\frac{2\pi iϙ}{h}QA_\imath$. The charge enters here, once per species, as an eigenvalue of $Q$ —
+**The fermion's kinetic term.** $\bar\psi\,\gamma_{\imath} D_{\imath}\psi$ with
+$D_{\imath}=\partial_{\imath}+\frac{2\pi iϙ}{h}QA_{\imath}$. The charge enters here, once per species, as an eigenvalue of $Q$ —
 the only place in the list where the matrix is read as a matrix.
 
 **The fermion's mass.** $\bar\psi\psi$, coefficient $m_fc$. There is one such structure per species, because the other
@@ -99,14 +99,14 @@ bilinear, $\bar\psi\gamma_5\psi$, is removed by a chiral rotation: multiplying t
 phases changes it by a total derivative and leaves the kinetic term invariant, so it is a field redefinition and not a
 parameter.
 
-**The scalar's three.** $(D_\imath\Xi)^{\natural}(D_\imath\Xi)$ with the same covariant derivative,
+**The scalar's three.** $(D_{\imath}\Xi)^{\natural}(D_{\imath}\Xi)$ with the same covariant derivative,
 $\Xi^{\natural}\Xi$ with coefficient $\mu^{2}$, and $(\mathrm{Sc}\,\Xi^{\natural}\Xi)^{2}$ with coefficient
 $\lambda$. The two quartic contractions, $(\Xi^{\natural}\Xi)^{2}$ and $\Xi^{\natural}\Xi\,\Xi^{\natural}\Xi$, are one
 structure by the algebra's composition: the second is the first with the trace written twice, and the difference is a
 total derivative of a singlet.
 
 **The vertex.** The vertex is not a fifth kind. It is the kinetic term's expansion: writing
-$D_\imath=\partial_\imath+\frac{2\pi iϙ}{h}QA_\imath$ and multiplying out gives the free kinetic term plus one term linear in
+$D_{\imath}=\partial_{\imath}+\frac{2\pi iϙ}{h}QA_{\imath}$ and multiplying out gives the free kinetic term plus one term linear in
 $A$. The rule counts the vertex separately because the diagram slot needs it separately, and the count of *structures*
 does not change: the vertex's coefficient is the charge the kinetic term already carries.
 
@@ -195,7 +195,7 @@ projection promotes from derived to primitive.
 **Why a diagonal matrix is still a matrix.** A reader may ask why the corpus carries a matrix when one number would
 do. One number does not do: the vertex's strength depends on the species, and the dependence is what the sums above
 compute. A single charge multiplies the matrix; the matrix says which species feels what fraction of it. Writing the
-vertex as $ϙ\gamma_\imath$ alone would be writing the electron's coupling and calling it the photon's.
+vertex as $ϙ\gamma_{\imath}$ alone would be writing the electron's coupling and calling it the photon's.
 
 ## The Four Kinds
 
@@ -277,7 +277,7 @@ what the display prints.
 | $N_{\mathrm{rows}}$ | the number of dimension-four structures |
 | $N_{\mathrm{par}}$ | the number of parameters |
 | $\sum Q^{2}$, $\sum Q^{4}$ | the two charge sums, $\tfrac{14}{3}$ and $\tfrac{98}{27}$ |
-| $D_\imath$ | $\partial_\imath+\frac{2\pi iϙ}{h}QA_\imath$ |
+| $D_{\imath}$ | $\partial_{\imath}+\frac{2\pi iϙ}{h}QA_{\imath}$ |
 
 ## Further Reading
 

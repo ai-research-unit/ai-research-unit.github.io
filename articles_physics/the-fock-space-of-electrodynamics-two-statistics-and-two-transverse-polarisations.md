@@ -144,7 +144,7 @@ often confused.
 
 | route | what is counted | the subtraction | the answer |
 |---|---|---|---|
-| canonical | four components of $A_\imath$, two first-class constraints | $4-2$ | two modes |
+| canonical | four components of $A_{\imath}$, two first-class constraints | $4-2$ | two modes |
 | covariant space | four modes, one condition and its conjugate | $4-2$ | two transverse states |
 | mode expansion | two helicities of a massless vector | none | two states |
 
@@ -153,9 +153,9 @@ is the answer rather than the computation. What the table establishes is that th
 different theory from the constraint analysis's: the same two directions are removed, once as gauge directions and
 once as zero-norm combinations.
 
-**Why the temporal and longitudinal pair, and not another pair.** Because the gauge transformation shifts $A_\imath$
-by $\partial_\imath\Lambda$, and the two modes it can remove are the ones along $k_\imath$: the longitudinal one and
-the temporal one. The transverse modes are orthogonal to $k_\imath$ and are untouched. The pairing is therefore forced
+**Why the temporal and longitudinal pair, and not another pair.** Because the gauge transformation shifts $A_{\imath}$
+by $\partial_{\imath}\Lambda$, and the two modes it can remove are the ones along $k_{\imath}$: the longitudinal one and
+the temporal one. The transverse modes are orthogonal to $k_{\imath}$ and are untouched. The pairing is therefore forced
 by the gauge symmetry's direction and not chosen for convenience.
 
 ## A Worked State

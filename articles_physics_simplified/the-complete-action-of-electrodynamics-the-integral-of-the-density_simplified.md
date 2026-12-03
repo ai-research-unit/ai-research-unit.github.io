@@ -42,9 +42,9 @@ with energy $+ϙ^{2}/(8\pi r_0)$, divergent as $r_0\to0$. The divergence is the 
 
 The variation is bulk plus surface,
 $$
-\delta S=\int_\Omega\mathrm d^{4}r\,(\text{field equations})\,\delta\phi+\oint_{\partial\Omega}\mathrm d\Sigma_\imath\,(\text{boundary current})\,\delta\phi,
+\delta S=\int_\Omega\mathrm d^{4}r\,(\text{field equations})\,\delta\phi+\oint_{\partial\Omega}\mathrm d\Sigma_{\imath}\,(\text{boundary current})\,\delta\phi,
 $$
-and the boundary condition that the variation vanish removes the surface term — the definition of the variational problem. The condition is not an extra physical assumption: a functional whose boundary data float has no stationary points to speak of. The $\theta$ term is a surface term at every order, $F\tilde F=\partial_\imath K^{\imath}$, so it enters no equation of motion. The surface term is also the energy flow through the boundary, and the condition that it vanish is the statement that the region is isolated; when the region is not isolated the term is kept, and it is what a heat bath or a radiating system adds to the account. Stationarity gives $\partial_\imath F_{\imath\jmath}=J_\jmath$ and $(i\gamma_\imath D_\imath-mc)\psi=0$. The quantum weight is $\exp(2\pi iS/h)$; the effective action is the Legendre transform; the Euclidean continuation is $S\mapsto iS_{E}$ with period $h/(kT)$.
+and the boundary condition that the variation vanish removes the surface term — the definition of the variational problem. The condition is not an extra physical assumption: a functional whose boundary data float has no stationary points to speak of. The $\theta$ term is a surface term at every order, $F\tilde F=\partial_{\imath} K^{\imath}$, so it enters no equation of motion. The surface term is also the energy flow through the boundary, and the condition that it vanish is the statement that the region is isolated; when the region is not isolated the term is kept, and it is what a heat bath or a radiating system adds to the account. Stationarity gives $\partial_{\imath} F_{\imath\jmath}=J_{\jmath}$ and $(i\gamma_{\imath} D_{\imath}-mc)\psi=0$. The quantum weight is $\exp(2\pi iS/h)$; the effective action is the Legendre transform; the Euclidean continuation is $S\mapsto iS_{E}$ with period $h/(kT)$.
 
 ### 5. The frames, and what the integral does not change
 

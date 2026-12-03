@@ -102,6 +102,186 @@ It does not compute the QCD phase diagram at nonzero chemical potential, where t
 simulation. It does not treat the colour-superconducting phase at high density, which is a different effective theory.
 And it does not derive the crossover temperature: it quotes it.
 
+## The Pressure, at Leading Order and Beyond
+
+**The free-gas result.** For a gas of $g$ bosonic degrees of freedom at temperature $T$,
+$p=\dfrac{g\pi^2}{90}T^4$; for fermions, $\tfrac78$ of that. The gluon's $16$ and the quark's $4N_cN_f$
+give the Stefan–Boltzmann pressure
+
+$$
+p_{\mathrm{SB}}=\frac{\pi^2T^4}{90}\left[16+\tfrac78\cdot4\cdot3\cdot N_f\right],
+$$
+
+which at $N_f=3$ is $47.5\,\pi^2T^4/90$.
+
+**The interaction correction.** The leading correction is of order $\alpha_s$ and negative:
+
+$$
+p=p_{\mathrm{SB}}\left[1-\frac{15}{4}\frac{\alpha_s}{\pi}+\mathcal O(\alpha_s^{3/2})\right],
+$$
+
+with the $\alpha_s^{3/2}$ the plasmon's contribution — a non-analytic term from the screening of the chromoelectric
+field. The expansion is the category's high-temperature statement and its coefficients are known to order
+$\alpha_s^4\ln\alpha_s$.
+
+**Why the $\alpha_s^{3/2}$ term exists.** Because the static gluon's screening mass is of order $g_sT$, and a
+dimensionless expansion in $g_s$ acquires a non-analytic piece from the ratio $g_sT/T$. The term is a genuine feature of
+the plasma and not a defect of the calculation.
+
+**The dimensional reduction.** At scales above $T$ the theory reduces to a three-dimensional effective theory — EQCD —
+with a Debye mass and a coupling; the reduction is the effective-theory article's construction at finite temperature.
+The reduction's coefficients are matched at the scale $T$ and the three-dimensional theory is then lattice-computed.
+
+**Where the perturbative expansion stops.** Around $T\approx3T_c$, where $\alpha_s$ is of order one half. Below that the
+lattice is the only quantitative tool, and the equation of state is a lattice output.
+
+**What the pressure measures.** The number of degrees of freedom that are active. At high temperature it approaches the
+Stefan–Boltzmann value from below; at low temperature it approaches the pion gas's, which is $3\pi^2T^4/90$; the ratio's
+rise is the transition's thermodynamic signature.
+
+## The Polyakov Loop, Written
+
+**The definition.** $L(\vec x)=\dfrac1{N_c}\mathrm{Tr}\,\mathcal P\exp\Bigl(ig_s\int_0^{1/T}\mathrm d\tau\,
+G_{a,4}(\tau,\vec x)T_a\Bigr)$, the trace of the Wilson line along the Euclidean time direction.
+
+**What it measures.** The free energy of a static colour source: $\langle L\rangle=e^{-F_q/T}$. In the confined phase
+$F_q=\infty$ and $\langle L\rangle=0$; in the deconfined phase $F_q$ is finite and $\langle L\rangle\neq0$.
+
+**The centre symmetry.** A gauge transformation periodic up to an element $z\in\mathbb Z_3$ multiplies $L$ by $z$. The
+action is invariant and $L$ is not, so $\mathbb Z_3$ is a symmetry of the pure-gauge theory that $L$ breaks
+spontaneously at the transition.
+
+**Where the symmetry goes with quarks.** A quark has colour and the transformation multiplies its boundary condition by
+$z$, so dynamical quarks break the centre symmetry explicitly. The transition is then a crossover and $L$ is an
+approximate order parameter.
+
+**The renormalisation.** $L$'s expectation diverges with the lattice spacing, and the renormalised $L$ is defined by
+dividing by the static Wilson line's ultraviolet part. The renormalisation is scheme-dependent and the article states
+the convention.
+
+**The relation to the string tension.** In the confined phase $\langle L\rangle\sim e^{-\sigma/T\cdot1/T}$ up to
+prefactors, where the exponent is the area of a long thin loop. The relation is the reason $L$ is called an order
+parameter even when the symmetry is only approximate.
+
+**What $L$ does not tell you.** It does not tell you whether the transition is first-order, second-order or a crossover
+in the full theory; that requires the susceptibility and the chiral condensate together, and the article's numbers
+section supplies both.
+
+## The Transition, in Numbers
+
+**The pseudocritical temperature.** $T_c=156.5\pm1.5\ \mathrm{MeV}$ from the chiral susceptibility's peak, and a
+consistent value from the Polyakov loop's susceptibility. The two peaks coincide within errors, which is the statement
+that the chiral and deconfinement crossovers are one crossover.
+
+**The energy density.** $\epsilon_c\approx0.42\ \mathrm{GeV/fm}^3$ at the crossover, against the Stefan–Boltzmann value
+of about $12\ \mathrm{GeV/fm}^3$ at $T=300\ \mathrm{MeV}$. The rise spans a factor of thirty over a range of $100\
+\mathrm{MeV}$.
+
+**The width.** The crossover's width is about $20\ \mathrm{MeV}$ in temperature, and the pressure's rise is smooth. The
+width is the reason a precise $T_c$ requires a definition — the peak of a susceptibility — and the article says which.
+
+**The chiral condensate's behaviour.** $\langle\bar qq\rangle(T)$ falls from its vacuum value to about half at
+$T_c$ and to a tenth by $T=1.2T_c$. The fall is the chiral restoration, and its sharpness is the crossover's.
+
+**The deconfinement parameter's behaviour.** $\langle L\rangle$ rises from near zero at $T_c$ to about $0.4$ at
+$1.5T_c$ in the renormalised convention. The rise is slower than the condensate's fall, which is why the two
+susceptibilities' peaks are close but not identical.
+
+**The trace anomaly's peak.** $\Delta=(\epsilon-3p)/T^4$ peaks near $1.1T_c$ at a value of about $4$, which is the
+statement that the interaction's contribution to the pressure is largest just above the transition. The peak is the
+lattice's most striking thermodynamic feature and it has no perturbative explanation.
+
+**What the numbers do not fix.** The order of the transition in the chiral limit, which is expected to be second order
+for $N_f=2$ and first order for $N_f=3$, and which the physical quark masses place off the critical line.
+
+## The Equation of State, in a Table
+
+**The three quantities.** $\epsilon/T^4$, $p/T^4$ and $s/T^3$ with $s=(\epsilon+p)/T$. Two are independent, and the
+third follows from the thermodynamic identity.
+
+**The shape at low temperature.** A pion gas: $p/T^4=3\pi^2/90\approx0.33$, rising as more species are excited. The
+resonance gas improves the agreement and the improvement is the hadron-resonance-gas model's content.
+
+**The shape at high temperature.** The Stefan–Boltzmann value $p/T^4=(16+\tfrac72N_f)\pi^2/90\approx4.7$ at $N_f=3$,
+approached from below with the $\alpha_s$ corrections. The approach is slow and the article's table shows it.
+
+**The interpolation.** No analytic formula covers the crossover. The lattice's tabulated equation of state is the
+category's input for the hydrodynamic simulations, and the parametrisations in use are fits to it.
+
+**The speed of sound.** $c_s^2=\mathrm dp/\mathrm d\epsilon$ falls through a minimum near $T_c$ at about $0.15$ and
+rises toward $1/3$. The dip is the softest-point signature and it is measured in heavy-ion collisions through the
+flow's harmonic structure.
+
+**The trace anomaly's integral.** $\int_0^\infty\mathrm dT\,\Delta/T=\epsilon-3p$'s integral is related to the
+vacuum's energy, and the statement is the equation of state's sum rule. The lattice's $\Delta$ satisfies it.
+
+**Why the table is in this article and not in the fluid one.** Because the table is a closure: the fluid article
+supplies the variables and the conservation laws, and this article supplies the numbers that close them. A reader who
+wants the equations reads the fluid article; a reader who wants the numbers reads this one.
+
+## Transport: What Is Computed and What Is Not
+
+**The shear viscosity.** $\eta$ is a transport coefficient of the plasma, and the category's perturbative computation
+gives $\eta/s$ of order $1/(g_s^4\ln g_s)$, which at realistic couplings is larger than the lattice's. The
+discrepancy is the strong-coupling regime's, and the article states it.
+
+**The conjectured bound.** $\eta/s\ge1/4\pi$ is a conjecture from holography, not a theorem of the category. The
+measured and lattice values sit near the bound, and the proximity is the category's qualitative statement about the
+plasma's perfection.
+
+**The bulk viscosity.** $\zeta$ vanishes for a conformal fluid and is nonzero for QCD because the trace anomaly is
+nonzero. The relation $\zeta\propto(\epsilon-3p)$'s deviation is the statement, and the bulk viscosity's peak near
+$T_c$ is the softest-point signature.
+
+**The conductivity.** The quark-number and colour conductivities are transport coefficients of the plasma and are
+computed on the lattice and in perturbation theory. The category quotes them and the article does not derive them.
+
+**What is not computed.** The full set of second-order hydrodynamics' coefficients, the relaxation times, and the
+transport in the hadronic phase. The statement is the category's boundary and the simulations' error budget names it.
+
+**Why transport belongs here.** Because it is a property of the substance the fluid article describes, and because the
+heavy-ion programme's quantitative claims are transport claims. The article's job is to say which are computed and which
+are fitted, and it says so.
+
+## Checks
+
+**The Stefan–Boltzmann count.** $16$ from the gluon, $4N_cN_f\cdot\tfrac78$ from the quarks: at $N_f=3$,
+$16+31.5=47.5$. The count matches the thermodynamic article's introduction and the plasma's measured pressure's
+high-temperature limit.
+
+**The $T_c$ check.** $156.5\pm1.5\ \mathrm{MeV}$ from two susceptibilities, consistent within errors. The check is the
+coincidence of the chiral and deconfinement crossovers.
+
+**The trace-anomaly check.** $\Delta$'s peak value is about $4$ near $1.1T_c$, and its integral reproduces the vacuum
+energy's difference. The check is the sum rule.
+
+**The Polyakov-loop check.** $\langle L\rangle=0$ in the pure-gauge confined phase and $\neq0$ above $T_c$; the
+$\mathbb Z_3$ transformation multiplies $L$ by $z$. The check is the symmetry's action.
+
+**The speed-of-sound check.** $c_s^2\to1/3$ at high temperature and dips to about $0.15$ near $T_c$. Both limits are
+computed and the dip is measured.
+
+**The consistency check with the fluid article.** The closure this article supplies satisfies the conservation laws of
+the fluid article's charts, and the variables are the same. The check is that the equation of state's $\epsilon$ and $p$
+are the charts' $T_{00}$ and $\tfrac13T_{ii}$ in equilibrium.
+
+**The consistency check with the effective theory.** Below $T_c$ the equation of state is the pion gas's, which is the
+chiral Lagrangian's free limit. The check is that the two descriptions' low-temperature limits agree.
+
+## Summary of Notation
+
+| Symbol | Meaning |
+|---|---|
+| $p$, $\epsilon$, $s$ | pressure, energy density, entropy density |
+| $T_c$ | pseudocritical temperature |
+| $L$ | Polyakov loop |
+| $\langle\bar qq\rangle$ | chiral condensate |
+| $\Delta$ | trace anomaly, $(\epsilon-3p)/T^4$ |
+| $c_s$ | speed of sound |
+| $\eta$, $\zeta$ | shear and bulk viscosities |
+| $N_f$ | flavour number |
+| $\alpha_s$ | the strong coupling |
+
 ## Summary
 
 The thermodynamic closure turns the three-chart fluid into a substance with an equation of state. Above the crossover

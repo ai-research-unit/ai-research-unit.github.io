@@ -39,7 +39,7 @@ which is which on every page.
 element of $\mathbb{B}$, and a reader who is not told so at the front will read the rest of the category as a
 derivation. This article states the wall once, with its premise, so that the nineteen articles behind it can use
 $g_s$, $T_a$ and $f_{abc}$ without each one re-opening the question. It also fixes the conventions, because a
-category that writes $\sum_\imath\varepsilon_\imath$ and a category that writes a mostly-minus metric are not the same
+category that writes $\sum_{\imath}\varepsilon_{\imath}$ and a category that writes a mostly-minus metric are not the same
 category.
 
 ## What the Category Is
@@ -159,19 +159,19 @@ statement of what kind of object it is.
 
 Stated once here and referred to thereafter.
 
-**Coordinates and metric.** The derivative is $\partial/\partial R_\imath$; the metric is the unit metric $(1,1,1,1)$
-on the biquaternion coordinates; every four-index sum obeys the sign rule $\sum_\imath X_\imath Y_\imath=-X\cdot Y$.
+**Coordinates and metric.** The derivative is $\partial/\partial R_{\imath}$; the metric is the unit metric $(1,1,1,1)$
+on the biquaternion coordinates; every four-index sum obeys the sign rule $\sum_{\imath} X_{\imath} Y_{\imath}=-X\cdot Y$.
 A display here and the same display in a mostly-minus text differ by the sign of every summed pair.
 
 **No raised index.** Every index is written low, and every contraction is a sum with the weight
-$\sum_\imath\varepsilon_\imath$, with $\varepsilon_t=+1$.
+$\sum_{\imath}\varepsilon_{\imath}$, with $\varepsilon_t=+1$.
 
-**Dirac matrices.** Written low and contracted as $\sum_\imath\varepsilon_\imath\gamma_\imath X_\imath$. The quark
-term is $-i\sum_\imath\varepsilon_\imath\gamma_\imath D_\imath-m_f$.
+**Dirac matrices.** Written low and contracted as $\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath} X_{\imath}$. The quark
+term is $-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath} D_{\imath}-m_f$.
 
 **Indices.** Triplet $i,j,k,l=1,2,3$; adjoint $a,b,c=1,\dots,8$; flavour $f$. The triplet index never mixes with
 flavour. Generators $T_a=\digamma_{\mathrm{gmn},a}/2$ with $\mathrm{Tr}(T_aT_b)=\tfrac12\delta_{ab}$; the covariant
-derivative is $D_\imath=\partial/\partial R_\imath-ig_sG_{a,\imath}T_a$ on the triplet, $-T_a^{*}$ on the
+derivative is $D_{\imath}=\partial/\partial R_{\imath}-ig_sG_{a,\imath}T_a$ on the triplet, $-T_a^{*}$ on the
 antitriplet, and $-if_{abc}$ on the octet.
 
 **Gauge parameter.** $\zeta$, with $\zeta=1$ the Feynman representative.
@@ -204,6 +204,190 @@ are the reason the word *imported* appears on every page that prints a colour in
 for any group it is handed. What it cannot do is hand itself the group. The strong sector is therefore the clearest
 case in the corpus of a category that is exact as kinematics and imported as a representation — and the articles that
 follow are written to keep that distinction visible rather than to close it.
+
+## The Three Moves, Compared
+
+The display at the front of the article is short, and each arrow is a different kind of operation. Written as a
+ledger rather than as a diagram, the comparison is:
+
+| Move | Acts on | Changes | Does not change | Its inverse |
+|---|---|---|---|---|
+| Projection onto $\mathrm{SU}(3)$ | the parameter list and the carrier list | nineteen numbers to eight | the value of every surviving number | none: information is deleted |
+| Decoupling of the heavy carriers | the spectrum | which states are asymptotic | every parameter | integrating back in, at a cost in operators |
+| Dictionary into $\mathbb{B}$ | the notation of the surviving terms | how a term is written | the term | partial, as section 6 states |
+
+**Why the distinction is load-bearing.** The three moves are routinely conflated in the literature of unification,
+and the conflation produces a specific error: a reader who thinks the projection is a rewriting will ask why the
+electroweak parameters cannot be recovered, and a reader who thinks the dictionary is a derivation will ask why the
+colour index is not in the algebra. The category's first article exists to make the three separable, and every later
+article refers to this table rather than re-deriving the distinction.
+
+**The projection is a specialisation, not an approximation.** A specialisation keeps the surviving equations exact and
+deletes the rest. This is why the strong sector can be written as a closed category at all: if the projection were an
+approximation, every QCD result would carry an electroweak correction as a matter of principle, and the category would
+have to state a truncation error on every page. It does not, because at dimension four and at energies below the
+restructuring scale the deleted rows have no carrier to act through.
+
+**The decoupling is where the spectrum, not the density, changes.** A reader can see the difference by asking what
+happens to a number: after the projection the parameters are fewer, after the decoupling they are the same. The
+decoupling's content is that the heavy states stop being asymptotic, and the statement is about the Hilbert space
+rather than about the Lagrangian.
+
+**The dictionary is where the algebra is entered, and it stops at the first colour index.** For the abelian sector the
+dictionary is total: every term of the display has a biquaternionic form and the map is invertible. For the strong
+sector it is total on the kinematics and undefined on the representation, and the next section states exactly where
+the undefined part begins.
+
+## What the Dictionary Reaches and What It Does Not
+
+The dictionary is the third arrow, and its partiality is the subject of the whole category. It is worth being precise
+about the boundary, because "the colour is imported" is a slogan until the reachable and the unreachable are listed
+separately.
+
+**Reachable: the connection.** The gluon potential is a one-form valued in the adjoint, $G_{a,\imath}$, and the
+biquaternionic connection $\tilde G_{\Phi}=\sum_{\imath} G_{a,\imath}e_{\imath} T_a$ is a one-form valued in
+$\mathbb{B}\otimes\mathfrak{su}(3)$. The algebra acts on the spacetime index and does nothing to the colour index, so
+every operation that touches the spacetime index alone — the exterior derivative, the Hodge star on a fixed colour
+component, the split into electric and magnetic parts — is the algebra's and is exact.
+
+**Reachable: the curvature's definition.** $\tilde G_{a,\imath\jmath}=\partial_{\imath} G_{a,\jmath}-
+\partial_{\jmath} G_{a,\imath}+g_sf_{abc}G_{b,\imath}G_{c,\jmath}$ is a definition, and the only part of it the algebra
+supplies is the antisymmetrised derivative. The commutator term is a matrix product in the colour space, which is
+associativity applied to an imported product.
+
+**Reachable: the Bianchi identity.** Because the colour product is associative, the commutator satisfies the Jacobi
+identity, and the identity $\sum_{\imath} D_{\imath}\tilde G_{a,\imath\jmath}=0$ follows in three lines. The category gets
+this for free and it is worth naming as free: it is the one structural result that an imported non-abelian group
+supplies without any extra input.
+
+**Reachable: minimal coupling.** The prescription $\partial_{\imath}\mapsto D_{\imath}=\partial_{\imath}-ig_sG_{a,\imath}
+T_a$ is the same prescription the electrodynamic category uses with $T_a=1$, and the algebra's role in it is to
+provide the derivative. The tensor structure is the colour space's.
+
+**Unreachable: the triplet.** $\mathbb{B}\cong M_2(\mathbb{C})$ has one simple module, $\mathbb{C}^2$, and every
+module is a sum of copies of it. A three-dimensional complex module cannot be built, so the quark's $\mathbf 3$ is not
+a module over the algebra under any choice of basis. This is the obstruction the article calls the module's, and it is
+independent of which real form of the group is used.
+
+**Unreachable: the octet's dimension.** The compact part of the algebra is $\mathfrak{u}(2)$, of real dimension four,
+and $\mathfrak{su}(3)$ has real dimension eight. The count is decisive under the premise stated in section 5, and the
+premise is exactly the choice of the compact real form as the physical gauge algebra.
+
+**Unreachable: a reason for three.** Nothing in $\mathbb{B}$ distinguishes two from three, so the number of colours is
+a measurement. The primordial category's $\mathrm{SU}(4)$ explains why three and not another number *given* the
+restructuring, and the explanation is imported with the same status as the group.
+
+**The shape of the boundary, in one sentence.** The dictionary is a bijection on spacetime kinematics and a constant
+function on internal representation: it can rewrite any expression whose only indices are $\imath,\jmath$, and it can
+say nothing about an expression indexed by $a$ or $i$.
+
+## The Wall's Two Obstructions, Tested
+
+Both obstructions are stated in section 5. Each admits a test, and the tests are worth recording because a reader who
+suspects the wall of being an artefact of notation can run them.
+
+**Test of the group's obstruction: dimension counting on the compact real form.** Take the fifteen-parameter algebra of
+$\mathrm{SU}(4)$ and ask which subalgebras of real dimension eight it contains. The answer is a family, and
+$\mathfrak{su}(3)$ is one of them, sitting as the stabiliser of a vector. Now ask which of those eight-dimensional
+subalgebras lie inside $\mathfrak{u}(2)=\mathfrak{su}(2)\oplus\mathfrak{u}(1)$. None does: a four-dimensional algebra
+has no eight-dimensional subalgebra. The test passes trivially, and its triviality is the point — no amount of
+cleverness in choosing generators will help, because the obstruction is a dimension count and not a closure problem.
+
+**Test of the module's obstruction: the even-dimension theorem.** Let $M$ be a finite-dimensional module over
+$M_2(\mathbb{C})$. Then $M\cong(\mathbb{C}^2)^{\oplus n}$ and $\dim_{\mathbb{C}}M=2n$. A triplet would need $n=3/2$.
+The test is short, it uses only the classification of modules over a full matrix algebra, and it does not presuppose the
+compact real form. This is why the article separates the two failures: the second survives a reader who rejects the
+first's premise.
+
+**What a non-compact embedding would and would not buy.** Drop the premise and take a non-compact real form of the
+complexified algebra. The dimension obstruction to containing $\mathfrak{su}(3)$ softens, because real forms of
+different signatures have different subalgebra lattices. What does not soften is the module's obstruction, since it is
+a statement about $\mathbb{C}$-linear structure and not about real forms. A non-compact route would therefore still
+have to adjoin the triplet, and it would additionally have to explain why the physical gauge algebra is non-compact,
+which is a statement about the spectrum that no version of the framework supplies.
+
+**The address, restated as a test.** Ask whether $\mathrm{SU}(3)$'s generators are elements of $\mathbb{B}$. They are
+not: each is a traceless anti-Hermitian $3\times3$ matrix, and $\mathbb{B}$'s elements are $2\times2$. The address is
+the enlarged carrier, $M_2(\mathbb{B})\cong M_4(\mathbb{C})$, where a $3\times3$ block sits with the fourth direction
+inert. The test is a matrix-size comparison and it settles the question in one line.
+
+## The Category's Debt to Its Neighbours
+
+A category that imports its group has to say from where, and the answer is a chain of three.
+
+**Above: the Standard Model.** The parent supplies the six quark masses through its Yukawa sector, the vacuum angle
+through its theta term, and the strong coupling as one of its two gauge couplings. What the parent does not supply is
+the projection's justification: the parent's parameter list is nineteen and the strong sector's is eight, and the
+eleven deletions are the projection's decision. The parent article states the same count from its own side.
+
+**Above that: the primordial category.** The primordial $\mathrm{SU}(4)$ supplies the group's address as a stabiliser
+and, with it, the only explanation in the corpus of why the number of colours is three: the rank and the projection
+fix it. What the primordial category does not supply is the reason the restructuring happens at the scale it does.
+
+**Beside: electrodynamics.** The abelian category supplies the model for what a partial dictionary looks like when it
+is total, the conventions that make the two comparable, and the limit $f_{abc}\to0$ that turns every strong equation
+into an electromagnetic one. Almost every section of this category states its content twice for that reason: once in
+the strong form and once as the abelian limit, so that the reader can see which part of a statement is colour and
+which part is gauge theory.
+
+**Below: the free layer.** Multiplying the coupling by zero deletes every vertex and leaves the kinetic terms. The free
+layer is the last row of every case ledger, and it is the category's own de-gauging limit rather than a different
+category.
+
+**What the debt means for a reader.** A statement in this category can be checked against three different baselines:
+the Standard Model for its parameters, the primordial category for its group, and electrodynamics for its structure.
+Where the three baselines agree, the statement is as safe as the corpus gets. Where they disagree, the article says
+which one it follows, and section 6's conventions are the record of the choices.
+
+## Checks
+
+The category's opening article is mostly statements about counts and dimensions, so the checks are arithmetic and they
+are worth printing.
+
+**The parameter arithmetic.** Three charged-lepton masses, six quark masses, four CKM parameters, two gauge couplings,
+the vacuum value, the Higgs mass, the strong coupling and the vacuum angle: $3+6+4+2+1+1+1+1=19$. Deleting the
+charged leptons (3), the CKM parameters (4), the two electroweak couplings and the vacuum value (3) and the Higgs mass
+(1) removes eleven and leaves $6+1+1=8$. The two surviving non-mass parameters are $g_s$ and
+$\theta_{\mathrm{QCD}}$.
+
+**The group arithmetic.** $\dim\mathfrak{su}(3)=N_c^2-1=8$; $\mathrm{rank}\,\mathfrak{su}(3)=2$; the adjoint is
+$\mathbf 8$; the fundamental is $\mathbf 3$; the Casimirs are $C_A=N_c=3$, $C_F=(N_c^2-1)/2N_c=\tfrac43$,
+$T_R=\tfrac12$. Every one of these is a function of $N_c$ alone, which is the precise sense in which the group's
+representation theory is imported whole once three is granted.
+
+**The obstruction arithmetic.** $\dim_{\mathbb{R}}\mathfrak{u}(2)=4<8=\dim_{\mathbb{R}}\mathfrak{su}(3)$;
+$\dim_{\mathbb{C}}\mathbb{C}^3=3$ is odd against every module's even dimension. Two inequalities, both exact.
+
+**The address arithmetic.** $\dim_{\mathbb{C}}M_4(\mathbb{C})=16$ against $\dim_{\mathbb{C}}M_2(\mathbb{C})=4$; the
+enlargement doubles each side, which is why the fourth direction is inert rather than dynamical.
+
+**The anomaly arithmetic, for completeness.** $b_0=11-\tfrac23N_f$ vanishes at $N_f=16.5$, so the last asymptotically
+free integer is $16$ and the first non-free one is $17$. The category quotes both numbers in three articles and they
+agree.
+
+**The sign conventions, checked against a known result.** With $\beta_{g_s}=-g_s^3b_0/16\pi^2$ and $b_0>0$, the
+coupling falls with energy, which is asymptotic freedom. Flipping the sign of the theta term flips the sign of the
+instanton's contribution to a CP-odd observable and leaves $b_0$ alone. Both statements are the ones the Standard
+Model's strong sector makes, and the category reproduces them without adjusting a convention.
+
+## Summary of Notation
+
+| Symbol | Meaning | Status |
+|---|---|---|
+| $\mathbb{B}$ | the biquaternion algebra, $\cong M_2(\mathbb{C})$ | the framework's |
+| $\mathrm{SU}(3)$ | the strong group, rank two, dimension eight | imported |
+| $N_c=3$ | the number of colours | measured |
+| $\mathbf 3$, $\bar{\mathbf 3}$, $\mathbf 8$ | fundamental, antifundamental, adjoint | group theory |
+| $T_a$, $a=1,\dots,8$ | the generators, $T_a=\digamma_{\mathrm{gmn},a}/2$ | imported |
+| $f_{abc}$, $d_{abc}$ | structure constants, symmetric tensor | imported |
+| $C_A=3$, $C_F=\tfrac43$, $T_R=\tfrac12$ | Casimirs | functions of $N_c$ |
+| $G_{a,\imath}$ | the gluon potential, adjoint-valued one-form | native kinematics |
+| $G_{a,\imath\jmath}$ | the field strength | native kinematics |
+| $g_s$ | the strong coupling | measured |
+| $m_f$, $f=1,\dots,6$ | quark masses | measured here, derived in the parent |
+| $\theta_{\mathrm{QCD}}$ | the vacuum angle | measured, bounded |
+| $b_0=11-\tfrac23N_f$ | the one-loop coefficient | computed |
+| $\Lambda_{\mathrm{QCD}}$ | the scale the running produces | not a parameter |
 
 ## Summary
 

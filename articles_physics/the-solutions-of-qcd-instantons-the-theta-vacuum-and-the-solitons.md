@@ -21,7 +21,7 @@ quenched theory is a case. A reader who conflates them will look for the instant
 ## The Spin-One Solutions
 
 **The instanton.** A finite-action solution of the Euclidean equation with unit topological charge,
-$A_\imath=\frac{2}{g_s}\eta_{a\imath\jmath}(r-r_0)_\jmath/\big((r-r_0)^2+\rho^2\big)$ for the $\mathrm{SU}(2)$
+$A_{\imath}=\frac{2}{g_s}\eta_{a\imath\jmath}(r-r_0)_{\jmath}/\big((r-r_0)^2+\rho^2\big)$ for the $\mathrm{SU}(2)$
 subgroup, with $\eta$ the 't Hooft symbol. Its action is $8\pi^2/g_s^2$ and saturates the bound $S\ge8\pi^2|Q|/g_s^2$,
 which is the statement that the solution is self-dual. For $\mathrm{SU}(2)$ it has eight moduli — four for position,
 one for size, and three for the global orientation — and the size modulus is the one that matters physically: it is
@@ -70,6 +70,280 @@ description of the vacuum at the scales where the strong interaction is strong �
 and here the parameter is $1/g_s^2$, which is small only at short distances. Every semiclassical statement in this
 section is a short-distance statement, and the reader should carry that qualification from here to the effective
 theory.
+
+## The Self-Duality Bound, Derived
+
+The instanton's action is quoted above as $8\pi^2/g_s^2$ and the bound as $S\ge8\pi^2|Q|/g_s^2$. The derivation is
+three lines and it is worth having, because the bound is the reason the solution is stable under the classical scaling
+that would otherwise shrink it.
+
+**The square.** In Euclidean signature, with $\tilde G_{a,\imath\jmath}=\tfrac12\epsilon_{\imath\jmath\varkappa\lambda}
+G_{a,\varkappa\lambda}$,
+
+$$
+\sum_{a,\imath\jmath}\bigl(G_{a,\imath\jmath}\mp\tilde G_{a,\imath\jmath}\bigr)^2
+=2\sum G^2\mp4\sum G\tilde G\ \ge 0 ,
+$$
+
+using $\sum\tilde G^2=\sum G^2$ and $\sum G\tilde G=\sum\tilde GG$. Hence
+$\sum G^2\ge2\bigl|\sum G\tilde G\bigr|$ point by point.
+
+**The integral.** Integrating and inserting the topological normalisation
+$\int\sum G\tilde G=32\pi^2Q$ with $Q\in\mathbb Z$,
+
+$$
+S=\frac{1}{4}\int\sum G^2\ \ge\ \frac12\left|\int\sum G\tilde G\right|=\frac{8\pi^2}{g_s^2}|Q| .
+$$
+
+**Equality.** The bound is saturated exactly when $G=\pm\tilde G$: self-dual or anti-self-dual configurations. The
+instanton is the $Q=1$ self-dual solution, the anti-instanton the $Q=-1$ anti-self-dual one, and the inequality is
+therefore a statement about the *first-order* equation $G=\tilde G$ rather than about the second-order equation of
+motion. A self-dual configuration automatically solves the equation of motion, because the Bianchi identity
+$D\tilde G=0$ becomes the equation of motion $DG=0$; the converse is false.
+
+**Why this matters for stability.** A configuration with $Q\neq0$ cannot shrink to zero size while keeping its
+topological charge, because the action is bounded below by a positive number. The bound is a topological obstruction
+to collapse, and it is the reason the instanton is a solution and not just a field configuration.
+
+**The instanton's shape, and where the scale enters.** The solution
+$G_{a,\imath}=\frac{2}{g_s}\eta_{a\imath\jmath}(r-r_0)_{\jmath}/((r-r_0)^2+\rho^2)$ depends on a size $\rho$, and the
+action does not: every $\rho$ gives the same $8\pi^2/g_s^2$. The size is a modulus, not a parameter, and the classical
+theory has no preference among sizes. That degeneracy is what the quantum theory breaks, and the breaking is the
+subject of the two sections that follow.
+
+## The Moduli Space, Counted
+
+The instanton of charge one is not one configuration but a family, and the family's dimension is a number the category
+quotes and rarely derives.
+
+**$\mathrm{SU}(2)$: eight.** Four for the position of the centre; one for the size; three for the global orientation in
+the adjoint — the rotations of the $\mathrm{SU}(2)$ that leave the solution's form invariant. The count is
+$4N_c$ at $N_c=2$: $4\cdot2=8$.
+
+**$\mathrm{SU}(3)$: twelve.** The same formula, $4N_c=12$: four position, one size, and seven orientation angles
+(counting the $8-1=7$ directions of the coset). The category needs twelve because the embedding is in $\mathrm{SU}(3)$
+and the extra four moduli are the embedding's.
+
+**General $N_c$: $4N_c$.** The pattern is exact for charge one in the fundamental, and it is the dimension of the
+ADHM data modulo the symmetry that acts on them. The category's ADHM article constructs the data; this article records
+only the count, because the count is what appears in the integration measure of the gas.
+
+**What the size modulus does.** The classical action is independent of $\rho$, so the classical measure is flat in
+$\rho$. Quantum corrections from the running make the effective action depend on $\rho$ through $1/g_s^2(\rho)$,
+which decreases as $\rho$ increases. The result is a distribution peaked at small $\rho$ and cut off at large $\rho$ by
+the growth of the coupling — the competition the article's instanton paragraph names.
+
+**Why the small-$\rho$ end is under control.** At small size the coupling is small, the one-loop determinant is a
+controlled approximation, and the semiclassical expansion has a small parameter. At large size no expansion parameter
+exists, and the gas picture fails. The failure is not a technicality: it is the statement that the semiclassical
+description of the vacuum stops at the scale where the strong interaction becomes strong.
+
+**What is not counted.** The measure's normalisation requires the one-loop determinant, which requires the fluctuation
+operator's spectrum in the instanton background. The category states the determinant's existence and its role in the
+$\theta$-dependence; it does not compute it, and the article on the dilute gas is explicit that the omission is where
+the quantitative predictions stop.
+
+## The Instanton's Effect on Fermions
+
+The instanton's most consequential property is not its action but its effect on the fermion determinant, and that
+effect is a count of zero modes.
+
+**The index.** In a background of topological charge $Q$, the Dirac operator has $|Q|$ normalisable zero modes per
+flavour of one chirality and none of the other. The statement is the Atiyah–Singer index theorem specialised to the
+fundamental representation, and its content for the category is that the instanton is not invisible to quarks.
+
+**The 't Hooft vertex.** With $N_f$ flavours, a charge-one instanton absorbs one left-handed quark of every flavour and
+emits one right-handed quark of every flavour. The effective interaction is a $2N_f$-fermion operator,
+
+$$
+\mathcal L_{\mathrm{tH}}\ \propto\ \left(\frac{8\pi^2}{g_s^2}\right)^{\!2}e^{-8\pi^2/g_s^2}\prod_{f}\bigl(\bar q_{f,L}q_{f,R}\bigr),
+$$
+
+with the exponential the tunnelling amplitude and the prefactor the determinant's. It violates the axial charge by
+$2N_f$ units, which is exactly the amount the anomaly allows.
+
+**Why this is the anomaly's mechanism in configuration space.** The divergence of the axial current is
+$\partial_{\imath} j^5_{\imath}=2\sum_fm_f\bar q_fi\gamma_5q_f+\dfrac{g_s^2N_f}{16\pi^2}\sum G\tilde G$. The second term
+integrates to $2N_fQ$, so a configuration with $Q=1$ changes the axial charge by $2N_f$ even when the quarks are
+massless. The instanton is the configuration that realises the anomaly, and the vertex is what the realisation looks
+like in the effective theory.
+
+**What the vertex does and does not do.** It generates a mass for the $\eta'$ — the one pseudoscalar the chiral
+symmetry does not protect, because the axial anomaly breaks the axial $\mathrm{U}(1)$ that would have protected it.
+It does not generate masses for the pions, whose protection is the non-anomalous $\mathrm{SU}(N_f)_A$. That
+selectivity is the sharpest test of the mechanism, and it is why the $\eta'$ mass is the category's one quantitative
+instanton success.
+
+**The 't Hooft vertex in the algebra.** With the fermion bilinears written as biquaternion products, the vertex is a
+product of $N_f$ scalars times an exponential; the algebra supplies the bilinears and the colour supplies the
+determinant's normalisation. Nothing in the vertex requires a colour index in the algebra, which is why the ADHM
+article can write it in $\mathbb{B}$ and the embedding as a transcription.
+
+## The Theta Vacuum, Constructed
+
+**The vacua.** The classical vacua of the Euclidean theory are labelled by an integer $n$, the winding number of the
+gauge transformation that produced them from $G=0$. They are not gauge-equivalent, because the winding number is not
+changed by a small gauge transformation, and they are degenerate, because the action of each is zero.
+
+**The superposition.** The physical vacuum is
+$|\theta\rangle=\sum_ne^{in\theta_{\mathrm{QCD}}}|n\rangle$. The superposition is forced by two requirements: that a
+large gauge transformation with winding $m$ act as a symmetry, which requires the relative phases to be $e^{in\theta}$;
+and that the vacuum be an eigenstate of the Hamiltonian, which requires the sum.
+
+**The consequence for the action.** Computing the partition function in $|\theta\rangle$ gives the path integral with
+the theta term included, with coefficient $\theta$. The angle is therefore not an extra term added by hand: it is the
+label of the vacuum, and the term in the density is what the label looks like in the configuration-space integral.
+
+**Cluster decomposition.** A superposition of winding sectors is required for cluster decomposition, because a
+configuration that is a sum of widely separated instantons and anti-instantons has a definite $Q$ only if the sectors
+are coherently superposed. This is the argument that makes the theta vacuum physical rather than a formal device.
+
+**The topological susceptibility.** The $\theta$-dependence of the vacuum energy is
+$E(\theta)=\tfrac12\chi_t\theta^2+\dots$ at small angle, with $\chi_t$ the topological susceptibility. The category
+quotes $\chi_t\approx(180\ \mathrm{MeV})^4$ from the lattice, and it is the number that fixes the axion's mass once the
+axion's decay constant is chosen.
+
+**What the construction assumes.** That the winding number is defined, which requires the configuration space to be
+compactified, which requires the fields to fall off at infinity. In a finite volume the construction is more delicate
+and the category states it in the lattice article rather than here.
+
+**Why the angle's smallness is not explained.** The construction makes $\theta$ a parameter; it does not make it small.
+The measured bound $|\bar\theta|\lesssim10^{-10}$ is a fact the construction accommodates and does not produce, and
+the article on strong CP states the two readings of that fact.
+
+## Derrick's Theorem, Worked
+
+The Skyrme soliton exists because of a scaling argument that fails by one term, and the argument is worth doing because
+it is the category's clearest example of a stability statement that is not a dynamical calculation.
+
+**The scaling.** In $d$ spatial dimensions take a static configuration and rescale $x\mapsto\lambda x$. A term with
+$2k$ derivatives scales as $\lambda^{d-2k}$. In $d=3$ the two-derivative term scales as $\lambda^{+1}$ and the
+four-derivative term as $\lambda^{-1}$, so
+
+$$
+E(\lambda)=\lambda E_2+\lambda^{-1}E_4 ,
+$$
+
+with $E_2,E_4>0$ for a nonzero configuration.
+
+**The two-derivative case.** With $E_4=0$, $E(\lambda)=\lambda E_2$, which is minimised at $\lambda\to0$: the
+configuration shrinks. This is Derrick's theorem: a sigma model alone has no stable static solution in three
+dimensions.
+
+**The four-derivative case.** With both terms, $E'(\lambda)=E_2-\lambda^{-2}E_4$ vanishes at
+$\lambda_*=\sqrt{E_4/E_2}$, and $E''=2\lambda^{-3}E_4>0$, so the stationary point is a minimum. The bound
+$E(\lambda)\ge2\sqrt{E_2E_4}$ follows from the arithmetic–geometric mean, and it is saturated at $\lambda_*$. A
+stable static solution therefore exists as soon as the four-derivative term is present, and the minimisation over
+$\lambda$ is the whole of the existence proof.
+
+**What the argument does not give.** It does not give the solution, only its existence and its scale. It does not give
+the coefficient of the four-derivative term, which is a parameter of the effective theory. And it does not give the
+identification of the winding number with baryon number, which is an assumption the model makes and the category
+reports as an assumption.
+
+**Why the argument is in this article.** Because it is the one place where a solution's existence is decided by a
+scaling rather than by an equation, and because the same scaling argument explains why the instanton's size is a
+modulus: in four Euclidean dimensions the curvature square scales as $\lambda^{0}$, so the action is scale-invariant
+and no size is selected classically. The two statements are the same dimensional analysis read in different
+dimensions.
+
+## The Axion's Three Scales
+
+The axion promotes $\theta$ to a field, and three scales appear where the density had one number.
+
+**$f_a$, the decay constant.** The scale at which the axion's shift symmetry is broken. It is a parameter of the
+extension and it is bounded from below by stellar cooling and from above by cosmology, a window spanning many orders
+of magnitude.
+
+**$m_a$, the mass.** Generated by the topological susceptibility, $m_a^2f_a^2=\chi_t$, so $m_a\propto1/f_a$. The mass
+is therefore not a parameter but a consequence of $\chi_t$ and $f_a$, and this is the axion's one structural
+similarity to the pion, whose mass is likewise generated by a condensate rather than put in by hand.
+
+**$\Lambda_{\mathrm{QCD}}$, the third scale.** It enters through $\chi_t$, which is a strong-interaction quantity. So
+the axion's mass depends on the strong sector's non-perturbative dynamics, and the axion is the one place where a
+gravity-scale extension's parameter is fixed by a strong-interaction number.
+
+**The potential.** $V(a)=m_a^2f_a^2(1-\cos(a/f_a))$ has its minimum at $a=0$, which is the statement that the
+effective angle relaxes to zero. The mechanism therefore explains the smallness of $\bar\theta$ by making it a
+dynamical variable at a minimum rather than a constant chosen small.
+
+**What the mechanism costs.** One new field, one new scale, and a cosmological history in which the field starts
+displaced. The category states the cost and does not adjudicate it: the axion is in the solutions section because it
+is a solution of the strong CP problem, and the strong CP article states the alternative.
+
+**The periodicity.** The potential's period is $2\pi f_a$, which is the same $2\pi$ as the angle's period, rescaled by
+the decay constant. That the two periodicities match is not automatic: it follows from the anomaly coefficient being
+the same number in the potential and in the density, and it is the axion's consistency condition.
+
+## What a Semiclassical Solution Owes the Quantum Theory
+
+**The expansion.** A saddle-point approximation of the path integral about a solution gives
+$Z\approx e^{-S_0}\int\mathcal D\delta G\,e^{-\frac12\delta G\,M\,\delta G}$, with $M$ the fluctuation operator in the
+background. The Gaussian integral gives $\det M^{-1/2}$, and that determinant is the one-loop correction the category
+quotes and does not compute.
+
+**What the determinant changes.** It corrects the prefactor, and through the running it corrects the $\rho$-dependence
+of the effective action. The correction is what makes the size distribution normalisable at small $\rho$; the classical
+measure alone would be flat.
+
+**What the zero modes do.** The eight (or twelve) moduli are zero modes of $M$, and the Gaussian integral over them is
+not a Gaussian: it is an integral over the collective coordinates, which is why the moduli count appears in the measure
+as a factor rather than in the determinant as a divergence. Separating the zero modes from the nonzero spectrum is the
+technical core of the instanton calculus, and the category states it as a fact of the method.
+
+**What the gas sums.** A superposition of instantons and anti-instantons with a size distribution and a position
+measure gives the $\theta$-dependence as a sum over $Q$. The sum is asymptotic, the expansion parameter is the density
+of the gas, and the density grows with the size cutoff — which is why the gas is a short-distance description.
+
+**What the category refuses to do.** It refuses to present the gas as a model of the vacuum at the strong scale. The
+refusal is stated in the gas article as *no condensate above the scale*, and it is the correct statement: the
+semiclassical expansion has no small parameter there.
+
+**The one place the method is exact.** The $\theta$-dependence at small $\theta$ and short distances, and the
+$\eta'$ mass through the 't Hooft vertex, are the two results the method delivers and the category quotes. Everything
+else in the section is either an existence statement or a qualitative picture, and the article says which is which.
+
+## Checks
+
+**The bound's arithmetic.** $8\pi^2\approx78.96$; with $g_s\approx1$ at the scale of the instanton, the action is of
+order $79$ and the tunnelling amplitude $e^{-79}$ is astronomically small. This is why instanton effects are invisible
+in perturbation theory and why the $\eta'$ mass is the exception rather than the rule.
+
+**The moduli count.** $4N_c$ gives $8$ at $N_c=2$ and $12$ at $N_c=3$. The category's ADHM article uses the same
+count, and the two agree.
+
+**The index count.** $|Q|$ zero modes per flavour, so a charge-one instanton with $N_f=3$ has three zero modes and
+the vertex has six fermions. The axial-charge violation $2N_f=6$ matches the anomaly coefficient's integral.
+
+**The theta period.** $\int\sum G\tilde G=32\pi^2Q$ and the coefficient $\theta g_s^2/32\pi^2$ give a $2\pi$
+periodicity. The axion's potential's period is $2\pi f_a$, the same statement rescaled.
+
+**The Derrick scaling.** $\lambda E_2+\lambda^{-1}E_4$ has a minimum at $\lambda_*=\sqrt{E_4/E_2}$ and a minimum value
+$2\sqrt{E_2E_4}$. Setting $E_4\to0$ sends the minimum to $\lambda_*=0$, which is the theorem's content.
+
+**The axion relation.** $m_a^2f_a^2=\chi_t$ with $\chi_t\approx(180\ \mathrm{MeV})^4$ gives
+$m_a\approx6\ \mu\mathrm{eV}\times(10^{12}\ \mathrm{GeV}/f_a)$ in the conventional units, which is the number the
+axion literature quotes.
+
+**The consistency check across articles.** The instanton's action appears in this article, in the coefficient article
+and in the gauge-identity article, and the three agree; the modulus count appears here and in the ADHM article, and
+the two agree; the theta period appears here, in the density article and in the strong CP section, and all three
+agree.
+
+## Summary of Notation
+
+| Symbol | Meaning |
+|---|---|
+| $Q$, $\varkappa$ | topological (winding) charge |
+| $G_{a,\imath\jmath}$, $\tilde G_{a,\imath\jmath}$ | curvature and dual |
+| $\rho$ | instanton size |
+| $\eta_{a\imath\jmath}$ | 't Hooft symbol |
+| $|\theta\rangle$ | the theta vacuum |
+| $\chi_t$ | topological susceptibility |
+| $f_a$, $m_a$ | axion decay constant and mass |
+| $U$ | chiral field of the sigma model |
+| $E_2$, $E_4$ | two- and four-derivative energies |
+| $N_f$ | number of flavours |
 
 ## Summary
 

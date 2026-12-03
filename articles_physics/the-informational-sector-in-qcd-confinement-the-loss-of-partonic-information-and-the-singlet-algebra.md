@@ -97,6 +97,183 @@ entropy, the area law's coefficient, and the dynamics. The section is short beca
 included because the architecture requires it and because a reader who has read the electromagnetic instance deserves
 to be told that the strong one is different in kind.
 
+## The Algebra of Observables, Concretely
+
+**The definition.** $\mathcal A_{\mathrm{obs}}=\{O:[O,T_a]=0\ \forall a\}$ acting on the physical Hilbert space. The
+colour generators annihilate the physical states, so an observable is an operator that commutes with them and the
+algebra is the commutant of the colour algebra's representation.
+
+**Why the commutant is not a tensor factor.** A tensor factor would require $\mathcal H=\mathcal H_{\mathrm{obs}}
+\otimes\mathcal H_{\mathrm{colour}}$ with the algebra acting on the first factor alone. The physical states are the
+colour-singlets, and the singlet subspace is not of that form: a singlet is a sum of products,
+$|q\bar q\rangle=\tfrac1{\sqrt3}\sum_i|i\rangle|\bar i\rangle$, and the sum is not a product. The entanglement is
+built in.
+
+**What the commutant is instead.** The invariant subalgebra of the full algebra of operators on the triplet space. Its
+dimension is the number of invariant tensors, and the count is the projection's.
+
+**The superselection question.** A superselection rule would say that the Hilbert space is a direct sum of
+coherent subspaces and that no observable connects them. Colour superselection would be the statement that the
+colour-charged sectors are coherent and inaccessible, which is exactly what confinement would produce if it were a
+superselection rule. The article's claim is that it is not: the charged sectors are absent from the spectrum, not
+hidden behind a rule.
+
+**Why the difference matters.** A superselection rule leaves the charged states in the Hilbert space and forbids
+their superposition. Confinement removes them. The first is a statement about the algebra, the second about the
+spectrum, and the two have different consequences for what a preparation can produce.
+
+**The test that distinguishes them.** A superselection rule would allow a charged state to exist with an infinite
+energy only; confinement says no charged state exists at all. The lattice's spectrum's content is the second, and the
+article takes the lattice's side.
+
+**The algebra's type.** The singlet algebra of a compact group's representation is a finite-dimensional matrix algebra
+at each bond and a type-I factor in the continuum limit's regularisation. The statement is the technical version of
+"the observables are ordinary operators", and the article states it to fix what "the algebra" means.
+
+## The Reduced State of a Coloured Region
+
+**The setup.** Take a region $R$, trace out its complement, and ask what the reduced state is. In a theory with a
+tensor factor the answer is a density matrix on $R$'s factor; here there is no factor and the answer needs care.
+
+**What the reduced state is.** The restriction of the state to $\mathcal A_{\mathrm{obs}}(R)$, the observables
+supported in $R$ that commute with colour. The restriction is a state on a subalgebra, and it is not a density matrix
+on a factor because the subalgebra is not a factor.
+
+**What is lost.** The colour correlations between $R$ and its complement are not in the restricted state, and they are
+not recoverable from it. The loss is the singlet projection's, and it is the article's central mechanism.
+
+**Why the loss is not a coarse-graining.** A coarse-graining maps a fine algebra to a coarse one and keeps the state's
+expectations on the coarse algebra. The colour restriction does the same, but the coarse algebra is not a factor, so the
+entropy that the restriction produces is not a von Neumann entropy of a density matrix. It is the entropy of a state on
+a non-factor algebra, and the article's claim is that this is the right object.
+
+**The bond-dimension count.** The framework assigns one qubit per bond of the defining module. For the triplet the
+defining module has dimension three, so each bond carries one qutrit, and the singlet projection's rank is the number of
+invariant tensors. The count is exact and it is the article's one quantitative contribution.
+
+**What the count is for.** It fixes the size of the description: a colour-singlet state of $n$ bonds is described by
+the invariant tensors on $n$ qutrits, whose number grows polynomially in $n$ with the exponent fixed by the
+projection's structure. The statement is the framework's version of "the singlet sector is small".
+
+**The honest limit.** The count is a count of the Hilbert space's structure and not of the state's entanglement. The
+entanglement entropy of the confined vacuum is not computed, and the article says so in the next section.
+
+## Entanglement and Confinement: the Status
+
+**The expectation.** A confining theory is expected to have an area law for the entanglement entropy of a region:
+$S(A)=\alpha\,\mathrm{Area}(\partial A)+\dots$ with $\alpha$ a coefficient of order the string tension. The
+expectation is supported by the flux-tube picture and by lattice computations in gauge theories.
+
+**What the category computes.** Nothing about $\alpha$ from first principles. The lattice computes $S(A)$ for small
+regions and finds the area law's onset; the coefficient's relation to the string tension is a numerical statement.
+
+**Why the flux tube suggests the area law.** A confining flux tube crossing the entangling surface contributes an
+entropy proportional to the number of tubes crossing, which is proportional to the area. The argument is heuristic and
+the article labels it so.
+
+**The subtlety with gauge fields.** The entanglement entropy of a gauge theory requires a choice of the algebra on the
+boundary, and different choices give different answers. The choice is the edge modes' or the extended Hilbert space's,
+and the literature's disagreement is about the choice and not about the physics. The article's singlet-algebra choice is
+one of them, and the article states which.
+
+**What is measured.** Nothing directly. The entanglement entropy of a confining vacuum is not an observable; the
+lattice's computations are of a proxy, and the proxy's relation to the entropy is the choice above.
+
+**The honest summary.** The category has a structural statement — colour is not a hidden variable, the singlet algebra
+is not a factor, and the loss is real — and no quantitative statement about the entropy. A reader who wants the second
+should read the lattice literature and not this article.
+
+## Why Colour Is Not a Hidden Variable
+
+**The question.** Is a quark's colour a hidden variable in the sense of Bell? The answer is no, and the reason is
+structural rather than experimental.
+
+**The first argument: no factorisation.** A hidden-variable model requires a factorisation of the state into a
+visible and a hidden part. The singlet sector's algebra is not a factor, so the factorisation does not exist. The
+argument is the strongest of the three because it is a statement about the algebra and not about a measurement.
+
+**The second argument: no preparation.** A hidden variable must be preparable in a distribution that reproduces the
+quantum statistics. Colour cannot be prepared in a definite value because no procedure produces a colour-charged
+asymptotic state. The argument is confinement's and it is the physical one.
+
+**The third argument: no observable.** A hidden variable must be measurable in principle. Colour is not: every
+observable is a singlet, and a singlet's measurement does not reveal a constituent's colour. The argument is the
+algebra's, restated as a statement about measurement.
+
+**What the three arguments share.** Each is a statement that one of a hidden-variable model's requirements fails. The
+model needs a factor, a preparation and a measurement, and colour has none of the three in the asymptotic theory.
+
+**Why the analogy with the electromagnetic case fails.** The electromagnetic instance's redundancy is a statement
+about a *gauge* variable's unobservability, and the corpus's electromagnetic article treats it as the statement that
+the potential's phase is redundant. Colour's case is stronger: the variable is not merely unobservable, the states that
+carry it are absent. The two are different negatives and the article's job is to keep them apart.
+
+**What would falsify the claim.** A preparation of a colour-charged asymptotic state. No such preparation exists, and
+the claim is therefore not at risk from an experiment; it is a consequence of the spectrum's structure.
+
+## The Singlet Projection, in the Framework's Terms
+
+**The projection.** $P_0=\int\mathrm dU\,U\otimes U^*$ over the colour group, the projector onto the invariant
+subspace. Its rank is the number of singlets in the tensor product, and its action is the group average.
+
+**What the framework supplies.** The projection and the bond-dimension count. The framework does not supply the
+projection's action on a general state, because that is a calculation in the full theory.
+
+**The electromagnetic instance's counterpart.** In the electromagnetic case the projection is onto the gauge-invariant
+subspace and the framework's redundancy is the statement that the projection's fibres are physically identical. The
+colour case's projection is onto the singlet subspace and the fibres are the colour orbits, which are not physical
+states at all.
+
+**The difference in one sentence.** In the electromagnetic case the projection identifies states that differ by a
+redundancy; in the colour case the projection identifies states that differ by a colour rotation, and neither the
+states nor the rotations are asymptotic. The first is a redundancy, the second an absence.
+
+**The projection's rank for $n$ bonds.** The number of invariant tensors on $n$ qutrits, which grows polynomially with
+the exponent fixed by the number of singlet contractions. For two bonds the rank is one (the singlet),
+for three it is one (the antisymmetric), for four it is two, and the sequence is the category's combinatorial content.
+
+**What the rank is not.** It is not the entanglement's rank. The projection's rank counts the invariant subspace's
+dimension, and the entanglement's rank counts a state's Schmidt rank. The two are different objects and the article
+keeps them apart.
+
+## Checks
+
+**The commutant check.** $[O,T_a]=0$ for every observable; the singlet algebra is the commutant of the colour
+representation. The check is the definition and it holds for every bond.
+
+**The factorisation check.** $|q\bar q\rangle=\tfrac1{\sqrt3}\sum_i|i\rangle|\bar i\rangle$ is not a product, so the
+singlet sector is not a tensor factor. The check is one line and it is the article's central structural fact.
+
+**The projection check.** $P_0^2=P_0$ and $P_0T_a=T_aP_0=0$ on the singlet subspace. The check is the group average's
+idempotence.
+
+**The rank check.** Two bonds: one singlet; three: one antisymmetric; four: two. The sequence is the invariant-tensor
+count and it is computed for small $n$.
+
+**The superselection check.** A superselection rule would leave the charged states in the Hilbert space; confinement
+removes them. The check is the spectrum's content and the lattice's.
+
+**The consistency check with the promotion article.** The physical-state condition there is the BRST cohomology; here
+it is the colour singlet projection. The two agree on the physical subspace and differ in what they say about the
+charged states, which the article states.
+
+**The consistency check with the thermodynamics.** The plasma's degrees of freedom are the deconfined ones; the
+confined phase's are the singlets. The two descriptions' Hilbert spaces are the same and the spectra are not, which is
+the transition's informational content.
+
+## Summary of Notation
+
+| Symbol | Meaning |
+|---|---|
+| $\mathcal A_{\mathrm{obs}}$ | the singlet algebra |
+| $T_a$ | colour generators |
+| $P_0$ | singlet projector |
+| $U$ | a colour group element |
+| $S(A)$ | entanglement entropy of region $A$ |
+| $\alpha$ | the area-law coefficient |
+| $n$ | number of bonds |
+| $|q\bar q\rangle$ | the singlet state |
+
 ## Summary
 
 The strong sector's informational instance asks whether a bipartition exists, and the answer is no: the observable

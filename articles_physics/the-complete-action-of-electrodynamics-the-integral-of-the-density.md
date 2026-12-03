@@ -170,7 +170,7 @@ The variation of the action is a bulk term plus a surface term:
 
 $$
 \delta S=\int_\Omega\mathrm d^{4}r\;(\text{the field equations})\,\delta\phi
-+\oint_{\partial\Omega}\mathrm d\Sigma_\imath\,(\text{the boundary current})\,\delta\phi .
++\oint_{\partial\Omega}\mathrm d\Sigma_{\imath}\,(\text{the boundary current})\,\delta\phi .
 $$
 
 The surface term is removed by the boundary condition that the variation vanishes there. The condition is the
@@ -178,7 +178,7 @@ definition of the variational problem and not an extra physical assumption: a fu
 no stationary points to speak of.
 
 **The total derivatives.** The $\theta$ term is a surface term at every order — it is the integral of a divergence,
-$F\tilde F=\partial_\imath K^{\imath}$, and its variation vanishes identically. That is why it does not enter the
+$F\tilde F=\partial_{\imath} K^{\imath}$, and its variation vanishes identically. That is why it does not enter the
 equation of motion and why its coefficient is unobservable in perturbation theory.
 
 **The boundary's physical reading.** The boundary term is the energy flow through the surface, and the condition that
@@ -195,13 +195,13 @@ changes the four statements above.
 The stationarity condition is quoted in a later section; here it is derived, because the derivation is where the
 boundary term comes from and where the sign conventions are fixed.
 
-**The Maxwell part.** Vary $A_\jmath\mapsto A_\jmath+\delta A_\jmath$:
+**The Maxwell part.** Vary $A_{\jmath}\mapsto A_{\jmath}+\delta A_{\jmath}$:
 
 $$
 \delta S_{M}=-\tfrac12\int\mathrm d^{4}r\,F_{\imath\jmath}\,\delta F_{\imath\jmath}
-=-\int\mathrm d^{4}r\,F_{\imath\jmath}\,\partial_\imath\delta A_\jmath
-=\int\mathrm d^{4}r\,\bigl(\partial_\imath F_{\imath\jmath}\bigr)\delta A_\jmath
--\oint\mathrm d\Sigma_\imath\,F_{\imath\jmath}\,\delta A_\jmath ,
+=-\int\mathrm d^{4}r\,F_{\imath\jmath}\,\partial_{\imath}\delta A_{\jmath}
+=\int\mathrm d^{4}r\,\bigl(\partial_{\imath} F_{\imath\jmath}\bigr)\delta A_{\jmath}
+-\oint\mathrm d\Sigma_{\imath}\,F_{\imath\jmath}\,\delta A_{\jmath} ,
 $$
 
 the second equality because $F$ is antisymmetric, so the factor $\tfrac12$ cancels against the two orderings, and the
@@ -209,21 +209,21 @@ third because one integration by parts moves the derivative onto $F$ and produce
 $\delta S=0$ for variations vanishing on $\partial\Omega$ gives
 
 $$
-\partial_\imath F_{\imath\jmath}=0 .
+\partial_{\imath} F_{\imath\jmath}=0 .
 $$
 
 **The matter part, and the source.** The fermion's variation contributes the Dirac equation and, through the
-derivative's dependence on $A_\jmath$, the current:
+derivative's dependence on $A_{\jmath}$, the current:
 
 $$
-\delta S_{\text{int}}=-\int\mathrm d^{4}r\,J_\jmath\,\delta A_\jmath ,
+\delta S_{\text{int}}=-\int\mathrm d^{4}r\,J_{\jmath}\,\delta A_{\jmath} ,
 \qquad
-J_\jmath=\frac{2\piϙ}{h}\sum_f\bar\psi_f\gamma_\jmath Q_f\psi_f ,
+J_{\jmath}=\frac{2\piϙ}{h}\sum_f\bar\psi_f\gamma_{\jmath} Q_f\psi_f ,
 $$
 
-so the total variation gives $\partial_\imath F_{\imath\jmath}=J_\jmath$. The sign of the right-hand side is fixed by
-the sign inside the covariant derivative, and the two signs are one sign: changing $D_\imath=\partial_\imath+\kappa
-A_\imath$ to $\partial_\imath-\kappa A_\imath$ flips both the vertex and the current and leaves Maxwell's equation
+so the total variation gives $\partial_{\imath} F_{\imath\jmath}=J_{\jmath}$. The sign of the right-hand side is fixed by
+the sign inside the covariant derivative, and the two signs are one sign: changing $D_{\imath}=\partial_{\imath}+\kappa
+A_{\imath}$ to $\partial_{\imath}-\kappa A_{\imath}$ flips both the vertex and the current and leaves Maxwell's equation
 unchanged.
 
 **The sign check.** With the density $-\tfrac14F^{2}$ and the source term $-\kappa\bar\psi\gamma A\psi$, the variation
@@ -266,7 +266,7 @@ and the infinite-volume limit is taken after the variation rather than before it
 
 **Variation.** The field equations are the stationarity conditions of the functional, and a functional is what has
 stationarity conditions. Setting $\delta S=0$ for every $\delta\phi$ vanishing on $\partial\Omega$ gives
-$\partial_\imath F_{\imath\jmath}=J_\jmath$ and $(i\gamma_\imath D_\imath-mc)\psi=0$.
+$\partial_{\imath} F_{\imath\jmath}=J_{\jmath}$ and $(i\gamma_{\imath} D_{\imath}-mc)\psi=0$.
 
 **The path integral.** The quantum weight is $\exp(i\theta)=\exp(2\pi iS/h)$, so the action is the exponent's
 argument. The generating functional is an integral over configurations weighted by it, and no weight can be written
