@@ -1,0 +1,42 @@
+# __The One-Loop Coefficient of QCD: The Gluon Self-Energy, the Ghost, and the Sign of the Beta Coefficient (simplified)__
+
+----> <a href="../articles_physics/the-one-loop-coefficient-of-qcd-the-gluon-self-energy-the-ghost-and-the-sign-of-the-beta-coefficient.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+**Claim.** One number controls the scale dependence: $b_0=11-\tfrac23N_f$, the residue of the coupling's counterterm. It is positive for $N_f\le16$, so the coupling falls with energy. That is asymptotic freedom.
+
+## The Load-Bearing Ideas
+
+### 1. Three diagrams
+The gluon loop ($C_A$) and the ghost loop ($C_A$) antiscreen, together $\tfrac{11}3C_A=11$; the quark bubble screens, $-\tfrac43T_RN_f=-\tfrac23N_f$.
+
+$$
+b_0=\frac{11}3C_A-\frac43T_RN_f=11-\frac23N_f .
+$$
+
+| $N_f$ | 0 | 3 | 6 | 16 | 17 |
+|---|---|---|---|---|---|
+| $b_0$ | 11 | 9 | 7 | $\tfrac13$ | $-\tfrac13$ |
+
+### 2. Sixteen is a statement about matter, not about the group
+The same $\mathrm{SU}(3)$ with seventeen flavours is not asymptotically free. The coefficient counts the world.
+
+### 3. Why the result is gauge-independent
+The vacuum polarisation is transverse by the Slavnov–Taylor identity, so $k_\imath\Pi_{\imath\jmath}=0$ and the $\zeta$-dependent pieces live in the part that is projected away.
+
+### 4. The running
+
+$$
+\alpha_s(\mu)=\frac{\alpha_s(\mu_0)}{1+\dfrac{b_0\alpha_s(\mu_0)}{2\pi}\ln\dfrac{\mu}{\mu_0}} .
+$$
+
+$\alpha_s(M_Z)=0.1179$; $\Lambda_5=87\ \mathrm{MeV}$; the coupling falls from about $0.3$ at $2\ \mathrm{GeV}$ to about $0.09$ at $1\ \mathrm{TeV}$. Each number needs a scheme and an order.
+
+### 5. Dimensional transmutation
+$\Lambda=\mu_0\exp(-2\pi/b_0\alpha_s(\mu_0))$. The scale is not a ninth parameter; it is what the coupling becomes.
+
+### 6. What the coefficient does not do
+It does not confine, does not give the spectrum, does not fix $N_c$, and does not say where perturbation theory fails — only that it must.
+
+## The One-Line Version
+Eleven minus two-thirds per flavour: the gluon and the ghost beat the quarks, and the theory is free in the ultraviolet.

@@ -4659,12 +4659,10 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
      the vector carrier modulo the gauge direction — so the count $3+3+9$ is the same as for two electrons
      and the nine correlations mix spin with helicity, and none of them is a spin-spin correlation. **Frame
      dependence is the little group and nothing else**: at sharp momenta a boost is
-     $	ilde U_{\mathrm{Wig},1}\otimes	ilde U_{\mathrm{Wig},2}$, a product of local unitaries, so every
+     $\tilde U_{\mathrm{Wig},1}\otimes\tilde U_{\mathrm{Wig},2}$, a product of local unitaries, so every
      entanglement measure is exactly invariant; with momentum superposition the Wigner angle is
      momentum-dependent and the reduced state moves. **The mechanism in one line**: the spin entropy is
-     $h((1+\lvert
-ec s
-vert)/2)$, a function of the Bloch radius, which a boost preserves and a momentum
+     $h((1+\lvert\vec s\rvert)/2)$, a function of the Bloch radius, which a boost preserves and a momentum
      average shortens. **What it does not do**: no restatement of the construction, no field-theoretic
      entanglement, no frame dependence at sharp momentum, and no computation of the QED vacuum's
      entanglement. **And the degenerate corner, which the Fermi pressure of the comment implies: $p\propto n^{5/3}$ non-relativistically and $n^{4/3}$ ultra-relativistically, both exact, a pressure at $T=0$ that no classical or photon gas has; two data $n,T$ in every regime, so the equation of state is a surface not a curve; $\varepsilon-3p=\langle m\bar{\tilde\Xi}\tilde{\Xi}\rangle$ exactly; and the spin gap sharper, because the Fock space knows the spin and there is still no $\mu_{\mathrm{spn}}$** -->
@@ -4721,6 +4719,284 @@ vert)/2)$, a function of the Bloch radius, which a boost preserves and a momentu
 
 <!-- to write: the Proca massive vector, the pair-free truncation, the topological mass and the other
      branches the model declines; each is stated with the row or the limit that removes it. -->
+
+## Biquaternion Universe Quantum Chromodynamics
+
+<!-- the strong sector written as a model of its own: one simple non-abelian group, the octet and the triplet
+     outside the algebra, six flavours, and one angle. The category is the dimension-four display after the
+     projection nineteen to eight, the decoupling and the transcription. Sections 1-4 are the classical half,
+     5 and 6 are shelves of instances, 7 is the force on a trajectory, 8 is the promotion, 9-15 are the chain
+     and its coefficients, 16-17 are the fluid and the thermodynamics, 18 is the informational shelf, 19 is the
+     case lattice, 20 is the neighbouring shelf. The colour wall is stated once, in the first article: the
+     compact algebra is u(2) of real dimension four against su(3)'s eight, and every module over the
+     biquaternions has even complex dimension against the triplet's three. The octet and the triplet are
+     imported, and the category marks every printed colour index as imported. The articles still to write are
+     named at the head of each section; the eleven of the creation note are the category's own, and the
+     articles they synthesise stand in *Biquaternion Universe Particle Standard Model* and its rungs. -->
+
+### Origin of the Model: The Strong Projection
+
+<!-- the parent is the dimension-four display; the chain is the projection onto the unbroken SU(3) factor, the
+     decoupling of the W, the Z, the Higgs and the leptons at the order of the display, and the transcription
+     into the algebra; nineteen parameters to eight, the six quark masses promoted from derived to primitive,
+     and the eleven deleted with the carriers that owned them; the colour wall in its two pieces, the group's
+     dimension and the module's parity, with the premise of the compact real form stated; the group's address as
+     the stabiliser of a line in SU(4); the conventions of the category, printed once. -->
+
+<a href="articles_physics/origin-of-the-model-the-strong-projection-and-the-colour-wall.html">Origin of the Model: The Strong Projection and the Colour Wall</a>
+<!-- the category's opening article: the claim and the three-arrow chain; what the category is, group by group and carrier by carrier; the ledger of nineteen to eight; the decoupling at tree level and the corrections it does not compute; the wall as two obstructions with two owners, the group's and the module's, and the premise it presumes; what the algebra supplies and what it does not; the conventions, in one place, so that no later article re-opens them; and the list of what the category reproduces and refuses. -->
+
+### Fields, Representations and Admissible Terms
+
+<!-- the gluon as a massless adjoint eight with two transverse polarisations; the quark as a fundamental three
+     per flavour, six flavours, vector-like so that a mass is allowed; the antiquark as the three-bar; flavour a
+     global symmetry the gauge interaction does not see; no elementary scalar and no lepton. The dimension-four
+     list is the curvature square, the quark kinetic term, the quark mass term and the theta term; the gluon
+     mass is forbidden by the Proca obstruction, the three- and four-gluon terms live inside the curvature, and
+     the gauge-fixing and ghost terms belong to the promotion and not to this list.
+     -->
+
+
+<a href="articles_physics/the-fields-and-admissible-terms-of-qcd-the-octet-the-triplet-and-the-dimension-four-list.html">The Fields and Admissible Terms of QCD: The Octet, the Triplet, and the Dimension-Four List</a>
+<!-- the parent content and what the projection deletes; the three carriers and the four absences; the dimension-four list in a table of four rows; the gluon mass forbidden by gauge invariance, the self-couplings inside the curvature, the theta term a total derivative with one coefficient; eight numbers and the imported N_c. -->
+### The Density and the Action from the Force
+
+<!-- the gauge-invariant density as four pieces - curvature square, quark kinetic term with the triplet
+     connection, quark mass term, theta term - and the action as the four-volume integral; the gauge principle
+     fixes minimal coupling and leaves the value of g_s; theta multiplies a total derivative and is the one
+     coefficient the equations do not fix. The classical/quantum boundary is stated here: the quadratic kernel
+     of the connection alone is not invertible, the representative condition lifts the flat orbit, and the
+     ghost determinant that restores the invariance is a path-integral object, so it belongs to the promotion.
+     -->
+
+
+<a href="articles_physics/the-density-and-the-action-of-qcd-the-gauge-invariant-terms-and-the-theta-term.html">The Density and the Action of QCD: The Gauge-Invariant Terms and the Theta Term</a>
+<!-- the connection, the curvature with its structure-constant product, the sign rule and the Bianchi identity; the four pieces expanded into free parts and vertices; the theta normalisation with the 32 pi squared integer; what is not in the density and why the boundary sits at the fixing and the ghost; the eight parameters, the scale excluded, and the three readings of one coefficient. -->
+### The Field Equation
+
+<!-- the Yang-Mills equation with the quark current, the quark equation and the Bianchi identity; the colour
+     current covariantly conserved as a consequence of the two; Gauss's law as a first-class constraint; the
+     equation is the Standard Model's colour part and the category adds no term.
+     -->
+
+<a href="articles_physics/the-field-equation-of-qcd-the-yang-mills-equation-with-a-colour-current.html">The Field Equation of QCD: The Yang–Mills Equation with a Colour Current</a>
+<!-- the three equations in four lines; the source with its triplet index; covariant rather than ordinary conservation, and the singlet making colour conservation empty; Gauss s law as a first-class constraint closing on the structure constants; and what the equation does not say, which is confinement and the value of the coupling. -->
+
+### The Solutions
+
+<!-- the equation solved on a stated background. At spin one: the BPST instanton and its moduli, the self-dual
+     sector, the theta vacuum as a sum over winding sectors, and the dilute instanton gas with its failure above
+     the restructuring scale. At spin zero: the nonlinear sigma model, the Skyrme soliton with Derrick's theorem
+     and its winding number, and the axion's periodic potential with Peccei-Quinn. A solution is not a case: a
+     case deletes rows and belongs to section 19.
+     -->
+
+<a href="articles_physics/the-solutions-of-qcd-instantons-the-theta-vacuum-and-the-solitons.html">The Solutions of QCD: Instantons, the Theta Vacuum, and the Solitons</a>
+<!-- the instanton and the self-dual bound, native in the SU(2) part and imported in the embedding; the theta vacuum and the dilute gas that fails above the scale; the sigma model, the Skyrme soliton where the four-derivative term is what makes a static solution exist, and the axion; and the caution that every semiclassical statement here is a short-distance one. -->
+
+### The Applications
+
+<!-- what the solutions are for: the parton model and deep inelastic scattering, jets and the infrared-safe
+     cross section, hadron structure and the bound-state problem, the chiral condensate, the proton mass
+     decomposition and the strong coupling's determinations. The section names these and does not duplicate the
+     amplitudes, which are the diagram section's.
+     -->
+
+<a href="articles_physics/the-applications-of-qcd-the-parton-model-jets-and-hadron-structure.html">The Applications of QCD: The Parton Model, Jets, and Hadron Structure</a>
+<!-- four applications and four standings: deep inelastic scattering with measured distributions as inputs; jets, whose finiteness is a theorem; the R ratio as the measurement of N_c; hadron structure and the condensate as decompositions and order parameters with lattice numbers and no derivation. -->
+
+### The Force on a Trajectory from the Guidance Equation
+
+<!-- the colour charge rotating in the adjoint, its Casimir conserved, and the abelian limit the Lorentz force;
+     the probe approximation prescribes the background and drops the backreaction, and confinement is outside
+     it.
+     -->
+
+<a href="articles_physics/the-force-on-a-trajectory-in-qcd-the-wong-equation-and-the-limit-of-the-probe.html">The Force on a Trajectory in QCD: The Wong Equation and the Limit of the Probe</a>
+<!-- the two coupled equations, the momentum s and the colour charge s precession in the adjoint; the Casimir conserved on the sphere of fixed charge; the abelian limit as the electromagnetic force law; and the probe limit failing at the separations where confinement operates, so the section describes a short-time regime and not a confined worldline. -->
+
+### The Promotion
+
+<!-- the bracket to the commutator, the field to the operator, the gauge-fixed action and the Fock space; two
+     equivalent roads, the canonical mode expansion with two transverse gluon polarisations and the quark
+     anticommutator, and the Faddeev-Popov path integral with the representative condition, the ghost
+     determinant and the BRST differential; the ghost is in the adjoint and couples through the structure
+     constants; the Gribov ambiguity is the statement that the representative condition is not global; the
+     promotion adds no parameter and no physical field, and the thermal state of section 17 is a trace over the
+     Fock space it builds.
+     -->
+
+
+<a href="articles_physics/the-promotion-of-the-gluon-quark-system-mode-expansions-the-gauge-fixed-action-and-the-ghost.html">The Promotion of the Gluon-Quark System: Mode Expansions, the Gauge-Fixed Action, and the Ghost</a>
+<!-- the bracket and the substitution; the canonical road with two transverse gluon polarisations and the quark anticommutator; the functional road with the Faddeev-Popov insertion, the determinant and the ghost; the gauge-fixed action with zeta; BRST and the quartet; the Gribov ambiguity and why perturbation theory never reaches the horizon. -->
+### The Chain
+
+<!-- the three propagators - gluon with its gauge parameter, quark, ghost - the generating functional with
+     sources and the ghost determinant, the connected and one-particle-irreducible functionals, Wick's theorem,
+     the S-matrix and the cross section; the colour indices ride on propagators and vertices, and the trace
+     over them is the colour factor.
+     -->
+
+<a href="articles_physics/the-chain-of-qcd-the-generating-functional-the-colour-trace-and-the-cross-section.html">The Chain of QCD: The Generating Functional, the Colour Trace, and the Cross Section</a>
+<!-- the chain of the generic construction in the QCD notation; the ghost determinant in the measure; the colour trace per closed line and the factorisation into a group weight times a kinematic amplitude; processes that vanish identically because the colour factor does; and the stop at an infrared-safe cross section. -->
+
+### The Diagram and the Cross Section
+
+<!-- four vertices - quark-gluon, three-gluon, four-gluon, ghost-gluon - three propagators, and the tree
+     amplitudes: quark-antiquark scattering, gluon-gluon scattering, quark annihilation into gluons and the
+     Compton-like process; the infrared divergences and the jets are the second half, since a hard process is
+     never observed in isolation and a cross section is defined only for an infrared-safe observable.
+     -->
+
+
+<a href="articles_physics/the-qcd-feynman-rules-four-vertices-three-propagators-and-the-tree-amplitudes.html">The QCD Feynman Rules: Four Vertices, Three Propagators, and the Tree Amplitudes</a>
+<!-- the convention that fixes every sign; the three propagators and the four vertices with their group and Lorentz factors; why the three-gluon rule has no explicit i and the four-gluon rule has one; the three colour factors and the ratio two; the four tree processes and their crossings; the soft and collinear divergences, the infrared-safe observable and the jet. -->
+### The Regulator and the Subtraction
+
+<!-- the divergence, the regulator, the counterterm, the subtraction point and the flow its movement generates;
+     the lattice regulator with the Wilson plaquette action, dimensional regularisation, the Slavnov-Taylor
+     identities as the non-abelian Ward identities, the field normalisations that tie the vertex to them, the
+     beta function as the residue of a counterterm, the continuum limit as a subsequential limit of
+     correlations when no measure exists, and the Wilson loop with its area law; the lattice avoids the Gribov
+     ambiguity by not fixing at all.
+     -->
+
+<a href="articles_physics/the-regulator-and-the-subtraction-of-qcd-the-lattice-the-slavnov-taylor-identity-and-the-gribov-question.html">The Regulator and the Subtraction of QCD: The Lattice, the Slavnov–Taylor Identity, and the Gribov Question</a>
+<!-- four schemes and the table of what each preserves; the Slavnov–Taylor identity doing the Ward identity s work with ghosts in the bookkeeping; the beta function as the residue of a counterterm; and the Gribov question as a large-field question that perturbation theory never reaches and the lattice never meets. -->
+
+### The One-Loop Coefficient
+
+<!-- the gluon self-energy's three contributions - gluon loop, ghost loop, quark bubble - the transverse
+     projection and the sign; b_0 = 11 - 2N_f/3 positive for N_f up to sixteen, so the coupling falls with
+     energy; the one-loop coefficient as the residue of the counterterm, the two-loop one scheme-independent
+     and the three-loop one not; the QCD scale as what the running produces rather than a parameter; the quark
+     mass anomalous dimension and the trace anomaly as the same coefficient read elsewhere.
+     -->
+
+
+<a href="articles_physics/the-one-loop-coefficient-of-qcd-the-gluon-self-energy-the-ghost-and-the-sign-of-the-beta-coefficient.html">The One-Loop Coefficient of QCD: The Gluon Self-Energy, the Ghost, and the Sign of the Beta Coefficient</a>
+<!-- the three diagrams and the arithmetic eleven minus two thirds per flavour; the table of b zero against the flavour count, with the sign flip at seventeen; the transverse projection and the Slavnov-Taylor identity that makes the result gauge-independent; the running, the numbers at the measured scales, dimensional transmutation; and the three readings of one coefficient. -->
+### What the Coefficient Is For
+
+<!-- the running coupling, the QCD scale, the content meter that counts the light flavours, asymptotic freedom
+     with no Landau pole below seventeen flavours, the proton mass as the trace anomaly, the precision
+     determinations and the strong CP bound; the coefficient is what makes the coupling a function of the scale
+     and the proton mass a quantum number.
+     -->
+
+<a href="articles_physics/what-the-coefficient-is-for-in-qcd-the-running-the-scale-and-the-content-meter.html">What the Coefficient Is For in QCD: The Running, the Scale, and the Content Meter</a>
+<!-- four uses of one number: the running and the measured values with their slopes; dimensional transmutation and Lambda at eighty-seven MeV in a named scheme; the content meter linear in N_f with the sign flip at seventeen; and the trace anomaly as most of the proton s mass. -->
+
+### The Effective Theory
+
+<!-- the integration out, the matching and the effective action: chiral perturbation theory with the nonlinear
+     sigma model, the pion decay constant, the Gell-Mann-Oakes-Renner relation and the chiral Lagrangian; the
+     Skyrme model; the axion; the derivative cut at the QCD scale and the matching at the confinement scale;
+     the coefficients are measured and not derived, and the heavy-quark and operator-product expansions are
+     named as extensions no article of the eleven covers.
+     -->
+
+
+<a href="articles_physics/the-effective-theory-of-qcd-chiral-perturbation-theory-the-derivative-cut-and-the-matching-at-the-qcd-scale.html">The Effective Theory of QCD: Chiral Perturbation Theory, the Derivative Cut, and the Matching at the QCD Scale</a>
+<!-- the derivative cut as a cut on correlations and not on the density; chiral perturbation theory with f pi at ninety-two MeV and the Gell-Mann-Oakes-Renner relation; the sigma model, the Skyrme soliton and the axion as the other three effective theories; the matching, which fixes coefficients and does not derive the condensate; and the heavy-quark and operator-product expansions named and not developed. -->
+### The Gauge Promotion, the Anomaly and the Axioms
+
+<!-- the Slavnov-Taylor identities and BRST cohomology; the axial anomaly with quarks, the axial U(1) problem
+     and the eta-prime mass; the trace anomaly; the theta term and strong CP; the Gribov ambiguity and the
+     axioms the measure satisfies. The vector colour current is anomaly-free and the axial one is not; the theta
+     angle is the coefficient of a total derivative, so an axial rotation shifts it and strong CP is a
+     statement about the measure and not about the equations.
+     -->
+
+
+<a href="articles_physics/the-gauge-identity-the-anomaly-and-the-axioms-of-qcd.html">The Gauge Identity, the Anomaly, and the Axioms of QCD</a>
+<!-- the Slavnov-Taylor identities from BRST and what they protect; the physical state as a cohomology class; the axial anomaly with the singlet coefficient, the eta-prime mass and the absence of a ninth Goldstone boson; why the vector current is safe and the axial one is not; the theta angle, the barred combination and the bound of ten to the minus ten; and the axioms with the two places the construction stops. -->
+### From the Element to the Fluid Equations
+
+<!-- the field read as a fluid: the gluon chart with three currents, a compressibility and the Proca limit; the
+     quark chart with its frame and no torque from the colour connection; the condensate chart with three
+     densities, eight vorticities and six constraints; the three coupled by the same connection and not
+     superposed, with a single fluid as the equilibrium limit. First-quantised here means the single-particle
+     fluid reading, one chart per carrier and no occupation numbers.
+     -->
+
+
+<a href="articles_physics/the-qcd-fluid-the-gluon-quark-and-condensate-charts-and-the-multi-fluid-rule.html">The QCD Fluid: The Gluon, Quark and Condensate Charts, and the Multi-Fluid Rule</a>
+<!-- the construction in one paragraph; the gluon chart with three currents, a compressibility from the trace anomaly and the Proca limit; the colour charge precessing in the adjoint; the quark chart with a frame the colour connection does not torque; the condensate chart with three densities, eight vorticities and six constraints; and the rule that the three are coupled and not superposed. -->
+### From the Fluid Equations to the Thermodynamic Equations
+
+<!-- the closure that makes the fluid a substance: the quark-gluon plasma, the confinement/deconfinement
+     transition, the equation of state, the trace anomaly, the lattice thermal circle, the centre symmetry and
+     the Polyakov loop, and the free energy at finite temperature and chemical potential; the classical closure
+     is a coherent mode's and the quantised one is a trace over the Fock space built in section 8. The strong
+     sector's thermodynamics article names the gap: the block chart supplies the density and the flow and not
+     the pressure.
+     -->
+
+
+<a href="articles_physics/the-qcd-thermodynamics-the-quark-gluon-plasma-the-confinement-transition-and-the-equation-of-state.html">The QCD Thermodynamics: The Quark-Gluon Plasma, the Confinement Transition, and the Equation of State</a>
+<!-- the two closures, classical and quantised; the plasma and its degrees of freedom; the interaction corrections and why the numbers are the lattice s; the transition at about a hundred and fifty-six MeV with the centre symmetry exact only in the pure-gauge theory; the chiral and deconfinement crossovers coinciding; the trace anomaly as the informative quantity; and the pressure as the named gap. -->
+### The Informational Sector: Composition, Entanglement and Entropy
+
+<!-- **the instance that asks whether a bipartition exists at all.** Every other instance asks what a
+     bipartition of two carriers holds; here the observable algebra is the singlet subalgebra, so the colour
+     label is neither a factor of a tensor product nor a sector of a direct sum but absent from the algebra the
+     asymptotic states live in, and confinement is the name of that absence. The companion article states the
+     reading as a *loss* of partonic information and not a redundancy: the orbit's many descriptions are
+     recoverable, the colour label is not, because no representative puts a non-singlet in the spectrum. What
+     the framework supplies exactly is the bond dimension, one qubit per bond of the defining module, and the
+     singlet projection as the invariant subalgebra of the octet's action. What it does not supply is the
+     entanglement entropy of the confined vacuum, the area law's coefficient and the dynamics of the loss - no
+     Hamiltonian produces the string and no lattice computation is transcribed. The shelf must not borrow the
+     electrodynamic instance: there the two sides are different carriers, here the second side does not exist
+     in the asymptotic algebra.
+     -->
+
+
+<a href="articles_physics/the-informational-sector-in-qcd-confinement-the-loss-of-partonic-information-and-the-singlet-algebra.html">The Informational Sector in QCD: Confinement, the Loss of Partonic Information, and the Singlet Algebra</a>
+<!-- the instance that asks whether a bipartition exists at all, and answers no; the observable algebra as the singlet subalgebra, neither a tensor factor nor a superselection sector; the exact contributions, the bond dimension of one qubit per bond and the singlet projection; the loss of partonic information as the informational name for confinement; and the three absences, the entropy, the area law s coefficient and the dynamics. -->
+### The Particular Cases and Approximations
+
+<!-- the deletions and truncations with the ledger and the error bar: pure Yang-Mills without quarks, quenched
+     QCD, the chiral limit, the heavy-quark limit, the large-N limit, the lattice, the strong-coupling corner,
+     the theta-zero case, the massless-quark theory, the free quark-gluon gas and the de-gauging to the free
+     layer; each is a named selection of subcomponents, a field list and a parameter set, exactly as the case
+     ledger defines a case, and the case tree's QCD branch is the ledger.
+     -->
+
+<a href="articles_physics/the-particular-cases-of-qcd-pure-yang-mills-the-chiral-limit-heavy-quarks-and-large-n-c.html">The Particular Cases of QCD: Pure Yang–Mills, the Chiral Limit, Heavy Quarks, and Large N_c</a>
+<!-- ten cases with the ledger s fifth column: pure Yang–Mills, the quenched approximation, the chiral limit, the heavy-quark limit, large N_c, the lattice, the strong-coupling corner, the flavour count that removes asymptotic freedom, the angle set to zero, and the de-gauging that removes the subject. -->
+
+### Neighbouring Objects, Deformations and Branches Not Taken
+
+<!-- the external block, where the objects change the category's premise rather than extending it. The enlarged
+     carrier: the four-by-four complex matrix algebra over the biquaternions carries SU(3) at its second size,
+     and the statement changes from the group of the biquaternions to the group of a matrix algebra over them.
+     The octonion route: the automorphism group of the octonions contains SU(3) and the price is associativity.
+     The primordial group: SU(4) is the phase above the restructuring scale and not a deformation of this
+     category. The strong-CP programmes, internal for the axion and external for the anthropic and landscape
+     readings; and the non-perturbative programmes - holographic QCD, AdS/QCD, technicolour - recorded as
+     external and not rows of the display. -->
+
+<a href="articles_physics/the-neighbouring-objects-of-qcd-the-enlarged-carrier-the-octonions-and-the-primordial-su-4.html">The Neighbouring Objects of QCD: The Enlarged Carrier, the Octonions, and the Primordial SU(4)</a>
+<!-- the enlarged carrier and its fourth direction as a leptoquark and not a colour; the octonions, whose automorphism group contains the colour group and costs associativity; the primordial SU(4) as this category's ultraviolet completion, which is why N_c=3 is imported; and holography and technicolour named as external analogies. -->
+
+#### Neighbouring Objects
+
+<!-- the objects the category cites and does not derive: the primordial SU(4) instanton as a matrix
+     transcription outside the algebra, and the boundary of the list above the restructuring scale.
+     -->
+
+#### Deformations, Speculative Sectors and External Programmes
+
+<!-- recorded and marked external: the enlarged carrier, the octonion route, and the primordial strong phase as
+     the comparison that fixes what this category is not.
+     -->
+
+#### Branches Not Taken
+
+<!-- to write: the strong-CP programmes the category declines - the anthropic and landscape readings - and the
+     non-perturbative routes it does not transcribe, each stated with the row or the assumption that removes it. -->
 
 ## Biquaternion Universe Non Relativistic Approximation of Quantum Theory
 
@@ -4974,7 +5250,7 @@ vert)/2)$, a function of the Bloch radius, which a boost preserves and a momentu
 <!-- the Coulomb Hamiltonian in $\mathbb{B}_{\Psi}$; the state module and the spinor wave function; separation of the Coulomb problem; the spectrum and the eigenstates; correspondence with the standard solution; what the framework does not supply. **And the relativistic case is the same closed form with $\kappa$ for $\ell$: the Sommerfeld–Dirac spectrum adds the fine structure and nothing else changes.** -->
 
 <a href="articles_physics/coulomb-scattering-and-rutherfords-formula-in-biquaternionic-form.html">Coulomb Scattering and Rutherford's Formula in Biquaternionic Form</a>
-<!-- the Coulomb problem in biquaternion form; partial-wave decomposition; the scattering amplitude; the Born approximation and the momentum-space route; the long-range tail and the Coulomb phase. ; **and the oscillator**: the non-minimal substitution $ec p	oec p-im\omegaetaec r$, whose two first-order operators multiply to a harmonic oscillator with one spin–orbit term — exact spectrum, levels equally spaced in $E^2$, and a non-relativistic limit whose spin–orbit coupling is no $lpha^2$ correction -->
+<!-- the Coulomb problem in biquaternion form; partial-wave decomposition; the scattering amplitude; the Born approximation and the momentum-space route; the long-range tail and the Coulomb phase. ; **and the oscillator**: the non-minimal substitution $\vec p\to\vec p-im\omega\eta\vec r$, whose two first-order operators multiply to a harmonic oscillator with one spin–orbit term — exact spectrum, levels equally spaced in $E^2$, and a non-relativistic limit whose spin–orbit coupling is no $\alpha^2$ correction -->
 
 <a href="articles_physics/landau-levels-in-biquaternionic-form.html">Landau Levels in Biquaternionic Form</a>
 <!-- the charged particle in the framework; the Landau condition; the symmetric representative and the guiding centre; degeneracy and the flux quantum; spin, and what is not here. -->
