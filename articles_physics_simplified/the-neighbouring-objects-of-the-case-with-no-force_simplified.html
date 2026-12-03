@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Neighbouring Objects of the Case With No Force: The Massive Vector, the Pair-Free Truncation and the Topological Mass (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Three refusals and one contrast. No massive vector, no pair-free truncation, no topological mass — and the Standard Model&#x27;s free layer is a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-neighbouring-objects-of-the-case-with-no-force-the-massive-vector-the-pair-free-truncation-and-the-topological-mass-simplified"><strong>The Neighbouring Objects of the Case With No Force: The Massive Vector, the Pair-Free Truncation and the Topological Mass (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-neighbouring-objects-of-the-case-with-no-force.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Three refusals and one contrast. No massive vector, no pair-free truncation, no topological mass — and the Standard Model's free layer is a different object one phase down.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>status</th>
+<th>the reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the massive vector</td>
+<td>refused</td>
+<td>the row is a global but not a local gauge singlet</td>
+</tr>
+<tr>
+<td>the pair-free truncation</td>
+<td>a different case</td>
+<td>it deletes rows; this case deletes none</td>
+</tr>
+<tr>
+<td>the topological mass</td>
+<td>present but not a mass</td>
+<td>a total derivative: fifteen linkings, not a screening length</td>
+</tr>
+<tr>
+<td>the Standard Model free layer</td>
+<td>a contrast, one phase down</td>
+<td>a ray with masses kept, against a point with none</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-massive-vector-and-the-distinction-the-case-cares-about">1. The massive vector, and the distinction the case cares about</h3>
+<p>The Proca quadratic $\sum_{a}A_{a,\imath}A_{a,\imath}$ is the Killing-form norm of the adjoint: a <strong>global</strong> $\mathrm{SU}(4)$ singlet, not a <strong>local</strong> $[\mathrm{U}(1)]^{15}$ singlet. The census admits local-gauge singlets, so the row is refused at every $g_{4}$.</p>
+<p>"<em>Forbidden by gauge invariance</em>" is the sloppy form. The precise form says <em>which</em> gauge invariance — the global one permits the term, the local one forbids it.</p>
+<p>Second reason, agreeing: the $A$–$\Xi$ mixing is proportional to $g_{4}$, so no Higgs mechanism supplies a mass dynamically either.</p>
+<h3 id="2-the-pair-free-truncation-is-another-case">2. The pair-free truncation is another case</h3>
+<p>Deleting the fermion rows gives nine rows, six types, seven constants — the no-Yukawa case, on the Yukawa branch. The force-free and pair-free cases are <em>orthogonal</em> simplifications: one has the Yukawa and no force, the other the force and no Yukawa. Only one is this category, and a reader who simplifies further should know the next step costs rows.</p>
+<h3 id="3-the-topological-mass">3. The topological mass</h3>
+<p>The abelian Chern–Simons term $\sum_{a}\epsilon_{\imath\jmath k}A_{a,\imath}\partial_{\jmath}A_{a,k}$ is a total derivative and survives the census; fifteen independent copies exist at the value. It is not a mass here: in four dimensions it is a boundary term, and where it does act it produces a topological mass whose physics is vortex linking. The fifteen linkings are exactly this object read as a number.</p>
+<p>So not "forbidden" — present, and not a mass.</p>
+<h3 id="4-the-contrast">4. The contrast</h3>
+<p>The Standard Model's free layer is reached along a <strong>ray</strong> (five couplings to zero together), moves $49\to29$ rows and $19\to10$ parameters, and <strong>keeps its masses</strong>, because below the restructuring masses are independent parameters.</p>
+<p>This case is reached at a <strong>point</strong> and <strong>has no mass to keep</strong>, because above $M_{\mathrm{VR}}$ no mass is built from a coupling.</p>
+<p><em>The Standard Model's free layer deletes a force and keeps its masses; this case deletes a force and has no masses to keep.</em> The difference is the phase, not the word.</p>
+<p>The four free objects — Maxwell, Proca, Dirac, Klein–Gordon — are refused as names: no Proca mass exists, the fifteen connections are one labelled sector and not a separate Maxwell theory, and the Dirac and Klein–Gordon pieces are interacting through the Yukawa and the quartic.</p>
+<h3 id="5-the-two-actions-and-the-two-dimensions">5. The two actions, and the two dimensions</h3>
+<p>Under a <em>global</em> transformation the adjoint's norm is invariant, because the adjoint action is orthogonal for the Killing form. Under a <em>local</em> one the connection shifts by $-\tfrac{i}{g_{4}}(\partial U)U^{\dagger}$ and the norm picks up a term $\propto\tfrac{1}{g_{4}}\partial U\,A$ and a term $\propto\tfrac{1}{g_{4}^{2}}(\partial U)^{2}$ — neither zero nor a total derivative. That inhomogeneous term is the whole refusal, and the count it protects is thirty modes: a Proca mass would give forty-five and an energy density $3\pi^{2}T^{4}/2$ instead of $\pi^{2}T^{4}$.</p>
+<p>In four dimensions the Chern–Simons term is a boundary number (over a closed four-manifold, a topological invariant), so the fifteen linkings are not a bulk screening length. In three dimensions the same term is not a total derivative and splits the helicities by $\pm\kappa$ — a topological mass proper, and not the object the case has.</p>
+<p>The de-gauging contrast in numbers: rows $49\to29$, parameters $19\to10$, blocks $5\to4$, with the masses kept. This case deletes no row and has no masses to keep.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

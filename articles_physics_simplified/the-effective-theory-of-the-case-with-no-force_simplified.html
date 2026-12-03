@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Effective Theory of the Case With No Force: The Legendre Transform and the Yukawa Determinant (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The case&#x27;s 1PI effective action is the classical scalar action plus a two-term one-loop potential — the scalar&#x27;s and the fermion&#x27;s — with the gauge…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-effective-theory-of-the-case-with-no-force-the-legendre-transform-and-the-yukawa-determinant-simplified"><strong>The Effective Theory of the Case With No Force: The Legendre Transform and the Yukawa Determinant (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-effective-theory-of-the-case-with-no-force.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The case's 1PI effective action is the classical scalar action plus a two-term one-loop potential — the scalar's $+0.0570\lambda_{1}^{2}\rho^{4}\ln(\rho^{2}/\mu^{2})$ and the fermion's $-\tfrac14y^{4}\rho^{4}\ln(\rho^{2}/\mu^{2})/16\pi^{2}$ — with the gauge term absent. The sign flip at $y=2.449\sqrt{\lambda_{1}}$ survives untouched.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-three-sectors-one-deleted">1. Three sectors, one deleted</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>contribution</th>
+<th>at the value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>sixteen scalars</td>
+<td>$+9\lambda_{1}^{2}\rho^{4}\ln(\rho^{2}/\mu^{2})/16\pi^{2}$</td>
+<td>present</td>
+</tr>
+<tr>
+<td>four Dirac fermions</td>
+<td>$-\tfrac14y^{4}\rho^{4}\ln(\rho^{2}/\mu^{2})/16\pi^{2}$</td>
+<td>present</td>
+</tr>
+<tr>
+<td>fifteen connections</td>
+<td>order $g_{4}^{4}$</td>
+<td>absent</td>
+</tr>
+</tbody>
+</table></div>
+<p>The gauge term is absent for the right reason: its coefficient is quartic in the coupling, and there is no gauge loop in $\Gamma$ at all, because the gauge Gaussian was a constant and contributed nothing field-dependent. The two statements agree.</p>
+<p>The normalisation uses $\operatorname{tr}\mathbb{1}=4$ and sixteen <em>real</em> scalars — the factor a reader loses by counting eight complex components or forgetting the trace's four.</p>
+<h3 id="2-the-surviving-combination-and-its-flip">2. The surviving combination and its flip</h3>
+<p>$$
+\mathcal C=\frac{1}{16\pi^{2}}\Bigl(9\lambda_{1}^{2}-\tfrac14y^{4}\Bigr),
+$$</p>
+<p>positive for $y^{4}&lt;36\lambda_{1}^{2}$, i.e. $y&lt;2.449\sqrt{\lambda_{1}}$. Above the threshold the fermion loop lets the potential turn over at large field. That is a statement about the shape of $\Gamma$ at large field, not an instability of a vacuum — the vacuum is below $M_{\mathrm{VR}}$.</p>
+<p>Neither surviving term contains $g_{4}$, so the flip's position is the parent's to the digit. What the value changes is that the parent's third, negative gauge contribution is gone, so the case's flip sits at the threshold exactly while the parent's sits slightly below.</p>
+<h3 id="3-the-tower-and-the-cut">3. The tower and the cut</h3>
+<p>The derivative expansion above dimension four is unchanged in the matter sector, with the gauge operators absent. The dimension-four cut is the category's premise, not a corner: it is what makes the display eleven rows, and setting a coupling to zero moves no dimension.</p>
+<h3 id="4-the-boundary">4. The boundary</h3>
+<p>Exact as a case — the gauge sector is done, not approximated — and empty as a truncation: the case says nothing about $\Lambda$, nothing about a cutoff's meaning, and nothing beyond the cut. Every quantity the effective theory is <em>for</em> — the decay's loop corrections, the quartic's running, the large-field shape — is a matter-sector statement, which is exactly where the case's content lives.</p>
+<h3 id="5-the-numbers-behind-the-coefficient">5. The numbers behind the coefficient</h3>
+<p>$$
+\mathcal C=\frac{1}{64\pi^{2}}\Bigl[15\bigl(\tfrac32\lambda_{1}+2\lambda_{2}\bigr)^{2}+\bigl(\tfrac32\lambda_{1}+6\lambda_{2}\bigr)^{2}\Bigr]
+\;\xrightarrow[\lambda_{2}=0]{}\;\frac{36\lambda_{1}^{2}}{64\pi^{2}}=\frac{9\lambda_{1}^{2}}{16\pi^{2}} .
+$$</p>
+<p>Fifteen traceless modes in the first bracket and one trace mode in the second, which is why $36=15\cdot\tfrac94+1\cdot\tfrac94$ and not $16\cdot(\tfrac32\lambda_{1})^{2}$ read as one block. On the two-quartic slice $\mu_{s}=\lambda_{3}=\lambda_{4}=0$, which is what makes the identity background stationary.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>the doublet</th>
+<th>the matrix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\sum m^{4}/\rho^{4}$</td>
+<td>$12\lambda^{2}$</td>
+<td>$36\lambda_{1}^{2}$</td>
+</tr>
+<tr>
+<td>the coefficient</td>
+<td>$3\lambda^{2}/16\pi^{2}$</td>
+<td>$9\lambda_{1}^{2}/16\pi^{2}$</td>
+</tr>
+<tr>
+<td>the ratio</td>
+<td>$1$</td>
+<td>$3$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Three and not four, because the doublet's radial mode is heavier than the matrix's uniform modes. The loop overtakes the tree at $\rho=8.96\mu$ for $\lambda_{1}=1$, and at $\lambda_{1}=0.1$ the crossover moves out to $3\times10^{9}\mu$.</p>
+<p>The identity background's coefficient is <em>not</em> the vacuum's: at $\lambda_{1}=-0.05$ the vacuum gives $\mathcal C=0.178$ against $1.4\times10^{-4}$. The article leads with the small number because the fermion threshold is expressed against it, and says the large one so nobody carries it to the wrong background.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

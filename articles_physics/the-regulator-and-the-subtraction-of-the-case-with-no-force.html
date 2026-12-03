@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Regulator and the Subtraction of the Case With No Force: The Vacuum Energy and the Yukawa Determinant — Biquaternion Universe</title>
+  <meta name="description" content="The question. The chain leaves one integral weighted by one determinant. Which of its divergences must be subtracted, and which of them the case does not…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-regulator-and-the-subtraction-of-the-case-with-no-force-the-vacuum-energy-and-the-yukawa-determinant"><strong>The Regulator and the Subtraction of the Case With No Force: The Vacuum Energy and the Yukawa Determinant</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-regulator-and-the-subtraction-of-the-case-with-no-force_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The chain leaves one integral weighted by one determinant. Which of its divergences must be subtracted, and which of them the case does not generate at all?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{two objects and one absence: no gauge divergence exists, so the gauge counterterm is empty, and only the vacuum energy and the Yukawa determinant are regulated.}\;}
+$$</p>
+<p><strong>Two statements.</strong> The absence is exact: the connection and ghost determinants are field-independent constants, so no gauge loop is ever computed and no gauge counterterm is ever generated — the gauge sector contributes nothing to a subtracted quantity, and $\zeta$ never appears in one. And the two objects that remain are not new: they are the parent's, one of them with a term deleted.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $g_{4}=0$, in the parent's regulator and scheme. The parent's subtraction is <a href="the-effective-action-of-the-primordial-model-1pi-the-one-loop-potential-and-the-derivative-expansion.html">the effective-action article</a>'s; this article says which of its inputs a zero coupling removes and states the two that survive.</p>
+<p><strong>Position.</strong> The regulator stage of <em>Biquaternion Universe Particle Primordial Model Force-Free</em>, between the chain and the coefficient. It is a stage because it fixes what the next two articles are allowed to compute.</p>
+<h2 id="the-absence-no-gauge-divergence">The Absence: No Gauge Divergence</h2>
+<p><strong>Why there is none.</strong> A divergence is generated by a loop of fields carrying momentum, and a loop's contribution is a functional of the background. The connection and ghost loops produce $\det{}^{-1/2}(\Box)$ and $\det(\Box)$, functionals of the d'Alembertian alone — of the metric and the cutoff, and of no field of the case. A field-independent constant can be normalised away with the measure, and normalising it away is not a subtraction of a physical divergence: nothing multiplies it.</p>
+<p><strong>What this says about $\zeta$.</strong> The gauge-fixing parameter multiplies a term that is quadratic in the connection and no other field. With the connection integrated out to a constant, $\zeta$ has nothing left to weight, so it cannot appear in a subtracted quantity, in a beta function, or in any anomalous dimension. That is stronger than the usual statement that $\zeta$ cancels in physical quantities: here there is no physical quantity for it to cancel in.</p>
+<p><strong>The counterterm is empty, and the emptiness is a result.</strong> In the parent the gauge divergence forces a counterterm proportional to $\operatorname{tr}F^{2}$, and $b_{0}$ is its coefficient. At the value the divergence is absent because the loop is field-independent, and the counterterm has no divergence to cancel. The eleven-row span still closes — the counterterm article's statement — but it closes here by not being needed on the gauge side at all.</p>
+<p><strong>What must not be said.</strong> Not that the gauge sector is "finite". The vacuum energy of fifteen massless connection fields is quartically divergent, and that divergence is real; it simply has no field dependence and is not a gauge divergence. The distinction is the article's substance: a divergence can be present and still generate no counterterm, if it multiplies no operator.</p>
+<h2 id="the-two-objects">The Two Objects</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>what it is</th>
+<th>divergence</th>
+<th>disposition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the vacuum energy</td>
+<td>the zero-point sum of thirty connections, sixteen fermion states and sixteen scalars</td>
+<td>quartic, plus the usual logarithmic tail</td>
+<td>normalised away; it is the cosmological constant's, not the case's</td>
+</tr>
+<tr>
+<td>the Yukawa determinant</td>
+<td>$\det M(\Xi)$, the fermion loop in a scalar background</td>
+<td>logarithmic in the quartic of $\lambda$ and $y$</td>
+<td>absorbed in the eleven-row span</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The vacuum energy is not a case result.</strong> Every free theory has it, its quartic piece is scheme-dependent and unobservable in the absence of gravity, and the case neither adds to it nor subtracts from it. What the case does is state that the connections contribute to it — a free massless vector contributes the usual amount per mode — and that this is the only place where the fifteen connections enter a loop at all.</p>
+<p><strong>The Yukawa determinant is a case result.</strong> Its divergence is the parent's one-loop potential with the gauge term deleted: the scalar term $+9\lambda_{1}^{2}/16\pi^{2}$ stands and the gauge term is absent. The subtraction that absorbs it is the one the parent's span already provides — the quartic couplings' counterterms — and the case adds no counterterm of its own.</p>
+<p><strong>The trace anomaly, and what happens to it.</strong> The parent's trace anomaly carries a gauge piece and a matter piece. At the value the gauge piece vanishes with the field dependence of the gauge loop, and the matter piece — the $0.1048$ of the gauge density, whose content is the scalar and fermion contributions — is the piece that survives. The number is quoted by the parent's article for the general case; here only its matter content is meaningful, and the article says so rather than transferring the decimal.</p>
+<h2 id="the-regulator-is-the-parents">The Regulator Is the Parent's</h2>
+<p><strong>The scheme is cited, not rebuilt.</strong> The case uses the same regulator, the same subtraction point and the same matching scale $M_{\mathrm{VR}}$ as the parent. A reader who expected a new scheme because the theory is simpler has the wrong expectation: a value of a coupling is not a change of regularisation, and inventing a scheme here would make the case's numbers incomparable with the parent's for no gain.</p>
+<p><strong>$b_{0}=34/3$ is scheme-independent and is not the case's.</strong> It is a property of the content — the adjoint, four Dirac fermions and one Hermitian $15\oplus1$ at the real-scalar weight — and the content is unchanged. What the case does with the number is the next article's subject: it multiplies $g_{4}^{3}$, and $g_{4}$ is zero.</p>
+<p><strong>The fifteen constants are scheme-dependent and stay so.</strong> Their values at a scale move with the subtraction point, exactly as in the parent, and the case inherits that dependence unchanged. Nothing here is a scheme-independent prediction except the zero of the gauge running, which is a zero in every scheme.</p>
+<h2 id="what-the-subtraction-does-to-the-eleven-rows">What the Subtraction Does to the Eleven Rows</h2>
+<p><strong>The span still closes.</strong> The divergences that remain are the scalar quartic's and the Yukawa's, and both are absorbed by counterterms proportional to written rows: $\delta\lambda_{i}\,\mathcal O_{i}$ and $\delta y\,\bar\xi\Xi\xi$. No divergent term falls outside the eleven, which is the parent's closure statement and is not weakened by the value.</p>
+<p><strong>What the closure does not mean.</strong> It does not mean the case is finite; it means it is renormalisable within the same span. The vacuum energy is still divergent and is still normalised away, and the absence of a gauge counterterm is a separate fact about a separate sector.</p>
+<p><strong>The matching.</strong> The case's parameters are matched at $M_{\mathrm{VR}}$ to the parent's, and the matching is exact at tree level because the value is a value: no threshold correction is generated by setting a coupling to zero, since no mass depends on it.</p>
+<h2 id="the-vacuum-energy-in-numbers">The Vacuum Energy in Numbers</h2>
+<p><strong>The sum.</strong> The zero-point energy is the sum over the physical modes with a sign for statistics:</p>
+<p>$$
+\rho_{\mathrm{vac}}=\frac12\sum_{\text{bosons}}\omega-\frac12\sum_{\text{fermions}}\omega ,
+$$</p>
+<p>with thirty connection modes, sixteen scalar modes and sixteen fermionic states.</p>
+<p><strong>The leading coefficient counts content and nothing else.</strong> With a cutoff $\Lambda$ the quartic piece is proportional to the number of bosonic minus fermionic modes:</p>
+<p>$$
+\rho_{\mathrm{vac}}\Big|_{\Lambda^{4}}\propto\Bigl(30+16-16\Bigr)\frac{\Lambda^{4}}{16\pi^{2}}=\frac{30\,\Lambda^{4}}{16\pi^{2}} .
+$$</p>
+<p><strong>The cancellation between the sixteen and the sixteen is exact and is not supersymmetry.</strong> The scalar matrix contributes sixteen real components and the eight Weyl fields sixteen states, so at the level of <em>counting</em> the two cancel. They are not superpartners: the scalars have mass parameters and the fermions have none in the vacuum, so the cancellation holds only for the leading quartic term and fails for every term that sees a mass. A reader who reads the sixteen-against-sixteen as a supersymmetric cancellation has found a numerical coincidence and inferred a symmetry.</p>
+<p><strong>What survives the counting.</strong> The thirty connection modes contribute with no partner, so the case's vacuum energy is that of a free gas of thirty massless vector modes plus the matter's residual. That is a statement about the content, and it is the only place in the category where the fifteen connections enter a loop at all.</p>
+<p><strong>Why the article does not compute the finite part.</strong> Because the finite part is scheme-dependent and, without gravity, unobservable. A number that moves with the subtraction point and multiplies nothing is a number the article declines to print.</p>
+<h2 id="why-math27-needs-no-scheme">Why $b_{0}$ Needs No Scheme</h2>
+<p><strong>The one-loop coefficient is the residue of a pole.</strong> In dimensional regularisation the gauge beta function's one-loop term is the coefficient of $1/\epsilon$, and a simple pole's residue is the same in every mass-independent scheme. That is why $34/3$ is quotable as a property of the content: it is not a number read off a particular subtraction but the residue itself.</p>
+<p><strong>The two-loop coefficient is not.</strong> At two loops the beta function acquires scheme-dependent pieces, because a change of scheme can shift the coefficient of $g^{5}$ without touching the physics. So a reader who asks "what is the case's two-loop coefficient" is asking a question with no scheme-independent answer, and the article's silence on it is a statement about the question.</p>
+<p><strong>Why the distinction matters here.</strong> The case's only scheme-independent running statement is that the gauge running is zero, and a zero survives every scheme. That is stronger than the one-loop coefficient's scheme independence: a zero is scheme-independent because it is zero in each scheme separately, not because a residue is invariant.</p>
+<p><strong>The fifteen constants are the other way.</strong> They are scheme-dependent at one loop already, because they are couplings of a scalar theory with a scale in it. The case inherits their dependence unchanged, and the article's matching at $M_{\mathrm{VR}}$ is what fixes them.</p>
+<h2 id="the-trace-anomaly-term-by-term">The Trace Anomaly, Term by Term</h2>
+<p>The stress tensor's trace is anomalous, and at the value the anomaly's content splits cleanly.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>contribution</th>
+<th>the parent</th>
+<th>at $g_{4}=0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the connections</td>
+<td>$\propto b_{0}\,g_{4}^{2}F^{2}$</td>
+<td>zero: the coefficient is $g_{4}^{2}$ and the field strength's loop is absent</td>
+</tr>
+<tr>
+<td>the scalars</td>
+<td>$\propto$ the quartic's beta functions</td>
+<td>present, unchanged</td>
+</tr>
+<tr>
+<td>the fermions</td>
+<td>$\propto$ the Yukawa's beta function</td>
+<td>present, unchanged</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The gauge row is zero twice.</strong> Once because the gauge loop's contribution is proportional to $g_{4}^{2}$, and once because the gauge sector's loop is field-independent, so there is no $F^{2}$ for it to multiply. Either reason suffices and both are true.</p>
+<p><strong>What the surviving anomaly is.</strong> The matter sector's trace anomaly: a statement that the scalar and fermion contributions make the trace non-zero even at a scale-invariant classical point. This is the part of the parent's anomaly that has nothing to do with the force, and it is the part the case keeps.</p>
+<p><strong>The number the article refuses to transfer.</strong> The parent's gauge-density article quotes $0.1048$ for a combination that includes the gauge terms. At the value that combination is not the same number: the gauge piece is gone, so the content is the matter's. Quoting the decimal here, even with a caveat, would be the error of carrying a mixture into a case that has lost one of its ingredients.</p>
+<h2 id="the-two-loop-remark">The Two-Loop Remark</h2>
+<p><strong>What the article does not do.</strong> It does not compute a two-loop coefficient, and it does not claim that the two-loop correction is small.</p>
+<p><strong>Why that is not a gap.</strong> The case's gauge beta function is zero at one loop because it is proportional to $g_{4}^{3}$; at two loops it is proportional to $g_{4}^{5}$, which is also zero. So the gauge running vanishes at every order, not merely at the first, and the reason is the same at every order: every term carries a positive power of the coupling. The statement "the gauge coupling does not run" is therefore exact and not a one-loop result, which is stronger than the parent's corresponding statement.</p>
+<p><strong>What is a one-loop result.</strong> The matter sector's running: the quartic and Yukawa coefficients of the next article are one-loop numbers, and their two-loop corrections are not computed. The case's exactness is confined to the gauge sector, and the article is careful about which sector it is describing.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>No gauge divergence exists: the connection and ghost loops are field-independent.</li>
+<li>$\zeta$ cannot appear in a subtracted quantity, because there is none it could weight.</li>
+<li>The gauge counterterm is empty, and the emptiness is a result, not a convention.</li>
+<li>The gauge sector's vacuum energy is quartic and real, and it is not a gauge divergence.</li>
+<li>The two objects are the vacuum energy and the Yukawa determinant; only the second is a case result.</li>
+<li>The Yukawa determinant's divergence is the parent's potential with the gauge term deleted.</li>
+<li>The surviving trace anomaly is the matter piece; the gauge piece vanishes.</li>
+<li>The regulator, subtraction point and matching scale are the parent's; no new scheme is invented.</li>
+<li>The eleven-row span closes under the remaining divergences.</li>
+<li>Closure means renormalisability, not finiteness.</li>
+<li>The quartic vacuum energy counts $30+16-16=30$ modes, and the sixteen-against-sixteen is a coincidence of counting and not a symmetry.</li>
+<li>$b_{0}$ is a simple pole's residue and is scheme-independent; the two-loop coefficient is not, so the article quotes none.</li>
+<li>The trace anomaly's gauge row vanishes for two independent reasons.</li>
+<li>The gauge running vanishes at every order, since every term carries a positive power of $g_{4}$.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The case has one absence and two objects. The absence: no gauge divergence, because the gauge loops are field-independent, so the gauge counterterm is empty and $\zeta$ never enters a subtracted quantity. The two objects: the vacuum energy, which every free theory has and which the case only catalogues, and the Yukawa determinant, whose divergence is the parent's one-loop potential with the gauge term deleted and which is absorbed inside the eleven rows. The regulator and the matching scale are the parent's, the closure of the span is unchanged, and $b_{0}=34/3$ survives as a property of the content — to be multiplied, in the next article, by a zero. The vacuum energy's leading divergence counts content: thirty connection modes against sixteen scalars and sixteen fermions, whose cancellation is arithmetic and not supersymmetry.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\det M(\Xi)$</td>
+<td>the Yukawa determinant, the case's one divergent functional</td>
+</tr>
+<tr>
+<td>$b_{0}=34/3$</td>
+<td>the scheme-independent coefficient, a property of the content</td>
+</tr>
+<tr>
+<td>$M_{\mathrm{VR}}$</td>
+<td>the matching scale</td>
+</tr>
+<tr>
+<td>$\zeta$</td>
+<td>the fixing parameter, absent from every subtracted quantity</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-effective-action-of-the-primordial-model-1pi-the-one-loop-potential-and-the-derivative-expansion.html">The Effective Action of the Primordial Model</a>. The subtraction this article specialises.</li>
+<li><a href="the-chain-of-the-case-with-no-force.html">The Chain of the Case With No Force</a>. Where the two objects come from.</li>
+<li><a href="the-one-loop-coefficient-of-the-case-with-no-force.html">The One-Loop Coefficient of the Case With No Force</a>. What $b_{0}$ is multiplied by.</li>
+<li><a href="../physics.html">Biquaternion Universe Particle Primordial Model Force-Free</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

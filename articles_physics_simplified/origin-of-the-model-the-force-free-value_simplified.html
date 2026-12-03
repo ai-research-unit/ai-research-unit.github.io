@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Origin of the Model: The Force-Free Value (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The force-free case is the primordial density read at. Because the coupling is the only constant that multiplies a piece inside a row rather than…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="origin-of-the-model-the-force-free-value-simplified"><strong>Origin of the Model: The Force-Free Value (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/origin-of-the-model-the-force-free-value.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The force-free case is the primordial density read at $g_{4}=0$. Because the coupling is the only constant that multiplies a piece inside a row rather than being a row's coefficient, the value empties three rows' interiors and deletes nothing: eleven rows become four terms plus two auxiliary rows, seven interaction types become two, ten constants become nine, and four blocks become three. The local algebra becomes $[\mathrm{U}(1)]^{15}$ while global $\mathrm{SU}(4)$ survives, and no vector mass exists at any value of the coupling.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-a-value-not-a-deletion">1. A value, not a deletion</h3>
+<p>The eleven written rows each carry a coefficient. Rows $1$, $2$ and $3$ carry $1$, and the coupling sits <em>inside</em> them: in the curvature's commutator, in the fermion's covariant derivative, in the scalar's. Rows $4$ and $5$ carry the two masses, rows $6$–$9$ the four quartics, rows $10$ and $11$ the three physical Yukawa numbers: two complex coefficients, one axial rotation removing one phase, so two moduli and their relative phase.</p>
+<p>$$
+10=\underbrace{1}_{g_{4}}+\underbrace{2}_{\mu_{\Xi},\,\mu_{s}}+\underbrace{4}_{\lambda_{1}\dots\lambda_{4}}+\underbrace{3}_{\text{two moduli, one relative phase}} .
+$$</p>
+<p>So no row is $g_{4}$'s, and the row list is eleven before and after. What changes is what the rows are written as: three of them collapse into two multiplicities, $15\,\mathcal L_{\mathrm{conn}}$ and $16\,\mathcal L_{\mathrm{Weyl}}$, because with the commutator gone the fifteen connections are indistinguishable and with the connection gone from the derivative the eight Weyl fields are too. The $15$ counts adjoint labels and the $16$ counts states of $\mathbf4\oplus\bar{\mathbf4}$; they are different numbers of different things.</p>
+<h3 id="2-a-point-not-a-ray">2. A point, not a ray</h3>
+<p>Above $M_{\mathrm{VR}}$ no mass is built from a coupling. The two masses $\mu_{\Xi}$ and $\mu_{s}$ are potential parameters, and the fermions are massless because $\mathbb{M}(\Xi)=y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb{1}$ vanishes at $\Xi=0$. There is no $v$ and no $m=gv$, so nothing has to be held while $g_{4}\to0$. Below $M_{\mathrm{VR}}$ the corresponding move is a ray with a radius: the Standard Model's free layer zeroes five couplings while the $W$ and $Z$ masses stay, and de-gauges nineteen parameters to ten. Here the move is a point and the remainder is zero.</p>
+<h3 id="3-five-types-die-two-survive">3. Five types die, two survive</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>type</th>
+<th>at $g_{4}=0$</th>
+<th>reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$AAA$</td>
+<td>dies</td>
+<td>$f_{abc}=0$</td>
+</tr>
+<tr>
+<td>$AAAA$</td>
+<td>dies</td>
+<td>$f_{abc}=0$ squared</td>
+</tr>
+<tr>
+<td>$\bar\xi A\xi$</td>
+<td>dies</td>
+<td>$D_{\imath}\to\partial_{\imath}$</td>
+</tr>
+<tr>
+<td>$A\Xi\Xi$</td>
+<td>dies</td>
+<td>$D_{\imath}\to\partial_{\imath}$</td>
+</tr>
+<tr>
+<td>$AA\Xi\Xi$</td>
+<td>dies</td>
+<td>$D_{\imath}\to\partial_{\imath}$</td>
+</tr>
+<tr>
+<td>$\Xi\Xi\Xi\Xi$</td>
+<td>survives</td>
+<td>no derivative</td>
+</tr>
+<tr>
+<td>$\bar\xi\xi\Xi$</td>
+<td>survives</td>
+<td>no derivative</td>
+</tr>
+</tbody>
+</table></div>
+<p>The quartic and the Yukawa are the two types the covariant derivative never fed. They are momentum-independent at the vertex and they produce amplitudes, which is why the case is <em>force-free</em> and not <em>free</em>: the word describes the connection sector, and the scalar–Yukawa sector is untouched by it.</p>
+<h3 id="4-what-the-algebra-does">4. What the algebra does</h3>
+<p>The local symmetry of the connections becomes $[\mathrm{U}(1)]^{15}$: fifteen commuting phase rotations. This is not a limit of $\mathrm{SU}(4)$ — no finite order in $g_{4}$ removes the structure constants. The global $\mathrm{SU}(4)$ survives and keeps the quartet index contracting. $\mathrm{SU}(4)$ has $\binom{15}{2}=105$ pairs and eighty of them do not commute; those eighty are the triple vertex and, squared, the quartic vertex, and at $g_{4}=0$ all eighty vanish identically.</p>
+<h3 id="5-the-no-proca-argument-stated-precisely">5. The no-Proca argument, stated precisely</h3>
+<p>A vector mass would be $M^{2}\sum_{a,\imath}A_{a,\imath}A_{a,\imath}$. Under a local transformation it shifts by $2A\cdot\partial\alpha+(\partial\alpha)^{2}$, so it is <strong>not a local-gauge singlet</strong> — under $[\mathrm{U}(1)]^{15}$ here, under $\mathrm{SU}(4)$ in the parent. That, with the census, is what forbids it.</p>
+<p>It is <strong>not</strong> right to say the term is "not $\mathrm{SU}(4)$-invariant": the Killing form of the adjoint is a global $\mathrm{SU}(4)$ invariant, so the term is a global singlet. The case keeps the global group and loses the local one, and the distinction is the whole statement.</p>
+<h3 id="6-what-it-is-not">6. What it is not</h3>
+<ul>
+<li><strong>Not a limit.</strong> No trajectory, no leading term.</li>
+<li><strong>Not a truncation.</strong> No row deleted, no error bar owed.</li>
+<li><strong>Not the free branch.</strong> The free branch keeps four or two rows and no interaction; this case keeps eleven rows and two types.</li>
+<li><strong>Not the Standard Model's free layer.</strong> That one is below $M_{\mathrm{VR}}$, reached along a ray, keeps Proca masses, de-gauges $19\to10$, and prints Maxwell, Proca, Dirac and Klein–Gordon. None of those four statements is true here.</li>
+<li><strong>Not a switched-off process.</strong> No process changes a constant.</li>
+</ul>
+<h2 id="the-counts-at-a-glance">The Counts at a Glance</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>count</th>
+<th>before</th>
+<th>at $g_{4}=0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>written rows</td>
+<td>$11$</td>
+<td>$11$</td>
+</tr>
+<tr>
+<td>written terms</td>
+<td>$11$ rows</td>
+<td>$4$ terms $+\,2$ auxiliary</td>
+</tr>
+<tr>
+<td>interaction types</td>
+<td>$7$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>phase constants</td>
+<td>$10=1+2+4+3$</td>
+<td>$9=2+4+3$</td>
+</tr>
+<tr>
+<td>constant blocks</td>
+<td>$4$</td>
+<td>$3$</td>
+</tr>
+<tr>
+<td>model ledger</td>
+<td>$15=10+5$</td>
+<td>$14=9+5$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The two fourteens must not be confused: the phase's nine is a count of parameters, the model's fourteen adds the five constants of the doubling below $M_{\mathrm{VR}}$, and the entry count $2+4+8$ counts real Yukawa entries rather than parameters.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

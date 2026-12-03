@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Gauge Identity, the Anomaly and the Axioms of the Case With No Force: Fifteen Abelian Ward Identities (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The parent&#x27;s coupled Slavnov–Taylor family becomes fifteen decoupled abelian Ward identities, each exactly true and each constraining a zero…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-gauge-identity-the-anomaly-and-the-axioms-of-the-case-with-no-force-fifteen-abelian-ward-identities-simplified"><strong>The Gauge Identity, the Anomaly and the Axioms of the Case With No Force: Fifteen Abelian Ward Identities (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-gauge-identity-the-anomaly-and-the-axioms-of-the-case-with-no-force.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The parent's coupled Slavnov–Taylor family becomes fifteen decoupled abelian Ward identities, each exactly true and each constraining a zero charge. The BRST complex is the abelian one, with fifteen free ghosts and no Gribov ambiguity. The anomaly is absent twice over. Of the axioms, only the group changes.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-fifteen-identities-decoupled">1. Fifteen identities, decoupled</h3>
+<p>$$
+k_{\imath}\,\Gamma^{\imath}_{a}(k;\dots)=0\quad\text{because}\quad J^{\imath}_{a}=0 .
+$$</p>
+<p>The fifteen generators commute, so the identities do not mix — in the parent the family is coupled through $f_{abc}$, and here it splits into fifteen separate statements. Each constrains the current that would couple to $A_{a,\imath}$, which vanishes because every connection vertex is proportional to $g_{4}$.</p>
+<p>Not a tautology worth skipping: the identity's <em>form</em> says the longitudinal mode decouples, and that is what makes the thirty-mode count right.</p>
+<h3 id="2-the-brst-complex">2. The BRST complex</h3>
+<p>$$sA_{a,\imath}=\partial_{\imath}c_{a},\quad sc_{a}=0,\quad s\bar c_{a}=B_{a},\quad sB_{a}=0 .$$</p>
+<p>Nilpotency is immediate. The cohomology is fifteen copies of the free Maxwell cohomology, and the ghosts generate nothing — the algebraic face of the field-independent determinant. No Gribov ambiguity: the abelian orbit is convex and the fixing selects one point.</p>
+<h3 id="3-the-anomaly-twice-absent">3. The anomaly, twice absent</h3>
+<ul>
+<li><strong>No triangle</strong>: there is no fermion–connection vertex, so the object does not exist.</li>
+<li><strong>Zero charges</strong>: even a drawn triangle is proportional to the cubes of the charges, which are all zero.</li>
+</ul>
+<p>Either reason would do; giving only the first misses that the content is vector-like. The parent's four conditions are <strong>vacuous, not violated</strong> — they still hold of the content and have nothing to act on.</p>
+<p>$\theta_{4}$ survives, multiplying a total derivative and no row, removable by the axial rotation of the sixteen.</p>
+<h3 id="4-the-axioms">4. The axioms</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>axiom</th>
+<th>at $g_{4}=0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the group</td>
+<td>$[\mathrm{U}(1)]^{15}$ locally — <strong>the one that changes</strong></td>
+</tr>
+<tr>
+<td>the content</td>
+<td>unchanged</td>
+</tr>
+<tr>
+<td>reflection positivity</td>
+<td>holds, as the free theory's</td>
+</tr>
+<tr>
+<td>the mass gap</td>
+<td>nothing to gap: free massless sectors</td>
+</tr>
+<tr>
+<td>clustering</td>
+<td>trivial</td>
+</tr>
+</tbody>
+</table></div>
+<p>The mass gap needs care: not "the gap is zero" but "a free massless sector is not the kind of thing that has a gap". Reflection positivity holds for the simplest reason — the abelian action is positive on the physical subspace — and not by inheritance from the parent.</p>
+<p>De-gauging does not break the symmetry; it removes the charges, leaving a redundancy of the description and not a force.</p>
+<h3 id="5-the-two-point-function-and-what-the-axial-current-keeps">5. The two-point function, and what the axial current keeps</h3>
+<p>Put the identity on the vacuum polarisation: $k_{\imath}\Pi^{\imath\jmath}_{ab}=0$. The case's polarisation is not merely transverse, it is zero, so the identity holds vacuously and $Z_{3}=1$ exactly — no charge renormalisation, and the beta function's zero seen from the two-point function.</p>
+<p>The <em>gauge</em> anomaly is absent twice over. The <em>matter</em> anomaly is not: the axial current $\sum_{i}\bar\xi_{i}\gamma^{\imath}\gamma_{5}\xi_{i}$ exists, and its divergence keeps the Yukawa's contribution while the connection's term vanishes. "The anomaly is absent" is a sentence about one triangle, and generalising it deletes physics the case still has.</p>
+<p>Read one axiom at a time: the group changes; the content does not; reflection positivity is the free theory's ordinary one, the biquaternion chart's positivity being read through the Hermitian GNS form; the mass gap is not the kind of thing a free massless sector has; clustering holds for the free connection by Riemann–Lebesgue, and the matter sector's is the parent's open question.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

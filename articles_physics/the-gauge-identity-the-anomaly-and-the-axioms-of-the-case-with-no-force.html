@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Gauge Identity, the Anomaly and the Axioms of the Case With No Force: Fifteen Abelian Ward Identities — Biquaternion Universe</title>
+  <meta name="description" content="The question. The parent has a Slavnov–Taylor family, an anomaly count and an axiom list. What becomes of each when the algebra is abelian and the charges…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-gauge-identity-the-anomaly-and-the-axioms-of-the-case-with-no-force-fifteen-abelian-ward-identities"><strong>The Gauge Identity, the Anomaly and the Axioms of the Case With No Force: Fifteen Abelian Ward Identities</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-gauge-identity-the-anomaly-and-the-axioms-of-the-case-with-no-force_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The parent has a Slavnov–Taylor family, an anomaly count and an axiom list. What becomes of each when the algebra is abelian and the charges are zero?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{fifteen abelian Ward identities, each true and each constraining a zero charge; the anomaly absent twice over; and one axiom changed — the group.}\;}
+$$</p>
+<p><strong>Two statements.</strong> The identities do not degenerate to nothing; they degenerate to <em>fifteen independent, exactly true statements</em>, and the interesting content is that what they constrain is zero. And the anomaly is absent for two independent reasons, not one: there is no triangle, because there is no fermion–connection vertex, and the abelian anomaly would vanish anyway, because the charges are zero.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $g_{4}=0$, in the Faddeev–Popov gauge. The BRST construction is <a href="brst-symmetry-in-biquaternionic-form.html">the BRST article</a>'s and the anomaly count is <a href="anomalies-and-anomaly-cancellation.html">the anomaly article</a>'s; this article states the case's instance of both and reads the axiom list at the value.</p>
+<p><strong>Position.</strong> The identity shelf of <em>Biquaternion Universe Particle Primordial Model Force-Free</em>. It is a shelf and not a stage: nothing is computed here that the promotion and the chain have not already supplied, and the section's work is to state what the symmetries <em>say</em> when the force is gone.</p>
+<h2 id="the-fifteen-identities">The Fifteen Identities</h2>
+<p><strong>What a Ward identity is here.</strong> A statement that a correlation function with a longitudinal connection insertion vanishes, up to the contact terms the fixing generates. For an abelian connection the identity is linear and exact:</p>
+<p>$$
+k_{\imath}\,\Gamma^{\imath}_{a}(k;\dots)=\text{(contact terms)} ,
+$$</p>
+<p>one for each $a=1,\dots,15$, with no summation over labels and no structure constants.</p>
+<p><strong>Why they are fifteen and independent.</strong> The fifteen generators commute, so the fifteen identities do not mix. In the parent the Slavnov–Taylor family is a coupled system, because the identity for one label involves the others through $f_{abc}$; at the value the system decouples into fifteen separate statements.</p>
+<p><strong>What they constrain.</strong> The current that would couple to $A_{a,\imath}$. That current is built from the fermion and scalar vertices carrying a connection, and every one of those is proportional to $g_{4}$. So each identity constrains a charge that is identically zero, and each holds trivially:</p>
+<p>$$
+k_{\imath}\Gamma^{\imath}_{a}=0\quad\text{because}\quad J^{\imath}_{a}=0 .
+$$</p>
+<p><strong>Why this is not a tautology worth skipping.</strong> The identity's <em>form</em> is a statement about the measure: it says the longitudinal mode decouples, and that is what makes the thirty-mode count right. A theory in which the identity failed would have a longitudinal mode with a coupling; this one has the identity and no coupling, and both facts come from the same place.</p>
+<p><strong>The comparison with the parent, in one line.</strong> The parent's family is non-abelian, coupled and constrains non-zero charges; the case's is abelian, decoupled and constrains zeros. The degeneration is exact, not approximate: it happens because $f_{abc}=0$, and $f_{abc}$ is not small.</p>
+<h2 id="the-abelian-brst-complex">The Abelian BRST Complex</h2>
+<p><strong>The operator.</strong> The nilpotent BRST charge is built from the fifteen abelian generators, and its action on the fields is the abelian one.</p>
+<p>$$
+sA_{a,\imath}=\partial_{\imath}c_{a},\qquad sc_{a}=0,\qquad s\bar c_{a}=B_{a},\qquad sB_{a}=0 ,
+$$</p>
+<p>with the fifteen ghosts free. Nilpotency is immediate: $s^{2}A_{a,\imath}=\partial_{\imath}(sc_{a})=0$.</p>
+<p><strong>Why the complex is trivial.</strong> The cohomology of the abelian complex is the cohomology of fifteen copies of the free Maxwell system. The physical states are the transverse ones, and the ghosts generate nothing — which is the algebraic face of the field-independent determinant: a ghost that generates nothing multiplies every correlator by a constant.</p>
+<p><strong>What the parent's complex had that this one does not.</strong> A non-trivial cohomology in the ghost number's higher degrees, because the non-abelian complex mixes labels. The case's complex has fifteen independent copies, so its cohomology is the product of fifteen copies of the abelian one, and no mixing statement is available.</p>
+<p><strong>The fixing.</strong> The gauge-fixing fermion carries $\zeta$, and the $\zeta$ dependence cancels in the cohomology, as it must. No Gribov ambiguity arises: the abelian gauge orbit is a convex set and the fixing selects one point per orbit, so the case's measure is not the parent's and its ambiguity problem is absent by construction rather than by approximation.</p>
+<h2 id="the-anomaly-absent-twice">The Anomaly, Absent Twice</h2>
+<p><strong>First reason: no triangle.</strong> The anomaly is the failure of a classical symmetry at one loop, and it is computed from a triangle of fermions with three connection insertions. The case has no fermion–connection vertex, so there is no triangle to compute. This is the stronger reason: the object does not exist.</p>
+<p><strong>Second reason: zero charges.</strong> Even if a triangle were drawn, its value is proportional to the sum of the cubes of the charges of the fermions circulating in it, and every charge is zero. So the anomaly coefficient is zero a second time, independently of the first.</p>
+<p><strong>Why the doubling matters.</strong> Either reason alone would do, and a reader who gives only the first has not noticed that the case's content is vector-like and its charges are zero. The second reason is a statement about the content; the first is a statement about the vertices. Both are true, and they are not the same statement.</p>
+<p><strong>What the parent's four conditions become.</strong> <a href="anomalies-and-anomaly-cancellation.html">The anomaly article</a> counts four conditions the parent's content satisfies — the cubic cancellation from the $\mathbf4\oplus\bar{\mathbf4}$ pairing among them. At the value the count is <em>vacuous</em>, not violated: the conditions still hold of the content, and there is nothing for them to act on. A vacuous truth is a different thing from a false one, and the article says which it is.</p>
+<p><strong>The $\theta_{4}$ angle.</strong> It survives as a parameter, multiplying a total derivative and no row, and it enters the exponent as a phase $e^{i\theta_{4}n}$ of the winding sectors. Above $M_{\mathrm{VR}}$ it is removable by the axial rotation of the sixteen, so it is present in the action and absent from the physical list — a statement the parent makes and the case inherits unchanged, since the rotation is a property of the content.</p>
+<h2 id="the-axioms-read-at-the-value">The Axioms, Read at the Value</h2>
+<p><strong>What the axioms are.</strong> The Osterwalder–Schrader conditions on the Euclidean correlation functions: a specification of what kind of object the measure is. They are stated once, in the parent's identity article, and the case reads them rather than re-deriving them.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>axiom</th>
+<th>at $g_{4}=0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the group</td>
+<td>$[\mathrm{U}(1)]^{15}$ locally, $\mathrm{SU}(4)$ globally — <strong>the one axiom that changes</strong></td>
+</tr>
+<tr>
+<td>the content</td>
+<td>unchanged: fifteen, eight, one</td>
+</tr>
+<tr>
+<td>reflection positivity</td>
+<td>holds; the abelian action is positive on the physical subspace</td>
+</tr>
+<tr>
+<td>the mass gap</td>
+<td>nothing to gap: the connection and fermion sectors are massless and free</td>
+</tr>
+<tr>
+<td>clustering</td>
+<td>holds trivially, the sectors being free in the gauge part</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The one axiom that changes is the group</strong>, and it is stated first because it is the only one that moves. Fifteen commuting generators in place of one simple factor; the rank is fifteen instead of three; the representations of the carriers are unchanged, because they are the same vector spaces with a smaller algebra acting.</p>
+<p><strong>The mass gap needs the most care.</strong> In the parent the gap is a question about a confining theory. Here the gauge sector is massless and free, so there is no gap in it and no question of one — the statement is not "the gap is zero" but "the sector is a free massless theory, and a gap is not the kind of thing it has". The matter sector has the scalar masses, which are parameters and not a dynamical gap.</p>
+<p><strong>Reflection positivity is the axiom worth checking.</strong> A free theory satisfies it because the action is positive on the physical subspace, and the abelian connection's action is exactly that. The case's positivity is therefore not inherited by argument from the parent's; it is the free theory's, and it holds for the simplest possible reason.</p>
+<h2 id="the-identity-on-a-two-point-function">The Identity on a Two-Point Function</h2>
+<p><strong>The sharpest place to put a Ward identity is the vacuum polarisation</strong>, because there the identity's content is one tensor equation and the answer is checkable.</p>
+<p><strong>The identity.</strong> For each label, transversality of the two-point function:</p>
+<p>$$
+k_{\imath}\,\Pi^{\imath\jmath}_{ab}(k)=0 .
+$$</p>
+<p><strong>The case's polarisation is zero, not merely transverse.</strong> The polarisation is a loop of charged fields with two connection legs. At the value there is no such loop, because a connection leg carries $g_{4}$, so</p>
+<p>$$
+\Pi^{\imath\jmath}_{ab}(k)=0\quad\text{for every }a,b .
+$$</p>
+<p><strong>Why the identity is satisfied in the strongest possible way.</strong> A transverse tensor is annihilated by $k_{\imath}$; the zero tensor is annihilated by everything. So the identity is not a constraint the case's polarisation happens to obey — it is vacuous in the technical sense, and the vacuity is a computation and not a guess.</p>
+<p><strong>What follows for the field strength's normalisation.</strong> With $\Pi=0$ the renormalisation constant $Z_{3}$ is exactly one, so the field strength is not renormalised and no charge renormalisation occurs. In the parent $Z_{3}\ne1$ and the charge's running is partly the field's rescaling; the case has neither, and the beta function's zero has this as its two-point face.</p>
+<p><strong>The contrast worth stating.</strong> A reader who knows that Ward identities force the vertex and self-energy renormalisations to coincide may expect an analogue here. The case's version is degenerate: the vertex has no object to renormalise (there is no vertex), the fermion self-energy has none either (no fermion–connection coupling), and $Z_{3}=1$ exactly. Three equalities, all of them $1=1$.</p>
+<h2 id="the-axial-current-and-what-survives">The Axial Current and What Survives</h2>
+<p><strong>The axial current exists.</strong> The eight Weyl fields carry a global axial charge, and the current $j^{\imath}_{5}=\sum_{i}\bar\xi_{i}\gamma^{\imath}\gamma_{5}\xi_{i}$ is a composite of matter fields alone.</p>
+<p><strong>Its divergence has a matter piece.</strong> The classical divergence is proportional to the fermion mass terms, which come from the Yukawa coupling to $\Xi$, and at one loop the divergence acquires the matter sector's anomaly. The gauge contribution to that divergence is what vanishes:</p>
+<p>$$
+\partial_{\imath}j^{\imath}_{5}=\text{(the Yukawa's term)}+\text{(the connection's term)}\longrightarrow\text{(the Yukawa's term)}+0 .
+$$</p>
+<p><strong>What is absent and what is not.</strong> The <em>gauge</em> anomaly is absent twice over, as the section above says. The <em>matter</em> anomaly is present: the axial divergence contains the scalar's contribution, and it is the parent's. So the case's anomaly statement splits cleanly, and the split is the same one the regulator article makes for the trace anomaly.</p>
+<p><strong>Why the distinction is easy to lose.</strong> "The anomaly is absent" is a sentence about one triangle — the one with three connection legs — and a reader who generalises it to all anomalies deletes a piece of physics the case still has. The case's anomaly freedom is the gauge sector's, and the article says so in the paragraph that states the absence.</p>
+<p><strong>The $\theta_{4}$ angle in this language.</strong> The axial rotation that would remove $\theta_{4}$ is a symmetry of the content, and its anomaly is the matter's, so the rotation removes the angle at the cost of moving matter phases that are unobservable. $\theta_{4}$ is therefore removable and its removal is consistent: the parent's statement read at the value.</p>
+<h2 id="the-axioms-one-at-a-time">The Axioms, One at a Time</h2>
+<p>The table above states the verdicts; the reasons differ, and each is worth its sentence.</p>
+<p><strong>The group.</strong> $\mathrm{SU}(4)$ acts globally and $[\mathrm{U}(1)]^{15}$ locally. The change is not a deformation: the fifteen generators are a basis of the same Lie algebra, and the local action is that algebra with all brackets set to zero. The carriers' representations are untouched, because a representation is a map from the algebra to operators and removing the brackets changes the map's kernel and not its image.</p>
+<p><strong>The content.</strong> Fifteen, eight, one: unchanged, and unchanged for the reason the category repeats — the value is a value.</p>
+<p><strong>Reflection positivity.</strong> For the free abelian connection the Euclidean action $\tfrac14\sum_{a}F_{a}^{2}$ is a sum of squares, so the reflection-positive structure is the Gaussian one and holds on the physical subspace. In the biquaternion chart the relevant bilinear is not positive definite, and the corpus's answer is the Hermitian GNS construction: positivity is replaced by a modular structure and the axiom is read in that form. The case inherits the reading and does not need it, since the free theory's positivity is the ordinary one.</p>
+<p><strong>The mass gap.</strong> The connection sector is free and massless, so its spectrum is a continuum from zero and no gap exists. The correct statement is not that the gap vanishes but that the sector is not the kind of object that has one. The matter masses come from the condensate's couplings and sit below $M_{\mathrm{VR}}$; above it they are parameters and not a dynamical gap.</p>
+<p><strong>Clustering.</strong> For the free connection it holds by the Riemann–Lebesgue statement: the two-point function's Fourier transform is a measure with no atom at zero momentum, so distant regions decorrelate. The matter sector's clustering is the interacting theory's question and is not settled here, which is why the table says "trivially" only of the gauge part.</p>
+<p><strong>The honest boundary.</strong> The article does not prove that the interacting matter sector satisfies the axioms. It proves that the gauge sector does, exactly, and that the matter sector's axioms are the parent's question. A reader who wants the whole theory's axiom check will not find it in a case that is exact only where it is free.</p>
+<h2 id="what-the-symmetry-statement-is-for">What the Symmetry Statement Is For</h2>
+<p><strong>The mode count.</strong> The fifteen identities are why each label's connection has two transverse polarisations and not four. The count $2\times15=30$ is the identity's physical content, and it is why the promotion's state count is thirty rather than sixty.</p>
+<p><strong>The absence of screening.</strong> A charge is screened by vacuum polarisation; with no polarisation there is no screening, so no length scale is generated and the connection's long-distance behaviour is the free one at every scale. That is the Ward identity read as a fact about forces: the identity says the longitudinal mode decouples, and decoupling at every scale is the absence of a screening mass.</p>
+<p><strong>The absence of a charge.</strong> The identity's right-hand side is the current, and the current is zero. The symmetry is exact and its charge is zero, and the two statements are one statement seen from the algebra and from the content.</p>
+<p><strong>One sentence for the section.</strong> The symmetry survives, the charge does not, and the identities are what keeps the first while recording the second.</p>
+<p><strong>What the shelf does not claim.</strong> That the identities are a discovery. They are the abelian degeneration of a family the parent states, and the article's contribution is to say precisely what the degeneration is — fifteen independent, exactly true statements about zero charges — rather than to leave the reader with "the non-abelian machinery collapses".</p>
+<h2 id="what-the-shelf-refuses">What the Shelf Refuses</h2>
+<p><strong>Not "the identities are trivial, so nothing is said".</strong> The identities are the statement that the longitudinal mode decouples, and that statement is what the mode count rests on.</p>
+<p><strong>Not "de-gauging breaks the symmetry".</strong> It removes the charges; the local redundancy survives as a redundancy of the description and not as a force.</p>
+<p><strong>Not "the anomaly is cancelled".</strong> There is nothing to cancel — twice over.</p>
+<p><strong>Not "the axioms fail".</strong> One changes and the rest hold; the failure of an axiom would be a different claim, and none is made.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>Fifteen Ward identities, one per label, decoupled because the generators commute.</li>
+<li>Each constrains a zero charge, because every connection vertex is proportional to $g_{4}$.</li>
+<li>The identities' form is the statement that the longitudinal mode decouples.</li>
+<li>The BRST operator is the abelian one; $s^{2}=0$ immediately.</li>
+<li>The cohomology is fifteen copies of the free Maxwell cohomology; the ghosts generate nothing.</li>
+<li>No Gribov ambiguity arises for an abelian orbit.</li>
+<li>The anomaly is absent for two independent reasons: no triangle, and zero charges.</li>
+<li>The parent's four conditions are vacuous, not violated.</li>
+<li>$\theta_{4}$ survives as a total derivative, removable by the axial rotation.</li>
+<li>The one axiom that changes is the group; reflection positivity holds as the free theory's.</li>
+<li>The vacuum polarisation is zero, so the Ward identity holds vacuously and $Z_{3}=1$ exactly.</li>
+<li>The axial current survives and its divergence keeps the Yukawa's term; only the connection's term vanishes.</li>
+<li>Reflection positivity is the free theory's, and the biquaternion chart's positivity is read through the Hermitian GNS form.</li>
+<li>No gap is claimed either way: the gauge sector is not the kind of object that has one.</li>
+<li>The interacting matter sector's axioms are the parent's question and are not settled here.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The fate of the parent's symmetry apparatus at the value is exact and small. The Slavnov–Taylor family becomes fifteen decoupled abelian Ward identities, each true and each constraining a zero charge; the BRST complex is the abelian one, with fifteen free ghosts generating nothing and no Gribov ambiguity; the anomaly is absent twice over, once because there is no vertex to make a triangle and once because the charges are zero; $\theta_{4}$ survives as a removable total derivative; and of the axioms only the group changes, from a simple factor to fifteen commuting generators. De-gauging does not break the symmetry — it removes the charges, and what remains is a redundancy of the description rather than a force.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$s$</td>
+<td>the nilpotent BRST operator</td>
+</tr>
+<tr>
+<td>$c_{a},\bar c_{a},B_{a}$</td>
+<td>ghosts and the multiplier</td>
+</tr>
+<tr>
+<td>$\theta_{4}$</td>
+<td>the vacuum angle, a removable total derivative</td>
+</tr>
+<tr>
+<td>$J^{\imath}_{a}$</td>
+<td>the current that would couple to $A_{a,\imath}$, zero here</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="brst-symmetry-in-biquaternionic-form.html">BRST Symmetry in Biquaternionic Form</a>. The construction this article specialises.</li>
+<li><a href="anomalies-and-anomaly-cancellation.html">Anomalies and Anomaly Cancellation</a>. The parent's four conditions, vacuous here.</li>
+<li><a href="the-feynman-rules-at-g-four-zero-two-vertex-types-fifteen-free-ghosts-and-no-ward-identity.html">The Feynman Rules at $g_{4}=0$</a>. The apparatus these identities sit on.</li>
+<li><a href="../physics.html">Biquaternion Universe Particle Primordial Model Force-Free</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

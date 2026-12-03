@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Informational Sector in the Case With No Force: Two Decoupled Sectors and Additive Entropy (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The informational instance of the case is a paragraph of construction and a page of boundary: the grading is unchanged, the density chain is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-informational-sector-in-the-case-with-no-force-two-decoupled-sectors-and-additive-entropy-simplified"><strong>The Informational Sector in the Case With No Force: Two Decoupled Sectors and Additive Entropy (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-informational-sector-in-the-case-with-no-force.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The informational instance of the case is a paragraph of construction and a page of boundary: the grading is unchanged, the density chain is intact, the entropy is exactly additive, and no inter-sector reduced state exists — for a structural reason, not a deletion.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-nothing-structural-moves">1. Nothing structural moves</h3>
+<p>The material/informational split is the $\pm1$ eigenspace decomposition of the involution — a <strong>grading</strong>, not a superselection structure, because the algebra is central simple with one irreducible module and no central projection. The value changes neither the algebra nor the involution, so the grading is exactly the parent's.</p>
+<p>What changes is the <em>dynamics</em>: the fifteen connections interact with nothing, so the density's evolution simplifies while its structure does not.</p>
+<p>The three densities remain three carriers in one algebra, not three sectors.</p>
+<h3 id="2-additive-entropy-and-what-it-means">2. Additive entropy, and what it means</h3>
+<p>$$
+S(\varrho_{\mathrm{gauge}}\otimes\varrho_{\mathrm{matter}})=S(\varrho_{\mathrm{gauge}})+S(\varrho_{\mathrm{matter}}) .
+$$</p>
+<p>The exchange term is absent, so the state factorises and the entropy sums exactly. But additivity is a factorisation of the <em>state</em>, not a product of <em>algebras</em>: a grading supplies no product. And the matter sector's interior is interacting (quartic, Yukawa), so the matter entropy is not a free entropy — the additivity is between the two sectors, not inside the matter one.</p>
+<h3 id="3-the-negative-statement-and-why-it-is-structural">3. The negative statement, and why it is structural</h3>
+<p>The case supplies no second carrier to be entangled with. But this is not a deletion: the parent had no inter-sector reduced state either. A reduction over the material side would be a partial trace over a factor, and there is no factor — the decomposition is a direct sum of subspaces of one algebra, and extracting a phase is Gelfand's character, not a trace.</p>
+<p>The value makes the fact <em>visible</em>, not <em>true</em>: with the exchange term gone, a reader can no longer mistake its presence for an inter-sector entanglement.</p>
+<h3 id="4-the-conclusion-the-case-does-not-support">4. The conclusion the case does not support</h3>
+<p>"The gauge sector is decoupled, so the informational layer has nothing to say here" is wrong. A decoupled sector still has a density, a state and an entropy; what it lacks is a correlation with the other sector. An absence with a structural reason is a result — and it is this shelf's whole content.</p>
+<h3 id="5-three-densities-and-a-vanishing-number">5. Three densities and a vanishing number</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>link</th>
+<th>at $g_{4}=0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the state</td>
+<td>unchanged, in the Hermitian GNS form</td>
+</tr>
+<tr>
+<td>the density</td>
+<td>unchanged in structure</td>
+</tr>
+<tr>
+<td>the three contributions</td>
+<td>the connections' part is a free density</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two links are structural and the third is dynamical: the gauge sector's correlation times and scrambling rates are a free theory's, the rest is the parent's. A grading is not a superselection structure — the centre is $\mathbb{C}\mathrm I$, so no central projection labels a sector, and the relative phase is extracted by a character and not by a partial trace.</p>
+<p>The mutual information vanishes identically, $I(\mathrm{gauge}:\mathrm{matter})=0$, exactly and not approximately. The parent's $\pm0.7104118$ — the mean-field magnet's one-sided limits at $T=0.8$ — is quoted as a calibration of what "the layer has numbers" means, not as a case prediction.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

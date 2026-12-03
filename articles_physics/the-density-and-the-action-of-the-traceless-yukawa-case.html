@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Density and the Action of the Traceless-Yukawa Case: The Full $\mathrm{SU}(4)$ Display and the Deleted Trace Structure — Biquaternion Universe</title>
+  <meta name="description" content="The question. The case keeps ten rows and deletes one. What is the density those ten rows write, and what does the surviving Yukawa row do to the scalar…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-density-and-the-action-of-the-traceless-yukawa-case-the-full-math0-display-and-the-deleted-trace-structure"><strong>The Density and the Action of the Traceless-Yukawa Case: The Full $\mathrm{SU}(4)$ Display and the Deleted Trace Structure</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-density-and-the-action-of-the-traceless-yukawa-case_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The case keeps ten rows and deletes one. What is the density those ten rows write, and what does the surviving Yukawa row do to the scalar it couples to?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\mathcal L_{y'=0}=\mathcal L_{1}+\mathcal L_{1/2}+\mathcal L_{0}\bigl(\text{unchanged}\bigr)+y\,\bar\xi\,\Xi_{0}\,\xi+\text{h.c.}+\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{gh}}+\mathcal L_{\theta_{4}} .\;}
+$$</p>
+<p><strong>The one change inside the expression.</strong> The gauge sector is the parent's, the scalar potential is the parent's, the auxiliary rows are the parent's. The Yukawa block loses its second row, and the surviving row couples the fermion pair to the projector $\Xi_{0}$ and not to the matrix $\Xi$. That is the whole difference, and it is one term.</p>
+<p><strong>Position.</strong> The third article of <em>Biquaternion Universe Particle Primordial Model Traceless-Yukawa</em>. It writes the action once and compares it row by row with <a href="the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html">the parent's display</a>. It does not re-derive the rows; it places them.</p>
+<h2 id="the-action-written-once">The Action Written Once</h2>
+<p>$$
+\begin{aligned}
+\mathcal L_{y'=0}={}&amp;-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}\\
+&amp;+\sum_{f=1}^{8}\bar\xi_{f}\Bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\Bigr)\xi_{f}\\
+&amp;+\operatorname{tr}\bigl(D_{\imath}\Xi\bigr)^{\dagger}\bigl(D_{\imath}\Xi\bigr)-V(\Xi)\\
+&amp;+y\,\bar\xi\,\Xi_{0}\,\xi+\text{h.c.}\\
+&amp;-\frac{1}{2\zeta}\sum_{a}\bigl(\partial_{\imath}A_{a,\imath}\bigr)^{2}
+-\sum_{a}\partial_{\imath}\bar c_{a}D_{\imath}c_{a}
++\theta_{4}\frac{g_{4}^{2}}{16\pi^{2}}\sum_{\imath,\jmath,\kappa,\lambda}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{\kappa}\varepsilon_{\lambda}\varepsilon_{\imath\jmath\kappa\lambda}\operatorname{tr}F_{\imath\jmath}F_{\kappa\lambda},
+\end{aligned}
+$$</p>
+<p>with</p>
+<p>$$
+V(\Xi)=\mu_{\Xi}\operatorname{tr}\Xi^{2}+\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)^{2}
++\lambda_{1}\operatorname{tr}\Xi^{4}+\lambda_{2}\bigl(\operatorname{tr}\Xi^{2}\bigr)^{2}
++\lambda_{3}\bigl(\operatorname{tr}\Xi\bigr)^{2}\operatorname{tr}\Xi^{2}
++\lambda_{4}\bigl(\operatorname{tr}\Xi\bigr)^{4},
+$$</p>
+<p>and</p>
+<p>$$
+F_{a,\imath\jmath}=\partial_{\imath}A_{a,\jmath}-\partial_{\jmath}A_{a,\imath}-ig_{4}\sum_{b,c}f_{abc}A_{b,\imath}A_{c,\jmath},
+\qquad
+D_{\imath}\Xi=\partial_{\imath}\Xi-ig_{4}\sum_{a}A_{a,\imath}[t_{a},\Xi].
+$$</p>
+<p><strong>What is not in the expression.</strong> No term $y'(\operatorname{tr}\Xi)\bar\xi\xi$. No bare fermion mass. No vector mass. No cubic or linear scalar term. The list of absences is the parent's, with one addition: the trace contraction of the Yukawa block.</p>
+<h2 id="row-by-row">Row by Row</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>row</th>
+<th>term</th>
+<th>at $y'=0$</th>
+<th>change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td>$-\tfrac14F^{2}$</td>
+<td>kept, $g_{4}\neq0$</td>
+<td>none</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>fermion kinetic</td>
+<td>kept, $D_{\imath}$ with $g_{4}$</td>
+<td>none</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>scalar kinetic</td>
+<td>kept, $D_{\imath}$ with $g_{4}$</td>
+<td>none</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>$\mu_{\Xi}\operatorname{tr}\Xi^{2}$</td>
+<td>kept</td>
+<td>none</td>
+</tr>
+<tr>
+<td>$5$</td>
+<td>$\mu_{s}(\operatorname{tr}\Xi)^{2}$</td>
+<td>kept</td>
+<td>none</td>
+</tr>
+<tr>
+<td>$6$</td>
+<td>$\lambda_{1}\operatorname{tr}\Xi^{4}$</td>
+<td>kept</td>
+<td>none</td>
+</tr>
+<tr>
+<td>$7$</td>
+<td>$\lambda_{2}(\operatorname{tr}\Xi^{2})^{2}$</td>
+<td>kept</td>
+<td>none</td>
+</tr>
+<tr>
+<td>$8$</td>
+<td>$\lambda_{3}(\operatorname{tr}\Xi)^{2}\operatorname{tr}\Xi^{2}$</td>
+<td>kept</td>
+<td>none</td>
+</tr>
+<tr>
+<td>$9$</td>
+<td>$\lambda_{4}(\operatorname{tr}\Xi)^{4}$</td>
+<td>kept</td>
+<td>none</td>
+</tr>
+<tr>
+<td>$10$</td>
+<td>$y\,\bar\xi\Xi_{0}\xi$</td>
+<td>kept</td>
+<td>none</td>
+</tr>
+<tr>
+<td>$11$</td>
+<td>$y'(\operatorname{tr}\Xi)\bar\xi\xi$</td>
+<td>deleted</td>
+<td>the case's only change</td>
+</tr>
+<tr>
+<td>gf</td>
+<td>fixing with $\zeta$</td>
+<td>kept</td>
+<td>none</td>
+</tr>
+<tr>
+<td>gh</td>
+<td>ghost pair</td>
+<td>kept</td>
+<td>none</td>
+</tr>
+<tr>
+<td>top</td>
+<td>$\theta_{4}$</td>
+<td>kept, no row</td>
+<td>none</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The row count is ten, and the term count is four.</strong> Rows $1$, $2$ and $3$ carry a coefficient of $1$ and are one term each because their carriers are one field each; rows $4$ to $9$ are the potential's six monomials inside the scalar term; row $10$ is the Yukawa term. Written by carrier:</p>
+<p>$$
+\mathcal L_{y'=0}=15\,\mathcal L_{\mathrm{conn}}+16\,\mathcal L_{\mathrm{Weyl}}+\mathcal L_{\Xi}+\mathcal L_{Y}
++\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{gh}}+\mathcal L_{\theta_{4}} .
+$$</p>
+<p>The fifteen counts adjoint labels and the sixteen counts states of $\mathbf4\oplus\bar{\mathbf4}$. The two numbers count different things, and their difference is the helicity doubling.</p>
+<p><strong>Why the multiplicities are legitimate here.</strong> In the parent, the fifteen connections are distinguishable because the commutator couples them, and the eight Weyl fields are distinguishable because the covariant derivative couples them to the connection. Neither coupling is removed by the case: $g_{4}\neq0$, so the curvature keeps its commutator and both covariant derivatives keep their connections. The multiplicities are therefore not a collapse of the interactions; they are the standard way of writing a kinetic term for a field with labels. The case writes them the same way the parent does.</p>
+<h2 id="the-yukawa-term-and-the-projector">The Yukawa Term and the Projector</h2>
+<p>The surviving row is</p>
+<p>$$
+\mathcal L_{10}=y\,\bar\xi\,\Xi_{0}\,\xi+\text{h.c.},
+\qquad
+\Xi_{0}=\Xi-\tfrac14\bigl(\operatorname{tr}\Xi\bigr)\mathbb 1 .
+$$</p>
+<p><strong>The projector removes one direction and keeps fifteen.</strong> $\Xi$ has sixteen real components. The trace is one real number, and subtracting $\tfrac14(\operatorname{tr}\Xi)\mathbb 1$ removes it from the diagonal. The result is Hermitian and traceless, with fifteen real components. Row $10$ couples the fermion pair to those fifteen and to nothing else.</p>
+<p><strong>The exact identity.</strong> From the definition,</p>
+<p>$$
+y\,\bar\xi\,\Xi_{0}\,\xi
+=y\,\bar\xi\,\Xi\,\xi-\frac{y}{4}\bigl(\operatorname{tr}\Xi\bigr)\bar\xi\,\xi .
+$$</p>
+<p>The identity is the cleanest statement of what the case does. Row $10$ is the matrix coupling minus a quarter of the trace coupling. The parent writes both pieces as separate rows; the case writes the difference as one row and deletes the other. The tie $y'=\tfrac14y$ is the value at which the difference becomes the matrix coupling alone, and that is why the tie and the case agree at $\tau=0$ and differ elsewhere.</p>
+<p><strong>The trace direction is fermion-blind.</strong> Shift the scalar by a multiple of the identity, $\Xi\to\Xi+c\,\mathbb 1$. The projector is unchanged, so row $10$ is unchanged. The trace direction therefore carries no fermion coupling at all: not a small one, not a cancelled one, none. This is a statement about the action, and it holds at every value of $y$.</p>
+<p><strong>What the trace direction still does.</strong> It has a kinetic term, a mass $\mu_{\Xi}+4\mu_{s}$ and quartic self-interactions through $\lambda_{3}$ and $\lambda_{4}$. It couples to the fermions not at all. The case does not delete the trace direction; it deletes its Yukawa contraction.</p>
+<h2 id="the-gauge-sector-is-untouched">The Gauge Sector Is Untouched</h2>
+<p>The case keeps $g_{4}\neq0$, so every gauge structure of the parent is present.</p>
+<p><strong>The curvature.</strong> $F_{a,\imath\jmath}$ keeps the commutator $f_{abc}A_{b}A_{c}$. The eighty nonzero structure constants are all there.</p>
+<p><strong>The covariant derivatives.</strong> $D_{\imath}\xi$ and $D_{\imath}\Xi$ keep their connections. The fermion current and the scalar current both exist, so the connection equation is sourced.</p>
+<p><strong>The interaction types.</strong> The five types that carry a connection, $AAA$, $AAAA$, $\bar\xi A\xi$, $A\Xi\Xi$ and $AA\Xi\Xi$, are all present. The quartic is present. The Yukawa type is present through row $10$.</p>
+<p><strong>The auxiliary sector.</strong> Fifteen connections need a gauge slice, so the fixing with $\zeta$ stays. The Faddeev–Popov determinant depends on the connection, so the ghost pair stays. The angle $\theta_{4}$ multiplies a total derivative and no row.</p>
+<p><strong>The anomaly.</strong> The fermion content is the parent's, vector-like, and the cubic anomaly cancels. Deleting a Yukawa row changes no representation.</p>
+<h2 id="the-scalar-potential-unchanged">The Scalar Potential Unchanged</h2>
+<p>The potential has two mass parameters and four quartics, and the case changes none of them.</p>
+<p><strong>The split.</strong> Write $\Xi=\Xi_{0}+\tfrac14(\operatorname{tr}\Xi)\mathbb 1$. The quadratic part separates:</p>
+<p>$$
+V_{2}=\mu_{\Xi}\operatorname{tr}\Xi_{0}^{2}+\bigl(\mu_{\Xi}+4\mu_{s}\bigr)\bigl(\tfrac14\operatorname{tr}\Xi\bigr)^{2}\cdot 4 .
+$$</p>
+<p>In terms of the trace coordinate, the fifteen traceless modes have mass $\mu_{\Xi}$ and the trace mode has mass $\mu_{\Xi}+4\mu_{s}$. The four is $\operatorname{tr}\mathbb 1$, and it comes from taking the trace of the quadratic form, not from a convention.</p>
+<p><strong>The quartic part.</strong> The four monomials $\operatorname{tr}\Xi^{4}$, $(\operatorname{tr}\Xi^{2})^{2}$, $(\operatorname{tr}\Xi)^{2}\operatorname{tr}\Xi^{2}$ and $(\operatorname{tr}\Xi)^{4}$ mix the trace and the traceless parts. The case keeps the mixing. It is the reason the trace component is not a closed sector once the quartic is present, and the reason the trace <em>direction</em> is the only closed reduction the model has.</p>
+<p><strong>Why the potential matters to this case.</strong> The potential decides where the scalar sits. The case's number is stated on the direction $D$. Whether the minimum lies on that direction is the potential's question, and <a href="the-trace-direction-of-the-condensate-above-m-vr-kappa-and-why-the-factor-three-is-not-exact.html">the trace-direction article</a> answers it: the minimum does not lie on the traceless line. The action written here is what that article varies.</p>
+<h2 id="the-fixing-the-ghosts-and-the-angle">The Fixing, the Ghosts and the Angle</h2>
+<p><strong>The fixing.</strong> $-\frac{1}{2\zeta}\sum_{a}(\partial_{\imath}A_{a,\imath})^{2}$. It carries $\zeta$, which is not one of the ten constants: it selects a representative and no physical quantity depends on it.</p>
+<p><strong>The ghosts.</strong> $-\sum_{a}\partial_{\imath}\bar c_{a}D_{\imath}c_{a}$. The ghosts are fifteen, in the adjoint, and they are the parent's. They do not decouple, because the connection does not decouple.</p>
+<p><strong>The angle.</strong> $\theta_{4}$ multiplies the topological density and no row. Above $M_{\mathrm{VR}}$ every fermion is massless, so a chiral rotation shifts $\theta_{4}$ and changes no correlation function. The angle is removable at this stage, and the case inherits that.</p>
+<h2 id="the-constants-and-the-counts">The Constants and the Counts</h2>
+<p>$$
+8=\underbrace{1}_{g_{4}}+\underbrace{2}_{\mu_{\Xi},\,\mu_{s}}+\underbrace{4}_{\lambda_{1}\dots\lambda_{4}}+\underbrace{1}_{y} .
+$$</p>
+<p>The four blocks are the gauge block, the scalar-mass block, the quartic block and the Yukawa block. The Yukawa block keeps one complex coefficient, which the axial rotation reduces to one modulus.</p>
+<p><strong>The model ledger.</strong> $15=10+5\to9=8+1$. The parent's ten phase parameters are the eight above plus $\lvert y'\rvert$ and $\arg(y'/y)$. The parent's five doubling numbers are the Yukawa pair's broken-phase excess. The deletion removes two phase numbers and four doubling numbers. The phase count is eight, the ledger is nine, and the broken-phase count of the pair, $16-8=8$, is a third object.</p>
+<p><strong>The term count.</strong> Ten rows, four physical terms and two auxiliary structures. The four are the connection term, the Weyl term, the scalar term and the Yukawa term. The two auxiliary are the fixing and the ghost pair. The angle is a third auxiliary structure with no row.</p>
+<h2 id="what-the-action-is-not">What the Action Is Not</h2>
+<p><strong>Not the force-free action.</strong> $g_{4}\neq0$: the curvature keeps its commutator, both covariant derivatives keep their connections, and five interaction types survive.</p>
+<p><strong>Not the free action.</strong> The scalar potential, the quartic and the Yukawa are all present. The case has interactions, and it has a gauge sector.</p>
+<p><strong>Not a truncation.</strong> The action is the parent's with one row deleted, exactly. No term is dropped in an approximation, and no error bar is owed.</p>
+<p><strong>Not the trace-Yukawa action.</strong> That case deletes row $10$ and keeps row $11$, so its Yukawa term is $y'(\operatorname{tr}\Xi)\bar\xi\xi$ and its mass matrix is proportional to the identity.</p>
+<p><strong>Not the tie.</strong> The tie keeps both contractions through the coefficient relation $y'=\tfrac14y$. The case sets $y'$ to zero and keeps the projector.</p>
+<p><strong>Not a different display.</strong> The eleven row numbers, the five blocks, the coefficient-$1$ convention and the auxiliary rows are the parent's. A reader who knows the parent's action knows this one after one deletion.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The action is the parent's with row $11$ deleted; no other term changes.</li>
+<li>The row count is ten; the term count is four physical plus two auxiliary.</li>
+<li>The multiplicities are $15$ for the connections and $16$ for the Weyl states; their difference is the helicity doubling.</li>
+<li>$\Xi_{0}$ is Hermitian and traceless, with fifteen real components.</li>
+<li>$y\bar\xi\Xi_{0}\xi=y\bar\xi\Xi\xi-\tfrac{y}{4}(\operatorname{tr}\Xi)\bar\xi\xi$.</li>
+<li>A shift $\Xi\to\Xi+c\mathbb 1$ leaves row $10$ unchanged, so the trace direction is fermion-blind.</li>
+<li>The gauge sector is unchanged: commutator, both covariant derivatives, the eighty brackets, the five connection types, the ghosts and the anomaly.</li>
+<li>The potential is unchanged, and the trace mode has mass $\mu_{\Xi}+4\mu_{s}$.</li>
+<li>The constants are $8=1+2+4+1$; the ledger is $9=8+1$; the three counts are not added.</li>
+<li>$\zeta$ and $\theta_{4}$ are not among the eight, and $\theta_{4}$ multiplies no row.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The action of the traceless-Yukawa case is the parent's display with row $11$ deleted. The gauge sector, the scalar potential, the fixing, the ghosts and the angle are unchanged; the Yukawa block keeps one row, which couples the fermion pair to the projector $\Xi_{0}$ and therefore to fifteen scalar directions and not to the trace. The identity $y\bar\xi\Xi_{0}\xi=y\bar\xi\Xi\xi-\tfrac{y}{4}(\operatorname{tr}\Xi)\bar\xi\xi$ is the case in one line. Ten rows, four physical terms and two auxiliary structures, eight constants, four blocks, and a ledger of nine stated on its own line. The trace direction is fermion-blind and still carries a kinetic term, a mass and quartic interactions.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal L_{1},\mathcal L_{1/2},\mathcal L_{0}$</td>
+<td>the gauge, fermion and scalar blocks, unchanged</td>
+</tr>
+<tr>
+<td>$\mathcal L_{Y}$</td>
+<td>the surviving Yukawa term, $y\bar\xi\Xi_{0}\xi+\text{h.c.}$</td>
+</tr>
+<tr>
+<td>$F_{a,\imath\jmath}$</td>
+<td>the $\mathrm{SU}(4)$ curvature with its commutator</td>
+</tr>
+<tr>
+<td>$D_{\imath}$</td>
+<td>the covariant derivative with $g_{4}\neq0$</td>
+</tr>
+<tr>
+<td>$\Xi_{0}$</td>
+<td>the traceless part, $\Xi-\tfrac14(\operatorname{tr}\Xi)\mathbb 1$</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi},\mu_{s}$</td>
+<td>the two scalar masses; the trace mode has $\mu_{\Xi}+4\mu_{s}$</td>
+</tr>
+<tr>
+<td>$\lambda_{1},\dots,\lambda_{4}$</td>
+<td>the four quartic couplings</td>
+</tr>
+<tr>
+<td>$\zeta$</td>
+<td>the gauge-fixing parameter</td>
+</tr>
+<tr>
+<td>$\theta_{4}$</td>
+<td>the vacuum angle, a total derivative</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html">The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$</a>. The parent display this action deletes one row from.</li>
+<li><a href="the-fields-and-admissible-terms-of-the-traceless-yukawa-case.html">The Fields and Admissible Terms of the Traceless-Yukawa Case</a>. The roster and the ten rows.</li>
+<li><a href="the-yukawa-block-above-m-c-two-matrices-eight-numbers-and-no-phase.html">The Yukawa Block Above $M_{\mathrm{VR}}$</a>. The two structures and the three numbers.</li>
+<li><a href="the-trace-direction-of-the-condensate-above-m-vr-kappa-and-why-the-factor-three-is-not-exact.html">The Trace Direction of the Condensate Above $M_{\mathrm{VR}}$</a>. What the potential does with the trace direction.</li>
+<li><a href="../physics.html">Biquaternion Universe Particle Primordial Model Traceless-Yukawa</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

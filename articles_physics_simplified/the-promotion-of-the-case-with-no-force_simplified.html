@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Promotion of the Case With No Force: Fifteen Free Ghosts and the Free Fock Space (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The promotion of the case is four free canonical structures, a Faddeev–Popov measure whose ghost operator contains no connection, and a Fock space…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-promotion-of-the-case-with-no-force-fifteen-free-ghosts-and-the-free-fock-space-simplified"><strong>The Promotion of the Case With No Force: Fifteen Free Ghosts and the Free Fock Space (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-promotion-of-the-case-with-no-force.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The promotion of the case is four free canonical structures, a Faddeev–Popov measure whose ghost operator contains no connection, and a Fock space that factorises exactly into a gauge part and a matter part. The fifteen ghosts are counted, free and massless; their determinant is a constant and contributes nothing to any amplitude; $\zeta$ cancels.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-four-free-structures">1. Four free structures</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>carrier</th>
+<th>canonical content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fifteen connections</td>
+<td>free vector field repeated fifteen times</td>
+</tr>
+<tr>
+<td>fifteen ghosts</td>
+<td>free anticommuting scalars</td>
+</tr>
+<tr>
+<td>eight Weyl fields</td>
+<td>free fermionic sixteen-state multiplet</td>
+</tr>
+<tr>
+<td>one scalar matrix</td>
+<td>free bosonic field, $15+1$ split</td>
+</tr>
+</tbody>
+</table></div>
+<p>No mixing, no new parameter, no new field.</p>
+<h3 id="2-the-measure-and-why-the-ghosts-do-not-interact">2. The measure, and why the ghosts do not interact</h3>
+<p>$$
+\mathcal L_{\mathrm{gf}}=-\frac{1}{2\zeta}\sum_{a}\Bigl(\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}A_{a,\imath}\Bigr)^{2},
+\qquad
+\mathcal L_{\mathrm{gh}}=\sum_{a}\bar c_{a}\,\Box\,c_{a} .
+$$</p>
+<p>In the parent the ghost operator carries $-g_{4}f_{abc}\bar c_{a}A_{b,\imath}\partial_{\imath}c_{c}$, which is what makes a ghost interact. At the value both $f_{abc}$ and $g_{4}$ are zero, so the operator is fifteen copies of the d'Alembertian and the determinant $\det\Box$ is field-independent. A constant normalisation cancels in every normalised amplitude.</p>
+<p>The ghosts are still counted because the measure is part of the map from action to diagrams: deleting them loses the bookkeeping that keeps the longitudinal modes out.</p>
+<p>$\zeta$ drops out of every physical quantity, and no $R_\xi$ condition arises, because there is no massive vector to give the fixing a preferred weight.</p>
+<h3 id="3-the-fock-space">3. The Fock space</h3>
+<p>$$
+\mathcal H=\mathcal H_{\mathrm{conn}}^{\otimes 15}\otimes\mathcal H_{\mathrm{ghost}}^{\otimes 15}\otimes\mathcal H_{\mathrm{Weyl}}\otimes\mathcal H_{\Xi} .
+$$</p>
+<p>The factorisation is <strong>exact between the gauge sector and the matter sector</strong>, because no vertex contains both a connection and a matter field — the five gauge vertices are zero. It is <em>not</em> claimed for the matter sector's interior: the quartic and the Yukawa act there, so that block is free only at zeroth order in $\lambda$ and $y$. Stating the weaker, correct version matters; a careless reading would claim the whole space is free.</p>
+<p>The physical content is $30$ transverse connections, $16$ fermion states and $16$ scalars. The ghosts are not among them: they are the measure's record, not particles.</p>
+<h3 id="4-what-quantisation-does-not-do">4. What quantisation does not do</h3>
+<p>It does not repair the gauge sector. No plasmon, no Debye mass, no screening length appears — each needs the coupling or a charge. The gauge sector's quantum theory is as empty as its classical one, and the emptiness is exact.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

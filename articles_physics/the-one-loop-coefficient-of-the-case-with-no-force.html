@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The One-Loop Coefficient of the Case With No Force: A Gauge Coefficient That Multiplies Zero — Biquaternion Universe</title>
+  <meta name="description" content="The question. The parent&#x27;s coefficient is and it makes the coupling fall. What does the case compute, and what is the coefficient&#x27;s value here?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-one-loop-coefficient-of-the-case-with-no-force-a-gauge-coefficient-that-multiplies-zero"><strong>The One-Loop Coefficient of the Case With No Force: A Gauge Coefficient That Multiplies Zero</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-one-loop-coefficient-of-the-case-with-no-force_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The parent's coefficient is $b_{0}=34/3$ and it makes the coupling fall. What does the case compute, and what is the coefficient's value here?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{the coefficient is } 34/3 \text{ and it multiplies } g_{4}^{3}=0:\ \text{the gauge coupling does not run, and the only running the case has is the quartic–Yukawa one.}\;}
+$$</p>
+<p><strong>Two statements.</strong> The arithmetic is trivial and the statement is not: the parent's number survives unchanged, because it counts the content and the content is untouched, and the <em>product</em> is zero, because the beta function is proportional to the cube of a coupling that is zero. And the case is not without a running: the two couplings it keeps, the quartic and the Yukawa, do run, with coefficients the parent's one-loop potential already implies.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $g_{4}=0$, one loop, in the parent's scheme. The parent's computation is <a href="the-primordial-coupling.html">the primordial-coupling article</a>'s and is not repeated; this article states what its result is multiplied by and separates the running that survives from the running that does not.</p>
+<p><strong>Position.</strong> The coefficient stage of <em>Biquaternion Universe Particle Primordial Model Force-Free</em>, after the regulator. It exists because the architecture has a coefficient section, and its honest fill is a zero and a reclassification.</p>
+<h2 id="the-parents-number-faithfully">The Parent's Number, Faithfully</h2>
+<p><strong>What $b_{0}$ counts.</strong> Three contributions to the one-loop beta function of the gauge coupling:</p>
+<p>$$
+b_{0}=\frac{11}{3}C_{A}-\frac{4}{3}T_{R}N_{f}-\frac{1}{6}T_{S}n_{s}
+=\frac{44}{3}-\frac{8}{3}-\frac{2}{3}=\frac{34}{3}=11.333 .
+$$</p>
+<p><strong>The three terms, and each survives the value.</strong> The connection's antiscreening ($+\tfrac{44}{3}$), the fermions' screening ($-\tfrac{8}{3}$, four Dirac fields from the eight Weyl fields) and the scalar's screening ($-\tfrac23$, because $\Xi$ is Hermitian and enters at the real-scalar weight $\tfrac16$ with $T_{S}=4$) are properties of the <em>content</em>. Setting $g_{4}=0$ changes no content, so all three terms stand exactly as the parent computes them, and $34/3$ is the case's value too.</p>
+<p><strong>What a reader should not do.</strong> A reader should not "recompute" $b_{0}$ for the case and expect a different number, and should not delete the terms whose fields do not interact. The coefficient is a property of the multiplet content, not of the vertices, and a free field still screens or antiscreens — it simply has no vertex to screen through.</p>
+<p><strong>What the number is attached to.</strong> The beta function is</p>
+<p>$$
+\beta(g_{4})=-\frac{b_{0}}{16\pi^{2}}g_{4}^{3}+\dots
+$$</p>
+<p>and the case evaluates it at $g_{4}=0$. The right-hand side is zero, not small: the coefficient is a finite number and the cube is exactly zero.</p>
+<h2 id="the-zero-and-what-it-does-not-mean">The Zero, and What It Does Not Mean</h2>
+<p><strong>It does not mean the coefficient is undefined.</strong> $34/3$ is defined, scheme-independent and correct. What is zero is the product.</p>
+<p><strong>It does not mean the content is free.</strong> The content is interacting — the quartic and the Yukawa — and its couplings run. Only the gauge coupling is frozen, and it is frozen at zero.</p>
+<p><strong>It does not mean the question is empty.</strong> The zero answers a real question: <em>does the strength of the primordial force change with scale in this case?</em> No, and the reason is visible in one line. The zero is a result about the case, and the parent's nine e-folds are a result about the parent, and the two are the same computation read at two values.</p>
+<p><strong>What the zero does to the parent's numbers.</strong> $\alpha_{4}(M_{X})=0.058$, $\alpha_{4}(M_{P})=0.0135$ and the pole at $17\ \mathrm{GeV}$ are all values of a running coupling. At the value there is no running coupling: $\alpha_{4}=0$ at every scale, so none of the three numbers is a statement about this case. Quoting them here, even as "the numbers the case would have", would be wrong: the case has no such numbers.</p>
+<h2 id="the-running-that-survives">The Running That Survives</h2>
+<p>The two couplings the case keeps do run, and their coefficients are the parent's one-loop potential's, already computed.</p>
+<p><strong>The quartic.</strong> The scalar sector's one-loop coefficient is $\mathcal C=9\lambda_{1}^{2}/16\pi^{2}=0.0570\lambda_{1}^{2}$ on the identity background, and it drives the running of $\lambda_{1}$ and its companions through the standard matrix-scalar anomalous dimensions. Nothing in that computation contains $g_{4}$: the gauge term would have been an additional, negative contribution, and it is absent.</p>
+<p><strong>The Yukawa.</strong> The fermion loop contributes $-\tfrac14 y^{4}/16\pi^{2}$ to the same combination, and the sign competition is the parent's: the total coefficient $\tfrac{1}{16\pi^{2}}\bigl(9\lambda_{1}^{2}-\tfrac14y^{4}\bigr)$ is positive only for $y^{4}&lt;36\lambda_{1}^{2}$, that is $y&lt;2.449\sqrt{\lambda_{1}}$. That threshold is untouched by the value, because the gauge contribution was never in it.</p>
+<p><strong>What the gauge term would have done.</strong> In the parent, the gauge contribution to the scalar anomalous dimension is negative and drives $\lambda$ down at high scale. Its absence means the case's quartic runs <em>slower</em> than the parent's, and the sign flip's position moves with it — a quantitative difference the case states without computing, since the gauge term is not merely small but identically absent.</p>
+<p><strong>The honest limit.</strong> These coefficients are the parent's numbers read at the value, not an independent computation. The case's contribution to the subject is the isolation: with the gauge term gone, the quartic–Yukawa competition is the whole of the scalar running, and its threshold $y=2.449\sqrt{\lambda_{1}}$ is a clean statement about two couplings and nothing else.</p>
+<h2 id="what-the-section-refuses">What the Section Refuses</h2>
+<p><strong>Not "the parent's number is the case's result".</strong> $34/3$ is the case's coefficient and not the case's beta function; the beta function is zero.</p>
+<p><strong>Not "there is no running".</strong> The quartic and the Yukawa run.</p>
+<p><strong>Not "the case is trivially one-loop exact".</strong> The gauge sector is exact — the Gaussian is done — but the matter sector is a loop expansion in $\lambda$ and $y$, and it is not exact.</p>
+<p><strong>Not a new computation.</strong> The article reclassifies the parent's numbers rather than producing new ones, and says so; a reader who wants a fresh diagrammatic calculation of the quartic beta function will not find one here, and the reason is the non-duplication rule: the parent's potential already contains the answer.</p>
+<h2 id="the-equation-solved">The Equation, Solved</h2>
+<p><strong>The differential equation and its solution.</strong> The running is the solution of</p>
+<p>$$
+\frac{d\ln g_{4}}{d\ln\mu}=-\frac{b_{0}}{16\pi^{2}}g_{4}^{2},
+\qquad
+\frac{1}{g_{4}^{2}(\mu)}=\frac{1}{g_{4}^{2}(\mu_{0})}+\frac{b_{0}}{8\pi^{2}}\ln\frac{\mu}{\mu_{0}} .
+$$</p>
+<p><strong>At the value the equation reads $g'=0$.</strong> Put $g_{4}=0$ in the right-hand side: the derivative is zero, so the constant function $g_{4}(\mu)\equiv0$ is a solution. It is also the <em>only</em> solution through $g_{4}(\mu_{0})=0$, because the right-hand side is polynomial and therefore Lipschitz, so the initial-value problem has a unique solution.</p>
+<p><strong>Why uniqueness is the statement worth making.</strong> A reader who thinks of the running as "the coupling falls towards zero asymptotically" has the picture of a <em>limit</em>: $g(\mu)\to0$ as $\mu\to\infty$ with $g\ne0$ at every finite scale. That picture is wrong here. There is no trajectory that approaches zero; there is the trajectory that <em>is</em> zero, and it is the unique one through the initial condition. The difference is the difference between a limit and a fixed point.</p>
+<p><strong>The second form is the instructive one.</strong> Writing the solution as $1/g^{2}$ shows what would have happened: the parent's $1/g_{4}^{2}$ falls by $\tfrac{b_{0}}{8\pi^{2}}$ per e-fold, reaches zero at the scale $\mu_{\star}=\mu_{0}\exp\bigl(8\pi^{2}/(b_{0}g_{4}^{2}(\mu_{0}))\bigr)$, and the expansion breaks before it. At the value $1/g^{2}$ is infinite at every scale, the right-hand side is never reached and no $\mu_{\star}$ exists. <strong>The pole the parent's running predicts sits at a scale the case does not have</strong>, and that absence is sharper than "the coupling is constant".</p>
+<p><strong>What happens to the e-folds.</strong> The parent's nine e-folds between $M_{\mathrm{X}}$ and $M_{\mathrm{P}}$ are a <em>scale interval</em> and not a change in the coupling: the interval survives the value, since the two scales are the same two scales, and what vanishes is the change across it. Nine is still true of the case and describes nothing the coupling does — a scale span with a constant on it.</p>
+<h2 id="the-scalar-and-yukawa-running-and-its-shape">The Scalar and Yukawa Running, and Its Shape</h2>
+<p><strong>The surviving equations.</strong> The quartic and the Yukawa run with the standard one-loop structure, and the gauge contributions to them are the terms carrying $g_{4}^{2}$:</p>
+<p>$$
+16\pi^{2}\beta_{\lambda_{1}}=\text{(quartic terms)}-\text{(terms }\propto g_{4}^{2}\lambda_{1},\,g_{4}^{4}\text{)},
+\qquad
+16\pi^{2}\beta_{y}=\text{(Yukawa terms)}-\text{(terms }\propto g_{4}^{2}y\text{)} .
+$$</p>
+<p><strong>What deleting the gauge terms does.</strong> Two things, and they are different. In the quartic's equation the gauge terms are a negative contribution, so deleting them makes $\lambda_{1}$ fall more slowly, or rise. In the Yukawa's equation the gauge term is also negative, so deleting it makes $y$ fall more slowly. The case's matter couplings therefore run <em>less</em> than the parent's, and the direction of the difference is fixed by the sign of the gauge contribution in each equation.</p>
+<p><strong>What the article does not do.</strong> It does not print the coefficients. The parent's article prints them, they are properties of the same content, and reproducing them here is the duplication the category forbids. What the article prints is the structure: which terms are deleted, with what sign they entered, and that the deletion leaves both matter couplings running more slowly.</p>
+<p><strong>The one place numbers are forced.</strong> At the threshold the Yukawa is fixed by the fermion masses, $y=\sqrt2\,m_{f}/v$, and the quartic by the scalar mass. Those are matching conditions and not running, so the article's numbers at $M_{\mathrm{VR}}$ are the parent's, and the running above it is the parent's minus the gauge terms.</p>
+<h2 id="a-table-of-what-runs">A Table of What Runs</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>the parent</th>
+<th>at $g_{4}=0$</th>
+<th>why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the gauge coupling $\alpha_{4}$</td>
+<td>falls, $b_{0}=34/3$</td>
+<td>constant, exactly</td>
+<td>$\beta\propto g_{4}^{3}$</td>
+</tr>
+<tr>
+<td>the quartic $\lambda_{1},\lambda_{2}$</td>
+<td>runs, gauge terms included</td>
+<td>runs, gauge terms deleted</td>
+<td>the $g_{4}^{2}\lambda$ terms are gone</td>
+</tr>
+<tr>
+<td>the Yukawa $y$</td>
+<td>runs, gauge term included</td>
+<td>runs, gauge term deleted</td>
+<td>the $g_{4}^{2}y$ term is gone</td>
+</tr>
+<tr>
+<td>the masses</td>
+<td>run with $y$ and $v$</td>
+<td>run with $y$ only</td>
+<td>no gauge mass</td>
+</tr>
+<tr>
+<td>the vacuum energy</td>
+<td>quartic divergence</td>
+<td>quartic divergence</td>
+<td>free fields</td>
+</tr>
+<tr>
+<td>$\theta_{4}$</td>
+<td>does not run</td>
+<td>does not run</td>
+<td>a total derivative</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Two rows are worth a comment.</strong> The quartic's is the only row where the case and the parent differ in a <em>number</em> rather than in a factor: the gauge piece is a negative contribution and its deletion is a shift of the coefficient, not a multiplication by zero. The mass row is the table's sharpest: in the parent the masses run partly because the gauge coupling feeds the quartic, and the case's masses run only through the Yukawa and the condensate.</p>
+<p><strong>The $\theta$ row never moves.</strong> It is a coefficient of a total derivative, so it is unobservable and unrun in both theories; the row is in the table to say that its immobility is not the case's achievement.</p>
+<h2 id="the-content-meter-one-value-over">The Content Meter, One Value Over</h2>
+<p>The corpus's QCD article reads $b_{0}$ as a <em>content meter</em>: the number says how much matter a theory has, because each species contributes a fixed amount. The case's $34/3$ reads the same way, and the comparison is exact because the reading is shared and the content is not.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>theory</th>
+<th>$C_{A}$</th>
+<th>$T_{R}N_{f}$</th>
+<th>$T_{S}n_{s}$</th>
+<th>$b_{0}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathrm{SU}(3)$ with six flavours</td>
+<td>$3$</td>
+<td>$3$</td>
+<td>$0$</td>
+<td>$11-4=7$</td>
+</tr>
+<tr>
+<td>$\mathrm{SU}(3)$ with four Dirac fermions</td>
+<td>$3$</td>
+<td>$2$</td>
+<td>$0$</td>
+<td>$11-\tfrac83=\tfrac{25}{3}$</td>
+</tr>
+<tr>
+<td>this case, $\mathrm{SU}(4)$</td>
+<td>$4$</td>
+<td>$2$</td>
+<td>$\tfrac23$</td>
+<td>$\tfrac{44}{3}-\tfrac83-\tfrac23=\tfrac{34}{3}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the meter says.</strong> The case antiscreens more than QCD's six-flavour theory ($44/3$ against $11$) because the group is bigger, and screens less ($10/3$ against $4$) because it has four Dirac fermions against six and only one scalar multiplet. The net $34/3$ against $7$ is a bigger coefficient, and it multiplies a bigger zero.</p>
+<p><strong>The point of the table.</strong> A reader who thinks the case's coefficient is "the QCD number with something removed" can see that it is not: the group is $\mathrm{SU}(4)$, the fermion content is four Dirac fields and the scalar content is one Hermitian matrix. Every entry differs, and the coefficient is larger. What the case shares with QCD is the <em>reading</em> of the number and not the number.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>$b_{0}=34/3$ is a property of the content and is unchanged by the value.</li>
+<li>The three terms — antiscreening, fermion screening, scalar screening — all survive.</li>
+<li>The beta function is $-(b_{0}/16\pi^{2})g_{4}^{3}$, evaluated at $g_{4}=0$, so it vanishes identically.</li>
+<li>$\alpha_{4}=0$ at every scale; the parent's $0.058$, $0.0135$ and $17$ GeV are not statements about this case.</li>
+<li>The quartic coefficient $0.0570\lambda_{1}^{2}$ contains no $g_{4}$ and survives.</li>
+<li>The Yukawa loop subtracts, and the sign flip at $y=2.449\sqrt{\lambda_{1}}$ is untouched.</li>
+<li>The absence of the negative gauge contribution makes the case's quartic run slower than the parent's.</li>
+<li>$34/3$ is the case's coefficient, not its beta function.</li>
+<li>The gauge sector is exact; the matter sector is a loop expansion.</li>
+<li>No new computation is offered, and the non-duplication rule is the reason.</li>
+<li>The initial-value problem has a unique solution through $g_{4}=0$, so the coupling is zero and is not approached.</li>
+<li>No scale $\mu_{\star}$ exists at the value; the parent's pole is at a scale the case does not have.</li>
+<li>The nine e-folds survive as a scale interval and describe no change in the coupling.</li>
+<li>The quartic's gauge terms enter with a negative sign, so their deletion leaves the quartic running more slowly.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The case's one-loop coefficient is $34/3$ and multiplies a cube of zero. The coefficient counts the content — the adjoint, four Dirac fermions, one Hermitian scalar — and the content is unchanged, so the number stands and the product vanishes: the gauge coupling does not run at any scale, and the parent's three numerical values belong to the parent. What survives is the quartic–Yukawa running, whose coefficient is the parent's one-loop potential with the gauge term deleted, and whose sign flip at $y=2.449\sqrt{\lambda_{1}}$ is now a statement about two couplings only. The section's content is a zero and a reclassification, and both are exact.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$b_{0}=34/3$</td>
+<td>the one-loop gauge coefficient, a property of the content</td>
+</tr>
+<tr>
+<td>$\beta(g_{4})$</td>
+<td>$-(b_{0}/16\pi^{2})g_{4}^{3}+\dots$, zero at the value</td>
+</tr>
+<tr>
+<td>$\mathcal C$</td>
+<td>$9\lambda_{1}^{2}/16\pi^{2}$, the surviving quartic coefficient</td>
+</tr>
+<tr>
+<td>$y=2.449\sqrt{\lambda_{1}}$</td>
+<td>the sign-flip threshold of the quartic–Yukawa competition</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-primordial-coupling.html">The Primordial Coupling</a>. The coefficient and the running this article reclassifies.</li>
+<li><a href="the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components.html">The One-Loop Effective Potential of the Scalar Matrix</a>. The surviving coefficients.</li>
+<li><a href="what-the-coefficient-is-for-in-the-case-with-no-force.html">What the Coefficient Is for in the Case With No Force</a>. What the zero is used for.</li>
+<li><a href="../physics.html">Biquaternion Universe Particle Primordial Model Force-Free</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

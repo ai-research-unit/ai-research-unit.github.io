@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Neighbouring Objects of the Case With No Force: The Massive Vector, the Pair-Free Truncation and the Topological Mass — Biquaternion Universe</title>
+  <meta name="description" content="The question. The category&#x27;s twenty sections are the shelf&#x27;s own. What sits beside them — objects named here but not owned, deformations of the density…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-neighbouring-objects-of-the-case-with-no-force-the-massive-vector-the-pair-free-truncation-and-the-topological-mass"><strong>The Neighbouring Objects of the Case With No Force: The Massive Vector, the Pair-Free Truncation and the Topological Mass</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-neighbouring-objects-of-the-case-with-no-force_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The category's twenty sections are the shelf's own. What sits beside them — objects named here but not owned, deformations of the density, and branches the case declines?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{three refusals and one contrast: no massive vector, no pair-free truncation, no topological mass; and the Standard Model's free layer is a different object one phase down.}\;}
+$$</p>
+<p><strong>Two statements.</strong> Each refusal has a <em>specific</em> reason — a row the census refuses, a row count that would move, a total derivative that is a linking number and not a mass — and naming the reason is the shelf's whole work. And the contrast is the sharpest thing on the shelf: the Standard Model's free layer needs a <em>ray</em> and keeps its masses, while this case needs a <em>point</em> and has no mass to keep.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $g_{4}=0$, with one object below the restructuring cited for contrast. Nothing here is a case of this display, which is exactly why it sits on this shelf and not in the twenty sections.</p>
+<p><strong>Position.</strong> The final shelf of <em>Biquaternion Universe Particle Primordial Model Force-Free</em>. It closes the category by saying what is near it and outside it, so that a reader does not mistake a neighbour for a member.</p>
+<h2 id="the-massive-vector">The Massive Vector</h2>
+<p><strong>What it would be.</strong> A Proca term $\tfrac12 m^{2}\sum_{a}A_{a,\imath}A_{a,\imath}$ giving the fifteen connections a mass.</p>
+<p><strong>Why it is refused.</strong> The quadratic $\sum_{a}A_{a,\imath}A_{a,\imath}$ is the Killing-form norm of the adjoint. It is a <strong>global</strong> $\mathrm{SU}(4)$ singlet — the adjoint's norm is invariant under the adjoint action — and it is not a <strong>local</strong>-gauge singlet under $[\mathrm{U}(1)]^{15}$. The census admits rows that are local-gauge singlets, so the row is refused, and the refusal is at every $g_{4}$ and not only at the value.</p>
+<p><strong>Why the distinction is the case's central care.</strong> A sloppy argument says the Proca term is "forbidden by gauge invariance" and stops. The precise argument says <em>which</em> gauge invariance: the global one permits it, the local one forbids it, and the census follows the local one. A reader who cannot state the difference has not understood why the case has fifteen massless connections rather than fifteen massive ones.</p>
+<p><strong>What the branch would be.</strong> Giving the vector a mass is not a deformation of this case; it is a different ledger, because it changes the row count and the parameter count together. The branch is not taken, and the article says which decision takes it: none, because the census refuses the row before any decision.</p>
+<p><strong>The secondary reason.</strong> Even a gauge-invariant mass would have to be generated by a Higgs mechanism, and at the value the $A$–$\Xi$ mixing term is proportional to $g_{4}$ — so no eating occurs and no mass is generated dynamically either. The two reasons agree, and the first is the stronger.</p>
+<h2 id="the-pair-free-truncation">The Pair-Free Truncation</h2>
+<p><strong>What it would be.</strong> A truncation that deletes the fermion rows ($10$, $11$) and works with the gauge and scalar sectors only.</p>
+<p><strong>Why it is refused.</strong> It deletes rows, and this case deletes none. The case's move is a value inside the rows; the truncation's move is the removal of rows. The two produce different displays: the pair-free theory has nine rows, six types and seven constants, and its name is the no-Yukawa case, which the case tree lists on a different branch.</p>
+<p><strong>Why the shelf names it.</strong> Because the pair-free theory is the nearest <em>simplification</em> to this one, and a reader who wants to simplify further should know that the next step costs rows and is therefore a different case rather than a stronger version of this one.</p>
+<p><strong>The comparison worth making.</strong> The force-free case has the Yukawa and no force; the pair-free case has the force and no Yukawa. They are two orthogonal simplifications, and only one of them is this category.</p>
+<h2 id="the-topological-mass">The Topological Mass</h2>
+<p><strong>What it would be.</strong> An abelian Chern–Simons term $\sum_{a}\epsilon_{\imath\jmath k}A_{a,\imath}\partial_{\jmath}A_{a,k}$, which in three dimensions gives a gauge field a mass without breaking gauge invariance.</p>
+<p><strong>Why it exists at the value.</strong> The term is a total derivative and a gauge-invariant object in the abelian theory, so the census does not refuse it — and at $g_{4}=0$ the fifteen copies are independent, so fifteen Chern–Simons terms exist.</p>
+<p><strong>Why it is not a mass here.</strong> Two reasons. The corpus's display is four-dimensional, where the Chern–Simons term is a boundary term and not a mass term; and even where it is a mass term, what it produces is a <em>topological</em> mass, whose physics is the linking of vortex lines and not the screening of a force. The fifteen linkings the fluid article counts are exactly this object read as a number, and a number is not a mass.</p>
+<p><strong>What the shelf must not say.</strong> Not "the topological mass is forbidden". It is present, as a total derivative, and it is the fifteen abelian linking numbers. What it is not is a mass in the sense the previous paragraph refused.</p>
+<h2 id="the-contrast-the-standard-models-free-layer">The Contrast: The Standard Model's Free Layer</h2>
+<p><strong>What it is.</strong> Below $M_{\mathrm{VR}}$, the Standard Model display can be de-gauged: <a href="origin-of-the-model-the-de-gauging.html">the de-gauging article</a> describes the ray on which the five couplings vanish while the masses stay. The counts move $49\to29$ rows and $19\to10$ parameters, and the four free leaves are Maxwell, Proca, Dirac and Klein–Gordon.</p>
+<p><strong>Why it is a contrast and not a parent.</strong> The two objects share the word <em>force-free</em> and nothing else. The Standard Model's free layer is reached along a <strong>ray</strong> — five couplings set to zero together — and it keeps its masses, because below the restructuring the masses are independent parameters and not built from a coupling. This case is reached at a <strong>point</strong>, and it has no mass to keep, because above $M_{\mathrm{VR}}$ no mass is built from a coupling at all.</p>
+<p><strong>The sharpest single sentence on the shelf.</strong> <em>The Standard Model's free layer deletes a force and keeps its masses; this case deletes a force and has no masses to keep.</em> The difference is the phase, not the word.</p>
+<p><strong>Why the four free objects are refused as names.</strong> Maxwell, Proca, Dirac and Klein–Gordon would each name a piece of what remains here, and each would be wrong: there is no Proca mass, there is no separate Maxwell theory (the fifteen connections are one sector with a label), and the Dirac and Klein–Gordon pieces are interacting through the Yukawa and the quartic. Naming the case after its fragments would lose the two interactions that make it <em>force-free</em> rather than <em>free</em>.</p>
+<h2 id="why-the-row-is-refused-the-two-actions">Why the Row Is Refused: The Two Actions</h2>
+<p>The refusal turns on one computation, and it is worth doing rather than describing.</p>
+<p><strong>The global action.</strong> Under a global transformation $A_{a,\imath}\to(UAU^{\dagger})_{a,\imath}$ the adjoint's norm is invariant:</p>
+<p>$$
+\sum_{a}A_{a,\imath}A_{a,\imath}\;\longrightarrow\;\sum_{a}(UAU^{\dagger})_{a,\imath}(UAU^{\dagger})_{a,\imath}=\sum_{a}A_{a,\imath}A_{a,\imath},
+$$</p>
+<p>because the adjoint action is orthogonal with respect to the Killing form. So a Proca mass is a <strong>global</strong> singlet.</p>
+<p><strong>The local action.</strong> Under a local transformation the connection shifts as well,</p>
+<p>$$
+A_{\imath}\;\longrightarrow\;U A_{\imath}U^{\dagger}-\frac{i}{g_{4}}(\partial_{\imath}U)U^{\dagger},
+$$</p>
+<p>and the norm picks up cross terms and a derivative-squared term:</p>
+<p>$$
+\sum_{a}A_{a,\imath}A_{a,\imath}\;\longrightarrow\;\sum_{a}A_{a,\imath}A_{a,\imath}+\text{(a term }\propto\tfrac{1}{g_{4}}\partial U\,A\text{)}+\text{(a term }\propto\tfrac{1}{g_{4}^{2}}(\partial U)^{2}\text{)} .
+$$</p>
+<p><strong>What the two extra terms say.</strong> They are not zero and they are not total derivatives. So the quadratic is not a local-gauge singlet, and the census — which admits only local singlets — refuses the row.</p>
+<p><strong>The structure of the refusal, stated once.</strong> The Killing form is invariant under the adjoint group and not under the gauge group, and the difference between the two is the inhomogeneous term. That is the entire content, and it is why the precise argument is worth more than the sloppy one: the sloppy argument says "gauge invariance forbids it" without saying which invariance, and the answer to "which" is the whole point.</p>
+<p><strong>What would be needed instead.</strong> A Stueckelberg or Higgs field that shifts under the local transformation, so that a combination of $A$ and the scalar's derivative is invariant. The case has a scalar matrix, and the combination would be the $A$–$\Xi$ mixing term — which is proportional to $g_{4}$ and therefore absent. So the alternative road ends at the same place, and it ends there for the second reason the section already gave.</p>
+<p><strong>The count the refusal protects.</strong> Fifteen massless connections, two polarisations each, thirty modes. A Proca mass would give each connection three polarisations, forty-five modes and an energy density $3\pi^{2}T^{4}/2$ instead of $\pi^{2}T^{4}$. The refusal of one row is what makes the thermodynamics article's arithmetic exact.</p>
+<h2 id="the-chernsimons-term-in-four-dimensions">The Chern–Simons Term in Four Dimensions</h2>
+<p><strong>What the four-dimensional object is.</strong> In four dimensions the Chern–Simons term has no bulk meaning: the three-form</p>
+<p>$$
+K_{\imath}=\epsilon_{\imath\jmath k l}\,A_{a,\jmath}\partial_{k}A_{a,l}
+$$</p>
+<p>is a total derivative whose divergence is $F_{a}\tilde F_{a}$, so its integral over a closed four-manifold is a topological number — zero for a trivial bundle — and over a region it is a boundary term. The non-abelian version carries a cubic term $\tfrac23A^{3}$, and at the value that term is zero, which is why the fifteen copies are independent.</p>
+<p><strong>So the case's fifteen Chern–Simons numbers are boundary data.</strong> They are the fifteen linkings the fluid article counts: integrals of $K$ over the three-boundaries, quantised when the boundary is closed and the connection is a genuine $[\mathrm{U}(1)]^{15}$ connection. A number that lives on a boundary cannot be a screening length in the bulk, and that is the first reason the topological mass is not a mass here.</p>
+<p><strong>The three-dimensional object, for contrast.</strong> In three dimensions the same term is not a total derivative:</p>
+<p>$$
+\mathcal L_{\mathrm{CS}}=\frac{\kappa}{4\pi}\sum_{a}\epsilon^{\imath\jmath k}A_{a,\imath}\partial_{\jmath}A_{a,k},
+$$</p>
+<p>and it gives each connection a mass $\mu=|\kappa|$ — with a sign that depends on the helicity. That is the topological mass proper: the two helicities acquire $\pm\kappa$, so the theory is parity-odd and the mass is not a screening scale but a helicity splitting.</p>
+<p><strong>Why the case does not have that.</strong> Because the corpus's display is four-dimensional. A reader who imports the three-dimensional mechanism into four dimensions has moved a term across a dimension, and the object that arrives is a boundary number and not a mass.</p>
+<p><strong>The one place the two meet.</strong> The fifteen linkings are the four-dimensional remnant of the three-dimensional mass, and they are measurable in the same sense the fluid's vorticity is: as conserved topological numbers. Calling them a mass would be a category error about what dimension the display lives in.</p>
+<h2 id="the-de-gauging-ray-in-numbers">The De-Gauging Ray, in Numbers</h2>
+<p>The Standard Model's free layer is the shelf's nearest neighbour in vocabulary, and its counts are worth setting beside the case's.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>the Standard Model</th>
+<th>de-gauged</th>
+<th>this case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>rows</td>
+<td>$49$</td>
+<td>$29$ ($20$ deleted)</td>
+<td>$11$</td>
+</tr>
+<tr>
+<td>vertices</td>
+<td>$53$</td>
+<td>$0$</td>
+<td>$2$ types</td>
+</tr>
+<tr>
+<td>folded rows</td>
+<td>$20$</td>
+<td>$10$</td>
+<td>—</td>
+</tr>
+<tr>
+<td>parameters</td>
+<td>$19$</td>
+<td>$10$ ($9$ removed)</td>
+<td>$9$</td>
+</tr>
+<tr>
+<td>blocks</td>
+<td>$5$</td>
+<td>$4$</td>
+<td>$3$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The three columns are three different operations.</strong> The de-gauging deletes rows along a ray and keeps the masses, so nine of its ten parameters survive as masses and Yukawas. The case reads a value inside eleven rows, so it deletes nothing and its nine constants are the primordial block's. And the Standard Model's own column is the object both are measured against.</p>
+<p><strong>The coincidence worth flagging and not overreading.</strong> The case kept nine constants and the de-gauging removed nine parameters. The numbers agree and the operations do not: one is a count of what the eleven-row display carries, the other a count of what a ray deletes from nineteen. A reader who infers a relation from the coincidence has found two nines and no map between them.</p>
+<p><strong>What the table says about <em>free</em>.</strong> The de-gauged column has $29$ rows and $10$ parameters and is still a theory of massive particles; the case's column has $11$ rows and $9$ constants and is a theory of massless connections with an interacting scalar. Both are called force-free in their own phase, and the counts show how little the word alone tells you.</p>
+<p><strong>The phase difference, in one row.</strong> The de-gauged theory's four blocks are Maxwell, Proca, Dirac and Klein–Gordon — one per <em>mass eigenstate type</em>. The case's three blocks are connections, Weyl fields and one scalar matrix — one per <em>carrier</em>. The block count counts different things in the two columns, and that is the sharpest sign that the two objects belong to different phases.</p>
+<h2 id="what-a-neighbour-is-methodologically">What a Neighbour Is, Methodologically</h2>
+<p>The shelf has a rule, and the rule is what makes it a shelf rather than a list of related reading.</p>
+<p><strong>One operation.</strong> A neighbour is reached from the case by exactly one operation: the admission of one refused row, the deletion of rows, the addition of a term in another dimension, or a change of phase. The article names the operation for each neighbour, and the naming is the neighbour's entry ticket.</p>
+<p><strong>Two operations is two shelves away.</strong> An object that needs a row admitted <em>and</em> rows deleted is not a neighbour; it is a different branch of the tree, and the case tree — the particular-cases article's subject — is where it belongs. This is why the massive vector with a pair-free truncation is not listed: it would need both operations at once.</p>
+<p><strong>Why the rule is worth stating.</strong> Because a shelf without a rule degenerates into "related topics", and the corpus's shelves are meant to be tables of <em>decisions</em>. A reader who wants to know what the case is should be able to read the refusals and see the case's boundary; a shelf of loose associations would hide the boundary behind a reading list.</p>
+<p><strong>What the rule produces.</strong> Four entries, each with one operation and one refusal: a row the census will not admit, a simplification that costs rows, a term that exists but is not the object it is named after, and a phase one storey down. That is the case's boundary, and it is short because the case is.</p>
+<h2 id="what-the-shelf-refuses-in-one-table">What the Shelf Refuses, in One Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>status</th>
+<th>the reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the massive vector</td>
+<td>refused</td>
+<td>the row is a global but not a local singlet</td>
+</tr>
+<tr>
+<td>the pair-free truncation</td>
+<td>a different case</td>
+<td>it deletes rows; this case deletes none</td>
+</tr>
+<tr>
+<td>the topological mass</td>
+<td>present but not a mass</td>
+<td>a total derivative; fifteen linkings, not a screening length</td>
+</tr>
+<tr>
+<td>the Standard Model free layer</td>
+<td>a contrast, one phase down</td>
+<td>a ray with masses kept, against a point with none</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The Proca quadratic is a global $\mathrm{SU}(4)$ singlet and not a local $[\mathrm{U}(1)]^{15}$ singlet.</li>
+<li>The census refuses the row at every $g_{4}$, so no Proca mass exists in the case or the parent.</li>
+<li>The $A$–$\Xi$ mixing is proportional to $g_{4}$, so no mass is generated dynamically either.</li>
+<li>The pair-free truncation deletes rows $10$ and $11$ and is the no-Yukawa case, on another branch.</li>
+<li>The force-free and pair-free cases are orthogonal simplifications; only one is this category.</li>
+<li>The abelian Chern–Simons term is a total derivative and survives the census.</li>
+<li>In four dimensions it is a boundary term; its physics is the fifteen linking numbers.</li>
+<li>The Standard Model's free layer is reached on a ray and keeps its masses.</li>
+<li>This case is reached at a point and has no masses to keep.</li>
+<li>The local transformation's inhomogeneous term is what breaks the mass row's invariance, and $\partial U$ is neither zero nor a total derivative.</li>
+<li>A Stueckelberg or Higgs road ends at the $A$–$\Xi$ mixing, which is proportional to $g_{4}$.</li>
+<li>Three polarisations per label would give forty-five modes and $3\pi^{2}T^{4}/2$; the refusal is what keeps the coefficient at $\pi^{2}$.</li>
+<li>The four-dimensional Chern–Simons object is a boundary number, and the three-dimensional one splits the helicities by $\pm\kappa$.</li>
+<li>A neighbour is one operation away; an object needing two belongs to the case tree. or invents a mass.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>Three refusals and one contrast close the category. The massive vector is refused because its row is a global but not a local gauge singlet — the distinction the case cares about most — and no Higgs mechanism supplies it either, the mixing being proportional to $g_{4}$. The pair-free truncation is refused because it deletes rows, and is a different case on a different branch. The topological mass is present as a total derivative and is the fifteen abelian linking numbers, not a screening length. And the Standard Model's free layer is a contrast one phase down: a ray that keeps its masses against a point that has none. None of the four is a case of this display, and that is why they sit on this shelf.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\sum_{a}A_{a,\imath}A_{a,\imath}$</td>
+<td>the refused Proca quadratic</td>
+</tr>
+<tr>
+<td>$\epsilon_{\imath\jmath k}A_{a,\imath}\partial_{\jmath}A_{a,k}$</td>
+<td>the abelian Chern–Simons term, a total derivative</td>
+</tr>
+<tr>
+<td>$49\to29$, $19\to10$</td>
+<td>the Standard Model de-gauging's row and parameter counts</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="origin-of-the-model-the-de-gauging.html">The De-Gauging of the Standard Model Display</a>. The below-VR contrast.</li>
+<li><a href="the-fluid-equations-of-the-case-with-no-force-fifteen-passive-vorticities-one-decoupled-frame-and-fifteen-ordinary-continuities.html">The Fluid Equations of the Case With No Force</a>. The fifteen linking numbers.</li>
+<li><a href="the-particular-cases-and-approximations-of-the-case-with-no-force.html">Particular Cases and Approximations of the Case With No Force</a>. The branch these refusals sit beside.</li>
+<li><a href="../physics.html">Biquaternion Universe Particle Primordial Model Force-Free</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

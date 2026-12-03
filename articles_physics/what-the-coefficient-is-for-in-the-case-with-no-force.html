@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What the Coefficient Is for in the Case With No Force: Nothing to Run — Biquaternion Universe</title>
+  <meta name="description" content="The question. In the parent the coefficient is a use: it makes the coupling a function of scale and buys nine e-folds of perturbative span. What is the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="what-the-coefficient-is-for-in-the-case-with-no-force-nothing-to-run"><strong>What the Coefficient Is for in the Case With No Force: Nothing to Run</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/what-the-coefficient-is-for-in-the-case-with-no-force_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> In the parent the coefficient is a use: it makes the coupling a function of scale and buys nine e-folds of perturbative span. What is the coefficient <em>for</em> when there is nothing to run?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{nothing to run, and therefore three absences that are properties of the value: no confinement, no asymptotic freedom, no Landau pole.}\;}
+$$</p>
+<p><strong>Two statements.</strong> The three absences are not small effects and not statements about a regime; they are statements about a case, and each is the negation of a sentence that is true one value over. And there is one positive statement, which is the section's only use: the content that <em>would</em> run the coupling is unchanged, and it is exactly what the parent's $34/3$ measures.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $g_{4}=0$. The parent's reading of the coefficient is <a href="no-confinement-above-m-c.html">the no-confinement article</a>'s, and this article inverts it rather than repeating it.</p>
+<p><strong>Position.</strong> A short shelf immediately after the coefficient stage of <em>Biquaternion Universe Particle Primordial Model Force-Free</em>. It exists because a coefficient is not a number to display but a number to use, and the case's use is a refusal with a positive remainder.</p>
+<h2 id="the-parents-nine-e-folds">The Parent's Nine E-Folds</h2>
+<p><strong>What the parent has.</strong> A coupling that starts at $\alpha_{4}=0.058$ near the restructuring and falls to $0.0135$ at the Planck scale, a span of nine e-folds in which the coupling is perturbative and shrinks. No confinement, because the coupling never grows; no Landau pole above the matching scale, because the coefficient's sign is the one that makes the coupling fall. The pole at $17\ \mathrm{GeV}$ sits below the restructuring and outside the theory's claim.</p>
+<p><strong>What makes each of those a statement.</strong> Each is a comparison between two scales: the coupling at $\mu_{1}$ against the coupling at $\mu_{2}$. It is meaningful only because the coupling has different values at different scales.</p>
+<p><strong>What survives the value.</strong> Nothing of that comparison. At $g_{4}=0$ the coupling is zero at every scale, so the comparison is between zero and zero, and the ratio is undefined in the only sense that matters — the running has stopped, and with it the object the comparison was about.</p>
+<h2 id="three-absences-stated-as-properties">Three Absences, Stated as Properties</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>absence</th>
+<th>the sentence that is true one value over</th>
+<th>why it is a property here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>no confinement</td>
+<td>the coupling grows at long distance and binds</td>
+<td>the coupling does not grow; it is zero</td>
+</tr>
+<tr>
+<td>no asymptotic freedom</td>
+<td>the coupling falls with energy, so short distances are weak</td>
+<td>the coupling does not fall; it is zero</td>
+</tr>
+<tr>
+<td>no Landau pole</td>
+<td>the coefficient's sign sets whether a pole exists at all</td>
+<td>there is no running to have a pole</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why these are different from the parent's absences.</strong> The parent's no-confinement is a statement about a <em>regime</em>: in the span where the coupling is small, nothing binds, and the claim is that the span covers every scale of interest. The case's no-confinement is a statement about the <em>value</em>: nothing binds because nothing couples, and no span is needed to say so. The distinction matters because a regime statement carries an error bar and a value statement does not.</p>
+<p><strong>The word to avoid.</strong> <em>Asymptotically free</em> would be wrong twice over. Asymptotic freedom is a statement that the coupling goes to zero as the scale grows; here it is zero at every scale, so it neither grows nor falls. The case is not asymptotically free, it is free — in the gauge sector only.</p>
+<p><strong>The pole.</strong> A Landau pole is where the one-loop line meets a pole of the running coupling. With $\alpha_{4}=0$ identically, there is no line, so the question of a pole does not arise. That is stronger than "the pole is far away": it is that the object whose pole was in question does not exist.</p>
+<h2 id="the-one-positive-statement">The One Positive Statement</h2>
+<p><strong>The content is unchanged.</strong> Fifteen connections in the adjoint, four Dirac fermions, one Hermitian scalar at the real-scalar weight: the same content whose screening and antiscreening produce $34/3$. The value changes no multiplet.</p>
+<p><strong>What that buys.</strong> The coefficient measures the content even when it multiplies nothing. A reader who wants to know what the parent's $34/3$ is <em>made of</em> can read the case, where the number stands alone with the running removed: $+\tfrac{44}{3}$ from the adjoint, $-\tfrac83$ from the fermions, $-\tfrac23$ from the scalar. The case is the cleanest place in the corpus to see the decomposition, because nothing else competes with it.</p>
+<p><strong>The sharpest way to say what the value does.</strong> It separates the <em>content</em> from the <em>running</em>. The content is what the coefficient counts and is untouched; the running is what the coefficient produces and is absent. A reader who understands that sentence understands the category: the value removes a dynamics while leaving the inventory that would have driven it.</p>
+<h2 id="what-the-shelf-refuses">What the Shelf Refuses</h2>
+<p><strong>Not "the coefficient is useless here".</strong> It is the article's one positive content: the decomposition of $34/3$ readable with nothing else in the way.</p>
+<p><strong>Not "the case is asymptotically free".</strong> Zero is not a limit; there is no approach.</p>
+<p><strong>Not a claim about the parent.</strong> The parent's nine e-folds stand; the case is one value over, and both statements are exact in their own case.</p>
+<h2 id="the-three-numbers-one-value-over">The Three Numbers, One Value Over</h2>
+<p>The parent's article quotes three numbers, and the case's answer to each is the same zero reached by a different route.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>scale</th>
+<th>the parent's $\alpha_{4}$</th>
+<th>what it means there</th>
+<th>at the value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the restructuring, $M_{\mathrm{VR}}$</td>
+<td>$0.058$</td>
+<td>weakly coupled at the matching</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>the Planck scale</td>
+<td>$0.0135$</td>
+<td>four times weaker, nine e-folds later</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$17\ \mathrm{GeV}$</td>
+<td>the Landau pole</td>
+<td>below the theory's claim</td>
+<td>no object</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The ratio $0.058/0.0135\approx4.3$ is the parent's sharpest running statement</strong>, and it is a ratio. At the value the numerator and the denominator are both zero, so the ratio is neither $1$ nor infinite: both of its terms have become scale-independent, and the comparison they encoded no longer exists. A ratio of equals is not a blow-up, and it is not a pass either.</p>
+<p><strong>Why the table is worth printing.</strong> Because the three numbers are three <em>different kinds</em> of statement — a value, a comparison and a pole — and the case's answer to each is the same zero for three different reasons. A reader who thinks "all the numbers become zero" has missed that the pole's disappearance is structural (no running to have a pole), the value's is algebraic (the coupling is zero), and the comparison's is logical (a ratio of equals).</p>
+<p><strong>The scale interval, kept.</strong> The three scales themselves are unchanged: $M_{\mathrm{VR}}$, $M_{\mathrm{P}}$ and the ratio between them are properties of the model's structure and not of the coupling. What the value deletes is the <em>content</em> of the interval, not the interval.</p>
+<h2 id="why-math28-is-not-the-limit-math29">Why $g_{4}=0$ Is Not the Limit $g_{4}\to0$</h2>
+<p><strong>The question a careful reader asks.</strong> If the case is the parent at $g_{4}=0$, is it the limit of the parent's theories as $g_{4}\to0$, and does everything continuous in $g_{4}$ carry over?</p>
+<p><strong>What carries over, and it is most things.</strong> The content, the spectrum, the mode expansions, the determinant's structure and the quartic's coefficient are continuous at $g_{4}=0$ and equal the parent's values there. So the case is the limit, in the sense that every quantity it states is the limit of the corresponding parent quantity.</p>
+<p><strong>What does not carry over, and it is the mechanism.</strong> The <em>description</em> of the running is a loop effect: the vacuum polarisation is a matter loop with two gauge vertices, and its value is proportional to $g_{4}^{2}$ times the coefficient. At the value the polarisation is zero while the coefficient is $34/3$. The two objects separate, and the separation is the article's real content: <strong>$b_{0}$ is a label of the multiplet content, and the polarisation is a loop.</strong> The first survives every value of the coupling; the second is proportional to its square.</p>
+<p><strong>Why the distinction is not pedantry.</strong> A reader who identifies the coefficient with the effect will predict a case polarisation of $34/3$ times something, and it is zero. A reader who identifies the effect with the coefficient will think the coefficient has become zero, and it has not. The case is the one place in the corpus where the two are seen apart, because the coefficient is at its parent value and the effect is absent.</p>
+<p><strong>The smoothness statement, said exactly.</strong> Every quantity of the case is the $g_{4}\to0$ limit of the parent's quantity. What is <em>not</em> uniform in $g_{4}$ is the ranking of statements: at any $g_{4}&gt;0$ the running is the interesting content and the content-decomposition is a remark; at $g_{4}=0$ the order reverses. A limit can be uniform in the values and not in the importance, and this is the case's clearest instance.</p>
+<h2 id="the-scale-span-without-a-changing-coupling">The Scale Span Without a Changing Coupling</h2>
+<p><strong>What nine e-folds are.</strong> A factor $e^{9}\approx8100$ in scale, between the restructuring and the Planck mass. The number is a property of the two scales.</p>
+<p><strong>What it is not.</strong> It is not a statement that the coupling moves. In the parent the span and the movement coincide, so the phrase "nine e-folds of running" is natural and slightly misleading: the e-folds are the span, the running is what happens across it. At the value the span remains and the running does not, and the phrase splits into its two halves.</p>
+<p><strong>Why the split is worth making.</strong> Because it locates the case's difference from the parent precisely. Not in the scales, not in the content, not in the coefficient — in whether anything happens as the scale changes. A reader who says "the case has no large hierarchies" has confused the span with the movement; the span is untouched and the movement is what is absent.</p>
+<p><strong>The measurement that would see the difference.</strong> A running coupling is extracted by comparing a coupling measured at two scales; at the value both extractions give zero and the comparison is empty. The case's indistinguishability from a free theory is therefore not a matter of precision: no measurement of a gauge coupling could tell them apart, because there is no gauge coupling to measure.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The parent's nine e-folds are a comparison between two scales and need a running coupling.</li>
+<li>At the value the coupling is zero at every scale, so the comparison degenerates.</li>
+<li>No confinement: the coupling does not grow.</li>
+<li>No asymptotic freedom: the coupling does not fall.</li>
+<li>No Landau pole: there is no running line to intersect a pole.</li>
+<li>The three absences are properties of the value, not of a regime, and carry no error bar.</li>
+<li>The content is unchanged, so $34/3$ still measures it.</li>
+<li>The decomposition $+\tfrac{44}{3}-\tfrac83-\tfrac23$ is readable here with nothing competing.</li>
+<li>The value separates content from running.</li>
+<li>The parent's statements are untouched.</li>
+<li>The three parent numbers are a value, a ratio and a pole, and the case's zero reaches each by a different route.</li>
+<li>The case is the $g_{4}	o0$ limit of the parent in every value, and not in the important statement.</li>
+<li>$b_{0}$ is a multiplet label and the polarisation is a loop: the first survives the value, the second is proportional to its square.</li>
+<li>The nine e-folds survive as a scale span and describe no movement.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The coefficient has nothing to run, and its use is three absences and one positive remainder. The absences — no confinement, no asymptotic freedom, no Landau pole — are properties of a value rather than of a regime, so they carry no error bar and no span. The positive remainder is that the content is unchanged, which makes the case the clearest place to read what $34/3$ is made of: the adjoint's antiscreening, the fermions' screening and the scalar's, with the running that would have obscured them removed. The value separates the inventory from the dynamics, and that separation is the whole of what the section is for.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\alpha_{4}$</td>
+<td>the gauge coupling, zero at every scale here</td>
+</tr>
+<tr>
+<td>$b_{0}=34/3$</td>
+<td>the coefficient, a measure of the content</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="no-confinement-above-m-c.html">No Confinement Above $M_{\mathrm{VR}}$</a>. The parent's reading, which this article inverts.</li>
+<li><a href="the-one-loop-coefficient-of-the-case-with-no-force.html">The One-Loop Coefficient of the Case With No Force</a>. The zero itself.</li>
+<li><a href="the-primordial-coupling.html">The Primordial Coupling</a>. The nine e-folds and the three numbers.</li>
+<li><a href="../physics.html">Biquaternion Universe Particle Primordial Model Force-Free</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

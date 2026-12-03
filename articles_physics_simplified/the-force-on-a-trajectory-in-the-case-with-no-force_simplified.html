@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Force on a Trajectory in the Case With No Force: The Two Wong Terms Vanish (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Both of the parent&#x27;s Wong terms carry the connection, so at both vanish identically. The worldline is straight, the pair momentum is conserved and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-force-on-a-trajectory-in-the-case-with-no-force-the-two-wong-terms-vanish-simplified"><strong>The Force on a Trajectory in the Case With No Force: The Two Wong Terms Vanish (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-force-on-a-trajectory-in-the-case-with-no-force.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Both of the parent's Wong terms carry the connection, so at $g_{4}=0$ both vanish identically. The worldline is straight, the pair momentum is conserved and the spin does not precess — and the vanishing is a theorem about a zero factor rather than an omission. The charges split: the <strong>gauge</strong> charges are zero, the <strong>global</strong> $\mathrm{SU}(4)$ charges are non-zero, conserved and non-precessing.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-two-terms-one-factor-each">1. Two terms, one factor each</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>term</th>
+<th>factor</th>
+<th>at $g_{4}=0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the pair-momentum balance's transport, $-g_{4}f_{abc}A_{b,\imath}$</td>
+<td>$g_{4}$ and $f_{abc}$</td>
+<td>$0$, twice over</td>
+</tr>
+<tr>
+<td>the frame's parallel transport, $D_{\imath}U=\partial_{\imath}U-ig_{4}A_{a,\imath}t_{a}U$</td>
+<td>$g_{4}$</td>
+<td>$\partial_{\imath}U$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first vanishes doubly because the structure constants are zero as well as the coupling; the second because the covariant derivative becomes ordinary. Neither is approximately small.</p>
+<h3 id="2-what-is-not-a-force">2. What is not a force</h3>
+<p>The centrifugal piece $+2q_{kl}\sum_{\imath}\varepsilon_{\imath}\lvert\Omega_{\imath,kl}\rvert^{2}$ survives, since it is built from the frame's own rotation and the splitting and carries no connection. It is a self-pairing on the diagonal block, not a pairing of a curvature with a momentum. The case has a centrifugal drive and no force.</p>
+<h3 id="3-the-straight-line">3. The straight line</h3>
+<p>$$
+\frac{d\Pi_{\imath}}{d\tau}=0 .
+$$</p>
+<p>The worldline is straight, the momentum conserved and the trajectory free, and these are one statement. It is a theorem: a force here is a transport of a charge by a connection, the case has the connections and no charges under them, so the transport acts on nothing. Deleting the force by hand would be an omission; deriving its vanishing from a zero factor is a result.</p>
+<h3 id="4-two-kinds-of-charge">4. Two kinds of charge</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>charge</th>
+<th>value</th>
+<th>conserved</th>
+<th>precesses</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge, $[\mathrm{U}(1)]^{15}$</td>
+<td>zero</td>
+<td>vacuously</td>
+<td>no</td>
+</tr>
+<tr>
+<td>global, $\mathrm{SU}(4)$</td>
+<td>non-zero</td>
+<td>yes</td>
+<td>no</td>
+</tr>
+</tbody>
+</table></div>
+<p>The gauge currents vanish because nothing carries a connection charge — the vertex that would define one is proportional to $g_{4}$. The global currents close ordinarily, because the global symmetry is untouched: the quartet index still contracts and the potential is still invariant. They are non-precessing because precession is transport by a connection and there is none.</p>
+<p>A reader who hears "the charges vanish" and stops has concluded that the case has no conserved quantities. It has fifteen, and they constrain the matter; what it has lost is the fifteen that would have fed a dynamics.</p>
+<h3 id="5-trivial-spin-transport">5. Trivial spin transport</h3>
+<p>The curvature survives — $F_{a,\imath\jmath}=\partial_{\imath}A_{a,\jmath}-\partial_{\jmath}A_{a,\imath}\ne0$ — and the torque it would produce multiplies $g_{4}$. So the spin is transported trivially. Seeing $F\ne0$ and inferring precession is multiplying by a zero and forgetting it.</p>
+<h3 id="6-the-boundary">6. The boundary</h3>
+<p>This is the only trajectory statement in the category: a trajectory needs a background to bend it, and the case has one background and no force. Nothing is said about binding, deflection, radiation reaction, or a test charge moving in the free connection's potentials — that last would import a charge the display does not contain.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

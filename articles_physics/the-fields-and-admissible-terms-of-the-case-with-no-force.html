@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fields and Admissible Terms of the Case With No Force: Fifteen Connections, Eight Weyl Fields and One Scalar — Biquaternion Universe</title>
+  <meta name="description" content="The question. A particular case fixes a constant. Does it also touch the field list or the list of terms the group admits?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fields-and-admissible-terms-of-the-case-with-no-force-fifteen-connections-eight-weyl-fields-and-one-scalar"><strong>The Fields and Admissible Terms of the Case With No Force: Fifteen Connections, Eight Weyl Fields and One Scalar</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-fields-and-admissible-terms-of-the-case-with-no-force_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> A particular case fixes a constant. Does it also touch the field list or the list of terms the group admits?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{no: fifteen connections, eight Weyl fields and one Hermitian scalar, with the parent's nineteen-to-eleven census unchanged.}\;}
+$$</p>
+<p><strong>Two statements.</strong> The roster is the parent's, because a value of a coefficient is not a change of carrier. And the term list is the parent's eleven, with the same six declared zeros and the same one structure the rule excludes — the difference between this case and its parent lies entirely in what those eleven rows are <em>written as</em>, not in what they are.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $g_{4}=0$. The article states the content and the admissible list in one place so that no later article of the category has to reopen either, and it defers every derivation to the parent's content and census articles.</p>
+<p><strong>Position.</strong> The second section of <em>Biquaternion Universe Particle Primordial Model Force-Free</em>. It is a placement: the collection below is <a href="the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html">the parent's content article</a>'s roster and <a href="the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html">the census article</a>'s ladder, read at a value that does not reach either.</p>
+<h2 id="the-roster">The Roster</h2>
+<p>Three carriers, and the numbers that make them:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>carrier</th>
+<th>representation</th>
+<th>field</th>
+<th>real components</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>spin 1</td>
+<td>adjoint $\mathbf{15}$</td>
+<td>fifteen connections $A_{a,\imath}$</td>
+<td>$15\times4=60$</td>
+</tr>
+<tr>
+<td>spin $\tfrac12$</td>
+<td>$\mathbf4\oplus\bar{\mathbf4}$</td>
+<td>eight Weyl fields $\xi$, $\bar\xi$</td>
+<td>$8\times2=16$</td>
+</tr>
+<tr>
+<td>spin 0</td>
+<td>singlet of the algebra</td>
+<td>one Hermitian $4\times4$ matrix $\Xi$</td>
+<td>$16$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The fifteen and the sixteen are not a coincidence and not a symmetry.</strong> The adjoint has fifteen generators because $\mathrm{SU}(4)$ has fifteen; the fermions have sixteen states because the defining multiplet and its conjugate are four complex components each, eight Weyl fields of two components. The scalar has sixteen real components because a Hermitian $4\times4$ matrix has sixteen cells, one trace and fifteen traceless directions.</p>
+<p><strong>The counting is the parent's.</strong> The connections are one field with fifteen labels, not fifteen fields; the Weyl fields are eight fields with two components each, not sixteen fields; the scalar is one matrix, not sixteen scalars. The category's later articles keep that grammar, and it is why the collapse from eleven rows to four terms can happen at all: a multiplicity is only available where the labels are interchangeable, and at $g_{4}=0$ the fifteen are.</p>
+<p><strong>Nothing here changes at $g_{4}=0$.</strong> The coupling multiplies a derivative, not a field. No carrier is added, removed, split or renamed by the value, and the sixteen states of the fermion sector stay sixteen states even though the mass matrix that would pair them vanishes.</p>
+<h2 id="the-census-unchanged">The Census, Unchanged</h2>
+<p>The parent's ladder has four rungs, and a value in the parameter space is not an operation on any of them.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>rung</th>
+<th>count</th>
+<th>what removes the difference</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>structures the group admits at dimension four or below</td>
+<td>$19$</td>
+<td>—</td>
+</tr>
+<tr>
+<td>admissible</td>
+<td>$18$</td>
+<td>the total derivative</td>
+</tr>
+<tr>
+<td>canonical basis</td>
+<td>$17$</td>
+<td>the second scalar kinetic structure</td>
+</tr>
+<tr>
+<td>written with a nonzero coefficient</td>
+<td>$11$</td>
+<td>the six declared zeros</td>
+</tr>
+</tbody>
+</table></div>
+<p>The nineteen decompose as</p>
+<p>$$
+\underbrace{1}_{\text{curvature}}+\underbrace{1}_{\text{total derivative}}
++\underbrace{1}_{\text{fermion kinetic}}+\underbrace{1}_{\text{fermion mass}}
++\underbrace{2}_{\text{scalar kinetic}}+\underbrace{11}_{\text{potential}}
++\underbrace{2}_{\text{Yukawa}}=19 .
+$$</p>
+<p>The eleven written are the curvature square, the fermion kinetic term, the scalar kinetic term, two scalar quadratics, four quartics and two Yukawa structures: $1+1+1+2+4+2=11$.</p>
+<p><strong>The ladder is a statement about the group and the declarations, not about the coupling.</strong> The fourth condition of the rule removes the total derivative; canonical normalisation removes a second scalar kinetic term; six coefficients are declared zero with warrants. None of the four rungs is indexed by $g_{4}$, and no rung moves when it is set to zero. A reader who expects the case's term list to be shorter has confused a value with a truncation: the coupling's vanishing changes which of the eleven rows <em>contribute</em>, not which exist.</p>
+<h2 id="the-six-declared-zeros-and-the-one-exclusion">The Six Declared Zeros, and the One Exclusion</h2>
+<p>The six structures the parent prints with a zero are not omissions; each carries a warrant, and the warrants are of different kinds.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>zero</th>
+<th>count</th>
+<th>warrant</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the linear term</td>
+<td>$1$</td>
+<td>the vacuum sits at $\Xi=0$</td>
+</tr>
+<tr>
+<td>the three cubics</td>
+<td>$3$</td>
+<td>evenness, $\Xi\to-\Xi$</td>
+</tr>
+<tr>
+<td>the fifth quartic</td>
+<td>$1$</td>
+<td>the same evenness</td>
+</tr>
+<tr>
+<td>the bare fermion mass</td>
+<td>$1$</td>
+<td>allowed, and declined: the condensate is to be the only source</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Evenness is one declaration and four zeros.</strong> The corpus declares the potential even rather than declaring the three cubics and the fifth quartic separately, because one statement produces the four. The same symmetry keeps the symmetric point symmetric: a cubic would move the minimum away from $\Xi=0$.</p>
+<p><strong>The bare mass is the interesting refusal.</strong> It is allowed by every condition and declined by a choice, and the choice costs the model its one quantitative prediction while buying the claim that $\Xi$ is the only source of fermion mass. In this case the refusal is untouched and the claim is untouched: at $g_{4}=0$ the fermion mass matrix is still $\mathbb{M}(\Xi)=y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb{1}$, still vanishes at $\Xi=0$, and still has the condensate for its only source.</p>
+<p><strong>The one exclusion is a theorem.</strong> A vector mass $\sum_{a,\imath}A_{a,\imath}A_{a,\imath}$ is not a local-gauge singlet, so the fourth condition never admits it and there is no row to declare zero. It is the only absence in the list that the group forces rather than the model choosing, and it is the absence that the case's name is about: the coupling's value is not what makes the connections massless, and setting it to zero is not what keeps them so.</p>
+<p><strong>The seventh absence is not a row.</strong> $\theta_{4}$ multiplies a total derivative, was excluded by the fourth condition, and was never written. It survives the case as a parameter of the action and as a phase of the winding sectors, and it is counted outside the eleven.</p>
+<h2 id="what-a-value-cannot-narrow">What a Value Cannot Narrow</h2>
+<p>Two restrictions a reader might expect, and both fail for structural reasons.</p>
+<p><strong>No single line.</strong> The quartet index is the gauge index. The four components of $\mathbf4$ are the representation; one of them is not, and no term of the density singles one out. There is therefore no electron-only case, no one-flavour case, and no case built by keeping one line of the quartet: the object that would be kept is not an $\mathrm{SU}(4)$ object, and a value of a coefficient cannot manufacture a representation the group does not act on.</p>
+<p><strong>No chosen generation count.</strong> The generation index is inert: it multiplies the content and is fixed by nothing in the algebra. That means a model can be written with any number of copies, and it also means that no coefficient of the density selects that number. Whatever the index count is, it is the same at every value of $g_{4}$, and the case has nothing to say about it.</p>
+<p><strong>What this rules out.</strong> A category whose sections were "the electron sector at $g_{4}=0$" or "the one-generation case" would be describing objects the display does not contain. The case is a value; the display's content is the group's, and the group is untouched.</p>
+<h2 id="where-the-coupling-stands-in-the-eleven">Where the Coupling Stands in the Eleven</h2>
+<p>The coupling is not an overall coefficient of the eleven rows; it stands inside two objects, and the distinction decides what the value does to each row.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>row</th>
+<th>where $g_{4}$ appears</th>
+<th>at the value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the curvature square</td>
+<td>inside $F=\mathrm dA-ig_{4}[A,A]$</td>
+<td>free Maxwell, coefficient one</td>
+</tr>
+<tr>
+<td>the fermion kinetic</td>
+<td>inside $D=\partial-ig_{4}A$</td>
+<td>the ordinary derivative</td>
+</tr>
+<tr>
+<td>the scalar kinetic</td>
+<td>inside $D\Xi=\partial\Xi-ig_{4}[A,\Xi]$</td>
+<td>the ordinary derivative</td>
+</tr>
+<tr>
+<td>the two quadratics</td>
+<td>nowhere</td>
+<td>unchanged</td>
+</tr>
+<tr>
+<td>the four quartics</td>
+<td>nowhere</td>
+<td>unchanged</td>
+</tr>
+<tr>
+<td>the two Yukawa structures</td>
+<td>nowhere</td>
+<td>unchanged</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the table says.</strong> Three rows are touched, and all three are touched in the same way: a covariant object becomes an ordinary one. Eight rows are untouched. So the value's operation on the term list is a substitution in three derivative operators and nothing else, which is why the roster is unchanged and only the vertices move.</p>
+<p><strong>The self-couplings are where the value is visible.</strong> Expanding the curvature square gives the free Maxwell row, the three-point term $\propto g_{4}$ and the four-point term $\propto g_{4}^{2}$. At the value the first survives with coefficient one and the other two vanish. Counting all seven interaction types, the five that carry a connection — $AAA$, $AAAA$, $\bar\xi A\xi$, $A\Xi\Xi$, $AA\Xi\Xi$ — vanish, and the two that do not — $\Xi\Xi\Xi\Xi$ and $\bar\xi\xi\Xi$ — remain. <strong>Seven types become two</strong>, which is the branch table's "two types", reached here from the term list rather than from the ledger.</p>
+<p><strong>The writing-dependence, stated once.</strong> A writer who pulls the coupling out in front, $-\frac{1}{4g_{4}^{2}}\sum F F$ with $F=\mathrm dA-i[A,A]$, gets a coefficient that diverges at the value. The two writings are the same theory and differ by the connection's normalisation, and the corpus uses the first. A reader who uses the second will find an infinite coefficient where the table says one, and the discrepancy is a rescaling and not a physical disagreement — which is the parent's point about where a coupling stands, read at the value.</p>
+<p><strong>Why the free Maxwell row is not a "leftover".</strong> It is the parent's row, present at every $g_{4}$, and its survival is not an accident of the substitution: the row was never proportional to a power of the coupling, only its <em>expansion</em> was. The distinction between a row and its vertices is the whole of this section, and it is the same distinction the census section makes between a row and its coefficient.</p>
+<h2 id="the-roster-read-as-three-carriers">The Roster, Read as Three Carriers</h2>
+<p>The roster is a list of fields and not of terms, and the case's roster has three entries with a specific structure.</p>
+<p><strong>The connections.</strong> Fifteen real vector fields, indexed by the adjoint of $\mathrm{SU}(4)$ — the fifteen directions of a traceless Hermitian matrix. The index is a <em>label</em>: at the value the fifteen do not mix, so nothing in the case's dynamics distinguishes them, and the label survives only as a bookkeeping device for the fifteen independent copies. That is why the case can say "fifteen copies of Maxwell" without choosing a basis.</p>
+<p><strong>The fermions.</strong> Eight Weyl fields in the $\mathbf4\oplus\bar{\mathbf4}$, which is sixteen real components and four Dirac fields' worth of content. The quartet index is the gauge index and cannot be split; the generation index is inert and multiplies the content.</p>
+<p><strong>The scalar.</strong> One Hermitian $4\times4$ matrix, sixteen real components, split fifteen-plus-one. It is the only carrier that is not a representation of a definite dimension in the ordinary sense: it is the matrix algebra, and its split is the adjoint plus the singlet.</p>
+<p><strong>What the three have in common at the value.</strong> Only the first decouples. The fermions and the scalar keep their Yukawa, and the scalar keeps its quartic, so the roster's <em>interacting</em> part is the matter part and the roster's <em>free</em> part is the gauge part. The list of fields does not change; the list of which pairs of them meet does, and it changes in one place.</p>
+<p><strong>The count that survives.</strong> Fifteen plus eight plus one: the same three numbers the parent quotes, and the same three the promotion article counts states from. A reader who wants a one-line check that the case is a value and not a truncation has it here — the roster is identical, and only the vertices are not.</p>
+<h2 id="the-scalars-math61-split">The Scalar's $15+1$ Split</h2>
+<p>The one internal structure the case keeps and the one it must state is the split of the scalar matrix.</p>
+<p>$$
+\Xi=\Xi_{0}+\tfrac14(\operatorname{tr}\Xi)\,\mathbb{1},
+\qquad
+\Xi_{0}\ \text{traceless},\ \operatorname{tr}\Xi_{0}=0 .
+$$</p>
+<p>Fifteen traceless directions and one trace direction, sixteen real components in all. The split is not a consequence of the coupling and does not change with it: it is the decomposition of the adjoint representation of $\mathrm{SU}(4)$ inside the matrix algebra, and it is present at every $g_{4}$.</p>
+<p><strong>Why the split matters here.</strong> The two mass parameters act differently on the two parts: the traceless block carries $\mu_{\Xi}$ and the trace carries $\mu_{\Xi}+4\mu_{s}$. The quartic potential separates them further, and the trace <em>direction</em> — the one-dimensional line $\Xi\propto\mathbb{1}$ — is the only direction on which the matrix equation closes. All three statements are properties of the content, not of the value, and all three survive the case intact. The field-equation article develops them.</p>
+<p><strong>The factor of four.</strong> It appears because $\operatorname{tr}\mathbb{1}=4$, and it is the factor that a reader who treats the scalar as a single real field loses. The content article states the split and the field-equation article derives the four from taking the trace of the equation; neither is re-derived here.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The roster is three carriers with fifteen, sixteen and sixteen real components: $60+16+16$ real fields.</li>
+<li>The connection count is fifteen because the adjoint is fifteen, not because the case chose a number.</li>
+<li>The census ladder is $19\to18\to17\to11$, and no rung is indexed by $g_{4}$.</li>
+<li>The eleven written structures are $1+1+1+2+4+2$.</li>
+<li>The six declared zeros are the linear term, three cubics, the fifth quartic and the bare mass; the warrants are three different kinds.</li>
+<li>The vector mass is excluded by the rule, not declared zero, and the case's no-Proca result inherits that exclusion rather than creating it.</li>
+<li>$\theta_{4}$ is outside the eleven and is not one of the six.</li>
+<li>No line of the quartet is a representation, so there is no electron-only case.</li>
+<li>The generation index is inert and is not selected by any coefficient.</li>
+<li>The $15+1$ split of the scalar is the parent's and is untouched by the value.</li>
+<li>The coupling stands inside $F$ and $D$ and not in front of the rows, so three rows are touched and eight are not.</li>
+<li>The five connection-bearing vertex types vanish and $\Xi\Xi\Xi\Xi$, $\bar\xi\xi\Xi$ remain: seven types become two.</li>
+<li>The $1/g_{4}^{2}$ writing would give an infinite coefficient, and the difference is the connection's normalisation.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The force-free case has the parent's content: fifteen connections, eight Weyl fields, one Hermitian scalar with sixteen real components, in the representations the group fixes. Its term list is the parent's eleven written structures out of nineteen admitted, with the same six declared zeros and the same single exclusion, the vector mass. Nothing in this section is a consequence of $g_{4}=0$; the section exists because a category must state its content once, and because the two restrictions a reader might expect — a single line, a chosen generation count — are forbidden by the structure of the display rather than by the value.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbf{15}$</td>
+<td>the adjoint of $\mathrm{SU}(4)$; the connections' representation</td>
+</tr>
+<tr>
+<td>$\mathbf4\oplus\bar{\mathbf4}$</td>
+<td>the fermion representation; eight Weyl fields, sixteen states</td>
+</tr>
+<tr>
+<td>$\Xi$, $\Xi_{0}$</td>
+<td>the Hermitian scalar and its traceless part</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi},\mu_{s}$</td>
+<td>the mass parameters of the traceless block and of the trace</td>
+</tr>
+<tr>
+<td>$\lambda_{1},\dots,\lambda_{4}$</td>
+<td>the four quartic couplings</td>
+</tr>
+<tr>
+<td>$y,y'$</td>
+<td>the two Yukawa structures</td>
+</tr>
+<tr>
+<td>$\theta_{4}$</td>
+<td>the vacuum angle, outside the eleven</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html">The Content Above $M_{\mathrm{VR}}$</a>. The roster this article places.</li>
+<li><a href="the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html">The Census Above $M_{\mathrm{VR}}$</a>. The ladder and the six warrants.</li>
+<li><a href="the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four.html">The Boundary of the List Above $M_{\mathrm{VR}}$</a>. The bare mass, the cubics and the angle.</li>
+<li><a href="the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third.html">The Two Masses Above $M_{\mathrm{VR}}$</a>. The $15+1$ split and the two mass parameters.</li>
+<li><a href="../physics.html">Biquaternion Universe Particle Primordial Model Force-Free</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Particular Cases and Approximations of the Case With No Force: The Tree, the Cut, the Mean Field and the Empty Corner (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The case sits first on the coupling branch, because it is the only leaf that reaches without deleting a row. Four of five approximation corners…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-particular-cases-and-approximations-of-the-case-with-no-force-the-tree-the-cut-the-mean-field-and-the-empty-corner-simplified"><strong>The Particular Cases and Approximations of the Case With No Force: The Tree, the Cut, the Mean Field and the Empty Corner (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-particular-cases-and-approximations-of-the-case-with-no-force.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The case sits first on the coupling branch, because it is the only leaf that reaches $g_{4}=0$ without deleting a row. Four of five approximation corners read trivially; the large-coupling corner is empty twice over; and the case owes no error bar, because a value leaves no remainder.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-a-case-is-not-a-limit">1. A case is not a limit</h3>
+<p>A case is a value fixed exactly. An approximation is a regime with an error bar. Calling the force-free case "the small-coupling limit" turns it into an approximation and gives it an error bar it does not have: no series in $g_{4}$ is taken, because $g_{4}$ is not small, it is zero.</p>
+<h3 id="2-where-the-category-sits">2. Where the category sits</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>leaf</th>
+<th>rows</th>
+<th>types</th>
+<th>constants</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>force-free</strong></td>
+<td>$11$</td>
+<td>$2$</td>
+<td>$9$</td>
+</tr>
+<tr>
+<td>global matter</td>
+<td>$10$</td>
+<td>$2$</td>
+<td>$9$</td>
+</tr>
+<tr>
+<td>scalar-matrix</td>
+<td>$7$</td>
+<td>$1$</td>
+<td>$6$</td>
+</tr>
+<tr>
+<td>free prototypes</td>
+<td>$1$–$2$</td>
+<td>$0$</td>
+<td>$0$–$1$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The force-free case is the branch's minimal move and its head: it empties three interiors and deletes nothing, while every other leaf deletes something as well as setting the coupling. Its distance from the free branch is exactly the distance between <em>force-free</em> and <em>free</em> — eleven rows against one or two, and two surviving interactions against none.</p>
+<h3 id="3-the-five-corners">3. The five corners</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>corner</th>
+<th>at $g_{4}=0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>tree level</td>
+<td>no row deleted; the error is now the quartic–Yukawa correction alone</td>
+</tr>
+<tr>
+<td>WKB and eikonal</td>
+<td>unchanged; no $g_{4}$ in them</td>
+</tr>
+<tr>
+<td>the derivative cut</td>
+<td>unchanged — it is the premise, not a corner</td>
+</tr>
+<tr>
+<td>mean field</td>
+<td>unchanged; the trace is still the scalar's</td>
+</tr>
+<tr>
+<td>large coupling</td>
+<td>empty, and empty twice over: its variable is zero</td>
+</tr>
+</tbody>
+</table></div>
+<p>Tree level is where the case gains most, exactly: the parent's tree-level error $\alpha_{4}/\pi$ loses its gauge part entirely.</p>
+<h3 id="4-the-error-bar">4. The error bar</h3>
+<p>None for the case — a value leaves no remainder. The error bars the article carries belong to the corners and are the parent's. The one honest limitation: the case's <em>classification</em> is exact, while its <em>dynamical</em> matter content is a loop expansion, inherited as any case of this display would inherit it.</p>
+<h3 id="5-the-branch-is-a-math20-table">5. The branch is a $2\times2$ table</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>fermions kept</th>
+<th>fermions deleted</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$g_{4}\ne0$</td>
+<td>the parent</td>
+<td>the pair-free (no-Yukawa) case</td>
+</tr>
+<tr>
+<td>$g_{4}=0$</td>
+<td><strong>this case</strong> (11 rows)</td>
+<td>the scalar-matrix model (7 rows)</td>
+</tr>
+</tbody>
+</table></div>
+<p>The axes are independent, so the corners are four distinct leaves: the case takes one simplification and not the other. The case is therefore the <em>minimal</em> case, not the <em>simplest</em> one — the scalar-matrix model is simpler by every count, and minimality is what the architecture asks of a branch's head.</p>
+<p>Each corner's cost is a matter cost. Tree level loses its gauge part exactly: the parent's $\alpha_{4}/\pi\approx0.018$ against the matter's $0.0570\lambda_{1}^{2}=5.7\times10^{-4}$ at $\lambda_{1}=0.1$. And a case is not a limit: at $g_{4}=0$ there is no series in $g_{4}$ whose first term the case would be.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fields and Admissible Terms of the Traceless-Yukawa Case: Fifteen Connections, Eight Weyl Fields and One Yukawa Structure — Biquaternion Universe</title>
+  <meta name="description" content="The question. Deleting row deletes a term. Does it also narrow the field content, the census, or the list of terms the case admits?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fields-and-admissible-terms-of-the-traceless-yukawa-case-fifteen-connections-eight-weyl-fields-and-one-yukawa-structure"><strong>The Fields and Admissible Terms of the Traceless-Yukawa Case: Fifteen Connections, Eight Weyl Fields and One Yukawa Structure</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-fields-and-admissible-terms-of-the-traceless-yukawa-case_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> Deleting row $11$ deletes a term. Does it also narrow the field content, the census, or the list of terms the case admits?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{no field changes and no rung of the census moves: fifteen connections, eight Weyl fields, one Hermitian scalar, ten written rows, one Yukawa structure.}\;}
+$$</p>
+<p><strong>Why the answer is not obvious.</strong> A deletion removes a structure the group admits, and a reader may expect the admitted count to fall with it. It does not, because the census counts the structures the group writes, and the group is unchanged. The deletion acts on the written list, not on the admissible one. This article separates the two lists and states which entries of each the case keeps.</p>
+<p><strong>Position.</strong> The second article of <em>Biquaternion Universe Particle Primordial Model Traceless-Yukawa</em>. It cites <a href="the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html">the content article</a> and <a href="the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html">the census</a> for the roster and the ladder, and it adds the placement: which of the parent's rows survive at $y'=0$ and why no new term appears.</p>
+<h2 id="the-roster">The Roster</h2>
+<p>The fields are the parent's, unchanged in number, representation and label.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>carrier</th>
+<th>representation</th>
+<th>field</th>
+<th>real components</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>spin $1$</td>
+<td>adjoint $\mathbf{15}$</td>
+<td>$A_{a,\imath}$</td>
+<td>$15\times4=60$</td>
+</tr>
+<tr>
+<td>spin $\tfrac12$</td>
+<td>$\mathbf4\oplus\bar{\mathbf4}$</td>
+<td>$\xi,\bar\xi$</td>
+<td>$8\times2=16$</td>
+</tr>
+<tr>
+<td>spin $0$</td>
+<td>singlet</td>
+<td>$\Xi$ Hermitian $4\times4$</td>
+<td>$16$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Fifteen connections because $\mathrm{SU}(4)$ has fifteen generators. Eight Weyl fields because the defining multiplet and its conjugate are four complex components each, written as eight Weyl fields of two states. Sixteen scalar components because a Hermitian $4\times4$ matrix has sixteen cells.</p>
+<p><strong>The grammar the category keeps.</strong> The connection is one field with fifteen labels, not fifteen fields. The scalar is one matrix, not sixteen scalars. This matters at the next step: a multiplicity can replace an enumeration of rows only if the object counted is one field. The case does not change the grammar, and it does not need to.</p>
+<p><strong>What a deletion cannot do to the roster.</strong> A row is a term, not a carrier. Deleting a term removes a way of coupling the carriers; it removes no carrier. The scalar still has sixteen real components after row $11$ is gone, and the projector $\Xi_{0}$ still uses all sixteen: it subtracts the trace, which is one of them, from each of the four diagonal entries.</p>
+<h2 id="the-census-and-the-one-list-that-moves">The Census and the One List That Moves</h2>
+<p>The parent's ladder is:</p>
+<p>$$
+\underbrace{19}_{\text{admitted}}\to\underbrace{18}_{\text{total derivative out}}\to\underbrace{17}_{\text{second scalar kinetic out}}\to\underbrace{11}_{\text{six declared zeros out}} .
+$$</p>
+<p>The nineteen are one curvature, one total derivative, one fermion kinetic, one fermion mass, two scalar kinetic structures, eleven potential monomials and two Yukawa structures. The eleven written are the curvature square, the two kinetic rows, the two scalar quadratics, the four quartics and the two Yukawa rows.</p>
+<p><strong>No rung is indexed by a Yukawa coefficient.</strong> The ladder asks what the group admits and what the declared zeros remove. The Yukawa coefficients $y$ and $y'$ are not declared zeros: they are parameters, and the census writes both structures. The case's deletion is not a rung. It is a reading of the last rung at a value, and the reading gives ten rows where the parent writes eleven.</p>
+<p><strong>The objection, stated in its strongest form.</strong> If the eleven written rows are structures, and the case deletes one, why is the admitted count still nineteen? The answer is that the two lists answer different questions. The admitted count asks what the group can write. The written count asks what the parent's action keeps after its declared zeros. The case keeps ten of the eleven, and it does not retroactively un-admit the eleventh: the structure exists, the group admits it, a model could write it, and this case does not.</p>
+<p><strong>What this buys.</strong> The case can be compared with its siblings row by row without re-deriving the census. The trace-Yukawa case deletes row $10$ and keeps row $11$; the no-Yukawa case deletes both. Each is a choice inside one admitted list, and the admissions are the parent's.</p>
+<h2 id="the-eleven-rows-and-the-one-deleted">The Eleven Rows and the One Deleted</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>block</th>
+<th>rows</th>
+<th>coefficient</th>
+<th>at $y'=0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge kinetic</td>
+<td>$1$</td>
+<td>$g_{4}$</td>
+<td>kept</td>
+</tr>
+<tr>
+<td>fermion kinetic</td>
+<td>$2$</td>
+<td>$g_{4}$</td>
+<td>kept</td>
+</tr>
+<tr>
+<td>scalar kinetic</td>
+<td>$3$</td>
+<td>$g_{4}$</td>
+<td>kept</td>
+</tr>
+<tr>
+<td>scalar mass</td>
+<td>$4$, $5$</td>
+<td>$\mu_{\Xi}$, $\mu_{s}$</td>
+<td>kept</td>
+</tr>
+<tr>
+<td>quartic</td>
+<td>$6$–$9$</td>
+<td>$\lambda_{1},\dots,\lambda_{4}$</td>
+<td>kept</td>
+</tr>
+<tr>
+<td>Yukawa</td>
+<td>$10$</td>
+<td>$y$</td>
+<td>kept</td>
+</tr>
+<tr>
+<td>Yukawa</td>
+<td>$11$</td>
+<td>$y'$</td>
+<td><strong>deleted</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>The row numbers are the census's, so a later article that cites row $10$ finds it where the parent put it. The case does not renumber: deleting a row leaves a gap at $11$, and the gap is the deletion's signature.</p>
+<p><strong>Why the gap is kept.</strong> A renumbered list would hide the deletion and make the case look like a different display. The corpus's convention is that row numbers belong to the census, not to the case, and a case states which rows it keeps. The gap is also the cheapest check on the article: a reader who sees rows $1$ to $10$ with no $11$ knows exactly what happened.</p>
+<h2 id="the-yukawa-block-two-structures-one-kept">The Yukawa Block: Two Structures, One Kept</h2>
+<p>The product of the fermion's representation with its conjugate has two singlets:</p>
+<p>$$
+\bar{\mathbf4}\otimes\mathbf4=\mathbf{15}\oplus\mathbf1 .
+$$</p>
+<p>The traceless part $\Xi_{0}$ is the $\mathbf{15}$ and the trace is the $\mathbf1$. Each singlet contracts with one fermion bilinear, so the parent writes two structures and two coefficients:</p>
+<p>$$
+\mathcal L_{Y}=y\,\bar\xi\,\Xi_{0}\,\xi+y'\bigl(\operatorname{tr}\Xi\bigr)\bar\xi\,\xi+\text{h.c.}
+$$</p>
+<p><strong>The two coefficients are independent.</strong> Nothing in the group relates them. A model that wrote only $y\,\bar\xi\Xi\xi$ would have set $y'=\tfrac14y$, because $\Xi=\Xi_{0}+\tfrac14(\operatorname{tr}\Xi)\mathbb 1$. That relation is a choice, and the corpus prices it as a tie: one row and two parameters. The case does not make that choice. It sets $y'$ to zero, which is a different choice: the trace contraction is absent, not tied.</p>
+<p><strong>The numbers.</strong> Two complex coefficients are four real numbers. The axial rotation of the Dirac pair multiplies both by the same phase and removes one, leaving $\lvert y\rvert$, $\lvert y'\rvert$ and $\arg(y'/y)$. With $y'=0$ one complex coefficient remains, and the same rotation removes its phase, leaving one modulus.</p>
+<p><strong>What the surviving structure can do.</strong> Row $10$ couples a fermion pair to the fifteen traceless components of $\Xi$. It cannot couple the pair to the trace, because the projector removes the trace identically. That is the whole content of the case at the level of terms: one coupling, fifteen scalar directions, and one direction that the coupling does not see.</p>
+<p><strong>The normalization, stated once.</strong> The census writes row $11$ as $y'(\operatorname{tr}\Xi)\bar\xi\xi$, with no factor. With this normalization the trace mass at $\Xi=t\mathbb 1+vD$ is $4y't$, because $\operatorname{tr}\Xi=4t$. The Yukawa block article writes the same structure as $y'\,\tfrac14(\operatorname{tr}\Xi)\bar\xi\xi$, which carries the trace mass $y't$; its coefficient is four times the census's. At $y'=0$ the two normalizations agree, and the case never has to choose between them.</p>
+<h2 id="what-the-deletion-cannot-do">What the Deletion Cannot Do</h2>
+<p><strong>No one-generation case.</strong> The quartet index is the gauge index. A single line of $\mathbf4$ is not an $\mathrm{SU}(4)$ representation, and a subset of $\mathbf4\oplus\bar{\mathbf4}$ breaks the pairing that cancels the cubic anomaly. A deletion of a Yukawa row cannot produce a subset of a representation, so there is no case with one generation and no case with electrons only.</p>
+<p><strong>No change in the generation count.</strong> Above $M_{\mathrm{VR}}$ the matter carries one index, the gauge index, and no generation index. The dimension of a generation space is fixed by nothing in the algebra, so no coefficient chooses how many copies exist. The case inherits the parent's single index.</p>
+<p><strong>No new forbidden term.</strong> A deletion removes a structure. It does not add one, and it does not change the warrant of any declared zero. The six zeros are the parent's and stay the parent's.</p>
+<p><strong>No change in the pairing.</strong> The eight Weyl fields are four in the $\mathbf4$ and four in the $\bar{\mathbf4}$, which pair into four Dirac fields. The pairing is what makes the content vector-like and cancels the anomaly. The case deletes a Yukawa row and leaves the pairing alone.</p>
+<h2 id="the-six-declared-zeros-and-the-angle">The Six Declared Zeros and the Angle</h2>
+<p>The census's six zeros are the structures the group admits and the parent declines. None of them is touched by the case.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>zero</th>
+<th>count</th>
+<th>warrant</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>linear term</td>
+<td>$1$</td>
+<td>the vacuum sits at $\Xi=0$</td>
+</tr>
+<tr>
+<td>cubics</td>
+<td>$3$</td>
+<td>evenness $\Xi\to-\Xi$</td>
+</tr>
+<tr>
+<td>fifth quartic</td>
+<td>$1$</td>
+<td>the same evenness</td>
+</tr>
+<tr>
+<td>bare fermion mass</td>
+<td>$1$</td>
+<td>allowed, declined: the scalar is the only source</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The seventh absence.</strong> A vector mass $\sum_{a,\imath}A_{a,\imath}A_{a,\imath}$ was never a row. It fails the fourth condition of the census because it is not a local-gauge singlet, and it is not one of the six declared zeros because it was never admitted. The angle $\theta_{4}$ is a different kind of absence: it multiplies a total derivative and multiplies no row at all, so it is not a zero and not a row.</p>
+<p><strong>The counting rule.</strong> The six zeros take the seventeen canonical structures to eleven written. The case takes the eleven to ten. The two subtractions are of different kinds: the first removes structures the parent declines for symmetry reasons, the second removes a structure the case declines for a coefficient reason. They are never added into one number, and the case does not say "six plus one".</p>
+<h2 id="the-admissible-terms-at-math84">The Admissible Terms at $y'=0$</h2>
+<p>The ten rows the case keeps, with their coefficients:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>row</th>
+<th>term</th>
+<th>coefficient</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td>$-\tfrac14\sum F_{a,\imath\jmath}F_{a,\imath\jmath}$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>$\sum_{f}\bar\xi_{f}\bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi_{f}$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>$\operatorname{tr}(D_{\imath}\Xi)^{\dagger}(D_{\imath}\Xi)$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>$\mu_{\Xi}\operatorname{tr}\Xi^{2}$</td>
+<td>$\mu_{\Xi}$</td>
+</tr>
+<tr>
+<td>$5$</td>
+<td>$\mu_{s}(\operatorname{tr}\Xi)^{2}$</td>
+<td>$\mu_{s}$</td>
+</tr>
+<tr>
+<td>$6$</td>
+<td>$\lambda_{1}\operatorname{tr}\Xi^{4}$</td>
+<td>$\lambda_{1}$</td>
+</tr>
+<tr>
+<td>$7$</td>
+<td>$\lambda_{2}(\operatorname{tr}\Xi^{2})^{2}$</td>
+<td>$\lambda_{2}$</td>
+</tr>
+<tr>
+<td>$8$</td>
+<td>$\lambda_{3}(\operatorname{tr}\Xi)^{2}\operatorname{tr}\Xi^{2}$</td>
+<td>$\lambda_{3}$</td>
+</tr>
+<tr>
+<td>$9$</td>
+<td>$\lambda_{4}(\operatorname{tr}\Xi)^{4}$</td>
+<td>$\lambda_{4}$</td>
+</tr>
+<tr>
+<td>$10$</td>
+<td>$y\,\bar\xi\Xi_{0}\xi+\text{h.c.}$</td>
+<td>$y$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The gauge-fixing row and the ghost pair stand outside the ten, as they stand outside the parent's eleven. They carry $\zeta$ and no physical coefficient.</p>
+<p><strong>One structure, one coefficient, one modulus.</strong> The Yukawa block of the case is a single complex coefficient. After the axial rotation it carries one real number. The block is still a block, and the phase count still has a Yukawa entry: $8=1+2+4+1$.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The roster is unchanged: fifteen connections, eight Weyl fields, sixteen scalar components.</li>
+<li>The census ladder is unchanged: $19\to18\to17\to11$; no rung is indexed by $y$ or $y'$.</li>
+<li>The case writes ten rows; row $11$ is deleted and its number is not reused.</li>
+<li>Rows $1$ to $9$ and row $10$ are kept with their parent coefficients.</li>
+<li>The Yukawa block goes from two structures to one; the complex coefficient count goes from two to one, and the real count from three to one.</li>
+<li>$\bar{\mathbf4}\otimes\mathbf4=\mathbf{15}\oplus\mathbf1$; row $10$ is the $\mathbf{15}$ contraction and row $11$ the $\mathbf1$ contraction.</li>
+<li>The six declared zeros are unchanged, and the vector mass is still excluded by the fourth condition rather than by the value.</li>
+<li>$\theta_{4}$ still multiplies no row.</li>
+<li>The quartet index is the gauge index, so no one-generation or electron-only case exists.</li>
+<li>The eight Weyl fields still pair into four Dirac fields, so the anomaly cancellation is untouched.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The traceless-Yukawa case changes no field and no rung of the census. It keeps fifteen connections, eight Weyl fields and one Hermitian scalar, and it writes ten of the parent's eleven rows, with a gap at row $11$. The Yukawa block goes from two singlet contractions to one: the $\mathbf{15}$ contraction survives and the $\mathbf1$ contraction is deleted, leaving one complex coefficient and one modulus. The census ladder, the six declared zeros, the excluded vector mass and the angle $\theta_{4}$ are all the parent's. A deletion of a row is not a deletion of a field, and it is not a narrower admission.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A_{a,\imath}$</td>
+<td>the fifteen connections in the adjoint</td>
+</tr>
+<tr>
+<td>$\xi,\bar\xi$</td>
+<td>the eight Weyl fields in $\mathbf4\oplus\bar{\mathbf4}$</td>
+</tr>
+<tr>
+<td>$\Xi$, $\Xi_{0}$</td>
+<td>the Hermitian scalar and its traceless part</td>
+</tr>
+<tr>
+<td>$\mathbf{15}$, $\mathbf1$</td>
+<td>the adjoint and the singlet in $\bar{\mathbf4}\otimes\mathbf4$</td>
+</tr>
+<tr>
+<td>$y$, $y'$</td>
+<td>the coefficients of rows $10$ and $11$; the case sets $y'=0$</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi},\mu_{s}$</td>
+<td>the two scalar mass parameters</td>
+</tr>
+<tr>
+<td>$\lambda_{1},\dots,\lambda_{4}$</td>
+<td>the four quartic couplings</td>
+</tr>
+<tr>
+<td>$\zeta$</td>
+<td>the gauge-fixing parameter, outside the ten</td>
+</tr>
+<tr>
+<td>$\theta_{4}$</td>
+<td>the vacuum angle, multiplying no row</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html">The Content Above $M_{\mathrm{VR}}$</a>. The roster as the parent states it.</li>
+<li><a href="the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html">The Census Above $M_{\mathrm{VR}}$</a>. The ladder and the six zeros.</li>
+<li><a href="the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html">The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$</a>. The eleven rows.</li>
+<li><a href="the-yukawa-block-above-m-c-two-matrices-eight-numbers-and-no-phase.html">The Yukawa Block Above $M_{\mathrm{VR}}$</a>. The two structures and the tie.</li>
+<li><a href="the-density-and-the-action-of-the-traceless-yukawa-case.html">The Density and the Action of the Traceless-Yukawa Case</a>. The ten rows written as one action.</li>
+<li><a href="../physics.html">Biquaternion Universe Particle Primordial Model Traceless-Yukawa</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

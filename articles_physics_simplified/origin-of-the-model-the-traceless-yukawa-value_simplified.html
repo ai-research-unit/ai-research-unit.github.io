@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Origin of the Model: The Traceless-Yukawa Value (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The traceless-Yukawa case is the primordial density read at. The coefficient owns row whole, so the move deletes one row and touches no other…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="origin-of-the-model-the-traceless-yukawa-value-simplified"><strong>Origin of the Model: The Traceless-Yukawa Value (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/origin-of-the-model-the-traceless-yukawa-value.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The traceless-Yukawa case is the primordial density read at $y'=0$. The coefficient $y'$ owns row $11$ whole, so the move deletes one row and touches no other: eleven rows become ten, the seven interaction types stay seven because both Yukawa rows share one type, the ten phase constants become eight, and the four blocks stay four. The surviving row carries the projector $\Xi_{0}$, so the fermion mass matrix is traceless and its ratio is $-3$ signed and $3$ in magnitude at every trace and every nonzero $y$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-a-deletion-not-a-value">1. A deletion, not a value</h3>
+<p>The parent's Yukawa block is two rows, one per singlet of $\bar{\mathbf4}\otimes\mathbf4=\mathbf{15}\oplus\mathbf1$:</p>
+<p>$$
+\mathcal L_{10}=y\,\bar\xi\,\Xi_{0}\,\xi+\text{h.c.},
+\qquad
+\mathcal L_{11}=y'\bigl(\operatorname{tr}\Xi\bigr)\bar\xi\,\xi+\text{h.c.}
+$$</p>
+<p>Row $10$ contracts the traceless part, which is the $\mathbf{15}$. Row $11$ contracts the trace, which is the singlet. Each coefficient owns its row. So $y'=0$ removes row $11$ and nothing else.</p>
+<p>This is not the force-free move. There the coupling sits <em>inside</em> rows $1$, $2$ and $3$ and owns no row, so the value empties interiors and the row list stays eleven. Here the coefficient is an ordinary row coefficient, so the row list drops to ten.</p>
+<h3 id="2-the-four-counts-and-the-one-that-surprises">2. The four counts, and the one that surprises</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>count</th>
+<th>parent</th>
+<th>at $y'=0$</th>
+<th>why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>written rows</td>
+<td>$11$</td>
+<td>$10$</td>
+<td>row $11$ deleted</td>
+</tr>
+<tr>
+<td>interaction types</td>
+<td>$7$</td>
+<td>$7$</td>
+<td>rows $10$, $11$ share one type</td>
+</tr>
+<tr>
+<td>phase constants</td>
+<td>$10=1+2+4+3$</td>
+<td>$8=1+2+4+1$</td>
+<td>$\lvert y'\rvert$ and $\arg(y'/y)$ leave</td>
+</tr>
+<tr>
+<td>constant blocks</td>
+<td>$4$</td>
+<td>$4$</td>
+<td>the Yukawa block keeps $y$</td>
+</tr>
+<tr>
+<td>model ledger</td>
+<td>$15=10+5$</td>
+<td>$9=8+1$</td>
+<td>$6=2+4$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The types do not move because the two rows are one vertex type: one fermion pair, one scalar. Eleven rows give seven types, and deleting one of a pair of rows leaves the type it shared.</p>
+<h3 id="3-the-ledger-is-a-separate-line">3. The ledger is a separate line</h3>
+<p>The fifteen is ten phase parameters plus five that the doubling below $M_{\mathrm{VR}}$ writes. The five are two extra singular values plus the three numbers of the relative unitary. Deleting row $11$ removes the deleted structure's two phase numbers and four of the five doubling numbers, $2+4=6$, so $15-6=9=8+1$. The phase count and the ledger are never printed as one subtraction.</p>
+<h3 id="4-the-number">4. The number</h3>
+<p>On the reference direction $\Xi=t\mathbb 1+vD$ with $D=\operatorname{diag}(-3,1,1,1)$,</p>
+<p>$$
+\Xi_{0}=\Xi-\tfrac14\bigl(\operatorname{tr}\Xi\bigr)\mathbb 1=vD,
+\qquad
+\mathbb M=y\Xi_{0}=yvD,
+\qquad
+\operatorname{eig}\mathbb M=\bigl(-3yv,\,+yv,\,+yv,\,+yv\bigr).
+$$</p>
+<p>The signed ratio is $-3$. The physical masses are $3\lvert y\rvert v$ and $\lvert y\rvert v$, whose ratio is $3$; the sign of the lepton entry is a removable chiral phase. The ratio is independent of $t$ because the projector removes the trace, and independent of $y$ because $y$ multiplies all four lines. The matrix is traceless, so its eigenvalues sum to zero.</p>
+<h3 id="5-the-fork">5. The fork</h3>
+<p>Row $10$ is printed with the projector, but the Yukawa block article's mass formulas use the matrix. The two operators differ by a quarter of the trace:</p>
+<p>$$
+y\,\bar\xi\,\Xi_{0}\,\xi
+=y\,\bar\xi\,\Xi\,\xi-\frac{y}{4}\bigl(\operatorname{tr}\Xi\bigr)\bar\xi\,\xi .
+$$</p>
+<p>With $y'=0$ the printed row gives the fixed ratio $-3$; the matrix gives $\kappa=(t-3v)/(t+v)$, which moves with $\tau=t/v$. They agree at $\tau=0$ and nowhere else. A measurement of $m_{\ell}/m_{q}$ decides: the printed row gives $3$ in magnitude, the measured $m_{e}/m_{d}$ is $0.109$, a factor $27$ away, and the matrix's $\kappa$ survives only by tuning $\tau$.</p>
+<h3 id="6-what-it-is-not">6. What it is not</h3>
+<ul>
+<li><strong>Not the tie.</strong> $y'=\tfrac14y$ gives the one matrix $y\bar\xi\Xi\xi$; the case sets $y'=0$ and keeps the projector.</li>
+<li><strong>Not the trace-Yukawa case.</strong> $y=0$ keeps row $11$, gives a degenerate mass matrix, and has no ratio.</li>
+<li><strong>Not the no-Yukawa case.</strong> $y=y'=0$ deletes both rows.</li>
+<li><strong>Not the force-free case.</strong> $g_{4}=0$ deletes no row and empties three interiors.</li>
+<li><strong>Not a limit and not a truncation.</strong> No trajectory, no leading term, no error bar.</li>
+</ul>
+<h3 id="7-the-gauge-sector-is-untouched">7. The gauge sector is untouched</h3>
+<p>$\mathrm{SU}(4)$ stays local, the eighty non-commuting pairs stay, the five connection-carrying interaction types stay, the ghosts stay, and the anomaly cancellation is unchanged. The deletion is in the matter sector alone.</p>
+<h2 id="the-counts-at-a-glance">The Counts at a Glance</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>count</th>
+<th>parent, $y'\neq0$</th>
+<th>the case, $y'=0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>written rows</td>
+<td>$11$</td>
+<td>$10$</td>
+</tr>
+<tr>
+<td>interaction types</td>
+<td>$7$</td>
+<td>$7$</td>
+</tr>
+<tr>
+<td>phase constants</td>
+<td>$10=1+2+4+3$</td>
+<td>$8=1+2+4+1$</td>
+</tr>
+<tr>
+<td>constant blocks</td>
+<td>$4$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>model ledger</td>
+<td>$15=10+5$</td>
+<td>$9=8+1$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The phase's eight counts parameters of the action. The ledger's nine counts parameters of the model once the doubling is written. The broken-phase count $16-8=8$ is a third object. The three are not added.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

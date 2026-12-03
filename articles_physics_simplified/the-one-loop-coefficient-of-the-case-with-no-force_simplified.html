@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The One-Loop Coefficient of the Case With No Force: A Gauge Coefficient That Multiplies Zero (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The parent&#x27;s coefficient survives unchanged, because it counts the content and the content is untouched, and it multiplies: the gauge coupling does…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-one-loop-coefficient-of-the-case-with-no-force-a-gauge-coefficient-that-multiplies-zero-simplified"><strong>The One-Loop Coefficient of the Case With No Force: A Gauge Coefficient That Multiplies Zero (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-one-loop-coefficient-of-the-case-with-no-force.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The parent's coefficient $b_{0}=34/3$ survives unchanged, because it counts the content and the content is untouched, and it multiplies $g_{4}^{3}=0$: the gauge coupling does not run at any scale. The running that survives is the quartic–Yukawa one, whose coefficients are the parent's one-loop potential with the gauge term deleted.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-number-is-the-contents-not-the-vertices">1. The number is the content's, not the vertices'</h3>
+<p>$$
+b_{0}=\frac{11}{3}C_{A}-\frac{4}{3}T_{R}N_{f}-\frac{1}{6}T_{S}n_{s}
+=\frac{44}{3}-\frac{8}{3}-\frac{2}{3}=\frac{34}{3}.
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>contribution</th>
+<th>count</th>
+<th>term</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fifteen connections</td>
+<td>$C_{A}=4$</td>
+<td>$+\tfrac{44}{3}$</td>
+</tr>
+<tr>
+<td>eight Weyl fields</td>
+<td>four Dirac</td>
+<td>$-\tfrac{8}{3}$</td>
+</tr>
+<tr>
+<td>the Hermitian scalar</td>
+<td>$T_{S}=4$, real weight $\tfrac16$</td>
+<td>$-\tfrac23$</td>
+</tr>
+</tbody>
+</table></div>
+<p>A free field still screens or antiscreens; it merely has no vertex to screen through. So recomputing $b_{0}$ "for the case" is a mistake, and the number stands.</p>
+<h3 id="2-the-zero-is-the-product">2. The zero is the product</h3>
+<p>$$
+\beta(g_{4})=-\frac{b_{0}}{16\pi^{2}}g_{4}^{3}+\dots
+$$</p>
+<p>At $g_{4}=0$ the right-hand side is exactly zero, not small. The coefficient is defined and scheme-independent; the product vanishes.</p>
+<h3 id="3-what-the-zero-is-not">3. What the zero is not</h3>
+<ul>
+<li>Not an undefined coefficient: $34/3$ is correct.</li>
+<li>Not a free content: the quartic and the Yukawa interact and run.</li>
+<li>Not an empty question: it answers whether the force's strength changes with scale here — no, in one line.</li>
+<li>Not the parent's numbers: $\alpha_{4}=0.058$, $0.0135$ and the $17$ GeV pole are values of a running coupling, and this case has none.</li>
+</ul>
+<h3 id="4-the-running-that-survives">4. The running that survives</h3>
+<p>The quartic coefficient $9\lambda_{1}^{2}/16\pi^{2}=0.0570\lambda_{1}^{2}$ contains no $g_{4}$. The Yukawa loop subtracts, and the sign flip at $y^{4}=36\lambda_{1}^{2}$, that is $y=2.449\sqrt{\lambda_{1}}$, is untouched.</p>
+<p>In the parent the gauge contribution to the scalar anomalous dimension is negative and drives $\lambda$ down; its absence means the case's quartic runs slower, and the flip's position moves with it. These are the parent's numbers read at the value and are not an independent computation — the article's contribution is the isolation, not a new diagram.</p>
+<h3 id="5-what-the-section-refuses">5. What the section refuses</h3>
+<p>Not "the parent's number is the case's result": $34/3$ is the coefficient, not the beta function. Not "no running". Not "one-loop exact" — the gauge sector is exact, the matter sector is a loop expansion. And no fresh computation is offered, because the parent's potential already contains the answer.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

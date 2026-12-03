@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Chain of the Case With No Force: Three Gaussians and One Yukawa Determinant (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The generating functional reduces to three Gaussian integrals and one determinant: the connections and the ghosts integrate out to constants, the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-chain-of-the-case-with-no-force-three-gaussians-and-one-yukawa-determinant-simplified"><strong>The Chain of the Case With No Force: Three Gaussians and One Yukawa Determinant (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-chain-of-the-case-with-no-force.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The generating functional reduces to three Gaussian integrals and one determinant: the connections and the ghosts integrate out to constants, the fermions integrate out exactly to $\det M(\Xi)$, and the scalar integral remains, weighted by that determinant.</p>
+<p>$$
+Z=\bigl[Z_{\mathrm{conn}}\bigr]^{15}\det(\Box)^{15}\int\mathcal D\Xi\;e^{\,i\!\int\mathcal L_{\Xi}}\;\det M(\Xi),
+\qquad M(\Xi)=i\partial\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1 .
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-why-the-kernel-is-block-diagonal">1. Why the kernel is block diagonal</h3>
+<p>A two-point structure pairs two fields, and the census admits no structure pairing a connection with a fermion, a connection with a scalar, or a fermion with a scalar. So the four blocks integrate independently.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>block</th>
+<th>integrates to</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fifteen connections</td>
+<td>$[Z_{\mathrm{conn}}]^{15}$, a constant</td>
+</tr>
+<tr>
+<td>fifteen ghosts</td>
+<td>$\det(\Box)^{15}$, a constant</td>
+</tr>
+<tr>
+<td>eight Weyl fields</td>
+<td>$\det M(\Xi)$</td>
+</tr>
+<tr>
+<td>scalar</td>
+<td>an integral, kept</td>
+</tr>
+</tbody>
+</table></div>
+<p>The absence of mixing is the no-Proca result read at the level of the quadratic form: the $A$–$\Xi$ mixing that would mass a vector is exactly what is missing.</p>
+<h3 id="2-the-gauge-sector-leaves-a-constant">2. The gauge sector leaves a constant</h3>
+<p>$$
+Z_{\mathrm{conn}}=\int\mathcal DA\;e^{\,i\!\int\bigl(\frac14\sum_a F_a^2-\frac{1}{2\zeta}(\partial\cdot A_a)^2\bigr)} .
+$$</p>
+<p>It depends on no case field, so it multiplies every correlator by the same factor; $\zeta$ drops out of the physical part; the ghost determinant cancels the longitudinal overcount. One should not say it "does nothing" — it does the bookkeeping that makes the thirty-mode count right. What it does not do is contribute a functional of $\Xi$.</p>
+<h3 id="3-the-one-nontrivial-object">3. The one nontrivial object</h3>
+<p>Four properties of $M(\Xi)$, each a statement about the case:</p>
+<ul>
+<li><strong>Linear, no constant part</strong>: no bare mass, so $M(0)=0$ and the fermions are massless in the vacuum.</li>
+<li><strong>Splits $15+1$ exactly</strong>: one Yukawa structure on the traceless part, one on the trace — which is why the block carries two constants.</li>
+<li><strong>Closes as a local functional only for constant backgrounds</strong>: for $\Xi(x)$ the determinant is not a local exponential without the derivative expansion.</li>
+<li><strong>Reduces to the free Weyl determinant at $y=y'=0$.</strong></li>
+</ul>
+<p>It is the only carrier whose integral is not a constant, because it is the only coupling between two sectors that survives the value.</p>
+<h3 id="4-exact-for-prescribed-math15-not-solved">4. Exact for prescribed $\Xi$, not solved</h3>
+<p>The fermion integral is exact <em>for a prescribed $\Xi$</em>. The remaining $\Xi$ integral cannot be done exactly. What is exact is the reduction, not the answer — and $\det M$ is not a one-loop truncation, it is the whole fermion determinant.</p>
+<h3 id="5-what-the-functional-holds">5. What the functional holds</h3>
+<p>Two source arguments, not three: the connection sources have been Gaussian-integrated away and do not reach the other carriers. No gauge loop appears (the gauge Gaussian is a constant), and no mixed diagram (nothing mixes the carriers).</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Solutions of the Case With No Force: Three Dispersions, Thirty Modes and the Elliptic Cosine — Biquaternion Universe</title>
+  <meta name="description" content="The question. The field equations of the case are three equations of three different kinds. What are their solutions, and what does the answer add to the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-solutions-of-the-case-with-no-force-three-dispersions-thirty-modes-and-the-elliptic-cosine"><strong>The Solutions of the Case With No Force: Three Dispersions, Thirty Modes and the Elliptic Cosine</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-solutions-of-the-case-with-no-force_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The field equations of the case are three equations of three different kinds. What are their solutions, and what does the answer add to the equations themselves?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{three dispersions, thirty transverse connection modes, and one exact nonlinear solution — the elliptic cosine of the trace direction.}\;}
+$$</p>
+<p><strong>Two statements.</strong> The solutions are few and they are read on one background: the vacuum $\Xi=0$ with every connection zero. And the one exact nonlinear solution is a property of the quartic, not of the coupling: it exists because the quartic survives, and its frequency shifts with amplitude, which is the only amplitude-dependent quantity in the case.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $g_{4}=0$. The equations themselves are <a href="the-field-equations-of-the-case-with-no-force-fifteen-free-connections-one-matrix-wave-equation-and-sixteen-massless-weyl-systems.html">the field-equation article</a>'s, and this article does not re-derive them: it places each solution under the carrier that owns it, states the counting that the placement makes visible, and adds the one reading the equations do not state — that the case's solution space has a single background and no nonlinear structure beyond one homogeneous direction.</p>
+<p><strong>Position.</strong> The solutions slot of <em>Biquaternion Universe Particle Primordial Model Force-Free</em>. It is a shelf and not a stage: a solution is not a case, and a case is not a solution. The case is the value $g_{4}=0$ and stands in the origin article; the solutions here are what that value's equations do on a stated background.</p>
+<h2 id="one-background">One Background</h2>
+<p>A solution is the field equation read on a background, and the case has exactly one distinguished one:</p>
+<p>$$
+\Xi=0,\qquad A_{a,\imath}=0,\qquad \xi=0 .
+$$</p>
+<p><strong>Why the vacuum is the background.</strong> It is the point at which the fermion mass matrix vanishes, the potential's gradient vanishes, and the connection equation is satisfied trivially. Every dispersion below is a linearisation about it, and the one nonlinear solution is a reduction that starts from it and stays on a single direction.</p>
+<p><strong>What is not a background here.</strong> A constant connection is a gauge orbit, not a background: at $g_{4}=0$ a constant $A$ is pure gauge, so it carries no field strength and no energy, and it cannot serve as the state about which something is expanded. A condensate $\Xi\propto\mathbb{1}$ is not a background either, because above $M_{\mathrm{VR}}$ nothing takes a vacuum; it is a solution, and the elliptic cosine is the statement of what it does.</p>
+<p><strong>The consequence for the slot.</strong> Because there is one background, this category has no "solutions in a medium", no "solutions on a domain wall", and no "solutions in a thermal bath" as separate objects. Those are the parent's or the corners' business, and the shelf says so rather than inventing cases.</p>
+<h2 id="three-dispersions">Three Dispersions</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>carrier</th>
+<th>dispersion</th>
+<th>count</th>
+<th>mass</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fifteen connections</td>
+<td>$k^{2}=0$</td>
+<td>$15$ fields, $2$ polarisations each</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>eight Weyl fields</td>
+<td>$k^{2}=0$</td>
+<td>$8$ fields, $16$ states</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>fifteen traceless scalars</td>
+<td>$k^{2}+\mu_{\Xi}=0$</td>
+<td>$15$</td>
+<td>$\mu_{\Xi}$</td>
+</tr>
+<tr>
+<td>the scalar trace</td>
+<td>$k^{2}+m_{t}^{2}=0$</td>
+<td>$1$</td>
+<td>$m_{t}^{2}=\mu_{\Xi}+4\mu_{s}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Two of the three are the same dispersion and they are not the same sector.</strong> The connections and the Weyl fields both satisfy $k^{2}=0$, and the coincidence is exact: neither has a mass, the connection because the local redundancy forbids one and the fermion because the mass matrix vanishes in the vacuum. A reader who merges them into "the massless sector" loses the distinction that matters for every later article: the connection's two polarisations are two of a vector, the fermion's are two of a Weyl field, and the counting is $30$ against $16$.</p>
+<p><strong>The scalar's two masses are one split.</strong> The fifteen traceless directions sit at $\mu_{\Xi}$ and the trace at $\mu_{\Xi}+4\mu_{s}$, and the four is $\operatorname{tr}\mathbb{1}$: it comes from taking the trace of the matrix equation, not from a coefficient. The split is therefore exactly degenerate on the traceless block and exactly one-dimensional on the trace, at every $g_{4}$.</p>
+<p><strong>What the dispersions do not contain.</strong> No dispersion depends on $g_{4}$, because no dispersion could: the coupling is gone from the equations. There is no longitudinal branch, no plasmon-like mode, and no Debye mass, since each of those would require the coupling or a charge and the case has neither.</p>
+<h2 id="thirty-modes-and-the-missing-longitudinal-one">Thirty Modes and the Missing Longitudinal One</h2>
+<p>The connection sector has fifteen fields, each with two transverse polarisations, and the count of physical modes is</p>
+<p>$$
+15\times2=30 .
+$$</p>
+<p><strong>The third polarisation is a gauge orbit, not a mode.</strong> The general solution of $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}F_{a,\imath\jmath}=0$ is a transverse wave plus a gradient, and the gradient is the orbit of the fixing. That is the no-Proca statement read as a statement about the solution space rather than about a coefficient: the longitudinal part is not a particle because it is not gauge-invariant, and no mass can be added without turning it into one.</p>
+<p><strong>The count is the same as the parent's and the reason is not.</strong> At nonzero coupling the connection sector also has two polarisations per label after the fixing; the difference is that the parent's count is the count of a <em>massless</em> sector whose modes interact, and this case's is the count of a free one. The number survives the value; the content of the number does not.</p>
+<p><strong>Exact superposition.</strong> The connection equation is linear, decoupled and sourceless, so any sum of transverse waves is a solution at any amplitude, with no small-amplitude restriction and no interaction between labels. This is the only sector of the case where that is true, and the contrast with the scalar sector is the subject of the next section but one.</p>
+<h2 id="the-elliptic-cosine">The Elliptic Cosine</h2>
+<p>The scalar equation is nonlinear, but one direction closes: $\Xi=c(t)\,\mathbb{1}$. Writing $\tau=\operatorname{tr}\Xi/\sqrt2=2\sqrt2\,c$, the equation becomes a single anharmonic oscillator,</p>
+<p>$$
+\ddot\tau+m_{t}^{2}\tau+\frac{\Lambda_{4}}{4}\tau^{3}=0,
+\qquad
+\Lambda_{4}=\lambda_{1}+4\lambda_{2}+16\lambda_{3}+64\lambda_{4},
+$$</p>
+<p>and it is solved exactly by a Jacobi cosine,</p>
+<p>$$
+\tau(t)=A\,\mathrm{cn}(\Omega t,\kappa),
+\qquad
+\Omega^{2}=m_{t}^{2}+\frac{\Lambda_{4}}{4}A^{2},
+\qquad
+\kappa^{2}=\frac{\Lambda_{4}A^{2}}{8\Omega^{2}} .
+$$</p>
+<p><strong>Three limits carry the reading.</strong></p>
+<ul>
+<li><strong>Small amplitude.</strong> $\kappa\to0$ and $\mathrm{cn}\to\cos$, so $\tau\to A\cos(m_{t}t)$: the linearised trace mode is recovered, which is the check that the nonlinear solution is the linear one continued rather than a new object.</li>
+<li><strong>The frequency shift.</strong> $\Omega^{2}=m_{t}^{2}+\tfrac14\Lambda_{4}A^{2}$. For $\Lambda_{4}&gt;0$ the frequency rises with amplitude, and this is the only place in the case where an amplitude-dependent quantity appears at all — the signature of the quartic, and the sharpest statement that the case is not free.</li>
+<li><strong>The modulus.</strong> $\kappa\to1$ as the amplitude grows, and at $\kappa=1$ the cosine degenerates to a solitary profile. That is the boundary of the bounded oscillating family, not a solution inside it; the case has no soliton.</li>
+</ul>
+<p><strong>What the solution is not.</strong> It is homogeneous: one direction of sixteen, constant in space. It is not a bounce, not a domain wall, not a condensate with a position-dependent profile, and not a closed-form general solution — the quartic couples the trace to the traceless part, so the matrix equation has no superposition principle and no Fourier decomposition that diagonalises it.</p>
+<p><strong>The factor that a reader loses.</strong> $\Lambda_{4}$ is defined as the coefficient the trace-direction equation actually has, and the entries $1,4,16,64$ are the ratios of the four monomials to $\operatorname{tr}\Xi^{4}$ on $\Xi=c\mathbb{1}$. The $\lambda_{3}$ entry is $16$ and not $4$ because its monomial carries two powers of the trace. The field-equation article tabulates the computation; this slot states the result and the reason it is not a coincidence.</p>
+<h2 id="the-four-families-and-which-are-exact">The Four Families, and Which Are Exact</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>family</th>
+<th>exact for the whole system?</th>
+<th>what it costs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>connections alone, $\Xi=\xi=0$</td>
+<td>yes</td>
+<td>nothing: the case's whole free content</td>
+</tr>
+<tr>
+<td>scalar alone, $\xi=0$</td>
+<td>yes</td>
+<td>nonlinear; only the trace direction closes</td>
+</tr>
+<tr>
+<td>fermions in a prescribed $\Xi$</td>
+<td>no</td>
+<td>the $\bar\xi\xi$ source is omitted</td>
+</tr>
+<tr>
+<td>the coupled system</td>
+<td>not known in closed form</td>
+<td>an expansion in the Yukawa numbers</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The connection family is exact at any amplitude.</strong> Take $\Xi=0$, $\xi=0$ and any transverse wave: the connection equation is sourceless and satisfied, the scalar equation is satisfied by zero with no fermion bilinear to source it, and the fermion equation is satisfied by zero. This is the family the case's name is about, and it is the only one that is exact and free at the same time.</p>
+<p><strong>The scalar family is exact and genuinely nonlinear.</strong> With $\xi=0$ the matrix equation stands alone; it is not linearisable, and the trace direction is its only closed reduction.</p>
+<p><strong>The fermion family is approximate by construction.</strong> For a prescribed $\Xi$ the equation is linear in $\xi$, but the solution ignores the back-reaction of the bilinear source on the scalar. That is an omission, and it is the reason the table's third row is marked no: the Yukawa couples both ways, and the coupling is not small in any sense the case supplies.</p>
+<p><strong>The coupled system has no closed form.</strong> What can be said exactly is that the back-reaction is bilinear, so the coupled problem is a scalar equation with a quadratic fermion source, and any perturbative treatment expands in the Yukawa numbers rather than in the coupling — the coupling is gone and the small parameter has changed.</p>
+<h2 id="what-this-slot-adds">What This Slot Adds</h2>
+<p>The field-equation article derives the equations, the dispersions, the count and the elliptic cosine. This article does not repeat any of them; it adds three things.</p>
+<p><strong>The placement.</strong> Each solution belongs to a carrier, and the table of §<em>Three Dispersions</em> is the placement: two sectors share a dispersion, the scalar splits in two, and the count of modes is a count of one sector only.</p>
+<p><strong>The background statement.</strong> The case has one distinguished background and no others, which is why the shelf has no solution "in a medium" and why the elliptic cosine is a solution rather than a condensate.</p>
+<p><strong>The reading of the nonlinear solution.</strong> The frequency shift is the quartic's signature; the degenerate modulus is the boundary of the family; and the absence of a general closed form is structural, not a gap in the literature.</p>
+<p><strong>What the shelf is not.</strong> It is not a stage: no equation is varied, no coefficient is fixed, and no case is introduced. A reader who wants the derivation follows the link; a reader who wants the inventory reads this page.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>There is one background, the vacuum $\Xi=0$, $A=0$, $\xi=0$.</li>
+<li>Four dispersions: $k^{2}=0$ twice, $k^{2}+\mu_{\Xi}=0$ on fifteen, $k^{2}+m_{t}^{2}=0$ on one.</li>
+<li>The connection count is $30=15\times2$, the third polarisation being a gauge orbit.</li>
+<li>The fermion count is $16$ states, massless because $\mathbb{M}(0)=0$.</li>
+<li>The scalar split is $15+1$ with masses $\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}$; the four is $\operatorname{tr}\mathbb{1}$.</li>
+<li>No dispersion depends on $g_{4}$.</li>
+<li>The elliptic cosine reduces to $\cos(m_{t}t)$ at small amplitude.</li>
+<li>The frequency shift is the only amplitude-dependent quantity in the case.</li>
+<li>$\kappa\to1$ is the boundary of the family and not a soliton.</li>
+<li>Of the four families, two are exact, one is approximate by omission, and one has no closed form.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The case's solutions are three dispersions and one exact nonlinear reduction. The connections and the Weyl fields are massless, the scalar splits $15+1$ with the two masses $\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}$, and the connection sector has thirty physical modes because the longitudinal part is a gauge orbit. The one closed-form nonlinear solution is the homogeneous trace mode, an elliptic cosine whose frequency rises with amplitude — the quartic's signature, and the case's proof that it is force-free and not free. The derivations are the field-equation article's; this page places them and reads them, and it states the one fact the equations do not: the case has a single background and no nonlinear structure beyond one direction.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$k^{2}$</td>
+<td>the invariant momentum square, $\varepsilon_{\imath}k_{\imath}k_{\imath}$</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi},\mu_{s}$</td>
+<td>the two scalar mass parameters</td>
+</tr>
+<tr>
+<td>$m_{t}^{2}$</td>
+<td>$\mu_{\Xi}+4\mu_{s}$, the trace mass</td>
+</tr>
+<tr>
+<td>$\Lambda_{4}$</td>
+<td>$\lambda_{1}+4\lambda_{2}+16\lambda_{3}+64\lambda_{4}$, the trace quartic</td>
+</tr>
+<tr>
+<td>$\tau$</td>
+<td>$\operatorname{tr}\Xi/\sqrt2$, the trace coordinate</td>
+</tr>
+<tr>
+<td>$A$, $\Omega$, $\kappa$</td>
+<td>amplitude, frequency and modulus of the elliptic cosine</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-field-equations-of-the-case-with-no-force-fifteen-free-connections-one-matrix-wave-equation-and-sixteen-massless-weyl-systems.html">The Field Equations of the Case With No Force</a>. The derivations this article places.</li>
+<li><a href="the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation.html">The Particular Case With No Force</a>. The action, the two-point structures and the no-Proca argument.</li>
+<li><a href="the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third.html">The Two Masses Above $M_{\mathrm{VR}}$</a>. The $15+1$ split and the factor four.</li>
+<li><a href="../physics.html">Biquaternion Universe Particle Primordial Model Force-Free</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

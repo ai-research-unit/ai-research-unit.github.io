@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Solutions of the Case With No Force: Three Dispersions, Thirty Modes and the Elliptic Cosine (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The case has one background — the vacuum,, — and on it three dispersions: for the fifteen connections and the eight Weyl fields, for the fifteen…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-solutions-of-the-case-with-no-force-three-dispersions-thirty-modes-and-the-elliptic-cosine-simplified"><strong>The Solutions of the Case With No Force: Three Dispersions, Thirty Modes and the Elliptic Cosine (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-solutions-of-the-case-with-no-force.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The case has one background — the vacuum $\Xi=0$, $A=0$, $\xi=0$ — and on it three dispersions: $k^{2}=0$ for the fifteen connections and the eight Weyl fields, $k^{2}+\mu_{\Xi}=0$ for the fifteen traceless scalars, and $k^{2}+m_{t}^{2}=0$ with $m_{t}^{2}=\mu_{\Xi}+4\mu_{s}$ for the trace. The connection sector has thirty physical modes, because the longitudinal part is a gauge orbit, and the one exact nonlinear solution is an elliptic cosine of the trace direction whose frequency rises with amplitude.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-a-solution-is-not-a-case">1. A solution is not a case</h3>
+<p>A case is a value or a deletion and belongs to the origin and case sections. A solution is an equation read on a stated background. The case has exactly one distinguished background, the vacuum, because that is where the fermion mass matrix vanishes, the potential's gradient vanishes and the connection equation is satisfied trivially. A constant connection is a gauge orbit and not a background; a homogeneous condensate is a solution and not a background, because above $M_{\mathrm{VR}}$ nothing takes a vacuum.</p>
+<h3 id="2-three-dispersions">2. Three dispersions</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>carrier</th>
+<th>dispersion</th>
+<th>count</th>
+<th>mass</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fifteen connections</td>
+<td>$k^{2}=0$</td>
+<td>$15\times2$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>eight Weyl fields</td>
+<td>$k^{2}=0$</td>
+<td>$16$ states</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>fifteen traceless scalars</td>
+<td>$k^{2}+\mu_{\Xi}=0$</td>
+<td>$15$</td>
+<td>$\mu_{\Xi}$</td>
+</tr>
+<tr>
+<td>the scalar trace</td>
+<td>$k^{2}+m_{t}^{2}=0$</td>
+<td>$1$</td>
+<td>$\mu_{\Xi}+4\mu_{s}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The connections and the fermions share a dispersion and are not one sector: the connection has two polarisations of a vector, the Weyl field two of a spinor, so the counts are $30$ and $16$. The scalar's split is $15+1$ and the four is $\operatorname{tr}\mathbb{1}$, taken from the trace of the matrix equation.</p>
+<p>No dispersion depends on $g_{4}$, and none could: the coupling is gone from the equations.</p>
+<h3 id="3-thirty-modes-and-the-missing-longitudinal-one">3. Thirty modes and the missing longitudinal one</h3>
+<p>$$
+15\times2=30 .
+$$</p>
+<p>The third polarisation of each connection is a gauge orbit, not a particle, so there is no longitudinal mode and no Proca equation. This is the no-Proca result read as a statement about the solution space: a mass could only be added by breaking the redundancy that makes the mode absent.</p>
+<p>The connection equation is linear, decoupled and sourceless, so superposition is exact at any amplitude — the only sector of the case where that is true.</p>
+<h3 id="4-the-one-exact-nonlinear-solution">4. The one exact nonlinear solution</h3>
+<p>On the trace direction $\Xi=c(t)\mathbb{1}$, with $\tau=\operatorname{tr}\Xi/\sqrt2$,</p>
+<p>$$
+\ddot\tau+m_{t}^{2}\tau+\frac{\Lambda_{4}}{4}\tau^{3}=0,
+\qquad
+\tau=A\,\mathrm{cn}(\Omega t,\kappa),
+\qquad
+\Omega^{2}=m_{t}^{2}+\frac{\Lambda_{4}}{4}A^{2},
+\qquad
+\kappa^{2}=\frac{\Lambda_{4}A^{2}}{8\Omega^{2}},
+$$</p>
+<p>with $\Lambda_{4}=\lambda_{1}+4\lambda_{2}+16\lambda_{3}+64\lambda_{4}$.</p>
+<p>Three limits: at small amplitude $\kappa\to0$ and the cosine returns, so this is the linear mode continued; the frequency shifts with amplitude, $\Omega^{2}=m_{t}^{2}+\tfrac14\Lambda_{4}A^{2}$, which is the only amplitude-dependent quantity in the case and the quartic's signature; and $\kappa\to1$ is a solitary profile at the boundary of the bounded family, not a soliton inside it.</p>
+<h3 id="5-four-families-two-exact">5. Four families, two exact</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>family</th>
+<th>exact?</th>
+<th>cost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>connections alone, $\Xi=\xi=0$</td>
+<td>yes</td>
+<td>none: the case's free content</td>
+</tr>
+<tr>
+<td>scalar alone, $\xi=0$</td>
+<td>yes</td>
+<td>nonlinear; only the trace direction closes</td>
+</tr>
+<tr>
+<td>fermions in prescribed $\Xi$</td>
+<td>no</td>
+<td>the $\bar\xi\xi$ source is omitted</td>
+</tr>
+<tr>
+<td>the coupled system</td>
+<td>no closed form</td>
+<td>expansion in the Yukawa numbers</td>
+</tr>
+</tbody>
+</table></div>
+<p>The fermion family is approximate by construction, because the Yukawa couples both ways. The coupled problem is a scalar equation with a quadratic fermion source, so the small parameter is the Yukawa number and not the coupling — the coupling is gone.</p>
+<h3 id="6-what-this-page-adds">6. What this page adds</h3>
+<p>Not the derivations, which are the field-equation article's. It adds the placement of each solution under its carrier, the statement that there is one background and no solution "in a medium", and the reading of the elliptic cosine as the quartic's signature. It is a shelf: no equation is varied and no case is introduced.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
