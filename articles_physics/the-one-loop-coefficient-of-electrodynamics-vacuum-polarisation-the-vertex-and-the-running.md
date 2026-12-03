@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The question.** This is the one-loop slot of *Biquaternion Universe Electrodynamics*, and its question is how many
+**The question.** This is the one-loop slot of *Biquaternion Universe Quantum Electrodynamics*, and its question is how many
 independent numbers a single loop carries. Three diagrams present themselves — the fermion bubble on the photon line,
 the triangle at the vertex and the fermion self-energy — and the article asks which of their divergent parts are
 independent, which of their finite parts are measured, and what each finite part is called in the laboratory. It names

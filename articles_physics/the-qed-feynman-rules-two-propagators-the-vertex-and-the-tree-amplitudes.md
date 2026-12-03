@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**What this article is.** The diagram slot of *Biquaternion Universe Electrodynamics*. It reads the Feynman rules off
+**What this article is.** The diagram slot of *Biquaternion Universe Quantum Electrodynamics*. It reads the Feynman rules off
 the density, and it lists the tree amplitudes they produce.
 
 **The claim.** The rules are two propagators and one vertex, plus a second vertex if the scalar is kept. The tree

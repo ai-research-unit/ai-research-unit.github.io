@@ -50,6 +50,16 @@ The last row is worth its caveat: in the standard formulation the $\mathrm{U}(1)
 
 If the connection is algebra-valued, the multiplications no longer commute and the curvature acquires a commutator term, $F_{\imath\jmath}=\partial A_{\jmath}/\partial R_{\imath}-\partial A_{\imath}/\partial R_{\jmath}+i\kappa[A_{\imath},A_{\jmath}]$, with $D_{\imath}D_{\jmath}\tilde\Xi-D_{\jmath}D_{\imath}\tilde\Xi=i\kappa F_{\imath\jmath}\tilde\Xi$. No enlargement of the algebra is needed to write it, but the commutator algebra of $\mathbb{B}$ is $\mathfrak{gl}(2,\mathbb{C})$, not a compact simple algebra: to land on something like $\mathrm{SU}(2)$ one must impose anti-Hermiticity and tracelessness on the connection — the algebra supplies the non-commutativity but not the compactness, and whether the needed reality conditions are natural here is left open.
 
+### 7. Why the prescription attaches to the pair and not to the two-sided form
+
+There are two Dirac equations on the algebra, and the prescription reaches only one of them. The reason is not a preference: **the two-sided form has no continuous central phase symmetry at all**.
+
+Send $F\mapsto\digamma F$ with $\digamma$ central and constant. The derivative term scales by $\digamma$; the antilinear mass term scales by $\bar\digamma$, because conjugation is what it acts with. The two agree only for real $\digamma$, so the invariance group is the **real rescalings** $r\in\mathbb{R}^{\times}$ — no phase in it.
+
+**No phase, no connection.** Making a symmetry local means a covariant derivative whose transport is a complex phase. On the two-sided form there is no circle to localize, so $\tilde\nabla\mapsto\tilde\nabla+(\text{connection})$ cannot be applied; coupling that form is a different construction.
+
+**The mass term is the diagnostic.** The antilinear term is the only term that conjugates, and conjugation is exactly what turns $\digamma$ into $\bar\digamma$. So the obstruction is carried by the term the pair does not have, and the biquaternion form of the coupling is **not fixed by the free equation alone** — the coupling follows the symmetry group, and the two forms have different ones.
+
 ## What the Article Does Not Claim
 
 - It does not claim the algebra forces the bundle picture: the geometric reading is interpretation, and the algebraic content is the transformation law, the covariance and the curvature identities.

@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The question.** This is the beta-function slot of *Biquaternion Universe Electrodynamics*, and its question is what
+**The question.** This is the beta-function slot of *Biquaternion Universe Quantum Electrodynamics*, and its question is what
 the charge does when the scale changes. The coefficient was the residue of the polarisation's logarithm; integrating
 that residue gives the charge as a function of the scale, and the integration is punctuated by the masses of the
 charged species. The article integrates the $\beta$ function, with the thresholds where each charged species enters.

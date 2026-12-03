@@ -110,6 +110,65 @@ sum.
 The bracket is the only place the statistics enters. The Lagrangian is the same for a boson and a fermion of the
 same spin; the bracket is the choice, and the choice is the statistics.
 
+## Four Quantisations, Four Different Costs
+
+**The uniform statement hides a non-uniform fact.** "Four free fields, four quantisations" is true, and it is what the
+bracket above says. It is not the whole truth, because the four cases do not pay the same price, and the prices are of
+*two different kinds*. This section states the bill, because a reader who has only the uniform statement will expect the
+same machinery to work the same way four times, and it does not.
+
+**The scalar: nothing is constrained.** The Legendre transform is regular, the momentum is $\pi=\partial\xi/\partial r'_t$,
+there is no constraint and no fixing condition to choose, the mode expansion has one polarisation, and the Fock space's
+norm is positive definite. The scalar is the case against which the other three are measured, and it is the only one that
+asks for no decision beyond the choice of bracket.
+
+**The Dirac field: a second-class constraint, and a structure the algebra does not contain.** The momentum is
+algebraically tied to the field, $\pi-i\tilde\Xi^{\dagger}\approx0$; that is a **second-class** constraint — eight of them, one per component, counted in [Hamiltonian Field Theory in Biquaternionic Form](hamiltonian-field-theory-in-biquaternionic-form.html) — so the bracket
+cannot stay a Poisson bracket and must be changed — and positivity forces the change to be to **anticommutators**. The
+field is fermionic because the constraint is second class, not because a grading was assumed. But the grading itself —
+the $\mathbb{Z}/2$ fermion parity that makes the anticommutator consistent — is **not supplied by the algebra** and has to
+be imposed on the mode algebra from outside. The Dirac quantisation therefore *bolts a structure on*.
+
+**The Maxwell field: two first-class constraints, and a redundancy the algebra does not remove.** The momenta are
+$\pi_{\imath}=-F_{t\imath}$ with $\pi_0\approx0$ and the Gauss law $\mathrm{div}\,\vec\pi\approx0$ as a secondary
+constraint; both are **first-class**, so the bracket stays a commutator and the constraint generates a local
+transformation rather than restricting the bracket. What the first-class constraint demands instead is a **choice of
+representative** — a fixing condition — and the four-component bracket then carries two unphysical modes that a subsidiary
+condition must remove.
+
+**Why Maxwell cannot simply avoid the potential.** The algebra's preferred object is the field strength
+$\tilde{F}=i\vec E-c\vec B$: it is what the single equation is written for, it is invariant, and the equation is first
+order. That is exactly what disqualifies it as a canonical variable. A first-order equation admits no Legendre transform,
+and there is no local Lagrangian in four dimensions whose Euler–Lagrange equation is the first-order Maxwell system when
+$\tilde F$ alone is varied — the algebraic invariant $\tilde F\tilde F^{\natural}$ varies to $\tilde F=0$, not to the field
+equation. Canonical quantisation therefore **forces a return to the potential $\tilde A_{\Phi}$ and with it the redundancy
+the algebra does not resolve**. The framework cannot fix the representative naturally. That is a finding about the
+framework, and not an inconvenience to be smoothed over.
+
+**The Proca field: the contrast that identifies what the two polarisations are.** Give the connection a mass and the
+redundancy disappears: the constraint structure changes and a **third**, longitudinal polarisation becomes physical. The
+count of two is therefore a consequence of the local symmetry, not of the number of components in the carrier — the same
+eight real numbers per element in every case.
+
+**One place where Maxwell is cheaper than Dirac.** No new algebraic structure is needed. The field is bosonic, the modes
+commute, and the indefinite inner product that the covariant treatment requires is, up to convention, the framework's own:
+the one minus the square of the $i$ in $Q_t=i q'_t$ on the material sector. Where the Dirac case had to bolt on a
+$\mathbb{Z}/2$ the algebra does not supply, the Maxwell case **bolts on nothing algebraic at all**.
+
+**The verdict is a typology, not a ranking.**
+
+| field | constraint | bracket | what the quantisation costs |
+|---|---|---|---|
+| scalar | none, regular Legendre | commutator | nothing beyond the choice of statistics |
+| Dirac | second class, $\pi-i\tilde\Xi^{\dagger}\approx0$ (eight, per component) | anticommutator, forced | a $\mathbb{Z}/2$ grading imposed from outside |
+| Maxwell | two first class, $\pi_0$ and Gauss | commutator, unchanged | a representative the algebra cannot fix |
+| Proca | second class (two), no gauge freedom | commutator, no fixing needed | a third polarisation becomes physical |
+
+**Dirac is blocked by a structure the algebra does not contain; Maxwell by a redundancy the algebra does not remove.**
+The first asks for an addition to the algebra, the second for a principle that fixes a representative the algebra declines
+to provide. These are not the same problem, and neither is more or less "canonical" than the other in the sense of the
+companion article's verdict — the word covers two different failures.
+
 ## Spin-Statistics
 
 The spin-statistics theorem fixes the bracket by the spin. Integer spin commutes; half-integer spin anticommutes. The

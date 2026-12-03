@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The question.** This is the coefficient slot of *Biquaternion Universe Electrodynamics*, and its question is what the
+**The question.** This is the coefficient slot of *Biquaternion Universe Quantum Electrodynamics*, and its question is what the
 one-loop coefficient is for. The coefficient itself was computed in the previous article; here the question is which
 measurements it makes possible, which values it predicts once one value is supplied, and which numbers it cannot
 reach. It states what the coefficient is for: the input, the running, and the two precision measurements.

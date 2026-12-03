@@ -66,6 +66,20 @@ The force a small surface with normal $\vec n$ transmits per unit area is $\sum_
 
 With the material basis $\mathcal{E}_{\imath}\in\{ie_{t},\vec e_{x},\vec e_{y},\vec e_{z}\}$, the improved electromagnetic stress has the closed form $\mathsf{T}_{\imath\jmath}=\frac12\mathrm{Sc}(\tilde F\mathcal{E}_{\imath}\tilde F^{*}\mathcal{E}_{\jmath})$, a bigeneral quaternionic bilinear in the field strength $\tilde F=i\vec E-c\vec B$ with the basis elements supplying the two vector directions of the two indices — symmetric, traceless, conserved, with the source term coupling it to matter. The sign warning: in the $ir'_{t}$ convention the mixed component $\mathsf{T}_{00}$ carries a sign, $\mathsf{T}_{00}=-W$ while the physical energy density is $T_{tt}=W=\frac12(\epsilon\vec E^{2}+\mu\vec H^{2})$, and the article keeps the same convention for the scalar field and states it at each tensor so the two fields compare without a sign discrepancy.
 
+### 8. The element carries eight of the ten, and three readings extract it
+
+A symmetric rank-two tensor has ten independent components; an element of $\mathbb{B}$ has eight real ones. So the element is **the time row**, the density plus the three flux components; the three momentum densities are the same numbers by symmetry, and the pressure is the trace of the spatial block, read in the fluid frame. Two factors in $\tilde\Sigma_\Psi=\mathcal H e_t+(i/c)\vec S$ are forced and not conventional: the $i$ gives Hermiticity and a real energy law, the $1/c$ gives the dimension. The element is therefore Hermitian, so a material field's stress lives in the **informational** sector.
+
+Three readings exhaust it:
+
+| reading | what it returns |
+|---|---|
+| $\mathrm{Sc}(\tilde\Sigma_\Psi)$ | the energy density $\mathcal H$; basis-fixed, because a change of basis mixes the four coefficients |
+| $\langle\tilde\Sigma_\Psi\rangle_{\natural}=\mathcal H^{2}-\lvert\vec S\rvert^{2}/c^{2}$ | the dominant-energy condition: non-negative norm says no energy flows faster than $c$ relative to the density carrying it |
+| the same norm set to zero | the zero-divisor cone: a massless mode has $\mathcal H=\lvert\vec S\rvert/c$ identically, and no massive mode reaches it |
+
+The spinor's asymmetry is none of the three: it is minus the divergence of the spin density, a total divergence, and it contributes nothing to the total energy and momentum — so the spin gets **no second slot**.
+
 ## What the Article Does Not Claim
 
 - It does not give a unique local stress: the improvement fixes it only up to a superpotential, and physics fixes the rest only through a constitutive statement.

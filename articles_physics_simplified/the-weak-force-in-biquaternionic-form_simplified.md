@@ -63,7 +63,21 @@ The Dirac mass bilinear is chirality-odd: $\tilde{\Xi}_L^{\dagger}iR_{\vec e_x}\
 
 What nilpotency forbids, separated from what it does not: it does not forbid a box diagram, whose vertices are not adjacent; it does not forbid the weak interaction to act twice on one line, since a propagator or a mass between the two vertices removes the prohibition; it says exactly what the projectors say.
 
-### 6. What is supplied and what is imported
+### 6. The asymmetry, written out
+
+For a longitudinally polarised beam on an unpolarised target, $A_{\mathrm{PV}}=(\sigma_L-\sigma_R)/(\sigma_L+\sigma_R)$. It is linear in the axial coupling, because the whole effect is the interference of the $Z$ with the photon: one power of $G_{\mathrm F}$ from the collapsed propagator, one factor $1/\alpha$ from the two photon vertices, and the product $g_{V,e}g_{A,e}=\tfrac14Q_{W,e}$.
+
+$$
+A_{\mathrm{PV}} = -\,m_eE_{\mathrm{beam}}\,\frac{G_{\mathrm F}}{\sqrt2\,\pi\alpha}\,
+\frac{4\sin^2\theta}{\left(3+\cos^2\theta\right)^2}\,Q_{W,e},
+\qquad Q_{W,e}=1-4\sin^2\theta_{\mathrm W}.
+$$
+
+$E_{\mathrm{beam}}$ is the **laboratory** energy, $\theta$ the centre-of-mass angle; the $Q^2=2m_eE_{\mathrm{beam}}y$ factor is where both enter. Since $A_{\mathrm{PV}}\propto Q_{W,e}$, the asymmetry vanishes at $\sin^2\theta_{\mathrm W}=\tfrac14$ where the vertex is purely axial — **not** where the vertex is null. Two different zeros.
+
+Of order $10^{-7}$: SLAC E158 measured $-131\pm14\pm10$ ppb; MOLLER at Jefferson Laboratory, $E_{\mathrm{beam}}=11$ GeV, targets $-4\times10^{-8}$. The framework supplies the criterion (the interference is chirality-odd) and imports $G_{\mathrm F}$, $M_Z$ and $\sin^2\theta_{\mathrm W}$: the asymmetry tests the imported mixing angle, not the algebra.
+
+### 7. What is supplied and what is imported
 
 | Item | Status |
 |---|---|

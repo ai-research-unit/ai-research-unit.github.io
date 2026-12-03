@@ -29,6 +29,22 @@ Varying $\varrho$ on the central class gives the quantum Hamilton–Jacobi equat
 
 Of the eight coordinates only the phase's rate appears in the action, so the four frame momenta $p_\varrho$ and the frame's others vanish identically in the constant setting: a coordinate whose momentum vanishes is a coordinate the action does not transport. The fluid's density and phase are transported; the frame's orientation is not, so the frame is not a fluid variable, and the system has four primary constraints that are second class. This is a statement about the chart, not the field: a first-order action has one rate per coordinate at most, and the constraints are the price of writing the field's first-order form. The fluid does nothing with them, and that is the point — its two equations are the two coordinates whose momenta do not vanish. Contrast the rungs above: at the Klein–Gordon rung the action is second order, no momentum vanishes, and the count of equations equals the count of coordinates; at the spinor rung the action is first order again. Noether: translation invariance gives the stress, phase invariance gives the current — the charge being $-\frac{h}{2\pi}\rho_{\mathrm{chg}}$ — and there is no separate spin current, because the rotor's momentum vanishes, so the action supplies no conserved spin. The one frame statement the fluid uses: the flow's velocity is the boost's direction and the rapidity is the flow's Lorentz factor.
 
+### 6. The viscosity bar does not transfer, but inviscidity survives
+
+The spin-zero fluid bars viscosity *structurally*: $\Box_\Phi$ is second order and even in time with a real coefficient, so a first-order, reversal-odd dissipative term cannot exist.
+
+**That argument has nothing to say here**, because first order in time is what this equation *is* — it is the reason the Hessian is degenerate and four momenta vanish. What survives is reversibility under the **anti-linear** involution $\mathcal{T}:\tilde\Xi(r'_t)\mapsto\tilde\Xi^{*}(-r'_t)$, which reverses time only by reversing the complex structure at the same time. A dissipative term is not invariant under it, so the fluid is inviscid — but the bar is in the complex structure, not in the order of the operator. "The algebra bars viscosity at every rung" would be false as stated; "this fluid is inviscid because its only reversible structure is anti-linear" is the correct, rung-local statement.
+
+### 7. Three things the first-order equation no longer has
+
+| second-order rung | this rung |
+|---|---|
+| $\tilde V\tilde V^{\natural}=-c^{2}-2Q/m$ bounds $\lvert\vec v\rvert<c$ and puts $\gamma$ in the inertia and the density | no norm, no bound, no $\gamma$; $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}$ |
+| the temporal slot's sign gives two sheets, hence the antiparticle | one sheet; the density is a norm and cannot change sign |
+| a dispersion constraint: the mass shell | none; the Hamilton–Jacobi equation constrains nothing |
+
+Each is a property of the **order of the equation**, not of the correspondence. A reader who takes the relativistic fluid's two sheets, its $\gamma$ or its mass shell as features of the fluid-wave map will look for them here and conclude the map has failed.
+
 ## What the Article Does Not Claim
 
 No new equation and no new solution: on the central class the pair is Madelung's, standard since 1927, and the article claims nothing there. The general word's frame equations are stated structurally, and their explicit gradients in the operator setting are not computed. The claim added is an identification, not a result: each fluid equation is a coordinate's equation rather than a combination of components, and the phase's conjugate momentum is the charge density and not the proper density — which the central class cannot show. And the polar decomposition is relabelled from a lens for reading one equation to a set of coordinates whose equations are the fluid's.
@@ -49,4 +65,4 @@ The polar action's eight coordinate equations are the fluid equations, with cont
 
 - The conventions restatement; the slot-by-slot operator-setting computation; the derivation of the vanishing momenta and the second-class algebra; the Noether tensor components; the open questions; the notation table and further reading.
 
-Kept: the claim; the symbol list; both settings of the action; the central-class and general-word Lagrangians; continuity with its three warrants; guidance with the objection and answer; the four vanishing momenta, the no-spin statement, and the not-added qualifications.
+Kept: the claim; the symbol list; both settings of the action; the central-class and general-word Lagrangians; continuity with its three warrants; guidance with the objection and answer; the four vanishing momenta, the no-spin statement, the not-added qualifications, and the two rung-local statements — that the companion's parity bar on viscosity does not transfer while inviscidity survives as an anti-linear involution, and that the norm, the second sheet and the mass shell are what the second derivative was doing.

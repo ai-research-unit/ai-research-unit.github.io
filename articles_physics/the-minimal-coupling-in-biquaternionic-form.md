@@ -279,6 +279,26 @@ where $F$ is the biquaternion-valued field of this form — not the field streng
 
 **The central phase acts on the pair.** For $\digamma_{\mathrm{cph}}$ central and constant, $\digamma_{\mathrm{cph}}\tilde{Ξ}_{L}$ and $\digamma_{\mathrm{cph}}\tilde{Ξ}_{R}$ satisfy the pair whenever $\tilde{Ξ}_{L}$ and $\tilde{Ξ}_{R}$ do, term by term, because $\digamma_{\mathrm{cph}}$ commutes with $m$ and passes through the two gradients. The continuous global phase symmetry therefore survives the mass, and the abelian minimal coupling derived above applies to the massive Dirac field as well as to the massless one — exactly as it does for the complex scalar realization in the previous section. The two realizations agree rather than contrast. The two-sided form is related to the pair by the same real-linear dictionary $A$, not by a complex-linear change of field; the pair is the representation in which the central phase acts linearly, and that is why the making local is written on it.
 
+**Why the prescription cannot be transferred to the two-sided form.** The reason is sharper than "the phase acts awkwardly there", and it is worth stating as a computation rather than an impression: **the two-sided form has no continuous central phase symmetry at all**, so there is no phase to gauge. Let $\digamma_{\mathrm{cph}}$ be central and constant and send $F\mapsto\digamma_{\mathrm{cph}}F$. The derivative term scales by $\digamma_{\mathrm{cph}}$, because a central element passes through the gradient,
+
+$$
+-(\tilde\nabla_\Phi)^{\natural}\bigl(\digamma_{\mathrm{cph}}F\bigr)
+=\digamma_{\mathrm{cph}}\bigl(-(\tilde\nabla_\Phi)^{\natural}F\bigr),
+$$
+
+and the mass term scales by its **conjugate**, because the mass term is antilinear and the conjugation of the coefficients is what it acts with,
+
+$$
+-im\,\overline{\digamma_{\mathrm{cph}}F}\,\vec e_z
+=\bar\digamma_{\mathrm{cph}}\bigl(-im\,\bar F\,\vec e_z\bigr).
+$$
+
+The two factors agree only when $\bar\digamma_{\mathrm{cph}}=\digamma_{\mathrm{cph}}$, that is when the phase is real. The invariance group of the two-sided equation is therefore the **real rescalings** $F\mapsto rF$, $r\in\mathbb{R}^{\times}$ — one real parameter, no phase in it — and no larger.
+
+**No phase, no connection.** A local $\mathrm{U}(1)$ is made by replacing the gradient with a covariant derivative whose parallel transport is a complex phase; the object that must be localizable is a circle of phases, not a ray of real numbers. On the two-sided form the circle is absent, so the replacement has nothing to act on: the prescription does not merely *fit the pair better*, it **cannot be applied** to the two-sided equation by $\tilde\nabla_\Phi\mapsto\tilde\nabla_\Phi+\text{(connection)}$, and coupling that form is a different construction, not a rewriting of this one.
+
+**The mass term is what does it, and that is the diagnostic.** The antilinear mass term is exactly the term that conjugates, and conjugation is exactly what turns $\digamma_{\mathrm{cph}}$ into $\bar\digamma_{\mathrm{cph}}$. The obstruction is therefore carried by the one term the pair does not have. This is why **the biquaternion form of the coupling is not fixed by the free equation alone**: the two forms have the same operator content and different symmetry groups, and the coupling follows the symmetry, not the operator.
+
 What the mass breaks is the **axial** symmetry, not the phase. The axial rotation multiplies the two parts named by the subscript by opposite phases, $\tilde{Ξ}_{R}\mapsto\exp(i\theta_{\mathrm{cph}})\tilde{Ξ}_{R}$, $\tilde{Ξ}_{L}\mapsto\exp(-i\theta_{\mathrm{cph}})\tilde{Ξ}_{L}$. Each gradient term is multiplied by one of these phases and can be divided out; the mass term cannot, because it pairs the two values and so carries the *relative* factor $\exp(i\theta_{\mathrm{cph}})/\exp(-i\theta_{\mathrm{cph}})=\exp(2i\theta_{\mathrm{cph}})$. The pair is invariant only when $\exp(2i\theta_{\mathrm{cph}})=1$, that is $\theta_{\mathrm{cph}}\equiv0\pmod{\pi}$, where the rotation has degenerated into the global phase $\pm1$. The continuous axial rotation is broken by the mass, exactly as the divergence below records.
 
 Write $\bar{\tilde{Ξ}}:=\tilde{Ξ}^*i\vec e_x$ for the **Dirac adjoint** of *Chiral Fermions in the Biquaternion Framework* — the Hermitian form, a pairing of two states and not an action on one, to be distinguished from the coefficient conjugation $\bar F$ of the two-sided equation above, and from the quaternionic norm $\tilde{Ξ}^{\natural}\tilde{Ξ}$, which vanishes on the zero-divisor cone and cannot serve as a density. The chirality basis operator acts on the field by $\tilde{Ξ}\mapsto-i\tilde{Ξ}\vec e_z$, so the axial current inserts it,

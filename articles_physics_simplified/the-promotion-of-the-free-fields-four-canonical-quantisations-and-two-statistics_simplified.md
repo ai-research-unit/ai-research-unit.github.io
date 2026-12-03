@@ -19,20 +19,31 @@ $$
 \{a,a^\dagger\}=1\ \text{(Fermi–Dirac)}.
 $$
 
-### 3. The spin-statistics theorem
+### 3. Four quantisations, four different costs
+
+The uniform statement "four free fields, four quantisations" is true and hides that the four pay prices of **two different kinds**.
+
+- **Scalar** — regular Legendre transform, no constraint, no fixing condition, one polarisation, positive-definite norm. Only the statistics is chosen.
+- **Dirac** — second-class constraints ($\pi-i\tilde\Xi^{\dagger}\approx0$, eight counted per component), so the bracket must become an **anticommutator**; and the $\mathbb{Z}/2$ parity that makes that consistent is **not in the algebra**, so it is imposed from outside. Dirac bolts a structure on.
+- **Maxwell** — two **first-class** constraints ($\pi_0\approx0$ and Gauss), so the commutator survives but a **representative must be chosen**; the preferred object $\tilde F$ is first order and invariant, admits no Legendre transform and no local Lagrangian in itself, so quantisation forces the potential back, with its redundancy. Maxwell bolts on nothing algebraic, but cannot fix the representative.
+- **Proca** — second class, no gauge freedom, no fixing needed, and a **third** polarisation becomes physical.
+
+The two failures are not the same failure: **Dirac is blocked by a structure the algebra does not contain; Maxwell by a redundancy the algebra does not remove.** Neither is a ranking.
+
+### 4. The spin-statistics theorem
 
 Integer spin commutes; half-integer spin anticommutes. The free layer satisfies the theorem because its fields are
 the display's.
 
-### 4. The Fock space
+### 5. The Fock space
 
 The direct sum of the $n$-particle spaces. The vacuum is the $n=0$ term; the number operator counts the particles.
 
-### 5. The propagators
+### 6. The propagators
 
 The four inverses: Klein–Gordon, Dirac, Maxwell and Proca.
 
-### 6. The vacuum
+### 7. The vacuum
 
 The zero-point sum is removed by normal ordering; the finite remainder is the Casimir difference.
 

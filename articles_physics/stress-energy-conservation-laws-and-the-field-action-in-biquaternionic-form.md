@@ -405,6 +405,39 @@ What this means for a stress defined at a point, and it is the honest statement 
 
 This is not a defect of the corpus; it is the reason the fluid block has a constitutive section. A stress that were fixed by the field alone would need no equation of state; the fact that it is not is part of why one is needed.
 
+## The Element Itself: Eight Real Numbers Against Ten
+
+**The count, and what it decides.** A symmetric rank-two tensor in four dimensions has **ten** independent components; an element of $\mathbb{B}$ has **eight** real ones. No element can therefore be the whole stress–energy tensor, and this article does not pretend otherwise. The element carries the four components the energy law needs — the energy density and the three components of the energy flux — and that is the content of the remark in [Noether's Theorem in Biquaternionic Form](noethers-theorem-in-biquaternionic-form.html) that the framework's energy–momentum biquaternion is the energy–flux part of the Noether current and not the current.
+
+**Why four are enough.** The three momentum densities are the flux in the other slot of a symmetric object, so they are the same three numbers; the six stresses are not carried, and the pressure is recovered as the trace of the spatial block, in the fluid's own frame. The restriction is a property of the carrier and not a defect of the reading: the same eight-dimensional carrier that makes the bilinear possible is what caps the count at four.
+
+**Which sector, and why not the obvious one.** With $\mathcal H$ real and $\vec S$ a real vector, the coefficient of $e_t$ is real and the three coefficients of $\vec e_{\imath}$ are $iS_{\imath}/c$, purely imaginary. That is the defining property of $\mathbb{B}_\Psi$, so **the stress element of a material field lives in the informational sector**. The placement is not a convention: it follows from the single $i$ in the definition.
+
+**The definition, and its two forced factors.**
+
+$$
+\boxed{\;\tilde\Sigma_{\Psi}=\mathcal H\,e_t+\frac{i}{c}\,\vec S\;}
+$$
+
+The subscript marks the sector, not a second field. The $i$ is the algebra's central $i$ and it is not free: without it the element would not be Hermitian, and the scalar divergence would not be a single complex number with a common factor. The $1/c$ converts the flux, an energy per area per time, into the dimension of an energy density in the length unit the sector uses. Both follow from the two requirements — Hermiticity and a real energy law — and neither is a choice.
+
+**One element, both fields.** For the electromagnetic field $\mathcal H=\tfrac12(\epsilon\vec E^{2}+\mu\vec H^{2})$ and $\vec S=\vec E\times\vec H$; for the scalar field $\mathcal H$ is $T_{tt}$ of the imported tensor and $\vec S$ its flux. The fields differ in the value, not in the object.
+
+**Reading one: the scalar part is the energy density.** $\mathrm{Sc}(\tilde\Sigma_\Psi)=\mathcal H$, because the three vector coefficients are not in the centre, and $2\,\mathrm{Sc}(\tilde\Sigma_\Psi)=2\mathcal H$, the factor two being the one that cancels in every ratio ([Norm and Pairing Conventions](norm-and-pairing-conventions.html)). The reading is **basis-fixed**: a change of basis inside $\mathbb{B}$ mixes the four coefficients, so a reader who wants the density must stay in the basis in which $e_t$ is the temporal unit.
+
+**Reading two: the $\natural$ norm is the dominant energy condition.** Multiply by the quaternion conjugate, $\tilde\Sigma_\Psi^{\natural}=\mathcal H e_t-(i/c)\vec S$, and use $\vec S\vec S=-\lvert\vec S\rvert^{2}e_t$:
+
+$$
+\langle\tilde\Sigma_\Psi\rangle_{\natural}=\tilde\Sigma_\Psi\tilde\Sigma_\Psi^{\natural}
+=\mathcal H^{2}-\frac{\lvert\vec S\rvert^{2}}{c^{2}} .
+$$
+
+The two cross terms cancel, because $e_t$ commutes with the vector part and the two products differ by a sign; the result is central and real, so it is a number at each event. **A non-negative norm is a statement about the field**: $\mathcal H\ge\lvert\vec S\rvert/c$ says that no energy flows faster than $c$ relative to the density that carries it, which is what the dominant-energy condition says. The algebra states it as positivity of its own quadratic form, and no vector inequality has to be imposed by hand.
+
+**Reading three: the null case is the cone.** For a massless mode the density and the flux satisfy $\mathcal H=\lvert\vec S\rvert/c$ identically, the norm vanishes at every event, and the element is a **zero divisor**. That is the algebra's way of saying a null field carries no rest frame; the locus is the one [Zero Divisors as a Physical Locus in Biquaternionic Form](zero-divisors-as-a-physical-locus-in-biquaternionic-form.html) maps, and the stress element is a member of it built from a physical density rather than from a field value. The statement is one line: with $\xi=f(k r_x-\omega r'_t/c)$ and $\omega=ck$, $\mathcal H=k^{2}f'{}^{2}$ and $\vec S=c k^{2}f'{}^{2}\vec e_x$, so $\lvert\vec S\rvert=c\,\mathcal H$. For a massive mode the same computation gives $\mathcal H=k^{2}f'{}^{2}+\tfrac12(2\pi\nu_m)^{2}f^{2}$ against $\lvert\vec S\rvert=c\,k\lvert f'\rvert^{2}\sqrt{k^{2}+(2\pi\nu_m)^{2}}$, and the norm is positive for every amplitude that is not identically zero. **The cone is reached by the massless case and by no other.**
+
+**The spinor case, and where it goes.** A spinor's canonical tensor is not symmetric, and the difference is a whole article: the antisymmetric part is minus the divergence of the spin density, it is a total divergence, and it contributes nothing to the total energy and momentum. It is not a slot of the element. What carries over unchanged is **the element** — the density in the scalar slot and the flux in the vector slot are the same object for both fields — and what is added elsewhere is the spin, with no second slot reserved for it. The spin tensor's own reduction and its pair of conservation laws are [The Spin-Half Energy-Momentum Tensor](the-spin-half-energy-momentum-tensor.html)'s subject.
+
 ## The Fluid's Stress Is the Improved One
 
 What a surface element feels. Consider a small surface with normal $\vec n$ inside the fluid. The force it transmits per unit area is $\sum_{\jmath} T_{\imath\jmath}n_{\jmath}$. The symmetric part is a pressure and a shear; the antisymmetric part is a torque per unit area, which an ordinary fluid does not transmit. So an ordinary fluid's stress is symmetric, and the canonical tensor of a spinning field is not the ordinary fluid's stress.
@@ -502,6 +535,8 @@ The canonical tensor of a field with spin is not symmetric, and the asymmetry is
 Three readers demand the symmetric object and agree: gravity, whose source must be symmetric because the Einstein tensor is; the fluid, whose surface transmitted no torque; and the algebra, whose biquaternion can carry exactly the four-component time row of a symmetric tensor, $\tilde\Sigma_{\Psi}=\mathcal H e_t+\frac{i}{c}\vec S$.
 
 A superpotential freedom survives, so the stress at a point is not fixed by the field alone, and even the symmetric tensor has a physically meaningful ambiguity — the conformal improvement's trace term. The fluid's pressure is therefore unambiguous only relative to a constitutive statement, which is why the fluid block has one. A fluid that keeps the antisymmetric part is a spin fluid with a couple stress, and its stress is the canonical one; the Frenkel condition plays the role for it that the superpotential choice plays for the field. The Korteweg and quantum stresses are not of this kind: they change the energy, and so they are constitutive and not bookkeeping.
+
+**The element carries four of the ten, and three readings extract them.** A symmetric rank-two tensor has ten independent components and an element of $\mathbb{B}$ has eight real ones, so the element is the time row — the density and the three flux components — and the pressure is the trace of the spatial block, read in the fluid frame. Written as $\tilde\Sigma_\Psi=\mathcal H e_t+(i/c)\vec S$, both factors are forced: the $i$ for Hermiticity and a real energy law, the $1/c$ for the dimension. Three readings follow: $\mathrm{Sc}$ returns $\mathcal H$; the $\natural$ norm is $\mathcal H^{2}-\lvert\vec S\rvert^{2}/c^{2}$, so its positivity **is** the dominant-energy condition; and its vanishing is the zero-divisor cone, reached by the massless mode and by no other. The spinor's asymmetry fits none of the three and needs no slot: it is a total divergence.
 
 ## Summary of Notation
 

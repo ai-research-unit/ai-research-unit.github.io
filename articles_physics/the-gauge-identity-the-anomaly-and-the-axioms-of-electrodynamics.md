@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**What this article is.** The gauge slot of *Biquaternion Universe Electrodynamics*. It separates three things the
+**What this article is.** The gauge slot of *Biquaternion Universe Quantum Electrodynamics*. It separates three things the
 stub ran together: the Ward identity, which is an identity; the anomalies, which are two; and the axioms, which are
 the framework's conditions and not the category's predictions.
 

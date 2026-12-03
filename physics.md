@@ -71,6 +71,29 @@
 <a href="articles_physics/three-gaps-in-the-standard-model.html">Three Gaps in the Standard Model: Dark Matter, Baryogenesis and the Sphaleron</a>
 <!-- two exact failures and one success that forbids its own use: the missing mass at $\Omega_{\mathrm{DM}}h^2=0.1200$ against $\Omega_b h^2=0.02237$, with the model's matter content accounting for $15.7\%$ of the budget and no knob to turn because the spectrum is closed, so the failure is in the list of objects and not in the nineteen values; the inventory examined one by one, and the cleanest exclusion in the model, $N_\nu=2.9963\pm0.0074$ from the $Z$ width, shutting the fourth-generation door twice; direct detection fourteen orders below a weak cross-section; then the matter excess $\eta=6.1\times10^{-10}$, the Jarlskog invariant $J=3.13\times10^{-5}$ and the eleven orders it is short by; the Sakharov scorecard in which all three conditions hold nominally and each fails quantitatively, $B-L$ conserved exactly so the answer from a symmetric start is zero and not merely small; the anomaly identity $\partial_\mu j^\mu_B=N_g g^2F\tilde F/32\pi^2$; the sphaleron, $E_{\mathrm{sph}}=9.0$ TeV, with the rate table and a proton lifetime above $10^{160}$ years; instanton against sphaleron — Euclidean against Minkowski, solution against saddle point, self-dual against not — and the exact reason the corpus hosts the first and not the second, the biquaternion topological machinery being a self-duality machinery while the sphaleron admits no algebraic shortcut; the crossover for any $m_H>72$ GeV and $T_c=159.5$ GeV, so the third Sakharov condition fails outright; leptogenesis as the one route the corpus can build, $B=28L/79$, existing as a by-product of the Majorana and seesaw articles; and what the framework does not supply, item by item. -->
 
+<!-- **the criterion before the predictions, and the reason there are none.** A test needs four things at once —
+     a quantity the framework determines and the standard theory does not; a fixed value or scale; an observable
+     whose value differs by a computable $\delta$; and a bound tighter than $\delta$. **The barrier is structural**:
+     the established content is $\mathbb{B}\cong M_2(\mathbb{C})$, $\mathbb{B}_\Phi\cong\mathbb{R}^{3,1}$ and
+     $\mathbb{B}_\Psi$ the Hermitian part of $M_2(\mathbb{C})$ — all shared with the standard formalism — and the
+     algebra is dimensionless, so any quantity it fixes by itself the standard theory fixes identically and S1
+     and S3 fail together. **The standing agreement** is a table of every developed domain reproducing the
+     standard result exactly, and the reason is transcription, not confirmation: a faithful reformulation makes
+     the same predictions by construction. **The candidate ledger, nine of ten failing S1**: modified dispersion
+     (no home for a scale), the local complex structure as a medium (no observable difference in the computed
+     cases), a second light cone (no coupling between the forms), the imaginary directions as space (disclaimed),
+     a material–informational coupling (no action written, and the most natural completion), gravity-induced
+     entanglement (a test of gravity), quaternionic statistics (another programme's prediction, and the warning
+     case), external programmes (a scale that is not this framework's), and the dimensionless relations among
+     standard parameters (the most promising class, and empty). **The tenth moved, and the move is the pattern**:
+     the entropy functional was unverified and is now verified and closed-form in the finite algebra — and it is
+     the standard entropy, so verification took it from "not yet a test" to "a test that shows nothing".
+     **Three routes out** — a scale, a dynamics, a selection principle — judged by one word, forced or inserted,
+     and every route so far is inserted. **The negative outcome is a result**: a proof that the algebra cannot
+     force a framework-specific quantity is as valuable as a test. -->
+
+<a href="articles_physics/what-would-count-as-a-test-the-four-conditions-and-the-barrier-of-empirical-equivalence.html">What Would Count as a Test: The Four Conditions and the Barrier of Empirical Equivalence</a>
+
 ### Conventions & Notations
 
 <a href="articles_physics/algebra-and-element-conventions.html">Algebra and Element Conventions</a>
@@ -710,10 +733,10 @@
 <!-- the action and what a symmetry is; the current of the central phase; translation invariance and the conserved four-momentum; the energy–momentum of the field; Lorentz invariance and the angular-momentum bivector; what is inherited, added and interpretation. -->
 
 <a href="articles_physics/stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html">Stress–Energy, Conservation Laws and the Field Action in Biquaternionic Form: The Canonical Tensor, Its Improvement and Its Ambiguity</a>
-<!-- the field action in biquaternion form; Noether's theorem and the stress–energy of translation; the scalar field stress–energy; the electromagnetic stress–energy as a bigeneral quaternionic bilinear; the conservation law for field and matter; **and the improvement, because it is one step and was being read as two articles**: the canonical tensor and the one-line identity that its antisymmetric part is minus the divergence of the spin density; the improvement as a superpotential, conservation and the total four-momentum preserved by the antisymmetry; symmetry demanded by three readers, gravity, the fluid and the algebra's four-component time row, which agree; the superpotential freedom that survives, with the conformal trace term, so that the stress at a point is not fixed by the field alone; and the fluid's stress, the spin fluid's couple stress, the Frenkel condition and the Korteweg stress that is constitutive and not bookkeeping. -->
+<!-- the field action in biquaternion form; Noether's theorem and the stress–energy of translation; the scalar field stress–energy; the electromagnetic stress–energy as a bigeneral quaternionic bilinear; the conservation law for field and matter; **and the improvement, because it is one step and was being read as two articles**: the canonical tensor and the one-line identity that its antisymmetric part is minus the divergence of the spin density; the improvement as a superpotential, conservation and the total four-momentum preserved by the antisymmetry; symmetry demanded by three readers, gravity, the fluid and the algebra's four-component time row, which agree; the superpotential freedom that survives, with the conformal trace term, so that the stress at a point is not fixed by the field alone; and the fluid's stress, the spin fluid's couple stress, the Frenkel condition and the Korteweg stress that is constitutive and not bookkeeping.  the element itself, and the count that decides it: **ten components against eight real numbers**, so the element is the four-component time row and the pressure is the trace of the spatial block; the definition $\tilde\Sigma_\Psi=\mathcal H e_t+(i/c)\vec S$ with both factors forced, and the Hermiticity that puts a material field's stress in the informational sector; **three readings that exhaust it** — $\mathrm{Sc}$ returns the density, the $\natural$ norm $\mathcal H^2-\lvert\vec S\rvert^2/c^2$ is the dominant-energy condition, and its vanishing is the zero-divisor cone reached by the massless mode alone; and the spinor case, whose antisymmetric part is a total divergence and so gets no second slot; -->
 
 <a href="articles_physics/the-minimal-coupling-in-biquaternionic-form.html">The Minimal Coupling in Biquaternionic Form</a>
-<!-- the global phase symmetry; making the symmetry local; the connection and the covariant derivative; the field strength as the curvature; the minimal-coupling principle and the Maxwell field; the non-abelian extension and where the gap is; the mass term and the axial symmetry. -->
+<!-- the global phase symmetry; making the symmetry local; the connection and the covariant derivative; the field strength as the curvature; the minimal-coupling principle and the Maxwell field; the non-abelian extension and where the gap is; the mass term and the axial symmetry; and why the prescription attaches to the chiral pair and **cannot** attach to the two-sided form — that form's only continuous central symmetry is the real rescalings, since the antilinear mass term scales by the conjugate phase, so there is no $\mathrm{U}(1)$ to localize. -->
 
 <a href="articles_physics/the-covariant-derivative-and-connection-in-biquaternionic-form.html">The Covariant Derivative and Connection in Biquaternionic Form</a>
 <!-- the covariant derivative and its components; the covariant derivative as a derivation; local covariance and what it forces; the connection as a orbit; the curvature as the commutator of covariant derivatives; the covariant square and the curvature term; the representative and the gravitational connection; the making local/variation commutativity of the internal case and its failure for the standard gravitational coupling, and an external construction in which one algebra-valued connection carries both the local $U(1)$ and the Lorentz connection. -->
@@ -1688,6 +1711,43 @@
 <a href="articles_physics/the-thermodynamics-of-a-quantum-fluid-status-of-the-derivation.html">The Thermodynamics of a Quantum Fluid: Status of the Derivation</a>
 <!-- the ledger; framework content against the four transcription articles — the moving-frame partition function, the curved-spacetime KMS, the Tolman temperature and the causal dissipative fluid — which carry their source's argument and not this section's; the two modular-Hamiltonian articles, now one geometric and one gravitational, still unmerged; the questions the section leaves open, and why it stops where it does. -->
 
+### The Informational Sector: Composition, Entanglement and Entropy
+
+<!-- **The section states the construction once, and the other four categories state their own instance.**
+     The one-qubit objects are above: the state, the Born weight and the two slices in *Fields,
+     Representations and Admissible Terms*, the state space in *The Promotion*, §*The Ladder and the State
+     Space*, the entropy in the slot above. What this section adds is what happens when the system is two.
+     **The count first**: one qubit has three parameters, two have fifteen, and the nine correlations are
+     the ones no element, product or trace of the algebra carries — so what composes is the module and not
+     the element. **The quotient second**: $\mathbb{B}\otimes_\mathbb{C}\mathbb{B}\cong M_4(\mathbb{C})$,
+     real dimension thirty-two, and the one relation $i\otimes e_t-e_t\otimes i$ does not merely allow the
+     two central scalars to be identified, it forces every element carrying one to carry the other.
+     **The three obstructions third**: the partial star moves the relation to $-2i\mathrm I_4$, so no
+     per-subsystem sector label exists; the corners collapse by
+     $(i\vec e_\mu)\otimes(i\vec e_\mu)=-\vec e_\mu\otimes\vec e_\mu$, four onto two and $2^{n-1}$ in
+     general; and the central involution $\mathsf J=i\otimes i$ splits the real product into a physical and
+     a frozen summand while it is the number $-1$ in the complex quotient. **The positivity condition**:
+     of the eight diagonal candidates exactly four are states, selected by the character condition
+     $\epsilon_1\epsilon_2\epsilon_3=+1$, and those four are the Bell projectors. **The reduction**: every
+     candidate, state or not, reduces to $\tfrac12e_t$, so a marginal is blind to the sign and to the
+     entanglement; and the concurrence is $\lvert\det c\rvert$ from
+     $\omega\otimes\omega(\tilde\Xi,\tilde\Xi)=2\det c$, a form of inertia $(2,2)$ that scales by
+     $e^{2i\theta}$ under a global phase and is therefore not an expectation. **The entropy chain**, each
+     step closed-form: monogamy as $C_{AB}^2+C_{AC}^2+\lvert\vec s_A\rvert^2\le1$ on one marginal's ball,
+     verified on three hundred random states and saturated exactly at GHZ and W; relative entropy in the
+     Bloch vectors ($0.6046559092$ against $0.7233102495$ on the generic pair); strong subadditivity strict
+     by $\log2=0.693147$ on GHZ; the replica moments as power sums, $Z_n=\cos^{2n}\theta+\sin^{2n}\theta$
+     and $S_A=h(\cos^2\theta)$ ($0.4255547593$ at $\theta=0.4$); and the area law as a count of cuts,
+     $S_A\le\lvert\partial A\rvert\log2$, attained by a chain of Bell pairs and independent of volume.
+     **What it does not do**: it does not re-derive the state space or the entropy of the slot above, it
+     does not import the area-law coefficient, it does not claim a new inequality, and it does not settle
+     whether a family label is a tensor factor — that is the Standard Model's instance. **Two uses**: the three
+     canonical forms with the $(1,i)$ discriminator fix which form is the entanglement pairing, and
+     teleportation shows the three facts together — the resource is a state and not a channel, no-signalling is
+     the blindness of the partial trace, and no-cloning is that identity read backwards. -->
+
+<a href="articles_physics/the-informational-sector-composition-entanglement-and-entropy.html">The Informational Sector: Composition, Entanglement and Entropy</a>
+
 ### The Particular Cases and Approximations
 
 <!-- the machinery every case in the corpus uses, at no group and with no model's numbers. A regime is a corner of this
@@ -2349,6 +2409,26 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      and the gas is exact, at the vacuum, as in [the mean-field fluid](articles_physics/the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill.html).
      **What the band cannot supply is the temperature itself**: $\rho_{k}$ is an amplitude and not an occupation, so the
      thermal parameter enters from outside the action. -->
+
+### The Informational Sector: Composition, Entanglement and Entropy
+
+<!-- **The instance, and the one place in the series where the split is not a free choice.** The construction
+     is *Biquaternion Universe Particle Generic Model*, §*The Informational Sector*, and is not repeated.
+     **The split is a grading and not a superselection structure**: the three weak properties hold — the
+     $\pm1$ eigenspaces of the star, no conjugation-type operation mixing them, an unobservable relative
+     phase — and the two strong ones do not, because the centre is $\mathbb{C}\mathrm I$ and there is one
+     irreducible module, so no central projection exists. **A trivial centre does not mean one sector**: a
+     phase structure is a statement about the set of states, its labels are characters and not idempotents,
+     and the smallest model where the two limits fail to commute is the mean-field magnet at $T=0.8$ with
+     one-sided limits $\pm0.7104118$ and the symmetric mixture at zero field. **What the three densities can
+     be entangled with**: within $\mathbb{B}_\Psi$ the Generic count and the entropy chain hold unchanged;
+     between $\mathbb{B}_\Phi$ and $\mathbb{B}_\Psi$ there is no reduced state, because a reduction there
+     would need a factor and the split is a direct sum; so the composition rule here is a direct sum over
+     phases, each carrying a tensor power of the module, and not one tensor product over one algebra.
+     **What the section does not do**: it does not restate the construction, and it does not claim that the
+     three species are three sectors. -->
+
+<a href="articles_physics/the-informational-sector-in-the-primordial-model-the-grading-the-gelfand-route-and-the-three-densities.html">The Informational Sector in the Primordial Model: The Grading, the Gelfand Route, and the Three Densities</a>
 
 ### The Particular Cases and Approximations
 
@@ -3589,7 +3669,7 @@ each writing shows and hides; the invariant content; what is not a rewriting; an
 <!-- the probe's Wong equations: $m\,du_\mu/d\tau=g_sF_{a,\mu\nu}Q^au^\nu$ and $dQ^a/d\tau=-g_sf^{abc}A_{b,\mu}Q^cu^\mu$; the colour charge rotates in the adjoint and its Casimir is conserved; the Abelian limit is the Lorentz force. **The probe approximation**: the background is prescribed, the backreaction is dropped, and confinement is outside. The framework supplies the $SU(3)_c$ connection as the kernel of the primordial $SU(4)$ connection and the guidance equation's commutator term; the Wong equation is the vector-charge limit of that term. -->
 
 <a href="articles_physics/the-weak-force-in-biquaternionic-form.html">The Weak Force in Biquaternionic Form</a>
-<!-- the process, the four-fermion contact and its accuracy; the $V-A$ current; the vector and axial vertices as cells; the chiral vertex as a single cell with informational left multiplier and Peirce-nilpotent right multiplier; the square identity $(\Gamma_\mu(g_V-g_A\chi))^2=g_{\mu\mu}(g_V^2-g_A^2)I_4$ and the criterion that the vertex is null exactly at $|g_A|=|g_V|$; parity reversing the axial weight $g_A\mapsto-g_A$, with maximal violation at $|g_A|=|g_V|$; the neutral current off the null point at $|g_A/g_V|=13.3$; two adjacent weak vertices vanishing for every index pair, which is the chirality flip the pion ratio measures; the muon lifetime and the pion ratio recomputed; what the coupling, the left-only selection, the generations and the mixing import. -->
+<!-- the process, the four-fermion contact and its accuracy; the $V-A$ current; the vector and axial vertices as cells; the chiral vertex as a single cell with informational left multiplier and Peirce-nilpotent right multiplier; the square identity $(\Gamma_\mu(g_V-g_A\chi))^2=g_{\mu\mu}(g_V^2-g_A^2)I_4$ and the criterion that the vertex is null exactly at $|g_A|=|g_V|$; parity reversing the axial weight $g_A\mapsto-g_A$, with maximal violation at $|g_A|=|g_V|$; the neutral current off the null point at $|g_A/g_V|=13.3$; two adjacent weak vertices vanishing for every index pair, which is the chirality flip the pion ratio measures; the muon lifetime and the pion ratio recomputed; what the coupling, the left-only selection, the generations and the mixing import. **and the Møller asymmetry written out**: $A_{\mathrm{PV}}=-m_eE_{\mathrm{beam}}\,(G_{\mathrm F}/\sqrt2\pi\alpha)\,4\sin^2\theta/(3+\cos^2\theta)^2\,Q_{W,e}$, linear in the axial coupling and proportional to $Q_{W,e}=1-4\sin^2\theta_W$, so it vanishes at $\sin^2\theta_W=\tfrac14$ where the vertex is purely axial and not where it is null; E158 measures $-131\pm14\pm10$ ppb and MOLLER targets $-4\times10^{-8}$; -->
 
 ### The Promotion
 
@@ -3820,6 +3900,16 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
      modulus and the flow is pure gauge, and the pressure is the free energy's derivative. **The closure therefore waits on the
      free energy and not on the fluid**, since the three tests are the master section's and are not restated per band. -->
 
+### The Informational Sector: Composition, Entanglement and Entropy
+
+<!-- this model's instance, and the section states no general construction: that is *Biquaternion Universe
+     Particle Generic Model*, §*The Informational Sector*. **The question this category forces and the other
+     four do not**: whether a family label is a factor of a tensor product or a sector of a direct sum,
+     because the twelve fermions are usually written as three copies and the algebra supplies no second copy
+     of the same carrier. Until that is answered the slot has no article, and it must say so rather than
+     borrow the primordial instance. To write: the article answering it if the answer is a factor; otherwise
+     the sentence stating that generation number is not an informational index. -->
+
 ### The Particular Cases and Approximations
 
 #### The Standard Model Lattice
@@ -3852,10 +3942,10 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 <!-- the complete Lagrangian as the origin of a six-dimensional lattice — loop order, $v/c$, $p/\Lambda$, coupling, $1/N$ with the gradient, and the adiabatic ratio — with the values of each; why six and not one; and the two pairs of limits that do not commute, the Thomas precession as the commutator of the loop cut with the velocity cut and the anomalous moment as the commutator of the derivative cut with the loop cut. -->
 
 <a href="articles_physics/the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html">De-Gauging: Nineteen Parameters to Ten, and the Free Layer as a Particular Case</a>
-<!-- the axis the six coordinates do not cover: an expansion keeps the parameter count and a specialisation changes it, so de-gauging is not a corner of the lattice but the arrow from the general display to *Biquaternion Universe Force-Free*; the general case's name, that the display is $\mathcal L^{(4)}$, the leading term of the SMEFT Lagrangian, so the free layer is a particular case of SMEFT at that order and not of its tower; the naive limit and why it fails, since at fixed $v$ it sends $M_W$, $m_f$ and $m_h$ to zero and yields a massless theory and not the free Proca layer; the ray that holds the masses, $g,g_{\mathrm Y},y_f,\varpi_{\mathrm{cpl}}\to0$ with $v\to\infty$ at fixed $gv$, $y_fv$, $\sqrt{\varpi_{\mathrm{cpl}}}\,v$, and why the order of $g$ and $v$ is the whole result; the row-by-row run giving $29$ survivors against $20$ casualties with each coefficient's rate, $\mathcal{O}(1/v)$ for $hVV$, $h^3$ and $h\bar ff$, $\mathcal{O}(1/v^2)$ for $hhVV$ and $h^4$, $\mathcal{O}(g)$ for the five gauge–fermion rows; the free Lagrangian the surviving rows assemble, $\mathcal L_{\mathrm{free}}=-\tfrac14\sum F^2+\tfrac12(\partial h)^2-\tfrac12m_h^2h^2+\bar{\tilde\Xi}_f(i\slashed\partial-m_f)\tilde\Xi_f+\tfrac12M_W^2W^2+\tfrac12M_Z^2Z^2$, and the four free equations it varies to, split nine massless generators against three Proca; the four-link chain $\mathcal L_{\mathrm{SMEFT}}\to\mathcal L^{(4)}\to\mathcal L_{\mathrm{free}}\supsetneq\mathcal L_{\text{Force-Free}}$ with each arrow labelled remove, change, preserve, and the field-content truncation that closes the last gap; the four counts that move together, $49\to29$ rows, $53\to0$ vertices with only two-point structure left, $20\to10$ blocks as $29-11-8$, and $19\to10$ parameters; the four of the eight lines that survive and their identification with the four free Lagrangian types, curvatures to electromagnetism, rows $5$ and $6$ to Klein–Gordon on a real scalar, rows $48$ and $49$ to Proca, the surviving part of line five to Dirac, which answers why the category has four and not five, with the scalar line an inclusion rather than an identity; the corpus's own trichotomy $10+1+8$ and the nine that go, with $\theta_W$ surviving as the determined ratio $M_W/M_Z$, the four mixing parameters removed by rephasing, and $\theta_{\mathrm{QCD}}$ multiplying nothing; the twelve mass numbers from ten parameters, the two vector masses standing as independent Proca masses instead of as images of $g$ and $v$; the composition with each corner, cases $1$ to $7$ giving free particulars at Case 2 as the canonical one, $3$ and $4$ as the layer's non-relativistic faces, $6$ well defined and empty because $G_F\propto g^2/M_W^2$, $7$ the one that keeps $p=\varepsilon/3$, and case $8$ excluded because it has no expansion to compose with; and the failures with the radius, no binding since $13.6$ eV is $\alpha^2m_e$, no width, no running, no anomaly, no condensate since $v\to\infty$, $\mathrm{SU}(1)$ at zero generators, and no error bar because the quantity that would set one is the one set to zero. -->
+<!-- the axis the six coordinates do not cover: an expansion keeps the parameter count and a specialisation changes it, so de-gauging is not a corner of the lattice but the arrow from the general display to *Biquaternion Universe Particle Standard Model Force-Free*; the general case's name, that the display is $\mathcal L^{(4)}$, the leading term of the SMEFT Lagrangian, so the free layer is a particular case of SMEFT at that order and not of its tower; the naive limit and why it fails, since at fixed $v$ it sends $M_W$, $m_f$ and $m_h$ to zero and yields a massless theory and not the free Proca layer; the ray that holds the masses, $g,g_{\mathrm Y},y_f,\varpi_{\mathrm{cpl}}\to0$ with $v\to\infty$ at fixed $gv$, $y_fv$, $\sqrt{\varpi_{\mathrm{cpl}}}\,v$, and why the order of $g$ and $v$ is the whole result; the row-by-row run giving $29$ survivors against $20$ casualties with each coefficient's rate, $\mathcal{O}(1/v)$ for $hVV$, $h^3$ and $h\bar ff$, $\mathcal{O}(1/v^2)$ for $hhVV$ and $h^4$, $\mathcal{O}(g)$ for the five gauge–fermion rows; the free Lagrangian the surviving rows assemble, $\mathcal L_{\mathrm{free}}=-\tfrac14\sum F^2+\tfrac12(\partial h)^2-\tfrac12m_h^2h^2+\bar{\tilde\Xi}_f(i\slashed\partial-m_f)\tilde\Xi_f+\tfrac12M_W^2W^2+\tfrac12M_Z^2Z^2$, and the four free equations it varies to, split nine massless generators against three Proca; the four-link chain $\mathcal L_{\mathrm{SMEFT}}\to\mathcal L^{(4)}\to\mathcal L_{\mathrm{free}}\supsetneq\mathcal L_{\text{Force-Free}}$ with each arrow labelled remove, change, preserve, and the field-content truncation that closes the last gap; the four counts that move together, $49\to29$ rows, $53\to0$ vertices with only two-point structure left, $20\to10$ blocks as $29-11-8$, and $19\to10$ parameters; the four of the eight lines that survive and their identification with the four free Lagrangian types, curvatures to electromagnetism, rows $5$ and $6$ to Klein–Gordon on a real scalar, rows $48$ and $49$ to Proca, the surviving part of line five to Dirac, which answers why the category has four and not five, with the scalar line an inclusion rather than an identity; the corpus's own trichotomy $10+1+8$ and the nine that go, with $\theta_W$ surviving as the determined ratio $M_W/M_Z$, the four mixing parameters removed by rephasing, and $\theta_{\mathrm{QCD}}$ multiplying nothing; the twelve mass numbers from ten parameters, the two vector masses standing as independent Proca masses instead of as images of $g$ and $v$; the composition with each corner, cases $1$ to $7$ giving free particulars at Case 2 as the canonical one, $3$ and $4$ as the layer's non-relativistic faces, $6$ well defined and empty because $G_F\propto g^2/M_W^2$, $7$ the one that keeps $p=\varepsilon/3$, and case $8$ excluded because it has no expansion to compose with; and the failures with the radius, no binding since $13.6$ eV is $\alpha^2m_e$, no width, no running, no anomaly, no condensate since $v\to\infty$, $\mathrm{SU}(1)$ at zero generators, and no error bar because the quantity that would set one is the one set to zero. -->
 
 <a href="articles_physics/the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html">The Electromagnetic Projection: Nineteen Parameters to Ten, and Why No Coupling Limit Reaches the Photon</a>
-<!-- the second specialisation, and the one the ray cannot make: the charge is bounded by the couplings it is made of, $e=g g_{\mathrm Y}/\sqrt{g^2+g_{\mathrm Y}^2}\le\min(g,g_{\mathrm Y})$, so de-gauging forces $e\to0$ and its Maxwell field is free in the exact sense that nothing is charged, which is what separates *Biquaternion Universe Electrodynamics* from the free layer; the converse, that holding $e\ne0$ holds at least part of the gauge structure and so no coupling limit removes the other carriers; the move, a projection of the group onto its unbroken abelian factor, $Q=T_3+Y$, plus a decoupling of $W$, $Z$ and $h$ with error $(E/M)^2$, of which only the projection changes the count; the photon's masslessness as the absence of a row rather than an imposed condition, since rows $48$ and $49$ are both heavy; the rows that survive, twenty as $1+9+1+9$ — row $2$ the curvature, rows $13$–$21$ nine charged kinetic terms, row $26$ the single abelian vertex, rows $30$–$38$ nine masses — against twenty-nine casualties tabulated with what each discard buys, and the $20$/$29$ exchange with the free layer's counts flagged as arithmetic and not a duality; Maxwell's linearity derived from the absence of structure constants, with the six gauge self-interaction structures exactly what the projection removes, so superposition is exact and light-by-light is dimension eight; the count $19\to10$ as nine masses and $e$, with the same cardinality as the free layer and disjoint content; three fates of $\theta_W$, free in the display, determined by $M_W/M_Z$ in the free layer, absent here because no $Z$ survives, and the opposite promotion of $e$ from derived to primitive; the composition with each corner, Cases $2$–$5$ and $7$ as the classical, static, eikonal and fluid faces, Case $6$ not optional because the decoupling is its own mechanism so the sector is effective twice over at $p/\Lambda$ and $E/M_W$, and Case $8$ the reason the category has a section on media; and the failures, no $hAA$ row because a massless photon has no mass term for $(v+h)^2$ to multiply, no weak current or parity violation, no charge quantisation, no monopole since $\mathrm{d}F=0$ is exact, no running at tree level, and no dimension-four self-interaction because $F^3$ vanishes and $F^4$ is dimension eight, which is where the category's nonlinear and non-commutative articles fall outside the display. -->
+<!-- the second specialisation, and the one the ray cannot make: the charge is bounded by the couplings it is made of, $e=g g_{\mathrm Y}/\sqrt{g^2+g_{\mathrm Y}^2}\le\min(g,g_{\mathrm Y})$, so de-gauging forces $e\to0$ and its Maxwell field is free in the exact sense that nothing is charged, which is what separates *Biquaternion Universe Quantum Electrodynamics* from the free layer; the converse, that holding $e\ne0$ holds at least part of the gauge structure and so no coupling limit removes the other carriers; the move, a projection of the group onto its unbroken abelian factor, $Q=T_3+Y$, plus a decoupling of $W$, $Z$ and $h$ with error $(E/M)^2$, of which only the projection changes the count; the photon's masslessness as the absence of a row rather than an imposed condition, since rows $48$ and $49$ are both heavy; the rows that survive, twenty as $1+9+1+9$ — row $2$ the curvature, rows $13$–$21$ nine charged kinetic terms, row $26$ the single abelian vertex, rows $30$–$38$ nine masses — against twenty-nine casualties tabulated with what each discard buys, and the $20$/$29$ exchange with the free layer's counts flagged as arithmetic and not a duality; Maxwell's linearity derived from the absence of structure constants, with the six gauge self-interaction structures exactly what the projection removes, so superposition is exact and light-by-light is dimension eight; the count $19\to10$ as nine masses and $e$, with the same cardinality as the free layer and disjoint content; three fates of $\theta_W$, free in the display, determined by $M_W/M_Z$ in the free layer, absent here because no $Z$ survives, and the opposite promotion of $e$ from derived to primitive; the composition with each corner, Cases $2$–$5$ and $7$ as the classical, static, eikonal and fluid faces, Case $6$ not optional because the decoupling is its own mechanism so the sector is effective twice over at $p/\Lambda$ and $E/M_W$, and Case $8$ the reason the category has a section on media; and the failures, no $hAA$ row because a massless photon has no mass term for $(v+h)^2$ to multiply, no weak current or parity violation, no charge quantisation, no monopole since $\mathrm{d}F=0$ is exact, no running at tree level, and no dimension-four self-interaction because $F^3$ vanishes and $F^4$ is dimension eight, which is where the category's nonlinear and non-commutative articles fall outside the display. -->
 
 <a href="articles_physics/the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html">The Discipline of a Limit: Truncation, Error Bar, Arrow and Check</a>
 <!-- the four requirements a corner must satisfy — the truncation with the size of the first neglected term, the explicit derivation from the eight-line Lagrangian, an independently known result reproduced, and the effect the corner provably cannot produce — with the error budget that adds independent coordinates in quadrature, the three techniques for drawing an arrow, and a failure ledger covering all seven corners. -->
@@ -3952,14 +4042,384 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 <!-- to write: the massive vector, the pair-free truncation, the topological mass and the other branches
      the model declines; each is stated with the row or the limit that removes it. -->
 
-## Biquaternion Universe Electrodynamics
+## Biquaternion Universe Particle Standard Model Force-Free
+
+<!-- the free layer of the series: the Standard Model's dimension-four display with every vertex deleted. The move
+     is de-gauging, the couplings to zero along the ray that holds the masses fixed; the layer keeps the four
+     free Lagrangian types and the masses, and it has no force, no diagram, no loop and no running.
+     **The sections follow the twenty slots of the Generic Model and the Primordial Model**, as the Standard
+     Model's and Electrodynamics' do, and each slot holds the free case of the slot it names; a band appears
+     where a slot holds two articles. A closing shelf holds the kinematics that the layer inherits and does not
+     own. The carrier detail is not duplicated here: the three carriers are the Generic Model's objects, and the
+     four free types that *Fields* names are the display's four leaves, not a second roster. -->
+
+### Origin of the Model: The De-Gauging
+
+<!-- **The slot states the move before it states the layer, because the move is the category's whole
+     justification.** De-gauging is a specialisation of the parameter space taken along the ray on which the
+     five couplings vanish and the masses stay; it is not a corner of the approximation lattice, since a
+     corner truncates a series and owes an error bar while a ray sets constants to zero and owes none. The
+     first article runs the ray, closes the four counts — $49\to29$ rows, $53\to0$ vertices, $20\to10$ folded
+     rows, $19\to10$ parameters — identifies the four surviving lines with the four free Lagrangian types, and
+     names the boundary: the radius, which is the interaction the case deleted. The band states the second
+     half of the same claim, that the display is $\mathcal L^{(4)}$ and the free layer its leading term, so
+     the truncation is a condition of the census and not a choice taken afterwards. -->
+
+<a href="articles_physics/origin-of-the-model-the-de-gauging.html">The De-Gauging of the Standard Model Display: The Ray, the Counts, and the Four Free Types</a>
+<!-- the free layer as a case of the five-block density: the object printed as five blocks and their rows; the surgery of keep, delete, restrict, specialise, free and set; the free-layer decisions that keep the kinetic terms and the masses and delete every vertex and scalar self-coupling; the free density assembled from the decisions; the ray $g_s,g,g_{\mathrm Y},y_f,\varpi_{\mathrm{cpl}}\to0$ with $v\to\infty$ at fixed masses, and why the literal $g\to0$ limit gives a massless theory instead; the ledger $49\to29$ rows, $53\to0$ vertices, $20\to10$ folded rows and $19\to10$ parameters; the ten survivors, the two vector masses as Proca masses and $\theta_W$ as the ratio $M_W/M_Z$; the four leaves Maxwell, Proca, Dirac and Klein–Gordon; and the radius, which is the interaction the case deleted. -->
+
+#### The SMEFT Order
+
+<a href="articles_physics/a-particular-case-of-the-smeft-lagrangian-dimension-four-the-coupling-blind-tower-and-why-the-truncation-comes-first.html">A Particular Case of the SMEFT Lagrangian: Dimension Four, the Coupling-Blind Tower, and Why the Truncation Comes First</a>
+<!-- where the display sits in the SMEFT series: the four conditions of the census and the dimension cut that ends the enumeration at $\mathcal L^{(4)}$, so that the truncation is a condition and not a choice; the one operator at dimension five and the fifty-nine at dimension six, with no last row; and the two opposite misreadings the article closes, that the display is the Standard Model tout court and that the free layer is a limit of the tower rather than the tower's leading term. -->
+
+### Fields, Representations and Admissible Terms
+
+<!-- **The slot fixes the roster without re-deriving it.** De-gauging changes parameter values and not field
+     content: every carrier survives, every vertex goes, and the admissible list is therefore exactly the
+     two-point rows, twenty-nine of the forty-nine. The article gives the four carrier types and the four spin
+     blocks, the ten parameters and the two vector masses, and the ledger that closes those counts; it does
+     not repeat the carriers' introductions, which are the Generic Model's. The band answers the question the
+     block raises by its silence — which group the category carries — before the term list, as the Primordial
+     Model's group is answered: $\mathrm{SU}(1)$ with no generator, the bottom rung of
+     $\mathrm{SU}(1)\subset\mathrm{SU}(2)\subset\mathrm{SU}(3)\subset\mathrm{SU}(4)$, and the separation of
+     that rung from the arena, whose norm-preserving group is the same in every category and so indexes none
+     of them. -->
+
+<a href="articles_physics/the-fields-and-admissible-terms-of-the-free-layer.html">The Fields and Admissible Terms of the Free Layer: The Four Carrier Types and the Four Spin Blocks</a>
+<!-- the free layer's roster and term list: the four carrier types (massless vectors, massive vectors, Dirac fermions, real scalar) and the four spin blocks; the 49 rows and the 29 that survive; the admissible terms, which are exactly the kinetic and mass terms, and the absent terms, each with the parameter or block that removes it; the ten parameters, the two vector masses as Proca masses and the gauge labels as bookkeeping; and the ledger $49\to29$ rows, $53\to0$ vertices, $20\to10$ folded rows, $5\to4$ blocks and $19\to10$ parameters. -->
+
+#### The Group and the Frame
+
+<a href="articles_physics/the-symmetry-group-su1-of-the-force-free-case.html">The Symmetry Group SU(1) of the Force-Free Case</a>
+<!-- the group the category carries, answered before the term list as the Primordial Model's group is: $\mathrm{SU}(1)$ with no generator, the bottom rung of the nested ladder $\mathrm{SU}(1)\subset\mathrm{SU}(2)\subset\mathrm{SU}(3)\subset\mathrm{SU}(4)$ with $\dim\mathfrak{su}(n)=n^2-1$; the rung separated from the arena, since the norm's unit group $\mathrm{U}(1)\cdot\mathrm{SL}(2,\mathbb{C})$ is the same in every category and so indexes none of them; and what the trivial rung still asserts, the free layer gauging no generator because its coupling is zero at every vertex. -->
+
+#### Discrete Symmetries and the Real Structure
+
+<!-- the operations that are not continuous: charge conjugation as a real structure on the spinor module,
+     parity and time reversal as the algebra's involutions, their composition CPT, and which mass terms
+     and couplings they allow. The algebra-level statement is in *Biquaternion Universe Relativity*; this
+     slot states the model-level action on the fields of this category. To write: the model's C, P, T and
+     CPT articles, and the charge-conjugation article where the carrier is a spinor. -->
+
+### The Density and the Action from the Force
+
+<!-- **The slot turns the roster into one object.** The free density is the sum of four quadratic lines — the
+     massless vectors, the massive vectors, the Dirac pair and the real scalar — plus the mass parameters and
+     nothing else; the action is its four-volume integral, and the stress is conserved line by line, its trace
+     vanishing only where the masses do. Quadraticity is the algebraic form of the deletion: a quadratic
+     density varies to a linear equation, and a linear equation has no vertex to produce. **The slot's claim**
+     is that the density is fixed once the roster and the masses are fixed, with no coefficient left to
+     choose; what it does not do is fix the mass values, which are the display's, or vary the action, which is
+     the next slot's work. -->
+
+<a href="articles_physics/the-density-and-the-action-of-the-free-layer.html">The Density and the Action of the Free Layer: The Four Lines and the Quadratic Action</a>
+<!-- the free density assembled from the kept rows: the gauge line with the curvatures and the Proca masses, the fermion line with the kinetic term and the mass, the scalar line with the kinetic term and the mass, and the mass parameters; the four-volume action; the stress conserved line by line and the trace that the masses make non-zero; the variation that gives the four free equations; and what the density does not decide, which is every coupling and every vertex. -->
+
+### The Field Equation
+
+<!-- **The slot varies the action and solves the result.** Proca with its divergence condition and three
+     polarisations, Maxwell as the $m\to0$ limit with two, the Dirac pair, and Klein–Gordon on the real
+     scalar: one equation read on four carriers, with the mass as the only parameter. The article states the
+     biquaternion forms and the shells $k^2=m^2$, $k^2=0$ and $\gamma p=m$, and tables the three limits —
+     massless, non-relativistic, static — as deletions, each with the term it removes and the count it
+     changes. **The claim** is that the four equations differ in their carrier and not in their grammar; the
+     slot's boundary is that it solves only the linear case, which is the whole of this layer's case. -->
+
+<a href="articles_physics/the-field-equation-of-the-free-layer-proca-maxwell-dirac-and-klein-gordon.html">The Field Equation of the Free Layer: Proca, Maxwell, Dirac and Klein–Gordon</a>
+<!-- the four free equations and their one mass: Proca with the divergence condition and three polarisations; Maxwell as the massless limit with two; Dirac with the two chiralities and the Weyl split; Klein–Gordon with the two branches; the biquaternion forms; the shells $k^2=m^2$, $k^2=0$ and $\gamma p=m$; and the massless, non-relativistic and static limits tabled with the term each deletes. -->
+
+### The Solutions
+
+<!-- the four free equations are solved in the article above — Proca, Maxwell, Dirac and Klein–Gordon,
+     with their shells and their three limits — and a separate article would repeat it. This slot is
+     where a non-trivial background's solutions would stand, and the free layer has no background. -->
+
+### The Applications
+
+<!-- what the solutions are for. To write: none; the free layer has no bound state, no width and no
+     running, and an application would need one of the three. The layer's applications are the sector
+     categories' and are not duplicated here. -->
+
+### The Force on a Trajectory from the Guidance Equation
+
+<!-- **The slot reads the solutions as trajectories and finds that no force acts.** The guidance equation with
+     no connection gives the integral curve of the polar velocity — $A_\mu/\varrho$ for the vector,
+     $ic\,U^{-2}$ for the Dirac frame, $\partial_\mu S/m$ for the scalar — and the curve is a straight line
+     with conserved momentum; the spin does not precess, because the torque is built from the connection.
+     **The claim** is that the straight line is a theorem and not an omission: at $\kappa=0$ there is no
+     connection to enter the equation, so the first law is a consequence of the deletion rather than an
+     assumption about the layer. The slot states the same result in the three limits and nothing more; a force
+     would require the parameter the category has set to zero. -->
+
+<a href="articles_physics/the-force-free-trajectory-the-guidance-equation-with-no-connection.html">The Force on a Trajectory in the Free Layer: The Guidance Equation With No Connection</a>
+<!-- the free trajectory as the integral curve of the polar velocity: the polar form of the scalar, Dirac and vector equations; the three velocities $A_\mu/\varrho$, $ic\,U^{-2}$ and $\partial_\mu S/m$; the absence of the connection, which is the absence of the force; the trivial spin transport and the absent precession; and the non-relativistic, massless and static limits. -->
+
+### The Promotion
+
+#### The Bracket
+
+<!-- the bracket the postulate promotes: the Peierls bracket from the retarded-minus-advanced Green
+     function, the Dirac bracket on the constrained carriers, and what the constraint removes. The
+     derivation stops at the classical bracket; the substitution below is the postulate that cannot be
+     derived from it. To write: *The Bracket from the Green Functions* and *The Dirac Bracket on the
+     Constrained Carriers*, both now in *Biquaternion Universe Relativistic Quantum Theory (Second
+     Quantisation)*. -->
+
+#### The Postulate and the Ledger
+
+<!-- **The slot quantises, and it is the one place in the corpus where the answer is closed.** One
+     substitution — the field becomes an operator carrying the bracket its carrier requires — gives four mode
+     algebras and two statistics: the Maxwell commutator with Gupta–Bleuler, the Proca commutator with three
+     polarisations, the Dirac anticommutator and the Klein–Gordon commutator. The band derives what the
+     substitution assumes: the smeared field, the canonical algebra, the Fock representation, the
+     normal-ordered Hamiltonian and charge, and the statistics. **The claim** is that the promotion adds
+     neither a parameter nor an interaction; the four Fock spaces are independent because no vertex couples
+     them, and the exactness is the interaction's absence and not an approximation. -->
+
+<a href="articles_physics/the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html">The Promotion of the Free Fields: Four Canonical Quantisations and Two Statistics</a>
+<!-- the quantisation of the four free fields: the mode expansions of the scalar, Dirac and vector fields; the commutator and the anticommutator and the statistics each gives; the spin-statistics theorem; the Fock space as the direct sum of the $n$-particle spaces; the four propagators as the inverses; and the vacuum energy removed by normal ordering. **and the four bills**: the constraints each field carries and what each quantisation costs — the scalar unconstrained; Dirac's second-class constraint forcing the anticommutator and a $\mathbb{Z}/2$ the algebra does not supply; Maxwell's two first-class constraints demanding a representative the algebra cannot fix, and $\tilde F$'s first order barring it as a canonical variable; Proca's third polarisation; so that Dirac is blocked by a structure absent from the algebra and Maxwell by a redundancy it does not remove; -->
+
+#### The Field Operator and the Fock Space
+
+<a href="articles_physics/the-free-fields-second-quantisation-the-field-operator-and-the-fock-space.html">The Free Field's Second Quantisation: The Field Operator and the Fock Space</a>
+<!-- the free field as an operator: the smeared field, the canonical algebra, the Fock representation, the vacuum, the normal-ordered Hamiltonian and charge, and the statistics; the field is a distribution, not a function, and the Fock space is the algebra's irreducible representation. -->
+
+### The Chain
+
+<!-- **The slot builds the generating functional and inverts it.** With a source, the free functional is the
+     exponential of a quadratic form; Wick's theorem says its moments are the pairwise contractions, and the
+     four propagators are the four inverses — Klein–Gordon, Dirac, Maxwell and Proca. **The claim** is that
+     the chain terminates at the propagator: the series over connected diagrams needs a vertex to continue,
+     and this layer has none, so the Gaussian is not the first term of a longer series but its whole. The slot
+     supplies the objects the next two slots read — the connected part and the amplitude — and nothing beyond
+     them. -->
+
+<a href="articles_physics/the-chain-of-the-free-layer-the-gaussian-functional-and-the-four-propagators.html">The Chain of the Free Layer: The Gaussian Functional and the Four Propagators</a>
+<!-- the free chain: the Gaussian generating functional with a source; the four inverses, Klein–Gordon, Dirac, Maxwell and Proca; the correlators as the Gaussian moments and Wick's theorem; and the absence of the vertex, which stops the chain at the propagator. -->
+
+### The Diagram and the Cross Section
+
+<!-- **The slot is the scattering statement of a layer that cannot scatter.** The $S$-matrix is the identity,
+     the amplitude for any in–out pair is zero, the cross section is zero for a process with external
+     particles and undefined for the case as a whole, and the decay rate is zero; LSZ returns the identity as
+     the residue and the optical theorem is satisfied with both sides zero. **The claim** is that the empty
+     diagram defines the layer from the diagrammatic side — the diagram set is empty because the vertex set is
+     — and that each carrier carries the identity $S$-matrix with its own propagator. The slot states no
+     process, and it has none to state. -->
+
+<a href="articles_physics/the-empty-diagram-the-free-s-matrix-and-why-there-is-no-cross-section.html">The Empty Diagram: The Free S-Matrix and Why There Is No Cross Section</a>
+<!-- the free S-matrix and the empty diagram: the S-matrix is the identity, the scattering amplitude is zero, the cross section is zero for a process with external particles and undefined for the case as a whole, and the decay rate is zero; the LSZ reduction gives the identity as the residue; the optical theorem is satisfied trivially; the diagram set is empty because there is no vertex; and the four leaves have the identity S-matrix with their own propagators. -->
+
+### The Regulator and the Subtraction
+
+<!-- **The slot states the layer's one divergence.** No loop exists, so the only ultraviolet object is the
+     zero-point sum, quartically divergent; the cutoff, the dimensional regulator and Pauli–Villars agree on
+     the divergent part and differ on the finite one, which is the statement that the divergence is physical
+     and the finite part is a convention. Normal ordering subtracts it as the choice of the zero of energy;
+     the Casimir difference between two boundary conditions is finite, negative and measurable, and the
+     absolute value matters only to gravity, to which the flat layer does not couple. **The claim** is that
+     the layer's entire ultraviolet content is one number that only a boundary can measure. -->
+
+<a href="articles_physics/the-free-regulator-the-vacuum-energy-and-the-casimir-difference.html">The Free Regulator: The Vacuum Energy and the Casimir Difference</a>
+<!-- the free layer's one divergence: the zero-point sum is quartically divergent; the cutoff, dimensional and Pauli–Villars regulators agree on the divergent part and differ on the finite part; normal ordering subtracts the divergence as a choice of the zero of energy; the Casimir difference is finite, negative and measurable, with the $-1/d^3$ energy and the $-1/d^4$ force; and the absolute value matters only for gravity, which the flat free layer does not couple to. -->
+
+### The One-Loop Coefficient
+
+<!-- **The slot evaluates the coefficient and finds it structural.** The formula
+     $b_0=-\tfrac{11}{3}C_A+\tfrac23\sum_f T_F+\tfrac13\sum_s T_S$ has three contributions, gauge, fermion and
+     scalar, and each is built from a vertex; with no vertex each is zero, so $b_0=0$ is the absence of all
+     three and not a cancellation among them. The beta function, the counterterm and the anomalous dimension
+     follow it to zero. **The claim** is that the free layer's couplings do not run, and that this is a
+     theorem about the vertex count rather than a computation performed and found to vanish. The slot computes
+     no loop, because there is none to compute. -->
+
+<a href="articles_physics/the-zero-coefficient-why-the-free-layer-has-no-beta-function.html">The Zero Coefficient: Why the Free Layer Has No Beta Function</a>
+<!-- the free layer's one-loop coefficient: the formula $b_0=-(11/3)C_A+(2/3)\sum T_F+(1/3)\sum T_S$ has three contributions, gauge, fermion and scalar, and each needs a vertex; the free layer has no vertex, so each contribution is zero and $b_0=0$; the zero is structural, not a cancellation; the beta function, the counterterm and the anomalous dimension are all zero; and the case's couplings do not run. -->
+
+### What the Coefficient Is For
+
+<!-- **The slot turns the zero into a statement about measurement.** A coupling that does not run still has to
+     be measured, and the four observables that would show running — the $R$ ratio, the jet rate, the scaling
+     violations and the $\alpha_s$ extraction — all need a vertex, so they lie outside the category. The
+     masses do not run either, their anomalous dimension being zero; the display's asymptotic freedom, Landau
+     pole and dimensional transmutation have no counterpart here. **The claim** is that the layer's silence is
+     itself a measurement: what it measures is the masses and the dispersion, and every attempt to measure a
+     coupling returns the interaction that the category deleted. -->
+
+<a href="articles_physics/no-running-what-the-free-layer-cannot-measure.html">No Running: What the Free Layer Cannot Measure</a>
+<!-- the free layer's observable face of the zero coefficient: the running coupling is undefined because there is no coupling, not constant; the beta function is zero; the four observables that would measure the running (the $R$ ratio, the jet rate, the scaling violations and the $\alpha_s$ extraction) all need a vertex and are outside; the masses do not run either, because the anomalous dimension is zero; and the display's asymptotic freedom, Landau pole and dimensional transmutation have no counterpart. -->
+
+### The Effective Theory
+
+<!-- **The slot places the free layer inside an expansion.** $\mathcal L_{\mathrm{free}}$ is the
+     dimension-four term of $\mathcal L_{\mathrm{eff}}=\mathcal L_{\mathrm{free}}+\sum_{n>4}c_n\mathcal
+     O_n/M^{n-4}$, matched at the heavy scale, with the tower above it as the correction. **The claim** is the
+     distinction the corpus draws between two kinds of error: a truncation leaves a power of a ratio and owes
+     an error bar, while a deletion leaves the interaction itself, so the free layer's error is
+     interaction-sized and the quantity that would set a bar is the one set to zero. The slot closes the
+     category's accounting — the layer is exact as a case and approximate as a description of anything that
+     couples — and it is the bridge from this category to the tower. -->
+
+<a href="articles_physics/the-free-effective-theory-the-leading-term-and-the-interaction-sized-error.html">The Free Effective Theory: The Leading Term and the Interaction-Sized Error</a>
+<!-- the free layer as the dimension-four leading term of the effective expansion: $\mathcal L_{\mathrm{eff}}=\mathcal L_{\mathrm{free}}+\sum_{n>4}c_n\mathcal O_n/M^{n-4}$; the matching at the heavy scale; the power counting of the tower; the two kinds of error, truncation and deletion, and why the free layer's is the second; the decoupling of the heavy fields; and the free layer's place as the SMEFT's dimension-four term. -->
+
+### The Gauge Promotion, the Anomaly and the Axioms
+
+<!-- **The slot states the symmetry that survives and the one that does not.** The massless sector keeps its
+     gauge invariance and has no vertex to spend it on, so the invariance is present and unused; the massive
+     sector loses it to the Proca mass, whose longitudinal polarisation is the mass's direction, and the
+     Stueckelberg form rewrites that vector as a gauge theory with an extra scalar. The BRST complex is
+     trivial and the anomaly vanishes, the triangle needing a vertex. **The claim** is that de-gauging does
+     not break the symmetry but removes the charges: what remains is a redundancy of the description and not a
+     force, which is why the slot supplies neither a gauged generator nor an interacting Ward identity. -->
+
+<a href="articles_physics/the-free-gauge-structure-invariance-without-a-vertex.html">The Gauge Structure of the Free Layer: Invariance Without a Vertex</a>
+<!-- the free layer's symmetry content: the massless sector keeps the gauge invariance and has no vertex to produce, so the invariance is present and unused; the massive sector loses the invariance to the Proca mass, and the longitudinal polarisation is the mass's direction; the Stueckelberg form rewrites the massive vector as a gauge theory with an extra scalar; the BRST is trivial; and the anomaly is zero because the triangle diagram needs a vertex. -->
+
+### From the Element to the Fluid Equations
+
+<!-- **The slot reads the field as a fluid, and the reading is exact.** Three charts, one per carrier: the
+     Madelung chart $h=\sqrt{\rho}e^{iS/\hbar}$ with $u_\mu=\partial_\mu S/m$, the Dirac frame, and the vector
+     chart $A_\mu=\varrho\,u_\mu$. The currents, the Euler equations and the stress follow from the field
+     equations without approximation, and the vorticity separates the carriers — zero for the scalar, the
+     field strength for the vector. **The claim** is that exactness is what the absence of a source buys: a
+     fluid with no collision term and no source needs no constitutive relation, and the free chart is the
+     kinetic chart. The band expands the one chart whose vorticity is not zero. -->
+
+<a href="articles_physics/the-free-fluids-three-charts-and-no-source.html">The Free Fluids: Three Carrier Charts and No Source</a>
+<!-- three free charts, one per carrier: the spin-1 direction, the spin-1/2 frame and the spin-0 momentum; no source, so the three fluids are independent and not a multi-fluid; the free chart is the exact kinetic chart. -->
+
+#### The Vector Chart
+
+<a href="articles_physics/the-free-fluids-vector-chart-vorticity-stress-and-the-absent-source.html">The Free Fluid's Vector Chart: Vorticity, Stress and the Absent Source</a>
+<!-- the Proca field as a fluid: the density–velocity decomposition, the vorticity as the field strength, the Clebsch representation, the stress decomposition, the free Euler and vorticity equations, and the no-source theorem; the massless limit fails at the null field, and the source is zero because the charge is zero. -->
+
+### From the Fluid Equations to the Thermodynamic Equations
+
+<!-- **The slot makes the fluid a substance.** The partition function factorises over the modes, $\ln
+     Z=\mp\sum_k\ln(1\mp e^{-\beta\omega_k})$, so the three statistics are one sum with two signs, the
+     temperature is a single parameter, and the state is a trace over the Fock space; the KMS condition
+     defines it, and the equation of state and the entropy are exact. **The claim** is that thermality is
+     imposed here and not reached: with no collision term there is nothing to equilibrate, so one temperature
+     is a premise of the state and not a result of dynamics. The bands compute the same state in imaginary
+     time and state the entropy current, conserved exactly and producing nothing by the same absence. -->
+
+<a href="articles_physics/the-free-gases-three-statistics-and-one-temperature.html">The Free Gases: Three Statistics and One Temperature</a>
+<!-- the free layer's thermodynamic face: the partition function $\ln Z=\mp\sum_k\ln(1\mp e^{-\beta\omega_k})$ factorises over the modes; the three statistics are Bose–Einstein, Fermi–Dirac and Maxwell–Boltzmann; the one temperature is the statement that the free Hamiltonian is a sum and the thermal state is one exponential; the KMS condition defines the state; and the equation of state and the entropy are exact, with no collision term. -->
+
+#### The Thermal Field
+
+<a href="articles_physics/the-free-thermal-field-the-matsubara-modes-and-the-thermal-propagator.html">The Free Thermal Field: The Matsubara Modes and the Thermal Propagator</a>
+<!-- the imaginary-time computation of the free gas: the compact time, the Matsubara modes, the thermal propagator, the free energy, the KMS periodicity and the continuation; the free layer's thermal state computed mode by mode, with no self-energy. -->
+
+#### The Entropy Current
+
+<a href="articles_physics/the-free-entropy-current-local-thermal-equilibrium-without-collisions.html">The Free Entropy Current: Local Thermal Equilibrium Without Collisions</a>
+<!-- the entropy current as the density times the velocity; its conservation from the continuity and Euler equations; the zero collision term and the zero H-theorem production; the local thermal state and the local KMS condition; and the absence of viscosity and heat conduction. -->
+
+### The Informational Sector: Composition, Entanglement and Entropy
+
+<!-- **The instance with no counterpart.** De-gauging takes the couplings to zero along the ray that holds the
+     masses fixed, so the carrier keeps its mass and loses its charge, and with the charge go the constraint,
+     the division into field and source, and the vertex. The construction is *Biquaternion Universe Particle
+     Generic Model*, §*The Informational Sector*, and it is cited rather than applied: with no second carrier
+     there is nothing for a carrier to be entangled with. **What the slot holds is a cut**: the free vacuum
+     is entangled across every division, and the area law read as a statement about the *cut* — no local
+     state carries more correlation than the division has bonds — is supported, while the reading as a
+     statement about the *state* needs a Hamiltonian and is not. **What the framework supplies exactly** is
+     the bond dimension, $\log2$ per $\mathbb{C}^2$ bond; the coefficient, the divergence and the
+     Bekenstein–Hawking quarter are imported. **The layer's own addition**: for a free Gaussian state the
+     bond count is an equality on a product of Bell pairs, not a bound. -->
+
+<a href="articles_physics/the-informational-sector-in-the-force-free-layer-one-carrier-no-charge-and-the-cut.html">The Informational Sector in the Force-Free Layer: One Carrier, No Charge, and the Cut</a>
+
+### The Particular Cases and Approximations
+
+<!-- **The slot is the case tree's floor.** The four leaves — Maxwell, Proca, Dirac and Klein–Gordon — are
+     stated one by one, each with its density, its equation, its propagator and its ledger, and the check is
+     that the leaves' rows and parameters are the free ledger restricted to the leaf. **The claim** is that
+     the free layer's particular cases are its leaves and not further limits: the massless, non-relativistic
+     and static limits delete a term and are tabled where the equation they modify is stated, and the layer's
+     particular solutions belong to the categories below it, where the same equations carry a source. The slot
+     therefore closes the sixteen and adds no row to the four. -->
+
+<a href="articles_physics/the-free-components-maxwell-proca-dirac-and-klein-gordon.html">The Free Components: Maxwell, Proca, Dirac and Klein–Gordon</a>
+<!-- the four leaves of the free layer: Maxwell (massless vector, one row, no parameter), Proca (massive vector, two rows, one parameter), Dirac (fermion, two rows, one parameter) and Klein–Gordon (scalar, two rows, one parameter); each leaf's density, equation, propagator and ledger; the case tree display → free layer → leaf; and the check that the four leaves' rows and parameters are the free ledger restricted to the leaf. -->
+
+### Neighbouring Objects, Deformations and Branches Not Taken
+
+<!-- **The shelf holds the statements the layer inherits and does not own.** Four are the free kinematics the
+     quantum category used to open with and now names as standing here — the three wavenumbers, the
+     biquaternion d'Alembertian and its Green's functions, helicity, and the conformal massless limit. Four
+     more are the run that states wave–particle duality as a property of the transform: where the symbol
+     vanishes, the rank it loses, the three positions a zero can take, and the weight a level set carries,
+     with the run's two carrier readings kept where the carriers are. One is the framework's own equation, the
+     differentiable field and its primary equation. Every entry is cited by the rungs that use it; none is a
+     property of the free layer, which is why they sit in this shelf and not in the twenty slots. -->
+
+#### Neighbouring Objects
+
+<a href="articles_physics/wave-particle-duality-and-the-fourier-transform.html">Wave–Particle Duality and the Fourier Transform</a>
+<!-- the general property, the two forms and the two descriptions, the switch, the Schrödinger worked case,
+     where the transcription stops and when the wave dies; read as the transform that states the duality. -->
+
+<a href="articles_physics/wave-particle-duality-and-the-count-of-degrees-of-freedom.html">Wave–Particle Duality and the Count of Degrees of Freedom</a>
+<!-- the symbol and its rank, the rank on and off the cone, the two circular directions, what the lost
+     direction means, three counts and one rank; read as the count the transform makes possible. -->
+
+<a href="articles_physics/wave-particle-duality-and-the-three-positions-of-one-zero.html">Wave–Particle Duality and the Three Positions of One Zero</a>
+<!-- the one zero and the three positions it can take — on the real axis, on the imaginary line, off both —
+     the width as a coordinate, decay, what the three positions do to the duality. -->
+
+<a href="articles_physics/wave-particle-duality-and-the-weight-of-a-level-set.html">Wave–Particle Duality and the Weight of a Level Set</a>
+<!-- the set and its measure, the weight of a level set, the three shapes of symbol and their weights, where
+     the weight becomes infinite, the reach of a state, the cut that cannot be sharp and the tail it forces. -->
+
+<a href="articles_physics/the-differentiable-field-one-primary-equation-and-the-linear-sector.html">The Differentiable Field: One Primary Equation and the Linear Sector</a>
+<!-- what the corpus takes as input, the primary equation, the three corpus objects the gradient meets, what
+     the derivation buys and what it costs, the fork between product-first and conjugation-first, and where
+     the two agree. -->
+
+<a href="articles_physics/the-three-wavenumbers-of-a-particle.html">The Three Wavenumbers of a Particle</a>
+<!-- the wave-number biquaternion, the three wavenumbers and their relation, the mass, momentum and energy
+     forms, the ladder, the non-relativistic criterion and limit, the classical limit in wavelengths and the
+     massless case; read as the coordinates a scale names. -->
+
+<a href="articles_physics/the-biquaternion-dalembertian-and-its-greens-functions.html">The Biquaternion D'Alembertian and Its Green's Functions</a>
+<!-- the biquaternionic gradient, the d'Alembertian as a norm, the Green's function's defining equation, the
+     invariant kernel, the massive operator, the first-order kernel, the shifted gradient and the generalized
+     Maxwell–Dirac equation, the kernels and the involutions. -->
+
+<a href="articles_physics/helicity-in-biquaternionic-form.html">Helicity in Biquaternionic Form</a>
+<!-- the operator and the declared axis, the orbital part dropping out, the fundamental and higher carriers,
+     reversal, rotation and boost, the little group, the massless momentum as a zero divisor, rank one as
+     factorisability, helicity as the weight of the scaling, the singular massless limit, chirality against
+     helicity. -->
+
+<a href="articles_physics/conformal-invariance-and-the-massless-limit-in-biquaternionic-form.html">Conformal Invariance and the Massless Limit in Biquaternionic Form</a>
+<!-- the conformal group and the massless equation, the covariance, the two-point function, the massless
+     limit, the dilation Ward identity and the improved trace, the Maxwell case, the massless Dirac field and
+     the scattering statement. -->
+
+#### Deformations, Speculative Sectors and External Programmes
+
+<!-- to write: deformations of the free density; the layer has no vertex to deform, so this is empty by
+     construction. -->
+
+#### Branches Not Taken
+
+<!-- to write: the interacting branches the free layer declines; the layer's own branch is the de-gauged
+     one. -->
+
+## Biquaternion Universe Quantum Electrodynamics
 
 <!-- the electromagnetic sector written as a model of its own: one abelian group, one massless vector, the
      charged fermions as sources, and an optional charged scalar. The category is the display after the
      projection (nineteen parameters to ten), the decoupling and the transcription. Slots 1-7 are the
      classical half — the field equation, its solutions and their applications — 8 is the promotion,
-     9-15 are the QED chain and its coefficients, 16-17 are the fluid and the thermodynamics, and 18 is
-     the case lattice. The free layer is the same density with the vertex
+     9-15 are the QED chain and its coefficients, 16-17 are the fluid and the thermodynamics, 18 is the
+     informational sector, and 19-20 are the case lattice and the neighbouring shelf. The free layer is the same density with the vertex
      deleted; this category is the free layer with the vertex restored, and e is the one number between them. -->
 
 ### Origin of the Model: The Electromagnetic Projection
@@ -4028,6 +4488,9 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 <a href="articles_physics/the-time-harmonic-maxwell-operator-and-the-quaternionic-cauchy-integral.html">The Time-Harmonic Maxwell Operator and the Quaternionic Cauchy Integral</a>
 
 <a href="articles_physics/the-parabolic-dirac-operator-and-the-fourier-reformulation-of-maxwells-equations.html">The Parabolic Dirac Operator and the Fourier Reformulation of Maxwell's Equations</a>
+
+<a href="articles_physics/the-cokernel-of-maxwells-symbol-charge-conservation-and-the-second-condition-on-the-cone.html">The Cokernel of Maxwell's Symbol: Charge Conservation and the Second Condition on the Cone</a>
+<!-- the other half of rank–nullity for the Maxwell symbol: the cokernel as an object rather than the condition as a line in a derivation; the symbol as left multiplication by $2\pi i\tilde\Upsilon_\Phi$ on the three-dimensional pure-vector part into the four-dimensional algebra; the dimension formula $4-\operatorname{rank}$ with the rank three off the cone and two on it, so the cokernel is one line there and a plane here; the cokernel as the space of multipliers $M$ with $M\,2\pi i\tilde\Upsilon_\Phi$ central, the scalar pairing turning the quotient into a space of elements, and the warning that this annihilator coincides with the left annihilator only on the cone; off the cone the whole cokernel the line of $\tilde\Upsilon_\Phi^{\natural}$ and its one functional $\vec\nu_\Phi\cdot\vec J-\nu_t^{\prime}c\rho$, which is the transform of the continuity equation, with the medium factor $Z$ dividing out and fixing no condition, the worked point $2\pi\nu_t^{\prime}=5$, $2\pi\vec\nu_\Phi=3\vec e_x$ where the norm is $-16$ and the condition is $3J_x=5c\rho$, and the empty kernel that makes the map a bijection onto its image; on the cone the rank drop forced by the zero divisor, the two circular directions with the one that left-annihilates the symbol in the cokernel and the one the symbol annihilates on the right named as the direction the constraint reads, both null with $\mathrm{Sc}(\varepsilon_L\varepsilon_R)=-1$ to $1.4\times10^{-16}$; the component form $\vec u_\Phi\cdot\vec J=c\rho$ beside $\mathrm{Sc}(\varepsilon_L\tilde J_\Phi)=0$, the admissible sources $a_\parallel\tilde\Upsilon_\Phi+a_L\varepsilon_L$ with two free amplitudes checked to $9.1\times10^{-15}$, and the honest note that on the cone the degenerate pairing puts the reading direction in the image as well without contradiction; the unfittable current, a charge-conserving source plus $3\varepsilon_R$ left conserving charge to $1.8\times10^{-15}$ and defective by exactly $3.000$ in the coefficient norm, so that charge conservation is necessary and on the cone not sufficient; the distinctions from a conservation law, from Gauss's law as a first-class constraint on the field, and from any statement about a particle; and the budget of four, rank plus cokernel at every frequency point, with the table of polarisations against conditions and the duality read as the source-side image of the lost amplitude. -->
 
 ### The Solutions
 
@@ -4186,6 +4649,30 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 
 <a href="articles_physics/the-photon-gas-and-the-pair-plasma-two-statistics-and-one-temperature.html">The Photon Gas and the Pair Plasma: Two Statistics and One Temperature</a>
 
+### The Informational Sector: Composition, Entanglement and Entropy
+
+<!-- **The instance whose two sides are different carriers**, and the only one where the reduction is over a
+     factor that is not a copy. The construction is *Biquaternion Universe Particle Generic Model*,
+     §*The Informational Sector*. **The qubit is the defining module** $S=\mathbb{C}^2$, and
+     $SL(2,\mathbb{C})$ acts on it non-$*$-unitarily, so the state space is invariant only under $SU(2)$,
+     the pure states are the rays and hence the celestial sphere, and a mixed state is a Bloch ball attached
+     to a four-velocity, rotated within itself only by the little group through the Wigner rotation.
+     **Electron times photon**: the electron's factor is a spin index and the photon's is a helicity index —
+     the vector carrier modulo the gauge direction — so the count $3+3+9$ is the same as for two electrons
+     and the nine correlations mix spin with helicity, and none of them is a spin-spin correlation. **Frame
+     dependence is the little group and nothing else**: at sharp momenta a boost is
+     $	ilde U_{\mathrm{Wig},1}\otimes	ilde U_{\mathrm{Wig},2}$, a product of local unitaries, so every
+     entanglement measure is exactly invariant; with momentum superposition the Wigner angle is
+     momentum-dependent and the reduced state moves. **The mechanism in one line**: the spin entropy is
+     $h((1+\lvert
+ec s
+vert)/2)$, a function of the Bloch radius, which a boost preserves and a momentum
+     average shortens. **What it does not do**: no restatement of the construction, no field-theoretic
+     entanglement, no frame dependence at sharp momentum, and no computation of the QED vacuum's
+     entanglement. -->
+
+<a href="articles_physics/the-informational-sector-in-electrodynamics-the-relativistic-qubit-the-non-copy-reduction-and-frame-dependence.html">The Informational Sector in Electrodynamics: The Relativistic Qubit, the Non-Copy Reduction, and Frame Dependence</a>
+
 ### The Particular Cases and Approximations
 
 <!-- the self-dual potential, the null field and the shear-free congruence, the boost as a rotation and a
@@ -4237,365 +4724,11 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 <!-- to write: the Proca massive vector, the pair-free truncation, the topological mass and the other
      branches the model declines; each is stated with the row or the limit that removes it. -->
 
-## Biquaternion Universe Force-Free
-
-<!-- the free layer of the series: the Standard Model's dimension-four display with every vertex deleted. The move
-     is de-gauging, the couplings to zero along the ray that holds the masses fixed; the layer keeps the four
-     free Lagrangian types and the masses, and it has no force, no diagram, no loop and no running.
-     **The sections follow the eighteen slots of the Generic Model and the Primordial Model**, as the Standard
-     Model's and Electrodynamics' do, and each slot holds the free case of the slot it names; a band appears
-     where a slot holds two articles. A closing shelf holds the kinematics that the layer inherits and does not
-     own. The carrier detail is not duplicated here: the three carriers are the Generic Model's objects, and the
-     four free types that *Fields* names are the display's four leaves, not a second roster. -->
-
-### Origin of the Model: The De-Gauging
-
-<!-- **The slot states the move before it states the layer, because the move is the category's whole
-     justification.** De-gauging is a specialisation of the parameter space taken along the ray on which the
-     five couplings vanish and the masses stay; it is not a corner of the approximation lattice, since a
-     corner truncates a series and owes an error bar while a ray sets constants to zero and owes none. The
-     first article runs the ray, closes the four counts — $49\to29$ rows, $53\to0$ vertices, $20\to10$ folded
-     rows, $19\to10$ parameters — identifies the four surviving lines with the four free Lagrangian types, and
-     names the boundary: the radius, which is the interaction the case deleted. The band states the second
-     half of the same claim, that the display is $\mathcal L^{(4)}$ and the free layer its leading term, so
-     the truncation is a condition of the census and not a choice taken afterwards. -->
-
-<a href="articles_physics/origin-of-the-model-the-de-gauging.html">The De-Gauging of the Standard Model Display: The Ray, the Counts, and the Four Free Types</a>
-<!-- the free layer as a case of the five-block density: the object printed as five blocks and their rows; the surgery of keep, delete, restrict, specialise, free and set; the free-layer decisions that keep the kinetic terms and the masses and delete every vertex and scalar self-coupling; the free density assembled from the decisions; the ray $g_s,g,g_{\mathrm Y},y_f,\varpi_{\mathrm{cpl}}\to0$ with $v\to\infty$ at fixed masses, and why the literal $g\to0$ limit gives a massless theory instead; the ledger $49\to29$ rows, $53\to0$ vertices, $20\to10$ folded rows and $19\to10$ parameters; the ten survivors, the two vector masses as Proca masses and $\theta_W$ as the ratio $M_W/M_Z$; the four leaves Maxwell, Proca, Dirac and Klein–Gordon; and the radius, which is the interaction the case deleted. -->
-
-#### The SMEFT Order
-
-<a href="articles_physics/a-particular-case-of-the-smeft-lagrangian-dimension-four-the-coupling-blind-tower-and-why-the-truncation-comes-first.html">A Particular Case of the SMEFT Lagrangian: Dimension Four, the Coupling-Blind Tower, and Why the Truncation Comes First</a>
-<!-- where the display sits in the SMEFT series: the four conditions of the census and the dimension cut that ends the enumeration at $\mathcal L^{(4)}$, so that the truncation is a condition and not a choice; the one operator at dimension five and the fifty-nine at dimension six, with no last row; and the two opposite misreadings the article closes, that the display is the Standard Model tout court and that the free layer is a limit of the tower rather than the tower's leading term. -->
-
-### Fields, Representations and Admissible Terms
-
-<!-- **The slot fixes the roster without re-deriving it.** De-gauging changes parameter values and not field
-     content: every carrier survives, every vertex goes, and the admissible list is therefore exactly the
-     two-point rows, twenty-nine of the forty-nine. The article gives the four carrier types and the four spin
-     blocks, the ten parameters and the two vector masses, and the ledger that closes those counts; it does
-     not repeat the carriers' introductions, which are the Generic Model's. The band answers the question the
-     block raises by its silence — which group the category carries — before the term list, as the Primordial
-     Model's group is answered: $\mathrm{SU}(1)$ with no generator, the bottom rung of
-     $\mathrm{SU}(1)\subset\mathrm{SU}(2)\subset\mathrm{SU}(3)\subset\mathrm{SU}(4)$, and the separation of
-     that rung from the arena, whose norm-preserving group is the same in every category and so indexes none
-     of them. -->
-
-<a href="articles_physics/the-fields-and-admissible-terms-of-the-free-layer.html">The Fields and Admissible Terms of the Free Layer: The Four Carrier Types and the Four Spin Blocks</a>
-<!-- the free layer's roster and term list: the four carrier types (massless vectors, massive vectors, Dirac fermions, real scalar) and the four spin blocks; the 49 rows and the 29 that survive; the admissible terms, which are exactly the kinetic and mass terms, and the absent terms, each with the parameter or block that removes it; the ten parameters, the two vector masses as Proca masses and the gauge labels as bookkeeping; and the ledger $49\to29$ rows, $53\to0$ vertices, $20\to10$ folded rows, $5\to4$ blocks and $19\to10$ parameters. -->
-
-#### The Group and the Frame
-
-<a href="articles_physics/the-symmetry-group-su1-of-the-force-free-case.html">The Symmetry Group SU(1) of the Force-Free Case</a>
-<!-- the group the category carries, answered before the term list as the Primordial Model's group is: $\mathrm{SU}(1)$ with no generator, the bottom rung of the nested ladder $\mathrm{SU}(1)\subset\mathrm{SU}(2)\subset\mathrm{SU}(3)\subset\mathrm{SU}(4)$ with $\dim\mathfrak{su}(n)=n^2-1$; the rung separated from the arena, since the norm's unit group $\mathrm{U}(1)\cdot\mathrm{SL}(2,\mathbb{C})$ is the same in every category and so indexes none of them; and what the trivial rung still asserts, the free layer gauging no generator because its coupling is zero at every vertex. -->
-
-#### Discrete Symmetries and the Real Structure
-
-<!-- the operations that are not continuous: charge conjugation as a real structure on the spinor module,
-     parity and time reversal as the algebra's involutions, their composition CPT, and which mass terms
-     and couplings they allow. The algebra-level statement is in *Biquaternion Universe Relativity*; this
-     slot states the model-level action on the fields of this category. To write: the model's C, P, T and
-     CPT articles, and the charge-conjugation article where the carrier is a spinor. -->
-
-### The Density and the Action from the Force
-
-<!-- **The slot turns the roster into one object.** The free density is the sum of four quadratic lines — the
-     massless vectors, the massive vectors, the Dirac pair and the real scalar — plus the mass parameters and
-     nothing else; the action is its four-volume integral, and the stress is conserved line by line, its trace
-     vanishing only where the masses do. Quadraticity is the algebraic form of the deletion: a quadratic
-     density varies to a linear equation, and a linear equation has no vertex to produce. **The slot's claim**
-     is that the density is fixed once the roster and the masses are fixed, with no coefficient left to
-     choose; what it does not do is fix the mass values, which are the display's, or vary the action, which is
-     the next slot's work. -->
-
-<a href="articles_physics/the-density-and-the-action-of-the-free-layer.html">The Density and the Action of the Free Layer: The Four Lines and the Quadratic Action</a>
-<!-- the free density assembled from the kept rows: the gauge line with the curvatures and the Proca masses, the fermion line with the kinetic term and the mass, the scalar line with the kinetic term and the mass, and the mass parameters; the four-volume action; the stress conserved line by line and the trace that the masses make non-zero; the variation that gives the four free equations; and what the density does not decide, which is every coupling and every vertex. -->
-
-### The Field Equation
-
-<!-- **The slot varies the action and solves the result.** Proca with its divergence condition and three
-     polarisations, Maxwell as the $m\to0$ limit with two, the Dirac pair, and Klein–Gordon on the real
-     scalar: one equation read on four carriers, with the mass as the only parameter. The article states the
-     biquaternion forms and the shells $k^2=m^2$, $k^2=0$ and $\gamma p=m$, and tables the three limits —
-     massless, non-relativistic, static — as deletions, each with the term it removes and the count it
-     changes. **The claim** is that the four equations differ in their carrier and not in their grammar; the
-     slot's boundary is that it solves only the linear case, which is the whole of this layer's case. -->
-
-<a href="articles_physics/the-field-equation-of-the-free-layer-proca-maxwell-dirac-and-klein-gordon.html">The Field Equation of the Free Layer: Proca, Maxwell, Dirac and Klein–Gordon</a>
-<!-- the four free equations and their one mass: Proca with the divergence condition and three polarisations; Maxwell as the massless limit with two; Dirac with the two chiralities and the Weyl split; Klein–Gordon with the two branches; the biquaternion forms; the shells $k^2=m^2$, $k^2=0$ and $\gamma p=m$; and the massless, non-relativistic and static limits tabled with the term each deletes. -->
-
-### The Solutions
-
-<!-- the four free equations are solved in the article above — Proca, Maxwell, Dirac and Klein–Gordon,
-     with their shells and their three limits — and a separate article would repeat it. This slot is
-     where a non-trivial background's solutions would stand, and the free layer has no background. -->
-
-### The Applications
-
-<!-- what the solutions are for. To write: none; the free layer has no bound state, no width and no
-     running, and an application would need one of the three. The layer's applications are the sector
-     categories' and are not duplicated here. -->
-
-### The Force on a Trajectory from the Guidance Equation
-
-<!-- **The slot reads the solutions as trajectories and finds that no force acts.** The guidance equation with
-     no connection gives the integral curve of the polar velocity — $A_\mu/\varrho$ for the vector,
-     $ic\,U^{-2}$ for the Dirac frame, $\partial_\mu S/m$ for the scalar — and the curve is a straight line
-     with conserved momentum; the spin does not precess, because the torque is built from the connection.
-     **The claim** is that the straight line is a theorem and not an omission: at $\kappa=0$ there is no
-     connection to enter the equation, so the first law is a consequence of the deletion rather than an
-     assumption about the layer. The slot states the same result in the three limits and nothing more; a force
-     would require the parameter the category has set to zero. -->
-
-<a href="articles_physics/the-force-free-trajectory-the-guidance-equation-with-no-connection.html">The Force on a Trajectory in the Free Layer: The Guidance Equation With No Connection</a>
-<!-- the free trajectory as the integral curve of the polar velocity: the polar form of the scalar, Dirac and vector equations; the three velocities $A_\mu/\varrho$, $ic\,U^{-2}$ and $\partial_\mu S/m$; the absence of the connection, which is the absence of the force; the trivial spin transport and the absent precession; and the non-relativistic, massless and static limits. -->
-
-### The Promotion
-
-#### The Bracket
-
-<!-- the bracket the postulate promotes: the Peierls bracket from the retarded-minus-advanced Green
-     function, the Dirac bracket on the constrained carriers, and what the constraint removes. The
-     derivation stops at the classical bracket; the substitution below is the postulate that cannot be
-     derived from it. To write: *The Bracket from the Green Functions* and *The Dirac Bracket on the
-     Constrained Carriers*, both now in *Biquaternion Universe Relativistic Quantum Theory (Second
-     Quantisation)*. -->
-
-#### The Postulate and the Ledger
-
-<!-- **The slot quantises, and it is the one place in the corpus where the answer is closed.** One
-     substitution — the field becomes an operator carrying the bracket its carrier requires — gives four mode
-     algebras and two statistics: the Maxwell commutator with Gupta–Bleuler, the Proca commutator with three
-     polarisations, the Dirac anticommutator and the Klein–Gordon commutator. The band derives what the
-     substitution assumes: the smeared field, the canonical algebra, the Fock representation, the
-     normal-ordered Hamiltonian and charge, and the statistics. **The claim** is that the promotion adds
-     neither a parameter nor an interaction; the four Fock spaces are independent because no vertex couples
-     them, and the exactness is the interaction's absence and not an approximation. -->
-
-<a href="articles_physics/the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html">The Promotion of the Free Fields: Four Canonical Quantisations and Two Statistics</a>
-<!-- the quantisation of the four free fields: the mode expansions of the scalar, Dirac and vector fields; the commutator and the anticommutator and the statistics each gives; the spin-statistics theorem; the Fock space as the direct sum of the $n$-particle spaces; the four propagators as the inverses; and the vacuum energy removed by normal ordering. -->
-
-#### The Field Operator and the Fock Space
-
-<a href="articles_physics/the-free-fields-second-quantisation-the-field-operator-and-the-fock-space.html">The Free Field's Second Quantisation: The Field Operator and the Fock Space</a>
-<!-- the free field as an operator: the smeared field, the canonical algebra, the Fock representation, the vacuum, the normal-ordered Hamiltonian and charge, and the statistics; the field is a distribution, not a function, and the Fock space is the algebra's irreducible representation. -->
-
-### The Chain
-
-<!-- **The slot builds the generating functional and inverts it.** With a source, the free functional is the
-     exponential of a quadratic form; Wick's theorem says its moments are the pairwise contractions, and the
-     four propagators are the four inverses — Klein–Gordon, Dirac, Maxwell and Proca. **The claim** is that
-     the chain terminates at the propagator: the series over connected diagrams needs a vertex to continue,
-     and this layer has none, so the Gaussian is not the first term of a longer series but its whole. The slot
-     supplies the objects the next two slots read — the connected part and the amplitude — and nothing beyond
-     them. -->
-
-<a href="articles_physics/the-chain-of-the-free-layer-the-gaussian-functional-and-the-four-propagators.html">The Chain of the Free Layer: The Gaussian Functional and the Four Propagators</a>
-<!-- the free chain: the Gaussian generating functional with a source; the four inverses, Klein–Gordon, Dirac, Maxwell and Proca; the correlators as the Gaussian moments and Wick's theorem; and the absence of the vertex, which stops the chain at the propagator. -->
-
-### The Diagram and the Cross Section
-
-<!-- **The slot is the scattering statement of a layer that cannot scatter.** The $S$-matrix is the identity,
-     the amplitude for any in–out pair is zero, the cross section is zero for a process with external
-     particles and undefined for the case as a whole, and the decay rate is zero; LSZ returns the identity as
-     the residue and the optical theorem is satisfied with both sides zero. **The claim** is that the empty
-     diagram defines the layer from the diagrammatic side — the diagram set is empty because the vertex set is
-     — and that each carrier carries the identity $S$-matrix with its own propagator. The slot states no
-     process, and it has none to state. -->
-
-<a href="articles_physics/the-empty-diagram-the-free-s-matrix-and-why-there-is-no-cross-section.html">The Empty Diagram: The Free S-Matrix and Why There Is No Cross Section</a>
-<!-- the free S-matrix and the empty diagram: the S-matrix is the identity, the scattering amplitude is zero, the cross section is zero for a process with external particles and undefined for the case as a whole, and the decay rate is zero; the LSZ reduction gives the identity as the residue; the optical theorem is satisfied trivially; the diagram set is empty because there is no vertex; and the four leaves have the identity S-matrix with their own propagators. -->
-
-### The Regulator and the Subtraction
-
-<!-- **The slot states the layer's one divergence.** No loop exists, so the only ultraviolet object is the
-     zero-point sum, quartically divergent; the cutoff, the dimensional regulator and Pauli–Villars agree on
-     the divergent part and differ on the finite one, which is the statement that the divergence is physical
-     and the finite part is a convention. Normal ordering subtracts it as the choice of the zero of energy;
-     the Casimir difference between two boundary conditions is finite, negative and measurable, and the
-     absolute value matters only to gravity, to which the flat layer does not couple. **The claim** is that
-     the layer's entire ultraviolet content is one number that only a boundary can measure. -->
-
-<a href="articles_physics/the-free-regulator-the-vacuum-energy-and-the-casimir-difference.html">The Free Regulator: The Vacuum Energy and the Casimir Difference</a>
-<!-- the free layer's one divergence: the zero-point sum is quartically divergent; the cutoff, dimensional and Pauli–Villars regulators agree on the divergent part and differ on the finite part; normal ordering subtracts the divergence as a choice of the zero of energy; the Casimir difference is finite, negative and measurable, with the $-1/d^3$ energy and the $-1/d^4$ force; and the absolute value matters only for gravity, which the flat free layer does not couple to. -->
-
-### The One-Loop Coefficient
-
-<!-- **The slot evaluates the coefficient and finds it structural.** The formula
-     $b_0=-\tfrac{11}{3}C_A+\tfrac23\sum_f T_F+\tfrac13\sum_s T_S$ has three contributions, gauge, fermion and
-     scalar, and each is built from a vertex; with no vertex each is zero, so $b_0=0$ is the absence of all
-     three and not a cancellation among them. The beta function, the counterterm and the anomalous dimension
-     follow it to zero. **The claim** is that the free layer's couplings do not run, and that this is a
-     theorem about the vertex count rather than a computation performed and found to vanish. The slot computes
-     no loop, because there is none to compute. -->
-
-<a href="articles_physics/the-zero-coefficient-why-the-free-layer-has-no-beta-function.html">The Zero Coefficient: Why the Free Layer Has No Beta Function</a>
-<!-- the free layer's one-loop coefficient: the formula $b_0=-(11/3)C_A+(2/3)\sum T_F+(1/3)\sum T_S$ has three contributions, gauge, fermion and scalar, and each needs a vertex; the free layer has no vertex, so each contribution is zero and $b_0=0$; the zero is structural, not a cancellation; the beta function, the counterterm and the anomalous dimension are all zero; and the case's couplings do not run. -->
-
-### What the Coefficient Is For
-
-<!-- **The slot turns the zero into a statement about measurement.** A coupling that does not run still has to
-     be measured, and the four observables that would show running — the $R$ ratio, the jet rate, the scaling
-     violations and the $\alpha_s$ extraction — all need a vertex, so they lie outside the category. The
-     masses do not run either, their anomalous dimension being zero; the display's asymptotic freedom, Landau
-     pole and dimensional transmutation have no counterpart here. **The claim** is that the layer's silence is
-     itself a measurement: what it measures is the masses and the dispersion, and every attempt to measure a
-     coupling returns the interaction that the category deleted. -->
-
-<a href="articles_physics/no-running-what-the-free-layer-cannot-measure.html">No Running: What the Free Layer Cannot Measure</a>
-<!-- the free layer's observable face of the zero coefficient: the running coupling is undefined because there is no coupling, not constant; the beta function is zero; the four observables that would measure the running (the $R$ ratio, the jet rate, the scaling violations and the $\alpha_s$ extraction) all need a vertex and are outside; the masses do not run either, because the anomalous dimension is zero; and the display's asymptotic freedom, Landau pole and dimensional transmutation have no counterpart. -->
-
-### The Effective Theory
-
-<!-- **The slot places the free layer inside an expansion.** $\mathcal L_{\mathrm{free}}$ is the
-     dimension-four term of $\mathcal L_{\mathrm{eff}}=\mathcal L_{\mathrm{free}}+\sum_{n>4}c_n\mathcal
-     O_n/M^{n-4}$, matched at the heavy scale, with the tower above it as the correction. **The claim** is the
-     distinction the corpus draws between two kinds of error: a truncation leaves a power of a ratio and owes
-     an error bar, while a deletion leaves the interaction itself, so the free layer's error is
-     interaction-sized and the quantity that would set a bar is the one set to zero. The slot closes the
-     category's accounting — the layer is exact as a case and approximate as a description of anything that
-     couples — and it is the bridge from this category to the tower. -->
-
-<a href="articles_physics/the-free-effective-theory-the-leading-term-and-the-interaction-sized-error.html">The Free Effective Theory: The Leading Term and the Interaction-Sized Error</a>
-<!-- the free layer as the dimension-four leading term of the effective expansion: $\mathcal L_{\mathrm{eff}}=\mathcal L_{\mathrm{free}}+\sum_{n>4}c_n\mathcal O_n/M^{n-4}$; the matching at the heavy scale; the power counting of the tower; the two kinds of error, truncation and deletion, and why the free layer's is the second; the decoupling of the heavy fields; and the free layer's place as the SMEFT's dimension-four term. -->
-
-### The Gauge Promotion, the Anomaly and the Axioms
-
-<!-- **The slot states the symmetry that survives and the one that does not.** The massless sector keeps its
-     gauge invariance and has no vertex to spend it on, so the invariance is present and unused; the massive
-     sector loses it to the Proca mass, whose longitudinal polarisation is the mass's direction, and the
-     Stueckelberg form rewrites that vector as a gauge theory with an extra scalar. The BRST complex is
-     trivial and the anomaly vanishes, the triangle needing a vertex. **The claim** is that de-gauging does
-     not break the symmetry but removes the charges: what remains is a redundancy of the description and not a
-     force, which is why the slot supplies neither a gauged generator nor an interacting Ward identity. -->
-
-<a href="articles_physics/the-free-gauge-structure-invariance-without-a-vertex.html">The Gauge Structure of the Free Layer: Invariance Without a Vertex</a>
-<!-- the free layer's symmetry content: the massless sector keeps the gauge invariance and has no vertex to produce, so the invariance is present and unused; the massive sector loses the invariance to the Proca mass, and the longitudinal polarisation is the mass's direction; the Stueckelberg form rewrites the massive vector as a gauge theory with an extra scalar; the BRST is trivial; and the anomaly is zero because the triangle diagram needs a vertex. -->
-
-### From the Element to the Fluid Equations
-
-<!-- **The slot reads the field as a fluid, and the reading is exact.** Three charts, one per carrier: the
-     Madelung chart $h=\sqrt{\rho}e^{iS/\hbar}$ with $u_\mu=\partial_\mu S/m$, the Dirac frame, and the vector
-     chart $A_\mu=\varrho\,u_\mu$. The currents, the Euler equations and the stress follow from the field
-     equations without approximation, and the vorticity separates the carriers — zero for the scalar, the
-     field strength for the vector. **The claim** is that exactness is what the absence of a source buys: a
-     fluid with no collision term and no source needs no constitutive relation, and the free chart is the
-     kinetic chart. The band expands the one chart whose vorticity is not zero. -->
-
-<a href="articles_physics/the-free-fluids-three-charts-and-no-source.html">The Free Fluids: Three Carrier Charts and No Source</a>
-<!-- three free charts, one per carrier: the spin-1 direction, the spin-1/2 frame and the spin-0 momentum; no source, so the three fluids are independent and not a multi-fluid; the free chart is the exact kinetic chart. -->
-
-#### The Vector Chart
-
-<a href="articles_physics/the-free-fluids-vector-chart-vorticity-stress-and-the-absent-source.html">The Free Fluid's Vector Chart: Vorticity, Stress and the Absent Source</a>
-<!-- the Proca field as a fluid: the density–velocity decomposition, the vorticity as the field strength, the Clebsch representation, the stress decomposition, the free Euler and vorticity equations, and the no-source theorem; the massless limit fails at the null field, and the source is zero because the charge is zero. -->
-
-### From the Fluid Equations to the Thermodynamic Equations
-
-<!-- **The slot makes the fluid a substance.** The partition function factorises over the modes, $\ln
-     Z=\mp\sum_k\ln(1\mp e^{-\beta\omega_k})$, so the three statistics are one sum with two signs, the
-     temperature is a single parameter, and the state is a trace over the Fock space; the KMS condition
-     defines it, and the equation of state and the entropy are exact. **The claim** is that thermality is
-     imposed here and not reached: with no collision term there is nothing to equilibrate, so one temperature
-     is a premise of the state and not a result of dynamics. The bands compute the same state in imaginary
-     time and state the entropy current, conserved exactly and producing nothing by the same absence. -->
-
-<a href="articles_physics/the-free-gases-three-statistics-and-one-temperature.html">The Free Gases: Three Statistics and One Temperature</a>
-<!-- the free layer's thermodynamic face: the partition function $\ln Z=\mp\sum_k\ln(1\mp e^{-\beta\omega_k})$ factorises over the modes; the three statistics are Bose–Einstein, Fermi–Dirac and Maxwell–Boltzmann; the one temperature is the statement that the free Hamiltonian is a sum and the thermal state is one exponential; the KMS condition defines the state; and the equation of state and the entropy are exact, with no collision term. -->
-
-#### The Thermal Field
-
-<a href="articles_physics/the-free-thermal-field-the-matsubara-modes-and-the-thermal-propagator.html">The Free Thermal Field: The Matsubara Modes and the Thermal Propagator</a>
-<!-- the imaginary-time computation of the free gas: the compact time, the Matsubara modes, the thermal propagator, the free energy, the KMS periodicity and the continuation; the free layer's thermal state computed mode by mode, with no self-energy. -->
-
-#### The Entropy Current
-
-<a href="articles_physics/the-free-entropy-current-local-thermal-equilibrium-without-collisions.html">The Free Entropy Current: Local Thermal Equilibrium Without Collisions</a>
-<!-- the entropy current as the density times the velocity; its conservation from the continuity and Euler equations; the zero collision term and the zero H-theorem production; the local thermal state and the local KMS condition; and the absence of viscosity and heat conduction. -->
-
-### The Particular Cases and Approximations
-
-<!-- **The slot is the case tree's floor.** The four leaves — Maxwell, Proca, Dirac and Klein–Gordon — are
-     stated one by one, each with its density, its equation, its propagator and its ledger, and the check is
-     that the leaves' rows and parameters are the free ledger restricted to the leaf. **The claim** is that
-     the free layer's particular cases are its leaves and not further limits: the massless, non-relativistic
-     and static limits delete a term and are tabled where the equation they modify is stated, and the layer's
-     particular solutions belong to the categories below it, where the same equations carry a source. The slot
-     therefore closes the sixteen and adds no row to the four. -->
-
-<a href="articles_physics/the-free-components-maxwell-proca-dirac-and-klein-gordon.html">The Free Components: Maxwell, Proca, Dirac and Klein–Gordon</a>
-<!-- the four leaves of the free layer: Maxwell (massless vector, one row, no parameter), Proca (massive vector, two rows, one parameter), Dirac (fermion, two rows, one parameter) and Klein–Gordon (scalar, two rows, one parameter); each leaf's density, equation, propagator and ledger; the case tree display → free layer → leaf; and the check that the four leaves' rows and parameters are the free ledger restricted to the leaf. -->
-
-### Neighbouring Objects, Deformations and Branches Not Taken
-
-<!-- **The shelf holds the statements the layer inherits and does not own.** Four are the free kinematics the
-     quantum category used to open with and now names as standing here — the three wavenumbers, the
-     biquaternion d'Alembertian and its Green's functions, helicity, and the conformal massless limit. Four
-     more are the run that states wave–particle duality as a property of the transform: where the symbol
-     vanishes, the rank it loses, the three positions a zero can take, and the weight a level set carries,
-     with the run's two carrier readings kept where the carriers are. One is the framework's own equation, the
-     differentiable field and its primary equation. Every entry is cited by the rungs that use it; none is a
-     property of the free layer, which is why they sit in this shelf and not in the eighteen slots. -->
-
-#### Neighbouring Objects
-
-<a href="articles_physics/wave-particle-duality-and-the-fourier-transform.html">Wave–Particle Duality and the Fourier Transform</a>
-<!-- the general property, the two forms and the two descriptions, the switch, the Schrödinger worked case,
-     where the transcription stops and when the wave dies; read as the transform that states the duality. -->
-
-<a href="articles_physics/wave-particle-duality-and-the-count-of-degrees-of-freedom.html">Wave–Particle Duality and the Count of Degrees of Freedom</a>
-<!-- the symbol and its rank, the rank on and off the cone, the two circular directions, what the lost
-     direction means, three counts and one rank; read as the count the transform makes possible. -->
-
-<a href="articles_physics/wave-particle-duality-and-the-three-positions-of-one-zero.html">Wave–Particle Duality and the Three Positions of One Zero</a>
-<!-- the one zero and the three positions it can take — on the real axis, on the imaginary line, off both —
-     the width as a coordinate, decay, what the three positions do to the duality. -->
-
-<a href="articles_physics/wave-particle-duality-and-the-weight-of-a-level-set.html">Wave–Particle Duality and the Weight of a Level Set</a>
-<!-- the set and its measure, the weight of a level set, the three shapes of symbol and their weights, where
-     the weight becomes infinite, the reach of a state, the cut that cannot be sharp and the tail it forces. -->
-
-<a href="articles_physics/the-differentiable-field-one-primary-equation-and-the-linear-sector.html">The Differentiable Field: One Primary Equation and the Linear Sector</a>
-<!-- what the corpus takes as input, the primary equation, the three corpus objects the gradient meets, what
-     the derivation buys and what it costs, the fork between product-first and conjugation-first, and where
-     the two agree. -->
-
-<a href="articles_physics/the-three-wavenumbers-of-a-particle.html">The Three Wavenumbers of a Particle</a>
-<!-- the wave-number biquaternion, the three wavenumbers and their relation, the mass, momentum and energy
-     forms, the ladder, the non-relativistic criterion and limit, the classical limit in wavelengths and the
-     massless case; read as the coordinates a scale names. -->
-
-<a href="articles_physics/the-biquaternion-dalembertian-and-its-greens-functions.html">The Biquaternion D'Alembertian and Its Green's Functions</a>
-<!-- the biquaternionic gradient, the d'Alembertian as a norm, the Green's function's defining equation, the
-     invariant kernel, the massive operator, the first-order kernel, the shifted gradient and the generalized
-     Maxwell–Dirac equation, the kernels and the involutions. -->
-
-<a href="articles_physics/helicity-in-biquaternionic-form.html">Helicity in Biquaternionic Form</a>
-<!-- the operator and the declared axis, the orbital part dropping out, the fundamental and higher carriers,
-     reversal, rotation and boost, the little group, the massless momentum as a zero divisor, rank one as
-     factorisability, helicity as the weight of the scaling, the singular massless limit, chirality against
-     helicity. -->
-
-<a href="articles_physics/conformal-invariance-and-the-massless-limit-in-biquaternionic-form.html">Conformal Invariance and the Massless Limit in Biquaternionic Form</a>
-<!-- the conformal group and the massless equation, the covariance, the two-point function, the massless
-     limit, the dilation Ward identity and the improved trace, the Maxwell case, the massless Dirac field and
-     the scattering statement. -->
-
-#### Deformations, Speculative Sectors and External Programmes
-
-<!-- to write: deformations of the free density; the layer has no vertex to deform, so this is empty by
-     construction. -->
-
-#### Branches Not Taken
-
-<!-- to write: the interacting branches the free layer declines; the layer's own branch is the de-gauged
-     one. -->
-
 ## Biquaternion Universe Relativistic Quantum Theory
 
 ### Generalities
 
-<!-- the quantum section's generalities: which elements are fundamental and which derived; the foundations, the structure and the framework stated whole; the centre as the classical sector; angular momentum, spin and the determination of the possible spins; the ontology of the state; the path integral; and the measurement problem. The free kinematics that used to open the section — the three wave numbers, the d'Alembertian and its Green's functions, helicity, and conformal invariance with the massless limit — now stand in *Biquaternion Universe Force-Free* and are not repeated here. -->
+<!-- the quantum section's generalities: which elements are fundamental and which derived; the foundations, the structure and the framework stated whole; the centre as the classical sector; angular momentum, spin and the determination of the possible spins; the ontology of the state; the path integral; and the measurement problem. The free kinematics that used to open the section — the three wave numbers, the d'Alembertian and its Green's functions, helicity, and conformal invariance with the massless limit — now stand in *Biquaternion Universe Particle Standard Model Force-Free* and are not repeated here. -->
 
 <a href="articles_physics/fundamental-and-derived-elements-in-the-biquaternion-framework.html">Fundamental and Derived Elements in the Biquaternion Framework</a>
 <!-- the sorting criterion; the stipulated base; the conjugations as derived; the two-sector split as derived; the trace form; the scalar imaginary; the polar decompositions as derived; the sorting. -->
@@ -4671,7 +4804,7 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 ### Spin 1/2
 #### The content
 <!-- the free content of the spin-half module — the antilinear structure with its two kinds of mass, and
-     Kramers degeneracy and antiunitary symmetry — stands in *Biquaternion Universe Force-Free*. Nothing of
+     Kramers degeneracy and antiunitary symmetry — stands in *Biquaternion Universe Particle Standard Model Force-Free*. Nothing of
      the content rung is specific to the coupled layer, so the rung is empty here. -->
 
 #### The action
@@ -5041,7 +5174,7 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 ### The Free Theory
 
 <a href="articles_physics/canonical-quantization-of-the-biquaternion-maxwell-field.html">Canonical Quantization of the Biquaternion Maxwell Field</a>
-<!-- the Maxwell field's quantisation, reused from *Biquaternion Universe Electrodynamics* -->
+<!-- the Maxwell field's quantisation, reused from *Biquaternion Universe Quantum Electrodynamics* -->
 
 <a href="articles_physics/canonical-quantization-of-the-biquaternion-dirac-field.html">Canonical Quantization of the Biquaternion Dirac Field</a>
 <!-- the Dirac field's quantisation, reused from this category's parent -->
@@ -5426,7 +5559,7 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 #### The fluid's equations and their solutions
 
 <a href="articles_physics/schrodinger-fluid-equations-from-the-polar-action.html">Schrödinger Fluid Equations from the Polar Action: Continuity and Guidance as Two Euler–Lagrange Equations</a>
-<!-- the polar action varied in its eight coordinates; the phase's equation as continuity for the phase momentum, which is the charge density and not the proper density; the scale's equation as the guidance equation with Madelung's quantum potential, and the quantum potential as the scale's gradient energy that no frame term reaches; the four vanishing momenta and the frame that is therefore not transported; continuity independent of the frame's equations while guidance is not; the central class as Madelung's pair, standard since 1927, and the general word as the same pair with the frame in the potential; what the route adds — one fluid equation per coordinate — and what it relabels -->
+<!-- the polar action varied in its eight coordinates; the phase's equation as continuity for the phase momentum, which is the charge density and not the proper density; the scale's equation as the guidance equation with Madelung's quantum potential, and the quantum potential as the scale's gradient energy that no frame term reaches; the four vanishing momenta and the frame that is therefore not transported; continuity independent of the frame's equations while guidance is not; the central class as Madelung's pair, standard since 1927, and the general word as the same pair with the frame in the potential; what the route adds — one fluid equation per coordinate — and what it relabels; **the viscosity bar that does not transfer**, the second-order parity argument having nothing to say where first order in time is the equation itself, so that inviscidity survives as an anti-linear involution $\mathcal{T}:\tilde\Xi(r'_t)\mapsto\tilde\Xi^{*}(-r'_t)$; and the three quantities the first derivative no longer has — the norm bound and $\gamma$, the second sheet, the mass shell — each a property of the order of the equation and not of the correspondence. -->
 
 <a href="articles_physics/charged-schrodinger-fluid-equations-from-the-polar-action.html">The Charged Schrödinger Fluid from the Polar Action: The Connection Shifts the Potential and Not the Continuity</a>
 <!-- the coupled polar action varied; the connection as a central imaginary addition that joins the phase's bracket and no other, so continuity survives with the mechanical momentum as the velocity and Madelung's quantum potential is charge-blind; the vorticity as an identity of the chart rather than of the equation, $\vec\omega=\varkappa\vec B/m$ because the curl of a gradient vanishes; the quadratic term in $A$ as the interaction and the reason the stress is gauge-invariant; the chart's redundant direction as the phase, whose conjugate momentum is the charge; the four vanishing momenta unchanged -->

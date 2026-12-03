@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The question.** This is the effective-theory slot of *Biquaternion Universe Electrodynamics*, and its question is
+**The question.** This is the effective-theory slot of *Biquaternion Universe Quantum Electrodynamics*, and its question is
 what the category becomes below the electron mass. Above the cut the charged fermion is a degree of freedom; below it
 the fermion is gone and its loop is a set of local coefficients multiplying powers of the field strength. The article
 states what the category becomes below the electron mass: Maxwell plus four field-strength powers, with coefficients

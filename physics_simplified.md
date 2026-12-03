@@ -113,6 +113,14 @@
 <a href="articles_physics_simplified/three-gaps-in-the-standard-model_simplified.html">Three Gaps in the Standard Model: Dark Matter, Baryogenesis and the Sphaleron (simplified)</a>
 <!-- two exact failures and one success that forbids its own use: the missing mass at $\Omega_{\mathrm{DM}}h^2=0.1200$ against $\Omega_b h^2=0.02237$, with the model's matter content accounting for $15.7\%$ of the budget and no knob to turn because the spectrum is closed, so the failure is in the list of objects and not in the nineteen values; the inventory examined one by one, and the cleanest exclusion in the model, $N_\nu=2.9963\pm0.0074$ from the $Z$ width, shutting the fourth-generation door twice; direct detection fourteen orders below a weak cross-section; then the matter excess $\eta=6.1\times10^{-10}$, the Jarlskog invariant $J=3.13\times10^{-5}$ and the eleven orders it is short by; the Sakharov scorecard in which all three conditions hold nominally and each fails quantitatively, $B-L$ conserved exactly so the answer from a symmetric start is zero and not merely small; the anomaly identity $\partial_\mu j^\mu_B=N_g g^2F\tilde F/32\pi^2$; the sphaleron, $E_{\mathrm{sph}}=9.0$ TeV, with the rate table and a proton lifetime above $10^{160}$ years; instanton against sphaleron — Euclidean against Minkowski, solution against saddle point, self-dual against not — and the exact reason the corpus hosts the first and not the second, the biquaternion topological machinery being a self-duality machinery while the sphaleron admits no algebraic shortcut; the crossover for any $m_H>72$ GeV and $T_c=159.5$ GeV, so the third Sakharov condition fails outright; leptogenesis as the one route the corpus can build, $B=28L/79$, existing as a by-product of the Majorana and seesaw articles; and what the framework does not supply, item by item. -->
 
+<!-- **the criterion, and why there is no prediction.** Four conditions: a framework-specific quantity, a fixed
+     scale, an observable, resolution. The barrier: the algebra is $M_2(\\mathbb{C})$ plus Minkowski space,
+     dimensionless, so every algebraic quantity is standard. Agreement across every domain is transcription's
+     effect. Nine of ten candidates fail S1; the tenth — the entropy functional — moved from unverified to
+     verified and identical, which is the pattern. Three routes out, judged by forced or inserted. -->
+
+<a href="articles_physics_simplified/what-would-count-as-a-test-the-four-conditions-and-the-barrier-of-empirical-equivalence_simplified.html">What Would Count as a Test: The Four Conditions and the Barrier of Empirical Equivalence</a>
+
 ### Conventions & Notations
 
 <a href="articles_physics_simplified/algebra-and-element-conventions_simplified.html">Algebra and Element Conventions (simplified)</a>
@@ -727,10 +735,10 @@
 <!-- the action and what a symmetry is; the current of the central phase; translation invariance and the conserved four-momentum; the energy–momentum of the field; Lorentz invariance and the angular-momentum bivector; what is inherited, added and interpretation. -->
 
 <a href="articles_physics_simplified/stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form_simplified.html">Stress–Energy, Conservation Laws and the Field Action in Biquaternionic Form: The Canonical Tensor, Its Improvement and Its Ambiguity (simplified)</a>
-<!-- the field action in biquaternion form; Noether's theorem and the stress–energy of translation; the scalar field stress–energy; the electromagnetic stress–energy as a bigeneral quaternionic bilinear; the conservation law for field and matter; **and the improvement, because it is one step and was being read as two articles**: the canonical tensor and the one-line identity that its antisymmetric part is minus the divergence of the spin density; the improvement as a superpotential, conservation and the total four-momentum preserved by the antisymmetry; symmetry demanded by three readers, gravity, the fluid and the algebra's four-component time row, which agree; the superpotential freedom that survives, with the conformal trace term, so that the stress at a point is not fixed by the field alone; and the fluid's stress, the spin fluid's couple stress, the Frenkel condition and the Korteweg stress that is constitutive and not bookkeeping. -->
+<!-- the field action in biquaternion form; Noether's theorem and the stress–energy of translation; the scalar field stress–energy; the electromagnetic stress–energy as a bigeneral quaternionic bilinear; the conservation law for field and matter; **and the improvement, because it is one step and was being read as two articles**: the canonical tensor and the one-line identity that its antisymmetric part is minus the divergence of the spin density; the improvement as a superpotential, conservation and the total four-momentum preserved by the antisymmetry; symmetry demanded by three readers, gravity, the fluid and the algebra's four-component time row, which agree; the superpotential freedom that survives, with the conformal trace term, so that the stress at a point is not fixed by the field alone; and the fluid's stress, the spin fluid's couple stress, the Frenkel condition and the Korteweg stress that is constitutive and not bookkeeping.  the element and its count, ten components against eight, so the element is the time row; the three readings — scalar part as density, $\natural$ norm as the dominant-energy condition, and its vanishing as the cone; and why the spin needs no slot; -->
 
 <a href="articles_physics_simplified/the-minimal-coupling-in-biquaternionic-form_simplified.html">The Minimal Coupling in Biquaternionic Form (simplified)</a>
-<!-- the global phase symmetry; making the symmetry local; the connection and the covariant derivative; the field strength as the curvature; the minimal-coupling principle and the Maxwell field; the non-abelian extension and where the gap is; the mass term and the axial symmetry. -->
+<!-- the global phase symmetry; making the symmetry local; the connection and the covariant derivative; the field strength as the curvature; the minimal-coupling principle and the Maxwell field; the non-abelian extension and where the gap is; the mass term and the axial symmetry; and why the prescription attaches to the chiral pair and **cannot** attach to the two-sided form — that form's only continuous central symmetry is the real rescalings, since the antilinear mass term scales by the conjugate phase, so there is no $\mathrm{U}(1)$ to localize. -->
 
 <a href="articles_physics_simplified/the-covariant-derivative-and-connection-in-biquaternionic-form_simplified.html">The Covariant Derivative and Connection in Biquaternionic Form (simplified)</a>
 <!-- the covariant derivative and its components; the covariant derivative as a derivation; local covariance and what it forces; the connection as a orbit; the curvature as the commutator of covariant derivatives; the covariant square and the curvature term; the representative and the gravitational connection; the making local/variation commutativity of the internal case and its failure for the standard gravitational coupling, and an external construction in which one algebra-valued connection carries both the local $U(1)$ and the Lorentz connection. -->
@@ -1602,6 +1610,20 @@
 <a href="articles_physics_simplified/the-thermodynamics-of-a-quantum-fluid-status-of-the-derivation_simplified.html">The Thermodynamics of a Quantum Fluid: Status of the Derivation (simplified)</a>
 <!-- the ledger; framework content against the four transcription articles — the moving-frame partition function, the curved-spacetime KMS, the Tolman temperature and the causal dissipative fluid — which carry their source's argument and not this section's; the two modular-Hamiltonian articles, now one geometric and one gravitational, still unmerged; the questions the section leaves open, and why it stops where it does. -->
 
+### The Informational Sector: Composition, Entanglement and Entropy
+
+<!-- **Stated once here**; the other four categories give their instance. The count $3\to15$ with nine
+     correlations forbids the element route, so the module composes; $\mathbb{B}\otimes_\mathbb{C}\mathbb{B}
+     \cong M_4(\mathbb{C})$; the partial star fails ($-2i\mathrm I_4$); the corners collapse,
+     $(i\vec e_\mu)\otimes(i\vec e_\mu)=-\vec e_\mu\otimes\vec e_\mu$; four of eight candidates are states
+     ($\epsilon_1\epsilon_2\epsilon_3=+1$); the central bit is frozen; the concurrence is a form and not an
+     expectation; monogamy is $C_{AB}^2+C_{AC}^2+\lvert\vec s_A\rvert^2\le1$; strong subadditivity is strict
+     by $\log2$ on GHZ; the area law is a count of cuts. The three canonical forms share two Gram matrices and
+     $Q=(1,i)$ separates them; teleportation exhibits the resource as a state, no-signalling as the blind
+     marginal, no-cloning as the same identity. -->
+
+<a href="articles_physics_simplified/the-informational-sector-composition-entanglement-and-entropy_simplified.html">The Informational Sector: Composition, Entanglement and Entropy</a>
+
 ### The Particular Cases and Approximations
 
 <!-- the machinery every case in the corpus uses, at no group and with no model's numbers. A regime is a corner of this
@@ -2218,6 +2240,17 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      and the gas is exact, at the vacuum, as in [the mean-field fluid](articles_physics/the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill.html).
      **What the band cannot supply is the temperature itself**: $\rho_{k}$ is an amplitude and not an occupation, so the
      thermal parameter enters from outside the action. -->
+
+### The Informational Sector: Composition, Entanglement and Entropy
+
+<!-- the instance; the construction is *Generic Model*, §*The Informational Sector*. **The split is a grading,
+     not superselection**: the centre is $\mathbb{C}\mathrm I$, so no central projection exists. **A trivial
+     centre is not one sector**: phases are labelled by characters, and the mean-field magnet at $T=0.8$
+     gives $\pm0.7104118$ with the symmetric mixture at zero field. **Within** $\mathbb{B}_\Psi$ the Generic
+     chain holds; **between** the summands there is no reduced state, so the rule is a direct sum over
+     phases. -->
+
+<a href="articles_physics_simplified/the-informational-sector-in-the-primordial-model-the-grading-the-gelfand-route-and-the-three-densities_simplified.html">The Informational Sector in the Primordial Model: The Grading, the Gelfand Route, and the Three Densities</a>
 
 ### The Particular Cases and Approximations
 
@@ -3403,7 +3436,7 @@ each writing shows and hides; the invariant content; what is not a rewriting; an
 <!-- the probe's Wong equations: $m\,du_\mu/d\tau=g_sF_{a,\mu\nu}Q^au^\nu$ and $dQ^a/d\tau=-g_sf^{abc}A_{b,\mu}Q^cu^\mu$; the colour charge rotates in the adjoint and its Casimir is conserved; the Abelian limit is the Lorentz force. **The probe approximation**: the background is prescribed, the backreaction is dropped, and confinement is outside. The framework supplies the $SU(3)_c$ connection as the kernel of the primordial $SU(4)$ connection and the guidance equation's commutator term; the Wong equation is the vector-charge limit of that term. -->
 
 <a href="articles_physics_simplified/the-weak-force-in-biquaternionic-form_simplified.html">The Weak Force in Biquaternionic Form (simplified)</a>
-<!-- the process, the four-fermion contact and its accuracy; the $V-A$ current; the vector and axial vertices as cells; the chiral vertex as a single cell with informational left multiplier and Peirce-nilpotent right multiplier; the square identity $(\Gamma_\mu(g_V-g_A\chi))^2=g_{\mu\mu}(g_V^2-g_A^2)I_4$ and the criterion that the vertex is null exactly at $|g_A|=|g_V|$; parity reversing the axial weight $g_A\mapsto-g_A$, with maximal violation at $|g_A|=|g_V|$; the neutral current off the null point at $|g_A/g_V|=13.3$; two adjacent weak vertices vanishing for every index pair, which is the chirality flip the pion ratio measures; the muon lifetime and the pion ratio recomputed; what the coupling, the left-only selection, the generations and the mixing import. -->
+<!-- the process, the four-fermion contact and its accuracy; the $V-A$ current; the vector and axial vertices as cells; the chiral vertex as a single cell with informational left multiplier and Peirce-nilpotent right multiplier; the square identity $(\Gamma_\mu(g_V-g_A\chi))^2=g_{\mu\mu}(g_V^2-g_A^2)I_4$ and the criterion that the vertex is null exactly at $|g_A|=|g_V|$; parity reversing the axial weight $g_A\mapsto-g_A$, with maximal violation at $|g_A|=|g_V|$; the neutral current off the null point at $|g_A/g_V|=13.3$; two adjacent weak vertices vanishing for every index pair, which is the chirality flip the pion ratio measures; the muon lifetime and the pion ratio recomputed; what the coupling, the left-only selection, the generations and the mixing import. **and the Møller asymmetry written out**: $A_{\mathrm{PV}}=-m_eE_{\mathrm{beam}}\,(G_{\mathrm F}/\sqrt2\pi\alpha)\,4\sin^2\theta/(3+\cos^2\theta)^2\,Q_{W,e}$, linear in the axial coupling and proportional to $Q_{W,e}=1-4\sin^2\theta_W$, so it vanishes at $\sin^2\theta_W=\tfrac14$ where the vertex is purely axial and not where it is null; E158 measures $-131\pm14\pm10$ ppb and MOLLER targets $-4\times10^{-8}$; -->
 
 ### The Promotion
 
@@ -3611,6 +3644,11 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
      modulus and the flow is pure gauge, and the pressure is the free energy's derivative. **The closure therefore waits on the
      free energy and not on the fluid**, since the three tests are the master section's and are not restated per band. -->
 
+### The Informational Sector: Composition, Entanglement and Entropy
+
+<!-- this model's instance only; the construction is *Generic Model*. **The open question**: is a family label
+     a tensor factor or a direct-sum sector? Until it is answered the slot has no article, and it says so. -->
+
 ### The Particular Cases and Approximations
 
 #### The Standard Model Lattice
@@ -3641,9 +3679,9 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 <a href="articles_physics_simplified/the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute_simplified.html">The Approximation Lattice: Six Coordinates, Eight Corners, and Why the Limits Do Not Commute (simplified)</a>
 <!-- the complete Lagrangian as the origin of a six-dimensional lattice — loop order, $v/c$, $p/\Lambda$, coupling, $1/N$ with the gradient, and the adiabatic ratio — with the values of each; why six and not one; and the two pairs of limits that do not commute, the Thomas precession as the commutator of the loop cut with the velocity cut and the anomalous moment as the commutator of the derivative cut with the loop cut. -->
 <a href="articles_physics_simplified/the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case_simplified.html">De-Gauging: Nineteen Parameters to Ten, and the Free Layer as a Particular Case (simplified)</a>
-<!-- the axis the six coordinates do not cover: an expansion keeps the parameter count and a specialisation changes it, so de-gauging is not a corner of the lattice but the arrow from the general display to *Biquaternion Universe Force-Free*; the general case's name, that the display is $\mathcal L^{(4)}$, the leading term of the SMEFT Lagrangian, so the free layer is a particular case of SMEFT at that order and not of its tower; the naive limit and why it fails, since at fixed $v$ it sends $M_W$, $m_f$ and $m_h$ to zero and yields a massless theory and not the free Proca layer; the ray that holds the masses, $g,g_{\mathrm Y},y_f,\varpi_{\mathrm{cpl}}\to0$ with $v\to\infty$ at fixed $gv$, $y_fv$, $\sqrt{\varpi_{\mathrm{cpl}}}\,v$, and why the order of $g$ and $v$ is the whole result; the row-by-row run giving $29$ survivors against $20$ casualties with each coefficient's rate, $\mathcal{O}(1/v)$ for $hVV$, $h^3$ and $h\bar ff$, $\mathcal{O}(1/v^2)$ for $hhVV$ and $h^4$, $\mathcal{O}(g)$ for the five gauge–fermion rows; the free Lagrangian the surviving rows assemble, $\mathcal L_{\mathrm{free}}=-\tfrac14\sum F^2+\tfrac12(\partial h)^2-\tfrac12m_h^2h^2+\bar{\tilde\Xi}_f(i\slashed\partial-m_f)\tilde\Xi_f+\tfrac12M_W^2W^2+\tfrac12M_Z^2Z^2$, and the four free equations it varies to, split nine massless generators against three Proca; the four-link chain $\mathcal L_{\mathrm{SMEFT}}\to\mathcal L^{(4)}\to\mathcal L_{\mathrm{free}}\supsetneq\mathcal L_{\text{Force-Free}}$ with each arrow labelled remove, change, preserve, and the field-content truncation that closes the last gap; the four counts that move together, $49\to29$ rows, $53\to0$ vertices with only two-point structure left, $20\to10$ blocks as $29-11-8$, and $19\to10$ parameters; the four of the eight lines that survive and their identification with the four free Lagrangian types, curvatures to electromagnetism, rows $5$ and $6$ to Klein–Gordon on a real scalar, rows $48$ and $49$ to Proca, the surviving part of line five to Dirac, which answers why the category has four and not five, with the scalar line an inclusion rather than an identity; the corpus's own trichotomy $10+1+8$ and the nine that go, with $\theta_W$ surviving as the determined ratio $M_W/M_Z$, the four mixing parameters removed by rephasing, and $\theta_{\mathrm{QCD}}$ multiplying nothing; the twelve mass numbers from ten parameters, the two vector masses standing as independent Proca masses instead of as images of $g$ and $v$; the composition with each corner, cases $1$ to $7$ giving free particulars at Case 2 as the canonical one, $3$ and $4$ as the layer's non-relativistic faces, $6$ well defined and empty because $G_F\propto g^2/M_W^2$, $7$ the one that keeps $p=\varepsilon/3$, and case $8$ excluded because it has no expansion to compose with; and the failures with the radius, no binding since $13.6$ eV is $\alpha^2m_e$, no width, no running, no anomaly, no condensate since $v\to\infty$, $\mathrm{SU}(1)$ at zero generators, and no error bar because the quantity that would set one is the one set to zero. -->
+<!-- the axis the six coordinates do not cover: an expansion keeps the parameter count and a specialisation changes it, so de-gauging is not a corner of the lattice but the arrow from the general display to *Biquaternion Universe Particle Standard Model Force-Free*; the general case's name, that the display is $\mathcal L^{(4)}$, the leading term of the SMEFT Lagrangian, so the free layer is a particular case of SMEFT at that order and not of its tower; the naive limit and why it fails, since at fixed $v$ it sends $M_W$, $m_f$ and $m_h$ to zero and yields a massless theory and not the free Proca layer; the ray that holds the masses, $g,g_{\mathrm Y},y_f,\varpi_{\mathrm{cpl}}\to0$ with $v\to\infty$ at fixed $gv$, $y_fv$, $\sqrt{\varpi_{\mathrm{cpl}}}\,v$, and why the order of $g$ and $v$ is the whole result; the row-by-row run giving $29$ survivors against $20$ casualties with each coefficient's rate, $\mathcal{O}(1/v)$ for $hVV$, $h^3$ and $h\bar ff$, $\mathcal{O}(1/v^2)$ for $hhVV$ and $h^4$, $\mathcal{O}(g)$ for the five gauge–fermion rows; the free Lagrangian the surviving rows assemble, $\mathcal L_{\mathrm{free}}=-\tfrac14\sum F^2+\tfrac12(\partial h)^2-\tfrac12m_h^2h^2+\bar{\tilde\Xi}_f(i\slashed\partial-m_f)\tilde\Xi_f+\tfrac12M_W^2W^2+\tfrac12M_Z^2Z^2$, and the four free equations it varies to, split nine massless generators against three Proca; the four-link chain $\mathcal L_{\mathrm{SMEFT}}\to\mathcal L^{(4)}\to\mathcal L_{\mathrm{free}}\supsetneq\mathcal L_{\text{Force-Free}}$ with each arrow labelled remove, change, preserve, and the field-content truncation that closes the last gap; the four counts that move together, $49\to29$ rows, $53\to0$ vertices with only two-point structure left, $20\to10$ blocks as $29-11-8$, and $19\to10$ parameters; the four of the eight lines that survive and their identification with the four free Lagrangian types, curvatures to electromagnetism, rows $5$ and $6$ to Klein–Gordon on a real scalar, rows $48$ and $49$ to Proca, the surviving part of line five to Dirac, which answers why the category has four and not five, with the scalar line an inclusion rather than an identity; the corpus's own trichotomy $10+1+8$ and the nine that go, with $\theta_W$ surviving as the determined ratio $M_W/M_Z$, the four mixing parameters removed by rephasing, and $\theta_{\mathrm{QCD}}$ multiplying nothing; the twelve mass numbers from ten parameters, the two vector masses standing as independent Proca masses instead of as images of $g$ and $v$; the composition with each corner, cases $1$ to $7$ giving free particulars at Case 2 as the canonical one, $3$ and $4$ as the layer's non-relativistic faces, $6$ well defined and empty because $G_F\propto g^2/M_W^2$, $7$ the one that keeps $p=\varepsilon/3$, and case $8$ excluded because it has no expansion to compose with; and the failures with the radius, no binding since $13.6$ eV is $\alpha^2m_e$, no width, no running, no anomaly, no condensate since $v\to\infty$, $\mathrm{SU}(1)$ at zero generators, and no error bar because the quantity that would set one is the one set to zero. -->
 <a href="articles_physics_simplified/the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon_simplified.html">The Electromagnetic Projection: Nineteen Parameters to Ten, and Why No Coupling Limit Reaches the Photon (simplified)</a>
-<!-- the second specialisation, and the one the ray cannot make: the charge is bounded by the couplings it is made of, $e=g g_{\mathrm Y}/\sqrt{g^2+g_{\mathrm Y}^2}\le\min(g,g_{\mathrm Y})$, so de-gauging forces $e\to0$ and its Maxwell field is free in the exact sense that nothing is charged, which is what separates *Biquaternion Universe Electrodynamics* from the free layer; the converse, that holding $e\ne0$ holds at least part of the gauge structure and so no coupling limit removes the other carriers; the move, a projection of the group onto its unbroken abelian factor, $Q=T_3+Y$, plus a decoupling of $W$, $Z$ and $h$ with error $(E/M)^2$, of which only the projection changes the count; the photon's masslessness as the absence of a row rather than an imposed condition, since rows $48$ and $49$ are both heavy; the rows that survive, twenty as $1+9+1+9$ — row $2$ the curvature, rows $13$–$21$ nine charged kinetic terms, row $26$ the single abelian vertex, rows $30$–$38$ nine masses — against twenty-nine casualties tabulated with what each discard buys, and the $20$/$29$ exchange with the free layer's counts flagged as arithmetic and not a duality; Maxwell's linearity derived from the absence of structure constants, with the six gauge self-interaction structures exactly what the projection removes, so superposition is exact and light-by-light is dimension eight; the count $19\to10$ as nine masses and $e$, with the same cardinality as the free layer and disjoint content; three fates of $\theta_W$, free in the display, determined by $M_W/M_Z$ in the free layer, absent here because no $Z$ survives, and the opposite promotion of $e$ from derived to primitive; the composition with each corner, Cases $2$–$5$ and $7$ as the classical, static, eikonal and fluid faces, Case $6$ not optional because the decoupling is its own mechanism so the sector is effective twice over at $p/\Lambda$ and $E/M_W$, and Case $8$ the reason the category has a section on media; and the failures, no $hAA$ row because a massless photon has no mass term for $(v+h)^2$ to multiply, no weak current or parity violation, no charge quantisation, no monopole since $\mathrm{d}F=0$ is exact, no running at tree level, and no dimension-four self-interaction because $F^3$ vanishes and $F^4$ is dimension eight, which is where the category's nonlinear and non-commutative articles fall outside the display. -->
+<!-- the second specialisation, and the one the ray cannot make: the charge is bounded by the couplings it is made of, $e=g g_{\mathrm Y}/\sqrt{g^2+g_{\mathrm Y}^2}\le\min(g,g_{\mathrm Y})$, so de-gauging forces $e\to0$ and its Maxwell field is free in the exact sense that nothing is charged, which is what separates *Biquaternion Universe Quantum Electrodynamics* from the free layer; the converse, that holding $e\ne0$ holds at least part of the gauge structure and so no coupling limit removes the other carriers; the move, a projection of the group onto its unbroken abelian factor, $Q=T_3+Y$, plus a decoupling of $W$, $Z$ and $h$ with error $(E/M)^2$, of which only the projection changes the count; the photon's masslessness as the absence of a row rather than an imposed condition, since rows $48$ and $49$ are both heavy; the rows that survive, twenty as $1+9+1+9$ — row $2$ the curvature, rows $13$–$21$ nine charged kinetic terms, row $26$ the single abelian vertex, rows $30$–$38$ nine masses — against twenty-nine casualties tabulated with what each discard buys, and the $20$/$29$ exchange with the free layer's counts flagged as arithmetic and not a duality; Maxwell's linearity derived from the absence of structure constants, with the six gauge self-interaction structures exactly what the projection removes, so superposition is exact and light-by-light is dimension eight; the count $19\to10$ as nine masses and $e$, with the same cardinality as the free layer and disjoint content; three fates of $\theta_W$, free in the display, determined by $M_W/M_Z$ in the free layer, absent here because no $Z$ survives, and the opposite promotion of $e$ from derived to primitive; the composition with each corner, Cases $2$–$5$ and $7$ as the classical, static, eikonal and fluid faces, Case $6$ not optional because the decoupling is its own mechanism so the sector is effective twice over at $p/\Lambda$ and $E/M_W$, and Case $8$ the reason the category has a section on media; and the failures, no $hAA$ row because a massless photon has no mass term for $(v+h)^2$ to multiply, no weak current or parity violation, no charge quantisation, no monopole since $\mathrm{d}F=0$ is exact, no running at tree level, and no dimension-four self-interaction because $F^3$ vanishes and $F^4$ is dimension eight, which is where the category's nonlinear and non-commutative articles fall outside the display. -->
 <a href="articles_physics_simplified/the-discipline-of-a-limit-truncation-error-bar-arrow-and-check_simplified.html">The Discipline of a Limit: Truncation, Error Bar, Arrow and Check (simplified)</a>
 <!-- the four requirements a corner must satisfy — the truncation with the size of the first neglected term, the explicit derivation from the eight-line Lagrangian, an independently known result reproduced, and the effect the corner provably cannot produce — with the error budget that adds independent coordinates in quadrature, the three techniques for drawing an arrow, and a failure ledger covering all seven corners. -->
 <a href="articles_physics_simplified/relativistic-quantum-theory-nineteen-parameters-to-four-and-the-fields-that-do-not-survive_simplified.html">Relativistic Quantum Theory: Nineteen Parameters to Four, and the Fields That Do Not Survive (simplified)</a>
@@ -3701,7 +3739,7 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 <!-- the $SU(2)\times U(1)$ action in two phases; the unbroken and unitary displays; the four Gauss constraints and the count eight-plus-four to nine-plus-two-plus-one; $m_W=gv/2$ and $m_Z=\sqrt{g^{2}+g'^{2}}v/2$ as couplings times a vacuum value; $Q=T^{3}+Y/2$; what a quantisation would add and the corpus does not. -->
 <a href="articles_physics_simplified/the-lagrangian-and-the-higgs-field_simplified.html">The Lagrangian and the Higgs Field (simplified)</a>
 <!-- the scalar block of the electroweak action with the connection removed; the potential as a function of one variable and the circle of minima; the four real components split into one curved and three flat directions with the $O(4)\to O(3)$ count of $4-1=3$; the variation $\Box\omicron_{\mathrm{hgs}}=\mu^{2}\omicron_{\mathrm{hgs}}-2\varpi_{\mathrm{cpl}}(\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}})\omicron_{\mathrm{hgs}}$, its radial reading and its unitary reading $\Box h+m_h^{2}h+3\lambda vh^{2}+\lambda h^{3}=0$; the mass as the curvature $m_h^{2}=2\lambda v^{2}$ with $g_{hhh}=6\lambda v=3m_h^{2}/v$, $g_{hhhh}=6\lambda=3m_h^{2}/v^{2}$ and the fixed ratio $1/v$, one number measured three times; the hypercharge current vanishing on the radial direction so that the eaten Goldstones carry it and the $Z$ inherits it; the vacuum energy $-m_h^{2}v^{2}/8$ as a number the potential produces and nothing removes; what the family adds, $\lambda$ alone, and what it does not reach, the loop-corrected potential, the running, the two bounds and the value of $m_h$ itself. -->
-## Biquaternion Universe Force-Free
+## Biquaternion Universe Particle Standard Model Force-Free
 
 <!-- the free layer of the series: the Standard Model's dimension-four display with every vertex deleted. The move
      is de-gauging, the couplings to zero along the ray that holds the masses fixed; the layer keeps the four
@@ -3782,7 +3820,7 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
      Gupta–Bleuler, the Proca commutator with three polarisations, the Dirac anticommutator and the
      Klein–Gordon commutator. The band derives the smeared field, the canonical algebra, the Fock
      representation and the statistics. **The claim** is that the promotion adds neither a parameter nor an
-     interaction; the four Fock spaces are independent because no vertex couples them. -->
+      interaction; the four Fock spaces are independent because no vertex couples them. **And the four bills**: what each quantisation costs — Dirac's second-class constraint forcing the anticommutator and a $\mathbb{Z}/2$ the algebra does not supply; Maxwell's first-class constraints demanding a representative the algebra cannot fix, since $\tilde F$ is first order. -->
 
 <a href="articles_physics_simplified/the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics_simplified.html">The Promotion of the Free Fields: Four Canonical Quantisations and Two Statistics (simplified)</a>
 
@@ -3902,6 +3940,16 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 
 <a href="articles_physics_simplified/the-free-entropy-current-local-thermal-equilibrium-without-collisions_simplified.html">The Free Entropy Current: Local Thermal Equilibrium Without Collisions (simplified)</a>
 
+### The Informational Sector: Composition, Entanglement and Entropy
+
+<!-- no counterpart: the charge is gone with the vertex, so there is nothing to be entangled with. What the slot
+     holds is a **cut**: the free vacuum is entangled across every division, and the area law read as a
+     statement about the cut is supported, while the reading as a statement about the state needs a vacuum.
+     The framework supplies the bond dimension $\log2$; the coefficient is imported. For a Gaussian free
+     state the bond count is an equality on a product of Bell pairs. -->
+
+<a href="articles_physics_simplified/the-informational-sector-in-the-force-free-layer-one-carrier-no-charge-and-the-cut_simplified.html">The Informational Sector in the Force-Free Layer: One Carrier, No Charge, and the Cut</a>
+
 ### The Particular Cases and Approximations
 
 <!-- **The slot is the case tree's floor.** The four leaves — Maxwell, Proca, Dirac and Klein–Gordon — are
@@ -3952,7 +4000,7 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 <!-- the conformal group and the massless equation, the covariance, the two-point function, the massless
      limit, the dilation Ward identity and the improved trace, the Maxwell case and the massless Dirac field. -->
 
-## Biquaternion Universe Electrodynamics
+## Biquaternion Universe Quantum Electrodynamics
 
 <!-- the abelian sector, the one place the algebra carries its carrier without a wall: the field, its two
      invariants and its potentials, with the photon as the unbroken mixture of three neutral connections; the
@@ -4005,6 +4053,8 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 <a href="articles_physics_simplified/the-time-harmonic-maxwell-operator-and-the-quaternionic-cauchy-integral_simplified.html">The Time-Harmonic Maxwell Operator and the Quaternionic Cauchy Integral (simplified)</a>
 
 <a href="articles_physics_simplified/the-parabolic-dirac-operator-and-the-fourier-reformulation-of-maxwells-equations_simplified.html">The Parabolic Dirac Operator and the Fourier Reformulation of Maxwell's Equations (simplified)</a>
+
+<a href="articles_physics_simplified/the-cokernel-of-maxwells-symbol-charge-conservation-and-the-second-condition-on-the-cone_simplified.html">The Cokernel of Maxwell's Symbol: Charge Conservation and the Second Condition on the Cone (simplified)</a>
 
 ### The Force on a Trajectory from the Guidance Equation
 
@@ -4086,6 +4136,17 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 
 <a href="articles_physics_simplified/the-photon-gas-and-the-pair-plasma-two-statistics-and-one-temperature_simplified.html">The Photon Gas and the Pair Plasma: Two Statistics and One Temperature (simplified)</a>
 
+### The Informational Sector: Composition, Entanglement and Entropy
+
+<!-- the instance whose two sides are different carriers. The qubit is the defining module, and the Lorentz
+     action is not $*$-unitary, so only $SU(2)$ preserves the state space and the pure states are the
+     celestial sphere; a mixed state is a ball attached to a four-velocity. Electron $\otimes$ photon: spin
+     index against helicity index, so the nine correlations mix the two and none is a spin-spin correlation.
+     At sharp momenta a boost is a product of local unitaries, so entanglement is invariant; with momentum
+     superposition the Wigner angle is momentum-dependent and the reduced state moves. -->
+
+<a href="articles_physics_simplified/the-informational-sector-in-electrodynamics-the-relativistic-qubit-the-non-copy-reduction-and-frame-dependence_simplified.html">The Informational Sector in Electrodynamics: The Relativistic Qubit, the Non-Copy Reduction, and Frame Dependence</a>
+
 ### The Particular Cases and Approximations
 
 <a href="articles_physics_simplified/the-complex-potential-of-a-self-dual-maxwell-field_simplified.html">The Complex Potential of a Self-Dual Maxwell Field (simplified)</a>
@@ -4120,7 +4181,7 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 
 ### Generalities
 
-<!-- the quantum section's generalities: which elements are fundamental and which derived; the foundations, the structure and the framework stated whole; the centre as the classical sector; angular momentum, spin and the determination of the possible spins; the ontology of the state; the path integral; and the measurement problem. The free kinematics that used to open the section — the three wave numbers, the d'Alembertian and its Green's functions, helicity, and conformal invariance with the massless limit — now stand in *Biquaternion Universe Force-Free* and are not repeated here. -->
+<!-- the quantum section's generalities: which elements are fundamental and which derived; the foundations, the structure and the framework stated whole; the centre as the classical sector; angular momentum, spin and the determination of the possible spins; the ontology of the state; the path integral; and the measurement problem. The free kinematics that used to open the section — the three wave numbers, the d'Alembertian and its Green's functions, helicity, and conformal invariance with the massless limit — now stand in *Biquaternion Universe Particle Standard Model Force-Free* and are not repeated here. -->
 <a href="articles_physics_simplified/fundamental-and-derived-elements-in-the-biquaternion-framework_simplified.html">Fundamental and Derived Elements in the Biquaternion Framework (simplified)</a>
 <!-- the sorting criterion; the stipulated base; the conjugations as derived; the two-sector split as derived; the trace form; the scalar imaginary; the polar decompositions as derived; the sorting. -->
 
@@ -4195,7 +4256,7 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 ### Spin 1/2
 #### The content
 <!-- the free content of the spin-half module — the antilinear structure with its two kinds of mass, and
-     Kramers degeneracy and antiunitary symmetry — stands in *Biquaternion Universe Force-Free*. Nothing of
+     Kramers degeneracy and antiunitary symmetry — stands in *Biquaternion Universe Particle Standard Model Force-Free*. Nothing of
      the content rung is specific to the coupled layer, so the rung is empty here. -->
 
 #### The action
@@ -4548,7 +4609,7 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 ### The Free Theory
 
 <a href="articles_physics_simplified/canonical-quantization-of-the-biquaternion-maxwell-field_simplified.html">Canonical Quantization of the Biquaternion Maxwell Field (simplified)</a>
-<!-- the Maxwell field's quantisation, reused from *Biquaternion Universe Electrodynamics* -->
+<!-- the Maxwell field's quantisation, reused from *Biquaternion Universe Quantum Electrodynamics* -->
 
 <a href="articles_physics_simplified/canonical-quantization-of-the-biquaternion-dirac-field_simplified.html">Canonical Quantization of the Biquaternion Dirac Field (simplified)</a>
 <!-- the Dirac field's quantisation, reused from this category's parent -->
@@ -4931,7 +4992,7 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 #### The fluid's equations and their solutions
 
 <a href="articles_physics_simplified/schrodinger-fluid-equations-from-the-polar-action_simplified.html">Schrödinger Fluid Equations from the Polar Action: Continuity and Guidance as Two Euler–Lagrange Equations (simplified)</a>
-<!-- the polar action varied in its eight coordinates; the phase's equation as continuity for the phase momentum, which is the charge density and not the proper density; the scale's equation as the guidance equation with Madelung's quantum potential, and the quantum potential as the scale's gradient energy that no frame term reaches; the four vanishing momenta and the frame that is therefore not transported; continuity independent of the frame's equations while guidance is not; the central class as Madelung's pair, standard since 1927, and the general word as the same pair with the frame in the potential; what the route adds — one fluid equation per coordinate — and what it relabels -->
+<!-- the polar action varied in its eight coordinates; the phase's equation as continuity for the phase momentum, which is the charge density and not the proper density; the scale's equation as the guidance equation with Madelung's quantum potential, and the quantum potential as the scale's gradient energy that no frame term reaches; the four vanishing momenta and the frame that is therefore not transported; continuity independent of the frame's equations while guidance is not; the central class as Madelung's pair, standard since 1927, and the general word as the same pair with the frame in the potential; what the route adds — one fluid equation per coordinate — and what it relabels; **the viscosity bar that does not transfer**, the second-order parity argument having nothing to say where first order in time is the equation itself, so that inviscidity survives as an anti-linear involution $\mathcal{T}:\tilde\Xi(r'_t)\mapsto\tilde\Xi^{*}(-r'_t)$; and the three quantities the first derivative no longer has — the norm bound and $\gamma$, the second sheet, the mass shell — each a property of the order of the equation and not of the correspondence. -->
 
 <a href="articles_physics_simplified/charged-schrodinger-fluid-equations-from-the-polar-action_simplified.html">The Charged Schrödinger Fluid from the Polar Action: The Connection Shifts the Potential and Not the Continuity (simplified)</a>
 <!-- the coupled polar action varied; the connection as a central imaginary addition that joins the phase's bracket and no other, so continuity survives with the mechanical momentum as the velocity and Madelung's quantum potential is charge-blind; the vorticity as an identity of the chart rather than of the equation, $\vec\omega=\varkappa\vec B/m$ because the curl of a gradient vanishes; the quadratic term in $A$ as the interaction and the reason the stress is gauge-invariant; the chart's redundant direction as the phase, whose conjugate momentum is the charge; the four vanishing momenta unchanged -->

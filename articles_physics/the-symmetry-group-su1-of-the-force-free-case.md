@@ -5,7 +5,7 @@
 
 ## Introduction
 
-The category *Biquaternion Universe Force-Free* is the free layer of the series: the four free Lagrangians, the free Proca, Dirac and Klein–Gordon equations, their polar and momentum-space forms, the free fluid of each spin, and the free operator and free kinematics, with every internal coupling set to zero. The question this article answers is the one the block raises by its silence: **which group does the category carry?**
+The category *Biquaternion Universe Particle Standard Model Force-Free* is the free layer of the series: the four free Lagrangians, the free Proca, Dirac and Klein–Gordon equations, their polar and momentum-space forms, the free fluid of each spin, and the free operator and free kinematics, with every internal coupling set to zero. The question this article answers is the one the block raises by its silence: **which group does the category carry?**
 
 The answer is the trivial group, and the fact that it is trivial is not a defect but a place on a ladder.
 

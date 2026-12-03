@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**What this article is.** The fields slot of *Biquaternion Universe Electrodynamics*. It fixes the content, the
+**What this article is.** The fields slot of *Biquaternion Universe Quantum Electrodynamics*. It fixes the content, the
 representation and the terms allowed at dimension four. It is the first filter the category applies, and every later
 slot reads only what survives it.
 

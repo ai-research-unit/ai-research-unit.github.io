@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**What this article is.** The promotion slot of *Biquaternion Universe Electrodynamics*. It states the one
+**What this article is.** The promotion slot of *Biquaternion Universe Quantum Electrodynamics*. It states the one
 substitution that turns the classical coupled system into a quantum one, and it counts what the substitution changes.
 
 **The claim.** One rule — the bracket replaced by $2\pi/(ih)$ times the graded commutator — produces two statistics.

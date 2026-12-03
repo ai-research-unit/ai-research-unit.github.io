@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**What this article is.** The density slot of *Biquaternion Universe Electrodynamics*. It writes the integrand and
+**What this article is.** The density slot of *Biquaternion Universe Quantum Electrodynamics*. It writes the integrand and
 the functional, and it states which coefficient the gauge principle fixes and which it leaves to measurement.
 
 **The claim.** The density is the Maxwell term, the minimally coupled Dirac term and, if the scalar is kept, the

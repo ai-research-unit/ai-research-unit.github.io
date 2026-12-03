@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**What this article is.** The chain slot of *Biquaternion Universe Electrodynamics*. It is the ladder from the action
+**What this article is.** The chain slot of *Biquaternion Universe Quantum Electrodynamics*. It is the ladder from the action
 to the cross section, and it names the rung each later article occupies.
 
 **The claim.** The chain has eight rungs, and each is a functional of the rung above it. The abelian sector's chain is
