@@ -22,7 +22,7 @@ field with a connection. [The Spin-Half Fluid and the Takabayasi Correspondence]
 all four survive, with [The Spin-Half Fluid of the Biquaternion Dirac Field](the-spin-half-fluid-of-the-biquaternion-dirac-field.html) for its frame, [The Spin
 Energy-Momentum Tensor](the-spin-half-energy-momentum-tensor.html) for its spin current and [The Charged Spin-Half Fluid](the-charged-spin-half-fluid-charge-couples-to-the-lorentz-force-spin-does-not.html) for its coupling.
 [The Spin-One Fluid](the-spin-one-fluid.html) takes the vector case, with [The Charged Proca
-Fluid](the-charged-spin-one-fluid.html) for its coupling. The closing group is the algebra that reads all of them: the bilinears, the choices the word leaves open, the
+Fluid](../articles_internal/archives/Charged-Proca/the-charged-spin-one-fluid.html) for its coupling. The closing group is the algebra that reads all of them: the bilinears, the choices the word leaves open, the
 sign $\varepsilon$ with its rigidity constraint, the locking of velocity to spin on the degenerate sector, and the boundary at which the chart ends.
 
 ## The Object: One Element at Each Event

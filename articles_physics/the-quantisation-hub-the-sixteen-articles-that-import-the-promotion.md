@@ -19,7 +19,7 @@ Where each of the sixteen sits. The six quantisations are in the spin band of th
 
 - [Canonical Quantization of the Biquaternion Klein–Gordon Field](canonical-quantization-of-the-biquaternion-klein-gordon-field.html)
 - [Canonical Quantization of the Biquaternion Dirac Field](canonical-quantization-of-the-biquaternion-dirac-field.html)
-- [Canonical Quantization of the Biquaternion Proca Field](canonical-quantization-of-the-biquaternion-proca-field.html)
+- [Canonical Quantization of the Biquaternion Proca Field](../articles_internal/archives/Charged-Proca/canonical-quantization-of-the-biquaternion-proca-field.html)
 - [Canonical Quantization of the Biquaternion Maxwell Field](canonical-quantization-of-the-biquaternion-maxwell-field.html)
 - [Canonical Quantization of the Rarita–Schwinger Field from the Vector Carrier and the Dirac Field](../articles_internal/archives/canonical-quantization-of-the-rarita-schwinger-field-from-the-vector-carrier-and-the-dirac-field.html)
 - [Canonical Quantization of the Biquaternion Graviton Field](../articles_internal/archives/canonical-quantization-of-the-biquaternion-graviton-field.html)

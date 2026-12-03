@@ -321,6 +321,6 @@ and its two equations are the transport equation and the amplitude equation of t
 - [The Spin-Zero Fluid](the-spin-zero-fluid.html), for the fluid reading.
 - [The Vorticity Form and the Irrotational Condition](the-vorticity-form-and-the-irrotational-condition.html), for the free flow's irrotationality.
 - [The Nodal Set and Quantized Circulation](the-nodal-set-and-quantized-circulation.html), for the winding and the circulation.
-- [The Lagrangian and the Coupled Proca Equation in Polar Variables](the-lagrangian-and-the-coupled-proca-equation-in-polar-variables.html), for the vector case's chart.
+- [The Lagrangian and the Coupled Proca Equation in Polar Variables](../articles_internal/archives/Charged-Proca/the-lagrangian-and-the-coupled-proca-equation-in-polar-variables.html), for the vector case's chart.
 - E. Madelung, "Quantentheorie in hydrodynamischer Form", *Zeitschrift für Physik* 40 (1927), for the pair and its variational principle.
 - Takehiko Takabayasi, "On the formulation of quantum mechanics associated with classical pictures", *Progress of Theoretical Physics* 8 (1952), for the relativistic pair and the Lagrangian treatment.

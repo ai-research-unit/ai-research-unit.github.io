@@ -37,7 +37,7 @@ $$
 \partial_{\mu}F^{\mu\nu}=m^{2}A^{\nu}\ \Longrightarrow\ \text{one primary constraint},\qquad A_{0}\ \text{determined by the transverse part}.
 $$
 
-So the third degree of freedom is present as a constrained variable and not as an independent oscillator — the classical shadow of the longitudinal polarisation, and the reason [the quantised band's](the-free-spin-one-thermodynamics-occupations-from-the-mode-expansion-and-the-third-polarisation-the-density-is.html) $g_{*}=3$ has no classical counterpart in a count of modes.
+So the third degree of freedom is present as a constrained variable and not as an independent oscillator — the classical shadow of the longitudinal polarisation, and the reason [the quantised band's](../articles_internal/archives/Charged-Proca/the-free-spin-one-thermodynamics-occupations-from-the-mode-expansion-and-the-third-polarisation-the-density-is.html) $g_{*}=3$ has no classical counterpart in a count of modes.
 
 ## Why There Is No Entropy
 
@@ -80,5 +80,5 @@ Its one structural addition is the constraint, which is where the third polarisa
 ## Further Reading
 
 - [The Lagrangian and the Proca Equation in the Non-Quantum Limit](the-lagrangian-and-the-proca-equation-in-the-non-quantum-limit.html). The constraint analysis this article reads.
-- [The Free Spin-One Thermodynamics](the-free-spin-one-thermodynamics-occupations-from-the-mode-expansion-and-the-third-polarisation-the-density-is.html). The quantised band whose limit this is.
+- [The Free Spin-One Thermodynamics](../articles_internal/archives/Charged-Proca/the-free-spin-one-thermodynamics-occupations-from-the-mode-expansion-and-the-third-polarisation-the-density-is.html). The quantised band whose limit this is.
 - [The Classical Spin-Half Thermodynamics](the-classical-spin-half-thermodynamics-the-magnetic-moment-and-the-thermal-circle-that-is-not-this-bands.html). The neighbouring rung, with the same absence.

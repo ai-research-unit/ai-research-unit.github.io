@@ -15,7 +15,7 @@ The equation of state, and where it comes from. The fluid article derives the st
 
 **The strongest objection.** *A four-parameter chart cannot carry a fluid, because a fluid needs a density, a pressure and a velocity, and the pressure is not a parameter.* The objection is the reason the vector rung is the interesting one. The pressure here is not a parameter: it is the mass term read through the stress, and it is a function of the density because the action says so. A fluid whose pressure is a function of its density is a barotropic fluid, and a barotropic fluid needs exactly the density and the direction. The count closes, and it closes because of the equation of state and not in spite of it.
 
-**Position in the block.** This is the variational companion of [The Spin-One Fluid](the-spin-one-fluid.html) and the free member of the pair whose coupled member is [The Charged Spin-One Fluid from the Polar Action](charged-spin-one-fluid-equations-from-the-polar-action.html). Its action is the polar companion's; its carrier is the material sector, and the word has four parameters and two branches.
+**Position in the block.** This is the variational companion of [The Spin-One Fluid](the-spin-one-fluid.html) and the free member of the pair whose coupled member is [The Charged Spin-One Fluid from the Polar Action](../articles_internal/archives/Charged-Proca/charged-spin-one-fluid-equations-from-the-polar-action.html). Its action is the polar companion's; its carrier is the material sector, and the word has four parameters and two branches.
 
 ## Conventions
 

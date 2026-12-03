@@ -168,7 +168,7 @@ The three variations give the covariant transport, the mass shell with the frame
 | $\epsilon=1/(\pi_{\Phi}L)$ | The parameter of the amplitude's curvature |
 | $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r_{t}^{\prime\,2}$ | The d'Alembertian of the material sector |
 ## Further Reading
-- [The Lagrangian and the Coupled Proca Equation in Polar Variables](the-lagrangian-and-the-coupled-proca-equation-in-polar-variables.html), the parent: the action, the blocks and the frame's factor.
+- [The Lagrangian and the Coupled Proca Equation in Polar Variables](../articles_internal/archives/Charged-Proca/the-lagrangian-and-the-coupled-proca-equation-in-polar-variables.html), the parent: the action, the blocks and the frame's factor.
 - [The Coupled Proca equation in the Non-Quantum Limit](the-coupled-proca-equation-in-the-non-quantum-limit.html), the companion: the restored phase, the mass shell, the transverse polarisation and the tetrad.
 - [The Lagrangian and the Proca Equation in the Non-Quantum Limit](the-lagrangian-and-the-proca-equation-in-the-non-quantum-limit.html), the free companion, where the same deletion is not controlled.
 - [The Lagrangian and the Coupled Klein–Gordon Equation in the Non-Quantum Limit](the-lagrangian-and-the-coupled-klein-gordon-equation-in-the-non-quantum-limit.html), the scalar companion with the same three variations.

@@ -206,7 +206,7 @@ The order is a cost and not a rank. The thinnest band in the menu is the one tha
 - [Spin Zero and the Centre: Why the Scalar Field Lies Outside the State Module](spin-zero-and-the-centre-why-the-scalar-field-lies-outside-the-state-module.html), for the spin-zero carrier's exclusion from the amplitude space.
 - [Integer Spin Quantization and the Adjoint Action on the Material Sector](integer-spin-quantization-and-the-adjoint-action-on-the-material-sector-in-biquaternionic-form.html), for the quantization of the adjoint carrier.
 - [The Third Polarization and the Self-Dual Split of the Massive Field Strength](the-third-polarization-and-the-self-dual-split-of-the-massive-field-strength.html), for the longitudinal mode and the two helicities.
-- [Canonical Quantization of the Biquaternion Proca Field](canonical-quantization-of-the-biquaternion-proca-field.html), for the three polarizations as oscillators.
+- [Canonical Quantization of the Biquaternion Proca Field](../articles_internal/archives/Charged-Proca/canonical-quantization-of-the-biquaternion-proca-field.html), for the three polarizations as oscillators.
 - [The Covariant Derivative and Connection in Biquaternionic Form](the-covariant-derivative-and-connection-in-biquaternionic-form.html), for the connection as the carrier's field.
 - [The Chiral Theory and the Lagrangian: The Pion and the Decay Constant](the-chiral-theory-and-the-lagrangian-the-pion-and-the-decay-constant.html), for the pion as a unit quaternion and the diagonal adjoint case.
 - [The Nonlinear Sigma Model in Biquaternionic Form](the-nonlinear-sigma-model-in-biquaternionic-form.html), for the group-valued scalar and its targets.

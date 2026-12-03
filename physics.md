@@ -587,6 +587,14 @@
 <a href="articles_physics/two-filters-that-never-meet-invariance-and-helmholtz.html">Two Filters That Never Meet: Invariance and Helmholtz's Conditions</a>
 <!-- the two questions side by side, a term in a density against an equation, and the row that says the second filter has no group in it; the blindness shown twice, by the viscous term that has no group at all and by a verdict that no change of group can move; the one interaction there is and its asymmetry, invariance selecting a subspace of densities and Helmholtz characterising their image, so narrowing the domain cannot enlarge it; passing Helmholtz read as something other than carrying an admitted term, with the four grades kept apart and gauge degeneracy named as the second and not the fourth; the composition of the section in order and why existence is asked last. -->
 
+#### Discrete Symmetries and the Real Structure
+
+<!-- the operations that are not continuous: charge conjugation as a real structure on the spinor module,
+     parity and time reversal as the algebra's involutions, their composition CPT, and which mass terms
+     and couplings they allow. The algebra-level statement is in *Biquaternion Universe Relativity*; this
+     slot states the model-level action on the fields of this category. To write: the model's C, P, T and
+     CPT articles, and the charge-conjugation article where the carrier is a spinor. -->
+
 ### The Density and the Action from the Force
 
 <!-- the object and its integral, stated after the section that says what may be an integrand and before the arrows that
@@ -722,6 +730,22 @@
 <a href="articles_physics/particle-spins-in-the-biquaternion-algebra-three-carriers-their-meaning-and-their-order.html">Particle Spins in the Biquaternion Algebra: Three Carriers, Their Meaning and Their Order</a>
 <!-- the three carriers and the criterion of cost; the real vector part as the seat of the algebra's non-commutativity, with the commutator closing on it and the product failing, and its adjoint rotation of weights $+1$, $0$, $-1$; the ideal as a frame, irreducible, four real dimensions, and moved by conjugation to a distinct ideal; the centre as the commutant, fixed pointwise; then the same order read on the particles, bosons on the vector part, fermions on the ideal, scalars as an invariant or a rotor, with the third polarization, the count $4=4$ and the graviton's symmetric square; and the limits, including the menu's $67$, $115$, $78$ and $15$ entries. -->
 
+### The Solutions
+
+<!-- the equation above solved. A solution is the equation on a stated background, not a case: a case is
+     a deletion of rows and stands in *The Particular Cases and Approximations*; a solution is what the
+     equation gives once the background is fixed. To write: the free solutions of the three carriers, the
+     exact backgrounds, the step and barrier problems, the bound states and the external-field solutions.
+     A carrier band states its own solutions where the carrier is fixed. -->
+
+### The Applications
+
+<!-- what the solutions are for: the bound-state spectra, the non-relativistic reduction, zitterbewegung,
+     the oscillator, the Klein step and pair creation in a bounded region. An application and not an
+     amplitude: the amplitude is *The Diagram and the Cross Section*'s. To write: the bound-state and
+     external-field articles now in *Biquaternion Universe Relativistic Quantum Theory*, named here and
+     not duplicated. -->
+
 ### The Force on a Trajectory from the Guidance Equation
 
 <!-- the third arrow, and the one every sector applies: differentiate the first-order statement that the field
@@ -760,7 +784,7 @@
      operator, and it states it once as a postulate rather than deriving it. The two continuations of the classical
      chain are independent — the fluid reading is *The Skeleton*'s and neither presupposes the other — and both
      presuppose the same premise, the action of the section above. The order is the order of the operation: the basis
-     the promotion consumes, the postulate and its ledger, the functional integral the postulate admits, the ladder
+     the promotion consumes, the bracket, the postulate and its ledger, the functional integral the postulate admits, the ladder
      the state space requires, and spin–statistics as the statement of which bracket each carrier takes. The six
      canonical quantisations are not here — they sit in the band of the carrier they quantise, in *Biquaternion
      Universe Relativistic Quantum Theory* and in the sectors — and the hub below is the index that says which
@@ -815,13 +839,20 @@
      a non-Hermitian root, the asymptotic character of the strong-coupling series, the dual being a set and not a
      group. -->
 
+#### The Bracket
+
+<!-- the bracket the postulate promotes: the Peierls bracket from the retarded-minus-advanced Green
+     function, the Dirac bracket on the constrained carriers, and what the constraint removes. The
+     derivation stops at the classical bracket; the substitution below is the postulate that cannot be
+     derived from it. To write: *The Bracket from the Green Functions* and *The Dirac Bracket on the
+     Constrained Carriers*, both now in *Biquaternion Universe Relativistic Quantum Theory (Second
+     Quantisation)*. -->
+
 #### The Postulate and the Ledger
 
-<!-- the promotion, stated as what it is: a postulate imported once and used afterwards. The four steps of a
-     second quantisation — the Peierls bracket from the Green functions, the Dirac bracket where the system is
-     constrained, the promotion of that bracket to a commutator, and the representation of the resulting algebra on
-     a Fock space — are written out in order, and the ledger records which of the four the corpus performs and
-     which it assumes. The hub is the index of the operation: the six canonical quantisations that carry the
+<!-- the promotion, stated as what it is: a postulate imported once and used afterwards. The bracket of the
+     slot above is promoted to a commutator, and the resulting algebra is represented on a Fock space; the
+     ledger records which step the corpus performs and which it assumes. The hub is the index of the operation: the six canonical quantisations that carry the
      postulate, the two ladder articles, and the eight objects every later computation uses. It is an index and
      not a category: of its sixteen, nine are here or in the section that continues this one — the two ladder articles,
      the functional integral and the spin-statistics theorem in this section, and the Wick theorem, the functional
@@ -1706,6 +1737,27 @@ pairs that do not commute, so that a corner is a path and the path is part of th
 one, its error bar exceeds its correction, or it reverses the sign of the effect. Each has a ledger signature and a
 repair, and the fifth column is where a reader sees all four. -->
 
+### Neighbouring Objects, Deformations and Branches Not Taken
+
+<!-- the shelf for what the model inherits, deforms or declines: objects stated here but not owned by the
+     chain, deformations of the density, and the branches the model does not take. None is a row of the
+     display. -->
+
+#### Neighbouring Objects
+
+<!-- to write: the representation theory of the carrier, the alternative forms of the equation, and the
+     objects the chain cites and does not derive. -->
+
+#### Deformations, Speculative Sectors and External Programmes
+
+<!-- to write: deformations of the density and programmes with postulates of their own; each is marked
+     external and none is a case of the display. -->
+
+#### Branches Not Taken
+
+<!-- to write: the massive vector, the pair-free truncation, the topological mass and the other branches
+     the model declines; each is stated with the row or the limit that removes it. -->
+
 ## Biquaternion Universe Particle Primordial Model
 
 <!-- **Above VR only.** Every entry is a statement at $E>M_{\mathrm{VR}}$: the group is
@@ -1898,6 +1950,14 @@ why the weak force fits only the effective one, with the numerical agreement sta
 connection, curvature not in the algebra, and the counting $16=10+6$ against a biquaternion's eight; the three
 objections answered; the ledger $3\to5\to4\to3$, the five gaps and the sixteen checks. -->
 <!-- the two entries that use the six heavy directions as propagating states: both need the vacuum $iD$ and the mass $M_X^{2}=8g_4^{2}v^{2}$, so both sit below $M_{\mathrm{VR}}$ and neither is a statement about the unbroken phase. -->
+
+#### Discrete Symmetries and the Real Structure
+
+<!-- the operations that are not continuous: charge conjugation as a real structure on the spinor module,
+     parity and time reversal as the algebra's involutions, their composition CPT, and which mass terms
+     and couplings they allow. The algebra-level statement is in *Biquaternion Universe Relativity*; this
+     slot states the model-level action on the fields of this category. To write: the model's C, P, T and
+     CPT articles, and the charge-conjugation article where the carrier is a spinor. -->
 
 ### The Density and the Action from the Force
 
@@ -2107,6 +2167,18 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <a href="articles_physics/the-machinery-under-the-primordial-action-trace-curvature-ghosts-and-one-loop.html">The Machinery Under the Primordial Action: The Trace, the Curvature, the Ghosts and the One-Loop Determinant</a>
 <!-- the four steps the block uses and derives instead of citing: the cyclic trace on $\mathbb{C}^4$ with its two printed norms, $2$ on the fourteen and $12$ on the corner, the normalisation $\operatorname{tr}(t_at_b)=\tfrac12\delta_{ab}$ that the rotation of the two spatial diagonals is needed for, and the $\tfrac14$ that follows, beside the finding that the algebra's own $2\operatorname{Sc}$ is the trace on $\mathbb{C}^2$ and has no $\mathbb{C}^4$ argument — a matter of dimension, not of symmetry; the curvature's covariance, $[D_\imath,D_\jmath]=-ig_4\mathbb{F}_{\imath\jmath}$ from the product rule and the Bianchi identity from Jacobi, with the note that those identities are not transcribed and the topological integrality is; the Faddeev–Popov insert, the one $\zeta$ of a simple factor, the fifteen adjoint ghosts and the count $78$ that they and the fifteen Gauss laws produce together; and the one-loop master formula, where the representative and ghost determinants drop out because the identity commutes with every generator, while the fermion determinant does not, because the Yukawa gives the sixteen masses $y_i\rho/2$ and contributes $-\frac{1}{64\pi^2}(y_1^4+y_2^4)\rho^4\ln\rho^2$, so that the scalar-only coefficient $\frac{9\lambda_1^2}{16\pi^2}$ is a ceiling and the sign holds only under $y^4<18\lambda_1^2$; with the numerical checks, $[D,D]$ and Bianchi to $10^{-14}$ on a bandlimited grid. -->
 
+### The Solutions
+
+<!-- the equations above solved. A solution is the equation on a stated background, not a case: a case is
+     a deletion of rows and stands in *The Particular Cases and Approximations*. To write: the exact
+     solutions of the primordial system — the vacuum, constant configurations, plane waves and the
+     homogeneous roll — and the soliton the algebra cannot write. -->
+
+### The Applications
+
+<!-- what the solutions are for. To write: none yet; the model's applications are the corner categories'
+     own, and bound states and external-field solutions belong to the categories with a broken vacuum. -->
+
 ### The Force on a Trajectory from the Guidance Equation
 
 <!-- **The section differentiates the equation once.** One article: the guidance equation, its
@@ -2118,6 +2190,17 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <!-- the step every charged rung takes, taken at the primordial rung where there is no mass shell to differentiate: the chart's transport identity read as a guidance equation $\Omega_{\imath,kl}=[U_{\mathrm{frm}}^{\dagger}D_{\imath}\Xi U_{\mathrm{frm}}]_{kl}/(\rho_{l}-\rho_{k})$, velocity as covariant gradient over an inertia that is the density splitting, fixing twelve parameters and leaving four quotiented so that the chart's $16-4=12$ is derived rather than counted; the lemma $\partial_{\jmath}M_{\imath}=U_{\mathrm{frm}}^{\dagger}D_{\jmath}D_{\imath}\Xi U_{\mathrm{frm}}-[\Omega_{\jmath},M_{\imath}]$ proved in two lines and checked to $1.2\times10^{-7}$; the differentiated guidance equation with its three terms assigned to force, transport and the product rule; the finding that the abelian Lorentz force is a cancellation of second derivatives and the non-abelian force is the failure of that cancellation, the residue being $-ig_{4}[\mathbb{F}_{\jmath\imath},\Xi]$, and that the residue is a three-species effect, exact at two to $5.6\times10^{-17}$ and absent there, so that a two-density truncation reproduces the abelian force law exactly and the non-abelian one not at all; and Wong's two equations placed where they live — the force on the frame's curvature, the precession on the frame in the fundamental and on the vorticity in the adjoint, and neither of them on the densities, because eigenvalues of a Hermitian matrix are gauge singlets and cannot precess; with the crossing where mass, flow and charge vanish together as one statement about one weight, and the honesty that the fluid is the background and not a probe. -->
 
 ### The Promotion
+
+#### The Bracket
+
+<!-- the bracket the postulate promotes: the Peierls bracket from the retarded-minus-advanced Green
+     function, the Dirac bracket on the constrained carriers, and what the constraint removes. The
+     derivation stops at the classical bracket; the substitution below is the postulate that cannot be
+     derived from it. To write: *The Bracket from the Green Functions* and *The Dirac Bracket on the
+     Constrained Carriers*, both now in *Biquaternion Universe Relativistic Quantum Theory (Second
+     Quantisation)*. -->
+
+#### The Postulate and the Ledger
 
 <!-- **The promotion is the generic postulate and this model's apparatus is the next section.**
      No article of its own: the bracket is promoted by the generic construction, and the model's
@@ -2361,6 +2444,27 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      confinement, a chiral condensate, the $\eta'$ through Witten–Veneziano, and the soliton the algebra cannot write.
      **And the inversion worth the article**: below VR this is the uncontrolled corner, above VR it is the best
      bounded one, because a corner that is empty is easier to be honest about than a corner that is large. -->
+
+### Neighbouring Objects, Deformations and Branches Not Taken
+
+<!-- the shelf for what the model inherits, deforms or declines: objects stated here but not owned by the
+     chain, deformations of the density, and the branches the model does not take. None is a row of the
+     display. -->
+
+#### Neighbouring Objects
+
+<!-- to write: the representation theory of the carrier, the alternative forms of the equation, and the
+     objects the chain cites and does not derive. -->
+
+#### Deformations, Speculative Sectors and External Programmes
+
+<!-- to write: deformations of the density and programmes with postulates of their own; each is marked
+     external and none is a case of the display. -->
+
+#### Branches Not Taken
+
+<!-- to write: the massive vector, the pair-free truncation, the topological mass and the other branches
+     the model declines; each is stated with the row or the limit that removes it. -->
 
 ## Biquaternion Universe Particle Primordial Model Force-Free
 
@@ -3309,6 +3413,14 @@ field space adds and loses nothing, and where the three Goldstones went. -->
 <a href="articles_physics/the-algebras-of-the-two-sectors-the-strong-group-on-three-dimensions-weak-isospin-on-two-the-photon-on-one.html">The Algebras of the Two Sectors: The Strong Group on Three Dimensions, Weak Isospin on Two, the Photon on One</a>
 <!-- which algebra and which module each sector is built in once the chain has run, the strong group in $\mathrm{End}(\mathbb C^3)$ and the weak factor on the doublet lines, the address each residual algebra has in $\mathrm{End}_{\mathbb C}(\mathbb B)$, and what the reduction loses, so that the two sector sections open with the algebra they need already named. -->
 
+#### Discrete Symmetries and the Real Structure
+
+<!-- the operations that are not continuous: charge conjugation as a real structure on the spinor module,
+     parity and time reversal as the algebra's involutions, their composition CPT, and which mass terms
+     and couplings they allow. The algebra-level statement is in *Biquaternion Universe Relativity*; this
+     slot states the model-level action on the fields of this category. To write: the model's C, P, T and
+     CPT articles, and the charge-conjugation article where the carrier is a spinor. -->
+
 ### The Density and the Action from the Force
 
 <!-- the density block: the free parts, the strong and electroweak pieces, the scalar and Yukawa
@@ -3416,7 +3528,15 @@ each writing shows and hides; the invariant content; what is not a rewriting; an
 <a href="articles_physics/the-field-equations-of-the-standard-model-yang-mills-dirac-and-klein-gordon-on-its-own-fields.html">The Field Equations of the Standard Model: Yang–Mills, Dirac and Klein–Gordon on Its Own Fields</a>
 <!-- the section-level statement: the Standard Model adds no new equation. Twelve connections obey the Yang–Mills equation with the fermion and scalar currents; twelve fermions obey the Dirac equation with the Yukawa mass matrix; one Higgs doublet obeys the Klein–Gordon equation with the potential. The strong and electroweak articles below are the instances, not new equations. -->
 
-#### The Strong Force: The Field Equation
+### The Solutions
+
+<!-- the equations above solved. The section-level article states the equations; the two subsections
+     below are their instances — the sigma model, the Skyrme soliton, the axion, the $W$, $Z$ and $W_R$,
+     the Stueckelberg field, the Majorana equation, the Higgs mechanism and electroweak symmetry breaking.
+     A solution is the equation on a stated background, not a case: a case is a deletion of rows and
+     stands in *The Particular Cases and Approximations*. -->
+
+#### The Strong Force: The Solutions
 
 <!-- three, all at spin zero and each the solution of one Lagrangian in *The Particular Cases and Approximations* below: the sigma model's flat-connection
      equations and their conserved currents, the Skyrme soliton with Derrick's theorem and its winding
@@ -3431,7 +3551,7 @@ each writing shows and hides; the invariant content; what is not a rewriting; an
 <a href="articles_physics/the-axion-and-the-peccei-quinn-mechanism-in-biquaternionic-form.html">The Axion and the Peccei–Quinn Mechanism in Biquaternionic Form</a>
 <!-- the strong CP problem and the theta parameter; the Peccei–Quinn symmetry as the central phase; the axion potential and its mass; the anomalous coupling and the shift symmetry. -->
 
-#### The Electroweak Force: The Field Equation
+#### The Electroweak Force: The Solutions
 
 <!-- five, in three blocks: two at spin one — the $W$, $Z$ and $W_R$, and the Stueckelberg field; one at
      spin one half, the Majorana equation in its three forms; and two at spin zero, the Higgs mechanism and
@@ -3456,6 +3576,13 @@ each writing shows and hides; the invariant content; what is not a rewriting; an
 <a href="articles_physics/goldstones-theorem-in-biquaternionic-form.html">Goldstone's Theorem in Biquaternionic Form</a>
 <!-- the symmetry and its spontaneous breaking; the potential, the vacuum manifold and the order parameter; the Goldstone mode and the mass matrix; the Goldstone current and the decay constant; the theorem and its proof; counting the Goldstone bosons and the coset; the effective Lagrangian and the soft limit. -->
 
+### The Applications
+
+<!-- what the solutions are for: the bound-state spectra, the external-field solutions and the
+     non-relativistic reduction of the Standard Model's own carriers. To write: the bound-state and
+     external-field articles now in *Biquaternion Universe Relativistic Quantum Theory*, named here and
+     not duplicated; the amplitudes are *The Diagram and the Cross Section*'s. -->
+
 ### The Force on a Trajectory from the Guidance Equation
 
 <a href="articles_physics/the-strong-force-on-a-trajectory-the-chromatic-wong-equation-and-the-precession-of-colour.html">The Strong Force on a Trajectory: The Chromatic Wong Equation and the Precession of Colour</a>
@@ -3465,6 +3592,17 @@ each writing shows and hides; the invariant content; what is not a rewriting; an
 <!-- the process, the four-fermion contact and its accuracy; the $V-A$ current; the vector and axial vertices as cells; the chiral vertex as a single cell with informational left multiplier and Peirce-nilpotent right multiplier; the square identity $(\Gamma_\mu(g_V-g_A\chi))^2=g_{\mu\mu}(g_V^2-g_A^2)I_4$ and the criterion that the vertex is null exactly at $|g_A|=|g_V|$; parity reversing the axial weight $g_A\mapsto-g_A$, with maximal violation at $|g_A|=|g_V|$; the neutral current off the null point at $|g_A/g_V|=13.3$; two adjacent weak vertices vanishing for every index pair, which is the chirality flip the pion ratio measures; the muon lifetime and the pion ratio recomputed; what the coupling, the left-only selection, the generations and the mixing import. -->
 
 ### The Promotion
+
+#### The Bracket
+
+<!-- the bracket the postulate promotes: the Peierls bracket from the retarded-minus-advanced Green
+     function, the Dirac bracket on the constrained carriers, and what the constraint removes. The
+     derivation stops at the classical bracket; the substitution below is the postulate that cannot be
+     derived from it. To write: *The Bracket from the Green Functions* and *The Dirac Bracket on the
+     Constrained Carriers*, both now in *Biquaternion Universe Relativistic Quantum Theory (Second
+     Quantisation)*. -->
+
+#### The Postulate and the Ledger
 
 <!-- the five chain articles are distributed across the chain sections: the generating
      functional here, the connected functional in *The Chain*, the effective action in *The Effective Theory*, the subtraction in *The Regulator and the Subtraction*, and the
@@ -3536,7 +3674,7 @@ each writing shows and hides; the invariant content; what is not a rewriting; an
 <a href="articles_physics/the-quantum-apparatus-of-the-electroweak-particular-cases-five-propagators-four-ghost-pairs-and-one-parameter.html">The Quantum Apparatus of the Electroweak Particular Cases: Five Propagators, Four Ghost Pairs and One Parameter</a>
 <!-- the loop apparatus of a broken phase, counted once: **five propagator types** (massive vector, photon, Goldstone, ghost, physical scalar), **four ghost pairs**, four gauge parameters or one common $\zeta$, and the Goldstone equivalence theorem. The fixing and the $R_\xi$ conditions are [*Fixing the Representative*](articles_physics/fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem.html)'s; this section is the inventory, not a second derivation. -->
 
-#### The Applications
+#### The Process and Flavour Applications
 
 <!-- the remaining applications: the parton model and jets at spin one; the chiral condensate, the neutron, hadron structure and the proton at spin one half; and the flavour observables — the seesaw, the electric dipole moment, the CKM matrix, the PMNS matrix and meson mixing. **The running, the anomalies, the effective potential and custodial symmetry now stand at their own rungs**: *The One-Loop Coefficient*, *The Gauge Promotion, the Anomaly and the Axioms*, and *The Effective Theory*. -->
 
@@ -3793,13 +3931,35 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 
 <a href="articles_physics/the-lagrangian-and-the-higgs-field.html">The Lagrangian and the Higgs Field</a>
 <!-- the scalar block of the electroweak action with the connection removed; the potential as a function of one variable and the circle of minima; the four real components split into one curved and three flat directions with the $O(4)\to O(3)$ count of $4-1=3$; the variation $\Box\omicron_{\mathrm{hgs}}=\mu^{2}\omicron_{\mathrm{hgs}}-2\varpi_{\mathrm{cpl}}(\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}})\omicron_{\mathrm{hgs}}$, its radial reading and its unitary reading $\Box h+m_h^{2}h+3\lambda vh^{2}+\lambda h^{3}=0$; the mass as the curvature $m_h^{2}=2\lambda v^{2}$ with $g_{hhh}=6\lambda v=3m_h^{2}/v$, $g_{hhhh}=6\lambda=3m_h^{2}/v^{2}$ and the fixed ratio $1/v$, one number measured three times; the hypercharge current vanishing on the radial direction so that the eaten Goldstones carry it and the $Z$ inherits it; the vacuum energy $-m_h^{2}v^{2}/8$ as a number the potential produces and nothing removes; what the family adds, $\lambda$ alone, and what it does not reach, the loop-corrected potential, the running, the two bounds and the value of $m_h$ itself. -->
+### Neighbouring Objects, Deformations and Branches Not Taken
+
+<!-- the shelf for what the model inherits, deforms or declines: objects stated here but not owned by the
+     chain, deformations of the density, and the branches the model does not take. None is a row of the
+     display. -->
+
+#### Neighbouring Objects
+
+<!-- to write: the representation theory of the carrier, the alternative forms of the equation, and the
+     objects the chain cites and does not derive. -->
+
+#### Deformations, Speculative Sectors and External Programmes
+
+<!-- to write: deformations of the density and programmes with postulates of their own; each is marked
+     external and none is a case of the display. -->
+
+#### Branches Not Taken
+
+<!-- to write: the massive vector, the pair-free truncation, the topological mass and the other branches
+     the model declines; each is stated with the row or the limit that removes it. -->
+
 ## Biquaternion Universe Electrodynamics
 
 <!-- the electromagnetic sector written as a model of its own: one abelian group, one massless vector, the
      charged fermions as sources, and an optional charged scalar. The category is the display after the
-     projection (nineteen parameters to ten), the decoupling and the transcription. Slots 1-5 are the
-     classical half, 6 is the promotion, 7-13 are the QED chain and its coefficients, 14-15 are the fluid and
-     the thermodynamics, and 16 is the case lattice. The free layer is the same density with the vertex
+     projection (nineteen parameters to ten), the decoupling and the transcription. Slots 1-7 are the
+     classical half — the field equation, its solutions and their applications — 8 is the promotion,
+     9-15 are the QED chain and its coefficients, 16-17 are the fluid and the thermodynamics, and 18 is
+     the case lattice. The free layer is the same density with the vertex
      deleted; this category is the free layer with the vertex restored, and e is the one number between them. -->
 
 ### Origin of the Model: The Electromagnetic Projection
@@ -3832,6 +3992,14 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 
 <a href="articles_physics/the-completeness-of-the-abelian-list-why-no-other-dimension-four-piece-exists.html">The Completeness of the Abelian List: Why No Other Dimension-Four Piece Exists</a>
 
+#### Discrete Symmetries and the Real Structure
+
+<!-- the operations that are not continuous: charge conjugation as a real structure on the spinor module,
+     parity and time reversal as the algebra's involutions, their composition CPT, and which mass terms
+     and couplings they allow. The algebra-level statement is in *Biquaternion Universe Relativity*; this
+     slot states the model-level action on the fields of this category. To write: the model's C, P, T and
+     CPT articles, and the charge-conjugation article where the carrier is a spinor. -->
+
 ### The Density and the Action from the Force
 
 <!-- the Maxwell term, the minimally coupled Dirac term and the optional scalar; one charge in the
@@ -3861,6 +4029,19 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 
 <a href="articles_physics/the-parabolic-dirac-operator-and-the-fourier-reformulation-of-maxwells-equations.html">The Parabolic Dirac Operator and the Fourier Reformulation of Maxwell's Equations</a>
 
+### The Solutions
+
+<!-- the equations above solved. The exact solutions already stated in *The Particular Cases and
+     Approximations* — the self-dual potential, the null field, the shock waves and the retarded
+     potentials — stay there and are not repeated. To write: the solutions of the coupled system — the
+     Coulomb problem, the bound states, the external-field solutions and the step and barrier problems. -->
+
+### The Applications
+
+<!-- what the solutions are for: the hydrogen atom, the external-field solutions, the Foldy–Wouthuysen
+     reduction, zitterbewegung and the Dirac oscillator. To write: those articles, now in *Biquaternion
+     Universe Relativistic Quantum Theory*; the amplitudes are *The Diagram and the Cross Section*'s. -->
+
 ### The Force on a Trajectory from the Guidance Equation
 
 <!-- the Lorentz four-force on a worldline, its biquaternion form and the power-force density; the charge
@@ -3874,6 +4055,17 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 <a href="articles_physics/exercise-the-electromagnetic-field-of-a-uniformly-moving-charge.html">Exercise: The Electromagnetic Field of a Uniformly Moving Charge</a>
 
 ### The Promotion
+
+#### The Bracket
+
+<!-- the bracket the postulate promotes: the Peierls bracket from the retarded-minus-advanced Green
+     function, the Dirac bracket on the constrained carriers, and what the constraint removes. The
+     derivation stops at the classical bracket; the substitution below is the postulate that cannot be
+     derived from it. To write: *The Bracket from the Green Functions* and *The Dirac Bracket on the
+     Constrained Carriers*, both now in *Biquaternion Universe Relativistic Quantum Theory (Second
+     Quantisation)*. -->
+
+#### The Postulate and the Ledger
 
 <!-- one substitution, the bracket to the commutator or the anticommutator, with the sign read from the
      bracket; the mode expansions of the photon and the fermion; the commutator with the indefinite metric
@@ -4015,7 +4207,14 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 
 <a href="articles_physics/the-complex-displaced-singularity-and-the-circle-electron.html">The Complex-Displaced Singularity and the Circle Electron</a>
 
-### Deformations, Speculative Sectors and External Programmes
+### Neighbouring Objects, Deformations and Branches Not Taken
+
+#### Neighbouring Objects
+
+<!-- to write: the representation theory of the photon and the Dirac field, the alternative forms of the
+     Maxwell–Dirac equation, and the objects the chain cites and does not derive. -->
+
+#### Deformations, Speculative Sectors and External Programmes
 
 <!-- recorded and marked as external: the non-commutative Maxwell theory, the nonlinear Maxwell equation,
      and the electro-gravimagnetic programme with its harmonic particles, ether reading and superluminal
@@ -4033,12 +4232,17 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 
 <a href="articles_physics/subluminal-and-superluminal-electromagnetic-waves-in-biquaternionic-form.html">Subluminal and Superluminal Electromagnetic Waves in Biquaternionic Form</a>
 
+#### Branches Not Taken
+
+<!-- to write: the Proca massive vector, the pair-free truncation, the topological mass and the other
+     branches the model declines; each is stated with the row or the limit that removes it. -->
+
 ## Biquaternion Universe Force-Free
 
 <!-- the free layer of the series: the Standard Model's dimension-four display with every vertex deleted. The move
      is de-gauging, the couplings to zero along the ray that holds the masses fixed; the layer keeps the four
      free Lagrangian types and the masses, and it has no force, no diagram, no loop and no running.
-     **The sections follow the sixteen slots of the Generic Model and the Primordial Model**, as the Standard
+     **The sections follow the eighteen slots of the Generic Model and the Primordial Model**, as the Standard
      Model's and Electrodynamics' do, and each slot holds the free case of the slot it names; a band appears
      where a slot holds two articles. A closing shelf holds the kinematics that the layer inherits and does not
      own. The carrier detail is not duplicated here: the three carriers are the Generic Model's objects, and the
@@ -4085,6 +4289,14 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 <a href="articles_physics/the-symmetry-group-su1-of-the-force-free-case.html">The Symmetry Group SU(1) of the Force-Free Case</a>
 <!-- the group the category carries, answered before the term list as the Primordial Model's group is: $\mathrm{SU}(1)$ with no generator, the bottom rung of the nested ladder $\mathrm{SU}(1)\subset\mathrm{SU}(2)\subset\mathrm{SU}(3)\subset\mathrm{SU}(4)$ with $\dim\mathfrak{su}(n)=n^2-1$; the rung separated from the arena, since the norm's unit group $\mathrm{U}(1)\cdot\mathrm{SL}(2,\mathbb{C})$ is the same in every category and so indexes none of them; and what the trivial rung still asserts, the free layer gauging no generator because its coupling is zero at every vertex. -->
 
+#### Discrete Symmetries and the Real Structure
+
+<!-- the operations that are not continuous: charge conjugation as a real structure on the spinor module,
+     parity and time reversal as the algebra's involutions, their composition CPT, and which mass terms
+     and couplings they allow. The algebra-level statement is in *Biquaternion Universe Relativity*; this
+     slot states the model-level action on the fields of this category. To write: the model's C, P, T and
+     CPT articles, and the charge-conjugation article where the carrier is a spinor. -->
+
 ### The Density and the Action from the Force
 
 <!-- **The slot turns the roster into one object.** The free density is the sum of four quadratic lines — the
@@ -4112,6 +4324,18 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 <a href="articles_physics/the-field-equation-of-the-free-layer-proca-maxwell-dirac-and-klein-gordon.html">The Field Equation of the Free Layer: Proca, Maxwell, Dirac and Klein–Gordon</a>
 <!-- the four free equations and their one mass: Proca with the divergence condition and three polarisations; Maxwell as the massless limit with two; Dirac with the two chiralities and the Weyl split; Klein–Gordon with the two branches; the biquaternion forms; the shells $k^2=m^2$, $k^2=0$ and $\gamma p=m$; and the massless, non-relativistic and static limits tabled with the term each deletes. -->
 
+### The Solutions
+
+<!-- the four free equations are solved in the article above — Proca, Maxwell, Dirac and Klein–Gordon,
+     with their shells and their three limits — and a separate article would repeat it. This slot is
+     where a non-trivial background's solutions would stand, and the free layer has no background. -->
+
+### The Applications
+
+<!-- what the solutions are for. To write: none; the free layer has no bound state, no width and no
+     running, and an application would need one of the three. The layer's applications are the sector
+     categories' and are not duplicated here. -->
+
 ### The Force on a Trajectory from the Guidance Equation
 
 <!-- **The slot reads the solutions as trajectories and finds that no force acts.** The guidance equation with
@@ -4127,6 +4351,17 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 <!-- the free trajectory as the integral curve of the polar velocity: the polar form of the scalar, Dirac and vector equations; the three velocities $A_\mu/\varrho$, $ic\,U^{-2}$ and $\partial_\mu S/m$; the absence of the connection, which is the absence of the force; the trivial spin transport and the absent precession; and the non-relativistic, massless and static limits. -->
 
 ### The Promotion
+
+#### The Bracket
+
+<!-- the bracket the postulate promotes: the Peierls bracket from the retarded-minus-advanced Green
+     function, the Dirac bracket on the constrained carriers, and what the constraint removes. The
+     derivation stops at the classical bracket; the substitution below is the postulate that cannot be
+     derived from it. To write: *The Bracket from the Green Functions* and *The Dirac Bracket on the
+     Constrained Carriers*, both now in *Biquaternion Universe Relativistic Quantum Theory (Second
+     Quantisation)*. -->
+
+#### The Postulate and the Ledger
 
 <!-- **The slot quantises, and it is the one place in the corpus where the answer is closed.** One
      substitution — the field becomes an operator carrying the bracket its carrier requires — gives four mode
@@ -4291,7 +4526,7 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 <a href="articles_physics/the-free-components-maxwell-proca-dirac-and-klein-gordon.html">The Free Components: Maxwell, Proca, Dirac and Klein–Gordon</a>
 <!-- the four leaves of the free layer: Maxwell (massless vector, one row, no parameter), Proca (massive vector, two rows, one parameter), Dirac (fermion, two rows, one parameter) and Klein–Gordon (scalar, two rows, one parameter); each leaf's density, equation, propagator and ledger; the case tree display → free layer → leaf; and the check that the four leaves' rows and parameters are the free ledger restricted to the leaf. -->
 
-### Neighbouring Objects
+### Neighbouring Objects, Deformations and Branches Not Taken
 
 <!-- **The shelf holds the statements the layer inherits and does not own.** Four are the free kinematics the
      quantum category used to open with and now names as standing here — the three wavenumbers, the
@@ -4300,7 +4535,9 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
      vanishes, the rank it loses, the three positions a zero can take, and the weight a level set carries,
      with the run's two carrier readings kept where the carriers are. One is the framework's own equation, the
      differentiable field and its primary equation. Every entry is cited by the rungs that use it; none is a
-     property of the free layer, which is why the sixteen slots do not hold them. -->
+     property of the free layer, which is why they sit in this shelf and not in the eighteen slots. -->
+
+#### Neighbouring Objects
 
 <a href="articles_physics/wave-particle-duality-and-the-fourier-transform.html">Wave–Particle Duality and the Fourier Transform</a>
 <!-- the general property, the two forms and the two descriptions, the switch, the Schrödinger worked case,
@@ -4344,6 +4581,16 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
      limit, the dilation Ward identity and the improved trace, the Maxwell case, the massless Dirac field and
      the scattering statement. -->
 
+#### Deformations, Speculative Sectors and External Programmes
+
+<!-- to write: deformations of the free density; the layer has no vertex to deform, so this is empty by
+     construction. -->
+
+#### Branches Not Taken
+
+<!-- to write: the interacting branches the free layer declines; the layer's own branch is the de-gauged
+     one. -->
+
 ## Biquaternion Universe Relativistic Quantum Theory
 
 ### Generalities
@@ -4382,28 +4629,10 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 
 #### The action
 
-<a href="articles_physics/the-lagrangian-and-the-coupled-proca-equation.html">The Lagrangian and the Coupled Proca Equation</a>
-<!-- the action $S=\int d^{4}r[\tfrac12\mathrm{Re}\,\mathrm{Sc}(\tilde F\tilde F)-\tfrac12k_m^{2}\mathrm{Sc}(\tilde A^{*}\tilde A^{\natural})]$ and its two terms: the field term the free article\'s, the mass term the invariant length $\lvert A_t\rvert^{2}-\sum_{k\in\{x,y,z\}}\lvert A_k\rvert^{2}=\lvert a'_t\rvert^{2}-\lvert\vec a'\rvert^{2}$, real and reducing to $-\tfrac12k_m^{2}\langle\tilde A_{\digamma_{\mathrm{cph}}}\rangle_\natural$ on the material slice, so the coupled action extends the free one; the mass term\'s invariance under the central phase, one line, and the free article\'s broken-symmetry reading as the reading of a real carrier, so the variational reason a massive charged vector exists; the variation giving the coupled equation and the count eight against eight; the field term as a real-slice object, $\mathrm{Re}\,\mathrm{Sc}(\lambda^{2}\tilde F\tilde F)\ne\mathrm{Re}\,\mathrm{Sc}(\tilde F\tilde F)$, because the algebra\'s strength is one half of a complex bivector, with the invariant pairing of the two halves exhibited and its normalization left open; the two currents, the charge and the energy-momentum, with the trace the mass term on the material slice and the constraint as the trace of the equation rather than a condition imposed; and the ledger, the action standard, the mass term\'s invariance the new computation, the field term\'s normalization the open item. -->
-
-<a href="articles_physics/the-lagrangian-and-the-coupled-proca-equation-in-polar-variables.html">The Lagrangian and the Coupled Proca Equation in Polar Variables</a>
-<!-- the action in the chart as a quadratic form in the eight gradients with a frame-built metric and a mass potential, the connection shifting the phase\'s gradient and nothing else, so it cannot change the metric; the mass term as $R\,r^{2}$ with $R$ the frame's scalar, equal to $1$ exactly when the rotor is trivial and independent of the rapidity when the rotor's axis lies along the boost's, the boost a Lorentz transformation and the rotor not; the exactness of the word as the reason no Lagrange multiplier is needed for the unit conditions, against the tensor formulations\' three multipliers, with the equations of motion of the coordinates remaining as Euler-Lagrange equations; the second-order, regular-in-form character of the system and the contrast with the first-order companions\' six vanishing momenta; the phase equation as an equation of motion and not a constraint, which is where the order of the theory shows; the local transformation as the translation of one coordinate, exact infinitesimally, and the absence of a multiplier for the Lorenz condition because it is the trace of the equation; the charge as the momentum conjugate to the phase, $ϙ=\partial\mathcal L/\partial(\partial_{r_t'}\theta_{\mathrm{pha}})$, one line by the chain rule; the Hessian\'s regularity and the metric\'s signs recorded as open; and the ledger, the chart a simplification for reading the coupling and not for solving the equation. -->
-
-<a href="articles_physics/the-lagrangian-and-the-coupled-proca-equation-in-momentum-space.html">The Lagrangian and the Coupled Proca Equation in Momentum Space</a>
-<!-- the complex carrier restoring the phase, the norm $\langle\tilde A\rangle_\natural=r^{2}e^{2i\theta_{\mathrm{pha}}}$ making the phase its argument, which is the origin of the charge and the reason a limit exists at all; four brackets again and therefore the Dirac ordering; the mechanical mass shell with the transverse polarisation $\kappa\cdot\tilde A_0=0$; the field's own tetrad $\tilde A^{-1}e_\mu^{\natural}\tilde A$ as the chart's content; the constant-envelope plane wave as the solution the real chart cannot have, and the free and coupled families as a contrast of carriers rather than of potentials -->
-
 <a href="articles_physics/the-lagrangian-and-the-electromagnetic-field.html">The Lagrangian and the Electromagnetic Field</a>
 <!-- one term, $\tfrac12\mathrm{Re}\,\mathrm{Sc}(\tilde F\tilde F)$; its sign and its reality; the variation and the integration by parts; Gauss's law as the scalar part and the orbit as the kernel; the longitudinal part not a degree of freedom; a positive stress and no free charge; what the principle adds and what it relabels; no quantisation. -->
 
-<a href="articles_physics/the-lagrangian-and-the-charged-spin-one-fluid.html">The Lagrangian and the Charged Spin-One Fluid</a>
-<!-- the charged Proca action, where the connection enters the derivative term and cannot enter the algebraic one, so that the pressure survives and the continuity is lost, the reverse of the other three charged articles; the decomposition surviving with one word changed, $F=r\Omega+\mathrm{d}r\wedge u$ with $\Omega=Du$, so the vorticity becomes covariant and its structure and rank are preserved, a connection shifting a gradient velocity into the field and folding itself into a direction velocity; the Lorenz condition $D_\mu A^\mu=0$ still following from the field equation and ceasing to be continuity because the ordinary divergence acquires the source $-\frac{2\pi\,iϙ}{h}A^{\mathrm{ext}}\cdot A$, which is the block's $\mathrm{Sc}(\tilde\nabla^{\natural}\tilde A)=-\frac{2\pi\,iϙ}{h}r^{2}e^{2i\theta_{\mathrm{pha}}}$ read as a statement that the density is not conserved by the flow alone; three of the mass term's four labours surviving and the fourth, the condition's being a conservation law, not; the two representative freedoms kept apart, the field's own shift broken by the mass at both rungs and the external group's phase rotation a symmetry at the charged one and the reason the carrier is complex; and the count's failure, the carrier's eight parameters against the fluid's four, with the balance being a phase that only the derivative term sees and with the second fluid that the surplus might want not written anywhere in the corpus. -->
-
 #### The field equation and its solutions
-
-<a href="articles_physics/the-coupled-proca-equation-in-biquaternionic-form.html">The Coupled Proca Equation in Biquaternionic Form</a>
-<!-- minimal coupling of the massive vector field, and the carrier change it forces: the free field in the material sector, the sector not closed under its own product ($\vec e_x\vec e_x=-e_t$), so the coupled field is an element of $\mathbb{B}$ and the free field is its real slice; the prescription $\tilde\nabla_{\mathrm{gco}}=\tilde\nabla_{\digamma_{\mathrm{cph}}}+\frac{2\pi\,iϙ}{h}\tilde A_{\digamma_{\mathrm{cph}}}$ with central per-component form and the conjugate operator with $\tilde A_{\digamma_{\mathrm{cph}}}^\natural$; exact local covariance of the derivative, of the field strength ($\tilde F\mapsto\lambda\tilde F$) and of the equation, massive as well as massless; the field strength carrying the connection, $\tilde F=\mathrm{Vect}(\tilde\nabla_{\mathrm{gco}}^\natural\tilde A)$ with the component form the covariant curl and the extra term $\frac{2\pi\,iϙ}{h}\mathrm{Vect}(\tilde A_{\digamma_{\mathrm{cph}}}^\natural\tilde A)$ bilinear in the two potentials, which the free article's invariant strength does not have; the covariant d'Alembertian as the sum of the squared components plus the curvature, traceless, so the covariant Lorenz condition is implied exactly and the curvature is confined to the traceless part, with the ordinary divergence then fixed by the potential; the lattice check that the trace is blind to the curvature and that deleting the units' non-commutativity makes it vanish identically; a constant background as an algebraic system, the scalar potential an exact energy shift $E\mapsto E+ϙca_t'$ with the particle and the antiparticle moving oppositely, the vector potential splitting the transverse roots and not shifting them; the charge which the free field does not have, $j_\mu=\mathrm{Sc}(\tilde A^{*}i\tilde\nabla_{\mathrm{gco},\mu}\tilde A)$, and why the free article's no-second-current finding is a statement about the carrier; and the ledger, the equation standard, the algebra's contribution the closure argument, the one-element coupling, the trace and the current. -->
-
-<a href="articles_physics/the-coupled-proca-equation-in-biquaternionic-polar-variables.html">The Coupled Proca Equation in Biquaternionic Polar Variables</a>
-<!-- the four-factor word $\tilde A=re^{i\theta_{\mathrm{pha}}}\tilde U_{\digamma_{\mathrm{cph}},\mathrm b}\tilde u_{\mathrm r}$ and the count eight against eight, the free article's two-factor word as its real slice: the phase and the rotor are the two factors that reality removes and the charge restores, with $\langle\tilde A\rangle_\natural=r^{2}e^{2i\theta_{\mathrm{pha}}}$ making the free branch split the sign of a real norm and the coupled one the argument of a complex norm, so the N-regular set is $r>0$ alone; the covariant logarithmic derivative as the four brackets plus one central scalar per slot, so the connection merges with the scale and the phase brackets and cannot reach the boost or the rotor, with the temporal slot's share real and the spatial slots' imaginary, and the one substitution $\frac{hc}{2\pi}\kappa_t=E+ϙca_t'$, $\frac{h}{2\pi}\vec\kappa=\vec p+ϙ\vec A$; the local transformation as the translation of $\theta_{\mathrm{pha}}$ alone, exact infinitesimally, with the range $(-\pi/2,\pi/2]$ as the chart\'s one caveat; the equation in the chart as a contraction with the field\'s own frame, $\tilde A^{-1}e_\mu^\natural\tilde A$; the mass term $R\,r^{2}$ with $R$ the frame's scalar, equal to $1$ exactly when the rotor is trivial and independent of the rapidity when the rotor's axis lies along the boost's, because the boost is a Lorentz transformation and the rotor is not; the constraint as a relation among the central brackets, blind to the frame; and the ledger, the chart sharper about the coupling and the element form sharper about the algebra. -->
 
 <a href="articles_physics/wave-particle-duality-and-charge-conservation.html">Wave–Particle Duality and Charge Conservation: The Cokernel of Maxwell's Symbol</a>
 <!-- the cokernel of Maxwell's symbol as the other half of rank–nullity: the symbol as left multiplication by $i\tilde K_{\Phi}$ on the three-dimensional vector part of the algebra and its cokernel written as the space of multipliers $M$ with $M\,i\tilde K_{\Phi}$ central, one complex condition read through the scalar part, and that space a subspace of the algebra rather than a quotient of it; the cokernel one-dimensional off the light cone, the single line spanned by $\tilde K_{\Phi}^{\natural}$, its functional $\mathrm{Sc}(\tilde K_{\Phi}^{\natural}\tilde J_{\Phi})=\vec k_{\Phi}\cdot\vec J-k_{t}^{\prime}c\rho$, and charge conservation as the whole cokernel there, which is the integrability condition of the Maxwell article read on the source instead of on the equation; the cokernel two-dimensional on the cone, spanned by $\tilde K_{\Phi}^{\natural}$ and the circular element $\varepsilon_{\mathrm{fop},-}$, which is the direction the symbol scales and not the one it annihilates, with $\mathrm{Sc}(\varepsilon_{\mathrm{fop},-}\varepsilon_{\mathrm{fop},+})=-1$ making the second condition the statement that the current has no component along $\varepsilon_{\mathrm{fop},+}$; charge conservation necessary and not sufficient on the cone, the admissible sources $a_{\parallel}\tilde K_{\Phi}+a_{-}\varepsilon_{\mathrm{fop},-}$ with two free complex amplitudes, and the least-squares residual of an unfittable current equal to the modulus of its $\varepsilon_{\mathrm{fop},+}$ component, exactly $3$ in the worked point $k_{t}^{\prime}=k_{\Phi}=5$; the budget of four, rank plus cokernel, the reachable field strengths and the admissible sources both of dimension $r$, and the duality read as $r$ polarisations on the particle side against $4-r$ conditions on the wave side; residuals over one hundred sampled points each way; the limits, constant coefficients, the forward cone with the origin excluded, the negative cone by exchange of the circular labels, and no connection statement, no value of a mass, no statement about a state. -->
@@ -4417,28 +4646,7 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
      has no non-trivial character into the circle and the scalar transform does not exist; those bands
      carry the slot when that article is written. -->
 
-<a href="articles_physics/the-fourier-transform-and-the-coupled-proca-equation-in-biquaternionic-form.html">The Fourier Transform and the Coupled Proca Equation in Biquaternionic Form</a>
-<!-- the two-term symbol, the first what the transform says and the second what it cannot, the translation exact; the same four-wave-number giving different symbols, so the symbol is not a function of the momentum alone; the mass outside the obstruction; the field strength's extra term and the ladder with its floor -->
-
-<a href="articles_physics/the-fourier-transform-and-the-coupled-proca-equation-in-biquaternionic-polar-variables.html">The Fourier Transform and the Coupled Proca Equation in Biquaternionic Polar Variables</a>
-<!-- the free chart's empty slot filled by the curvature, the free symbol real and the coupled one Hermitian with an imaginary part; the branch label and its cone gone, one degenerate variety becoming one point; the returned phase and the symmetry group one coordinate the symbol is blind to; the ledger of three absences -->
-
-<a href="articles_physics/the-fourier-transform-and-the-spin-one-fluid.html">The Fourier Transform and the Spin-One Fluid: The Frame Carries No Momentum</a>
-<!-- a Proca plane wave is a constant frame with an oscillating scale, so the wave number sits in the scale and not in a phase, **which inverts the assignment of the three rungs below**: here the density is not mode-blind and the direction is, and the table of the four rungs by which factor carries the label is the spine of the article; the vorticity of a mode is zero because the direction is constant and the field strength is the pure density gradient $\mathrm{d}r\wedge u$, checked at $F_{12}=0.967$ with an exact agreement against $\partial_1r\,u_2-\partial_2r\,u_1$, so a mode is geodesic and its two forces cancel, which is the cancellation of the degenerate set identified with the diagonal of the transform; the Lorenz condition at a mode is $k_\mu u^\mu=0$, the transversality of the polarisation, checked at $2.2\times10^{-16}$, which is the momentum-space form of the maxim that the free incompressibility is the gift of the mass, a timelike $k$ having a three-dimensional spacelike orthogonal complement and a lightlike one not; and the mode basis is local, the scale carrying an absolute value and the branch flipping at every node, so a mode is defined on a sheet between two nodes and its transform is a pair of points — **the only rung of the four whose Fourier basis is local**, the reason being the reality of the field. -->
-
-<a href="articles_physics/the-fourier-transform-and-the-charged-spin-one-fluid.html">The Fourier Transform and the Charged Spin-One Fluid: The Constraint Is the Amplitude</a>
-<!-- the coupled constraint has two halves of different shapes in the momentum space: the covariant half is a multiplier, a linear condition at each label, while the ordinary half fixes its multiplier to a product and so to a correlation of the amplitude with its own conjugate, with $\mathrm{Sc}(\tilde\nabla^{\natural}\tilde A)=-\frac{2\pi\,iϙ}{h}r^{2}e^{2i\theta_{\mathrm{pha}}}$ on the right — **the only constraint in the block that cannot be solved label by label**; at $ϙ=0$ the right-hand side vanishes and the constraint becomes a multiplier on both sides, so the free incompressibility is a locality in the momentum space and the gift of the mass is exactly that; the scale of the chart is not the norm of the field, $\tilde A\tilde A^{\natural}=r^{2}e^{2i\theta_{\mathrm{pha}}}$ being complex, so the mode basis is a basis of the description and not of the field, the only rung of the five in which the transform does not see the field; conservation is a divergence and therefore a diagonal statement, so the mode basis sees the response $m^{2}\tilde A$ and cannot see which current is conserved; and the closing diagnostic of the eight articles, that an object built from a single label is visible to the transform and one that cannot be is not, the invisible object being always a product of two modes or a derivative of a structure a mode holds constant. -->
-
 #### The quantum apparatus
-
-<a href="articles_physics/the-path-integral-and-the-coupled-proca-equation-in-biquaternionic-form.html">The Path Integral and the Coupled Proca Equation in Biquaternionic Form</a>
-<!-- the carrier change from the material sector to the algebra and the doubled measure; the action quadratic in the field and bilinear in the connection; the split surviving with the covariant d'Alembertian and the ghost untouched; the covariant Lorenz condition exact because the curvature is a pure vector; the charge from the closed carrier and the unit Jacobian of the phase -->
-
-<a href="articles_physics/the-path-integral-and-the-coupled-proca-equation-in-biquaternionic-polar-variables.html">The Path Integral and the Coupled Proca Equation in Biquaternionic Polar Variables</a>
-<!-- the factorisation $\tilde A=H\Omega$ of the enlarged carrier and the free chart as its slice $iH$; the mass term $r^{2}e^{2i\theta_{\mathrm{pha}}}$, magnitude from the free scale and rotation from twice the phase; the radial power seven, measured as a homogeneity exponent; the phase as the charge's coordinate and the local transformation as a coordinate shift with unit Jacobian; the word composing for the product and not for the convolution -->
-
-<a href="articles_physics/canonical-quantization-of-the-biquaternion-proca-field.html">Canonical Quantization of the Biquaternion Proca Field</a>
-<!-- the Proca field in biquaternionic form; the Legendre transform and the constraint structure; canonical quantization; the propagator and the polarization projector; the massless limit and the change of constraint class. -->
 
 <a href="articles_physics/integer-spin-quantization-and-the-adjoint-action-on-the-material-sector-in-biquaternionic-form.html">Integer-Spin Quantization and the Adjoint Action on the Material Sector in Biquaternionic Form</a>
 <!-- the rotation algebra as inner derivations; the spin-one multiplet and its weight basis; the internal and orbital parts of angular momentum; general integer spin; quantization of integer-spin fields. -->
@@ -4450,21 +4658,7 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 
 #### The fluid's equations and their solutions
 
-<a href="articles_physics/charged-spin-one-fluid-equations-from-the-polar-action.html">The Charged Spin-One Fluid from the Polar Action: Compressibility, Covariant Vorticity and Three Currents</a>
-<!-- the coupled Proca polar action with its sigma-model metric; the connection reaching the derivative term and never the mass term, so the vorticity is covariantized and gains a bilinear piece while the stiff equation of state survives; the covariant Lorenz condition as the constraint and the ordinary divergence as the field's own complex norm, so the compressibility is the distance between two divergences; the phase's shift a symmetry and the rotor's not, so the extra four parameters carry one conserved density and not two — the rotor a shape parameter and not a second fluid; three currents and one conservation law; the massless limit's residue a conserved charge current with no constraint -->
-
-<a href="articles_physics/the-charged-spin-one-fluid.html">The Charged Spin-One Fluid: Three Currents and a Compressibility</a>
-<!-- the covariant Proca equation read as a self-acting compressible medium, the case where the coupling changes most because the free fluid *was* its field: the carrier doubles to the eight-parameter word and the free word is its real slice $\theta_{\mathrm{pha}}\in\{0,\pi\}$ with the rotor trivial; the domain shrinks from the lightlike wall to $r=0$, so the free article's hypersurface of failure becomes an ordinary origin; the density is not the field's norm, since $\tilde A\tilde A^{\natural}=r^{2}e^{2i\theta_{\mathrm{pha}}}$ is complex and the mass term's invariant $\mathrm{Sc}(\tilde A^{*}\tilde A^{\natural})$ is $r^{2}$ only where the rotor is trivial, checked to machine precision, so $r$ is an amplitude and not a density; three currents where the free article had one — the response $m^{2}\tilde A$, the direction $\tilde A/r$ and the conserved charge bilinear that vanishes on the real slice; the Lorenz condition no longer continuity but a constraint, the ordinary divergence fixed on it by the identity $\mathrm{Sc}(\tilde\nabla^{\natural}\tilde A)=-\frac{2\pi\,iϙ}{h}r^{2}e^{2i\theta_{\mathrm{pha}}}$, with real part $\frac{2\pi\,ϙ}{h}r^{2}\sin2\theta_{\mathrm{pha}}$ and imaginary part $-\frac{2\pi\,ϙ}{h}r^{2}\cos2\theta_{\mathrm{pha}}$, so the free incompressibility was the mass's gift and the charged fluid's expansion is its amplitude; the stiff equation of state surviving as a formula on the $F=0$ sector and dying as a law; the field's own stress inside the fluid's stress, with the self-interaction term in the covariant field strength; and the massless limit keeping the current and losing the constraint, which locates the free article's "the photon has no fluid" at the constraint and not at the spin. -->
-
 #### The Thermodynamic equations and their solutions
-
-<a href="articles_physics/the-free-spin-one-thermodynamics-occupations-from-the-mode-expansion-and-the-third-polarisation-the-density-is.html">The Free Spin-One Thermodynamics: Occupations From the Mode Expansion and the Third Polarisation the Density Is</a>
-<!-- the closure at the rung where the fluid is quantum from the start. **The mode expansion supplies the occupations**,
-     so the thermal state is a density operator on the Fock space of the band's polarisations and the equation of state
-     is read off the dispersion rather than stipulated — the advantage this band has over the two approximation bands
-     it borders. **The mass is the only scale**, so the state carries one parameter, and the gas is not stiff at any
-     temperature: $w=\tfrac13$ at high $T$, $w\to0$ at low $T$, and $w=1$ belongs to the single coherent mode. The rung and its three tests are stated
-     once, in *From the Fluid Equations to the Thermodynamic Equations* above. -->
 
 #### Neighbouring objects
 
@@ -4609,8 +4803,8 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
      difference from the scalar's slot: the occupation saturates, so the gas has a pressure at zero temperature — the
      degeneracy pressure, $p\propto n^{5/3}$ non-relativistically and $n^{4/3}$ ultrarelativistically — and at finite
      temperature the equation of state is a surface $p(\varepsilon,n)$ and not the curve a classical gas has. **The
-     spin potential is again the uncomputed datum**, for the neighbouring Proca band's reason — the antisymmetric part
-     of the stress carries no charge — and the trace is filled by the mass term alone. The rung and its three tests are stated
+     spin potential is again the uncomputed datum** — the antisymmetric part of the stress carries no charge — and
+     the trace is filled by the mass term alone. The rung and its three tests are stated
      once, in *From the Fluid Equations to the Thermodynamic Equations* above. -->
 
 #### Neighbouring objects

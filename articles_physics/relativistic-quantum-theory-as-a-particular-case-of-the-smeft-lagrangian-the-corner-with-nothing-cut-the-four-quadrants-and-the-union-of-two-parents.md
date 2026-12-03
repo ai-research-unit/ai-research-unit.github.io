@@ -83,7 +83,7 @@ $$
 
 The projection is [the electromagnetic one](the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html), and it is exact here. Its rows are row $2$ (the curvature), rows $13$–$21$ (nine charged kinetic terms), row $26$ (the single abelian vertex) and rows $30$–$38$ (nine masses). Restricted to one species, that is **QED**, which the category contains as an article of its own: [The Lagrangian and Quantum Electrodynamics](the-lagrangian-and-quantum-electrodynamics.html). So the spin-$\tfrac12$ block is a projection and nothing more.
 
-The other two blocks are not. The display has no charged massive vector — its $W$ is charged under $\mathrm{SU}(2)$ and therefore not abelian — and no charged scalar, its $H$ being a doublet. So [the coupled Proca equation](the-coupled-proca-equation-in-biquaternionic-form.html) and [the coupled Klein–Gordon equation](the-coupled-klein-gordon-equation-in-biquaternionic-form.html) are **not projections of the display**. They are the free layer's carriers with the sector's charge restored:
+The other two blocks are not. The display has no charged massive vector — its $W$ is charged under $\mathrm{SU}(2)$ and therefore not abelian — and no charged scalar, its $H$ being a doublet. So [the coupled Proca equation](../articles_internal/archives/Charged-Proca/the-coupled-proca-equation-in-biquaternionic-form.html) and [the coupled Klein–Gordon equation](the-coupled-klein-gordon-equation-in-biquaternionic-form.html) are **not projections of the display**. They are the free layer's carriers with the sector's charge restored:
 
 $$
 \tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+\frac{2\pi i q}{h}\tilde A_\Phi
@@ -156,7 +156,7 @@ This category contains the other three quadrants as objects, and the corpus's ow
 
 The presence of these objects is not a defect of the classification; it is what "nothing cut" means operationally. A theory in which nothing is cut must be able to *produce* the cut objects, and the corpus produces them in place rather than deferring all of them to the sibling categories. The sibling categories hold the systematic treatments; this one holds the reductions it needs in order to state its own results in the limit where they are checked.
 
-Two of the fluid articles are the sharpest instance and they deserve a sentence. The spin-$\tfrac12$ and spin-$1$ blocks each carry a free fluid and a charged fluid, and the pair differ in exactly one respect: [the charged fluid](the-lagrangian-and-the-charged-spin-one-fluid.html) loses continuity, because the connection enters the derivative term and cannot enter the algebraic one. That is a Case-7 object at Case 7's own corner, computed inside a Case-1 category, and it exists because the fluid reading is how the corpus checks that a Lagrangian's currents are the ones it claims.
+Two of the fluid articles are the sharpest instance and they deserve a sentence. The spin-$\tfrac12$ and spin-$1$ blocks each carry a free fluid and a charged fluid, and the pair differ in exactly one respect: [the charged fluid](../articles_internal/archives/Charged-Proca/the-lagrangian-and-the-charged-spin-one-fluid.html) loses continuity, because the connection enters the derivative term and cannot enter the algebraic one. That is a Case-7 object at Case 7's own corner, computed inside a Case-1 category, and it exists because the fluid reading is how the corpus checks that a Lagrangian's currents are the ones it claims.
 
 ## What the Naming Does Not Change
 
@@ -219,6 +219,6 @@ The nineteen parameters become four — three masses and a charge — and two co
 - [The Electromagnetic Projection](the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html). The parent that supplies the charge, and the inequality that blocks the limit.
 - [De-Gauging: Nineteen Parameters to Ten](the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html). The parent that supplies the masses, and the free layer's Proca mass.
 - [The Lagrangian and Quantum Electrodynamics](the-lagrangian-and-quantum-electrodynamics.html). The spin-$\tfrac12$ block as an exact projection, and where the corpus stops.
-- [The Lagrangian and the Coupled Proca Equation](the-lagrangian-and-the-coupled-proca-equation.html). The vector block, which the display does not contain as an abelian charged field.
+- [The Lagrangian and the Coupled Proca Equation](../articles_internal/archives/Charged-Proca/the-lagrangian-and-the-coupled-proca-equation.html). The vector block, which the display does not contain as an abelian charged field.
 - [The Lagrangian and the Interacting Scalar Field](the-lagrangian-and-the-interacting-scalar-field.html). The quartic on a complex field, with rows $11$–$12$'s role and not their content.
 - [The Discipline of a Limit](the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html). Why a result quoted without its quadrant has no error bar.

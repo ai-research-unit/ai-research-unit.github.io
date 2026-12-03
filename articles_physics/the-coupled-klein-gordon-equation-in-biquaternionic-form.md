@@ -359,7 +359,7 @@ The current is $J_{\imath}=\frac{i}{4\pi\nu_m}\mathrm{Sc}\big(\tilde\Xi^{*}\tild
 - [The Lagrangian and the Coupled Klein–Gordon Equation](the-lagrangian-and-the-coupled-klein-gordon-equation.html), for the total action, the two variations and the source.
 - [The Minimal Coupling in Biquaternionic Form](the-minimal-coupling-in-biquaternionic-form.html), for the localization of the central phase.
 - [The Covariant Derivative and Connection in Biquaternionic Form](the-covariant-derivative-and-connection-in-biquaternionic-form.html), for the operator identity with the curvature and the gap it records.
-- [The Coupled Proca Equation in Biquaternionic Form](the-coupled-proca-equation-in-biquaternionic-form.html), for the same coupling in the vector sector, where the carrier must change.
+- [The Coupled Proca Equation in Biquaternionic Form](../articles_internal/archives/Charged-Proca/the-coupled-proca-equation-in-biquaternionic-form.html), for the same coupling in the vector sector, where the carrier must change.
 - [The Coupled Dirac Equation in Biquaternionic Form](the-coupled-dirac-equation-in-biquaternionic-form.html), for the spinor sector, where the field strength does not enter the equation.
 - [Maxwell's Equations in the Biquaternionic Formulation](maxwells-equations-in-the-biquaternionic-formulation.html), for the connection, the field strength and the inhomogeneous equation.
 - [Landau Levels in Biquaternionic Form](landau-levels-in-biquaternionic-form.html), for the constant vector potential's spectrum.

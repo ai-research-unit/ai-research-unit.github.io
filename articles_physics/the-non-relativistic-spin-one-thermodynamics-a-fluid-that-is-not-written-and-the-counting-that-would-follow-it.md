@@ -72,4 +72,4 @@ The counting is exact and matches the free Proca band's, which is the one quanti
 
 - [Spin-1 Condensates and the Spinor Order Parameter](spin-1-condensates-and-the-spinor-order-parameter-in-biquaternionic-form.html). The order parameter this band has.
 - [The Generalized Bloch Ball for Spin 1](the-generalized-bloch-ball-for-spin-1-in-the-biquaternion-framework.html). The state space the closure would need to replace.
-- [The Free Spin-One Thermodynamics](the-free-spin-one-thermodynamics-occupations-from-the-mode-expansion-and-the-third-polarisation-the-density-is.html). The relativistic band with the same count.
+- [The Free Spin-One Thermodynamics](../articles_internal/archives/Charged-Proca/the-free-spin-one-thermodynamics-occupations-from-the-mode-expansion-and-the-third-polarisation-the-density-is.html). The relativistic band with the same count.

@@ -254,7 +254,7 @@ with $J_{\imath}=2\mathrm{Re\,Sc}\bigl[i\tilde\Xi^{*}\tilde\nabla_{\mathrm{gco},
 - [The Minimal Coupling in Biquaternionic Form](the-minimal-coupling-in-biquaternionic-form.html), for the localization of the central phase.
 - [The Covariant Derivative and Connection in Biquaternionic Form](the-covariant-derivative-and-connection-in-biquaternionic-form.html), for the operator, the curvature and the second Noether theorem.
 - [Maxwell's Equations in the Biquaternionic Formulation](maxwells-equations-in-the-biquaternionic-formulation.html), for the field term and the inhomogeneous equation.
-- [The Lagrangian and the Coupled Proca Equation](the-lagrangian-and-the-coupled-proca-equation.html), for the contrast where the potential is complex and the field term's normalisation is open.
+- [The Lagrangian and the Coupled Proca Equation](../articles_internal/archives/Charged-Proca/the-lagrangian-and-the-coupled-proca-equation.html), for the contrast where the potential is complex and the field term's normalisation is open.
 - [The Lagrangian and the Coupled Dirac Equation](the-lagrangian-and-the-coupled-dirac-equation.html), for the contrast where the current needs an adjoint row.
 - [The Quantum Stress Tensor of the Biquaternion Scalar Field](the-quantum-stress-tensor-of-the-biquaternion-scalar-field.html), for the operator reading of $T_{\imath\jmath}$.
 - [The Quantized Scalar Field in Biquaternionic Form](the-quantized-scalar-field-in-biquaternionic-form.html), for the field-theoretic reading of the four copies.
