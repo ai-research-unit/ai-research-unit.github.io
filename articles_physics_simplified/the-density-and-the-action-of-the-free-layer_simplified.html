@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Density and the Action of the Free Layer: The Four Lines and the Quadratic Action (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The free density is four quadratic lines: the gauge kinetic with the Proca masses, the fermion kinetic and mass, the scalar kinetic and mass, and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-density-and-the-action-of-the-free-layer-the-four-lines-and-the-quadratic-action-simplified"><strong>The Density and the Action of the Free Layer: The Four Lines and the Quadratic Action (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-density-and-the-action-of-the-free-layer.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The free density is four quadratic lines: the gauge kinetic with the Proca masses, the fermion kinetic and
+mass, the scalar kinetic and mass, and the mass parameters. The action is its four-volume integral.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-gauge-line">1. The gauge line</h3>
+<p>$$
+-\tfrac14\sum_{a=1}^{8}G_{a,\mu\nu}G_{a,\mu\nu}
+-\tfrac14F_{\mu\nu}F_{\mu\nu}
+-\tfrac14Z_{\mu\nu}Z_{\mu\nu}
+-\tfrac12W^+_{\mu\nu}W^-_{\mu\nu}
++M_W^2W^+_\mu W^-_\mu+\tfrac12M_Z^2Z_\mu Z_\mu .
+$$</p>
+<p>The curvatures and the Proca masses; the self-interactions are absent.</p>
+<h3 id="2-the-fermion-line">2. The fermion line</h3>
+<p>$$
+\sum_f\bar\psi_f\left(i\gamma_\mu\partial_\mu-m_f\right)\psi_f .
+$$</p>
+<p>The kinetic term and the mass; the gauge vertex is absent.</p>
+<h3 id="3-the-scalar-line">3. The scalar line</h3>
+<p>$$
+\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2 .
+$$</p>
+<p>The kinetic term and the mass; the potential is absent.</p>
+<h3 id="4-the-action-and-the-stress">4. The action and the stress</h3>
+<p>The action is the four-volume integral. The stress is conserved line by line, because there is no exchange vertex.</p>
+<h3 id="5-the-variation">5. The variation</h3>
+<p>The variation gives the four free equations: Maxwell, Proca, Dirac and Klein–Gordon.</p>
+<h3 id="6-what-the-density-does-not-decide">6. What the density does not decide</h3>
+<p>The couplings, the vertices and the tower. It decides the masses and the kinetic terms.</p>
+<h3 id="7-the-stress">7. The stress</h3>
+<p>The stress is conserved line by line, because there is no exchange vertex. The trace is proportional to the masses and
+is not zero.</p>
+<h2 id="the-action-read">The Action, Read</h2>
+<p>The action is the four-volume integral of the density. The integral is linear and adds no term to the counts; it adds
+the boundary data and the variational principle.</p>
+<h2 id="the-checks">The Checks</h2>
+<p>The term check: every term is quadratic and dimension four. The parameter check: ten parameters, no coupling. The
+stress check: conserved line by line. The variation check: the four free equations.</p>
+<h2 id="the-ledger">The Ledger</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>line</th>
+<th>the content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge</td>
+<td>the curvatures and the Proca masses</td>
+</tr>
+<tr>
+<td>fermion</td>
+<td>the kinetic term and the mass</td>
+</tr>
+<tr>
+<td>scalar</td>
+<td>the kinetic term and the mass</td>
+</tr>
+<tr>
+<td>mass</td>
+<td>the nine fermion masses and (m_h)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not solve the equations; the field-equation article does.</p>
+<h2 id="the-bottom-line">The Bottom Line</h2>
+<p>Four lines, one quadratic density, one action, four linear equations.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

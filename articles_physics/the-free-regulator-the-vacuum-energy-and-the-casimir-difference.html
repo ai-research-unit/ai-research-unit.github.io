@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Free Regulator: The Vacuum Energy and the Casimir Difference — Biquaternion Universe</title>
+  <meta name="description" content="The question. The free layer has no vertex and no loop, so it has no ultraviolet divergence from a diagram. It has one divergence nevertheless: the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-free-regulator-the-vacuum-energy-and-the-casimir-difference"><strong>The Free Regulator: The Vacuum Energy and the Casimir Difference</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-free-regulator-the-vacuum-energy-and-the-casimir-difference_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The free layer has no vertex and no loop, so it has no ultraviolet divergence from a diagram. It has
+one divergence nevertheless: the zero-point energy of the vacuum. What is that divergence, how is it regulated, what
+is subtracted, and what finite remainder survives?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+E_0=\frac12\sum_k\hbar\omega_k\ \text{diverges};\qquad
+E_0^{\mathrm{reg}}\ \text{is finite};\qquad
+E_{\mathrm{Casimir}}(d)=E_0(d)-E_0(\infty)\ \text{is finite and measurable}.\;}
+$$</p>
+<p>The vacuum energy diverges quartically; the regulator makes it finite; normal ordering subtracts it; the Casimir
+difference is the finite remainder. The free layer's one divergence is the vacuum's, and its one finite quantum
+effect is the Casimir force.</p>
+<p><strong>Where the result sits.</strong>
+This is the ninth rung. <a href="the-empty-diagram-the-free-s-matrix-and-why-there-is-no-cross-section.html">The Empty Diagram
+rung</a> states that there is no
+scattering; this rung states the one place the free vacuum is not empty. The regulator rung is the free layer's
+entire ultraviolet content.</p>
+<p><strong>What the article does not do.</strong> It does not regulate a loop; there is no loop. It does not renormalise a coupling;
+there is no coupling. It regulates the zero-point sum and computes the finite difference.</p>
+<h2 id="the-vacuum-energy">The Vacuum Energy</h2>
+<p>Each free mode is a harmonic oscillator with frequency $\omega_k$. The vacuum energy is the sum of the zero-point
+energies:</p>
+<p>$$
+E_0=\frac12\sum_k\hbar\omega_k .
+$$</p>
+<p>The sum over $k$ diverges. In a box of volume $V$ the density of modes is $V\mathrm d^3k/(2\pi)^3$, and the sum
+becomes</p>
+<p>$$
+E_0=\frac{V}{2}\int\frac{\mathrm d^3k}{(2\pi)^3}\hbar\omega_k .
+$$</p>
+<p>For large $k$, $\omega_k\approx c|k|$, and the integral is quartically divergent:</p>
+<p>$$
+E_0\sim V\hbar c\int^{\Lambda}\frac{\mathrm d^3k}{(2\pi)^3}|k|
+\sim V\hbar c\frac{\Lambda^4}{8\pi^2}.
+$$</p>
+<p>The divergence is the free layer's one ultraviolet problem. It is not a loop divergence, because there is no loop;
+it is the sum over the infinitely many modes of the free field.</p>
+<h2 id="the-regulator">The Regulator</h2>
+<p>A regulator makes the sum finite. Three are standard.</p>
+<p><strong>The cutoff.</strong> Restrict the momentum to $|k|&lt;\Lambda$. The integral becomes finite and depends on $\Lambda$:</p>
+<p>$$
+E_0(\Lambda)=V\hbar c\frac{\Lambda^4}{8\pi^2}.
+$$</p>
+<p><strong>Dimensional regularisation.</strong> Continue the momentum integral to $d=4-\epsilon$ dimensions. The integral becomes a
+pole in $\epsilon$:</p>
+<p>$$
+E_0\propto V\hbar c\frac{1}{\epsilon}.
+$$</p>
+<p><strong>Pauli–Villars.</strong> Subtract the contribution of a heavy ghost field of mass $M$. The difference is finite and depends
+on $M$:</p>
+<p>$$
+E_0(M)-E_0(\infty)\propto V\hbar c\,M^4 .
+$$</p>
+<p>The three regulators agree on the divergent part and differ on the finite part. The difference is the scheme
+dependence, and it is removed by the subtraction.</p>
+<h2 id="the-subtraction">The Subtraction</h2>
+<p>The divergence is removed by normal ordering. The normal-ordered Hamiltonian is</p>
+<p>$$
+{:}H{:}=H-E_0 ,
+$$</p>
+<p>and the subtraction is exact for the free theory. The statement is that the vacuum has zero energy by definition;
+the definition is a choice, and the choice is the same in every free field.</p>
+<p>The subtraction is not a counterterm in the usual sense. A counterterm cancels a divergence in a coupling; the free
+layer has no coupling. The subtraction cancels the vacuum energy, and the cancellation is a choice of the zero of
+energy.</p>
+<p>The scheme dependence is the finite part's. A cutoff, dimensional regularisation and Pauli–Villars differ by a finite
+constant, and the constant is removed by the same subtraction. The physical quantities are the differences, and the
+differences are scheme-independent.</p>
+<h2 id="the-casimir-difference">The Casimir Difference</h2>
+<p>The Casimir effect is the difference between the vacuum energy with a boundary and without:</p>
+<p>$$
+E_{\mathrm{Casimir}}(d)=E_0(d)-E_0(\infty).
+$$</p>
+<p>For two conducting plates of area $A$ separated by $d$, the modes between the plates are quantised in the transverse
+direction:</p>
+<p>$$
+k_z=\frac{n\pi}{d},\qquad n=1,2,\dots
+$$</p>
+<p>The energy is</p>
+<p>$$
+E_0(d)=\frac{\hbar cA}{2}\int\frac{\mathrm d^2k_\parallel}{(2\pi)^2}
+\sum_{n=1}^{\infty}\sqrt{k_\parallel^2+\left(\frac{n\pi}{d}\right)^2}.
+$$</p>
+<p>The sum diverges, and the difference is finite. The standard result is</p>
+<p>$$
+E_{\mathrm{Casimir}}(d)=-\frac{\pi^2\hbar cA}{720d^3}.
+$$</p>
+<p>The negative sign is the attraction. The force is the derivative:</p>
+<p>$$
+F=-\frac{\partial E}{\partial d}
+=-\frac{\pi^2\hbar cA}{240d^4}.
+$$</p>
+<p>The force is measurable, and it has been measured. It is the free layer's one finite quantum effect, and it needs no
+vertex.</p>
+<p>The derivation uses a regulator and a subtraction. The regulator makes the sum finite; the subtraction removes the
+free-space part; the difference is finite and universal. The universality is the statement that the Casimir energy
+depends on the boundary and not on the regulator.</p>
+<h2 id="the-vacuum-energy-and-gravity">The Vacuum Energy and Gravity</h2>
+<p>The absolute vacuum energy matters for gravity, because gravity couples to the stress tensor's trace. The free layer
+is flat, so the absolute value does not matter for its own dynamics; it matters only if the layer is coupled to
+gravity.</p>
+<p>The Casimir difference is measurable because it is a difference. The absolute value is not measurable in the flat
+layer, and the free layer does not predict it. The distinction is the same one the radius section draws: inside the
+radius are the differences; outside are the absolute values and the gravity coupling.</p>
+<h2 id="the-free-regulators-ledger">The Free Regulator's Ledger</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>column</th>
+<th>the free layer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>divergences</td>
+<td>one: the zero-point sum, quartic</td>
+</tr>
+<tr>
+<td>regulators</td>
+<td>cutoff, dimensional, Pauli–Villars</td>
+</tr>
+<tr>
+<td>subtractions</td>
+<td>one: normal ordering</td>
+</tr>
+<tr>
+<td>finite remainder</td>
+<td>the Casimir difference</td>
+</tr>
+<tr>
+<td>measurable effect</td>
+<td>the Casimir force</td>
+</tr>
+</tbody>
+</table></div>
+<p>The ledger is the case's ultraviolet content. One divergence, one subtraction, one finite remainder. There is no
+coupling to renormalise and no anomalous dimension to compute.</p>
+<h2 id="five-checks">Five Checks</h2>
+<p><strong>The divergence check.</strong> The zero-point sum is quartically divergent. The check is the power count.</p>
+<p><strong>The regulator check.</strong> The three regulators agree on the divergent part and differ on the finite part. The check is
+the scheme dependence.</p>
+<p><strong>The subtraction check.</strong> Normal ordering removes the divergence. The check is the zero vacuum energy.</p>
+<p><strong>The Casimir check.</strong> The difference is finite and negative. The check is the $-1/d^3$ law.</p>
+<p><strong>The force check.</strong> The force is $-1/d^4$ and measurable. The check is the experiment.</p>
+<h2 id="the-finite-parts-scheme">The Finite Part's Scheme</h2>
+<p>The finite part depends on the regulator, and the dependence is removed by the subtraction. The statement is the
+same as the display's scheme dependence, with one difference: the free layer has no coupling to absorb the finite
+part, so the finite part is entirely in the vacuum energy. The Casimir difference is scheme-independent because it is
+a difference of two vacuum energies in the same scheme.</p>
+<h2 id="the-regulators-radius">The Regulator's Radius</h2>
+<p>The regulator's radius is the difference between a divergence and a measurement.</p>
+<p><strong>Inside the radius.</strong> The Casimir difference, the force and the boundary dependence. These are finite, universal and
+measurable.</p>
+<p><strong>Outside the radius.</strong> The absolute vacuum energy, its gravitational coupling and the cosmological constant. These
+are not predicted by the flat free layer, and their infinity is not removed by normal ordering alone.</p>
+<p><strong>The boundary.</strong> The boundary is the difference. A quantity that is a difference is inside; a quantity that is an
+absolute value is outside. The Casimir effect is the case's one inside quantity.</p>
+<h2 id="summary">Summary</h2>
+<p>The free vacuum energy diverges quartically; the regulator makes it finite; normal ordering subtracts it; the Casimir
+difference is the finite remainder and the free layer's one measurable quantum effect. The absolute value matters
+only for gravity, and the free layer is flat.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$E_0$</td>
+<td>the vacuum energy</td>
+</tr>
+<tr>
+<td>$\Lambda$</td>
+<td>the cutoff</td>
+</tr>
+<tr>
+<td>$d$</td>
+<td>the plate separation</td>
+</tr>
+<tr>
+<td>$A$</td>
+<td>the plate area</td>
+</tr>
+<tr>
+<td>$E_{\mathrm{Casimir}}$</td>
+<td>the Casimir energy</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Hendrik B. G. Casimir, “On the Attraction Between Two Perfectly Conducting Plates,” <em>Proceedings of the Koninklijke Nederlandse Akademie van Wetenschappen</em> 51 (1948), for the original effect.</li>
+<li>Michael E. Peskin and Daniel V. Schroeder, <em>An Introduction to Quantum Field Theory</em> (Addison-Wesley, 1995), for the vacuum energy and normal ordering.</li>
+<li>Steven Weinberg, <em>The Quantum Theory of Fields</em>, vol. I (Cambridge University Press, 1995), for the zero-point sum and the cosmological constant.</li>
+<li>Matthew D. Schwartz, <em>Quantum Field Theory and the Standard Model</em> (Cambridge University Press, 2014), for the Casimir computation and the regulator.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

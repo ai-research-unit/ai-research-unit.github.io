@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Free Fluids: Three Carrier Charts and No Source — Biquaternion Universe</title>
+  <meta name="description" content="The question. A fluid is a density, a velocity and a stress. The free layer has three carriers, and each can be written as a fluid. What are the three…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-free-fluids-three-carrier-charts-and-no-source"><strong>The Free Fluids: Three Carrier Charts and No Source</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-free-fluids-three-charts-and-no-source_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> A fluid is a density, a velocity and a stress. The free layer has three carriers, and each can be
+written as a fluid. What are the three charts, what are their continuity and Euler equations, and why is there no
+source?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\partial_\mu(\rho u_\mu)=0,\qquad
+u_\mu\partial_\mu u_\nu=0,\qquad
+\text{no source}.\;}
+$$</p>
+<p>The three charts are the scalar's Madelung chart, the Dirac field's frame chart and the vector's Proca chart. Each
+has a conserved current and a free Euler equation. The source is zero because the connection is zero.</p>
+<p><strong>Where the result sits.</strong>
+This is the fourteenth rung. <a href="the-force-free-trajectory-the-guidance-equation-with-no-connection.html">The Force
+rung</a> reads the trajectory; this rung
+reads the field as a fluid. The fluid rung is the free layer's hydrodynamic face.</p>
+<p><strong>What the article does not do.</strong> It does not add a collision term, a viscosity or a source. It does not derive the
+free equations; the Field Equation rung does. It writes the three charts and their conservation laws.</p>
+<h2 id="the-polar-chart">The Polar Chart</h2>
+<p>The polar chart is the decomposition of a field into a density and a velocity:</p>
+<p>$$
+\phi=\sqrt{\rho}\,e^{iS/\hbar},
+\qquad
+u_\mu=\frac{\partial_\mu S}{m}.
+$$</p>
+<p>The density is the modulus squared; the velocity is the phase gradient over the mass. The decomposition is exact for
+the free equations, because the equations are linear and the phase and the modulus separate.</p>
+<p>The chart is a rewriting, not an approximation. The free field is the fluid, and the fluid is the field. The
+rewriting is the statement that the two descriptions carry the same information.</p>
+<h2 id="the-three-charts">The Three Charts</h2>
+<p><strong>The scalar chart.</strong> The scalar's Madelung chart is the one above. The continuity equation is</p>
+<p>$$
+\partial_\mu(\rho u_\mu)=0,
+$$</p>
+<p>and the Euler equation is</p>
+<p>$$
+u_\mu\partial_\mu u_\nu=-\frac{1}{m}\partial_\nu Q,
+$$</p>
+<p>where $Q$ is the quantum potential. For a plane wave $Q=0$, and the Euler equation is the free one.</p>
+<p><strong>The Dirac chart.</strong> The Dirac field is written as a density times a frame:</p>
+<p>$$
+\psi=\sqrt{\rho}\,U\,\chi .
+$$</p>
+<p>The velocity is the frame's time direction, $u_\mu=ic\,U^{-2}$. The continuity equation is the conservation of the
+Dirac current; the Euler equation is the frame's transport, with the spin connection absent.</p>
+<p><strong>The vector chart.</strong> The vector is written as</p>
+<p>$$
+A_\mu=\varrho\,u_\mu,
+\qquad
+u_\mu u_\mu=-1 .
+$$</p>
+<p>The continuity equation is the conservation of the Proca current; the Euler equation is the free one, with the
+vorticity equal to the field strength.</p>
+<h2 id="the-continuity-equation">The Continuity Equation</h2>
+<p>Each chart has a conserved current.</p>
+<p><strong>The scalar.</strong> The current is</p>
+<p>$$
+j_\mu=\rho u_\mu=\frac{i}{2m}\left(\phi^*\partial_\mu\phi-\phi\partial_\mu\phi^*\right),
+$$</p>
+<p>and it is conserved by the Klein–Gordon equation.</p>
+<p><strong>The Dirac.</strong> The current is</p>
+<p>$$
+j_\mu=\bar\psi\gamma_\mu\psi,
+$$</p>
+<p>and it is conserved by the Dirac equation.</p>
+<p><strong>The vector.</strong> The current is the Proca current, and it is conserved by the Proca equation. The conservation is the
+continuity equation of the fluid.</p>
+<p>The three currents are the three fluids' densities. The conservation is exact, because the equations are the free
+ones.</p>
+<h2 id="the-euler-equation">The Euler Equation</h2>
+<p>The Euler equation is the momentum conservation. For the scalar it is</p>
+<p>$$
+u_\mu\partial_\mu u_\nu=-\frac{1}{m}\partial_\nu Q,
+$$</p>
+<p>with the quantum potential $Q$. For a plane wave $Q=0$, and the equation is the free one:</p>
+<p>$$
+u_\mu\partial_\mu u_\nu=0 .
+$$</p>
+<p>For the Dirac and vector charts the Euler equation is the same free one, with the spin connection and the field
+strength absent. The flow is the free flow.</p>
+<h2 id="the-stress">The Stress</h2>
+<p>The fluid's stress is the field's stress. For the scalar it is</p>
+<p>$$
+T_{\mu\nu}=\rho\,u_\mu u_\nu-\eta_{\mu\nu}\mathcal L_0,
+$$</p>
+<p>with the energy density $\rho$ and the pressure $\mathcal L_0$. For the vector it is the Proca stress; for the Dirac
+it is the Dirac stress.</p>
+<p>The stress is conserved line by line, because there is no exchange vertex. The conservation is the fluid's Euler
+equation in its covariant form.</p>
+<h2 id="the-vorticity">The Vorticity</h2>
+<p>The vorticity is the antisymmetric part of the velocity gradient. For the scalar it is zero, because the velocity is
+a gradient:</p>
+<p>$$
+\omega_{\mu\nu}=\partial_\mu u_\nu-\partial_\nu u_\mu=0 .
+$$</p>
+<p>For the vector it is the field strength:</p>
+<p>$$
+\omega_{\mu\nu}=F_{\mu\nu} .
+$$</p>
+<p>The vector's flow is therefore rotational where the field strength is nonzero, and irrotational where it vanishes. The
+scalar's flow is always irrotational.</p>
+<h2 id="no-source">No Source</h2>
+<p>The source is zero. In the display the fluid's Euler equation has a source term proportional to the field strength and
+the charge; in the free layer the charge is zero, so the source is zero.</p>
+<p>The no-source statement is the fluid's version of the no-vertex theorem. The fluid is free because the field is free;
+the field is free because the vertex is deleted.</p>
+<h2 id="the-case-tree">The Case Tree</h2>
+<p>The fluid rung is one branch of the case tree, and its position is fixed by the carrier.</p>
+<p><strong>The parent.</strong> The display's fluid has a source and a collision term; the free fluid has neither.</p>
+<p><strong>The children.</strong> The three charts are the three carriers. Maxwell's fluid is the photon's, Proca's is the $W$'s,
+Dirac's is the electron's and Klein–Gordon's is the scalar's.</p>
+<p><strong>The siblings.</strong> The interacting fluids have the source and the collisions; the free fluid has neither. The difference
+is the vertex.</p>
+<h2 id="five-checks">Five Checks</h2>
+<p><strong>The continuity check.</strong> Each chart has a conserved current. The check is the divergence.</p>
+<p><strong>The Euler check.</strong> Each chart's Euler equation is the free one. The check is the acceleration.</p>
+<p><strong>The stress check.</strong> The fluid stress is the field stress. The check is the conservation.</p>
+<p><strong>The vorticity check.</strong> The scalar's vorticity is zero; the vector's is the field strength. The check is the
+antisymmetric derivative.</p>
+<p><strong>The source check.</strong> The source is zero. The check is the charge.</p>
+<h2 id="the-fluid-ledger">The Fluid Ledger</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>column</th>
+<th>the free fluid</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>charts</td>
+<td>three</td>
+</tr>
+<tr>
+<td>currents</td>
+<td>three, conserved</td>
+</tr>
+<tr>
+<td>Euler equations</td>
+<td>three, free</td>
+</tr>
+<tr>
+<td>stress</td>
+<td>the field's</td>
+</tr>
+<tr>
+<td>vorticity</td>
+<td>zero or the field strength</td>
+</tr>
+<tr>
+<td>source</td>
+<td>zero</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary">Summary</h2>
+<p>The free layer has three fluid charts: the scalar's Madelung chart, the Dirac field's frame chart and the vector's
+Proca chart. Each has a conserved current and a free Euler equation; the stress is the field's stress; the vorticity
+is zero for the scalar and the field strength for the vector; the source is zero because the charge is zero.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\rho,\varrho$</td>
+<td>the densities</td>
+</tr>
+<tr>
+<td>$u_\mu$</td>
+<td>the velocity</td>
+</tr>
+<tr>
+<td>$j_\mu$</td>
+<td>the current</td>
+</tr>
+<tr>
+<td>$T_{\mu\nu}$</td>
+<td>the stress</td>
+</tr>
+<tr>
+<td>$\omega_{\mu\nu}$</td>
+<td>the vorticity</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Erwin Madelung, “Quantentheorie in hydrodynamischer Form,” <em>Zeitschrift für Physik</em> 40 (1927), for the scalar chart.</li>
+<li>Takehiko Takabayasi, “Relativistic Hydrodynamics of the Dirac Matter,” <em>Progress of Theoretical Physics</em> 4 (1949), for the Dirac chart.</li>
+<li>Peter R. Holland, <em>The Quantum Theory of Motion</em> (Cambridge University Press, 1993), for the polar reading of the free fields.</li>
+<li>The internal note <em>Reducing the Complete Standard Model Density to Its Cases</em>, for the free-layer fluid branch.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

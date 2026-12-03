@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Free Components: Maxwell, Proca, Dirac and Klein–Gordon (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The free layer has four leaves — Maxwell, Proca, Dirac and Klein–Gordon — and each is one block type with its own density, equation, propagator and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-free-components-maxwell-proca-dirac-and-kleingordon-simplified"><strong>The Free Components: Maxwell, Proca, Dirac and Klein–Gordon (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-free-components-maxwell-proca-dirac-and-klein-gordon.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The free layer has four leaves — Maxwell, Proca, Dirac and Klein–Gordon — and each is one block type with
+its own density, equation, propagator and ledger.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-maxwell">1. Maxwell</h3>
+<p>$$
+\mathcal L_{\mathrm{Maxwell}}=-\tfrac14F_{\mu\nu}F_{\mu\nu},
+\qquad
+\partial_\mu F_{\mu\nu}=0 .
+$$</p>
+<p>One row, zero vertices, zero parameters.</p>
+<h3 id="2-proca">2. Proca</h3>
+<p>$$
+\mathcal L_{\mathrm{Proca}}
+=-\tfrac12W^+_{\mu\nu}W^-_{\mu\nu}+M_W^2W^+_\mu W^-_\mu,
+\qquad
+\partial_\mu F_{\mu\nu}+M_W^2W_\nu=0 .
+$$</p>
+<p>Two rows, zero vertices, one parameter.</p>
+<h3 id="3-dirac">3. Dirac</h3>
+<p>$$
+\mathcal L_{\mathrm{Dirac}}
+=\bar\psi_e(i\gamma_\mu\partial_\mu-m_e)\psi_e,
+\qquad
+(i\gamma_\mu\partial_\mu-m_e)\psi_e=0 .
+$$</p>
+<p>Two rows, zero vertices, one parameter.</p>
+<h3 id="4-kleingordon">4. Klein–Gordon</h3>
+<p>$$
+\mathcal L_{\mathrm{KG}}
+=\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2,
+\qquad
+(\Box-m_h^2)h=0 .
+$$</p>
+<p>Two rows, zero vertices, one parameter.</p>
+<h3 id="5-the-case-tree">5. The case tree</h3>
+<p>$$
+\text{display}\longrightarrow\text{free layer}\longrightarrow
+\begin{cases}
+\text{Maxwell}\\
+\text{Proca}\\
+\text{Dirac}\\
+\text{Klein–Gordon}
+\end{cases}
+$$</p>
+<h3 id="6-the-ledger">6. The ledger</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>leaf</th>
+<th>rows</th>
+<th>parameters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Maxwell</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Proca</td>
+<td>2</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Dirac</td>
+<td>2</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Klein–Gordon</td>
+<td>2</td>
+<td>1</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="7-the-consistency">7. The consistency</h3>
+<p>The four leaves' rows and parameters are the free ledger restricted to the leaf. The components are not a separate
+list; they are the free layer's floor.</p>
+<h3 id="8-the-radius">8. The radius</h3>
+<p>Inside a leaf is its own density; outside are the other three block types. The boundary is the deletion.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not add a new density; the four densities are the free density's four block types.</p>
+<h2 id="the-checks">The Checks</h2>
+<p>The density check: one term each. The equation check: the variation. The propagator check: the inverse. The ledger
+check: the restricted count. The tree check: the deletion.</p>
+<h2 id="the-bottom-line">The Bottom Line</h2>
+<p>Four leaves, four densities, one case tree.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

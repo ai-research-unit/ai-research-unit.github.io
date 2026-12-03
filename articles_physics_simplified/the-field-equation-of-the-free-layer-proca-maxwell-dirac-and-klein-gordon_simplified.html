@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Field Equation of the Free Layer: Proca, Maxwell, Dirac and Klein–Gordon (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The free layer has four equations, each with one mass as its only parameter: Proca, Maxwell, Dirac and Klein–Gordon. Each has a massless…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-field-equation-of-the-free-layer-proca-maxwell-dirac-and-kleingordon-simplified"><strong>The Field Equation of the Free Layer: Proca, Maxwell, Dirac and Klein–Gordon (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-field-equation-of-the-free-layer-proca-maxwell-dirac-and-klein-gordon.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The free layer has four equations, each with one mass as its only parameter: Proca, Maxwell, Dirac and
+Klein–Gordon. Each has a massless, non-relativistic and static limit.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-proca">1. Proca</h3>
+<p>$$
+\partial_\mu F_{\mu\nu}+m^2A_\nu=0,
+\qquad
+m^2\partial_\mu A_\mu=0.
+$$</p>
+<p>The divergence condition follows from the equation. Three polarisations; the longitudinal one is the density.</p>
+<h3 id="2-maxwell">2. Maxwell</h3>
+<p>The $m=0$ limit. The gauge invariance removes the longitudinal polarisation; two transverse polarisations remain.</p>
+<h3 id="3-dirac">3. Dirac</h3>
+<p>$$
+(i\gamma_\mu\partial_\mu-m)\psi=0.
+$$</p>
+<p>The mass couples the chiralities; at $m=0$ they split into two Weyl equations.</p>
+<h3 id="4-kleingordon">4. Klein–Gordon</h3>
+<p>$$
+(\Box-m^2)\phi=0.
+$$</p>
+<p>Two branches; the negative branch is the antiparticle.</p>
+<h3 id="5-the-biquaternion-forms">5. The biquaternion forms</h3>
+<p>$$
+\tilde\nabla_\Phi\tilde F=4\pi^2\nu_m^2\tilde A_\Phi,
+\qquad
+\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_m\tilde\Xi_L,
+\qquad
+(\Box_\Phi-4\pi^2\nu_m^2)\tilde\Xi=0.
+$$</p>
+<h3 id="6-the-shells">6. The shells</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>equation</th>
+<th>the shell</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Proca</td>
+<td>$k^2=m^2$</td>
+</tr>
+<tr>
+<td>Maxwell</td>
+<td>$k^2=0$</td>
+</tr>
+<tr>
+<td>Dirac</td>
+<td>$\gamma p=m$</td>
+</tr>
+<tr>
+<td>Klein–Gordon</td>
+<td>$k^2=m^2$</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="7-the-limits">7. The limits</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>limit</th>
+<th>the deleted term</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>massless</td>
+<td>the mass</td>
+</tr>
+<tr>
+<td>non-relativistic</td>
+<td>the small component or the antiparticle branch</td>
+</tr>
+<tr>
+<td>static</td>
+<td>the retardation</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-checks">The Checks</h2>
+<p>The dispersion check: every equation has the shell (E^2=p^2c^2+m^2c^4). The polarisation check: three, two, four
+and two. The limit check: each limit deletes one term. The gauge check: Maxwell is invariant, Proca is not.</p>
+<p>The four equations are the four leaves of the case tree, and each is a deletion of one block type.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not add a source or a vertex. The equations are linear because the density is quadratic.</p>
+<h2 id="the-bottom-line">The Bottom Line</h2>
+<p>Four linear equations, one mass each, no source.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

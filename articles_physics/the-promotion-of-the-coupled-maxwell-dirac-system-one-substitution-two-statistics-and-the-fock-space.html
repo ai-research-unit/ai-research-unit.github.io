@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Promotion of the Coupled Maxwell–Dirac System: One Substitution, Two Statistics, and the Fock Space — Biquaternion Universe</title>
+  <meta name="description" content="What this article is. The promotion slot of Biquaternion Universe Electrodynamics. It states the one substitution that turns the classical coupled system…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-promotion-of-the-coupled-maxwelldirac-system-one-substitution-two-statistics-and-the-fock-space"><strong>The Promotion of the Coupled Maxwell–Dirac System: One Substitution, Two Statistics, and the Fock Space</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-promotion-of-the-coupled-maxwell-dirac-system-one-substitution-two-statistics-and-the-fock-space_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>What this article is.</strong> The promotion slot of <em>Biquaternion Universe Electrodynamics</em>. It states the one
+substitution that turns the classical coupled system into a quantum one, and it counts what the substitution changes.</p>
+<p><strong>The claim.</strong> One rule — the bracket replaced by $2\pi/(ih)$ times the graded commutator — produces two statistics.
+The sign of the bracket decides which: the antisymmetric Poisson bracket promotes to a commutator and the symmetric
+one to an anticommutator. The photon gets the commutator and the two transverse polarisations; the fermion gets the
+anticommutator and the exclusion principle. The Fock space and the vacuum are the promotion's products.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\{\,,\,\}\longrightarrow\frac{2\pi}{ih}[\,,\,]_{\pm},
+\qquad
+[A,B]_{\pm}=AB\pm BA,
+\qquad
+\frac{2\pi}{h}=\frac{1}{\hbar}\;}
+$$</p>
+<p>The factor is the inverse quantum. The corpus writes it as $2\pi/h$ and never writes $\hbar$.</p>
+<p><strong>What it does not do.</strong> It does not derive the substitution, and it does not choose the sign for a given field. It
+states the rule, applies it to the two carriers of the category, and computes the vacuum and the Fock space.</p>
+<p><strong>Standing.</strong> The conventions are those of <em>Algebra and Element Conventions</em>: the metric is $\delta_{\mu\nu}$ with four
+$+1$, the weight is $(1,-1,-1,-1)$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$, and the quantum is $2\pi/h$
+throughout. The coupling is $2\piϙ/h$, so the interaction term is $-(2\piϙ/h)\bar\psi\tilde A_\Phi\psi$ and the vertex
+is $-iϙ\gamma_\mu$ once the $2\pi/h$ is absorbed into the charge's definition.</p>
+<h2 id="the-substitution">The Substitution</h2>
+<p><strong>Why the factor.</strong> The canonical pair obeys $[q,p]=ih/2\pi$ in the corpus's units. Multiplying the classical bracket
+by $ih/2\pi$ reproduces that value, so the factor is fixed by the one commutation relation every other one is
+modelled on.</p>
+<p><strong>Why the sign is not free.</strong> The bracket of two classical observables is antisymmetric for commuting fields and
+symmetric for Grassmann fields. The promotion must preserve the symmetry, so an antisymmetric bracket promotes to the
+commutator and a symmetric one to the anticommutator. The rule is one rule with a sign that the classical bracket
+already carries.</p>
+<p><strong>The graded bracket.</strong> The two signs are one object. For fields of Grassmann parity $|A|$,</p>
+<p>$$
+[A,B]_{\mathrm{gr}}=AB-(-1)^{|A||B|}BA,
+\qquad
+\text{with } |A|=\begin{cases}0,&amp;\text{Bose},\\1,&amp;\text{Fermi}.\end{cases}
+$$</p>
+<p>Two even fields give $AB-BA$, the commutator; two odd fields give $AB+BA$, the anticommutator; an even and an odd
+field give the commutator again. A fermion bilinear is even, so the two sectors commute and the Fock space is their
+tensor product. The statistics is the parity's, and the bracket is one bracket with the sign the parity supplies.</p>
+<p><strong>The coupling is not promoted.</strong> The interaction term is $-(2\piϙ/h)\bar\psi\tilde A_\Phi\psi$, and the promotion
+changes the fields in it, not its coefficient. The $2\pi/h$ in the coupling and the $2\pi/h$ in the bracket are the
+same constant in two places, and they are not multiplied: a vertex is an operator insertion and a bracket is a
+commutator. This is why the promoted vertex is the classical one, $-iϙ\gamma_\mu$: the promotion adds no vertex of
+its own, and the ordering is its only change to the product.</p>
+<p><strong>What the map is not.</strong> It is not an algebra homomorphism: the ordering of a product is the ambiguity, and normal
+ordering is how the corpus records it. It is linear on the bracket as a bilinear operation, and it preserves the
+algebraic relations up to terms of order $h^{2}$. The factor is there so that the classical bracket is recovered as
+$h\to0$.</p>
+<p><strong>What it does not change.</strong> The equation of motion. The promoted field obeys the same Maxwell and Dirac equations,
+now for operators. The promotion changes what the fields are, not what they are of. The one exception is the
+ordering: the Hamiltonian is normal-ordered, and the ordering is where the vacuum energy is set to zero.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>what</th>
+<th>classical</th>
+<th>promoted</th>
+<th>changed?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>equations of motion</td>
+<td>Maxwell, Dirac</td>
+<td>the same, for operators</td>
+<td>no</td>
+</tr>
+<tr>
+<td>algebra of observables</td>
+<td>commutative c-numbers</td>
+<td>the graded bracket</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>state space</td>
+<td>the solution space</td>
+<td>the Fock space on $\lvert 0\rangle$</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>vacuum energy</td>
+<td>zero, or an arbitrary constant</td>
+<td>the zero-point sum, subtracted</td>
+<td>yes, by the subtraction</td>
+</tr>
+<tr>
+<td>ordering</td>
+<td>irrelevant</td>
+<td>normal ordering, a sign per fermion transposition</td>
+<td>yes, new</td>
+</tr>
+<tr>
+<td>parameters and vertex</td>
+<td>$2\piϙ/h$, $m$</td>
+<td>the same</td>
+<td>no</td>
+</tr>
+<tr>
+<td>statistics</td>
+<td>not defined</td>
+<td>Bose–Einstein or Fermi–Dirac</td>
+<td>yes, new</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Reading the table.</strong> Two rows are unchanged and five change, and the five are one change: the fields become
+operators, so their algebra is graded, their state space is built on a vacuum, and their ordering is a subtraction. A
+promotion that altered the equations of motion would not be a promotion of the same system.</p>
+<h2 id="the-photon">The Photon</h2>
+<p>The potential is expanded in plane-wave modes,</p>
+<p>$$
+A_\mu(x)=\int\!\mathrm d^{3}k\sum_{r=0}^{3}
+\left[\epsilon_{r\mu}(\vec k)\,a_r(\vec k)\,e^{ik\cdot x}
++\epsilon^{*}_{r\mu}(\vec k)\,a_r^{\dagger}(\vec k)\,e^{-ik\cdot x}\right],
+$$</p>
+<p>and the coefficients become operators with the mode commutator</p>
+<p>$$
+[a_r(\vec k),a_s^{\dagger}(\vec k')]
+=\sigma_{\mathrm{met},r}\,\delta_{rs}\,\delta^{(3)}(\vec k-\vec k'),
+\qquad
+\sigma_{\mathrm{met}}=(-1,+1,+1,+1).
+$$</p>
+<p><strong>The equal-time bracket.</strong> The promotion's input is the canonical relation, with $\Pi_j=\partial_0A_j$ in the gauge
+$A_0=0$,</p>
+<p>$$
+[A_i(x,t),\Pi_j(y,t)]=i\frac{h}{2\pi}\,\delta_{ij}\,\delta^{(3)}(x-y).
+$$</p>
+<p>The coefficient is the inverse quantum. The substitution replaces the classical bracket by $2\pi/(ih)$ times the
+commutator; solving for the commutator multiplies the classical bracket by $ih/2\pi$, and
+$\{A_i,\Pi_j\}=\delta_{ij}\delta^{(3)}$ gives the relation above. The factor appears once per canonical pair.</p>
+<p><strong>The expansion reproduces it.</strong> The mode expansion carries one factor $\sqrt{h/2\pi}$ per mode, the time derivative
+brings $-i\omega$ and cancels the $1/(2\omega)$ of the measure, the polarisation sum is
+$\sum_r\sigma_{\mathrm{met},r}\epsilon_{ri}\epsilon_{rj}=\delta_{ij}$, and the momentum integral is
+$\int\mathrm d^3k\,e^{i\vec k\cdot(\vec x-\vec y)}/(2\pi)^3=\delta^{(3)}(\vec x-\vec y)$. The product is the bracket
+above. On the physical subspace the $\delta_{ij}$ becomes $\delta_{ij}-k_ik_j/k^2$, the two transverse
+polarisations, and the factor is untouched.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>mode $r$</th>
+<th>polarisation</th>
+<th>$\sigma_{\mathrm{met}}$</th>
+<th>norm</th>
+<th>in the physical subspace</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>timelike</td>
+<td>$-1$</td>
+<td>negative</td>
+<td>removed</td>
+</tr>
+<tr>
+<td>1, 2</td>
+<td>transverse</td>
+<td>$+1$</td>
+<td>positive</td>
+<td>kept</td>
+</tr>
+<tr>
+<td>3</td>
+<td>longitudinal</td>
+<td>$+1$</td>
+<td>positive</td>
+<td>removed with the timelike combination</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The negative norm.</strong> The timelike mode has $\sigma_{\mathrm{met},0}=-1$, so its norm is negative and the naive
+Fock space has no positive-definite inner product. The covariant quantisation is Gupta–Bleuler: the subsidiary
+condition</p>
+<p>$$
+\bigl(a_0(\vec k)-a_3(\vec k)\bigr)|\Psi\rangle=0
+$$</p>
+<p>leaves the zero-norm combination $a_0^{\dagger}-a_3^{\dagger}$, which decouples. On the quotient by the zero-norm
+states the physical subspace is positive definite and carries exactly the two transverse polarisations.</p>
+<p><strong>Why two and not four.</strong> Four components, one condition and its conjugate remove two, and the quotient removes the
+remaining longitudinal-timelike pair. The count is the same count the field-equation slot makes with Gauss's law, read
+in the mode basis. <a href="the-fock-space-of-electrodynamics-two-statistics-and-two-transverse-polarisations.html">The Fock Space of Electrodynamics</a>
+states the construction in full.</p>
+<h2 id="the-fermion">The Fermion</h2>
+<p>The Dirac field is promoted with equal-time anticommutators,</p>
+<p>$$
+\{\tilde\Xi_{\mathrm{fop},i}(X,t),\tilde\Xi_{\mathrm{fop},j}^{\dagger}(Y,t)\}
+=\delta_{ij}\delta^{(3)}(X-Y),
+$$</p>
+<p>and the mode operators obey</p>
+<p>$$
+\{a_r(\vec p),a_s^{\dagger}(\vec p')\}=h^{3}\delta_{rs}\delta^{(3)}(\vec p-\vec p'),
+\qquad
+\{b_r(\vec p),b_s^{\dagger}(\vec p')\}=h^{3}\delta_{rs}\delta^{(3)}(\vec p-\vec p'),
+$$</p>
+<p>with all other anticommutators vanishing.</p>
+<p><strong>The field's normalisation and the cell.</strong> The mode operators carry $h^3\delta^{(3)}$, so the field carries
+$h^{-3/2}$ per mode and the product is the bare $\delta_{ij}\delta^{(3)}$ of the equal-time relation. The $h^3$ is the
+phase-space cell: one mode per volume $h^3$ of $(\vec x,\vec p)$, which is the density the classical counting already
+uses — the number of modes in a box of volume $V$ and momentum range $\mathrm d^3p$ is $V\,\mathrm d^3p/h^3$.</p>
+<p><strong>The Grassmann sign.</strong> The classical Dirac field is Grassmann-valued, so its bracket is symmetric under exchange.
+Promoting it with the anticommutator preserves that symmetry, and the same sign is what gives the exclusion, which the
+mode algebra below states. It is also the energy's sign:</p>
+<p>$$
+H_{\text{commutator}}=\sum_r\int\mathrm d^3p\,E_{\vec p}\,(a_r^{\dagger}a_r-b_r^{\dagger}b_r),
+\qquad
+H_{\text{anticommutator}}=\sum_r\int\mathrm d^3p\,E_{\vec p}\,(a_r^{\dagger}a_r+b_r^{\dagger}b_r).
+$$</p>
+<p>The commutator's antifermion term enters with the wrong sign, so adding antifermions lowers the energy without bound;
+the anticommutator's two terms add, and the spectrum is bounded below.</p>
+<p><strong>Why the anticommutator is forced.</strong> Three requirements select it. The energy is bounded below only with the
+anticommutator, because the commutator gives a spectrum unbounded in both directions. The commutator of two spinor
+fields does not vanish at spacelike separation while the anticommutator does, which is microcausality. And the Fock
+inner product is positive definite only with the anticommutator. The three are independent and all three point the
+same way; the theorem is <a href="the-spin-statistics-theorem-in-biquaternionic-form.html">The Spin–Statistics Theorem</a>'s.</p>
+<p><strong>The exclusion principle.</strong> $\{a_r^{\dagger},a_s^{\dagger}\}=0$ gives $(a_r^{\dagger})^{2}=0$: no two quanta occupy
+one mode. The principle is an algebraic identity and not an extra rule.</p>
+<h2 id="the-fock-space">The Fock Space</h2>
+<p>The vacuum is annihilated by every annihilation operator,</p>
+<p>$$
+a_r(\vec k)|0\rangle=0,\qquad b_r(\vec p)|0\rangle=0,
+$$</p>
+<p>and the states are built by the creation operators. Positivity makes the vacuum exist; irreducibility makes it
+unique. The two statistics are the bracket's: the commutator gives Bose–Einstein and the anticommutator Fermi–Dirac,
+and the counts follow from the algebra and not from a separate postulate.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>statistics</th>
+<th>bracket</th>
+<th>occupation $n_r$</th>
+<th>many-particle sign</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bose–Einstein</td>
+<td>commutator</td>
+<td>$0,1,2,\dots$</td>
+<td>symmetric</td>
+</tr>
+<tr>
+<td>Fermi–Dirac</td>
+<td>anticommutator</td>
+<td>$0,1$</td>
+<td>antisymmetric</td>
+</tr>
+</tbody>
+</table></div>
+<p>The table is the bracket's two signs read as two counting rules. The boson's $n_r$ is unbounded because
+$[a^{\dagger},a^{\dagger}]=0$ imposes nothing; the fermion's is bounded by $(a_r^{\dagger})^2=0$. Both counts follow
+from the algebra, and neither is an extra postulate.</p>
+<p><strong>The two sectors are one space.</strong> The photon's and the fermion's modes act on one Fock space, the tensor product of
+the two. The category's later slots — the chain, the diagram, the thermodynamics — are written on that space, and
+none of them adds a field: the promotion is the last place the content changes.</p>
+<h2 id="the-equation-of-motion">The Equation of Motion</h2>
+<p>The photon obeys</p>
+<p>$$
+\tilde\nabla_\Phi\tilde F_{\mathrm{fop}}=-\tilde Z\,\tilde J_{\mathrm{fop}},
+$$</p>
+<p>and the fermion obeys the Dirac equation, now for the operator field. The Hamiltonian is the Legendre transform of the
+same density, normal-ordered, and it generates the promoted time evolution:</p>
+<p>$$
+H=\int\mathrm d^{3}r\;\bigl(\Pi_\mu\partial_0A_\mu+\pi_\psi\partial_0\psi-\mathcal L\bigr)_{\text{normal-ordered}} .
+$$</p>
+<p><strong>The normal ordering.</strong> It moves the annihilation operators to the right and sets the vacuum energy to zero. It is
+the promotion's only subtraction, and it is exact because the promoted system is still the free one plus one vertex.</p>
+<p><strong>The vacuum energy, counted.</strong> Before ordering the photon's zero-point sum is $\sum_{\text{modes}}\tfrac12h\nu$,
+quartically divergent, and the fermion's is negative because the filled sea contributes with the opposite sign,
+$E_0=-\sum_r\int\mathrm d^3p\,E_{\vec p}$ with $h^3\delta^{(3)}(0)=V$. Normal ordering moves every $a^{\dagger}$ to
+the left of every $a$, with a sign per fermion transposition, and sets the constant to zero. The subtraction is a
+choice of the zero and not a cancellation: a change of boundary conditions changes the mode count and leaves the
+finite residual, the Casimir energy $-\pi hc/(1440L^3)$ per unit area at separation $L$.</p>
+<p><strong>What the ordering does not do.</strong> It does not change the equations of motion, because a c-number commutes with every
+operator, and it does not change the algebra. It changes only the constant, which is why the promotion's one
+subtraction is exact.</p>
+<h2 id="what-the-promotion-adds">What the Promotion Adds</h2>
+<p><strong>Structure, not number.</strong> No parameter is multiplied by a new number: the content is the same before and after, and
+the charge is the same charge. The promotion adds no field, no symmetry and no dynamics. It changes what the fields are
+— operators instead of functions — and adds the statistics.</p>
+<p><strong>The one new object.</strong> The vacuum. It has no classical counterpart, it is what the normal ordering is defined
+against, and it is the object the thermodynamics traces over. <a href="the-electrodynamic-thermodynamics-the-photon-gas-the-pair-plasma-and-the-fock-space-trace.html">The Thermodynamics of Electrodynamics</a>
+takes it as its starting point.</p>
+<p><strong>The classical limit.</strong> Send $h\to0$. The substitution's factor $2\pi/(ih)$ diverges, so the commutator must vanish
+faster: the promoted fields commute to leading order, and the Poisson bracket is recovered from
+$[A,B]/(ih/2\pi)$. The promotion is a deformation with $h$ the parameter, and the classical theory is its $h\to0$
+end.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The factor. $2\pi/(ih)$, the inverse quantum, with no $\hbar$ written.</li>
+<li>The sign. Antisymmetric bracket to commutator; symmetric to anticommutator.</li>
+<li>The canonical pair. $[q,p]=ih/2\pi$ reproduced.</li>
+<li>The photon's modes. Four, with $\sigma_{\mathrm{met}}=(-1,+1,+1,+1)$.</li>
+<li>The photon's bracket. $[A_i,\Pi_j]=i(h/2\pi)\delta_{ij}\delta^{(3)}$ at equal times.</li>
+<li>The physical subspace. Two transverse polarisations after Gupta–Bleuler.</li>
+<li>The fermion's modes. Anticommutators with $h^{3}\delta^{(3)}$.</li>
+<li>The cell. $h^3$ per mode; $V\,\mathrm d^3p/h^3$ modes in the box.</li>
+<li>The energy sign. $a^\dagger a-b^\dagger b$ for the commutator; $a^\dagger a+b^\dagger b$ for the anticommutator.</li>
+<li>The three requirements. Energy bounded, microcausality, positivity.</li>
+<li>The exclusion. $(a_r^{\dagger})^{2}=0$ from the algebra.</li>
+<li>The vacuum. Annihilated by every $a$ and every $b$; unique.</li>
+<li>The ordering. Zero-point sum subtracted; Casimir $-\pi hc/(1440L^3)$.</li>
+<li>The parameters. Unchanged by the promotion.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The promotion is one substitution: the classical bracket becomes $2\pi/(ih)$ times the graded commutator, with the
+sign carried over from the bracket's symmetry. The photon's antisymmetric bracket gives the commutator, the
+Gupta–Bleuler condition and two transverse polarisations; the fermion's symmetric bracket gives the anticommutator,
+Fermi–Dirac statistics and the exclusion principle.</p>
+<p>The vacuum and the Fock space are the promotion's products, and they are the objects every later slot is written on.
+The promotion adds no parameter, no field and no dynamics: it changes what the fields are, and the statistics is the
+only new content.</p>
+<p><strong>What the two computations show.</strong> The photon's bracket carries $h/2\pi$ per pair and its mode sum reproduces the
+equal-time delta; the fermion's carries $h^3$ per mode, the cell, and its anticommutator gives the exclusion. The
+graded bracket's two signs are the two statistics, the normal ordering is the one subtraction, and the equations of
+motion, the parameters and the vertex are unchanged.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$[\,,\,]_{\pm}$</td>
+<td>commutator ($-$) or anticommutator ($+$)</td>
+</tr>
+<tr>
+<td>$2\pi/h$</td>
+<td>the inverse quantum, written $1/\hbar$ elsewhere</td>
+</tr>
+<tr>
+<td>$a_r,a_r^{\dagger}$</td>
+<td>photon annihilation and creation operators, mode $r$</td>
+</tr>
+<tr>
+<td>$b_r,b_r^{\dagger}$</td>
+<td>antifermion annihilation and creation operators</td>
+</tr>
+<tr>
+<td>$\sigma_{\mathrm{met}}$</td>
+<td>the metric sign of the four photon modes, $(-1,+1,+1,+1)$</td>
+</tr>
+<tr>
+<td>$\Pi_\mu$</td>
+<td>the conjugate momentum, $\partial_0A_\mu$ in the gauge $A_0=0$</td>
+</tr>
+<tr>
+<td>$[\,,\,]_{\mathrm{gr}}$</td>
+<td>the graded bracket, $AB-(-1)^{\lvert A\rvert\lvert B\rvert}BA$</td>
+</tr>
+<tr>
+<td>$\lvert A\rvert$</td>
+<td>Grassmann parity: $0$ Bose, $1$ Fermi</td>
+</tr>
+<tr>
+<td>$L$</td>
+<td>plate separation in the Casimir energy</td>
+</tr>
+<tr>
+<td>$|0\rangle$</td>
+<td>the vacuum, annihilated by every $a_r$ and $b_r$</td>
+</tr>
+<tr>
+<td>$\tilde\Xi_{\mathrm{fop}}$</td>
+<td>the promoted Dirac field</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-fock-space-of-electrodynamics-two-statistics-and-two-transverse-polarisations.html">The Fock Space of Electrodynamics</a>. The space, the vacuum and the two polarisations.</li>
+<li><a href="the-lagrangian-and-the-second-quantisation.html">The Lagrangian and the Second Quantisation</a>. The same substitution stated for a general density.</li>
+<li><a href="the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html">The Promotion of the Free Fields</a>. The four canonical quantisations of the free layer.</li>
+<li><a href="canonical-quantization-of-the-biquaternion-maxwell-field.html">Canonical Quantisation of the Maxwell Field</a>. The photon's quantisation in the algebra.</li>
+<li><a href="canonical-quantization-of-the-biquaternion-dirac-field.html">Canonical Quantisation of the Dirac Field</a>. The fermion's quantisation in the algebra.</li>
+<li><a href="fock-space-and-creation-annihilation-operators-in-biquaternionic-form.html">Fock Space and Creation/Annihilation Operators</a>. The general construction.</li>
+<li><a href="the-spin-statistics-theorem-in-biquaternionic-form.html">The Spin–Statistics Theorem</a>. Why the sign is forced.</li>
+<li><a href="the-photon-in-biquaternionic-form.html">The Photon in Biquaternionic Form</a>. The quantised photon read as a particle.</li>
+<li><a href="the-electrodynamic-thermodynamics-the-photon-gas-the-pair-plasma-and-the-fock-space-trace.html">The Thermodynamics of Electrodynamics</a>. The vacuum the promotion builds, traced over.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Force on a Trajectory in the Free Layer: The Guidance Equation With No Connection — Biquaternion Universe</title>
+  <meta name="description" content="The question. The Field Equation article gives the four free equations and their solutions. What is the trajectory of a free field, what is the force on…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-force-on-a-trajectory-in-the-free-layer-the-guidance-equation-with-no-connection"><strong>The Force on a Trajectory in the Free Layer: The Guidance Equation With No Connection</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-force-free-trajectory-the-guidance-equation-with-no-connection_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The Field Equation article gives the four free equations and their solutions. What is the trajectory
+of a free field, what is the force on it, and why is the answer "no force" a structural statement rather than a
+missing term? The question is the classical face of the free layer: the equations are the fields' and the trajectory
+is the reading of their solutions.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+u_\mu=\frac{j_\mu}{\rho},\qquad
+\partial_\mu(\rho u_\mu)=0,\qquad
+u_\mu\nabla_\mu u_\nu=0,\qquad
+\text{no connection.}\;}
+$$</p>
+<p>The free trajectory is the integral curve of the polar velocity. The velocity is built from the field and its
+gradient; the continuity equation is the imaginary part of the free equation; the acceleration is zero because the
+connection is zero. The three carriers have three velocities, and the three trajectories are the free ones.</p>
+<p><strong>Where the result sits.</strong>
+This is the fifth rung. <a href="the-field-equation-of-the-free-layer-proca-maxwell-dirac-and-klein-gordon.html">The Field Equation
+article</a> gives the equations;
+this rung reads their solutions as trajectories; <a href="the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html">the Promotion
+rung</a> quantises them. The
+trajectory is the classical face of the same free field the promotion quantises.</p>
+<p><strong>What the article does not do.</strong> It does not add a connection, a potential or a Lorentz force. It does not derive the
+free equations; the previous rung does. It writes the polar form, states the three velocities, proves the absence of
+the connection and states the limits.</p>
+<h2 id="the-polar-form">The Polar Form</h2>
+<p>Each free equation can be written in polar form. The form separates the equation into a continuity equation and a
+velocity, and the separation is exact for the free equations.</p>
+<p><strong>The scalar.</strong> Write</p>
+<p>$$
+h=\sqrt{\rho}\,e^{iS/\hbar}.
+$$</p>
+<p>The Klein–Gordon equation becomes</p>
+<p>$$
+\partial_\mu(\rho u_\mu)=0,
+\qquad
+u_\mu=\frac{\partial_\mu S}{m},
+$$</p>
+<p>with a quantum potential</p>
+<p>$$
+Q=-\frac{\hbar^2}{2m}\frac{\Box\sqrt{\rho}}{\sqrt{\rho}}.
+$$</p>
+<p>For a plane wave $\rho$ is constant, and the quantum potential vanishes. The velocity is the gradient of the phase
+over the mass, and the continuity equation is the conservation of the density current.</p>
+<p><strong>The Dirac field.</strong> Write the spinor as a density times a frame:</p>
+<p>$$
+\psi=\sqrt{\rho}\,U\,\chi,
+$$</p>
+<p>where $U$ is a Lorentz transformation and $\chi$ is a fixed spinor. The free Dirac equation becomes a transport
+equation for the frame, and the velocity is the frame's time direction:</p>
+<p>$$
+u_\mu=ic\,U^{-2}.
+$$</p>
+<p>The spin is the frame's third direction, and the transport is the free one.</p>
+<p><strong>The vector.</strong> Write</p>
+<p>$$
+A_\mu=\varrho\,u_\mu,
+\qquad
+u_\mu u_\mu=-1 .
+$$</p>
+<p>The Proca equation becomes a continuity equation for $\varrho$ and a transport equation for $u_\mu$:</p>
+<p>$$
+\partial_\mu(\varrho u_\mu)=0,
+\qquad
+u_\mu\nabla_\mu u_\nu=0 .
+$$</p>
+<p>The vorticity is the field strength, and the free flow is irrotational where the field strength vanishes.</p>
+<h2 id="the-three-velocities">The Three Velocities</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>carrier</th>
+<th>the velocity</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>spin-1</td>
+<td>$A_\mu/\varrho$</td>
+</tr>
+<tr>
+<td>spin-1/2</td>
+<td>$ic\,U^{-2}$</td>
+</tr>
+<tr>
+<td>spin-0</td>
+<td>$\partial_\mu S/m$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The three velocities are the free equations' characteristics. In each case the velocity is built from the field and
+its gradient, and the trajectory is its integral curve. The three are not the same vector; they are the same
+construction applied to the three carriers.</p>
+<p>The construction is the polar decomposition. The decomposition is exact for the free equations, because the
+equations are linear and the phase and the modulus separate. For an interacting equation the decomposition produces a
+source term, and the source is the force; the free layer has no source, so the decomposition is clean.</p>
+<h2 id="no-connection">No Connection</h2>
+<p>The charge of the free layer is zero. The covariant derivative has become the ordinary derivative, and the
+connection has become zero. The trajectory is therefore the free one:</p>
+<p>$$
+u_\mu\partial_\mu u_\nu=0,
+$$</p>
+<p>with no Lorentz force and no potential. The acceleration is zero, and the integral curve is a straight line.</p>
+<p>The absence of the connection is the content of the rung. A force in this series is a gauged generator; the free
+layer has no generator gauged, so it has no force. The statement is not "the force is small" and not "the force is
+neglected"; it is "the force is absent", because the generator that would produce it is not gauged.</p>
+<p>The distinction is the same one the Origin article draws between an unused invariance and an absent one. The
+massless sector's gauge invariance is present and unused; the massive sector's is absent. In both cases the
+connection is zero, and in both cases the trajectory is free. The force is not switched off; it is not there.</p>
+<h2 id="the-spin-transport">The Spin Transport</h2>
+<p>The spin is parallel-transported along the trajectory. With no field strength, the transport is trivial: the spin
+does not precess. The spin is the residual frame, and the frame's third direction is constant along the free
+trajectory.</p>
+<p>The equation is</p>
+<p>$$
+u_\mu\partial_\mu s=0,
+$$</p>
+<p>where $s$ is the spin vector. The equation is the free one; the interacting equation has a term proportional to the
+field strength, and that term is the precession.</p>
+<p>The absence of precession is the trajectory's statement of the same fact as the absence of the vertex: there is no
+field strength to couple to the spin. The spin is a property of the carrier, and the free layer transports it without
+changing it.</p>
+<h2 id="the-quantum-potential">The Quantum Potential</h2>
+<p>The scalar polar form has a quantum potential:</p>
+<p>$$
+Q=-\frac{\hbar^2}{2m}\frac{\Box\sqrt{\rho}}{\sqrt{\rho}}.
+$$</p>
+<p>The potential is not a force in the gauge sense; it is the term that the polar decomposition produces when the
+density is not constant. For a plane wave it vanishes, and the trajectory is the classical straight line. For a
+wave packet it is nonzero, and it produces the spreading of the packet.</p>
+<p>The quantum potential is the one place where the free trajectory is not a straight line. It is a property of the
+scalar carrier and not of the interaction; it survives the de-gauging because it comes from the kinetic term. The
+Dirac and vector carriers have their own versions, and in each case the potential is a kinetic effect.</p>
+<h2 id="the-limits">The Limits</h2>
+<p><strong>The non-relativistic limit.</strong> The trajectory is a straight line, and the velocity is constant. The quantum
+potential becomes the Bohm potential of the Schrödinger equation.</p>
+<p><strong>The massless limit.</strong> The trajectory is a null geodesic, and the velocity is lightlike. The scalar and vector
+carriers have no rest frame, and the trajectory is the light ray.</p>
+<p><strong>The static limit.</strong> The trajectory is a point at rest. The velocity is zero, and the continuity equation is
+trivial.</p>
+<p>The limits are the case tree's lower branches. Each deletes one term, and each leaves the trajectory free. The
+non-relativistic limit deletes the relativistic correction; the massless limit deletes the mass; the static limit
+deletes the motion.</p>
+<h2 id="five-checks">Five Checks</h2>
+<p><strong>The velocity check.</strong> Each carrier has the velocity its polar form gives: (A_\mu/\varrho), (ic\,U^{-2}) and
+(\partial_\mu S/m). The check is the integral curve.</p>
+<p><strong>The continuity check.</strong> Each carrier has a conserved current, and the continuity equation is the imaginary part of
+the free equation. The check is the divergence.</p>
+<p><strong>The connection check.</strong> The connection is zero, so the acceleration is zero. The check is the straight line.</p>
+<p><strong>The spin check.</strong> The spin is parallel-transported and does not precess. The check is the constant frame.</p>
+<p><strong>The limit check.</strong> The non-relativistic, massless and static limits are the straight line, the null geodesic and
+the point at rest. The check is the trajectory.</p>
+<h2 id="the-interacting-contrast">The Interacting Contrast</h2>
+<p>The free trajectory is the zero-charge trajectory, and the contrast with the interacting one is the content of the
+case.</p>
+<p><strong>The Lorentz force.</strong> In the display the trajectory obeys $m\,\mathrm du_\mu/\mathrm d\tau=eF_{\mu\nu}u^\nu$. In
+the free layer the right-hand side is zero, because the charge is zero. The statement is not that the force is small;
+it is that the charge that would produce it is not there.</p>
+<p><strong>The spin precession.</strong> In the display the spin obeys the Bargmann–Michel–Telegdi equation, and the field strength
+precesses it. In the free layer the precession term is zero, because the field strength is zero.</p>
+<p><strong>The Thomas precession.</strong> In the display the acceleration produces a kinematic precession. In the free layer the
+acceleration is zero, so the Thomas term is zero.</p>
+<p>The three contrasts are the three faces of the same deletion. The free trajectory is the interacting trajectory with
+the charge set to zero, and the set-to-zero is exact.</p>
+<h2 id="summary">Summary</h2>
+<p>The free trajectory is the integral curve of the polar velocity. The three carriers have three velocities; the
+connection is zero, so there is no force and no precession; the quantum potential is the one kinetic correction; the
+limits are the straight line, the null geodesic and the point at rest.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\rho,\varrho$</td>
+<td>the scalar and vector densities</td>
+</tr>
+<tr>
+<td>$S$</td>
+<td>the phase</td>
+</tr>
+<tr>
+<td>$u_\mu$</td>
+<td>the velocity</td>
+</tr>
+<tr>
+<td>$U$</td>
+<td>the spinor frame</td>
+</tr>
+<tr>
+<td>$Q$</td>
+<td>the quantum potential</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>David Bohm, “A Suggested Interpretation of the Quantum Theory in Terms of ‘Hidden’ Variables,” <em>Physical Review</em> 85 (1952), for the guidance equation of the scalar case.</li>
+<li>Peter R. Holland, <em>The Quantum Theory of Motion</em> (Cambridge University Press, 1993), for the polar reading of the Dirac and vector cases.</li>
+<li>Michael E. Peskin and Daniel V. Schroeder, <em>An Introduction to Quantum Field Theory</em> (Addison-Wesley, 1995), for the free equations and their characteristics.</li>
+<li>The internal note <em>Reducing the Complete Standard Model Density to Its Cases</em>, for the free-layer branch and its components.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

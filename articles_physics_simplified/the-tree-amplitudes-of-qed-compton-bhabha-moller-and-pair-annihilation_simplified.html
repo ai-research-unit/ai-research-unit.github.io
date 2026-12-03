@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Tree Amplitudes of QED: Compton, Bhabha, Møller, and Pair Annihilation (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Every tree amplitude has the same shape — the coupling squared, a spinor string and a propagator — so The five processes are Compton,; Bhabha…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-tree-amplitudes-of-qed-compton-bhabha-mller-and-pair-annihilation-simplified"><strong>The Tree Amplitudes of QED: Compton, Bhabha, Møller, and Pair Annihilation (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Every tree amplitude has the same shape — the coupling squared, a spinor string and a propagator — so
+$$
+i\mathcal M=(-iϙ)^{2}\,(\text{a spinor string})\,(\text{a propagator}),
+\qquad
+\overline{|\mathcal M|^{2}}\ \text{a polynomial in }s,t,u,
+\qquad
+s+t+u=\sum_i m_i^{2}.
+$$
+The five processes are Compton, $\gamma e^{-}\to\gamma e^{-}$; Bhabha, $e^{+}e^{-}\to e^{+}e^{-}$; Møller, $e^{-}e^{-}\to e^{-}e^{-}$; Coulomb, $e^{-}Z\to e^{-}Z$; and pair annihilation, $e^{+}e^{-}\to\gamma\gamma$ — two diagrams each, and crossing makes the pairs one analytic function of the Mandelstam variables. The tree is exact and contains no loop: every number below is order $ϙ^{2}$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-rules-assembled">1. The rules assembled</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>expression</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fermion propagator</td>
+<td>$i(\gamma_\mu p_\mu+m)/(p^{2}-m^{2}+i\epsilon)$</td>
+</tr>
+<tr>
+<td>photon propagator</td>
+<td>$-i\delta_{\mu\nu}/(k^{2}+i\epsilon)$</td>
+</tr>
+<tr>
+<td>vertex</td>
+<td>$-iϙ\,\gamma_\mu$</td>
+</tr>
+<tr>
+<td>closed fermion loop</td>
+<td>$-1$ and a trace</td>
+</tr>
+<tr>
+<td>exchange of two fermions</td>
+<td>$-1$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Each external leg carries a free spinor — $u_s(p)$, $\bar u_s(p)$, $\bar v_s(p)$, $v_s(p)$ — or the photon's $\epsilon_\mu(k)$. The two propagators are the completeness relations read off shell, $S(p)=i(\gamma_\mu p_\mu+m)/(p^{2}-m^{2}+i\epsilon)$ and $D_{\mu\nu}(k)=-i\delta_{\mu\nu}/(k^{2}+i\epsilon)$, the latter the Feynman-gauge numerator whose gauge-dependent part drops against a conserved current. Every amplitude is a product of vertices, so its order is the vertex count: all five processes have two vertices and are order $ϙ^{2}$, and Coulomb is the apparent exception — one vertex against an external static source — but its cross section is still order $ϙ^{2}$ because the source current carries one power. At tree the only sign that acts is the exchange's, and it acts in Møller and Bhabha; the closed-loop $-1$ is zero here by construction.</p>
+<h3 id="2-the-kinematics">2. The kinematics</h3>
+<p>The three invariants are $s=(p_1+p_2)^{2}$, $t=(p_1-p_3)^{2}$, $u=(p_1-p_4)^{2}$, and in the centre-of-mass frame of two equal masses $m$ they are $s=4E^{2}$, $t=-4p^{2}\sin^{2}\tfrac{\theta}{2}$, $u=-4p^{2}\cos^{2}\tfrac{\theta}{2}$ with $p^{2}=E^{2}-m^{2}$, so that $s+t+u=4m^{2}$. In the massless limit $p=E=\sqrt{s}/2$ and $t=-\frac{s}{2}(1-\cos\theta)$, $u=-\frac{s}{2}(1+\cos\theta)$, $s+t+u=0$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$\theta$</th>
+<th>$t/s$</th>
+<th>$u/s$</th>
+<th>the channel that dominates</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$0^\circ$</td>
+<td>$0$</td>
+<td>$-1$</td>
+<td>$t$, forward, divergent</td>
+</tr>
+<tr>
+<td>$90^\circ$</td>
+<td>$-0.5$</td>
+<td>$-0.5$</td>
+<td>mixed, $t=u$</td>
+</tr>
+<tr>
+<td>$180^\circ$</td>
+<td>$-1$</td>
+<td>$0$</td>
+<td>$u$, backward, divergent</td>
+</tr>
+</tbody>
+</table></div>
+<p>At $\sqrt{s}=1\ \mathrm{GeV}$ the momentum is $p\approx0.4999997\ \mathrm{GeV}$ and $t=-0.5000000\ \mathrm{GeV}^{2}$ at $90^\circ$; the mass is negligible for the angular map but not for the collinear cut-off.</p>
+<h3 id="3-the-worked-example-math54">3. The worked example $e^{+}e^{-}\to\mu^{+}\mu^{-}$</h3>
+<p>One $s$-channel photon gives $i\mathcal M=iϙ^{2}\,\bar v(p_2)\gamma_\mu u(p_1)\,\frac{1}{s}\,\bar u(p_3)\gamma_\mu v(p_4)$, and its spin-summed, averaged square is
+$$
+\overline{|\mathcal M|^{2}}=2ϙ^{4}\frac{t^{2}+u^{2}}{s^{2}}
+=ϙ^{4}\bigl(1+\cos^{2}\theta\bigr)
+$$
+in the massless limit, with $t=-s(1-\cos\theta)/2$ and $u=-s(1+\cos\theta)/2$. The average is one quarter, and the square contracts two fermion currents, $\frac14\sum|\mathcal M|^{2}=\frac{ϙ^{4}}{4s^{2}}L^{e}_{\mu\nu}L_{e}^{\mu\nu}$ with $L_{\mu\nu}=4[p_\mu q_\nu+p_\nu q_\mu-(p\cdot q)\delta_{\mu\nu}]$ in the massless limit; two such tensors contract to $32[(p_1\cdot p_3)(p_2\cdot p_4)+(p_1\cdot p_4)(p_2\cdot p_3)]$, and the invariants replace the dot products by $-t/2$ and $-u/2$, giving $8(t^{2}+u^{2})$. The $1/4$ and the $8$ combine to the $2$ of the displayed square, and $t^{2}+u^{2}=(s^{2}/2)(1+\cos^{2}\theta)$. With $\mathrm d\sigma/\mathrm d\Omega=\overline{|\mathcal M|^{2}}/(64\pi^{2}s)$ and $ϙ^{2}=4\pi\alpha$,
+$$
+\frac{\mathrm d\sigma}{\mathrm d\Omega}=\frac{\alpha^{2}}{4s}\bigl(1+\cos^{2}\theta\bigr),
+$$
+whose angular integral is $4\pi\alpha^{2}/(3s)$: $86.9\ \mathrm{nb}$ at $\sqrt{s}=1\ \mathrm{GeV}$, $10.4\ \mathrm{pb}$ at $91.2\ \mathrm{GeV}$, and $12.0\ \mathrm{pb}$ at the $Z$ scale with $\alpha^{-1}=127.95$. The differential value at $90^\circ$ is $5.18\ \mathrm{nb/sr}$ at $1\ \mathrm{GeV}$, the scaling is $1/s$, and $1\ \mathrm{GeV^{-2}}=3.894\times10^{5}\ \mathrm{nb}$ turns every display into a rate.</p>
+<h3 id="4-the-five-processes">4. The five processes</h3>
+<p>Compton has two diagrams, the $s$- and $u$-channel fermion exchange; its low-energy limit is Thomson, $\sigma_T=8\pi r_e^{2}/3=6.6524587\times10^{-29}\ \mathrm{m^{2}}$, and the full result is Klein–Nishina,
+$$
+\frac{\mathrm d\sigma}{\mathrm d\Omega}
+=\frac{\alpha^{2}}{2m^{2}}\Bigl(\frac{\omega'}{\omega}\Bigr)^{2}
+\Bigl[\frac{\omega'}{\omega}+\frac{\omega}{\omega'}-\sin^{2}\theta\Bigr],
+\qquad
+\frac{\omega'}{\omega}=\frac{1}{1+(\omega/m)(1-\cos\theta)} .
+$$
+At $x=\omega/m=10^{-4}$ the integrated Klein–Nishina cross section is $8.3760\,r_e^{2}$ against the Thomson $8\pi r_e^{2}/3=8.3776\,r_e^{2}$, a relative difference $2\times10^{-4}$ that is the recoil and vanishes as $x\to0$. Bhabha is the $s$-channel annihilation and the $t$-channel exchange, with square
+$$
+\overline{|\mathcal M|^{2}}
+=2ϙ^{4}\left[\frac{s^{2}+u^{2}}{t^{2}}+\frac{t^{2}+u^{2}}{s^{2}}
++\frac{2u^{2}}{st}\right],
+$$
+whose interference term is negative because $st&lt;0$; at small angles the bracket tends to $2s^{2}/t^{2}$, the forward peak that makes the process a luminosity monitor, and at $\sqrt{s}=1\ \mathrm{GeV}$ and $90^\circ$ the bracket is $4.5$ and $\mathrm d\sigma/\mathrm d\Omega=46.7\ \mathrm{nb/sr}$. Møller is the $t$- and $u$-channel exchange with the relative minus of identical fermions, which reverses the interference; its limits are $\mathrm d\sigma/\mathrm d\Omega=2m^{2}\alpha^{2}/(p^{4}\sin^{4}\theta)$ for $m\gg p$ and $\alpha^{2}(3+\cos^{2}\theta)^{2}/(E_{\mathrm{CM}}^{2}\sin^{4}\theta)$ for $m\ll p$, the latter $9$ at $90^\circ$ and $187\ \mathrm{nb/sr}$ at $1\ \mathrm{GeV}$. Coulomb is the $t$-channel photon exchange in the static limit, with Rutherford's $\mathrm d\sigma/\mathrm d\Omega=(Z\alpha)^{2}/(4p^{2}\beta^{2}\sin^{4}(\theta/2))$, which is $20.7\ \mathrm{mb/sr}$ at $p=1\ \mathrm{MeV}$, $Z=1$ and $90^\circ$. Annihilation is Compton crossed, with $\mathrm d\sigma/\mathrm d\Omega=\alpha^{2}(u/t+t/u)/(2s)$ in the massless limit, $20.7\ \mathrm{nb/sr}$ at $90^\circ$ and $1\ \mathrm{GeV}$, and total $\sigma=4\pi\alpha^{2}/s\,[\ln(s/m^{2})-1]=3.7\ \mu\mathrm{b}$ at $1\ \mathrm{GeV}$ once the electron mass cuts the collinear divergence.</p>
+<h3 id="5-gauge-invariance-signs-and-traces">5. Gauge invariance, signs and traces</h3>
+<p>Each amplitude is invariant under $\epsilon\to\epsilon+\lambda k$ for an external photon, and the invariance is the Ward identity on the external legs: $k_\mu\,\bar u(p')\gamma_\mu u(p)=\bar u(p')\bigl[(\gamma\cdot p')-(\gamma\cdot p)\bigr]u(p)=0$ for $p'=p+k$ on shell, because $\gamma\cdot p\,u(p)=m\,u(p)$ and $\bar u(p')\gamma\cdot p'=m\,\bar u(p')$. The same identity contracts the internal photon, $k_\mu\Pi_{\mu\nu}=0$, so the $k_\mu k_\nu$ part of the propagator never meets a conserved current and the amplitude is independent of the gauge parameter and of the longitudinal polarisation — which is why the Feynman-gauge numerator is enough. The signs are $-1$ per closed loop, zero at tree, and $-1$ per exchange, which acts in Møller and Bhabha. The traceless identities that produce the polynomial form are $\operatorname{tr}\mathbf 1=4$, $\operatorname{tr}(\gamma\cdot a\,\gamma\cdot b)=4\,a\cdot b$ and $\operatorname{tr}(\gamma\cdot a\,\gamma\cdot b\,\gamma\cdot c\,\gamma\cdot d)=4[(a\cdot b)(c\cdot d)-(a\cdot c)(b\cdot d)+(a\cdot d)(b\cdot c)]$; the first two make a massless amplitude homogeneous in the momenta, and the third is why the muon-pair square is $t^{2}+u^{2}$ rather than four terms. The cross section is $\mathrm d\sigma=\overline{|\mathcal M|^{2}}\,\mathrm d\Phi_n/\bigl(4\sqrt{(p_1\cdot p_2)^{2}-m_1^{2}m_2^{2}}\bigr)$, whose massless limit is $\overline{|\mathcal M|^{2}}/(16\pi^{2}s)$ per unit solid angle.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not carry the loop corrections, the running of $\alpha$, the bound-state effects or the $Z$ exchange.</li>
+<li>It does not make the cross section finite at $\theta=0$, where the exchanged photon's propagator is singular and the electron mass or a detector's acceptance cuts the divergence off.</li>
+<li>It does not run $\alpha$: the value here is at zero momentum, and the difference to $127.95$ at $M_Z$ is $9.09$, a loop effect.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Every tree amplitude is the coupling squared times a spinor string times a propagator, and all five processes are order $ϙ^{2}$.</li>
+<li>The kinematics obey $s+t+u=4m^{2}$, zero in the massless limit, with $t=u=-s/2$ at $90^\circ$ and the forward and backward divergences from the $t$- and $u$-channels.</li>
+<li>The worked $e^{+}e^{-}\to\mu^{+}\mu^{-}$ example gives $\overline{|\mathcal M|^{2}}=ϙ^{4}(1+\cos^{2}\theta)$ and $\mathrm d\sigma/\mathrm d\Omega=\alpha^{2}(1+\cos^{2}\theta)/(4s)$, which is $5.18\ \mathrm{nb/sr}$ at $90^\circ$ and $1\ \mathrm{GeV}$.</li>
+<li>Compton, Bhabha, Møller, Coulomb and annihilation add one diagram, one sign or one polarisation sum each, with Thomson, the Bhabha forward peak, the Møller minus, Rutherford and the annihilation logarithm.</li>
+<li>Gauge invariance is the Ward identity on the external legs, the signs are the exchange's, and the traces are what make each square a polynomial in $s,t,u$.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Five tree processes, two diagrams each and one coupling, have the shape "coupling squared times spinor string times propagator", differ only by one diagram, one identical-fermion sign or one polarisation sum, and are one analytic function of the Mandelstam variables under crossing.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the checks list, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the boxed shape and the five-process list; the rules table and the coupling power; the kinematics with the angular table; the worked muon-pair amplitude with its traces and numbers; all five processes with their formulas and values; the gauge-invariance check; the signs and trace identities; and the cross-section formula.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Gauge Structure of the Free Layer: Invariance Without a Vertex — Biquaternion Universe</title>
+  <meta name="description" content="The question. The display&#x27;s gauge structure is the local symmetry that produces the vertices. The free layer has deleted the vertices, so what remains of…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-gauge-structure-of-the-free-layer-invariance-without-a-vertex"><strong>The Gauge Structure of the Free Layer: Invariance Without a Vertex</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-free-gauge-structure-invariance-without-a-vertex_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The display's gauge structure is the local symmetry that produces the vertices. The free layer has
+deleted the vertices, so what remains of the structure? The answer has two halves: the massless sector keeps the
+invariance and has no vertex to produce; the massive sector loses the invariance and keeps the mass.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\text{massless: }A_\mu\to A_\mu+\partial_\mu\alpha,\ \text{no vertex};\qquad
+\text{massive: no invariance, the mass}.\;}
+$$</p>
+<p>The free layer's gauge structure is the massless sector's invariance, present and unused, and the massive sector's
+absence, present and exact. The two halves are the two rows of the gauge ledger.</p>
+<p><strong>Where the result sits.</strong>
+This is the thirteenth rung. <a href="the-free-effective-theory-the-leading-term-and-the-interaction-sized-error.html">The Effective
+rung</a> places the free layer in
+the tower; this rung states the symmetry that survives the surgery. The gauge rung is the free layer's symmetry
+content.</p>
+<p><strong>What the article does not do.</strong> It does not gauge a generator; there is no vertex. It does not add a Stueckelberg
+field to the density; the Stueckelberg form is a rewriting. It states the massless invariance, the massive absence
+and the anomaly's zero.</p>
+<h2 id="the-massless-sector">The Massless Sector</h2>
+<p>The massless vectors are the photon and the gluons. Their density is</p>
+<p>$$
+-\tfrac14F_{\mu\nu}F_{\mu\nu}-\tfrac14G_{a,\mu\nu}G_{a,\mu\nu}.
+$$</p>
+<p>The density is invariant under the gauge transformation</p>
+<p>$$
+A_\mu\to A_\mu+\partial_\mu\alpha,
+\qquad
+G_{a,\mu}\to G_{a,\mu}+\partial_\mu\alpha_a+f_{abc}\alpha_bG_{c,\mu}.
+$$</p>
+<p>The invariance is present. It is the display's invariance, restricted to the kinetic term.</p>
+<p>The invariance has no vertex to produce. In the display the same invariance requires the gauge field to couple to
+the matter current; in the free layer there is no matter current, because the vertex is deleted. The invariance is
+therefore unused: it acts on the vector and on nothing else.</p>
+<h2 id="the-massive-sector">The Massive Sector</h2>
+<p>The massive vectors are the $W^\pm$ and the $Z$. Their density is</p>
+<p>$$
+-\tfrac12W^+_{\mu\nu}W^-_{\mu\nu}+M_W^2W^+_\mu W^-_\mu
+-\tfrac14Z_{\mu\nu}Z_{\mu\nu}+\tfrac12M_Z^2Z_\mu Z_\mu .
+$$</p>
+<p>The mass term breaks the gauge invariance:</p>
+<p>$$
+M^2A_\mu A_\mu\to M^2A_\mu A_\mu+2M^2A_\mu\partial_\mu\alpha+\cdots,
+$$</p>
+<p>and the transformed density is not invariant. The breaking is exact, not spontaneous: the free layer has no scalar
+whose expectation value could restore the invariance.</p>
+<p>The massive sector's gauge structure is therefore absent. The vector has three polarisations, and the third is the
+longitudinal mode that the mass adds. The mode is not a Goldstone in the free layer; it is the mass's direction.</p>
+<h2 id="the-stueckelberg-form">The Stueckelberg Form</h2>
+<p>The massive vector's density can be rewritten as a gauge theory with an extra scalar:</p>
+<p>$$
+-\tfrac14F_{\mu\nu}F_{\mu\nu}
++\tfrac12m^2\left(A_\mu-\frac{1}{m}\partial_\mu\pi\right)^2 .
+$$</p>
+<p>The field $\pi$ is the Stueckelberg field. The rewritten density is invariant under</p>
+<p>$$
+A_\mu\to A_\mu+\partial_\mu\alpha,
+\qquad
+\pi\to\pi+m\alpha .
+$$</p>
+<p>The invariance is restored by the extra field. The field is not a physical degree of freedom; it is the longitudinal
+polarisation, written as a scalar.</p>
+<p>The Stueckelberg form is a rewriting, not an addition. The free layer's density has no $\pi$; the form introduces it
+to exhibit the invariance. The physical content is the same: three polarisations and one mass.</p>
+<h2 id="the-brst">The BRST</h2>
+<p>The BRST symmetry is the gauge invariance's ghost version. In the massless sector the BRST transformation is</p>
+<p>$$
+sA_\mu=\partial_\mu c,
+\qquad
+sc=0,
+\qquad
+s\bar c=B,
+\qquad
+sB=0 .
+$$</p>
+<p>In the free layer the transformation is nilpotent, $s^2=0$, and the physical states are the cohomology of $s$. The
+cohomology is the two transverse polarisations.</p>
+<p>The BRST is trivial in the free layer, because there is no vertex to complicate it. The massless sector's BRST is the
+display's BRST restricted to the kinetic term; the massive sector's is absent, because the mass breaks the
+invariance.</p>
+<h2 id="the-anomaly">The Anomaly</h2>
+<p>The anomaly is the failure of a classical symmetry at the quantum level. It is computed from the triangle diagram,
+and the triangle diagram needs a vertex.</p>
+<p>The free layer has no triangle diagram, so the anomaly is zero:</p>
+<p>$$
+\mathcal A=0 .
+$$</p>
+<p>The zero is exact, like the coefficient's. The statement is the gauge rung's version of the no-vertex theorem: no
+vertex, no triangle, no anomaly.</p>
+<h2 id="the-gauge-ledger">The Gauge Ledger</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>column</th>
+<th>the massless sector</th>
+<th>the massive sector</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>invariance</td>
+<td>present</td>
+<td>absent</td>
+</tr>
+<tr>
+<td>vertex</td>
+<td>none</td>
+<td>none</td>
+</tr>
+<tr>
+<td>polarisations</td>
+<td>two</td>
+<td>three</td>
+</tr>
+<tr>
+<td>longitudinal mode</td>
+<td>none</td>
+<td>the mass's direction</td>
+</tr>
+<tr>
+<td>BRST</td>
+<td>trivial</td>
+<td>absent</td>
+</tr>
+<tr>
+<td>anomaly</td>
+<td>zero</td>
+<td>zero</td>
+</tr>
+</tbody>
+</table></div>
+<p>The ledger is the case's symmetry content. The massless sector keeps the invariance and loses the vertex; the massive
+sector loses both and keeps the mass.</p>
+<h2 id="the-case-tree">The Case Tree</h2>
+<p>The gauge structure is one branch of the case tree, and its position is fixed by the mass.</p>
+<p><strong>The parent.</strong> The display's gauge structure is the local symmetry with the vertices; the free layer's is the same
+symmetry without the vertices.</p>
+<p><strong>The children.</strong> The massless leaves (Maxwell, the gluons) keep the invariance; the massive leaves (Proca, the $Z$)
+lose it. The Dirac and Klein–Gordon leaves have no gauge structure of their own; they carry the labels.</p>
+<p><strong>The siblings.</strong> The interacting cases have the vertex and the anomaly; the free case has neither. The difference is
+the vertex.</p>
+<h2 id="the-radius">The Radius</h2>
+<p>The gauge structure's radius is the vertex.</p>
+<p><strong>Inside the radius.</strong> The invariance of the massless sector, the polarisation count and the mass of the massive
+sector. These are exact.</p>
+<p><strong>Outside the radius.</strong> The vertex, the anomaly, the BRST cohomology of an interacting theory and the gauge boson's
+self-energy. These need a vertex.</p>
+<p><strong>The boundary.</strong> The boundary is the vertex. A statement that needs a vertex is outside; a statement about the
+kinetic term is inside.</p>
+<h2 id="five-checks">Five Checks</h2>
+<p><strong>The massless check.</strong> The photon and gluon densities are gauge invariant. The check is the transformation.</p>
+<p><strong>The massive check.</strong> The Proca mass breaks the invariance. The check is the transformed mass term.</p>
+<p><strong>The Stueckelberg check.</strong> The massive density can be rewritten as a gauge theory with a Stueckelberg field. The check
+is the rewriting.</p>
+<p><strong>The anomaly check.</strong> The triangle diagram is absent, so the anomaly is zero. The check is the diagram.</p>
+<p><strong>The BRST check.</strong> The massless BRST is nilpotent and trivial; the massive one is absent. The check is the
+transformation.</p>
+<h2 id="the-unused-invariance">The Unused Invariance</h2>
+<p>The massless sector's invariance is present and unused, and the phrase is precise. The invariance acts on the vector;
+it does not act on a matter current, because the current is deleted. The invariance is therefore a symmetry of the
+density with no charged object to transform.</p>
+<p>The unused invariance is still an invariance. It removes the longitudinal polarisation, and it makes the photon and
+gluon have two polarisations. The removal is the invariance's only effect in the free layer.</p>
+<h2 id="the-gauge-ledger-read">The Gauge Ledger, Read</h2>
+<p>The gauge ledger has two rows and one column of zeros. The two rows are the massless and the massive sectors; the
+zero column is the vertex. The ledger is the case's symmetry content, and it is the same content as the Fields rung's
+polarisation count.</p>
+<h2 id="summary">Summary</h2>
+<p>The free layer's gauge structure is the massless sector's invariance, present and unused, and the massive sector's
+absence, present and exact. The Stueckelberg form rewrites the massive vector as a gauge theory with an extra scalar;
+the BRST is trivial; the anomaly is zero. The vertex is the one object the structure lacks.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A_\mu$</td>
+<td>the massless vector</td>
+</tr>
+<tr>
+<td>$W^\pm_\mu,Z_\mu$</td>
+<td>the massive vectors</td>
+</tr>
+<tr>
+<td>$\alpha$</td>
+<td>the gauge parameter</td>
+</tr>
+<tr>
+<td>$\pi$</td>
+<td>the Stueckelberg field</td>
+</tr>
+<tr>
+<td>$s$</td>
+<td>the BRST operator</td>
+</tr>
+<tr>
+<td>$\mathcal A$</td>
+<td>the anomaly</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Steven Weinberg, <em>The Quantum Theory of Fields</em>, vol. II (Cambridge University Press, 1996), for the Stueckelberg form and the massive vector.</li>
+<li>Carlo Becchi, Alain Rouet and Raymond Stora, “Renormalization of Gauge Theories,” <em>Annals of Physics</em> 98 (1976), for the BRST symmetry.</li>
+<li>Michael E. Peskin and Daniel V. Schroeder, <em>An Introduction to Quantum Field Theory</em> (Addison-Wesley, 1995), for the anomaly and the triangle diagram.</li>
+<li>The internal note <em>Reducing the Complete Standard Model Density to Its Cases</em>, for the free-layer gauge content.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

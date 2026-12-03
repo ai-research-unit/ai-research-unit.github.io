@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Free Thermal Field: The Matsubara Modes and the Thermal Propagator — Biquaternion Universe</title>
+  <meta name="description" content="The question. The Gases article gives the partition function and the equation of state. How is the free field&#x27;s thermal state computed mode by mode? The…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-free-thermal-field-the-matsubara-modes-and-the-thermal-propagator"><strong>The Free Thermal Field: The Matsubara Modes and the Thermal Propagator</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-free-thermal-field-the-matsubara-modes-and-the-thermal-propagator_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The Gases article gives the partition function and the equation of state. How is the free field's
+thermal state computed mode by mode? The computation uses imaginary time, the Matsubara frequencies and the thermal
+propagator, and the three are the article's content.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\tau\in[0,\beta),\qquad
+\omega_n=\frac{2\pi n}{\beta}\ \text{(bosons)},\quad
+\omega_n=\frac{(2n+1)\pi}{\beta}\ \text{(fermions)},\qquad
+\Delta(\omega_n,\mathbf k)=\frac{1}{\omega_n^2+\mathbf k^2+m^2}.\;}
+$$</p>
+<p>The imaginary time is compact; the fields are periodic or antiperiodic; the Matsubara frequencies are the discrete
+modes; the thermal propagator is the free propagator at those modes.</p>
+<p><strong>Where the result sits.</strong>
+This is the thermodynamic rung's second band. The rung's first article states the partition function; this one
+computes it with the imaginary-time formalism. The thermal field is the mode-by-mode face of the gas. The formalism is
+<a href="the-matsubara-thermal-formalism-in-biquaternionic-form.html"><em>The Matsubara Thermal Formalism in Biquaternionic Form</em></a>,
+and this article evaluates the free gas in it.</p>
+<p><strong>What the article does not do.</strong> It does not add an interaction; the propagator is the free one. It does not compute a
+phase transition; the free layer has none. It states the imaginary time, the Matsubara modes, the thermal propagator
+and the free energy.</p>
+<h2 id="the-imaginary-time">The Imaginary Time</h2>
+<p>The thermal state is the exponential of the Hamiltonian:</p>
+<p>$$
+\rho=\frac{1}{Z}e^{-\beta H}.
+$$</p>
+<p>The trace is written as a path integral over imaginary time:</p>
+<p>$$
+Z=\int\mathcal D\phi\,e^{-S_E[\phi]},
+\qquad
+S_E=\int_0^\beta\mathrm d\tau\int\mathrm d^3x\,\mathcal L_E .
+$$</p>
+<p>The imaginary time is compact, $\tau\in[0,\beta)$, and the field is periodic for bosons and antiperiodic for fermions.
+The periodicity is the trace's, and the antiperiodicity is the fermion sign's.</p>
+<p>The imaginary time is the gas rung's central device. The real-time thermal field is obtained by analytic continuation
+at the end; the imaginary-time computation is the one that factorises over the modes.</p>
+<h2 id="the-matsubara-modes">The Matsubara Modes</h2>
+<p>The compact imaginary time admits a Fourier series:</p>
+<p>$$
+\phi(\tau,\mathbf x)=\frac{1}{\beta}\sum_n\int\frac{\mathrm d^3k}{(2\pi)^3}
+e^{i(\omega_n\tau+\mathbf k\cdot\mathbf x)}\tilde\phi_n(\mathbf k).
+$$</p>
+<p>The frequencies are the Matsubara frequencies:</p>
+<p>$$
+\omega_n=\frac{2\pi n}{\beta}\ \text{(bosons)},
+\qquad
+\omega_n=\frac{(2n+1)\pi}{\beta}\ \text{(fermions)}.
+$$</p>
+<p>The bosonic frequencies are even multiples of $\pi/\beta$; the fermionic are odd. The difference is the periodicity:
+the boson is periodic and the fermion is antiperiodic.</p>
+<p>The Matsubara modes are the gas rung's modes. The four-dimensional momentum is replaced by $(i\omega_n,\mathbf k)$, and
+the free propagator becomes the inverse of the Euclidean operator.</p>
+<h2 id="the-thermal-propagator">The Thermal Propagator</h2>
+<p>The free thermal propagator is</p>
+<p>$$
+\Delta(\omega_n,\mathbf k)=\frac{1}{\omega_n^2+\mathbf k^2+m^2}
+=\frac{1}{\omega_n^2+E_{\mathbf k}^2},
+$$</p>
+<p>with $E_{\mathbf k}=\sqrt{\mathbf k^2+m^2}$. The propagator is the Euclidean inverse, evaluated at the Matsubara
+frequencies.</p>
+<p>The sum over the frequencies gives the real-time thermal propagator:</p>
+<p>$$
+\Delta(\tau,\mathbf k)=\frac{1}{2E_{\mathbf k}}\left[
+(1+n(E_{\mathbf k}))e^{-E_{\mathbf k}\tau}
++n(E_{\mathbf k})e^{E_{\mathbf k}\tau}\right],
+$$</p>
+<p>with the Bose distribution $n$. The two terms are the vacuum and the thermal parts.</p>
+<p>The thermal propagator is the gas rung's propagator. The vacuum part is the zero-temperature propagator; the thermal
+part is the distribution's. The two are the same propagator at two temperatures.</p>
+<h2 id="the-free-energy">The Free Energy</h2>
+<p>The free energy is</p>
+<p>$$
+F=-T\ln Z .
+$$</p>
+<p>The partition function is the Gaussian integral over the modes:</p>
+<p>$$
+\ln Z=-\frac12\sum_n\int\frac{\mathrm d^3k}{(2\pi)^3}
+\ln\left(\omega_n^2+E_{\mathbf k}^2\right).
+$$</p>
+<p>The sum over the Matsubara frequencies gives</p>
+<p>$$
+\ln Z=-\sum_{\mathbf k}\left[\frac{\beta E_{\mathbf k}}{2}
++\ln\left(1-e^{-\beta E_{\mathbf k}}\right)\right],
+$$</p>
+<p>which is the Gases rung's result. The first term is the zero-point energy; the second is the thermal part.</p>
+<p>The free energy is exact, because the integral is Gaussian. The interactions would add a corrections; the free layer
+has none.</p>
+<h2 id="the-kms-and-the-continuation">The KMS and the Continuation</h2>
+<p>The Matsubara propagator is periodic in $\tau$ up to the fermion sign:</p>
+<p>$$
+\Delta(\tau+\beta,\mathbf k)=\pm\Delta(\tau,\mathbf k).
+$$</p>
+<p>The periodicity is the KMS condition in imaginary time. The real-time propagator is obtained by analytic continuation:</p>
+<p>$$
+\Delta(t)=-i\,\Delta(\tau\to it).
+$$</p>
+<p>The continuation is the bridge between the imaginary-time and the real-time formalisms. The bridge is exact for the
+free field, and it is the gas rung's last statement.</p>
+<h2 id="the-case-tree">The Case Tree</h2>
+<p>The thermal field is one branch of the case tree, and its position is fixed by the statistics.</p>
+<p><strong>The parent.</strong> The display's thermal field has the interactions and the Matsubara sums; the free thermal field has
+the sums and no interactions.</p>
+<p><strong>The children.</strong> The bosonic and fermionic Matsubara modes are the two statistics. The four leaves have their own
+Matsubara propagators.</p>
+<p><strong>The siblings.</strong> The interacting thermal fields have the self-energies and the phase transitions; the free thermal
+field has neither. The difference is the vertex.</p>
+<h2 id="five-checks">Five Checks</h2>
+<p><strong>The periodicity check.</strong> The boson is periodic and the fermion antiperiodic. The check is the boundary condition.</p>
+<p><strong>The frequency check.</strong> The Matsubara frequencies are the even and odd multiples. The check is the Fourier series.</p>
+<p><strong>The propagator check.</strong> The thermal propagator is the Euclidean inverse. The check is the pole.</p>
+<p><strong>The free-energy check.</strong> The Gaussian integral gives the Gases result. The check is the sum.</p>
+<p><strong>The continuation check.</strong> The analytic continuation gives the real-time propagator. The check is the KMS condition.</p>
+<h2 id="the-thermal-fields-ledger">The Thermal Field's Ledger</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>column</th>
+<th>the free thermal field</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>time</td>
+<td>imaginary, compact</td>
+</tr>
+<tr>
+<td>modes</td>
+<td>Matsubara</td>
+</tr>
+<tr>
+<td>propagator</td>
+<td>Euclidean inverse</td>
+</tr>
+<tr>
+<td>free energy</td>
+<td>Gaussian integral</td>
+</tr>
+<tr>
+<td>continuation</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>self-energy</td>
+<td>zero</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-thermal-fields-radius">The Thermal Field's Radius</h2>
+<p>The radius is the interaction. Inside are the compact time, the Matsubara modes, the thermal propagator and the free
+energy; outside are the self-energy, the phase transition and the transport coefficients. The boundary is the vertex.</p>
+<h2 id="summary">Summary</h2>
+<p>The free thermal field is computed in imaginary time. The time is compact, the fields are periodic or antiperiodic, the
+Matsubara frequencies are the discrete modes, and the thermal propagator is the Euclidean inverse at those modes. The
+free energy is the Gaussian integral, and the analytic continuation gives the real-time propagator.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\beta$</td>
+<td>the inverse temperature</td>
+</tr>
+<tr>
+<td>$\tau$</td>
+<td>the imaginary time</td>
+</tr>
+<tr>
+<td>$\omega_n$</td>
+<td>the Matsubara frequency</td>
+</tr>
+<tr>
+<td>$\Delta$</td>
+<td>the thermal propagator</td>
+</tr>
+<tr>
+<td>$E_{\mathbf k}$</td>
+<td>the mode energy</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Takeo Matsubara, “A New Approach to Quantum-Statistical Mechanics,” <em>Progress of Theoretical Physics</em> 14 (1955), for the Matsubara frequencies.</li>
+<li>Joseph I. Kapusta and Charles Gale, <em>Finite-Temperature Field Theory</em> (Cambridge University Press, 2nd ed. 2006), for the imaginary-time formalism and the thermal propagator.</li>
+<li>Michel Le Bellac, <em>Thermal Field Theory</em> (Cambridge University Press, 1996), for the KMS condition and the continuation.</li>
+<li>The internal note <em>Reducing the Complete Standard Model Density to Its Cases</em>, for the free-layer thermal branch.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

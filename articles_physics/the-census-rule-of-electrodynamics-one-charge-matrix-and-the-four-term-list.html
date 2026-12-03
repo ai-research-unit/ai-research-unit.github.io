@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Census Rule of Electrodynamics: One Charge Matrix and the Four-Term List — Biquaternion Universe</title>
+  <meta name="description" content="The question. The fields slot ends with a list of twenty rows and ten parameters. Where does the list come from, and why can it not be longer? The answer…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-census-rule-of-electrodynamics-one-charge-matrix-and-the-four-term-list"><strong>The Census Rule of Electrodynamics: One Charge Matrix and the Four-Term List</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-census-rule-of-electrodynamics-one-charge-matrix-and-the-four-term-list_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The fields slot ends with a list of twenty rows and ten parameters. Where does the list come from,
+and why can it not be longer? The answer is a counting rule of four steps, and the rule is the one the three model
+categories use; what changes here is only the content it is applied to — one abelian generator instead of a
+semi-simple group.</p>
+<p><strong>The claim.</strong> The rule runs <em>content → slots → structures → parameters</em>. The content fixes which fields exist; each
+field contributes the slots its spin allows at dimension four; each slot is filled by the unique gauge-invariant
+structure it admits; each structure carries one coefficient, except the curvature, whose coefficient is the field's
+normalisation. For $N_f$ charged Dirac species and one optional charged scalar the rule gives</p>
+<p>$$
+\boxed{\;
+N_{\mathrm{rows}}=1+2N_f+3,\qquad N_{\mathrm{par}}=1+N_f+2,
+\qquad\text{and with }N_f=9:\quad 22\ \text{structures},\ 12\ \text{parameters},\ 10\ \text{after the projection.}
+\;}
+$$</p>
+<p><strong>Why the rule is not a mnemonic.</strong> A count is a mnemonic when it is a list learned by heart. This count is a
+procedure: every row of the list is produced by a step, and every step is forced by one of four requirements —
+locality, invariance under the algebra's Lorentz action, invariance under the abelian phase, and dimension four. The
+rule applied to a different content gives a different list, and the article closes by computing two other contents to
+show that the procedure, and not the number, is what is asserted.</p>
+<p><strong>What it does not do.</strong> It does not prove that no eighth structure exists; that is the next article's proof, and this
+one takes each slot's uniqueness as an assumption, flagged where it is used. It does not count the tower above
+dimension four — the effective theory's truncation is a choice of order, not a theorem — and it does not fix the
+values of the coefficients it counts. A census counts citizens; it does not weigh them.</p>
+<p><strong>Standing.</strong> The conventions are those of <em>Algebra and Element Conventions</em> and <em>Frame and Metric Conventions</em>: the
+metric is $\delta_{\imath\jmath}$ with four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the charge is $ϙ$
+with $ϙ^{2}/(4\pi)=\alpha$, and $h$ enters only through the angle $\theta=2\pi S/h$.</p>
+<h2 id="the-rule-in-four-steps">The Rule in Four Steps</h2>
+<h3 id="step-one-the-content">Step one: the content</h3>
+<p>The content is the projection's output, stated once in
+<a href="the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html">The Electromagnetic Projection</a>:
+one massless vector — the photon — the nine charged Dirac species of the display's three families, the three neutral
+neutrinos, and an optional charged scalar that the abelian sector may carry and does not have to. The neutrinos are
+content too, and their charge is zero; the rule will count nothing for them, and that zero is a result and not an
+omission.</p>
+<p>The content is not chosen here. A reader who changes it changes the output, which is the point of stating the rule
+before the count.</p>
+<h3 id="step-two-the-slots">Step two: the slots</h3>
+<p>A slot is a <em>kind</em> of term that a given spin can support at dimension four. The slots are read off the engineering
+dimensions of the fields:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>engineering dimension</th>
+<th>the slots at dimension four</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A_\imath$, the connection</td>
+<td>$1$</td>
+<td>one: $F^{2}$, built from two derivatives of $A$</td>
+</tr>
+<tr>
+<td>$\psi$, Dirac</td>
+<td>$\tfrac32$</td>
+<td>two: $\bar\psi\,\partial\!\!\!/\psi$, and $\bar\psi\psi$ with a coefficient of dimension one</td>
+</tr>
+<tr>
+<td>$\Xi$, scalar</td>
+<td>$1$</td>
+<td>three: $(D\Xi)^{\natural}(D\Xi)$, $\Xi^{\natural}\Xi$ with a squared coefficient, $(\Xi^{\natural}\Xi)^{2}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The counting is arithmetic. A term of dimension four is a product of fields and derivatives whose dimensions sum to
+four, a derivative carrying one. For the connection, $A$ has dimension one, so $A^{2}$ has dimension two and $A^{4}$
+dimension four; $F^{2}$ has dimension four because $F=\partial A-\partial A$ and each derivative contributes one. For
+the fermion, $\psi$ has dimension $\tfrac32$, so a bilinear is dimension three and needs exactly one derivative — or
+one mass — to reach four. For the scalar, $\Xi$ has dimension one, so a bilinear is dimension two and needs two
+derivatives or two masses, and a quartic is dimension four with no derivative at all.</p>
+<p><strong>Why the connection has only one slot.</strong> $A^{2}$ is dimension two, and a dimension-two term for a vector is a mass,
+which gauge invariance forbids — this is the article's first use of uniqueness: the only dimension-two invariant
+built from $A$ alone is $A_\imath A_\imath$, and the shift $A_\imath\mapsto A_\imath+\partial_\imath\alpha$ moves it by
+a term no boundary condition removes. $A^{3}$ is dimension three; $A^{4}$ is dimension four and not invariant,
+because the shift produces cubic and quartic terms in $\partial\alpha$. So the vector's only dimension-four slot is
+the curvature squared, and the slot is one.</p>
+<p><strong>Why the scalar has three and not two.</strong> The kinetic and the mass slots every scalar has. The quartic is the third,
+and it exists because four scalars can be contracted into a singlet with no derivative. A fermion has no quartic at
+dimension four: four fermions make dimension six. That is the whole of the asymmetry between the two matter carriers,
+and it is why the scalar's presence changes the parameter count by two — its mass and its quartic — and the row count
+by three.</p>
+<h3 id="step-three-the-structures">Step three: the structures</h3>
+<p>Each slot is filled by the unique invariant it admits, with the charge matrix inserted where the field is charged.</p>
+<p><strong>The curvature.</strong> $F_{\imath\jmath}F_{\imath\jmath}$ is the only invariant square: two antisymmetric objects with both
+indices contracted give a scalar, and the other contraction, $\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}
+F_{\rho\sigma}$, is the total derivative the completeness article removes.</p>
+<p><strong>The fermion's kinetic term.</strong> $\bar\psi\,\gamma_\imath D_\imath\psi$ with
+$D_\imath=\partial_\imath+\frac{2\pi iϙ}{h}QA_\imath$. The charge enters here, once per species, as an eigenvalue of $Q$ —
+the only place in the list where the matrix is read as a matrix.</p>
+<p><strong>The fermion's mass.</strong> $\bar\psi\psi$, coefficient $m_fc$. There is one such structure per species, because the other
+bilinear, $\bar\psi\gamma_5\psi$, is removed by a chiral rotation: multiplying the left and right halves by opposite
+phases changes it by a total derivative and leaves the kinetic term invariant, so it is a field redefinition and not a
+parameter.</p>
+<p><strong>The scalar's three.</strong> $(D_\imath\Xi)^{\natural}(D_\imath\Xi)$ with the same covariant derivative,
+$\Xi^{\natural}\Xi$ with coefficient $\mu^{2}$, and $(\mathrm{Sc}\,\Xi^{\natural}\Xi)^{2}$ with coefficient
+$\lambda$. The two quartic contractions, $(\Xi^{\natural}\Xi)^{2}$ and $\Xi^{\natural}\Xi\,\Xi^{\natural}\Xi$, are one
+structure by the algebra's composition: the second is the first with the trace written twice, and the difference is a
+total derivative of a singlet.</p>
+<p><strong>The vertex.</strong> The vertex is not a fifth kind. It is the kinetic term's expansion: writing
+$D_\imath=\partial_\imath+\frac{2\pi iϙ}{h}QA_\imath$ and multiplying out gives the free kinetic term plus one term linear in
+$A$. The rule counts the vertex separately because the diagram slot needs it separately, and the count of <em>structures</em>
+does not change: the vertex's coefficient is the charge the kinetic term already carries.</p>
+<h3 id="step-four-the-parameters">Step four: the parameters</h3>
+<p>Each structure carries one coefficient, and the coefficients are the parameters. The curvature's is not free: it is
+fixed by the normalisation of $A$, which is fixed in turn by the statement that the field's canonical momentum is the
+electric field. That leaves</p>
+<p>$$
+N_{\mathrm{par}}=\underbrace{1}_{ϙ}+\underbrace{N_f}_{\text{masses}}+\underbrace{2}_{\mu^{2},\lambda},
+$$</p>
+<p>and for $N_f=9$ the number is twelve.</p>
+<p><strong>The projection's arithmetic.</strong> The rotation that removes the weak mixing angle acts on the parameter list and leaves
+ten: the nine masses and the charge, with the scalar's two gone because the projection deletes the scalar's sector.
+The structure count for the same content is $1+18+3=22$ before the projection, and the display's twenty rows are that
+count with the scalar dropped and the vertex written on its own line:</p>
+<p>$$
+1\ (\text{curvature})+9\ (\text{kinetic})+9\ (\text{mass})+1\ (\text{vertex})=20 .
+$$</p>
+<p>The two counts agree because they count different things: $22$ counts structures and includes the scalar's three;
+$20$ counts display rows, has no scalar row, and does count the vertex. A reader who finds the numbers disagreeing
+has compared a structure count with a row count.</p>
+<h2 id="the-one-charge-matrix">The One Charge Matrix</h2>
+<p>The charge matrix is diagonal in the species basis:</p>
+<p>$$
+Q=\mathrm{diag}\Bigl(\underbrace{\tfrac23,\tfrac23,\tfrac23}_{u,c,t};\,
+\underbrace{-\tfrac13,-\tfrac13,-\tfrac13}_{d,s,b};\,
+\underbrace{-1,-1,-1}_{e,\mu,\tau}\Bigr),
+$$</p>
+<p>with the three neutrinos absent because their entry is zero. The matrix is diagonal, and that is the whole of the
+category's flavour structure: no mixing matrix, no phase, no flavour-changing photon vertex, and no off-diagonal
+entry that a loop could generate — a diagonal matrix commutes with itself, and the photon couples to the diagonal
+combination only.</p>
+<p><strong>Why the entries are what they are.</strong> They are the electric charges in units of $ϙ$, read off the display's
+charge table: the up-type quarks at $+\tfrac23$, the down-type at $-\tfrac13$, the charged leptons at $-1$. The three
+copies of each entry are the three families, and the repetition is the statement that the photon cannot tell the
+families apart.</p>
+<p><strong>The two sums.</strong> Two invariants of the matrix are used by later articles, and they are computed once here:</p>
+<p>$$
+\sum_f Q_f^{2}
+=\underbrace{3\cdot\tfrac49}_{u,c,t}+\underbrace{3\cdot\tfrac19}_{d,s,b}+\underbrace{3\cdot1}_{e,\mu,\tau}
+=\tfrac43+\tfrac13+3=\tfrac{14}{3},
+$$</p>
+<p>$$
+\sum_f Q_f^{4}
+=\underbrace{3\cdot\tfrac{16}{81}}_{u,c,t}+\underbrace{3\cdot\tfrac1{81}}_{d,s,b}+\underbrace{3\cdot1}_{e,\mu,\tau}
+=\tfrac{48}{81}+\tfrac{3}{81}+3=\tfrac{51}{81}+\tfrac{243}{81}=\tfrac{98}{27}.
+$$</p>
+<p>The first is the running's weight: each species contributes $-\tfrac43$ times its charge squared, so the fermion
+block of the coefficient is $-\tfrac43\cdot\tfrac{14}{3}=-\tfrac{56}{9}$, and the scalar block, if the scalar is kept
+at unit charge, adds $-\tfrac13$. The second is the effective theory's weight: the Euler–Heisenberg coefficient is
+proportional to $\sum Q^{4}$, and the proportionality is the only place the fourth power appears.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>value</th>
+<th>where it is used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\sum_f Q_f^{2}$</td>
+<td>$\tfrac{14}{3}$</td>
+<td>the one-loop coefficient, the running</td>
+</tr>
+<tr>
+<td>$\sum_f Q_f^{4}$</td>
+<td>$\tfrac{98}{27}$</td>
+<td>the Euler–Heisenberg coefficient</td>
+</tr>
+<tr>
+<td>$\operatorname{tr}Q$</td>
+<td>$0$</td>
+<td>neutrality, family by family</td>
+</tr>
+<tr>
+<td>$\operatorname{tr}Q^{2}$</td>
+<td>$\tfrac{14}{3}$</td>
+<td>the first, written as a trace</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The vanishing trace</strong> is not an accident of the entries: it is the statement that the content is neutral, family by
+family, $\tfrac23+\tfrac23+\tfrac23-\tfrac13-\tfrac13-\tfrac13-1-1-1=0$. A content with $\operatorname{tr}Q\neq0$
+would have a photon tadpole, and the projection's content does not. The same cancellation is the content's
+anomaly-freedom in its simplest form: the triangle diagram's three charge factors cancel for the same reason the
+tadpole's one does.</p>
+<p><strong>What the matrix fixes and what it does not.</strong> It fixes the vertex's relative strengths — the up-type quark couples
+at twice the down-type's magnitude and opposite sign, the electron at three times — and it fixes the two sums above.
+It does not fix the masses, which are the other block of parameters, and it does not fix $ϙ$ itself, which the
+projection promotes from derived to primitive.</p>
+<p><strong>Why a diagonal matrix is still a matrix.</strong> A reader may ask why the corpus carries a matrix when one number would
+do. One number does not do: the vertex's strength depends on the species, and the dependence is what the sums above
+compute. A single charge multiplies the matrix; the matrix says which species feels what fraction of it. Writing the
+vertex as $ϙ\gamma_\imath$ alone would be writing the electron's coupling and calling it the photon's.</p>
+<h2 id="the-four-kinds">The Four Kinds</h2>
+<p>The list's rows fall into four kinds, and the kinds are the rule's, not an editorial grouping.</p>
+<p><strong>Curvature.</strong> One row, no parameter. It is the only term whose coefficient is fixed by a normalisation rather than
+chosen, and the reason is that the field's normalisation is the definition of the field.</p>
+<p><strong>Kinetic.</strong> $N_f$ rows, one per species, coefficients fixed. Each carries the charge inside its derivative, so each
+is also the vertex's parent. The kinetic term is where the gauge principle enters the matter sector, and the entry is
+one substitution, $\partial\mapsto D$, applied per species.</p>
+<p><strong>Mass.</strong> $N_f$ rows, coefficients $m_fc$. They are the only rows that pair the two chiralities, and that pairing is
+why a mass is a parameter of the matter sector and not of the gauge sector: the gauge field couples to the chiral
+current, and a mass mixes the chiralities the field keeps apart.</p>
+<p><strong>Vertex.</strong> One structural row per distinct charge insertion, coefficient the charge. It is the kinetic row's
+expansion, counted separately for the diagram slot's convenience. In the abelian case there is exactly one such
+structure, because there is one gauge field and one charge matrix; a non-abelian group would have one per generator
+and the structure constants would add self-couplings on top.</p>
+<p><strong>The scalar's three</strong> sit beside these: kinetic, mass and quartic, with the quartic the only one carrying a coupling
+that is neither a mass nor the charge. If the scalar is dropped the three rows and the two parameters go with it, and
+that deletion is the projection's.</p>
+<h2 id="what-the-rule-does-not-count">What the Rule Does Not Count</h2>
+<p><strong>Flavour structure.</strong> A diagonal $Q$ has no mixing. The rule would count a mixing matrix if the content had one, and
+the abelian content does not: the photon's coupling is diagonal in the species basis at every order, because a
+diagonal matrix commutes with the propagator it multiplies.</p>
+<p><strong>The neutral fields.</strong> The neutrino has $Q=0$ and gets no row; the photon does not see it. The rule counts nothing
+for it, and the nothing is exact — not a small coupling, a zero.</p>
+<p><strong>The tower.</strong> The rule is dimension four. At dimension five the magnetic-moment operator
+$\bar\psi\sigma_{\imath\jmath}F_{\imath\jmath}\psi$ appears with a coefficient of inverse mass, and at dimension six
+the four-fermion operators appear. The effective theory counts them with the same four steps at higher dimension, and
+the truncation is a choice of where to stop.</p>
+<p><strong>The gauge-fixing and ghost rows.</strong> They are not physical structures: the fixing term is $s$-exact, changes no
+observable, and the abelian ghost decouples. A count that included them would be counting coordinates.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The steps. Four: content, slots, structures, parameters.</li>
+<li>The fermion rows. Two per species, $2\times9=18$.</li>
+<li>The scalar rows. Three; $1+18+3=22$ structures.</li>
+<li>The curvature. One row, no parameter; the coefficient is the normalisation.</li>
+<li>The charge matrix. Diagonal, entries $\tfrac23$, $-\tfrac13$, $-1$; neutrinos absent.</li>
+<li>The second sum. $\sum Q^{2}=3\cdot\tfrac49+3\cdot\tfrac19+3\cdot1=\tfrac{14}{3}$.</li>
+<li>The fourth sum. $\sum Q^{4}=3\cdot\tfrac{16}{81}+3\cdot\tfrac1{81}+3=\tfrac{98}{27}$.</li>
+<li>The trace. $\tfrac23+\tfrac23+\tfrac23-\tfrac13-\tfrac13-\tfrac13-1-1-1=0$, family by family.</li>
+<li>The parameters. $1+9+2=12$; ten after the projection.</li>
+<li>The display. $1+9+9+1=20$ rows, scalar dropped, vertex counted once.</li>
+<li>The weight. $-\tfrac43\cdot\tfrac{14}{3}=-\tfrac{56}{9}$ for the fermion block.</li>
+<li>The tower. Not counted; dimension five and six belong to the effective theory.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The census rule is four steps: content, slots, structures, parameters. With one abelian generator it gives two rows
+per fermion, three per scalar, one for the curvature and one vertex per distinct charge insertion, and $1+N_f+2$
+parameters.</p>
+<p>The charge matrix is diagonal with entries $\tfrac23$, $-\tfrac13$ and $-1$; its two sums, $\tfrac{14}{3}$ and
+$\tfrac{98}{27}$, are the running's and the effective theory's coefficients. The rule counts twenty display rows for
+the projected content, twenty-two structures with the scalar kept, twelve parameters before the projection and ten
+after it, and it leaves the tower to the effective theory.</p>
+<p>The rule's value is that it is a procedure. Applied to another content it gives another list, and the two counts in
+this article differ for a reason statable in one sentence: a structure is what the Lagrangian holds, and a row is
+what the display prints.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$N_f$</td>
+<td>the number of charged fermion species; nine here</td>
+</tr>
+<tr>
+<td>$Q$</td>
+<td>the diagonal charge matrix, entries in units of $ϙ$</td>
+</tr>
+<tr>
+<td>$N_{\mathrm{rows}}$</td>
+<td>the number of dimension-four structures</td>
+</tr>
+<tr>
+<td>$N_{\mathrm{par}}$</td>
+<td>the number of parameters</td>
+</tr>
+<tr>
+<td>$\sum Q^{2}$, $\sum Q^{4}$</td>
+<td>the two charge sums, $\tfrac{14}{3}$ and $\tfrac{98}{27}$</td>
+</tr>
+<tr>
+<td>$D_\imath$</td>
+<td>$\partial_\imath+\frac{2\pi iϙ}{h}QA_\imath$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-fields-and-admissible-terms-of-electrodynamics.html">The Fields and Admissible Terms of Electrodynamics</a>. The list the rule produces.</li>
+<li><a href="the-completeness-of-the-abelian-list-why-no-other-dimension-four-piece-exists.html">The Completeness of the Abelian List</a>. Why the rule's list is exhaustive.</li>
+<li><a href="the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html">The Census Rule</a>. The general rule.</li>
+<li><a href="the-qed-piece-one-charge-matrix-and-the-charge-table-it-fixes.html">The QED Piece</a>. The same matrix from the display's side.</li>
+<li><a href="the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html">The Electromagnetic Projection</a>. Where the content comes from.</li>
+<li><a href="the-complete-action-of-electrodynamics-the-integral-of-the-density.html">The Complete Action of Electrodynamics</a>. The rows integrated.</li>
+<li><a href="the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running.html">The One-Loop Coefficient</a>. Where $\sum Q^{2}$ enters.</li>
+<li><a href="the-electrodynamic-effective-theory-euler-heisenberg-the-derivative-cut-and-the-media-background.html">The Electrodynamic Effective Theory</a>. Where $\sum Q^{4}$ enters.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

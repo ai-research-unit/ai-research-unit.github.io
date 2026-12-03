@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Gauge Structure of the Free Layer: Invariance Without a Vertex (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The massless sector keeps the gauge invariance and has no vertex to produce; the massive sector loses the invariance and keeps the mass.">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-gauge-structure-of-the-free-layer-invariance-without-a-vertex-simplified"><strong>The Gauge Structure of the Free Layer: Invariance Without a Vertex (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-free-gauge-structure-invariance-without-a-vertex.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The massless sector keeps the gauge invariance and has no vertex to produce; the massive sector loses the
+invariance and keeps the mass.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-massless-invariance">1. The massless invariance</h3>
+<p>$$
+A_\mu\to A_\mu+\partial_\mu\alpha .
+$$</p>
+<p>The photon and gluon densities are invariant. The invariance is present and unused, because there is no matter
+current.</p>
+<h3 id="2-the-massive-absence">2. The massive absence</h3>
+<p>$$
+M^2A_\mu A_\mu\to M^2A_\mu A_\mu+2M^2A_\mu\partial_\mu\alpha+\cdots .
+$$</p>
+<p>The Proca mass breaks the invariance. The breaking is exact, not spontaneous.</p>
+<h3 id="3-the-polarisation-count">3. The polarisation count</h3>
+<p>The massless vector has two polarisations; the massive vector has three. The third is the mass's direction.</p>
+<h3 id="4-the-stueckelberg-form">4. The Stueckelberg form</h3>
+<p>$$
+-\tfrac14F_{\mu\nu}F_{\mu\nu}
++\tfrac12m^2\left(A_\mu-\frac{1}{m}\partial_\mu\pi\right)^2 .
+$$</p>
+<p>The massive vector is rewritten as a gauge theory with an extra scalar. The rewriting changes no physics.</p>
+<h3 id="5-the-brst">5. The BRST</h3>
+<p>The massless BRST is nilpotent and trivial; the massive one is absent, because the mass breaks the invariance.</p>
+<h3 id="6-the-anomaly">6. The anomaly</h3>
+<p>The triangle diagram needs a vertex, so the free layer's anomaly is zero:</p>
+<p>$$
+\mathcal A=0 .
+$$</p>
+<h3 id="7-the-ledger">7. The ledger</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>column</th>
+<th>massless</th>
+<th>massive</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>invariance</td>
+<td>present</td>
+<td>absent</td>
+</tr>
+<tr>
+<td>vertex</td>
+<td>none</td>
+<td>none</td>
+</tr>
+<tr>
+<td>polarisations</td>
+<td>two</td>
+<td>three</td>
+</tr>
+<tr>
+<td>anomaly</td>
+<td>zero</td>
+<td>zero</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="8-the-radius">8. The radius</h3>
+<p>Inside the radius are the invariance and the mass; outside are the vertex and the anomaly.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not gauge a generator; there is no vertex. It does not add a Stueckelberg field to the density.</p>
+<h2 id="the-checks">The Checks</h2>
+<p>The massless check: invariant. The massive check: broken. The Stueckelberg check: the rewriting. The anomaly check:
+zero. The BRST check: trivial.</p>
+<p>The two rows of the gauge ledger are the two halves of the free layer's symmetry content.</p>
+<h2 id="the-bottom-line">The Bottom Line</h2>
+<p>Invariance without a vertex, a mass without an invariance, and a zero anomaly.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Empty Diagram: The Free S-Matrix and Why There Is No Cross Section — Biquaternion Universe</title>
+  <meta name="description" content="The question. The Chain article gives the Gaussian generating functional and the four propagators. What is the S-matrix of the free layer, what is its…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-empty-diagram-the-free-s-matrix-and-why-there-is-no-cross-section"><strong>The Empty Diagram: The Free S-Matrix and Why There Is No Cross Section</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-empty-diagram-the-free-s-matrix-and-why-there-is-no-cross-section_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The Chain article gives the Gaussian generating functional and the four propagators. What is the
+S-matrix of the free layer, what is its cross section, and why is the answer "the identity" rather than "one"? The
+question is the diagrammatic face of the case: the S-matrix is the connected amputated correlator, and the free layer
+has no connected part beyond the propagator.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+S=\mathbb 1,\qquad
+\mathcal M=0,\qquad
+\sigma=0\ \text{or undefined},\qquad
+\Gamma=0 .\;}
+$$</p>
+<p>The free S-matrix is the identity; the scattering amplitude is zero; the cross section is zero for a process with
+external particles and undefined for a process with none; the decay rate is zero. The diagram is empty because there
+is no vertex to draw.</p>
+<p><strong>Where the result sits.</strong>
+This is the eighth rung. <a href="the-chain-of-the-free-layer-the-gaussian-functional-and-the-four-propagators.html">The Chain
+rung</a> gives the generating
+functional; this rung reads its connected part; <a href="the-free-regulator-the-vacuum-energy-and-the-casimir-difference.html">the Regulator
+rung</a> states the vacuum divergence. The
+empty diagram is the case's scattering statement, and it is exact.</p>
+<p><strong>What the article does not do.</strong> It does not compute a process; there is no process. It does not add a vertex or a
+loop. It writes the S-matrix, states the LSZ reduction, defines the cross section and shows why the free layer has
+none.</p>
+<h2 id="the-s-matrix">The S-Matrix</h2>
+<p>The S-matrix is the operator that maps the incoming state to the outgoing state:</p>
+<p>$$
+S_{\mathrm{fi}}=\langle f|S|i\rangle .
+$$</p>
+<p>In the free layer the states are the Fock states of the free fields, and the operator is the identity:</p>
+<p>$$
+S=\mathbb 1 .
+$$</p>
+<p>The identity is the statement that the outgoing state is the incoming state. There is no transition, because there is
+no interaction.</p>
+<p>The S-matrix is related to the connected amputated correlator by the LSZ reduction. In the free layer the correlator
+is the product of propagators, and the amputation removes the external legs, leaving the identity. The reduction is
+the next section's subject.</p>
+<h2 id="the-lsz-reduction">The LSZ Reduction</h2>
+<p>The LSZ formula expresses the S-matrix element as the residue of the connected amputated correlator:</p>
+<p>$$
+\langle f|S|i\rangle
+=\left(\prod_{\text{external}}\lim_{p^2\to m^2}(p^2-m^2)\right)
+G_{\mathrm{conn,amp}}(p_1,\dots,p_n).
+$$</p>
+<p>For the free layer the connected correlator is the product of propagators, and each external leg's factor cancels the
+propagator's pole. The residue is one for the identity and zero for every transition. The formula gives</p>
+<p>$$
+S_{\mathrm{fi}}=\delta_{\mathrm{fi}} .
+$$</p>
+<p>The delta is the identity's matrix element. There is no connected part with more than two external legs, so there is
+no transition amplitude.</p>
+<p>The LSZ reduction is the formal statement of the no-vertex theorem. The theorem is the diagrammatic statement; the
+reduction is the analytic statement; the two agree.</p>
+<h2 id="the-cross-section">The Cross Section</h2>
+<p>The cross section is the transition probability per unit flux:</p>
+<p>$$
+\mathrm d\sigma=\frac{|\mathcal M|^2}{64\pi^2s}\mathrm d\Omega
+$$</p>
+<p>for a $2\to2$ process, with the amplitude $\mathcal M$ the connected amputated correlator. In the free layer
+(\mathcal M=0), so</p>
+<p>$$
+\frac{\mathrm d\sigma}{\mathrm d\Omega}=0 .
+$$</p>
+<p>The zero is exact. It is not the statement that the cross section is small; it is the statement that there is no
+transition to have a cross section for.</p>
+<p>For a process with no external particles the cross section is not zero but undefined: the flux is zero and the ratio
+is $0/0$. The distinction is the next section's subject.</p>
+<h2 id="the-decay-rate">The Decay Rate</h2>
+<p>The decay rate is the transition probability per unit time:</p>
+<p>$$
+\Gamma=\frac{|\mathcal M|^2}{2m}\Phi_n,
+$$</p>
+<p>where $\Phi_n$ is the $n$-body phase space. In the free layer (\mathcal M=0), so</p>
+<p>$$
+\Gamma=0 .
+$$</p>
+<p>A free particle does not decay. The statement is exact: the particle is stable because there is no vertex through
+which it could decay.</p>
+<h2 id="the-optical-theorem">The Optical Theorem</h2>
+<p>The optical theorem relates the imaginary part of the forward amplitude to the total cross section:</p>
+<p>$$
+2\,\mathrm{Im}\,\mathcal M(s,0)=s\,\sigma_{\mathrm{tot}} .
+$$</p>
+<p>In the free layer both sides are zero: the amplitude is zero and the cross section is zero. The theorem is satisfied
+trivially, and the triviality is the case's consistency check.</p>
+<p>The theorem is the statement that the S-matrix is unitary. The free S-matrix is the identity, and the identity is
+unitary. The unitarity is exact, and it is the reason the free layer can be quantised without a ghost.</p>
+<h2 id="the-empty-diagram">The Empty Diagram</h2>
+<p>A diagram is a graph whose edges are propagators and whose vertices are interactions. The free layer has propagators
+and no interactions, so its only diagram is a single edge with two external legs. That edge is the propagator, and it
+is not a scattering diagram: it has no vertex, no loop and no internal line.</p>
+<p>The empty diagram is the statement that the diagram set is empty. The perturbative expansion of the S-matrix is</p>
+<p>$$
+S=\mathbb 1+\sum_{\text{diagrams}}\frac{1}{n!}\cdots,
+$$</p>
+<p>and the sum is empty. The identity is the whole S-matrix, and the sum is zero.</p>
+<h2 id="why-undefined-not-zero">Why "Undefined" Not "Zero"</h2>
+<p>The cross section for a process with external particles is zero, because the amplitude is zero and the flux is
+nonzero. The cross section for a process with no external particles is undefined, because the flux is zero and the
+ratio is $0/0$. The distinction is not pedantic: it is the difference between a process that exists and has zero
+probability and a process that does not exist.</p>
+<p>The free layer has no scattering process. The cross section is therefore undefined for the case as a whole and zero
+for every process with external particles. The two statements are consistent, and the article prints both so that a
+reader who checks one is not surprised by the other.</p>
+<h2 id="five-checks">Five Checks</h2>
+<p><strong>The S-matrix check.</strong> The free S-matrix is the identity. The check is the LSZ residue.</p>
+<p><strong>The amplitude check.</strong> The connected amputated correlator is zero beyond the propagator. The check is the diagram
+count.</p>
+<p><strong>The cross-section check.</strong> Every process with external particles has zero cross section. The check is the flux
+factor.</p>
+<p><strong>The decay check.</strong> The decay rate is zero. The check is the phase space.</p>
+<p><strong>The unitarity check.</strong> The optical theorem is satisfied trivially. The check is the identity's unitarity.</p>
+<h2 id="the-four-leaves">The Four Leaves</h2>
+<p>Each leaf has the same empty diagram, with its own propagator.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>leaf</th>
+<th>the S-matrix</th>
+<th>the propagator</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Maxwell</td>
+<td>$\mathbb 1$</td>
+<td>transverse part divided by $k^2$</td>
+</tr>
+<tr>
+<td>Proca</td>
+<td>$\mathbb 1$</td>
+<td>transverse part divided by $k^2-m^2$</td>
+</tr>
+<tr>
+<td>Dirac</td>
+<td>$\mathbb 1$</td>
+<td>$i/(\gamma p-m+i\epsilon)$</td>
+</tr>
+<tr>
+<td>Klein–Gordon</td>
+<td>$\mathbb 1$</td>
+<td>$i/(k^2-m^2+i\epsilon)$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The four identities are the four leaves' scattering content. None has a transition, because none has a vertex.</p>
+<h2 id="summary">Summary</h2>
+<p>The free S-matrix is the identity, the scattering amplitude is zero, and the cross section is zero for every process
+with external particles and undefined for the case as a whole. The decay rate is zero, the optical theorem is
+satisfied trivially, and the diagram set is empty because there is no vertex.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$S$</td>
+<td>the S-matrix</td>
+</tr>
+<tr>
+<td>$\mathcal M$</td>
+<td>the scattering amplitude</td>
+</tr>
+<tr>
+<td>$\sigma$</td>
+<td>the cross section</td>
+</tr>
+<tr>
+<td>$\Gamma$</td>
+<td>the decay rate</td>
+</tr>
+<tr>
+<td>$G_{\mathrm{conn,amp}}$</td>
+<td>the connected amputated correlator</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Michael E. Peskin and Daniel V. Schroeder, <em>An Introduction to Quantum Field Theory</em> (Addison-Wesley, 1995), for the S-matrix, the LSZ reduction and the cross section.</li>
+<li>Steven Weinberg, <em>The Quantum Theory of Fields</em>, vol. I (Cambridge University Press, 1995), for the LSZ formula and the optical theorem.</li>
+<li>Matthew D. Schwartz, <em>Quantum Field Theory and the Standard Model</em> (Cambridge University Press, 2014), for the free S-matrix and the empty diagram.</li>
+<li>The internal note <em>Reducing the Complete Standard Model Density to Its Cases</em>, for the free-layer branch.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

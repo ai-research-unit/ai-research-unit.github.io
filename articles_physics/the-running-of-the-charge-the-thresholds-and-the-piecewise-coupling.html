@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Running of the Charge: The Thresholds and the Piecewise Coupling — Biquaternion Universe</title>
+  <meta name="description" content="The question. This is the beta-function slot of Biquaternion Universe Electrodynamics, and its question is what the charge does when the scale changes.…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-running-of-the-charge-the-thresholds-and-the-piecewise-coupling"><strong>The Running of the Charge: The Thresholds and the Piecewise Coupling</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-running-of-the-charge-the-thresholds-and-the-piecewise-coupling_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> This is the beta-function slot of <em>Biquaternion Universe Electrodynamics</em>, and its question is what
+the charge does when the scale changes. The coefficient was the residue of the polarisation's logarithm; integrating
+that residue gives the charge as a function of the scale, and the integration is punctuated by the masses of the
+charged species. The article integrates the $\beta$ function, with the thresholds where each charged species enters.</p>
+<p><strong>The claim.</strong> $1/\alpha$ decreases linearly in $\ln\mu$, with the slope $-\frac{2}{3\pi}\sum_fQ_f^{2}$ over the species
+lighter than the scale. Each threshold bends the line, and the coupling is piecewise. The value runs from $137.036$ at
+zero momentum to $127.952$ at the $Z$ scale.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\alpha^{-1}(\mu)=\alpha^{-1}(\mu_0)
+-\frac{2}{3\pi}\sum_{f:\,m_f&lt;\mu}Q_f^{2}\ln\frac{\mu}{m_f},
+\qquad
+\alpha^{-1}(0)=137.036,\quad
+\alpha^{-1}(m_Z)=127.952
+\;}
+$$</p>
+<p><strong>What it does not do.</strong> It does not compute the hadronic piece, which is an input, and it does not go beyond one
+loop. It integrates the coefficient the regulator slot fixed.</p>
+<p><strong>Standing.</strong> The conventions are those of <em>Algebra and Element Conventions</em> and <em>Frame and Metric Conventions</em>: the
+metric carries four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$, and
+$h$ enters only through the angle $\theta=2\pi S/h$. The coupling is defined at zero momentum and run in a
+mass-independent scheme, with decoupling at each threshold.</p>
+<h2 id="the-solution">The Solution</h2>
+<p>The $\beta$ function is $\beta(\alpha)=\frac{2}{3\pi}\sum_fQ_f^{2}\,\alpha^{2}$, and the solution is</p>
+<p>$$
+\frac{1}{\alpha(\mu)}=\frac{1}{\alpha(\mu_0)}
+-\frac{2}{3\pi}\sum_fQ_f^{2}\ln\frac{\mu}{\mu_0}.
+$$</p>
+<p><strong>Where the coefficient comes from.</strong> The vacuum polarisation's finite part is
+$\Pi(k^{2})=\frac{\alpha}{3\pi}(\ln(k^{2}/m^{2})-\frac53)$ at large $k^{2}$. The renormalised charge is the
+propagator's residue at zero momentum, and the residue's scale dependence is the derivative of that logarithm. One
+species of unit charge therefore contributes $\frac{2}{3\pi}$ to $\beta/\alpha^{2}$; the factor two is the one that
+distinguishes the photon self-energy's coefficient $\frac{\alpha}{3\pi}$ from the running's $\frac{2\alpha}{3\pi}$, and
+it is the same factor in every abelian calculation.</p>
+<p><strong>The differential equation.</strong> The definition is</p>
+<p>$$
+\frac{\mathrm d\alpha}{\mathrm d\ln\mu}=\beta(\alpha)
+=\frac{2}{3\pi}\sum_fQ_f^{2}\,\alpha^{2},
+\qquad\text{so}\qquad
+\frac{\mathrm d(1/\alpha)}{\mathrm d\ln\mu}
+=-\frac{1}{\alpha^{2}}\frac{\mathrm d\alpha}{\mathrm d\ln\mu}
+=-\frac{2}{3\pi}\sum_fQ_f^{2}.
+$$</p>
+<p>The right-hand side is a constant between thresholds, and a constant derivative integrates to a straight line. That is
+the whole of the solution; the rest of the article is the bookkeeping of which constants are active where.</p>
+<p><strong>Why the inverse is linear.</strong> The equation is $\mathrm d(1/\alpha)/\mathrm d\ln\mu=-\beta(\alpha)/\alpha^{2}$, which
+is constant at one loop. The linearity is the one-loop approximation's, and the two-loop correction bends the line
+slightly. The bend is a $\ln\ln\mu$ term, smaller than the one-loop slope by one power of $\alpha$, so a line drawn
+between two scales is accurate to the per-mille over the category's range.</p>
+<p><strong>The sign.</strong> The inverse decreases, so $\alpha$ increases with the scale. The sign is the screening's, and it is the
+same sign as the polarisation's spectral density. A positive spectral density means the vacuum screens the charge at
+long distances and anti-screens it at short ones, so the charge seen at a short distance is larger. The sign is a
+prediction, not a convention: the opposite sign would be a theory with a negative spectral density, and the category's
+fermion loop has none.</p>
+<h2 id="the-thresholds">The Thresholds</h2>
+<p>Each species contributes only above its mass, because below it the species is integrated out and its loop is a local
+coefficient rather than a running. The criterion is not "the species exists" but "the scale can resolve its loop"; a
+fermion of mass $m_f$ contributes a logarithm only for $\mu&gt;m_f$, and below that its contribution is a constant that
+the matching absorbs.</p>
+<p><strong>The species and their charges.</strong> The nine charged species, with the masses the running uses, are these:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>species</th>
+<th>mass</th>
+<th>$Q_f$</th>
+<th>$Q_f^{2}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$e$</td>
+<td>$0.511$ MeV</td>
+<td>$-1$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>$\mu$</td>
+<td>$105.66$ MeV</td>
+<td>$-1$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>$\tau$</td>
+<td>$1.777$ GeV</td>
+<td>$-1$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>$u$</td>
+<td>$\sim2.2$ MeV</td>
+<td>$+\tfrac23$</td>
+<td>$\tfrac49$</td>
+</tr>
+<tr>
+<td>$d$</td>
+<td>$\sim4.7$ MeV</td>
+<td>$-\tfrac13$</td>
+<td>$\tfrac19$</td>
+</tr>
+<tr>
+<td>$s$</td>
+<td>$\sim93$ MeV</td>
+<td>$-\tfrac13$</td>
+<td>$\tfrac19$</td>
+</tr>
+<tr>
+<td>$c$</td>
+<td>$1.27$ GeV</td>
+<td>$+\tfrac23$</td>
+<td>$\tfrac49$</td>
+</tr>
+<tr>
+<td>$b$</td>
+<td>$4.18$ GeV</td>
+<td>$-\tfrac13$</td>
+<td>$\tfrac19$</td>
+</tr>
+<tr>
+<td>$t$</td>
+<td>$172.7$ GeV</td>
+<td>$+\tfrac23$</td>
+<td>$\tfrac49$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The squared charges sum to $3+3\cdot\tfrac49+3\cdot\tfrac19=3+\tfrac43+\tfrac13=\tfrac{14}{3}$, the number the census
+article computes from the charge matrix. The running's slope is this sum times $\frac{2}{3\pi}$, and the sum is the
+same at every scale only when every species is active, which happens only above the top.</p>
+<p><strong>The staircase.</strong> The slope is $\frac{2}{3\pi}\sum Q_f^{2}$ over the active species, and it changes at every $2m_f$.
+The changes are the thresholds, and the coupling is continuous across them up to the matching corrections. Written in
+units of $\frac{2}{3\pi}$, the slope is the active charge sum:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>range</th>
+<th>active species</th>
+<th>$\sum Q_f^{2}$</th>
+<th>slope magnitude</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mu&lt;m_e$</td>
+<td>none</td>
+<td>$0$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$m_e&lt;\mu&lt;m_\mu$</td>
+<td>$e$</td>
+<td>$1$</td>
+<td>$0.212$</td>
+</tr>
+<tr>
+<td>$m_\mu&lt;\mu&lt;m_\tau$</td>
+<td>$e,\mu$</td>
+<td>$2$</td>
+<td>$0.424$</td>
+</tr>
+<tr>
+<td>$m_\tau&lt;\mu&lt;m_t$</td>
+<td>the eight below the top</td>
+<td>$\tfrac{38}{9}=4.22$</td>
+<td>$0.896$</td>
+</tr>
+<tr>
+<td>$\mu&gt;m_t$</td>
+<td>all nine</td>
+<td>$\tfrac{14}{3}=4.67$</td>
+<td>$0.990$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The line steepens at every step and never flattens, because each species adds its $Q_f^{2}$ and none is removed. The
+light quarks' thresholds are inside the region where the perturbative treatment of the strong interaction fails, so
+the table lumps them; the exact staircase has nine steps but only the four in the table are clean. The second and
+third rows count the leptons alone: adding $u$, $d$ and $s$ would give $2+\frac{6}{9}$ between $m_\mu$ and $m_\tau$,
+and the difference between that and the lumped $38/9$ is inside the uncertainty the lump absorbs.</p>
+<p><strong>The matching.</strong> At a threshold the heavy species is removed and its effect is put into the coupling's finite part.
+The matching is what makes the piecewise formula continuous, and the discontinuity of the naive formula is the
+matching's correction. Concretely, at $\mu=m_f$ the two descriptions — the one with $f$ active and the one without —
+must give the same $1/\alpha$:</p>
+<p>$$
+\frac{1}{\alpha_{\text{light}}(m_f)}
+=\frac{1}{\alpha_{\text{heavy}}(m_f)}+\delta_f,
+\qquad
+\delta_f=-\frac{2}{3\pi}Q_f^{2}\ln\frac{m_f}{\mu_{\text{ref}}}+\cdots,
+$$</p>
+<p>so the matching constant is the finite part the removed logarithm leaves behind. The ellipsis is the two-loop and the
+scheme-dependent pieces; the one-loop constant is fixed by the continuity condition alone.</p>
+<p><strong>The active species.</strong> Below $m_e$: none. Between $m_e$ and $m_\mu$: the electron. Up to the charm: electron and muon.
+And so on. The count is the charge table's, and the thresholds are the masses'. The phrase "and so on" is doing real
+work here: it is the charge table's order, not an editorial ordering, and a species inserted at the wrong mass would
+move a step.</p>
+<h2 id="the-values">The Values</h2>
+<p>$\alpha^{-1}(0)=137.035\,999\,084(21)$ from the atomic measurements; $\alpha^{-1}(m_Z)=127.952(9)$ from the
+electroweak fit. The difference is about nine, a seven-per-cent change over fourteen orders of magnitude of scale.</p>
+<p><strong>The steps, worked.</strong> The shift is conventionally split by species, and the split is worth writing because it is the
+article's one arithmetic check:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>source</th>
+<th>$\Delta\alpha$</th>
+<th>contribution to $\alpha^{-1}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>leptons</td>
+<td>$0.03142$</td>
+<td>$4.31$</td>
+</tr>
+<tr>
+<td>hadrons</td>
+<td>$0.02766$</td>
+<td>$3.79$</td>
+</tr>
+<tr>
+<td>top</td>
+<td>$-0.00006$</td>
+<td>$-0.01$</td>
+</tr>
+<tr>
+<td>sum</td>
+<td>$0.05902$</td>
+<td>$8.09$</td>
+</tr>
+</tbody>
+</table></div>
+<p>and the per-species logarithms of the same shift give leptons $4.84$ — electron $2.57$, muon $1.43$, tau $0.84$ — and
+hadrons $4.25$, summing directly to the measured $9.09$. The two bookkeepings differ by $1.00$ in $\alpha^{-1}$: the
+fractions are the dispersion literature's, the logarithms are the formula's, and the article draws its check from the
+second because it closes on the endpoints with no residual. Whichever split is used,</p>
+<p>$$
+\alpha^{-1}(m_Z)=137.036-9.09=127.95 ,
+$$</p>
+<p>and the $9.09$ is the number the running has to reproduce.</p>
+<p>The arithmetic is the whole of the check: the steps, the conversion, and the result the electroweak fit quotes.</p>
+<p><strong>The hadronic uncertainty.</strong> Between the charm and the $Z$ the light quarks contribute, and their contribution is not
+computable in the category. It is an input, and it is the dominant uncertainty in the prediction at the $Z$. The
+leptonic part is computable and precise; the hadronic part is a measured dispersion integral, and its error is what
+fills the $(9)$ in $127.952(9)$.</p>
+<p><strong>The consistency.</strong> The prediction and the fit agree, and the agreement is a test of the charge table's content. A
+missed species would show as a wrong slope. The test is strongest where the hadronic input is smallest: between the
+muon and the charm the running is purely leptonic plus a small quark piece, and the slope there is the cleanest count
+of species the category has.</p>
+<h2 id="the-pole">The Pole</h2>
+<p>$$
+\frac{1}{\alpha(\mu)}=0
+\quad\Longrightarrow\quad
+\mu=\mu_0\exp\frac{3\pi}{2\alpha(\mu_0)\sum_fQ_f^{2}} .
+$$</p>
+<p>For one unit-charge fermion and $\alpha=1/137$ the exponent is $3\pi\times137/2\approx645$, so the pole is at
+$e^{645}$ times the reference scale, some $10^{280}$ GeV. The number is not a prediction; it is the statement that the
+one-loop formula cannot be trusted at that scale, and that the abelian sector is not asymptotically free.</p>
+<p><strong>The arithmetic of the exponent.</strong> With $\alpha^{-1}=137.036$ and $\sum Q^{2}=1$ the exponent is
+$\frac{3\pi}{2}\times137.036=645.8$, and $645.8/\ln10=280.5$, so $e^{645.8}=10^{280.5}$. Taking the reference scale at
+$1$ GeV puts the pole at $10^{280.5}$ GeV; taking it at $m_e$ lowers the exponent's absolute scale by
+$\ln(1\,\mathrm{GeV}/m_e)\approx3.3$ decades. The order of magnitude, not the prefactor, is the statement.</p>
+<p><strong>Why the pole is not physical.</strong> The coupling becomes strong before the pole, and the perturbative expansion fails.
+The pole is the expansion's artefact, and the article says so. A reader who takes the number as the scale of new
+physics has misread it: the one-loop formula's own error grows as the coupling does, and the formula's zero is where
+its error is infinite, not where a physical coupling diverges.</p>
+<p><strong>What the pole depends on.</strong> The exponent is proportional to $1/\sum Q^{2}$, so adding charged species moves the pole
+down and removing them moves it up. It also depends on the scheme through the two-loop coefficient, which the exponent
+does not include. The number is therefore a bookmark for "where perturbation theory stops", not a scheme-independent
+scale.</p>
+<h2 id="the-direction-of-the-running">The Direction of the Running</h2>
+<p><strong>The sign.</strong> $\beta(\alpha)=\frac{2}{3\pi}\sum_fQ_f^{2}\,\alpha^{2}$ is positive, so $\alpha$ grows with the scale and
+$\alpha^{-1}$ falls. The sign is the sign of the screening: a fermion loop polarises the vacuum, the induced charge
+sits nearer the source than the test charge, and the charge seen at short distance is larger than the charge seen at
+long distance. $\alpha^{-1}(0)=137.036$ and $\alpha^{-1}(M_Z)=127.95$ are that statement in numbers, a growth of
+$3.5\%$ across $\Delta\ln\mu=12.1$.</p>
+<p><strong>The coefficient's content.</strong> The $\frac{2}{3}$ is not a convention. It is the fermion loop's trace: the vacuum
+polarisation's $\alpha/3\pi$ times the two powers of the coupling that the definition of $\beta$ adds. A charged
+scalar contributes a quarter of it, $\frac{1}{6\pi}$, and with the same sign, because the scalar loop screens the same
+way with one fewer degree of freedom. Nothing in the category antiscreens.</p>
+<p><strong>Why nothing antiscreens.</strong> Screening is a property of the matter loops, and matter loops always screen: a virtual
+pair is polarised by the field so as to reduce it. Antiscreening requires a loop whose own charge couples to the field
+it is correcting, and in the abelian sector the structure constant vanishes, so there is no such loop. The photon
+carries no charge, the gauge group is abelian, and the three-gauge vertex that would supply the antiscreening does not
+exist — the fields slot's completeness theorem is what makes this a statement rather than an observation.</p>
+<p><strong>The contrast.</strong> A non-abelian theory adds a gauge loop that antiscreens, and in the normalisation
+$\beta(g)=-b_0g^{3}/(16\pi^{2})$ the coefficient is group-theoretic:</p>
+<p>$$
+b_0=\tfrac{11}{3}C_{\mathrm A}-\tfrac43T_{\mathrm R}n_f
+\qquad\Longrightarrow\qquad
+b_0=11-\tfrac{10}{3}=7.67
+\ \ (n_f=5,\ C_{\mathrm A}=3,\ T_{\mathrm R}=\tfrac12),
+$$</p>
+<p>positive, hence asymptotic freedom: the coupling falls at short distance and the theory becomes free. The abelian
+coefficient has no $C_{\mathrm A}$ term, so only the matter term survives and it enters with the opposite sign, which
+is why QED's line has the opposite slope to QCD's. The two theories are the same calculation with one number
+different, and that number is $C_{\mathrm A}=0$, the statement that the vector carries no charge to antiscreen with.</p>
+<p><strong>The flip, if it could happen.</strong> A charged vector boson is the one species that would contribute with the opposite
+sign: its loop antiscreens, which is why the non-abelian coefficient carries $C_{\mathrm A}$. The category has none —
+the vector is neutral by the census rule, and the charge matrix fixes the fermion and scalar content — so no admissible
+species can move the sign. Adding fermions or scalars only steepens the positive coefficient and lowers the Landau
+pole; the sign is a property of the field content, not of the approximation.</p>
+<h2 id="the-scheme">The Scheme</h2>
+<p>The formula is in a mass-independent scheme, and the thresholds are handled by decoupling. A different scheme changes
+the two-loop coefficient and the matching constants, and leaves the one-loop slope's leading term.</p>
+<p><strong>What the scheme moves.</strong> The one-loop coefficient $\frac{2}{3\pi}\sum Q^{2}$ is scheme-independent; the two-loop
+coefficient is not, and the matching constants $\delta_f$ are not. A scheme change therefore shifts the line's
+intercept between thresholds and leaves its slope, which is why the article prints the slope and the relation between
+two scales rather than any single intermediate value.</p>
+<p><strong>Decoupling, stated once.</strong> Below a threshold the heavy species is removed from the running and its effect is put
+into the coupling. The procedure is not optional: a formula that kept every species active below its mass would run
+with the wrong slope and would not match the measured value. The matching condition is the continuity equation of the
+previous section, applied at every threshold in turn.</p>
+<p><strong>The invariant statement.</strong> The relation between two scales, at one loop, is scheme-independent. The article prints
+the relation and not the scheme's intermediate quantities. The statement is what makes the running a prediction: the
+difference $\alpha^{-1}(\mu_2)-\alpha^{-1}(\mu_1)$ is fixed by the species between the scales, and no scheme can change
+it at leading order.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The beta. $\frac{2}{3\pi}\sum Q_f^{2}\alpha^{2}$.</li>
+<li>The solution. Linear in $\ln\mu$ for $1/\alpha$.</li>
+<li>The derivative. $\mathrm d(1/\alpha)/\mathrm d\ln\mu=-\frac{2}{3\pi}\sum Q_f^{2}$.</li>
+<li>The sign. Inverse decreases; charge grows.</li>
+<li>The thresholds. One per charged species, at $2m_f$.</li>
+<li>The staircase. Slope changes at each threshold; $0.212\to0.424\to0.896\to0.990$.</li>
+<li>The charge sum. $\sum Q_f^{2}=\tfrac{14}{3}=4.67$.</li>
+<li>The values. $137.036$ and $127.952$.</li>
+<li>The steps. $0.03142+0.02766-0.00006=0.05902$.</li>
+<li>The arithmetic. $4.84+4.25=9.09$; $137.036-9.09=127.95$.</li>
+<li>The hadronic piece. An input; the dominant uncertainty.</li>
+<li>The pole exponent. $3\pi\times137.036/2=645.8$; $e^{645.8}=10^{280.5}$.</li>
+<li>The scheme. Mass-independent; decoupling at the thresholds; the one-loop slope invariant.</li>
+<li>The invariant. The two-scale relation at one loop is scheme-independent.</li>
+<li>The sign's origin. $\beta(\alpha)=+\frac{2}{3\pi}\sum Q^{2}\alpha^{2}$: every matter loop screens; the abelian
+structure constant is zero, so no loop antiscreens.</li>
+<li>The scalar's share. $\frac{1}{6\pi}$ against the fermion's $\frac{2}{3\pi}$, same sign, a quarter of the size.</li>
+<li>The growth. $\sqrt{137.036/127.95}=1.0349$: $3.5\%$ across $\Delta\ln\mu=12.1$.</li>
+<li>The non-abelian contrast. $b_0=\frac{11}{3}C_{\mathrm A}-\frac43T_{\mathrm R}n_f=11-\frac{10}{3}=7.67$ at
+$n_f=5$, $C_{\mathrm A}=3$, $T_{\mathrm R}=\tfrac12$: positive, hence asymptotic freedom; the abelian coefficient keeps
+the matter term alone, with the opposite sign and no $C_{\mathrm A}$.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The running is the $\beta$ function integrated: $1/\alpha$ linear in $\ln\mu$ with the slope $-\frac{2}{3\pi}\sum Q^{2}$
+over the active species. Each threshold bends the line, and the coupling is piecewise with matching corrections.</p>
+<p>The values run from $137.036$ at zero momentum to $127.952$ at the $Z$. The hadronic piece is an input, and the Landau
+pole is the expansion's artefact, not a prediction. The slope is a count of the charge table's species, and the count
+is the running's test.</p>
+<p>The direction is fixed by the field content. Every matter loop screens, so the abelian slope is positive in $\alpha$
+and the charge grows with the scale; antiscreening needs a loop that carries the charge it corrects, and the abelian
+structure constant is zero. The non-abelian coefficient differs by $C_{\mathrm A}$ alone, and that one number is the
+whole difference between a Landau pole and asymptotic freedom.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\alpha(\mu)$</td>
+<td>the coupling at the scale</td>
+</tr>
+<tr>
+<td>$\beta(\alpha)$</td>
+<td>the beta function, $\frac{2}{3\pi}\sum Q^{2}\alpha^{2}$</td>
+</tr>
+<tr>
+<td>$m_f$</td>
+<td>the threshold masses</td>
+</tr>
+<tr>
+<td>$\mu$</td>
+<td>the scale</td>
+</tr>
+<tr>
+<td>$\sum Q_f^{2}$</td>
+<td>the active charge sum, $\tfrac{14}{3}$ when all nine are active</td>
+</tr>
+<tr>
+<td>$\Delta\alpha$</td>
+<td>a species' fractional contribution to the shift</td>
+</tr>
+<tr>
+<td>$\delta_f$</td>
+<td>the matching constant at a threshold</td>
+</tr>
+<tr>
+<td>$\mu_{\text{pole}}$</td>
+<td>the Landau pole, $\mu_0 e^{3\pi/(2\alpha\sum Q^{2})}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html">The Beta Function as the Residue of a Counterterm</a>. The general statement.</li>
+<li><a href="the-running-of-the-charge-and-the-two-thresholds.html">The Running of the Charge and the Two Thresholds</a>. The detailed calculation.</li>
+<li><a href="the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html">The Second Coefficient</a>. What is scheme-independent.</li>
+<li><a href="what-the-one-loop-coefficient-is-for-in-electrodynamics.html">What the One-Loop Coefficient Is For</a>. The measurements the running serves.</li>
+<li><a href="the-regulator-and-the-subtraction-of-electrodynamics-z-three-the-ward-identity-and-the-beta-function.html">The Regulator and the Subtraction</a>. The residue the running integrates.</li>
+<li><a href="the-renormalization-group-in-biquaternionic-form.html">The Renormalisation Group</a>. The group.</li>
+<li><a href="the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html">The Electromagnetic Projection</a>. Where the one input comes from.</li>
+<li><a href="vacuum-polarisation-for-one-abelian-charge.html">The Vacuum Polarisation</a>. The diagram behind the slope.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

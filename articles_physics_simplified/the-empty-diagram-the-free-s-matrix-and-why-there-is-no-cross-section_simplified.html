@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Empty Diagram: The Free S-Matrix and Why There Is No Cross Section (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The free S-matrix is the identity, the scattering amplitude is zero, and the cross section is zero for every process with external particles and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-empty-diagram-the-free-s-matrix-and-why-there-is-no-cross-section-simplified"><strong>The Empty Diagram: The Free S-Matrix and Why There Is No Cross Section (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-empty-diagram-the-free-s-matrix-and-why-there-is-no-cross-section.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The free S-matrix is the identity, the scattering amplitude is zero, and the cross section is zero for every
+process with external particles and undefined for the case as a whole.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-s-matrix">1. The S-matrix</h3>
+<p>$$
+S=\mathbb 1 .
+$$</p>
+<p>The outgoing state is the incoming state; there is no transition.</p>
+<h3 id="2-the-lsz-reduction">2. The LSZ reduction</h3>
+<p>The S-matrix is the residue of the connected amputated correlator. In the free layer the residue is
+$\delta_{\mathrm{fi}}$.</p>
+<h3 id="3-the-cross-section">3. The cross section</h3>
+<p>$$
+\frac{\mathrm d\sigma}{\mathrm d\Omega}
+=\frac{|\mathcal M|^2}{64\pi^2s}=0 .
+$$</p>
+<p>The zero is exact: there is no transition to have a cross section for.</p>
+<h3 id="4-the-decay-rate">4. The decay rate</h3>
+<p>$$
+\Gamma=\frac{|\mathcal M|^2}{2m}\Phi_n=0 .
+$$</p>
+<p>A free particle is stable because there is no vertex through which it could decay.</p>
+<h3 id="5-the-optical-theorem">5. The optical theorem</h3>
+<p>$$
+2\,\mathrm{Im}\,\mathcal M(s,0)=s\,\sigma_{\mathrm{tot}} .
+$$</p>
+<p>Both sides are zero; the theorem is satisfied trivially.</p>
+<h3 id="6-the-empty-diagram">6. The empty diagram</h3>
+<p>A diagram needs a vertex. The free layer has none, so the only diagram is the propagator, and the diagram set is
+empty.</p>
+<h3 id="7-zero-or-undefined">7. Zero or undefined</h3>
+<p>A process with external particles has zero cross section. The case as a whole has no process, so its cross section is
+undefined. The distinction is between a process with zero probability and no process.</p>
+<h3 id="8-the-four-leaves">8. The four leaves</h3>
+<p>Maxwell, Proca, Dirac and Klein–Gordon each have the identity S-matrix with their own propagator.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not compute a process; there is no process. It does not add a vertex or a loop.</p>
+<h2 id="the-checks">The Checks</h2>
+<p>The S-matrix check: the identity. The amplitude check: zero. The cross-section check: zero or undefined. The decay
+check: zero. The unitarity check: the identity is unitary.</p>
+<p>The empty diagram is the exact answer, not a defect: the free layer has nothing to scatter.</p>
+<p>The identity is the unique unitary matrix with no transition, and the free layer supplies exactly that.</p>
+<h2 id="the-bottom-line">The Bottom Line</h2>
+<p>One identity, zero amplitudes, an empty diagram.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

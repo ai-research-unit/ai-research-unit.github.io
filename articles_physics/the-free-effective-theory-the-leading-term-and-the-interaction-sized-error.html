@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Free Effective Theory: The Leading Term and the Interaction-Sized Error — Biquaternion Universe</title>
+  <meta name="description" content="The question. The free layer is the display with the vertices deleted. Is it also an effective theory, the leading term of an expansion in some scale? If…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-free-effective-theory-the-leading-term-and-the-interaction-sized-error"><strong>The Free Effective Theory: The Leading Term and the Interaction-Sized Error</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-free-effective-theory-the-leading-term-and-the-interaction-sized-error_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The free layer is the display with the vertices deleted. Is it also an effective theory, the leading
+term of an expansion in some scale? If it is, what is the expansion parameter, what are the corrections, and what is
+the error of using the free layer for an interacting measurement?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\mathcal L_{\mathrm{eff}}=\mathcal L_{\mathrm{free}}
++\sum_{n&gt;4}\frac{c_n}{M^{n-4}}\mathcal O_n,
+\qquad
+\text{error}=\text{the interaction's size}.\;}
+$$</p>
+<p>The free layer is the leading term of the effective expansion. The corrections are the higher-dimension operators, and
+the error is the interaction's size, not a power of a ratio. The distinction is the case's: a truncated series owes
+the first neglected term; the free layer owes the interaction it deleted.</p>
+<p><strong>Where the result sits.</strong>
+This is the twelfth rung. <a href="no-running-what-the-free-layer-cannot-measure.html">The No Running rung</a> states the
+coupling's absence; this rung states the free layer's place in an effective expansion. The effective rung is the
+bridge between the free layer and the tower.</p>
+<p><strong>What the article does not do.</strong> It does not compute a matching coefficient; the coefficients are the display's. It
+does not add a higher-dimension operator to the free density; the density is the leading term. It states the
+expansion, the matching and the error.</p>
+<h2 id="the-effective-lagrangian">The Effective Lagrangian</h2>
+<p>The effective Lagrangian is the free density plus the tower:</p>
+<p>$$
+\mathcal L_{\mathrm{eff}}
+=\mathcal L_{\mathrm{free}}
++\sum_{n&gt;4}\frac{c_n}{M^{n-4}}\mathcal O_n .
+$$</p>
+<p>The first term is the free density: dimension four, quadratic, ten parameters. The second term is the tower:
+dimension five and higher, with coefficients suppressed by the heavy scale $M$.</p>
+<p>The expansion is in the ratio $E/M$, where $E$ is the energy of the process. At $E\ll M$ the tower is negligible, and
+the free layer is the leading term. At $E\sim M$ the tower is not negligible, and the free layer is not the whole
+theory.</p>
+<p>The tower's operators are the display's. They include the four-fermion operators, the dipole operators and the
+higher-derivative operators. The free layer has none of them, because it is the dimension-four term.</p>
+<h2 id="the-matching">The Matching</h2>
+<p>The matching is the step that produces the coefficients $c_n$. The display's heavy fields are integrated out, and
+their effects are absorbed into the coefficients of the light fields' operators.</p>
+<p>The matching is exact at the scale $M$: the effective theory reproduces the display's Green's functions order by
+order in $E/M$. The free layer is the leading term of the matched expansion, and the tower is the correction.</p>
+<p>The matching does not change the free layer's parameters. The masses are the display's masses; the kinetic terms are
+the display's kinetic terms. The matching adds the tower and nothing else.</p>
+<p>The matching is the formal statement of the case's place. The free layer is not a rival of the display; it is the
+display's leading term at low energy, with the vertices deleted and the tower suppressed.</p>
+<h2 id="the-power-counting">The Power Counting</h2>
+<p>The tower's operators are ordered by dimension. The first correction is dimension five, the second dimension six, and
+so on. The coefficient of a dimension-$n$ operator carries $1/M^{n-4}$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>dimension</th>
+<th>the operators</th>
+<th>the suppression</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4</td>
+<td>the free density</td>
+<td>none</td>
+</tr>
+<tr>
+<td>5</td>
+<td>the neutrino mass, the dipole</td>
+<td>$1/M$</td>
+</tr>
+<tr>
+<td>6</td>
+<td>the four-fermion, the triple-gauge</td>
+<td>$1/M^2$</td>
+</tr>
+<tr>
+<td>7</td>
+<td>the higher-derivative</td>
+<td>$1/M^3$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The power counting is the expansion's bookkeeping. The free layer is the dimension-four row; the tower is every row
+below it.</p>
+<p>The counting is not a statement about the couplings. The tower's coefficients are the display's, and they can be
+large or small; the power counting is the statement about the dimensions, not about the values.</p>
+<h2 id="the-error">The Error</h2>
+<p>There are two kinds of error, and the free layer's is the second.</p>
+<p><strong>The truncation error.</strong> A truncated series owes the first neglected term. The error is a power of the expansion
+parameter, and it is small when the parameter is small.</p>
+<p><strong>The deletion error.</strong> A deleted row owes the interaction it deleted. The error is the interaction's size,
+and it is not a power of a ratio.</p>
+<p>The free layer is a deletion, not a truncation. Its error is the interaction's size, and the interaction is not small
+in general. The statement is the radius section's, read in the effective language.</p>
+<p>The distinction is the reason the free layer is exact for the free theory and approximate for the interacting one. The
+free theory is the case; the interacting theory is the display; the error is the difference.</p>
+<h2 id="the-decoupling">The Decoupling</h2>
+<p>The decoupling is the step that produces the effective theory. The heavy fields are integrated out, and their effects
+are absorbed into the light fields' operators.</p>
+<p>The decoupling is exact at the matching scale. Below the scale, the effective theory reproduces the display's
+Green's functions order by order in $E/M$. The free layer is the leading term, and the tower is the correction.</p>
+<p>The decoupling is the formal statement of the case's place. The free layer is not a different theory; it is the
+display's low-energy leading term, with the heavy fields integrated out and the vertices deleted.</p>
+<h2 id="the-case-tree">The Case Tree</h2>
+<p>The effective theory is one branch of the case tree, and its position is fixed by the matching.</p>
+<p><strong>The parent.</strong> The display's effective theory is the SMEFT; the free layer's is the SMEFT's dimension-four term.</p>
+<p><strong>The children.</strong> The four leaves have the same effective expansion, with the leaf's carrier. Maxwell, Proca, Dirac
+and Klein–Gordon are the four dimension-four terms.</p>
+<p><strong>The siblings.</strong> The interacting effective theories have the tower and the matching; the free case has the tower
+suppressed and the matching at the dimension-four term.</p>
+<h2 id="the-radius">The Radius</h2>
+<p>The effective theory's radius is the scale.</p>
+<p><strong>Inside the radius.</strong> The free density, the masses and the propagators. These are the dimension-four term.</p>
+<p><strong>Outside the radius.</strong> The tower, the matching coefficients and the interaction. These are the corrections.</p>
+<p><strong>The boundary.</strong> The boundary is the scale $M$. Below it the free layer is the leading term; above it the tower is
+not negligible.</p>
+<h2 id="five-checks">Five Checks</h2>
+<p><strong>The expansion check.</strong> The effective Lagrangian is the free density plus the tower. The check is the dimension.</p>
+<p><strong>The matching check.</strong> The coefficients are the display's, and the matching is exact at $M$. The check is the
+Green's function.</p>
+<p><strong>The error check.</strong> The error is the interaction's size, not a power of $E/M$. The check is the deletion.</p>
+<p><strong>The decoupling check.</strong> The heavy fields are integrated out. The check is the low-energy limit.</p>
+<p><strong>The tower check.</strong> The first correction is dimension five, the second dimension six. The check is the power
+counting.</p>
+<h2 id="the-errors-two-faces">The Error's Two Faces</h2>
+<p>The error has two faces, and the article prints both.</p>
+<p><strong>The truncation face.</strong> The tower is truncated at dimension four. The truncation error is the first neglected
+operator, of dimension five.</p>
+<p><strong>The deletion face.</strong> The interaction is deleted. The deletion error is the interaction's size.</p>
+<p>The free layer's error is the second face, and the second face is not small in general. The distinction is the reason
+the effective language is useful: it separates the truncation, which is a power of $E/M$, from the deletion, which is
+the interaction.</p>
+<h2 id="the-matchings-ledger">The Matching's Ledger</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>column</th>
+<th>the free layer</th>
+<th>the tower</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>dimension</td>
+<td>four</td>
+<td>five and above</td>
+</tr>
+<tr>
+<td>operators</td>
+<td>the kinetic and mass terms</td>
+<td>the four-fermion, dipole, higher-derivative</td>
+</tr>
+<tr>
+<td>coefficients</td>
+<td>the masses</td>
+<td>the matching coefficients</td>
+</tr>
+<tr>
+<td>suppression</td>
+<td>none</td>
+<td>$1/M^{n-4}$</td>
+</tr>
+<tr>
+<td>error</td>
+<td>the interaction</td>
+<td>the first neglected operator</td>
+</tr>
+</tbody>
+</table></div>
+<p>The ledger is the effective content. The free layer is the first row; the tower is the rest.</p>
+<h2 id="the-two-errors-compared">The Two Errors, Compared</h2>
+<p>The truncation error and the deletion error are different in kind.</p>
+<p>The truncation error is a power of $E/M$. It is small when the process is below the heavy scale, and it can be made
+smaller by including more operators.</p>
+<p>The deletion error is the interaction's size. It is not a power of a ratio, and it cannot be made smaller by
+including more operators, because the interaction is not an operator in the expansion.</p>
+<p>The free layer's error is the second. The statement is the case's, and it is the reason the effective language does
+not make the free layer a good approximation to an interacting theory.</p>
+<h2 id="summary">Summary</h2>
+<p>The free layer is the dimension-four leading term of the effective expansion. The tower is the correction, the
+matching is exact at the heavy scale, and the error is the interaction's size, not a power of a ratio. The free layer
+is exact for the free theory and approximate for the interacting one, and the difference is the interaction it
+deleted.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal L_{\mathrm{eff}}$</td>
+<td>the effective Lagrangian</td>
+</tr>
+<tr>
+<td>$\mathcal O_n$</td>
+<td>the dimension-$n$ operator</td>
+</tr>
+<tr>
+<td>$c_n$</td>
+<td>the matching coefficient</td>
+</tr>
+<tr>
+<td>$M$</td>
+<td>the heavy scale</td>
+</tr>
+<tr>
+<td>$E$</td>
+<td>the process energy</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Steven Weinberg, “Phenomenological Lagrangians,” <em>Physica A</em> 96 (1979), for the effective-field-theory idea.</li>
+<li>Howard Georgi, <em>Weak Interactions and Modern Particle Theory</em> (Benjamin/Cummings, 1984), for the matching and the power counting.</li>
+<li>Michael E. Peskin and Daniel V. Schroeder, <em>An Introduction to Quantum Field Theory</em> (Addison-Wesley, 1995), for the effective action and the decoupling.</li>
+<li>The internal note <em>Reducing the Complete Standard Model Density to Its Cases</em>, for the free layer as the dimension-four term.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

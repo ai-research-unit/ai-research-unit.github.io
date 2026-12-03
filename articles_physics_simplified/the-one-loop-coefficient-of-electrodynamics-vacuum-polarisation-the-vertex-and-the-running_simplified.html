@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The One-Loop Coefficient of Electrodynamics: Vacuum Polarisation, the Vertex, and the Running (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A single loop has three objects — vacuum polarisation, vertex and self-energy — but only two independent constants, because the Ward identity ties…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running-simplified"><strong>The One-Loop Coefficient of Electrodynamics: Vacuum Polarisation, the Vertex, and the Running (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> A single loop has three objects — vacuum polarisation, vertex and self-energy — but only two independent constants, because the Ward identity ties the vertex to the self-energy; all three are finite after the regulator's subtraction, and their finite parts are the running of the charge, the anomalous magnetic moment and the Uehling potential:</p>
+<p>$$
+\boxed{\;
+\Pi(k^{2})\Big|_{k^{2}\gg m^{2}}=\frac{\alpha}{3\pi}\left(\ln\frac{k^{2}}{m^{2}}-\frac53\right),
+\qquad
+F_2(0)=\frac{\alpha}{2\pi},
+\qquad
+V_{\mathrm{Uehling}}(r)=-\frac{ϙ^{2}}{4\pi r}\Bigl(1+\frac{\alpha}{4\sqrt{\pi}}\,\frac{e^{-2mr}}{(mr)^{3/2}}+\cdots\Bigr)
+\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-three-objects-two-independent-constants">1. Three objects, two independent constants</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>diagram</th>
+<th>the object</th>
+<th>what it corrects</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the fermion bubble on the photon line</td>
+<td>$\Pi_{\mu\nu}(k)$</td>
+<td>the photon propagator, hence the charge</td>
+</tr>
+<tr>
+<td>the triangle</td>
+<td>$\Gamma_\mu(p,p')$</td>
+<td>the vertex, hence the magnetic moment</td>
+</tr>
+<tr>
+<td>the fermion self-energy</td>
+<td>$\Sigma(p)$</td>
+<td>the fermion propagator, its mass and its field</td>
+</tr>
+</tbody>
+</table></div>
+<p>Three and not four: the scalar, if kept, adds a bubble and a seagull, but they are the same two objects with different coefficients — the Dirac trace carries four components against the scalar's one, so every scalar coefficient is the fermion's divided by four, exactly and not approximately. Each object has one divergent part pairing with a counterterm: $\Pi_{\mu\nu}$ with $Z_3$, $\Gamma_\mu$ with $Z_1$, and $\Sigma$ with $Z_2$ and $\delta m$. The Ward identity makes the vertex's divergence equal the self-energy's, so the vertex and the self-energy share one counterterm and the independent constants are two, $Z_3$ for the photon and $Z_2$ for the fermion, with $Z_1=Z_2$. That is why the loop is called a two-constant calculation.</p>
+<h3 id="2-the-vacuum-polarisation">2. The vacuum polarisation</h3>
+<p>The one-loop photon self-energy is the fermion bubble,</p>
+<p>$$
+\Pi_{\mu\nu}(k)=-\frac{ϙ^{2}}{h}\int\!\frac{\mathrm d^{4}p}{(2\pi)^{4}}\;
+\mathrm{tr}\bigl[\gamma_\mu S(p)\gamma_\nu S(p-k)\bigr],
+$$</p>
+<p>and the trace leaves a transverse tensor times a scalar. With $S(p)=i(\gamma\cdot p+m)/(p^{2}-m^{2})$ the trace is $4[2p_\mu p_\nu-p_\mu k_\nu-p_\nu k_\mu+g_{\mu\nu}(m^{2}-p^{2}+p\cdot k)]$, and the $p_\mu p_\nu$ term carries the divergence while the rest reorganises, after the shift, into the transverse projector times a scalar; the projector is the only rank-two tensor available that vanishes at $k=0$, so no separate cancellation is needed. Combining the denominators with a parameter $x$, shifting $p\mapsto p+xk$ and dropping the odd term leaves one dimension:</p>
+<p>$$
+\Pi(k^{2})=\frac{2\alpha}{\pi}\int_0^{1}\mathrm dx\,x(1-x)
+\ln\frac{m^{2}}{m^{2}-k^{2}x(1-x)}.
+$$</p>
+<p>At $k^{2}\gg m^{2}$ the logarithm splits into $\ln(k^{2}/m^{2})+\ln[x(1-x)]$ up to the timelike $i\pi$, and the two integrals are where the constant comes from:</p>
+<p>$$
+\int_0^1 x(1-x)\,\mathrm dx=\frac16,
+\qquad
+\int_0^1 x(1-x)\ln[x(1-x)]\,\mathrm dx=-\frac{5}{18}.
+$$</p>
+<p>The first gives $\frac{\alpha}{3\pi}\ln(k^{2}/m^{2})$ and the second $-\frac{5\alpha}{9\pi}$, which is $-\frac53$ times the first coefficient: the $\frac53$ is a weighted logarithm, not a fitted number. The spectral density is positive, so the imaginary part is positive above threshold and the real part grows with $k^{2}$ — screening, the positive $\beta$ sign read as a finite part. Above the pair threshold</p>
+<p>$$
+\operatorname{Im}\Pi(k^{2})=\frac{\alpha}{3}\Bigl(1+\frac{2m^{2}}{k^{2}}\Bigr)
+\sqrt{1-\frac{4m^{2}}{k^{2}}},\qquad k^{2}&gt;4m^{2},
+$$</p>
+<p>vanishing at $k^{2}=4m^{2}$ like the square root of the excess energy and tending to $\frac{\alpha}{3}$ at large $k^{2}$ — the same coefficient in the real logarithm and the asymptotic imaginary constant. Below $2m$ the correction is a small real negative constant; above it the imaginary part is the pair production, the cross section's by the optical theorem. The Fourier transform of the corrected propagator gives the Uehling potential, falling exponentially beyond the Compton wavelength: the coefficient is $\alpha/(4\sqrt{\pi})=1.03\times10^{-3}$, and at $r=1/m$, where $e^{-2}=0.135$, the potential differs from Coulomb by $1.4\times10^{-4}$ — the first quantum correction to a classical force.</p>
+<h3 id="3-the-vertex">3. The vertex</h3>
+<p>The vertex correction is</p>
+<p>$$
+\Gamma_\mu(p,p')=\gamma_\mu F_1(q^{2})+\frac{i\sigma_{\mu\nu}q_\nu}{2m}F_2(q^{2}),
+\qquad q=p'-p,
+$$</p>
+<p>with $F_1(0)=1+\frac{\alpha}{3\pi}(\ln\frac{m}{\mu_{\mathrm{IR}}}+\cdots)$ and $F_2(0)=\frac{\alpha}{2\pi}$. $F_1$ multiplies the structure the tree vertex already has, so it is the charge's correction and its value at $q^{2}=0$ is the wavefunction renormalisation, tied to $Z_2$; $F_2$ multiplies $\sigma_{\mu\nu}q_\nu$, a structure the tree vertex does not have, so its value at $q^{2}=0$ is a new number — which is why the moment is the cleaner test. It is $a=(g-2)/2=\alpha/(2\pi)=1.1614\times10^{-3}$, with the two-loop term $-0.328\,478\,965(\alpha/\pi)^{2}$ smaller by $\alpha/\pi\approx2.3\times10^{-3}$ and the three-loop term smaller again. The infrared logarithm in $F_1$ cancels against bremsstrahlung's when the two are added, by Bloch–Nordsieck, and only the sum has a limit as $\mu_{\mathrm{IR}}\to0$.</p>
+<h3 id="4-the-self-energy">4. The self-energy</h3>
+<p>The self-energy corrects the propagator,</p>
+<p>$$
+S'(p)=\frac{i}{\gamma_\mu p_\mu-m-\Sigma(p)},
+$$</p>
+<p>and its divergent part is absorbed by $Z_2$ and $\delta m$. The finite part is the mass's scale dependence: writing $\mathrm dm/\mathrm d\ln\mu=-\gamma_m m$, the one-loop value is $\gamma_m=3\alpha/(2\pi)=3.48\times10^{-3}$, small enough that the electron's mass is nearly scale-independent between atomic and $Z$ scales, but not zero. Its proportionality to $m$ is the statement that the correction vanishes in the chiral limit: no mass is generated for a massless fermion in the abelian sector at one loop, and this is the one place where the category's masslessness is protected by a symmetry rather than a tuning.</p>
+<h3 id="5-the-cancellation-and-the-running">5. The cancellation and the running</h3>
+<p>The three objects are not three predictions: $Z_1=Z_2$ makes the vertex and self-energy divergences cancel in every on-shell amplitude, the only surviving renormalisation is the photon's, and the count is two constants. The finite scale dependence is the running,</p>
+<p>$$
+\alpha(\mu)=\frac{\alpha_0}{1-\frac{2\alpha_0}{3\pi}\ln(\mu/\mu_0)} ,
+$$</p>
+<p>the $\beta$ function integrated at one loop, with $\frac{2\alpha_0}{3\pi}$ the polarisation's $\frac{\alpha}{3\pi}$ read at the scale rather than the momentum. For the electron alone and $\mu_0=m_e$, $\ln(91.19/0.000511)=12.09$, so the inverse charge shifts by $\frac{2}{3\pi}\times12.09=2.57$ and $\alpha^{-1}(m_Z)=137.036-2.57=134.47$; adding the muon and the heavier species moves it towards the measured $127.95$. The denominator's linear form is the one-loop solution, and a two-loop term adds a $\ln\ln$ piece that bends the line by a fraction of the one-loop shift.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not compute two loops, which are a longer calculation of the same kind.</li>
+<li>It does not compute the hadronic vacuum polarisation, which needs QCD bound states and is an input.</li>
+<li>It does not compute the electroweak contributions to the magnetic moment, which belong to the parent category.</li>
+<li>It does not make the three objects three predictions: the identity reduces them to two constants.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The loop has three objects — bubble, triangle, self-energy — but the Ward identity makes the vertex's divergence the self-energy's, leaving two constants $Z_3$ and $Z_2$.</li>
+<li>The bubble gives $\Pi(k^{2})=\frac{\alpha}{3\pi}(\ln(k^{2}/m^{2})-\frac53)$ at large $k^{2}$, the $\frac53$ coming from $\int_0^1x(1-x)\ln[x(1-x)]=-\frac{5}{18}$.</li>
+<li>The positive spectral density means screening and a charge that grows with scale, with an imaginary part above $2m$ and the Uehling potential below it.</li>
+<li>The triangle gives $F_2(0)=\alpha/(2\pi)=1.1614\times10^{-3}$ and an infrared logarithm that cancels against bremsstrahlung.</li>
+<li>The self-energy gives $\gamma_m=3\alpha/(2\pi)$ proportional to $m$, and the running $\alpha_0/(1-\frac{2\alpha_0}{3\pi}\ln(\mu/\mu_0))$ moves the electron-only value $137.036\to134.47$.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Three one-loop objects, two constants and three measured finite parts: the polarisation's $\alpha/(3\pi)$ logarithm, the vertex's $\alpha/(2\pi)$ moment and the self-energy's mass running, with the Ward identity making the charge's renormalisation the photon's alone.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble (metric with four $+1$, weight $\varepsilon=(1,-1,-1,-1)$, $ϙ^{2}/(4\pi)=\alpha$, the angle $2\pi S/h$, dimensional regularisation), the divergence-bookkeeping table's scalar quarter discussion in full, the checks list, the summary, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the three-object table and the two-constant count; the bubble's trace, parameter integral, the $\frac16$ and $-\frac{5}{18}$ weights, the $\frac53$, the sign and spectral-density displays, the threshold and the Uehling numbers; the vertex split, $F_1$'s infrared logarithm and $F_2(0)$ with its two-loop comparison; the self-energy's $\gamma_m$ and chiral-limit statement; the $Z_1=Z_2$ cancellation, the running formula and the electron-only $137.036\to134.47$ arithmetic.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

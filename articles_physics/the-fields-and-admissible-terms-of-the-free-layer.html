@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fields and Admissible Terms of the Free Layer: The Four Carrier Types and the Four Spin Blocks — Biquaternion Universe</title>
+  <meta name="description" content="The question. The Origin article states the surgery and the ray; the Density article assembles the action. Between the two there is a question that…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fields-and-admissible-terms-of-the-free-layer-the-four-carrier-types-and-the-four-spin-blocks"><strong>The Fields and Admissible Terms of the Free Layer: The Four Carrier Types and the Four Spin Blocks</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-fields-and-admissible-terms-of-the-free-layer_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The Origin article states the surgery and the ray; the Density article assembles the action. Between
+the two there is a question that neither answers: which fields does the free layer keep, in which representations do
+they sit, and which terms may appear in their density? The question is not rhetorical, because the display's field
+list and the free layer's field list are not the same list written twice: the free layer keeps the display's
+carriers but deletes the display's vertices, and the deletion changes what counts as an admissible term.</p>
+<p><strong>The answer.</strong> The free layer has four carrier types and four spin blocks. The carriers are the massless vectors,
+the massive vectors, the Dirac fermions and the real scalar; the blocks are the spin-1 kinetic block, the spin-1/2
+kinetic block, the spin-0 kinetic block and the mass block. The admissible terms are exactly the kinetic terms and the
+mass terms; every cubic and quartic term is absent. The ledger is</p>
+<p>$$
+\boxed{\;49\ \text{rows printed}\;\longrightarrow\;29\ \text{rows kept};\qquad
+53\ \text{vertices}\;\longrightarrow\;0;\qquad
+5\ \text{blocks}\;\longrightarrow\;4;\qquad
+19\ \text{parameters}\;\longrightarrow\;10.\;}
+$$</p>
+<p><strong>Where the result sits.</strong>
+The roster is the second rung of the sixteen. It presupposes the five-block object of <a href="origin-of-the-model-the-de-gauging.html">the Origin
+article</a> and it supplies the field and term lists that <a href="the-density-and-the-action-of-the-free-layer.html">the Density
+article</a> integrates and <a href="the-field-equation-of-the-free-layer-proca-maxwell-dirac-and-klein-gordon.html">the Field Equation
+article</a> varies. The four
+carrier types named here are the four leaves of the case tree: Maxwell, Proca, Dirac and Klein–Gordon.</p>
+<p><strong>What the article does not do.</strong> It does not write the density or vary it; the next two rungs do. It does not derive
+the mass spectrum; the masses are the parameters the case keeps, and their values are the display's. It states the
+roster, the representations, the admissible terms and the ledger.</p>
+<h2 id="the-carrier-content">The Carrier Content</h2>
+<p>The free layer keeps the display's carriers and deletes the display's vertices. The carriers are:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>spin</th>
+<th>carrier</th>
+<th>gauge label</th>
+<th>polarisations</th>
+<th>mass</th>
+<th>the kinetic term</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>photon $\gamma$</td>
+<td>$\mathrm{U}(1)_{\mathrm{em}}$</td>
+<td>2</td>
+<td>0</td>
+<td>$-\tfrac14F_{\mu\nu}F_{\mu\nu}$</td>
+</tr>
+<tr>
+<td>1</td>
+<td>gluons $G_a$, $a=1,\dots,8$</td>
+<td>$\mathrm{SU}(3)_c$</td>
+<td>2 each</td>
+<td>0</td>
+<td>$-\tfrac14G_{a,\mu\nu}G_{a,\mu\nu}$</td>
+</tr>
+<tr>
+<td>1</td>
+<td>$W^\pm$</td>
+<td>$\mathrm{SU}(2)_L$</td>
+<td>3</td>
+<td>$M_W$</td>
+<td>$-\tfrac12W^+_{\mu\nu}W^-_{\mu\nu}$</td>
+</tr>
+<tr>
+<td>1</td>
+<td>$Z$</td>
+<td>$\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$</td>
+<td>3</td>
+<td>$M_Z$</td>
+<td>$-\tfrac14Z_{\mu\nu}Z_{\mu\nu}$</td>
+</tr>
+<tr>
+<td>1/2</td>
+<td>twelve Dirac fields $\psi_f$</td>
+<td>colour and flavour</td>
+<td>2 each</td>
+<td>$m_f$</td>
+<td>$\bar\psi_f i\gamma_\mu\partial_\mu\psi_f$</td>
+</tr>
+<tr>
+<td>0</td>
+<td>one real scalar $h$</td>
+<td>none</td>
+<td>1</td>
+<td>$m_h$</td>
+<td>$\tfrac12\partial_\mu h\,\partial_\mu h$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The twelve Dirac fields are the six quarks and the six leptons of the display, with colour carried as a label. The six
+quarks are $u,d,s,c,b,t$, each in three colours; the six leptons are $e,\mu,\tau,\nu_e,\nu_\mu,\nu_\tau$. In the free
+layer the colour label multiplies no vertex, so the twelve Dirac fields are twelve independent fields with twelve
+masses; the colour multiplicity is a degeneracy of each quark field and not a symmetry that acts.</p>
+<p>The scalar is the radial mode of the display's doublet. The display's doublet has four real components; three are the
+Goldstones eaten by $W^\pm$ and $Z$, and one is the radial mode $h$. In the free layer the three Goldstones are not
+separate fields: they are the longitudinal polarisations of the massive vectors, and the counting of degrees of
+freedom is</p>
+<p>$$
+4\ \text{doublet components}=1\ \text{scalar}+3\ \text{longitudinal polarisations}.
+$$</p>
+<p>The counting is the reason the free layer has one scalar and not four, and it is the reason the massive vectors have
+three polarisations and not two.</p>
+<h2 id="the-representations">The Representations</h2>
+<p>The free layer's fields sit in Lorentz representations, and the representations fix the kinetic terms.</p>
+<p><strong>Spin 1.</strong> The vector representation. The field is $A_\mu$, the curvature is $F_{\mu\nu}=\partial_\mu A_\nu-
+\partial_\nu A_\mu$, and the kinetic term is $-\tfrac14F_{\mu\nu}F_{\mu\nu}$. The mass term is $\tfrac12m^2A_\mu A_\mu$
+for a real vector, or $m^2W^+_\mu W^-_\mu$ for a complex one.</p>
+<p><strong>Spin 1/2.</strong> The Dirac representation. The field is $\psi$, the kinetic term is $\bar\psi i\gamma_\mu\partial_\mu\psi$,
+and the mass term is $-m\bar\psi\psi$. The representation is reducible into two Weyl representations, and the mass
+couples them.</p>
+<p><strong>Spin 0.</strong> The scalar representation. The field is $h$, the kinetic term is $\tfrac12\partial_\mu h\,\partial_\mu h$,
+and the mass term is $-\tfrac12m_h^2h^2$.</p>
+<p>The gauge labels are not representations of the free layer's symmetry. With no vertex, no generator acts on the
+fields; the labels $\mathrm{SU}(3)_c$, $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ remain as addresses, and the only
+symmetry that acts is the Lorentz group. The distinction is the one the Origin article draws between an unused
+invariance and an absent one: the massless sector's gauge invariance is present and unused; the massive sector's is
+absent; and in both cases the free density is invariant under the Lorentz group alone.</p>
+<h2 id="the-rows">The Rows</h2>
+<p>The display prints forty-nine rows over five blocks. The free layer keeps twenty-nine. The rows are enumerated
+block by block, because the enumeration is the ledger and the ledger is the check.</p>
+<p><strong>The spin-1 block.</strong> Four rows, the four curvatures: gluon, photon, $Z$ and $W$. The free layer keeps all four,
+because a curvature is a kinetic term. The self-interactions sit inside the curvatures and vanish with the coupling,
+so no row is deleted here.</p>
+<p><strong>The spin-1/2 block.</strong> Seventeen rows: twelve fermion kinetic terms, the QCD and QED vertices, the two charged
+currents and the neutral current. The free layer keeps the twelve kinetic rows and deletes the five vertices, because
+each vertex multiplies a gauge coupling.</p>
+<p><strong>The spin-0 block.</strong> Ten rows: eight scalar rows and the two Proca masses. The eight are the $h$ kinetic term, the
+$h$ mass, the two $hVV$, the two $hhVV$, $h^3$ and $h^4$; the two are the $W$ and $Z$ masses. The free layer keeps
+four — the $h$ kinetic term, the $h$ mass and the two Proca masses — and deletes the six rows that are not quadratic.</p>
+<p><strong>The Yukawa block.</strong> Eighteen rows: nine masses and nine $h\bar ff$. The free layer keeps the nine masses and
+deletes the nine $h\bar ff$ rows.</p>
+<p><strong>The topological block.</strong> No row. $\theta_{\mathrm{QCD}}$ multiplies the topological term, and the term is deleted
+with its block.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>block</th>
+<th>rows printed</th>
+<th>rows kept</th>
+<th>rows deleted</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal L_1$</td>
+<td>4</td>
+<td>4</td>
+<td>none</td>
+</tr>
+<tr>
+<td>$\mathcal L_{1/2}$</td>
+<td>17</td>
+<td>12</td>
+<td>QCD vertex; QED vertex; quark charged current; lepton charged current; neutral current</td>
+</tr>
+<tr>
+<td>$\mathcal L_0$</td>
+<td>10</td>
+<td>4</td>
+<td>$h^3$; $h^4$; two $hVV$; two $hhVV$</td>
+</tr>
+<tr>
+<td>$\mathcal L_{1/2\otimes0}$</td>
+<td>18</td>
+<td>9</td>
+<td>nine $h\bar ff$</td>
+</tr>
+<tr>
+<td>$\mathcal L_{1,\mathrm{top}}$</td>
+<td>0</td>
+<td>0</td>
+<td>the block</td>
+</tr>
+</tbody>
+</table></div>
+<p>The table's arithmetic is (4+17+10+18=49) printed rows and (4+12+4+9=29) kept rows, which is the ledger's
+(49\to29). The twenty deleted are (5+6+9): the five vertices, the six scalar rows and the nine $h\bar ff$ rows.</p>
+<p>The folded column of the ledger folds each flavour sum into a single group, which is how twenty groups cover the
+forty-nine rows: the twelve kinetic rows fold once, the nine masses fold once, the nine $h\bar ff$ rows fold once, and
+the rest stand alone. The kept twenty-nine fold into ten groups. The two counts measure different things, and the
+article prints both so that a reader who checks one is not surprised by the other.</p>
+<h2 id="the-admissible-terms">The Admissible Terms</h2>
+<p>A term is admissible in the free layer if it is quadratic in the fields and has dimension four. The two conditions are
+not independent: a term of dimension four that is not quadratic is a vertex or a self-coupling, and a term that is
+quadratic but of dimension other than four is a higher-derivative operator or a mass term with the wrong power.</p>
+<p><strong>Gauge kinetic.</strong></p>
+<p>$$
+-\tfrac14\sum_{a=1}^{8}G_{a,\mu\nu}G_{a,\mu\nu}
+-\tfrac14F_{\mu\nu}F_{\mu\nu}
+-\tfrac14Z_{\mu\nu}Z_{\mu\nu}
+-\tfrac12W^+_{\mu\nu}W^-_{\mu\nu}.
+$$</p>
+<p>Each term has dimension four and is quadratic in the vector field. The coefficients are fixed by the normalisation of
+the generators, and the relative $\tfrac12$ of the $W$ term is the complex-field normalisation.</p>
+<p><strong>Vector mass.</strong></p>
+<p>$$
+M_W^2W^+_\mu W^-_\mu+\tfrac12M_Z^2Z_\mu Z_\mu.
+$$</p>
+<p>Each term has dimension two in the field and dimension two in the mass, so the total is four. The terms are quadratic
+and carry no derivative.</p>
+<p><strong>Fermion kinetic and mass.</strong></p>
+<p>$$
+\sum_f\bar\psi_f\left(i\gamma_\mu\partial_\mu-m_f\right)\psi_f.
+$$</p>
+<p>The kinetic term has dimension four; the mass term has dimension three in the field and one in the mass. Both are
+quadratic.</p>
+<p><strong>Scalar kinetic and mass.</strong></p>
+<p>$$
+\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2.
+$$</p>
+<p>The kinetic term has dimension four; the mass term has dimension two in the field and two in the mass.</p>
+<p>Every admissible term is quadratic. The quadraticity is the algebraic statement of the deletion: a cubic or quartic
+term would be a vertex, and the free layer has none. The dimension-four condition is the statement that the case is
+the leading term of the de-gauged expansion; a term of dimension five or more belongs to the tower.</p>
+<h2 id="the-absent-terms">The Absent Terms</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>absent term</th>
+<th>the coefficient that removes it</th>
+<th>why it is absent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gluon self-interaction</td>
+<td>$g_s$</td>
+<td>the structure constant multiplies $g_s$</td>
+</tr>
+<tr>
+<td>$W$ self-interaction</td>
+<td>(g)</td>
+<td>the structure constant multiplies (g)</td>
+</tr>
+<tr>
+<td>QCD vertex</td>
+<td>$g_s$</td>
+<td>the quark current multiplies $g_s$</td>
+</tr>
+<tr>
+<td>QED vertex</td>
+<td>$e$</td>
+<td>the fermion current multiplies the charge</td>
+</tr>
+<tr>
+<td>quark charged current</td>
+<td>$g/\sqrt2$</td>
+<td>the weak vertex multiplies (g)</td>
+</tr>
+<tr>
+<td>lepton charged current</td>
+<td>$g/\sqrt2$</td>
+<td>the weak vertex multiplies (g)</td>
+</tr>
+<tr>
+<td>neutral current</td>
+<td>$g/\cos\theta_W$</td>
+<td>the weak vertex multiplies (g)</td>
+</tr>
+<tr>
+<td>$h^3$</td>
+<td>$\varpi_{\mathrm{cpl}}$</td>
+<td>the cubic potential multiplies the quartic coupling</td>
+</tr>
+<tr>
+<td>$h^4$</td>
+<td>$\varpi_{\mathrm{cpl}}$</td>
+<td>the quartic potential multiplies the quartic coupling</td>
+</tr>
+<tr>
+<td>$hVV$</td>
+<td>$g$ or $g_{\mathrm Y}$</td>
+<td>the coupling multiplies the vector mass</td>
+</tr>
+<tr>
+<td>$hhVV$</td>
+<td>$g^2$ or $g_{\mathrm Y}^2$</td>
+<td>the coupling multiplies the vector mass squared</td>
+</tr>
+<tr>
+<td>$h\bar ff$</td>
+<td>$y_f$</td>
+<td>the Yukawa coupling multiplies the fermion bilinear</td>
+</tr>
+<tr>
+<td>$\theta_{\mathrm{QCD}}$</td>
+<td>the block</td>
+<td>the topological block is deleted whole</td>
+</tr>
+<tr>
+<td>four-fermion operators</td>
+<td>the tower</td>
+<td>they are dimension six</td>
+</tr>
+<tr>
+<td>the SMEFT tower</td>
+<td>the truncation</td>
+<td>it is above dimension four</td>
+</tr>
+</tbody>
+</table></div>
+<p>The absences are not approximations. Each is a named deletion, and the reason is a parameter set to zero or a block
+deleted whole. The distinction matters for the error: a deleted row carries no truncation error, because it
+is absent; a truncated series carries the first neglected term. The free layer is the first kind of operation, and the
+next section states the parameters it keeps.</p>
+<h2 id="the-masses">The Masses</h2>
+<p>The free layer has ten parameters: the nine fermion masses and (m_h). The two vector masses (M_W) and (M_Z) are
+carried as Proca masses; they are the images of (g), (g_{\mathrm Y}) and (v), and the free layer prints them as
+the two numbers the display's mass matrix produces.</p>
+<p>The nine fermion masses are the eigenvalues of the display's Yukawa matrix, and in the free layer they are the
+parameters of the nine Dirac equations. The colour multiplicity does not multiply the count: a quark mass is one
+parameter, and the three colours are a degeneracy of the same parameter. The nine are the display's nine: three
+charged leptons, three up-type and three down-type quarks. The neutrinos are massless in the display and are not among
+them; a Dirac or Majorana mass would add rows, and the free layer has neither the weak vertex nor the lepton-number
+violation that would distinguish the two.</p>
+<p>The scalar mass (m_h) is the curvature of the display's potential at the vacuum. In the free layer it is the
+parameter of the Klein–Gordon equation, and the potential is absent. The three Goldstones are not parameters; they are
+the longitudinal polarisations of the massive vectors, and their masses are the vector masses.</p>
+<p>The mass matrix in the free layer is diagonal in the flavour basis, because the free layer has no vertex to rotate it.
+The display's mixing matrices are removed by rephasing, and the removal is exact: the fermion kinetic term is
+invariant under independent phase rotations, so the phases can be chosen to diagonalise the mass matrix without
+changing the density.</p>
+<h2 id="the-flavour-sums">The Flavour Sums</h2>
+<p>The fermion line is a sum over the twelve Dirac fields:</p>
+<p>$$
+\sum_f\bar\psi_f\left(i\gamma_\mu\partial_\mu-m_f\right)\psi_f
+=\sum_{f=1}^{12}\bar\psi_f\left(i\gamma_\mu\partial_\mu-m_f\right)\psi_f .
+$$</p>
+<p>The sum is complete: the free layer does not restrict the flavour list. The restriction is a different operation, used
+by the one-generation and two-generation cases, and it is not the free layer's. The free layer keeps all twelve
+fields and all nine masses, and the nine are the display's nine.</p>
+<p>The colour multiplicity is a label on each quark field. In the free layer it multiplies no vertex, so it is a
+degeneracy: each quark field has three identical copies, and the mass is the same for the three. The copies are not
+independent parameters; they are one parameter with a multiplicity.</p>
+<h2 id="the-gauge-labels">The Gauge Labels</h2>
+<p>The gauge labels are bookkeeping. With no vertex, no generator acts; the labels (\mathrm{SU}(3)_c),
+(\mathrm{SU}(2)_L) and (\mathrm{U}(1)_Y) remain as addresses, not as symmetries. The only symmetry that acts on the
+free layer is the Lorentz group, and it acts on the spin indices.</p>
+<p>The distinction is visible in the conserved currents. The display has a colour current, a weak current and a
+hypercharge current, and each is conserved because the corresponding vertex is present. The free layer has the
+fermion number current of each field, and it is conserved because the kinetic term is invariant under a phase
+rotation; the colour and weak currents are not conserved in any nontrivial sense, because there is no vertex to carry
+them.</p>
+<h2 id="the-ledger">The Ledger</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>column</th>
+<th>the display</th>
+<th>the free layer</th>
+<th>the arithmetic</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>rows</td>
+<td>49</td>
+<td>29</td>
+<td>20 deleted</td>
+</tr>
+<tr>
+<td>vertices</td>
+<td>53</td>
+<td>0</td>
+<td>all deleted</td>
+</tr>
+<tr>
+<td>folded rows</td>
+<td>20</td>
+<td>10</td>
+<td>10 deleted</td>
+</tr>
+<tr>
+<td>spin blocks</td>
+<td>5</td>
+<td>4</td>
+<td>the topological block deleted</td>
+</tr>
+<tr>
+<td>parameters</td>
+<td>19</td>
+<td>10</td>
+<td>9 removed</td>
+</tr>
+</tbody>
+</table></div>
+<p>The folded count is the count the Origin article uses. The rows table counts the same forty-nine rows without folding
+the flavour sums, which is why its entries are per block and not per group. The two counts agree on the deletions and
+differ only in how the kept rows are grouped.</p>
+<p>The ledger is the case's check. The twenty deleted rows are the five vertices, the six scalar rows and the nine
+$h\bar ff$ rows; the nine removed parameters are the three couplings, the vacuum value (v), the four mixing
+parameters and the strong angle. The arithmetic closes:</p>
+<p>$$
+49-20=29,\qquad 53-53=0,\qquad 20-10=10,\qquad 5-1=4,\qquad 19-9=10.
+$$</p>
+<h2 id="five-checks">Five Checks</h2>
+<p><strong>The carrier check.</strong> The four carrier types are the massless vectors, the massive vectors, the Dirac fermions and
+the real scalar. Each has the polarisations its spin requires: two for the massless vectors, three for the massive
+vectors, two for each Dirac field and one for the scalar. The count of degrees of freedom is</p>
+<p>$$
+2\times9+3\times3+2\times12+1=18+9+24+1=52,
+$$</p>
+<p>which is the display's count after the Goldstones are eaten.</p>
+<p><strong>The term check.</strong> Every admissible term is quadratic and dimension four. The kinetic terms and the mass terms are
+the whole list; no cubic or quartic term survives.</p>
+<p><strong>The vertex check.</strong> Every vertex is a gauge or scalar row, and every one is deleted. The count is zero.</p>
+<p><strong>The mass check.</strong> The ten parameters are the nine fermion masses and (m_h); the two vector masses are Proca
+masses and are not independent. The count is ten.</p>
+<p><strong>The representation check.</strong> The vector, Dirac and scalar representations fix the kinetic terms; the gauge labels do
+not act. The only acting symmetry is the Lorentz group.</p>
+<h2 id="summary">Summary</h2>
+<p>The free layer has four carrier types and four spin blocks: the massless vectors, the massive vectors, the Dirac
+fermions and the real scalar. Twenty-nine of the display's forty-nine rows survive; the vertices, the scalar
+self-couplings and the topological block do not. Every admissible term is quadratic and dimension four, the ten
+parameters are the nine fermion masses and (m_h), and the gauge labels are bookkeeping with no generator acting.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\psi_f$</td>
+<td>the twelve Dirac fields</td>
+</tr>
+<tr>
+<td>$h$</td>
+<td>the real scalar</td>
+</tr>
+<tr>
+<td>$G_{a,\mu\nu},F_{\mu\nu},Z_{\mu\nu},W^\pm_{\mu\nu}$</td>
+<td>the gauge curvatures</td>
+</tr>
+<tr>
+<td>$m_f,m_h,M_W,M_Z$</td>
+<td>the masses</td>
+</tr>
+<tr>
+<td>$g_s,g,g_{\mathrm Y}$</td>
+<td>the couplings set to zero</td>
+</tr>
+<tr>
+<td>$y_f,\varpi_{\mathrm{cpl}}$</td>
+<td>the Yukawa and quartic couplings set to zero</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Michael E. Peskin and Daniel V. Schroeder, <em>An Introduction to Quantum Field Theory</em> (Addison-Wesley, 1995), for the Standard Model field content and the mass basis.</li>
+<li>Steven Weinberg, <em>The Quantum Theory of Fields</em>, vol. II (Cambridge University Press, 1996), for the Goldstone mechanism and the longitudinal polarisations.</li>
+<li>Matthew D. Schwartz, <em>Quantum Field Theory and the Standard Model</em> (Cambridge University Press, 2014), for the quadratic action and the free-field term list.</li>
+<li>The internal note <em>Reducing the Complete Standard Model Density to Its Cases</em>, for the 49-row list and the keep/delete ledger.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

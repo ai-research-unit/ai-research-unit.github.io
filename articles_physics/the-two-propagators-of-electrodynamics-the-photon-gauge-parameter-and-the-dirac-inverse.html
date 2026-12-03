@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Two Propagators of Electrodynamics: The Photon, the Gauge Parameter, and the Dirac Inverse — Biquaternion Universe</title>
+  <meta name="description" content="What this article is. The two internal lines of the category in full: the photon&#x27;s, with its gauge parameter, and the fermion&#x27;s, as the inverse of the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-two-propagators-of-electrodynamics-the-photon-the-gauge-parameter-and-the-dirac-inverse"><strong>The Two Propagators of Electrodynamics: The Photon, the Gauge Parameter, and the Dirac Inverse</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-two-propagators-of-electrodynamics-the-photon-gauge-parameter-and-the-dirac-inverse_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>What this article is.</strong> The two internal lines of the category in full: the photon's, with its gauge parameter, and
+the fermion's, as the inverse of the free Dirac operator.</p>
+<p><strong>The claim.</strong> A propagator is the inverse of the quadratic operator. The photon's operator has a zero mode — the
+gauge direction — so it is not invertible until a gauge is fixed, and the gauge parameter $\xi$ labels the family of
+inverses. The Dirac operator is invertible, and its inverse is the matrix $S(p)$. The scalar adds a third, and all
+three are the only internal lines.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+D_{\mu\nu}(k)=\frac{-i}{k^{2}+i\epsilon}\left(\delta_{\mu\nu}-(1-\xi)\frac{k_\mu k_\nu}{k^{2}}\right),
+\qquad
+S(p)=\frac{i}{\gamma_\mu p_\mu-m+i\epsilon},
+\qquad
+\Delta(k)=\frac{i}{k^{2}-m_0^{2}+i\epsilon}
+\;}
+$$</p>
+<p><strong>What it does not do.</strong> It does not dress the propagators. The self-energy and the vacuum polarisation are the
+one-loop slot's, and the dressed propagator is a resummation the category states but does not perform.</p>
+<p><strong>Standing.</strong> The metric is $\delta_{\imath\jmath}$ with four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the
+charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$, and $h$ enters only through $\theta=2\pi S/h$. The inverse
+momentum $k$ is the Fourier variable conjugate to $\mathrm d^4r_\Phi$, so a derivative brings down $-ik_\mu$ and the
+propagator's poles are the mass shell's.</p>
+<h2 id="the-inverse-of-a-quadratic-operator">The Inverse of a Quadratic Operator</h2>
+<p><strong>The equation.</strong> A propagator is the kernel that inverts the free quadratic operator. In position space</p>
+<p>$$
+K_x\,D(x-y)=-i\,\delta^{4}(x-y),
+$$</p>
+<p>and the Fourier transform turns the convolution into the algebraic statement $K(k)D(k)=-i$. The $-i$ is not part of
+the operator: the algebraic inverse of $K(k)$ is $1/K(k)$, and the Feynman rule multiplies it by $-i$ so that a
+diagram's value is a product of $-i$'s, one per line.</p>
+<p><strong>The $i\epsilon$ is a boundary condition.</strong> The operator's poles are real, so $1/K(k)$ is ambiguous at them, and the
+prescription is the choice of contour. Shifting $p_0\mapsto p_0+i\epsilon$ puts both poles below the axis and gives the
+retarded Green's function; shifting the other way gives the advanced one; the Feynman choice moves the two poles in
+opposite directions, the positive-energy one below and the negative-energy one above, and is the one whose kernel is
+the time-ordered product's expectation value. The Lorentz-invariant way to write it is
+$k^{2}\to k^{2}+i\epsilon$: the shift is positive in the timelike region and is the same statement in every frame.</p>
+<p><strong>Why the inverse is the propagator and not a new object.</strong> The Gaussian of
+<a href="the-generating-functional-of-electrodynamics-the-source-the-vacuum-subtraction-and-the-taylor-expansion.html">The Generating Functional</a>
+has the inverse operator as the kernel of its source bilinear, so its second source-derivative is that inverse. The
+propagator is therefore read off the free action; the three lines below are three quadratic operators and nothing
+else.</p>
+<p><strong>The table of the three.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>line</th>
+<th>the operator $K(k)$</th>
+<th>the algebraic inverse</th>
+<th>the pole</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>photon</td>
+<td>$k^{2}\delta_{\mu\nu}-(1-\tfrac{1}{\xi})k_\mu k_\nu$</td>
+<td>$\frac{1}{k^{2}}P^{\mathrm T}_{\mu\nu}+\frac{\xi}{k^{2}}P^{\mathrm L}_{\mu\nu}$</td>
+<td>$k^{2}=0$</td>
+</tr>
+<tr>
+<td>fermion</td>
+<td>$\gamma_\mu p_\mu-m$</td>
+<td>$\frac{\gamma_\mu p_\mu+m}{p^{2}-m^{2}}$</td>
+<td>$p^{2}=m^{2}$</td>
+</tr>
+<tr>
+<td>scalar</td>
+<td>$k^{2}-m_0^{2}$</td>
+<td>$\frac{1}{k^{2}-m_0^{2}}$</td>
+<td>$k^{2}=m_0^{2}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-photon-propagator">The Photon Propagator</h2>
+<p>The quadratic Maxwell operator is</p>
+<p>$$
+\bigl(D^{-1}\bigr)_{\mu\nu}(k)=\bigl(k^{2}\delta_{\mu\nu}-k_\mu k_\nu\bigr),
+$$</p>
+<p>and it has a zero mode: $k_\mu$ is annihilated by it, which is the gauge direction. An operator with a zero mode has
+no inverse, and the gauge fixing is what removes the zero mode.</p>
+<p><strong>The projectors.</strong> Split the unit metric into the two subspaces the momentum defines,</p>
+<p>$$
+P^{\mathrm T}_{\mu\nu}=\delta_{\mu\nu}-\frac{k_\mu k_\nu}{k^{2}},
+\qquad
+P^{\mathrm L}_{\mu\nu}=\frac{k_\mu k_\nu}{k^{2}},
+$$</p>
+<p>with $P^{\mathrm T}+P^{\mathrm L}=\delta$, $(P^{\mathrm T})^{2}=P^{\mathrm T}$, $(P^{\mathrm L})^{2}=P^{\mathrm L}$ and
+$P^{\mathrm T}P^{\mathrm L}=0$. The Maxwell operator is $k^{2}P^{\mathrm T}$: its eigenvalues are $k^{2}$ on the three
+transverse directions and $0$ on the longitudinal one, and the zero eigenvalue is the gauge direction of the previous
+paragraph, made a projector.</p>
+<p><strong>The gauge-fixing term.</strong> Adding $-\frac{1}{2\xi}(\partial_\mu A_\mu)^{2}$ changes the operator to
+$k^{2}\delta_{\mu\nu}-(1-\frac{1}{\xi})k_\mu k_\nu=k^{2}P^{\mathrm T}+\frac{k^{2}}{\xi}P^{\mathrm L}$, which is
+invertible for $\xi\neq0$. The eigenvalues are $k^{2}$ three times and $k^{2}/\xi$ once, so the determinant is
+$(k^{2})^{4}/\xi$ per mode: the fixing lifts the zero eigenvalue and nothing else.</p>
+<p><strong>The inverse.</strong> Invert eigenvalue by eigenvalue,</p>
+<p>$$
+\bigl(D^{-1}\bigr)^{-1}=\frac{1}{k^{2}}P^{\mathrm T}+\frac{\xi}{k^{2}}P^{\mathrm L}
+=\frac{1}{k^{2}}\Bigl(\delta_{\mu\nu}-(1-\xi)\frac{k_\mu k_\nu}{k^{2}}\Bigr),
+$$</p>
+<p>and multiply by $-i$ for the rule. The result is the display of the introduction. The check is one line:</p>
+<p>$$
+\bigl(k^{2}P^{\mathrm T}+\tfrac{k^{2}}{\xi}P^{\mathrm L}\bigr)
+\Bigl(\tfrac{1}{k^{2}}P^{\mathrm T}+\tfrac{\xi}{k^{2}}P^{\mathrm L}\Bigr)
+=P^{\mathrm T}+P^{\mathrm L}=\delta .
+$$</p>
+<p><strong>The gauge parameter.</strong> $\xi=1$ is Feynman gauge, $\xi=0$ is Landau gauge, and the physical amplitudes are independent
+of $\xi$ when the external photons are transverse and the current is conserved.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>gauge</th>
+<th>$\xi$</th>
+<th>the propagator</th>
+<th>the operator</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Feynman</td>
+<td>$1$</td>
+<td>$-i\delta_{\mu\nu}/(k^{2}+i\epsilon)$</td>
+<td>$k^{2}\delta_{\mu\nu}$, the fixing cancels the longitudinal part</td>
+</tr>
+<tr>
+<td>Landau</td>
+<td>$0$</td>
+<td>$-iP^{\mathrm T}_{\mu\nu}/(k^{2}+i\epsilon)$</td>
+<td>the transverse part only; the longitudinal mode is a constraint</td>
+</tr>
+<tr>
+<td>general</td>
+<td>$\xi$</td>
+<td>the display</td>
+<td>$k^{2}P^{\mathrm T}+(k^{2}/\xi)P^{\mathrm L}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why Feynman gauge is the simplest.</strong> At $\xi=1$ the fixing term's $k_\mu k_\nu$ cancels the Maxwell operator's
+$-k_\mu k_\nu$ exactly, the operator is $k^{2}\delta_{\mu\nu}$, and the propagator is $-i\delta_{\mu\nu}/k^{2}$. The
+simplicity is the price of propagating a longitudinal and a timelike component that the constraint would have
+removed; the compensation is that the Ward identity removes them from every physical amplitude.</p>
+<p><strong>Why Landau gauge is the transverse one.</strong> At $\xi=0$ the fixing is a hard constraint $\partial_\mu A_\mu=0$, the
+longitudinal eigenvalue is infinite, and the propagator is $-iP^{\mathrm T}/k^{2}$. The equation it solves is
+$\bigl(k^{2}\delta_{\mu\nu}-k_\mu k_\nu\bigr)D_{\nu\rho}=-iP^{\mathrm T}_{\mu\rho}$ and not $-i\delta_{\mu\rho}$: it is
+a pseudo-inverse, and the projector on the right is the statement that the longitudinal mode is not propagated.</p>
+<p><strong>The pole and the residue.</strong> The pole is at $k^{2}=0$, and the residue is $-i$ times a projector. In Feynman gauge the
+residue is $-i\delta_{\mu\nu}$; the trace of the residue is $-4i$, and the two physical polarisations are the two
+transverse directions. The residue's projector, not its normalisation, is what says the photon has two states.</p>
+<p><strong>The Coulomb-gauge comparison.</strong> $\partial_iA_i=0$ gives a propagator with an instantaneous piece,
+$D_{00}=i/\mathbf k^{2}$ and $D_{ij}=-i(\delta_{ij}-k_ik_j/\mathbf k^{2})/k^{2}$ with $D_{0i}=0$. The physical
+amplitudes agree with the covariant family's, which is the statement that the gauge is a choice of representative;
+the article states the covariant family because it is the one the diagram slot uses.</p>
+<h2 id="why-the-parameter-cancels">Why the Parameter Cancels</h2>
+<p><strong>The statement.</strong> $\partial\mathcal{M}/\partial\xi=0$ for every physical amplitude, and the reason is one line of
+algebra plus one conservation law.</p>
+<p><strong>The algebra.</strong> A change $\xi\mapsto\xi'$ changes the propagator by</p>
+<p>$$
+D_{\mu\nu}(\xi')-D_{\mu\nu}(\xi)=\frac{i(\xi-\xi')\,k_\mu k_\nu}{k^{4}},
+$$</p>
+<p>a term proportional to $k_\mu k_\nu$ and nothing else. So the $\xi$-dependence of any diagram sits entirely in its
+longitudinal-photon exchanges, and the question is only whether those contractions vanish.</p>
+<p><strong>The contraction.</strong> Take the one-photon exchange between two currents,</p>
+<p>$$
+J_{1\mu}\,D_{\mu\nu}\,J_{2\nu}
+=-\frac{i\,J_1\cdot J_2}{k^{2}}
++\frac{i(1-\xi)(k\cdot J_1)(k\cdot J_2)}{k^{4}},
+$$</p>
+<p>and use $k\cdot J=0$, which is $\partial_\mu J_\mu=0$ in momentum space. The second term vanishes and the first does not
+depend on $\xi$. The amplitude is $-iJ_1\cdot J_2/k^{2}$ in every gauge, which is the Coulomb form in momentum space.</p>
+<p><strong>Why the hypothesis is not decoration.</strong> Contract the propagator with the momentum itself:</p>
+<p>$$
+k_\mu D_{\mu\nu}k_\nu=\frac{-i}{k^{2}}\Bigl(k^{2}-(1-\xi)\frac{k^{2}k^{2}}{k^{2}}\Bigr)=-i\xi .
+$$</p>
+<p>A purely longitudinal source — one with $J_\mu\propto k_\mu$ — therefore gives an amplitude proportional to $\xi$, and no
+Ward identity saves it, because such a source is not conserved. The theorem's hypothesis, conservation, is exactly
+what excludes the counterexample.</p>
+<p><strong>The external leg.</strong> The same argument at an external photon: the residual gauge invariance of the amplitude is
+$\epsilon_\mu\mapsto\epsilon_\mu+\lambda k_\mu$, and the amplitude is invariant only if $k_\mu\mathcal{M}_\mu=0$; a
+longitudinal polarisation then decouples. The cancellation is diagram by diagram once the identity is used, and not a
+cancellation between diagrams — a distinction that matters when a subset of diagrams is computed.
+<a href="the-propagator-table-and-the-gauge-parameter-what-an-amplitude-may-depend-on.html">The Propagator Table and the Gauge Parameter</a>
+states the two-step proof and the polynomial argument in $(\xi-1)$.</p>
+<h2 id="the-dirac-propagator">The Dirac Propagator</h2>
+<p>The free Dirac operator is $i\gamma_\mu\partial_\mu-m$, and its Fourier transform is $\gamma_\mu p_\mu-m$. The inverse
+is the matrix</p>
+<p>$$
+S(p)=\frac{i}{\gamma_\mu p_\mu-m+i\epsilon}
+=\frac{i(\gamma_\mu p_\mu+m)}{p^{2}-m^{2}+i\epsilon},
+$$</p>
+<p>with the numerator from the algebraic identity $(\gamma\cdot p-m)(\gamma\cdot p+m)=p^{2}-m^{2}$.</p>
+<p><strong>The Clifford identity.</strong> The algebra is $\{\gamma_\mu,\gamma_\nu\}=2\delta_{\mu\nu}$ with the metric's four $+1$, so
+$(\gamma\cdot p)^{2}=p^{2}$ and the product above is the difference of two squares. The same identity is what makes the
+inverse a matrix and not a scalar: the operator is a $4\times4$ matrix at every $p$, and its inverse is the matrix on
+the right of the display.</p>
+<p><strong>Verification.</strong> Multiplying the two factors gives
+$(\gamma\cdot p-m)\cdot i(\gamma\cdot p+m)/(p^{2}-m^{2})=i$, which is the statement $K S=-i$ of the first section with
+$K=\gamma\cdot p-m$.</p>
+<p><strong>The poles.</strong> The propagator has poles at $p^{2}=m^{2}$, and the $i\epsilon$ prescription puts the positive-energy
+pole below the axis and the negative-energy pole above. The prescription is the Feynman one, and it is what makes the
+propagator the time-ordered product's expectation.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>pole</th>
+<th>the position</th>
+<th>which half-plane</th>
+<th>what it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>positive energy</td>
+<td>$p_0=+E-i\epsilon$</td>
+<td>below the axis</td>
+<td>the particle propagates forward in time</td>
+</tr>
+<tr>
+<td>negative energy</td>
+<td>$p_0=-E+i\epsilon$</td>
+<td>above the axis</td>
+<td>the antiparticle propagates backward in time</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The residue.</strong> Near the pole the numerator is on shell and equals $2m$,
+$\gamma_\mu p_\mu+m\to2m$, so
+$S\approx2mi/(p^{2}-m^{2})$, and since $p^{2}-m^{2}\approx2m(p_0-E)$ near the positive pole,
+$S\approx i/(p_0-E)$. The residue in $p_0$ is $i$, and the $2m$ is the spin sum's normalisation: on shell the two
+spinors' completeness relation cancels it.</p>
+<p><strong>The spin structure.</strong> The numerator $\gamma\cdot p+m$ is the sum over the two spin states' spinors,
+$\sum_su_s(p)\bar u_s(p)=\gamma\cdot p+m$. The identity is what makes the spin sums close in the amplitudes, and it is
+the reason a fermion line's trace is a Dirac trace. The negative-energy sum is the same object with the mass's sign
+reversed, $\sum_sv_s(p)\bar v_s(p)=\gamma\cdot p-m$, and the two together are the statement that the four components
+split into two particles and two antiparticles.</p>
+<p><strong>The traces.</strong> A closed fermion line is a trace, and the trace table is short:</p>
+<p>$$
+\mathrm{tr}\,\mathbf 1=4,\qquad
+\mathrm{tr}\,\gamma_\mu\gamma_\nu=4\delta_{\mu\nu},\qquad
+\mathrm{tr}\,\gamma_\mu\gamma_\nu\gamma_\alpha\gamma_\beta
+=4\bigl(\delta_{\mu\nu}\delta_{\alpha\beta}-\delta_{\mu\alpha}\delta_{\nu\beta}
++\delta_{\mu\beta}\delta_{\nu\alpha}\bigr),
+$$</p>
+<p>with every trace of an odd number of $\gamma$'s zero. The $4$ is the dimension of the spinor space, and it is the factor
+that multiplies every closed fermion loop.</p>
+<p><strong>The massless limit.</strong> At $m=0$ the propagator is $i\gamma\cdot p/p^{2}$, with the single pole at $p^{2}=0$. Because
+$\{\gamma\cdot p,\gamma_5\}=0$ when $m=0$, the massless propagator anticommutes with $\gamma_5$; a mass term is
+precisely the piece that does not, so the mass is the only chirality-changing parameter in the quadratic operator.
+That is why a massless fermion's on-shell states have definite helicity and why a mass is a mixing of the two chiral
+halves.</p>
+<p><strong>Why the fermion has no gauge parameter.</strong> The Dirac operator is invertible without a fixing, because the fermion
+field has no gauge redundancy of its own. The gauge redundancy is the photon's, and the fermion's propagator is
+therefore parameter-free.</p>
+<h2 id="the-scalars-propagator">The Scalar's Propagator</h2>
+<p>$$
+\Delta(k)=\frac{i}{k^{2}-m_0^{2}+i\epsilon},
+$$</p>
+<p>the inverse of the free Klein–Gordon operator. It is the third internal line, and it is present only when the scalar is
+kept. <a href="the-klein-gordon-propagator-and-its-greens-functions-in-biquaternionic-form.html">The Klein–Gordon Propagator</a>
+states its Green's functions.</p>
+<p><strong>The residue.</strong> Near the pole, $k^{2}-m_0^{2}\approx2m_0(k_0-m_0)$, so $\Delta\approx i/(2m_0(k_0-m_0))$: the residue
+is $i/2m_0$ in $k_0$, the relativistic normalisation that the scalar's single component carries. There is no numerator
+to cancel it, which is the statement that the scalar has no spin sum.</p>
+<p><strong>The massless limit.</strong> At $m_0=0$ the propagator is $i/k^{2}$, the Coulomb Green's function's momentum-space form; its
+static three-dimensional transform is the Coulomb potential $1/(4\pi r)$, which is what a static charge's exchange
+produces. The mass adds the exponential: the static potential becomes the Yukawa one, $e^{-m_0r}/(4\pi r)$.</p>
+<p><strong>Why it is simpler.</strong> A scalar has one component and no gauge redundancy, so its propagator is the simplest of the
+three. The complexity of the photon's is the gauge's, and the complexity of the fermion's is the spin's.</p>
+<h2 id="the-three-lines-compared">The Three Lines Compared</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>line</th>
+<th>the pole</th>
+<th>the residue</th>
+<th>the numerator</th>
+<th>the gauge parameter</th>
+<th>on-shell states</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>photon</td>
+<td>$k^{2}=0$</td>
+<td>$-iP^{\mathrm T}_{\mu\nu}$</td>
+<td>none</td>
+<td>$\xi$</td>
+<td>two transverse</td>
+</tr>
+<tr>
+<td>fermion</td>
+<td>$p^{2}=m^{2}$</td>
+<td>$i$ in $p_0$</td>
+<td>$\gamma\cdot p+m$</td>
+<td>none</td>
+<td>two spin</td>
+</tr>
+<tr>
+<td>scalar</td>
+<td>$k^{2}=m_0^{2}$</td>
+<td>$i/2m_0$</td>
+<td>none</td>
+<td>none</td>
+<td>one</td>
+</tr>
+</tbody>
+</table></div>
+<p>The table is the free theory's whole content: the poles are the masses, the residues are the normalisations, the
+numerators are the spins, and the one gauge parameter is the one redundancy.</p>
+<h2 id="what-the-propagators-are-not">What the Propagators Are Not</h2>
+<p>They are not the dressed propagators. The self-energy and the vacuum polarisation correct them, and the corrected
+propagator is the geometric series the one-loop slot states. The tree propagators are the series' first term.</p>
+<p>They are not the fields' Green's functions in a fixed background. A background field changes the operator, and the
+propagator becomes the background's inverse. The background-field method states the change.</p>
+<p><strong>The dressing's shape.</strong> Writing the corrected inverse as $K-\Pi$, the corrected propagator is
+$D+D\,\Pi\,D+\cdots$, the geometric series in the self-energy insertion. For the photon the insertion is the
+polarisation tensor, and its transversality is what keeps the corrected propagator transverse and the gauge parameter
+irrelevant at every order.</p>
+<p><strong>The residue is the wavefunction.</strong> The one-loop correction changes the residue from $-i$ to $-iZ_3$ for the photon
+and from $i$ to $iZ_2$ for the fermion, and those two constants are the fields' renormalisations. The tree table's
+unit residues are the statement $Z_3=Z_2=1$ at tree order, not a theorem about the quantum theory.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The inverse equation. $K(k)D(k)=-i$; the algebraic inverse is $1/K$, and the $-i$ is the rule's.</li>
+<li>The projectors. $P^{\mathrm T}+P^{\mathrm L}=\delta$; $(P^{\mathrm T})^{2}=P^{\mathrm T}$; $P^{\mathrm T}P^{\mathrm L}=0$.</li>
+<li>The eigenvalues. $k^{2}$ three times and $k^{2}/\xi$ once; determinant $(k^{2})^{4}/\xi$.</li>
+<li>The zero mode. $\bigl(k^{2}\delta_{\mu\nu}-k_\mu k_\nu\bigr)k_\nu=0$ before the fixing.</li>
+<li>Feynman gauge. $\xi=1$: $D=-i\delta_{\mu\nu}/k^{2}$, the operator $k^{2}\delta_{\mu\nu}$.</li>
+<li>Landau gauge. $\xi=0$: $D=-iP^{\mathrm T}_{\mu\nu}/k^{2}$, and $D^{-1}D=-iP^{\mathrm T}$.</li>
+<li>The longitudinal contraction. $k_\mu D_{\mu\nu}k_\nu=-i\xi$; nonzero for every $\xi\neq0$.</li>
+<li>The exchange. $J_1DJ_2=-iJ_1\cdot J_2/k^{2}$ for conserved currents, in every gauge.</li>
+<li>The Dirac square. $(\gamma p-m)(\gamma p+m)=p^{2}-m^{2}$; $\{\gamma_\mu,\gamma_\nu\}=2\delta_{\mu\nu}$.</li>
+<li>The poles. $p_0=\pm E\mp i\epsilon$; positive below the axis, negative above.</li>
+<li>The residue. $2mi/(p^{2}-m^{2})\to i/(p_0-E)$; the $2m$ is the spin sum.</li>
+<li>The traces. $\mathrm{tr}\,\mathbf 1=4$, $\mathrm{tr}\,\gamma_\mu\gamma_\nu=4\delta_{\mu\nu}$, odd traces zero.</li>
+<li>The scalar. Residue $i/2m_0$; one component; no $\xi$.</li>
+<li>The count. Two lines, three with the scalar; two transverse photon states and two fermion spins.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>A propagator is the inverse of the quadratic operator. The photon's operator has the gauge zero mode, so the gauge
+fixing is needed and the inverse carries the parameter $\xi$; the parameter cancels from physical amplitudes by the
+Ward identity. The Dirac inverse is the matrix $i(\gamma\cdot p+m)/(p^{2}-m^{2}+i\epsilon)$, with the spin sum as its
+numerator. The scalar adds a third, parameter-free line.</p>
+<p>The three lines differ in three places only: the pole, which is the mass; the residue, which is the normalisation; and
+the numerator, which is the spin. A fourth difference — the gauge parameter — belongs to one line, and it is the one
+redundancy of the category. The projectors make the photon's structure exact: $k^{2}$ on the transverse subspace and
+$k^{2}/\xi$ on the longitudinal one.</p>
+<p>The dressed propagators are the geometric series in the self-energy, and the one-loop slot is where the series' second
+term is computed. Nothing in this article depends on that term: the two inverses are the free theory's, and the free
+theory is exact at the order it is written.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$D_{\mu\nu}(k)$</td>
+<td>the photon propagator</td>
+</tr>
+<tr>
+<td>$\xi$</td>
+<td>the gauge parameter</td>
+</tr>
+<tr>
+<td>$P^{\mathrm T},P^{\mathrm L}$</td>
+<td>the transverse and longitudinal projectors</td>
+</tr>
+<tr>
+<td>$S(p)$</td>
+<td>the Dirac propagator</td>
+</tr>
+<tr>
+<td>$\Delta(k)$</td>
+<td>the scalar propagator</td>
+</tr>
+<tr>
+<td>$i\epsilon$</td>
+<td>the Feynman prescription</td>
+</tr>
+<tr>
+<td>$\gamma_\mu$</td>
+<td>the Dirac matrices, $\{\gamma_\mu,\gamma_\nu\}=2\delta_{\mu\nu}$</td>
+</tr>
+<tr>
+<td>$Z_2,Z_3$</td>
+<td>the fermion and photon wavefunction renormalisations</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-feynman-propagator-in-biquaternionic-form.html">The Feynman Propagator</a>. The general construction.</li>
+<li><a href="the-klein-gordon-propagator-and-its-greens-functions-in-biquaternionic-form.html">The Klein–Gordon Propagator and Its Green's Functions</a>. The scalar's.</li>
+<li><a href="the-chain-of-electrodynamics-the-propagators-the-generating-functional-and-the-cross-section.html">The Chain of Electrodynamics</a>. Where the two lines sit.</li>
+<li><a href="the-qed-feynman-rules-two-propagators-the-vertex-and-the-tree-amplitudes.html">The QED Feynman Rules</a>. The rules that use them.</li>
+<li><a href="the-propagator-table-and-the-gauge-parameter-what-an-amplitude-may-depend-on.html">The Propagator Table and the Gauge Parameter</a>. The cancellation theorem in full.</li>
+<li><a href="vacuum-polarisation-for-one-abelian-charge.html">The Vacuum Polarisation</a>. The photon's dressing.</li>
+<li><a href="the-vector-ward-identity-and-why-the-charge-is-not-renormalised.html">The Vector Ward Identity</a>. Why $\xi$ cancels.</li>
+<li><a href="canonical-quantization-of-the-biquaternion-maxwell-field.html">Canonical Quantisation of the Maxwell Field</a>. The modes behind the propagator.</li>
+<li><a href="the-hamiltonian-and-the-constraints-of-electrodynamics-gauss-law-as-a-first-class-constraint.html">The Hamiltonian and the Constraints</a>. The gauge zero mode's origin.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

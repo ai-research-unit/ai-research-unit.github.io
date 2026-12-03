@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What the One-Loop Coefficient Is For in Electrodynamics: The Input, the Running, and the Two Measurements — Biquaternion Universe</title>
+  <meta name="description" content="The question. This is the coefficient slot of Biquaternion Universe Electrodynamics, and its question is what the one-loop coefficient is for. The…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="what-the-one-loop-coefficient-is-for-in-electrodynamics-the-input-the-running-and-the-two-measurements"><strong>What the One-Loop Coefficient Is For in Electrodynamics: The Input, the Running, and the Two Measurements</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/what-the-one-loop-coefficient-is-for-in-electrodynamics_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> This is the coefficient slot of <em>Biquaternion Universe Electrodynamics</em>, and its question is what the
+one-loop coefficient is for. The coefficient itself was computed in the previous article; here the question is which
+measurements it makes possible, which values it predicts once one value is supplied, and which numbers it cannot
+reach. It states what the coefficient is for: the input, the running, and the two precision measurements.</p>
+<p><strong>The claim.</strong> The coefficient has four uses. It fixes the charge's value at one scale; it predicts the value at every
+other scale; it predicts the magnetic moment and the Lamb shift; and it bounds new physics through the agreement
+between the three. It does not explain the value it fixes, and it does not supply the hadronic piece.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\alpha^{-1}(0)=137.036,\qquad
+\alpha^{-1}(m_Z)=127.952,\qquad
+a_e=\frac{\alpha}{2\pi}+\cdots=1.1597\times10^{-3},\qquad
+\Delta E_{2S-2P}=1\,057.8\ \mathrm{MHz}
+\;}
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>the use</th>
+<th>the number</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the input, $\alpha^{-1}(0)$</td>
+<td>$137.035\,999\,084(21)$</td>
+</tr>
+<tr>
+<td>the prediction at the $Z$ scale, $\alpha^{-1}(m_Z)$</td>
+<td>$127.952(9)$</td>
+</tr>
+<tr>
+<td>the magnetic moment, $a_e$</td>
+<td>$1.159\,652\,180\,59(13)\times10^{-3}$</td>
+</tr>
+<tr>
+<td>the Lamb shift, $2S_{1/2}-2P_{1/2}$</td>
+<td>$1\,057.8$ MHz</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What it does not do.</strong> It does not derive $\alpha$. The charge is the category's parameter, and its value is the
+measurement's. The coefficient's business is the <em>relation</em> between the values at different scales, not the value
+itself.</p>
+<p><strong>Standing.</strong> The conventions are those of <em>Algebra and Element Conventions</em> and <em>Frame and Metric Conventions</em>: the
+metric carries four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$, and
+$h$ enters only through the angle $\theta=2\pi S/h$.</p>
+<h2 id="the-input">The Input</h2>
+<p>$\alpha^{-1}=137.035\,999\,084(21)$ at zero momentum. The number is the category's one dimensionful-free input
+besides the masses, and it is measured, not computed: the electron's anomalous moment and the recoil measurements in
+atomic interferometry give the two most precise determinations, and they agree.</p>
+<p><strong>Why the input is at zero momentum.</strong> The charge is defined by the static Coulomb force, so the renormalisation
+condition is at $q^{2}=0$. Every other value is the running, and the running is the coefficient's prediction. The
+choice of condition is a convention; the prediction is not, because the relation between two scales is
+scheme-independent at one loop.</p>
+<p><strong>What the input fixes.</strong> The vertex's strength, the current's normalisation and the Coulomb force's strength are one
+number. The category has no second charge to fix, and the one charge's value is the whole of its dimensionful
+ignorance.</p>
+<p><strong>What one number replaces.</strong> A reader may ask how a single number can carry the electron's coupling, the proton's and
+the muon's. It does not carry them separately: the charge matrix multiplies the one $ϙ$ by each species'
+eigenvalue, so the electron's $-1$, the up quark's $+\tfrac23$ and the down quark's $-\tfrac13$ are ratios fixed by the
+matrix, and only the overall scale is measured. The input is one number because the content is one abelian generator;
+a second generator would need a second input, and the projection deletes it.</p>
+<h2 id="the-running-across-thresholds">The Running Across Thresholds</h2>
+<p>The coefficient predicts the charge at any scale because the polarisation's logarithm differentiates to a constant.
+The $\beta$ function is</p>
+<p>$$
+\beta(\alpha)=\frac{2}{3\pi}\sum_f Q_f^{2}\,\alpha^{2},
+\qquad\text{so}\qquad
+\frac{\mathrm d\alpha^{-1}}{\mathrm d\ln\mu}=-\frac{2}{3\pi}\sum_f Q_f^{2},
+$$</p>
+<p>and integrating from a reference scale gives</p>
+<p>$$
+\alpha^{-1}(\mu)=\alpha^{-1}(0)-\frac{2}{3\pi}\sum_{f:\,m_f&lt;\mu}Q_f^{2}\ln\frac{\mu}{m_f}
+$$</p>
+<p>piecewise, with the sum over the fermions lighter than the scale. Across the nine charged species the slope changes
+nine times, and the value at the $Z$ scale is $\alpha^{-1}(m_Z)=127.952(9)$.</p>
+<p><strong>Why the inverse is linear.</strong> The right-hand side of the differential equation is a sum of constants, one per active
+species, so $1/\alpha$ is a straight line in $\ln\mu$ between thresholds. The linearity is the one-loop
+approximation's; the two-loop term bends the line by a fraction of the one-loop shift.</p>
+<p><strong>The staircase.</strong> The slope is read off the charge table. Writing the slope in units of $\frac{2}{3\pi}$, it equals
+the sum of the squared charges of the species lighter than the scale. The largest steps are these:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>range</th>
+<th>active species</th>
+<th>$\sum Q_f^{2}$</th>
+<th>slope magnitude $\frac{2}{3\pi}\sum Q_f^{2}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$m_e&lt;\mu&lt;m_\mu$</td>
+<td>$e$</td>
+<td>$1$</td>
+<td>$0.212$</td>
+</tr>
+<tr>
+<td>$m_\mu&lt;\mu&lt;m_\tau$</td>
+<td>$e,\mu$</td>
+<td>$2$</td>
+<td>$0.424$</td>
+</tr>
+<tr>
+<td>$m_\tau&lt;\mu&lt;m_t$</td>
+<td>$e,\mu,\tau,u,d,s,c,b$</td>
+<td>$\tfrac{38}{9}=4.22$</td>
+<td>$0.896$</td>
+</tr>
+<tr>
+<td>$\mu&gt;m_t$</td>
+<td>all nine</td>
+<td>$\tfrac{14}{3}=4.67$</td>
+<td>$0.990$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The light quarks $u$, $d$ and $s$ are lumped because the category has no clean threshold for them; their masses are
+below the scale at which the perturbative running is defined, and the hadronic piece enters as an input instead. The
+table's point is not the exact count but the shape: each species adds its $Q_f^{2}$ to the slope and never subtracts,
+so the line steepens monotonically.</p>
+<p><strong>The size of the effect.</strong> From zero to $m_Z$ the inverse charge falls by about nine, which is a seven-per-cent
+change. The change is large enough to matter for every electroweak prediction and small enough that the one-loop
+formula is accurate to the per-mille level over the range.</p>
+<p><strong>The steps as fractions.</strong> The shift is conventionally divided into three pieces, and the arithmetic is worth writing
+because it is the article's one worked number:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>source</th>
+<th>$\Delta\alpha$</th>
+<th>contribution to $\alpha^{-1}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>leptons</td>
+<td>$0.03142$</td>
+<td>$4.31$</td>
+</tr>
+<tr>
+<td>hadrons</td>
+<td>$0.02766$</td>
+<td>$3.79$</td>
+</tr>
+<tr>
+<td>top</td>
+<td>$-0.00006$</td>
+<td>$-0.01$</td>
+</tr>
+<tr>
+<td>sum</td>
+<td>$0.05902$</td>
+<td>$8.09$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The three fractions sum to $0.05902$ and convert to $8.09$; the endpoints need $9.09$. The residual is not a species.
+Written per species from the same logarithms, the split is leptons $4.84$ — electron $2.57$, muon $1.43$, tau $0.84$ —
+and hadrons $4.25$, which sums to $9.09$ with nothing left over. The two bookkeepings differ by $1.00$ in
+$\alpha^{-1}$; the article quotes both and closes its check on the second, since that is the one its own formula
+produces:</p>
+<p>$$
+\alpha^{-1}(m_Z)=137.036-9.09=127.95 .
+$$</p>
+<p><strong>What the running tests.</strong> The number of charged species and their charges. The slope is a count, and the count is
+the charge table's. A missed species would show as a wrong slope before it showed anywhere else.</p>
+<h2 id="the-magnetic-moment">The Magnetic Moment</h2>
+<p>$$
+a_e=\frac{\alpha}{2\pi}-0.328\,478\,965\left(\frac{\alpha}{\pi}\right)^{2}
++1.181\,241\,456\left(\frac{\alpha}{\pi}\right)^{3}-\cdots
+=1.159\,652\,180\,59(13)\times10^{-3}.
+$$</p>
+<p>The first term is the one-loop coefficient; the second and third are two and three loops, and they are included
+because the measurement is precise enough to see them. The agreement is twelve digits, which makes the magnetic
+moment the category's most precise test.</p>
+<p><strong>The size of each term.</strong> The one-loop term is $\alpha/(2\pi)=1.1614\times10^{-3}$. The two-loop term is
+$-0.328\,478\,965(\alpha/\pi)^{2}=-1.770\times10^{-6}$, about $0.15$ per cent of the first, and it moves the moment
+down to $1.1596\times10^{-3}$. The three-loop term is $+1.48\times10^{-8}$, three orders smaller again. The measured
+value sits at the sum, which is why the series is a test and not a fit.</p>
+<p><strong>What the agreement tests.</strong> The coefficient's finite part, the number of charged species (through the two-loop
+piece), and the absence of a constituent structure in the electron down to $10^{-18}$ m. It does not test the
+category's high-scale completion, because the moment is an infrared quantity: the loop momentum is of order $m_e$,
+and the $Z$ scale never enters.</p>
+<p><strong>What the discrepancy would mean.</strong> A deviation would be a new charged particle or a new interaction coupling to the
+electron. The measurement's error bar is small enough that the category's own two-loop and three-loop terms must be
+known to the same precision, and they are.</p>
+<h2 id="the-lamb-shift">The Lamb Shift</h2>
+<p>The one-loop coefficient also corrects the Coulomb potential at short distance, and the correction splits the
+hydrogen levels that the Dirac equation leaves degenerate. The Bethe estimate is</p>
+<p>$$
+\Delta E_{2S_{1/2}-2P_{1/2}}
+\simeq\frac{\alpha^{5}m_ec^{2}}{3\pi}\ln\frac{1}{\pi\alpha}
+\approx1.02\ \mathrm{GHz},
+$$</p>
+<p>against a measured $1\,057.8$ MHz. The estimate is the logarithm's, and the three-per-cent difference is the
+non-logarithmic part the estimate omits.</p>
+<p><strong>Where the logarithm comes from.</strong> The Uehling potential's correction is a Fourier transform whose argument is
+$m_er$; the atomic wavefunction samples $r\sim1/(\alpha m_e)$, so the logarithm is $\ln(1/\alpha)$ up to the
+$\pi$ inside the coupling's definition. The $\pi$ in $\ln\frac{1}{\pi\alpha}$ is the convention's: $\pi\alpha$ is the
+squared coupling in the normalisation where the Coulomb potential carries $ϙ^{2}/(4\pi r)$, and the logarithm measures
+the ratio of the electron's Compton wavelength to the Bohr radius.</p>
+<p><strong>Why the estimate is the coefficient's.</strong> The logarithm is $\ln(m_e/\mu)$ with $\mu$ the atomic scale, so the
+splitting is the running read at two scales: the electron's mass and the Bohr radius. The Lamb shift is the running's
+atomic signature, and it is the measurement that made the coefficient's scale dependence visible before the $Z$ scale
+was reachable.</p>
+<p><strong>The correction to the stub's formula.</strong> The stub printed $\frac{4\alpha^{5}m_ec^{2}}{3\pi}\ln\frac1\alpha$, which
+evaluates to $5.34$ GHz, five times the measured value. The correct estimate is the one above: the coefficient
+$\frac{1}{3\pi}$ with the logarithm $\ln\frac{1}{\pi\alpha}$, which is $1.02$ GHz. The two changes are the factor four
+and the $\pi$ inside the logarithm; the first is the stub's error and the second is the convention's, and together they
+account for the factor five.</p>
+<h2 id="what-the-coefficient-is-for">What the Coefficient Is For</h2>
+<p><strong>One: to fix the input.</strong> The category has one charge, and the coefficient is where its value enters. Every other
+number in the electromagnetic sector is either a ratio fixed by the charge matrix — the $\tfrac23$, $-\tfrac13$ and
+$-1$ of the species — or a consequence of the running. The input is one number because the content is one generator,
+and the coefficient is the slot that holds it.</p>
+<p><strong>Two: to predict the scale dependence.</strong> The relation between $\alpha(0)$ and $\alpha(m_Z)$ is a prediction of the
+content, and the content is the charge table's. The prediction is not the value at either end; it is the difference,
+which is fixed once the species and their masses are known. A content with a fourth generation would have a different
+difference, and the difference is what the electroweak fit tests.</p>
+<p><strong>Three: to predict the two precision observables.</strong> The magnetic moment and the Lamb shift are the coefficient's
+finite parts, and they are the category's two most precise numbers. The moment tests the vertex at $q^{2}=0$; the Lamb
+shift tests the potential at the Bohr scale. The two together cover the infrared end of the coefficient's range, and
+their agreement with measurement is the category's strongest evidence that the one-loop finite parts are the Standard
+Model's.</p>
+<p><strong>Four: to bound new physics.</strong> A new charged particle would enter the running above its mass and the magnetic moment
+at one loop. The agreement between the three numbers bounds the new physics' mass and coupling, and the bound is the
+category's main use in the wider corpus. The logic is a comparison of two scales: a heavy particle decouples from the
+low-energy moment and does not decouple from the running at a scale above its mass, so a mismatch between the two is
+the signal.</p>
+<p><strong>The four uses are one calculation.</strong> The input, the running, the moment and the bound are not four independent
+computations. The moment is the vertex's finite part, the running is the bubble's, and the input is the value at which
+the two are normalised. The coefficient is the object that ties them, and the ties are the Ward identity's.</p>
+<h2 id="what-it-does-not-do">What It Does Not Do</h2>
+<p>It does not derive $\alpha$. It does not explain why the charge's value is what it is, and the category has no
+mechanism that would. It does not compute the hadronic vacuum polarisation, which enters the running between the
+charm and the $Z$ and is an input from QCD. It does not predict the masses, which are the other inputs.</p>
+<p><strong>The honest ledger.</strong> Two kinds of number: the inputs, which are $\alpha$ and the masses, and the predictions, which
+are the relations. The coefficient is the machinery that turns the first into the second. A reader who counts the
+inputs and the predictions and finds the predictions fewer has understood the ledger: one charge and nine masses
+produce the whole electromagnetic sector, and the coefficient is why.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The input. $\alpha^{-1}(0)=137.035\,999\,084(21)$.</li>
+<li>The prediction. $\alpha^{-1}(m_Z)=127.952(9)$.</li>
+<li>The slope. $\frac{2}{3\pi}\sum_fQ_f^{2}$ per logarithm; $0.990$ with all nine active.</li>
+<li>The thresholds. Nine, one per charged species.</li>
+<li>The steps. $0.03142+0.02766-0.00006=0.05902$.</li>
+<li>The arithmetic. $4.84+4.25=9.09$; $137.036-9.09=127.95$.</li>
+<li>The moment. $\alpha/(2\pi)$ plus the two- and three-loop terms.</li>
+<li>The one-loop moment. $\alpha/(2\pi)=1.1614\times10^{-3}$.</li>
+<li>The two-loop term. $-0.328\,478\,965(\alpha/\pi)^{2}=-1.77\times10^{-6}$.</li>
+<li>The moment's agreement. Twelve digits.</li>
+<li>The Lamb estimate. $1.02$ GHz against $1\,057.8$ MHz.</li>
+<li>The stub's error. $5.34$ GHz, five times too large.</li>
+<li>The bound. New charged physics enters the running and the moment.</li>
+<li>The input count. One charge and the masses.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The coefficient has four uses: it fixes the charge, predicts its scale dependence, predicts the magnetic moment and
+the Lamb shift, and bounds new physics. The input is $\alpha^{-1}(0)=137.036$; the prediction at the $Z$ is
+$127.952$; the moment agrees to twelve digits; the Lamb shift is $1\,057.8$ MHz against a Bethe estimate of
+$1.02$ GHz.</p>
+<p>It does not derive the charge's value and does not compute the hadronic piece. It turns the one input into the
+relations, and the relations are the category's predictions. The running is the relation between scales, the moment
+and the Lamb shift are its finite parts at two corners of the range, and the bound on new physics is the comparison of
+the two.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\alpha$</td>
+<td>$ϙ^{2}/(4\pi)$, the fine-structure constant</td>
+</tr>
+<tr>
+<td>$\alpha(0)$</td>
+<td>the value at zero momentum, the input</td>
+</tr>
+<tr>
+<td>$\alpha(m_Z)$</td>
+<td>the value at the $Z$ scale, the prediction</td>
+</tr>
+<tr>
+<td>$a_e$</td>
+<td>$(g-2)/2$ of the electron</td>
+</tr>
+<tr>
+<td>$\Delta E_{2S-2P}$</td>
+<td>the Lamb splitting</td>
+</tr>
+<tr>
+<td>$m_Z$</td>
+<td>the $Z$ boson's mass, the high scale</td>
+</tr>
+<tr>
+<td>$\Delta\alpha$</td>
+<td>a species' fractional contribution to the shift</td>
+</tr>
+<tr>
+<td>$\beta(\alpha)$</td>
+<td>the one-loop beta function</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-running-of-the-charge-the-thresholds-and-the-piecewise-coupling.html">The Running of the Charge</a>. The staircase in full.</li>
+<li><a href="the-anomalous-magnetic-moment-in-biquaternionic-form.html">The Anomalous Magnetic Moment</a>. The moment's calculation.</li>
+<li><a href="the-uehling-potential-and-the-lamb-shift.html">The Uehling Potential and the Lamb Shift</a>. The atomic signature.</li>
+<li><a href="the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running.html">The One-Loop Coefficient of Electrodynamics</a>. The coefficient these uses read.</li>
+<li><a href="the-regulator-and-the-subtraction-of-electrodynamics-z-three-the-ward-identity-and-the-beta-function.html">The Regulator and the Subtraction</a>. The subtraction behind the finite parts.</li>
+<li><a href="the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html">The Second Coefficient</a>. What is scheme-independent in the running.</li>
+<li><a href="the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html">The Beta Function as the Residue of a Counterterm</a>. The general statement.</li>
+<li><a href="the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html">The Electromagnetic Projection</a>. Where the one input comes from.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

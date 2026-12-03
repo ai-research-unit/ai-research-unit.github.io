@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Density and the Action of Electrodynamics: Maxwell, Dirac, and the One Charge — Biquaternion Universe</title>
+  <meta name="description" content="What this article is. The density slot of Biquaternion Universe Electrodynamics. It writes the integrand and the functional, and it states which…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-density-and-the-action-of-electrodynamics-maxwell-dirac-and-the-one-charge"><strong>The Density and the Action of Electrodynamics: Maxwell, Dirac, and the One Charge</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-density-and-the-action-of-electrodynamics_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>What this article is.</strong> The density slot of <em>Biquaternion Universe Electrodynamics</em>. It writes the integrand and
+the functional, and it states which coefficient the gauge principle fixes and which it leaves to measurement.</p>
+<p><strong>The claim.</strong> The density is the Maxwell term, the minimally coupled Dirac term and, if the scalar is kept, the
+minimally coupled scalar. One charge sits in the covariant derivative, in the conserved current and in the vertex.
+The action is the four-volume integral of the density, and it is the object that is varied, exponentiated and
+continued.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\mathcal L_{\mathrm{em}}
+=-\tfrac14 F_{\mu\nu}F_{\mu\nu}
++\sum_{f\in\mathrm{ch}}\bar\psi_f\,i\gamma_\mu\partial_\mu\psi_f
+-\frac{2\pi ϙ}{h}\sum_{f\in\mathrm{ch}}\bar\psi_f\gamma_\mu A_\mu Q_f\psi_f
+-\sum_{f\in\mathrm{ch}}m_f\bar\psi_f\psi_f
++\mathcal L_{\mathrm{scalar}}\;,\qquad
+\mathcal L_{\mathrm{scalar}}=(D_\mu\Xi)^{\natural}(D_\mu\Xi)-m_0^{2}\Xi^{\natural}\Xi
+-\tfrac{\varpi_{\mathrm{cpl}}}{4}\bigl(\mathrm{Sc}(\Xi^{\natural}\Xi)\bigr)^{2}
+\;}
+$$</p>
+<p>with $D_\mu=\partial_\mu+\frac{2\pi iϙ}{h}A_\mu$.</p>
+<p><strong>What it does not do.</strong> It does not vary the density and it does not fix a gauge. The field-equation slot varies, and
+the gauge slot fixes. This article states the object those two slots act on.</p>
+<h2 id="the-density">The Density</h2>
+<p><strong>The Maxwell term.</strong> $-\tfrac14F_{\mu\nu}F_{\mu\nu}$ is the curvature squared. In the unit metric and with every
+index low, $F_{\mu\nu}F_{\mu\nu}=2(\vec B\cdot\vec B-\vec E\cdot\vec E)$ in the material chart, and the $-\tfrac14$
+makes the field's energy $\tfrac12(\vec E^2+\vec B^2)$ positive. The coefficient is not free: rescaling $A_\mu$
+moves it, and the rescaling is fixed by the normalisation of the charge in the covariant derivative.</p>
+<p><strong>The Dirac term.</strong> $\bar\psi_f i\gamma_\mu\partial_\mu\psi_f$ is the free kinetic term, and the interaction is written
+separately as the vertex. Written with the covariant derivative the two are one line, which is the form the fields
+slot prints. The split form is the one the diagram slot uses, because the quadratic part and the interaction part must
+be separated before a propagator and a vertex can be read off.
+<a href="the-action-as-input-the-quadratic-part-the-interaction-part-and-the-truncation.html">The Action as Input</a> states the
+split once for the whole corpus.</p>
+<p><strong>The mass term.</strong> $-\sum_f m_f\bar\psi_f\psi_f$ pairs the two chiralities. It is the only term in the density that
+does, which is why the massive theory has no separate chiral conservation law and the massless one does.</p>
+<p><strong>The scalar line.</strong> The three scalar structures have the coefficients $1$, $-m_0^2$ and $-\varpi_{\mathrm{cpl}}/4$,
+the first fixed by the normalisation of $\Xi$. The line is optional. When it is present the scalar carries the same
+charge as the fermions in the derivative and adds a second vertex, the seagull, which
+<a href="scalar-electrodynamics-at-tree-level-the-seagull-and-the-charge-sign.html">Scalar Electrodynamics at Tree Level</a>
+computes with its sign.</p>
+<p><strong>What is not in the density.</strong> No $A_\mu A_\mu$, no $F^{3}$, no $F^{4}$, no four-fermion term, no magnetic-moment
+term. Each absence is the fields slot's theorem, and the density is the list written with coefficients.</p>
+<h2 id="the-density-in-the-algebra">The Density in the Algebra</h2>
+<p>The density above is written in components. In the algebra it is shorter, and the shortness is worth one section
+because it shows which two invariants the curvature has and why only one of them is in the density.</p>
+<p><strong>The field strength.</strong> The connection is $\tilde A_{\Phi}=\sum_\imath A_\imath e_\imath$, and the curvature is
+$\tilde F_{\imath\jmath}=\partial_\imath A_\jmath-\partial_\jmath A_\imath$, which is the antisymmetric part of the
+gradient of $\tilde A_{\Phi}$ with no commutator — the structure constants are zero, so this is the abelian case of
+the general curvature and not a special writing of it.</p>
+<p><strong>The two invariants.</strong> A product of two field strengths has exactly two invariant parts:</p>
+<p>$$
+F_{\imath\jmath}F_{\imath\jmath}=2\bigl(\vec B^{2}-\vec E^{2}\bigr),
+\qquad
+F_{\imath\jmath}\tilde F_{\imath\jmath}\ \propto\ \vec E\cdot\vec B ,
+\qquad
+\tilde F_{\imath\jmath}=\tfrac12\epsilon_{\imath\jmath\rho\sigma}F_{\rho\sigma},
+$$</p>
+<p>where the contraction is taken with the plain weight $\varepsilon=(1,-1,-1,-1)$ and the proportionality in the second
+line is a convention-dependent factor of $4$. The first is the invariant that the density keeps; the second is the
+invariant it omits, and the omission is the $\theta$ angle's.</p>
+<p><strong>Why the second is omitted.</strong> Three reasons that agree. It is a total derivative,
+$\partial_\imath(\epsilon_{\imath\jmath\rho\sigma}A_\jmath\partial_\rho A_\sigma)$, so it contributes nothing to the
+equation of motion. Its integral is the instanton number, so on the trivial bundle of this category it multiplies
+zero. And it is parity-odd, so a nonzero coefficient would be a parity-violating coupling of the photon to the
+vacuum, which nothing in the content supplies. <a href="the-completeness-of-the-abelian-list-why-no-other-dimension-four-piece-exists.html">The Completeness of the Abelian List</a>
+carries the proof that these are the only two.</p>
+<p><strong>The check on a plane wave.</strong> For a wave, $\lvert\vec E\rvert=\lvert\vec B\rvert$ with $\vec E\perp\vec B$, so both
+invariants vanish and $\mathcal L_{\mathrm{em}}=0$ pointwise. The density's vanishing on a wave is therefore a
+statement about the two invariants and not about a fine tuning: it is the one configuration on which both are zero.</p>
+<p><strong>Where the energy sits.</strong> The energy is not the density. $\tfrac12(\vec E^{2}+\vec B^{2})$ is the $00$ component of
+the stress, and the density is $-\tfrac12(\vec E^{2}-\vec B^{2})$ plus the matter's terms. A configuration can have
+zero density and nonzero energy, and the plane wave is exactly that configuration. The classical field with the
+largest energy per unit density is the wave; the one with zero energy and nonzero density does not exist, because
+$\vec E^{2}+\vec B^{2}\ge 2\lvert\vec E\cdot\vec B\rvert$ and the density is bounded below by $-\tfrac12(\vec
+E^{2}+\vec B^{2})$.</p>
+<h2 id="the-status-of-each-coefficient">The Status of Each Coefficient</h2>
+<p>Five kinds of coefficient stand in the density, and they are not the same kind of thing. The table is the article's
+most useful single object, because most confusions about the category come from treating one kind as another.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>coefficient</th>
+<th>value</th>
+<th>status</th>
+<th>why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the curvature's, $-\tfrac14$</td>
+<td>fixed</td>
+<td>normalisation</td>
+<td>the residue of rescaling $A_\imath$, fixed by the positivity of the energy</td>
+</tr>
+<tr>
+<td>the kinetic terms'</td>
+<td>fixed</td>
+<td>normalisation</td>
+<td>the residue of rescaling $\psi_f$, fixed by the canonical anticommutator</td>
+</tr>
+<tr>
+<td>$m_fc$</td>
+<td>measured</td>
+<td>parameter</td>
+<td>nine numbers, one per charged species</td>
+</tr>
+<tr>
+<td>$ϙ$</td>
+<td>measured</td>
+<td>parameter</td>
+<td>one number; primitive in this category, derived in the display</td>
+</tr>
+<tr>
+<td>$m_0$, $\varpi_{\mathrm{cpl}}$</td>
+<td>optional</td>
+<td>parameter</td>
+<td>present only if the scalar is kept</td>
+</tr>
+<tr>
+<td>$\theta$</td>
+<td>omitted</td>
+<td>boundary datum</td>
+<td>a total derivative; unobservable in perturbation theory</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the normalisations are not parameters.</strong> A coefficient fixed by a normalisation is fixed by a statement about
+what the field <em>is</em>: the canonical momentum of $A_\imath$ is $\vec E$, and the canonical anticommutator of $\psi_f$ is
+$h/2\pi$ times a delta function. Change the normalisation and the coefficient changes and the physics does not,
+which is the definition of a convention. The $\tfrac14$ is the one that looks like a parameter and is not.</p>
+<p><strong>Why the masses are parameters.</strong> Nothing fixes them: they are the eigenvalues of a matrix the algebra does not
+determine, and the nine numbers are the content's input. A reader who asks why the density has nine masses and one
+charge has found the asymmetry between the gauge sector and the matter sector: the gauge principle fixes the
+couplings' structure and leaves the masses free.</p>
+<p><strong>Why $\theta$ is a boundary datum.</strong> A total derivative's coefficient is not measured by any local experiment. In a
+theory with instantons it is a parameter of the vacuum's labelling; here it is not, and the omission is a consequence
+of the content and not a choice.</p>
+<h2 id="why-the-curvatures-coefficient-is-not-a-parameter">Why the Curvature's Coefficient Is Not a Parameter</h2>
+<p>Write the curvature's coefficient as $a$, so that $\mathcal L=-\tfrac{a}{4}F_{\imath\jmath}F_{\imath\jmath}+\cdots$. The
+canonical momentum is $\Pi_i=aE_i$ and the energy density is</p>
+<p>$$
+\mathcal H=\frac{\Pi_i\Pi_i}{2a}+\frac{a}{2}B_iB_i=\frac{a}{2}\bigl(\vec E^{2}+\vec B^{2}\bigr),
+$$</p>
+<p>so $a=1$ is exactly the statement that the field's energy is $\tfrac12(\vec E^{2}+\vec B^{2})$ with no leftover factor.</p>
+<p><strong>The rescaling that moves $a$.</strong> Send $A_\imath\mapsto\lambda A_\imath$. Then $F\mapsto\lambda F$ and the curvature
+term becomes $-\tfrac{a\lambda^{2}}{4}F^{2}$; to restore $a=1$ one sends $a\mapsto a/\lambda^{2}$. But the covariant
+derivative contains $\kappa A_\imath$ with $\kappa=2\piϙ/h$, and $A_\imath$ appearing only in that product means the
+same rescaling sends $\kappa\mapsto\kappa/\lambda$. So</p>
+<p>$$
+A_\imath\mapsto\lambda A_\imath,\qquad
+a\mapsto a/\lambda^{2},\qquad
+\kappa\mapsto\kappa/\lambda,
+\qquad
+a^{1/2}\kappa\ \text{invariant},
+$$</p>
+<p>and the invariant is the physical charge in units of the action. Fixing $a=1$ is therefore fixing the unit in which
+the charge is quoted, and not choosing a coupling: a reader who sets $a=2$ and halves the charge has the same theory.
+This is why the table above calls the $-\tfrac14$ a normalisation. The only genuine parameter of the gauge sector is
+$\kappa$, and it is measured.</p>
+<p><strong>The same argument for the matter fields.</strong> A rescaling $\psi_f\mapsto\mu\psi_f$ moves the kinetic term by $\mu^{2}$
+and the mass term by $\mu^{2}$, so it moves both together and changes no ratio. Fixing the kinetic coefficient fixes
+the normalisation of $\psi_f$ and hence the units of $\bar\psi\psi$; the masses are then ratios of coefficients and
+are physical. Two normalisations, two units, and the nine mass ratios are what the content supplies.</p>
+<p><strong>What would break the argument.</strong> A term that mixed the two rescalings — a coupling constant that was not absorbed
+by either — would be a genuine new number. The abelian density has none, which is the statement that the gauge sector
+has one parameter and the matter sector has its masses and nothing else.</p>
+<h2 id="what-the-density-does-not-contain">What the Density Does Not Contain</h2>
+<p><strong>The gauge-fixing term.</strong> $-\frac{1}{2\xi}(\partial_\imath A_\imath)^{2}$ is not in the density. It is added when a
+propagator is needed, it is $s$-exact, and no observable depends on $\xi$. A reader who finds the photon propagator
+carrying $\xi$ has found the fixing term and not the density.</p>
+<p><strong>The ghost term.</strong> The abelian ghost decouples. A non-abelian theory would need it in the loops; here it is free and
+its contribution is a constant.</p>
+<p><strong>The counterterms.</strong> They are the regulator slot's and are written as extra rows with coefficients in inverse
+powers of the cutoff. The density is the renormalised one, and the counterterms are what it takes to make the
+parameters finite.</p>
+<p><strong>The higher-dimension rows.</strong> $F^{4}$, $(F\tilde F)^{2}$ and the four-fermion operators are the effective theory's.
+Including them would make the density non-renormalisable in the strict sense, and the corpus's choice is to keep them
+in a separate article with their own coefficients and their own power counting.</p>
+<p><strong>The gravitational term.</strong> $\sqrt{\lvert g\rvert}R$ is not in the density. The category is a theory on a fixed frame,
+and the coupling to a dynamical frame is <em>The Action from the Density on a Frame</em>'s subject.</p>
+<h2 id="the-action">The Action</h2>
+<p>$$
+S=\int\mathrm d^{4}r\;\mathcal L_{\mathrm{em}}
+=\frac{1}{c}\int\mathrm d^{4}r_{\Phi}\;\mathcal L_{\mathrm{em}} .
+$$</p>
+<p>The measure is the four-volume and the factor $1/c$ converts the material time to a length, which is the corpus's
+convention in the $\mathbb{B}_{\Phi}$ frame. The action is dimensionless once divided by $h$: the angle
+$\theta=2\pi S/h$ is the object the path integral exponentiates, and the factor $2\pi/h$ is the only place a quantum
+enters the classical density.</p>
+<p><strong>Why the action and not the density.</strong> The density is a function of the fields at a point; the action is a functional
+of the fields on the whole region. Variation, the Legendre transform and the continuation to imaginary time are
+operations on the functional and not on the integrand. <a href="the-complete-action-of-electrodynamics-the-integral-of-the-density.html">The Complete Action of Electrodynamics</a>
+carries the integral, the boundary term and the dimension.</p>
+<p><strong>The boundary.</strong> The Maxwell action varies to a bulk term plus a surface term, and the surface term is removed by
+the boundary condition that the variation vanishes there. The $\theta$ term is a surface term at every order, which
+is the statement that it does not enter the equation of motion. The two facts are one: the action's boundary is where
+the total derivatives live.</p>
+<h2 id="minimal-coupling-is-forced">Minimal Coupling Is Forced</h2>
+<p>Replace the phase of the field by a local one, $\psi_f\mapsto e^{2\pi iQ_f\Lambda/h}\psi_f$. The kinetic term shifts
+by a term in $\partial_\mu\Lambda$, and the shift is cancelled exactly by</p>
+<p>$$
+A_\mu\longmapsto A_\mu-\frac{h}{2\pi ϙ}\partial_\mu\Lambda ,
+$$</p>
+<p>because the derivative $\partial_\mu+\frac{2\pi iϙ}{h}A_\mu$ acting on the rotated field reproduces the rotation of
+the unrotated derivative. No other placement works: a coupling outside the derivative leaves a term in
+$\partial_\mu\Lambda$ that no shift of $A_\mu$ absorbs, and a coupling with a different power of $A_\mu$ leaves a
+mismatch at order $ϙ^{2}$.</p>
+<p><strong>The theorem, in one line.</strong> Minimal coupling is the unique local coupling of a Dirac field to an abelian connection,
+and the constant it introduces is the charge that appears in the shift of the connection. The derivation is
+<a href="the-minimal-coupling-of-the-biquaternion-dirac-field-to-electromagnetism.html">The Minimal Coupling of the Biquaternion Dirac Field</a>'s,
+and it is repeated here only to fix the sign convention: this article uses
+$A\mapsto A-\frac{h}{2\pi ϙ}\partial\Lambda$ with $D=\partial+\frac{2\pi iϙ}{h}A$, and the pair is kept together.</p>
+<h2 id="the-one-charge">The One Charge</h2>
+<p>The same $ϙ$ appears three times.</p>
+<p><strong>In the derivative.</strong> $D_\mu=\partial_\mu+\frac{2\pi iϙ}{h}A_\mu$ fixes the coupling of the field to the connection.</p>
+<p><strong>In the current.</strong> Varying the density with respect to $A_\mu$,</p>
+<p>$$
+J_\mu=-\frac{\partial\mathcal L_{\mathrm{em}}}{\partial A_\mu}
+=\frac{2\pi ϙ}{h}\sum_{f\in\mathrm{ch}}\bar\psi_f\gamma_\mu Q_f\psi_f
++\text{the scalar's two-derivative piece},
+$$</p>
+<p>and in the units where the action is measured in units of $h/2\pi$ the prefactor is one and $J_\mu$ takes the form
+$ϙ\sum_f\bar\psi_f\gamma_\mu Q_f\psi_f$ that the rest of the category prints.</p>
+<p><strong>In the vertex.</strong> Expanding the derivative gives $-\frac{2\pi ϙ}{h}\bar\psi_f\gamma_\mu A_\mu Q_f\psi_f$, whose
+coefficient is the same number.</p>
+<p><strong>Why the three are one.</strong> The equality is the Ward identity at tree level, and the identity is exact in the abelian
+sector. It is what makes the charge universal: a particle's coupling to the field, its contribution to the source and
+its response to the potential are one number and not three. <a href="the-vector-ward-identity-and-why-the-charge-is-not-renormalised.html">The Vector Ward Identity</a>
+carries the quantum statement.</p>
+<p><strong>The value.</strong> In the Standard Model $e=g g_{\mathrm Y}/\sqrt{g^{2}+g_{\mathrm Y}^{2}}$, so the charge is derived from
+two couplings. The projection promotes it to primitive: in this category $ϙ$ is the one coupling and its value is
+the measurement's. For the electron $ϙ=-e$ with $e^{2}/(4\pi)=\alpha$, and the sign is the content's, not the
+algebra's.</p>
+<h2 id="the-current-and-the-stress">The Current and the Stress</h2>
+<p><strong>The current is conserved identically.</strong> Varying the density under a local phase gives
+$\partial_\mu J_\mu=0$ on every configuration that solves the field equation, and the conservation is the Noether
+identity of the local symmetry rather than a separate equation. The Maxwell equation is
+$\tilde\nabla\tilde F=-\tilde Z\tilde J$ in the algebra's form, and the integrability of the left-hand side is the
+same conservation law read as a compatibility condition.</p>
+<p><strong>The stress is the sum of three.</strong> The Maxwell stress, the Dirac stress and the scalar stress add, and each is
+positive for the physical sign of its mass term. The Maxwell stress is traceless in four dimensions, which is the
+classical statement that the free field has no scale; the Dirac stress has a trace $m_f\bar\psi_f\psi_f$; the scalar's
+quartic contributes positively when $\varpi_{\mathrm{cpl}}&gt;0$. <a href="the-noether-current-and-the-traceless-stress-tensor-of-electrodynamics.html">The Noether Current and the Traceless Stress Tensor</a>
+derives the three and states the improvement that makes the total symmetric.</p>
+<p><strong>Why the split matters.</strong> The density's stress is what the fluid slot reads as an energy density and a pressure. A
+negative contribution would make the fluid unstable, and the sign of each term is fixed by the positivity of the
+energy the density represents.</p>
+<h2 id="the-free-layer">The Free Layer</h2>
+<p>The free layer is the same density with the vertex deleted, $e=0$. The category is the free layer with the vertex
+restored, and the difference is one number. The free field has no source; the category's field does.</p>
+<p><strong>The difference is not a limit.</strong> Sending $g$ and $g_{\mathrm Y}$ to zero to reach $e=0$ sends the whole gauge
+sector to zero with them, so the free layer is not the $e\to0$ limit of this density but the density with the
+interaction term absent. <a href="the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html">De-Gauging</a>
+states the complementarity: the two layers are not nested, and the crossing is a deletion and not a limit.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The Maxwell coefficient. $-\tfrac14$, with the energy $\tfrac12(\vec E^2+\vec B^2)$ positive.</li>
+<li>The vertex. $-\frac{2\pi ϙ}{h}$, from expanding the one derivative.</li>
+<li>The three appearances. Derivative, current, vertex, one symbol.</li>
+<li>The covariant derivative. $\partial_\mu+\frac{2\pi iϙ}{h}A_\mu$ covariant under the stated shift.</li>
+<li>The action. Four-volume integral; $\theta=2\pi S/h$ dimensionless.</li>
+<li>The measure. $1/c$ in the material frame, converting time to length.</li>
+<li>The current. Conserved identically; the Maxwell source is the same object.</li>
+<li>The stress. Three positive terms for the physical signs; Maxwell traceless.</li>
+<li>The free layer. $e=0$; one term deleted, not one limit taken.</li>
+<li>The scalar. Two parameters, $m_0$ and $\varpi_{\mathrm{cpl}}$, and one seagull vertex.</li>
+<li>The two invariants. $F^{2}=2(\vec B^{2}-\vec E^{2})$ and $F\tilde F\propto\vec E\cdot\vec B$; both vanish on a wave.</li>
+<li>The rescaling. $a^{1/2}\kappa$ invariant under $A\mapsto\lambda A$; $a=1$ is a unit choice.</li>
+<li>The energy. $\mathcal H=a(\vec E^{2}+\vec B^{2})/2$, positive for $a&gt;0$.</li>
+<li>The coefficients' status. Two normalisations, ten measured numbers, two optional, one omitted.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The density is Maxwell plus Dirac plus the optional scalar, with one charge in the derivative, the current and the
+vertex. The action is its four-volume integral, and it is the object varied, exponentiated and continued.</p>
+<p>Minimal coupling is forced by the local phase and fixes the placement; the value of $ϙ$ is the measurement's. The
+current is conserved identically and is the Maxwell source. The stress is the sum of three positive terms, the
+Maxwell one traceless.</p>
+<p>The free layer is the same density with the vertex deleted. The category differs from it by one number, and the
+number is the whole of the interaction.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal L_{\mathrm{em}}$</td>
+<td>the density of the category</td>
+</tr>
+<tr>
+<td>$S$</td>
+<td>the action, the four-volume integral of the density</td>
+</tr>
+<tr>
+<td>$ϙ$</td>
+<td>the one charge; $ϙ=-e$ for the electron</td>
+</tr>
+<tr>
+<td>$D_\mu$</td>
+<td>$\partial_\mu+\frac{2\pi iϙ}{h}A_\mu$</td>
+</tr>
+<tr>
+<td>$Q_f$</td>
+<td>the charge of species $f$ in units of $ϙ$</td>
+</tr>
+<tr>
+<td>$J_\mu$</td>
+<td>$-\partial\mathcal L/\partial A_\mu$, the source</td>
+</tr>
+<tr>
+<td>$\varpi_{\mathrm{cpl}}$</td>
+<td>the scalar quartic coupling</td>
+</tr>
+<tr>
+<td>$\kappa$</td>
+<td>$2\piϙ/h$, the coupling in the derivative</td>
+</tr>
+<tr>
+<td>$\theta$</td>
+<td>$2\pi S/h$, the exponent's angle</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complete-action-of-electrodynamics-the-integral-of-the-density.html">The Complete Action of Electrodynamics</a>. The integral, the boundary and the dimension.</li>
+<li><a href="the-minimal-coupling-of-the-biquaternion-dirac-field-to-electromagnetism.html">The Minimal Coupling of the Biquaternion Dirac Field</a>. The derivation of the one derivative.</li>
+<li><a href="the-noether-current-and-the-traceless-stress-tensor-of-electrodynamics.html">The Noether Current and the Traceless Stress Tensor</a>. Where the current and the stress come from.</li>
+<li><a href="the-hamiltonian-and-the-constraints-of-electrodynamics-gauss-law-as-a-first-class-constraint.html">The Hamiltonian and the Constraints</a>. The same density read as a constrained system.</li>
+<li><a href="the-lagrangian-and-quantum-electrodynamics.html">The Lagrangian and Quantum Electrodynamics</a>. The same action written in the algebra.</li>
+<li><a href="scalar-electrodynamics-at-tree-level-the-seagull-and-the-charge-sign.html">Scalar Electrodynamics at Tree Level</a>. The optional line and its seagull.</li>
+<li><a href="the-fields-and-admissible-terms-of-electrodynamics.html">The Fields and Admissible Terms of Electrodynamics</a>. The list this density writes.</li>
+<li><a href="the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html">De-Gauging</a>. Why $e=0$ is a deletion and not a limit.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

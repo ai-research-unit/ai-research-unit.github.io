@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Zero Coefficient: Why the Free Layer Has No Beta Function — Biquaternion Universe</title>
+  <meta name="description" content="The question. The display has a one-loop coefficient, and the coefficient is the residue of the counterterm that makes the coupling finite. What is that…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-zero-coefficient-why-the-free-layer-has-no-beta-function"><strong>The Zero Coefficient: Why the Free Layer Has No Beta Function</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-zero-coefficient-why-the-free-layer-has-no-beta-function_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The display has a one-loop coefficient, and the coefficient is the residue of the counterterm that
+makes the coupling finite. What is that coefficient in the free layer, where every vertex is deleted? The answer is
+not "small" and not "unknown"; it is zero, and the zero is exact.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+b_0=0,\qquad
+\beta(g)=0,\qquad
+\text{no counterterm},\qquad
+\text{no anomalous dimension}.\;}
+$$</p>
+<p>The one-loop coefficient vanishes because every diagram that would contribute it needs a vertex, and the free layer
+has no vertex. The beta function vanishes because the coefficient vanishes. The zero is structural, not a
+cancellation.</p>
+<p><strong>Where the result sits.</strong>
+This is the tenth rung. <a href="the-free-regulator-the-vacuum-energy-and-the-casimir-difference.html">The Regulator
+rung</a> states the vacuum divergence; this
+rung states the coupling's divergence, and finds none. <a href="no-running-what-the-free-layer-cannot-measure.html">The No Running
+rung</a> states the observable consequence.</p>
+<p><strong>What the article does not do.</strong> It does not compute a loop; there is no loop. It does not cancel contributions
+against each other; there are no contributions. It states the coefficient, the beta function and the exactness of the
+zero.</p>
+<h2 id="the-coefficient-formula">The Coefficient Formula</h2>
+<p>For a gauge theory with gauge group $G$, the one-loop coefficient is</p>
+<p>$$
+b_0=-\frac{11}{3}C_A+\frac{2}{3}\sum_f T_F+\frac{1}{3}\sum_s T_S ,
+$$</p>
+<p>where $C_A$ is the adjoint Casimir, $T_F$ the fermion index and $T_S$ the scalar index. The three terms are the
+gauge, fermion and scalar contributions.</p>
+<p>The formula is the display's. It is written here because the free layer is the display with the vertices deleted, and
+the deletion is visible term by term.</p>
+<p><strong>The gauge term.</strong> The term comes from the gauge self-interaction and the ghost loop. It is proportional to
+$C_A$. The free layer has deleted the gauge self-interaction, so the term is absent.</p>
+<p><strong>The fermion term.</strong> The term comes from the fermion loop with two gauge vertices. It is proportional to $T_F$ and
+to the number of fermions. The free layer has deleted the gauge vertex, so the term is absent.</p>
+<p><strong>The scalar term.</strong> The term comes from the scalar loop with two gauge vertices. It is proportional to $T_S$. The
+free layer has deleted the gauge vertex, so the term is absent.</p>
+<h2 id="the-three-contributions">The Three Contributions</h2>
+<p>Each contribution is a diagram.</p>
+<p><strong>The gauge contribution.</strong> A gauge boson loop with two external gauge legs and one triple-gauge vertex. The diagram
+has one loop and one vertex. The free layer has no triple-gauge vertex.</p>
+<p><strong>The fermion contribution.</strong> A fermion loop with two external gauge legs and two gauge vertices. The diagram has one
+loop and two vertices. The free layer has no gauge vertex.</p>
+<p><strong>The scalar contribution.</strong> A scalar loop with two external gauge legs and two gauge vertices. The diagram has one
+loop and two vertices. The free layer has no gauge vertex.</p>
+<p>The three diagrams are the three terms of the formula. Each is a loop with at least one vertex; the free layer has
+none.</p>
+<h2 id="the-free-layers-contributions">The Free Layer's Contributions</h2>
+<p>The free layer's contributions are zero, and the zero is not a cancellation.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>contribution</th>
+<th>the diagram</th>
+<th>the free layer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge</td>
+<td>one loop, one triple-gauge vertex</td>
+<td>no vertex, so zero</td>
+</tr>
+<tr>
+<td>fermion</td>
+<td>one loop, two gauge vertices</td>
+<td>no vertex, so zero</td>
+</tr>
+<tr>
+<td>scalar</td>
+<td>one loop, two gauge vertices</td>
+<td>no vertex, so zero</td>
+</tr>
+</tbody>
+</table></div>
+<p>The zero is structural. It is not the statement that the three terms cancel; it is the statement that each term is
+absent. The distinction matters because a cancellation would be a fine-tuning of the matter content, and the free
+layer's zero is not a fine-tuning.</p>
+<p>The free layer's coefficient is therefore</p>
+<p>$$
+b_0=0+0+0=0 .
+$$</p>
+<p>The arithmetic is trivial, and the triviality is the point.</p>
+<h2 id="the-zero">The Zero</h2>
+<p>The coefficient is zero:</p>
+<p>$$
+b_0=0 .
+$$</p>
+<p>The zero is the residue of the counterterm. In the display the counterterm cancels the divergence of the loop; in the
+free layer there is no loop and no counterterm, so the residue is zero.</p>
+<p>The zero is not the statement that the theory is finite. The free layer has one divergence, the vacuum energy, and
+the Regulator rung removes it by normal ordering. The zero is the statement that the coupling's divergence is absent,
+because the coupling is absent.</p>
+<h2 id="the-beta-function">The Beta Function</h2>
+<p>The beta function is the derivative of the coupling with respect to the scale:</p>
+<p>$$
+\beta(g)=\mu\frac{\mathrm dg}{\mathrm d\mu}
+=b_0g^3+b_1g^5+\cdots .
+$$</p>
+<p>In the free layer (g=0), so</p>
+<p>$$
+\beta(0)=0 .
+$$</p>
+<p>The vanishing is not a cancellation of the terms; it is the statement that every term carries a power of (g), and
+(g) is zero. The beta function is zero at the free layer's coupling, and the coupling does not run.</p>
+<p>The statement is exact. There is no scale at which the free layer's coupling becomes nonzero, because there is no
+coupling. The question "what does the coupling run to?" has no answer, and the absence of an answer is the case's
+content.</p>
+<h2 id="the-exactness">The Exactness</h2>
+<p>The zero is structural. A display can have $b_0=0$ for a special matter content, and that zero is a cancellation: the
+gauge term is cancelled by the fermion and scalar terms. The free layer's zero is not that. It is the statement that
+each term is absent, not that the terms cancel.</p>
+<p>The distinction is visible in the ledger. A cancellation would have three nonzero entries summing to zero; the free
+layer has three zero entries. The arithmetic is different, and the difference is the case's.</p>
+<p>The exactness is the reason the zero coefficient is a rung of its own. The No Running rung states the observable
+consequence; this rung states the structural reason.</p>
+<h2 id="the-counterterm">The Counterterm</h2>
+<p>The counterterm is the local term that cancels the divergence:</p>
+<p>$$
+\mathcal L_{\mathrm{ct}}=-\frac{b_0}{16\pi^2}\frac{1}{\epsilon}\tfrac14F_{\mu\nu}F_{\mu\nu}.
+$$</p>
+<p>In the free layer (b_0=0), so the counterterm is zero. The field strength renormalisation is also zero, because the
+fermion and scalar loops that would produce it need a vertex.</p>
+<p>The absence of the counterterm is the statement that the free layer's couplings are not renormalised. The masses are
+not renormalised either, because the mass renormalisation needs a Yukawa or gauge vertex. The free layer's parameters
+are the bare parameters, and they are the physical ones.</p>
+<h2 id="the-anomalous-dimension">The Anomalous Dimension</h2>
+<p>The anomalous dimension is the derivative of the field's wave-function renormalisation:</p>
+<p>$$
+\gamma=\frac12\mu\frac{\mathrm d\ln Z}{\mathrm d\mu}.
+$$</p>
+<p>In the free layer $Z=1$, because there is no loop to renormalise the field. Therefore</p>
+<p>$$
+\gamma=0 .
+$$</p>
+<p>The fields do not scale anomalously. The statement is the field's version of the zero coefficient: the free layer's
+fields are the bare fields, and their scaling is the classical one.</p>
+<h2 id="the-ledger">The Ledger</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>column</th>
+<th>the display</th>
+<th>the free layer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge contribution</td>
+<td>nonzero</td>
+<td>zero</td>
+</tr>
+<tr>
+<td>fermion contribution</td>
+<td>nonzero</td>
+<td>zero</td>
+</tr>
+<tr>
+<td>scalar contribution</td>
+<td>nonzero</td>
+<td>zero</td>
+</tr>
+<tr>
+<td>$b_0$</td>
+<td>nonzero</td>
+<td>zero</td>
+</tr>
+<tr>
+<td>$\beta(g)$</td>
+<td>nonzero</td>
+<td>zero</td>
+</tr>
+<tr>
+<td>counterterm</td>
+<td>nonzero</td>
+<td>zero</td>
+</tr>
+<tr>
+<td>anomalous dimension</td>
+<td>nonzero</td>
+<td>zero</td>
+</tr>
+</tbody>
+</table></div>
+<p>The ledger is the case's coupling content. Every entry is zero, and every zero has the same reason: the vertex is
+absent.</p>
+<h2 id="five-checks">Five Checks</h2>
+<p><strong>The contribution check.</strong> The gauge, fermion and scalar contributions are each zero, because each needs a vertex.
+The check is the diagram.</p>
+<p><strong>The coefficient check.</strong> (b_0=0+0+0=0). The check is the arithmetic.</p>
+<p><strong>The beta check.</strong> (\beta(0)=0), because every term carries a power of (g). The check is the evaluation.</p>
+<p><strong>The counterterm check.</strong> The counterterm is zero, because the coefficient is zero. The check is the residue.</p>
+<p><strong>The anomalous-dimension check.</strong> $Z=1$ and $\gamma=0$, because there is no loop. The check is the wave function.</p>
+<h2 id="the-zeros-radius">The Zero's Radius</h2>
+<p>The zero coefficient's radius is the coupling's absence.</p>
+<p><strong>Inside the radius.</strong> The masses, the propagators and the free flows. These do not need a running coupling.</p>
+<p><strong>Outside the radius.</strong> The running coupling, the asymptotic freedom, the Landau pole and every scale-dependent
+statement about a coupling. The free layer has no coupling, so these are outside.</p>
+<p><strong>The boundary.</strong> The boundary is the coupling. A quantity built from a coupling is outside; a quantity built from a
+mass is inside.</p>
+<h2 id="summary">Summary</h2>
+<p>The free layer's one-loop coefficient is zero, because every contribution needs a vertex and the free layer has no
+vertex. The beta function is zero, the counterterm is zero and the anomalous dimension is zero. The zero is
+structural, not a cancellation, and it is the reason the free layer's couplings do not run.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$b_0$</td>
+<td>the one-loop coefficient</td>
+</tr>
+<tr>
+<td>$\beta(g)$</td>
+<td>the beta function</td>
+</tr>
+<tr>
+<td>$C_A,T_F,T_S$</td>
+<td>the Casimir and indices</td>
+</tr>
+<tr>
+<td>$Z$</td>
+<td>the wave-function renormalisation</td>
+</tr>
+<tr>
+<td>$\gamma$</td>
+<td>the anomalous dimension</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>David J. Gross and Frank Wilczek, “Ultraviolet Behavior of Non-Abelian Gauge Theories,” <em>Physical Review Letters</em> 30 (1973), for asymptotic freedom and the one-loop coefficient.</li>
+<li>H. David Politzer, “Reliable Perturbative Results for Strong Interactions?”, <em>Physical Review Letters</em> 30 (1973), for the same coefficient.</li>
+<li>Michael E. Peskin and Daniel V. Schroeder, <em>An Introduction to Quantum Field Theory</em> (Addison-Wesley, 1995), for the beta function and the counterterm.</li>
+<li>Steven Weinberg, <em>The Quantum Theory of Fields</em>, vol. II (Cambridge University Press, 1996), for the renormalisation group and the anomalous dimension.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

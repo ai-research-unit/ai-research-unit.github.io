@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Chain of the Free Layer: The Gaussian Functional and the Four Propagators — Biquaternion Universe</title>
+  <meta name="description" content="The question. The Promotion article gives the operators and the Fock space; the Diagram article states that there is no diagram. What is the object that…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-chain-of-the-free-layer-the-gaussian-functional-and-the-four-propagators"><strong>The Chain of the Free Layer: The Gaussian Functional and the Four Propagators</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-chain-of-the-free-layer-the-gaussian-functional-and-the-four-propagators_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The Promotion article gives the operators and the Fock space; the Diagram article states that there
+is no diagram. What is the object that computes the correlators between the two? The object is the generating
+functional, and for the free layer it is a Gaussian. The question is why the Gaussian is exact, what its inverse is,
+and why the chain stops at the propagator.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+Z[J]=Z[0]\exp\left(-\frac{i}{2\hbar}\int J\Delta J\right),
+\qquad
+\Delta=K^{-1},
+\qquad
+G_n=\text{the Gaussian moments}.\;}
+$$</p>
+<p>The free generating functional is a Gaussian; the propagators are its four inverses; the correlators are the Gaussian
+moments; and the connected part beyond the propagator is zero, because there is no vertex.</p>
+<p><strong>Where the result sits.</strong>
+This is the seventh rung. <a href="the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html">The Promotion
+rung</a> gives the
+operators; this rung builds the functional and inverts it; <a href="the-empty-diagram-the-free-s-matrix-and-why-there-is-no-cross-section.html">the Diagram
+rung</a> states that there is no
+diagram. The chain is short because the layer has no interaction.</p>
+<p><strong>What the article does not do.</strong> It does not compute a scattering amplitude; there is none. It does not add a
+vertex or a loop. It writes the Gaussian, derives the four inverses, states Wick's theorem and proves the no-vertex
+statement.</p>
+<h2 id="the-generating-functional">The Generating Functional</h2>
+<p>The generating functional is the integral of the exponential of the action with a source:</p>
+<p>$$
+Z[J]=\int\mathcal D\phi\,\exp\left(\frac{i}{\hbar}\int\left(\mathcal L_0+J\phi\right)\right).
+$$</p>
+<p>For a quadratic action, the integral is Gaussian. Completing the square gives</p>
+<p>$$
+Z[J]=Z[0]\exp\left(-\frac{i}{2\hbar}\int J\Delta J\right),
+\qquad
+\Delta=K^{-1},
+$$</p>
+<p>where $K$ is the kinetic operator. The integral is exact because the action is quadratic; no loop expansion and no
+approximation is involved.</p>
+<p>For the fermion, the source is Grassmann and the integral gives the determinant and the inverse Dirac operator:</p>
+<p>$$
+Z[\bar\eta,\eta]=\int\mathcal D\bar\psi\mathcal D\psi\,
+\exp\left(\frac{i}{\hbar}\int\left(\bar\psi(i\gamma\partial-m)\psi+\bar\eta\psi+\bar\psi\eta\right)\right)
+=\det(i\gamma\partial-m)\exp\left(-\frac{i}{\hbar}\bar\eta\Delta_D\eta\right).
+$$</p>
+<p>For the vector, the source is a conserved current and the integral gives the inverse Maxwell or Proca operator.</p>
+<p>The generating functional is the chain's first object. The correlators are its functional derivatives:</p>
+<p>$$
+G_n(x_1,\dots,x_n)=\frac{1}{Z[0]}\frac{\delta^nZ[J]}{\delta J(x_1)\cdots\delta J(x_n)}\bigg|_{J=0}.
+$$</p>
+<h2 id="the-four-inverses">The Four Inverses</h2>
+<p>Each propagator is the inverse of a kinetic operator.</p>
+<p><strong>The Klein–Gordon.</strong> The operator is $m^2-\Box$, whose symbol is $m^2-k^2$, and the inverse in momentum space is</p>
+<p>$$
+\Delta_{\mathrm{KG}}(k)=\frac{i}{k^2-m^2+i\epsilon}.
+$$</p>
+<p><strong>The Dirac.</strong> The operator is $i\gamma\partial-m$, and the inverse is</p>
+<p>$$
+\Delta_{\mathrm{D}}(p)=\frac{i}{\gamma p-m+i\epsilon}.
+$$</p>
+<p><strong>The Maxwell.</strong> The operator is the transverse projector times $-\Box$, and the inverse is the transverse part
+divided by $k^2$:</p>
+<p>$$
+\Delta_{\mathrm{M},\mu\nu}(k)=\frac{-i}{k^2+i\epsilon}\left(\eta_{\mu\nu}-\frac{k_\mu k_\nu}{k^2}\right).
+$$</p>
+<p><strong>The Proca.</strong> The operator is the transverse projector times $m^2-\Box$, and the inverse is the transverse part
+divided by $k^2-m^2$:</p>
+<p>$$
+\Delta_{\mathrm{P},\mu\nu}(k)=\frac{-i}{k^2-m^2+i\epsilon}\left(\eta_{\mu\nu}-\frac{k_\mu k_\nu}{m^2}\right).
+$$</p>
+<p>The four inverses are the chain's output. They are the free layer's only amplitudes: every correlator is a product
+of propagators, and there is no other object.</p>
+<h2 id="wicks-theorem">Wick's Theorem</h2>
+<p>The correlators are the Gaussian moments. The theorem is the statement that every correlator is the sum over
+pairings of propagators:</p>
+<p>$$
+\langle\phi(x_1)\cdots\phi(x_{2n})\rangle
+=\sum_{\text{pairings}}\Delta(x_{i_1}-x_{j_1})\cdots\Delta(x_{i_n}-x_{j_n}).
+$$</p>
+<p><strong>The two-point function.</strong> $\langle\phi(x)\phi(y)\rangle=\Delta(x-y)$.</p>
+<p><strong>The four-point function.</strong> The sum of the three pairings.</p>
+<p><strong>The odd correlators.</strong> Zero, because the Gaussian is even.</p>
+<p>The theorem is the free layer's whole diagrammatic content. There is no vertex, so there is no connected part beyond
+the propagator. A connected diagram with more than two external legs would need a vertex, and the free layer has none.</p>
+<h2 id="no-vertex">No Vertex</h2>
+<p>The connected part of the correlator is the sum of the connected diagrams. A connected diagram beyond the propagator
+needs a vertex, and the free layer has none. The connected part is therefore zero.</p>
+<p>The statement is exact, not an approximation. It is the diagrammatic face of the deletion that defines the case. In
+the display the connected part is the sum of the tree and loop diagrams; in the free layer the sum has one term, the
+propagator, and the term is the whole.</p>
+<p>The no-vertex statement also fixes the S-matrix. The S-matrix is the identity plus the connected amputated
+correlator; the connected part is zero; the S-matrix is the identity. The next rung states the consequence: there is
+no cross section.</p>
+<h2 id="the-effective-action">The Effective Action</h2>
+<p>The effective action is the Legendre transform of the generating functional:</p>
+<p>$$
+\Gamma[\phi]=\int J\phi-\ln Z[J],
+\qquad
+\phi=\frac{\delta\ln Z}{\delta J}.
+$$</p>
+<p>For the free layer the effective action is the classical action:</p>
+<p>$$
+\Gamma[\phi]=S_0[\phi].
+$$</p>
+<p>The equality is exact because the Gaussian integral has no quantum correction beyond the determinant, and the
+determinant is a constant that the normalisation removes. The one-loop correction is the logarithm of the
+determinant; in the free layer it is the vacuum energy, and it is removed by normal ordering.</p>
+<p>The effective action is the chain's last object. It is the classical action, and the statement that it is the
+classical action is the statement that the free layer has no quantum correction to its dynamics.</p>
+<h2 id="five-checks">Five Checks</h2>
+<p><strong>The Gaussian check.</strong> The generating functional is a Gaussian; the integral is exact because the action is
+quadratic. The check is the exponent.</p>
+<p><strong>The inverse check.</strong> Each propagator inverts its kinetic operator. The check is $K\Delta=1$.</p>
+<p><strong>The pole check.</strong> Each propagator's pole is the mass shell. The check is the dispersion.</p>
+<p><strong>The moment check.</strong> The correlators are the Gaussian moments; Wick's theorem holds. The check is the pairing sum.</p>
+<p><strong>The no-vertex check.</strong> The connected part beyond the propagator is zero; the effective action is the classical
+action. The check is the diagram count.</p>
+<h2 id="the-determinant-and-the-vacuum-energy">The Determinant and the Vacuum Energy</h2>
+<p>The Gaussian integral gives a determinant:</p>
+<p>$$
+Z[0]=\det(K)^{-1/2}
+$$</p>
+<p>for a boson and $\det(K)$ for a fermion. The determinant is the product of the eigenvalues, and its logarithm is the
+vacuum energy:</p>
+<p>$$
+E_0=-\frac{1}{2}\sum_k\ln\omega_k^2 .
+$$</p>
+<p>The sum diverges, and normal ordering removes it. The finite remainder is the Casimir difference.</p>
+<p>The determinant is the chain's one quantum correction. It is a constant, so it does not affect the correlators; it
+affects the vacuum energy. The next rung states the divergence and the subtraction.</p>
+<h2 id="summary">Summary</h2>
+<p>The free generating functional is a Gaussian, the propagators are its four inverses, and the correlators are the
+Gaussian moments. There is no vertex, so the connected part beyond the propagator is zero, the S-matrix is the
+identity and the effective action is the classical action.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$Z[J]$</td>
+<td>the generating functional</td>
+</tr>
+<tr>
+<td>$J$</td>
+<td>the source</td>
+</tr>
+<tr>
+<td>$\Delta$</td>
+<td>the propagator</td>
+</tr>
+<tr>
+<td>$K$</td>
+<td>the kinetic operator</td>
+</tr>
+<tr>
+<td>$\Gamma[\phi]$</td>
+<td>the effective action</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Michael E. Peskin and Daniel V. Schroeder, <em>An Introduction to Quantum Field Theory</em> (Addison-Wesley, 1995), for the Gaussian functional and the propagators.</li>
+<li>Steven Weinberg, <em>The Quantum Theory of Fields</em>, vol. II (Cambridge University Press, 1996), for the generating functional and Wick's theorem.</li>
+<li>Matthew D. Schwartz, <em>Quantum Field Theory and the Standard Model</em> (Cambridge University Press, 2014), for the free correlators and the four propagators.</li>
+<li>The internal note <em>Reducing the Complete Standard Model Density to Its Cases</em>, for the free-layer density that the functional inverts.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

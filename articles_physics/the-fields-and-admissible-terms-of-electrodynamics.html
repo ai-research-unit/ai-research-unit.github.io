@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fields and Admissible Terms of Electrodynamics: The Photon, the Charged Fermions, and the Dimension-Four List — Biquaternion Universe</title>
+  <meta name="description" content="What this article is. The fields slot of Biquaternion Universe Electrodynamics. It fixes the content, the representation and the terms allowed at…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fields-and-admissible-terms-of-electrodynamics-the-photon-the-charged-fermions-and-the-dimension-four-list"><strong>The Fields and Admissible Terms of Electrodynamics: The Photon, the Charged Fermions, and the Dimension-Four List</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-fields-and-admissible-terms-of-electrodynamics_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>What this article is.</strong> The fields slot of <em>Biquaternion Universe Electrodynamics</em>. It fixes the content, the
+representation and the terms allowed at dimension four. It is the first filter the category applies, and every later
+slot reads only what survives it.</p>
+<p><strong>The claim.</strong> The category has one massless vector, the photon; one Dirac field per charged fermion; and, if the
+scalar is kept, one charged complex singlet. The gauge group is $U(1)_{\mathrm{em}}$, every representation is
+one-dimensional, and the charge is the representation's label. At dimension four the list is six structures long, and
+the short list is the category's content.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\mathcal L^{(4)}=-\tfrac14 F_{\mu\nu}F_{\mu\nu}
++\sum_{f\in\mathrm{ch}}\bar\psi_f\,i\gamma_\mu D_\mu\psi_f
+-\sum_{f\in\mathrm{ch}}m_f\bar\psi_f\psi_f
++\bigl[(D_\mu\Xi)^{\natural}(D_\mu\Xi)-m_0^{2}\Xi^{\natural}\Xi
+-\tfrac{\varpi_{\mathrm{cpl}}}{4}\bigl(\mathrm{Sc}(\Xi^{\natural}\Xi)\bigr)^{2}\bigr]
+\;}
+$$</p>
+<p>with $D_\mu=\partial_\mu+\frac{2\pi iϙ}{h}A_\mu$ the one covariant derivative and $ϙ$ the one charge.</p>
+<p><strong>What it does not do.</strong> It does not write the coefficients into an action, and it does not vary anything. The
+density slot does both. This article states what may appear and why nothing else may.</p>
+<h2 id="the-content">The Content</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>spin</th>
+<th>mass</th>
+<th>charge</th>
+<th>on-shell states</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>photon $A_\mu$</td>
+<td>$1$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>two, transverse</td>
+</tr>
+<tr>
+<td>fermion $\psi_f$</td>
+<td>$\tfrac12$</td>
+<td>$m_f$</td>
+<td>$ϙQ_f$</td>
+<td>two, the two helicities</td>
+</tr>
+<tr>
+<td>scalar $\Xi$ (optional)</td>
+<td>$0$</td>
+<td>$m_0$</td>
+<td>$ϙ$</td>
+<td>two, particle and antiparticle</td>
+</tr>
+</tbody>
+</table></div>
+<p>The photon is the Maxwell field and not the Proca field: no $A_\mu A_\mu$ term is admitted, so the masslessness is the
+absence of a row and not the tuning of a coefficient. The fermions are Dirac fields, one per charged species. The
+scalar is a complex singlet, kept because the abelian sector can carry it and because the projection of the Standard
+Model's scalar doublet onto its charged component is a singlet. There is no $\mathrm{SU}(2)$ doublet, no colour
+triplet, no generation matrix, no Yukawa coupling and no right-handed neutrino.</p>
+<p><strong>What the content is not.</strong> It is not the Standard Model's content with names deleted. The projection that produces
+this category keeps one unbroken abelian factor and the fields charged under it, and deletes everything the factor
+does not see. <a href="electromagnetism-as-a-particular-case-of-the-smeft-lagrangian-the-projection-the-decoupling-and-the-boundary-of-the-category.html">Electromagnetism as a Particular Case of the SMEFT Lagrangian</a>
+performs the deletion row by row and counts the survivors; this article takes the survivors as its content and asks
+what they may write.</p>
+<h2 id="the-group-and-the-representation">The Group and the Representation</h2>
+<p>The group is $U(1)_{\mathrm{em}}$. Its irreducible representations are one-dimensional, and a representation is a
+single rational number in units of the charge quantum: the field of charge $Q_f$ transforms as
+$\psi_f\mapsto e^{2\pi iQ_f\theta/h}\psi_f$ under the phase $e^{2\pi i\theta/h}$. There is no multiplet, no
+off-diagonal generator and no mixing of species.</p>
+<p><strong>Three consequences, once.</strong> The structure constants vanish, so there is no adjoint representation and no adjoint
+trace; the field strength is $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$ with no commutator; and the gauge
+field is neutral, so the photon does not carry the charge it mediates. Every later count in the category is a
+consequence of these three lines, and <a href="the-census-rule-of-electrodynamics-one-charge-matrix-and-the-four-term-list.html">The Census Rule of Electrodynamics</a>
+turns them into a counting rule.</p>
+<p><strong>Why the photon is in the same list as the fermions.</strong> The photon is the connection of the factor and the fermions
+are its charged modules. The connection is not a module: it has no charge and no mass, and it enters the density only
+through its curvature. A reader who looks for the photon's mass row will not find one, and <a href="the-photon-as-the-unbroken-mixture.html">The Photon as the Unbroken Mixture</a>
+states the other half of the same fact, that the photon of this category is a mixture of neutral connections of a
+larger group before the projection.</p>
+<h2 id="the-dimension-four-list">The Dimension-Four List</h2>
+<p>Six structures, counted once each.</p>
+<p><strong>The curvature.</strong> $F_{\mu\nu}F_{\mu\nu}$ is one structure. Its coefficient is fixed by the normalisation of $A_\mu$,
+so it carries no parameter: the residue of the field rescaling is the charge, and the charge is counted at the vertex.
+The $-$ sign in front is the choice that makes the energy positive.</p>
+<p><strong>The fermion kinetic term.</strong> $\bar\psi_f i\gamma_\mu D_\mu\psi_f$ is one structure per species, and the derivative
+contains the charge. Its coefficient is fixed by the normalisation of $\psi_f$. Expanding the derivative separates
+the free kinetic term from the vertex,
+$$
+\bar\psi_f i\gamma_\mu D_\mu\psi_f
+=\bar\psi_f i\gamma_\mu\partial_\mu\psi_f
+-\frac{2\pi ϙ}{h}\bar\psi_f\gamma_\mu A_\mu Q_f\psi_f ,
+$$
+and the second term is the whole interaction of the category. The equality of the charge in the derivative and the
+charge in the vertex is not an assumption: it is what one derivative with one coefficient means, and
+<a href="the-density-and-the-action-of-electrodynamics.html">The Density and the Action of Electrodynamics</a> states it as the
+minimal-coupling theorem.</p>
+<p><strong>The fermion mass.</strong> $\bar\psi_f\psi_f$ is one structure per species, with coefficient $m_f$. Nine charged species
+give nine masses. The mass is the only term that pairs the two chiralities, and it is the reason the free fermion's
+two helicities are not separately conserved.</p>
+<p><strong>The scalar terms.</strong> Three structures: the kinetic $(D_\mu\Xi)^{\natural}(D_\mu\Xi)$, the mass $\Xi^{\natural}\Xi$, and
+the quartic $\bigl(\mathrm{Sc}(\Xi^{\natural}\Xi)\bigr)^{2}$. The quartic is written with the scalar part because the
+singlet's only invariant quartic is the square of its norm. Two parameters, $m_0$ and $\varpi_{\mathrm{cpl}}$.</p>
+<p><strong>The count.</strong> Six structures for one fermion species, and $2N_f+4$ structures for $N_f$ species with the scalar
+kept: one curvature, $N_f$ kinetic terms, $N_f$ masses, three scalar terms. The parameters are $N_f$ masses, $m_0$,
+$\varpi_{\mathrm{cpl}}$ and the charge $ϙ$: $N_f+3$ numbers, twelve when $N_f=9$ and the scalar is kept, of which ten
+survive the projection's rotation. <a href="the-complete-action-of-electrodynamics-the-integral-of-the-density.html">The Complete Action of Electrodynamics</a>
+integrates the list.</p>
+<h2 id="the-charge-table">The Charge Table</h2>
+<p>The charges are the projection's and the table is fixed once the hypercharges are.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>species</th>
+<th>$Q_f$</th>
+<th>the rows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$u,c,t$</td>
+<td>$+\tfrac23$</td>
+<td>kinetic and mass, one per flavour</td>
+</tr>
+<tr>
+<td>$d,s,b$</td>
+<td>$-\tfrac13$</td>
+<td>kinetic and mass, one per flavour</td>
+</tr>
+<tr>
+<td>$e,\mu,\tau$</td>
+<td>$-1$</td>
+<td>kinetic and mass, one per flavour</td>
+</tr>
+<tr>
+<td>$\nu_e,\nu_\mu,\nu_\tau$</td>
+<td>$0$</td>
+<td>none: the photon does not see them</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the table fixes.</strong> The proton is $uud$, so its charge is $\tfrac23+\tfrac23-\tfrac13=+1$; the neutron is
+$udd$, so $\tfrac23-\tfrac13-\tfrac13=0$; the hydrogen atom is neutral because $-1$ cancels $+1$. The composite
+charges are sums of three entries, and the neutrality of matter is the same table read twice.</p>
+<p><strong>What the table does not fix.</strong> It does not fix the masses: the entry depends on the charge class and not on the
+flavour, so $u$, $c$ and $t$ share $+\tfrac23$ and differ only in $m_f$. It does not fix $ϙ$'s value, which is the
+measurement's, and it does not admit a flavour-changing coupling, because $Q$ is diagonal and the photon is neutral.
+<a href="the-qed-piece-one-charge-matrix-and-the-charge-table-it-fixes.html">The QED Piece</a> reads the same table from the
+Standard Model's side.</p>
+<h2 id="the-forbidden-terms">The Forbidden Terms</h2>
+<p>The terms the category cannot write, with the reason for each. The distinction between <em>forbidden by the group</em> and
+<em>forbidden by the truncation</em> is the boundary of the category, and it is a theorem rather than a taste.</p>
+<p><strong>By the group.</strong></p>
+<ul>
+<li><strong>The $AA$ vertex.</strong> The abelian structure constants vanish, so no term cubic or quartic in $A_\mu$ alone is gauge
+  invariant. There is no gauge self-coupling, and the Maxwell equation is linear in $A_\mu$.</li>
+<li><strong>$F^{3}$.</strong> The trace of a product of three abelian field strengths vanishes, and in four dimensions the only
+  gauge-invariant four-form built from $F$ alone is $F\wedge F$.</li>
+<li><strong>A photon mass $A_\mu A_\mu$.</strong> It breaks the local phase and would make the longitudinal mode physical.</li>
+<li><strong>A separate axial coupling.</strong> A parity-odd vertex requires the axial current to be gauged, and
+  $U(1)_{\mathrm{em}}$ is vector-like.</li>
+</ul>
+<p><strong>By the truncation.</strong></p>
+<ul>
+<li><strong>$F^{4}$ and $(F\tilde F)^{2}$.</strong> Dimension eight. They are the Euler–Heisenberg structures, loop-induced, and
+  <a href="the-electrodynamic-effective-theory-euler-heisenberg-the-derivative-cut-and-the-media-background.html">The Electrodynamic Effective Theory</a>
+  computes their coefficients.</li>
+<li><strong>The four-fermion operators.</strong> Dimension six.</li>
+<li><strong>$\bar\psi\sigma_{\mu\nu}F_{\mu\nu}\psi$.</strong> Dimension five; it is the anomalous magnetic moment's operator and its
+  coefficient is a loop effect.</li>
+<li><strong>The scalar's $\Xi^{6}$ and $|\Xi|^{6}$.</strong> Dimension six.</li>
+</ul>
+<p><strong>The one term that is neither.</strong> $F\tilde F$ is gauge invariant, Lorentz invariant and dimension four, so the group
+does not forbid it. It is a total derivative, $\partial_\mu(\epsilon_{\mu\nu\rho\sigma}A_\nu F_{\rho\sigma})$, so it
+contributes nothing to the equations of motion in a topologically trivial sector. Its coefficient is the $\theta$
+angle, which the projection omits, and the omission is recorded rather than denied; the corpus states the same
+omission in <a href="the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html">The Electromagnetic Projection</a>.</p>
+<h2 id="the-ledger">The Ledger</h2>
+<p>Read against the display's rows, the category keeps twenty:</p>
+<p>$$
+20=1+9+1+9 ,
+$$</p>
+<p>the curvature, the nine charged kinetic terms, the one abelian vertex and the nine charged masses. The parameters
+are ten: nine masses and one charge, with the $\theta$ angle omitted; the two scalar parameters are counted only when
+the scalar is kept, and then the ledger is the one <a href="the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html">De-Gauging</a>
+reads from the other side.</p>
+<p><strong>The rows that do not survive, by reason.</strong> The colour rows go with the colour group; the weak rows go with the
+doublet; the Higgs rows go with the doublet's second component; the Yukawa rows go with the doublet; the ghost rows go
+with the non-abelian fixing, of which the abelian sector needs none; the four-fermion rows are dimension six; and the
+gravitational row is not in the display at all. Each absence is a theorem about the projection, and the article that
+would have carried it is named in <a href="electromagnetism-as-a-particular-case-of-the-smeft-lagrangian-the-projection-the-decoupling-and-the-boundary-of-the-category.html">The Electromagnetism as a Particular Case</a>'s
+table of absences.</p>
+<h2 id="the-engineering-dimensions">The Engineering Dimensions</h2>
+<p>Every step below is a count of powers of length, and the count begins with the fields. The table is the one the
+census rule reads, and it is worth seeing once in the category itself.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>dimension</th>
+<th>consequence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A_\imath$</td>
+<td>$1$</td>
+<td>only $F^{2}$ reaches four; $A^{2}$ is two, $A^{4}$ is four but not invariant</td>
+</tr>
+<tr>
+<td>$\psi_f$</td>
+<td>$\tfrac32$</td>
+<td>a bilinear is three, so exactly one derivative or one mass is available</td>
+</tr>
+<tr>
+<td>$\Xi$</td>
+<td>$1$</td>
+<td>a bilinear is two, so two derivatives or a squared mass; a quartic is four</td>
+</tr>
+<tr>
+<td>$\partial_\imath$</td>
+<td>$1$</td>
+<td>each derivative spends one unit</td>
+</tr>
+<tr>
+<td>$F_{\imath\jmath}$</td>
+<td>$2$</td>
+<td>two of them make four, and no more fit</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the fermion is the awkward one.</strong> Its dimension is a half-integer, so no product of fermion bilinears alone can
+reach four: $(\bar\psi\psi)^{2}$ is six and $(\bar\psi\gamma_\imath\psi)^{2}$ is six. The fermion can only appear in
+pairs $\bar\psi\ldots\psi$, and the ellipsis must have dimension one — one derivative, one mass, or one power of a
+scalar. That is the structural reason the fermion's list is two rows long and not more, and the reason the four-fermion
+operators sit at dimension six rather than four.</p>
+<p><strong>Why the photon has one row.</strong> Its dimension is one and its index is one. To make a scalar, the index must be
+contracted with another index, and the only objects carrying one are $\partial_\imath$ and $A_\imath$. The first
+gives $A^{2}$ at dimension two (a mass) and $A\partial A$ at dimension three (gauge dependent); the second derivative
+gives $F^{2}$ at four. Since $A_\imath$ enters the matter sector only through the product
+$\frac{2\piϙ}{h}A_\imath$, whose dimension is one, the same count applies to the interaction: one curvature squared
+and nothing else.</p>
+<p><strong>What the count forecloses before any symmetry argument.</strong> $A^{3}$ is dimension three, $A^{5}$ is five, and there
+is no dimension-three or dimension-five scalar built from $A_\imath$ alone with a free index contracted properly
+except through $F$ or $\partial\cdot A$. The group argument then removes what the count allowed, and the two filters
+— dimension and gauge — are applied in that order in the census rule.</p>
+<h2 id="the-vertex-expanded-twice">The Vertex, Expanded Twice</h2>
+<p>The one interaction of the category is the derivative's expansion, and expanding it twice is worth doing because the
+second expansion is the seagull and the seagull is where a naive count goes wrong.</p>
+<p><strong>The first expansion.</strong> With $D_\imath=\partial_\imath+\frac{2\pi iϙ}{h}A_\imath$ and the charge matrix inserted,</p>
+<p>$$
+\bar\psi_f\,i\gamma_\imath D_\imath\psi_f
+=\bar\psi_f\,i\gamma_\imath\partial_\imath\psi_f
+-\frac{2\piϙ}{h}\bar\psi_f\gamma_\imath A_\imath Q_f\psi_f ,
+$$</p>
+<p>so the vertex's coefficient is $\frac{2\piϙ}{h}Q_f$, and its sign is fixed by the sign inside the derivative. The
+vertex is a three-point structure: one photon, one fermion, one antifermion.</p>
+<p><strong>The second expansion: the scalar.</strong> For the scalar the derivative is the same, but its square contributes two
+structures rather than one:</p>
+<p>$$
+(D_\imath\Xi)^{\natural}(D_\imath\Xi)
+=(\partial_\imath\Xi)^{\natural}(\partial_\imath\Xi)
++\frac{2\piϙ}{h}A_\imath\bigl[\Xi^{\natural}i\overleftrightarrow{\partial}_\imath\Xi\bigr]
++\Bigl(\frac{2\piϙ}{h}\Bigr)^{2}A_\imath A_\imath\,\Xi^{\natural}\Xi ,
+$$</p>
+<p>with $\Xi^{\natural}i\overleftrightarrow{\partial}<em>\imath\Xi=\Xi^{\natural}i\partial</em>\imath\Xi-(\partial_\imath
+\Xi^{\natural})i\Xi$. The middle term is the scalar's three-point vertex, with a momentum factor where the fermion's
+has none; the last is the <strong>seagull</strong>, a four-point structure with two photons and no derivative.</p>
+<p><strong>Why the seagull is not a new row.</strong> It is the second-order term of one expansion, so its coefficient is fixed by the
+vertex's: there is no independent parameter. A reader who counts it as a separate structure with its own coefficient
+has counted the Taylor series' second term as a new function.</p>
+<p><strong>Why the fermion has no seagull.</strong> The fermion's vertex carries no momentum factor, so the second-order term is
+$\bar\psi\gamma A\gamma A\psi$, which is dimension six and is not part of the dimension-four list. The asymmetry
+between the two matter carriers is the same asymmetry that gave the scalar three slots and the fermion two.</p>
+<h2 id="the-composites">The Composites</h2>
+<p>The table above lists the charges by species. The composite arithmetic is worth one display because it is the check
+that the entries are consistent with the bound states the theory is supposed to describe.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>hadron</th>
+<th>content</th>
+<th>the sum</th>
+<th>charge</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>proton</td>
+<td>$uud$</td>
+<td>$\tfrac23+\tfrac23-\tfrac13$</td>
+<td>$+1$</td>
+</tr>
+<tr>
+<td>neutron</td>
+<td>$udd$</td>
+<td>$\tfrac23-\tfrac13-\tfrac13$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$\pi^{+}$</td>
+<td>$u\bar d$</td>
+<td>$\tfrac23+\tfrac13$</td>
+<td>$+1$</td>
+</tr>
+<tr>
+<td>$K^{+}$</td>
+<td>$u\bar s$</td>
+<td>$\tfrac23+\tfrac13$</td>
+<td>$+1$</td>
+</tr>
+<tr>
+<td>$\Delta^{++}$</td>
+<td>$uuu$</td>
+<td>$3\cdot\tfrac23$</td>
+<td>$+2$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the table establishes.</strong> The charge of a bound state is the sum of its constituents' entries, with an
+antiquark's entry the negative of its quark's. That is the statement that the charge is additive, which is the
+statement that the gauge group is abelian: a non-abelian charge would not add, because the generators would not
+commute.</p>
+<p><strong>What the table does not establish.</strong> It does not establish that the bound states exist. The category has no confining
+dynamics — the photon's coupling is weak at low energy and there is no colour — so the proton is a state of a
+different category, and the table is a consistency check on the charges and not a derivation of the spectrum.</p>
+<p><strong>The neutrality of matter.</strong> A hydrogen atom is $uud$ plus an electron: $+1-1=0$. A neutron is neutral by the same
+arithmetic. The two facts are one fact read twice, and it is the reason the photon's masslessness is compatible with
+the existence of neutral bulk matter: a massive photon would give the atom a residual long-range interaction, and the
+measurement of that interaction's absence is the measurement of the photon's mass.</p>
+<h2 id="the-row-conventions">The Row Conventions</h2>
+<p>The same twenty rows can be counted as structures or as diagram rows, and the difference between the two counts is a
+bookkeeping statement about what a row is.</p>
+<p><strong>From the display.</strong> Twenty rows survive the projection: $1$ curvature, $9$ charged kinetic terms, $1$ abelian
+vertex, $9$ charged masses. The parameters are ten: nine masses and the charge. The $\theta$ angle is omitted, the two
+scalar parameters are dropped with the scalar, and the ghost, colour, weak, Yukawa and four-fermion rows are gone with
+the structures that carried them.</p>
+<p><strong>From the category's density.</strong> The same content written with the scalar kept is $2N_f+4=22$ structures and
+$N_f+3=12$ parameters; with the scalar dropped and the vertex counted as a row it is $1+18+1=20$ rows and $10$
+parameters. The two routes agree because the category's density is the display's projection, and the census rule is
+the arithmetic that shows it.</p>
+<p><strong>Why the vertex is a row in one count and a piece of a row in the other.</strong> In the density the vertex is the kinetic
+term's expansion and carries no independent coefficient; in the display it is printed separately because the diagram
+slot needs a line to point at. A count of <em>structures</em> therefore gives $2N_f+4$, and a count of <em>diagram rows</em> gives
+$2N_f+2$. Both are correct counts of different things, and the corpus prints both so that a reader can check either.</p>
+<p><strong>The residual check.</strong> The parameter count is the sharper of the two. Whatever the row convention, the parameters are
+ten after the projection, and ten is $9$ masses plus $1$ charge. A count that gave eleven would have admitted a
+parameter the projection does not, and a count that gave nine would have lost a mass.</p>
+<h2 id="what-the-free-layer-deletes">What the Free Layer Deletes</h2>
+<p>The free layer is the same content with the charge set to zero, and the deletion is worth stating because it fixes what
+the category is.</p>
+<p><strong>One number.</strong> Setting $ϙ=0$ removes the vertex, the current and the covariant derivative's second term, and leaves
+the Maxwell and Dirac kinetic terms, the masses and the scalar's three. The rows that remain are the same rows; the
+coefficients are the same coefficients; the only thing that changes is that $A_\imath$ no longer appears anywhere
+except in its own curvature.</p>
+<p><strong>What survives the deletion.</strong> The photon, the fermions, the scalar, the nine masses, the scalar's two parameters and
+the free field equations. The free layer therefore has a photon and no charged particle, which is why it is called free
+and not neutral: a neutral particle would be one the photon does not see, and a free layer is one where the photon
+sees nothing at all.</p>
+<p><strong>What does not survive.</strong> The vertex, the source, the running, the anomalous magnetic moment, the vacuum polarisation,
+the Euler–Heisenberg term and every cross section. All of them are proportional to a positive power of $ϙ$, so all of
+them vanish exactly at $ϙ=0$.</p>
+<p><strong>Why the deletion is not a limit.</strong> The projection's charge is bounded by the couplings it is made of,
+$ϙ=g g_{\mathrm Y}/\sqrt{g^{2}+g_{\mathrm Y}^{2}}\le\min(g,g_{\mathrm Y})$, so a limit that sends the couplings to
+zero sends $ϙ$ to zero with them and deletes the gauge sector as well. The free layer is reached by deleting the vertex
+and not by taking a limit, and <a href="the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html">De-Gauging</a>
+states the complementarity: the two layers' row sets are disjoint in content and equal in cardinality.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The content. One vector, $N_f$ Dirac fields, one optional scalar; no other field.</li>
+<li>The photon mass. No $A_\mu A_\mu$ term, so the masslessness is structural.</li>
+<li>The group. $U(1)_{\mathrm{em}}$, all representations one-dimensional.</li>
+<li>The structure constants. Zero, so no adjoint and no self-coupling.</li>
+<li>The dimension-four list. Six structures for one species.</li>
+<li>The parameter count. $N_f+3$; twelve for $N_f=9$ with the scalar, ten after the rotation.</li>
+<li>The charge table. $+\tfrac23$, $-\tfrac13$, $-1$, $0$.</li>
+<li>The proton. $\tfrac23+\tfrac23-\tfrac13=+1$.</li>
+<li>The neutron. $\tfrac23-\tfrac13-\tfrac13=0$.</li>
+<li>The vertex. One, from expanding the one derivative.</li>
+<li>$F\tilde F$. Dimension four, a total derivative, coefficient $\theta$ omitted.</li>
+<li>The ledger. Twenty rows, $1+9+1+9$.</li>
+<li>The dimensions. $[A]=1$, $[\psi]=\tfrac32$, $[\Xi]=1$, $[F]=2$; every row totals four.</li>
+<li>The seagull. Coefficient $(\frac{2\piϙ}{h})^{2}$, fixed by the vertex's; no independent parameter.</li>
+<li>The composites. $uud\to+1$, $udd\to0$, $\Delta^{++}\to+2$, $u\bar d\to+1$.</li>
+<li>The free layer. $ϙ=0$ deletes every $ϙ$-odd row and keeps the twenty-row skeleton's free half.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The content is one massless vector, the charged Dirac fields and an optional charged singlet. The group is
+$U(1)_{\mathrm{em}}$; every representation is one-dimensional; the charge is the label; and the vanishing structure
+constants remove the adjoint, the self-coupling and the $AA$ vertex in one stroke.</p>
+<p>The dimension-four list is the curvature, one kinetic term and one mass per species, and three scalar terms. It is
+$2N_f+4$ structures carrying $N_f+3$ parameters, twelve in the projected content before the rotation and ten after it.
+The charge enters once, in the one covariant derivative, and the vertex is the derivative expanded.</p>
+<p>$F\tilde F$ is not forbidden; it is a total derivative whose coefficient is the omitted $\theta$. $F^{4}$,
+$(F\tilde F)^{2}$, the four-fermion operators and the magnetic-moment operator are dimension five, six and eight, and
+belong to the effective theory. Twenty rows of the display survive, and every absence has a named reason.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A_\mu$</td>
+<td>the photon, the connection of $U(1)_{\mathrm{em}}$</td>
+</tr>
+<tr>
+<td>$F_{\mu\nu}$</td>
+<td>$\partial_\mu A_\nu-\partial_\nu A_\mu$, the abelian curvature</td>
+</tr>
+<tr>
+<td>$\psi_f$</td>
+<td>the Dirac field of charged species $f$</td>
+</tr>
+<tr>
+<td>$\Xi$</td>
+<td>the optional charged complex scalar</td>
+</tr>
+<tr>
+<td>$Q_f$</td>
+<td>the charge of species $f$ in units of $ϙ$</td>
+</tr>
+<tr>
+<td>$ϙ$</td>
+<td>the one charge; $ϙ=-e$ for the electron</td>
+</tr>
+<tr>
+<td>$D_\mu$</td>
+<td>$\partial_\mu+\frac{2\pi iϙ}{h}A_\mu$</td>
+</tr>
+<tr>
+<td>$N_f$</td>
+<td>the number of charged fermion species, nine in the projection</td>
+</tr>
+<tr>
+<td>$\varpi_{\mathrm{cpl}}$</td>
+<td>the scalar quartic coupling</td>
+</tr>
+<tr>
+<td>$\theta$</td>
+<td>the coefficient of $F\tilde F$, omitted by the projection</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-census-rule-of-electrodynamics-one-charge-matrix-and-the-four-term-list.html">The Census Rule of Electrodynamics</a>. The counting rule that produces the six structures.</li>
+<li><a href="the-completeness-of-the-abelian-list-why-no-other-dimension-four-piece-exists.html">The Completeness of the Abelian List</a>. Why the six are all.</li>
+<li><a href="the-density-and-the-action-of-electrodynamics.html">The Density and the Action of Electrodynamics</a>. The coefficients written into a density.</li>
+<li><a href="the-complete-action-of-electrodynamics-the-integral-of-the-density.html">The Complete Action of Electrodynamics</a>. The density integrated.</li>
+<li><a href="the-photon-as-the-unbroken-mixture.html">The Photon as the Unbroken Mixture</a>. Where the photon comes from before the projection.</li>
+<li><a href="the-field-strength-biquaternion-and-its-invariants.html">The Field-Strength Biquaternion and Its Invariants</a>. The curvature in the algebra, with its two invariants.</li>
+<li><a href="the-minimal-coupling-of-the-biquaternion-dirac-field-to-electromagnetism.html">The Minimal Coupling of the Biquaternion Dirac Field</a>. The derivative, derived rather than assumed.</li>
+<li><a href="the-qed-piece-one-charge-matrix-and-the-charge-table-it-fixes.html">The QED Piece</a>. The same table from the Standard Model's side.</li>
+<li><a href="the-fields-and-admissible-terms-of-the-free-layer.html">The Fields and Admissible Terms of the Free Layer</a>. The same slot with the charge set to zero.</li>
+<li><a href="the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html">The Electromagnetic Projection</a>. The move that produces the content.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

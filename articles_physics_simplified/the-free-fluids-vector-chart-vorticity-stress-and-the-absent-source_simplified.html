@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Free Fluid&#x27;s Vector Chart: Vorticity, Stress and the Absent Source (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The Proca field is a density times a velocity. The vorticity is the field strength, the stress is the Proca stress, and the source is zero because…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-free-fluids-vector-chart-vorticity-stress-and-the-absent-source-simplified"><strong>The Free Fluid's Vector Chart: Vorticity, Stress and the Absent Source (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-free-fluids-vector-chart-vorticity-stress-and-the-absent-source.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The Proca field is a density times a velocity. The vorticity is the field strength, the stress is the Proca
+stress, and the source is zero because the charge is zero.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-proca-fluid">1. The Proca fluid</h3>
+<p>$$
+A_\mu=\varrho\,u_\mu,\qquad u_\mu u_\mu=-1 .
+$$</p>
+<p>The density is the modulus; the velocity is the direction.</p>
+<h3 id="2-the-vorticity">2. The vorticity</h3>
+<p>$$
+\omega_{\mu\nu}=\partial_\mu u_\nu-\partial_\nu u_\mu .
+$$</p>
+<h3 id="3-the-field-strength">3. The field strength</h3>
+<p>$$
+F_{\mu\nu}=\varrho\,\omega_{\mu\nu}
++u_\nu\partial_\mu\varrho-u_\mu\partial_\nu\varrho .
+$$</p>
+<p>For constant density, $F_{\mu\nu}=\varrho\,\omega_{\mu\nu}$.</p>
+<h3 id="4-the-stress">4. The stress</h3>
+<p>$$
+T_{\mu\nu}=(\epsilon+p)u_\mu u_\nu-p\,\eta_{\mu\nu}+\text{shear},
+$$</p>
+<p>with $\epsilon=\tfrac12(E^2+B^2+M^2\varrho^2)$ and $p=\tfrac16(E^2+B^2-M^2\varrho^2)$.</p>
+<h3 id="5-the-euler-equation">5. The Euler equation</h3>
+<p>$$
+u_\mu\partial_\mu u_\nu=0 .
+$$</p>
+<p>The flow is free; the acceleration is zero.</p>
+<h3 id="6-no-source">6. No source</h3>
+<p>The display's Lorentz force is $f_\nu=qF_{\nu\mu}u_\mu$. The free layer has $q=0$, so the force is zero.</p>
+<h3 id="7-the-limits">7. The limits</h3>
+<p>The massless limit fails at the null field; the massive limit is the Proca chart; the non-relativistic limit is the
+magnetohydrodynamic chart.</p>
+<h3 id="8-the-ledger">8. The ledger</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>column</th>
+<th>the vector chart</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>decomposition</td>
+<td>$A_\mu=\varrho u_\mu$</td>
+</tr>
+<tr>
+<td>vorticity</td>
+<td>$F_{\mu\nu}/\varrho$</td>
+</tr>
+<tr>
+<td>stress</td>
+<td>the Proca stress</td>
+</tr>
+<tr>
+<td>source</td>
+<td>zero</td>
+</tr>
+<tr>
+<td>singular point</td>
+<td>the null field</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not add a source or a vortex line; the free vector has neither.</p>
+<h2 id="the-checks">The Checks</h2>
+<p>The decomposition check: the modulus. The vorticity check: the field strength. The stress check: conserved. The Euler
+check: free. The source check: zero.</p>
+<h2 id="the-bottom-line">The Bottom Line</h2>
+<p>One density, one velocity, one vorticity, no source.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

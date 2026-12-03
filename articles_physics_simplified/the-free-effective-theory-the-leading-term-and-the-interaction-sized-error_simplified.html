@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Free Effective Theory: The Leading Term and the Interaction-Sized Error (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The free layer is the dimension-four leading term of an effective expansion. The tower is the correction, the matching is exact at the heavy scale…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-free-effective-theory-the-leading-term-and-the-interaction-sized-error-simplified"><strong>The Free Effective Theory: The Leading Term and the Interaction-Sized Error (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-free-effective-theory-the-leading-term-and-the-interaction-sized-error.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The free layer is the dimension-four leading term of an effective expansion. The tower is the correction,
+the matching is exact at the heavy scale, and the error is the interaction's size, not a power of a ratio.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-effective-lagrangian">1. The effective Lagrangian</h3>
+<p>$$
+\mathcal L_{\mathrm{eff}}=\mathcal L_{\mathrm{free}}
++\sum_{n&gt;4}\frac{c_n}{M^{n-4}}\mathcal O_n .
+$$</p>
+<h3 id="2-the-matching">2. The matching</h3>
+<p>The heavy fields are integrated out, and their effects are absorbed into the coefficients $c_n$. The matching is exact
+at the scale $M$.</p>
+<h3 id="3-the-power-counting">3. The power counting</h3>
+<p>The first correction is dimension five, the second dimension six. The coefficient carries $1/M^{n-4}$.</p>
+<h3 id="4-the-two-errors">4. The two errors</h3>
+<p>A truncation owes the first neglected operator, a power of $E/M$. A deletion owes the interaction's size, which is not
+a power of a ratio.</p>
+<h3 id="5-the-free-layers-error">5. The free layer's error</h3>
+<p>The free layer is a deletion, so its error is the interaction's size. It is exact for the free theory and approximate
+for the interacting one.</p>
+<h3 id="6-the-decoupling">6. The decoupling</h3>
+<p>The heavy fields are integrated out; the effective theory reproduces the display's Green's functions order by order
+in $E/M$.</p>
+<h3 id="7-the-smeft">7. The SMEFT</h3>
+<p>The free layer is the SMEFT's dimension-four term. The tower is every higher-dimension operator.</p>
+<h3 id="8-the-radius">8. The radius</h3>
+<p>Below the scale $M$ the free layer is the leading term; above it the tower is not negligible.</p>
+<h2 id="the-ledger">The Ledger</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>column</th>
+<th>the free layer</th>
+<th>the tower</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>dimension</td>
+<td>four</td>
+<td>five and above</td>
+</tr>
+<tr>
+<td>coefficients</td>
+<td>the masses</td>
+<td>the matching coefficients</td>
+</tr>
+<tr>
+<td>suppression</td>
+<td>none</td>
+<td>$1/M^{n-4}$</td>
+</tr>
+<tr>
+<td>error</td>
+<td>the interaction</td>
+<td>the first neglected operator</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not compute a matching coefficient; the coefficients are the display's. It does not add a higher-dimension
+operator to the free density.</p>
+<h2 id="the-checks">The Checks</h2>
+<p>The expansion check: the dimension. The matching check: exact at $M$. The error check: the interaction's size. The
+decoupling check: the low-energy limit. The tower check: the power counting.</p>
+<p>The free layer is exact for the free theory; for the interacting one, the error is the interaction it deleted.</p>
+<p>The tower is the correction, and the matching is exact at the heavy scale.</p>
+<p>The dimension-four term is the case; the tower is the correction.</p>
+<h2 id="the-bottom-line">The Bottom Line</h2>
+<p>The free layer is the dimension-four term, and the interaction is its error.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

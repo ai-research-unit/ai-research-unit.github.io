@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Free Gases: Three Statistics and One Temperature — Biquaternion Universe</title>
+  <meta name="description" content="The question. The free layer&#x27;s Fock space is a gas of free particles. What is the gas&#x27;s partition function, what are its statistics, and why is there one…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-free-gases-three-statistics-and-one-temperature"><strong>The Free Gases: Three Statistics and One Temperature</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-free-gases-three-statistics-and-one-temperature_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The free layer's Fock space is a gas of free particles. What is the gas's partition function, what
+are its statistics, and why is there one temperature?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\ln Z=\mp\sum_k\ln\left(1\mp e^{-\beta\omega_k}\right),\qquad
+\beta=\frac{1}{k_BT},\qquad
+\text{three statistics, one temperature}.\;}
+$$</p>
+<p>The gas has three statistics — Bose–Einstein, Fermi–Dirac and Maxwell–Boltzmann — and one temperature. The temperature
+is the same for every carrier, because the free layer has one thermal state.</p>
+<p><strong>Where the result sits.</strong>
+This is the fifteenth rung. <a href="the-free-fluids-three-charts-and-no-source.html">The Fluids rung</a> reads the field as a
+fluid; this rung reads the gas as a thermal state. The gas is the free layer's thermodynamic face; the general functionals are
+<a href="the-partition-function-in-biquaternionic-form.html"><em>The Partition Function in Biquaternionic Form</em></a> and
+<a href="the-free-energy-functional-at-finite-temperature.html"><em>The Free-Energy Functional at Finite Temperature</em></a>.</p>
+<p><strong>What the article does not do.</strong> It does not add a collision term or a chemical potential for a conserved charge;
+the free layer has no interaction. It writes the partition function, the statistics and the equation of state.</p>
+<h2 id="the-partition-function">The Partition Function</h2>
+<p>The partition function is the trace of the exponential of the Hamiltonian:</p>
+<p>$$
+Z=\mathrm{Tr}\,e^{-\beta H}.
+$$</p>
+<p>For a free gas the trace factorises over the modes:</p>
+<p>$$
+\ln Z=\mp\sum_k\ln\left(1\mp e^{-\beta\omega_k}\right),
+$$</p>
+<p>with the upper sign for bosons and the lower for fermions. The sum is over the modes of the free field.</p>
+<p>The partition function is exact, because the free Hamiltonian is quadratic. The interactions would change it; the free
+layer has none.</p>
+<h2 id="the-three-statistics">The Three Statistics</h2>
+<p><strong>Bose–Einstein.</strong> The occupation number is</p>
+<p>$$
+n_k=\frac{1}{e^{\beta\omega_k}-1}.
+$$</p>
+<p>The photon, the gluon, the $W$, the $Z$ and the scalar are bosons.</p>
+<p><strong>Fermi–Dirac.</strong> The occupation number is</p>
+<p>$$
+n_k=\frac{1}{e^{\beta(\omega_k-\mu)}+1}.
+$$</p>
+<p>The fermions are fermions. The chemical potential $\mu$ is the fermion number's.</p>
+<p><strong>Maxwell–Boltzmann.</strong> The classical limit is</p>
+<p>$$
+n_k=e^{-\beta\omega_k},
+$$</p>
+<p>valid when the occupation is small. The free gas reduces to the classical gas at high temperature.</p>
+<p>The three statistics are the three brackets of the Promotion rung. The gas rung is the brackets' thermodynamic face.</p>
+<h2 id="the-one-temperature">The One Temperature</h2>
+<p>The temperature is one for every carrier, because the free Hamiltonian is the sum of the carriers' Hamiltonians:</p>
+<p>$$
+H=\sum_{\text{carriers}}H_{\text{carrier}} .
+$$</p>
+<p>The thermal state is the exponential of the total Hamiltonian, and the exponential factorises over the carriers. The
+temperature is the parameter of the exponential, and there is one exponential.</p>
+<p>The one temperature is not an assumption. It is the statement that the free layer is in a thermal state, and a thermal
+state has one temperature. The carriers are in equilibrium with each other because there is no interaction to drive
+them out of equilibrium.</p>
+<h2 id="the-kms-condition">The KMS Condition</h2>
+<p>The thermal state satisfies the Kubo–Martin–Schwinger condition:</p>
+<p>$$
+\langle A(t)B\rangle=\langle B A(t+i\hbar\beta)\rangle .
+$$</p>
+<p>The condition is the definition of a thermal state. The free field satisfies it, because the free Hamiltonian is
+quadratic and the trace factorises.</p>
+<p>The KMS condition is the gas rung's version of the free equation. It is exact for the free layer, and it is the
+statement that the free gas is a thermal state.</p>
+<h2 id="the-equation-of-state">The Equation of State</h2>
+<p>The equation of state relates the pressure, the energy and the temperature.</p>
+<p><strong>Massless carriers.</strong> For a gas of massless bosons,</p>
+<p>$$
+P=\frac{\pi^2}{90}gT^4,
+\qquad
+\epsilon=\frac{\pi^2}{30}gT^4,
+\qquad
+P=\frac13\epsilon .
+$$</p>
+<p><strong>Massive carriers.</strong> For a massive gas, the pressure and the energy are</p>
+<p>$$
+P=gT\int\frac{\mathrm d^3k}{(2\pi)^3}\ln\left(1-e^{-\beta\omega_k}\right),
+\qquad
+\epsilon=g\int\frac{\mathrm d^3k}{(2\pi)^3}\frac{\omega_k}{e^{\beta\omega_k}-1}.
+$$</p>
+<p>The equation of state is the gas's thermodynamic content. The free layer's equation of state is exact, because the
+partition function is exact.</p>
+<h2 id="the-entropy">The Entropy</h2>
+<p>The entropy is the derivative of the free energy:</p>
+<p>$$
+S=-\frac{\partial F}{\partial T},
+\qquad
+F=-T\ln Z .
+$$</p>
+<p>For a massless gas,</p>
+<p>$$
+S=\frac{2\pi^2}{45}gT^3 .
+$$</p>
+<p>The entropy is the gas's thermodynamic potential. The free layer's entropy is exact, and it is the entropy of a gas of
+free particles.</p>
+<h2 id="the-case-tree">The Case Tree</h2>
+<p>The gas rung is one branch of the case tree, and its position is fixed by the statistics.</p>
+<p><strong>The parent.</strong> The display's gas has the interactions and the chemical potentials; the free gas has neither.</p>
+<p><strong>The children.</strong> The three statistics are the three carriers' gases: the bosons' Bose–Einstein gas, the fermions'
+Fermi–Dirac gas and the classical limit.</p>
+<p><strong>The siblings.</strong> The interacting gases have the collision term and the transport equation; the free gas has neither.
+The difference is the vertex.</p>
+<h2 id="five-checks">Five Checks</h2>
+<p><strong>The partition check.</strong> The partition function factorises over the modes. The check is the trace.</p>
+<p><strong>The statistics check.</strong> The three occupation numbers are the three statistics. The check is the bracket.</p>
+<p><strong>The temperature check.</strong> One temperature for every carrier. The check is the Hamiltonian's sum.</p>
+<p><strong>The KMS check.</strong> The thermal state satisfies the KMS condition. The check is the trace.</p>
+<p><strong>The equation-of-state check.</strong> The pressure and the energy satisfy $P=\epsilon/3$ for massless carriers. The check is
+the integral.</p>
+<h2 id="the-gas-ledger">The Gas Ledger</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>column</th>
+<th>the free gas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>partition function</td>
+<td>factorised</td>
+</tr>
+<tr>
+<td>statistics</td>
+<td>three</td>
+</tr>
+<tr>
+<td>temperature</td>
+<td>one</td>
+</tr>
+<tr>
+<td>equation of state</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>entropy</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>collision term</td>
+<td>zero</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary">Summary</h2>
+<p>The free layer's gas has three statistics and one temperature. The partition function factorises over the modes, the
+KMS condition defines the thermal state, and the equation of state and the entropy are exact. The one temperature is
+the statement that the free layer is in a thermal state, and the three statistics are the three brackets.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$Z$</td>
+<td>the partition function</td>
+</tr>
+<tr>
+<td>$\beta$</td>
+<td>the inverse temperature</td>
+</tr>
+<tr>
+<td>$n_k$</td>
+<td>the occupation number</td>
+</tr>
+<tr>
+<td>$P$</td>
+<td>the pressure</td>
+</tr>
+<tr>
+<td>$\epsilon$</td>
+<td>the energy density</td>
+</tr>
+<tr>
+<td>$S$</td>
+<td>the entropy</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Lev D. Landau and Evgeny M. Lifshitz, <em>Statistical Physics, Part 1</em> (Pergamon, 3rd ed. 1980), for the free gas and the equation of state.</li>
+<li>Joseph I. Kapusta and Charles Gale, <em>Finite-Temperature Field Theory</em> (Cambridge University Press, 2nd ed. 2006), for the partition function and the KMS condition.</li>
+<li>Michael E. Peskin and Daniel V. Schroeder, <em>An Introduction to Quantum Field Theory</em> (Addison-Wesley, 1995), for the free gas and the thermal field theory.</li>
+<li>The internal note <em>Reducing the Complete Standard Model Density to Its Cases</em>, for the free-layer gas branch.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

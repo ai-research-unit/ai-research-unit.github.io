@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Free Field&#x27;s Second Quantisation: The Field Operator and the Fock Space (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The free field is an operator-valued distribution. The smearing makes it an operator, the canonical algebra is the equal-time bracket, and the Fock…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-free-fields-second-quantisation-the-field-operator-and-the-fock-space-simplified"><strong>The Free Field's Second Quantisation: The Field Operator and the Fock Space (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-free-fields-second-quantisation-the-field-operator-and-the-fock-space.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The free field is an operator-valued distribution. The smearing makes it an operator, the canonical algebra
+is the equal-time bracket, and the Fock space is the algebra's irreducible representation with a vacuum.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-field-operator">1. The field operator</h3>
+<p>$$
+\hat\phi(x)=\int\frac{\mathrm d^3k}{(2\pi)^3}\frac{1}{\sqrt{2\omega_k}}
+\left(\hat a_k e^{ikx}+\hat b_k^\dagger e^{-ikx}\right).
+$$</p>
+<p>The operator satisfies $(\Box-m^2)\hat\phi=0$.</p>
+<h3 id="2-the-smearing">2. The smearing</h3>
+<p>$$
+\hat\phi(f)=\int\mathrm d^4x\,f(x)\hat\phi(x).
+$$</p>
+<p>The field is a distribution; the smeared field is an operator.</p>
+<h3 id="3-the-canonical-algebra">3. The canonical algebra</h3>
+<p>$$
+[\hat\phi(f),\hat\pi(g)]=i\int\mathrm d^3x\,f(x)g(x).
+$$</p>
+<p>The bracket is a commutator for integer spin and an anticommutator for half-integer spin.</p>
+<h3 id="4-the-fock-representation">4. The Fock representation</h3>
+<p>$$
+|k_1,\dots,k_n\rangle
+=\hat a_{k_1}^\dagger\cdots\hat a_{k_n}^\dagger|0\rangle .
+$$</p>
+<p>The representation is irreducible and has a vacuum.</p>
+<h3 id="5-the-vacuum">5. The vacuum</h3>
+<p>$$
+\hat a_k|0\rangle=0 .
+$$</p>
+<p>The vacuum is cyclic; every state is a polynomial in the creation operators applied to it.</p>
+<h3 id="6-the-hamiltonian-and-the-charge">6. The Hamiltonian and the charge</h3>
+<p>$$
+\hat H=\int\frac{\mathrm d^3k}{(2\pi)^3}\,\omega_k\,\hat a_k^\dagger\hat a_k,\qquad
+\hat Q=\int\frac{\mathrm d^3k}{(2\pi)^3}\left(\hat a_k^\dagger\hat a_k-\hat b_k^\dagger\hat b_k\right).
+$$</p>
+<h3 id="7-the-statistics">7. The statistics</h3>
+<p>The commutator gives Bose–Einstein; the anticommutator gives Fermi–Dirac. The Pauli principle is the anticommutator's.</p>
+<h3 id="8-the-ledger">8. The ledger</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>column</th>
+<th>the free field</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>operator</td>
+<td>distribution</td>
+</tr>
+<tr>
+<td>algebra</td>
+<td>canonical</td>
+</tr>
+<tr>
+<td>representation</td>
+<td>Fock</td>
+</tr>
+<tr>
+<td>vacuum</td>
+<td>cyclic</td>
+</tr>
+<tr>
+<td>statistics</td>
+<td>the bracket's</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not add an interaction; the algebra is the free one. It does not construct a general representation.</p>
+<h2 id="the-checks">The Checks</h2>
+<p>The operator check: the smearing. The algebra check: the bracket. The representation check: the cyclic vacuum. The
+Hamiltonian check: positive. The statistics check: the spin.</p>
+<h2 id="the-bottom-line">The Bottom Line</h2>
+<p>One field operator, one canonical algebra, one Fock space.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

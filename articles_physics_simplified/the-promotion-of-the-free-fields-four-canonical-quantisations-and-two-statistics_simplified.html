@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Promotion of the Free Fields: Four Canonical Quantisations and Two Statistics (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The four free fields are quantised by promoting their mode amplitudes to operators. Integer spins commute, half-integer spins anticommute, and the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics-simplified"><strong>The Promotion of the Free Fields: Four Canonical Quantisations and Two Statistics (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The four free fields are quantised by promoting their mode amplitudes to operators. Integer spins commute,
+half-integer spins anticommute, and the vacuum energy is removed by normal ordering.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-mode-expansion">1. The mode expansion</h3>
+<p>Each free field is expanded in modes with annihilation and creation operators.</p>
+<h3 id="2-the-bracket">2. The bracket</h3>
+<p>$$
+[a,a^\dagger]=1\ \text{(Bose–Einstein)},\qquad
+\{a,a^\dagger\}=1\ \text{(Fermi–Dirac)}.
+$$</p>
+<h3 id="3-the-spin-statistics-theorem">3. The spin-statistics theorem</h3>
+<p>Integer spin commutes; half-integer spin anticommutes. The free layer satisfies the theorem because its fields are
+the display's.</p>
+<h3 id="4-the-fock-space">4. The Fock space</h3>
+<p>The direct sum of the $n$-particle spaces. The vacuum is the $n=0$ term; the number operator counts the particles.</p>
+<h3 id="5-the-propagators">5. The propagators</h3>
+<p>The four inverses: Klein–Gordon, Dirac, Maxwell and Proca.</p>
+<h3 id="6-the-vacuum">6. The vacuum</h3>
+<p>The zero-point sum is removed by normal ordering; the finite remainder is the Casimir difference.</p>
+<h2 id="the-vacuum">The Vacuum</h2>
+<p>The vacuum is the no-particle state. Its energy is the zero-point sum, removed by normal ordering. The finite
+remainder is the Casimir difference.</p>
+<h2 id="the-two-statistics-read">The Two Statistics, Read</h2>
+<p>The commutator gives Bose–Einstein and the anticommutator gives Fermi–Dirac. The spin-statistics theorem fixes the
+choice: integer spin commutes, half-integer spin anticommutes.</p>
+<h2 id="the-checks">The Checks</h2>
+<p>The bracket check: the two statistics. The spin check: the theorem. The Fock check: the direct sum. The propagator
+check: the four inverses. The vacuum check: normal ordering.</p>
+<h2 id="the-fock-space-read">The Fock Space, Read</h2>
+<p>The Fock space is the direct sum of the $n$-particle spaces. The vacuum is the $n=0$ term; the number operator counts
+the particles.</p>
+<h2 id="the-ledger">The Ledger</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>the bracket</th>
+<th>the states</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Maxwell</td>
+<td>commutator</td>
+<td>two</td>
+</tr>
+<tr>
+<td>Proca</td>
+<td>commutator</td>
+<td>three</td>
+</tr>
+<tr>
+<td>Dirac</td>
+<td>anticommutator</td>
+<td>four</td>
+</tr>
+<tr>
+<td>Klein–Gordon</td>
+<td>commutator</td>
+<td>two</td>
+</tr>
+</tbody>
+</table></div>
+<p>The promotion is the free field's, and it is exact because the action is quadratic.</p>
+<p>The two brackets are the two statistics, and the choice is forced by the spin.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not add an interaction or a vertex. The promotion is the free field's, and it is exact.</p>
+<h2 id="the-bottom-line">The Bottom Line</h2>
+<p>Four quantisations, two statistics, one vacuum.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

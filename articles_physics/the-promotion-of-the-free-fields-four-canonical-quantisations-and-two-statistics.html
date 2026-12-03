@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Promotion of the Free Fields: Four Canonical Quantisations and Two Statistics — Biquaternion Universe</title>
+  <meta name="description" content="The question. The Force article gives the classical free trajectories; the Chain article builds the generating functional. What happens in between? The…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics"><strong>The Promotion of the Free Fields: Four Canonical Quantisations and Two Statistics</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The Force article gives the classical free trajectories; the Chain article builds the generating
+functional. What happens in between? The free fields are promoted to operators, and the promotion is the step that
+turns the classical free theory into a quantum one. The question is what the promotion changes and what it leaves
+alone: the mode amplitudes become operators, the Poisson bracket becomes a commutator or an anticommutator, and the
+statistics is the choice of bracket.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+[a_k,a_{k'}^\dagger]=(2\pi)^3\delta^3(k-k')\ \text{(integer spin)},\qquad
+\{a_{p,s},a_{p',s'}^\dagger\}=(2\pi)^3\delta^3(p-p')\delta_{ss'}\ \text{(half-integer spin)}.\;}
+$$</p>
+<p>The four free fields have four quantisations, the two statistics are the two brackets, and the vacuum energy is
+removed by normal ordering.</p>
+<p><strong>Where the result sits.</strong>
+This is the sixth rung. <a href="the-force-free-trajectory-the-guidance-equation-with-no-connection.html">The Force
+rung</a> gives the classical solutions;
+this rung quantises them; <a href="the-chain-of-the-free-layer-the-gaussian-functional-and-the-four-propagators.html">the Chain
+rung</a> builds the generating
+functional. The promotion is the free field's, and it is exact.</p>
+<p><strong>What the article does not do.</strong> It does not add an interaction or a vertex. It does not derive the free equations;
+the Field Equation rung does. It writes the mode expansions, derives the canonical bracket, states the
+spin-statistics theorem and builds the Fock space.</p>
+<h2 id="the-mode-expansion">The Mode Expansion</h2>
+<p>Each free field is expanded in modes. The expansion is the Fourier decomposition of the free solution, and the
+coefficients are the annihilation and creation operators.</p>
+<p><strong>The scalar.</strong></p>
+<p>$$
+h(x)=\int\frac{\mathrm d^3k}{(2\pi)^3}\frac{1}{\sqrt{2\omega_k}}
+\left(a_k e^{ikx}+a_k^\dagger e^{-ikx}\right),
+\qquad
+\omega_k=\sqrt{k^2+m^2}.
+$$</p>
+<p>The two terms are the positive- and the negative-frequency halves of one real field, and the single operator $a_k$
+carries both. The measure is the invariant measure, and the factor $1/\sqrt{2\omega_k}$ is the normalisation that
+makes the commutator canonical. A complex scalar would carry a second operator $b_k$; the free layer's scalar is
+real (the $h$ of the Density article) and carries one.</p>
+<p><strong>The Dirac field.</strong></p>
+<p>$$
+\psi(x)=\int\frac{\mathrm d^3p}{(2\pi)^3}\frac{1}{\sqrt{2E_p}}
+\sum_s\left(a_{p,s}u_{p,s}e^{ipx}+b_{p,s}^\dagger v_{p,s}e^{-ipx}\right),
+\qquad
+E_p=\sqrt{p^2+m^2}.
+$$</p>
+<p>The spinors $u$ and $v$ are the positive- and negative-frequency solutions, and the sum over $s$ is the two spin
+states.</p>
+<p><strong>The vector.</strong></p>
+<p>$$
+A_\mu(x)=\int\frac{\mathrm d^3k}{(2\pi)^3}\frac{1}{\sqrt{2\omega_k}}
+\sum_\lambda\left(a_{k,\lambda}\epsilon_{\mu,\lambda}e^{ikx}
++a_{k,\lambda}^\dagger\epsilon_{\mu,\lambda}^*e^{-ikx}\right).
+$$</p>
+<p>The sum over $\lambda$ is the polarisation sum: two transverse for the massless vector, three for the massive one. For
+the massless vector the bracket is the Gupta–Bleuler one: the commutator is written on the four polarisations with the
+indefinite metric, and the physical space is the quotient in which the longitudinal and scalar modes cancel. The
+massless vector therefore has two physical polarisations although the bracket is four-dimensional.</p>
+<p>The expansions are the free fields' content. The operators are the promotion's. The expansion is exact because the
+free equation is linear and the modes decouple.</p>
+<h2 id="the-canonical-bracket">The Canonical Bracket</h2>
+<p>The bracket is derived from the Lagrangian. The conjugate momentum of a field is</p>
+<p>$$
+\pi(x)=\frac{\partial\mathcal L}{\partial\dot h(x)},
+$$</p>
+<p>and the equal-time bracket is</p>
+<p>$$
+[h(t,\vec x),\pi(t,\vec y)]=i\delta^3(\vec x-\vec y)
+$$</p>
+<p>for the scalar, with the anticommutator for the fermion. The bracket is the promotion's input, and the mode
+expansions are its output.</p>
+<p>For the scalar, the conjugate momentum is $\pi=\dot h$, and the bracket gives</p>
+<p>$$
+[a_k,a_{k'}^\dagger]=(2\pi)^3\delta^3(k-k').
+$$</p>
+<p>For the Dirac field, the conjugate momentum is $i\psi^\dagger$, and the bracket gives the anticommutator. For the
+vector, the conjugate momentum is the electric field, and the bracket gives the commutator with the polarisation
+sum.</p>
+<p>The bracket is the only place the statistics enters. The Lagrangian is the same for a boson and a fermion of the
+same spin; the bracket is the choice, and the choice is the statistics.</p>
+<h2 id="spin-statistics">Spin-Statistics</h2>
+<p>The spin-statistics theorem fixes the bracket by the spin. Integer spin commutes; half-integer spin anticommutes. The
+theorem is not an extra postulate; it follows from the Lorentz invariance of the bracket and the positivity of the
+energy.</p>
+<p>The free layer satisfies the theorem because its fields are the display's. The scalar and the vector commute; the
+Dirac field anticommutes. The choice is forced, and the forcing is the reason the free layer has exactly two
+statistics and not four.</p>
+<p>The theorem's content is visible in the mode algebra. A commutator for a half-integer field would produce negative
+norm states; an anticommutator for an integer field would produce a Hamiltonian unbounded below. The free layer's
+bracket is the unique choice that avoids both.</p>
+<h2 id="the-fock-space">The Fock Space</h2>
+<p>The Fock space is the direct sum of the $n$-particle spaces:</p>
+<p>$$
+\mathcal F=\left(\bigoplus_{n=0}^{\infty}\mathcal H^{\otimes n}_{\mathrm{sym}}\right)_\text{bosons}
+\otimes\left(\bigoplus_{n=0}^{\infty}\wedge^n\mathcal H\right)_\text{fermions} .
+$$</p>
+<p>The vacuum is the $n=0$ term. The first factor is the symmetric algebra of the bosonic modes and the second the
+exterior algebra of the fermionic ones; the total space is the tensor product of the four free fields' Fock spaces. The number operator counts the particles:</p>
+<p>$$
+N=\int\frac{\mathrm d^3k}{(2\pi)^3}\,a_k^\dagger a_k .
+$$</p>
+<p>The creation and annihilation operators raise and lower $n$. The space is built from the free modes, so it is exact
+for the free theory.</p>
+<p>The Fock space is the promotion's output. The classical field is a function; the quantum field is an operator on
+this space. The map from one to the other is the mode expansion, and the map is linear.</p>
+<h2 id="the-propagators">The Propagators</h2>
+<p>The quantised fields have the four propagators:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>the propagator</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Klein–Gordon</td>
+<td>$i/(k^2-m^2+i\epsilon)$</td>
+</tr>
+<tr>
+<td>Dirac</td>
+<td>$i/(\gamma p-m+i\epsilon)$</td>
+</tr>
+<tr>
+<td>Maxwell</td>
+<td>the transverse part divided by $k^2$</td>
+</tr>
+<tr>
+<td>Proca</td>
+<td>the transverse part divided by $k^2-m^2$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The propagators are the inverses of the kinetic operators. The next rung derives them from the Gaussian functional
+and shows that they are the free layer's only amplitudes.</p>
+<p>The $i\epsilon$ is the vacuum boundary condition. It is the statement that the positive-frequency modes propagate
+forward and the negative-frequency modes backward. The prescription is the free layer's, and it is exact.</p>
+<h2 id="the-vacuum-and-normal-ordering">The Vacuum and Normal Ordering</h2>
+<p>The vacuum is the no-particle state. Its energy is the zero-point sum:</p>
+<p>$$
+E_0=\frac12\sum_k\hbar\omega_k .
+$$</p>
+<p>The sum diverges. Normal ordering removes it:</p>
+<p>$$
+{:}H{:}=H-E_0 .
+$$</p>
+<p>The subtraction is exact for the free theory, and it is the statement that the vacuum has zero energy by definition.
+The finite remainder is the Casimir difference, which the regulator rung states.</p>
+<p>Normal ordering is not a change of the theory; it is a choice of the zero of energy. The choice is forced by the
+positivity of the energy, and it is the same choice in every free field.</p>
+<h2 id="the-casimir">The Casimir</h2>
+<p>The Casimir effect is the finite difference between two vacuum energies:</p>
+<p>$$
+E_{\mathrm{Casimir}}(d)=E_0(d)-E_0(\infty).
+$$</p>
+<p>The difference is finite and negative for the electromagnetic field between conducting plates; the force is its
+derivative. The effect is the free vacuum's one measurable consequence, and it needs no vertex.</p>
+<p>The Casimir is the promotion's finite remainder. The divergent part is removed by normal ordering; the finite part
+is the boundary dependence. The regulator rung states the details.</p>
+<h2 id="five-checks">Five Checks</h2>
+<p><strong>The bracket check.</strong> The commutator gives Bose–Einstein, the anticommutator Fermi–Dirac. The check is the
+statistics.</p>
+<p><strong>The spin check.</strong> Integer spin commutes, half-integer spin anticommutes. The check is the theorem.</p>
+<p><strong>The Fock check.</strong> The Fock space is the direct sum of the $n$-particle spaces; the number operator counts the
+particles. The check is the algebra.</p>
+<p><strong>The propagator check.</strong> The four propagators are the four inverses. The check is the pole at the shell.</p>
+<p><strong>The vacuum check.</strong> The zero-point sum is removed by normal ordering; the finite remainder is the Casimir
+difference. The check is the energy.</p>
+<h2 id="the-propagator-from-the-mode-algebra">The Propagator from the Mode Algebra</h2>
+<p>The propagator is the vacuum expectation of the time-ordered product:</p>
+<p>$$
+\Delta(x-y)=\langle0|Th(x)h(y)|0\rangle .
+$$</p>
+<p>The mode expansion gives the contraction:</p>
+<p>$$
+\langle0|Th(x)h(y)|0\rangle
+=\int\frac{\mathrm d^3k}{(2\pi)^3}\frac{1}{2\omega_k}
+\left(e^{-ik(x-y)}\theta(x^0-y^0)+e^{ik(x-y)}\theta(y^0-x^0)\right).
+$$</p>
+<p>The two terms are the particle and the antiparticle, and the theta functions are the time ordering. The Fourier
+transform gives the Feynman propagator</p>
+<p>$$
+\Delta(k)=\frac{i}{k^2-m^2+i\epsilon},
+$$</p>
+<p>with the $i\epsilon$ implementing the time ordering. The derivation is the mode algebra's, and it is exact because
+the free field is Gaussian.</p>
+<p>The propagator is the promotion's output and the chain's input. The next rung builds the generating functional whose
+inverse is this propagator, and the two constructions agree.</p>
+<h2 id="summary">Summary</h2>
+<p>The four free fields are expanded in modes and promoted to operators. Integer spins commute, half-integer spins
+anticommute, the Fock space is the direct sum of the $n$-particle spaces, and the propagators are the four inverses.
+The vacuum energy is removed by normal ordering, and the finite remainder is the Casimir difference.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$a_k,b_k$</td>
+<td>the annihilation operators</td>
+</tr>
+<tr>
+<td>$a_k^\dagger,b_k^\dagger$</td>
+<td>the creation operators</td>
+</tr>
+<tr>
+<td>$\mathcal F$</td>
+<td>the Fock space</td>
+</tr>
+<tr>
+<td>$\Delta$</td>
+<td>the propagator</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>the number operator</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Michael E. Peskin and Daniel V. Schroeder, <em>An Introduction to Quantum Field Theory</em> (Addison-Wesley, 1995), for the mode expansion and the two statistics.</li>
+<li>Steven Weinberg, <em>The Quantum Theory of Fields</em>, vol. I (Cambridge University Press, 1995), for the spin-statistics theorem and the Fock space.</li>
+<li>Matthew D. Schwartz, <em>Quantum Field Theory and the Standard Model</em> (Cambridge University Press, 2014), for canonical quantisation and the propagators.</li>
+<li>The internal note <em>Reducing the Complete Standard Model Density to Its Cases</em>, for the free-layer field content.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

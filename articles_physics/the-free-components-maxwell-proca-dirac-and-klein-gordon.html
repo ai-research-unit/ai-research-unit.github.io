@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Free Components: Maxwell, Proca, Dirac and Klein–Gordon — Biquaternion Universe</title>
+  <meta name="description" content="The question. The free layer is one case, and it has four leaves. What are the four leaves, what is each one&#x27;s density, equation, propagator and ledger…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-free-components-maxwell-proca-dirac-and-kleingordon"><strong>The Free Components: Maxwell, Proca, Dirac and Klein–Gordon</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-free-components-maxwell-proca-dirac-and-klein-gordon_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The free layer is one case, and it has four leaves. What are the four leaves, what is each one's
+density, equation, propagator and ledger, and how do the four fit together as one case tree?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\text{Maxwell},\quad\text{Proca},\quad\text{Dirac},\quad\text{Klein–Gordon}.\;}
+$$</p>
+<p>The four leaves are the four block types: the massless vector, the massive vector, the Dirac fermion and the real
+scalar. Each is a deletion of the free layer's other three block types, and each carries its own ledger.</p>
+<p><strong>Where the result sits.</strong>
+This is the sixteenth and last rung. <a href="the-free-gases-three-statistics-and-one-temperature.html">The Gases rung</a>
+gives the thermal face; this rung takes the four leaves and states them one by one. The components rung is the
+case tree's floor.</p>
+<p><strong>What the article does not do.</strong> It does not add a new density; the four densities are the free density's four block
+types. It states the four leaves and their ledgers.</p>
+<h2 id="maxwell">Maxwell</h2>
+<p>Maxwell is the massless vector leaf. Its density is</p>
+<p>$$
+\mathcal L_{\mathrm{Maxwell}}=-\tfrac14F_{\mu\nu}F_{\mu\nu}.
+$$</p>
+<p>Its equation is</p>
+<p>$$
+\partial_\mu F_{\mu\nu}=0,
+$$</p>
+<p>with the gauge invariance $A_\mu\to A_\mu+\partial_\mu\alpha$. Its propagator is the transverse part divided by $k^2$.
+Its ledger is one row, zero vertices, zero parameters.</p>
+<p>Maxwell is the photon-kinetic part of Electrodynamics and the spin-1 leaf of the free layer. The two ledgers agree: the
+photon kinetic term is one row in both.</p>
+<h2 id="proca">Proca</h2>
+<p>Proca is the massive vector leaf. Its density is</p>
+<p>$$
+\mathcal L_{\mathrm{Proca}}
+=-\tfrac12W^+_{\mu\nu}W^-_{\mu\nu}+M_W^2W^+_\mu W^-_\mu .
+$$</p>
+<p>Its equation is</p>
+<p>$$
+\partial_\mu F_{\mu\nu}+M_W^2W_\nu=0,
+$$</p>
+<p>with the divergence condition $\partial_\mu W_\mu=0$. Its propagator is the transverse part divided by $k^2-M_W^2$.
+Its ledger is two rows (the kinetic term and the mass), zero vertices, one parameter.</p>
+<p>Proca is the massive-vector part of the electroweak sector and the spin-1 leaf with a mass. The two ledgers agree: the
+$W$ kinetic term and the $W$ mass are two rows in both.</p>
+<h2 id="dirac">Dirac</h2>
+<p>Dirac is the spin-1/2 leaf. Its density is</p>
+<p>$$
+\mathcal L_{\mathrm{Dirac}}
+=\bar\psi_e\left(i\gamma_\mu\partial_\mu-m_e\right)\psi_e .
+$$</p>
+<p>Its equation is</p>
+<p>$$
+(i\gamma_\mu\partial_\mu-m_e)\psi_e=0,
+$$</p>
+<p>with the chiral split at $m_e=0$. Its propagator is $i/(\gamma p-m_e+i\epsilon)$. Its ledger is two rows (the kinetic
+term and the mass), zero vertices, one parameter.</p>
+<p>Dirac is the fermion-kinetic part of QED and the spin-1/2 leaf of the free layer. The two ledgers agree: the electron
+kinetic term and the electron mass are two rows in both. The leaf keeps one fermion; the other eleven are the other
+leaves' matter, and the free layer keeps them all.</p>
+<h2 id="kleingordon">Klein–Gordon</h2>
+<p>Klein–Gordon is the scalar leaf. Its density is</p>
+<p>$$
+\mathcal L_{\mathrm{KG}}
+=\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2 .
+$$</p>
+<p>Its equation is</p>
+<p>$$
+(\Box-m_h^2)h=0,
+$$</p>
+<p>with the two frequency branches. Its propagator is $i/(k^2-m_h^2+i\epsilon)$. Its ledger is two rows (the kinetic term
+and the mass), zero vertices, one parameter.</p>
+<p>Klein–Gordon is the scalar-kinetic part of the scalar sector and the spin-0 leaf of the free layer. The two ledgers
+agree: the $h$ kinetic term and the $h$ mass are two rows in both.</p>
+<h2 id="the-case-tree">The Case Tree</h2>
+<p>The four leaves are the four block types, and the tree is</p>
+<p>$$
+\text{free layer}\longrightarrow
+\begin{cases}
+\text{Maxwell}\\
+\text{Proca}\\
+\text{Dirac}\\
+\text{Klein–Gordon}
+\end{cases}
+$$</p>
+<p>Each leaf deletes the other three block types. The deletion is exact, and the leaf's ledger is the free ledger with the
+other three rows removed.</p>
+<p>The tree's root is the free layer, and the free layer's root is the display. The chain of deletions is</p>
+<p>$$
+\text{display}\longrightarrow\text{free layer}\longrightarrow\text{leaf}.
+$$</p>
+<p>The chain is the case tree's spine, and the four leaves are its floor.</p>
+<h2 id="the-ledger">The Ledger</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>leaf</th>
+<th>the density</th>
+<th>the equation</th>
+<th>the propagator</th>
+<th>rows</th>
+<th>parameters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Maxwell</td>
+<td>$-\tfrac14F^2$</td>
+<td>$\partial_\mu F_{\mu\nu}=0$</td>
+<td>transverse $/k^2$</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Proca</td>
+<td>$-\tfrac12W^2+M_W^2W^2$</td>
+<td>$\partial_\mu F_{\mu\nu}+M_W^2W_\nu=0$</td>
+<td>transverse $/(k^2-M_W^2)$</td>
+<td>2</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Dirac</td>
+<td>$\bar\psi(i\gamma\partial-m)\psi$</td>
+<td>$(i\gamma\partial-m)\psi=0$</td>
+<td>$i/(\gamma p-m)$</td>
+<td>2</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Klein–Gordon</td>
+<td>$\tfrac12(\partial h)^2-\tfrac12m_h^2h^2$</td>
+<td>$(\Box-m_h^2)h=0$</td>
+<td>$i/(k^2-m_h^2)$</td>
+<td>2</td>
+<td>1</td>
+</tr>
+</tbody>
+</table></div>
+<p>The ledger is the case tree's floor. Every leaf has zero vertices; only Maxwell has zero parameters.</p>
+<h2 id="five-checks">Five Checks</h2>
+<p><strong>The density check.</strong> Each leaf's density is one term of the free density. The check is the term.</p>
+<p><strong>The equation check.</strong> Each leaf's equation is the variation of its density. The check is the Euler–Lagrange equation.</p>
+<p><strong>The propagator check.</strong> Each leaf's propagator is the inverse of its kinetic operator. The check is the pole.</p>
+<p><strong>The ledger check.</strong> Each leaf's rows and parameters are the free ledger's rows and parameters restricted to the
+leaf. The check is the count.</p>
+<p><strong>The tree check.</strong> The four leaves are the four block types; the tree's root is the free layer. The check is the
+deletion.</p>
+<h2 id="the-components-consistency">The Components' Consistency</h2>
+<p>The components are consistent with the free layer's ledger. The four leaves' rows sum to</p>
+<p>$$
+1+2+2+2=7,
+$$</p>
+<p>and the free layer's twenty-nine are the same kinds with the rest restored: two more curvatures (the gluon and the
+$Z$), eleven more fermion kinetic rows, eight more fermion masses and the $Z$ mass. The parameters are consistent in
+the same way: $m_e$ and $m_h$ are among the free layer's ten, the other eight fermion masses are the rest, and the
+Proca mass $M_W$ is the one leaf parameter the ten does not count, because the ten are the nine masses and $m_h$.</p>
+<p>The consistency is the check that the components rung is a restriction of the free layer and not a separate list.</p>
+<h2 id="the-components-radius">The Components' Radius</h2>
+<p>The radius is the other three block types. Inside a leaf is its own density, equation and propagator; outside are the
+other three leaves. The boundary is the deletion that produced the leaf.</p>
+<p>The radius is the last one of the category. The free layer's radius is the interaction; the leaf's radius is the other
+leaves. The two radii are the same statement at two levels of the tree.</p>
+<h2 id="summary">Summary</h2>
+<p>The free layer has four leaves: Maxwell, Proca, Dirac and Klein–Gordon. Each is one block type, with its density,
+equation, propagator and ledger. The four leaves are the case tree's floor, and the tree's root is the free layer,
+whose root is the display.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal L_{\mathrm{Maxwell}}$</td>
+<td>the massless vector density</td>
+</tr>
+<tr>
+<td>$\mathcal L_{\mathrm{Proca}}$</td>
+<td>the massive vector density</td>
+</tr>
+<tr>
+<td>$\mathcal L_{\mathrm{Dirac}}$</td>
+<td>the fermion density</td>
+</tr>
+<tr>
+<td>$\mathcal L_{\mathrm{KG}}$</td>
+<td>the scalar density</td>
+</tr>
+<tr>
+<td>$M_W,m_e,m_h$</td>
+<td>the leaf masses</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Alexandre Proca, “Sur la théorie ondulatoire des électrons positifs et négatifs,” <em>Journal de Physique et le Radium</em> 7 (1936), for the massive vector.</li>
+<li>Paul A. M. Dirac, “The Quantum Theory of the Electron,” <em>Proceedings of the Royal Society A</em> 117 (1928), for the fermion equation.</li>
+<li>Oskar Klein and Walter Gordon, “Über die relativistische Quantentheorie,” <em>Annalen der Physik</em> 394 (1926), for the scalar equation.</li>
+<li>The internal note <em>Reducing the Complete Standard Model Density to Its Cases</em>, for the case tree and the four leaves.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

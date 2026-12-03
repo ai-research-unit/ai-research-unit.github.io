@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Free Field&#x27;s Second Quantisation: The Field Operator and the Fock Space — Biquaternion Universe</title>
+  <meta name="description" content="The question. The Promotion article states the mode expansion and the bracket. What is the free field as an operator, how is it smeared, what algebra does…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-free-fields-second-quantisation-the-field-operator-and-the-fock-space"><strong>The Free Field's Second Quantisation: The Field Operator and the Fock Space</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-free-fields-second-quantisation-the-field-operator-and-the-fock-space_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The Promotion article states the mode expansion and the bracket. What is the free field as an
+operator, how is it smeared, what algebra does it satisfy, and how is the Fock space built from that algebra? The
+questions are the details the Promotion article states and this one derives.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\hat h(f)=\int\mathrm d^4x\,f(x)\hat h(x),\qquad
+[\hat h(f),\hat\pi(g)]=i\int\mathrm d^3x\,f(x)g(x),\qquad
+\mathcal F=\text{the Fock representation}.\;}
+$$</p>
+<p>The free field is an operator-valued distribution; the smearing makes it an operator; the algebra is the canonical
+algebra smeared; the Fock space is its representation. The bracket is the canonical one, between the field and its
+conjugate momentum, and not between two fields.</p>
+<p><strong>Where the result sits.</strong>
+This is the second band of <a href="the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html">the Promotion
+rung</a>. The rung's first
+article states the quantisation; this one derives the operator, the smearing and the representation that the
+quantisation assumes.</p>
+<p><strong>What the article does not do.</strong> It does not add an interaction; the algebra is the free one. It does not construct a
+general representation; the Fock representation is the free one. It states the field operator, the algebra and the
+Fock space.</p>
+<h2 id="the-field-operator">The Field Operator</h2>
+<p>The classical free field is a function. The quantum free field is an operator-valued distribution:</p>
+<p>$$
+\hat h(x)=\int\frac{\mathrm d^3k}{(2\pi)^3}\frac{1}{\sqrt{2\omega_k}}
+\left(\hat a_k e^{ikx}+\hat a_k^\dagger e^{-ikx}\right).
+$$</p>
+<p>The single operator is the real scalar's: the free layer's $h$ is real, so the negative-frequency term creates the same
+quantum the positive-frequency term annihilates. The operator is not a function of $x$ in the ordinary sense; it is a
+distribution that becomes an operator only after smearing with a test function. The distinction is the first thing
+the article establishes.</p>
+<p>The field operator satisfies the free equation:</p>
+<p>$$
+(\Box-m^2)\hat h(x)=0,
+$$</p>
+<p>because each mode satisfies it. The operator is therefore a solution of the free equation, with operator
+coefficients.</p>
+<h2 id="the-smearing">The Smearing</h2>
+<p>The smearing is the integral against a test function:</p>
+<p>$$
+\hat h(f)=\int\mathrm d^4x\,f(x)\hat h(x).
+$$</p>
+<p>The test function is a smooth function of compact support. The smeared field is an operator, and the algebra is the
+algebra of the smeared fields.</p>
+<p>The smearing is not a technicality. It is the statement that the field is a distribution, and the distributions are the
+objects that have commutation relations. The smeared field's algebra is the canonical algebra.</p>
+<h2 id="the-canonical-algebra">The Canonical Algebra</h2>
+<p>The canonical algebra is</p>
+<p>$$
+[\hat h(f),\hat\pi(g)]=i\int\mathrm d^3x\,f(x)g(x),
+$$</p>
+<p>with the conjugate momentum $\hat\pi$. For the scalar, $\hat\pi=\dot{\hat h}$, and the algebra is the equal-time
+commutator.</p>
+<p>The algebra is the free one. It is the algebra of the free field, and it is the input to the Fock representation. The
+interaction would change the algebra; the free layer has none.</p>
+<p>The algebra is also the statement of the spin-statistics theorem: the bracket is a commutator for integer spin and an
+anticommutator for half-integer spin. The choice is forced by the positivity of the energy.</p>
+<h2 id="the-fock-representation">The Fock Representation</h2>
+<p>The Fock representation is built from a vacuum vector $|0\rangle$ and the creation operators:</p>
+<p>$$
+|k_1,\dots,k_n\rangle
+=\hat a_{k_1}^\dagger\cdots\hat a_{k_n}^\dagger|0\rangle .
+$$</p>
+<p>The states are the $n$-particle states. The representation is irreducible, and it is the free field's.</p>
+<p>The representation is the algebra's. The canonical algebra has many representations; the Fock representation is the one
+with a vacuum and a positive energy. The choice is the free layer's, and it is unique.</p>
+<h2 id="the-vacuum">The Vacuum</h2>
+<p>The vacuum is the no-particle state:</p>
+<p>$$
+\hat a_k|0\rangle=0
+$$</p>
+<p>for every $k$. The state is cyclic: every state is a polynomial in the creation operators applied to the vacuum.</p>
+<p>The vacuum is the representation's base point. The normal ordering is the choice of the vacuum as the zero of energy,
+and the choice is the free layer's.</p>
+<h2 id="the-hamiltonian-and-the-charge">The Hamiltonian and the Charge</h2>
+<p>The Hamiltonian is</p>
+<p>$$
+\hat H=\int\frac{\mathrm d^3k}{(2\pi)^3}\,\omega_k\,\hat a_k^\dagger\hat a_k,
+$$</p>
+<p>after normal ordering. The charge is</p>
+<p>$$
+\hat Q=\int\frac{\mathrm d^3k}{(2\pi)^3}\left(\hat a_k^\dagger\hat a_k-\hat b_k^\dagger\hat b_k\right),
+$$</p>
+<p>for a complex field; the free layer's real scalar has no charge, and the second operator $\hat b_k$ appears only when
+the scalar is complexified. The number operator is the integral of the creation-annihilation product.</p>
+<p>The Hamiltonian and the charge are the free layer's two conserved operators. The Hamiltonian generates the time
+translation; the charge generates the phase rotation.</p>
+<h2 id="the-statistics">The Statistics</h2>
+<p>The statistics is the bracket's:</p>
+<p>$$
+[\hat a_k,\hat a_{k'}^\dagger]=\delta(k-k')
+\quad\text{or}\quad
+\{\hat a_k,\hat a_{k'}^\dagger\}=\delta(k-k').
+$$</p>
+<p>The commutator gives Bose–Einstein and the anticommutator gives Fermi–Dirac. The Pauli principle is the
+anticommutator's: two fermions cannot occupy the same state. The Bose enhancement is the commutator's: two bosons can.</p>
+<p>The statistics is the free layer's, and it is forced by the spin. The field operator's algebra is the free one, and
+the algebra's representation is the Fock space.</p>
+<h2 id="five-checks">Five Checks</h2>
+<p><strong>The operator check.</strong> The field is an operator-valued distribution. The check is the smearing.</p>
+<p><strong>The algebra check.</strong> The canonical algebra is the equal-time bracket. The check is the commutator.</p>
+<p><strong>The representation check.</strong> The Fock representation is irreducible and has a vacuum. The check is the cyclic vector.</p>
+<p><strong>The Hamiltonian check.</strong> The normal-ordered Hamiltonian is positive. The check is the spectrum.</p>
+<p><strong>The statistics check.</strong> The bracket gives the statistics. The check is the spin.</p>
+<h2 id="the-field-operators-modes">The Field Operator's Modes</h2>
+<p>The field operator's modes are the free solutions. The positive-frequency modes multiply the annihilation operators
+and the negative-frequency modes multiply the creation operators. The split is the vacuum's:</p>
+<p>$$
+\hat h(x)=\hat h^{(+)}(x)+\hat h^{(-)}(x),
+\qquad
+\hat h^{(+)}|0\rangle=0 .
+$$</p>
+<p>The split is the representation's, not the equation's. The equation has both frequencies; the vacuum chooses which is
+annihilation and which is creation.</p>
+<h2 id="the-algebras-radius">The Algebra's Radius</h2>
+<p>The radius is the interaction. Inside are the free algebra, the Fock representation and the normal-ordered
+Hamiltonian; outside are the interacting algebra, the Haag–Ruelle scattering and the interacting vacuum. The boundary
+is the vertex.</p>
+<h2 id="summary">Summary</h2>
+<p>The free field is an operator-valued distribution; the smearing makes it an operator; the canonical algebra is the
+equal-time bracket; the Fock representation is the algebra's irreducible representation with a vacuum. The Hamiltonian
+and the charge are the free layer's conserved operators, and the statistics is the bracket's.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\hat h(x)$</td>
+<td>the field operator</td>
+</tr>
+<tr>
+<td>$f$</td>
+<td>the test function</td>
+</tr>
+<tr>
+<td>$\hat a_k$</td>
+<td>the annihilation operator</td>
+</tr>
+<tr>
+<td>$\hat b_k$</td>
+<td>the second annihilation operator, for a complex scalar</td>
+</tr>
+<tr>
+<td>$|0\rangle$</td>
+<td>the vacuum</td>
+</tr>
+<tr>
+<td>$\mathcal F$</td>
+<td>the Fock space</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Rudolf Haag, <em>Local Quantum Physics</em> (Springer, 2nd ed. 1996), for the field as an operator-valued distribution and the algebra of observables.</li>
+<li>James Glimm and Arthur Jaffe, <em>Quantum Physics: A Functional Integral Point of View</em> (Springer, 2nd ed. 1987), for the smearing and the canonical algebra.</li>
+<li>Michael E. Peskin and Daniel V. Schroeder, <em>An Introduction to Quantum Field Theory</em> (Addison-Wesley, 1995), for the mode expansion and the Fock space.</li>
+<li>The internal note <em>Reducing the Complete Standard Model Density to Its Cases</em>, for the free-layer quantisation.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

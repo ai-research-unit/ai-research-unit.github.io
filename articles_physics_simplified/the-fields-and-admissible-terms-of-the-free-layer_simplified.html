@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fields and Admissible Terms of the Free Layer: The Four Carrier Types and the Four Spin Blocks (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The free layer has four carrier types and four spin blocks: the massless vectors, the massive vectors, the Dirac fermions and the real scalar. The…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fields-and-admissible-terms-of-the-free-layer-the-four-carrier-types-and-the-four-spin-blocks-simplified"><strong>The Fields and Admissible Terms of the Free Layer: The Four Carrier Types and the Four Spin Blocks (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-fields-and-admissible-terms-of-the-free-layer.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The free layer has four carrier types and four spin blocks: the massless vectors, the massive vectors, the
+Dirac fermions and the real scalar. The admissible terms are the kinetic and mass terms; every cubic and quartic term
+is absent.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-carrier-content">1. The carrier content</h3>
+<p>The photon (two polarisations), the eight gluons (two each), the $W^\pm$ and $Z$ (three each), twelve Dirac fields and
+one real scalar.</p>
+<h3 id="2-the-rows">2. The rows</h3>
+<p>Twenty-nine of the display's forty-nine subcomponents survive: the kinetic terms and the masses. The vertices, the
+scalar self-couplings and the topological block do not.</p>
+<h3 id="3-the-admissible-terms">3. The admissible terms</h3>
+<p>A term is admissible if it is quadratic and dimension four. The gauge kinetic, vector mass, fermion kinetic and mass,
+and scalar kinetic and mass terms are the whole list.</p>
+<h3 id="4-the-absent-terms">4. The absent terms</h3>
+<p>The gauge self-interactions, the five gauge–fermion vertices, $h^3$, $h^4$, $hVV$, $hhVV$, $h\bar ff$,
+$\theta_{\mathrm{QCD}}$, the four-fermion operators and the tower. Each is removed by a named parameter or block.</p>
+<h3 id="5-the-masses-and-the-labels">5. The masses and the labels</h3>
+<p>The ten parameters are the nine fermion masses and $m_h$. The vector masses are Proca masses. The gauge labels are
+bookkeeping: no generator acts.</p>
+<h3 id="6-the-ledger">6. The ledger</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>column</th>
+<th>the display</th>
+<th>the free layer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>rows</td>
+<td>49</td>
+<td>29</td>
+</tr>
+<tr>
+<td>vertices</td>
+<td>53</td>
+<td>0</td>
+</tr>
+<tr>
+<td>folded rows</td>
+<td>20</td>
+<td>10</td>
+</tr>
+<tr>
+<td>spin blocks</td>
+<td>5</td>
+<td>4</td>
+</tr>
+<tr>
+<td>parameters</td>
+<td>19</td>
+<td>10</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="7-the-degrees-of-freedom">7. The degrees of freedom</h3>
+<p>The count after the Goldstones are eaten is $2\times9+3\times3+2\times12+1=52$. The massless vectors have two
+polarisations, the massive vectors three, each Dirac field two and the scalar one.</p>
+<h2 id="the-two-counts">The Two Counts</h2>
+<p>The folded count is (49\to29). The block count is $23\to10$ before the flavour sums are collapsed. The two agree
+because the flavour sums are complete and the colour multiplicities are degeneracies.</p>
+<h2 id="the-checks">The Checks</h2>
+<p>The carrier check: four types with the polarisations their spin requires. The term check: every term is quadratic and
+dimension four. The vertex check: zero. The mass check: ten parameters.</p>
+<h2 id="the-ledger">The Ledger</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>column</th>
+<th>the display</th>
+<th>the free layer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>rows (folded)</td>
+<td>49</td>
+<td>29</td>
+</tr>
+<tr>
+<td>vertices</td>
+<td>53</td>
+<td>0</td>
+</tr>
+<tr>
+<td>folded subcomponents</td>
+<td>20</td>
+<td>10</td>
+</tr>
+<tr>
+<td>spin blocks</td>
+<td>5</td>
+<td>4</td>
+</tr>
+<tr>
+<td>parameters</td>
+<td>19</td>
+<td>10</td>
+</tr>
+</tbody>
+</table></div>
+<p>The four carrier types and the four blocks are the whole roster of the free layer.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not write the density or vary it. It states the field list and the term list.</p>
+<h2 id="the-bottom-line">The Bottom Line</h2>
+<p>Four carrier types, four spin blocks, twenty-nine rows, zero vertices, ten parameters.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Free Entropy Current: Local Thermal Equilibrium Without Collisions — Biquaternion Universe</title>
+  <meta name="description" content="The question. A fluid out of equilibrium produces entropy. The free layer has no collisions, so it cannot produce entropy. What is its entropy current…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-free-entropy-current-local-thermal-equilibrium-without-collisions"><strong>The Free Entropy Current: Local Thermal Equilibrium Without Collisions</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-free-entropy-current-local-thermal-equilibrium-without-collisions_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> A fluid out of equilibrium produces entropy. The free layer has no collisions, so it cannot produce
+entropy. What is its entropy current, what is its local thermal state, and why is the production zero?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+s^\mu=s\,u^\mu,\qquad
+\partial_\mu s^\mu=0,\qquad
+\sigma=0.\;}
+$$</p>
+<p>The entropy current is the entropy density times the velocity; it is conserved; the entropy production is zero. The
+zero is exact, because there is no collision term.</p>
+<p><strong>Where the result sits.</strong>
+This is the thermodynamic rung's third band. The rung's first two articles give the equilibrium entropy and its
+mode-by-mode computation; this one gives the current and the local state. The entropy current is the free layer's
+hydrodynamic thermodynamics. The general statements are
+<a href="the-local-entropy-current.html"><em>The Local Entropy Current</em></a> for the current and its second law and
+<a href="the-local-thermal-state-of-a-fluid.html"><em>The Local Thermal State of a Fluid</em></a> for the state; this article states
+the case in which the collision term is absent, so the production is zero by that absence and not by cancellation.</p>
+<p><strong>What the article does not do.</strong> It does not add a collision term, a viscosity or a heat conduction; the free layer
+has none. It states the current, the local state and the zero production.</p>
+<h2 id="the-entropy-current">The Entropy Current</h2>
+<p>The entropy current is</p>
+<p>$$
+s^\mu=s\,u^\mu,
+$$</p>
+<p>where $s$ is the entropy density and $u^\mu$ is the velocity. The density is the Gases rung's entropy per volume; the
+current is the density times the flow.</p>
+<p>The current's divergence is the entropy production:</p>
+<p>$$
+\partial_\mu s^\mu=\sigma .
+$$</p>
+<p>In the free layer the production is zero, so the current is conserved.</p>
+<p>The current is the fluid's, and it is the gas's. The two descriptions agree: the entropy density is the same, and the
+velocity is the same.</p>
+<h2 id="the-local-thermal-state">The Local Thermal State</h2>
+<p>The local thermal state is the density matrix</p>
+<p>$$
+\rho(x)=\frac{1}{Z(x)}\exp\left[-\beta^\mu(x)P_\mu+\alpha(x)Q\right],
+$$</p>
+<p>with the inverse temperature four-vector $\beta^\mu=\beta u^\mu$ and the chemical potential $\alpha=\beta\mu$. The
+state is local, because the parameters depend on $x$.</p>
+<p>The local state satisfies the KMS condition at each point:</p>
+<p>$$
+\langle A(x)B(y)\rangle=\langle B(y)A(x+i\beta)\rangle,
+$$</p>
+<p>with the local $\beta$. The condition is the thermal field's, applied locally.</p>
+<p>The local state is the free layer's. The interactions would add a collision term; the free layer has none.</p>
+<h2 id="the-conservation">The Conservation</h2>
+<p>The entropy current is conserved:</p>
+<p>$$
+\partial_\mu s^\mu=\partial_\mu(su^\mu)=0 .
+$$</p>
+<p>The conservation follows from the continuity equation and the Euler equation. The continuity equation gives</p>
+<p>$$
+\partial_\mu(\rho u^\mu)=0,
+$$</p>
+<p>and the Euler equation gives</p>
+<p>$$
+u^\mu\partial_\mu s=0,
+$$</p>
+<p>because the flow is free. The two together give the current's conservation.</p>
+<p>The conservation is the ideal fluid's. The entropy density is advected by the flow, and the flow does not change it.</p>
+<h2 id="no-collisions">No Collisions</h2>
+<p>The collision term is zero:</p>
+<p>$$
+C[f]=0 .
+$$</p>
+<p>The Boltzmann equation is</p>
+<p>$$
+u^\mu\partial_\mu f=C[f],
+$$</p>
+<p>and the free layer's right-hand side is zero. The distribution is the equilibrium one, and it is not driven.</p>
+<p>The collision term is the interaction's. The free layer has no interaction, so the term is zero. The zero is exact,
+like the source's in the Fluids rung.</p>
+<h2 id="the-entropy-production">The Entropy Production</h2>
+<p>The entropy production is</p>
+<p>$$
+\sigma=-\int\frac{\mathrm d^3p}{(2\pi)^3}\,C[f]\ln f .
+$$</p>
+<p>In the free layer $C[f]=0$, so</p>
+<p>$$
+\sigma=0 .
+$$</p>
+<p>The zero is the H-theorem's trivial case. The H-theorem says that the production is non-negative and vanishes at
+equilibrium; the free layer is at equilibrium, and the production vanishes identically.</p>
+<p>The production is zero even when the local state has gradients. The gradients do not produce entropy, because there is
+no collision term to convert them. The free layer's local thermal state is not driven.</p>
+<h2 id="the-case-tree">The Case Tree</h2>
+<p>The entropy current is one branch of the case tree, and its position is fixed by the collision term.</p>
+<p><strong>The parent.</strong> The display's entropy current has the collision term and the production; the free current has neither.</p>
+<p><strong>The children.</strong> The four leaves have their own entropy currents, with the leaf's degrees of freedom. The bosonic and
+fermionic gases have their own entropies.</p>
+<p><strong>The siblings.</strong> The interacting fluids have the production, the viscosity and the heat conduction; the free fluid
+has none. The difference is the vertex.</p>
+<h2 id="five-checks">Five Checks</h2>
+<p><strong>The current check.</strong> $s^\mu=su^\mu$. The check is the density and the velocity.</p>
+<p><strong>The conservation check.</strong> $\partial_\mu s^\mu=0$. The check is the divergence.</p>
+<p><strong>The collision check.</strong> $C[f]=0$. The check is the Boltzmann equation.</p>
+<p><strong>The production check.</strong> $\sigma=0$. The check is the H-theorem.</p>
+<p><strong>The local-state check.</strong> The KMS condition holds locally. The check is the density matrix.</p>
+<h2 id="the-entropy-currents-ledger">The Entropy Current's Ledger</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>column</th>
+<th>the free entropy current</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>current</td>
+<td>$s^\mu=su^\mu$</td>
+</tr>
+<tr>
+<td>conservation</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>collision term</td>
+<td>zero</td>
+</tr>
+<tr>
+<td>production</td>
+<td>zero</td>
+</tr>
+<tr>
+<td>local state</td>
+<td>KMS</td>
+</tr>
+<tr>
+<td>transport</td>
+<td>zero</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-entropy-currents-radius">The Entropy Current's Radius</h2>
+<p>The radius is the collision term. Inside are the current, the conservation, the local state and the zero production;
+outside are the production, the viscosity and the heat conduction. The boundary is the vertex.</p>
+<h2 id="summary">Summary</h2>
+<p>The free layer's entropy current is the entropy density times the velocity; it is conserved; the collision term is
+zero; the entropy production is zero. The zero is exact, because there is no interaction. The local thermal state
+satisfies the KMS condition, and the gradients do not produce entropy.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$s^\mu$</td>
+<td>the entropy current</td>
+</tr>
+<tr>
+<td>$s$</td>
+<td>the entropy density</td>
+</tr>
+<tr>
+<td>$u^\mu$</td>
+<td>the velocity</td>
+</tr>
+<tr>
+<td>$C[f]$</td>
+<td>the collision term</td>
+</tr>
+<tr>
+<td>$\sigma$</td>
+<td>the entropy production</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Lev D. Landau and Evgeny M. Lifshitz, <em>Fluid Mechanics</em> (Pergamon, 2nd ed. 1987), for the ideal fluid's entropy current.</li>
+<li>Sybren R. de Groot, Willem A. van Leeuwen and Ch. G. van Weert, <em>Relativistic Kinetic Theory</em> (North-Holland, 1980), for the Boltzmann equation and the entropy production.</li>
+<li>Joseph I. Kapusta and Charles Gale, <em>Finite-Temperature Field Theory</em> (Cambridge University Press, 2nd ed. 2006), for the local thermal state and the KMS condition.</li>
+<li>The internal note <em>Reducing the Complete Standard Model Density to Its Cases</em>, for the free-layer entropy branch.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

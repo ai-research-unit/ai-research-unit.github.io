@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Free Gases: Three Statistics and One Temperature (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The free layer&#x27;s gas has three statistics and one temperature. The partition function factorises over the modes, and the equation of state and the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-free-gases-three-statistics-and-one-temperature-simplified"><strong>The Free Gases: Three Statistics and One Temperature (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-free-gases-three-statistics-and-one-temperature.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The free layer's gas has three statistics and one temperature. The partition function factorises over the
+modes, and the equation of state and the entropy are exact.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-partition-function">1. The partition function</h3>
+<p>$$
+\ln Z=\mp\sum_k\ln\left(1\mp e^{-\beta\omega_k}\right).
+$$</p>
+<p>The sum is over the free modes; the upper sign is for bosons, the lower for fermions.</p>
+<h3 id="2-the-three-statistics">2. The three statistics</h3>
+<p>$$
+n_k=\frac{1}{e^{\beta\omega_k}-1}\ \text{(Bose)},\qquad
+n_k=\frac{1}{e^{\beta(\omega_k-\mu)}+1}\ \text{(Fermi)},\qquad
+n_k=e^{-\beta\omega_k}\ \text{(Maxwell–Boltzmann)}.
+$$</p>
+<h3 id="3-one-temperature">3. One temperature</h3>
+<p>The free Hamiltonian is a sum, so the thermal state is one exponential and the temperature is one.</p>
+<h3 id="4-the-kms-condition">4. The KMS condition</h3>
+<p>$$
+\langle A(t)B\rangle=\langle BA(t+i\hbar\beta)\rangle .
+$$</p>
+<p>The free field satisfies it; it is the definition of the thermal state.</p>
+<h3 id="5-the-equation-of-state">5. The equation of state</h3>
+<p>For massless bosons,</p>
+<p>$$
+P=\frac{\pi^2}{90}gT^4,\qquad
+\epsilon=\frac{\pi^2}{30}gT^4,\qquad
+P=\frac13\epsilon .
+$$</p>
+<h3 id="6-the-entropy">6. The entropy</h3>
+<p>$$
+S=-\frac{\partial F}{\partial T},\qquad
+F=-T\ln Z .
+$$</p>
+<p>The entropy is exact for the free gas.</p>
+<h3 id="7-the-ledger">7. The ledger</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>column</th>
+<th>the free gas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>partition function</td>
+<td>factorised</td>
+</tr>
+<tr>
+<td>statistics</td>
+<td>three</td>
+</tr>
+<tr>
+<td>temperature</td>
+<td>one</td>
+</tr>
+<tr>
+<td>equation of state</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>collision term</td>
+<td>zero</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="8-the-radius">8. The radius</h3>
+<p>Inside are the partition function, the statistics and the entropy; outside are the collision term and the transport
+equation.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not add a collision term or a chemical potential for a conserved charge.</p>
+<h2 id="the-checks">The Checks</h2>
+<p>The partition check: factorised. The statistics check: three. The temperature check: one. The KMS check: satisfied.
+The equation-of-state check: $P=\epsilon/3$.</p>
+<h2 id="the-bottom-line">The Bottom Line</h2>
+<p>Three statistics, one temperature, no collision term.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

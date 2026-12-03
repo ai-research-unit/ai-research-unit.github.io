@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Free Regulator: The Vacuum Energy and the Casimir Difference (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The free layer has one divergence, the zero-point energy of the vacuum. The regulator makes it finite, normal ordering subtracts it, and the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-free-regulator-the-vacuum-energy-and-the-casimir-difference-simplified"><strong>The Free Regulator: The Vacuum Energy and the Casimir Difference (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-free-regulator-the-vacuum-energy-and-the-casimir-difference.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The free layer has one divergence, the zero-point energy of the vacuum. The regulator makes it finite,
+normal ordering subtracts it, and the Casimir difference is the finite, measurable remainder.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-vacuum-energy">1. The vacuum energy</h3>
+<p>$$
+E_0=\frac12\sum_k\hbar\omega_k .
+$$</p>
+<p>The sum diverges quartically, because there are infinitely many modes.</p>
+<h3 id="2-the-regulators">2. The regulators</h3>
+<p>The cutoff, dimensional regularisation and Pauli–Villars all make the sum finite. They agree on the divergent part and
+differ on the finite part.</p>
+<h3 id="3-the-subtraction">3. The subtraction</h3>
+<p>Normal ordering removes the divergence:</p>
+<p>$$
+{:}H{:}=H-E_0 .
+$$</p>
+<p>The subtraction is a choice of the zero of energy, not a counterterm.</p>
+<h3 id="4-the-casimir-difference">4. The Casimir difference</h3>
+<p>$$
+E_{\mathrm{Casimir}}(d)=E_0(d)-E_0(\infty)
+=-\frac{\pi^2\hbar cA}{720d^3}.
+$$</p>
+<p>The difference is finite, negative and universal.</p>
+<h3 id="5-the-force">5. The force</h3>
+<p>$$
+F=-\frac{\partial E}{\partial d}
+=-\frac{\pi^2\hbar cA}{240d^4}.
+$$</p>
+<p>The force is measurable, and it has been measured.</p>
+<h3 id="6-gravity">6. Gravity</h3>
+<p>The absolute vacuum energy matters only for gravity. The free layer is flat, so only the difference is predicted.</p>
+<h3 id="7-the-ledger">7. The ledger</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>column</th>
+<th>the free layer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>divergences</td>
+<td>one, quartic</td>
+</tr>
+<tr>
+<td>regulators</td>
+<td>three</td>
+</tr>
+<tr>
+<td>subtractions</td>
+<td>one</td>
+</tr>
+<tr>
+<td>finite remainder</td>
+<td>the Casimir difference</td>
+</tr>
+<tr>
+<td>measurable effect</td>
+<td>the Casimir force</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="8-the-radius">8. The radius</h3>
+<p>Inside the radius are the differences and the Casimir force; outside are the absolute value and the gravitational
+coupling.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not regulate a loop; there is no loop. It does not renormalise a coupling; there is no coupling.</p>
+<h2 id="the-checks">The Checks</h2>
+<p>The divergence check: quartic. The regulator check: scheme dependence. The subtraction check: zero vacuum energy. The
+Casimir check: $-1/d^3$. The force check: $-1/d^4$.</p>
+<h2 id="the-bottom-line">The Bottom Line</h2>
+<p>One divergence, one subtraction, one finite Casimir difference.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

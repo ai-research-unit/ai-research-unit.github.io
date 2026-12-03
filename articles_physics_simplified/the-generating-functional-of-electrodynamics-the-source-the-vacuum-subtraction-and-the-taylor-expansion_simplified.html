@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Generating Functional of Electrodynamics: The Source, the Vacuum Subtraction, and the Taylor Expansion (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="with one source per field: division by removes the vacuum diagrams, the logarithm removes the disconnected ones, and the Taylor coefficients are the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-generating-functional-of-electrodynamics-the-source-the-vacuum-subtraction-and-the-taylor-expansion-simplified"><strong>The Generating Functional of Electrodynamics: The Source, the Vacuum Subtraction, and the Taylor Expansion (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-generating-functional-of-electrodynamics-the-source-the-vacuum-subtraction-and-the-taylor-expansion.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The generating functional is</p>
+<p>$$
+\boxed{\;
+Z[J,\bar\eta,\eta]=\int\mathcal D A\,\mathcal D\psi\,\mathcal D\bar\psi\;
+\exp\Bigl(\frac{2\pi i}{h}\bigl[S+\langle J,A\rangle+\langle\bar\eta,\psi\rangle+\langle\bar\psi,\eta\rangle\bigr]\Bigr)
+\;}
+$$</p>
+<p>with one source per field: division by $Z[0]$ removes the vacuum diagrams, the logarithm removes the disconnected ones, and the Taylor coefficients are the correlators. In the free case the integral is Gaussian, $Z_0[J,\bar\eta,\eta]=\exp\bigl[-\tfrac{i}{2}\langle J,DJ\rangle-i\langle\bar\eta,S\eta\rangle\bigr]$, the two propagators' quadratic forms exponentiated.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-definition-and-the-two-sources">1. The definition and the two sources</h3>
+<p>The integral runs over three field variables with the action's angle and the source terms, and the sources are external: $J$ is a commuting vector, $\bar\eta$ and $\eta$ are Grassmann, and none is integrated over. There is one source per independent field — the photon's and the fermion's; a scalar, if kept, adds a third commuting source. The photon's source is the current: varying the exponent with respect to $A_\mu$ before integrating gives $\sum_\nu\varepsilon_\nu\partial_\nu F_{\nu\mu}=J_\mu$, and a shift $A_\mu\mapsto A_\mu+\partial_\mu\alpha$ moves the source term by $-\int\alpha\sum_\mu\varepsilon_\mu\partial_\mu J_\mu$, so the integral can be invariant only if $\sum_\mu\varepsilon_\mu\partial_\mu J_\mu=0$: conservation is the condition for the source to couple to the connection, not an added assumption. The same shift is the free quadratic form's zero mode, which is why the Gaussian needs a gauge fixing. The measure's constant is fixed once by $Z_0[0]=1$, so every correlator is a ratio and the constant cancels; with that choice $Z[0]$ is the vacuum persistence amplitude and $\lvert Z[0]\rvert^{2}$ the probability that the vacuum stays the vacuum.</p>
+<h3 id="2-the-vacuum-subtraction-and-the-connected-functional">2. The vacuum subtraction and the connected functional</h3>
+<p>$Z[0]$ is the sum of diagrams with no external point, and $Z/Z[0]$ keeps those with at least one. The division is needed because the correlator is a ratio and the vacuum's unobservable phase must cancel. In the Gaussian, $Z_0[0]=\det(K_B)^{-1/2}\det(K_F)$: the bosonic determinant enters with exponent $-\tfrac12$ because the Gaussian is even in $A$, the fermionic with $+1$ because a Grassmann integral is a determinant, and those two exponents are the whole vacuum content, whose phase normal ordering sets to zero. The division is not yet the logarithm: two clusters that both have external points still factorise, $Z_{A\cup B}=Z_AZ_B$, and the division leaves the product intact. The logarithm turns it into a sum, so $W=-i\ln(Z/Z[0])$ is the connected sum, with</p>
+<p>$$
+\frac{\delta W}{\delta J_\mu(x)}=\langle A_\mu(x)\rangle,
+\qquad
+\frac{\delta^{2}W}{\delta J_\mu(x)\,\delta J_\nu(y)}=D_{\mu\nu}(x-y),
+$$</p>
+<p>the one-point function and the propagator; the third derivative is the vertex and the fourth the connected scattering. In the free theory $W$ has no term beyond the quadratic, so $W^{(n)}=0$ for $n&gt;2$: the propagator is the whole connected content.</p>
+<h3 id="3-the-taylor-expansion-and-the-pairings">3. The Taylor expansion and the pairings</h3>
+<p>The functional derivatives bring down the fields, $\frac{\delta}{\delta J_\mu(x)}Z=\frac{2\pi i}{h}\langle A_\mu(x)\rangle Z$ and $\frac{\delta}{\delta\eta(x)}Z=\frac{2\pi i}{h}\langle\bar\psi(x)\rangle Z$, so the $n$-th derivative at zero source is the correlator times $(2\pi i/h)^{n}$:</p>
+<p>$$
+\langle\phi(x_1)\cdots\phi(x_n)\rangle
+=\Bigl(\frac{h}{2\pi i}\Bigr)^{n}
+\frac{1}{Z[0]}\,
+\frac{\delta^{n}Z}{\delta J(x_1)\cdots\delta J(x_n)}\Bigr|_{J=0}.
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$n$</th>
+<th>free theory</th>
+<th>interacting theory</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td>$\langle\phi\rangle=0$</td>
+<td>the tadpole, removed by normal ordering</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>the propagator</td>
+<td>the dressed propagator</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>$0$</td>
+<td>the vertex</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>three pairings</td>
+<td>three pairings and the first connected scattering</td>
+</tr>
+</tbody>
+</table></div>
+<p>The Gaussian's $2n$-point function sums over pairings, $(2n-1)!!=1,3,15$ for $n=1,2,3$; At fourth order $G_4=G_2G_2+G_2G_2+G_2G_2+G_4^{\mathrm{c}}$, the three products being the three pairings and the last term the connected part, which vanishes freely — so the free four-point function knows nothing of scattering although it is not zero. A Grassmann variable squares to zero, so the expansion terminates: degree four in each source per Dirac species, $4N_f$ for $N_f$ species, and a correlator with more external fermions vanishes — the Pauli principle read in the source.</p>
+<h3 id="4-the-effective-action">4. The effective action</h3>
+<p>The Legendre transform of $W$ gives the effective action, whose derivatives are the one-particle-irreducible correlators:</p>
+<p>$$
+\varphi(x)=\frac{\delta W}{\delta J(x)},
+\qquad
+\Gamma[\varphi]=\langle J,\varphi\rangle-W[J],
+\qquad
+\frac{\delta\Gamma}{\delta\varphi(x)}=J(x).
+$$</p>
+<p>Inverting the first relation and differentiating once more gives $\Gamma^{(2)}W^{(2)}=1$, so the 1PI two-point function is the inverse of the full propagator. At tree order $\Gamma=S$, and the first correction is the functional determinant,</p>
+<p>$$
+\Gamma[\varphi]=S[\varphi]+\frac{h}{4\pi}\,\mathrm{Tr}\ln S^{(2)}[\varphi]+\cdots,
+$$</p>
+<p>with $h/4\pi$ the product of the bosonic $\tfrac12$ and the angle's $2\pi/h$. Only 1PI diagrams survive: a connected diagram that falls apart on cutting one line corrects a line already present at tree order. The expansion is in powers of $h/2\pi$, one per additional loop: Euler's $L=I-V+1$ makes each loop cost exactly one power, which is why weak-coupling and loop expansions differ.</p>
+<h3 id="5-the-free-case">5. The free case</h3>
+<p>The free integral is Gaussian and its value exact:</p>
+<p>$$
+Z_0[J,\bar\eta,\eta]
+=\exp\Bigl[-\frac{i}{2}\int J_\mu D_{\mu\nu}J_\nu
+-i\int\bar\eta\,S\,\eta\Bigr],
+$$</p>
+<p>with $D$ and $S$ the photon and Dirac propagators. The free action is quadratic, so the integral returns the inverses of its quadratic forms; completing the square shifts $A$ by the kernel acting on $J$ and $\psi$ by $S\eta$, a change of variable that leaves the measure alone. The photon's determinant needs the gauge: the unfixed operator $k^{2}\delta_{\mu\nu}-k_\mu k_\nu$ has one zero eigenvalue at every $k$, so its determinant vanishes; the fixing replaces it by $k^{2}/\xi$, the determinant becomes $(k^{2})^{4}/\xi$ per mode, and the $1/\xi$ is source-independent and cancels in $Z/Z[0]$, while the surviving $\xi$ cancels only against a conserved source. The photon's $-\tfrac{i}{2}$ is the symmetric kernel's $\tfrac12$ and the Gaussian's $i$, the fermion's $-i$ the Grassmann Gaussian's, and the determinants carry $-\tfrac12\mathrm{Tr}\ln K_B$ and $+\mathrm{Tr}\ln K_F$, the relative sign being the statistics.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not evaluate the interacting integral: the interaction's exponential is expanded, and the expansion is the diagram series.</li>
+<li>It does not renormalise: the integral is the bare one and the regulator slot subtracts.</li>
+<li>It does not choose a gauge: the photon's quadratic form is not invertible until a gauge is fixed, and the fixing belongs to the propagator article.</li>
+<li>It does not define the measure beyond its constant or fix the fields' normalisation, the propagator residues being conventions.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>$Z$ is the integral of the exponentiated action with one source per field, and the photon's source is the external current, whose conservation is forced by gauge invariance.</li>
+<li>Division by $Z[0]$ removes the no-external-point diagrams, the logarithm turns products of clusters into sums, and $W$'s second derivative is the propagator.</li>
+<li>Each functional derivative brings one factor $2\pi i/h$, so the Taylor coefficients are the correlators, with $(2n-1)!!$ pairings in the free case and Grassmann degree $4N_f$.</li>
+<li>The Legendre transform gives the 1PI effective action, $\Gamma^{(2)}W^{(2)}=1$, with $\Gamma_{\mathrm{tree}}=S$ and a one-loop term $(h/4\pi)\mathrm{Tr}\ln S^{(2)}$.</li>
+<li>The free integral is Gaussian and exact, with signs and determinant powers fixed by the bosonic and fermionic statistics and the photon's gauge fixing.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>One integral of the exponentiated action with one source per field, divided by its vacuum value, logged, and Legendre-transformed, yields every correlator, connected correlator and 1PI correlator in turn, and in the free case it is an exact Gaussian in the two propagators.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble (the metric $\delta_{\imath\jmath}$ with four $+1$, the weight $\varepsilon=(1,-1,-1,-1)$, the measure $\mathrm d^4r_\Phi$ with $1/c$, $ϙ^{2}/(4\pi)=\alpha$, $\kappa=2\piϙ/h$ and the angle $2\pi S/h$), the checks list, the summary, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the boxed integral and the free Gaussian; the two-source counting, current equation, conservation condition and $Z_0[0]=1$ normalisation; the determinant exponents and the division-versus-logarithm distinction with $W$'s derivatives; the Taylor formula, the order table, the $(2n-1)!!$ pairings, the fourth-order decomposition and the Grassmann truncation; the Legendre relations, $\Gamma^{(2)}W^{(2)}=1$, the tree and one-loop terms and the loop-power argument; the free-case Gaussian, the gauge-fixed photon determinant and the determinant signs.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Chain of the Free Layer: The Gaussian Functional and the Four Propagators (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The free generating functional is a Gaussian, the propagators are its four inverses, and the correlators are the Gaussian moments. There is no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-chain-of-the-free-layer-the-gaussian-functional-and-the-four-propagators-simplified"><strong>The Chain of the Free Layer: The Gaussian Functional and the Four Propagators (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-chain-of-the-free-layer-the-gaussian-functional-and-the-four-propagators.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The free generating functional is a Gaussian, the propagators are its four inverses, and the correlators are
+the Gaussian moments. There is no vertex, so the chain stops at the propagator.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-gaussian">1. The Gaussian</h3>
+<p>$$
+Z[J]=Z[0]\exp\left(-\frac{i}{2\hbar}\int J\Delta J\right),
+\qquad
+\Delta=K^{-1}.
+$$</p>
+<h3 id="2-the-four-inverses">2. The four inverses</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>the propagator</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Klein–Gordon</td>
+<td>$i/(k^2-m^2+i\epsilon)$</td>
+</tr>
+<tr>
+<td>Dirac</td>
+<td>$i/(\gamma p-m+i\epsilon)$</td>
+</tr>
+<tr>
+<td>Maxwell</td>
+<td>transverse part divided by $k^2$</td>
+</tr>
+<tr>
+<td>Proca</td>
+<td>transverse part divided by $k^2-m^2$</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="3-wicks-theorem">3. Wick's theorem</h3>
+<p>The two-point function is the propagator; the four-point function is the sum of the three pairings; the odd
+correlators vanish.</p>
+<h3 id="4-no-vertex">4. No vertex</h3>
+<p>The connected part beyond the propagator is zero. There is no loop and no diagram.</p>
+<h2 id="the-effective-action">The Effective Action</h2>
+<p>The effective action is the Legendre transform of the generating functional. For the free layer it is the classical
+action, because the Gaussian has no quantum correction beyond the determinant.</p>
+<h2 id="the-free-chain-read">The Free Chain, Read</h2>
+<p>The chain is one Gaussian, four inverses and their moments. The connected part beyond the propagator is zero, so the
+S-matrix is the identity and there is no cross section.</p>
+<h2 id="the-checks">The Checks</h2>
+<p>The Gaussian check: the integral is exact. The inverse check: $K\Delta=1$. The pole check: the mass shell. The moment
+check: Wick's theorem. The no-vertex check: the connected part is zero.</p>
+<h2 id="the-no-vertex-statement">The No-Vertex Statement</h2>
+<p>The connected part of the correlator beyond the propagator is zero. The S-matrix is the identity and the effective
+action is the classical action.</p>
+<h2 id="the-ledger">The Ledger</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>the propagator</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Klein–Gordon</td>
+<td>$i/(k^2-m^2+i\epsilon)$</td>
+</tr>
+<tr>
+<td>Dirac</td>
+<td>$i/(\gamma p-m+i\epsilon)$</td>
+</tr>
+<tr>
+<td>Maxwell</td>
+<td>transverse part divided by $k^2$</td>
+</tr>
+<tr>
+<td>Proca</td>
+<td>transverse part divided by $k^2-m^2$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The chain is short because the layer has no vertex.</p>
+<p>The connected part beyond the propagator is zero, and that zero is the case's exactness.</p>
+<p>The free layer has one amplitude, the propagator, and no other.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not compute a scattering amplitude; there is none.</p>
+<h2 id="the-bottom-line">The Bottom Line</h2>
+<p>One Gaussian, four propagators, no vertex.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
