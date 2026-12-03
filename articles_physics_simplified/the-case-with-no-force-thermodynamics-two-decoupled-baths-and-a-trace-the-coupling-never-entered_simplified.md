@@ -53,6 +53,18 @@ The third row carries the warning: a reader who takes a vanishing trace as a sig
 
 Above $M_{\mathrm{VR}}$ with the substitution $D\to\partial$ and the source multiplied by zero, and nothing else: the potential, the Yukawa block and the label chart are untouched, which is why this is a case and not a truncation.
 
+### 6. The blackbody numbers, and the missing single temperature
+
+With $g_{*}=30$ transverse modes the connection bath is exact:
+
+$$
+\varepsilon=\pi^{2}T^{4},\qquad p=\frac{\pi^{2}}{3}T^{4},\qquad s=\frac{4\pi^{2}}{3}T^{3}.
+$$
+
+$30\cdot\tfrac{\pi^{2}}{30}=\pi^{2}$ with no residual fraction, so a different polarisation count would show immediately. The equilibration rate is of order $g_{4}^{2}$ and is zero, not small, so the two-temperature state is the generic one and the one-temperature state is the special case that would need a reason.
+
+The sum of the two baths is *not* an equilibrium equation of state: $p$ is not a function of $\varepsilon$ alone, because the two temperatures are independent variables, and the effective $w$ is a weighted mean that moves with the ratio. The trace, though, is the matter's at every pair of temperatures, the connection bath contributing a zero.
+
 ## Five-Sentence Summary
 
 1. Because the exchange term $-g_4f_{abc}A_bX_c$ is the only place the connection meets the scalar, $g_4=0$ separates the action and makes the entropy a sum of two sectors' entropies.

@@ -118,6 +118,9 @@
 <a href="articles_maths/groupoids-with-an-involution.html">Groupoids with an Involution</a>
 <!-- inversion on a groupoid as the canonical instance; the involutive structure, its orbits and its fixed elements; the non-abelian case and what the involution does not fix. -->
 
+<a href="articles_maths/the-inertia-groupoid-and-the-orbifold-trace.html">The Inertia Groupoid and the Orbifold Trace</a>
+<!-- the action groupoid and the quotient stack, whose points are the orbits with their stabilisers; the inertia groupoid as the disjoint union over conjugacy classes of the fixed-point sets modulo centralisers, whose components are the fixed points and, for a flow, the closed orbits as the fixed points of the time-$T$ map; Burnside's lemma as the average of the fixed-point counts and as the integral over the inertia; the orbifold trace formula for an operator commuting with the action, as the average of the traces of the group elements times the operator, localised on the fixed points when the kernel is diagonal and needing the smoothing along the diagonal otherwise. -->
+
 <a href="articles_maths/involutive-set-theory-and-the-symmetric-difference.html">Involutive Set Theory and the Symmetric Difference</a>
 <!-- symmetric difference as the product and the complement as the involution; the Boolean ring of sets and its self-adjoint part; the identification with the Boolean algebras of this category. -->
 
@@ -2151,6 +2154,12 @@
 <a href="articles_maths/nuclear-spaces.html">Nuclear Spaces</a>
 <!-- nuclear spaces and their properties. -->
 
+<a href="articles_maths/nuclear-lf-spaces-and-hardy-sobolev-topologies.html">Nuclear LF-Spaces and Hardy–Sobolev Topologies</a>
+<!-- locally convex, Fréchet, LF and strict LF spaces, bounded sets and Montel spaces; the nuclearity criterion through summable rank-one representations and its stability under the constructions that build theta and zeta spaces; the Hermite system as an absolute basis of the Schwartz space of the line, with coefficient decay faster than any power, giving nuclearity; the Schwartz space of a local field as a nuclear Montel strict LF-space with the finest locally convex topology and a nuclear Fréchet dual; the kernel theorem for nuclear Fréchet spaces, and what fails without nuclearity; the Sobolev scale, the Hardy–Sobolev classes with a spectral interval and a Paley–Wiener level, the nuclear inclusions between levels, and the module structure over the convolution algebra with approximate units; Lidskii's theorem and the canonicity of a trace computed in an arithmetic basis. -->
+
+<a href="articles_maths/periodic-schauder-bases-on-modulated-groups.html">Periodic Schauder Bases on Modulated Groups</a>
+<!-- the multiplicative half-line modulo the powers of a real number, as the circle with its length equal to the logarithm; the exponential system as the character system, orthogonal with the mass of the quotient and a Schauder basis of every Sobolev class and of the smooth functions but not of the continuous functions in the uniform norm; the averaging operator onto the quotient with the kernel of differences along the scaling; the Mellin transform carrying the sequence to the exact sequence of the reciprocal Euler factor at a finite place; the convolution operator diagonal in the exponential basis with eigenvalues the Mellin transform on the dual lattice; the trace as the sum of the eigenvalues equal, by Poisson summation, to the sum of the kernel over the lattice, with the explicit factor of the logarithm and the vanishing when the support lies strictly inside a fundamental domain; the divergence of the Fourier series of a continuous function as the obstruction that forces nuclear Fréchet spaces. -->
+
 <a href="articles_maths/topological-tensor-products.html">Topological Tensor Products</a>
 <!-- completed tensor products; the relation to the balanced product of Part I and to the nuclear spaces of this part. -->
 
@@ -3212,11 +3221,20 @@
 <a href="articles_maths/adelic-analysis.html">Adelic Analysis</a>
 <!-- analysis on the adeles and ideles; the Fourier transform on the adeles; the relation to the adeles of Part II and to Tate's thesis; Tate's thesis and the local and global zeta integrals. -->
 
+<a href="articles_maths/adelic-theta-functions-and-their-functional-equation.html">Adelic Theta Functions and Their Functional Equation</a>
+<!-- the additive and multiplicative theta functions on the adeles; Poisson summation as theta inversion; the two-sided decay condition and the two constants; the unfolding of the Mellin transform onto Tate's global zeta integral. -->
+
+<a href="articles_maths/idelic-zeta-functions-and-the-mellin-transform.html">Idelic Zeta Functions and the Mellin Transform</a>
+<!-- zeta functions of idelic quasicharacters as Mellin transforms; convergence, analytic continuation and the functional equation; poles and their multiplicities, with Theorem 7.1.3.2 of Masullo as the reference for the common-pole formula and its residue. -->
+
 <a href="articles_maths/zeta-functions.html">Zeta Functions</a>
 <!-- the Riemann zeta function and its properties; the Euler product and the functional equation. -->
 
 <a href="articles_maths/l-functions.html">L-Functions</a>
 <!-- Dirichlet L-functions and their properties; the functional equation; the Dirichlet L-functions and their characters. -->
+
+<a href="articles_maths/divisor-exact-sequences-of-l-functions.html">Divisor Exact Sequences of L-Functions</a>
+<!-- the exact sequence of a locally finite divisor on the complex line; H^1 vanishing on a Stein space and Cartan's theorem B; the jet map, interpolation and the degree as the number of zeros in a box; the sequence shifted to the critical line for a Hecke L-function, with the pole factor of the trivial character. -->
 
 <a href="articles_maths/analytic-number-theory.html">Analytic Number Theory</a>
 <!-- the distribution of the primes; the analytic methods applied to arithmetic. -->
@@ -3226,6 +3244,9 @@
 
 <a href="articles_maths/the-riemann-hypothesis.html">The Riemann Hypothesis</a>
 <!-- the Riemann hypothesis and its consequences; the critical strip; the relation to the zeta functions and to the prime number theorem; the generalised Riemann hypothesis. -->
+
+<a href="articles_maths/maximal-curves-and-the-simplicity-hypothesis-over-function-fields.html">Maximal Curves and the Simplicity Hypothesis over Function Fields</a>
+<!-- the zeta function of a curve over a finite field and Weil's theorem; maximal curves, all Frobenius eigenvalues equal to minus the square root of the field size; one zero of multiplicity twice the genus, and the Hermitian curve attaining Ihara's bound; the failure of the analogue of the Grand Simplicity Hypothesis in positive characteristic. -->
 
 <a href="articles_maths/modular-forms.html">Modular Forms</a>
 <!-- modular forms and their properties; the modular group and its congruence subgroups; the relation to the elliptic curves of Part I and to the automorphic forms of this part. -->
@@ -3237,6 +3258,9 @@
 
 <a href="articles_maths/multiplication-operators-on-an-l-function.html">Multiplication Operators on an L-Function</a>
 <!-- the multiplication operators on an $L$-function; the Euler factors and the functional equation as an operator. -->
+
+<a href="articles_maths/orbital-integrals-and-the-geometric-side-of-a-trace-formula.html">Orbital Integrals and the Geometric Side of a Trace Formula</a>
+<!-- orbital integrals as the geometric side of a trace formula; the Weyl integration formula on a compact group and on SU(2) as the worked case; conjugacy classes, centralisers and the density of the measure; the identity term and the test function vanishing on the compact idelic norm-one subgroup. -->
 
 <a href="articles_maths/the-euler-product-operator.html">The Euler Product Operator</a>
 <!-- the Euler product as an operator; its convergence and its action on the coefficients. -->

@@ -467,7 +467,7 @@
 <a href="articles_physics/the-sector-map-and-its-exact-parts.html">The Sector Map and Its Exact Parts</a>
 <!-- the two projections onto the Hermitian and anti-Hermitian slices, and the non-additivity of the product; the map $J(\tilde Q)=i\tilde Q$, its square $-e_t$, its commutation with the congruence, its reversal of the product and the proof that no rescaling makes it a homomorphism; the sign flip of the natural norm and the preservation of the Hermitian form; the coordinate dictionary $i r'_t e_t+\vec r\mapsto-r'_t e_t+i\vec r$ and the two inertias; what the map does not carry, a four-vector not being a state and a composition needing a sign. -->
 
-## Biquaternion Universe Particle Generic Model
+## Biquaternion Universe Generic Model
 
 <!-- **The layer that holds at every scale, at no group and at no sector.** The category answers one question — what
      may be an integrand, what follows from a density, and what the equation that follows from it means — and it
@@ -1129,7 +1129,7 @@
      general group: the measure's pole, read as a coefficient. Its subject is not the primordial phase and none of
      its twelve articles depends on the phase's content; the phase is
      the fourth row of the last article's table and the place the number is used, and that use stays in
-     *Biquaternion Universe Particle Primordial Model*. -->
+     *Biquaternion Universe Primordial Model*. -->
 <!-- the word "coupling" may stand in a title: the interdiction that demoted it to "force" outside one flagged
      section is withdrawn, and the section's titles use the term a physicist uses, since the subject is the running of
      a gauge coupling and nothing else. -->
@@ -1258,7 +1258,7 @@
      The section sits after *The One-Loop Coefficient* because it assumes that number and nothing else, and before the
      fluid category because the running is the last statement about the gauge sector the action makes without a fluid.
      Its content is not the primordial phase's: the phase is the first column of the tables, and its own account stays in
-     *Biquaternion Universe Particle Primordial Model*. -->
+     *Biquaternion Universe Primordial Model*. -->
 
 <a href="articles_physics/the-symbols-in-the-running-g-mu-g-zero-and-where-the-four-pi-comes-from.html">The Symbols in the Running: $g$, $\mu$, $g_0$ and Where the $4\pi$ Comes From</a>
 <!-- the parts of mu dg/dmu = -g^3 b_0 / 16pi^2 with their units, the two meanings of "charge", the sign convention
@@ -1820,7 +1820,7 @@ repair, and the fifth column is where a reader sees all four. -->
 <!-- to write: the massive vector, the pair-free truncation, the topological mass and the other branches
      the model declines; each is stated with the row or the limit that removes it. -->
 
-## Biquaternion Universe Particle Primordial Model
+## Biquaternion Universe Primordial Model
 
 <!-- **Above VR only.** Every entry is a statement at $E>M_{\mathrm{VR}}$: the group is
      $\mathrm{SU}(4)$, the vacuum is $\Xi=0$, and no gauge direction carries a mass. **One
@@ -2413,7 +2413,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 ### The Informational Sector: Composition, Entanglement and Entropy
 
 <!-- **The instance, and the one place in the series where the split is not a free choice.** The construction
-     is *Biquaternion Universe Particle Generic Model*, §*The Informational Sector*, and is not repeated.
+     is *Biquaternion Universe Generic Model*, §*The Informational Sector*, and is not repeated.
      **The split is a grading and not a superselection structure**: the three weak properties hold — the
      $\pm1$ eigenspaces of the star, no conjugation-type operation mixing them, an unobservable relative
      phase — and the two strong ones do not, because the centre is $\mathbb{C}\mathrm I$ and there is one
@@ -2546,82 +2546,162 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <!-- to write: the massive vector, the pair-free truncation, the topological mass and the other branches
      the model declines; each is stated with the row or the limit that removes it. -->
 
-## Biquaternion Universe Particle Primordial Model Force-Free
+## Biquaternion Universe Primordial Model Force-Free
 
 <!-- **Above VR only**, like the parent category it serves: every article here is a value taken inside the primordial
-     action and read at that value, and none of them leaves the SU(4) regime. **The rule is the strong sector's
-     rule**: the parent category says what the phase *is* — the group, the fifteen connections, the eight Weyl
-     fields, the eleven rows, the seven vertex types, the ten constants — and every article that **fixes one
-     constant and reads the expression at that value** stands here. **A case is a choice made inside the general
-     display**, and the choice is always a value and never a deletion: the row list is the same before and after,
-     and a truncation would be an approximation, which belongs one category up.
-     **What the category must not be confused with.** Below VR stands *Biquaternion Universe Vacuum Restructuring
-     (VR)*, where the vacuum is taken and masses appear; nothing here takes a vacuum, so nothing here has a
-     mass built from a coupling. **Above VR the only constants available to fix are the ten of the complete
-     Lagrangian**, and the first of them to be fixed is the coupling, which is why the category opens with the
-     no-force case. **One article so far**, and the four sections after it are empty with their reasons stated:
-     a case can be worked entirely in the action, and the field equation, the apparatus, the applications and
-     the fluid are what a *second* value would need in order to be followed that far. -->
+     action and read at that value, and none of them leaves the $\mathrm{SU}(4)$ regime. **The rule is the parent's
+     rule with one constant fixed**: the parent says what the phase *is* — the group, the fifteen connections, the
+     eight Weyl fields, the eleven rows, the seven vertex types, the ten constants — and every article here reads
+     that expression at $g_{4}=0$. **The move is a value and never a deletion**: $g_{4}$ multiplies a piece inside
+     rows $1$, $2$ and $3$ and owns no row, so the row list is eleven before and after while the written terms
+     collapse to four, the interaction types fall to two and the constant blocks to three. A truncation would delete
+     a row and owe an error bar; this case deletes none and owes none. **What the category must not be confused
+     with.** Below $M_{\mathrm{VR}}$ stands *Biquaternion Universe Vacuum Restructuring (VR)*, where the vacuum is
+     taken and masses appear; nothing here takes a vacuum, so nothing here has a mass built from a coupling, and
+     Maxwell, Proca, Dirac and Klein–Gordon denote objects that do not exist above VR. The row-deleting **free
+     branch** of the case tree is a different category's work: this case keeps eleven rows, keeps the quartic and
+     the Yukawa, and is force-free without being interaction-free. **The count is twenty sections and thirty-six
+     articles**, twenty of them the case's own — the five it opened with and the fifteen slot articles of the plan,
+     each with a simplified twin — and sixteen cited from the parent and the neighbouring categories. The sections
+     are the generic architecture's, from *Origin* to *Neighbouring Objects*, and every section names its articles at
+     its head.
+     Sections 1–4 are the classical half, 5 and 6
+     are shelves of instances, 7 is the force on a trajectory, 8 is the promotion, 9–15 are the chain and its
+     coefficients, 16–17 are the fluid and the thermodynamics, 18 is the informational shelf, 19 is the case
+     ledger and 20 is the neighbouring shelf. **One claim is the category's own and is stated once, here**: the
+     case is *force-free*, not *free* — the fifteen connections lose every vertex, every source and every mass,
+     and the scalar matrix keeps its quartic and its Yukawa, so the physics that remains is scalar–Yukawa physics
+     and every statement of absence in this category is a statement about the connection. -->
 
-### The action
+### Origin of the Model: The Force-Free Value
 
-<!-- one, and it is the whole reason the category exists: the complete Lagrangian of the phase with $g_{4}=0$
-     written out in full and read row by row. **The case is a substitution, not a rewrite**: $F$ loses its
-     commutator, the two covariant derivatives become ordinary ones, and the other eight rows are copied
-     character for character, so the display is the parent expression with three rows' insides changed and the
-     eleven rows are eleven before and after. **The counts are read off that one display** — $11\to11$ rows,
-     $7\to2$ interaction types, $15\to14=2+4+8$ constants, $4\to3$ blocks — and the article carries the table
-     that attributes each count to the row it comes from. **The point the case is made to show**: the move is a
-     point and not a ray, because above VR no mass is built from a coupling, so nothing has to be held while
-     $g_{4}$ goes to zero. **The two survivors are the two the derivative does not feed**, the quartic and the
-     Yukawa, which is why the case is force-free and not free; **and the names of the below-VR equations are
-     refused**: the structures that remain are a free abelian connection equation, a free massless Weyl equation
-     and a free real-scalar equation, and Maxwell, Dirac and Klein–Gordon denote particles that do not exist
-     above VR. **The no-Proca argument closes it**: a vector mass is not $\mathrm{SU}(4)$-invariant, the census
-     refuses the row, and a particular case cannot create a row it is not given. -->
+<!-- **The section states the move before it states the integrand, because the move is the category's whole
+     justification.** One article: the parent is the eleven-row display above $M_{\mathrm{VR}}$; the case is the
+     value $g_{4}=0$ inside it; the value is a **point and not a ray**, because above VR no mass is built from a
+     coupling, so nothing has to be held while the coupling goes to zero. The four counts in one line each —
+     $11\to11$ rows, $7\to2$ types, $10\to9$ phase parameters, $4\to3$ constant blocks — with the model ledger's
+     $15\to14$ stated separately and never as one subtraction of one. The algebra: the local symmetry becomes
+     $[\mathrm{U}(1)]^{15}$ on the connections and nothing on the matter, the global $\mathrm{SU}(4)$ survives and
+     keeps the quartet index contracting. The boundary: the below-VR free layer is a different de-gauging of a
+     different display, and this category's title carries *Primordial Model* precisely to keep the two apart. The
+     conventions of the category are printed here, once. -->
+
+<a href="articles_physics/the-primordial-model-at-universe-creation-su4-as-a-minimal-biquaternion-compatible-symmetry.html">The Primordial Model at Universe Creation: $\mathrm{SU}(4)$ as a Minimal Biquaternion-Compatible Symmetry</a>
+<!-- the parent's premise, cited and not re-derived: the model is assumed at universe creation; the internal
+     quartet is a four-dimensional complex copy; its full operator algebra is $M_4(\mathbb{C})$; the compact
+     traceless part is $\mathrm{SU}(4)$, dimension fifteen, rank three, one coupling. The article is the rung this
+     category hangs from, and the value taken here changes a coefficient of the display the rung states. -->
+
+<a href="articles_physics/origin-of-the-model-the-force-free-value.html">Origin of the Model: The Force-Free Value</a>
+<!-- the category's first article, and it prints the conventions. The claim: the category is the particular case
+     $g_{4}=0$ of the primordial display, a value and not a limit and not a truncation. **The four counts**, each
+     in one line with its reason; **the point and not the ray**, since above VR no mass is built from a coupling;
+     **the algebra**, the local $[\mathrm{U}(1)]^{15}$ against the global $\mathrm{SU}(4)$ and the eighty
+     non-commuting pairs that vanish identically; **the five dying types**, $AAA$, $AAAA$, $\bar\xi A\xi$,
+     $A\Xi\Xi$ and $AA\Xi\Xi$, and the two survivors, the quartic and the Yukawa; **the no-Proca argument in its
+     precise form**: a vector mass $\sum_{a}A_{a,\imath}A_{a,\imath}$ is a global $\mathrm{SU}(4)$ singlet — the
+     Killing-form norm of the adjoint — and not a local-gauge singlet under $[\mathrm{U}(1)]^{15}$, so the census
+     refuses the row; the **count convention** that keeps $10\to9$, $15\to14$ and the eight entries apart; and
+     **the position among the cases**, since the coupling is fixed first because it is the only constant whose
+     value changes the algebra. -->
+
+### Fields, Representations and Admissible Terms
+
+<!-- **The section fixes the roster without re-deriving it, because a value changes no field.** Fifteen connections
+     in the adjoint; eight Weyl fields in $\mathbf4\oplus\bar{\mathbf4}$, sixteen states; one Hermitian $4\times4$
+     scalar in sixteen real components. The census is the parent's and does not move: nineteen structures the group
+     admits, eighteen admissible once the total derivative is out, seventeen in the canonical basis, eleven
+     written. **A value cannot narrow the content**, and the two ways a reader might expect it to both fail for
+     structural reasons: the quartet index is the gauge index, so a single line of $\mathbf4$ is not a
+     representation and there is no electron-only case; and the generation index is inert, its dimension fixed by
+     nothing in the algebra, so no coefficient chooses how many copies there are. The section's list of admissible
+     terms is therefore exactly the parent's eleven, and its list of forbidden terms is exactly the parent's six
+     declared zeros plus the one structure the rule excludes, the vector mass. -->
+
+<a href="articles_physics/the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html">The Content Above $M_{\mathrm{VR}}$: Fifteen Connections, Eight Weyl Fields and One Hermitian Scalar</a>
+<!-- the roster as the parent states it: the adjoint's fifteen, the fundamental and its conjugate as eight Weyl
+     fields, the Hermitian matrix in sixteen real components, with the counts of cells, pairs and arrays that the
+     parent's construction articles tabulate. Nothing here changes at $g_{4}=0$, and the article is cited for the
+     content and not for a value. -->
+
+<a href="articles_physics/the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html">The Census Above $M_{\mathrm{VR}}$: Nineteen Structures, Eighteen Admissible and Eleven Written</a>
+<!-- the ladder the case inherits unchanged: the four conditions, the eighteen admissible once the total derivative
+     is out, the seventeen in the canonical basis, the eleven written once the six declared zeros are out, and the
+     one structure the fourth condition excludes. **A value in the parameter space reaches none of these rungs**,
+     which is why this category's roster and term list are its parent's and why the section states them in one
+     paragraph rather than a screen. -->
+
+<a href="articles_physics/the-fields-and-admissible-terms-of-the-case-with-no-force.html">The Fields and Admissible Terms of the Case With No Force: Fifteen Connections, Eight Weyl Fields and One Scalar</a>
+<!-- a placement and not a census. The roster at the value: fifteen connections in the adjoint, eight Weyl fields
+     in $\mathbf4\oplus\bar{\mathbf4}$ with sixteen states, one Hermitian $4\times4$ scalar with sixteen real
+     components, and the grammar that keeps a label a label and a component a component. **The ladder that does not
+     move**, $19\to18\to17\to11$, with the reason no rung is indexed by $g_{4}$; **the six declared zeros** with
+     their three warrants — the linear term, the three cubics, the fifth quartic, the bare mass — and $\theta_{4}$
+     as a seventh absence that was never a row; **the one theorem among the absences**, the vector mass excluded by
+     the local gauge invariance and not by the value; and **what a value cannot narrow**, since one line of the
+     quartet is not a representation and the generation index is inert. The section owns one sentence: no
+     coefficient of any row is $g_{4}$, so the admissible list is the parent's and the case is a value inside the
+     list rather than a shorter list. -->
+
+### The Density and the Action from the Force
+
+<!-- **The section turns the roster and the value into one object, and the object collapses.** One article: with the
+     commutator gone the fifteen connections are indistinguishable and the eight Weyl fields are indistinguishable,
+     so the eleven-row core is written as four terms, and the auxiliary rows are carried apart. The split is the
+     census's own and not a convenience: the eleven are the structures the census admitted and wrote; the fixing and
+     the ghost pair are outside the census; $\theta_{4}$ multiplies no row. **Two multiplicities replace two
+     enumerations** — $15\mathcal L_{\mathrm{conn}}$ and $16\mathcal L_{\mathrm{Weyl}}$ — and the two numbers count
+     different things, fifteen labels and sixteen states, which is the helicity doubling and nothing else. **The
+     count convention is stated once and printed carefully**: the phase's parameters are $10=1+2+4+3$ and become
+     $9=2+4+3$; the model ledger is $15=10+5$ and becomes $14=9+5$; the eight real Yukawa entries are a third count
+     and are **not** a parameter total, so $10\to14$ is never printed as one ledger. The fixing survives because
+     fifteen connections still need one; the ghosts leave the path integral because their determinant stops
+     depending on the fields; the angle survives as a total derivative. -->
 
 <a href="articles_physics/the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation.html">The Particular Case With No Force: $g_{4}\to0$ Above VR, Ten Constants to Nine and No Proca Equation</a>
-<!-- the complete Lagrangian with the one coupling set to zero, written once: the abelian curvature, the sixteen
-     free Weyl kinetic terms, the sixteen-component free scalar kinetic term, the two quadratics and four
-     quartics unchanged, the two Yukawa structures unchanged, the fixing, the free ghosts and the angle; then a
-     row-by-row table against the parent expression; then why the move is a point and not a ray ($\mu_{\Xi}$,
-     $\mu_{s}$, $\lambda_{1}$–$\lambda_{4}$, $y$, $y'$ are independent and no $m=gv$ exists above VR); then
-     what the value does to the algebra (structure constants leave the curvature, the local symmetry is fifteen
-     commuting phase rotations, global $\mathrm{SU}(4)$ survives and keeps the quartet index contracting); then
-     the five types that die and the two that survive with the reason — the covariant derivative feeds five and
-     the quartic and Yukawa carry no derivative; then the four two-point equations at $g_{4}=0$ with their
-     counts and masses, the $M^{2}\operatorname{tr}A A$ objection answered by the census having been taken
-     before the move, and the refusal of the three below-VR equation names; then the counts $11\to11$,
-     $7\to2$, $15\to14$, $4\to3$ with the union check $2+4+8=14$; then what the case is not — not a switched-off
-     process, not a weak-coupling limit (the abelian algebra is not a finite-order statement), not a shorter
-     field list. -->
+<!-- the complete Lagrangian with the one coupling set to zero, written once: the abelian curvature, the eight free
+     Weyl kinetic terms carrying sixteen states, the sixteen-component free scalar kinetic term, the two quadratics
+     and four quartics unchanged, the two Yukawa structures unchanged, the fixing, the free ghosts and the angle;
+     then a row-by-row table against the parent expression; then why the move is a point and not a ray
+     ($\mu_{\Xi}$, $\mu_{s}$, $\lambda_{1}$–$\lambda_{4}$, $y$, $y'$ are independent and no $m=gv$ exists above
+     VR); then what the value does to the algebra (structure constants leave the curvature, the local symmetry is
+     fifteen commuting phase rotations, global $\mathrm{SU}(4)$ survives and keeps the quartet index contracting);
+     then the five types that die and the two that survive with the reason — the covariant derivative feeds five
+     and the quartic and Yukawa carry no derivative; then the four two-point equations at $g_{4}=0$ with their
+     counts and masses, the $M^{2}\operatorname{tr}A A$ objection answered by the census having been taken before
+     the move and by the mass term not being a local-gauge singlet, and the refusal of the four below-VR equation
+     names; then the counts $11\to11$, $7\to2$, $10\to9$, $4\to3$, with $15\to14=9+5$ stated on its own line and the
+     entry count $2+4+8$ labelled as entries; then what the case is not — not a switched-off process, not a
+     weak-coupling limit (the abelian algebra is not a finite-order statement), not a shorter field list. -->
 
-### The field equation and its solutions
+<a href="articles_physics/the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html">The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$</a>
+<!-- the expression this case reads at a value: eleven written rows in five blocks, seven interaction types, ten
+     constants, plus the fixing with $\zeta$ and the angle $\theta_{4}$ with no row. Cited once, so that the
+     collapse's row-by-row table has a parent to compare against and this category does not restate the display. -->
 
-<!-- three equations, and the reason the equations collapse the way the Lagrangian did. **The connection
-     equation** is the prototype's fifteen times: $\partial_{\imath}F_{a}^{\imath\jmath}=0$, linear, sourceless
-     (no current exists once $D\to\partial$), decoupled, superposable at any amplitude, the fifteen labels
-     exactly degenerate. **Its general solution** $A^{T}+\partial\alpha$ with $\partial\!\cdot\!A^{T}=\Box A^{T} =\Box\alpha=0$ gives two polarisations per label and $30$ physical modes, and the longitudinal part is a
-     gauge orbit rather than a mode — **which is the no-Proca result read as a statement about the solution space**
-     rather than about a coefficient, and the reason no mass can be added without breaking the redundancy.
-     **The scalar equation** is one matrix equation, not sixteen, with the potential's gradient written out; its
-     linearisation about $\Xi=0$ gives $\mu_{\Xi}$ on the fifteen traceless modes and
-     $\mu_{\Xi}+4\mu_{s}$ on the trace, **and the four is produced by taking the trace of the equation
-     itself, since $\operatorname{tr}\mathbb 1=4$** — the definitive settlement of the normalisation. The trace
-     *component* is not closed once the quartic is present (its trace contains $\operatorname{tr}\Xi^{3}$), while
-     the trace *direction* $\Xi\propto\mathbb 1$ is invariant, which is the only closed reduction the case has,
-     and on it the equation is an anharmonic oscillator with coefficient $\Lambda_{4}=\lambda_{1}+4\lambda_{2} +16\lambda_{3}+64\lambda_{4}$. **The fermion equation** $(i\partial\!\!\!/\,+\mathbb M(\Xi))\xi=0$ has a
-     mass matrix $\mathbb M=y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1$ that **vanishes in the vacuum**, so above
-     VR the eight Weyl fields are massless even though the Yukawas are not zero: the apparatus for a mass exists
-     and has no expectation value to multiply. **Which families are exact**, since the Yukawa back-reacts: the
-     connections with $\Xi=\xi=0$ are exact at any amplitude, the scalar alone is exact and nonlinear, the
-     fermions in a prescribed $\Xi$ omit the $\bar\xi\xi$ source. **The dispersions** $k^{2}=0$,
-     $k^{2}+\mu_{\Xi}=0$, $k^{2}+m_{t}^{2}=0$; **the one closed-form nonlinear solution**, the elliptic
-     cosine $\tau=A\,\mathrm{cn}(\Omega t,\kappa)$ with $\Omega^{2}=m_{t}^{2}+\tfrac14\Lambda_{4}A^{2}$ and
-     $\kappa^{2}=\Lambda_{4}A^{2}/(8\Omega^{2})$, reducing to $\cos(m_{t}t)$ at small amplitude. And **the four
-     names that do not apply** — the connection equation is Maxwell-shaped but sourceless on one of fifteen, the
-     Proca form is what a condensate does to a connection, and the first-order and matrix equations are not the
-     four-component and single-scalar objects those names denote, all of which live below VR. -->
+<!-- no article is planned for this slot. **The count repair belongs to the slot article above**, where the
+     phase line $10\to9$ and the model ledger $15\to14$ are printed on separate rows and the eight real Yukawa
+     entries are labelled as entries; a separate density article would restate the collapsed action to make a
+     counting point, and the non-duplication rule forbids that. The slot exists because the architecture has it;
+     it stays empty until a second value needs a partner to compare against. -->
+
+### The Field Equation
+
+<!-- **The section varies the action and the collapse is matched by a collapse of the equations, exact in one sector
+     and partial in another.** Three equations of three different kinds. **The connection equation** is the
+     prototype's fifteen times, $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}F_{a,\imath\jmath}=0$ — linear,
+     sourceless *because no current exists once $D\to\partial$*, decoupled, superposable at any amplitude, the
+     fifteen labels exactly degenerate: the only sector of the case with all four properties. **The scalar equation**
+     is one matrix equation, not sixteen; its linearisation about $\Xi=0$ gives $\mu_{\Xi}$ on the fifteen traceless
+     modes and $\mu_{\Xi}+4\mu_{s}$ on the trace, and the four is $\operatorname{tr}\mathbb 1$, produced by taking
+     the trace of the equation itself — the definitive settlement of the normalisation. The trace *component* is not
+     closed once the quartic is present; the trace *direction* is, and it is the only closed reduction the case has.
+     **The fermion equation** $(i\partial\!\!\!/\,+\mathbb M(\Xi))\xi=0$ carries
+     $\mathbb M=y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1$, which **vanishes in the vacuum**, so the eight Weyl
+     fields are massless even though the Yukawas are not zero: the apparatus for a mass exists and has no
+     expectation value to multiply. **And the no-Proca result is a statement about the solution space and not about a
+     coefficient**: the longitudinal part of each connection is a gauge orbit, which is why the equation has two
+     polarisations and why no mass can be added without breaking the redundancy. -->
 
 <a href="articles_physics/the-field-equations-of-the-case-with-no-force-fifteen-free-connections-one-matrix-wave-equation-and-sixteen-massless-weyl-systems.html">The Field Equations of the Case With No Force: Fifteen Free Connection Equations, One Matrix Wave Equation and Sixteen Massless Weyl Systems</a>
 <!-- the equations of the collapsed Lagrangian, and the test of whether the collapse was real. **Three equations
@@ -2633,57 +2713,287 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      two auxiliary terms that cannot touch the equation ($\zeta$ selects a representative, $\theta_{4}$ is a total
      derivative). **The scalar sector**: the gradient of the four quartic monomials written out, the linearised
      spectrum, the trace computation that forces the four, the distinction between the trace component and the
-     trace direction, $\Lambda_{4}$ and its powers of four, and the honest statement that no closed-form general
-     solution exists because the quartic couples the trace to the traceless part. **The fermion sector**: the
-     vanishing of $\mathbb M$ in the vacuum, the resolution of the apparent tension with "setting $y=0$ makes a
-     mass impossible", the constant-background diagonalisation, and why squaring closes only for constant $\Xi$.
-     **The four solution families** with which are exact for the coupled system; **the dispersion table**;
-     **the elliptic-cosine solution** with its three limits; and **the refusal of the three below-VR names**, each
-     with the shape conceded and the object distinguished. -->
+     trace direction, $\Lambda_{4}=\lambda_{1}+4\lambda_{2}+16\lambda_{3}+64\lambda_{4}$ and its powers of four,
+     and the honest statement that no closed-form general solution exists because the quartic couples the trace to
+     the traceless part. **The fermion sector**: the vanishing of $\mathbb M$ in the vacuum, the resolution of the
+     apparent tension with "setting $y=0$ makes a mass impossible", the constant-background diagonalisation, and why
+     squaring closes only for constant $\Xi$. **The four solution families** with which are exact for the coupled
+     system; **the dispersion table**; **the elliptic-cosine solution** with its three limits; and **the refusal of
+     the four below-VR names**, each with the shape conceded and the object distinguished. -->
 
-<!-- to write: *The Field Equation at $g_{4}=0$: Fifteen Abelian Connection Equations, Sixteen Massless Weyl
-     Equations and Sixteen Massive Scalar Equations*. **Empty, and the reason is not that the equations are
-     unknown**: they are the four two-point structures tabulated in the action article, and writing them out is
-     transcription. What is missing is what an article would have to add — that the scalar equations are exact
-     and decouple in the trace and traceless parts *at every value of $g_{4}$*, so the solution set of the case
-     is not a limit of the general one; and that the fifteen connection equations have fifteen independent
-     currents, which are zero in the case and no longer zero at any $g_{4}\neq0$. **That second statement is the
-     one worth an article**, because it is where the case differs from the general display in a way a reader can
-     test. -->
+### The Solutions
 
-### The quantum apparatus
+<!-- **The section is a shelf and not a stage: a solution is not a case.** A case is a value or a deletion and stands
+     in §*Origin* and §*The Particular Cases*; a solution is the equation read on a stated background, and the case
+     has exactly one background, the vacuum $\Xi=0$ with every connection zero. **Three dispersions and nothing
+     else**: $k^{2}=0$ for the fifteen connections and the eight Weyl fields, $k^{2}+\mu_{\Xi}=0$ for the fifteen
+     traceless scalars, $k^{2}+m_{t}^{2}=0$ with $m_{t}^{2}=\mu_{\Xi}+4\mu_{s}$ for the trace; thirty transverse
+     connection modes, two per label; and the one closed-form nonlinear solution, the homogeneous trace mode,
+     $\tau=A\,\mathrm{cn}(\Omega t,\kappa)$ with $\Omega^{2}=m_{t}^{2}+\tfrac14\Lambda_{4}A^{2}$ and
+     $\kappa^{2}=\Lambda_{4}A^{2}/(8\Omega^{2})$. **The derivations are §*The Field Equation*'s**; this slot places
+     them under the carrier each belongs to and adds the reading, not a second derivation. -->
+
+<a href="articles_physics/the-solutions-of-the-case-with-no-force.html">The Solutions of the Case With No Force: Three Dispersions, Thirty Modes and the Elliptic Cosine</a>
+<!-- a placement, and the shelf's three contributions. **One background**, the vacuum $\Xi=0$ with every
+     connection zero, which is why the case has no solution "in a medium" and why a constant connection is a gauge
+     orbit rather than a background; **the three dispersions** placed under their carriers, with the two $k^{2}=0$
+     sectors kept apart because the counts are $30$ against $16$; **thirty modes**, the third polarisation being a
+     gauge orbit and the no-Proca result read as a statement about the solution space; **the elliptic cosine** read
+     as the quartic's signature rather than as a new solution, with its three limits and the honest boundary that
+     $\kappa\to1$ is not a soliton; and **the four families** with which are exact, which is exact by omission, and
+     the one with no closed form. Every display stays in the field-equation article and is cited. -->
+
+### The Applications
+
+<!-- **The section is a shelf, and its subject is a split rather than an absence.** What the connection supplied is
+     gone: no gauge scattering, no gauge bound state, no gauge running, no gauge width, no anomaly triangle, and no
+     process with a connection in an external leg or an internal line, since every such vertex is proportional to
+     $g_{4}$ and vanishes identically. What the two surviving interactions supply is present and calculable: the
+     quartic gives $\Xi\Xi\to\Xi\Xi$; the Yukawa gives $\xi\xi\to\xi\xi$ and $\Xi\Xi\to\xi\xi$; a massive scalar
+     decays into a fermion pair through the Yukawa, kinematically allowed because the fermions are massless; and the
+     vertices are momentum-independent, so every amplitude is a tree of constant vertices on free propagators.
+     **This is where the category's one claim pays**: force-free is not interaction-free, and a section that
+     reported "no applications" would contradict §*The Diagram and the Cross Section* on the same page. -->
+
+<a href="articles_physics/the-applications-of-the-case-with-no-force.html">The Applications of the Case With No Force: No Gauge Process, and the Scalar--Yukawa Ones That Remain</a>
+<!-- the classification rule is the article's result. **A process is absent iff any leg or internal line carries
+     a connection**, since every such vertex is proportional to $g_{4}$ or to $f_{abc}$; a process built only
+     from $\mathcal L_{\Xi}$ and $\mathcal L_{Y}$ is present. **Then the surviving trees**, quoted from the
+     apparatus article and not derived: $\Xi\Xi\to\Xi\Xi$, $\xi\xi\to\xi\xi$, $\Xi\Xi\to\xi\xi$ and the reverse,
+     with the quartic's four realisations and the Yukawa's two; **the decay** and its kinematic window, the
+     threshold being zero because the fermions are massless; **the absent list** as one list — no gauge
+     scattering, no gauge binding, no gauge running, no gauge width, no anomaly triangle; and **the honest
+     boundary**, that no gauge observable, no bound state and no below-VR quantity can be computed here. The
+     section's claim is the category's: force-free is not interaction-free. -->
+
+### The Force on a Trajectory from the Guidance Equation
+
+<!-- **The section differentiates the field equation once and finds no force.** The parent's guidance equation
+     gives two Wong terms; at $g_{4}=0$ both carry the connection and vanish, so the worldline is straight and the
+     momentum is conserved. **The charges need one sentence of care, because two objects are in play.** The *gauge*
+     charges are zero: no fermion and no scalar carries a connection charge, so the currents that would couple to
+     $A_{a,\imath}$ vanish identically. The *global* $\mathrm{SU}(4)$ charges are non-zero, conserved and
+     non-precessing, because the fifteen Noether currents close ordinarily at $g_{4}=0$ and nothing transports
+     them. The spin does not precess either, the torque being built from the connection. **The straight line is a
+     theorem and not an omission**: a force would require the parameter the category has set to zero. -->
+
+<a href="articles_physics/the-primordial-force-law-and-the-two-wong-terms.html">The Primordial Force Law: Differentiating the Guidance Equation, and the Two Wong Terms</a>
+<!-- the parent's derivation: the guidance equation differentiated along the flow, the two Wong terms with their
+     colour and spin content, and the conditions under which each vanishes. **The case is the substitution
+     $A\to0$ read at the end of that derivation**, which is why the slot cites rather than repeats it: the two
+     terms are the parent's, and what the case adds is that both are identically zero. -->
+
+<a href="articles_physics/the-force-on-a-trajectory-in-the-case-with-no-force.html">The Force on a Trajectory in the Case With No Force: The Two Wong Terms Vanish</a>
+<!-- **Short and exact.** The two terms and the factor each carries; the straight line; the gauge charges zero
+     against the global charges conserved and non-precessing; the trivial spin transport; and the boundary,
+     that this is the only trajectory statement in the category because the case has no background to bend a
+     path. -->
+
+### The Promotion
+
+<!-- **The section is the bracket to the commutator, the field to the operator and the gauge-fixed action, and the
+     case's apparatus has three parts.** First, the canonical quantisation of the fifteen free abelian connections,
+     the eight Weyl fields and the scalar matrix with its $15+1$ split. Second, the Faddeev–Popov path integral at
+     $g_{4}=0$: the fixing carries $\zeta$, the fifteen ghosts are free and massless, and their determinant is
+     field-independent, so the ghost sector is a measure and not an interaction. Third, the Fock space, which is
+     the tensor product of three free sectors because no vertex couples them — the exactness here is the
+     interaction's absence and not an approximation. **The promotion adds neither a parameter nor a physical
+     field**: the fifteen ghosts are counted and decoupled, and the only field carrying a number is the scalar
+     matrix. -->
+
+<a href="articles_physics/the-promotion-of-the-case-with-no-force.html">The Promotion of the Case With No Force: Fifteen Free Ghosts and the Free Fock Space</a>
+<!-- **The three parts above, with the derivation of the field-independent determinant** — the ghost operator
+     is $\sum_{a}\bar c_{a}\Box c_{a}$ with no $A$ in it, so the determinant multiplies every correlator by a
+     constant; the mode expansions of the three carriers; the two statistics; and the one point the slot owns,
+     that the four sectors' Fock spaces are independent *because* the vertices that would couple them are
+     zero, so the tensor product is exact. -->
+
+### The Chain
+
+<!-- **The section collects the correlators into functionals, and the kernel is block diagonal** because no
+     admissible two-point row pairs two carriers. The fifteen connections and the fifteen ghosts are free; the
+     eight Weyl fields have a free kinetic term; the scalar splits $15+1$. The connection and ghost determinants
+     are field-independent, so **the gauge sector leaves the path integral as a constant** — $[Z_{\mathrm{conn}}]^{15}$
+     — and what remains is one scalar integral with a fermion determinant in it:
+
+     $$Z=\bigl[Z_{\mathrm{conn}}\bigr]^{15}\int\mathcal D\Xi\;e^{\,i\!\int\mathcal L_{\Xi}}\;\det M(\Xi),
+     \qquad M(\Xi)=i\partial\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1 .$$
+
+     **That determinant is the one object the chain does not reduce**, and it is the exact statement of the
+     category's limit: the gauge sector factorises and the fermion sector does not, because the Yukawa still
+     couples the Weyl fields bilinearly to $\Xi$. -->
+
+<a href="articles_physics/the-generating-functional-of-the-primordial-model-sources-for-the-quartet-the-eight-and-the-fifteen.html">The Generating Functional of the Primordial Model: Sources for the Quartet, the Eight and the Fifteen</a>
+<!-- the source structure the case inherits: one source per carrier, the Legendre machinery, and the statement that
+     the sources of the fifteen do not reach the other two. **The case's simplification is visible in the source
+     list**: the fifteen sources couple only to the free connection quadratic, so their Gaussian integrates out and
+     the generating functional retains the scalar and the fermion sources alone. -->
+
+<a href="articles_physics/the-chain-of-the-case-with-no-force.html">The Chain of the Case With No Force: Three Gaussians and One Yukawa Determinant</a>
+<!-- **The functional written once**, with the gauge factor pulled out; the block-diagonal kernel; the $15+1$
+     scalar split; the determinant $M(\Xi)$ and its properties (vanishing at $\Xi=0$, linear in $\Xi$, closing
+     only for constant backgrounds); and the boundary, that no gauge correlator survives and the scalar
+     integral is not the scalar sector's own. -->
+
+### The Diagram and the Cross Section
+
+<!-- **The section turns the functionals into rules, and the apparatus is small on purpose.** Two vertex types
+     survive — the scalar quartic, one type with four realisations, and the Yukawa, one type with two — and five
+     propagator types remain: fifteen massless connections, fifteen free ghosts, the eight massless Weyl fields,
+     fifteen scalars at $\mu_{\Xi}$ and one at $\mu_{\Xi}+4\mu_{s}$. **Five of the seven vertex types die
+     identically**: the three-connection and four-connection vertices because $f_{abc}=0$, and the
+     fermion–connection, scalar–connection two-point and scalar–connection three-point vertices because the
+     covariant derivative is ordinary. **The ghost–connection vertex goes with them and is not one of the five**, the
+     ghost belonging to the fixing's row rather than to the seven. **And the identities are not the parent's at
+     $g_{4}=0$**: the Slavnov–Taylor identities contain the structure constants, which vanish identically rather
+     than approximately, so they degenerate to fifteen abelian Ward identities — each true, and each constraining
+     only charges that are zero. There is no anomaly triangle, because there is no fermion–connection vertex. -->
 
 <a href="articles_physics/the-feynman-rules-at-g-four-zero-two-vertex-types-fifteen-free-ghosts-and-no-ward-identity.html">The Feynman Rules at $g_4=0$: Two Vertex Types, Fifteen Free Ghosts and No Ward Identity to Satisfy</a>
-<!-- the count is trivial on purpose — the vertex list keeps the scalar quartic and the Yukawa and loses five of the seven vertex types (the two curvature, the fermion–connection and the two scalar–connection ones), with the ghost–connection vertex going as well, so the apparatus is two vertices and five propagator types (fifteen massless connections, fifteen free ghosts, sixteen massless Weyl fields, fifteen scalars at $\mu_{\Xi}$ and one at $\mu_{\Xi}+4\mu_{s}$). **The interesting part is the one this category has to argue**: the Slavnov–Taylor identities of the case are those of fifteen commuting phase rotations, and they are not the $g_4\to0$ limit of the $\mathrm{SU}(4)$ identities, because the structure constants that appear in them vanish identically rather than approximately. -->
+<!-- the apparatus of the case, tabulated: the two surviving vertex types with their origins; the five that die with
+     the reason for each; the five propagator types with masses and degeneracies; the count $30=2\times15$ against
+     the longitudinal orbit; **why the ghosts are free** — the field-independence of the determinant — and why they
+     are still counted, the measure being part of the map from action to diagrams; the degeneration of the
+     Slavnov–Taylor family to fifteen abelian Ward identities, with the argument that no finite-order expansion in
+     $g_{4}$ recovers the non-abelian family; the absence of the $\zeta$-pole structure and of every $R_\xi$
+     condition; and the refusal of the three-connection, four-connection, fermion–connection, scalar–connection and
+     ghost–connection vertices, each with the reason it is identically zero rather than small. -->
 
-### The applications
+### The Regulator and the Subtraction
 
-<!-- to write: none, and the absence is the content. **An application needs a force**: the fifteen connections
-     carry no charge in this case, the fermions are massless, and the scalar's only coupling is its own quartic,
-     so there is no scattering, no bound state and no running to compute — the one loop of the abelian case is
-     free, and a free loop is a determinant rather than a prediction. **The section is kept because a second
-     particular case would fill it**, and because a reader looking for the primordial force's applications should
-     find the statement that they cannot exist at $g_{4}=0$ rather than an empty space. -->
+<!-- **The section names which determinants must be regulated and which may be dropped.** The gauge sector adds no
+     new divergence: the connection and ghost determinants are field-independent and leave as constants, so no
+     gauge loop is computed and no gauge counterterm is generated. The two objects that remain are the vacuum energy
+     and the Yukawa determinant, and both are the effective action's. **The counterterm is absorbed inside the
+     eleven-row span**, $b_{0}=34/3$ is scheme-independent while the fifteen constants are not, and the matching
+     scale is $M_{\mathrm{VR}}$. The regulator itself is the generic one and is cited, not rebuilt. -->
 
-### The fluid's equations and their solutions
-<!-- the fluid chart of the case, and the reversal it reports. **One constant deletes one object and repairs three
-     statements at once**: the exchange term $-g_4f_{abc}A_bX_c$ is the connection transporting what it is charged
-     under, and with $g_4=0$ continuity, Helmholtz and the charged Gauss law all lose it simultaneously — so the case
-     with no force is, in this chart, the case with no charge. **The vorticity** becomes fifteen free fields: linear,
-     sourceless, superposable at any amplitude, exactly degenerate across the labels, with rigid vortex lines and
-     fifteen abelian linking numbers where the parent had one instanton number; $30$ transverse modes, unchanged, and
-     the reason for the number is not. **The charge returns** — the parent's proof that none exists rested on
-     $\mathfrak{su}(4)$'s simplicity, and the algebra is now abelian — fifteen currents closing for the condensate
-     exactly ($\nabla_\Xi V$ is a polynomial in $\Xi$, so it commutes with it) and for the source only as far as the
-     Yukawa is flavour-blind; and nothing is charged under them. **The frame leaves the connection**:
-     $\Omega=U^{\dagger}\partial U$ is pure Maurer-Cartan, the centrifugal drive survives with the frame alone, the
-     label chart and its equation of state survive entire, and the mass $g_4^2(\rho_k-\rho_l)^2$ vanishes for every
-     splitting — no Proca mass at any background. **And *one force* survives only vacuously**, both of its occurrences
-     being zero for independent reasons. Two fluids, not three: the connections decouple from everything, the
-     condensate and the source keep the Yukawa. -->
+<a href="articles_physics/the-effective-action-of-the-primordial-model-1pi-the-one-loop-potential-and-the-derivative-expansion.html">The Effective Action of the Primordial Model: 1PI, the One-Loop Potential and the Derivative Expansion</a>
+<!-- the parent's regulator and subtraction, whose section *The Counterterm in Eleven Rows* is the one this slot
+     cites: the divergence, the scheme, the fifteen constants' scheme dependence, the one number $b_{0}$ that is
+     scheme-independent, and the matching at $M_{\mathrm{VR}}$. **The case inherits the machinery and drops one of
+     its inputs**, since a gauge coupling of zero generates no gauge divergence to subtract. -->
+
+<a href="articles_physics/the-regulator-and-the-subtraction-of-the-case-with-no-force.html">The Regulator and the Subtraction of the Case With No Force: The Vacuum Energy and the Yukawa Determinant</a>
+<!-- **Two objects and one absence.** The absence: no gauge divergence, so the gauge sector's counterterm is
+     empty and $\zeta$ never appears in a subtracted quantity. The two objects: the vacuum energy, whose
+     quartic divergence the case shares with any free theory, and the Yukawa determinant, whose divergence is
+     the parent's one-loop potential with $g_{4}$-dependent terms deleted. The article states which is which
+     and refuses to invent a new scheme. -->
+
+### The One-Loop Coefficient
+
+<!-- **The section computes what the case has to compute, which is not a gauge coefficient.** The parent's
+     $b_{0}=34/3$ comes from the adjoint, four Dirac fermions and one Hermitian $15\oplus1$ at the real-scalar
+     weight, and at $g_{4}=0$ it multiplies $g_{4}^{3}$, which is zero: **the gauge coupling does not run, and there
+     is no gauge coefficient to quote**. What survives is the running of the two interactions the case keeps, the
+     quartic and the Yukawa, and their coefficients are the ones the parent's one-loop potential already implies.
+     The section states the zero of the gauge running and the survival of the scalar–Yukawa running, and it refuses
+     to present the parent's number as the case's. -->
+
+<a href="articles_physics/the-primordial-coupling.html">The Primordial Coupling: $b_0=\tfrac{34}{3}$, Asymptotic Freedom, and $\alpha_4$ Falling to $0.0135$</a>
+<!-- the parent's coefficient, cited so that the case can say precisely what it multiplies: the adjoint, four Dirac
+     fermions, one Hermitian $15\oplus1$ at the real-scalar weight, $b_{0}=34/3$, the running from
+     $\alpha_{4}(M_{X})=0.058$ to $0.0135$, and the pole at $17$ GeV. **At $g_{4}=0$ every one of those numbers is
+     multiplied by a zero**, and the slot's article says so rather than re-deriving them. -->
+
+<a href="articles_physics/the-one-loop-coefficient-of-the-case-with-no-force.html">The One-Loop Coefficient of the Case With No Force: A Gauge Coefficient That Multiplies Zero</a>
+<!-- **The arithmetic is trivial and the statement is not.** The parent's coefficient and the power of $g_{4}$
+     it multiplies; the zero; the inference that no gauge observable runs; then the surviving sector, the
+     quartic and the Yukawa, whose running is the only running the case has, and whose coefficients are read
+     from the parent's one-loop potential rather than computed afresh. -->
+
+### What the Coefficient Is For
+
+<!-- **The section reads the number as a use, and the use is a statement about the phase.** In the parent the
+     coefficient makes the coupling a function of the scale and gives nine e-folds of perturbative coupling with no
+     confinement. In this case the gauge coefficient has nothing to run: the coupling is zero at every scale, so no
+     confinement, no asymptotic freedom and no Landau pole are statements about the case rather than about a
+     regime. **The coefficient still measures the content that would run it**, and that measurement is the
+     section's only use — the case keeps the content and loses the running, which is the sharpest way to say what
+     the value does. -->
+
+<a href="articles_physics/no-confinement-above-m-c.html">No Confinement Above $M_{\mathrm{VR}}$: Nine E-Folds of Perturbative Coupling</a>
+<!-- the parent's reading: the coefficient small, the coupling falling, nine e-folds of perturbative span and the
+     contrast with the strong sector's confinement. **The case is the endpoint of that reading**, where the span is
+     infinite because the coupling is identically zero, and the article is cited for the contrast rather than for a
+     result the case reproduces. -->
+
+<a href="articles_physics/what-the-coefficient-is-for-in-the-case-with-no-force.html">What the Coefficient Is for in the Case With No Force: Nothing to Run</a>
+<!-- **A page and a half.** The parent's nine e-folds; the zero; the three absences that follow (no
+     confinement, no asymptotic freedom, no Landau pole) stated as properties of the value; and the one
+     positive statement, that the content which would run the coupling is unchanged and is what the parent's
+     number measures. -->
+
+### The Effective Theory
+
+<!-- **The section is the Legendre transform, the 1PI set and the derivative expansion, and the case's effective
+     action has one deletion and one survival.** The deletion: the connection and ghost determinants are constants
+     and drop out, so the gauge sector contributes nothing to $\Gamma$. The survival: the Yukawa determinant
+     remains and contributes to the scalar effective potential, so the one-loop potential of the case is the
+     parent's with the gauge terms set to zero and the fermion term intact — including the sign flip at
+     $y=2.449\sqrt{\lambda_{1}}$, which is a statement about the Yukawa and survives the value untouched. **The
+     tower above dimension four is unchanged**, and the derivative cut is still the category's premise rather than
+     a corner beside the others. -->
+
+<a href="articles_physics/the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components.html">The One-Loop Effective Potential of the Scalar Matrix at Sixteen Real Components: $0.0570\lambda_1^{2}$</a>
+<!-- the sixteen-component potential, its coefficient, the renormalisation scale, and the fermion term with the sign
+     flip at $y=2.449\sqrt{\lambda_{1}}$. **All of it survives at $g_{4}=0$**, since the gauge contribution was a
+     separate term and its coefficient is the coupling; the slot cites the potential and states which term the
+     value deletes. -->
+
+<a href="articles_physics/the-effective-theory-of-the-case-with-no-force.html">The Effective Theory of the Case With No Force: The Legendre Transform and the Yukawa Determinant</a>
+<!-- **The effective action written once**: the 1PI set, the normalisation stated, the derivative expansion,
+     and the two-term one-loop potential (scalar plus fermion, gauge absent). Then the boundary: the tower is
+     unchanged and the case says nothing about $\Lambda$, so the effective-theory statement here is exact as a
+     case and empty as a truncation. -->
+
+### The Gauge Promotion, the Anomaly and the Axioms
+
+<!-- **The section states the symmetry that survives and the one that does not.** The local symmetry is
+     $[\mathrm{U}(1)]^{15}$ on the connections and nothing on the matter; the global $\mathrm{SU}(4)$ survives. The
+     Slavnov–Taylor family degenerates to fifteen abelian Ward identities, and because no fermion and no scalar
+     carries a connection charge, those identities constrain only zero charges. **The anomaly is absent twice
+     over**: there is no triangle, because there is no fermion–connection vertex, and the abelian anomaly of the
+     case vanishes because the charges are zero. **$\theta_{4}$ survives and is removable**, multiplying a total
+     derivative and no row; and the BRST complex is the abelian one, with the fifteen free ghosts generating
+     nothing. **The claim**: de-gauging does not break the symmetry, it removes the charges, so what remains is a
+     redundancy of the description and not a force. -->
+
+<a href="articles_physics/brst-symmetry-in-biquaternionic-form.html">BRST Symmetry in Biquaternionic Form</a>
+<!-- the BRST construction of the corpus: the nilpotent operator, the gauge-fixing fermion, the ghost numbers and
+     the cohomology statement. **The case's complex is its abelian specialisation**, with $f_{abc}=0$ and fifteen
+     commuting generators, and the slot cites the construction rather than repeating it. -->
+
+<a href="articles_physics/anomalies-and-anomaly-cancellation.html">Anomalies and Anomaly Cancellation: Four Conditions Become None</a>
+<!-- the parent's anomaly count: the four conditions the content satisfies, the cubic cancellation from the
+     $\mathbf4\oplus\bar{\mathbf4}$ pairing, and the reason the count is a statement about the content and not about
+     the algebra. **At $g_{4}=0$ the count is vacuous rather than violated**: there is no triangle to compute, and
+     the article is cited for the parent's conditions so that the case can say which of them have nothing to act on. -->
+
+<a href="articles_physics/the-gauge-identity-the-anomaly-and-the-axioms-of-the-case-with-no-force.html">The Gauge Identity, the Anomaly and the Axioms of the Case With No Force: Fifteen Abelian Ward Identities</a>
+<!-- **The identities, the charges and the absence.** Fifteen abelian Ward identities and the demonstration
+     that each constrains a zero charge; the abelian BRST complex with fifteen free ghosts; the anomaly absent
+     for two independent reasons; $\theta_{4}$ as a total derivative; and the axiom list read at the value,
+     with the one axiom that changes — the group — stated first. -->
+
+### From the Element to the Fluid Equations
+
+<!-- **The section reads the field as a fluid, and one constant deletes one object and repairs three statements at
+     once.** The exchange term $-g_{4}f_{abc}A_{b}X_{c}$ is the connection transporting what it is charged under;
+     with $g_{4}=0$ continuity, Helmholtz and the charged Gauss law all lose it together. **The vorticity** becomes
+     fifteen free fields: linear, sourceless, superposable at any amplitude, exactly degenerate across the labels,
+     with rigid vortex lines and fifteen abelian linking numbers where the parent had one instanton number;
+     $30$ transverse modes, unchanged, and the reason for the number is not. **The global charge returns and is
+     decoupled**: fifteen Noether currents close where the parent proved none could, and nothing is charged under
+     them, so they constrain matter and feed no dynamics — whereas the gauge currents are zero. **The frame leaves
+     the connection**: $\Omega=U^{\dagger}\partial U$ is pure Maurer–Cartan, the centrifugal drive survives with the
+     frame alone, the label chart and its equation of state survive entire, and the mass
+     $g_{4}^{2}(\rho_{k}-\rho_{l})^{2}$ vanishes for every splitting — no Proca mass at any background. **Two
+     fluids, not three**: the connections decouple from everything, the condensate and the source keep the Yukawa. -->
 
 <a href="articles_physics/the-fluid-equations-of-the-case-with-no-force-fifteen-passive-vorticities-one-decoupled-frame-and-fifteen-ordinary-continuities.html">The Fluid Equations of the Case With No Force: Fifteen Passive Vorticities, One Decoupled Frame and Fifteen Ordinary Continuities</a>
-<!-- the fluid reading of the case, as the third article of the trio. **What the substitution does**: $D\to\partial$
+<!-- the fluid reading of the case, and the reversal it reports. **What the substitution does**: $D\to\partial$
      and the source multiplied by zero, nothing else — the potential, the Yukawa block and the label chart untouched,
      which is why this is a case and not a truncation. **A table of the one term's four appearances**, each the parent's
      failure in a different place, all dying together. **The vorticity's five properties**, each the negation of the
@@ -2691,25 +3001,29 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      derivation that does not rest on a vanishing coefficient: the divergence of the scalar current computed and shown
      to vanish on shell because $\nabla_\Xi V$ commutes with $\Xi$; and the fermion part shown proportional to
      $\bar\xi[\mathbb M,t_a]\xi$, so the source decides. **Helmholtz restored** with the caveat that the loops are still
-     not the flow's own, and that $g_4=0$ makes that worse rather than better. **The frame's decoupling**, the centrifugal
-     term surviving, and the honest report that *one force* now holds vacuously. **The constraint** shown not to be an
-     incompressibility condition, and the stratification mass shown to be $g_4^2(\rho_k-\rho_l)^2$ — zero at every
-     background. **What it is not**: not a limit, not incompressible, not a fluid with a usable charge, and not three
-     fluids — a refusal table with the reason for each. **The counts**, twice: the full parent-versus-case
-     table, then a second table of which rows move and why — exchange collapses, inventory holds or rises.
-     **Fourteen checks** as a table, and the summary that the case simplifies what the fluid does to itself
+     not the flow's own, and that $g_{4}=0$ makes that worse rather than better. **The frame's decoupling**, the
+     centrifugal term surviving, and the honest report that *one force* now holds vacuously. **The constraint** shown
+     not to be an incompressibility condition, and the stratification mass shown to be $g_4^2(\rho_k-\rho_l)^2$ —
+     zero at every background. **What it is not**: not a limit, not incompressible, not a fluid with a usable charge,
+     and not three fluids — a refusal table with the reason for each. **The counts**, twice: the full
+     parent-versus-case table, then a second table of which rows move and why — exchange collapses, inventory holds
+     or rises. **Fourteen checks** as a table, and the summary that the case simplifies what the fluid does to itself
      and not what it is made of. **Built for comparison throughout**: every section carries a two-column
      parent/case table, so the substitution can be read down one side of the page. -->
 
-<!-- to write: none, and for the same reason stated in the band above. **The fluid reading is the polar chart of
-     the action, and the chart does not need the coupling**: it is a reparametrisation of the sixteen real
-     components, so the transport identity, the four densities and the vorticity survive at $g_{4}=0$ unchanged.
-     What does not survive is the **vorticity's source**: $\Omega$ carries the connection, and with $g_{4}=0$ the
-     fifteen vorticities are gradients of fifteen phases and the flow is irrotational in every one of them.
-     **That statement is worth an article and is not written**, and it belongs here rather than in the band
-     above, because it is a property of the value and not of the phase. -->
+### From the Fluid Equations to the Thermodynamic Equations
 
-### The Thermodynamic equations and their solutions
+<!-- **The section puts a state on the fluid, and the substitution forces a split.** Two sectors, two gases, and no
+     mechanism to make them share a temperature: with the exchange term absent the fifteen connections decouple
+     from the condensate at every amplitude, so the thermal state factorises and the two baths need not share a
+     temperature. **The trace identity is untouched**, because it never contained the coupling: the scalar fills it
+     and the connections do not, at every $g_{4}$. The equation of state is the parent's read at equal densities,
+     and the thermal mass $g_{4}^{2}(\rho_{k}-\rho_{l})^{2}$ is absent for every splitting. **Three counts of
+     "potential" meet here and must not be conflated**: the parent's four label potentials
+     $\pi_{k}=\partial V/\partial\rho_{k}$, exact and unchanged; the parent's one chemical potential, the phase
+     frequency $-\partial_{t'}S$; and the case's fifteen conjugate potentials to the fifteen global charges, of
+     which fourteen are independent after the trace direction. **The entropy is additive** because the cross term
+     is gone, and that additivity is the thermodynamic face of the decoupling stated in the band above. -->
 
 <a href="articles_physics/the-case-with-no-force-thermodynamics-two-decoupled-baths-and-a-trace-the-coupling-never-entered.html">The Thermodynamics of the Case With No Force: Two Decoupled Baths and a Trace the Coupling Never Entered</a>
 <!-- the closure at $g_{4}=0$, and the split the substitution forces. **Two sectors, two gases**: with the exchange term
@@ -2718,10 +3032,345 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      whole thermodynamic difference between this case and its parent. **The trace identity is untouched**, since it
      never contained the coupling: the scalar fills it and the connections do not, at every $g_{4}$. **The equation of
      state is the parent's read at equal densities**, and the mass $g_{4}^{2}(\rho_{k}-\rho_{l})^{2}$ is absent for
-     every splitting, so no thermal mass is generated anywhere in the band. The rung and its three tests are stated
-     once, in *From the Fluid Equations to the Thermodynamic Equations* above. -->
+     every splitting, so no thermal mass is generated anywhere in the band. **The fifteen chemical potentials and
+     the fourteen independent ones** are stated here as the conjugate potentials of the global currents, and
+     separated from the four label potentials, which are a different object. The rung and its three tests are stated
+     once, in the parent's *From the Fluid Equations to the Thermodynamic Equations*, and are cited. -->
 
-## Biquaternion Universe Particle Primordial Model Tree Level
+### The Informational Sector: Composition, Entanglement and Entropy
+
+<!-- **The section is the category's instance of the informational construction, and the instance is a degenerate
+     one.** The construction is *Biquaternion Universe Generic Model*'s and is cited, not repeated. The
+     parent's split is a grading and not a superselection structure; at $g_{4}=0$ the grading is unchanged and the
+     connection decouples from the matter, so the parent's density construction survives and the entropy becomes
+     additive for the same reason the thermodynamics' does. **What the case does not supply is a second carrier to
+     be entangled with**: the connection is free, and the fermions are free except for the Yukawa. **The layer's
+     own contribution** is the negative statement, which is worth making: a decoupled sector is not an absent one,
+     and a reader who takes additive entropy as a sign that the informational sector has nothing to say here has
+     drawn a conclusion the case does not support. -->
+
+<a href="articles_physics/the-informational-sector-in-the-primordial-model-the-grading-the-gelfand-route-and-the-three-densities.html">The Informational Sector in the Primordial Model: The Grading, the Gelfand Route, and the Three Densities</a>
+<!-- the parent's construction: the grading, the Gelfand route, the three densities, and the argument that the split
+     is a grading rather than a superselection structure, with the trivial centre and the one irreducible module.
+     **The case's instance keeps the construction and loses one coupling between its sectors**, and the slot cites
+     the construction so that the instance can be stated in a paragraph. -->
+
+<a href="articles_physics/the-informational-sector-in-the-case-with-no-force.html">The Informational Sector in the Case With No Force: Two Decoupled Sectors and Additive Entropy</a>
+<!-- **The instance, not the construction.** The grading unchanged; the connection decoupled; the density
+     chain intact; the entropy additive for the same reason as the thermodynamic one; and the boundary, that
+     no inter-sector reduced state exists here for a structural reason and not because the case deleted
+     something. -->
+
+### The Particular Cases and Approximations
+
+<!-- **The section is the ledger of what a case deletes and what an approximation truncates, and the case sits inside
+     both tables.** *What a case is*: a value fixed exactly, with no remainder — this category is the case
+     $g_{4}=0$, and its remainder is zero rather than small. *What an approximation is*: a regime with an error bar,
+     and the approximation corners above $M_{\mathrm{VR}}$ are the parent's — tree level, WKB and eikonal, the
+     derivative cut, the mean field and the large-coupling corner — read here at $g_{4}=0$. **Three of the five
+     read trivially**: the derivative cut is unchanged (it is the category's premise, not a corner); the tree-level
+     corner still deletes no row, and its error is now the quartic and Yukawa correction alone; the large-coupling
+     corner is empty, as it is in the parent, and at $g_{4}=0$ it is empty twice over, the coupling being its
+     variable. **The other leaves of the coupling branch** — the global matter case, the scalar-matrix model and
+     the three free prototypes — are the case tree's, and the section states where this category sits among them:
+     first, because it fixes the coupling before any other constant. -->
+
+<a href="articles_physics/particular-cases-and-approximations-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html">Particular Cases and Approximations Above $M_{\mathrm{VR}}$: One Constant Inside a Row, Fourteen Rows, and the Difference From a Regime</a>
+<!-- the parent's account of what a case is: the difference between a value and a regime, the table of what zeroing
+     each coefficient deletes, and the summary of the one case that empties the force without deleting a row. **This
+     category is that case, given its own pages**, and the slot cites the account rather than re-deriving the rule. -->
+
+<a href="articles_physics/the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html">The Derivative Cut Above $M_{\mathrm{VR}}$: Eleven Rows as the Dimension-Four Truncation, and a Scale the Phase Does Not Name</a>
+<!-- the cut as the category's premise rather than a corner: every one of the eleven rows is dimension four or below,
+     so the number eleven is the cut's result, and the absence of the Pauli term and the four-fermion term is a
+     statement about the cut and not about a symmetry. **The case inherits the cut unchanged**, since setting a
+     coupling to zero moves no dimension. -->
+
+<a href="articles_physics/the-particular-cases-and-approximations-of-the-case-with-no-force.html">The Particular Cases and Approximations of the Case With No Force: The Tree, the Cut, the Mean Field and the Empty Corner</a>
+<!-- **The ledger read at the value.** The case tree's coupling branch and this category's place at its head;
+     the five approximation corners with what each deletes at $g_{4}=0$; the derivative cut unchanged; the
+     large-coupling corner empty twice over; and the one error bar the case owes, which is none, since a value
+     leaves no remainder. -->
+
+### Neighbouring Objects, Deformations and Branches Not Taken
+
+<!-- **The section is the external shelf: objects stated here but not owned, deformations of the density, and the
+     branches the case declines.** Four neighbours. **The massive vector**, forbidden at every $g_{4}$: the mass
+     term is a global $\mathrm{SU}(4)$ singlet and not a local-gauge singlet, so the branch that would give the
+     fifteen a mass is not a deformation of this case but a different ledger. **The pair-free truncation**, which
+     deletes rows and therefore is not this case's move. **The topological mass**: the abelian Chern–Simons term
+     exists at $g_{4}=0$ as a total derivative, and it is the fifteen linkings the fluid article counts, not a mass.
+     **The Standard Model free layer**, below $M_{\mathrm{VR}}$: de-gauged, with Proca masses and the four free
+     equations, the same word one phase down and a different object. **None of the four is a case of this display**,
+     which is why they sit in this shelf and not in the twenty sections. -->
+
+<a href="articles_physics/origin-of-the-model-the-de-gauging.html">The De-Gauging of the Standard Model Display: The Ray, the Counts, and the Four Free Types</a>
+<!-- the below-VR neighbour, cited for the contrast and not as a parent: the ray on which the five couplings vanish
+     while the masses stay, the counts $49\to29$ rows and $19\to10$ parameters, the four free leaves Maxwell, Proca,
+     Dirac and Klein–Gordon, and the radius the de-gauging deletes. **The comparison is the shelf's substance**: the
+     Standard Model's free layer needs a ray and keeps its masses; this case needs a point and has no mass to keep,
+     because above VR no mass is built from a coupling. -->
+
+<a href="articles_physics/the-neighbouring-objects-of-the-case-with-no-force.html">The Neighbouring Objects of the Case With No Force: The Massive Vector, the Pair-Free Truncation and the Topological Mass</a>
+<!-- **Three refusals and one contrast.** Each refusal with the row or the limit that removes it: the mass
+     term by the local-gauge invariance and the census; the pair-free truncation by the row count; the
+     topological mass by being a total derivative; and the contrast with the Standard Model free layer, stated
+     as one paragraph and one table. -->
+
+## Biquaternion Universe Primordial Model Traceless-Yukawa
+
+<!-- **Above VR only**, like the parent category it serves: every article here is a reading of the primordial action
+     and none of them leaves the $\mathrm{SU}(4)$ regime. **The rule is the parent's rule with one row deleted**:
+     the parent says what the phase *is* — the group, the fifteen connections, the eight Weyl fields, the eleven
+     rows, the seven vertex types, the ten constants — and every article here reads that expression at $y'=0$.
+     **The move is a deletion and not a value**: $y'$ owns row $11$ whole, the trace-Yukawa row, so the row list
+     falls from eleven to ten while the field list and the census do not move. This is the opposite of the
+     force-free case, where $g_{4}$ owns no row and empties three interiors; the two compose, and the corner
+     $g_{4}=0$, $y'=0$ is the force-free traceless-Yukawa corner. **The counts**: $11\to10$ rows, $7\to7$ types,
+     $10=1+2+4+3\to8=1+2+4+1$ phase constants, $4\to4$ blocks, and the model ledger $15=10+5\to9=8+1$ on its own
+     line. The types do not move because rows $10$ and $11$ share one vertex type. **What the category must not be
+     confused with.** It is not the tie $y'=\tfrac14y$, which is the one-matrix model $y\,\bar\xi\Xi\xi$; it is not
+     the trace-Yukawa case $y=0$, whose mass matrix is proportional to the identity and has no ratio; it is not the
+     no-Yukawa case $y=y'=0$; and it is not the force-free case $g_{4}=0$. Below $M_{\mathrm{VR}}$ stands
+     *Biquaternion Universe Vacuum Restructuring (VR)*, where the vacuum is taken and masses appear; nothing here
+     takes a vacuum, so the reference direction $D$ is a direction in field space and not a vacuum expectation
+     value. **The one number.** On $\Xi=t\mathbb 1+vD$ with $D=\operatorname{diag}(-3,1,1,1)$ the surviving row
+     gives $\mathbb M=y\Xi_{0}=yvD$, with eigenvalues $-3yv$ and $+yv$ three times. The signed ratio is $-3$, the
+     matrix is traceless, and the physical-mass ratio is $3$; the sign of the lepton entry is a chiral phase. The
+     ratio is independent of $t$, because the projector removes the trace, and of $y$, because $y$ multiplies all
+     four lines. **The fork.** Row $10$ as printed gives the fixed ratio; the Yukawa block article's mass formulas,
+     computed from $y\,\bar\xi\Xi\xi$, give $\kappa=(t-3v)/(t+v)$, which moves with the trace. The two operators
+     differ by a quarter of the trace, $y\bar\xi\Xi_{0}\xi=y\bar\xi\Xi\xi-\tfrac{y}{4}(\operatorname{tr}\Xi)
+     \bar\xi\xi$, and coincide only at $\tau=0$ (and in magnitude at $\tau=-3$). They cannot both be right; a
+     measurement of $m_{\ell}/m_{q}$ decides, and the corpus's $m_{e}/m_{d}=0.109$ excludes the printed ratio
+     of $3$ by a factor $27$. The category states both and patches neither. **The count is twenty
+     sections and thirty-six articles**, twenty of them the case's own — each with a simplified twin — and
+     sixteen cited from the parent and the neighbouring categories. -->
+
+### Origin of the Model: The Traceless-Yukawa Value
+
+<!-- **The section states the deletion before it states the integrand, because the deletion is the category's whole
+     justification.** One article: the parent is the eleven-row display above $M_{\mathrm{VR}}$; the case is
+     $y'=0$; the move removes row $11$ and touches no other row. **A deletion and not a value**, in contrast with
+     $g_{4}$, which owns no row; **the four counts**, each in one line with its reason, with the types staying at
+     seven because the two Yukawa rows share one type; **the ledger** $15\to9=8+1$ stated separately, with the six
+     removed as $2$ phase numbers plus $4$ doubling numbers; **the number**, $-3$ signed and $3$ in magnitude,
+     independent of $t$ and $y$, with the matrix traceless; **the fork** between the printed projector and the
+     matrix operator, with the measurement that decides; and **the conventions of the category**, printed here
+     once. -->
+
+<a href="articles_physics/the-primordial-model-at-universe-creation-su4-as-a-minimal-biquaternion-compatible-symmetry.html">The Primordial Model at Universe Creation: $\mathrm{SU}(4)$ as a Minimal Biquaternion-Compatible Symmetry</a>
+<!-- the parent's premise, cited and not re-derived: the model is assumed at universe creation; the internal
+     quartet is a four-dimensional complex copy; its full operator algebra is $M_4(\mathbb{C})$; the compact
+     traceless part is $\mathrm{SU}(4)$, dimension fifteen, rank three, one coupling. The article is the rung this
+     category hangs from, and the deletion taken here removes one row of the display the rung states. -->
+
+<a href="articles_physics/origin-of-the-model-the-traceless-yukawa-value.html">Origin of the Model: The Traceless-Yukawa Value</a>
+<!-- the category's first article, and it prints the conventions. The claim: the category is the particular case
+     $y'=0$ of the primordial display, a deletion of one row and not a limit and not a truncation. **The four
+     counts**, each with its reason; **the ledger** on its own line; **the number** on the reference direction $D$;
+     **the fork** stated at full strength, including the smaller factor-four difference in row $11$'s
+     normalization; **the algebra that does not move**, since the deletion is in the matter sector; and **the
+     position among the cases**, the traceless case between the trace-Yukawa and the no-Yukawa leaves. -->
+
+<a href="articles_physics/the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html">The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$</a>
+<!-- the expression this case reads at $y'=0$: eleven written rows in five blocks, seven interaction types, ten
+     constants, plus the fixing with $\zeta$ and the angle $\theta_{4}$ with no row. Cited once, so that the
+     row-by-row comparison in §*The Density and the Action* has a parent to compare against. -->
+
+### Fields, Representations and Admissible Terms
+
+<!-- **The section fixes the roster without re-deriving it, because a deletion of a row changes no field.** Fifteen
+     connections in the adjoint; eight Weyl fields in $\mathbf4\oplus\bar{\mathbf4}$, sixteen states; one Hermitian
+     $4\times4$ scalar in sixteen real components. The census is the parent's and does not move: nineteen
+     structures the group admits, eighteen admissible once the total derivative is out, seventeen in the canonical
+     basis, eleven written. **The case writes ten of the eleven**, and the admitted count stays nineteen: the
+     census counts what the group can write, and the group is unchanged. **A deletion cannot narrow the content**,
+     and the two ways a reader might expect it to both fail for structural reasons: the quartet index is the gauge
+     index, so a single line of $\mathbf4$ is not a representation and there is no electron-only case; and the
+     generation index is inert, so no coefficient chooses how many copies there are. **The Yukawa block goes from
+     two singlet contractions to one**: the $\mathbf{15}$ survives with $y$ and the $\mathbf1$ is deleted with
+     $y'$. -->
+
+<a href="articles_physics/the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html">The Content Above $M_{\mathrm{VR}}$: Fifteen Connections, Eight Weyl Fields and One Hermitian Scalar</a>
+<!-- the roster as the parent states it: the adjoint's fifteen, the fundamental and its conjugate as eight Weyl
+     fields, the Hermitian matrix in sixteen real components, with the counts of cells, pairs and arrays that the
+     parent's construction articles tabulate. Nothing here changes at $y'=0$, and the article is cited for the
+     content and not for a value. -->
+
+<a href="articles_physics/the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html">The Census Above $M_{\mathrm{VR}}$: Nineteen Structures, Eighteen Admissible and Eleven Written</a>
+<!-- the ladder the case inherits unchanged: the four conditions, the eighteen admissible once the total derivative
+     is out, the seventeen in the canonical basis, the eleven written once the six declared zeros are out, and the
+     one structure the fourth condition excludes. **No rung is indexed by a Yukawa coefficient**, which is why this
+     category's roster and admitted list are its parent's and why the deletion is a reading of the last rung rather
+     than a shorter ladder. -->
+
+<a href="articles_physics/the-fields-and-admissible-terms-of-the-traceless-yukawa-case.html">The Fields and Admissible Terms of the Traceless-Yukawa Case: Fifteen Connections, Eight Weyl Fields and One Yukawa Structure</a>
+<!-- a placement and not a census. The roster at the deletion: fifteen connections in the adjoint, eight Weyl
+     fields in $\mathbf4\oplus\bar{\mathbf4}$ with sixteen states, one Hermitian $4\times4$ scalar with sixteen real
+     components. **The ladder that does not move**, $19\to18\to17\to11$, with the reason the deletion is not a rung;
+     **the ten rows with a gap at eleven**, and why the gap is kept; **the two singlets** of
+     $\bar{\mathbf4}\otimes\mathbf4=\mathbf{15}\oplus\mathbf1$ and the one that survives; **the six declared
+     zeros** with their three warrants, and $\theta_{4}$ as a seventh absence that was never a row; and **what a
+     deletion cannot do**, since one line of the quartet is not a representation and the generation index is
+     inert. The section owns one sentence: no field and no admission changes, and the case is a shorter written
+     list and not a shorter census. -->
+
+### The Density and the Action from the Traceless Yukawa
+
+<!-- **The section turns the ten rows into one object, and the object is the parent's with one term missing.** One
+     article: the gauge sector keeps its commutator and both covariant derivatives because $g_{4}\neq0$; the scalar
+     potential keeps its two masses and four quartics; the fixing, the ghosts and the angle are the parent's; and
+     the Yukawa block keeps row $10$ alone, $y\,\bar\xi\Xi_{0}\xi$. **The exact identity** that states the case in
+     one line, $y\bar\xi\Xi_{0}\xi=y\bar\xi\Xi\xi-\tfrac{y}{4}(\operatorname{tr}\Xi)\bar\xi\xi$; **the trace
+     direction is fermion-blind**, invariant under $\Xi\to\Xi+c\mathbb 1$, while it keeps a kinetic term, a mass
+     $\mu_{\Xi}+4\mu_{s}$ and quartic interactions; **the term count** is four physical terms and two auxiliary
+     structures, with the multiplicities $15$ and $16$ legitimate because no interaction is removed; and **the
+     counts** $8=1+2+4+1$, four blocks, $9=8+1$ on its own line. -->
+
+<a href="articles_physics/the-density-and-the-action-of-the-traceless-yukawa-case.html">The Density and the Action of the Traceless-Yukawa Case: The Full $\mathrm{SU}(4)$ Display and the Deleted Trace Structure</a>
+<!-- the complete Lagrangian with $y'=0$, written once: the curvature with its commutator, the eight Weyl kinetic
+     terms, the scalar kinetic term, the two quadratics and four quartics, the surviving Yukawa row, the fixing,
+     the ghosts and the angle; then a row-by-row table against the parent, with a gap at row $11$; then the
+     projector and its identity; then the sectors that do not move and why; then the potential's trace mass
+     $\mu_{\Xi}+4\mu_{s}$ and the trace direction's fermion blindness; then the constants and the three counts kept
+     apart; then what the action is not — not force-free, not free, not the trace-Yukawa case, not the tie. -->
+
+<!-- no second article is planned for this slot. **The row-by-row table and the identity belong to the slot article
+     above**; a separate density article would restate the same action to make the same counting point, and the
+     non-duplication rule forbids that. The slot exists because the architecture has it; it stays empty until a
+     second Yukawa value needs a partner to compare against. -->
+
+### The Field Equation
+
+<!-- to write: *The Field Equation of the Traceless-Yukawa Case: The Parent's Connection Equation and a Fermion Mass
+     Matrix That Is Traceless*. **A connector, and its one new statement is the mass matrix.** The connection
+     equation is the parent's, sourced, because $g_{4}\neq0$ and both currents exist; the scalar equation is the
+     parent's matrix wave equation and does not see $y'$; the fermion equation is
+     $(iD\!\!\!/\,+y\Xi_{0})\xi=0$, whose mass matrix vanishes at $\Xi=0$ and equals $yvD$ on the reference
+     direction. **What the article must not do** is re-derive the variation: it states the three equations, the
+     leading term $\mathbb M=y\Xi_{0}$, and the one structural consequence — $\operatorname{tr}\mathbb M=0$, so the
+     four fermion lines sum to zero mass at every trace. -->
+
+### The Solutions: The Traceless Yukawa and the Number
+
+<!-- to write: *The Traceless Yukawa: The Mass Matrix, the Factor Three and the Trace That Does Not Enter*. **The
+     category's central article, and the one that carries the number.** $\mathbb M=y\Xi_{0}=yvD$; eigenvalues
+     $-3yv$ and $+yv$ three times; the signed ratio $-3$ and the physical-mass ratio $3$; the sign as a chiral
+     phase; the ratio independent of $t$ and of $y$; $\operatorname{tr}\mathbb M=0$. **The tie's contrast**: at
+     $y'=\tfrac14y$ the mass matrix is $y\Xi$, the ratio is $\kappa=(t-3v)/(t+v)$, and the trace does enter; the
+     two coincide at $\tau=0$ and in magnitude at $\tau=-3$. **The fork at full strength**, with the row-$11$
+     normalization difference and the measurement that decides. The parent's dispersions are cited, not
+     re-derived. -->
+
+### The Applications
+
+<!-- to write: *The Applications of the Traceless-Yukawa Case: The Gauge and Scalar--Yukawa Processes That Survive*.
+     **A shelf, and the split is the parent's.** The five connection-carrying types survive, so gauge scattering and
+     the gauge running are present; the quartic gives $\Xi\Xi\to\Xi\Xi$; the surviving Yukawa gives
+     $\xi\xi\to\xi\xi$ and $\Xi\Xi\to\xi\xi$; the process that the deletion removes is the one whose vertex carried
+     the trace contraction, and it is absent identically rather than suppressed. **The article states the
+     classification rule**: a process is absent iff its only Yukawa vertex is the trace one. -->
+
+### The Force on a Trajectory from the Guidance Equation
+
+<!-- to write: *The Force on a Trajectory in the Traceless-Yukawa Case*. **A connector**: the parent's Wong terms
+     are unchanged, because the connection sector is unchanged, and the one difference is the mass matrix the
+     trajectory carries, $y\Xi_{0}$ instead of $y\Xi$. The article states the tracelessness and its consequence for
+     the force: the trace direction exerts no Yukawa force. -->
+
+### The Promotion
+
+<!-- to write: *The Promotion of the Traceless-Yukawa Case*. **A connector**: the parent's ghosts, Fock space and
+     promotion map are unchanged; the Yukawa block contributes one structure instead of two, so the fermion
+     two-point sector has one mass insertion rather than two. Nothing in the promotion depends on $y'$. -->
+
+### The Chain
+
+<!-- to write: *The Chain of the Traceless-Yukawa Case*. **A carry, and its statement is a decoupling**: the
+     fermion determinant depends on $\Xi_{0}$ only, so it is independent of $\operatorname{tr}\Xi$. The chain's
+     defining functional therefore splits into a trace-direction factor that is free of fermions and a traceless
+     factor that carries them. The article states the split and does not re-derive the generating functional. -->
+
+### The Diagram and the Cross Section
+
+<!-- to write: *The Diagram and the Cross Section of the Traceless-Yukawa Case*. **A connector**: the parent's
+     vertex list minus the trace-Yukawa vertex. The surviving Yukawa vertex is momentum-independent and carries
+     $\Xi_{0}$; the trace-Yukawa vertex is absent, so every diagram with that vertex is identically zero rather than
+     cancelled. The cross sections are the parent's with one vertex removed. -->
+
+### The Regulator and the Subtraction
+
+<!-- to write: *The Regulator and the Subtraction of the Traceless-Yukawa Case*. **A connector with one structural
+     remark**: the trace direction leaves the Yukawa determinant, so no Yukawa counterterm is needed for it; the
+     regulator and the subtraction are the parent's, and the one changed entry is the Yukawa block's number count,
+     three to one. -->
+
+### The One-Loop Coefficient
+
+<!-- to write: *The One-Loop Coefficient of the Traceless-Yukawa Case*. **A carry, and its content is a
+     non-change**: the gauge beta function's one-loop coefficient is the parent's, $b_{0}=34/3$ with
+     $b_{0}=\tfrac{11}{3}C_{A}-\tfrac43T_{R}N_{f}-\tfrac16T_{S}$, $C_{A}=4$, $N_{f}=4$ and
+     $T_{S}(\mathbf{15}\oplus\mathbf1)=4$. **The Yukawa does not enter at one loop**, so $y'=0$ changes no
+     coefficient of the gauge running; the Yukawa enters at two loops, and the article says so. The derivation is
+     printed once, because the $-\tfrac16T_{S}$ term is the one a reader gets wrong. -->
+
+### What the Coefficient Is For
+
+<!-- to write: *What the Coefficient Is for in the Traceless-Yukawa Case*. **A connector**: the parent's running of
+     $\alpha_{4}$ is unchanged, and the case's one number is the mass ratio on the reference direction. The article
+     keeps the two apart: a running coefficient is not a mass, and a mass matrix on a field-space direction is not a
+     prediction until the potential places the scalar. -->
+
+### The Effective Theory
+
+<!-- to write: *The Effective Theory of the Traceless-Yukawa Case*. **A carry**: the one-loop effective potential
+     of the scalar is the parent's, because the fermion loop couples to $\Xi_{0}$ and therefore contributes nothing
+     to the trace direction. The article states the consequence — the trace potential is the classical one plus
+     scalar loops only — and cites the parent's computation. -->
+
+### The Gauge Promotion, the Anomaly and the Axioms
+
+<!-- to write: *The Gauge Identity, the Anomaly and the Axioms of the Traceless-Yukawa Case*. **A connector**: the
+     parent's $\mathrm{SU}(4)$ BRST system, Ward identities and anomaly cancellation are unchanged, because no
+     representation changed. The one Yukawa modulus is the only parameter the deletion leaves in the matter
+     sector. -->
+
+### From the Element to the Fluid Equations
+
+<!-- to write: *The Fluid Equations of the Traceless-Yukawa Case*. **A connector**: the parent's fluid equations are
+     unchanged, and the trace direction is fermion-blind, so no fluid variable built from the fermion bilinear sees
+     it. The article states which moments the deletion leaves untouched. -->
+
+### From the Fluid Equations to the Thermodynamic Equations
+
+<!-- to write: *The Thermodynamics of the Traceless-Yukawa Case: The Parent's Bath and the Traceless Yukawa*. **A
+     connector**: the parent's bath, its stress tensor and its trace identity are unchanged; the Yukawa's
+     contribution to the equation of state is that of one structure instead of two, and the trace direction carries
+     no fermionic degrees of freedom. -->
+
+### The Informational Sector: Composition, Entanglement and Entropy
+
+<!-- to write: *The Informational Sector in the Traceless-Yukawa Case*. **A connector**: the parent's grading and
+     entanglement construction are unchanged; the one difference is that the fermion bilinear couples to fifteen
+     scalar directions, so the trace direction is not part of the fermionic algebra the sector grades. -->
+
+### The Particular Cases and Approximations
+
+<!-- to write: *The Particular Cases and Approximations of the Traceless-Yukawa Case*. **A carry**: the Yukawa
+     branch has three leaves — no-Yukawa $9$ rows, $6$ types, $7$ constants, $3$ blocks; traceless $10$, $7$, $8$,
+     $4$; trace-Yukawa $10$, $7$, $8$, $4$ — and the tie is not a leaf but a coefficient relation. The composition
+     with the coupling branch gives the corner $g_{4}=0$, $y'=0$: ten rows, two types, seven constants. The
+     approximations are the tie at $\tau=0$ and the force-free corner. -->
+
+### Neighbouring Objects, Deformations and Branches Not Taken
+
+<!-- to write: *The Neighbouring Objects of the Traceless-Yukawa Case*. **A carry**: the trace-Yukawa case, the
+     tied Yukawa model, the bare fermion mass and the below-$\mathrm{VR}$ Yukawa sector as neighbours; the
+     deformations that would restore the trace contraction; and the branch not taken, the one-matrix model
+     $y\bar\xi\Xi\xi$. None is a row of this display. -->
+
+## Biquaternion Universe Primordial Model Tree Level
 
 <!-- **Above VR only, and the corner of the loop coordinate.** *The Particular Cases and Approximations* states what the
      corner deletes; **this category works it out as a functional, as a system of equations and as a fluid**, and the
@@ -2817,7 +3466,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      supply is the interaction correction that would make a test bite**: with no vertex in the thermal sum there is no
      correction to compute, and a section that produced one would be computing a loop. -->
 
-## Biquaternion Universe Particle Primordial Model WKB and Eikonal
+## Biquaternion Universe Primordial Model WKB and Eikonal
 
 <!-- **Above VR only, and the corner of the adiabatic ratio.** One fast phase and one slow amplitude; **the expansion
      parameter is the amplitude's second derivative against the phase's squared**, and above $M_{\mathrm{VR}}$ that ratio
@@ -2910,7 +3559,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      section says the quantum part of the pressure fails it: a phase is one frequency and a thermal state needs a
      distribution. -->
 
-## Biquaternion Universe Particle Primordial Model Derivative Cut
+## Biquaternion Universe Primordial Model Derivative Cut
 
 <!-- **Above VR only, and the corner that is the band's premise rather than a corner beside the others.** Every one of the
      eleven rows is dimension four or below, so the number eleven is this cut's result, and so are the seven types —
@@ -2998,7 +3647,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      construction. **What the section cannot supply is the surface tension's value**: $\kappa$ is a coefficient the ledger
      declares and does not compute, and a number there would be a new input rather than a solution. -->
 
-## Biquaternion Universe Particle Primordial Model Mean Field
+## Biquaternion Universe Primordial Model Mean Field
 
 <!-- **Above VR only, and the corner of the large-$N$ coordinate.** $N=4$ because the group is $\mathrm{SU}(4)$, so the
      expansion parameter is $1/N=25\%$ — worse than colour's $33\%$ — and the lattice's rule is quoted unchanged: a $1/N$
@@ -3084,7 +3733,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      with $g_{*}=60$, $w=\tfrac13$ and the trace that only the scalars fill — and the section links it instead of
      repeating it. -->
 
-## Biquaternion Universe Particle Primordial Model Large-Coupling Corner
+## Biquaternion Universe Primordial Model Large-Coupling Corner
 
 <!-- **Above VR only, and the corner of the non-perturbative coordinate — empty, and honest about it.** Three ingredients a
      non-perturbative corner needs and none of them present: a coupling that grows ($\alpha_{4}$ falls,
@@ -3172,7 +3821,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      [the fluid article's](articles_physics/the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html),
      and this section is the thermodynamic reading of the same sentence. -->
 
-## Biquaternion Universe Particle Standard Model
+## Biquaternion Universe Standard Model
 
 <!-- **The Standard Model is one category, below VR.** Its first section is the vacuum restructuring,
      read in ten steps; its second section is the field content, and it holds the strong and
@@ -3691,7 +4340,7 @@ each writing shows and hides; the invariant content; what is not a rewriting; an
      action into the quantum theory at a symmetric vacuum with three carriers; this pack's five do it at a broken one
      with five propagator types, twelve ghosts, four gauge parameters and an angle that cannot be rotated away. **The
      rule is the primordial pack's**, taken from *The Complete Action of the Standard Model*'s own last comment: the
-     general statements are *Biquaternion Universe Particle Generic Model*'s §6 and §11, and this pack cites them — each member
+     general statements are *Biquaternion Universe Generic Model*'s §6 and §11, and this pack cites them — each member
      instantiates a rung, cites an object that exists, or closes an obstruction this rung has and no other has. **Two
      members close something.** The fourth closes the place a reader will look for a twentieth parameter: the
      counterterm is an element of the same forty-nine-row span, so the nineteen become scale-dependent and the list
@@ -3940,7 +4589,7 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 <!-- the complete Lagrangian as the origin of a six-dimensional lattice — loop order, $v/c$, $p/\Lambda$, coupling, $1/N$ with the gradient, and the adiabatic ratio — with the values of each; why six and not one; and the two pairs of limits that do not commute, the Thomas precession as the commutator of the loop cut with the velocity cut and the anomalous moment as the commutator of the derivative cut with the loop cut. -->
 
 <a href="articles_physics/the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html">De-Gauging: Nineteen Parameters to Ten, and the Free Layer as a Particular Case</a>
-<!-- the axis the six coordinates do not cover: an expansion keeps the parameter count and a specialisation changes it, so de-gauging is not a corner of the lattice but the arrow from the general display to *Biquaternion Universe Particle Standard Model Force-Free*; the general case's name, that the display is $\mathcal L^{(4)}$, the leading term of the SMEFT Lagrangian, so the free layer is a particular case of SMEFT at that order and not of its tower; the naive limit and why it fails, since at fixed $v$ it sends $M_W$, $m_f$ and $m_h$ to zero and yields a massless theory and not the free Proca layer; the ray that holds the masses, $g,g_{\mathrm Y},y_f,\varpi_{\mathrm{cpl}}\to0$ with $v\to\infty$ at fixed $gv$, $y_fv$, $\sqrt{\varpi_{\mathrm{cpl}}}\,v$, and why the order of $g$ and $v$ is the whole result; the row-by-row run giving $29$ survivors against $20$ casualties with each coefficient's rate, $\mathcal{O}(1/v)$ for $hVV$, $h^3$ and $h\bar ff$, $\mathcal{O}(1/v^2)$ for $hhVV$ and $h^4$, $\mathcal{O}(g)$ for the five gauge–fermion rows; the free Lagrangian the surviving rows assemble, $\mathcal L_{\mathrm{free}}=-\tfrac14\sum F^2+\tfrac12(\partial h)^2-\tfrac12m_h^2h^2+\bar{\tilde\Xi}_f(i\slashed\partial-m_f)\tilde\Xi_f+\tfrac12M_W^2W^2+\tfrac12M_Z^2Z^2$, and the four free equations it varies to, split nine massless generators against three Proca; the four-link chain $\mathcal L_{\mathrm{SMEFT}}\to\mathcal L^{(4)}\to\mathcal L_{\mathrm{free}}\supsetneq\mathcal L_{\text{Force-Free}}$ with each arrow labelled remove, change, preserve, and the field-content truncation that closes the last gap; the four counts that move together, $49\to29$ rows, $53\to0$ vertices with only two-point structure left, $20\to10$ blocks as $29-11-8$, and $19\to10$ parameters; the four of the eight lines that survive and their identification with the four free Lagrangian types, curvatures to electromagnetism, rows $5$ and $6$ to Klein–Gordon on a real scalar, rows $48$ and $49$ to Proca, the surviving part of line five to Dirac, which answers why the category has four and not five, with the scalar line an inclusion rather than an identity; the corpus's own trichotomy $10+1+8$ and the nine that go, with $\theta_W$ surviving as the determined ratio $M_W/M_Z$, the four mixing parameters removed by rephasing, and $\theta_{\mathrm{QCD}}$ multiplying nothing; the twelve mass numbers from ten parameters, the two vector masses standing as independent Proca masses instead of as images of $g$ and $v$; the composition with each corner, cases $1$ to $7$ giving free particulars at Case 2 as the canonical one, $3$ and $4$ as the layer's non-relativistic faces, $6$ well defined and empty because $G_F\propto g^2/M_W^2$, $7$ the one that keeps $p=\varepsilon/3$, and case $8$ excluded because it has no expansion to compose with; and the failures with the radius, no binding since $13.6$ eV is $\alpha^2m_e$, no width, no running, no anomaly, no condensate since $v\to\infty$, $\mathrm{SU}(1)$ at zero generators, and no error bar because the quantity that would set one is the one set to zero. -->
+<!-- the axis the six coordinates do not cover: an expansion keeps the parameter count and a specialisation changes it, so de-gauging is not a corner of the lattice but the arrow from the general display to *Biquaternion Universe Standard Model Force-Free*; the general case's name, that the display is $\mathcal L^{(4)}$, the leading term of the SMEFT Lagrangian, so the free layer is a particular case of SMEFT at that order and not of its tower; the naive limit and why it fails, since at fixed $v$ it sends $M_W$, $m_f$ and $m_h$ to zero and yields a massless theory and not the free Proca layer; the ray that holds the masses, $g,g_{\mathrm Y},y_f,\varpi_{\mathrm{cpl}}\to0$ with $v\to\infty$ at fixed $gv$, $y_fv$, $\sqrt{\varpi_{\mathrm{cpl}}}\,v$, and why the order of $g$ and $v$ is the whole result; the row-by-row run giving $29$ survivors against $20$ casualties with each coefficient's rate, $\mathcal{O}(1/v)$ for $hVV$, $h^3$ and $h\bar ff$, $\mathcal{O}(1/v^2)$ for $hhVV$ and $h^4$, $\mathcal{O}(g)$ for the five gauge–fermion rows; the free Lagrangian the surviving rows assemble, $\mathcal L_{\mathrm{free}}=-\tfrac14\sum F^2+\tfrac12(\partial h)^2-\tfrac12m_h^2h^2+\bar{\tilde\Xi}_f(i\slashed\partial-m_f)\tilde\Xi_f+\tfrac12M_W^2W^2+\tfrac12M_Z^2Z^2$, and the four free equations it varies to, split nine massless generators against three Proca; the four-link chain $\mathcal L_{\mathrm{SMEFT}}\to\mathcal L^{(4)}\to\mathcal L_{\mathrm{free}}\supsetneq\mathcal L_{\text{Force-Free}}$ with each arrow labelled remove, change, preserve, and the field-content truncation that closes the last gap; the four counts that move together, $49\to29$ rows, $53\to0$ vertices with only two-point structure left, $20\to10$ blocks as $29-11-8$, and $19\to10$ parameters; the four of the eight lines that survive and their identification with the four free Lagrangian types, curvatures to electromagnetism, rows $5$ and $6$ to Klein–Gordon on a real scalar, rows $48$ and $49$ to Proca, the surviving part of line five to Dirac, which answers why the category has four and not five, with the scalar line an inclusion rather than an identity; the corpus's own trichotomy $10+1+8$ and the nine that go, with $\theta_W$ surviving as the determined ratio $M_W/M_Z$, the four mixing parameters removed by rephasing, and $\theta_{\mathrm{QCD}}$ multiplying nothing; the twelve mass numbers from ten parameters, the two vector masses standing as independent Proca masses instead of as images of $g$ and $v$; the composition with each corner, cases $1$ to $7$ giving free particulars at Case 2 as the canonical one, $3$ and $4$ as the layer's non-relativistic faces, $6$ well defined and empty because $G_F\propto g^2/M_W^2$, $7$ the one that keeps $p=\varepsilon/3$, and case $8$ excluded because it has no expansion to compose with; and the failures with the radius, no binding since $13.6$ eV is $\alpha^2m_e$, no width, no running, no anomaly, no condensate since $v\to\infty$, $\mathrm{SU}(1)$ at zero generators, and no error bar because the quantity that would set one is the one set to zero. -->
 
 <a href="articles_physics/the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html">The Electromagnetic Projection: Nineteen Parameters to Ten, and Why No Coupling Limit Reaches the Photon</a>
 <!-- the second specialisation, and the one the ray cannot make: the charge is bounded by the couplings it is made of, $e=g g_{\mathrm Y}/\sqrt{g^2+g_{\mathrm Y}^2}\le\min(g,g_{\mathrm Y})$, so de-gauging forces $e\to0$ and its Maxwell field is free in the exact sense that nothing is charged, which is what separates *Biquaternion Universe Quantum Electrodynamics* from the free layer; the converse, that holding $e\ne0$ holds at least part of the gauge structure and so no coupling limit removes the other carriers; the move, a projection of the group onto its unbroken abelian factor, $Q=T_3+Y$, plus a decoupling of $W$, $Z$ and $h$ with error $(E/M)^2$, of which only the projection changes the count; the photon's masslessness as the absence of a row rather than an imposed condition, since rows $48$ and $49$ are both heavy; the rows that survive, twenty as $1+9+1+9$ — row $2$ the curvature, rows $13$–$21$ nine charged kinetic terms, row $26$ the single abelian vertex, rows $30$–$38$ nine masses — against twenty-nine casualties tabulated with what each discard buys, and the $20$/$29$ exchange with the free layer's counts flagged as arithmetic and not a duality; Maxwell's linearity derived from the absence of structure constants, with the six gauge self-interaction structures exactly what the projection removes, so superposition is exact and light-by-light is dimension eight; the count $19\to10$ as nine masses and $e$, with the same cardinality as the free layer and disjoint content; three fates of $\theta_W$, free in the display, determined by $M_W/M_Z$ in the free layer, absent here because no $Z$ survives, and the opposite promotion of $e$ from derived to primitive; the composition with each corner, Cases $2$–$5$ and $7$ as the classical, static, eikonal and fluid faces, Case $6$ not optional because the decoupling is its own mechanism so the sector is effective twice over at $p/\Lambda$ and $E/M_W$, and Case $8$ the reason the category has a section on media; and the failures, no $hAA$ row because a massless photon has no mass term for $(v+h)^2$ to multiply, no weak current or parity violation, no charge quantisation, no monopole since $\mathrm{d}F=0$ is exact, no running at tree level, and no dimension-four self-interaction because $F^3$ vanishes and $F^4$ is dimension eight, which is where the category's nonlinear and non-commutative articles fall outside the display. -->
@@ -4040,7 +4689,7 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 <!-- to write: the massive vector, the pair-free truncation, the topological mass and the other branches
      the model declines; each is stated with the row or the limit that removes it. -->
 
-## Biquaternion Universe Particle Standard Model Force-Free
+## Biquaternion Universe Standard Model Force-Free
 
 <!-- the free layer of the series: the Standard Model's dimension-four display with every vertex deleted. The move
      is de-gauging, the couplings to zero along the ray that holds the masses fixed; the layer keeps the four
@@ -4318,7 +4967,7 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 
 <!-- **The instance with no counterpart.** De-gauging takes the couplings to zero along the ray that holds the
      masses fixed, so the carrier keeps its mass and loses its charge, and with the charge go the constraint,
-     the division into field and source, and the vertex. The construction is *Biquaternion Universe Particle
+     the division into field and source, and the vertex. The construction is *Biquaternion Universe
      Generic Model*, §*The Informational Sector*, and it is cited rather than applied: with no second carrier
      there is nothing for a carrier to be entangled with. **What the slot holds is a cut**: the free vacuum
      is entangled across every division, and the area law read as a statement about the *cut* — no local
@@ -4420,7 +5069,7 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
      biquaternions has even complex dimension against the triplet's three. The octet and the triplet are
      imported, and the category marks every printed colour index as imported. The articles still to write are
      named at the head of each section; the eleven of the creation note are the category's own, and the
-     articles they synthesise stand in *Biquaternion Universe Particle Standard Model* and its rungs. -->
+     articles they synthesise stand in *Biquaternion Universe Standard Model* and its rungs. -->
 
 ### Origin of the Model: The Strong Projection
 
@@ -4928,7 +5577,7 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 ### The Informational Sector: Composition, Entanglement and Entropy
 
 <!-- **The instance whose two sides are different carriers**, and the only one where the reduction is over a
-     factor that is not a copy. The construction is *Biquaternion Universe Particle Generic Model*,
+     factor that is not a copy. The construction is *Biquaternion Universe Generic Model*,
      §*The Informational Sector*. **The qubit is the defining module** $S=\mathbb{C}^2$, and
      $SL(2,\mathbb{C})$ acts on it non-$*$-unitarily, so the state space is invariant only under $SU(2)$,
      the pure states are the rays and hence the celestial sphere, and a mixed state is a Bloch ball attached
@@ -5360,7 +6009,7 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 <a href="articles_physics/relativistic-non-quantum-approximation-as-a-particular-case-of-the-smeft-lagrangian-the-loop-cut-alone-the-amplitude-that-varies-slowly-and-the-ledger-that-does-not-move.html">Relativistic Non Quantum Approximation as a Particular Case of the SMEFT Lagrangian: The Loop Cut Alone, the Amplitude That Varies Slowly, and the Ledger That Does Not Move</a>
 <!-- the category placed in the lattice as Case $2$, the loop coordinate cut and the velocity kept, and the corner as the display's own tree value, $\mathcal L_{\mathrm{class}}=\mathcal L^{(4)}$, since no loop correction is a row of the census: $49\to49$ rows and $19\to19$ parameters, the section's only move that leaves the ledger untouched; the paradox and its resolution, that the section names the coordinate $h\to0$ and the algebra carries no $\frac{h}{2\pi}$ to set to zero, a limit on it at fixed mass deepening the mass term through $\nu_m=mc/h$ and at fixed wavelength collapsing the shell onto $\beta\to0$, so the cut falls instead on the amplitude's gradient, $\epsilon=1/(2\pi\nu_\Phi L)$, with the two inequalities at orders $\epsilon$ and $\epsilon^{2}$ dropping the momentum's quantum term and the quantum potential; the distinction between the limit, which says which equations survive, and the approximation, which says what is put back and what it costs, with the truncated equation holding on a region of a solution and never on the whole solution, and the classicality length being $\epsilon$'s and not $1/\nu_m$'s, the two differing by $1/(\gamma\beta)=99.995$; the corner and the category not being the same object, the corner article stating Case $2$ for the whole display with twelve fermions and four vectors and this category taking one carrier at a time as *Relativistic Quantum Theory* does; what the cut keeps, Lorentz invariance, spin and the BMT equation, antiparticles and every tree-level vertex, so the corner is not the free layer, which is a specialisation and not an expansion, and tree-level widths survive against the common expectation that a classical limit has no decays; the ledger's blindness, since a parameter is a number a row is multiplied by and cutting a loop changes neither, so that an auditor counting rows and parameters finds Case $1$ and Case $2$ identical and the discriminator is a zero instead, $a_e=0$ against $1.1597\times10^{-3}$, couplings that do not run, no $h\to\gamma\gamma$; the spin-$0$ block keeping the mass term alone as its potential under the rule that a limit cannot admit a potential the action did not have; the constants, $c$ derived from the multiplicativity of the norm, $m$ added and the cone marking masslessness without choosing it, $\frac{h}{2\pi}$ absent, $e$ inherited from the projection; the five refusals with their measured counterparts; the partition count that makes one ray classical and two quantum, so the limit removes the second partition and not the wave; the two independent error bars, $\alpha/\pi$ or $\alpha_s/\pi$ for the loop and $\epsilon$ for the gradient, added in quadrature; and the neighbouring objects inside the category, the Pauli equation at Cases $3$ and $4$ and Thomas precession and the BMT equation at Case $5$. **And two independent cuts give four quadrants: the category is the union of two parents, so a claim must be checked on both routes.** -->
 
-<!-- the non-quantum limit, in five articles: the relativistic particle; the mechanics that follows from the Dirac wave; the light cone as the zero-divisor cone; the null four-momentum that the cone derives and what must be added to it; and the limit of the whole model. Stress–energy and Hamiltonian field theory are not limits of anything and are no longer counted here: they are the general statements about the one action, and they sit in *Biquaternion Universe Particle Generic Model*. -->
+<!-- the non-quantum limit, in five articles: the relativistic particle; the mechanics that follows from the Dirac wave; the light cone as the zero-divisor cone; the null four-momentum that the cone derives and what must be added to it; and the limit of the whole model. Stress–energy and Hamiltonian field theory are not limits of anything and are no longer counted here: they are the general statements about the one action, and they sit in *Biquaternion Universe Generic Model*. -->
 
 <a href="articles_physics/the-relativistic-particle-in-biquaternionic-form.html">The Relativistic Particle in Biquaternionic Form</a>
 <!-- the worldline and the biquaternion norm; the four-velocity and the rapidity; the four-momentum and the mass shell; composition of velocities; the free action; the non-relativistic limit; what the algebra supplies and what it transcribes. -->

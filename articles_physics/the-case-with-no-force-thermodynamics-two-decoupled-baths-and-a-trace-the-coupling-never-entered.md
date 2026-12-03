@@ -65,6 +65,60 @@ Three states, and the third is the case's signature.
 
 **A two-temperature state.** With $T_{\mathrm{cxn}}\neq T_{\mathrm{sca}}$ the stress is the sum of two equilibrium stresses and is **not** an equilibrium stress: the total $\varepsilon-3p$ is the sum of two zeros, so the trace still vanishes, and a reader who takes a vanishing trace as a sign of equilibrium has drawn a conclusion the case does not support. That is the sharpest thermal difference between the case and its parent: at $g_{4}\neq0$ the exchange term drives the two temperatures together, and at $g_{4}=0$ nothing does.
 
+## The Blackbody Numbers
+
+**The connection bath is a blackbody with thirty degrees of freedom**, and the numbers follow from the count.
+
+$$
+\varepsilon_{\mathrm{cxn}}=\frac{\pi^{2}}{30}\,g_{*}\,T^{4}\Big|_{g_{*}=30}=\pi^{2}T^{4},
+\qquad
+p=\frac{\varepsilon}{3}=\frac{\pi^{2}}{3}T^{4},
+\qquad
+s=\frac{4}{3}\frac{\varepsilon}{T}=\frac{4\pi^{2}}{3}T^{3}.
+$$
+
+**Why $g_{*}=30$ and not $32$.** Two transverse polarisations per label and fifteen labels, so thirty. The longitudinal and timelike modes are removed by the Gauss law, whose right-hand side is zero here; the count is the transverse one and the removal is exact rather than approximate.
+
+**The coefficient is worth one line of comment.** $30\cdot\tfrac{\pi^{2}}{30}=\pi^{2}$ exactly, so the connection bath's energy density is $T^{4}$ times $\pi^{2}$ with no residual fraction. The number is a property of the content, and a reader who wants a check on the count has it: a different polarisation count would leave a coefficient that is not $\pi^{2}$.
+
+**The matter bath's coefficient is not fixed this way.** Its $g_{*}$ is computed from the sixteen scalars' and sixteen fermions' mass spectrum, which depends on the condensate and therefore on the fifteen constants. So the connection bath's thermodynamics is content-only and exact, while the matter bath's is a function of the parameters — another instance of the split the article keeps making.
+
+**The pressure and the trace.** $p=\varepsilon/3$ gives $\varepsilon-3p=0$ for the connection bath. That is not an accident of the blackbody law: it is the statement that the connection's stress is traceless because the connection is massless at every background, which is the section above's point read as a thermodynamic identity.
+
+## What Equilibrium Would Require
+
+**The relaxation rate is the coupling's square.** Two sectors equilibrate by exchanging energy, and the exchange rate per mode is set by the coupling of the interaction that carries the energy. In the parent the exchange term is $-g_{4}f_{abc}A_{b}X_{c}$, so the rate is of order $g_{4}^{2}$ times a phase-space factor.
+
+**At the value the rate is zero.** So the equilibration time is infinite, and the two baths keep whatever temperatures their history gave them. The statement is not "the relaxation is slow" but "there is no channel", and the difference is the same one the category draws everywhere: a rate proportional to a coupling's square, evaluated at zero, is zero and not small.
+
+**What the parent's early universe does that this one does not.** At $g_{4}\ne0$ the exchange term couples the two sectors and drives $T_{\mathrm{cxn}}$ towards $T_{\mathrm{sca}}$; the approach is exponential with a rate $\propto g_{4}^{2}$, and the coupling's smallness is a statement about how long it takes, not about whether it happens. At the value it does not happen, and no duration makes it happen.
+
+**Why the two-temperature state is therefore natural rather than contrived.** A reader may think the two-temperature state is a fine-tuned configuration. It is the generic one: with no channel, any pair of temperatures is as good as any other, and the one-temperature state is the special case — the one that would need a reason.
+
+**The observational shadow.** Nothing in the case's thermodynamics is measurable as a thermal relic of the gauge sector's equilibration, because there is no equilibration. A reader who looks for a distortion in a blackbody spectrum produced by the connection bath will not find one; the bath is decoupled, and decoupled baths leave no joint imprint.
+
+## The Equation of State, Bath by Bath
+
+The two-temperature state is easiest to read as a table, and the table is the article's sharpest single object.
+
+| quantity | the connection bath | the matter bath | the sum |
+| --- | --- | --- | --- |
+| $\varepsilon$ | $\pi^{2}T_{\mathrm{c}}^{4}$ | $\varepsilon_{\mathrm{m}}(T_{\mathrm{s}})$ | $\pi^{2}T_{\mathrm{c}}^{4}+\varepsilon_{\mathrm{m}}$ |
+| $p$ | $\pi^{2}T_{\mathrm{c}}^{4}/3$ | $p_{\mathrm{m}}(T_{\mathrm{s}})$ | $\pi^{2}T_{\mathrm{c}}^{4}/3+p_{\mathrm{m}}$ |
+| $\varepsilon-3p$ | $0$ | $\varepsilon_{\mathrm{m}}-3p_{\mathrm{m}}$ | $\varepsilon_{\mathrm{m}}-3p_{\mathrm{m}}$ |
+| $s$ | $4\pi^{2}T_{\mathrm{c}}^{3}/3$ | $s_{\mathrm{m}}(T_{\mathrm{s}})$ | the sum |
+| $w=p/\varepsilon$ | $1/3$ | $w_{\mathrm{m}}$ | a weighted mean |
+
+**What the sum is not.** It is not an equilibrium equation of state. A single equilibrium state has one temperature, and the sum has two; the total $p$ is not a function of the total $\varepsilon$ alone, because the two temperatures are independent variables. So the pair $(\varepsilon,p)$ does not determine the state, and a reader who fits a single $w$ to the sum has fitted a two-parameter family with one number.
+
+**What the table shows about the trace.** The connection bath's row contributes a zero to $\varepsilon-3p$ and drops out of the sum. So the total trace is the matter's, at every pair of temperatures — which is the section above's statement, made arithmetic.
+
+**The weighted mean and its range.** $w=(\varepsilon_{\mathrm{c}}/3+\varepsilon_{\mathrm{m}}w_{\mathrm{m}})/(\varepsilon_{\mathrm{c}}+\varepsilon_{\mathrm{m}})$ lies between $w_{\mathrm{m}}$ and $1/3$, and it moves as the temperature ratio moves. So the case's effective $w$ is not a constant: it is a function of the ratio, and the ratio is not determined by the case's dynamics. That is the thermal face of the decoupling.
+
+**The limit worth naming.** As $T_{\mathrm{c}}\to0$ the connection bath's contribution vanishes and the sum is the matter's alone; as $T_{\mathrm{s}}\to0$ the matter bath freezes and the sum is the connection's. Neither limit is reached by the case's dynamics — both are statements about the history — and the article states them as limits of the formula and not as histories.
+
+**Why this table is the article's summary in numbers.** The two baths, the additive entropy, the vanishing joint trace and the absence of a single $w$ are four statements about one table. A reader who wants the case's thermodynamics in one glance has it here; the prose's job is only to say what the rows mean.
+
 ## Checks
 
 1. $S$ is additive because the action separates: the cross term is $-g_{4}f_{abc}A_{b}X_{c}$ and it is linear in $g_{4}$.
@@ -72,6 +126,10 @@ Three states, and the third is the case's signature.
 3. $g_{4}^{2}(\rho_{k}-\rho_{l})^{2}=0$ for every splitting at $g_{4}=0$, so no connection mass term fills the trace.
 4. Fifteen abelian continuities against $\mathfrak{su}(4)$'s lack of a centre: fourteen independent charges after the trace direction.
 5. Two equilibrium stresses at different temperatures sum to a stress whose trace is the sum of two vanishing traces.
+6. The connection bath has $g_{*}=30$, so its energy density is exactly $\pi^{2}T^{4}$ and its pressure $\pi^{2}T^{4}/3$.
+7. The equilibration rate is of order $g_{4}^{2}$ and is therefore zero, not small.
+8. The two-temperature state is generic and the one-temperature state is the special case.
+9. No joint thermal imprint exists, because no channel does.
 
 ## Summary
 

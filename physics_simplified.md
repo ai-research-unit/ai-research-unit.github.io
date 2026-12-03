@@ -494,7 +494,7 @@
 <a href="articles_physics_simplified/the-sector-map-and-its-exact-parts_simplified.html">The Sector Map and Its Exact Parts (simplified)</a>
 <!-- the two projections onto the Hermitian and anti-Hermitian slices, and the non-additivity of the product; the map $J(\tilde Q)=i\tilde Q$, its square $-e_t$, its commutation with the congruence, its reversal of the product and the proof that no rescaling makes it a homomorphism; the sign flip of the natural norm and the preservation of the Hermitian form; the coordinate dictionary $i r'_t e_t+\vec r\mapsto-r'_t e_t+i\vec r$ and the two inertias; what the map does not carry, a four-vector not being a state and a composition needing a sign. -->
 
-## Biquaternion Universe Particle Generic Model
+## Biquaternion Universe Generic Model
 
 <!-- **The layer that holds at every scale, at no group and at no sector.** The category answers one question — what
      may be an integrand, what follows from a density, and what the equation that follows from it means — and it
@@ -1672,7 +1672,7 @@ pairs that do not commute, so that a corner is a path and the path is part of th
 one, its error bar exceeds its correction, or it reverses the sign of the effect. Each has a ledger signature and a
 repair, and the fifth column is where a reader sees all four. -->
 
-## Biquaternion Universe Particle Primordial Model
+## Biquaternion Universe Primordial Model
 
 <!-- **Above VR only.** Every entry is a statement at $E>M_{\mathrm{VR}}$: the group is
      $\mathrm{SU}(4)$, the vacuum is $\Xi=0$, and no gauge direction carries a mass. **One
@@ -2347,7 +2347,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      bounded one, because a corner that is empty is easier to be honest about than a corner that is large. -->
 
 <!-- the fifteen arrays one at a time, fifteen subsections, every title naming the boson before the array: its display, its cells, its spectrum and its fate; the twelve plane arrays and the two spatial diagonals of two cells at norm $2$ and spectrum $0,0,\pm i$, the corner $iD=\operatorname{diag}(-3i,i,i,i)$ at norm $12$; the exponentials, a real rotation of the quartet or a unitary with unit-modulus eigenvalues; the mass form $m^{2}(X)=v^{2}\operatorname{tr}(X^{\dagger}[D,[D,X]])$ and its two values $32v^{2}$ and $0$; sixteen checks. -->
-## Biquaternion Universe Particle Primordial Model Force-Free
+## Biquaternion Universe Primordial Model Force-Free
 
 <!-- **Above VR only**, like the parent category it serves: every article here is a value taken inside the primordial
      action and read at that value, and none of them leaves the SU(4) regime. **The rule is the strong sector's
@@ -2522,7 +2522,77 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      every splitting, so no thermal mass is generated anywhere in the band. The rung and its three tests are stated
      once, in *From the Fluid Equations to the Thermodynamic Equations* above. -->
 
-## Biquaternion Universe Particle Primordial Model Tree Level
+## Biquaternion Universe Primordial Model Traceless-Yukawa
+
+<!-- **Above VR only**, like the parent category it serves: the group is $\mathrm{SU}(4)$, the vacuum is $\Xi=0$,
+     and no gauge direction carries a mass. **The rule is the parent's rule with one row deleted**: $y'$ owns row
+     $11$ whole, the trace-Yukawa row, so the row list falls from eleven to ten while the field list and the census
+     do not move. **The counts**: $11\to10$ rows, $7\to7$ types (the two Yukawa rows share one type),
+     $10=1+2+4+3\to8=1+2+4+1$ constants, $4\to4$ blocks, and the model ledger $15=10+5\to9=8+1$ on its own line.
+     **The one number.** On $\Xi=t\mathbb 1+vD$ the surviving row gives $\mathbb M=y\Xi_{0}=yvD$, with eigenvalues
+     $-3yv$ and $+yv$ three times: the signed ratio is $-3$, the matrix is traceless, and the physical-mass ratio
+     is $3$. The ratio is independent of $t$ and of $y$. **The fork.** The printed row and the matrix operator
+     $y\bar\xi\Xi\xi$ differ by a quarter of the trace and coincide only at $\tau=0$; a measurement of
+     $m_{\ell}/m_{q}$ decides, and the corpus's $m_{e}/m_{d}=0.109$ excludes the printed ratio of $3$ by a
+     factor $27$. **Three articles so far**, and the sections after them are empty with their reasons
+     stated: the classical half is where the deletion's statement is, and the quantum chain is what a second
+     Yukawa value would need in order to be followed that far. -->
+
+### The action
+
+<!-- three, and they are the case's whole classical statement: the deletion and its counts, the roster that does
+     not move, and the action written once. **The move is a deletion and not a value**: row $11$ goes and no other
+     row changes, which is the opposite of the force-free case and the reason the two categories compose. **The
+     fields do not move and the census does not move**, so the case is a shorter written list and not a shorter
+     admission. **The action keeps the full $\mathrm{SU}(4)$ sector** — commutator, covariant derivatives, ghosts,
+     anomaly — and one Yukawa row, $y\bar\xi\Xi_{0}\xi$, which couples the fermion pair to fifteen scalar
+     directions and not to the trace. -->
+
+<a href="articles_physics_simplified/origin-of-the-model-the-traceless-yukawa-value_simplified.html">Origin of the Model: The Traceless-Yukawa Value (simplified)</a>
+<!-- the deletion, the four counts, the ledger $15\to9=8+1$, the number $-3$ signed and $3$ in magnitude, and the
+     fork. The category's first article and the one that prints the conventions. -->
+
+<a href="articles_physics_simplified/the-fields-and-admissible-terms-of-the-traceless-yukawa-case_simplified.html">The Fields and Admissible Terms of the Traceless-Yukawa Case: Fifteen Connections, Eight Weyl Fields and One Yukawa Structure (simplified)</a>
+<!-- the roster unchanged, the ladder $19\to18\to17\to11$ unchanged, the ten rows with a gap at eleven, and the one
+     surviving singlet of $\bar{\mathbf4}\otimes\mathbf4=\mathbf{15}\oplus\mathbf1$. -->
+
+<a href="articles_physics_simplified/the-density-and-the-action-of-the-traceless-yukawa-case_simplified.html">The Density and the Action of the Traceless-Yukawa Case: The Full $\mathrm{SU}(4)$ Display and the Deleted Trace Structure (simplified)</a>
+<!-- the action with one row deleted, the identity $y\bar\xi\Xi_{0}\xi=y\bar\xi\Xi\xi-\tfrac{y}{4}
+     (\operatorname{tr}\Xi)\bar\xi\xi$, the fermion-blind trace direction, and the constants $8=1+2+4+1$. -->
+
+### The field equation and its solutions
+
+<!-- to write: *The Field Equation of the Traceless-Yukawa Case* and *The Traceless Yukawa: The Mass Matrix, the
+     Factor Three and the Trace That Does Not Enter*, each with its simplified twin. **The equation is the parent's,
+     sourced**, because $g_{4}\neq0$; the new statement is that the fermion mass matrix is $y\Xi_{0}$ and therefore
+     traceless. **The solutions article carries the number**: the eigenvalues, the signed and physical ratios, the
+     independence of $t$ and $y$, the tie's $\kappa=(t-3v)/(t+v)$, and the fork. -->
+
+### The quantum apparatus
+
+<!-- to write: the chain, the diagram, the regulator, the one-loop coefficient and the effective theory, each with
+     its simplified twin. **Almost all of them are non-changes**: $b_{0}=34/3$ is the parent's, the ghosts and the
+     BRST system are the parent's, and the one structural difference is that the fermion determinant depends on
+     $\Xi_{0}$ only, so it is independent of the trace. -->
+
+### The applications
+
+<!-- to write: *The Applications of the Traceless-Yukawa Case*, with its simplified twin. **The gauge sector
+     survives in full**, so gauge scattering and running are present; the quartic and the traceless Yukawa give the
+     scalar and fermion processes; the trace-Yukawa process is absent identically. -->
+
+### The fluid's equations and their solutions
+
+<!-- to write: *The Fluid Equations of the Traceless-Yukawa Case*, with its simplified twin. **The parent's fluid is
+     unchanged**, and no fermion-built moment sees the trace direction. -->
+
+### The thermodynamic equations and their solutions
+
+<!-- to write: *The Thermodynamics of the Traceless-Yukawa Case: The Parent's Bath and the Traceless Yukawa*, with
+     its simplified twin. **The parent's bath and trace identity are unchanged**; the Yukawa contributes one
+     structure instead of two, and the trace direction carries no fermionic degrees of freedom. -->
+
+## Biquaternion Universe Primordial Model Tree Level
 
 <!-- **Above VR only, and the corner of the loop coordinate.** *The Particular Cases and Approximations* states what the
      corner deletes; **this category works it out as a functional, as a system of equations and as a fluid**, and the
@@ -2618,7 +2688,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      supply is the interaction correction that would make a test bite**: with no vertex in the thermal sum there is no
      correction to compute, and a section that produced one would be computing a loop. -->
 
-## Biquaternion Universe Particle Primordial Model WKB and Eikonal
+## Biquaternion Universe Primordial Model WKB and Eikonal
 
 <!-- **Above VR only, and the corner of the adiabatic ratio.** One fast phase and one slow amplitude; **the expansion
      parameter is the amplitude's second derivative against the phase's squared**, and above $M_{\mathrm{VR}}$ that ratio
@@ -2711,7 +2781,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      section says the quantum part of the pressure fails it: a phase is one frequency and a thermal state needs a
      distribution. -->
 
-## Biquaternion Universe Particle Primordial Model Derivative Cut
+## Biquaternion Universe Primordial Model Derivative Cut
 
 <!-- **Above VR only, and the corner that is the band's premise rather than a corner beside the others.** Every one of the
      eleven rows is dimension four or below, so the number eleven is this cut's result, and so are the seven types —
@@ -2799,7 +2869,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      construction. **What the section cannot supply is the surface tension's value**: $\kappa$ is a coefficient the ledger
      declares and does not compute, and a number there would be a new input rather than a solution. -->
 
-## Biquaternion Universe Particle Primordial Model Mean Field
+## Biquaternion Universe Primordial Model Mean Field
 
 <!-- **Above VR only, and the corner of the large-$N$ coordinate.** $N=4$ because the group is $\mathrm{SU}(4)$, so the
      expansion parameter is $1/N=25\%$ — worse than colour's $33\%$ — and the lattice's rule is quoted unchanged: a $1/N$
@@ -2885,7 +2955,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      with $g_{*}=60$, $w=\tfrac13$ and the trace that only the scalars fill — and the section links it instead of
      repeating it. -->
 
-## Biquaternion Universe Particle Primordial Model Large-Coupling Corner
+## Biquaternion Universe Primordial Model Large-Coupling Corner
 
 <!-- **Above VR only, and the corner of the non-perturbative coordinate — empty, and honest about it.** Three ingredients a
      non-perturbative corner needs and none of them present: a coupling that grows ($\alpha_{4}$ falls,
@@ -2973,7 +3043,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      [the fluid article's](articles_physics/the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html),
      and this section is the thermodynamic reading of the same sentence. -->
 
-## Biquaternion Universe Particle Standard Model
+## Biquaternion Universe Standard Model
 
 <!-- **The Standard Model is one category, below VR.** Its first section is the vacuum restructuring,
      read in ten steps; its second section is the field content, and it holds the strong and
@@ -3448,7 +3518,7 @@ each writing shows and hides; the invariant content; what is not a rewriting; an
      action into the quantum theory at a symmetric vacuum with three carriers; this pack's five do it at a broken one
      with five propagator types, twelve ghosts, four gauge parameters and an angle that cannot be rotated away. **The
      rule is the primordial pack's**, taken from *The Complete Action of the Standard Model*'s own last comment: the
-     general statements are *Biquaternion Universe Particle Generic Model*'s §6 and §11, and this pack cites them — each member
+     general statements are *Biquaternion Universe Generic Model*'s §6 and §11, and this pack cites them — each member
      instantiates a rung, cites an object that exists, or closes an obstruction this rung has and no other has. **Two
      members close something.** The fourth closes the place a reader will look for a twentieth parameter: the
      counterterm is an element of the same forty-nine-row span, so the nineteen become scale-dependent and the list
@@ -3678,7 +3748,7 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 <a href="articles_physics_simplified/the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute_simplified.html">The Approximation Lattice: Six Coordinates, Eight Corners, and Why the Limits Do Not Commute (simplified)</a>
 <!-- the complete Lagrangian as the origin of a six-dimensional lattice — loop order, $v/c$, $p/\Lambda$, coupling, $1/N$ with the gradient, and the adiabatic ratio — with the values of each; why six and not one; and the two pairs of limits that do not commute, the Thomas precession as the commutator of the loop cut with the velocity cut and the anomalous moment as the commutator of the derivative cut with the loop cut. -->
 <a href="articles_physics_simplified/the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case_simplified.html">De-Gauging: Nineteen Parameters to Ten, and the Free Layer as a Particular Case (simplified)</a>
-<!-- the axis the six coordinates do not cover: an expansion keeps the parameter count and a specialisation changes it, so de-gauging is not a corner of the lattice but the arrow from the general display to *Biquaternion Universe Particle Standard Model Force-Free*; the general case's name, that the display is $\mathcal L^{(4)}$, the leading term of the SMEFT Lagrangian, so the free layer is a particular case of SMEFT at that order and not of its tower; the naive limit and why it fails, since at fixed $v$ it sends $M_W$, $m_f$ and $m_h$ to zero and yields a massless theory and not the free Proca layer; the ray that holds the masses, $g,g_{\mathrm Y},y_f,\varpi_{\mathrm{cpl}}\to0$ with $v\to\infty$ at fixed $gv$, $y_fv$, $\sqrt{\varpi_{\mathrm{cpl}}}\,v$, and why the order of $g$ and $v$ is the whole result; the row-by-row run giving $29$ survivors against $20$ casualties with each coefficient's rate, $\mathcal{O}(1/v)$ for $hVV$, $h^3$ and $h\bar ff$, $\mathcal{O}(1/v^2)$ for $hhVV$ and $h^4$, $\mathcal{O}(g)$ for the five gauge–fermion rows; the free Lagrangian the surviving rows assemble, $\mathcal L_{\mathrm{free}}=-\tfrac14\sum F^2+\tfrac12(\partial h)^2-\tfrac12m_h^2h^2+\bar{\tilde\Xi}_f(i\slashed\partial-m_f)\tilde\Xi_f+\tfrac12M_W^2W^2+\tfrac12M_Z^2Z^2$, and the four free equations it varies to, split nine massless generators against three Proca; the four-link chain $\mathcal L_{\mathrm{SMEFT}}\to\mathcal L^{(4)}\to\mathcal L_{\mathrm{free}}\supsetneq\mathcal L_{\text{Force-Free}}$ with each arrow labelled remove, change, preserve, and the field-content truncation that closes the last gap; the four counts that move together, $49\to29$ rows, $53\to0$ vertices with only two-point structure left, $20\to10$ blocks as $29-11-8$, and $19\to10$ parameters; the four of the eight lines that survive and their identification with the four free Lagrangian types, curvatures to electromagnetism, rows $5$ and $6$ to Klein–Gordon on a real scalar, rows $48$ and $49$ to Proca, the surviving part of line five to Dirac, which answers why the category has four and not five, with the scalar line an inclusion rather than an identity; the corpus's own trichotomy $10+1+8$ and the nine that go, with $\theta_W$ surviving as the determined ratio $M_W/M_Z$, the four mixing parameters removed by rephasing, and $\theta_{\mathrm{QCD}}$ multiplying nothing; the twelve mass numbers from ten parameters, the two vector masses standing as independent Proca masses instead of as images of $g$ and $v$; the composition with each corner, cases $1$ to $7$ giving free particulars at Case 2 as the canonical one, $3$ and $4$ as the layer's non-relativistic faces, $6$ well defined and empty because $G_F\propto g^2/M_W^2$, $7$ the one that keeps $p=\varepsilon/3$, and case $8$ excluded because it has no expansion to compose with; and the failures with the radius, no binding since $13.6$ eV is $\alpha^2m_e$, no width, no running, no anomaly, no condensate since $v\to\infty$, $\mathrm{SU}(1)$ at zero generators, and no error bar because the quantity that would set one is the one set to zero. -->
+<!-- the axis the six coordinates do not cover: an expansion keeps the parameter count and a specialisation changes it, so de-gauging is not a corner of the lattice but the arrow from the general display to *Biquaternion Universe Standard Model Force-Free*; the general case's name, that the display is $\mathcal L^{(4)}$, the leading term of the SMEFT Lagrangian, so the free layer is a particular case of SMEFT at that order and not of its tower; the naive limit and why it fails, since at fixed $v$ it sends $M_W$, $m_f$ and $m_h$ to zero and yields a massless theory and not the free Proca layer; the ray that holds the masses, $g,g_{\mathrm Y},y_f,\varpi_{\mathrm{cpl}}\to0$ with $v\to\infty$ at fixed $gv$, $y_fv$, $\sqrt{\varpi_{\mathrm{cpl}}}\,v$, and why the order of $g$ and $v$ is the whole result; the row-by-row run giving $29$ survivors against $20$ casualties with each coefficient's rate, $\mathcal{O}(1/v)$ for $hVV$, $h^3$ and $h\bar ff$, $\mathcal{O}(1/v^2)$ for $hhVV$ and $h^4$, $\mathcal{O}(g)$ for the five gauge–fermion rows; the free Lagrangian the surviving rows assemble, $\mathcal L_{\mathrm{free}}=-\tfrac14\sum F^2+\tfrac12(\partial h)^2-\tfrac12m_h^2h^2+\bar{\tilde\Xi}_f(i\slashed\partial-m_f)\tilde\Xi_f+\tfrac12M_W^2W^2+\tfrac12M_Z^2Z^2$, and the four free equations it varies to, split nine massless generators against three Proca; the four-link chain $\mathcal L_{\mathrm{SMEFT}}\to\mathcal L^{(4)}\to\mathcal L_{\mathrm{free}}\supsetneq\mathcal L_{\text{Force-Free}}$ with each arrow labelled remove, change, preserve, and the field-content truncation that closes the last gap; the four counts that move together, $49\to29$ rows, $53\to0$ vertices with only two-point structure left, $20\to10$ blocks as $29-11-8$, and $19\to10$ parameters; the four of the eight lines that survive and their identification with the four free Lagrangian types, curvatures to electromagnetism, rows $5$ and $6$ to Klein–Gordon on a real scalar, rows $48$ and $49$ to Proca, the surviving part of line five to Dirac, which answers why the category has four and not five, with the scalar line an inclusion rather than an identity; the corpus's own trichotomy $10+1+8$ and the nine that go, with $\theta_W$ surviving as the determined ratio $M_W/M_Z$, the four mixing parameters removed by rephasing, and $\theta_{\mathrm{QCD}}$ multiplying nothing; the twelve mass numbers from ten parameters, the two vector masses standing as independent Proca masses instead of as images of $g$ and $v$; the composition with each corner, cases $1$ to $7$ giving free particulars at Case 2 as the canonical one, $3$ and $4$ as the layer's non-relativistic faces, $6$ well defined and empty because $G_F\propto g^2/M_W^2$, $7$ the one that keeps $p=\varepsilon/3$, and case $8$ excluded because it has no expansion to compose with; and the failures with the radius, no binding since $13.6$ eV is $\alpha^2m_e$, no width, no running, no anomaly, no condensate since $v\to\infty$, $\mathrm{SU}(1)$ at zero generators, and no error bar because the quantity that would set one is the one set to zero. -->
 <a href="articles_physics_simplified/the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon_simplified.html">The Electromagnetic Projection: Nineteen Parameters to Ten, and Why No Coupling Limit Reaches the Photon (simplified)</a>
 <!-- the second specialisation, and the one the ray cannot make: the charge is bounded by the couplings it is made of, $e=g g_{\mathrm Y}/\sqrt{g^2+g_{\mathrm Y}^2}\le\min(g,g_{\mathrm Y})$, so de-gauging forces $e\to0$ and its Maxwell field is free in the exact sense that nothing is charged, which is what separates *Biquaternion Universe Quantum Electrodynamics* from the free layer; the converse, that holding $e\ne0$ holds at least part of the gauge structure and so no coupling limit removes the other carriers; the move, a projection of the group onto its unbroken abelian factor, $Q=T_3+Y$, plus a decoupling of $W$, $Z$ and $h$ with error $(E/M)^2$, of which only the projection changes the count; the photon's masslessness as the absence of a row rather than an imposed condition, since rows $48$ and $49$ are both heavy; the rows that survive, twenty as $1+9+1+9$ — row $2$ the curvature, rows $13$–$21$ nine charged kinetic terms, row $26$ the single abelian vertex, rows $30$–$38$ nine masses — against twenty-nine casualties tabulated with what each discard buys, and the $20$/$29$ exchange with the free layer's counts flagged as arithmetic and not a duality; Maxwell's linearity derived from the absence of structure constants, with the six gauge self-interaction structures exactly what the projection removes, so superposition is exact and light-by-light is dimension eight; the count $19\to10$ as nine masses and $e$, with the same cardinality as the free layer and disjoint content; three fates of $\theta_W$, free in the display, determined by $M_W/M_Z$ in the free layer, absent here because no $Z$ survives, and the opposite promotion of $e$ from derived to primitive; the composition with each corner, Cases $2$–$5$ and $7$ as the classical, static, eikonal and fluid faces, Case $6$ not optional because the decoupling is its own mechanism so the sector is effective twice over at $p/\Lambda$ and $E/M_W$, and Case $8$ the reason the category has a section on media; and the failures, no $hAA$ row because a massless photon has no mass term for $(v+h)^2$ to multiply, no weak current or parity violation, no charge quantisation, no monopole since $\mathrm{d}F=0$ is exact, no running at tree level, and no dimension-four self-interaction because $F^3$ vanishes and $F^4$ is dimension eight, which is where the category's nonlinear and non-commutative articles fall outside the display. -->
 <a href="articles_physics_simplified/the-discipline-of-a-limit-truncation-error-bar-arrow-and-check_simplified.html">The Discipline of a Limit: Truncation, Error Bar, Arrow and Check (simplified)</a>
@@ -3738,7 +3808,7 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 <!-- the $SU(2)\times U(1)$ action in two phases; the unbroken and unitary displays; the four Gauss constraints and the count eight-plus-four to nine-plus-two-plus-one; $m_W=gv/2$ and $m_Z=\sqrt{g^{2}+g'^{2}}v/2$ as couplings times a vacuum value; $Q=T^{3}+Y/2$; what a quantisation would add and the corpus does not. -->
 <a href="articles_physics_simplified/the-lagrangian-and-the-higgs-field_simplified.html">The Lagrangian and the Higgs Field (simplified)</a>
 <!-- the scalar block of the electroweak action with the connection removed; the potential as a function of one variable and the circle of minima; the four real components split into one curved and three flat directions with the $O(4)\to O(3)$ count of $4-1=3$; the variation $\Box\omicron_{\mathrm{hgs}}=\mu^{2}\omicron_{\mathrm{hgs}}-2\varpi_{\mathrm{cpl}}(\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}})\omicron_{\mathrm{hgs}}$, its radial reading and its unitary reading $\Box h+m_h^{2}h+3\lambda vh^{2}+\lambda h^{3}=0$; the mass as the curvature $m_h^{2}=2\lambda v^{2}$ with $g_{hhh}=6\lambda v=3m_h^{2}/v$, $g_{hhhh}=6\lambda=3m_h^{2}/v^{2}$ and the fixed ratio $1/v$, one number measured three times; the hypercharge current vanishing on the radial direction so that the eaten Goldstones carry it and the $Z$ inherits it; the vacuum energy $-m_h^{2}v^{2}/8$ as a number the potential produces and nothing removes; what the family adds, $\lambda$ alone, and what it does not reach, the loop-corrected potential, the running, the two bounds and the value of $m_h$ itself. -->
-## Biquaternion Universe Particle Standard Model Force-Free
+## Biquaternion Universe Standard Model Force-Free
 
 <!-- the free layer of the series: the Standard Model's dimension-four display with every vertex deleted. The move
      is de-gauging, the couplings to zero along the ray that holds the masses fixed; the layer keeps the four
@@ -4189,7 +4259,7 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 <a href="articles_physics_simplified/relativistic-non-quantum-approximation-as-a-particular-case-of-the-smeft-lagrangian-the-loop-cut-alone-the-amplitude-that-varies-slowly-and-the-ledger-that-does-not-move_simplified.html">Relativistic Non Quantum Approximation as a Particular Case of the SMEFT Lagrangian: The Loop Cut Alone, the Amplitude That Varies Slowly, and the Ledger That Does Not Move (simplified)</a>
 <!-- the category placed in the lattice as Case $2$, the loop coordinate cut and the velocity kept, and the corner as the display's own tree value, $\mathcal L_{\mathrm{class}}=\mathcal L^{(4)}$, since no loop correction is a row of the census: $49\to49$ rows and $19\to19$ parameters, the section's only move that leaves the ledger untouched; the paradox and its resolution, that the section names the coordinate $h\to0$ and the algebra carries no $\frac{h}{2\pi}$ to set to zero, a limit on it at fixed mass deepening the mass term through $\nu_m=mc/h$ and at fixed wavelength collapsing the shell onto $\beta\to0$, so the cut falls instead on the amplitude's gradient, $\epsilon=1/(2\pi\nu_\Phi L)$, with the two inequalities at orders $\epsilon$ and $\epsilon^{2}$ dropping the momentum's quantum term and the quantum potential; the distinction between the limit, which says which equations survive, and the approximation, which says what is put back and what it costs, with the truncated equation holding on a region of a solution and never on the whole solution, and the classicality length being $\epsilon$'s and not $1/\nu_m$'s, the two differing by $1/(\gamma\beta)=99.995$; the corner and the category not being the same object, the corner article stating Case $2$ for the whole display with twelve fermions and four vectors and this category taking one carrier at a time as *Relativistic Quantum Theory* does; what the cut keeps, Lorentz invariance, spin and the BMT equation, antiparticles and every tree-level vertex, so the corner is not the free layer, which is a specialisation and not an expansion, and tree-level widths survive against the common expectation that a classical limit has no decays; the ledger's blindness, since a parameter is a number a row is multiplied by and cutting a loop changes neither, so that an auditor counting rows and parameters finds Case $1$ and Case $2$ identical and the discriminator is a zero instead, $a_e=0$ against $1.1597\times10^{-3}$, couplings that do not run, no $h\to\gamma\gamma$; the spin-$0$ block keeping the mass term alone as its potential under the rule that a limit cannot admit a potential the action did not have; the constants, $c$ derived from the multiplicativity of the norm, $m$ added and the cone marking masslessness without choosing it, $\frac{h}{2\pi}$ absent, $e$ inherited from the projection; the five refusals with their measured counterparts; the partition count that makes one ray classical and two quantum, so the limit removes the second partition and not the wave; the two independent error bars, $\alpha/\pi$ or $\alpha_s/\pi$ for the loop and $\epsilon$ for the gradient, added in quadrature; and the neighbouring objects inside the category, the Pauli equation at Cases $3$ and $4$ and Thomas precession and the BMT equation at Case $5$. **And two independent cuts give four quadrants: the category is the union of two parents, so a claim must be checked on both routes.** -->
 
-<!-- the non-quantum limit, in five articles: the relativistic particle; the mechanics that follows from the Dirac wave; the light cone as the zero-divisor cone; the null four-momentum that the cone derives and what must be added to it; and the limit of the whole model. Stress–energy and Hamiltonian field theory are not limits of anything and are no longer counted here: they are the general statements about the one action, and they sit in *Biquaternion Universe Particle Generic Model*. -->
+<!-- the non-quantum limit, in five articles: the relativistic particle; the mechanics that follows from the Dirac wave; the light cone as the zero-divisor cone; the null four-momentum that the cone derives and what must be added to it; and the limit of the whole model. Stress–energy and Hamiltonian field theory are not limits of anything and are no longer counted here: they are the general statements about the one action, and they sit in *Biquaternion Universe Generic Model*. -->
 <a href="articles_physics_simplified/the-relativistic-particle-in-biquaternionic-form_simplified.html">The Relativistic Particle in Biquaternionic Form (simplified)</a>
 <!-- the worldline and the biquaternion norm; the four-velocity and the rapidity; the four-momentum and the mass shell; composition of velocities; the free action; the non-relativistic limit; what the algebra supplies and what it transcribes. -->
 
