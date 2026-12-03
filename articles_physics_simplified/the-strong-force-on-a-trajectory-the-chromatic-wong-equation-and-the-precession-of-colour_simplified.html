@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Strong Force on a Trajectory: The Chromatic Wong Equation and the Precession of Colour (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A coloured probe in a gluon background obeys Wong&#x27;s equations: a force and a precession. The colour charge rotates in the adjoint and its Casimir…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-strong-force-on-a-trajectory-the-chromatic-wong-equation-and-the-precession-of-colour-simplified"><strong>The Strong Force on a Trajectory: The Chromatic Wong Equation and the Precession of Colour (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-strong-force-on-a-trajectory-the-chromatic-wong-equation-and-the-precession-of-colour.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> A coloured probe in a gluon background obeys Wong's equations: a force $m\,du_{\mu}/d\tau=g_{s}F_{a,\mu\nu}Q^{a}u^{\nu}$ and a precession $dQ^{a}/d\tau=-g_{s}f^{abc}A_{b,\mu}Q^{c}u^{\mu}$. The colour charge rotates in the adjoint and its Casimir is conserved. The equations are a probe approximation, not a solution of QCD; confinement is outside.</p>
+<p><strong>Symbols:</strong> $A_{\mu}^{a}$ the gluon connection; $F_{\mu\nu}^{a}$ the curvature; $Q^{a}$ the probe's colour charge; $f^{abc}$ the $SU(3)$ structure constants; $g_{s}$ the strong coupling; $u^{\mu}$ the four-velocity; $C_{F}=\tfrac43$, $C_{A}=3$; $W_{\mathcal C}$ the Wilson line.</p>
+<p>Standing: standard classical colour dynamics, transcribed. The framework supplies the $SU(3)_c$ connection as the kernel of the primordial $SU(4)$ connection and the guidance equation's commutator term; the derivation of that term is The Primordial Force Law's. The probe, the background and the coupling's value are imported.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-first-equation-is-a-force-the-second-a-precession">1. The first equation is a force, the second a precession</h3>
+<p>$$
+m\frac{du_{\mu}}{d\tau}=g_{s}\sum_{a}\sum_{\nu}\varepsilon_{\nu}F_{a,\mu\nu}Q^{a}u_{\nu},
+\qquad
+\frac{dQ^{a}}{d\tau}=-g_{s}\sum_{b,c}f^{abc}\sum_{\mu}\varepsilon_{\mu}u_{\mu}A_{b,\mu}Q^{c}.
+$$</p>
+<p>The force is curvature times charge times velocity: the colour analogue of the Lorentz force. The precession says the colour charge is parallel-transported along the trajectory. In the Abelian limit $f^{abc}=0$, the charge is a number and the force is the ordinary Lorentz force.</p>
+<h3 id="2-the-casimir-is-conserved-the-charge-only-rotates">2. The Casimir is conserved; the charge only rotates</h3>
+<p>Contracting the precession equation with $Q^{a}$,</p>
+<p>$$
+\frac{d}{d\tau}\bigl(Q^{a}Q^{a}\bigr)=-2g_{s}f^{abc}Q^{a}Q^{c}A_{b,\mu}u^{\mu}=0,
+$$</p>
+<p>by the antisymmetry of $f^{abc}$. The colour charge changes direction in the adjoint but not its length. For a quark the conserved quadratic Casimir is $C_{F}=\tfrac43$; for a gluon it is $C_{A}=3$.</p>
+<h3 id="3-the-force-is-a-contraction-not-a-commutator">3. The force is a contraction, not a commutator</h3>
+<p>The probe's charge is a vector, so the force is the pairing $F_{a}Q^{a}$. In the primordial fluid the charge is a matrix, the invariant pairing $\operatorname{tr}(FQ)$ cannot serve as a force, and the only canonical bilinear left is the commutator. The Wong equation is the vector-charge limit; the matrix-charge force is the Primordial Force Law's. The corpus keeps the two apart.</p>
+<h3 id="4-the-probe-approximation-and-its-limits">4. The probe approximation and its limits</h3>
+<p>The background $A_{\mu}$ is prescribed and the backreaction is dropped. The probe's current does not source the background. The equations are the classical limit of the quantum colour dynamics: the Wilson line $W_{\mathcal C}=\mathcal P\exp(ig_{s}\int_{\mathcal C}A_{\mu}^{a}T_{a}dx^{\mu})$ has the precession as its parallel transport, and the eikonal amplitude has the force as its stationary phase.</p>
+<p>The approximation does not contain confinement, backreaction, gluon self-interaction or flux tubes. A single probe can be followed while the coupling is small; at long distances the trajectory language fails. The equations are the classical correspondence a quantum calculation is checked against, not a solution of QCD.</p>
+<h3 id="5-the-frameworks-part-and-the-weak-contrast">5. The framework's part and the weak contrast</h3>
+<p>The $SU(3)_c$ connection is the kernel of the primordial $SU(4)$ connection: $iD=\operatorname{diag}(-3i,i,i,i)$ leaves nine generators fixed and moves six, and the fixed part is $\mathfrak{u}(3)=\mathfrak{su}(3)_c\oplus\mathfrak{u}(1)_{B-L}$. The framework supplies the connection, the curvature, the commutator term and the parallel transport; it imports the probe, the background and the coupling's value.</p>
+<p>The weak force is a contact interaction because the $W$ and $Z$ are heavy; the strong force has a long-range classical limit because the gluon is massless. The strong charge precesses and is conserved; the weak charged current changes flavour. Neither trajectory article confines, and confinement is the strong sector's separate long-distance statement.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A coloured probe in a gluon background obeys Wong's equations: a curvature-charge-velocity force and a precession that parallel-transports the colour charge.</li>
+<li>The colour charge rotates in the adjoint and its Casimir is conserved; the Abelian limit is the ordinary Lorentz force.</li>
+<li>The probe approximation prescribes the background and drops the backreaction; it is the classical limit of the Wilson line and the eikonal amplitude, not a solution of QCD.</li>
+<li>The $SU(3)_c$ connection is the kernel of the primordial $SU(4)$ connection; the framework supplies the connection and the guidance equation's commutator term, while the probe and the coupling's value are imported.</li>
+<li>The weak force is a contact interaction and the strong force is a long-range colour precession; neither trajectory article confines.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>A coloured probe in a gluon background obeys Wong's force and colour-precession equations, the classical limit of the Wilson line, with the $SU(3)_c$ connection supplied as the kernel of the primordial $SU(4)$ connection and confinement left outside.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's boundary statement, the full convention discussion, the Wilson-line and eikonal details, the framework's derivation references, the weak-force comparison table, the checks, the notation table and the further reading.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

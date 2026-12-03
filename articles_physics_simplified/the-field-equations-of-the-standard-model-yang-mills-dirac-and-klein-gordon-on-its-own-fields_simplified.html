@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Field Equations of the Standard Model: Yang–Mills, Dirac and Klein–Gordon on Its Own Fields (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The Standard Model adds no new field equation. Its twelve connections obey the Yang–Mills equation with the fermion and scalar currents, its twelve…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-field-equations-of-the-standard-model-yangmills-dirac-and-kleingordon-on-its-own-fields-simplified"><strong>The Field Equations of the Standard Model: Yang–Mills, Dirac and Klein–Gordon on Its Own Fields (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-field-equations-of-the-standard-model-yang-mills-dirac-and-klein-gordon-on-its-own-fields.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The Standard Model adds no new field equation. Its twelve connections obey the Yang–Mills equation with the fermion and scalar currents, its twelve fermion species obey the Dirac equation with the Yukawa mass matrix, and its one Higgs doublet obeys the Klein–Gordon equation with the potential. The general derivations are the Generic Model's; the strong and electroweak articles are the instances.</p>
+<p><strong>Symbols:</strong> $A_{\imath}$ a connection; $G_{a},W_{a},B$ the three factors; $F_{\imath\jmath}$ the curvature; $D_{\imath}=\partial_{\imath}+i\kappa A_{\imath}$ the covariant derivative; $J_{\jmath}$ the total current; $\psi_{f}$ a fermion of species $f$; $M_{f}=y_{f}v/\sqrt2$ the Yukawa mass matrix at the vacuum; $H$ the Higgs doublet; $V=-\mu^{2}H^{\dagger}H+\lambda(H^{\dagger}H)^{2}$; $v$ the vacuum value; $m_{h}$ the Higgs mass.</p>
+<p>Standing: a synthesis of the Generic Model's derivations and the Standard Model's content. It derives no equation and solves none; it states the three equations, the currents and the count.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-twelve-connections-one-yangmills-equation">1. Twelve connections, one Yang–Mills equation</h3>
+<p>The connection sector is $8+3+1=12$ fields. The four electroweak connections $W_{1},W_{2},W_{3},B$ are the ones that mix at the vacuum; the eight gluons $G_{a}$ are the ones that do not. Both obey</p>
+<p>$$
+\sum_{\imath}D_{\imath}F_{\imath\jmath}=J_{\jmath},
+\qquad
+F_{\imath\jmath}=\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}+i\kappa[A_{\imath},A_{\jmath}],
+$$</p>
+<p>with the coupling and the generator normalisation of the factor. The current is the fermion current plus the scalar current. For the strong factor it is $J^{\nu}_{a}=g_{s}\bar q\gamma^{\nu}T_{a}q$; for the electroweak factor it is the chiral fermion current plus $g(H^{\dagger}T_{a}D^{\nu}H-(D^{\nu}H)^{\dagger}T_{a}H)$ and the hypercharge analogue.</p>
+<p>The scalar current is the part a pure gauge theory does not have. It is why the electroweak equation is not QCD with another group: the Higgs carries the quantum numbers, the vacuum gives it a background, and the connection acquires a mass. Acting on the equation with $D_{\nu}$ and using the Bianchi identity gives $D_{\nu}J^{\nu}=0$; the conservation is the compatibility of the equation with the curvature identity, not a separate law.</p>
+<h3 id="2-twelve-fermions-one-dirac-equation">2. Twelve fermions, one Dirac equation</h3>
+<p>There are six quarks and six leptons, twelve species in twenty-four fields once colour and chirality are counted. Each species obeys</p>
+<p>$$
+(i\gamma^{\mu}D_{\mu}-M_{f})\psi_{f}=0,
+$$</p>
+<p>with $D_{\mu}$ carrying the gluon, weak and hypercharge connections in the representation of the field, and $M_{f}$ the Yukawa mass matrix at the vacuum, $M_{f}=y_{f}v/\sqrt2$. For the quarks the matrix is the one the CKM rotation diagonalises; for the leptons the one the PMNS rotation diagonalises.</p>
+<p>The mass matrix is not an independent input. It is the Yukawa matrix evaluated at the vacuum, and the same object gives the $h\bar ff$ coupling. The chiral structure sits in the covariant derivative: the left-handed fields are $\mathrm{SU}(2)_L$ doublets, the right-handed fields singlets, and the mass term is the only place the two meet.</p>
+<h3 id="3-one-doublet-one-kleingordon-equation">3. One doublet, one Klein–Gordon equation</h3>
+<p>The scalar sector is one complex doublet, four real components, obeying</p>
+<p>$$
+D_{\mu}D^{\mu}H+\frac{\partial V}{\partial H^{\dagger}}=0,
+\qquad
+V(H)=-\mu^{2}H^{\dagger}H+\lambda(H^{\dagger}H)^{2}.
+$$</p>
+<p>In the unbroken phase the minimum is at the origin and the four components are degenerate. In the broken phase the minimum is at $H^{\dagger}H=v^{2}/2$, three components are eaten by the $W$ and $Z$, and the fourth is the physical Higgs with $m_{h}^{2}=2\lambda v^{2}$. The scalar equation is the only one with a background: it determines the vacuum, which is why the Standard Model's scale enters here.</p>
+<h3 id="4-the-coupled-system-and-the-count">4. The coupled system and the count</h3>
+<p>The three equations are one system. The connection equation has the fermion and scalar currents; the fermion equation has the connections in $D_{\mu}$ and the scalar in $M_{f}$; the scalar equation has the connections in $D_{\mu}$ and its own potential. No equation closes on its own.</p>
+<p>The count is twelve connections, twelve fermion species and one doublet. After the Gauss law the connections have two polarisations each; the fermions have two spin states each; the scalar has one physical state after the three Goldstones are eaten. The connection equation is degenerate along the gauge orbit, so a gauge fixing and ghosts are required before the propagator exists. The field equations are gauge invariant; the propagators are not.</p>
+<h3 id="5-the-sector-instances-add-content-not-equations">5. The sector instances add content, not equations</h3>
+<p>The strong and electroweak field equations are the same equation read on different factors and currents. The strong instances add confinement, the topological solutions and the axion; the electroweak instances add mass generation, mixing and the Goldstone equivalence theorem. Neither adds a new field equation.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The Standard Model's field equations are the Generic Model's equations applied to its own fields: twelve connections, twelve fermions and one scalar doublet.</li>
+<li>The connections obey the Yang–Mills equation with the fermion and scalar currents; the scalar current is the term a pure gauge theory lacks and the reason the electroweak connections acquire mass.</li>
+<li>The fermions obey the Dirac equation with the Yukawa mass matrix $M_{f}=y_{f}v/\sqrt2$, so the masses and the $h\bar ff$ couplings are one object.</li>
+<li>The Higgs doublet obeys the Klein–Gordon equation with $V=-\mu^{2}H^{\dagger}H+\lambda(H^{\dagger}H)^{2}$; the broken minimum gives three eaten Goldstones and $m_{h}^{2}=2\lambda v^{2}$.</li>
+<li>The equations are coupled, gauge invariant and degenerate along the gauge orbit; the strong and electroweak articles are instances, not new equations.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The Standard Model is one Yang–Mills equation on twelve connections, one Dirac equation on twelve fermions with the Yukawa mass matrix, and one Klein–Gordon equation on the Higgs doublet — the Generic Model's equations read on the Standard Model's content.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introduction's count and reading order, the full current displays, the covariant-conservation derivation, the chiral-structure details, the tadpole condition, the gauge-fixing discussion, the checks, the notation table and the further reading.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
