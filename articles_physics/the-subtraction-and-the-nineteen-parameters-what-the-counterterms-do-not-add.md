@@ -19,7 +19,7 @@ $$
 
 **The scope.** Below $M_{\mathrm{VR}}$, over the forty-nine rows, to one and two loops where a coefficient is quoted, with the tower truncated and the subtraction point at $M_{Z}$ unless stated.
 
-**Position.** The fourth article of the chain, after [the effective action](the-effective-action-of-the-standard-model-1pi-the-smeft-tower-and-the-quantum-equation-of-motion.html). The general statement of what a subtraction is is [The Regulator and the Subtraction](the-regulator-and-the-subtraction-what-a-divergence-is-and-what-removing-it-costs.html)'s; the closure of the term list is *What May Be an Integrand*'s; the scheme-independence of the one-loop coefficient is [The Second Coefficient](the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html)'s.
+**Position.** The fourth article of the chain, after [the effective action](the-effective-action-of-the-standard-model-1pi-the-smeft-tower-and-the-quantum-equation-of-motion.html). The general statement of what a subtraction is is [The Regulator and the Subtraction](the-regulator-and-the-subtraction-what-a-divergence-is-and-what-removing-it-costs.html)'s; the closure of the term list is *Fields, Representations and Admissible Terms*'s; the scheme-independence of the one-loop coefficient is [The Second Coefficient](the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html)'s.
 
 ## The Counterterm Is a Row, Not a New Row
 

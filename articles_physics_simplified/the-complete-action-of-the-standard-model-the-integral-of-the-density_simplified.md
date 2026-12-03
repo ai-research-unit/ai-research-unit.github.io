@@ -35,7 +35,7 @@ $$
 \end{aligned}
 $$
 
-The five blocks are the density's own. The integral puts one sign in front of each and changes nothing inside them.
+The five blocks are the density's own — the strong and electroweak contributions regrouped by spin — and the integral puts one sign in front of each and changes nothing inside them.
 
 | Block | Integrand | Integral |
 |---|---|---|

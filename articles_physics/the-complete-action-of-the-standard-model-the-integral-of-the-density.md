@@ -97,7 +97,7 @@ The sum is finite and each block is separately integrable. This is the whole of 
 | $\mathcal L_{0}$ | Higgs kinetic, vector masses and the Higgs potential | $S_{0}$ |
 | $\mathcal L_{1,\mathrm{top}}$ | the $\theta_{\mathrm{QCD}}$ density | $S_{1,\mathrm{top}}$ |
 
-The five blocks are the density's own. A reader who counts on the action counts the same five; a reader who writes the density writes the same integrand. The integral adds one sign per block and changes no piece inside them.
+The five blocks are the density's own, and they are the strong and electroweak contributions regrouped by spin in the density article's §*The Assembly from the Two Forces*. A reader who counts on the action counts the same five; a reader who writes the density writes the same integrand. The integral adds one sign per block and changes no piece inside them.
 
 ## The Dimension of the Integral
 

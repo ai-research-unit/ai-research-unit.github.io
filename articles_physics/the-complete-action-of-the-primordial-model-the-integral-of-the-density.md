@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The question.** [The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) writes the phase once: eleven rows, seven vertex types, ten constants, and a last line of three entries the count excludes — the gauge fixing, its ghosts and the vacuum angle. What is added when that expression is integrated over the four coordinates of the material four-position, and in what sense does the result carry the dimension of action?
+**The question.** [The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) writes the phase once: eleven rows, seven vertex types, ten constants, and three entries the count excludes — the gauge fixing, its ghosts and the vacuum angle. What is added when that expression is integrated over the four coordinates of the material four-position, and in what sense does the result carry the dimension of action?
 
 **The answer.**
 
@@ -63,33 +63,28 @@ $$
 
 The measure is four lengths, and the conversion stands once. In the older writing $d^{4}x=dt\,d^{3}x=(dr'_{t}/c)\,d^{3}r=d^{4}r_{\Phi}/c$, so the two displays are the same number: one counts a time and three lengths, the other counts four lengths and divides by $c$. **The corpus integrates in $d^{4}r_{\Phi}$**, because $r'_{t}$ is the temporal coefficient of the element and the element keeps four lengths.
 
-The integrand is the density article's assembly, reproduced term for term and without a change of coefficient. The only differences are that the integral sign now stands in front, that the underbraces are read as the census's row numbers, and that every contraction is written out with its weight: $\sum_{\imath}\varepsilon_{\imath}$ wherever the density article's display leaves the weight inside the printed sum, in row $1$, in row $3$, in the fixing and in the ghost.
+The integrand is the density article's five-block writing, reproduced with the integral sign in front and with every contraction written out with its weight: $\sum_{\imath}\varepsilon_{\imath}$ wherever the density article's display leaves the weight inside the printed sum, in $\mathcal L_1$, in $\mathcal L_0$, in the fixing and in the ghost. The row numbers are the census's and are carried in the block definitions.
 
 $$
 \begin{aligned}
-\mathcal{L}_{\mathrm{PMEFT}}^{(4)}={}&
-\underbrace{-\tfrac14\sum_{a}\sum_{\imath}\varepsilon_{\imath}\sum_{\jmath}\varepsilon_{\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}}_{1}
-\underbrace{{}+\sum_{f=1}^{8}\bar\xi_{f}\bigl(-i{\textstyle\sum_{\imath}}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi_{f}}_{2}
-\underbrace{{}+\sum_{\imath}\varepsilon_{\imath}\operatorname{tr}\bigl(D_{\imath}Ξ\bigr)^{\dagger}\bigl(D_{\imath}Ξ\bigr)}_{3}\\[3pt]
-&{}\underbrace{{}-\mu_{\Xi}\operatorname{tr}Ξ^{2}}_{4}
-\underbrace{{}-\mu_{s}\bigl(\operatorname{tr}Ξ\bigr)^{2}}_{5}
-\underbrace{{}-\lambda_{1}\operatorname{tr}Ξ^{4}}_{6}
-\underbrace{{}-\lambda_{2}\bigl(\operatorname{tr}Ξ^{2}\bigr)^{2}}_{7}
-\underbrace{{}-\lambda_{3}\bigl(\operatorname{tr}Ξ\bigr)^{2}\operatorname{tr}Ξ^{2}}_{8}
-\underbrace{{}-\lambda_{4}\bigl(\operatorname{tr}Ξ\bigr)^{4}}_{9}\\[3pt]
-&{}\underbrace{{}+\sum_{\alpha,\beta}y_{\alpha\beta}\,\bar\xi_{\alpha}Ξ_{0}\,\xi_{\beta}+\text{h.c.}}_{10}
-\underbrace{{}+y'_{\alpha\beta}\bigl(\operatorname{tr}Ξ\bigr)\bar\xi_{\alpha}\xi_{\beta}+\text{h.c.}}_{11}\\[3pt]
-&{}\underbrace{-\frac{1}{2\zeta}\sum_{a}\Bigl(\sum_{\imath}\varepsilon_{\imath}\frac{\partial A_{a,\imath}}{\partial r_{\imath}}\Bigr)^{2}}_{\mathrm{gf}}
-\underbrace{{}-\sum_{a}\sum_{\imath}\varepsilon_{\imath}\,\frac{\partial}{\partial r_{\imath}}\bigl(\bar c_{a}D_{\imath}c_{a}\bigr)}_{\mathrm{gh}}
-\underbrace{{}+\theta_{4}\,\frac{g_{4}^{2}}{16\pi^{2}}\sum_{\imath,\jmath,\kappa,\lambda}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{\kappa}\varepsilon_{\lambda}\varepsilon_{\imath\jmath\kappa\lambda}\operatorname{tr}F_{\imath\jmath}F_{\kappa\lambda}}_{\theta_{4}},
+\mathcal L_{\mathrm{PMEFT}}^{(4)}={}&
+\mathcal L_1+\mathcal L_{1/2}+\mathcal L_{1/2\otimes0}+\mathcal L_0+\mathcal L_{1,\mathrm{top}}+\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{gh}},\\
+\mathcal L_1={}&-\tfrac14\sum_{a}\sum_{\imath}\varepsilon_{\imath}\sum_{\jmath}\varepsilon_{\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath} &&(1),\\
+\mathcal L_{1/2}={}&\sum_{f=1}^{8}\bar\xi_{f}\bigl(-i{\textstyle\sum_{\imath}}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi_{f} &&(2),\\
+\mathcal L_{1/2\otimes0}={}&\sum_{\alpha,\beta}y_{\alpha\beta}\,\bar\xi_{\alpha}Ξ_{0}\,\xi_{\beta}+y'_{\alpha\beta}\bigl(\operatorname{tr}Ξ\bigr)\bar\xi_{\alpha}\xi_{\beta}+\text{h.c.} &&(10,11),\\
+\mathcal L_0={}&\sum_{\imath}\varepsilon_{\imath}\operatorname{tr}\bigl(D_{\imath}Ξ\bigr)^{\dagger}\bigl(D_{\imath}Ξ\bigr)
+-\mu_{\Xi}\operatorname{tr}Ξ^{2}-\mu_{s}\bigl(\operatorname{tr}Ξ\bigr)^{2}-\lambda_{1}\operatorname{tr}Ξ^{4}-\lambda_{2}\bigl(\operatorname{tr}Ξ^{2}\bigr)^{2}-\lambda_{3}\bigl(\operatorname{tr}Ξ\bigr)^{2}\operatorname{tr}Ξ^{2}-\lambda_{4}\bigl(\operatorname{tr}Ξ\bigr)^{4} &&(3\text{-}9),\\
+\mathcal L_{1,\mathrm{top}}={}&\theta_{4}\,\frac{g_{4}^{2}}{16\pi^{2}}\sum_{\imath,\jmath,\kappa,\lambda}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{\kappa}\varepsilon_{\lambda}\varepsilon_{\imath\jmath\kappa\lambda}\operatorname{tr}F_{\imath\jmath}F_{\kappa\lambda} &&(\text{no row}),\\
+\mathcal L_{\mathrm{gf}}={}&-\frac{1}{2\zeta}\sum_{a}\Bigl(\sum_{\imath}\varepsilon_{\imath}\frac{\partial A_{a,\imath}}{\partial r_{\imath}}\Bigr)^{2},\\
+\mathcal L_{\mathrm{gh}}={}&-\sum_{a}\sum_{\imath}\varepsilon_{\imath}\,\frac{\partial}{\partial r_{\imath}}\bigl(\bar c_{a}D_{\imath}c_{a}\bigr).
 \end{aligned}
 $$
 
-$Ξ_{0}=Ξ-\tfrac14(\operatorname{tr}Ξ)\mathbb 1$ is the traceless part, and $D_{\imath}$ is the one covariant derivative, $\frac{\partial}{\partial r_{\imath}}-ig_{4}\sum_{a}A_{a,\imath}t_{a}$ on the quartet and the commutator on the matrix. No row is printed in abbreviated form. The weight stands in every contraction and the sum names its index and its set, in the eleven counted rows and in the three entries of the last line alike. **One rewriting is worth naming**, because it is the form the machinery uses: the ghost row printed here, $-\sum_{a}\sum_{\imath}\varepsilon_{\imath}\frac{\partial}{\partial r_{\imath}}\bigl(\bar c_{a}D_{\imath}c_{a}\bigr)$, differs from $\sum_{a}\bar c_{a}\bigl(-\sum_{\imath}\varepsilon_{\imath}\frac{\partial D_{\imath}}{\partial r_{\imath}}\bigr)c_{a}$ by the total derivative $-\sum_{a}\sum_{\imath}\varepsilon_{\imath}\frac{\partial}{\partial r_{\imath}}\bigl(\bar c_{a}D_{\imath}c_{a}\bigr)+\sum_{a}\sum_{\imath}\varepsilon_{\imath}\bar c_{a}\frac{\partial D_{\imath}}{\partial r_{\imath}}c_{a}$, and the two are the same action on a region whose boundary carries no ghost — which is the subject of §*Boundary Terms, the Vacuum Angle and the Zero of the Action*.
+$Ξ_{0}=Ξ-\tfrac14(\operatorname{tr}Ξ)\mathbb 1$ is the traceless part, and $D_{\imath}$ is the one covariant derivative, $\frac{\partial}{\partial r_{\imath}}-ig_{4}\sum_{a}A_{a,\imath}t_{a}$ on the quartet and the commutator on the matrix. No row is printed in abbreviated form. The weight stands in every contraction and the sum names its index and its set, in the eleven counted rows and in the two gauge rows alike. **One rewriting is worth naming**, because it is the form the machinery uses: the ghost row printed here, $-\sum_{a}\sum_{\imath}\varepsilon_{\imath}\frac{\partial}{\partial r_{\imath}}\bigl(\bar c_{a}D_{\imath}c_{a}\bigr)$, differs from $\sum_{a}\bar c_{a}\bigl(-\sum_{\imath}\varepsilon_{\imath}\frac{\partial D_{\imath}}{\partial r_{\imath}}\bigr)c_{a}$ by the total derivative $-\sum_{a}\sum_{\imath}\varepsilon_{\imath}\frac{\partial}{\partial r_{\imath}}\bigl(\bar c_{a}D_{\imath}c_{a}\bigr)+\sum_{a}\sum_{\imath}\varepsilon_{\imath}\bar c_{a}\frac{\partial D_{\imath}}{\partial r_{\imath}}c_{a}$, and the two are the same action on a region whose boundary carries no ghost — which is the subject of §*Boundary Terms, the Vacuum Angle and the Zero of the Action*.
 
 Two objects carry the word density, and the display carries both. **The physical density** is the eleven counted rows: it is what is varied, what the equations of motion come from, and what the ledger counts. **The gauge-fixed path-integral density** is the same eleven plus the fixing and the ghosts; it is what the exponential is built from, and it is the object a computation uses. Only the second can be put in a path integral, and only the first can be counted, because the fixing and the ghosts are the price of a representative and belong to no physical row. This article writes the second and counts the first, and every number it quotes is labelled with which of the two it belongs to.
 
-Thirteen written rows stand inside the integral, and eleven of them are counted. The six rows the census declares at zero coefficient are absent from the display and present in the count; the fixing and the ghosts are written and not counted; the vacuum angle is a parameter that multiplies no row at all. The integral preserves every distinction and creates none: it cannot promote the two gauge rows into counted rows, it cannot write the six zeros as nonzero rows, and it cannot demote anything out of the expression.
+Thirteen written rows stand inside the integral, grouped into five blocks and two gauge rows, and eleven of them are counted. The six rows the census declares at zero coefficient are absent from the display and present in the count; the fixing and the ghosts are written and not counted; the vacuum angle is a parameter that multiplies no row at all. The integral preserves every distinction and creates none: it cannot promote the two gauge rows into counted rows, it cannot write the six zeros as nonzero rows, and it cannot demote anything out of the expression.
 
 Every row counts four in the mass grading, and the table says so row by row.
 

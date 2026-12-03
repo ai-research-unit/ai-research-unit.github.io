@@ -106,7 +106,7 @@ the coefficient of the gauge density in the trace of the stress, and the coeffic
 
 ## The Counterterm in Eleven Rows
 
-**Why this section is here and not in an article of its own.** The subtraction at this rung adds no structure: the counterterm is an element of the same eleven-row span, with coefficients that diverge. The closure argument of *What May Be an Integrand* — that the term list ends because dimension and locality end it — is therefore the argument that renormalisation is possible at all: a divergence can only be absorbed by a term the list already admits. One section states it; a second article would restate the same closure with a different index.
+**Why this section is here and not in an article of its own.** The subtraction at this rung adds no structure: the counterterm is an element of the same eleven-row span, with coefficients that diverge. The closure argument of *Fields, Representations and Admissible Terms* — that the term list ends because dimension and locality end it — is therefore the argument that renormalisation is possible at all: a divergence can only be absorbed by a term the list already admits. One section states it; a second article would restate the same closure with a different index.
 
 **The three statements.**
 

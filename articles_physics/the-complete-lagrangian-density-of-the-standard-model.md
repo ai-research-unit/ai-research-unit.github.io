@@ -5,7 +5,9 @@
 
 ## Introduction
 
-**The claim.** The complete broken-phase Lagrangian density is five terms:
+**The assembly.** The complete density is the regrouped contributions of the strong and electroweak forces, assembled in §*The Assembly from the Two Forces* below: the strong force supplies the colour curvature and the quark current, the electroweak force supplies the two curvatures, the chiral currents, the Yukawa block and the scalar block.
+
+**The result.** The complete broken-phase Lagrangian density is five terms:
 
 $$
 \mathcal L
@@ -37,6 +39,32 @@ The five terms are the five blocks. $\mathcal L_{1}$ is the spin-1 term; $\mathc
 The gauge interaction is inside the spin-1/2 term. With $D_\mu$ it is already in the fermion kinetic term. Written separately it is the gauge-interaction rewriting. The six gauge self-interactions are inside the gauge curvatures.
 
 **Index convention.** All Lorentz indices are lower. In the formulas below, $\sum_\mu$ is shorthand for $\sum_\mu\varepsilon_\mu$, and $\sum_{\mu\nu}$ for $\sum_\mu\varepsilon_\mu\sum_\nu\varepsilon_\nu$. The sums are written explicitly in every contracted block; no contravariant Lorentz index is used. Group indices are lower as well, and repeated group indices are summed explicitly.
+
+## The Assembly from the Two Forces
+
+**The density is assembled from the two forces.** Below $M_{\mathrm{VR}}$ the group has two factors, and each contributes the terms its connection and its matter representations allow. The strong force contributes a curvature and a quark current; the electroweak force contributes two curvatures, the chiral fermion currents, the Yukawa block and the scalar block. The five blocks are the regrouping of those contributions by spin.
+
+| block | strong force $\mathrm{SU}(3)_c$ | electroweak force $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ |
+|---|---|---|
+| $\mathcal L_1$ | $-\tfrac14\sum_a\sum_{\mu\nu}G_{a,\mu\nu}G_{a,\mu\nu}$ | $-\tfrac14\sum_a\sum_{\mu\nu}W_{a,\mu\nu}W_{a,\mu\nu}-\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu}$ |
+| $\mathcal L_{1/2}$ | quark kinetic with $g_sT_aG_{a,\mu}$ | quark and lepton kinetic with $g\tau_aW_{a,\mu}+g_YYB_\mu$ |
+| $\mathcal L_{1/2\otimes0}$ | none at tree level | $-\sum_{u,d,e}(y_u\bar Q_L\tilde H u_R+\dots)+\mathrm{h.c.}$ |
+| $\mathcal L_0$ | none | $\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda(H^\dagger H-v^2/2)^2$ |
+| $\mathcal L_{1,\mathrm{top}}$ | $\frac{\theta g_s^2}{32\pi^2}\sum G\tilde G$ | none, unless electroweak theta terms are added |
+
+**The sum is one density.** Write the strong part $\mathcal L^{s}$ and the electroweak part $\mathcal L^{ew}$. Then
+$$
+\mathcal L=\mathcal L^{s}+\mathcal L^{ew},
+$$
+and the five blocks are
+$$
+\mathcal L_1=\mathcal L_1^{s}+\mathcal L_1^{ew},\quad
+\mathcal L_{1/2}=\mathcal L_{1/2}^{s}+\mathcal L_{1/2}^{ew},\quad
+\mathcal L_{1/2\otimes0}=\mathcal L_{1/2\otimes0}^{ew},\quad
+\mathcal L_0=\mathcal L_0^{ew},\quad
+\mathcal L_{1,\mathrm{top}}=\mathcal L_{1,\mathrm{top}}^{s}.
+$$
+The quark kinetic term carries both connections, so the split of $\mathcal L_{1/2}$ is a bookkeeping split of one covariant derivative; the gauge-invariant object is the sum. The table is a ledger of where each term comes from, not a partition into two theories: the quark kinetic term carries both connections, and the gauge-invariant object is the one covariant derivative, not either cell alone.
 
 ## The Compact Writing
 
@@ -279,7 +307,7 @@ A parameter is a number that multiplies a term, except $\theta_{\mathrm{QCD}}$, 
 | $\mathcal L_{1/2\otimes0}$ | spin-1/2–spin-0 interaction term | explicit chiral Yukawa | masses and $h\bar ff$ |
 | $\mathcal L_{1,\mathrm{top}}$ | spin-1 topological term | $\frac{\theta g_s^2}{32\pi^2}G\tilde G$ | explicit $G\tilde G$ |
 
-The density is one object. The decomposition is five blocks: four spin blocks plus the $\theta$ term. Each block has a compact writing that shows the symmetry and an expanded writing that shows the physical terms. The writings are the map between them.
+The density is one object. The decomposition is five blocks: four spin blocks plus the $\theta$ term. **The assembly is two forces**: the strong force supplies the colour curvature and the quark current, the electroweak force supplies the two curvatures, the chiral currents, the Yukawa block and the scalar block, and the five blocks are their regrouping by spin. Each block has a compact writing that shows the symmetry and an expanded writing that shows the physical terms. The writings are the map between them.
 
 ## Further Reading
 
