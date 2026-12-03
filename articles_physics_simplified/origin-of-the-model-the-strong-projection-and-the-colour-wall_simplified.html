@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Origin of the Model: The Strong Projection and the Colour Wall (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Quantum chromodynamics is the strong sector of the Standard Model written as a model of its own: the dimension-four display after the projection…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="origin-of-the-model-the-strong-projection-and-the-colour-wall-simplified"><strong>Origin of the Model: The Strong Projection and the Colour Wall (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/origin-of-the-model-the-strong-projection-and-the-colour-wall.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Quantum chromodynamics is the strong sector of the Standard Model written as a model of its own: the
+dimension-four display after the projection onto the unbroken $\mathrm{SU}(3)$ factor, the decoupling of the
+electroweak carriers and the leptons, and the transcription into $\mathbb{B}$. The projection takes nineteen
+parameters to eight; the decoupling moves no parameter; the transcription moves nothing at all — and it is partial,
+because the algebra does not contain the group.</p>
+<p>$$
+\mathcal L^{(4)}_{\mathrm{SM}}\;\xrightarrow{\;19\to8\;}\;\mathcal L_{\mathrm{QCD}}\;\xrightarrow{\;\text{no parameter moved}\;}\;\mathcal L_{\mathbb{B}} .
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-what-the-category-carries">1. What the category carries</h3>
+<p>One simple non-abelian group, $\mathrm{SU}(3)$: rank two, dimension eight, three colours, one coupling. The gluon is a
+massless adjoint $\mathbf 8$; the quark is a fundamental $\mathbf 3$ with six flavours; the antiquark is a
+$\bar{\mathbf 3}$. No elementary scalar. Eight parameters: $g_s$, the six quark masses, and $\theta_{\mathrm{QCD}}$.</p>
+<h3 id="2-nineteen-to-eight">2. Nineteen to eight</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Count</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nineteen before</td>
+<td>3 charged-lepton masses, 6 quark masses, 4 CKM, $g$, $g_{\mathrm Y}$, $v$, $m_h$, $g_s$, $\theta_{\mathrm{QCD}}$</td>
+</tr>
+<tr>
+<td>Eleven deleted</td>
+<td>the leptons' three masses, the four CKM parameters, the two electroweak couplings, $v$, $m_h$</td>
+</tr>
+<tr>
+<td>Eight after</td>
+<td>$g_s$, the six quark masses, $\theta_{\mathrm{QCD}}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The eleven are deleted because their carriers are gone, not because their effects are assumed away. The six quark
+masses change kind: derived in the parent, primitive here, because a category with no Higgs field cannot write a mass
+as a coupling times a vacuum value.</p>
+<h3 id="3-the-decoupling-is-free-only-at-one-order">3. The decoupling is free only at one order</h3>
+<p>At tree level and dimension four, integrating out the $W$, the $Z$, the Higgs and the leptons moves no parameter. The
+threshold corrections exist, are computable, and are not in this category; the category says so once instead of
+pretending the step costs nothing.</p>
+<h3 id="4-the-wall-in-two-pieces">4. The wall, in two pieces</h3>
+<p><strong>The group's.</strong> The compact part of $\mathbb{B}$ is $\mathfrak{u}(2)=\mathfrak{su}(2)\oplus\mathfrak{u}(1)$ of real
+dimension four; $\mathfrak{su}(3)$ has dimension eight. A four-dimensional algebra cannot contain an eight-dimensional
+one. This presumes the physical algebra is taken in the compact real form — an editorial premise, stated as such, not
+a no-go theorem for non-compact embeddings.</p>
+<p><strong>The module's.</strong> $\mathbb{B}\cong M_2(\mathbb{C})$, so every module over it is a sum of copies of $\mathbb{C}^2$ and
+has even complex dimension. The triplet is $\mathbb{C}^3$. This obstruction does not depend on the premise.</p>
+<h3 id="5-what-the-group-does-have">5. What the group does have</h3>
+<p>An address: $\mathrm{SU}(3)$ is the stabiliser of a line in $\mathrm{SU}(4)$, the rung below the primordial one. Its
+eight generators are endomorphisms of a formal copy of the carrier, not elements of $\mathbb{B}$. Everything the
+category says about the connection is native; everything it says about the representation is transcribed.</p>
+<h3 id="6-what-the-algebra-supplies">6. What the algebra supplies</h3>
+<p>The connection, the curvature, the Bianchi identity, minimal coupling, the $\mathrm{SU}(2)$ instanton and its
+self-duality, the abelian topological density, the chiral field. Not the octet, not the triplet, not three colours, not
+confinement, not the value of $\theta$.</p>
+<h3 id="7-the-conventions-that-matter">7. The conventions that matter</h3>
+<p>Unit metric $(1,1,1,1)$ with $\sum_\imath X_\imath Y_\imath=-X\cdot Y$; every index low, every contraction weighted by
+$\varepsilon_\imath$ with $\varepsilon_t=+1$; $T_a=\digamma_{\mathrm{gmn},a}/2$ and
+$\mathrm{Tr}(T_aT_b)=\tfrac12\delta_{ab}$; gauge parameter $\zeta$; theta normalised so that
+$\int\sum F F_{\mathrm{dual}}=32\pi^2\varkappa$ with $\varkappa$ an integer; and
+$\beta_{g_s}=-g_s^3b_0/(16\pi^2)$ with $b_0=11-\tfrac23N_f$.</p>
+<h2 id="what-the-category-refuses">What the Category Refuses</h2>
+<p>A derivation of three colours; a derivation of the octet or the triplet; a mechanism for confinement; a value for
+$\theta_{\mathrm{QCD}}$; a derivation of the QCD scale; the dynamics that forms the condensate; colour inside the
+algebra. These are the boundary, not gaps in the writing.</p>
+<h2 id="the-one-line-version">The One-Line Version</h2>
+<p>The category can write the connection, the curvature and the equation of motion for any group it is handed; it cannot
+hand itself the group. That is why every page that prints a colour index marks it as imported.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

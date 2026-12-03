@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fields and Admissible Terms of QCD: The Octet, the Triplet, and the Dimension-Four List (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Quantum chromodynamics is a particular case of the Standard Model: its content is the parent&#x27;s coloured rows, and its admissible terms are what the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fields-and-admissible-terms-of-qcd-the-octet-the-triplet-and-the-dimension-four-list-simplified"><strong>The Fields and Admissible Terms of QCD: The Octet, the Triplet, and the Dimension-Four List (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-fields-and-admissible-terms-of-qcd-the-octet-the-triplet-and-the-dimension-four-list.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Quantum chromodynamics is a <em>particular case</em> of the Standard Model: its content is the parent's coloured rows, and its admissible terms are what the parent's census returns once the group is reduced to $\mathrm{SU}(3)$. Three carriers, four pieces, eight numbers.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-restriction-of-the-parents-content">1. The restriction of the parent's content</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Parent's carrier</th>
+<th>Colour</th>
+<th>Fate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gluon</td>
+<td>adjoint $\mathbf 8$</td>
+<td>kept</td>
+</tr>
+<tr>
+<td>Quark doublet and singlets</td>
+<td>$\mathbf 3$ each</td>
+<td>kept, six Dirac flavours</td>
+</tr>
+<tr>
+<td>Lepton doublet and singlets</td>
+<td>none</td>
+<td>deleted</td>
+</tr>
+<tr>
+<td>$W^\pm$, $Z$, photon</td>
+<td>none</td>
+<td>deleted, with $g$, $g_{\mathrm Y}$, $\theta_W$</td>
+</tr>
+<tr>
+<td>Higgs doublet</td>
+<td>none</td>
+<td>deleted, with $v$, $m_h$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The quark is split into Dirac fields because, with $\mathrm{SU}(2)$ projected away, both chiralities carry the same $\mathrm{SU}(3)$ representation — which is why a bare mass is allowed here and forbidden in the parent. The projection removes carriers, not colours.</p>
+<h3 id="2-the-dimension-four-list-and-it-is-short">2. The dimension-four list, and it is short</h3>
+<p>$$
+\mathcal L_{\mathrm{QCD}}=-\tfrac14\sum_{a,\imath,\jmath}G_{a,\imath\jmath}G_{a,\imath\jmath}
++\sum_f\bar q_f\Big(-i\sum_\imath\varepsilon_\imath\gamma_\imath D_\imath-m_f\Big)q_f
++\frac{\theta_{\mathrm{QCD}}g_s^2}{32\pi^2}\sum_{a,\imath,\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}.
+$$</p>
+<h3 id="3-each-absence-is-a-statement">3. Each absence is a statement</h3>
+<ul>
+<li><strong>Gluon mass</strong>: forbidden — a mass term is not gauge invariant (the Proca obstruction).</li>
+<li><strong>Three- and four-gluon vertices</strong>: not separate rows; they sit <em>inside</em> the curvature square.</li>
+<li><strong>Four-fermion operators</strong>: dimension six, so they belong to the tower.</li>
+<li><strong>Theta</strong>: allowed, total derivative, one coefficient.</li>
+<li><strong>No scalar, no lepton, no weak boson</strong>: they carry no colour.</li>
+</ul>
+<h3 id="4-eight-numbers">4. Eight numbers</h3>
+<p>$g_s$; six quark masses; $\theta_{\mathrm{QCD}}$. The gauge principle fixes minimal coupling and leaves the value of $g_s$ free. $N_c=3$ is measured, $T_R=\tfrac12$ is a convention, and $C_F=\tfrac43$, $C_A=3$ are arithmetic once $N_c$ is granted.</p>
+<h3 id="5-completeness-and-what-it-is-not">5. Completeness, and what it is not</h3>
+<p>Complete at dimension four; not complete as a theory. The tower is infinite and is the effective-theory section's business.</p>
+<h2 id="the-one-line-version">The One-Line Version</h2>
+<p>The category's content is the parent's content with every uncoloured row deleted; the list of terms is four pieces long; and the colour index that organises them is imported.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

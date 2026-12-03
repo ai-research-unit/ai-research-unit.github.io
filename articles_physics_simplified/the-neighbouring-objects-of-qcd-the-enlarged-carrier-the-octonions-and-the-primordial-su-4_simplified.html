@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Neighbouring Objects of QCD: The Enlarged Carrier, the Octonions, and the Primordial SU(4) (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Four neighbours, each a larger structure containing, each with a price, none a candidate.">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-neighbouring-objects-of-qcd-the-enlarged-carrier-the-octonions-and-the-primordial-su4-simplified"><strong>The Neighbouring Objects of QCD: The Enlarged Carrier, the Octonions, and the Primordial SU(4) (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-neighbouring-objects-of-qcd-the-enlarged-carrier-the-octonions-and-the-primordial-su-4.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Four neighbours, each a larger structure containing $\mathrm{SU}(3)$, each with a price, none a candidate.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-enlarged-carrier">1. The enlarged carrier</h3>
+<p>$M_2(\mathbb B)\cong M_4(\mathbb C)$ has $\mathrm{U}(4)$ as its compact group, and $\mathrm{SU}(4)\supset\mathrm{SU}(3)$ inside it. The fourth direction is not a colour but the direction the stabiliser fixes: a leptoquark, with a different charge assignment. The containment is real, and it is why the primordial category exists.</p>
+<h3 id="2-the-octonions">2. The octonions</h3>
+<p>$\mathrm{Aut}(\mathbb O)=G_2\supset\mathrm{SU}(3)$, with $\mathrm{SU}(3)$ the stabiliser of a unit imaginary octonion. Price: non-associativity — which is the method, since every derivation uses the matrix representation and the product.</p>
+<h3 id="3-the-primordial-math6">3. The primordial $\mathrm{SU}(4)$</h3>
+<p>Not a competitor: this category's ultraviolet completion in the corpus's own chain. The strong projection is a particular case of the primordial one, and that is why $N_c=3$ is a measurement here.</p>
+<h3 id="4-the-external-neighbours">4. The external neighbours</h3>
+<p>Holography (a geometric statement about confinement, not derived here) and technicolour (this mechanism applied where this category does not apply). Named, not adopted.</p>
+<h3 id="5-what-the-section-is-not">5. What the section is not</h3>
+<p>Not an argument that the group could have been different. Containment is a fact about groups; which one the world uses is a fact about the projection, and the projection is imported.</p>
+<h2 id="the-one-line-version">The One-Line Version</h2>
+<p>Three containments and one analogy, each priced: a leptoquark, non-associativity, an ultraviolet completion, and two analogies.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

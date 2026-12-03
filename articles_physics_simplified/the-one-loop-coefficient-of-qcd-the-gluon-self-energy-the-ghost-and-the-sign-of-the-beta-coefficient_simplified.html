@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The One-Loop Coefficient of QCD: The Gluon Self-Energy, the Ghost, and the Sign of the Beta Coefficient (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. One number controls the scale dependence:, the residue of the coupling&#x27;s counterterm. It is positive for, so the coupling falls with energy. That…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-one-loop-coefficient-of-qcd-the-gluon-self-energy-the-ghost-and-the-sign-of-the-beta-coefficient-simplified"><strong>The One-Loop Coefficient of QCD: The Gluon Self-Energy, the Ghost, and the Sign of the Beta Coefficient (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-one-loop-coefficient-of-qcd-the-gluon-self-energy-the-ghost-and-the-sign-of-the-beta-coefficient.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> One number controls the scale dependence: $b_0=11-\tfrac23N_f$, the residue of the coupling's counterterm. It is positive for $N_f\le16$, so the coupling falls with energy. That is asymptotic freedom.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-three-diagrams">1. Three diagrams</h3>
+<p>The gluon loop ($C_A$) and the ghost loop ($C_A$) antiscreen, together $\tfrac{11}3C_A=11$; the quark bubble screens, $-\tfrac43T_RN_f=-\tfrac23N_f$.</p>
+<p>$$
+b_0=\frac{11}3C_A-\frac43T_RN_f=11-\frac23N_f .
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$N_f$</th>
+<th>0</th>
+<th>3</th>
+<th>6</th>
+<th>16</th>
+<th>17</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$b_0$</td>
+<td>11</td>
+<td>9</td>
+<td>7</td>
+<td>$\tfrac13$</td>
+<td>$-\tfrac13$</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="2-sixteen-is-a-statement-about-matter-not-about-the-group">2. Sixteen is a statement about matter, not about the group</h3>
+<p>The same $\mathrm{SU}(3)$ with seventeen flavours is not asymptotically free. The coefficient counts the world.</p>
+<h3 id="3-why-the-result-is-gauge-independent">3. Why the result is gauge-independent</h3>
+<p>The vacuum polarisation is transverse by the Slavnov–Taylor identity, so $k_\imath\Pi_{\imath\jmath}=0$ and the $\zeta$-dependent pieces live in the part that is projected away.</p>
+<h3 id="4-the-running">4. The running</h3>
+<p>$$
+\alpha_s(\mu)=\frac{\alpha_s(\mu_0)}{1+\dfrac{b_0\alpha_s(\mu_0)}{2\pi}\ln\dfrac{\mu}{\mu_0}} .
+$$</p>
+<p>$\alpha_s(M_Z)=0.1179$; $\Lambda_5=87\ \mathrm{MeV}$; the coupling falls from about $0.3$ at $2\ \mathrm{GeV}$ to about $0.09$ at $1\ \mathrm{TeV}$. Each number needs a scheme and an order.</p>
+<h3 id="5-dimensional-transmutation">5. Dimensional transmutation</h3>
+<p>$\Lambda=\mu_0\exp(-2\pi/b_0\alpha_s(\mu_0))$. The scale is not a ninth parameter; it is what the coupling becomes.</p>
+<h3 id="6-what-the-coefficient-does-not-do">6. What the coefficient does not do</h3>
+<p>It does not confine, does not give the spectrum, does not fix $N_c$, and does not say where perturbation theory fails — only that it must.</p>
+<h2 id="the-one-line-version">The One-Line Version</h2>
+<p>Eleven minus two-thirds per flavour: the gluon and the ghost beat the quarks, and the theory is free in the ultraviolet.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Field Equation of QCD: The Yang–Mills Equation with a Colour Current (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Three lines, and they are the parent&#x27;s colour part with nothing added: the Yang–Mills equation with a triplet current, the covariant Dirac…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-field-equation-of-qcd-the-yangmills-equation-with-a-colour-current-simplified"><strong>The Field Equation of QCD: The Yang–Mills Equation with a Colour Current (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-field-equation-of-qcd-the-yang-mills-equation-with-a-colour-current.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Three lines, and they are the parent's colour part with nothing added: the Yang–Mills equation with a triplet current, the covariant Dirac equation, and the Bianchi identity.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-three-equations">1. The three equations</h3>
+<p>$$\sum_{\jmath}D_{\jmath}G_{a,\imath\jmath}=g_s\,j_{a,\imath},\qquad \Big(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}-m_f\Big)q_f=0,\qquad \sum_{\imath}D_{\imath}\tilde G_{a,\imath\jmath}=0 .$$
+Set $f_{abc}=0$ and $T_a=1$ and the first is Maxwell's with a conserved source: that is the whole of the abelian comparison.</p>
+<h3 id="2-first-structural-difference-covariant-conservation">2. First structural difference: covariant conservation</h3>
+<p>Acting with $D$ and using the Bianchi identity gives $D_\imath j_{a,\imath}=0$ — covariantly, not ordinarily:
+$$\frac{\partial j_{a,\imath}}{\partial R_\imath}+g_sf_{abc}G_{b,\imath}j_{c,\imath}=0 .$$
+A quark exchanges colour with the field; the field carries the difference. And "colour is conserved" is true and empty, because the only states that exist are singlets.</p>
+<h3 id="3-second-structural-difference-gausss-law-is-a-constraint">3. Second structural difference: Gauss's law is a constraint</h3>
+<p>The timelike equation has no second time derivative: $\sum_\imath D_\imath G_{a,0\imath}=g_sj_{a,0}$. Its algebra closes on the structure constants, so it <em>generates</em> gauge transformations rather than restricting states — which is why the promotion needs a representative and a ghost. Four components, one constraint, one residual freedom, two physical polarisations.</p>
+<h3 id="4-what-the-equation-does-not-say">4. What the equation does not say</h3>
+<p>It does not confine: a freely propagating gluon is a solution. It does not fix $g_s$: the equation is scale-covariant. It does not select a solution: that is the next section's.</p>
+<h2 id="the-one-line-version">The One-Line Version</h2>
+<p>Three lines, two structural differences from electrodynamics, both traceable to $f_{abc}\neq0$: the current is covariantly conserved, and Gauss's law is first class.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Promotion of the Gluon–Quark System: Mode Expansions, the Gauge-Fixed Action, and the Ghost (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The promotion is one substitution — bracket to commutator or anticommutator — with one non-abelian complication: the quadratic kernel is not…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-promotion-of-the-gluonquark-system-mode-expansions-the-gauge-fixed-action-and-the-ghost-simplified"><strong>The Promotion of the Gluon–Quark System: Mode Expansions, the Gauge-Fixed Action, and the Ghost (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-promotion-of-the-gluon-quark-system-mode-expansions-the-gauge-fixed-action-and-the-ghost.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The promotion is one substitution — bracket to commutator or anticommutator — with one non-abelian complication: the quadratic kernel is not invertible along an orbit, so a representative must be chosen, and choosing one costs a ghost. No new physics, one unphysical parameter, one unphysical field.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-two-roads-one-fock-space">1. Two roads, one Fock space</h3>
+<p>Canonically, by mode expansions: two transverse gluon polarisations per momentum, with the adjoint index riding along, and quark operators with anticommutation relations. Functionally, by a path integral over fields. The roads agree term by term; the functional one makes the ghost's origin visible.</p>
+<h3 id="2-the-obstruction-is-an-over-counting">2. The obstruction is an over-counting</h3>
+<p>Two connections related by a gauge transformation have the same curvature, so the integrand is constant along the orbit and the integral diverges. Faddeev–Popov inserts $1=\Delta[A]\int\mathcal D\alpha\,\delta(f(A^\alpha))$, factors out the orbit, and leaves $\Delta=\det(\delta f/\delta\alpha)$ behind.</p>
+<h3 id="3-the-ghost-and-why-it-exists-only-here">3. The ghost, and why it exists only here</h3>
+<p>In the abelian theory $\delta f/\delta\alpha$ is field-independent, so the determinant is a constant. Here it produces $D_\imath c$, which contains the connection, so the determinant depends on $A$ and must be written as a Grassmann integral: a scalar in the adjoint with the wrong statistics. It couples through $f_{abc}$ and is removed from the spectrum by the quartet mechanism.</p>
+<h3 id="4-the-gauge-fixed-action">4. The gauge-fixed action</h3>
+<p>$$
+\mathcal L_{\mathrm{gf}}=-\frac1{2\zeta}\sum_{a,\imath}\Big(\frac{\partial G_{a,\imath}}{\partial R_\imath}\Big)^2,
+\qquad
+\mathcal L_{\mathrm{gh}}=\sum_a\bar c_a\Big(-\frac{\partial^2}{\partial R_\imath\partial R_\imath}\Big)c_a+g_s\sum_{a,b,c}f_{abc}\Big(\frac{\partial\bar c_a}{\partial R_\imath}\Big)G_{b,\imath}c_c .
+$$</p>
+<p>$\zeta=1$ is Feynman, $\zeta=0$ is Landau, and no observable depends on $\zeta$.</p>
+<h3 id="5-brst-is-the-statement-that-the-action-closes">5. BRST is the statement that the action closes</h3>
+<p>$sG_{a,\imath}=D_\imath c_a$, $sc_a=-\tfrac12g_sf_{abc}c_bc_c$, $s\bar c_a=\partial_\imath G_{a,\imath}/\zeta$, with $s^2=0$, and the gauge-fixing plus ghost terms are $s$-exact. A physical state is a class of the cohomology at ghost number zero.</p>
+<h3 id="6-gribov">6. Gribov</h3>
+<p>The representative condition does not cut each orbit once for large fields. Perturbation theory never reaches the horizon; the lattice avoids the question by not fixing at all.</p>
+<h2 id="the-one-line-version">The One-Line Version</h2>
+<p>The substitution adds a Fock space, a ghost and a horizon — and nothing that can be measured except through them.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

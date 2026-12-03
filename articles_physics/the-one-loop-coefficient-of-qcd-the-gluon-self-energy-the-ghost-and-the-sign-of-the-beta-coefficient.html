@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The One-Loop Coefficient of QCD: The Gluon Self-Energy, the Ghost, and the Sign of the Beta Coefficient — Biquaternion Universe</title>
+  <meta name="description" content="The claim. One number controls everything this category says about scale: the one-loop coefficient, the residue of the coupling&#x27;s counterterm. It is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-one-loop-coefficient-of-qcd-the-gluon-self-energy-the-ghost-and-the-sign-of-the-beta-coefficient"><strong>The One-Loop Coefficient of QCD: The Gluon Self-Energy, the Ghost, and the Sign of the Beta Coefficient</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-one-loop-coefficient-of-qcd-the-gluon-self-energy-the-ghost-and-the-sign-of-the-beta-coefficient_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> One number controls everything this category says about scale: the one-loop coefficient
+$b_0=11-\tfrac23N_f$, the residue of the coupling's counterterm. It is positive for $N_f\le16$, so the coupling falls
+with energy, and that falling is asymptotic freedom. This article states the three diagrams that produce it, does the
+arithmetic, and follows the consequence to the numbers.</p>
+<p><strong>Why the sign is the whole article.</strong> A theory whose coefficient is negative has a Landau pole and is trivial in the
+ultraviolet; a theory whose coefficient is positive is asymptotically free and can be a fundamental theory. Quantum
+chromodynamics is in the second class by an accident of counting: the gluon's antiscreening, weight eleven, beats the
+quark's screening, weight two-thirds per flavour. A reader who remembers only the formula remembers the least
+interesting part.</p>
+<p><strong>The standing of the result.</strong> The calculation is standard theory in the corpus's coordinates. What the article adds
+is the arithmetic done from the colour factors of the Feynman-rules article, the sign traced to its two sources, and
+the statement of what the coefficient does <em>not</em> determine.</p>
+<h2 id="the-three-diagrams">The Three Diagrams</h2>
+<p><strong>The gluon loop.</strong> One gluon in the self-energy loop, with the three-gluon vertex at each end. Its colour weight is
+$C_A=3$ and its contribution to the antiscreening is the largest single piece.</p>
+<p><strong>The ghost loop.</strong> The ghost in the loop, with the ghost–gluon vertex. It has the same colour weight, $C_A$, and it
+<em>adds</em> to the antiscreening rather than cancelling it. This is the point that surprises readers from the abelian case:
+the ghost is not a negative-norm state correcting a mistake, it is a genuine contribution with a sign fixed by the
+representative condition. Gluon loop and ghost loop together give $\tfrac{11}3C_A=11$.</p>
+<p><strong>The quark bubble.</strong> One quark in the loop, colour weight $T_R=\tfrac12$ per flavour, contributing
+$-\tfrac43T_RN_f=-\tfrac23N_f$: screening, opposite in sign, and smaller. Six flavours remove four units of eleven.</p>
+<p><strong>The arithmetic.</strong></p>
+<p>$$
+b_0=\frac{11}3C_A-\frac43T_RN_f=11-\frac23N_f .
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$N_f$</th>
+<th>$b_0$</th>
+<th>Behaviour</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>$11$</td>
+<td>pure Yang–Mills, fastest antiscreening</td>
+</tr>
+<tr>
+<td>3</td>
+<td>$9$</td>
+<td>below the charm threshold</td>
+</tr>
+<tr>
+<td>6</td>
+<td>$7$</td>
+<td>the full Standard Model content</td>
+</tr>
+<tr>
+<td>16</td>
+<td>$\tfrac13$</td>
+<td>the last asymptotically free value</td>
+</tr>
+<tr>
+<td>17</td>
+<td>$-\tfrac13$</td>
+<td>the sign flips, no asymptotic freedom</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why sixteen and not infinity.</strong> The coefficient is linear in $N_f$ and crosses zero at $N_f=16.5$. A theory with
+seventeen flavours is not asymptotically free, and this is a statement about the matter content, not about the gauge
+group: the same $\mathrm{SU}(3)$ with a different number of triplets has a different sign. It is the cleanest example
+in the corpus of a coefficient counting the world rather than the algebra.</p>
+<h2 id="the-transverse-projection">The Transverse Projection</h2>
+<p><strong>Why the self-energy must be transverse.</strong> The vacuum polarisation $\Pi_{\imath\jmath}(k)$ is contracted with a
+conserved current, so $k_\imath\Pi_{\imath\jmath}=0$ and the tensor has the form
+$\Pi_{\imath\jmath}=(k_\imath k_\jmath-k^2\delta_{\imath\jmath})\Pi(k^2)$. In the non-abelian theory the statement is
+the Slavnov–Taylor identity rather than the Ward identity, and it holds for the same reason: the current that couples
+to the gluon is conserved.</p>
+<p><strong>What the projection removes.</strong> The longitudinal part, which in a general gauge is nonzero diagram by diagram and
+cancels in the sum. The $\zeta$-dependent pieces live there, which is why the physical coefficient is
+gauge-independent and why a calculation that keeps only the transverse part never sees $\zeta$.</p>
+<p><strong>The residue.</strong> The divergent part of $\Pi$ is a constant times $1/\epsilon$ in dimensional regularisation; the
+counterterm absorbs it; the coefficient of $\ln\mu$ in the renormalised self-energy is the beta function. Three roads,
+one number: the residue of the counterterm, the logarithmic slope, and the coefficient in $b_0$. That identity is the
+subject of
+<a href="the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html">The Beta Function as the Residue of a Counterterm</a>.</p>
+<h2 id="the-running">The Running</h2>
+<p><strong>The equation and its solution.</strong></p>
+<p>$$
+\mu\frac{\mathrm dg_s}{\mathrm d\mu}=-\frac{g_s^3}{16\pi^2}b_0,
+\qquad
+\alpha_s(\mu)=\frac{\alpha_s(\mu_0)}{1+\dfrac{b_0\alpha_s(\mu_0)}{2\pi}\ln\dfrac{\mu}{\mu_0}} .
+$$</p>
+<p>In $1/\alpha_s$ the running is a straight line in $\ln\mu$ with slope $b_0/2\pi$. Everything else about the coupling
+follows from that line.</p>
+<p><strong>The numbers.</strong> $\alpha_s(M_Z)=0.1179$; $\Lambda_5=87\ \mathrm{MeV}$ in the five-flavour theory; the coupling falls
+from about $0.3$ at $2\ \mathrm{GeV}$ to about $0.09$ at $1\ \mathrm{TeV}$. Each number is quoted in a stated scheme
+and at a stated order, and a number quoted without them is not a prediction.</p>
+<p><strong>Dimensional transmutation.</strong> The classical theory has a dimensionless coupling and no scale. The quantum theory has
+a scale and, in the limit, no free dimensionless coupling: $\Lambda=\mu_0\exp(-2\pi/b_0\alpha_s(\mu_0))$. This is why
+QCD predicts dimensionless ratios absolutely and cannot predict its own overall scale. The scale is not a ninth
+parameter; it is what the coupling becomes.</p>
+<p><strong>Scheme dependence, honestly.</strong> The one-loop coefficient is scheme-independent; the two-loop coefficient is
+scheme-independent within a class; the three-loop coefficient is not, and $\Lambda$ is defined only relative to a
+scheme. Comparing $\Lambda$ across schemes is comparing two different numbers that are both correct.</p>
+<h2 id="what-the-coefficient-does-and-does-not-do">What the Coefficient Does and Does Not Do</h2>
+<p><strong>It does.</strong> It makes the coupling a function of the scale. It makes the theory asymptotically free. It makes the
+strong force weak at short distances, which is why the parton model works at all. It produces the scale at which the
+perturbative description ends, though not the value of that scale's consequences. And it is the same coefficient that
+appears in the trace anomaly, where it converts the trace of the energy-momentum tensor into a statement about the
+proton's mass.</p>
+<p><strong>It does not.</strong> It does not explain confinement; it does not give the hadron spectrum; it does not fix $N_c$; it does
+not tell you at which scale perturbation theory fails, only that it must. A reader who expects the beta function to
+produce a mass gap will be disappointed by every order of it.</p>
+<p><strong>The three readings of one number.</strong> The residue of the counterterm; the slope of $1/\alpha_s$; and the coefficient
+in the trace anomaly $\langle\Theta^\imath_\imath\rangle=(\beta_{g_s}/2g_s)\langle\sum GG\rangle$. The third is the one
+that makes the proton's mass a strong-interaction number rather than a sum of quark masses, and it is the reason the
+same $b_0$ appears in
+<a href="hadron-structure-from-qcd-the-bound-state-problem.html">Hadron Structure from QCD</a>.</p>
+<h2 id="summary">Summary</h2>
+<p>Three diagrams — gluon loop, ghost loop, quark bubble — produce $b_0=11-\tfrac23N_f$; the first two antiscreen with
+weight eleven, the third screens with weight two-thirds per flavour; the coefficient is positive for $N_f\le16$, which
+is asymptotic freedom. The transverse projection makes the result gauge-independent, the residue of the counterterm
+and the slope of the inverse coupling are the same number, and the scale $\Lambda$ is not a parameter but what the
+running leaves behind.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="asymptotic-freedom-and-the-running-of-the-strong-coupling.html">Asymptotic Freedom and the Running of the Strong Coupling</a> — the coefficient, the thresholds and the numbers at the measured scales.</li>
+<li><a href="the-gluon-and-ghost-loops-the-transverse-projection-and-five-thirds-of-c-a.html">The Gluon and Ghost Loops: The Transverse Projection and Five-Thirds of $C_A$</a> — the loop integrals in detail.</li>
+<li><a href="the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html">The Beta Function as the Residue of a Counterterm: Scheme Dependence and the Running Coupling</a> — the identity between the three readings.</li>
+<li><a href="the-qcd-feynman-rules-four-vertices-three-propagators-and-the-tree-amplitudes.html">The QCD Feynman Rules: Four Vertices, Three Propagators, and the Tree Amplitudes</a> — the vertices the loops are built from.</li>
+<li><a href="the-trace-anomaly-the-same-coefficient-read-as-a-quantum-trace.html">The Trace Anomaly: The Same Coefficient Read as a Quantum Trace</a> — the third reading, and the proton mass.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

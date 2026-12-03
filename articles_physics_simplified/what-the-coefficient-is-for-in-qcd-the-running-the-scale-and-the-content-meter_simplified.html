@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What the Coefficient Is For in QCD: The Running, the Scale, and the Content Meter (simplified) — Biquaternion Universe</title>
+  <meta name="description" content=",,; the slope in is. This is why the strong interaction is weak at short distances — a consequence of a sign, not an assumption.">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="what-the-coefficient-is-for-in-qcd-the-running-the-scale-and-the-content-meter-simplified"><strong>What the Coefficient Is For in QCD: The Running, the Scale, and the Content Meter (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/what-the-coefficient-is-for-in-qcd-the-running-the-scale-and-the-content-meter.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> $b_0=11-\tfrac23N_f$ has four uses, each answering a different question.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-running">1. The running</h3>
+<p>$\alpha_s(M_Z)=0.1179$, $\alpha_s(m_\tau)=0.33$, $\alpha_s(2\ \mathrm{GeV})\approx0.3$; the slope in $1/\alpha_s$ is $b_0/2\pi$. This is why the strong interaction is weak at short distances — a consequence of a sign, not an assumption.</p>
+<h3 id="2-the-scale">2. The scale</h3>
+<p>$\Lambda=\mu_0\exp(-2\pi/b_0\alpha_s(\mu_0))$, with $\Lambda^{(5)}_{\overline{\mathrm{MS}}}\approx87\ \mathrm{MeV}$. Not a parameter of the action: what the single dimensionless coupling becomes when the regulator is removed. Defined only relative to a scheme and an order.</p>
+<h3 id="3-the-content-meter">3. The content meter</h3>
+<p>$b_0$ is linear in $N_f$: a flavour below $\mu$ contributes $-\tfrac23$, above it is integrated out. The coefficient counts the world — and at $N_f=17$ it changes sign, which is a fact about matter and not about the group.</p>
+<h3 id="4-the-trace-anomaly">4. The trace anomaly</h3>
+<p>$\langle\Theta^\imath_\imath\rangle=(\beta_{g_s}/2g_s)\langle\sum GG\rangle+\sum_fm_f\langle\bar q_fq_f\rangle$. The second term is a few per cent of the proton's mass; the first is the rest. The only place the coefficient produces a number about a bound state.</p>
+<h2 id="the-one-line-version">The One-Line Version</h2>
+<p>Running, scale, content meter, trace anomaly: one number, four questions, and three numbers that are meaningless without a scheme.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

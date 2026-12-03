@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Density and the Action of QCD: The Gauge-Invariant Terms and the Theta Term (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The QCD Lagrangian is one line in four pieces — the curvature square, the covariant quark kinetic term, the mass term per flavour, and the theta…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-density-and-the-action-of-qcd-the-gauge-invariant-terms-and-the-theta-term-simplified"><strong>The Density and the Action of QCD: The Gauge-Invariant Terms and the Theta Term (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-density-and-the-action-of-qcd-the-gauge-invariant-terms-and-the-theta-term.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The QCD Lagrangian is one line in four pieces — the curvature square, the covariant quark kinetic term, the mass term per flavour, and the theta term. The gauge-fixing and ghost terms are <em>not</em> part of it; they are what the quantisation adds.</p>
+<p>$$
+\mathcal L_{\mathrm{QCD}}
+=-\tfrac14\sum_{a,\imath,\jmath}G_{a,\imath\jmath}G_{a,\imath\jmath}
++\sum_f\bar q_f\Big(-i\sum_\imath\varepsilon_\imath\gamma_\imath D_\imath-m_f\Big)q_f
++\frac{\theta_{\mathrm{QCD}}g_s^2}{32\pi^2}\sum_{a,\imath,\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath},
+$$</p>
+<p>with $D_\imath=\partial_\imath-ig_sG_{a,\imath}T_a$ and $G_{a,\imath\jmath}=\partial_\imath G_{a,\jmath}-\partial_\jmath G_{a,\imath}+g_sf_{abc}G_{b,\imath}G_{c,\jmath}$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-third-term-of-the-curvature-is-the-whole-difference">1. The third term of the curvature is the whole difference</h3>
+<p>The first two terms are the abelian curl. The structure-constant product is what makes the group non-commute, and every gluon self-interaction comes from it: expanding the square gives a term quadratic with two derivatives, cubic with one, quartic with none.</p>
+<h3 id="2-four-pieces-and-three-roles">2. Four pieces, and three roles</h3>
+<p>The curvature square carries the propagator and the two self-couplings. The quark term carries the Dirac kinetic term and the quark–gluon vertex — minimal coupling means there is nothing else to add. The mass term is allowed because the quark is vector-like after the projection. The theta term is a total derivative: no perturbative amplitude, but a genuine parameter, because its integral is $32\pi^2$ times an integer.</p>
+<h3 id="3-why-the-fixing-and-ghost-terms-are-outside">3. Why the fixing and ghost terms are outside</h3>
+<p>The quadratic kernel of the connection is not invertible along a gauge orbit. Lifting the flat direction requires choosing a representative, and choosing one costs a determinant. Every step of that argument is about an <em>integral over configurations</em>, not about the integrand of one. So the density has four pieces and the quantum action has five or six, and the difference is the classical/quantum boundary.</p>
+<h3 id="4-eight-parameters-and-the-scale-is-not-one-of-them">4. Eight parameters, and the scale is not one of them</h3>
+<p>$g_s$, six masses, $\theta_{\mathrm{QCD}}$. $\Lambda_{\mathrm{QCD}}$ is what the running produces — dimensional transmutation — and a reader who counts nine has counted the scale.</p>
+<h3 id="5-what-the-density-already-contains">5. What the density already contains</h3>
+<p>The equation of motion, the vertices and the anomaly's coefficient are all latent in these four terms. None of them needs a new piece.</p>
+<h2 id="the-one-line-version">The One-Line Version</h2>
+<p>Four pieces: a curvature square whose third term is the non-abelianity, a covariant kinetic term that is minimal coupling, a mass term the projection allows, and an angle the equations cannot fix.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

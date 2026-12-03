@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Neighbouring Objects of QCD: The Enlarged Carrier, the Octonions, and the Primordial SU(4) — Biquaternion Universe</title>
+  <meta name="description" content="The claim. The colour group is not unique to this category, and the section&#x27;s job is to say which larger structures contain it, what each would cost, and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-neighbouring-objects-of-qcd-the-enlarged-carrier-the-octonions-and-the-primordial-su4"><strong>The Neighbouring Objects of QCD: The Enlarged Carrier, the Octonions, and the Primordial SU(4)</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-neighbouring-objects-of-qcd-the-enlarged-carrier-the-octonions-and-the-primordial-su-4_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> The colour group is not unique to this category, and the section's job is to say which larger structures
+contain it, what each would cost, and why none of them is this category. Four neighbours: the algebra's own enlarged
+carrier, the octonions' automorphism group, the primordial $\mathrm{SU}(4)$ above the restructuring scale, and the
+external holographic constructions.</p>
+<p><strong>Why the section exists.</strong> Because a reader who has understood $\mathrm{SU}(3)$ will ask why not $\mathrm{SU}(4)$, and
+the corpus's answer is a statement about what each larger object supplies and what it breaks. The section is a set of
+comparisons, not a set of alternatives.</p>
+<p><strong>The one-line statement.</strong> Three containment statements and one analogy, each with a price, and none of them a
+candidate.</p>
+<h2 id="the-enlarged-carrier">The Enlarged Carrier</h2>
+<p><strong>The statement.</strong> $M_2(\mathbb B)\cong M_4(\mathbb C)$ has $\mathrm{U}(4)$ as its compact group of unitaries,
+and $\mathrm{SU}(4)\subset\mathrm{U}(4)$ contains $\mathrm{SU}(3)$ as the stabiliser of a vector. So the algebra's
+own enlargement carries a group large enough for colour, with seven extra generators and one extra diagonal
+direction.</p>
+<p><strong>The price.</strong> The fourth direction is not a colour; it is the direction the $\mathrm{SU}(3)$ is the stabiliser <em>of</em>.
+Using $\mathrm{SU}(4)$ would mean a fourth colour and a ninth gluon, and the corpus's leptoquark analysis is the
+statement of what the extra row does: it is not a colour at all but a carrier with a different charge assignment, and
+the spectrum it produces is the leptoquark spectrum.</p>
+<p><strong>The verdict.</strong> The containment is real and it is the reason the primordial category exists. It is not a reason to
+enlarge this one, because the extra generator is a mechanism with observable consequences and this category has no room
+for it in the dimension-four list.</p>
+<h2 id="the-octonions">The Octonions</h2>
+<p><strong>The statement.</strong> $\mathrm{Aut}(\mathbb O)=G_2$, and $G_2$ contains $\mathrm{SU}(3)$ as the stabiliser of a unit
+imaginary octonion. The octonions are the one normed division algebra the biquaternion construction does not use, and
+their automorphism group is the smallest exceptional group.</p>
+<p><strong>The price.</strong> Non-associativity. Every derivation in this corpus uses associativity — the matrix representation, the
+path integral's product, the composition of transformations — and the octonions do not have it. A theory built on them
+would need a new derivation of every result the algebra supplies for free.</p>
+<p><strong>The verdict.</strong> The containment is real, the price is the whole method, and the corpus records the comparison without
+adopting it. The octonionic $\mathrm{SU}(3)$ is a neighbouring object in the strict sense: next to the one in use and
+not a substitute for it.</p>
+<h2 id="the-primordial-math13">The Primordial $\mathrm{SU}(4)$</h2>
+<p><strong>The statement.</strong> Above the restructuring scale the primordial category has a single simple group,
+$\mathrm{SU}(4)\supset\mathrm{SU}(3)\times\mathrm{U}(1)$, with the fifteenth generator and the extra rows. The
+restructuring is what separates colour from the rest, and this category is what is left below it.</p>
+<p><strong>The price, stated as a relation rather than a defect.</strong> Nothing. This is not a competitor: the primordial category is
+this one's ultraviolet completion in the corpus's own chain, and the relation is that the strong projection is a
+particular case of the primordial one, exactly as this category is a particular case of the Standard Model.</p>
+<p><strong>The one thing the comparison buys.</strong> It explains why $N_c=3$ and not another number: the primordial group's rank and
+the projection fix it, and the fixing is the primordial category's statement, imported here as a measurement.</p>
+<h2 id="the-external-neighbours">The External Neighbours</h2>
+<p><strong>Holography.</strong> A gravity dual in which confinement is a geometric statement about a capped throat. It reproduces the
+area law and the spectrum's gross features and it is not derived from anything in this corpus. Named for completeness
+and not adopted.</p>
+<p><strong>Technicolour.</strong> A strong sector at a higher scale, with the same $\mathrm{SU}(3)$-like dynamics, introduced to break
+the electroweak symmetry. It is this category's mechanism applied where this category does not apply, and the
+corpus's parameter counting says why it is not needed here.</p>
+<p><strong>The lattice, again.</strong> Not a neighbouring object but a neighbouring method, included in the previous section and
+mentioned here because a reader looking for "other ways to do QCD" should find both.</p>
+<h2 id="what-the-section-is-not">What the Section Is Not</h2>
+<p>It is not an argument that the colour group could have been something else. Each neighbour is a larger structure that
+contains $\mathrm{SU}(3)$, and the containment is a fact about groups; which one the world uses is a fact about the
+projection, and the projection is imported.</p>
+<p>It is not a programme. None of the four is developed in this corpus to the point of a spectrum or a cross section, and
+the section says so.</p>
+<h2 id="summary">Summary</h2>
+<p>Four neighbours. The enlarged carrier contains the colour group and its fourth direction is a leptoquark, not a colour.
+The octonions' automorphism group contains it and costs associativity, which is the method. The primordial
+$\mathrm{SU}(4)$ contains it and is its ultraviolet completion, which is why $N_c=3$ is a measurement here. Holography
+and technicolour are external analogies. None is a candidate, and the section is a set of prices.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-gluon-an-octet-outside-the-biquaternion-algebra.html">The Gluon: An Octet Outside the Biquaternion Algebra</a> — why the adjoint is not a subalgebra and what carries it.</li>
+<li><a href="the-algebras-of-the-two-sectors-the-strong-group-on-three-dimensions-weak-isospin-on-two-the-photon-on-one.html">The Algebras of the Two Sectors: The Strong Group on Three Dimensions, Weak Isospin on Two, the Photon on One</a> — the decomposition and where the colour group sits in it.</li>
+<li><a href="six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html">Six Leptoquarks Above the Scale: Quantum Numbers, Mass and the Bound</a> — what the fourth direction does.</li>
+<li><a href="squeezing-beyond-the-biquaternion-algebra.html">Squeezing Beyond the Biquaternion Algebra</a> — the extension the construction refuses, and why.</li>
+<li><a href="quantum-chromodynamics-as-the-residual-of-su4.html">Quantum Chromodynamics as the Residual of $\mathrm{SU}(4)$</a> — the projection that produces this category from the primordial one.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

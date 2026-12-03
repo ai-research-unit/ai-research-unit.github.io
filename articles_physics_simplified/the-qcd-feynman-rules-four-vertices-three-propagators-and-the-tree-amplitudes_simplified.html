@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The QCD Feynman Rules: Four Vertices, Three Propagators, and the Tree Amplitudes (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Every number this category computes comes from three propagators and four vertices. The signs matter: a reader who imports the quark–gluon vertex…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-qcd-feynman-rules-four-vertices-three-propagators-and-the-tree-amplitudes-simplified"><strong>The QCD Feynman Rules: Four Vertices, Three Propagators, and the Tree Amplitudes (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-qcd-feynman-rules-four-vertices-three-propagators-and-the-tree-amplitudes.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Every number this category computes comes from three propagators and four vertices. The signs matter: a reader who imports the quark–gluon vertex from the opposite convention gets every interference term wrong and every squared amplitude right.</p>
+<p><strong>The convention.</strong> Momenta incoming; $D_\imath=\partial_\imath-ig_sG_{a,\imath}T_a$; the quark–gluon vertex is $-ig_s\varepsilon_\imath\gamma_\imath T_{a,ij}$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-three-propagators">1. Three propagators</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Line</th>
+<th>Factor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gluon</td>
+<td>$\dfrac{-i\delta_{ab}}{k^2+i\epsilon}\big[\delta_{\imath\jmath}-(1-\zeta)\dfrac{k_\imath k_\jmath}{k^2}\big]$</td>
+</tr>
+<tr>
+<td>Quark</td>
+<td>$\dfrac{i(m_f-\sum_\imath\varepsilon_\imath\gamma_\imath k_\imath)_{ij}}{k^2-m_f^2+i\epsilon}$</td>
+</tr>
+<tr>
+<td>Ghost</td>
+<td>$\dfrac{i\delta_{ab}}{k^2+i\epsilon}$</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="2-four-vertices">2. Four vertices</h3>
+<p>Quark–gluon ($T_{a,ij}$); three-gluon ($g_sf_{abc}$); four-gluon ($-ig_s^2$, structure-constant combination); ghost–gluon ($-g_sf_{abc}$). The three-gluon rule carries no explicit $i$ because its single derivative supplies one in momentum space; the four-gluon rule has none to supply and keeps it. Flipping $g_s\to-g_s$ flips the odd vertices and leaves the even ones alone.</p>
+<h3 id="3-three-colour-factors">3. Three colour factors</h3>
+<p>$C_F=\tfrac43$, $C_A=3$, $T_R=\tfrac12$, with $\mathrm{Tr}(T_aT_b)=\tfrac12\delta_{ab}$. The ratio is $C_A/C_F=2N_c^2/(N_c^2-1)=\tfrac94$ at $N_c=3$, tending to $2$ as $N_c\to\infty$, and a ratio above one is what makes antiscreening win.</p>
+<h3 id="4-four-tree-processes-and-their-crossings">4. Four tree processes and their crossings</h3>
+<p>$q\bar q\to q\bar q$, $qg\to qg$, $q\bar q\to gg$, $gg\to gg$ — the last with a contact term fixed by gauge invariance.</p>
+<h3 id="5-the-infrared-structure">5. The infrared structure</h3>
+<p>Soft and collinear divergences cancel between real emission and virtual correction only for infrared-safe observables. A jet is the operational answer. A differential cross section at fixed parton number is not finite — the perturbative shadow of confinement.</p>
+<h2 id="the-one-line-version">The One-Line Version</h2>
+<p>Three propagators, four vertices, three colour factors, four processes, and one rule: a cross section exists only for an observable that does not resolve soft or collinear radiation.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The QCD Thermodynamics: The Quark–Gluon Plasma, the Confinement Transition, and the Equation of State (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A temperature closes the fluid into a substance. Above the crossover the substance is a plasma of coloured quasiparticles; at the crossover the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-qcd-thermodynamics-the-quarkgluon-plasma-the-confinement-transition-and-the-equation-of-state-simplified"><strong>The QCD Thermodynamics: The Quark–Gluon Plasma, the Confinement Transition, and the Equation of State (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-qcd-thermodynamics-the-quark-gluon-plasma-the-confinement-transition-and-the-equation-of-state.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> A temperature closes the fluid into a substance. Above the crossover the substance is a plasma of coloured quasiparticles; at the crossover the coloured degrees of freedom disappear; and the pressure is the one quantity the category's own machinery does not produce.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-two-closures">1. Two closures</h3>
+<p>The classical one is a coherent mode's — pressure a function of density alone. The quantised one is a trace over the Fock space the promotion built: $p=T\partial\ln Z/\partial V$. Only the second has occupation numbers, and with them degeneracy pressure.</p>
+<h3 id="2-the-plasma">2. The plasma</h3>
+<p>$2(N_c^2-1)=16$ gluon states and $4N_cN_f$ fermionic states per momentum, weighted by $\tfrac78$ for fermions; the Stefan–Boltzmann limit is $g_*=16+\tfrac{21}{2}N_f$ in the normalisation where $p=\pi^2g_*T^4/90$, that is $47.5$ at $N_f=3$. Corrections are $\mathcal O(\alpha_s)$ and $\mathcal O(\alpha_s^{3/2})$, and beyond them the series is not convergent at accessible temperatures — which is why the numbers are the lattice's.</p>
+<h3 id="3-the-transition-and-why-there-is-no-clean-order-parameter">3. The transition, and why there is no clean order parameter</h3>
+<p>In pure gauge theory with $N_c=3$ the transition is first order and the Polyakov loop is exact, because the centre $\mathbb Z_3$ is an exact symmetry at finite temperature. Quarks break the centre explicitly, so the loop stops being an order parameter and the transition becomes a crossover, at about $156\ \mathrm{MeV}$ at the physical quark masses.</p>
+<h3 id="4-two-crossovers-one-temperature">4. Two crossovers, one temperature</h3>
+<p>The chiral and deconfinement crossovers coincide; the category records the coincidence and does not explain it.</p>
+<h3 id="5-the-equation-of-state">5. The equation of state</h3>
+<p>The informative quantity is $\Delta=(\epsilon-3p)/T^4$: zero for a conformal gas, peaking near the crossover, falling slowly to the Stefan–Boltzmann limit. Both limits are exact; the middle is numerical.</p>
+<h3 id="6-the-named-gap">6. The named gap</h3>
+<p>Density and flow come from the block chart; pressure does not. Pressure is a response of the partition function to a change of volume, and the category has no partition function of its own.</p>
+<h2 id="the-one-line-version">The One-Line Version</h2>
+<p>A temperature closes the fluid; the plasma is its high-temperature face, the crossover its disappearance, and the pressure the quantity it cannot compute.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

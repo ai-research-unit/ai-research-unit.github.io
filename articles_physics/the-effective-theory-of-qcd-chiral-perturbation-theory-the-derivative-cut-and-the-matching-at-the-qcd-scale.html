@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Effective Theory of QCD: Chiral Perturbation Theory, the Derivative Cut, and the Matching at the QCD Scale — Biquaternion Universe</title>
+  <meta name="description" content="The claim. Below the confinement scale the category&#x27;s own fields stop being the right variables. The right variables are the composite ones — the pion…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-effective-theory-of-qcd-chiral-perturbation-theory-the-derivative-cut-and-the-matching-at-the-qcd-scale"><strong>The Effective Theory of QCD: Chiral Perturbation Theory, the Derivative Cut, and the Matching at the QCD Scale</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-effective-theory-of-qcd-chiral-perturbation-theory-the-derivative-cut-and-the-matching-at-the-qcd-scale_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> Below the confinement scale the category's own fields stop being the right variables. The right
+variables are the composite ones — the pion, the sigma, the baryon — and the theory written in them is an effective
+field theory obtained by integrating out the quarks and gluons. This article states the cut, the matching, and the four
+effective theories the corpus writes.</p>
+<p><strong>Why a category that ends at dimension four has an effective-theory section.</strong> Because the truncation is not the same
+as the low-energy description. The display keeps operators of dimension at most four; the effective theory keeps
+operators of any dimension but orders them by powers of $p/\Lambda$. The two cuts are different, and a reader who
+conflates them will think the effective theory is a truncation of the display, when it is a truncation of the
+<em>correlations</em> below a scale the display does not contain.</p>
+<p><strong>The one-line statement.</strong> Integrate out at $\Lambda_{\mathrm{QCD}}$, match at the confinement scale, and every
+coefficient you get is measured.</p>
+<h2 id="the-derivative-cut">The Derivative Cut</h2>
+<p><strong>The expansion parameter.</strong> $p/\Lambda$, with $p$ the momentum of the process and $\Lambda$ the scale of the physics
+removed. At $p\ll\Lambda$ each additional power of $p/\Lambda$ is a small correction, and the effective Lagrangian is a
+series whose terms are ordered by it.</p>
+<p><strong>What "integrating out" means here, concretely.</strong> The path integral over the quark and gluon fields is performed in
+the sector where they are heavy and cannot be excited; what remains is a functional of the light composite fields, with
+coefficients that are functions of the removed scale. The operation is exact as a statement about the generating
+functional and approximate as a statement about the series.</p>
+<p><strong>Where the cut sits.</strong> At the confinement scale, of order a few hundred MeV. Below it the quark and gluon fields are
+not asymptotic and the composite ones are; above it the reverse. The category therefore has two descriptions with a
+crossover region in which neither is systematic, and no article pretends the crossover is sharp.</p>
+<h2 id="chiral-perturbation-theory">Chiral Perturbation Theory</h2>
+<p><strong>The symmetry that organises it.</strong> With $N_f$ massless flavours the quark kinetic term has an
+$\mathrm{SU}(N_f)_L\times\mathrm{SU}(N_f)_R$ symmetry that the vacuum breaks to the diagonal $\mathrm{SU}(N_f)_V$ by
+the quark condensate. The broken generators are the pions: $N_f^2-1$ of them, eight for three flavours.</p>
+<p><strong>The field.</strong> $U=\exp(2i\Pi/f_\pi)$ with $\Pi$ the pion octet and $f_\pi$ the decay constant; $U$ takes values in
+$\mathrm{SU}(N_f)$ and transforms as $U\mapsto LUR^\dagger$.</p>
+<p><strong>The Lagrangian at leading order.</strong></p>
+<p>$$
+\mathcal L_{\chi}=\frac{f_\pi^2}{4}\sum_\imath\mathrm{Tr}\big(\partial_\imath U\,\partial_\imath U^\dagger\big)
++\frac{f_\pi^2}{4}\mathrm{Tr}\big(\chi U^\dagger+U\chi^\dagger\big),
+$$</p>
+<p>with $\chi$ proportional to the quark mass matrix. The first term is the nonlinear sigma model; the second is what the
+quark masses do, and it is the only place they enter at this order.</p>
+<p><strong>The two numbers that follow.</strong> $f_\pi\simeq92\ \mathrm{MeV}$, measured, and the Gell-Mann–Oakes–Renner relation
+$m_\pi^2=-2(m_u+m_d)\langle\bar qq\rangle/f_\pi^2$, which converts a measured pion mass into a statement about the
+condensate. The relation is a prediction of the <em>form</em>; its content is the measured condensate.</p>
+<p><strong>What is measured and not derived.</strong> Every coefficient of the next order — the four-derivative terms, ten of them for
+three flavours — is measured. The effective theory predicts relations among observables, not the coefficients.</p>
+<h2 id="the-other-three-effective-theories">The Other Three Effective Theories</h2>
+<p><strong>The nonlinear sigma model as a theory in its own right.</strong> Without the pion-mass term, the model is the
+$\mathrm{SU}(2)$ or $\mathrm{SU}(3)$ chiral theory at leading order, and its solutions include the flat connection. Its
+status in the corpus is a solution of the field equation on a stated background, which is why it appears in the
+solutions section as well as here.</p>
+<p><strong>The Skyrme model.</strong> Add the four-derivative term that stabilises a soliton and the theory has a topological
+excitation whose winding number is baryon number. The soliton's size and mass are fixed by $f_\pi$ and the Skyrme
+parameter, both measured; the identification of the winding number with baryon number is the model's assumption and not
+a theorem of QCD.</p>
+<p><strong>The axion.</strong> The theta angle promoted to a field with a periodic potential, whose minimum sets $\theta$ to zero. The
+coupling is the axial anomaly's, and the mass is $m_a\sim\Lambda^2/f_a$; $f_a$ is the one new scale and it is bounded
+from below by stellar cooling and from above by cosmology.</p>
+<h2 id="the-matching-and-what-it-costs">The Matching, and What It Costs</h2>
+<p><strong>The matching conditions.</strong> At the scale where the two descriptions meet, the correlation functions must agree. That
+statement fixes the effective coefficients in terms of the underlying parameters, order by order in $p/\Lambda$; the
+fixing is the matching, and each order of it is a calculation.</p>
+<p><strong>What matching does not do.</strong> It does not derive the size of the condensate, the value of $f_\pi$, or the mass of the
+sigma. Those are outputs of the strong dynamics, and the effective theory takes them as inputs. The chain of
+explanation stops at the confinement scale, and the category says so rather than hiding it in a coefficient.</p>
+<p><strong>The double counting that must be avoided.</strong> A process computed both in the full theory and in the effective one must
+not be added twice; the matching subtracts the low-energy part of the full-theory result. This is the same subtraction
+that the regulator section performs for divergences, applied to a finite scale separation.</p>
+<h2 id="what-this-also-does-not-cover">What This Also Does Not Cover</h2>
+<p><strong>The heavy-quark expansion.</strong> A quark much heavier than $\Lambda$ can be integrated out to give a static colour source
+with $1/m_Q$ corrections. The corpus names this as an extension and does not develop it.</p>
+<p><strong>The operator product expansion.</strong> A similar expansion for a product of currents at short distance. Named, not
+developed.</p>
+<p><strong>The chiral limit and its corrections.</strong> The limit $m_f\to0$ is a particular case of the category, and it is treated
+there; the corrections away from it are what the mass term of the chiral Lagrangian encodes.</p>
+<h2 id="summary">Summary</h2>
+<p>Below the confinement scale the category's fields are replaced by composites, and the replacement is an expansion in
+$p/\Lambda$ whose coefficients are measured. Chiral perturbation theory is the systematic version, organised by the
+broken chiral symmetry, with $f_\pi$ and the condensate as its two inputs and the Gell-Mann–Oakes–Renner relation as
+its form. The sigma model, the Skyrme soliton and the axion are the other three effective theories the corpus writes,
+and the matching at the confinement scale is where the explanation stops and the measurement begins.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-chiral-theory-and-the-lagrangian-the-pion-and-the-decay-constant.html">The Chiral Theory and the Lagrangian: The Pion and the Decay Constant</a> — the construction in full.</li>
+<li><a href="the-lagrangian-and-the-nonlinear-sigma-model.html">The Lagrangian and the Nonlinear Sigma Model</a> — the leading-order theory as a model of its own.</li>
+<li><a href="the-lagrangian-and-the-skyrme-model.html">The Lagrangian and the Skyrme Model</a> — the four-derivative term and the topological baryon.</li>
+<li><a href="the-lagrangian-and-the-axion.html">The Lagrangian and the Axion</a> — the periodic potential and Peccei–Quinn.</li>
+<li><a href="the-chiral-condensate-and-dynamical-symmetry-breaking-in-biquaternionic-form.html">The Chiral Condensate and Dynamical Symmetry Breaking in Biquaternionic Form</a> — the order parameter the expansion is built on.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The QCD Feynman Rules: Four Vertices, Three Propagators, and the Tree Amplitudes — Biquaternion Universe</title>
+  <meta name="description" content="The claim. Every number this category computes is a number in a diagram, and every diagram is assembled from three propagators and four vertices. This…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-qcd-feynman-rules-four-vertices-three-propagators-and-the-tree-amplitudes"><strong>The QCD Feynman Rules: Four Vertices, Three Propagators, and the Tree Amplitudes</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-qcd-feynman-rules-four-vertices-three-propagators-and-the-tree-amplitudes_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> Every number this category computes is a number in a diagram, and every diagram is assembled from
+three propagators and four vertices. This article collects them in one place, with the sign conventions of the
+category, and states the tree amplitudes they produce. It is a rewriting of the two previous articles — the density and
+the promotion — into the form a calculation uses, and it adds nothing to them.</p>
+<p><strong>Why it is worth a separate article.</strong> Because the signs are not bookkeeping. A reader who takes the quark–gluon
+vertex from a text written with the opposite sign in the covariant derivative gets every interference term wrong and
+every squared amplitude right, which is the worst possible failure mode: the totals agree and the structure does not.
+The conventions are stated once, here, and every amplitude below uses them.</p>
+<p><strong>The convention, in one line.</strong> Momenta incoming at every vertex; $D_\imath=\partial_\imath-ig_sG_{a,\imath}T_a$;
+the quark–gluon vertex therefore carries $-ig_s\varepsilon_\imath\gamma_\imath T_a$.</p>
+<h2 id="the-three-propagators">The Three Propagators</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Line</th>
+<th>Factor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gluon</td>
+<td>$\dfrac{-i\delta_{ab}}{k^2+i\epsilon}\Big[\delta_{\imath\jmath}-(1-\zeta)\dfrac{k_\imath k_\jmath}{k^2}\Big]$</td>
+</tr>
+<tr>
+<td>Quark</td>
+<td>$\dfrac{i\,(m_f-\sum_\imath\varepsilon_\imath\gamma_\imath k_\imath)_{ij}}{k^2-m_f^2+i\epsilon}$</td>
+</tr>
+<tr>
+<td>Ghost</td>
+<td>$\dfrac{i\,\delta_{ab}}{k^2+i\epsilon}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What each carries.</strong> The gluon carries an adjoint pair and the gauge parameter; the $\zeta$-dependent piece cancels
+in any physical quantity, which is the Ward identity's content and the reason the parameter is not physical. The quark
+carries a triplet pair and a flavour label, and the mass sits in the numerator with the sign that the corpus's
+low-index contraction gives it. The ghost carries an adjoint pair, no spin, and the wrong statistics.</p>
+<p><strong>The $i\epsilon$.</strong> It is what selects the Feynman boundary condition: positive-frequency propagation forward in time,
+negative backward, which is the statement that the vacuum is empty of excitations as $t\to-\infty$.</p>
+<h2 id="the-four-vertices">The Four Vertices</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Vertex</th>
+<th>Group factor</th>
+<th>Lorentz structure</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Quark–gluon</td>
+<td>$T_{a,ij}$</td>
+<td>$-ig_s\varepsilon_\imath\gamma_\imath$</td>
+</tr>
+<tr>
+<td>Three-gluon</td>
+<td>$g_sf_{abc}$</td>
+<td>$(p_1-p_2)_\rho\delta_{\imath\jmath}+(p_2-p_3)_\imath\delta_{\jmath\rho}+(p_3-p_1)_\jmath\delta_{\rho\imath}$</td>
+</tr>
+<tr>
+<td>Four-gluon</td>
+<td>$-ig_s^2$ times the structure-constant combination</td>
+<td>$\delta_{\imath\rho}\delta_{\jmath\sigma}-\delta_{\imath\sigma}\delta_{\jmath\rho}$ with the two permutations</td>
+</tr>
+<tr>
+<td>Ghost–gluon</td>
+<td>$-g_sf_{abc}$</td>
+<td>$p_\imath$, with $p$ the momentum of the incoming antighost</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the three-gluon rule has no explicit $i$ and the four-gluon rule does.</strong> The cubic term of the curvature square
+carries one derivative, and a derivative in momentum space brings $-i$, which cancels the $i$ that every vertex
+receives. The quartic term carries none and keeps it. Flipping $g_s\to-g_s$ flips the odd vertices and leaves the even
+ones alone, which is the check that the table is internally consistent.</p>
+<p><strong>The four-gluon vertex in full.</strong> With legs $(a,\imath)$, $(b,\jmath)$, $(c,\rho)$, $(d,\sigma)$,</p>
+<p>$$
+-ig_s^2\Big[f_{abe}f_{cde}\big(\delta_{\imath\rho}\delta_{\jmath\sigma}-\delta_{\imath\sigma}\delta_{\jmath\rho}\big)
++f_{ace}f_{bde}\big(\delta_{\imath\jmath}\delta_{\rho\sigma}-\delta_{\imath\sigma}\delta_{\jmath\rho}\big)
++f_{ade}f_{bce}\big(\delta_{\imath\jmath}\delta_{\rho\sigma}-\delta_{\imath\rho}\delta_{\jmath\sigma}\big)\Big].
+$$</p>
+<p><strong>What is not in the table.</strong> The seagull vertex of scalar electrodynamics has no counterpart here, because the
+category has no scalar. The ghost's action is at most cubic — one gluon per vertex — so there is no four-point ghost
+vertex to write, and a ghost never appears on an external line. And there is no four-quark vertex: the only
+four-fermion operators are dimension six and belong to the tower.</p>
+<h2 id="the-colour-factors">The Colour Factors</h2>
+<p>Every closed colour line contributes a trace, and three traces exhaust the arithmetic.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Factor</th>
+<th>Value</th>
+<th>Where it appears</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\sum_aT_{a,ij}T_{a,kl}=C_F\big(\delta_{il}\delta_{jk}-\tfrac1{N_c}\delta_{ij}\delta_{kl}\big)$</td>
+<td>$C_F=\tfrac43$</td>
+<td>quark self-energy, quark–gluon vertex correction</td>
+</tr>
+<tr>
+<td>$f_{abc}f_{dbc}=C_A\delta_{ad}$</td>
+<td>$C_A=3$</td>
+<td>gluon self-energy, three-gluon vertex, ghost loop</td>
+</tr>
+<tr>
+<td>$T_R$</td>
+<td>$\tfrac12$</td>
+<td>quark loop in the gluon self-energy</td>
+</tr>
+<tr>
+<td>$\mathrm{Tr}(T_aT_b)$</td>
+<td>$\tfrac12\delta_{ab}$</td>
+<td>every closed quark loop</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The one identity worth remembering.</strong> $C_A/C_F=2N_c^2/(N_c^2-1)$, which is $\tfrac94$ at $N_c=3$ and tends to
+$2$ as $N_c\to\infty$: it is $N_c$ against $(N_c^2-1)/2N_c$, and a ratio above one is what makes the gluon's
+antiscreening dominate the quark's screening. The one-loop article uses exactly this ratio.</p>
+<h2 id="the-tree-amplitudes">The Tree Amplitudes</h2>
+<p><strong>Four processes, one vertex each, and their crossings.</strong> At tree level the theory's content is exhausted by
+$q\bar q\to q\bar q$ (one gluon exchange in the $t$ and $u$ channels), $qg\to qg$ (Compton-like, $s$ and $u$),
+$q\bar q\to gg$ (annihilation, $t$ and $u$), and $gg\to gg$ (four diagrams: $s$, $t$, $u$ and the four-gluon contact
+term). Crossing relates them: one analytic function evaluated in four regions, exactly as the electromagnetic category's
+tree amplitudes are.</p>
+<p><strong>The $gg\to gg$ amplitude and the contact term.</strong> This is the process that does not exist in electrodynamics, and its
+amplitude is the sharpest statement of the category's non-abelianity: the contact term is required by gauge invariance
+and its coefficient is fixed by the same $g_s$ as everything else. A calculation that omits it violates the Ward
+identity, and the violation is not small at high energy.</p>
+<p><strong>The squared amplitudes and the colour sum.</strong> Averaging over initial colours and summing over final ones produces the
+colour factors of the table above; the sum over colours and the sum over helicities factorise, which is why the colour
+arithmetic can be done once and used everywhere.</p>
+<h2 id="the-infrared-structure">The Infrared Structure</h2>
+<p><strong>Two kinds of divergence.</strong> A soft divergence appears when a gluon's momentum goes to zero and its emission
+probability diverges as $1/\omega$; a collinear divergence appears when a massless particle splits into two parallel
+massless ones. Both are present in every process with external coloured legs.</p>
+<p><strong>They cancel, in the right combination.</strong> The Bloch–Nordsieck and Kinoshita–Lee–Nauenberg theorems say that the
+divergences cancel between real emission and virtual correction when the observable is insensitive to the unresolved
+radiation. A cross section is therefore defined only for an <em>infrared-safe</em> observable: one whose value does not
+change when a soft or collinear particle is added.</p>
+<p><strong>What a jet is.</strong> The operational answer to "insensitive to unresolved radiation": a jet algorithm groups the final
+state into clusters whose number and momenta are stable under soft and collinear splittings. Everything this category
+predicts about hadron colliders is a jet cross section, and the jet definition is part of the prediction, not a
+convenience.</p>
+<p><strong>The one place the infrared problem does not cancel.</strong> The total cross section for a process with coloured initial
+states, summed over all final states, is finite; a differential cross section at a fixed number of partons is not. The
+difference is the statement that there is no such thing as an isolated quark, which is the perturbative shadow of
+confinement.</p>
+<h2 id="summary">Summary</h2>
+<p>Three propagators, four vertices, three colour factors. The gluon propagator carries the gauge parameter and cancels
+it; the three-gluon vertex has no explicit $i$ because its derivative supplies one; the four-gluon vertex does, and its
+coefficient is fixed by gauge invariance. The tree amplitudes are four processes and their crossings, and the
+infrared structure is the statement that a cross section exists only for an infrared-safe observable. Nothing in this
+article is new physics: it is the density and the promotion, rewritten for use.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules.html">The Lagrangian and Quantum Chromodynamics: The Triplet, the Octet, and the Feynman Rules</a> — the derivation of every rule in the tables above.</li>
+<li><a href="the-promotion-of-the-gluon-quark-system-mode-expansions-the-gauge-fixed-action-and-the-ghost.html">The Promotion of the Gluon–Quark System: Mode Expansions, the Gauge-Fixed Action, and the Ghost</a> — where the ghost's propagator and vertex come from.</li>
+<li><a href="jets-the-qcd-cross-section-and-the-infrared-structure.html">Jets, the QCD Cross Section and the Infrared Structure</a> — the infrared-safe observables in full.</li>
+<li><a href="the-parton-model-and-deep-inelastic-scattering.html">The Parton Model and Deep Inelastic Scattering</a> — the same rules read against data.</li>
+<li><a href="the-chain-after-the-action-from-the-integral-to-the-cross-section.html">The Chain After the Action: From the Integral to the Cross Section</a> — the general route from a functional to a number.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

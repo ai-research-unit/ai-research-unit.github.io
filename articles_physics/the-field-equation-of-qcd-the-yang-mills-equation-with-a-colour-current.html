@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Field Equation of QCD: The Yang–Mills Equation with a Colour Current — Biquaternion Universe</title>
+  <meta name="description" content="The claim. The equation of motion of this category is three lines long, and it is the Standard Model&#x27;s colour part with nothing added: the Yang–Mills…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-field-equation-of-qcd-the-yangmills-equation-with-a-colour-current"><strong>The Field Equation of QCD: The Yang–Mills Equation with a Colour Current</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-field-equation-of-qcd-the-yang-mills-equation-with-a-colour-current_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> The equation of motion of this category is three lines long, and it is the Standard Model's colour part
+with nothing added: the Yang–Mills equation with the quark current, the quark equation, and the Bianchi identity. This
+article writes the three, states the two structural differences from the electromagnetic case, and points to the
+articles that derive them.</p>
+<p><strong>Why a short article.</strong> Because the derivation is generic. The variation of a curvature square is
+<a href="the-yang-mills-equation-in-biquaternionic-form.html">The Yang–Mills Equation in Biquaternionic Form</a>, and the
+variation of a covariant Dirac term is
+<a href="the-dirac-equation-in-biquaternionic-form.html">The Dirac Equation in Biquaternionic Form</a>; this category's
+contribution is the colour index on the source and the statement of what that index does to the conservation law.</p>
+<p><strong>The one-line statement.</strong> $D_\jmath G_{a,\imath\jmath}=g_sj_{a,\imath}$, with $j$ built from the triplet, and the
+current is covariantly conserved rather than conserved.</p>
+<h2 id="the-three-equations">The Three Equations</h2>
+<p><strong>The connection's.</strong></p>
+<p>$$
+\sum_{\jmath}D_{\jmath}G_{a,\imath\jmath}=g_s\,j_{a,\imath},
+\qquad
+j_{a,\imath}=\sum_f\bar q_f\,\varepsilon_{\imath}\gamma_{\imath}T_a\,q_f,
+$$</p>
+<p>with $D$ acting on the octet through $-if_{abc}$. The left side carries the gluon's own current through the
+structure constants; the right side is the quark's. Set $f_{abc}=0$ and $T_a=1$ and the equation is Maxwell's with a
+conserved source — that is the whole of the abelian comparison.</p>
+<p><strong>The quark's.</strong></p>
+<p>$$
+\Big(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}-m_f\Big)q_f=0,
+$$</p>
+<p>one per flavour, with $D$ in the triplet. It is the free Dirac equation with $\partial\mapsto D$, and minimal coupling
+means there is no second term.</p>
+<p><strong>The Bianchi identity.</strong></p>
+<p>$$
+\sum_{\imath}D_{\imath}\tilde G_{a,\imath\jmath}=0 .
+$$</p>
+<p>It is an identity — a consequence of the curvature's definition and the Jacobi identity of the algebra — and not an
+equation of motion. It is what makes the first equation's left side divergence-free without imposing anything on the
+right side.</p>
+<h2 id="the-first-structural-difference-covariant-conservation">The First Structural Difference: Covariant Conservation</h2>
+<p><strong>The statement.</strong> Acting with $D$ on the first equation and using the Bianchi identity gives
+$D_\imath j_{a,\imath}=0$ — covariantly, not ordinarily. In components,</p>
+<p>$$
+\frac{\partial j_{a,\imath}}{\partial R_\imath}+g_sf_{abc}G_{b,\imath}j_{c,\imath}=0 .
+$$</p>
+<p><strong>What the extra term means.</strong> The quark's colour current is not conserved: a quark moving through a gluon field
+exchanges colour with the field, and the field carries the difference. In the abelian theory the analogous term is
+absent because $f_{abc}=0$, and the electric current is conserved outright. This is the sharpest single difference
+between the two categories' equations of motion, and it is a difference in the conservation law rather than in the
+equation's form.</p>
+<p><strong>What survives.</strong> The total colour charge of a physical state is zero, because a physical state is a singlet (the
+informational article's statement). So "colour is conserved" is true and empty: the only states that exist carry no
+colour to conserve. A reader who looks for a conserved colour charge analogous to electric charge will find the
+singlet condition instead.</p>
+<h2 id="the-second-structural-difference-gausss-law-as-a-constraint">The Second Structural Difference: Gauss's Law as a Constraint</h2>
+<p><strong>The statement.</strong> The timelike component of the first equation contains no second time derivative of $G_{a,0}$; it is
+a constraint,</p>
+<p>$$
+\sum_{\imath}D_{\imath}G_{a,0\imath}=g_s\,j_{a,0},
+$$</p>
+<p>which fixes the longitudinal part of the connection in terms of the charge density.</p>
+<p><strong>Why it is first class.</strong> The constraint's Poisson bracket with itself closes on the constraint with the structure
+constants as coefficients — the same algebra as the gauge transformations. It therefore generates gauge
+transformations rather than restricting states, and its presence is why the quadratic kernel is not invertible and why
+the promotion needs a representative and a ghost. The abelian case has the same structure with the structure constants
+set to zero.</p>
+<p><strong>What the constraint costs.</strong> Two of the four gluon components are not dynamical. The counting is: four components,
+one constraint, one residual gauge freedom, two physical polarisations — the same arithmetic as the photon, with eight
+colour copies.</p>
+<h2 id="what-the-equation-does-not-say">What the Equation Does Not Say</h2>
+<p><strong>It does not confine.</strong> A solution of these equations can describe a freely propagating gluon; nothing in the
+equation forbids it. Confinement is a statement about the spectrum, and the spectrum is not read off an equation of
+motion.</p>
+<p><strong>It does not fix the coupling.</strong> $g_s$ multiplies the source and sits inside the curvature; the equation is
+scale-covariant and the value of $g_s$ at a scale is the running's, which is section 12's.</p>
+<p><strong>It does not select a solution.</strong> The equation is a local condition on a configuration, and the solutions of the
+next section are what one does with it.</p>
+<h2 id="summary">Summary</h2>
+<p>Three lines: the Yang–Mills equation with a triplet current, the covariant Dirac equation, and the Bianchi identity.
+Two structural differences from electrodynamics, both traceable to $f_{abc}\neq0$: the current is covariantly
+conserved rather than conserved, and Gauss's law is a first-class constraint whose algebra closes on the structure
+constants. Nothing is added to the parent's equation, and nothing about confinement or the coupling's value is in it.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-yang-mills-equation-in-biquaternionic-form.html">The Yang–Mills Equation in Biquaternionic Form</a> — the variation, in full, for a general group.</li>
+<li><a href="the-dirac-equation-in-biquaternionic-form.html">The Dirac Equation in Biquaternionic Form</a> — the matter equation before the colour index is attached.</li>
+<li><a href="the-field-equations-of-the-standard-model-yang-mills-dirac-and-klein-gordon-on-its-own-fields.html">The Field Equations of the Standard Model</a> — the parent's system, of which these three lines are the colour block.</li>
+<li><a href="the-hamiltonian-and-the-constraints-of-electrodynamics-gauss-law-as-a-first-class-constraint.html">The Hamiltonian and the Constraints of Electrodynamics</a> — the constraint analysis where the algebra is trivial.</li>
+<li><a href="the-density-and-the-action-of-qcd-the-gauge-invariant-terms-and-the-theta-term.html">The Density and the Action of QCD</a> — the action these equations vary.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

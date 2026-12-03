@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The QCD Fluid: The Gluon, Quark and Condensate Charts, and the Multi-Fluid Rule — Biquaternion Universe</title>
+  <meta name="description" content="The claim. The element-to-fluid construction, applied to the three carriers of this category, produces three charts and one rule for coupling them. The…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-qcd-fluid-the-gluon-quark-and-condensate-charts-and-the-multi-fluid-rule"><strong>The QCD Fluid: The Gluon, Quark and Condensate Charts, and the Multi-Fluid Rule</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-qcd-fluid-the-gluon-quark-and-condensate-charts-and-the-multi-fluid-rule_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> The element-to-fluid construction, applied to the three carriers of this category, produces three
+charts and one rule for coupling them. The gluon chart is a vector fluid with a compressibility; the quark chart is a
+Dirac fluid with a frame and no torque from the colour connection; the condensate chart is the block the group supplies,
+with its densities and vorticities. The rule is that the three are coupled through one connection and are not
+superposed.</p>
+<p><strong>What "first-quantised" means here.</strong> The single-particle reading: one chart per carrier, no occupation numbers, no
+second quantisation. This is the fluid limit of the classical density, and it is the state the thermodynamic article
+starts from. A reader who expects a plasma at this stage has skipped an article.</p>
+<p><strong>Why the category has this section at all.</strong> Because the architecture has it, and because the strong sector's fluid is
+the one place where the colour connection does something visible: it transports the colour charge of a fluid element
+without exerting a torque on its frame. That asymmetry — connection without rotation — is what distinguishes this fluid
+from the electromagnetic one, and it is worth a chart.</p>
+<h2 id="the-construction-in-one-paragraph">The Construction, in One Paragraph</h2>
+<p>The element $Q=q_\imath e_\imath$ is written in polar form, $Q=\sqrt\rho\,U$ with $U$ a unit element; the derivatives of
+$\rho$ and of $U$ are separated; the density is rewritten in terms of $\rho$, the four-velocity read from $U$'s
+derivatives, and the connection; and the result is a set of conservation laws for a fluid with three currents — energy,
+momentum and charge. The construction is the same for every carrier, and what differs is the charge the connection
+couples to.</p>
+<h2 id="the-gluon-chart">The Gluon Chart</h2>
+<p><strong>The currents.</strong> Three: the energy current, the momentum current, and the colour current. The first two are the
+energy-momentum tensor's rows; the third is $j_{a,\imath}=-f_{abc}\sum_\jmath G_{b,\jmath}G_{c,\imath\jmath}$, the
+gluon's own colour current, which is nonzero because the gluon carries the adjoint.</p>
+<p><strong>The compressibility.</strong> The gluon fluid has one, because the curvature square is not conformally invariant at the
+level of the trace: $\Theta^\imath_\imath=(\beta_{g_s}/2g_s)\sum GG$ is nonzero and the fluid is therefore not
+conformally invariant even when the classical density is traceless. This is the fluid's reading of the trace anomaly.</p>
+<p><strong>The Proca limit.</strong> A mass term would add a constraint that fixes the density and removes one degree of freedom; the
+gluon has no such term, so the fluid has two transverse modes and no longitudinal one. The statement "the gluon is
+massless" is, in the fluid language, the statement that the compressibility is not stiffened by a mass.</p>
+<p><strong>The colour charge's transport.</strong> The colour current is covariantly conserved, not conserved: the fluid element's
+colour changes as it moves, by precession in the adjoint. That precession is the subject of the force-on-a-trajectory
+section, and the fluid chart is its Eulerian form.</p>
+<h2 id="the-quark-chart">The Quark Chart</h2>
+<p><strong>The frame.</strong> A Dirac fluid has a frame — a four-velocity and a spin — and the frame's transport is governed by the
+spin connection, not by the colour connection. The colour connection acts on the triplet index carried by the density
+and leaves the frame alone.</p>
+<p><strong>No torque from the colour connection.</strong> This is the structural point of the article, and it is a statement about
+the <em>connection</em>, not about the field. The connection parallel-transports the colour index — it rotates the element's
+charge in the adjoint — and it does that without touching the element's spacetime frame, which the spin connection
+transports. The <em>curvature</em> is a different matter: $G_{a,\imath\jmath}$ accelerates the element exactly as the Lorentz
+force does, by $\mathrm dp_\imath/\mathrm d\tau=g_sQ_aG_{a,\imath\jmath}u^\jmath$, so a coloured element's
+trajectory is bent. What has no electromagnetic counterpart is that the charge the force acts on is itself moving: it
+is a Lorentz force with a precessing charge, which is the Wong equation of the next section.</p>
+<p><strong>The consequence for the equations.</strong> The quark chart's momentum equation carries the colour current as a source,
+$D_\imath T^{\imath\jmath}=g_s\sum_aG_{a,\jmath\imath}j_{a,\imath}$, and that current is itself not conserved but
+covariantly conserved. So the colour field enters the spacetime equations twice: through the energy-momentum it carries
+and through the force it exerts on a coloured current. What it does <em>not</em> do is rotate the element's frame, and that is
+the exact sense in which the chart's spin is untorqued.</p>
+<p><strong>The chiral structure.</strong> The massless quark chart has separate left and right chiral densities, and the mass term
+couples them. In the fluid language the quark mass is what makes the two chiral fluids one, and the chiral limit is the
+case in which they decouple.</p>
+<h2 id="the-condensate-chart">The Condensate Chart</h2>
+<p><strong>What the chart is.</strong> The block the group supplies: the colour-space density matrix built from the quark bilinear,
+with its diagonal read as three densities — one per colour — and its off-diagonal read as the vorticities of the
+colour flow.</p>
+<p><strong>The counts.</strong> Three densities, one per colour; eight vorticities, one per generator; and six constraints — the
+off-block components of the parent's four-by-four condensate, frozen when the chart is restricted to the three-by-three
+block, so the six are the restriction's price and not a quotient of the adjoint. The three numbers are $N_c$,
+$N_c^2-1$ and $2N_c$ read at $N_c=3$: the counts are the group's, and the group is imported. The block fluid in full is
+<a href="the-su3-block-fluid-of-the-chiral-condensate-three-densities-eight-vorticities-and-six-constraints.html">The $\mathrm{SU}(3)$ Block Fluid of the Chiral Condensate</a>.</p>
+<p><strong>What the chart is for.</strong> It is the fluid reading of the condensate: a background whose gradients cost energy, whose
+vorticity is the topological charge's density, and whose stiffness is the chiral Lagrangian's leading term. It is the
+chart that connects this section to the effective-theory one.</p>
+<h2 id="the-multi-fluid-rule">The Multi-Fluid Rule</h2>
+<p><strong>The rule.</strong> The three charts are coupled through one connection — the same $G_{a,\imath}$ appears in all three — and
+they are not superposed. Superposition would be the statement that the total current is the sum of three independent
+currents; the rule says that the equations are coupled, that the coupling is the connection, and that the sum is only
+valid in the limit where the coupling is negligible.</p>
+<p><strong>The equilibrium limit.</strong> When the three charts share a four-velocity and a temperature, the system is one fluid, and
+the multi-fluid equations reduce to the single-fluid ones. This is the limit the thermodynamic article takes, and it is
+a limit and not an identity.</p>
+<p><strong>Why the rule matters.</strong> Because the naive alternative — add the three stress tensors — is wrong in a way that is
+invisible at leading order and visible at the first correction: the cross terms are the interaction energy, and in a
+confining theory they are not small.</p>
+<h2 id="what-this-article-does-not-do">What This Article Does Not Do</h2>
+<p>It does not close the system. Closure requires an equation of state, and the equation of state is the next article's.
+It does not quantise: the occupation numbers are absent by construction, and the thermal state that supplies them is a
+trace over the Fock space of the promotion. And it does not compute anything about a real plasma: the numbers in the
+thermodynamic article are the lattice's and are quoted, not derived.</p>
+<h2 id="summary">Summary</h2>
+<p>Three charts — gluon, quark, condensate — and one rule: coupled through one connection, not superposed. The gluon chart
+has a compressibility fixed by the trace anomaly and two transverse modes; the quark chart has a frame that the colour
+connection does not rotate; the condensate chart carries the group's densities and vorticities. The equilibrium limit
+is the single fluid, and the closure is the next section's.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-electrodynamic-fluid-three-charts-and-the-multi-fluid-rule.html">The Electrodynamic Fluid: Three Charts and the Multi-Fluid Rule</a> — the same construction where the connection does rotate the flow.</li>
+<li><a href="the-strong-force-on-a-trajectory-the-chromatic-wong-equation-and-the-precession-of-colour.html">The Strong Force on a Trajectory: The Chromatic Wong Equation and the Precession of Colour</a> — the colour precession in Lagrangian form.</li>
+<li><a href="the-su3-block-fluid-of-the-chiral-condensate-three-densities-eight-vorticities-and-six-constraints.html">The $\mathrm{SU}(3)$ Block Fluid of the Chiral Condensate: Three Densities, Eight Vorticities and Six Constraints</a> — the third chart worked out in full.</li>
+<li><a href="the-chiral-condensate-and-dynamical-symmetry-breaking-in-biquaternionic-form.html">The Chiral Condensate and Dynamical Symmetry Breaking in Biquaternionic Form</a> — the condensate the third chart reads.</li>
+<li><a href="the-trace-anomaly-the-same-coefficient-read-as-a-quantum-trace.html">The Trace Anomaly: The Same Coefficient Read as a Quantum Trace</a> — why the gluon fluid has a compressibility.</li>
+<li><a href="the-qcd-thermodynamics-the-quark-gluon-plasma-the-confinement-transition-and-the-equation-of-state.html">The QCD Thermodynamics: The Quark–Gluon Plasma, the Confinement Transition, and the Equation of State</a> — the closure of this system.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

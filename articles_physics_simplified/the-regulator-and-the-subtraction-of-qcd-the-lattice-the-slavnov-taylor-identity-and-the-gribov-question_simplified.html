@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Regulator and the Subtraction of QCD: The Lattice, the Slavnov–Taylor Identity, and the Gribov Question (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The generic construction plus two non-abelian additions: the Slavnov–Taylor identity in place of the Ward identity, and a statement about the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-regulator-and-the-subtraction-of-qcd-the-lattice-the-slavnovtaylor-identity-and-the-gribov-question-simplified"><strong>The Regulator and the Subtraction of QCD: The Lattice, the Slavnov–Taylor Identity, and the Gribov Question (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-regulator-and-the-subtraction-of-qcd-the-lattice-the-slavnov-taylor-identity-and-the-gribov-question.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The generic construction plus two non-abelian additions: the Slavnov–Taylor identity in place of the Ward identity, and a statement about the Gribov ambiguity.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-four-schemes-no-scheme-that-has-everything">1. Four schemes, no scheme that has everything</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Scheme</th>
+<th>Gauge symmetry</th>
+<th>Lorentz</th>
+<th>Gribov ambiguity</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dimensional</td>
+<td>yes</td>
+<td>yes</td>
+<td>present, never reached</td>
+</tr>
+<tr>
+<td>Cutoff</td>
+<td>broken</td>
+<td>broken</td>
+<td>present</td>
+</tr>
+<tr>
+<td>Lattice</td>
+<td>yes, exactly</td>
+<td>hypercubic only</td>
+<td>absent: no fixing</td>
+</tr>
+<tr>
+<td>$\overline{\mathrm{MS}}$</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<p>Dimensional keeps the identities and lives with the ambiguity; the lattice keeps the symmetry and never meets it.</p>
+<h3 id="2-the-slavnovtaylor-identity">2. The Slavnov–Taylor identity</h3>
+<p>The divergence of a gluon amplitude equals a difference of ghost-inserted amplitudes. It protects the transversality of the vacuum polarisation (hence $b_0$'s gauge-independence) and the relation $Z_1/Z_3=\tilde Z_1/\tilde Z_3$ that keeps one coupling renormalising three vertices.</p>
+<h3 id="3-the-beta-function-as-a-residue">3. The beta function as a residue</h3>
+<p>The coefficient of the counterterm, of $\ln\mu$, and of the running are one number — which is why one divergent diagram yields the scale dependence.</p>
+<h3 id="4-the-gribov-question-as-a-question">4. The Gribov question as a question</h3>
+<p>Faddeev–Popov assumed the representative condition cuts each orbit once. It does not, for large fields. Nothing perturbative is spoiled — the boundary is beyond the loop expansion's reach — but the claim that the gauge-fixed integral <em>is</em> the theory is. The lattice avoids the question by not fixing.</p>
+<h2 id="the-one-line-version">The One-Line Version</h2>
+<p>Four schemes and none complete; the Ward identity's work done by ghosts; the beta function a residue; Gribov a large-field question.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

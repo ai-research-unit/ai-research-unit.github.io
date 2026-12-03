@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The QCD Fluid: The Gluon, Quark and Condensate Charts, and the Multi-Fluid Rule (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The element-to-fluid construction gives three charts and one rule: they are coupled through one connection and are not superposed.…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-qcd-fluid-the-gluon-quark-and-condensate-charts-and-the-multi-fluid-rule-simplified"><strong>The QCD Fluid: The Gluon, Quark and Condensate Charts, and the Multi-Fluid Rule (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-qcd-fluid-the-gluon-quark-and-condensate-charts-and-the-multi-fluid-rule.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The element-to-fluid construction gives three charts and one rule: they are coupled through one connection and are not superposed. "First-quantised" here means one chart per carrier, no occupation numbers.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-gluon-chart">1. The gluon chart</h3>
+<p>Three currents: energy, momentum and colour. A compressibility, because $\Theta^\imath_\imath=(\beta_{g_s}/2g_s)\sum GG$ does not vanish — the fluid's reading of the trace anomaly. Two transverse modes and no longitudinal one, which is what "massless" means in fluid language.</p>
+<h3 id="2-the-colour-charge-precesses">2. The colour charge precesses</h3>
+<p>The colour current is <em>covariantly</em> conserved, not conserved: a fluid element's colour changes as it moves, by precession in the adjoint.</p>
+<h3 id="3-the-quark-chart">3. The quark chart</h3>
+<p>A frame — four-velocity and spin — transported by the spin connection, not by the colour connection. The colour connection rotates the triplet index and leaves the frame alone; the curvature is the other matter, accelerating the element by the Wong force. That is the structural difference from the electromagnetic fluid: the connection applies no torque to the flow, and the charge the force acts on is itself precessing.</p>
+<h3 id="4-the-condensate-chart">4. The condensate chart</h3>
+<p>Three densities, eight vorticities, six constraints — the six being the off-block components of the parent's four-by-four condensate, frozen by the restriction to the three-by-three block. The numbers are $N_c$, $N_c^2-1$ and $2N_c$ at $N_c=3$: the counts are the group's, and the group is imported.</p>
+<h3 id="5-the-multi-fluid-rule">5. The multi-fluid rule</h3>
+<p>Superposition would be three independent currents. The rule says the equations are coupled through the connection and the sum is valid only when the coupling is negligible. The equilibrium limit — shared velocity and temperature — is the single fluid, and it is a limit, not an identity.</p>
+<h3 id="6-no-closure-here">6. No closure here</h3>
+<p>Closure needs an equation of state; that is the thermodynamic article's, and the pressure is the one thing the charts do not supply.</p>
+<h2 id="the-one-line-version">The One-Line Version</h2>
+<p>A vector fluid with a compressibility, a Dirac fluid whose frame the colour connection leaves untorqued, and a block with the group's counts — coupled, not added.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

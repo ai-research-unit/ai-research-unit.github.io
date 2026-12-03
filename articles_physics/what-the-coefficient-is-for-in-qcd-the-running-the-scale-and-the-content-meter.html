@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What the Coefficient Is For in QCD: The Running, the Scale, and the Content Meter — Biquaternion Universe</title>
+  <meta name="description" content="The claim. is a number, and this section states what it is for: four uses, each a different question answered by the same coefficient. The running makes…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="what-the-coefficient-is-for-in-qcd-the-running-the-scale-and-the-content-meter"><strong>What the Coefficient Is For in QCD: The Running, the Scale, and the Content Meter</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/what-the-coefficient-is-for-in-qcd-the-running-the-scale-and-the-content-meter_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The claim.</strong> $b_0=11-\tfrac23N_f$ is a number, and this section states what it is <em>for</em>: four uses, each a different
+question answered by the same coefficient. The running makes the coupling a function of the scale; the scale is what
+the running leaves behind; the flavour thresholds make the coefficient a content meter; and the trace anomaly makes it
+a statement about the proton's mass.</p>
+<p><strong>Why a short article.</strong> Because the coefficient is computed in section 12 and its consequences are owned by four
+existing articles. This section's job is to say which consequence answers which question, and to state the numbers with
+the scheme qualifications they need.</p>
+<p><strong>The one-line statement.</strong> One coefficient, four uses, and three numbers that are only meaningful with a scheme
+attached.</p>
+<h2 id="the-running">The Running</h2>
+<p><strong>The statement.</strong> $\alpha_s(\mu)$ decreases with $\mu$. The measured values are
+$\alpha_s(M_Z)=0.1179\pm0.0010$, $\alpha_s(m_\tau)=0.33$, and $\alpha_s(2\ \mathrm{GeV})\approx0.3$; the slope between
+them is $b_0/2\pi$ in the variable $1/\alpha_s$.</p>
+<p><strong>What it buys.</strong> The statement that the strong interaction is weak at short distances, which is the reason the parton
+model works and the reason a perturbative calculation at a hard scale is meaningful at all.</p>
+<p><strong>What it costs.</strong> Nothing, and that is the point: asymptotic freedom is not an assumption about the world, it is a
+consequence of the sign of a coefficient computed from the field content.</p>
+<h2 id="the-scale">The Scale</h2>
+<p><strong>Dimensional transmutation.</strong> $\Lambda=\mu_0\exp\big(-2\pi/b_0\alpha_s(\mu_0)\big)$, with
+$\Lambda^{(5)}_{\overline{\mathrm{MS}}}\approx87\ \mathrm{MeV}$.</p>
+<p><strong>What the scale is.</strong> The scale at which the coupling, run down from a measured value, becomes of order one. It is not
+a parameter of the action; it is what the action's single dimensionless coupling turns into when the regulator is
+removed.</p>
+<p><strong>Why the qualification matters.</strong> $\Lambda$ is defined only relative to a scheme and an order; the one-loop
+coefficient is scheme-independent, the two-loop one is within a class, the three-loop one is not, and $\Lambda$ inherits
+the difference. Comparing $\Lambda$ in two schemes compares two numbers that are both correct and not equal.</p>
+<h2 id="the-content-meter">The Content Meter</h2>
+<p><strong>The statement.</strong> $b_0$ is linear in $N_f$, so it counts the flavours that are light at the scale in question. A
+flavour whose mass is below $\mu$ contributes $-\tfrac23$; above, it is integrated out and does not.</p>
+<p><strong>What it means.</strong> The effective number of flavours is a function of the scale, and the coefficient is piecewise linear
+with the mass thresholds as breakpoints. This is why $\Lambda$ is quoted with a superscript, and why the matching
+conditions at each threshold exist.</p>
+<p><strong>The limit.</strong> At $N_f=17$ the coefficient changes sign and the theory is no longer asymptotically free. That is a
+statement about matter content, not about the gauge group, and it is the sharpest illustration in the corpus that a
+coefficient can be a fact about the world.</p>
+<h2 id="the-trace-anomaly">The Trace Anomaly</h2>
+<p><strong>The statement.</strong> $\langle\Theta^\imath_\imath\rangle=(\beta_{g_s}/2g_s)\langle\sum GG\rangle+\sum_fm_f\langle\bar q_fq_f\rangle$.</p>
+<p><strong>What it means for the proton.</strong> The second term is a few per cent of the mass; the first is the rest. So the proton's
+mass is, to a good approximation, the energy of its gluon field — a number produced by the same coefficient that
+produces the running, read in a different place.</p>
+<p><strong>Why it is worth stating twice.</strong> Because it is the only place in the category where the coefficient produces a
+number about a bound state, and because the same identity is the reason a massless quark still contributes to a mass.</p>
+<h2 id="summary">Summary</h2>
+<p>Four uses of one coefficient: the running (a function of scale), the scale (what the running leaves), the content meter
+(a count of light flavours, with the sign flip at seventeen), and the trace anomaly (most of the proton's mass). The
+numbers are quoted with a scheme and an order because without them they are not comparable.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-coefficient-at-work-the-strong-running-the-landau-pole-and-the-content-meter.html">The Coefficient at Work: The Strong Running, the Landau Pole and the Content Meter</a> — the four uses worked out with the measured values.</li>
+<li><a href="asymptotic-freedom-and-the-running-of-the-strong-coupling.html">Asymptotic Freedom and the Running of the Strong Coupling</a> — the running and the thresholds in full.</li>
+<li><a href="the-one-loop-coefficient-of-qcd-the-gluon-self-energy-the-ghost-and-the-sign-of-the-beta-coefficient.html">The One-Loop Coefficient of QCD</a> — where $b_0$ is computed.</li>
+<li><a href="the-trace-anomaly-the-same-coefficient-read-as-a-quantum-trace.html">The Trace Anomaly: The Same Coefficient Read as a Quantum Trace</a> — the fourth use in full.</li>
+<li><a href="hadron-structure-from-qcd-the-bound-state-problem.html">Hadron Structure from QCD: The Bound-State Problem</a> — the proton mass decomposition.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

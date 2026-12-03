@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Chain of QCD: The Generating Functional, the Colour Trace, and the Cross Section (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The chain is the generic one —,,, S-matrix, cross section — and this category adds a colour trace per closed line.">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-chain-of-qcd-the-generating-functional-the-colour-trace-and-the-cross-section-simplified"><strong>The Chain of QCD: The Generating Functional, the Colour Trace, and the Cross Section (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-chain-of-qcd-the-generating-functional-the-colour-trace-and-the-cross-section.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The chain is the generic one — $Z$, $W$, $\Gamma$, S-matrix, cross section — and this category adds a colour trace per closed line.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-functional">1. The functional</h3>
+<p>$$Z[J,\bar\eta,\eta]=\int\mathcal DG\,\mathcal Dq\,\mathcal D\bar q\,\det M[A]\;e^{\,iS_{\mathrm{gf}}+i\int(\bar\eta q+\bar q\eta+JG)} .$$
+The abelian functional plus two things: the determinant and the structure constants.</p>
+<h3 id="2-the-two-legendre-transforms">2. The two Legendre transforms</h3>
+<p>$W=-i\ln Z$ (connected) and $\Gamma$ (one-particle-irreducible), whose derivatives are the vertices. The relations between $\Gamma$'s derivatives are the Slavnov–Taylor identities, and they involve the ghost.</p>
+<h3 id="3-the-colour-trace">3. The colour trace</h3>
+<p>$\mathrm{Tr}(T_aT_b)=\tfrac12\delta_{ab}$ for a quark loop, $f_{acd}f_{bcd}=C_A\delta_{ab}$ for a gluon or ghost loop. The amplitude factorises into a colour weight times a kinematic amplitude — which is why section 10's arithmetic is reusable.</p>
+<h3 id="4-what-the-trace-forbids">4. What the trace forbids</h3>
+<p>A vanishing colour factor is an <em>absent</em> process, not a small one. $q\bar q\to gg$ with the gluons in the antisymmetric octet vanishes identically, because the quark loop's weight $\mathrm{Tr}(T_aT_b)$ is symmetric in $a,b$.</p>
+<h3 id="5-where-the-chain-stops">5. Where the chain stops</h3>
+<p>At a cross section for an infrared-safe observable. Every step before is exact; every step after is a comparison. The chain never produces a hadron, which is why the applications section needed a caveat.</p>
+<h2 id="the-one-line-version">The One-Line Version</h2>
+<p>One functional, two transforms, a trace per closed colour line, and a stop at the infrared-safe cross section.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Gauge Identity, the Anomaly, and the Axioms of QCD (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Three statements hold the quantised category together, and none is an equation of motion: the gauge identity makes the gauge parameter unphysical…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-gauge-identity-the-anomaly-and-the-axioms-of-qcd-simplified"><strong>The Gauge Identity, the Anomaly, and the Axioms of QCD (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-gauge-identity-the-anomaly-and-the-axioms-of-qcd.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Three statements hold the quantised category together, and none is an equation of motion: the gauge identity makes the gauge parameter unphysical, the anomaly removes the ninth Goldstone boson, the axioms say where the construction stops. All three meet at the theta angle.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-gauge-identity">1. The gauge identity</h3>
+<p>The Slavnov–Taylor identities, from BRST invariance: the longitudinal part of every gluon amplitude cancels against the ghost. They give transversality of the vacuum polarisation, the relation $Z_1/Z_3=\tilde Z_1/\tilde Z_3$, and the decoupling of unphysical polarisations. A numerical violation is a bug, not a discovery.</p>
+<h3 id="2-the-physical-states">2. The physical states</h3>
+<p>A physical state is a class of the BRST cohomology at ghost number zero — the non-abelian replacement for Gupta–Bleuler, and the content of the quartet mechanism.</p>
+<h3 id="3-the-anomaly">3. The anomaly</h3>
+<p>$$
+\sum_\imath\frac{\partial j^5_\imath}{\partial R_\imath}
+=\frac{g_s^2N_f}{16\pi^2}\sum_{a,\imath,\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}.
+$$</p>
+<p>The divergence is a total derivative, so the charge moves only when the winding number does. The would-be ninth Goldstone boson is therefore not required, and the $\eta'$ gets a mass from the topological susceptibility.</p>
+<h3 id="4-vector-safe-axial-not">4. Vector safe, axial not</h3>
+<p>The colour current is anomaly-free because the content is vector-like: the triangle coefficient is a left-minus-right difference and a Dirac quark contributes equally to both. The axial current has no such cancellation.</p>
+<h3 id="5-theta">5. Theta</h3>
+<p>Only $\bar\theta=\theta_{\mathrm{QCD}}+\arg\det M_q$ is physical. The neutron electric dipole moment bounds $|\bar\theta|\lesssim10^{-10}$, and nothing in the density sets it to zero. Either a mechanism outside the category relaxes it — the axion — or it is a fine-tuned initial condition.</p>
+<h3 id="6-the-axioms-and-the-two-stops">6. The axioms, and the two stops</h3>
+<p>Osterwalder–Schrader: verified order by order perturbatively, and non-perturbatively only as a lattice limit. The construction stops at the Gribov horizon and at the continuum limit.</p>
+<h2 id="the-one-line-version">The One-Line Version</h2>
+<p>Identity, anomaly, axioms: three readings of one triangle coefficient, meeting at an angle the theory cannot fix.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
