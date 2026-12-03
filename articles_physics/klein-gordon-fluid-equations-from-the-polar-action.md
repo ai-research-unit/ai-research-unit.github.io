@@ -19,7 +19,7 @@ Two consequences that the two-field chart cannot state.
 
 **The strongest objection.** *This is the variational derivation of the relativistic Madelung pair, which is standard, and the spin-zero fluid article already prints the result.* The objection is right about the pair and wrong about the chart. The standard derivation varies a density and a phase; this one varies eight coordinates, two of which are the pair's and six of which are the frame's, and the exact statement this article makes is that the six frame coordinates have equations of their own that the pair never uses. A two-variable derivation cannot show that the pair closes; the eight-coordinate one can, and it shows where it closes and where it does not.
 
-**Position in the block.** This is the variational companion of [The Spin-Zero Fluid](the-spin-zero-fluid.html) and the free member of the pair whose coupled member is [The Charged Klein–Gordon Fluid from the Polar Action](charged-klein-gordon-fluid-equations-from-the-polar-action.html). It sits above [Schrödinger Fluid Equations from the Polar Action](schrodinger-fluid-equations-from-the-polar-action.html), where the same construction is first order.
+**Position in the block.** This is the variational companion of [The Spin-Zero Fluid](the-spin-zero-fluid.html) and the free member of the pair; **the coupled case is §*The Coupling as a Shift* below**, which is where the connection enters and where the reader can check that it enters as a shift. It sits above [Schrödinger Fluid Equations from the Polar Action](schrodinger-fluid-equations-from-the-polar-action.html), where the same construction is first order.
 
 ## Conventions
 
@@ -124,6 +124,29 @@ Translation gives the stress, and the polar companion computes it as the chart's
 Phase shift gives the charge current, and the charge current is continuity's. The identification of the two is exact: the phase's equation is the conservation of the phase's momentum, and the phase's momentum is the current.
 
 There is no spin current. The rotor's momentum is not zero — the action is second order and every coordinate is canonical — but the rotor is not a spin direction. At the scalar rung the rotor rotates the field's value and carries no angular momentum of its own, and the corpus's spin-half article is where the rotor becomes a spin. A fluid whose rotor is canonical and not a spin is a fluid with an orientation and no spin dynamics, and that is what the relativistic scalar fluid is.
+
+## The Coupling as a Shift: What It Reaches and What It Leaves
+
+**The connection does not multiply the action; it is added to the bracket.** Replacing $\mathcal A_{\imath}$ by $\mathcal A_{\mathrm{gco},\imath}=\mathcal A_{\imath}+2\pi iϙA_{\imath}/h$ and expanding,
+
+$$
+\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\,\mathcal A_{\mathrm{gco}}\mathcal A_{\mathrm{gco}}^{*}\bigr]
+=\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\,\mathcal A\mathcal A^{*}\bigr]
++\frac{2\pi i\,ϙ}{h}\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\bigl(A\mathcal A^{*}-\mathcal A A\bigr)\bigr]
++\frac{(2\pi)^{2}ϙ^{2}}{h^{2}}\mathrm{Sc}\bigl(\tilde\Xi^{*}\tilde\Xi\bigr)A^{2},
+$$
+
+gives three pieces: the free kinetic term, the interaction, and a quadratic term. **The last is the one a presentation writing "current times potential" omits**, and it is load-bearing twice over: it is what makes the action invariant under the local transformation, and it is what makes the **stress gauge-invariant**. An action with a linear term alone would be gauge invariant up to a total derivative and its stress would not be.
+
+**Why the substitution is a shift and not a factor.** The connection is a multiple of the identity in the frame's own basis, so it adds to the bracket and multiplies nothing; and the weight $\tilde\Xi^{*}\tilde\Xi$ is built from the frame and the scale, so **it cannot see a central addition**. That is the whole of minimal coupling at this rung — one substitution, no new term invented — and it is why the Hessian is unchanged: a shift does not move a second derivative, so **the coupling cannot create a constraint**. §*The Constraints: None* then applies to the coupled case exactly as to the free one.
+
+**Which bracket it reaches, and why exactly two.** In the temporal slot the addition is real and joins the **scale's** bracket; in the three spatial slots it is imaginary and joins the **phase's**. It reaches the boost's and the rotor's brackets nowhere, because those two are non-central in the frame's basis. **A reader who expects the coupling to be one object should see that it is two, and the split is the signature of the temporal slot.**
+
+**What the shift leaves alone is the whole of the kinematics, and the charged action article says it in the fluid chart.** Continuity keeps its form with the mechanical current in place of the canonical one, the shell is the free one with $\pi$ for $p$, and the quantum potential is untouched because it varies $\lvert\vec\nabla_\Phi\varrho\rvert^{2}$, which carries no connection. [The Lagrangian and the Charged Spin–Zero Fluid](the-lagrangian-and-the-charged-spin-zero-fluid.html) proves each of the three from the same substitution, and **the value of stating them here is the type argument that explains all three at once**: a central addition can move the phase and the scale and can reach nothing else, so the three objects built from $\varrho$ alone cannot see it.
+
+**The Lorentz force is therefore not a term.** It is what the mechanical momentum does when the coupled shell is differentiated, and a reader looking for $q\vec E+q\vec v\times\vec B$ written as a force will not find it. Its absence is the honest statement that at this rung the force is a consequence of the shell's algebra and not an ingredient of the action.
+
+**And the one redundancy, which is the charge.** The local transformation is a phase translation compensated by a shift of $\tilde A_\Phi$, so one coordinate and one connection component move together and the pair is invariant. The Noether charge is the phase's momentum, **and that is the same object the connection's own equation needs as its source** — so the two statements, "the symmetry is a redundancy" and "the current is the source", are one statement read twice.
 
 ## What the Alternative Route Adds and What It Relabels
 

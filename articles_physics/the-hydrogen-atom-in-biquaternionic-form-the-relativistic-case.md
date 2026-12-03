@@ -166,7 +166,7 @@ $$
 s_{\mathrm{tot}} = l \pm \tfrac12 \ \ (l \ge 1), \qquad s_{\mathrm{tot}} = \tfrac12 \ \ (l = 0) .
 $$
 
-These are the framework's own statements, established in *Angular Momentum and Spin in Biquaternionic Form*; they are used here, not rederived.
+These are the framework's own statements, and the commutators above are where they are established; the Clebsch–Gordan construction that builds the coupled states is that of [Addition of Angular Momenta and Clebsch–Gordan Coefficients in Biquaternionic Form](addition-of-angular-momenta-and-clebsch-gordan-coefficients-in-biquaternionic-form.html).
 
 The relativistic Coulomb eigenstates are the coupled states $|n,l,s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$ built with the Clebsch–Gordan coefficients of $\tfrac12\otimes l$, the $l$ in the ket being the orbital quantum number of the upper component. The good quantum numbers are
 
@@ -185,6 +185,37 @@ where $s_{\mathrm{tot}}$ is the corpus's name for the total angular momentum, wr
 What the relativistic treatment breaks, then, is not the degeneracy inside a pair but the degeneracy across different $s_{\mathrm{tot}}$ at fixed $n$. The degeneracy inside a pair is the Coulomb accident: the rotation group knows only $s_{\mathrm{tot}}$ and keeps the $2s_{\mathrm{tot}}+1$ magnetic values together, while the two parities sitting at one energy is a property of the exact $1/r$ potential, and any departure from a point $1/r$ source — a finite nuclear radius, or the Lamb shift — separates them.
 
 **What is algebraic and what is not.** The framework's contribution to this section is the spin factor: the $\tilde S_{\Psi,k} =\frac{h}{4\pi}i\vec e_{\imath}$ in the vector slots, the commutator $[\tilde S_{\Psi,i},\tilde S_{\Psi,j}] =i\,\frac{h}{2\pi}\,\epsilon_{\imath\jmath\ell}\,\tilde{S}_{\Psi,k}$, and the Hermitian placement of $\tilde S_{\Psi,\mathrm{tot},k}$ in $\mathbb{B}_{\Psi}$. The orbital factor is carried by the position dependence of the field, not by the finite-dimensional algebra, and the Clebsch–Gordan coefficients are the standard ones. As the companion article records, the algebra $\mathbb{B}$ carries as its own internal representations only $s = 0$ and $s = \tfrac12$; the orbital representation is external structure on which the algebra's spin acts. The coupling of the two, which is what makes this problem relativistic, is therefore only partly algebraic.
+
+### The Casimir Here Is Not a Scalar, and That Is the Slot Split Made Visible
+
+The sum above is not a bookkeeping trick of the notation; the two slots carry the whole distinction, and the total Casimir shows it.
+
+**Where the two parts sit.** $L_{\mathrm{orb},k}$ is a real scalar, so it occupies the $e_t$ slot; $\tilde S_{\Psi,k}=\frac{h}{4\pi}i\vec e_{\imath}$ is a vector, so it occupies a vector slot. Their sum is Hermitian because each summand is, and the placement is what makes the relativistic Hamiltonian's $\vec L\cdot\vec S$ a **scalar contraction of one scalar slot with one vector slot** rather than a tensor product of independent spaces.
+
+**The pure-spin Casimir is a number in the algebra; the total one is not.** For the spin alone,
+
+$$
+\tilde S_{\Psi}^{2}=\sum_{\imath\in\{x,y,z\}}\tilde S_{\Psi,k}^{2}=\frac{3\,h^{2}}{16\pi^{2}}\,e_t ,
+$$
+
+a literal scalar multiple of the identity, hence central in $\mathbb{B}$ in the strict sense: it commutes with every element, not merely with the three spin operators. Adding orbital angular momentum destroys this,
+
+$$
+\tilde S_{\Psi,\mathrm{tot}}^{2}=\Bigl(L^{2}+\frac{3\,h^{2}}{16\pi^{2}}\Bigr)e_t+i\,\frac{h}{2\pi}\sum_{\imath\in\{x,y,z\}} L_{\mathrm{orb},k}\,\vec e_{\imath},
+$$
+
+because the cross terms $2\sum_{\imath}(L_{\mathrm{orb},k}e_t)\tilde S_{\Psi,k}$ do not cancel: the total Casimir acquires a **vector part proportional to the spin–orbit operator**. It is therefore central only in the enveloping algebra of the rotation group acting on the coupled space, where it takes the value $\frac{h^{2}}{4\pi^{2}}s_{\mathrm{tot}}(s_{\mathrm{tot}}+1)$ — and not central in $\mathbb{B}$.
+
+**Why the distinction is worth a name.** "Central" has two meanings in this corpus and only one of them is algebraic. An element of $\mathbb{B}$ that is a scalar multiple of $e_t$ is central in the algebra — nothing in the algebra fails to commute with it. An operator that commutes with a chosen set of generators is central only relative to that set. The pure-spin Casimir is central in the first sense and the total Casimir in the second, and the biquaternion setting makes the difference visible as a **slot count**: one scalar slot versus a scalar slot plus a vector part. The two are easy to run together in a formulation where every operator is written as a matrix, and the algebra separates them without any extra apparatus.
+
+**The spin–orbit eigenvalues.** With $\vec L\cdot\vec S=\tfrac12(\tilde S_{\Psi,\mathrm{tot}}^{2}-L^{2}-S^{2})$ and $S^{2}=\tfrac34\frac{h^{2}}{4\pi^{2}}$ on a spin-$\tfrac12$,
+
+$$
+\vec L\cdot\vec S\;\longrightarrow\;\frac{h^{2}}{8\pi^{2}}\Bigl[s_{\mathrm{tot}}(s_{\mathrm{tot}}+1)-l(l+1)-\tfrac34\Bigr]
+=\begin{cases}+\dfrac{h^{2}l}{8\pi^{2}}, & s_{\mathrm{tot}}=l+\tfrac12,\\[6pt] -\dfrac{h^{2}(l+1)}{8\pi^{2}}, & s_{\mathrm{tot}}=l-\tfrac12 .\end{cases}
+$$
+
+The sign is fixed by the branch and the magnitude by $l$, which is the statement behind the ordering of the two $s_{\mathrm{tot}}$ levels at fixed $n$ in the spectrum below.
 
 ## The Exact Spectrum
 

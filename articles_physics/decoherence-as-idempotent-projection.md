@@ -241,6 +241,26 @@ The algebra supports the following statements once $\vec u$ is fixed.
 
 What the algebra does **not** supply is which $\vec u$ is selected. The direction is an input to the dephasing channel, not an output of it. In the physical account of einselection, $\vec u$ is determined by the system–environment interaction: the environment couples to a particular observable, and the pointer basis is the eigenbasis of that observable, the basis in which the interaction is diagonal. The biquaternion framework represents the *consequence* of that coupling — the channel $Ξ_{\mathrm{deph},p}$ and the subalgebra $A$ — but it contains no dynamics of system–environment coupling from which $\vec u$ could be derived. The framework therefore supports the *structure* of einselection (a preferred commutative subalgebra, stable idempotents, decaying coherences) without deriving the *selection* (why that subalgebra). That limitation is intrinsic to the operational interpretation, in which the channel is the data and the environment is not described.
 
+## The Measurement Problem as an Element Count
+
+**The reformulation, in one paragraph.** Fix a state $\tilde\varrho_\Psi$ and a pointer axis $\vec u$. Two conditions are imposed on the post-measurement element: **(i)** it is diagonal in the pointer basis — it carries no coherence between $\tilde\Pi_{\mathrm{id},1}(\vec u)$ and $\tilde\Pi_{\mathrm{id},2}(\vec u)$; **(ii)** it has the correct weights $p_\pm=\tfrac12(1\pm\vec u\cdot\vec s_\Psi)$. The element satisfying both is
+
+$$
+\tilde\varrho_{\Psi,d}=\tfrac12\left(1+\vec u\cdot\vec s_\Psi\right)\tilde\Pi_{\mathrm{id},1}(\vec u)+\tfrac12\left(1-\vec u\cdot\vec s_\Psi\right)\tilde\Pi_{\mathrm{id},2}(\vec u),
+$$
+
+**and it is the unique one.**
+
+**The geometry that settles it.** The states diagonal in the pointer basis are exactly the points of the **diameter** of the Bloch ball along $\vec u$; the two outcomes are its **endpoints**. The weights place the element at the parameter $\tfrac12(1+\vec u\cdot\vec s_\Psi)$ along that diameter. Whenever $0<|\vec u\cdot\vec s_\Psi|<1$ the parameter is strictly between $0$ and $1$, so **conditions (i) and (ii) determine an interior point and exclude both endpoints.** They determine the segment, never the endpoint.
+
+**The one case where the difference disappears.** At $|\vec u\cdot\vec s_\Psi|=1$ — a pure state aligned with the pointer axis — the mixture **is** an endpoint. That is the case of every textbook collapse example: the state measured is an eigenstate of the measured observable, so the "collapse" moves the state nowhere, and the selection step is invisible because it agrees with the statistics. **The collapse postulate looks harmless precisely where it is vacuous**, and every informative measurement is off-axis, where the two conditions disagree with any single outcome.
+
+**What the algebra does and does not contain.** It contains the reversible evolution $\tilde\varrho\mapsto\tilde r\tilde\varrho\tilde r^{*}$; the two conditional updates $\tilde\varrho\mapsto p_\pm\tilde\Pi_{\mathrm{id},\pm}$, normalised to the idempotent itself; and their statistical average, which is $\tilde\varrho_{\Psi,d}$ above. It contains **no element and no operation carrying the index $\pm$**: no element selects $\tilde\Pi_{\mathrm{id},1}$ over $\tilde\Pi_{\mathrm{id},2}$, and none selects the $*$-unitary branch over the idempotent branch. **The state determines the numbers but not which outcome**, and that sentence, translated into the algebra, is "the outcome index is not an algebraic coordinate".
+
+**What the reformulation changes.** It does not solve the problem; it **relocates** it. The question stops being "when does a superposition collapse" — a question about a process the algebra never contains — and becomes **"does any element carry the outcome index"**, a question about a set, whose answer is a clean and checkable no. That is the honest exchange: **a postulate removed from the axioms and replaced by a definite negative statement about the algebra.** Nothing predictive is lost, because no prediction ever used the index: the Born weights, the dephasing channel and every cross section are functions of $\tilde\varrho_\Psi$ alone.
+
+**And the residue, stated plainly.** A negative statement is not an explanation of why one outcome occurs. The framework says the index is not there; it does not say what puts it there. That residue is the measurement problem, neither sharpened nor dissolved — and the value of the algebraic form is that the residue is now **one sentence with a definite subject**, not a fog around the word "collapse".
+
 ## Relation to the Quantum–Classical Divide
 
 The companion article *The Quantum–Classical Divide in the Biquaternion Framework* expresses the operational criterion of Korolkova, Sánchez-Soto, and Leuchs in the language of this series: quantum non-separability is signalled by **two idempotents** acting on the two partitions (two projective measurements), classical non-separability by **one idempotent and one $*$-unitary** (one measurement, one filter). The article closes by asking whether the *number of available idempotents* can itself be a dynamical variable — whether a configuration can lose an idempotent measurement channel through decoherence.

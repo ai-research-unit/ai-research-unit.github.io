@@ -134,7 +134,7 @@ potential that falls exponentially beyond the Compton wavelength of the loop fer
 polarisation's finite part, and it is the first quantum correction to a classical force. The coefficient in front of
 the exponential is $\alpha/(4\sqrt{\pi})=1.03\times10^{-3}$, and at $r=1/m$ the correction carries $e^{-2}=0.135$, so
 the potential differs from Coulomb by $1.4\times10^{-4}$ at one Compton wavelength and by far less outside.
-[The Uehling Potential and the Lamb Shift](the-uehling-potential-and-the-lamb-shift.html)
+[What the One-Loop Coefficient Is For](what-the-one-loop-coefficient-is-for-in-electrodynamics.html)
 computes the potential and its atomic effect.
 
 ## The Vertex
@@ -163,14 +163,43 @@ $Z_2$, and $F_2(0)$ is tied to nothing and is a pure prediction.
 one-loop coefficient's most precise test, and the measured value agrees to twelve digits after the two- and
 three-loop terms are added. The one-loop term alone is $0.116$ per cent of the moment; the two-loop term is
 $-0.328\,478\,965(\alpha/\pi)^{2}$, smaller by a factor $\alpha/\pi\approx2.3\times10^{-3}$, and the three-loop term
-smaller again. [The Anomalous Magnetic Moment](the-anomalous-magnetic-moment-in-biquaternionic-form.html)
-carries the calculation.
+smaller again. The coefficient $1/(2mc)$ in front of the second structure is the same one that fixes $g=2$ at tree
+level and is untouched by the renormalisation; the Ward identity $q_\mu\Gamma^{\mu}=0$ forces the divergent part onto
+the first structure, so nothing divergent reaches the second and the anomaly is finite with no counterterm of its own.
 
 **The infrared.** $F_1$ has an infrared logarithm, because the vertex with a soft photon exchanged is not
 infrared-finite by itself. The logarithm cancels against the bremsstrahlung's when the two are added, and the sum is
 the observable. The cancellation is the Bloch–Nordsieck theorem's, and it is why the category prints the vertex with a
 regulator and the cross section without one. The cancellation is not a small correction: the logarithm is
 $\ln(m/\mu_{\mathrm{IR}})$ and diverges as $\mu_{\mathrm{IR}}\to0$, so only the sum has a limit.
+
+## The Sectors of the Three Structures: Why the Charge's Correction Is Absorbed and the Moment's Is Not
+
+**The division of labour is usually stated and never explained.** $F_1$ multiplies a structure the tree vertex already has, so its $q^{2}=0$ value is absorbed by $Z_2$; $F_2$ multiplies a structure the tree vertex lacks, so its value is a new number. That is true of any theory with a vector vertex. What the biquaternion algebra adds is a **reason**: the two structures are not two terms of one kind, they are **three objects in three different sectors**, and a structure's sector is the sector of the observable it multiplies.
+
+**The split is exact and has no third term.** Take the product of the two directions a vertex carries — one from the fermion line, one from the right multiplier that the on-shell condition supplies. That product separates into a **symmetric** part, which is the metric $\varepsilon_{\imath}$ on the diagonal and zero off it, and an **antisymmetric** part, which is the bivector $\mathcal G_{\imath\jmath}=-i\,c_{\imath}c_{\jmath}$ with the minus from the reversal $\vec e_y\vec e_x=-\vec e_z$. Written as a Gordon identity for an on-shell pair,
+
+$$
+\bar w_2\big(c_{\imath}w\big)
+=\underbrace{\frac{(p+p_2)_{\imath}}{2mc}\,\bar w_2 w}_{\text{convection}}
++\underbrace{\frac{i}{2mc}\sum_{\jmath\neq\imath}\varepsilon_{\jmath}q_{\jmath}\;\bar w_2\big(\mathcal G_{\imath\jmath}w\big)}_{\text{bivector}} ,
+$$
+
+and **there is no third term**: the momentum sum multiplies the central direction and is what the charge multiplies, the momentum difference multiplies a bivector and is what the moment multiplies. The split is a property of the product of two directions and not an approximation.
+
+**The three structures land in three sectors, and the assignment is forced.** A rotation-type bivector acts as a left multiplication by $i\vec e_m$, which the star fixes, $(i\vec e_m)^{*}=i\vec e_m$; it is therefore Hermitian and lies in the **informational** sector $\mathbb{B}_{\Psi}$. A boost-type bivector is two-sided, $i\vec e_{\imath}(\cdot)\vec e_z$, and the star reverses the order and conjugates each factor, $(aQb)^{*}=b^{*}Q^{*}a^{*}$; with $(i\vec e_{\imath})^{*}=i\vec e_{\imath}$ and $\vec e_z^{*}=-\vec e_z$ the two factors' classes are opposite, so the insertion is anti-Hermitian and lies in the **material** sector $\mathbb{B}_{\Phi}$. The convection term is central, in neither.
+
+$$
+\boxed{\;\text{magnetic: }i\vec e_m\in\mathbb{B}_{\Psi}\ \text{(Hermitian)},\qquad
+\text{electric: }i\vec e_{\imath}(\cdot)\vec e_z\in\mathbb{B}_{\Phi}\ \text{(anti-Hermitian)},\qquad
+\text{convection: }e_t\in\mathbb{R}e_t\;}
+$$
+
+**The rule, and it is the reason this belongs in this article.** *A vertex structure's sector is the sector of the observable it multiplies.* The magnetic structure's direction is $i\vec e_m$, and the spin generator is $\tilde S_{\Psi,m}=\frac{h}{4\pi}i\vec e_m$ — **the same direction, in the same sector, with the same star eigenvalue.** So the anomalous moment is an $\mathbb{B}_{\Psi}$ effect correcting an $\mathbb{B}_{\Psi}$ observable, and the anomaly's sector is not a label attached afterwards but the sector of the thing being corrected.
+
+**And that explains the absorption asymmetry, which is the point.** $F_1$'s correction multiplies the convection structure, which is **central**: a central correction has no sector to distinguish it from the kinetic term, so it is indistinguishable from a rescaling of the field and is absorbed by $Z_2$. $F_2$'s correction multiplies an **informational** structure, and the informational sector is not where the kinetic term lives, so the correction cannot be absorbed by anything and stands as a number. **The charge's correction is absorbable because it is central; the moment's is a prediction because it is not.** That is the same statement as the standard "a structure the tree vertex already has versus one it does not", read in the algebra's own vocabulary — and the vocabulary is what makes the two cases visibly different rather than distinguished by inspection.
+
+**What the sector reading does not do.** It does not compute the loop, and it does not fix $\alpha$. It names **which object** the anomaly multiplies, and therefore which sector carries the correction; the coefficient is the theory's and $\alpha$ is empirical. That is the same division the minimal-coupling article draws: the algebra names the axis, and physics fixes the magnitude and orientation.
 
 ## The Self-Energy
 
@@ -272,6 +301,9 @@ as outside.
 |---|---|
 | $\Pi(k^{2})$ | the scalar vacuum polarisation |
 | $F_1,F_2$ | the vertex form factors |
+| $\mathcal G_{\imath\jmath}=-i\,c_{\imath}c_{\jmath}$ | the bivector of a pair of directions |
+| $\mathbb{B}_{\Psi}$, $\mathbb{B}_{\Phi}$ | the informational and material sectors; Hermitian and anti-Hermitian insertions |
+| $i\vec e_m$, $i\vec e_{\imath}(\cdot)\vec e_z$ | the rotation (single-element) and boost (two-sided) bivector actions |
 | $\Sigma(p)$ | the fermion self-energy |
 | $\alpha$ | $ϙ^{2}/(4\pi)$ |
 | $m$ | the loop fermion's mass |
@@ -283,8 +315,8 @@ as outside.
 ## Further Reading
 
 - [The Vacuum Polarisation for One Abelian Charge](vacuum-polarisation-for-one-abelian-charge.html). The bubble in full.
-- [The Uehling Potential and the Lamb Shift](the-uehling-potential-and-the-lamb-shift.html). The polarisation's atomic effect.
-- [The Anomalous Magnetic Moment](the-anomalous-magnetic-moment-in-biquaternionic-form.html). The triangle's finite part.
+- [What the One-Loop Coefficient Is For](what-the-one-loop-coefficient-is-for-in-electrodynamics.html). The polarisation's atomic effect, in the three-term bookkeeping that keeps the Uehling term's sign and size straight.
+- §*The Sectors of the Three Structures: Why the Charge's Correction Is Absorbed and the Moment's Is Not*, above. The triangle's finite part, and which sector carries it.
 - [The Running of the Charge](the-running-of-the-charge-the-thresholds-and-the-piecewise-coupling.html). The integrated beta function.
 - [The Regulator and the Subtraction](the-regulator-and-the-subtraction-of-electrodynamics-z-three-the-ward-identity-and-the-beta-function.html). What the loop is subtracted against.
 - [The One-Loop Coefficient: One Formula, Four Inputs](the-one-loop-coefficient-one-formula-four-inputs-and-the-groups-it-serves.html). The general coefficient.

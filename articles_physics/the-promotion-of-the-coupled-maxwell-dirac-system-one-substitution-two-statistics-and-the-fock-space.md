@@ -28,6 +28,14 @@ The factor is the inverse quantum. The corpus writes it as $2\pi/h$ and never wr
 **What it does not do.** It does not derive the substitution, and it does not choose the sign for a given field. It
 states the rule, applies it to the two carriers of the category, and computes the vacuum and the Fock space.
 
+**The count it also settles, and why it belongs here.** The promotion is the one move in the category that changes the
+fields' nature and no number, so the article is the natural place to say **how many numbers there are and how a reader
+knows**. §*What the Promotion Leaves Alone* counts the coupling's appearances — **three**, in the covariant
+derivative, the current and the local transformation — and shows that two of them are algebra and one is physics, so
+that "one constant" is a statement about a coincidence and not a tautology. It also corrects the slogan: the theory
+has **two** parameters, not one, and the mass's single appearance is the fingerprint of a constant no symmetry
+protects.
+
 **Standing.** The conventions are those of *Algebra and Element Conventions*: the metric is $\delta_{\mu\nu}$ with four
 $+1$, the weight is $(1,-1,-1,-1)$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$, and the quantum is $2\pi/h$
 throughout. The coupling is $2\piϙ/h$, so the interaction term is $-(2\piϙ/h)\bar\psi\tilde A_\Phi\psi$ and the vertex
@@ -244,6 +252,39 @@ finite residual, the Casimir energy $-\pi hc/(1440L^3)$ per unit area at separat
 operator, and it does not change the algebra. It changes only the constant, which is why the promotion's one
 subtraction is exact.
 
+## What the Promotion Leaves Alone: One Coupling, Three Appearances, and the Terms Each Appearance Forbids
+
+The promotion changes what the fields **are** and leaves every number where it was. That raises a question the phrase "unchanged" hides: how many numbers were there, and how would a reader know? For the coupling the answer is a count of **appearances**, and the count is a consistency test rather than bookkeeping.
+
+**The count, stated once.** The constant $ϙ$ appears in exactly three displays.
+
+$$
+\underbrace{\tilde\nabla_\Phi+\tfrac{2\pi i\,ϙ}{h}\tilde A_\Phi}_{\text{the covariant derivative}},
+\qquad
+\underbrace{J^{t}=ϙ\,\rho_{\mathrm{chg}},\quad \rho_{\mathrm{chg}}=\varrho^{2}\cosh\theta_{\mathrm{rpd}}}_{\text{the current}},
+\qquad
+\underbrace{\tilde A_\Phi\mapsto\tilde A_\Phi-\tfrac{h}{2\pi ϙ}\tilde\nabla_\Phi\Gamma}_{\text{the local transformation}} .
+$$
+
+**The three appearances are two, plus one that is forced.** The derivative carries $ϙ$ **once upward** and the transformation carries it **once downward**, and the two powers are reciprocal because the transformation must undo the derivative's shift: the derivative's $+ \frac{2\pi i\,ϙ}{h}\tilde A_\Phi$ meets the shift $-\frac{h}{2\pi ϙ}\tilde\nabla_\Phi\Gamma$ and their product is $-i\tilde\nabla_\Phi\Gamma$, cancelling the field's phase rotation **with no $ϙ$ left over**. A theory in which the two powers were not reciprocal would not have a group action, and the invariance would fail at second order in $\Gamma$. So the transformation's appearance is not independent evidence: **it is the derivative's appearance read backwards**, and the over-determination is what makes the count checkable by reading three lines.
+
+**The current's appearance is the independent one, and it is a physical statement.** Nothing in the local phase forces the connection to multiply $\varrho^{2}\cosh\theta_{\mathrm{rpd}}$; a different source would give a different theory with the same symmetry algebra. So of the three, **two are algebra and one is physics**, and "one constant" means that the physics one and the algebra two are the same symbol. That coincidence is the content of the claim, and it is why the claim is falsifiable rather than tautological.
+
+**What the count forbids, one term at a time.** Each candidate addition is a candidate for a **second symbol**, and the test is which appearance it breaks:
+
+| Addition | The symbol it introduces | The appearance it breaks |
+|---|---|---|
+| a second coupling $ϙ'$ on a second current | $ϙ'$ | none of the three, which is the point: it is a *second* constant and the count goes to two |
+| an axial admixture $ϙ_A\bar\Xi\gamma_5\gamma_{\imath}\Xi A^{\imath}$ | $ϙ_A$ | the current's: $J^{t}$ becomes $ϙ\rho_{\mathrm{chg}}$ **plus** an axial piece that survives at $\nu_m=0$ and not for $\nu_m\neq0$, so one $ϙ$ no longer sources the field |
+| a contact term between the two fields | a length, or a second $ϙ$ | the transformation's: no local phase relates it, so it is a constant with no appearance in the symmetry |
+| a Pauli term $\bar\Xi[\gamma_{\imath},\gamma_{\jmath}]\Xi F^{{\imath\jmath}}$ | a second magnetic coupling | the derivative's: it is not produced by localising the phase, and its coefficient is free |
+
+**The rule this yields is worth stating, because it generalises past QED.** *The number of appearances of a constant is fixed by the symmetry the constant serves, and a term that no symmetry forces is a free constant.* A gauge coupling must appear wherever the gauge symmetry acts — in the derivative, in the transformation, and in the source — because those are the three places the symmetry reaches. A mass has no symmetry to serve, so it appears **once**, in the mass term, and that single appearance is not a deficiency of the bookkeeping: it is the statement that nothing protects it.
+
+**And the contrast is the sharpest thing here.** $ϙ$ appears three times because it must; $m$ appears once because it must. **A constant's multiplicity is a fingerprint of what it is.** The framework's own account of this is the minimal-coupling article's, which says the coupling is one entry in the diagonal slot of the array and that of all the elements that fit there it is the only one a measurement requires — the potential being tested by two Aharonov–Bohm phases, the Josephson frequency, the Landau degeneracy and the Coulomb spectrum.
+
+**One correction to the classical slogan.** "Classical QED has one parameter" is true of the **coupling** and false of the theory, which has two — $ϙ$ and $m$, or in the framework's letters $ϙ$ and $\nu_m$. The promotion changes neither, and its check on the parameters is therefore a check on **two** numbers and not one. The slogan is worth keeping only in the form that carries its own reason: **one gauge coupling, three appearances; one mass, one appearance.**
+
 ## What the Promotion Adds
 
 **Structure, not number.** No parameter is multiplied by a new number: the content is the same before and after, and
@@ -274,7 +315,10 @@ end.
 11. The exclusion. $(a_r^{\dagger})^{2}=0$ from the algebra.
 12. The vacuum. Annihilated by every $a$ and every $b$; unique.
 13. The ordering. Zero-point sum subtracted; Casimir $-\pi hc/(1440L^3)$.
-14. The parameters. Unchanged by the promotion.
+14. The parameters. Unchanged by the promotion — two of them, $ϙ$ and $\nu_m$, and not one.
+15. The appearances of the coupling. Three — the covariant derivative, the current, the local transformation — with the derivative's power and the transformation's reciprocal, so the third is forced by the first.
+16. The independent appearance. The current's: the source is not fixed by the phase symmetry, so "one constant" is a statement of physics and not of algebra.
+17. The multiplicity rule. A gauge coupling appears wherever the symmetry reaches; a mass appears once because no symmetry protects it.
 
 ## Summary
 
@@ -292,6 +336,8 @@ equal-time delta; the fermion's carries $h^3$ per mode, the cell, and its antico
 graded bracket's two signs are the two statistics, the normal ordering is the one subtraction, and the equations of
 motion, the parameters and the vertex are unchanged.
 
+**What "the parameters are unchanged" means, counted.** There are two of them, not one: the coupling $ϙ$ and the mass frequency $\nu_m$. The coupling appears **three times** — in the covariant derivative, in the current and in the local transformation — and of those, two are algebra and one is physics, since nothing in the phase symmetry forces the connection to multiply $\varrho^{2}\cosh\theta_{\mathrm{rpd}}$. The mass appears **once**, in the mass term, because no symmetry protects it. **A constant's multiplicity is the fingerprint of what it is**, and each forbidden addition to the theory is a candidate for a second symbol, named by the appearance it would break.
+
 ## Summary of Notation
 
 | symbol | meaning |
@@ -307,6 +353,8 @@ motion, the parameters and the vertex are unchanged.
 | $L$ | plate separation in the Casimir energy |
 | $|0\rangle$ | the vacuum, annihilated by every $a_r$ and $b_r$ |
 | $\tilde\Xi_{\mathrm{fop}}$ | the promoted Dirac field |
+| $ϙ$ | the coupling, appearing in the covariant derivative, the current and the local transformation |
+| $\nu_m$ | the mass frequency, the mass's single appearance in the equation |
 
 ## Further Reading
 

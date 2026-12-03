@@ -266,10 +266,10 @@ Three interpretations cut across the difficulties. The arrow of process is the s
 - Companion article [Conventions in the Biquaternion Universe](algebra-and-element-conventions.html), for the algebraic and spacetime conventions used throughout.
 - Companion article [Four-Vectors and the Interval](four-vectors-and-the-interval.html), for the material sector, the interval, the zero-divisor cone and the algebraic time.
 - Companion article [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), for the informational sector and the plain form.
-- Companion article [Quantum Physics: Foundations and Structure](quantum-physics-foundations-and-structure.html), for the standard formalism and the ten structural requirements of a comprehensive quantum theory.
+- Companion article [Quantum Physics in Biquaternionic Form](quantum-physics-in-biquaternionic-form.html), §*Application of the Ten-Point Checklist*, for the standard formalism and the ten structural requirements of a comprehensive quantum theory.
 - Companion article [Quantum Physics in Biquaternionic Form](quantum-physics-in-biquaternionic-form.html), for the idempotent formalism of Programme 1.
 - Companion article [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), for what the Hermitian form, read through the trace, derives and what it restates.
-- Companion article [The Measurement Problem in Algebraic Form](the-measurement-problem-in-algebraic-form.html), for Programme 6 and the selection problem.
+- Companion article [Decoherence as Idempotent Projection](decoherence-as-idempotent-projection.html), §*The Measurement Problem as an Element Count*, for Programme 6 and the selection problem.
 - Companion article [The Spin–Statistics Theorem in Biquaternionic Form](the-spin-statistics-theorem-in-biquaternionic-form.html), for Programme 2.
 - Companion article [The Light Cone as the Biquaternion Zero-Divisor Cone](the-light-cone-as-the-biquaternion-zero-divisor-cone.html), for the shared cone of Idea 7.
 - Companion article [The Schrödinger Equation in Biquaternionic Form](the-schrodinger-equation-in-biquaternionic-form.html), for the sector equation of Programme 7.
@@ -280,7 +280,7 @@ Three interpretations cut across the difficulties. The arrow of process is the s
 - Companion article [The Relativistic Exchange of Information and Clock Synchronisation in Biquaternionic Form](the-relativistic-exchange-of-information-and-clock-synchronisation-in-biquaternionic-form.html), for the clock structure of Programme 7.
 - Companion article [The Dirac Equation in Biquaternionic Form](the-dirac-equation-in-biquaternionic-form.html) and [Relativistic Mechanics in Biquaternionic Form](relativistic-mechanics-in-biquaternionic-form.html), for the classical relativistic parts.
 - Companion article [Decoherence as Idempotent Projection](decoherence-as-idempotent-projection.html), for Programme 6.
-- Companion article [The Centre of the Biquaternion Algebra as the Classical Sector](the-centre-of-the-biquaternion-algebra-as-the-classical-sector.html), for the classical limit of Programme 6.
+- Companion article [The Centre of the Biquaternion Algebra as the Classical Sector](the-informational-sector-composition-entanglement-and-entropy.html), for the classical limit of Programme 6.
 - Companion article [The Path Integral in Biquaternionic Form](the-path-integral-in-biquaternionic-form.html), for Programme 5 and the missing measure.
 - Companion article [Quantum Gravity in the Biquaternion Framework: The Two-Sided Obstruction and the Modular Temperature](quantum-gravity-in-the-biquaternion-framework-the-two-sided-obstruction-and-the-modular-temperature.html), for the gravitational case of Programme 3.
 - Companion article [The Empirical Status of the Biquaternion Framework](the-empirical-status-of-the-biquaternion-framework.html), for what would count as a test.

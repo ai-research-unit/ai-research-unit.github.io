@@ -81,7 +81,17 @@ $$
 
 against a measured $1\,057.8$ MHz; the three-per-cent difference is the non-logarithmic part the estimate omits. The logarithm comes from the Uehling potential's Fourier transform: the atomic wavefunction samples $r\sim1/(\alpha m_e)$, so the logarithm is $\ln(1/\alpha)$ up to the $\pi$ inside the coupling's definition, the ratio of Compton wavelength to Bohr radius. The splitting is the running read at two scales, the electron's mass and the Bohr radius — the running's atomic signature, visible before the $Z$ scale was reachable. The stub printed $\frac{4\alpha^{5}m_ec^{2}}{3\pi}\ln\frac1\alpha$, which is $5.34$ GHz, five times too large: the factor four is the stub's error and the $\pi$ inside the logarithm the convention's, together accounting for the factor five.
 
-### 5. The four uses are one calculation
+### 5. The shift is three terms
+
+"The Lamb shift is the Uehling potential" is the most common misreading of the measurement. The measured $1\,057.8$ MHz is a sum of three one-loop terms of the same order: the **Uehling** term (the bubble), about $-27$ MHz, which **lowers** the $s$-state; the **vertex** correction, about $+1\,017$ MHz, which raises it; and the **magnetic** term from $F_2$, whose sign depends on $j$. **The total's sign is the vertex's**, and the term with the clearest physical story is the smallest and negative.
+
+The Uehling term is still worth isolating, for two reasons: it is **radius-free** (the proton's charge radius enters the measured shift and not this term, which is why the shift measures the radius), and its **coefficient is fixed** by the same $-\tfrac53$, so a new light charged particle moves it by a computable amount. Small, sign-definite and coefficient-fixed is a better instrument than large and parameter-dependent.
+
+**The model's addition and the honest test.** A scalar of mass $m_0$ adds a Uehling term **one quarter** as large — the same $4:1$ trace ratio as the beta function. If $m_0$ is light the addition is measurable; if heavy it is not. The measurement therefore **bounds $m_0$ from below and does not confirm a value**, because the model's scalar mass is a free parameter. A test whose prediction depends on an unfixed parameter is a constraint, not a success.
+
+**Three statements that are one.** The potential is steeper at short range; the charge is larger at short distance; $b>0$. These are one fact read in three variables, and the Fourier transform is the dictionary. **The Uehling potential is not a new force** — it is the same charge read at another distance. Its dispersion form says why: the real part at spacelike momentum and the imaginary part at timelike momentum are one analytic function, so the static force between two charges is the continuation of the rate at which the field makes pairs.
+
+### 6. The four uses are one calculation
 
 The input, the running, the moment and the bound on new physics are not four computations. The moment is the vertex's finite part, the running is the bubble's, and the input is the value at which the two are normalised; the coefficient ties them, and the ties are the Ward identity's. A new charged particle would enter the running above its mass and the moment at one loop, and the agreement of the three bounds its mass and coupling: a heavy particle decouples from the low-energy moment but not from the running above its mass, so a mismatch signals it. The honest ledger has two kinds of number — inputs ($\alpha$ and the masses) and predictions (the relations) — and one charge plus nine masses produce the whole electromagnetic sector.
 

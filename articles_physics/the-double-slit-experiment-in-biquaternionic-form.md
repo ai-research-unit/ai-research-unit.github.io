@@ -349,7 +349,7 @@ The algebra supplies the phase's imaginary unit, the sector of its exponent, a s
 - [The Path Integral in Biquaternionic Form](the-path-integral-in-biquaternionic-form.html) — the phase $\exp(i\theta_{\mathrm{act}})$ as a central $*$-unitary, its exponent in $\mathbb{B}_{\Phi}$, and the measure/paths gap.
 - [States, Observables and the Born Weight](states-observables-and-the-born-weight.html) — the state space as a slice of the biquaternion-norm cone.
 - [Decoherence as Idempotent Projection](decoherence-as-idempotent-projection.html) — the dephasing channel and the destruction of coherence.
-- [The Measurement Problem in Algebraic Form](the-measurement-problem-in-algebraic-form.html) — the mixture versus the realised outcome.
+- [The Measurement Problem in Algebraic Form](decoherence-as-idempotent-projection.html) — the mixture versus the realised outcome.
 - [States, Observables and the Born Weight](states-observables-and-the-born-weight.html) — the pairing formula and its comparison with the standard postulate.
 - [Angular Momentum and Spin in Biquaternionic Form](angular-momentum-and-spin-in-biquaternionic-form.html) — the spin degree of freedom used in the spinor-valued routes.
 - [The Feynman Propagator in Biquaternionic Form](the-feynman-propagator-in-biquaternionic-form.html) — the $i\epsilon$ direction shared with the phase exponent.

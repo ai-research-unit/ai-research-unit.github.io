@@ -19,7 +19,7 @@ The division between what is established and what is interpretation is stated at
 - **Interpretation.** Reading $\tilde{A}_{\Phi}$ as a *connection* and $\tilde{F}$ as its *curvature* is a geometric interpretation of an algebraic construction. The algebra is consistent with the interpretation, and the commutator identity makes it precise, but the algebra does not by itself force the bundle-theoretic picture. This is labelled as interpretation, not derivation.
 - **Gap, left visible.** The extension to non-abelian connections, and the question of whether the framework supplies a principle that fixes the representative, are not settled here. They are stated as gaps in the sections where they arise and collected in the open questions.
 
-The article is organized as follows. The next section identifies the global symmetry. The section after that localizes it and derives the connection. The following section names the connection and the covariant derivative and records their properties. The next section proves that the field strength is the curvature. A section connects the result to the Maxwell and quantization articles. A section separates what the algebra supplies from what it only transcribes. Two short sections treat the non-abelian extension and the axial question raised by the mass term, and one records an external, frame-free construction that reaches the same local $\mathrm{U}(1)$. The article closes with the open questions, the Gamma Formulation, the summary, the notation table and the literature.
+The article is organized as follows. The next section identifies the global symmetry. The section after that localizes it and derives the connection. The following section names the connection and the covariant derivative and records their properties. The next section proves that the field strength is the curvature, and the one after it lists what the local transformation leaves fixed and what it moves. A section connects the result to the Maxwell and quantization articles. A section separates what the algebra supplies from what it only transcribes. Two short sections treat the non-abelian extension and the axial question raised by the mass term, and one records an external, frame-free construction that reaches the same local $\mathrm{U}(1)$. The article closes with the open questions, the Gamma Formulation, the summary, the notation table and the literature.
 
 ## The Global Phase Symmetry
 
@@ -215,6 +215,50 @@ The field strength is the **commutator of two covariant derivatives**, contracte
 
 Because $\tilde{F}$ is *constructed* from $\tilde{A}_{\Phi}$ — its electric components are $F_{0k} = \partial/\partial R_t\,A_{\imath} - \partial/\partial R_{\imath} A_0$ and its magnetic components are $-(\mathrm{rot}\,\vec A)_{\imath}$ — the two homogeneous Maxwell equations hold identically. The magnetic field is $\vec B = \mathrm{rot}\,\vec A$, so $\mathrm{div}\,\vec B = 0$; and $\vec E = -\partial/\partial r'_t\vec A - \vec\nabla_\Phi\xi_{\mathrm{scp}}$, so Faraday's law holds. In the language of forms this is $dF = d^2A = 0$: the homogeneous pair is the **Bianchi identity** of the connection, and it is automatic. The detailed biquaternionic form of the Bianchi identity, and the sense in which a single biquaternion equation carries it, are the subject of the planned companion *Connection Curvature and the Bianchi Identity*; this article does not claim a one-line form for it. What is established here is the weaker and safer statement: given the potential representation $\tilde{F} = \mathrm{Vect}((\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi})$, the homogeneous equations are not independent.
 
+## What the Local Transformation Leaves: One Coordinate and Five Invariants
+
+**The transformation moves exactly one thing, and naming the rest is what turns the construction into a statement about what is physical.** Written in the polar word $\tilde\Xi=\varrho\exp(i\theta_{\mathrm{cph}})\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$, the local transformation of the two preceding sections is a change of **coordinate** on the same field:
+
+$$
+\theta_{\mathrm{cph}}\longmapsto\theta_{\mathrm{cph}}+\kappa\Gamma,
+\qquad
+\tilde A_\Phi\longmapsto\tilde A_\Phi-\tilde\nabla_\Phi\Gamma,
+\qquad
+\varrho,\ \tilde U_{\Psi,\mathrm b},\ \tilde u_{\mathrm r}\ \text{fixed}.
+$$
+
+**Why the three are fixed, without a display.** A central scalar phase cannot change a modulus, cannot change a rapidity, and cannot turn a rotor. Each of those is a one-line verification and each says the same thing: the phase is central, so it passes through the decomposition and multiplies the word as a whole.
+
+**The kinetic momentum is the invariant object, and neither of its two pieces is.** The covariant wavevector
+
+$$
+\tilde\Upsilon_{\Phi,\mathrm{gco}}:=\tilde\nabla_\Phi\theta_{\mathrm{cph}}+\kappa\,\tilde A_\Phi
+$$
+
+is unchanged, because the two shifts cancel:
+
+$$
+\tilde\Upsilon_{\Phi,\mathrm{gco}}\longmapsto\tilde\nabla_\Phi\bigl(\theta_{\mathrm{cph}}+\kappa\Gamma\bigr)+\kappa\bigl(\tilde A_\Phi-\tilde\nabla_\Phi\Gamma\bigr)=\tilde\Upsilon_{\Phi,\mathrm{gco}} .
+$$
+
+The gradient of the phase alone is representative-dependent and the potential alone is representative-dependent; **only their sum is a field of the chart.** That is the polar form's sharpest statement about gauge invariance, and it is one the element form cannot make, because the element form has no coordinates to split.
+
+**The curvature is the invariant of the invariant.** Composing the covariant derivative with its conjugate gives
+
+$$
+D^{\natural}D=\sum_{\imath}D_{\imath}^{2}+i\kappa\,\tilde F,
+\qquad
+\tilde F:=\bigl(\tilde\nabla_\Phi^{\natural}\tilde\nabla_{\Phi,\mathrm{gco}}\bigr)\Big|_{\mathrm{Vect}} ,
+$$
+
+and $\tilde F$ is unchanged by the transformation, since a gradient can be absorbed and a field strength cannot. In the abelian case it is the Maxwell biquaternion.
+
+**The list.** The invariants of the chart are the radius $\varrho$; the rapidity $\theta_{\mathrm{rpd}}$ and the boost axis $\vec u_{\mathrm b}$; the rotor angle and its axis; the covariant wavevector $\tilde\Upsilon_{\Phi,\mathrm{gco}}$; and the curvature $\tilde F$. The phase $\theta_{\mathrm{cph}}$ is not on the list — it is the coordinate, and its *representative class* is the physical statement about it. **The three frame factors — the boost, the rotor, and their product — are exactly the invariant part of the decomposition, and the phase is exactly the representative-dependent part.** That is a sharper sentence than any the element form can produce, and it is the reason the polar chart earns its place rather than being a rewriting.
+
+**A consequence for the spin, which is a negative result and should be stated as one.** The connection is central per component, so it acts on the word as a whole; it cannot reach inside the product $\exp(i\theta_{\mathrm{cph}})\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ to change one factor and not the others. The spin's own transport — the rotor's bracket — is therefore the **free** one, and **the magnetic moment is not a rotor rotation in this chart**: a reader who looks for Larmor precession written as a rotor equation will not find it. What the background does to the spin is indirect, by curving the boost the spin is transported along, and the observed precession is the composition of the rotor's own rate with the frame's transport. That composition is Thomas precession. The two statements — charge couples to the momentum and not to the spin, and this chart cannot manufacture a spin coupling — are one fact seen twice, and the division of labour is what *The Charged Spin-Half Fluid* tabulates at the action rung.
+
+**One qualification on the invariants.** The word is a bijection onto its range and the transformation preserves that range, so the transformed field is again in it and again has a word: no chart breaks. What can break is smoothness — a $\Gamma$ with a singularity gives a word that leaves the chart's range at a point, and the range restrictions are [The Domain of the Polar Decomposition](the-domain-of-the-polar-decomposition-invertible-elements-and-the-zero-divisor-cone.html)'s.
+
 ## The Minimal Coupling and the Maxwell Field
 
 The construction now meets the two parent articles.
@@ -233,6 +277,7 @@ It is worth separating the two, because they are easily conflated.
 
 - *A canonical abelian symmetry group.* The symmetry group is the $*$-unitary part of the centre, and the centre is the only place a *central* phase can live. The $\mathrm{U}(1)$ of the abelian minimal coupling is therefore attached to the algebra without a choice of representation. This is a genuine structural feature, not a relabelling: it is the reason the abelian case is the natural first case in this framework.
 - *A home for the curvature.* The field strength is a 2-form, with six independent components in four dimensions, and the vector part of $\mathbb{B}$ has exactly six real dimensions. The identification "field strength $=$ curvature" is thus structural rather than accidental.
+- *The split between the invariant and the representative.* The polar word writes a field as one coordinate and five invariants — radius, rapidity and its axis, rotor and its axis, covariant wavevector, curvature — and the local transformation moves only the coordinate. **The three frame factors are exactly the invariant part of the decomposition and the phase is exactly the representative-dependent part**, which is a sharper statement than the element form can make, because the element form has no coordinates to split.
 - *Preservation of the material sector.* Real phase functions keep the connection in $\mathbb{B}_{\Phi}$, so the structure respects the sector decomposition that the framework is built on.
 - *The same scalar imaginary.* The phase $\exp(i\theta_{\mathrm{cph}})$ and the complex time coordinate $i r'_t$ both use the single element $i$ of $\mathbb{B}$. In the standard formulation the $\mathrm{U}(1)$ of electromagnetism and the $i$ of the $i r'_t$ device are unrelated; here they are the same element. This is stated as an *observation*. Because the phase is central it commutes with everything, and it is not yet established that the shared generator carries content rather than being an artifact of writing both structures in one algebra. It is flagged as a gap, not claimed as a result.
 
@@ -438,6 +483,8 @@ $$
 Because $\tilde{F}$ is constructed from $\tilde{A}_{\Phi}$, the homogeneous Maxwell equations are an identity — the Bianchi identity of the connection — not equations of motion.
 
 The result connects directly to the two parents. The Maxwell field is the connection of the central phase, and its single equation $\tilde\nabla_\Phi\tilde{F} = -Z\,\tilde{J}_{\Phi}$ is the sourced curvature equation; the redundancy derived here is the one that *Canonical Quantization of the Biquaternion Maxwell Field* finds the algebra unable to remove. The algebra supplies a canonical abelian symmetry group, a six-dimensional home for the curvature, and preservation of the material sector; it does not supply the coupling constant, a principle that fixes the representative, or a derivation of the geometric interpretation, which is interpretation.
+
+What the transformation leaves is the polar form's statement about what is physical: writing $\tilde\Xi=\varrho\exp(i\theta_{\mathrm{cph}})\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$, the local transformation moves the phase and the potential and fixes everything else, the covariant wavevector $\tilde\nabla_\Phi\theta_{\mathrm{cph}}+\kappa\tilde A_\Phi$ is invariant because the two shifts cancel, and the curvature is the invariant of the invariant. **The three frame factors are exactly the invariant part of the decomposition and the phase is exactly the representative-dependent part** — and because the connection is central it cannot reach the rotor's bracket, so the spin's transport stays free and Larmor precession is not a rotor equation in this chart.
 
 Two gaps are left visible. The non-abelian extension needs the algebra's non-commutativity, which is present, but also a reality condition selecting a compact algebra, which is not derived. And the mass term, being linear in the one-sided pair, preserves the continuous phase symmetry, so the minimal coupling as derived applies to the massive sector as well; what the mass breaks is the axial symmetry between the two parts named by the subscript, and whether that can be removed by a choice of representative is left open. The breaking is visible in the current: $j_{5\imath}=\bar{\tilde{Ξ}}\,(e_{\imath}\tilde{Ξ}\vec e_z\vec e_{\tau(\imath)})$ has divergence $2m\,\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z$, which is the mass times a non-zero bilinear. The two-sided form of the same mass is recorded only for the chirality link: its mass term is a multiplication on the right with a conjugation, and the pair is the representation on which the phase acts linearly.
 

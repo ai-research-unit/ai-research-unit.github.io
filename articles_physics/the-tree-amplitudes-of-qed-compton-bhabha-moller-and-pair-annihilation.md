@@ -250,6 +250,24 @@ $$
 which is $3.7\ \mu\mathrm{b}$ at $1\ \mathrm{GeV}$: the logarithm of $s/m^{2}=3.8\times10^{6}$ is $15.2$, and it is
 the whole difference between a finite total and the $1/t$ and $1/u$ spikes.
 
+## The Polarized Amplitude Is a Pairing
+
+**Every number above is a spin average. The polarized amplitude has a one-line algebraic form, and stating it shows which parts of the scattering the algebra owns.**
+
+**The Thomson amplitude is the scalar pairing of two polarization vectors.** With $\vec\varepsilon$ and $\vec\varepsilon_{\mathrm{out}}$ the incident and outgoing photon polarizations — pure vectors of $\mathbb{B}_{\Phi}$, real for linear and complexified for circular — the amplitude is
+
+$$
+\mathcal M\bigl(\vec\varepsilon_{\mathrm{out}},\vec\varepsilon\bigr)=\mathrm{Sc}\bigl(\vec\varepsilon_{\mathrm{out}}^{*}\,\vec\varepsilon\bigr),
+$$
+
+the scalar part of one product, and the differential cross-section is its squared modulus times $r_e^{2}$. **The polarization sum is the transverse projector** $P_{ij}=\delta_{ij}-\vec u_{\Phi,i}\vec u_{\Phi,j}$, the algebra's statement that the physical polarizations span the plane orthogonal to the propagation direction; the **unpolarized average** replaces the squared pairing by a product of two projectors, $\tfrac{r_e^{2}}{2}P'_{ij}P_{ij}$, and $\int\tfrac{r_e^{2}}{2}P'_{ij}P_{ij}\,\mathrm d\Omega=\sigma_T=8\pi r_e^{2}/3$ is the integral that reproduces the constant quoted above. Every ingredient is one of the two pairings the algebra supplies, applied to polarization vectors — the same structure as the action's Lagrangians, which are pairings of fields and gradients.
+
+**When the spin is resolved the amplitude becomes trilinear.** The electron enters through the trace part of its informational-sector element, so writing $\vec s$ for its spin direction the amplitude acquires a third factor and is linear in $(\vec\varepsilon,\vec\varepsilon_{\mathrm{out}},\vec s)$; the trace computation is what the spin-summed matrix element above does implicitly, and the polarization transfer — the outgoing polarization's dependence on the incoming spin — is that third slot read directly rather than summed.
+
+**The mass is the one external scale, and it is a norm.** The Klein–Nishina function depends on the single ratio $x=\frac{hf}{mc^{2}}$, and in the algebra's own language the reason there is exactly one is that the two momenta have two different norms: $\langle\tilde P_{\Phi,e}\rangle_{\natural}=-m^{2}c^{2}$ for the electron and $\langle\tilde P_{\Phi,\mathrm{ph}}\rangle_{\natural}=0$ for the photon. The kinematics joins a timelike momentum to a null one, and $x$ is the photon's energy in units of the electron's rest energy — the recoil parameter is the ratio of two biquaternion norms.
+
+**What this section does not give.** It does not derive the dynamics. The $r_e^{2}$ and the $(\omega_{\mathrm{out}}/\omega)^{2}$ come from the Maxwell–Dirac action and its quantisation, not from the algebra; the algebra organises the bookkeeping — the states, the observables, the geometric factors — as elements of one structure, and the cross-sections stay the field theory's. That is the same boundary the photon article draws, stated here because the polarized form makes it easy to overread: a one-line amplitude is not a one-line derivation.
+
 ## Gauge Invariance on the External Legs
 
 Each amplitude is invariant under $\epsilon\to\epsilon+\lambda k$ for an external photon, and the invariance is the

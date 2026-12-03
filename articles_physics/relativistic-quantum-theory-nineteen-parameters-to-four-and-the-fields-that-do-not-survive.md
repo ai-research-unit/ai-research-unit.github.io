@@ -24,7 +24,7 @@ The reconciliation in one sentence. Case 1 is a statement about the two *expansi
 
 Its place among the case articles. This is the first of them, as Case 1 is the first of the eight, and the sequence that follows runs Cases 2, 3 and 4 in order. A reader can therefore read the section's case articles as the lattice walked from its origin: nothing moved here, then the loop cut, then the two orders of the velocity cut. The case articles after Case 4 leave the square for the other coordinates — the large phase, the derivative cut, the large $N$, the large coupling — and this article is the one that has nothing to leave.
 
-**What the article does.** It names the move and distinguishes it from the section's two other kinds (§*Three Kinds of Move*). It gives the row ledger, with the two classes of borrowed rows separated (§*The Rows: Five Kept, Three Borrowed, Forty-One Absent*). It gives the parameter ledger and the trap in "nineteen to four" (§*The Parameters: Nineteen to Two, Then to Four*). It states the error bar, which is the one thing Case 1 cannot supply in the section's usual form (§*The Error Bar With No Truncation*). It rewrites the section's four requirements for a case that has no truncation (§*The Discipline, Rewritten*). It places the category in the chain of arrows and shows why the order is forced (§*The Chain and Why Its Order Is Forced*). And it says what the category reproduces and what it refuses, in the section's own vocabulary (§*What It Reproduces and What It Refuses*).
+**What the article does.** It names the move and distinguishes it from the section's two other kinds (§*Three Kinds of Move*). It gives the row ledger, with the two classes of borrowed rows separated (§*The Rows: Five Kept, Three Borrowed, Forty-One Absent*). It gives the parameter ledger and the trap in "nineteen to four" (§*The Parameters: Nineteen to Two, Then to Four*). It states the error bar, which is the one thing Case 1 cannot supply in the section's usual form (§*The Error Bar With No Truncation*). It rewrites the section's four requirements for a case that has no truncation (§*The Discipline, Rewritten*). It places the category in the chain of arrows and shows why the order is forced (§*The Chain and Why Its Order Is Forced*). And it says what the category reproduces and what it refuses, in the section's own vocabulary (§*What It Reproduces and What It Refuses*). It closes by grading a **property** rather than a row, with the three values *derived*, *represented* and *outside* (§*Three Grades of a Property, and the One Line the Framework Consistently Cannot Cross*); the section is worth having because the three grades sort along one line — **forms are derived and values are represented** — and because the grade of $g=2$ turns out to be a fourth one, *derived conditionally*.
 
 ## Three Kinds of Move
 
@@ -135,6 +135,20 @@ $\theta_W$ does not merely lose its carrier, it loses its meaning, because it wa
 
 And two constants appear that are not parameters at all. The action quantum $h$ enters the covariant derivative's phase, $\tilde\nabla_\Phi+\frac{2\pi i q}{h}\tilde A_\Phi$, and the speed $c$ enters $\Box_\Phi$. The display carries neither, being written in units where both are one, and no row is multiplied by either. The census's own test settles it: a parameter is a number a row is multiplied by. $h$ multiplies nothing; it sits in the argument of an exponential, which is a rewriting of a derivative. So the category has four parameters and two unit conversions, and a count of six would be a count in the wrong kind.
 
+## The Three Blocks Are Not Equidistant
+
+**The three spin blocks look alike and sit at three different distances from the display**, and a reader who assumes otherwise will mis-price every claim in the category.
+
+| Block | The carrier | Its distance from the display | What the display supplies |
+|---|---|---|---|
+| spin $\tfrac12$ | Dirac, one species | a projection, exactly | rows $13$–$24$, $26$, $30$–$38$ |
+| spin $1$ | Proca, massive | the free layer plus a charge | row $26$ for the massless case; the mass is free |
+| spin $0$ | Klein–Gordon | the free layer plus a charge | rows $5$, $6$ for the real case; the mass is free |
+
+**Only the spin-$\tfrac12$ block has a mass the display fixes.** Rows $30$–$38$ are nine fermion masses, set by the nine measured ones, and this category uses one of them. The vector mass is a free number once no vacuum fixes it, and the scalar's is free for the same reason: $4\pi^{2}\nu_m^{2}$ is a parameter of the free layer, and a free layer's parameter is exactly what has no row. **So two of the three masses are inputs the display never mentions, and calling all three "the display's masses" would be a category error with a numerical consequence** — it would suggest a prediction where there is a choice.
+
+**One row is absent from all three blocks, and its absence is what defines the category.** There is no $h\bar ff$ here. The display's nine Yukawa rows, $39$–$47$, are gone, because a theory with one fermion and one scalar has no Yukawa matrix to diagonalise and no vacuum expectation value to write it against. **The mass is a parameter in this category, not a condensate** — and that is the sharpest single difference between this corner and every corner above it, sharper than the loss of the generations, because the generations' loss removes rows that were already copies of each other while this loss removes the mechanism by which any mass in the display was ever generated.
+
 ## The Error Bar With No Truncation
 
 Every other case in this section satisfies a requirement this one cannot: a truncation with a size. [The Discipline of a Limit](the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html) makes that the first of four requirements, and Case 1 has no truncation to size. The section's answer is in [the eight corners table](the-eight-corners-in-one-table.html), whose Case 1 row reads: error, "the measurement's".
@@ -213,6 +227,34 @@ The table's shape is the finding: this category reproduces at six of the eight c
 
 One refusal is subtler and belongs in the table's foot. The category cannot reproduce *the measurement of anything the projection removed*, and that is not a case at all: it is a scope. A reader should read "cannot reproduce the muon moment" as "the muon is not in this theory", and "cannot reproduce the running above $2m_e$" as "there is no second species to run past" — the first is a row, the second is a threshold, and neither is an inaccuracy.
 
+## Three Grades of a Property, and the One Line the Framework Consistently Cannot Cross
+
+The two tables above grade **rows** of a Lagrangian. This section grades **properties of a particle**, and it uses a different instrument with three values. It is worth having because the two vocabularies are constantly confused, and because the three grades turn out to sort along a single line.
+
+**The three grades.**
+
+- **Derived.** The algebra and the equation force it, and the derivation can be pointed at. Test: name the step where the algebra did the work. Spin-$\tfrac12$ passes — $\mathbb{B}\cong M_2(\mathbb{C})$, one irreducible action on a space of dimension two.
+- **Represented.** The algebra supplies the **slot** and cannot supply the **number**. Test: replace the number by a letter; if every claim survives, it was represented. The mass value and the charge value pass this test, which is why no amount of algebra removes them.
+- **Outside.** There is no slot at all — not a number missing but a **structure** missing. Test: does the vocabulary even exist? The anomalous moment and the $V-A$ chiral coupling fail it: nothing in $\mathbb{B}$ or in the Dirac equation is about them.
+
+**The line the framework does not cross is the line between a form and a value.** Every item that grades *Derived* is a **form**: a representation, a conservation law, a coupling structure, a sign pattern. Every item that grades *Represented* is a **number**: $m_e$, $e$, the quantum $\frac{h}{4\pi}$. The pattern is not a coincidence of this list, and the reason is one sentence: **an algebraic identity contains no numbers.** The algebra can say *which* slot a number occupies, what its sign must be, and what it multiplies — and it can never say what the number is, because the number is not in it.
+
+Three instances, and they are the same instance three times.
+
+| Property | Form, which is derived | Value, which is represented |
+|---|---|---|
+| spin | the two-dimensional representation; the half-integer weight | the magnitude $\frac{h}{4\pi}$ |
+| current | that $\tilde J_\Phi\in\mathbb{B}_\Phi$ and $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J_\Phi)=0$ | the charge $e$ and its sign |
+| mass | that the mass term couples the two chirality values **off-diagonally**, as the unique Lorentz-invariant such coupling | $m_e$ |
+
+**The mass row is the sharpest, and it is the one usually mis-stated.** "Mass is an input" is true of the number and false of the structure. The framework does derive that a mass term must be a left multiplication acting off-diagonally on the two chiral values, and that it is the only term that does so; it derives the *shape* of the mass and then writes a letter in it. A reader who hears "mass is not derived" will conclude the framework has nothing to say about mass, which is the opposite of the truth.
+
+**A fourth grade exists and the corpus should name it, because most of its successes sit there: derived *conditionally*.** Tree-level $g=2$ is not *Derived* in the strict sense, and calling it so overstates. It follows from the mass term **together with minimal coupling**, and minimal coupling is itself an input: the algebra provides a home for a connection and, as the minimal-coupling article says plainly, *does not provide a reason for a connection to exist*. So the honest grade is **derived, given that the interaction is minimal** — a statement about the algebra's consistency with a physically chosen interaction, not a prediction of that interaction.
+
+**Why this matters for the table.** A table with three columns and no conditional grade must put $g=2$ in *Derived*, and then the framework appears to predict a number it does not predict. **The conditional grade is the difference between a framework that derives its interactions and one that derives consequences of chosen interactions**, and the corpus is the second kind. That is not a weakness; it is a fact about what the framework is, and a reader who is not told it will over-read every "derived" in the corpus.
+
+**And the one property that is *Outside* for a structural reason, which is the deepest entry in the list.** *Anything that would distinguish the electron from another spin-$\tfrac12$ field* has no grade but *Outside*, and the reason is not that a derivation is missing: **the algebra contains no discriminator.** Two spin-$\tfrac12$ fields of the same charge and mass are, for this framework, the same field written twice. So the framework derives QED for *a* spin-$\tfrac12$ field and cannot say which one it has. The three grades are therefore a partition of a particle's properties with one member conspicuously absent, and the absence is not a gap in a derivation — it is the statement that **the algebra's content is exhausted by a field's quantum numbers**, which is exactly what a framework built on $M_2(\mathbb{C})$ should be expected to do.
+
 ## Checks
 
 1. The kind of move. No parameter varies; the field list does. Restriction, and the section's only move that is not a limit.
@@ -229,6 +271,9 @@ One refusal is subtler and belongs in the table's foot. The category cannot repr
 12. The chain. Four arrows, the first forced by the tower's blindness, the second by $e\le\min(g,g_{\mathrm Y})$, the third and fourth by discreteness.
 13. The order of the last two. They commute, so the category is a product of two independent restrictions.
 14. The reproduced cases. $2,3,4,5,7$; refused, $6$ and $8$.
+15. The grades of a property. Derived for forms — representation, conservation law, coupling structure; Represented for numbers — $m_e$, $e$, $\frac{h}{4\pi}$; Outside for structures the vocabulary lacks; and derived *conditionally* for $g=2$, which needs minimal coupling as an input.
+16. The line. An algebraic identity contains no numbers, so the framework derives forms and never values, in the three rows that are one row.
+17. The discriminator. Absent, and absent structurally: two spin-$\tfrac12$ fields of equal charge and mass are the same field to this algebra.
 
 ## Summary
 
@@ -238,11 +283,16 @@ The ledger is five rows kept with their constants ($2,5,19,26,36$), three borrow
 
 The error bar is the measurement's and not a ratio's, and it is accompanied by a scope that no precision recovers. The four requirements of the discipline survive with every numerical statement replaced by a list, and the category's checks are the other corners computed inside it. The chain of arrows is forced at every step, and the last two arrows commute, which is why the category is a product of its reductions and its articles factor without cross-terms.
 
+A property of a particle has one of three grades — derived, represented, outside — and the grades sort along a single line: **forms are derived and values are represented**, because an algebraic identity contains no numbers. Spin's representation is derived and its magnitude is not; the current's conservation is derived and its charge is not; the mass's off-diagonal coupling structure is derived and $m_e$ is not. Tree-level $g=2$ belongs to a fourth grade, **derived conditionally**, since it needs minimal coupling as an input. And what would tell one spin-$\tfrac12$ field from another is absent structurally, not by omission: the algebra contains no discriminator.
+
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
 | restriction | the move that cuts the field list and frees no parameter; this category's |
+| derived | a property the algebra and the equation force, with the step nameable |
+| represented | a property whose slot the algebra fixes and whose number it cannot supply |
+| outside | a property for which the framework has no vocabulary at all |
 | specialisation | the move that sets a parameter, changing the count; de-gauging and the projection |
 | expansion | the move that stops a series; the six coordinates |
 | $49$ | the census's rows, $47$ invariant plus the two Proca rows |
@@ -252,7 +302,7 @@ The error bar is the measurement's and not a ratio's, and it is accompanied by a
 
 ## Further Reading
 
-- [Relativistic Quantum Theory as a Particular Case of the SMEFT Lagrangian](relativistic-quantum-theory-as-a-particular-case-of-the-smeft-lagrangian-the-corner-with-nothing-cut-the-four-quadrants-and-the-union-of-two-parents.html). The category's own account of its placement: the four quadrants and the two parents.
+- [The Eight Corners in One Table](the-eight-corners-in-one-table.html). The placement of this category among the four quadrants and the two parents is the section above; the table is the corpus's single statement of it.
 - [The Census in One Display](the-complete-lagrangian-density-of-the-standard-model.html). The forty-nine rows this ledger is counted against, and the rule that a row not in it is not a piece.
 - [De-Gauging: Nineteen Parameters to Ten](the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html). The first specialisation, and the Proca mass that becomes free.
 - [The Electromagnetic Projection](the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html). The second specialisation, whose twenty rows this ledger reads one species at a time.

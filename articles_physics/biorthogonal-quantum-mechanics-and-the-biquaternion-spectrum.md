@@ -261,5 +261,5 @@ No dynamics, no arrow of time and no preferred metric are supplied. The article 
 - [The Operators of the Algebra](the-operators-of-the-algebra.html), for the matrix model used throughout.
 - [Exceptional Points and the Nilpotent Regime in the Biquaternion Spectrum](exceptional-points-and-the-nilpotent-regime-in-the-biquaternion-spectrum.html), for the degenerate limit of the two bases.
 - [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), for the Hermitian state space and the Born rule.
-- [The Measurement Problem in Algebraic Form](the-measurement-problem-in-algebraic-form.html), for the measurement postulate that this article does not derive.
+- [The Measurement Problem in Algebraic Form](decoherence-as-idempotent-projection.html), for the measurement postulate that this article does not derive.
 - [Quantum Channels and the Reversible/Irreversible Dichotomy](quantum-channels-and-the-reversible-irreversible-dichotomy.html), for the dynamics that a non-normal generator would have to supply.

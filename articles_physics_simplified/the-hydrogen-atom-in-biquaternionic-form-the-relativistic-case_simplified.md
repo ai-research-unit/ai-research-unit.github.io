@@ -17,15 +17,31 @@ Non-relativistically the Hamiltonian is $\tilde H_\Psi=h_te_t$, a scalar multipl
 
 The total angular momentum is the sum $\tilde S_{\Psi,\mathrm{tot},k}=L_{\mathrm{orb},k}e_t+\tilde S_{\Psi,k}$, and because the two parts commute and each satisfies the angular-momentum algebra so does the sum, $[\tilde S_{\Psi,\mathrm{tot},i},\tilde S_{\Psi,\mathrm{tot},j}]=i\frac{h}{2\pi}\epsilon_{\imath\jmath\ell}\tilde S_{\Psi,\mathrm{tot},k}$, with the Casimir taking $\frac{h^{2}}{4\pi^{2}}s_{\mathrm{tot}}(s_{\mathrm{tot}}+1)$ on the coupled states and the branches $s_{\mathrm{tot}}=l\pm\tfrac12$ for $l\ge1$ and $s_{\mathrm{tot}}=\tfrac12$ for $l=0$. The relativistic Coulomb eigenstates are the coupled states $|n,l,s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$ built with the Clebsch–Gordan coefficients of $\tfrac12\otimes l$; the good labels are $n$, $s_{\mathrm{tot}}$, $s_{\mathrm{tot},z}$ together with the parity, with ranges $s_{\mathrm{tot}}=\tfrac12,\tfrac32,\dots,n-\tfrac12$ and $s_{\mathrm{tot},z}=-s_{\mathrm{tot}},\dots,+s_{\mathrm{tot}}$; $l$ is not among them. What the relativistic treatment breaks is the degeneracy across different $s_{\mathrm{tot}}$ at fixed $n$, not the degeneracy inside a pair, which is the Coulomb accident surviving as the two $l$ values at fixed $s_{\mathrm{tot}}$.
 
-### 3. The exact spectrum, transcribed
+### 3. The total Casimir is not a scalar — that is the slot split made visible
+
+$L_{\mathrm{orb},k}$ is a real scalar and so occupies the $e_t$ slot; $\tilde S_{\Psi,k}=\frac{h}{4\pi}i\vec e_{\imath}$ is a vector and occupies a vector slot. The sum is Hermitian because each summand is.
+
+The pure-spin Casimir is a **number in the algebra**: $\tilde S_{\Psi}^{2}=\frac{3h^{2}}{16\pi^{2}}e_t$, a scalar multiple of the identity, hence central in $\mathbb{B}$ strictly — it commutes with every element, not merely with the three spin operators. Adding orbital angular momentum destroys that:
+
+$$
+\tilde S_{\Psi,\mathrm{tot}}^{2}=\Bigl(L^{2}+\frac{3h^{2}}{16\pi^{2}}\Bigr)e_t+i\,\frac{h}{2\pi}\sum_{\imath}L_{\mathrm{orb},k}\vec e_{\imath},
+$$
+
+because the cross terms $2\sum_\imath(L_{\mathrm{orb},k}e_t)\tilde S_{\Psi,k}$ do not cancel. The total Casimir acquires a **vector part proportional to the spin–orbit operator**, so it is central only in the enveloping algebra of the rotation group on the coupled space, not in $\mathbb{B}$.
+
+**"Central" has two meanings in this corpus and only one of them is algebraic.** A scalar multiple of $e_t$ is central in the algebra; an operator commuting with a chosen set of generators is central only relative to that set. The biquaternion setting makes the difference a **slot count**, which a matrix formulation hides.
+
+**The spin–orbit eigenvalues.** $\vec L\cdot\vec S\to\frac{h^{2}}{8\pi^{2}}\bigl[s_{\mathrm{tot}}(s_{\mathrm{tot}}+1)-l(l+1)-\tfrac34\bigr]$, giving $+\frac{h^{2}l}{8\pi^{2}}$ for $s_{\mathrm{tot}}=l+\tfrac12$ and $-\frac{h^{2}(l+1)}{8\pi^{2}}$ for $s_{\mathrm{tot}}=l-\tfrac12$: the sign is the branch, the magnitude is $l$.
+
+### 4. The exact spectrum, transcribed
 
 $E_{ns_{\mathrm{tot}}}=mc^{2}[1+\frac{(\mathfrak Z\alpha)^{2}}{(n-\delta_{s_{\mathrm{tot}}})^{2}}]^{-1/2}$ with $\delta_{s_{\mathrm{tot}}}=s_{\mathrm{tot}}+\tfrac12-\sqrt{(s_{\mathrm{tot}}+\tfrac12)^{2}-(\mathfrak Z\alpha)^{2}}$, depending on $n$ and $s_{\mathrm{tot}}$ only. The formula is the standard exact Dirac–Coulomb result, quoted and not derived here, and it is not derived anywhere in the corpus from the algebra's own equation; its domain requires $\mathfrak Z\alpha<s_{\mathrm{tot}}+\tfrac12$, since otherwise the square root is imaginary, and at the endpoint the lowest state of that $s_{\mathrm{tot}}$ returns $E=0$, which is not the lower continuum — the free gap is $(-mc^{2},mc^{2})$, so $E=0$ lies halfway across it. Expanding in $(\mathfrak Z\alpha)^{2}$ gives $E_{ns_{\mathrm{tot}}}=mc^{2}-\frac{mc^{2}(\mathfrak Z\alpha)^{2}}{2n^{2}}-\frac{mc^{2}(\mathfrak Z\alpha)^{4}}{2n^{3}}(\frac{1}{s_{\mathrm{tot}}+1/2}-\frac{3}{4n})+O((\mathfrak Z\alpha)^{6})$: the leading term is the non-relativistic $E_n=-\frac{m\kappa^{2}}{2\frac{h^{2}}{4\pi^{2}}n^{2}}=-\frac{mc^{2}(\mathfrak Z\alpha)^{2}}{2n^{2}}$ and the next is the fine-structure shift $\delta E_{\mathrm{fs}}=-\frac{mc^{2}(\mathfrak Z\alpha)^{4}}{2n^{3}}(\frac{1}{s_{\mathrm{tot}}+1/2}-\frac{3}{4n})$, whose $s_{\mathrm{tot}}$-dependence is the $l$-splitting read off the exact formula; the expansion was recomputed exactly in rational arithmetic for every $n\le6$ and every allowed $s_{\mathrm{tot}}$. The total state count at each $n$ is unchanged and only redistributed, $2\sum_{s_{\mathrm{tot}}=1/2}^{n-3/2}(2s_{\mathrm{tot}}+1)+(2(n-\tfrac12)+1)=2n^{2}$, verified for $n\le6$. The fine-structure shift decomposes into three physical contributions — the relativistic kinetic correction, the spin–orbit term and the Darwin term — which the companion exercise obtains from the Foldy–Wouthuysen reduction.
 
-### 4. Minimal coupling and the finite basis
+### 5. Minimal coupling and the finite basis
 
 The Coulomb field is introduced by minimal coupling into the linear, chirality-off-diagonal mass pair, and the coupled massive equation is exactly covariant, the central phase passing through the mass pair; the potential is the static point-nucleus case $\vec A=0$ with $\xi_{\mathrm{scl}}=\frac{\mathfrak Ze}{4\pi\epsilon_0r}$, so the potential energy of a charge $ϙ$ is $ϙ\xi_{\mathrm{scl}}=-\frac{\kappa}{r}$. A numerical realization needs a finite basis, which the corpus does not carry, and the framework puts one condition on it: the kinetic balance $\tilde\Xi_{\mathrm{sml}}=\frac{1}{2mc}\sum_\imath\pi_\imath\vec e_\imath\tilde\Xi_{\mathrm{lar}}\vec e_z+O(c^{-3})$, with a magnetic balance and the phase of the basis forced by the covariance identity. The condition supplies the basis, not the solution: it gives no radial function, no orbital dynamics and no value for $\kappa$ or $\alpha$, and the radial Dirac–Coulomb solution inside the algebra remains unwritten; what it does give is that the transcription, once discretized, carries the framework's non-relativistic relation and its covariance by construction.
 
-### 5. The accounting
+### 6. The accounting
 
 | feature | status |
 | --- | --- |
@@ -59,4 +75,4 @@ The relativistic hydrogen atom in biquaternion form is the Dirac–Coulomb probl
 
 - The operator-frame reading of the equation in basis operators, the full balance derivation, the legacy Pauli gamma section, the notation table, the further-reading list, the eight open questions in full and the sixteen-row accounting table.
 
-Kept: the claim; the symbol list; the Hamiltonian's vector part with the spin–orbit commutators and the removal of $l$; the good quantum numbers; the exact spectrum with its domain, endpoint remark, fine structure and $2n^{2}$ count; minimal coupling with the kinetic balance; and the condensed accounting with the open questions.
+Kept: the claim; the symbol list; the Hamiltonian's vector part with the spin–orbit commutators and the removal of $l$; the good quantum numbers; the slot split and the total Casimir's vector part, with the two senses of "central" and the spin–orbit eigenvalues; the exact spectrum with its domain, endpoint remark, fine structure and $2n^{2}$ count; minimal coupling with the kinetic balance; and the condensed accounting with the open questions.

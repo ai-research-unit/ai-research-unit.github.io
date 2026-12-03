@@ -17,25 +17,37 @@ In the constant setting the action is $S[\tilde\Xi,\tilde\Xi^{*}]=\int\mathrm{d}
 
 On the central class, $\theta_{\mathrm{rpd}}=0$ and $\tilde u_{\mathrm r}=\varepsilon e_t$, so the word has three parameters and the kinetic term is $-\frac{h}{2\pi}\varrho^{2}\dot\theta_{\mathrm{pha}}$; the action becomes Madelung's $\mathcal L_{\mathrm{fl}}=-\rho_{\mathrm{num}}(\partial_{t'}S_{\tilde\Xi}+\frac{(\vec\nabla_\Phi S_{\tilde\Xi})^{2}}{2m}+V)-\frac{hc}{8\pi^{2}\nu_m}(\vec\nabla_\Phi\varrho)^{2}$, which is cited, not re-derived. On the general word all four factors appear: $L=-\frac{h}{2\pi}\varrho^{2}\cosh\theta_{\mathrm{rpd}}\dot\theta_{\mathrm{pha}}+\frac{h}{4\pi}\varrho^{2}\sinh\theta_{\mathrm{rpd}}(\vec\Omega\cdot\vec u_{\mathrm b})-\varrho^{2}V$, and the cross term is the part the central class cannot show.
 
-### 3. The phase's equation is continuity
+### 3. The fluid Lagrangian, and what its gradient term is
+
+$-\rho_{\mathrm{num}}(\partial_{t'}S+(\vec\nabla S)^{2}/2m+V)-\frac{hc}{8\pi^{2}\nu_m}(\vec\nabla\varrho)^{2}$: four terms, and **the gradient's coefficient is fixed by the mass alone**, so it is not a coupling one could switch off. **Two absences**: no term in $\dot\varrho$ (the density has no inertia) and none in $\vec\nabla\theta$ outside the square.
+
+**The quantum potential is the functional derivative of the gradient energy**: with $\mathcal E_{\mathrm{gr}}[\rho_{\mathrm{num}}]=-\frac{hc}{32\pi^{2}\nu_m}\int\sum(\partial_\imath\rho_{\mathrm{num}})^{2}/\rho_{\mathrm{num}}$, one integration by parts gives $\delta\mathcal E_{\mathrm{gr}}/\delta\rho_{\mathrm{num}}=Q$ where $Q=-\frac{h^{2}}{4\pi^{2}}\Delta\varrho/(2m\varrho)$. Three readings: $Q$ is a **chemical potential** (energy cost of one more particle at fixed volume, a property of the medium that vanishes at uniform density), **not a potential** given from outside; the **quantum stress is that functional's stress read as a pressure**; and the fluid is **Korteweg, not Euler**, because its stress depends on density gradients.
+
+**And the mass current cannot see $Q$.** It is $\partial\mathcal L/\partial(\partial S)$, so no term in $\varrho$ alone can enter it, however large: it would take a term mixing $\partial S$ with $\varrho$, and the box has none. **Translation invariance sees both terms**, so the quantum potential is a stress and not a flow.
+
+### 4. One functional in three charts, failing in the same place
+
+The element, polar and fluid actions are **one functional in three coordinate systems**; each is kept for what it alone shows — the algebra's symmetry, the count of constraints, the medium's interpretation. And the word is a bijection onto the $N$-regular elements, not the algebra: at $\varrho=0$ the phase is undefined, so the **chart** fails while **the action does not**. Same set, two languages, no disagreement beyond where the description stops.
+
+### 5. The phase's equation is continuity
 
 Varying $\theta_{\mathrm{pha}}$ by the Euler–Lagrange equation $\partial_{t'}\frac{\partial\mathcal L}{\partial(\partial_{t'}\theta_{\mathrm{pha}})}+\sum_\imath\partial_\imath\frac{\partial\mathcal L}{\partial(\partial_\imath\theta_{\mathrm{pha}})}=0$ gives, on the central class, $\partial_{t'}\rho_{\mathrm{num}}+\vec\nabla_\Phi\cdot(\rho_{\mathrm{num}}\vec v)=0$ with $\vec v=\frac{\vec\nabla_\Phi S_{\tilde\Xi}}{m}$. Three warrants: it is one coordinate's equation and not a combination — the equation route obtains continuity by multiplying the wave equation by $\tilde\Xi^{*}$ and subtracting, a construction, whereas here nothing is constructed. It does not use the frame's equations: it contains $\varrho$, $\theta_{\mathrm{rpd}}$ and $\vec u_{\mathrm b}$ only as coefficients, with no uncontracted derivative of them, so it is compatible with any frame. And the conserved object is not $\varrho^{2}$ on the general word: it is the phase momentum $-\frac{h}{2\pi}\varrho^{2}\cosh\theta_{\mathrm{rpd}}=-\frac{h}{2\pi}\rho_{\mathrm{chg}}$, the charge density; the two coincide only on the central class, up to normalisation. The coefficient of the phase's rate is $p_{\theta_{\mathrm{pha}}}=-\frac{h}{2\pi}\rho_{\mathrm{chg}}$.
 
-### 4. The scale's equation is guidance
+### 6. The scale's equation is guidance
 
 Varying $\varrho$ on the central class gives the quantum Hamilton–Jacobi equation $\partial_{t'}S_{\tilde\Xi}+\frac{(\vec\nabla_\Phi S_{\tilde\Xi})^{2}}{2m}+V+Q=0$ with $Q=-\frac{h^{2}}{4\pi^{2}}\frac{\Delta_\Phi\varrho}{2m\varrho}$. The derivation is one line and it is where $Q$ comes from: the gradient energy is quadratic in $\vec\nabla_\Phi\varrho$, so its variation produces a divergence. The objection — that varying a density gives a density equation and not a guidance equation, since it contains no trajectory — is answered by the fact that the guidance equation is a statement about the phase's gradient, which is the flow velocity, and the density equation fixes that gradient. On the general word the quantum potential keeps the Laplacian and the frame adds nothing to it; the frame enters the guidance only through $V$, and since $V$ depends on $\theta_{\mathrm{rpd}}$ and $\vec u_{\mathrm b}$, the pair does not close without the frame's equations.
 
-### 5. Four frame coordinates are not transported
+### 7. Four frame coordinates are not transported
 
 Of the eight coordinates only the phase's rate appears in the action, so the four frame momenta $p_\varrho$ and the frame's others vanish identically in the constant setting: a coordinate whose momentum vanishes is a coordinate the action does not transport. The fluid's density and phase are transported; the frame's orientation is not, so the frame is not a fluid variable, and the system has four primary constraints that are second class. This is a statement about the chart, not the field: a first-order action has one rate per coordinate at most, and the constraints are the price of writing the field's first-order form. The fluid does nothing with them, and that is the point — its two equations are the two coordinates whose momenta do not vanish. Contrast the rungs above: at the Klein–Gordon rung the action is second order, no momentum vanishes, and the count of equations equals the count of coordinates; at the spinor rung the action is first order again. Noether: translation invariance gives the stress, phase invariance gives the current — the charge being $-\frac{h}{2\pi}\rho_{\mathrm{chg}}$ — and there is no separate spin current, because the rotor's momentum vanishes, so the action supplies no conserved spin. The one frame statement the fluid uses: the flow's velocity is the boost's direction and the rapidity is the flow's Lorentz factor.
 
-### 6. The viscosity bar does not transfer, but inviscidity survives
+### 8. The viscosity bar does not transfer, but inviscidity survives
 
 The spin-zero fluid bars viscosity *structurally*: $\Box_\Phi$ is second order and even in time with a real coefficient, so a first-order, reversal-odd dissipative term cannot exist.
 
 **That argument has nothing to say here**, because first order in time is what this equation *is* — it is the reason the Hessian is degenerate and four momenta vanish. What survives is reversibility under the **anti-linear** involution $\mathcal{T}:\tilde\Xi(r'_t)\mapsto\tilde\Xi^{*}(-r'_t)$, which reverses time only by reversing the complex structure at the same time. A dissipative term is not invariant under it, so the fluid is inviscid — but the bar is in the complex structure, not in the order of the operator. "The algebra bars viscosity at every rung" would be false as stated; "this fluid is inviscid because its only reversible structure is anti-linear" is the correct, rung-local statement.
 
-### 7. Three things the first-order equation no longer has
+### 9. Three things the first-order equation no longer has
 
 | second-order rung | this rung |
 |---|---|

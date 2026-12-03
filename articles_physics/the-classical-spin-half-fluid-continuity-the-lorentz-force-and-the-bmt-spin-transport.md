@@ -49,6 +49,21 @@ The spin's magnitude is fixed and its direction is the rotor's. The factor $h/4\
 
 The density is a scalar and the spin is a vector. The density's bracket is the phase's and the spin's is the rotor's; **the two are independent**, which is why the fluid has a continuity equation and a precession equation and no equation mixing them at order one.
 
+
+## What the Coupling Can Reach, at This Rung
+
+**The type argument, in one paragraph.** The word's logarithmic derivative splits into four brackets of four irreducible types — real central (density), central imaginary (phase, hence momentum), Hermitian (boost, hence rapidity and axis), real vector part (rotor, hence spin). Minimal coupling adds a **central** element, which is a combination of the first two types, and multiplication by a central element preserves type. So the connection reaches the phase and the boost and **cannot reach the density or the rotor**, at every order and every field strength. [The Electrodynamic Fluid](the-electrodynamic-fluid-three-charts-and-the-multi-fluid-rule.html) states the general form across the three carrier charts; this section reads it at this rung.
+
+**What it explains here, and nothing in §*The Velocity Transport* or §*The Spin Transport* does.**
+
+- **The Lorentz force is a force and not a torque.** The momentum balance gains $-ϙF_{\imath\jmath}J_{\jmath}$ and the spin term is the free one's; a torque would be a term in the rotor bracket, which is closed. **The magnetic moment is not a rotor rotation in this chart**, and a reader expecting Larmor precession written as a rotor equation will not find it — the absence is structural, not an omission.
+- **The spin's kinematics is exact and coupling-blind.** The direction $\hat s$ is a function of the rotor alone, and a central phase cannot touch the rotor; the coupling does not weaken that.
+- **The BMT equation is an addition, and visibly so.** §*The Spin Transport* has precession in the rotor's equation, and that is possible only because the BMT term is **non-central**. A term in the rotor bracket is the chart's definition of a non-minimal coupling, which is why the moment and the transport law arrive as additions rather than as consequences of minimal coupling.
+- **Thomas precession is a composition, not a torque.** The field curves the boost and the spin's transport follows the boost's; the observed precession is the rotor's own rate composed with the frame's transport.
+
+**What this buys for the open questions.** The shear and the rotor's transport cannot be reached by any abelian connection, so the open items in §*Open Questions* are **not waiting on a better calculation**: they are waiting on a non-central coupling, which the abelian construction does not contain. **A fluid whose closure could be bought with a coupling would be a fluid whose degrees of freedom were not its own**; this one's are.
+
+
 ## Continuity
 
 The phase's equation is the current's conservation.
@@ -154,6 +169,8 @@ No generic solution is known. The charged flow's trajectories and the spin's pre
 **The shear.** The deviatoric stress depends on the momentum's spread and not on the fluid's variables. Whether the classical band admits a closure for it is not known.
 
 **The parent's claim.** [The polar companion](spin-half-fluid-equations-from-the-dirac-polar-action.html) states that the spin-half rung has no independent acceleration law. Whether the order-one Lorentz force is that statement's limit or a separate equation is not settled here.
+
+**Why no coupling closes it.** §*What the Coupling Can Reach, at This Rung* gives the reason the shear and the rotor cannot be reached by any abelian connection: the connection is central and the missing terms are not. The open items are therefore **not waiting on a better calculation**; they are waiting on a non-central coupling, which the abelian construction does not contain.
 
 ## Summary
 

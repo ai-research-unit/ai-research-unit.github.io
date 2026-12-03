@@ -234,6 +234,39 @@ For a spin in a magnetic field with an easy-axis anisotropy the classical ground
 
 **What the algebra does not supply.** The Hamiltonian, the magnetic field and the initial and final states are external data. The path integral is a representation of the dynamics, not a substitute for the dynamics.
 
+### Why the Phase's Imaginary Unit Must Be Central, and a Quaternion Unit Cannot Serve
+
+**A path contributes a phase, and the phase needs a root of $-1$ to be written. The algebra has two kinds of root and only one kind works, for three reasons that a spin path integral makes concrete.**
+
+The roots of $-1$ in $\mathbb{B}$ are $\pm i$ on the one hand and the unit pure real quaternions $\vec u$ (of which $\vec e_x,\vec e_y,\vec e_z$ are the coordinate cases) on the other. Writing the weight of a path with a non-central root $J=\vec u$ gives $\exp(\frac{2\pi J S}{h})$, a unit real quaternion.
+
+**First, the generator need not be anti-Hermitian, so the evolution need not preserve the norm.** With $i$ the generator $-\frac{2\pi i H}{h}$ is anti-Hermitian and the flow is $*$-unitary. With $J$ it is anti-Hermitian only if $J$ commutes with $\tilde H_\Psi$. Take $J=\vec e_z$ and $\tilde H_\Psi=i\vec e_x$: then using $\vec e_z\vec e_x=\vec e_y$,
+
+$$
+J\tilde H_\Psi=\vec e_z(i\vec e_x)=i\,\vec e_y,
+$$
+
+which is Hermitian, not anti-Hermitian, since $(i\vec e_y)^{*}=i\vec e_y$. At the time where the exponent is $-\tfrac{i\pi}{2}\vec e_y$,
+
+$$
+\tilde U_{\mathrm{lor}}{}^{*}\tilde U_{\mathrm{lor}}=\exp(-i\pi\vec e_y)=\cosh(\pi)\,e_t-i\sinh(\pi)\,\vec e_y\neq e_t,
+$$
+
+so the norm is not preserved — and $\cosh\pi\approx11.59$ is not a small error.
+
+**Second, and this is the one specific to the path integral: the phase is not global.** A path is supposed to contribute *one* phase, shared by every component of the state. A non-central root produces a **relative** phase instead. Even where a fixed $J$ does give a $*$-unitary one-parameter group — as $J=\vec e_z$ does — the phase is not shared by the two spin components. Under $\vec e_\imath\mapsto-i\sigma_\imath$ the rotation by a real angle $\theta$ about that axis maps to
+
+$$
+\exp(\vec e_z\theta)\;\longmapsto\;\cos\theta\,I_2-i\sin\theta\,\sigma_3
+=\operatorname{diag}\bigl(e^{-i\theta},\,e^{+i\theta}\bigr),
+$$
+
+which multiplies the two components by **opposite** phases. That is a spin rotation, not a phase: it moves the state on the Bloch sphere instead of leaving it in its ray. A genuinely global phase must be central, and in the centre the roots of $-1$ are exactly $\pm i$ — the choice is not a freedom but the only option.
+
+**Third, the choice would be extra input.** The central imaginary is supplied by the algebra: $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ contains $\mathbb{C}$ by construction. A real non-central root is a *point of the Bloch sphere*, so using one fixes a preferred spin axis that the algebra does not supply — the same observation Adler's quaternionic quantum mechanics makes when it has to choose a complex structure as additional input.
+
+**An honest qualification, so the argument is not overstated.** A *fixed* non-central root does not destroy interference: two paths with phases $\exp(\frac{2\pi J S_1}{h})$ and $\exp(\frac{2\pi J S_2}{h})$ still combine to $2\cos(\frac{\delta S}{h/2\pi})$ times a unit element of the plane $\operatorname{span}\{e_t,J\}$. What fails is **canonicity and uniformity** — the phase lives in a chosen complex plane rather than in the centre, the amplitude is a quaternion rather than a complex number, and the plane is an extra input. The reason the failure matters more here than in the Schrödinger equation is the one the second argument gives: in a path integral the phase is summed over *all* paths, and a per-path phase that is really a spin rotation is not a phase the sum can be taken of.
+
 ## Open Questions
 
 1. **The path integral on the double cover.** The spinor integral has a redundancy — the overall phase — and the coherent-state integral fixes it by projection. Is there a first-principles derivation of the Wess–Zumino term as the connection of this redundancy, in the algebra's language?

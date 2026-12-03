@@ -101,6 +101,17 @@ $$
 
 **The complex doublet, carefully.** Four real components, which for a pseudo-real fundamental form two real doublets of real dimension two and index $T=\frac12$ each: $T_Sn_s=2\cdot\frac12=1$. It is neither $2$ (four real components, each taken to carry index $\frac12$) nor $\frac12$ (the complex doublet taken as one real field). The check is the Standard Model's $\mathrm{SU}(2)$ coefficient below, which comes out at $\frac{19}{6}$ only with $T_Sn_s=1$.
 
+**Two signs from two places, and only the product is physical.** A closed loop carries two independent signs and they are usually written as one. The first is **statistics**: a closed fermion loop takes a minus, a closed boson loop does not. The second is **spin**, entering as the trace over components: four with a sign $(-4)$ for the Dirac trace, one with a sign $(+1)$ for the scalar's. Their product is the number that reaches the coefficient.
+
+| carrier | statistics sign | spin sign | product |
+| --- | --- | --- | --- |
+| fermion | $-1$ | $-4$ | $+4$ |
+| real scalar | $+1$ | $+1$ | $+1$ |
+
+**The consequence is worth stating because it is the reason the matter sum is a sum.** The product is **positive for both**, so a fermion loop and a boson loop **add** and never cancel — a beta function's matter content is a signed sum of positive weights, and no assignment of a boson can subtract from a fermion's screening. **Statistics and spin are separately invisible**: nothing measures the minus of the fermion loop on its own, and the only place either could be seen separately is a process with one loop and no trace, which does not exist. Only the product is physical, and the product is the same sign twice.
+
+**And the $4:1$ ratio is the spin sign's magnitude, not the screening's.** The ratio of a Dirac's contribution to a complex scalar's is four, and the four is the trace's four components against the scalar's one — the statistics signs have cancelled in the ratio. So "a scalar screens a quarter as much" is a statement about the trace and not about the statistics, and the two facts that look like one are being kept apart here because the ratio is used as a check in several calculations that do not repeat the derivation.
+
 **Scalars screen, and by less than fermions.** A complex scalar contributes $-\frac13T$ where a Dirac contributes $-\frac43T$: the ratio is $4$. That ratio is why the corpus's sixteen-component scalar moves $b_0$ by only $\frac23$ while eight Weyl fields move it by $\frac83$, and it is the reason a scalar-heavy phase can remain asymptotically free where a fermion-heavy one cannot.
 
 ## Three Controls

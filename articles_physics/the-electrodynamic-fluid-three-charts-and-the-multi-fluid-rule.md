@@ -130,6 +130,43 @@ connection is a shift of the phase and the quantum term is built from the modulu
 scalar's guidance is the free guidance with the mechanical momentum substituted, and it is the fluid's version of the
 statement that minimal coupling shifts one slot and spares the others.
 
+
+## What the Connection Can Reach: Four Brackets and Four Types
+
+**The question the scalar paragraph leaves open.** §*The Connection* says that minimal coupling "shifts one slot and spares the others", and for the scalar chart that is one sentence: the connection moves the phase and leaves the modulus. The spin-half chart has four slots, not two, and the sentence becomes a **theorem with a reach** — which of the four the connection can write in, and why no choice of the coupling's size or shape changes the answer.
+
+**The decomposition.** Divide the covariant derivative of the spin-half word $\tilde\Xi=\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ by the word. Every slot contributes one term, and every term lands in one of four brackets:
+
+$$
+\tilde\Xi^{-1}\tilde\nabla_{\imath}\tilde\Xi
+=\underbrace{\tfrac12\partial_{\imath}\ln\varrho^{2}}_{\text{real central}}
++\underbrace{i\partial_{\imath}\theta_{\mathrm{pha}}}_{\text{central imaginary}}
++\underbrace{\tilde u_{\mathrm r}^{-1}\bigl(\tilde U_{\Psi,\mathrm b}^{-1}\partial_{\imath}\tilde U_{\Psi,\mathrm b}\bigr)\tilde u_{\mathrm r}}_{\text{Hermitian}}
++\underbrace{\tilde u_{\mathrm r}^{-1}\partial_{\imath}\tilde u_{\mathrm r}}_{\text{real vector part}} .
+$$
+
+**The four types are irreducible, and central multiplication preserves type.** The four brackets are the four types of an element: real central scalar, central imaginary, Hermitian, real vector part. Minimal coupling adds $\frac{2\pi iϙ}{h}\tilde A_\Phi$ — central imaginary in the temporal slot, Hermitian in the spatial ones — and a central element is a combination of the first two types. Multiplication by it maps each bracket into a bracket of the **same** type. So:
+
+| bracket | type | can the connection reach it? | what it carries |
+|---|---|---|---|
+| $\tfrac12\partial_{\imath}\ln\varrho^{2}$ | real central | no | the density |
+| $i\partial_{\imath}\theta_{\mathrm{pha}}$ | central imaginary | yes — the temporal slot | the momentum |
+| boost | Hermitian | yes — the spatial slots | the rapidity and the axis |
+| rotor | real vector part | **no** | **the spin direction** |
+
+**The reach of a coupling is fixed by types, not by its magnitude**, and this is the general form of the scalar chart's remark: the scalar has two brackets and the connection reaches one; the spin-half chart has four and it reaches two; the vector chart's scale bracket is a real central scalar, which the connection reaches in the temporal slot only through the phase. **A central connection can move exactly the brackets whose type it can supply, and it can supply two of the four.**
+
+**The spin-half reading, which is the row's content.** Because the rotor's bracket is closed to a central connection:
+
+- **The charge adds a force and no direct torque.** The momentum balance gains $-ϙF_{\imath\jmath}J_{\jmath}$; a torque would have to be a term in the rotor bracket, and there is none. In the polar chart the magnetic moment is **not** a rotor rotation.
+- **The spin direction is coupling-blind.** A central multiplication cannot reach inside $\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ to change one factor and not the other, so the spin's kinematics — its direction as a function of the rotor alone — survives the coupling intact. This is stronger than "the coupling is small": it holds at every order and every field strength.
+- **Every observed precession is a composition.** The field curves the boost and the spin is transported by the boost; what the laboratory calls precession is the rotor's own rate composed with the frame's transport — Thomas precession — and not a torque applied to the spin.
+- **No abelian coupling closes the spin-half chart.** If the missing closure were about the brackets the connection reaches, a longer equation might supply it; it is about the rotor's transport, and **a longer equation in the reachable brackets cannot constrain the unreachable ones.** The coupling adds no fifth bracket.
+
+**What is added, and why the additions are visible as additions.** Spin precession in a field is real, and it enters as the BMT transport and as the anomalous moment. Both are **non-central** insertions — that is exactly why they can write in the rotor bracket where minimal coupling cannot. **A term in the rotor bracket is a statement that the coupling is not minimal**, and the structure of the chart makes that the definition rather than a diagnosis.
+
+**The multi-fluid rule is unaffected.** The three carriers share one connection, and the connection's reach is the same in all three charts: phase and boost. That is why one density and one flow per carrier couple through the same $A_\mu$, and why the rotor is untouched in every chart at once — the multi-fluid rule is a statement about the shared connection, and the type count is what makes the sharing exact.
+
 ## The Equations
 
 **The continuity equation.** $\partial_\mu j_\mu=0$ with $j_\mu=ϙ n v_\mu$. It is the current conservation, and

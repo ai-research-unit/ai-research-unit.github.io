@@ -54,7 +54,17 @@ Two entries look like losses and are not. $e$ survives the projection as a deriv
 
 And two constants appear that are not parameters at all: the action quantum $h$ enters the covariant derivative's phase $\frac{2\pi iq}{h}\tilde A_\Phi$ and the speed $c$ enters $\Box_\Phi$ — neither multiplies any row, and the census's own test settles it, a parameter being a number a row is multiplied by.
 
-### 4. The error bar with no truncation
+### 4. The three blocks are not equidistant
+
+| Block | Carrier | Distance from the display | What the display supplies |
+|---|---|---|---|
+| spin $\tfrac12$ | Dirac, one species | a projection, exactly | rows 13–24, 26, 30–38 |
+| spin 1 | Proca, massive | the free layer plus a charge | row 26 (massless case); mass is free |
+| spin 0 | Klein–Gordon | the free layer plus a charge | rows 5, 6 (real case); mass is free |
+
+**Only the fermion's mass is a display parameter.** The vector and scalar masses are free-layer numbers, which is what "has no row" means — so two of the three masses are inputs the display never mentions, and calling all three "the display's" would suggest a prediction where there is a choice. **One row is absent everywhere: no $h\bar ff$**, because one fermion and one scalar have no Yukawa matrix and no vacuum expectation value to write it against. **The mass here is a parameter, not a condensate** — the sharpest difference between this corner and every corner above it, since it removes the mechanism by which any display mass was generated.
+
+### 5. The error bar with no truncation
 
 Every other case in the section satisfies a requirement this one cannot: a truncation with a size. Here nothing was taken small, so the expansion error is zero and not small, and the honest statement is that the error is the measurement's — a statement that is not a compliment, since the category's predictions are limited from outside by the precision of $\alpha$, of $m_e$, of the masses that fix the units, so a category with no truncation error has an error entirely inherited.
 
@@ -66,7 +76,7 @@ $$
 
 The two are not interchangeable and the second is the one that gets forgotten: an error bar says how far a number may be wrong, a scope says which numbers exist.
 
-### 5. The chain, and why its order is forced
+### 6. The chain, and why its order is forced
 
 $$
 \mathcal{L}_{\mathrm{SMEFT}}\xrightarrow[p/\Lambda\to0]{\text{expansion}}\mathcal{L}^{(4)}\xrightarrow[\mathrm{U}(1)_{\mathrm{em}}]{\text{specialisation}}\mathcal{L}_{\mathrm{em}}\xrightarrow[\text{one species}]{\text{restriction}}\mathcal{L}_{\text{QED}}\xrightarrow[\text{three spins}]{\text{restriction}}\mathcal{L}_{\text{RQT}}
@@ -76,11 +86,29 @@ The first arrow is an expansion and must come first because the tower above dime
 
 The chain says something the two-parents picture does not: the category is the *unique* object at the end of a forced sequence, each arrow being the only move of its kind available at its step.
 
-### 6. What it reproduces and what it refuses
+### 7. What it reproduces and what it refuses
 
 The category reproduces $g=2$, the Dirac and Proca dispersions and the classical field equations at Case 2; the fine and hyperfine structure, the Lamb shift and $a_e$ at Case 4; the Bohr spectrum at Case 3; the fluid equations at Case 7; and the eikonal and optical metric at Case 5 — six of the eight cases. It refuses the $W$ and $Z$ resonances (rows 3, 4, 27–29 absent), the running of $\alpha$ above $2m_e$ (one species), the Lamb shift's hadronic part (row 25 absent), the muon moment (rows 20 and 37 absent), $\theta_W$, $V_{\mathrm{CKM}}$ and $\theta_{\mathrm{QCD}}$ (carriers gone), any hadron or confined object (rows 1 and 25 absent), and gravitation (no spin-2 carrier).
 
 Cases 6 and 8 are refused because they are the non-abelian cases — the derivative cut into the Fermi theory needs rows 27–29 and the large-coupling corner needs row 1 and the $\theta$ term — and every other refusal is a species or a generation and not a case. The subtlest refusal is a scope rather than a case: "cannot reproduce the muon moment" should be read as "the muon is not in this theory", and "cannot reproduce the running above $2m_e$" as "there is no second species to run past".
+
+### 8. Three grades of a property, and the line the framework cannot cross
+
+**The two tables above grade rows; this grades a property of a particle**, with three values. **Derived**: the algebra and the equation force it and the step is nameable (spin-$\tfrac12$, from $\mathbb{B}\cong M_2(\mathbb{C})$). **Represented**: the algebra fixes the *slot* and cannot supply the *number* — test: replace the number by a letter and every claim survives. **Outside**: no slot at all, not a number missing but a structure (the anomalous moment, the $V-A$ coupling).
+
+**The grades sort along one line.** Every *derived* item is a **form** — a representation, a conservation law, a coupling structure. Every *represented* item is a **number** — $m_e$, $e$, $\frac{h}{4\pi}$. The reason is one sentence: **an algebraic identity contains no numbers.** Three instances, and they are one instance three times:
+
+| Property | Form, derived | Value, represented |
+|---|---|---|
+| spin | the two-dimensional representation; the half-integer weight | the magnitude $\frac{h}{4\pi}$ |
+| current | $\tilde J_\Phi\in\mathbb{B}_\Phi$ and $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J_\Phi)=0$ | the charge $e$ and its sign |
+| mass | the mass term couples the two chirality values off-diagonally, uniquely among Lorentz-invariant couplings | $m_e$ |
+
+**The mass row is the one usually mis-stated**: "mass is an input" is true of the number and false of the structure — the framework does derive the *shape* of the mass term and then writes a letter in it.
+
+**A fourth grade the corpus should name, because most of its successes sit there: derived *conditionally*.** Tree-level $g=2$ needs minimal coupling, and minimal coupling is an input — the algebra provides a home for a connection and no reason for one to exist. Calling $g=2$ *derived* without the qualifier makes the framework look as though it predicts an interaction it only accommodates. **The conditional grade separates a framework that derives its interactions from one that derives consequences of chosen interactions**, and this corpus is the second kind.
+
+**And the deepest entry is an *Outside* that is structural.** Anything that would distinguish the electron from another spin-$\tfrac12$ field is *Outside* because **the algebra contains no discriminator**: two such fields of equal charge and mass are the same field written twice. The framework derives QED for *a* spin-$\tfrac12$ field and cannot say which — the algebra's content being exhausted by a field's quantum numbers, which is what a framework built on $M_2(\mathbb{C})$ should do.
 
 ## Five-Sentence Summary
 
@@ -96,6 +124,6 @@ Cutting the field list rather than any parameter yields QED at one species and t
 
 ## What This Simplification Omits
 
-- The summary, notation table, further reading, the checks section, the full forty-one-row absence table, the per-block row tables' "constant in the display" columns, the rewritten-discipline table, and the cross-references to the lattice, census, de-gauging, projection, discipline, SMEFT and eight-corners articles.
+- The summary, notation table, further reading, the checks section, the checks 15–17 that restate the grades, the full forty-one-row absence table, the per-block row tables' "constant in the display" columns, the rewritten-discipline table, and the cross-references to the lattice, census, de-gauging, projection, discipline, SMEFT and eight-corners articles.
 
-Kept: the claim with the boxed ledger; the expansions-versus-content reconciliation; the three-kinds table; both discriminators and the cuts-deeper remark; the block ledger table with all totals; the QED-exactly argument with the $1+(1+1)+1$ arithmetic and $20\to4$; the Proca-form borrowing with the forty-seven-versus-forty-nine ancestry; the freed-$m_h$ argument; the $5+3+41=49$ check and the wrong-guess-by-fifteen remark; the $19\to2+2=4$ decomposition; the fate of every other constant; the $e$ and $\theta_W$ readings; the $h$ and $c$ non-parameter argument; the measurement-error and zero-not-small distinction; the scope-versus-error rule; the full five-arrow chain with each arrow's justification and the commuting restrictions; and the reproduce/refuse lists with the non-abelian explanation.
+Kept: the claim with the boxed ledger; the expansions-versus-content reconciliation; the three-kinds table; both discriminators and the cuts-deeper remark; the block ledger table with all totals; the QED-exactly argument with the $1+(1+1)+1$ arithmetic and $20\to4$; the Proca-form borrowing with the forty-seven-versus-forty-nine ancestry; the freed-$m_h$ argument; the $5+3+41=49$ check and the wrong-guess-by-fifteen remark; the $19\to2+2=4$ decomposition; the fate of every other constant; the $e$ and $\theta_W$ readings; the $h$ and $c$ non-parameter argument; the three grades of a property with their two tests; the one sentence that an algebraic identity contains no numbers; the form-versus-value table's three instances; the mass row as the usual mis-statement; the conditional grade for $g=2$ and why it separates derived interactions from derived consequences; the structural absence of a discriminator between two spin-$\tfrac12$ fields; the measurement-error and zero-not-small distinction; the scope-versus-error rule; the full five-arrow chain with each arrow's justification and the commuting restrictions; and the reproduce/refuse lists with the non-abelian explanation.

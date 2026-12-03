@@ -426,7 +426,7 @@ The channel-level statement is the correction that the polar programme makes to 
 - [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the null cone and its singular locus.
 - [Quantum Channels and the Reversible/Irreversible Dichotomy](quantum-channels-and-the-reversible-irreversible-dichotomy.html), for the Kraus representation, the channel dichotomy, and the dephasing channel.
 - [POVMs and the Positive Cone in Biquaternionic Form](povms-and-the-positive-cone-in-biquaternionic-form.html), for effects, the effect body, and the Born rule.
-- [The Measurement Problem in Algebraic Form](the-measurement-problem-in-algebraic-form.html), for the selection problem and the $*$-unitary-versus-idempotent acting element.
+- [The Measurement Problem in Algebraic Form](decoherence-as-idempotent-projection.html), for the selection problem and the $*$-unitary-versus-idempotent acting element.
 - [Decoherence as Idempotent Projection](decoherence-as-idempotent-projection.html), for the dephasing channel and the pointer basis.
 - [Quantum Physics in Biquaternionic Form](quantum-physics-in-biquaternionic-form.html), for the state space and the measurement update.
 - [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), for the trace reading of the Born weight.

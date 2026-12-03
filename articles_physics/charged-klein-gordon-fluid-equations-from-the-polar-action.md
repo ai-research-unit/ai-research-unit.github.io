@@ -5,7 +5,7 @@
 
 ## Introduction
 
-[The Charged Spin-Zero Fluid](the-charged-spin-zero-fluid.html) reads the coupled Klein–Gordon equation and finds that the vorticity is the field strength and the charge density is the time component of the current. [The Lagrangian and the Coupled Klein–Gordon Equation in Polar Variables](the-lagrangian-and-the-coupled-klein-gordon-equation-in-polar-variables.html) writes the coupled action in the eight coordinates and reports that the connection shifts two slots and spares the frame.
+[The Charged Spin-Zero Fluid](the-lagrangian-and-the-charged-spin-zero-fluid.html) reads the coupled Klein–Gordon equation and finds that the vorticity is the field strength and the charge density is the time component of the current. [The Lagrangian and the Coupled Klein–Gordon Equation in Polar Variables](the-lagrangian-and-the-coupled-klein-gordon-equation-in-polar-variables.html) writes the coupled action in the eight coordinates and reports that the connection shifts two slots and spares the frame.
 
 This article varies that action and reads the equations as the charged fluid's. The result is exact and it is a contrast with the rung below: at the second-order rung the connection reaches two brackets, the phase's in space and the scale's in time, and those two are precisely the two the fluid uses. So the fluid's equations become covariant by one substitution and acquire no new term, and the frame's six equations are untouched.
 
@@ -15,7 +15,7 @@ What the rungs' contrast amounts to. At the Schrödinger rung the action's deriv
 
 **The strongest objection.** *A shift of two brackets is a rewriting of minimal coupling and nothing more; the article is a change of letters.* The objection is right about the physics and wrong about what the article claims. Minimal coupling is standard and the corpus says so. What is not standard is the location: the shift sits in two of the four types, it cannot reach the other two, and the two it reaches are the fluid's two equations. That is why the charged scalar fluid is a fluid with a charge and no spin, and the reason is a type argument rather than a computation.
 
-**Position in the block.** This is the variational companion of [The Charged Spin-Zero Fluid](the-charged-spin-zero-fluid.html) and the coupled member of the pair whose free member is [Klein–Gordon Fluid Equations from the Polar Action](klein-gordon-fluid-equations-from-the-polar-action.html).
+**Position in the block.** This is the variational companion of [The Charged Spin-Zero Fluid](the-lagrangian-and-the-charged-spin-zero-fluid.html) and the coupled member of the pair whose free member is [Klein–Gordon Fluid Equations from the Polar Action](klein-gordon-fluid-equations-from-the-polar-action.html).
 
 ## Conventions
 

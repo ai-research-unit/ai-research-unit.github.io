@@ -25,7 +25,19 @@ Varying $\varrho$ gives $\mathcal E+\frac{\vec\pi^{2}}{2m}+V+Q=0$ with $Q=-\frac
 
 The four vanishing momenta are the free article's four, because the phase coefficient they are read from is untouched; the frame's equations keep the free form with $V$ replaced by $V_{\mathrm{gco}}$. The one genuinely new derivation: the velocity is a shifted gradient, so $\vec\nabla_\Phi\times\vec v=-\frac{q}{m}\vec\nabla_\Phi\times\vec A=\frac{\varkappa}{m}\vec B$ with $\varkappa=-q$, because the curl of a gradient vanishes identically. This is not a consequence of the wave equation: it uses the definition of the velocity, which the action fixes through the coefficient of the phase's gradient. And it does not give the vorticity's rate: $\partial_{t'}\vec\omega=-\frac{\varkappa}{m}\vec\nabla\times\vec E$ is Faraday's law, needing the connection to be a field obeying Maxwell's equations, whereas the action here treats the connection as external.
 
-### 5. The constraint count gains one redundancy, and it is the charge
+### 5. The vorticity is the field, and it has no dynamics of its own
+
+$\vec\omega=\varkappa\vec B/m$ has three consequences, all constraints. **The fluid cannot rotate where the field is zero**, so rotation is a response and not a degree of freedom. **$\vec\omega$ is a curl, so $\vec\nabla\cdot\vec B=0$ follows kinematically** — the chart cannot carry a monopole, and that is a statement about the velocity, not about Maxwell. And with Maxwell the rate is Faraday's law, $\partial_t\vec\omega=-(\varkappa/m)\vec\nabla\times\vec E$, **containing no velocity**: the Helmholtz transport, stretching and tilting have no independent content, so what looks like missing vortex dynamics is the field's own law read on a derived quantity.
+
+### 6. Circulation: quantised always, flux-shifted
+
+$\oint\vec v\cdot\mathrm d\vec l=(hn+\varkappa\digamma_{\mathrm{flx}})/m$. The **canonical** circulation is $hn$ **always**; the **kinetic** one is a multiple of $h/m$ only where the flux vanishes on a spanning surface. **The flux shifts the circulation and does not quantise it.** The argument needs only one single-valued phase — no weak field, no slow flow, no condensate — which is why a single particle and a superfluid share it. **Aharonov–Bohm and the fluxoid are one identity read twice**: local invisibility, loop visibility.
+
+### 7. The rank ladder: what the flow can hold
+
+Rank is the count of what the flow can hold: Euler $0$, Schrödinger $0$, **charged Schrödinger $2$** (a curl's worth), Klein–Gordon $0$, **charged Klein–Gordon $4$ iff $\vec E\cdot\vec B\neq0$** (the whole two-form). Two independent arrows: **adding charge** turns a zero into the field's curl, **adding second order** turns a three-vector into a two-form and lets the electric half in. Neither implies the other, and the table shows all four combinations except the last.
+
+### 8. The constraint count gains one redundancy, and it is the charge
 
 Four momenta still vanish identically and the Hessian is degenerate in four directions, but a fifth direction appears — the phase: the local transformation translates $\theta_{\mathrm{pha}}$ and leaves the other seven parameters alone, so field and connection together are unchanged along it. The momentum conjugate to that redundant direction is $-\frac{h}{2\pi}\rho_{\mathrm{chg}}$, and the charge is the source the connection's own equation needs: the redundant direction of the chart is the charge. Honestly counted: the free system has four constraints and no redundancy, the coupled system four constraints and one redundancy, the difference being one, the phase, where the connection sits. Noether: the phase shift gives the charge current $\tilde J_\Phi=\rho_{\mathrm{num}}\vec\pi/m$ on the central class; translation gives the stress, changed in two ways by the coupling; and there is no spin current, since the rotor's momentum vanishes and the coupling cannot change a zero.
 

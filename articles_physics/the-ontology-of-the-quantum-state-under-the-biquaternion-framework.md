@@ -258,10 +258,10 @@ The article's interpretive claim is that the algebra settles the identity, the s
 - [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), for the state space as a slice of the cone and purity as a boundary condition.
 - [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), for what the Hermitian form, read through the trace, derives and what it restates.
 - [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html) and [The Biquaternion Eigenvalue Decomposition](../articles_maths/the-biquaternion-eigenvalue-decomposition.html), for the algebraic structure of idempotents, rank-one elements, and zero divisors used in the purity section.
-- [The Measurement Problem in Algebraic Form](the-measurement-problem-in-algebraic-form.html), for provenance-blindness, the missing outcome index, and the segment-versus-endpoint gap.
+- [The Measurement Problem in Algebraic Form](decoherence-as-idempotent-projection.html), for provenance-blindness, the missing outcome index, and the segment-versus-endpoint gap.
 - [Decoherence as Idempotent Projection](decoherence-as-idempotent-projection.html), for the deformation of an idempotent into a mixed state.
 - [Entangled Subsystems in the Biquaternion Framework](entangled-subsystems-in-the-biquaternion-framework.html), for reduced states and the tensor-product structure.
 - [Quantum Channels and the Reversible/Irreversible Dichotomy](quantum-channels-and-the-reversible-irreversible-dichotomy.html), for the operation-form interpretation of evolution and measurement.
 - [The Quantum–Classical Divide in the Biquaternion Framework](the-quantum-classical-divide-in-the-biquaternion-framework.html), for idempotent versus $*$-unitary operations.
-- [Quantum Physics: Foundations and Structure](quantum-physics-foundations-and-structure.html), for the standard formulation and the structural checklist.
+- [Quantum Physics in Biquaternionic Form](quantum-physics-in-biquaternionic-form.html), §*Application of the Ten-Point Checklist*, for the standard formulation and the structural checklist.
 - [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html), for the state as the Hermitian square of the amplitude.

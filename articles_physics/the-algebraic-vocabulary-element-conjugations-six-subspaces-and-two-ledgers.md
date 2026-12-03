@@ -250,6 +250,21 @@ The linearity matches the symmetry. Parity is $\mathbb{C}$-linear, which is the 
 
 **Charge conjugation is not a fourth group element.** It is minus the third, so it is not a character of the group and there is no fourth factor. The algebra therefore says something specific: $C$ does not join $\{1,P,T,PT\}$ as an independent factor. It is the sign that turns $PT$ into its negative.
 
+**What the field adds to this table, and why the two counts do not conflict.** A reader who meets the discrete symmetries on the field will find $C$ listed as a **generator** there, beside $P$ and $T$, and will read that as a contradiction of the paragraph above. It is not, and the reason is worth stating because the two statements are one letter apart:
+
+- the table above is a table of **maps of the coefficients**, and its $C$ is $\flat=-\ast$, whose square is $+1$ because a conjugation is an involution;
+- the field's $C$ is a different map. Beside the conjugation it exchanges the two chirality entries, and **no multiplication by a constant element exchanges them**: a multiplication reaches both entries with one factor on a fixed side, so it is diagonal on the pair and cannot permute it. The permutation has to be written in.
+
+**That is what makes $C$ a new direction on the field and only a sign on the coefficients.** The field's $C$ is not a coefficient map, so it is not in the Klein four, and the count of three does not change; but it is a direction on the field that the Klein four does not span, so on the field the count of generators does change. **The square is the diagnostic of which object is in front of you**: $\flat^2=+1$ on the coefficients, $C^2=-e_t$ on the field, and the catalogue calls the second the fermionic sign.
+
+**And the price of the new direction is that the group closes only up to sign.** On the field $CP=-PC$ rather than $+PC$, and $P$ and $T$ do commute while $C$ commutes with $T$. The sign belongs to the **product** and not to either factor, so the eight operations are
+$$
+\{1,P,T,PT,C,CP,CT,CPT\}/\{\pm1\}\cong\mathbb{Z}_2\times\mathbb{Z}_2\times\mathbb{Z}_2,
+$$
+a group of eight classes and not of eight distinct involutions. A theory in which $CP$ is a symmetry but $C$ anticommutes with $P$ has no contradiction in it: the anticommutation is a statement about the representatives and the invariance is a statement about the class.
+
+**So the two counts answer different questions.** *Exactly three, and no fourth* is the count of involutions **of the algebra**, and it is what the Klein four records. *Three generators* is the count on the **field**, and one of the three is an operation the algebra does not contain. Neither statement corrects the other, and a reader who tries has confused a map of the coefficients with a map of the field — the same confusion that the CPT article's opening warns against when it declines to identify any of $C$, $P$, $T$ with one of the algebra's conjugations.
+
 The orbit is a set of descriptions, not a set of states. The four maps act on one element, so they produce at most four descriptions of it, and the size of the orbit is the number of them that are distinct. Size one is the real line $\mathbb{R}e_t$: no discrete map moves it, which is the reason the central real scale is the one object with a single description. Size two is an element that one non-identity map cannot see, so two of the four descriptions coincide, and the central case $z$ and $\bar z$ is the clean one. Size four is the generic element, and the sectors are in that class: $\mathbb{B}_{V}$, $\mathbb{B}_{iH}$ and $\mathbb{B}_{\Phi}$ all have orbit four, so a sector element carries four distinct descriptions.
 
 The size is a count of descriptions and not of objects. An orbit of size four is four describings of one element and not four elements, and the count carries no statistics. It is not the $2s+1$ of a multiplet, which counts the states of a carrier; the two numbers arise from two different actions and must not be identified.

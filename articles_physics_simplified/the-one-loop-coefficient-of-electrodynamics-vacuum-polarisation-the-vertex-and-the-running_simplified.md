@@ -71,7 +71,19 @@ $$
 
 with $F_1(0)=1+\frac{\alpha}{3\pi}(\ln\frac{m}{\mu_{\mathrm{IR}}}+\cdots)$ and $F_2(0)=\frac{\alpha}{2\pi}$. $F_1$ multiplies the structure the tree vertex already has, so it is the charge's correction and its value at $q^{2}=0$ is the wavefunction renormalisation, tied to $Z_2$; $F_2$ multiplies $\sigma_{\mu\nu}q_\nu$, a structure the tree vertex does not have, so its value at $q^{2}=0$ is a new number — which is why the moment is the cleaner test. It is $a=(g-2)/2=\alpha/(2\pi)=1.1614\times10^{-3}$, with the two-loop term $-0.328\,478\,965(\alpha/\pi)^{2}$ smaller by $\alpha/\pi\approx2.3\times10^{-3}$ and the three-loop term smaller again. The infrared logarithm in $F_1$ cancels against bremsstrahlung's when the two are added, by Bloch–Nordsieck, and only the sum has a limit as $\mu_{\mathrm{IR}}\to0$.
 
-### 4. The self-energy
+### 4. Three structures, three sectors
+
+The division of labour has a reason in the algebra, and it is not a convention. A vertex is built from the product of two directions, and that product splits **exactly**, with no third term, into a symmetric part (the metric — the **convection** term, which the charge multiplies) and an antisymmetric part (the **bivector** — which the moment multiplies). The Gordon identity is that split written on an on-shell pair.
+
+The bivectors then split by type, and the star sorts them: a rotation-type bivector is a left multiplication by $i\vec e_m$, which the star fixes, so it is Hermitian and lives in the **informational** sector $\mathbb{B}_{\Psi}$; a boost-type bivector is two-sided, $i\vec e_{\imath}(\cdot)\vec e_z$, and the star reverses the order and conjugates each factor — with $\vec e_z^{*}=-\vec e_z$ the classes are opposite, so it is anti-Hermitian and lives in the **material** sector $\mathbb{B}_{\Phi}$. The convection term is central, in neither.
+
+**The rule: a structure's sector is the sector of the observable it multiplies.** The magnetic structure's direction $i\vec e_m$ is the same direction that carries the spin, $\tilde S_{\Psi,m}=\frac{h}{4\pi}i\vec e_m$ — so the anomalous moment is an informational-sector correction to an informational-sector observable.
+
+**And that is why one correction is absorbed and the other is a prediction.** $F_1$'s correction multiplies the **central** convection structure, and a central correction cannot be told apart from a rescaling of the field, so $Z_2$ absorbs it. $F_2$'s multiplies an **informational** structure, which is not where the kinetic term lives, so nothing absorbs it and it stands as a number. *The charge's correction is absorbable because it is central; the moment's is a prediction because it is not.* The usual "a structure the tree vertex has versus one it does not" is the same statement, and the sectors are what make the two cases visibly different rather than distinguished by inspection.
+
+The sector reading names **which object** the anomaly multiplies. It does not compute the loop and does not fix $\alpha$: the coefficient is the theory's and $\alpha$ is empirical.
+
+### 5. The self-energy
 
 The self-energy corrects the propagator,
 
@@ -81,7 +93,7 @@ $$
 
 and its divergent part is absorbed by $Z_2$ and $\delta m$. The finite part is the mass's scale dependence: writing $\mathrm dm/\mathrm d\ln\mu=-\gamma_m m$, the one-loop value is $\gamma_m=3\alpha/(2\pi)=3.48\times10^{-3}$, small enough that the electron's mass is nearly scale-independent between atomic and $Z$ scales, but not zero. Its proportionality to $m$ is the statement that the correction vanishes in the chiral limit: no mass is generated for a massless fermion in the abelian sector at one loop, and this is the one place where the category's masslessness is protected by a symmetry rather than a tuning.
 
-### 5. The cancellation and the running
+### 6. The cancellation and the running
 
 The three objects are not three predictions: $Z_1=Z_2$ makes the vertex and self-energy divergences cancel in every on-shell amplitude, the only surviving renormalisation is the photon's, and the count is two constants. The finite scale dependence is the running,
 

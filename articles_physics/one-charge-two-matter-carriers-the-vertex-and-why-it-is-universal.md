@@ -84,6 +84,26 @@ where $p$ is the incoming and $p'$ the outgoing scalar momentum. The momentum su
 
 **What the identity is not.** It is not a symmetry of the *gauge-fixed* functional; it is a consequence of the *unfixed* functional's $U(1)$. The gauge-fixing term breaks the symmetry explicitly, and the Ward identity survives because it is a statement about the current's conservation, which the fixing does not touch.
 
+## Why the Gauge Check Is a Check: The Channel That Does Not Cancel
+
+**The test, and the trap in it.** Replace $\epsilon_\mu$ by $k_\mu$ and require the amplitude to vanish. A test of that form proves nothing by itself: if every diagram annihilated its own contraction, the amplitude would vanish with **no seagull at all**, and the check would pass while establishing nothing. The seagull's necessity is therefore not a consequence of the check succeeding — **it is a consequence of one channel failing**.
+
+**The $s$-channel cancels on its own.** In the annihilation channel the vertex's momentum sum is $2p+k-k'$, and contracting it with $k$ collapses the diagram: the on-shell conditions make $k\cdot(p+p')=0$, and the $s$-channel dies identically with no help from the seagull. Structurally, the $s$-channel's two vertex sums enter with the photon momenta **in one order**, and that order is what the contraction kills.
+
+**The $u$-channel does not.** In the exchange channel the same sum is built with the photon momenta **in the opposite order**, $2p-k'+k$, and the contraction no longer vanishes: $k\cdot(p-p')=2k\cdot p=s-m^{2}$ up to the mass terms, against a propagator $u-m^{2}$, and the two do not cancel. **The two channels differ by nothing but the ordering of the two photon momenta, and the ordering is the whole difference between a diagram that proves something and one that proves nothing.**
+
+**The residual is exactly the seagull's negative.** The seagull contributes $2iq^{2}k\cdot\epsilon'$, and
+
+$$
+\mathcal{M}_u\big|_{\epsilon\to k}+\mathcal{M}_{\mathrm{seagull}}\big|_{\epsilon\to k}=0 .
+$$
+
+So the seagull is fixed by a term the rest of the amplitude cannot remove, and its coefficient is the gauge invariance's and not a choice's.
+
+**The methodological point, stated once because it generalises past this process.** *A gauge check tests a contact term only through the diagrams that fail to cancel on their own.* A check in which every diagram vanishes individually is a check of the vertex and not of the contact term, and it would be satisfied by a theory that had the contact term wrong or missing. **The failure is the evidence**: the $s$-channel's success is what the vertex already guarantees, and the $u$-channel's failure is what only the seagull can repair. The asymmetry between the two channels — symmetric vertex structure in one, antisymmetric in the other — is the reason the check is a check and not a tautology.
+
+**What this asks of any other article claiming a contact term forced.** The demonstration must exhibit a diagram that survives $\epsilon\to k$ and is killed only by the contact term. A corpus that shows a total cancellation and calls it a proof has shown the opposite of what it claims. This is the discriminator to apply to every "the contact term is required by gauge invariance" sentence in the category.
+
 ## The Charge Sign
 
 **Where the sign is visible.** In the vertex, the sign of $q$ distinguishes a particle from an antiparticle: the fermion's vertex is $-iq\gamma^{\mu}$ and the antifermion's is $+iq\gamma^{\mu}$. The sign is a convention for what "particle" means, and it is fixed once.
@@ -115,6 +135,8 @@ where $p$ is the incoming and $p'$ the outgoing scalar momentum. The momentum su
 **The anomalous moment's status.** At tree level $g=2$, and the loops generate the deviation. The deviation is not an independent coupling; it is a computed consequence, and the corpus's anomalous-moment article computes it. Universality is what makes the deviation a prediction.
 
 **The seagull's necessity, restated.** The scalar's tree amplitude is not gauge-invariant without the seagull, and the seagull's coefficient is fixed by the same derivative. So the seagull is not a new coupling; it is the derivative's second-order term, and its coefficient is universality's.
+
+**The Thomson limit, and the one thing it does not show.** At $|\vec p|\ll m$ the scalar's vertex $(p+p')^{\mu}\to2p^{\mu}$ and the seagull, being $O(q^{2})$ where the exchanges are $O(q)$, drops to subleading order. The amplitude then reduces to the scalar's Thomson limit, which is the fermion's Thomson formula with the spin sum's factor removed. **What it shows:** the two carriers' tree levels agree in the regime where their spin structure cannot be seen, so the agreement is the tree-level face of universality. **What it does not show:** that the two carriers are the same particle. They are not — one is a fermion and one is a scalar, and the loops are where the difference is measurable. A correspondence exported from a limit is a statement about the limit and about nothing beyond it, and the two-carrier article's temptation is to read it as an identity.
 
 **The sign's rule.** An odd number of vertices in a rate leaves the sign; an even number in an amplitude cancels it. The rule follows from the vertex's $q$ and the amplitude's bilinearity, and 7.4's alternation is the statistics' version of the same counting.
 

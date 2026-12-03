@@ -159,7 +159,7 @@ does not contain.
 
 ## Further Reading
 
-- [The Centre of the Biquaternion Algebra as the Classical Sector](the-centre-of-the-biquaternion-algebra-as-the-classical-sector.html), for the computation of the centre, its
+- [The Centre of the Biquaternion Algebra as the Classical Sector](the-informational-sector-composition-entanglement-and-entropy.html), for the computation of the centre, its
   five characterisations and its interpretation as the classical sector.
 - [The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators](the-compact-sector-of-the-biquaternions-is-u2.html), for the ceiling, the
   Cartan decomposition and the enlargements that pass it.

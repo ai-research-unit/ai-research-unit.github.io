@@ -55,7 +55,13 @@ The amplitude data are the three real components of $\vec a$: the time component
 
 Massless, the same Lorenz condition still fixes $A_t$, but the system has the residual redundancy, which is why one further amplitude is lost. And the operator theorem reads on a plane wave as one sentence: an amplitude satisfying the Proca equation at $\nu_m$ satisfies the Maxwell equation at $\nu_m=0$ once the mass shell is set to the null cone.
 
-### 5. What is standard and what the algebra adds
+### 5. Where the mass comes from: the Petiau wave and the quartic
+
+The Lanczos $m$ is an input and the algebra supplies no value. The neighbouring system shows **what kind of structure would have to be added for a mass to be fixed**: Petiau's closure gives **double-periodic** (elliptic) solutions with **two periods and a fixed amplitude**, and the modulus $k$ **interpolates** a de Broglie plane wave ($k=0$) with a localised soliton ($k=1$). Its Hamiltonian is $H=C_0\mu^{4}k^{2}$ — quartic in the proper mass, and since a single particle's energy is its effective mass, the effective mass scales as $\mu^{4}$: **nonlinearity changes the functional form, not only the value**. The closure makes the **amplitude and the proper mass discrete**, by the periodic-orbit structure — **a property of a nonlinear system, not of $\mathbb{B}$**.
+
+The quartic invites Barut's leptonic formula $M(N)=M_e(1+\tfrac32\alpha^{-1}\sum_{n=0}^{N}n^{4})$, which fits $e,\mu,\tau$ to a few parts in $10^{3}$, and the moduli ratio $M_e/M_u=[\sin(\pi/4)/\sin(\pi/12)]^{2}=7.464$. **The three statuses are kept apart**: the formula is an external empirical fit; the $\mu^{4}$–$n^{4}$ contact is a numerical resemblance the source proposes and does not prove; the ratio is exact arithmetic, but assigning harmonic to leptons and equianharmonic to quarks is a choice. **The algebra supplies the carrier; the quantisation of the mass is a property of a dynamics the carrier does not determine.**
+
+### 6. What is standard and what the algebra adds
 
 Standard: the Lagrangian, the equation, the constraint, the reduction, the dispersion relation, the three polarizations, the rest-frame count and the stress tensor — all the standard Proca theory, transcribed.
 

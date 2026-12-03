@@ -193,7 +193,7 @@ $$
 $$
 
 agrees with the measured lifetime once $f_\pi$ is the measured decay constant. The anomaly is the reason the process
-exists at all: the classical axial symmetry would forbid it. [The Axial Anomaly with One Species](the-axial-anomaly-with-one-species.html)
+exists at all: the classical axial symmetry would forbid it. [Anomalies and Anomaly Cancellation](anomalies-and-anomaly-cancellation.html)
 computes the triangle.
 
 **The bracket is one.** For the pion the rate carries the charge factor of its constituents,
@@ -221,6 +221,22 @@ $$
 
 against the measured $8.4\times10^{-17}\ \mathrm{s}$. The few-per-cent agreement is the anomaly's signature: once
 $f_\pi$ is measured the rate is not free.
+
+## The Theta Term Is This Anomaly Read Backwards
+
+**Two names for one coefficient.** A term
+
+$$
+\theta\,\frac{ϙ^{2}}{16\pi^{2}}\,\epsilon_{\mu\nu\rho\sigma}F_{\mu\nu}F_{\rho\sigma}
+$$
+
+in the functional, with $\theta$ a parameter, and the axial anomaly above carry the **same coefficient**, and the reason is not a coincidence of normalisation: an axial rotation $\psi\mapsto e^{i\alpha\gamma_{5}}\psi$ **shifts** $\theta$ by $2\alpha$. The anomaly is the statement that the axial rotation is not a symmetry because it **moves a parameter**; the $\theta$ term is the statement that the parameter it moves is **observable**. **One structure, seen from its two sides** — from the transformation, and from the functional.
+
+**Why a total derivative is not invisible.** The anomaly density is a total derivative, so it cannot appear in the local equations of motion; a reader who concludes that it therefore does nothing is half right. It is invisible in the **equations** and visible in the **measure** — that is exactly what Fujikawa's Jacobian says — so the physics it changes is the physics of boundary data: the transported axial charge, the instanton number, the vacuum's $\theta$ dependence. **A total derivative can be a parameter and not an effect**, and the anomaly is the proof.
+
+**Why this content's four-term list has no $\theta$.** The census of the density lists four terms and $\theta\,\epsilon F F$ is not among them. That is a **choice of the model**, not a consequence of the algebra: nothing in the algebra forbids the term — it is built from $F$ and the volume form, both present — and the corpus's construction simply does not include it. **The anomaly is what makes the choice physical**: with the anomaly present, the omitted term would have been a genuine parameter had it been included, and its absence is a statement about this model rather than a bookkeeping convention. **A term whose coefficient cannot be removed by a field redefinition is a parameter; the anomaly is that irreducibility.**
+
+**And cancellation is a constraint, not a repair.** In the Standard Model the anomaly cancels because the species' charges are **chosen** so that $\sum_i Q_i^{2}=0$ for the abelian factor and the cubic Casimirs sum to zero for the non-abelian ones. That is a constraint on the **matter content**, discovered after the content was fixed, and it is satisfied by a particular multiplet structure. **It is not a property of the triangle, and it is not available diagram by diagram.** For one species the sum is $Q^{2}\neq0$ and the anomaly is present; to remove it one would have to add a species, which is a different model and not a corrected version of this one. **One species means the anomaly is a feature of the specification**, and stating it is the honest move — the alternative is a model with an extra fermion nobody asked for.
 
 ## The Trace Anomaly
 
@@ -378,7 +394,7 @@ $7ϙ^{2}/(36\pi^{2})$ for $\sum Q^{2}=\tfrac{14}{3}$, are the numbers it fixes.
 
 - [The Vector Ward Identity](the-vector-ward-identity-and-why-the-charge-is-not-renormalised.html). The identity and its consequence.
 - [BRST Symmetry](brst-symmetry-in-biquaternionic-form.html). The nilpotent operator and the cohomology.
-- [The Axial Anomaly with One Species](the-axial-anomaly-with-one-species.html). The triangle and the pion rate.
+- [Anomalies and Anomaly Cancellation](anomalies-and-anomaly-cancellation.html). The triangle and the pion rate.
 - [The Trace Anomaly](the-trace-anomaly-the-same-coefficient-read-as-a-quantum-trace.html). The same coefficient read as a trace.
 - [The Conformal Anomaly](the-conformal-anomaly-in-biquaternionic-form.html). The trace anomaly in a conformal theory.
 - [The Index Theorem and the Zero-Mode Count](the-index-theorem-and-the-zero-mode-count-in-biquaternionic-form.html). The topological side.

@@ -188,6 +188,30 @@ charge sees only the vector combination.
 the integrated anomaly, a c-number. The algebra still closes, and the closure is the statement that the anomaly shifts
 the divergence by a fixed multiple of $F\tilde F$ and changes no commutator among the currents.
 
+**The axial current has its own momentum-space Gordon decomposition, and it is the vector one with the two slots exchanged.** This is the one place where the vector and axial currents differ *structurally* rather than by a coefficient, and the difference is a single minus sign.
+
+Write $p$ and $p_2$ for the incoming and outgoing momenta, so that the average $(p+p_2)_\imath/2$ and the transfer $(p_2-p)_\imath$ are the two independent momenta available. The vector identity reads
+
+$$
+\bar w_2\,e_{\imath}\,w\,\vec e_{\mathrm{spt}(\imath)}
+=\frac{(p+p_2)_{\imath}}{2mc}\,\bar w_2\,w
++\frac{i}{mc}\sum_{\jmath}\varepsilon_{\jmath}\,(p_2-p)_{\jmath}\,\bar w_2\,\Sigma_{\imath\jmath}w,
+$$
+
+with the **average momentum in the convection slot** and the **transfer in the spin slot** — the textbook Gordon form, and the statement that the convection term is what the two momenta agree about while the spin term is what they disagree about. The axial companion is the same product with the chirality basis operator attached, $\tilde Q\mapsto-i\tilde Q\vec e_z$, and it reads
+
+$$
+\bar w_2\,e_{\imath}\,w\,\vec e_z\vec e_{\mathrm{spt}(\imath)}
+=\frac{(p_2-p)_{\imath}}{2mc}\,\bar w_2\bigl(-i\,w\,\vec e_z\bigr)
++\frac{i}{mc}\sum_{\jmath}\varepsilon_{\jmath}\,(p_2+p)_{\jmath}\,\bar w_2\bigl(-i\,\Sigma_{\imath\jmath}w\,\vec e_z\bigr),
+$$
+
+where the roles have **swapped**: the transfer now sits in the convection slot and the average in the spin slot.
+
+**Why the swap, and why it is not an extra fact.** The axial vertex is a *real* action: the two imaginary units multiply to $+1$, $(ie_\imath)\cdot(-i)=e_\imath$, so unlike the vector vertex it carries no $i$ at all. The chirality basis operator then acts by exchanging the value, and **exchanging the value reverses the sign of the weight part of a product and leaves the bivector part alone** — because the two units $\vec e_x,\vec e_y$ exchange the value while their products are $\pm e_t,\pm\vec e_z$ and keep it. The convection term is the weight part and the spin term is the bivector part; so the operator puts a minus on one and not the other, and exchanging the two momenta is what that asymmetry looks like in the identity. **The slot exchange is the axial vertex's reality read as a sign.**
+
+That is worth stating in an article about current algebra because it is a statement about the currents' *structure*, not about their coupling: the vector and axial currents differ in the Gordon split by which momentum multiplies which slot, and the difference is fixed by the algebra's weight/bivector grading rather than by a choice.
+
 ## The Polar Chart
 
 $$
@@ -306,6 +330,6 @@ is one.
 - [The Vector Ward Identity](the-vector-ward-identity-and-why-the-charge-is-not-renormalised.html). The identity the algebra encodes.
 - [The Gauge Identity and the Axioms](the-gauge-identity-the-anomaly-and-the-axioms-of-electrodynamics.html). The anomaly beside the algebra.
 - [The Electrodynamic Fluid](the-electrodynamic-fluid-three-charts-and-the-multi-fluid-rule.html). The polar chart in full.
-- [The Axial Anomaly with One Species](the-axial-anomaly-with-one-species.html). The divergence's coefficient.
+- [The Axial Anomaly with One Species](anomalies-and-anomaly-cancellation.html). The divergence's coefficient.
 - [Goldstone's Theorem](goldstones-theorem-in-biquaternionic-form.html). The axial algebra's consequence.
 - [The QED Piece](the-qed-piece-one-charge-matrix-and-the-charge-table-it-fixes.html). Where the charges come from.

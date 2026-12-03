@@ -236,7 +236,7 @@ Of the constants, $c$ is derived from the multiplicativity of the norm, $m$ is a
 ## Further Reading
 
 - [Classical Relativity: The Corner with No Quanta](classical-relativity-the-corner-with-no-quanta.html). The same corner for the whole display: the forty-nine rows, the equations sector by sector, and the five refusals.
-- [Relativistic Quantum Theory as a Particular Case of the SMEFT Lagrangian](relativistic-quantum-theory-as-a-particular-case-of-the-smeft-lagrangian-the-corner-with-nothing-cut-the-four-quadrants-and-the-union-of-two-parents.html). The neighbour one quadrant over, and the article this one is patterned on.
+- [Relativistic Quantum Theory: Nineteen Parameters to Four](relativistic-quantum-theory-nineteen-parameters-to-four-and-the-fields-that-do-not-survive.html). The neighbour one quadrant over, and the article this one is patterned on.
 - [The Non-Quantum Limit of the Biquaternion Model](the-non-quantum-limit-of-the-biquaternion-model.html). Why the cut is not on $\frac{h}{2\pi}$; the three rows; the criterion $\epsilon$; the partition that the limit removes.
 - [The Approximation Lattice](the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html). Case $2$ among the eight, and the rule that a truncation keeps the parameter count.
 - [The Discipline of a Limit](the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html). The four requirements, and the one this corner satisfies with $\alpha/\pi$.

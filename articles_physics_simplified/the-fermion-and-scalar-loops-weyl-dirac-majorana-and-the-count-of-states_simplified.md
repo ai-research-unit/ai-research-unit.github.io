@@ -58,6 +58,8 @@ $\frac16$ per real scalar, $\frac13$ per complex one. The corpus's $\mathbf{15}\
 
 Scalars screen by a quarter of a fermion's amount at equal index, which is why a scalar-heavy phase stays asymptotically free where a fermion-heavy one would not.
 
+**Two signs, one product.** A closed loop carries a **statistics** sign (fermion $-1$, boson $+1$) and a **spin** sign from the trace over components ($-4$ for the Dirac trace, $+1$ for a scalar). The product is $+4$ and $+1$: **positive for both**, so a fermion loop and a boson loop **add and never cancel**, which is why the matter content of a beta function is a sum of positive weights. Neither sign is observable on its own; only the product is. The $4:1$ ratio is the trace's four components against one, the statistics signs having cancelled in the ratio — so "a scalar screens a quarter as much" is a statement about the spin and not about the statistics.
+
 ### 6. Three controls
 
 $$

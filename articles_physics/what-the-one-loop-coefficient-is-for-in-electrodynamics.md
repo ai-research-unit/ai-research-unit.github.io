@@ -184,6 +184,26 @@ $\frac{1}{3\pi}$ with the logarithm $\ln\frac{1}{\pi\alpha}$, which is $1.02$ GH
 and the $\pi$ inside the logarithm; the first is the stub's error and the second is the convention's, and together they
 account for the factor five.
 
+## The Shift Is Three Terms, and the Smallest One Has the Memorable Sign
+
+**The single most common misreading of the Lamb shift.** "The Lamb shift is the Uehling potential." It is not. The measured $1\,057.8$ MHz is a sum of **three** one-loop contributions of the same order in $\alpha$, and the Uehling term is not the largest — it is the smallest, and it is **negative**:
+
+| contribution | the loop | sign | size |
+|---|---|---|---|
+| Uehling (vacuum polarisation) | the bubble on the Coulomb line | **lowers** the $s$-state | $\approx-27$ MHz |
+| vertex correction | the triangle at the proton's line | **raises** it | $\approx+1\,017$ MHz |
+| magnetic (anomalous moment) | $F_2$'s term in the bound state | depends on $j$ | the remainder |
+
+**Why the total is positive and the vacuum polarisation is not the reason.** The vertex correction dominates by a factor of nearly forty, so the observed shift's sign is the vertex's. A reader who has understood "the vacuum polarisation screens the charge, so the potential is steeper at short range" and expects that to *be* the Lamb shift has understood a real effect and attached it to the wrong observable. **The Uehling term is a small negative part of a positive whole**, and its being the term with the cleanest physical story is exactly why the misreading survives.
+
+**What the Uehling term is worth, then.** Two things, and they are why it is isolated rather than discarded. First, **it is radius-free**: the proton's charge radius enters the measured shift and is the reason the shift is used to *measure* the radius, whereas the Uehling term does not depend on it. Second, **its coefficient is fixed** by the same $-\tfrac53$ as the running, so a new light charged particle would move it by a computable amount. A term that is small, sign-definite and coefficient-fixed is a better instrument than a term that is large and parameter-dependent.
+
+**The model's addition, and the honest form of the test.** A scalar of mass $m_0$ adds a Uehling term **one quarter** as large — the same $4:1$ trace ratio as the beta function. If $m_0$ is below the electron's mass the addition is measurable; if above, it is not. So the measurement **bounds $m_0$ from below and does not confirm a value**: the model's scalar mass is a free parameter, and a test whose prediction depends on an unfixed parameter is a constraint and not a success. Stating it as a success would be the error the corpus keeps finding in its own quarry.
+
+**The three statements that are one.** The potential is steeper at short range; the charge is larger at short distance; the beta function's coefficient $b$ is positive. These are not three facts related by a calculation, they are **one fact read in three variables** — a force at a distance, a coupling at a scale, and a slope. The Fourier transform is the dictionary, and the consistency check between them is that the signs agree. **The Uehling potential is not a new force**: it is the same charge read at another distance.
+
+**And its dispersion reading, in one sentence.** The potential is the real part of the vacuum polarisation at spacelike momentum, and the imaginary part at timelike momentum is the pair-production rate; the two are one analytic function, so **the static force between two charges is the analytic continuation of the rate at which the field makes pairs.** That is why the same integral produces both the $-\tfrac53$ and the threshold's $\beta^{3}$.
+
 ## What the Coefficient Is For
 
 **One: to fix the input.** The category has one charge, and the coefficient is where its value enters. Every other
@@ -217,6 +237,8 @@ the two are normalised. The coefficient is the object that ties them, and the ti
 It does not derive $\alpha$. It does not explain why the charge's value is what it is, and the category has no
 mechanism that would. It does not compute the hadronic vacuum polarisation, which enters the running between the
 charm and the $Z$ and is an input from QCD. It does not predict the masses, which are the other inputs.
+
+**And it does not settle the scalar's mass.** The Lamb shift's bound on $m_0$ is a lower bound, because the model's scalar mass is an input; a measurement cannot confirm a parameter it does not fix.
 
 **The honest ledger.** Two kinds of number: the inputs, which are $\alpha$ and the masses, and the predictions, which
 are the relations. The coefficient is the machinery that turns the first into the second. A reader who counts the
@@ -269,7 +291,7 @@ the two.
 
 - [The Running of the Charge](the-running-of-the-charge-the-thresholds-and-the-piecewise-coupling.html). The staircase in full.
 - [The Anomalous Magnetic Moment](the-anomalous-magnetic-moment-in-biquaternionic-form.html). The moment's calculation.
-- [The Uehling Potential and the Lamb Shift](the-uehling-potential-and-the-lamb-shift.html). The atomic signature.
+- §*The Shift Is Three Terms, and the Smallest One Has the Memorable Sign*, above. The atomic signature's bookkeeping, with the Uehling term's sign and size kept separate from the vertex's.
 - [The One-Loop Coefficient of Electrodynamics](the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running.html). The coefficient these uses read.
 - [The Regulator and the Subtraction](the-regulator-and-the-subtraction-of-electrodynamics-z-three-the-ward-identity-and-the-beta-function.html). The subtraction behind the finite parts.
 - [The Second Coefficient](the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html). What is scheme-independent in the running.

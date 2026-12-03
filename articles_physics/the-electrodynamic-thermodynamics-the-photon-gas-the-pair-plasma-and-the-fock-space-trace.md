@@ -249,6 +249,41 @@ $\alpha^{2}(k_BT)^{4}/m^{4}$ in the low-temperature expansion, and it is the the
 $k_BT=m_ec^{2}$ its relative size is $\alpha^{2}=(1/137)^{2}=5.3\times10^{-5}$, and it falls as $(k_BT/m_ec^{2})^{4}$.
 The category does not compute it here; it states where it comes from.
 
+## The Degenerate Limit: Two Numbers Where One Was Enough
+
+**The bound, and what it buys.** The Fermi occupation satisfies $0\le f_F\le1$ for every energy. A classical gas has no such bound, and neither does a Bose gas; so at $T=0$ a Fermi gas is **not** a vacuum but a **filled sphere**. That single inequality is the whole difference between this band and the two below it.
+
+**The numbers at $T=0$.** With $k_F=(6\pi^{2}n/g)^{1/3}$,
+
+$$
+p=\frac{1}{5m}\Bigl(\frac{6\pi^{2}}{g}\Bigr)^{2/3}n^{5/3}\ \text{(non-relativistic)},
+\qquad
+p\propto n^{4/3}\ \text{(ultra-relativistic)},
+$$
+
+and both powers are exact. **A gas with a pressure at zero temperature is a gas with a pressure that costs no heat** — degeneracy pressure, which no classical fluid and no photon gas has. The two powers differ because the trace identity differs: the ultra-relativistic gas has $\varepsilon=3p$, the non-relativistic one does not, and **the trace fixes which power of $n$ the pressure carries** rather than the other way round.
+
+**The count of independent data is the real content.** A classical gas needs one number at $T=0$ and two above it; this gas needs two above $T=0$ in **every** regime, degenerate or not:
+
+| regime | data | why |
+|---|---|---|
+| $T=0$ | $n$ | the Fermi momentum fixes everything |
+| $T>0$, non-degenerate | $n$, $T$ | the classical limit, $\mu\ll m$ |
+| $T>0$, degenerate | $n$, $T$ | Fermi pressure plus a $T^{2}$ correction |
+| spin-polarised | $n$, $T$, $P$ | a third variable with no conjugate potential |
+
+**The equation of state is a surface and not a curve**, and the surface has a fold at $T=0$ where one coordinate suffices. That is the thermodynamic face of exclusion: a bounded occupation makes the state space a sphere of fixed volume, and the sphere's radius is the density.
+
+**The trace, exactly.** For the massive gas
+
+$$
+\varepsilon-3p=\frac{g\,m}{(2\pi)^{3}}\int\!\mathrm d^{3}k\,\frac{m}{\omega}f_F=\bigl\langle m\bar{\tilde\Xi}\,\tilde{\Xi}\bigr\rangle ,
+$$
+
+which vanishes at $m=0$ and is positive at every finite mass. **The trace measures the condensate and not the occupation**: a gas of any density has $\varepsilon=3p$ in the massless limit, and every departure from that is proportional to $\langle m\bar\psi\psi\rangle$. This is the fermionic counterpart of the scalar's trace identity, and it holds at $T=0$ as well — the degenerate limit is not a separate thermodynamics, only a corner of the same one.
+
+**The gap, now with a sharper face.** The Fock space **knows the spin**: the label is in the mode set, and a polarised state is a distinct state of the same field with a different Fermi surface for each species. The closure nevertheless has **no spin potential** $\mu_{\mathrm{spn}}$ to price the polarisation, so $P$ is a variable without a conjugate. **This is worse than the classical band's version of the same gap**, not better: there the spin was a classical vector whose potential nobody had written; here the label exists in the algebra and the potential is still absent. The gap is therefore not an artefact of the classical description — **it survives the quantisation that supplies the label**, which is the strongest statement the corpus can make about it.
+
 ## What Second Quantisation Changes
 
 **The statistics.** The classical gas has no exclusion and no stimulated emission. The trace has both, and the two

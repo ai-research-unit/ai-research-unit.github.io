@@ -464,6 +464,42 @@ Three things that look like separate axioms become one.
 
 What the parent does **not** do is fix the mass. The Lanczos parameter $m$ and the Einstein–Mayer mass biquaternion of the companion article on the Petiau system are inputs of the parent system, and the algebra supplies no value for either.
 
+## Where the Mass Comes From: The Petiau Wave, the Modulus and the Quartic
+
+**The question the parent leaves open.** Lanczos's parameter $m$ is an input, and the sentence above says the algebra supplies no value for it. It is worth writing what the neighbouring system does with that freedom, because it does something the linear theory cannot: **it converts the free parameters into discrete ones.**
+
+**Double-periodic waves.** The free solutions of a linear wave equation are single-periodic — $\sin kz$ and $\cos kz$, one period, free amplitude. Petiau's closed system has **double-periodic** solutions built from elliptic functions: **two independent periods and a fixed amplitude**. The difference is not decorative. A linear wave has one scale, its frequency, and its amplitude is arbitrary; a Petiau wave has two periods and an amplitude that the closure fixes.
+
+**The modulus is an interpolation, not a parameter.** The elliptic modulus $k$ carries the whole comparison. At $k=0$ the elliptic functions degenerate to trigonometric ones and the wave is a pure **de Broglie plane wave**; at $k=1$ they degenerate to hyperbolic ones and the wave becomes a **localised soliton**. **So the plane wave and the soliton are the two ends of one family**, and the parameter that joins them is the modulus — not a coupling, not a mass, and not a free constant of a linear theory.
+
+**The Hamiltonian, and what its powers mean.**
+
+$$
+H=C_0\,\mu^{4}k^{2},
+$$
+
+quartic in the proper mass $\mu$ and quadratic in the modulus. For a single particle the field's total energy **is** its effective mass, so the relation says the effective mass scales as the **fourth power** of the proper mass. That is neither the linear nor the quadratic dependence a free theory gives, and it is the reason the construction is worth recording: **nonlinearity changes the functional form of the mass relation, not only its value.**
+
+**What is quantised, and by what.** The closure constrains the two constants a linear equation would leave free — the **amplitude** and the **proper mass** $\mu$. Both come out **discrete**, and the mechanism is the periodic-orbit structure of the nonlinear system. **This is not a quantisation the algebra performs.** It is a property of a nonlinear classical system, and the corpus records it as the source's result without re-deriving it: the corpus can state that the closure constrains the constants and cannot state why the constraint has discrete solutions.
+
+**The empirical comparison, with its three statuses kept apart.** The quartic dependence invites a comparison with **Barut's leptonic formula**,
+
+$$
+M(N)=M_e\Bigl(1+\tfrac32\,\alpha^{-1}\sum_{n=0}^{N}n^{4}\Bigr),
+$$
+
+whose increment per lepton is $\tfrac32\alpha^{-1}M_e c^{2}N^{4}$; it reproduces $e$, $\mu$ and $\tau$ to a few parts in $10^{3}$ and predicts a fourth charged lepton near $1.836\times10^{-26}\,\mathrm{kg}$. A quark extension takes $M_u=M_e/7.47$ and explains the ratio as
+
+$$
+\frac{M_e}{M_u}=\left[\frac{\sin(\pi/4)}{\sin(\pi/12)}\right]^{2}=7.464,
+$$
+
+the two **exceptional moduli** of the elliptic functions — the harmonic (lemniscatic) case $k=\sin(\pi/4)=1/\sqrt2$ and the equianharmonic $k=\sin(\pi/12)$.
+
+**The three statuses, stated separately because conflating them is the usual error.** Barut's formula is an **external empirical fit**; no framework result depends on it. The contact between $H=C_0\mu^{4}k^{2}$ and the $n^{4}$ increment is a **numerical resemblance** — both quartic — and the claim that it is not a coincidence is the source's proposal, not a proof. The ratio $7.464$ is **exact arithmetic** for the two moduli, but assigning the harmonic case to leptons and the equianharmonic to quarks is a **choice**, and the agreement with the fitted $7.47$ is the speculation the source itself flags.
+
+**Why this belongs next to the Proca equation and not in a separate article.** Because it answers the same question from the other side. The Proca article says the algebra does not fix the mass; Petiau's system shows **what kind of structure would have to be added for a mass to be fixed** — a nonlinear closure with periodic orbits — and shows at the same time that the discreteness would come from that closure and not from $\mathbb{B}$. **The algebra supplies the carrier; the quantisation of the mass is a property of a dynamics the carrier does not determine.** That is the honest division, and it is sharper with the comparison than without it.
+
 ## What Is Standard and What the Algebra Adds
 
 The separation is worth stating explicitly, because the Proca equation is standard physics and the framework's contribution is a rewriting.

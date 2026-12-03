@@ -5,7 +5,7 @@
 
 ## Introduction
 
-[The Charged Schrödinger Fluid](the-charged-schrodinger-fluid.html) makes three claims and derives them from the couple equation: the vorticity becomes the magnetic field, the acceleration law gains the Lorentz force, and the momentum splits into a canonical and a kinetic half. [The Lagrangian and the Coupled Schrödinger Equation in Polar Variables](the-lagrangian-and-the-coupled-schrodinger-equation-in-polar-variables.html) writes the same action in the same word and reports that the connection enters the potential and nothing else.
+**The equation-first route** makes three claims from the couple equation: the vorticity becomes the magnetic field, the acceleration law gains the Lorentz force, and the momentum splits into a canonical and a kinetic half. [The Lagrangian and the Coupled Schrödinger Equation in Polar Variables](the-lagrangian-and-the-coupled-schrodinger-equation-in-polar-variables.html) writes the same action in the same word and reports that the connection enters the potential and nothing else.
 
 This article varies that action and reads the fluid equations off the variations. The result is narrow and exact: the connection reaches the phase bracket and no other, so continuity survives with the mechanical momentum in place of the canonical one, and the quantum potential does not move. The vorticity identity follows from the chart, not from the equation, because the velocity is a shifted gradient and the curl of a gradient is a curvature.
 
@@ -15,7 +15,7 @@ That is the difference the two routes make at this rung, and it is a difference 
 
 What the coupling does not do. It does not touch the scale's gradient energy, so Madelung's quantum potential is unchanged. It does not touch the four vanishing momenta, so the constraint structure is unchanged. It does not touch the cross term between the rotor's rate and the boost axis, so the frame's canonical structure is unchanged. The polar companion states all three, and this article reads each of them as a statement about the fluid.
 
-**Position in the block.** This is the variational companion of [The Charged Schrödinger Fluid](the-charged-schrodinger-fluid.html) and the coupled member of the pair whose free member is [Schrödinger Fluid Equations from the Polar Action](schrodinger-fluid-equations-from-the-polar-action.html). Its action is the polar companion's and its word is the free article's.
+**Position in the block.** This is the variational companion of the equation-first *The Charged Schrödinger Fluid* and the coupled member of the pair whose free member is [Schrödinger Fluid Equations from the Polar Action](schrodinger-fluid-equations-from-the-polar-action.html). Its action is the polar companion's and its word is the free article's.
 
 ## Conventions
 
@@ -127,6 +127,56 @@ because the curl of a gradient vanishes identically.
 What the derivation is and what it is not. It is not a consequence of the wave equation. It uses the definition of the velocity, which the action fixes through the coefficient of the phase's gradient, and the identity $\vec\nabla\times\vec\nabla=0$. It therefore holds for every configuration in the chart and not only on solutions. Under the equation route the same identity is obtained after eliminating the time derivative with the equation, and the elimination is what makes it look dynamical. It is not.
 
 What the derivation does not give. The vorticity's rate. $\partial_{t'}\vec\omega=-\frac{\varkappa}{m}\vec\nabla\times\vec E$ is Faraday's law, and it needs the connection to be a field obeying Maxwell's equations. The action here treats the connection as external and fixed, so the rate is not a statement of this functional. The fluid article states it and attributes it to the connection's own equation.
+
+## The Vorticity Is the Field, and It Has No Dynamics of Its Own
+
+**Three consequences follow from $\vec\omega=\varkappa\vec B/m$, and all three are constraints rather than predictions.**
+
+**The fluid cannot rotate where the field is zero.** In a region with $\vec B=0$ the flow is irrotational. The fluid's rotation is therefore **not a degree of freedom but a response**: a classical fluid may carry vorticity into a field-free region and keep it, and this one may not. The vortex is not something the fluid has; it is something the field does to it.
+
+**The vorticity cannot carry a monopole.** $\vec\omega$ is a curl by construction, so $\vec\nabla_\Phi\cdot\vec\omega=0$ identically; combined with the identity above it gives $\vec\nabla_\Phi\cdot\vec B=0$. **The chart cannot represent a magnetic monopole**, and the obstruction is kinematic — it comes from the definition of the velocity, not from Maxwell's equations. A monopole would need a velocity whose curl has a divergence, which a gradient-plus-potential velocity cannot supply.
+
+**The vorticity has no dynamics of its own.** Once the connection is a field obeying Maxwell's equations, the rate is
+
+$$
+\frac{\partial\vec\omega}{\partial t'}=\frac{\varkappa}{m}\frac{\partial\vec B}{\partial t'}=-\frac{\varkappa}{m}\vec\nabla_\Phi\times\vec E ,
+$$
+
+which is **Faraday's law and contains no velocity**. The Helmholtz vorticity equation of a classical fluid — transport, stretching, tilting — has no independent content here. **What a classical fluid calls its vortex dynamics is the field's own equation read on a derived quantity**, and the derived quantity contributes no equation of its own.
+
+**This is why the earlier disclaimer is a strength and not a gap.** The section above says the action cannot give the rate because it treats the connection as external. The consequence is stronger than "the rate is missing": **the rate is not the fluid's to have**. Hand the fluid a field and it hands back the field's own law on a quantity the fluid does not own.
+
+## The Circulation: Quantised Always, Flux-Shifted
+
+**Around a loop linking a nodal line**, with $\digamma_{\mathrm{flx}}=\oint\vec A\cdot\mathrm d\vec l=\int_\Sigma\vec B\cdot\mathrm d\vec S$,
+
+$$
+\oint\vec v\cdot\mathrm d\vec l=\frac{h\,n+\varkappa\,\digamma_{\mathrm{flx}}}{m}.
+$$
+
+**The derivation is one line and needs nothing else**: $\vec v=(\vec\nabla_\Phi S-q\vec A)/m$; the phase is single valued on the field so its gradient integrates to $hn$; the potential integrates to the flux. With $\varkappa=-q$ this is $(hn-q\digamma_{\mathrm{flx}})/m$.
+
+**The logical content is an asymmetry.** The **canonical** circulation is quantised **always** — it is $hn$, whatever the field does. The **kinetic** circulation is a multiple of $h/m$ **only where the flux vanishes on a spanning surface**, and otherwise it takes the flux's value and is a multiple of nothing. So **the flux shifts the circulation and does not quantise it**, and the common statement that "circulation in a magnetic field is quantised" is true only of the canonical object or of a flux that happens to be an integer multiple of the unit.
+
+**What the argument does not require.** Not a weak connection, not a slow flow, not a field-free region, and not a condensate. **The single-particle fluid's circulation is quantised for the same reason a superfluid's is**, and the reason is the single-valuedness of one phase — which is a statement about the field's topology and not about its dynamics.
+
+**And the two textbook statements are one identity read twice.** The potential is invisible locally — the pair contains it only in $\vec\pi$ and $\mathcal E$, both invariant — and visible on a loop, where it integrates to the flux. **Aharonov–Bohm and the fluxoid are not two effects**; they are the local invisibility and the loop visibility of the same shift.
+
+## The Rank Ladder: What the Flow Can Hold
+
+**The ladder orders the fluid bands by the order of the equation and by the charge**, and the ordering quantity is the **rank** of the vorticity — the count of what the flow can hold.
+
+| rung | velocity | vorticity | rank |
+| --- | --- | --- | --- |
+| Euler, $h\to0$ | $\vec\nabla_\Phi\digamma_{\mathrm{vel}}$, a gradient | $0$ | $0$ |
+| Schrödinger | $\vec\nabla_\Phi S/m$, a gradient | $0$ | $0$ |
+| charged Schrödinger | $\vec\pi/m$, a gradient plus a potential | $\varkappa\vec B/m$ | $2$ |
+| Klein–Gordon | $\tilde P_\Phi/m$, a gradient | $0$ | $0$ |
+| charged Klein–Gordon | $\tilde P_{\mathrm{mech}}/m$, a four-vector whose norm the shell fixes | $\mathrm dV=(\varkappa/m)F$ | $4$ iff $\vec E\cdot\vec B\neq0$ |
+
+**Two arrows run through the table, and they are independent.** Adding the **charge** turns a zero into the field's own curl: rung two to rung three. Adding the **second order of the equation** turns a three-vector into a two-form and lets the electric half in: rung three to rung five. A charged first-order fluid has a charge and rank two; a neutral second-order fluid has no charge and, because its velocity is a gradient, rank zero. **The two additions do not imply one another**, and the table is the proof: every combination except (charge, second order, rank four) is realised.
+
+**Rank zero is one function's worth**, which is what a scalar phase carries. **Rank two is a curl's worth**, which is what a vector potential carries in three dimensions. **Rank four is the whole of an antisymmetric tensor**, and only a fluid whose velocity is a four-vector with the shell's norm can reach it. **A flow cannot hold more than its velocity has room for**, which is why the rank is a property of the order of the equation and not of the coupling.
 
 ## The Constraints and the Redundant Direction
 

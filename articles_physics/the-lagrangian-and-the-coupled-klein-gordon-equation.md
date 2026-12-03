@@ -88,6 +88,28 @@ The article states the equation as $\Box_{\mathrm{gco},\Phi}\tilde\Xi=4\pi^{2}\n
 
 **Why the variation does not produce the algebra's other equation.** The action's kinetic term is the sum over slots of the *squared moduli*, not the modulus of the algebra's gradient. The variation of $\mathrm{Sc}\big[(\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi)^{*}\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi\big]$ would produce $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi$, and the two functionals differ by the cross terms the element companion displays and measures. So the action is the arbiter, and it selects the component equation. The element companion states the same conclusion from the side of the equations; here it is the variation that decides.
 
+### The Prohibition: No Central Field Where the Field Strength Is Nonzero
+
+**The two equations differ by one vector term, and that term is a prohibition.** For a central field $\tilde\Xi=\xi e_t$ the covariant square splits exactly,
+
+$$
+(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}(\xi e_t)
+=\Big(\sum_{\imath}\tilde\nabla_{\mathrm{gco},\Phi,\imath}^{2}\xi\Big)e_t
++\frac{2\pi i\,ϙ}{h}\,\xi\,\tilde F,
+$$
+
+with the second term a pure vector: the diagonal part of the composition is the scalar d'Alembertian because $e_{\imath}^{\natural}e_{\imath}=e_t$ in every slot, and the off-diagonal part is the curvature. Multiply by $\xi^{-1}$ and the first term is central while the second is not, so the covariant-square equation with a central field forces
+
+$$
+\tilde F=0\ \text{wherever }\tilde\Xi\ne0 ,
+$$
+
+**and no central field is a solution in a region of nonzero field strength.** The prohibition is insensitive to the *kind* of field strength: an electric potential with a spatial gradient obstructs through the temporal-spatial slot exactly as a magnetic field does through the spatial ones, so there is no arrangement of $\tilde A_\Phi$ that a potential could exploit.
+
+**Two readings, two theories.** *Drop the vector part* and keep $\sum_{\imath}D_{\imath}^{2}\xi=4\pi^{2}\nu_m^{2}\xi$: that is the standard charged Klein–Gordon equation, consistent, and it is what the action above produces. *Keep it* and the equation is the biquaternionic one, which has no central solution in a background field — so its solutions are necessarily non-central, and the field must carry a frame.
+
+**What the corpus takes, and what it costs.** It takes the scalar projection, and this section is the honest accounting: **the action's equation is the projection, and the projection is a restriction of the algebra's equation, not a rewriting of it.** The vector term is not an error to be dropped; it is the statement that a genuinely biquaternionic scalar in a background field cannot be a single real function, and that the corpus's charged scalar is the complex field $\xi$ and not the algebra's element. **The reader who wonders why the charged scalar fluid is complex rather than biquaternionic has the answer here**: in a nonzero field strength there is no central element to be the solution.
+
 **The count.** The equation is four complex equations for four complex coefficients, which is eight real equations for eight real functions. The action is real, so the variations with respect to $\tilde\Xi$ and with respect to $\tilde\Xi^{*}$ are not independent constraints: the pair gives the four complex equations and their four conjugates, and the conjugate set is the same set. The count is the free companion's, unchanged by the coupling.
 
 ### In the Connection

@@ -5,7 +5,7 @@
 
 ## Introduction
 
-The coupling is one substitution and the action shows it as one substitution. In [The Lagrangian and the Schrödinger Fluid](the-lagrangian-and-the-schrodinger-fluid.html) the Lagrangian has four terms. Here two of the four change in a single way — the phase's derivative becomes a covariant derivative — and the third does not change at all. That asymmetry is the type argument of [The Charged Schrödinger Fluid](the-charged-schrodinger-fluid.html), and the action is where it is visible without a decomposition.
+The coupling is one substitution and the action shows it as one substitution. In [Schrödinger Fluid Equations from the Polar Action](schrodinger-fluid-equations-from-the-polar-action.html) the Lagrangian has four terms. Here two of the four change in a single way — the phase's derivative becomes a covariant derivative — and the third does not change at all. That asymmetry is the type argument of [The Charged Schrödinger Fluid](charged-schrodinger-fluid-equations-from-the-polar-action.html), and the action is where it is visible without a decomposition.
 
 Three results.
 
@@ -15,7 +15,7 @@ Three results.
 
 *Third, the action supplies the Clebsch structure that a rotational fluid needs, and it supplies it as a potential rather than as an extra pair of fields.* The velocity is $\vec\pi/m$, a gradient plus a potential; its curl is $ϙ\vec B/m$, which is the block's unconditional identity, and the rank is two because a three-vector curl is a rank-two object.
 
-Position in the block. This is the variational companion of [The Charged Schrödinger Fluid](the-charged-schrodinger-fluid.html) and the second of the eight articles of this layer. It is the only one of the eight whose equation is first order, and therefore the only one in which the two slots of a single covariant derivative exhaust the action's dependence on the phase, with no shell term between them.
+Position in the block. This is the variational companion of [The Charged Schrödinger Fluid](charged-schrodinger-fluid-equations-from-the-polar-action.html) and the second of the eight articles of this layer. It is the only one of the eight whose equation is first order, and therefore the only one in which the two slots of a single covariant derivative exhaust the action's dependence on the phase, with no shell term between them.
 
 ## Conventions
 
@@ -184,4 +184,4 @@ Local invariance. Exact in the density, term by term, with no boundary term. The
 - Fritz London, "Zur Theorie der Supraleitung," *Zeitschrift für Physik* **37** (1926) 915–925, for the phase's gauge behaviour and the current it implies.
 - Peter R. Holland, *The Theory of Motion* (Cambridge University Press, 1993), chapter 4, for the charged fluid's energy equation and the representative-dependent of its canonical energy.
 - Clifford Truesdell and Richard Toupin, "The classical field theories," in *Handbuch der Physik* III/1 (Springer, 1960), §157, for the Clebsch representation and the rank of a velocity field.
-- The companion articles: [The Lagrangian and the Coupled Schrödinger Equation in Polar Variables](the-lagrangian-and-the-coupled-schrodinger-equation-in-polar-variables.html), the same action in the polar chart; [The Charged Schrödinger Fluid](the-charged-schrodinger-fluid.html), the equations varied here; [The Lagrangian and the Schrödinger Fluid](the-lagrangian-and-the-schrodinger-fluid.html), the $ϙ=0$ case; [The Clebsch Potentials and the Rank of the Vorticity](the-clebsch-potentials-and-the-rank-of-the-vorticity.html), for the representation the coupling supplies; and [The Lagrangian and the Charged Spin-Zero Fluid](the-lagrangian-and-the-charged-spin-zero-fluid.html), where the same substitution meets the mass shell.
+- The companion articles: [The Lagrangian and the Coupled Schrödinger Equation in Polar Variables](the-lagrangian-and-the-coupled-schrodinger-equation-in-polar-variables.html), the same action in the polar chart; [The Charged Schrödinger Fluid](charged-schrodinger-fluid-equations-from-the-polar-action.html), the equations varied here; [Schrödinger Fluid Equations from the Polar Action](schrodinger-fluid-equations-from-the-polar-action.html), the $ϙ=0$ case; [The Clebsch Potentials and the Rank of the Vorticity](the-clebsch-potentials-and-the-rank-of-the-vorticity.html), for the representation the coupling supplies; and [The Lagrangian and the Charged Spin-Zero Fluid](the-lagrangian-and-the-charged-spin-zero-fluid.html), where the same substitution meets the mass shell.

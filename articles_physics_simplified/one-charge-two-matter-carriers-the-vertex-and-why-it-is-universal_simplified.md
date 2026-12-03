@@ -41,6 +41,12 @@ A Pauli term, $\bar\psi[\gamma^{\mu},\gamma^{\nu}]F_{\mu\nu}\psi$, with an indep
 
 An odd number of vertices in a rate leaves the sign of $q$; an even number in an amplitude cancels it. Pair creation is the case where the sign survives, and the charge's orientation becomes physical.
 
+### 9. Why the gauge check is a check
+
+A test that requires the amplitude to vanish under $\epsilon_\mu\to k_\mu$ proves nothing on its own: if every diagram killed its own contraction, the amplitude would vanish with **no seagull at all**. The seagull's necessity comes from the channel that **fails**. In the $s$-channel $k\cdot(p+p')=0$ and the diagram dies alone; in the $u$-channel the same sum carries the two photon momenta in the opposite order, $k\cdot(p-p')=s-m^{2}$ against a propagator $u-m^{2}$, and the residual survives — exactly the negative of the seagull's $2iq^{2}k\cdot\epsilon'$. **The two channels differ by nothing but the ordering of the two photon momenta, and that ordering is the whole difference between a diagram that proves something and one that proves nothing.** The rule to carry elsewhere: *a gauge check tests a contact term only through the diagrams that fail to cancel on their own.*
+
+**The low-energy limit.** At $|\vec p|\ll m$ the vertex $(p+p')^{\mu}\to2p^{\mu}$ and the seagull drops to subleading order, so the amplitude becomes the scalar's Thomson limit — the fermion's formula without the spin sum. It shows the two carriers agree where spin cannot be seen; it does **not** show they are the same particle, since the loops distinguish them.
+
 ## The Ward Identity, in Words
 
 **The statement.** Contract an amplitude with the photon's momentum and it vanishes.
@@ -53,7 +59,7 @@ An odd number of vertices in a rate leaves the sign of $q$; an even number in an
 
 ## What This Does Not Show
 
-It does not compute a cross section. It does not explain why there is one charge rather than three. And it does not make the magnetic moment computable at tree level — that requires the loops, and the loops' result is a prediction precisely because the tree-level coupling is universal.
+It does not show that the two carriers are the same particle: the Thomson limit is where their spin structure drops out, and the loops are where it returns. It does not compute a cross section. It does not explain why there is one charge rather than three. And it does not make the magnetic moment computable at tree level — that requires the loops, and the loops' result is a prediction precisely because the tree-level coupling is universal.
 
 ## If You Remember One Thing
 

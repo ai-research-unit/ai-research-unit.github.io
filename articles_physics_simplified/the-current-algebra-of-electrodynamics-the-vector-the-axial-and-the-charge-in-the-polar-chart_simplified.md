@@ -50,7 +50,13 @@ $$
 
 With $ϙ^2=4\pi\alpha$ the anomaly coefficient is $\alpha/(4\pi)=1/(137.036\times4\pi)=5.81\times10^{-4}$, loop-suppressed, dimensionless and the model's only anomaly because one species sums against nothing. The mass coefficient $2m/h$ is a frequency: for the electron $2m_ec^2/h=2.47\times10^{20}\ \mathrm{s^{-1}}$. The algebra ties the pseudoscalar to the scalar condensate — with $P=\bar\psi i\gamma_5\psi$, $\delta P=2i\alpha\bar\psi\psi$, so $[Q_5,P]=2i\bar\psi\psi$ — and Goldberger–Treiman $g_Am_N=f_\pi g_{\pi NN}$ illustrates it: $1.27\times938.9=1192\ \mathrm{MeV}$ against $92.1\times13.2=1216\ \mathrm{MeV}$, about two per cent. The vector charge commutes with the axial current, $[Q,j^{5}_\mu]=0$, and the anomaly shifts the divergence by a fixed multiple of $F\tilde F$ without changing any commutator.
 
-### 5. The polar chart
+### 5. The axial Gordon companion: the two slots exchanged
+
+**The vector and axial currents differ structurally, not just by a coefficient**, and the difference is one sign. In momentum space, with average $(p+p_2)/2$ and transfer $p_2-p$, the vector Gordon identity puts the **average in the convection slot** and the **transfer in the spin slot**: convection is what the two momenta agree about, spin what they disagree about. The axial companion puts them the **other way round** — transfer in convection, average in spin.
+
+**Why, without an extra fact.** The axial vertex is a *real* action: $(ie_\imath)\cdot(-i)=e_\imath$, so it carries no $i$. The chirality basis operator then exchanges the value, and exchanging the value **reverses the weight part and leaves the bivector part alone** (the units $\vec e_x,\vec e_y$ exchange the value; their products $\pm e_t,\pm\vec e_z$ keep it). Convection is the weight part, spin the bivector part; so the operator puts a minus on one and not the other, and the slot exchange is that asymmetry read as a sign.
+
+### 6. The polar chart
 
 $$
 \rho_Q=ϙ\,\psi^{\natural}\psi=ϙ\,n,
@@ -62,7 +68,7 @@ $$
 
 With $\psi=\sqrt{n}\,U$, $U=e^{2\pi i\varsigma/h}$ in the abelian case, the charge density is the amplitude squared and the current is density times velocity; the velocity is the gauge-invariant phase gradient. It is a vector of the base — one tangent vector at each point — while $U^{\natural}\partial_\mu U$ is an algebra element and a connection rather than a velocity; the two coincide up to $2\pi i/h$ in the abelian case because a $U(1)$ connection is a pure gradient. Under $\varsigma\mapsto\varsigma+ϙ\chi$ and $A_\mu\mapsto A_\mu+\partial_\mu\chi$ the combination moves by $ϙ\partial_\mu\chi-ϙ\partial_\mu\chi=0$, so velocity is gauge invariant and phase is not; a closed loop encloses $2\pi$ per flux quantum $h/ϙ$, which is $h/e=4.136\times10^{-15}\ \mathrm{Wb}$.
 
-### 6. The chart's bracket and a worked flow
+### 7. The chart's bracket and a worked flow
 
 The phase and number are conjugate, $[\varsigma(\vec x),n(\vec y)]=i(h/2\pi)\delta^3(\vec x-\vec y)$, and integrating against the charge gives $[Q,\varsigma(\vec y)]=-iϙ$, so the charge shifts the phase by $ϙ$. The density's commutator with the current follows from the same bracket, $[n(\vec x),j_k(\vec y)]=n(\vec y)\partial^{y}_k[n(\vec x),\varsigma(\vec y)]/m$, a total derivative of a delta that integrates to zero — the abelian algebra reproduced by the chart. With $n=8.5\times10^{28}\ \mathrm{m^{-3}}$ and $v=1\ \mathrm{mm\,s^{-1}}$, $j=ϙ nv=1.36\times10^{7}\ \mathrm{A\,m^{-2}}$; with the phase frozen $\vec j=-(ϙ^2n/m)\vec A$, so $\nabla^2\vec B=(ϙ^2n/m)\vec B$ and $\lambda=c/\omega_p=1.8\times10^{-8}\ \mathrm{m}$.
 
@@ -90,4 +96,4 @@ The abelian charges commute and are superselected, the current commutator carrie
 
 - The non-abelian construction, the full proofs of the commutator's support, the anomaly's loop computation, the fluid's base-valued-versus-internal discussion in full, the second chart check, the checks list, the summary of notation, the summary, and the further reading.
 
-Kept: the boxed algebra; the two-level table and the integration proof of $[Q,Q']=0$; superselection and the charge expression with the copper density; the vector commutator with the derivative and Schwinger terms; the three-setting table with $0$, the axial coefficient and $ϙ^2/\pi$; the axial divergence, $\alpha/4\pi=5.81\times10^{-4}$, $2m_ec^2/h=2.47\times10^{20}\ \mathrm{s^{-1}}$ and Goldberger–Treiman; the polar chart with $\rho_Q$, $\vec j_Q$ and gauge invariance; and the phase bracket, the $1.36\times10^{7}\ \mathrm{A\,m^{-2}}$ current and $\lambda=1.8\times10^{-8}\ \mathrm{m}$.
+Kept: the boxed algebra; the two-level table and the integration proof of $[Q,Q']=0$; superselection and the charge expression with the copper density; the vector commutator with the derivative and Schwinger terms; the three-setting table with $0$, the axial coefficient and $ϙ^2/\pi$; the axial divergence, $\alpha/4\pi=5.81\times10^{-4}$, $2m_ec^2/h=2.47\times10^{20}\ \mathrm{s^{-1}}$ and Goldberger–Treiman; the axial Gordon companion with the two slots exchanged and the weight/bivector reason; the polar chart with $\rho_Q$, $\vec j_Q$ and gauge invariance; and the phase bracket, the $1.36\times10^{7}\ \mathrm{A\,m^{-2}}$ current and $\lambda=1.8\times10^{-8}\ \mathrm{m}$.

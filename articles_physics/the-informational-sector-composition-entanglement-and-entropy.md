@@ -206,6 +206,21 @@ with $h$ the binary entropy. **The check.** On a generic pair the two orderings 
 
 **The boundary.** $\log\rho$ exists as an algebra element exactly in the interior of the ball; on the pure boundary the state is a zero divisor and the algebra's logarithm fails, while the imported one extends continuously and diverges only when the supports do not nest. **The zero-divisor cone is the locus where the algebra's own logarithm is not available**, and that is a framework-specific statement about where the closed form stops being an algebra computation.
 
+**Why this quantity and not the von Neumann entropy.** The choice is not a preference. $S(\rho)=-\operatorname{tr}\rho\log\rho=\log\dim-S(\rho\|\mathrm I/\dim)$ is the **special case** of the relative entropy in which the second argument is the maximally mixed state, so the relative entropy is the more general object and the von Neumann entropy is one of its values. Two facts then decide it:
+
+- the von Neumann entropy is **not monotone** — discarding a subsystem can raise or lower it — while the relative entropy is monotone under every completely positive trace-preserving map, which is the property every later argument in the sector uses;
+- in quantum field theory **only the relative entropy is defined at all**. The local algebras are type III factors, which carry no trace and therefore no density matrix, so $-\operatorname{tr}\rho\log\rho$ has no meaning for a local region while Araki's formula for $S(\rho\|\sigma)$ on a von Neumann algebra does.
+
+**So the sector's use of relative entropy is forced twice**: once by monotonicity, which is what strong subadditivity is read off, and once by the relativistic instance, where the other quantity does not exist. A reader who wonders why the construction never opens with the von Neumann entropy has the answer in the type of the algebra and not in a convention.
+
+**Two features of the closed form, and neither is visible from the Bloch distance.** First, $S(\rho\|\sigma)$ is **not a function of $|\vec s-\vec s'|$ alone**. Two pairs separated by the same Bloch distance but lying at different radii or pointing in different directions have different relative entropies, because the formula carries $r$, $r'$ and the angle between the unit vectors through $q_\pm$; **the quantity is sensitive to direction and not only to separation**, and that is what makes it a discriminator of states rather than of points. Second, it is **manifestly asymmetric**: the binary-entropy term depends on $r$ alone and the sum on both $r$ and $r'$, so exchanging the arguments changes the value. The asymmetry is the quantitative form of the statement that the two states play different roles — one is the state, the other is the reference — and a symmetric quantity could not serve as the ancestor of the data-processing inequality.
+
+**Near coincidence, and the divergence at purity.** For $\vec s'=\vec s+\delta\vec s$ the linear term vanishes, as it must at a minimum, and the quadratic term is
+$$
+S(\rho\|\sigma)=\frac{|\delta\vec s|^{2}}{2\,(1-r^{2})}+O\bigl(|\delta\vec s|^{3}\bigr).
+$$
+The coefficient is finite throughout the interior and **diverges as the pure boundary is approached**, because the eigenvalue gap $1-r^{2}$ closes there. This is the sector's form of a statement worth keeping: **a nearly pure state is distinguished from its neighbours divergingly well per unit of Bloch displacement**, and the divergence is the same $1-r^{2}$ that governs the logarithm and the zero-divisor cone. The three appearances of that gap — in the logarithm, in the quadratic coefficient and in the boundary of the algebra's own $\log$ — are one fact seen three times.
+
 ## Strong Subadditivity
 
 **The inequality is inherited, not improved.** $S(\rho_{ABC})+S(\rho_B)\le S(\rho_{AB})+S(\rho_{BC})$ holds for biquaternion states because they are density matrices; the framework neither strengthens nor weakens it. What the framework does is make the derivation explicit — from monotonicity of the relative entropy above, on the tensor power — and compute the three distinguishing cases exactly.
@@ -248,7 +263,7 @@ because each bond crossing the boundary carries at most one bit of correlation w
 
 ## What the Sector Supplies and Withholds
 
-**The ledger.** Six statements, of which four are standard and two are the framework's:
+**The ledger.** Seven statements, of which five are standard and two are the framework's:
 
 | statement | status |
 |---|---|
@@ -257,17 +272,32 @@ because each bond crossing the boundary carries at most one bit of correlation w
 | the four corners collapse to $2^{n-1}$ (the corner identity) | **the framework's** |
 | four of eight diagonal candidates are states ($\epsilon_1\epsilon_2\epsilon_3=+1$) | standard, read through the Klein four-group |
 | the concurrence is a form of inertia $(2,2)$ and not an expectation | standard, sharpened here |
+| relative entropy as the primitive, the von Neumann entropy as its value at $\mathrm I/\dim$ | standard, and the relativistic instance **forces** it: type III local algebras carry no trace |
 | monogamy, strong subadditivity, the replica, the area law | standard, made closed-form |
 
 **What composition withholds.** The single product, the single trace and the two slices are properties of $\mathbb{B}$, and $M_4(\mathbb{C})$ has none of them: it is central simple of degree four, its centre is one-dimensional, and there is no second product on either half of its Hermitian part. **Every one-qubit statement in the corpus that is written as "the algebra does $X$" stops being available at two systems**, and the stop is not a technicality — it is the count from four to fifteen.
 
 **The one question the sector cannot answer here.** Whether a *family* label is a tensor factor or a direct-sum sector. The algebra supplies no second copy of the same carrier, so a generation number cannot be a tensor index without a second factor to index, and it cannot be a central projection because the centre is trivial. That question belongs to the Standard Model's instance of this slot and is not answered by this construction.
 
+## The Centre Is Picked Out Five Times, and That Is Why It Is *the* Classical
+
+**The claim under test.** The corpus calls $\mathbb{C}e_t$ "the classical sector". A name is a convention unless something independent forces it. Something does: **five structures the algebra carries anyway all select the same line**, and their agreement is what makes the identification a theorem rather than a choice.
+
+$$\mathbb{C}e_t=\{Q:[Q,X]=0\ \forall X\}=\{Q:\text{fixed by every inner automorphism}\}=\bigcap_Q\ker\operatorname{ad}_Q=\{\text{scalar matrices}\}$$
+
+**1. Commuting.** The definition: central elements are the observables compatible with every observable — the maximally commutative, symmetry-blind part. **2. Fixed by every inner automorphism.** $\mathrm{Ad}_{\tilde r}\tilde Q=\tilde r\tilde Q\tilde r^{*}$ for $\tilde r$ $*$-unitary implements the inner automorphisms; its common fixed set is the centre. Operationally: **the elements no symmetry of the framework can move.** **3. The common kernel of the inner derivations.** $\operatorname{ad}_Q(X)=[Q,X]$; the centre is $\bigcap_Q\ker\operatorname{ad}_Q$ — the infinitesimal form of 2, since $\operatorname{ad}$ is the derivative of $\mathrm{Ad}$. **4. Factorisation of the plain form.** $Q$ is central iff $2\operatorname{Sc}(QX)=2\operatorname{Sc}(Q)\operatorname{Sc}(X)$ for all $X$; the proof is one line from non-degeneracy of the pairing. Physically: **a classical observable has no correlations with anything** — its joint expectation factors. **5. The matrix model.** Under $\mathbb{B}\cong M_2(\mathbb{C})$ the centre is $\mathbb{C}I_2$, the elements on which the **left and right regular representations coincide**.
+
+**Why the agreement is the content.** Each of the five is a different piece of structure — the product, the automorphism group, the Lie algebra of derivations, the bilinear form, the regular representation — and none was introduced to define a classical sector. **That four independent structures all land on one line is the reason the line is canonical**: a reader may replace the word "classical" if he likes, but not the line, and any other one-dimensional subspace would fail at least four of the five.
+
+**And the arithmetic that keeps it minimal.** A central idempotent would be $Q=ce_t$ with $c^{2}=c$, so $c\in\{0,1\}$ and the only central projections are $0$ and $e_t$. Since $\mathbb{B}$ is central simple — no non-trivial two-sided ideals — **there is no non-trivial central projection, hence no intrinsic superselection structure.** The superselection sector of the standard algebraic theory is *by definition* a central projection, and the algebra has only the two trivial ones. **The two sectors are not superselection sectors**: $\mathbb{B}_\Psi\oplus\mathbb{B}_\Phi$ is the $\pm1$ eigenspace split of the involution, not a split by central projections, and $\mathbb{B}_\Psi$ is not even a subalgebra, since $(Q_1Q_2)^{*}=Q_2Q_1$ equals $Q_1Q_2$ only when they commute. **A grading of the vector space, mixed by multiplication, cannot label a sector.**
+
+**The consequence for this article's subject.** Every "sector" statement about composition is a statement about the **module**, never about a central label — which is the same conclusion §*What the Sector Supplies and Withholds* reaches from the antilinear obstruction, arrived at from the centre instead. **The two roads meet**, and that is a check on both: the centre is too small to label a subsystem, and the partial star refuses to descend, and these are two faces of one trivial centre.
+
 ## Limits
 
 - **The construction is finite-dimensional and non-relativistic in its composition rule.** The tensor product is the non-relativistic composition; the relativistic instance replaces it with the field algebra and the reduction with a partial trace over a type-III algebra, where the reduced state does not exist as a density matrix. The relativistic qubit's frame dependence is treated at the instance, not here.
 - **The area law's coefficient is imported.** No geometry, no cutoff and no dimension appear in this construction.
-- **The superselection reading is a grading, not a sector structure.** In the finite algebra the material/informational split is the $\pm1$ eigenspace decomposition of a real-structure involution; the centre is $\mathbb{C}\mathrm I$, so there is no central projection and no strict superselection. A genuine sector structure needs the infinite-volume limit, where characters replace central projections and disjointness replaces centrality — and there the two orderings of the limits fail to commute: in the mean-field magnet at $T=0.8$ the one-sided limits are $\pm0.7104118$ and the state at zero field is the symmetric mixture between them.
+- **The superselection reading is a grading, not a sector structure.** In the finite algebra the material/informational split is the $\pm1$ eigenspace decomposition of a real-structure involution; the centre is $\mathbb{C}\mathrm I$, so the only central projections are $0$ and $\mathrm I$ (from $c^2=c$) and there is no strict superselection — §*The Centre Is Picked Out Five Times* gives the five independent selections and the idempotent count. A genuine sector structure needs the infinite-volume limit, where characters replace central projections and disjointness replaces centrality — and there the two orderings of the limits fail to commute: in the mean-field magnet at $T=0.8$ the one-sided limits are $\pm0.7104118$ and the state at zero field is the symmetric mixture between them.
 - **Nothing here is a new inequality.** Every inequality quoted is standard and holds for density matrices; the contribution is the closed form and the reading.
 
 ## Summary

@@ -13,7 +13,7 @@ $$
 \boxed{\;\text{a Fermi gas of }g=2\ \text{per species with }p=nT\ (n\lambda_{T}^{3}\ll1)\ \text{and } p\propto n^{5/3}\ (n\lambda_{T}^{3}\gg1);\qquad \vec u\ \text{is written and } p\ \text{is not}.\;}
 $$
 
-**Two statements.** The thermal state is well defined and standard: the non-relativistic limit of the free Dirac band's Fermi gas, which [the free spin-half thermodynamics](the-free-spin-half-thermodynamics-fermi-dirac-saturation-and-the-two-parameters-a-degenerate-gas-needs.html) states. **The band does not write it**, because the band's own action slot is empty: the Pauli fluid supplies the density and the flow, and the pressure needs the action the band does not have.
+**Two statements.** The thermal state is well defined and standard: the non-relativistic limit of the free Dirac band's Fermi gas, which [the free spin-half thermodynamics](the-electrodynamic-thermodynamics-the-photon-gas-the-pair-plasma-and-the-fock-space-trace.html) states. **The band does not write it**, because the band's own action slot is empty: the Pauli fluid supplies the density and the flow, and the pressure needs the action the band does not have.
 
 **The article's thesis.** This is the cleanest case in the block of a thermal state that **exists but is not the band's**: it belongs to the non-relativistic quantum band's physical content and to the free spin-half band's derivation, and the band's fluid is written while its thermal state is not, because the fluid has stresses and no equation of state.
 
@@ -37,7 +37,7 @@ The spin density is the interesting one, because it is the variable [the classic
 
 ## The Polarisation, and What It Does to the Count
 
-The spin density is not a spectator, and the gas shows it in a number. Writing the degeneracy pressure of [the free band](the-free-spin-half-thermodynamics-fermi-dirac-saturation-and-the-two-parameters-a-degenerate-gas-needs.html) out,
+The spin density is not a spectator, and the gas shows it in a number. Writing the degeneracy pressure of [the free band](the-electrodynamic-thermodynamics-the-photon-gas-the-pair-plasma-and-the-fock-space-trace.html) out,
 
 $$
 p=\frac{1}{5m}\Bigl(\frac{6\pi^{2}}{g}\Bigr)^{2/3}n^{5/3},
@@ -79,6 +79,6 @@ The one gap worth naming is the spin potential, defined by the corpus and comput
 
 ## Further Reading
 
-- [The Free Spin-Half Thermodynamics](the-free-spin-half-thermodynamics-fermi-dirac-saturation-and-the-two-parameters-a-degenerate-gas-needs.html). The gas this band's limit produces.
+- [The Free Spin-Half Thermodynamics](the-electrodynamic-thermodynamics-the-photon-gas-the-pair-plasma-and-the-fock-space-trace.html). The gas this band's limit produces.
 - [The Schrödinger Equation in Biquaternionic Polar Variables](the-schrodinger-equation-in-biquaternionic-polar-variables.html). The band's polar word, which has no spin sector.
 - [The Non-Relativistic Scalar's Thermodynamics](the-non-relativistic-scalar-thermodynamics-two-thirds-a-negative-trace-and-the-order-of-two-limits.html). The band's other rung, where the fluid is written.

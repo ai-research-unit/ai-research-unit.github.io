@@ -17,7 +17,7 @@ The agreement is not the point. The point is what each route can see. The equati
 
 The answer has two parts. First, for the central class the objection holds and the article says so: that case is closed, standard, and cited. Second, the central class is the case in which the word collapses to $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_t$ and four of the eight parameters are frozen. It cannot show the frame, and the frame is not decoration. The density of the biquaternionic field is $\varrho^{2}$, the charge density is $\gamma\varrho^{2}$ with $\gamma=\cosh\theta_{\mathrm{rpd}}$, and the phase's conjugate momentum is $-\frac{h}{2\pi}\varrho^{2}\cosh\theta_{\mathrm{rpd}}$. A chart in which the momentum of the phase is not the density is a chart in which the identification "phase momentum equals $-\frac{h}{2\pi}\rho_{\mathrm{num}}$" has already failed, and the failure is a statement about the fluid: the fluid's density is the proper density, and the phase moves the charge.
 
-**Position in the block.** This is the variational companion of [The Schrödinger Fluid](the-schrodinger-fluid.html) and of [The Lagrangian and the Schrödinger Fluid](the-lagrangian-and-the-schrodinger-fluid.html). The difference from the second is the chart: that article writes the action in the fluid's two variables, $\varrho$ and $S_{\tilde\Xi}$, and this one writes it in the eight parameters of the complete word. The two-field chart is the central class of this one, and the six parameters it drops are the frame.
+**Position in the block.** This is the variational companion of [The Schrödinger Fluid](the-schrodinger-fluid.html), and the fluid-variable form of the action is the section above, so the two charts sit on one page. The difference between them is the chart: the section above writes the action in the fluid's two variables, $\varrho$ and $S_{\tilde\Xi}$, and this one writes it in the eight parameters of the complete word. The two-field chart is the central class of this one, and the six parameters it drops are the frame.
 
 ## Conventions
 
@@ -77,7 +77,7 @@ $$
 \mathcal L_{\mathrm{fl}}=-\rho_{\mathrm{num}}\Bigl(\partial_{t'}S_{\tilde\Xi}+\frac{(\vec\nabla_\Phi S_{\tilde\Xi})^{2}}{2m}+V\Bigr)-\frac{hc}{8\pi^{2}\nu_m}\bigl(\vec\nabla_\Phi\varrho\bigr)^{2},
 $$
 
-which is [The Lagrangian and the Schrödinger Fluid](the-lagrangian-and-the-schrodinger-fluid.html)'s display and is cited, not re-derived.
+which is the display of the section above, arrived at from the polar action rather than assumed.
 
 **The general word.** All four factors. The kinetic term is the polar companion's exact result,
 
@@ -88,6 +88,46 @@ L=-\frac{h}{2\pi}\varrho^{2}\cosh\theta_{\mathrm{rpd}}\,\dot\theta_{\mathrm{pha}
 $$
 
 and the cross term is the part the central class cannot show. In the operator setting the same computation is done slot by slot, and the gradient terms carry the frame's gradients beside the scale's and the phase's.
+
+## The Fluid-Variable Lagrangian, and What Its Gradient Term Is
+
+**The display above is the whole of the fluid's action, and it is worth reading as a functional rather than as a formula.** Three statements follow from it, and each is a claim about the *type* of object the fluid is.
+
+**The four terms, and the one that carries the quantum effect.** In
+
+$$
+\mathcal L_{\mathrm{fl}}=-\rho_{\mathrm{num}}\Bigl(\partial_{t'}S_{\tilde\Xi}+\frac{(\vec\nabla_\Phi S_{\tilde\Xi})^{2}}{2m}+V\Bigr)-\frac{hc}{8\pi^{2}\nu_m}(\vec\nabla_\Phi\varrho)^{2},
+$$
+
+the terms are the phase's rate, the flow's kinetic energy, the external potential, and the density's gradient energy. **The coefficient of the last is fixed by the mass and by nothing else** — $\frac{h^{2}}{4\pi^{2}}/8m$ per unit of $(\vec\nabla_\Phi\rho_{\mathrm{num}})^{2}/\rho_{\mathrm{num}}$ — so the gradient term has no free coupling to adjust, which is why it is a property of the chart and not a term one might switch off. **Two absences matter as much as the four presences**: there is no term in $\dot\varrho$, so the density carries no kinetic energy of its own, and none in $\vec\nabla_\Phi\theta$ outside the square, so the flow's energy is fixed by the phase's gradient and not by a separate current.
+
+**The quantum potential is the functional derivative of the gradient energy.** Write that term as the functional it is, using $\sum_\imath(\partial_\imath\varrho)^{2}=\tfrac14\sum_\imath(\partial_\imath\rho_{\mathrm{num}})^{2}/\rho_{\mathrm{num}}$,
+
+$$
+\mathcal E_{\mathrm{gr}}[\rho_{\mathrm{num}}]=-\frac{hc}{32\pi^{2}\nu_m}\int\frac{\sum_\imath(\partial_\imath\rho_{\mathrm{num}})^{2}}{\rho_{\mathrm{num}}},
+\qquad
+\frac{\delta\mathcal E_{\mathrm{gr}}}{\delta\rho_{\mathrm{num}}}=Q,
+$$
+
+with $Q=-\frac{h^{2}}{4\pi^{2}}\Delta_\Phi\varrho/(2m\varrho)$ and the sign fixed by the minus the term carries in $\mathcal L_{\mathrm{fl}}$. *Proof.* Varying the displayed form and integrating by parts once turns the two brackets into one, and what survives is $-\frac{hc}{8\pi^{2}\nu_m}\int\delta\rho_{\mathrm{num}}\,\Delta_\Phi\varrho/\varrho=\int\delta\rho_{\mathrm{num}}\,Q$. $\blacksquare$
+
+**Three readings follow, and none of them is a restatement.**
+
+*The quantum potential is a chemical potential.* It is the change in the fluid's gradient energy when one particle is added at fixed volume: a property of the medium, computed from the medium, vanishing where the density is uniform. **A potential is given from outside and felt by a test particle; this is neither**, and calling it one is what makes it look mysterious.
+
+*The quantum stress is that functional's stress, read as a pressure.* The identity $\partial_j\sigma_{Q,j\imath}=-\rho_{\mathrm{num}}\partial_\imath Q$ is, in this language, the statement that a functional of the density has a stress and that the force is its divergence: **a gradient energy exerts a pressure on itself.**
+
+*The fluid is of Korteweg type and not of Euler type.* A Korteweg fluid's stress depends on the gradients of the density; an Euler fluid's does not. **The third term is exactly what makes the stress gradient-dependent**, so the fluid's type is fixed by the presence of that term and by nothing else.
+
+**And the current a quantum potential cannot enter.** The mass current is $\partial\mathcal L_{\mathrm{fl}}/\partial(\partial S_{\tilde\Xi})$, so **no term built from $\varrho$ alone can appear in it, however large**: the split is what differentiating with respect to one variable means, not a feature a different Lagrangian might avoid. It would take a term mixing $\partial S$ with $\varrho$, and the display has none — the gradient term is free of $\partial S$ and the bracket is free of $\partial\varrho$ at fixed density. **Translation invariance sees both terms, so the quantum potential is a stress and not a flow**, and the reader can check both halves of that sentence against the box.
+
+## One Functional in Three Charts, and Where the Word Fails
+
+**The three descriptions of this layer are one functional written in three coordinate systems.** The element action is the functional of the field; the polar action is the same functional in the scale, the phase, the rapidity and the rotor; the fluid action is the same functional in the density and the phase. **Nothing is added or dropped in passing between them**, and the reader who has followed the substitution above has watched the middle step of that sentence happen.
+
+**Each chart is kept for what it alone shows.** The element chart makes the algebra's symmetry manifest. The polar chart makes the constraint count a computation, because four parameters have four momenta. The fluid chart makes the interpretation available, because density and velocity are what a medium is described by. **A claim that survives all three is a claim about the object; a claim that survives one is a claim about a coordinate choice.**
+
+**And the charts fail in the same place.** The word $\tilde\Xi=\varrho e^{i\theta_{\mathrm{pha}}}\varepsilon e_t$ is a bijection onto the $N$-regular elements and not onto the algebra: at $\varrho=0$ the phase is undefined. In the element chart that is a singularity of a change of variables; here it is a place where the phase's gradient — and therefore the velocity — is undefined. **The action does not fail there**, because it is a functional of a field that is perfectly regular at a node. So the two languages agree about where the *description* stops and disagree about nothing else, and a reader who finds the nodal set alarming in one chart should note that it is the same set in the other.
 
 ## The Variation: The Phase Equation Is Continuity
 

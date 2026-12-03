@@ -46,7 +46,15 @@ $$
 
 so the bracket is one and the expression is the full result — 't Hooft matching. With $\alpha=1/137.036$, $m_\pi=134.98$ MeV and $f_\pi=92.4$ MeV it gives $\Gamma=7.7$ eV and $\tau=(h/2\pi)/\Gamma=8.5\times10^{-17}$ s against the measured $8.4\times10^{-17}$ s. The vector identity is exact and the axial one anomalous: no regulator preserves both, the dimensional regulator keeps the vector one, and the axial anomaly is the price of the vector's exactness.
 
-### 4. The trace anomaly
+### 4. The theta term is this anomaly read backwards
+
+A term $\theta\,\frac{ϙ^{2}}{16\pi^{2}}\epsilon_{\mu\nu\rho\sigma}F_{\mu\nu}F_{\rho\sigma}$ and the axial anomaly carry the **same coefficient**, because an axial rotation shifts $\theta$ by $2\alpha$. **The anomaly says the rotation moves a parameter; the theta term says the parameter is observable** — one structure from its two sides.
+
+A total derivative is invisible in the **equations** and visible in the **measure** (Fujikawa's Jacobian), so what it changes is the physics of boundary data: transported axial charge, instanton number, vacuum $\theta$-dependence. **The census's four terms omit $\theta\epsilon FF$ as a choice**, and the anomaly is what makes the omission physical: an irreducible coefficient is a parameter.
+
+**Cancellation is a constraint on matter content, not a repair.** $\sum_iQ_i^{2}=0$ is satisfied by a chosen multiplet, not by a triangle; with one species the sum is $Q^{2}\neq0$ and the anomaly is a feature of the specification — removing it would mean adding a fermion nobody asked for.
+
+### 5. The trace anomaly
 
 The classical stress tensor is traceless in four dimensions for vanishing masses; quantum mechanically,
 
@@ -57,7 +65,7 @@ $$
 
 for one charged fermion. The coefficient is the $\beta$ function's, so the anomaly's coefficient and the running's are one number: with $\beta(ϙ)=\mathrm dϙ/\mathrm d\ln\mu=-b_0ϙ^{3}/(16\pi^{2})$ and $b_0=-\tfrac43$, $\beta(ϙ)=ϙ^{3}/(12\pi^{2})$ and $\beta(ϙ)/(2ϙ)=ϙ^{2}/(24\pi^{2})$. The species sum multiplies both, $b_0=-\tfrac43\sum_fQ_f^{2}$ with $\sum_fQ_f^{2}=\tfrac{14}{3}$, giving $b_0=-\tfrac{56}{9}$ and the full electromagnetic trace $\beta(ϙ)/(2ϙ)=7ϙ^{2}/(36\pi^{2})$. Both anomalies are the fermion determinant's response to a background — the axial to a chiral rotation, the trace to a scale transformation — and the same triangle computes both. The trace anomaly breaks neither energy conservation ($\partial_\mu T_{\mu\nu}=0$) nor masslessness: the photon stays massless.
 
-### 5. Two anomalies and the axioms
+### 6. Two anomalies and the axioms
 
 The stub's three are a miscount: the Ward identity is an identity, BRST a cohomology, and the axial and the trace are the two anomalies, the conformal anomaly being the trace's name in a conformal theory.
 

@@ -99,7 +99,19 @@ $$
 
 Below $k_BT\ll m_ec^2$ the pairs are gone and $g_*=2$; the transition is not a jump but the Boltzmann suppression of the two fermion lines. That the temperature is one is a rate statement: at $k_BT=1\ \mathrm{MeV}$ the photon density is $n_\gamma=3.2\times10^{37}\ \mathrm{m^{-3}}$, the annihilation cross section times $c$ is $\pi r_e^2c=7.5\times10^{-21}\ \mathrm{m^3s^{-1}}$, and the rate $n\langle\sigma v\rangle$ is of order $10^{17}\ \mathrm{s^{-1}}$ against an expansion rate of order $1\ \mathrm{s^{-1}}$.
 
-### 6. What second quantisation changes, and the anomaly's residue
+### 6. The degenerate limit: two numbers where one was enough
+
+$0\le f_F\le1$ is the whole difference from the two lower bands: at $T=0$ a Fermi gas is a **filled sphere**, not a vacuum. So it has a **pressure at zero temperature** — degeneracy pressure, which no classical fluid and no photon gas has:
+
+$$p=\frac{1}{5m}\Bigl(\frac{6\pi^{2}}{g}\Bigr)^{2/3}n^{5/3}\ (\text{non-rel}),\qquad p\propto n^{4/3}\ (\text{ultra-rel}),$$
+
+both exact, and which power applies is fixed by the trace ($\varepsilon=3p$ only in the ultra-relativistic case). The independent data are $n$ at $T=0$, and **$n$ and $T$ in every regime above it** — the equation of state is a **surface, not a curve**, folded at $T=0$ where one coordinate suffices.
+
+The trace is exact at every density: $\varepsilon-3p=\langle m\bar{\tilde\Xi}\tilde{\Xi}\rangle$, zero at $m=0$ — **the trace measures the condensate, not the occupation**.
+
+And the gap is sharper here than one rung down: the Fock space **knows the spin**, a polarised state is a distinct state, and there is still **no spin potential** to price it. **The gap survives the quantisation that supplies the label**, so it is not an artefact of the classical description.
+
+### 7. What second quantisation changes, and the anomaly's residue
 
 The classical gas has no exclusion and no stimulated emission; the trace has both, and the two occupations are the difference. A classical Maxwell gas would have $n_\gamma$ independent of $T$, while the trace ties it to $T$ through $\mu_\gamma=0$. Normal ordering removes the zero-point sum, so the vacuum energy is zero by convention and the thermal energy is the excitation's; a different convention shifts the zero and changes nothing observable. The numbers are the trace's chemical potentials: $\mu_\gamma=0$ exactly, and $\mu_{e^-}=-\mu_{e^+}$ fixed by neutrality. The trace anomaly survives at finite temperature as a deviation of the pressure from $\varepsilon/3$ of order $\alpha^2(k_BT)^4/m^4$, the thermal Euler–Heisenberg term; at $k_BT=m_ec^2$ its relative size is $\alpha^2=(1/137)^2=5.3\times10^{-5}$, falling as $(k_BT/m_ec^2)^4$.
 

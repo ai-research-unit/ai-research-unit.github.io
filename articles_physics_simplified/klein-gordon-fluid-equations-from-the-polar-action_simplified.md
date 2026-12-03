@@ -29,7 +29,13 @@ Six coordinates remain and their equations are the frame's: the rapidity's equat
 
 The action is second order, so no momentum vanishes identically and there is no primary constraint, unlike the first-order rungs where six momenta vanish. Why the order decides: a first-order action carries one rate per coordinate at most, and a coordinate whose rate is absent has zero momentum and an equation that is a constraint; a second-order action carries a rate squared, so the momentum is not identically zero. What the fluid gains from the absence: no Dirac bracket, no reduced phase space, no constraint surface — the fluid's two equations are the field's, the frame's six are the field's, and the count is eight and eight.
 
-### 6. The Noether currents, and the ledger
+### 6. The coupling is a shift, and it reaches exactly two brackets
+
+Replacing $\mathcal A$ by $\mathcal A+2\pi iϙA/h$ **expands into three pieces**: the free kinetic term, the interaction, and a **quadratic term** that "current times potential" omits — and the quadratic term is what makes the action locally invariant *and* the stress gauge-invariant. The substitution is a **shift and not a factor** (the connection is central; the weight cannot see a central addition), so the Hessian is unmoved and **the coupling cannot create a constraint**. It reaches the **scale's** bracket in the temporal slot (real addition) and the **phase's** in the three spatial ones (imaginary), and the boost's and rotor's nowhere.
+
+**What the shift leaves alone is the whole kinematics**, stated from the same substitution in [The Lagrangian and the Charged Spin–Zero Fluid](the-lagrangian-and-the-charged-spin-zero-fluid.html): continuity with the mechanical current, the shell with $\pi$ for $p$, and the quantum potential untouched because it varies $|\nabla\varrho|^{2}$. **The type argument explains all three at once** — a central addition can move the phase and the scale and nothing else. **The Lorentz force is not a term**: it is what the mechanical momentum does when the coupled shell is differentiated. **No spin**, because the addition is central — one type says it. And the one redundancy *is* the charge: the phase's momentum is both the Noether charge and the source of the connection's equation.
+
+### 7. The Noether currents, and the ledger
 
 Translation gives the stress, computed as the chart's energy–momentum, its two pieces the frame's sigma-model term and the mass term, with the metric's cross terms making it differ from the canonical one; phase shift gives the charge current, and that current is continuity's — the phase's equation is the conservation of the phase's momentum, and the phase's momentum is the current. There is no spin current: the rotor's momentum is not zero, since the action is second order and every coordinate is canonical, but the rotor is not a spin direction — at the scalar rung it rotates the field's value and carries no angular momentum.
 

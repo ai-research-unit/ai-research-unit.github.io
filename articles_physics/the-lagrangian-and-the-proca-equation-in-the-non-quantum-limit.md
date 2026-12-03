@@ -101,6 +101,36 @@ The constraint is second class. The mass term breaks the local invariance of the
 
 What the section does not claim. It does not re-derive the Lorenz condition in this chart's variables: the condition is read in the element and polar readings. It claims that the limit's constraint structure is the parent's, stated in the chart the limit uses.
 
+## Four Equations from One System: The Reversal Parities
+
+**The Proca equation is not one equation in a list of four. It is one half of one equation, and the list of four is one system.** Lanczos's coupled first-order system sits beneath the whole classical layer,
+
+$$
+\tilde\nabla_\Phi\tilde Q_1=m\tilde Q_2,\qquad \tilde\nabla_\Phi\tilde Q_2=m\tilde Q_1,
+$$
+
+and its four descendants are reached by four different algebraic operations: the **Dirac** equation by the idempotent superposition of the two fields; the **Proca** equation by combining the second Lanczos equation with its **order reverse**; the **Maxwell** equation as Proca's massless limit; the **Klein–Gordon** equation by restricting the pair to scalars. The observation is Gsponer and Hurni's, and Gürsey's theorem is its general form: the wave equations of all scalar, vector, pseudoscalar and pseudovector particles are degenerate cases of Lanczos's fundamental system.
+
+**Why the combination is a split and not an addition.** Combining an equation with its own order reverse gives not two independent equations but the two **reversal parities** of one. With the second gradient acting to the right on the reversed field strength,
+
+$$
+\tfrac12\Bigl(\tilde\nabla_\Phi\tilde{F}+\tilde{F}^{\sim}\tilde\nabla_\Phi\Bigr)=4\pi^{2}\nu_m^{2}\tilde{A}_{\Phi},
+\qquad
+\tfrac12\Bigl(\tilde\nabla_\Phi\tilde{F}-\tilde{F}^{\sim}\tilde\nabla_\Phi\Bigr)=0 .
+$$
+
+The **reversal-even** combination is Proca's equation and the **reversal-odd** one is the vanishing of the odd source. The mass term is reversal-even and the vanishing constraint is reversal-odd, so the two are halves of one equation — the massless Maxwell equation being what the even half becomes at $m=0$. The splitting assumes that the potential is **ordinal invariant**, $\tilde{A}_{\Phi}=+\tilde{A}_{\Phi}^{\sim}$, and that is the assumption made silently wherever Maxwell's equation is first written; it is the same assumption under which the field strength is the vector part of the conjugate gradient of the potential.
+
+**The other parity is a second particle.** Take $\tilde{A}_{\Phi}=-\tilde{A}_{\Phi}^{\sim}$ instead — a reversal-**odd** potential, the pseudovector case — and the construction yields another fully covariant equation differing from Proca's **only in the sign of the mass term**. The massive vector and the massive pseudovector are the two reversal parities of one descendant, exactly as their massless counterparts are. No separate first-order system is needed for each spin-and-parity assignment: one system contains them, distinguished by the reversal parity of the potential and by which superposition of the two Lanczos fields is taken.
+
+**What this buys, stated as a gain and not as a taxonomy.**
+
+- **Why Proca and Maxwell share their left-hand side.** They are the same descendant in massive and massless form; the mass touches only the right-hand side, which is why the two equations differ there and nowhere else. The Maxwell article's one-term equation is the massless even half of this split, and its "silent assumption" of ordinal invariance is the hypothesis just named.
+- **Why the vanishing odd source is not an independent law.** It is the odd half of one equation, not a second equation imposed from outside.
+- **Why the classical layer is a family and not a list.** Dirac, Proca, Maxwell and the massive pseudovector are one system's descendants.
+
+**What it does not do.** It does not fix the mass: the Lanczos parameter $m$ is an input of the system, and the algebra supplies no value for it. And it does not decide that a given particle is the vector or the pseudovector branch — the reversal parity of its potential is a property of the field it is given, not a consequence of the system.
+
 ## The Structural Consequence: The Obstruction Is Visible in the Coefficients
 The claim. In this chart no non-quantum limit exists as an approximation, and the reason is visible in two coefficients of one display rather than in an order count. **A limit that deletes half of an operator is a change of theory**, and the article's contribution is to show that the Proca amplitude's block is one operator with two halves.
 
