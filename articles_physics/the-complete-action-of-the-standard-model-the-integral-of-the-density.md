@@ -49,7 +49,7 @@ The action is one integral of the density, and the density is five blocks. Writt
 
 $$
 S_{\mathrm{SM}}=\frac{1}{c}\int d^{4}r_{\Phi}\;\mathcal L_{\mathrm{SM}}^{(4)}
-=\frac{1}{c}\int d^{4}r_{\Phi}\left(\mathcal L_{1}+\mathcal L_{1/2}+\mathcal L_{1/2\otimes0}+\mathcal L_{0}+\mathcal L_{1,\mathrm{top}}\right).
+=\frac{1}{c}\int d^{4}r_{\Phi}\left(\mathcal L_{1}+\mathcal L_{1/2}+\mathcal L_{0}+\mathcal L_{1/2\otimes0}+\mathcal L_{1,\mathrm{top}}\right).
 $$
 
 The measure is four lengths, and the conversion stands once. In the older writing $d^{4}x=dt\,d^{3}x=(dr'_{t}/c)\,d^{3}r=d^{4}r_{\Phi}/c$, so the two displays are the same number: one counts a time and three lengths, the other counts four lengths and divides by $c$. **The corpus integrates in $d^{4}r_{\Phi}$**, because $r'_{t}$ is the temporal coefficient of the element and the element keeps four lengths.
@@ -60,10 +60,10 @@ $$
 \begin{aligned}
 \mathcal L_{1}&=-\tfrac14\sum_a\sum_{\mu\nu}F_{a,\mu\nu}F_{a,\mu\nu},\\
 \mathcal L_{1/2}&=\sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f,\\
+\mathcal L_{0}&=\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
 \mathcal L_{1/2\otimes0}&=
 -\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)\\
 &\quad-\sum_{u,d,e}\left(y_u^*\bar u_R\tilde H^\dagger Q_L+y_d^*\bar d_R H^\dagger Q_L+y_e^*\bar e_R H^\dagger L_L\right),\\
-\mathcal L_{0}&=\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
 \mathcal L_{1,\mathrm{top}}&=\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}.
 \end{aligned}
 $$
@@ -84,7 +84,7 @@ $$
 so that
 
 $$
-S_{\mathrm{SM}}=S_{1}+S_{1/2}+S_{1/2\otimes0}+S_{0}+S_{1,\mathrm{top}}.
+S_{\mathrm{SM}}=S_{1}+S_{1/2}+S_{0}+S_{1/2\otimes0}+S_{1,\mathrm{top}}.
 $$
 
 The sum is finite and each block is separately integrable. This is the whole of the linearity: the integral of a finite sum is the sum of the integrals, and the block decomposition survives the integral term by term. No coefficient is changed by the integration, and no block is added by it.
@@ -93,8 +93,8 @@ The sum is finite and each block is separately integrable. This is the whole of 
 |---|---|---|
 | $\mathcal L_{1}$ | gauge kinetic and the six gauge self-interactions | $S_{1}$ |
 | $\mathcal L_{1/2}$ | fermion kinetic with the gauge interactions inside $D_\mu$ | $S_{1/2}$ |
-| $\mathcal L_{1/2\otimes0}$ | the chiral Yukawa couplings, hence the masses and the $h\bar ff$ terms | $S_{1/2\otimes0}$ |
 | $\mathcal L_{0}$ | Higgs kinetic, vector masses and the Higgs potential | $S_{0}$ |
+| $\mathcal L_{1/2\otimes0}$ | the chiral Yukawa couplings, hence the masses and the $h\bar ff$ terms | $S_{1/2\otimes0}$ |
 | $\mathcal L_{1,\mathrm{top}}$ | the $\theta_{\mathrm{QCD}}$ density | $S_{1,\mathrm{top}}$ |
 
 The five blocks are the density's own, and they are the strong and electroweak contributions regrouped by spin in the density article's §*The Assembly from the Two Forces*. A reader who counts on the action counts the same five; a reader who writes the density writes the same integrand. The integral adds one sign per block and changes no piece inside them.
@@ -282,8 +282,8 @@ The integral distributes over the five blocks and changes nothing inside them.
 |---|---|---|---|
 | $\mathcal L_{1}$ | gauge kinetic and the six gauge self-interactions | $S_{1}$ | the integral of a curvature term is the same curvature term integrated |
 | $\mathcal L_{1/2}$ | fermion kinetic with gauge interactions inside $D_\mu$ | $S_{1/2}$ | the covariant derivative is untouched by the spacetime integral |
-| $\mathcal L_{1/2\otimes0}$ | the chiral Yukawa couplings | $S_{1/2\otimes0}$ | the Yukawa matrix and its h.c. are untouched |
 | $\mathcal L_{0}$ | Higgs kinetic, vector masses and potential | $S_{0}$ | the $(v+h)^2$ squares are untouched |
+| $\mathcal L_{1/2\otimes0}$ | the chiral Yukawa couplings | $S_{1/2\otimes0}$ | the Yukawa matrix and its h.c. are untouched |
 | $\mathcal L_{1,\mathrm{top}}$ | $\theta_{\mathrm{QCD}}$ density | $S_{1,\mathrm{top}}$ | the total derivative integrates to a surface term |
 | dimension of each block | $ML^{-1}T^{-2}$ | $ML^{2}T^{-1}$ | the measure and the conversion contribute $L^{3}T$, the dimension of $h$ |
 
@@ -317,7 +317,7 @@ S\equiv\frac{1}{c}\int d^{4}r_{\Phi}\,\mathcal L,
 [\mathcal L]=ML^{-1}T^{-2},\quad[d^{4}r_{\Phi}]=L^{4},\quad[1/c]=TL^{-1},\quad ML^{-1}T^{-2}\cdot L^{3}T=ML^{2}T^{-1}.
 $$
 
-The density is the integrand and the action is the integral, and the difference is exactly the density times a four-volume, divided by $c$, over one region. The blocks belong to the density: $\mathcal L_1$, $\mathcal L_{1/2}$, $\mathcal L_{1/2\otimes0}$, $\mathcal L_0$ and $\mathcal L_{1,\mathrm{top}}$. **The dimension belongs to the action**: it is the unit in which $h$ is quoted, the exponent of the path integral is $2\pi S/h$, and the classical limit is $\delta S=0$. What the integral adds is a functional, a variational principle, a phase and a boundary; what it does not add is a block. The tower above dimension four adds integrals of operators of dimension $d$ with coefficients of dimension $4-d$, so it changes the value of the action and leaves its dimension alone; the vacuum angle adds no local block and changes the action by $\frac{h}{2\pi}\theta_{\mathrm{QCD}}n$; and the zero of the action is fixed by no density term at all.
+The density is the integrand and the action is the integral, and the difference is exactly the density times a four-volume, divided by $c$, over one region. The blocks belong to the density: $\mathcal L_1$, $\mathcal L_{1/2}$, $\mathcal L_0$, $\mathcal L_{1/2\otimes0}$ and $\mathcal L_{1,\mathrm{top}}$. **The dimension belongs to the action**: it is the unit in which $h$ is quoted, the exponent of the path integral is $2\pi S/h$, and the classical limit is $\delta S=0$. What the integral adds is a functional, a variational principle, a phase and a boundary; what it does not add is a block. The tower above dimension four adds integrals of operators of dimension $d$ with coefficients of dimension $4-d$, so it changes the value of the action and leaves its dimension alone; the vacuum angle adds no local block and changes the action by $\frac{h}{2\pi}\theta_{\mathrm{QCD}}n$; and the zero of the action is fixed by no density term at all.
 
 **Read without the $1/c$.** The integral itself, $\int d^{4}r_{\Phi}\,\mathcal L=c\,S$, then carries $ML^{3}T^{-2}$: an action times a velocity, an energy times a length, a mass times a velocity squared times a length. The $1/c$ is what buys the missing time, and it is the only thing between a joule-metre and a joule-second.
 

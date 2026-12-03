@@ -68,12 +68,12 @@ The integrand is the density article's five-block writing, reproduced with the i
 $$
 \begin{aligned}
 \mathcal L_{\mathrm{PMEFT}}^{(4)}={}&
-\mathcal L_1+\mathcal L_{1/2}+\mathcal L_{1/2\otimes0}+\mathcal L_0+\mathcal L_{1,\mathrm{top}}+\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{gh}},\\
+\mathcal L_1+\mathcal L_{1/2}+\mathcal L_0+\mathcal L_{1/2\otimes0}+\mathcal L_{1,\mathrm{top}}+\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{gh}},\\
 \mathcal L_1={}&-\tfrac14\sum_{a}\sum_{\imath}\varepsilon_{\imath}\sum_{\jmath}\varepsilon_{\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath} &&(1),\\
 \mathcal L_{1/2}={}&\sum_{f=1}^{8}\bar\xi_{f}\bigl(-i{\textstyle\sum_{\imath}}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi_{f} &&(2),\\
-\mathcal L_{1/2\otimes0}={}&\sum_{\alpha,\beta}y_{\alpha\beta}\,\bar\xi_{\alpha}Ξ_{0}\,\xi_{\beta}+y'_{\alpha\beta}\bigl(\operatorname{tr}Ξ\bigr)\bar\xi_{\alpha}\xi_{\beta}+\text{h.c.} &&(10,11),\\
 \mathcal L_0={}&\sum_{\imath}\varepsilon_{\imath}\operatorname{tr}\bigl(D_{\imath}Ξ\bigr)^{\dagger}\bigl(D_{\imath}Ξ\bigr)
 -\mu_{\Xi}\operatorname{tr}Ξ^{2}-\mu_{s}\bigl(\operatorname{tr}Ξ\bigr)^{2}-\lambda_{1}\operatorname{tr}Ξ^{4}-\lambda_{2}\bigl(\operatorname{tr}Ξ^{2}\bigr)^{2}-\lambda_{3}\bigl(\operatorname{tr}Ξ\bigr)^{2}\operatorname{tr}Ξ^{2}-\lambda_{4}\bigl(\operatorname{tr}Ξ\bigr)^{4} &&(3\text{-}9),\\
+\mathcal L_{1/2\otimes0}={}&\sum_{\alpha,\beta}y_{\alpha\beta}\,\bar\xi_{\alpha}Ξ_{0}\,\xi_{\beta}+y'_{\alpha\beta}\bigl(\operatorname{tr}Ξ\bigr)\bar\xi_{\alpha}\xi_{\beta}+\text{h.c.} &&(10,11),\\
 \mathcal L_{1,\mathrm{top}}={}&\theta_{4}\,\frac{g_{4}^{2}}{16\pi^{2}}\sum_{\imath,\jmath,\kappa,\lambda}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{\kappa}\varepsilon_{\lambda}\varepsilon_{\imath\jmath\kappa\lambda}\operatorname{tr}F_{\imath\jmath}F_{\kappa\lambda} &&(\text{no row}),\\
 \mathcal L_{\mathrm{gf}}={}&-\frac{1}{2\zeta}\sum_{a}\Bigl(\sum_{\imath}\varepsilon_{\imath}\frac{\partial A_{a,\imath}}{\partial r_{\imath}}\Bigr)^{2},\\
 \mathcal L_{\mathrm{gh}}={}&-\sum_{a}\sum_{\imath}\varepsilon_{\imath}\,\frac{\partial}{\partial r_{\imath}}\bigl(\bar c_{a}D_{\imath}c_{a}\bigr).

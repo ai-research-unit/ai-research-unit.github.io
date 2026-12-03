@@ -3318,36 +3318,51 @@ each writing shows and hides; the invariant content; what is not a rewriting; an
 #### The Complete Action
 
 <a href="articles_physics_simplified/the-complete-action-of-the-standard-model-the-integral-of-the-density_simplified.html">The Complete Action of the Standard Model: The Integral of the Density (simplified)</a>
-<!-- the five-block density, assembled from the two forces, raised to an integral: $S\equiv\frac{1}{c}\int d^{4}r_{\Phi}\,\mathcal L$ over a region $\Omega$; the action as the sum of five block actions, $S=S_1+S_{1/2}+S_{1/2\otimes0}+S_0+S_{1,\mathrm{top}}$, with no block added, removed or reweighted; the measure $d^{4}r_{\Phi}$ of the material four-position $\tilde R_\Phi$, the conversion $1/c$, and the dimension $[S]=[h]$; that linearity preserves the five blocks while the integration adds a functional, a variational principle $\delta S=0$, the phase $2\pi S/h$ and the boundary data; the vacuum angle as the parameter outside the five blocks, whose integral is $\theta_{\mathrm{QCD}}n$; the zero of the action; and the tower above dimension four, which changes the value of the action and not its dimension. **The general statements it uses — the definition, the measure, the dimensional identity, the boundary and the zero — are *The Complete Action of a Model*'s, and this article cites them rather than repeating them**: what is kept here is the integrand, the block-by-block dimension check against this model's own fields, and the model's own angle. -->
+<!-- the five-block density, assembled from the two forces, raised to an integral: $S\equiv\frac{1}{c}\int d^{4}r_{\Phi}\,\mathcal L$ over a region $\Omega$; the action as the sum of five block actions, $S=S_1+S_{1/2}+S_0+S_{1/2\otimes0}+S_{1,\mathrm{top}}$, with no block added, removed or reweighted; the measure $d^{4}r_{\Phi}$ of the material four-position $\tilde R_\Phi$, the conversion $1/c$, and the dimension $[S]=[h]$; that linearity preserves the five blocks while the integration adds a functional, a variational principle $\delta S=0$, the phase $2\pi S/h$ and the boundary data; the vacuum angle as the parameter outside the five blocks, whose integral is $\theta_{\mathrm{QCD}}n$; the zero of the action; and the tower above dimension four, which changes the value of the action and not its dimension. **The general statements it uses — the definition, the measure, the dimensional identity, the boundary and the zero — are *The Complete Action of a Model*'s, and this article cites them rather than repeating them**: what is kept here is the integrand, the block-by-block dimension check against this model's own fields, and the model's own angle. -->
 
 ### The Field Equation
 
-<!-- **The Standard Model's field equations are the generic equations applied to its own fields.**
-     The four connections obey the Yang–Mills equation with the fermion and scalar currents; the
-     twelve fermions obey the Dirac equation with the Yukawa mass matrix; the Higgs doublet obeys
-     the Klein–Gordon equation with the potential. The general derivation is
-     [The Yang–Mills Equation in Biquaternionic Form](articles_physics/the-yang-mills-equation-in-biquaternionic-form.html),
-     with the currents in
-     [Noether's Theorem in Biquaternionic Form](articles_physics/noethers-theorem-in-biquaternionic-form.html).
-     The sector instances are
-     [The Lagrangian and Quantum Chromodynamics](articles_physics/the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules.html)
-     and [The W and Z Bosons in Biquaternionic Form](articles_physics/the-w-and-z-bosons-in-biquaternionic-form.html).
-     No equation is re-derived in this section. -->
+**The Standard Model's field equations are the generic equations applied to its own fields.** The four connections obey the Yang–Mills equation with the fermion and scalar currents; the twelve fermions obey the Dirac equation with the Yukawa mass matrix; the Higgs doublet obeys the Klein–Gordon equation with the potential. The general derivation is [The Yang–Mills Equation in Biquaternionic Form](articles_physics_simplified/the-yang-mills-equation-in-biquaternionic-form_simplified.html), with the currents in [Noether's Theorem in Biquaternionic Form](articles_physics_simplified/noethers-theorem-in-biquaternionic-form_simplified.html). The sector instances are the strong and electroweak field equations below.
+
+#### The Strong Force: The Field Equation
+
+<!-- three, all at spin zero and each the solution of one Lagrangian in *The Particular Cases and Approximations* below: the sigma model's flat-connection
+     equations and their conserved currents, the Skyrme soliton with Derrick's theorem and its winding
+     number, and the axion's periodic potential with Peccei–Quinn. **The spin-one field equation has no
+     article of its own**: the Yang–Mills equation is stated in the QCD Lagrangian in *The Particular Cases and Approximations* below
+     and its solutions are the apparatus that follows. -->
+
+<a href="articles_physics_simplified/the-nonlinear-sigma-model-in-biquaternionic-form_simplified.html">The Nonlinear Sigma Model in Biquaternionic Form (simplified)</a>
+<!-- the nonlinear realisation of a broken symmetry; from the linear model to the nonlinear one; the biquaternion target, the unit real quaternions; symmetries, currents and the flat connection; the abelian target, the compact phase and the axion; power counting and the effective-field-theory reading. -->
+<a href="articles_physics_simplified/the-skyrme-model-and-the-topological-baryon-in-biquaternionic-form_simplified.html">The Skyrme Model and the Topological Baryon in Biquaternionic Form (simplified)</a>
+<!-- the Skyrme field and the Skyrme term; Derrick's theorem and the need for a fourth-order term; the topological current and the winding number; the hedgehog, the soliton and the nucleon. -->
+<a href="articles_physics_simplified/the-axion-and-the-peccei-quinn-mechanism-in-biquaternionic-form_simplified.html">The Axion and the Peccei–Quinn Mechanism in Biquaternionic Form (simplified)</a>
+<!-- the strong CP problem and the theta parameter; the Peccei–Quinn symmetry as the central phase; the axion potential and its mass; the anomalous coupling and the shift symmetry. -->
+
+#### The Electroweak Force: The Field Equation
+
+<!-- five, in three blocks: two at spin one — the $W$, $Z$ and $W_R$, and the Stueckelberg field; one at
+     spin one half, the Majorana equation in its three forms; and two at spin zero, the Higgs mechanism and
+     the symmetry breaking that gives the vectors their masses. **The two spin-zero articles divide the work**: one derives the mass from the
+     scalar's kinetic term, the other from the three requirements on the doublet. -->
+
+<a href="articles_physics_simplified/the-w-and-z-bosons-in-biquaternionic-form_simplified.html">The $W$, $Z$ and $W_R$ Bosons in Biquaternionic Form (simplified)</a>
+<!-- the standard electroweak vector bosons; the charged and neutral directions in the algebra; mass generation and what the framework reaches; the currents and the vector-like obstruction; the representative self-couplings. -->
+<a href="articles_physics_simplified/the-stueckelberg-mechanism-in-biquaternionic-form_simplified.html">The Stueckelberg Mechanism in Biquaternionic Form (simplified)</a>
+<!-- the Proca obstruction; the shift field and the invariant mass term; fixing and the degree-of-freedom count; the relation to the abelian Higgs; the algebra's reading. -->
+<a href="articles_physics_simplified/the-majorana-equation-in-biquaternionic-form_simplified.html">The Majorana Equation in Biquaternionic Form (simplified)</a>
+<!-- the equation and its three forms: the charge-conjugate form and the verified charge-conjugation cell, the real form in $\mathrm{Cl}_{3,1}\cong M_4(\mathbb{R})$ with purely real generators, and the two-component form with the antilinear mass term; the two-component Weyl operators with $W_RW_L=\Box$; the charge-conjugation eigenstates, the four-real-dimensional Majorana and ELKO sectors, and the common mass shell; solutions and the counting of states; what the algebra supplies, transcribes and does not supply. -->
+<a href="articles_physics_simplified/the-higgs-mechanism-in-biquaternionic-form_simplified.html">The Higgs Mechanism in Biquaternionic Form (simplified)</a>
+<!-- the scalar, the phase and the covariant derivative; the potential and the non-zero vacuum; the mass from the scalar kinetic term; the would-be Goldstone mode and the count; what the framework does not supply, the non-abelian and electroweak case; and the two external readings that do not use the framework's central scalar — masses as eigenvalues, and the volume element of $\mathrm{Cl}(3)$ as the chirality-flipping element. -->
+<a href="articles_physics_simplified/electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses_simplified.html">Electroweak Symmetry Breaking: the Doublet, the Potential and the Vector-Boson Masses (simplified)</a>
+<!-- the three requirements on the scalar and why a doublet meets them; the potential and the three-sphere of minima; the alignment $Q\langle\omicron_{\mathrm{pot}}\rangle=0$ as the reason the photon stays massless; the four actions of the generators on the vacuum; the $4\times4$ mass matrix and its eigenvalues $g^2v^2/4$ twice, $0$ and $(g^2+g_{\mathrm Y}^2)v^2/4$, with the neutral determinant vanishing identically; the trace sum rule $2M_W^2+M_Z^2=\tfrac{v^2}{4}(3g^2+g_{\mathrm Y}^2)$; the mixing angle as the diagonalising angle; the count $12=12$ with the table of which component was eaten; the unitary representative and the couplings $g_{hWW}$, $g_{hZZ}$, $g_{hhh}$, $g_{hhhh}$ fixed by the masses; the numbers by three routes, $80.24/91.51$ from $g,g_{\mathrm Y},v$ and $79.83$ or $80.94$ for $M_W$ from $\alpha,G_F,M_Z$ according to which $\alpha$, with $\Delta r=0.0355$ decomposed as $+0.071$ running and $-0.033$ loops; $\Gamma(W\to e\nu)=227$ MeV against $223$; $\rho=1$ as an identity, the general multiplet formula, and custodial symmetry; the equivalence theorem and the $1.2$ TeV unitarity bound; and the three items the framework does not supply, the group, the representation and the hypercharge, with the singlet obstruction stated. -->
 
 ### The Force on a Trajectory from the Guidance Equation
 
-<!-- **The Standard Model adds no second force sector.** The strong and electroweak connections enter
-     the probe's guidance equation, and one differentiation gives the chromatic and electroweak
-     forces and their Wong terms. The general derivation is
-     [Differentiating a First-Order Transport Law](articles_physics/differentiating-a-first-order-transport-law-force-transport-and-product-rule-terms.html),
-     and the matrix-valued case is
-     [A Matrix-Valued Charge Cannot Be Contracted](articles_physics/a-matrix-valued-charge-cannot-be-contracted-three-couplings-and-the-operation-the-matrix-rung-uses-instead.html).
-     The sector instances are
-     [The Weak Force in Biquaternionic Form](articles_physics/the-weak-force-in-biquaternionic-form.html)
-     and [Quantum Chromodynamics as the Residual of SU(4)](articles_physics/quantum-chromodynamics-as-the-residual-of-su4.html).
-     The force content is stated in *Fields, Representations and Admissible Terms* above; this
-     section is the force on a trajectory, not the force content. -->
+**The Standard Model adds no second force sector.** The strong and electroweak connections enter the probe's guidance equation, and one differentiation gives the chromatic and electroweak forces and their Wong terms. The general derivation is [Differentiating a First-Order Transport Law](articles_physics_simplified/differentiating-a-first-order-transport-law-force-transport-and-product-rule-terms_simplified.html), and the matrix-valued case is [A Matrix-Valued Charge Cannot Be Contracted](articles_physics_simplified/a-matrix-valued-charge-cannot-be-contracted-three-couplings-and-the-operation-the-matrix-rung-uses-instead_simplified.html). The strong sector's force content is [Quantum Chromodynamics as the Residual of SU(4)](articles_physics_simplified/quantum-chromodynamics-as-the-residual-of-su4_simplified.html) in §*Fields, Representations and Admissible Terms* above; the electroweak force on a trajectory is below.
 
+<a href="articles_physics_simplified/the-weak-force-in-biquaternionic-form_simplified.html">The Weak Force in Biquaternionic Form (simplified)</a>
+<!-- the process, the four-fermion contact and its accuracy; the $V-A$ current; the vector and axial vertices as cells; the chiral vertex as a single cell with informational left multiplier and Peirce-nilpotent right multiplier; the square identity $(\Gamma_\mu(g_V-g_A\chi))^2=g_{\mu\mu}(g_V^2-g_A^2)I_4$ and the criterion that the vertex is null exactly at $|g_A|=|g_V|$; parity reversing the axial weight $g_A\mapsto-g_A$, with maximal violation at $|g_A|=|g_V|$; the neutral current off the null point at $|g_A/g_V|=13.3$; two adjacent weak vertices vanishing for every index pair, which is the chirality flip the pion ratio measures; the muon lifetime and the pion ratio recomputed; what the coupling, the left-only selection, the generations and the mixing import. -->
 
 ### The Promotion
 
@@ -3626,20 +3641,7 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 <a href="articles_physics_simplified/the-lagrangian-and-the-axion_simplified.html">The Lagrangian and the Axion (simplified)</a>
 <!-- kinetic term, periodic potential and the anomalous coupling $aF\tilde F/f_a$, which is a total derivative; the variation giving $\Box_\Phi a+V'(a)=g_s^2F\tilde F/(32\pi^2f_a)$; the shift consistent because the topological charge is an integer, so $\delta S=2\pi\varrho$ and the path integral is unchanged; the potential periodic by the same argument, hence a cosine and not a parabola, and generated by the instantons the coupling counts; the mass $m_a=\Lambda^2/f_a$ tied to the coupling $1/f_a$; the Peccei–Quinn current's divergence as the source of the equation; and the boundary, the periodic central field the algebra's and $f_a$, $\Lambda^4$ imported. -->
 
-#### The Strong Force: The Field Equation
 
-<!-- three, all at spin zero and each the solution of one Lagrangian above: the sigma model's flat-connection
-     equations and their conserved currents, the Skyrme soliton with Derrick's theorem and its winding
-     number, and the axion's periodic potential with Peccei–Quinn. **The spin-one field equation has no
-     article of its own**: the Yang–Mills equation is stated in the QCD Lagrangian and its solutions are
-     the apparatus that follows. -->
-
-<a href="articles_physics_simplified/the-nonlinear-sigma-model-in-biquaternionic-form_simplified.html">The Nonlinear Sigma Model in Biquaternionic Form (simplified)</a>
-<!-- the nonlinear realisation of a broken symmetry; from the linear model to the nonlinear one; the biquaternion target, the unit real quaternions; symmetries, currents and the flat connection; the abelian target, the compact phase and the axion; power counting and the effective-field-theory reading. -->
-<a href="articles_physics_simplified/the-skyrme-model-and-the-topological-baryon-in-biquaternionic-form_simplified.html">The Skyrme Model and the Topological Baryon in Biquaternionic Form (simplified)</a>
-<!-- the Skyrme field and the Skyrme term; Derrick's theorem and the need for a fourth-order term; the topological current and the winding number; the hedgehog, the soliton and the nucleon. -->
-<a href="articles_physics_simplified/the-axion-and-the-peccei-quinn-mechanism-in-biquaternionic-form_simplified.html">The Axion and the Peccei–Quinn Mechanism in Biquaternionic Form (simplified)</a>
-<!-- the strong CP problem and the theta parameter; the Peccei–Quinn symmetry as the central phase; the axion potential and its mass; the anomalous coupling and the shift symmetry. -->
 
 #### The Electroweak Force: The Action
 
@@ -3660,26 +3662,7 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 <a href="articles_physics_simplified/the-lagrangian-and-the-higgs-field_simplified.html">The Lagrangian and the Higgs Field (simplified)</a>
 <!-- the scalar block of the electroweak action with the connection removed; the potential as a function of one variable and the circle of minima; the four real components split into one curved and three flat directions with the $O(4)\to O(3)$ count of $4-1=3$; the variation $\Box\omicron_{\mathrm{hgs}}=\mu^{2}\omicron_{\mathrm{hgs}}-2\varpi_{\mathrm{cpl}}(\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}})\omicron_{\mathrm{hgs}}$, its radial reading and its unitary reading $\Box h+m_h^{2}h+3\lambda vh^{2}+\lambda h^{3}=0$; the mass as the curvature $m_h^{2}=2\lambda v^{2}$ with $g_{hhh}=6\lambda v=3m_h^{2}/v$, $g_{hhhh}=6\lambda=3m_h^{2}/v^{2}$ and the fixed ratio $1/v$, one number measured three times; the hypercharge current vanishing on the radial direction so that the eaten Goldstones carry it and the $Z$ inherits it; the vacuum energy $-m_h^{2}v^{2}/8$ as a number the potential produces and nothing removes; what the family adds, $\lambda$ alone, and what it does not reach, the loop-corrected potential, the running, the two bounds and the value of $m_h$ itself. -->
 
-#### The Electroweak Force: The Field Equation
 
-<!-- six, in three blocks: three at spin one — the $W$, $Z$ and $W_R$, the weak force's $V-A$ current and
-     four-fermion contact, and the Stueckelberg field; one at spin one half, the Majorana equation in its
-     three forms; and two at spin zero, the Higgs mechanism and the symmetry breaking that gives the
-     vectors their masses. **The two spin-zero articles divide the work**: one derives the mass from the
-     scalar's kinetic term, the other from the three requirements on the doublet. -->
-
-<a href="articles_physics_simplified/the-w-and-z-bosons-in-biquaternionic-form_simplified.html">The $W$, $Z$ and $W_R$ Bosons in Biquaternionic Form (simplified)</a>
-<!-- the standard electroweak vector bosons; the charged and neutral directions in the algebra; mass generation and what the framework reaches; the currents and the vector-like obstruction; the representative self-couplings. -->
-<a href="articles_physics_simplified/the-weak-force-in-biquaternionic-form_simplified.html">The Weak Force in Biquaternionic Form (simplified)</a>
-<!-- the process, the four-fermion contact and its accuracy; the $V-A$ current; the vector and axial vertices as cells; the chiral vertex as a single cell with informational left multiplier and Peirce-nilpotent right multiplier; the square identity $(\Gamma_\mu(g_V-g_A\chi))^2=g_{\mu\mu}(g_V^2-g_A^2)I_4$ and the criterion that the vertex is null exactly at $|g_A|=|g_V|$; parity reversing the axial weight $g_A\mapsto-g_A$, with maximal violation at $|g_A|=|g_V|$; the neutral current off the null point at $|g_A/g_V|=13.3$; two adjacent weak vertices vanishing for every index pair, which is the chirality flip the pion ratio measures; the muon lifetime and the pion ratio recomputed; what the coupling, the left-only selection, the generations and the mixing import. -->
-<a href="articles_physics_simplified/the-stueckelberg-mechanism-in-biquaternionic-form_simplified.html">The Stueckelberg Mechanism in Biquaternionic Form (simplified)</a>
-<!-- the Proca obstruction; the shift field and the invariant mass term; fixing and the degree-of-freedom count; the relation to the abelian Higgs; the algebra's reading. -->
-<a href="articles_physics_simplified/the-majorana-equation-in-biquaternionic-form_simplified.html">The Majorana Equation in Biquaternionic Form (simplified)</a>
-<!-- the equation and its three forms: the charge-conjugate form and the verified charge-conjugation cell, the real form in $\mathrm{Cl}_{3,1}\cong M_4(\mathbb{R})$ with purely real generators, and the two-component form with the antilinear mass term; the two-component Weyl operators with $W_RW_L=\Box$; the charge-conjugation eigenstates, the four-real-dimensional Majorana and ELKO sectors, and the common mass shell; solutions and the counting of states; what the algebra supplies, transcribes and does not supply. -->
-<a href="articles_physics_simplified/the-higgs-mechanism-in-biquaternionic-form_simplified.html">The Higgs Mechanism in Biquaternionic Form (simplified)</a>
-<!-- the scalar, the phase and the covariant derivative; the potential and the non-zero vacuum; the mass from the scalar kinetic term; the would-be Goldstone mode and the count; what the framework does not supply, the non-abelian and electroweak case; and the two external readings that do not use the framework's central scalar — masses as eigenvalues, and the volume element of $\mathrm{Cl}(3)$ as the chirality-flipping element. -->
-<a href="articles_physics_simplified/electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses_simplified.html">Electroweak Symmetry Breaking: the Doublet, the Potential and the Vector-Boson Masses (simplified)</a>
-<!-- the three requirements on the scalar and why a doublet meets them; the potential and the three-sphere of minima; the alignment $Q\langle\omicron_{\mathrm{pot}}\rangle=0$ as the reason the photon stays massless; the four actions of the generators on the vacuum; the $4\times4$ mass matrix and its eigenvalues $g^2v^2/4$ twice, $0$ and $(g^2+g_{\mathrm Y}^2)v^2/4$, with the neutral determinant vanishing identically; the trace sum rule $2M_W^2+M_Z^2=\tfrac{v^2}{4}(3g^2+g_{\mathrm Y}^2)$; the mixing angle as the diagonalising angle; the count $12=12$ with the table of which component was eaten; the unitary representative and the couplings $g_{hWW}$, $g_{hZZ}$, $g_{hhh}$, $g_{hhhh}$ fixed by the masses; the numbers by three routes, $80.24/91.51$ from $g,g_{\mathrm Y},v$ and $79.83$ or $80.94$ for $M_W$ from $\alpha,G_F,M_Z$ according to which $\alpha$, with $\Delta r=0.0355$ decomposed as $+0.071$ running and $-0.033$ loops; $\Gamma(W\to e\nu)=227$ MeV against $223$; $\rho=1$ as an identity, the general multiplet formula, and custodial symmetry; the equivalence theorem and the $1.2$ TeV unitarity bound; and the three items the framework does not supply, the group, the representation and the hypercharge, with the singlet obstruction stated. -->
 
 
 ## Biquaternion Universe Force-Free

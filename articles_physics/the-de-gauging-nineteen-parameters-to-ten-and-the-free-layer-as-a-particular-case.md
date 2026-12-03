@@ -96,7 +96,7 @@ The vertices do not merely shrink; they are the rows. The six gauge structures c
 
 **The folded rows follow.** Twenty folded row groups are $47-27$, the three folded sums costing $11+8+8$. The ray deletes the nine $h\bar ff$ rows outright, so the nine groups they carried go with them, and the survivors fold as $29-11-8=10$. **Twenty becomes ten**, and the ten are the four curvatures, the two scalar rows, the two Proca rows, one folded fermion kinetic and one folded fermion mass — which is to say, the free list written as compactly as the general one.
 
-**The five spin blocks follow.** $\mathcal L_1$ survives as four free curvatures, $\mathcal L_{1/2}$ as twelve free fermion kinetics, $\mathcal L_{1/2\otimes0}$ as the nine masses (the nine $h\bar ff$ rows are gone), and $\mathcal L_0$ as the $h$ kinetic and mass terms plus the two Proca masses (the $hVV$, $hhVV$, $h^3$ and $h^4$ rows are gone). $\mathcal L_{1,\mathrm{top}}$ goes with $g_s$. Five blocks become four.
+**The five spin blocks follow.** $\mathcal L_1$ survives as four free curvatures, $\mathcal L_{1/2}$ as twelve free fermion kinetics, $\mathcal L_0$ as the $h$ kinetic and mass terms plus the two Proca masses (the $hVV$, $hhVV$, $h^3$ and $h^4$ rows are gone), and $\mathcal L_{1/2\otimes0}$ as the nine masses (the nine $h\bar ff$ rows are gone). $\mathcal L_{1,\mathrm{top}}$ goes with $g_s$. Five blocks become four.
 
 **One count, five movements.** Rows, vertices, folded row groups, spin blocks and parameters all change, and they change together. That is the signature of a specialisation and the reason no expansion coordinate can mimic it: an expansion leaves all five fixed.
 

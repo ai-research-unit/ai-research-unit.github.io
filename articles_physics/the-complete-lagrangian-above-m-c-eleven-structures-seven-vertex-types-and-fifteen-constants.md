@@ -13,7 +13,7 @@ $$
 \boxed{\;11\ \text{rows},\quad 7\ \text{types},\quad 10=1+2+4+3,\quad 19=11+6+1+1.\;}
 $$
 
-Eleven rows with nonzero coefficients, seven interaction types, ten constants, and three items outside the row count. The eleven rows are the Standard Model's five blocks in the same order — $\mathcal L_{1}+\mathcal L_{1/2}+\mathcal L_{1/2\otimes0}+\mathcal L_{0}+\mathcal L_{1,\mathrm{top}}$ — with the gauge fixing and the ghosts outside.
+Eleven rows with nonzero coefficients, seven interaction types, ten constants, and three items outside the row count. The eleven rows are the Standard Model's five blocks — $\mathcal L_{1}+\mathcal L_{1/2}+\mathcal L_{0}+\mathcal L_{1/2\otimes0}+\mathcal L_{1,\mathrm{top}}$ — with the gauge fixing and the ghosts outside.
 
 "Complete" means complete at dimension four, for the content of §*The Assembly from the Primordial Force*, with the six scalar coefficients as declared in [the boundary](the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four.html) and no bare fermion mass. The tower above dimension four, and the general potential with its cubics restored, are outside this article; both are named at the end.
 
@@ -61,8 +61,8 @@ $$
 \mathcal L
 =\mathcal L_{1}
 +\mathcal L_{1/2}
-+\mathcal L_{1/2\otimes0}
 +\mathcal L_{0}
++\mathcal L_{1/2\otimes0}
 +\mathcal L_{1,\mathrm{top}}
 +\mathcal L_{\mathrm{gf}}
 +\mathcal L_{\mathrm{gh}},
@@ -96,8 +96,8 @@ The row numbers are the census's, so every later article that cites a row still 
 |---|---|---|
 | $\mathcal L_{1}$ | $1$ | $g_{4}$ |
 | $\mathcal L_{1/2}$ | $2$ | $g_{4}$ |
-| $\mathcal L_{1/2\otimes0}$ | $10$, $11$ | $y$, $y'$ |
 | $\mathcal L_{0}$ | $3$–$9$ | $g_{4}$, $\mu_{\Xi}$, $\mu_{s}$, $\lambda_{1},\dots,\lambda_{4}$ |
+| $\mathcal L_{1/2\otimes0}$ | $10$, $11$ | $y$, $y'$ |
 | $\mathcal L_{1,\mathrm{top}}$ | no row | $\theta_{4}$ |
 | $\mathcal L_{\mathrm{gf}}$, $\mathcal L_{\mathrm{gh}}$ | outside the eleven | $\zeta$ |
 

@@ -67,7 +67,7 @@ The two rows the summation excludes, and why. The $W$ and $Z$ masses are not inv
 
 **The three derived counts.** Vertices: $47+6=53$. Folded row groups: folding the three sums of one type gives $47-11-8-8=20$. Parameters: eighteen constants, and nineteen with the vacuum angle. Each is a different question asked of the same list.
 
-**The five spin blocks.** The same rows group by spin into five blocks: $\mathcal L_1$ (the four curvatures), $\mathcal L_{1/2}$ (the fermion kinetics and the five gauge-interaction rows), $\mathcal L_{1/2\otimes0}$ (the nine masses and nine $h\bar ff$), $\mathcal L_0$ (the eight scalar rows, plus the two Proca rows as their constant level) and $\mathcal L_{1,\mathrm{top}}$ ($\theta_{\mathrm{QCD}}$, no row). The map is $4+17+18+8=47$, and with the Proca rows $49$. The twenty folded row groups are not these five: the first folds flavour sums, the second groups by spin.
+**The five spin blocks.** The same rows group by spin into five blocks: $\mathcal L_1$ (the four curvatures), $\mathcal L_{1/2}$ (the fermion kinetics and the five gauge-interaction rows), $\mathcal L_0$ (the eight scalar rows, plus the two Proca rows as their constant level), $\mathcal L_{1/2\otimes0}$ (the nine masses and nine $h\bar ff$) and $\mathcal L_{1,\mathrm{top}}$ ($\theta_{\mathrm{QCD}}$, no row). The map is $4+17+18+8=47$, and with the Proca rows $49$. The twenty folded row groups are not these five: the first folds flavour sums, the second groups by spin.
 
 ## The Three Counts
 

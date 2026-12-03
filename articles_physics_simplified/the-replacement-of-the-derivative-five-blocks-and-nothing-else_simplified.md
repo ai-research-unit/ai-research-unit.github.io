@@ -9,7 +9,7 @@ $$
 9=\underbrace{1}_{\text{QCD}}+\underbrace{1}_{\text{QED}}+\underbrace{2}_{\text{CC}}+\underbrace{1}_{\text{NC}}+\underbrace{4}_{|DH|^2},\qquad 47=38+9.
 $$
 
-The word block here is the **derivative block**, not the spin block. The density's five spin blocks are $\mathcal L_1$, $\mathcal L_{1/2}$, $\mathcal L_{1/2\otimes0}$, $\mathcal L_0$ and $\mathcal L_{1,\mathrm{top}}$; the replacement's five are the five derivative interactions inside $\mathcal L_{1/2}$ and $\mathcal L_0$, and they carry nine rows. The fifth derivative block is the one a reader is most likely to forget: $|D_\mu H|^2$ produces the two $hVV$ and the two $hhVV$ rows, and those four are interactions in exactly the sense the others are — a count that names only QCD, QED and the two weak currents is counting the derivative on the fermions and forgetting it on the scalar.
+The word block here is the **derivative block**, not the spin block. The density's five spin blocks are $\mathcal L_1$, $\mathcal L_{1/2}$, $\mathcal L_0$, $\mathcal L_{1/2\otimes0}$ and $\mathcal L_{1,\mathrm{top}}$; the replacement's five are the five derivative interactions inside $\mathcal L_{1/2}$ and $\mathcal L_0$, and they carry nine rows. The fifth derivative block is the one a reader is most likely to forget: $|D_\mu H|^2$ produces the two $hVV$ and the two $hhVV$ rows, and those four are interactions in exactly the sense the others are — a count that names only QCD, QED and the two weak currents is counting the derivative on the fermions and forgetting it on the scalar.
 
 ## The Load-Bearing Ideas
 

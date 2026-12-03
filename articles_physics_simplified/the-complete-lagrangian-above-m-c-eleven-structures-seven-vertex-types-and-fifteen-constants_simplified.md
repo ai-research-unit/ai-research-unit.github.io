@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** "Complete" means complete at dimension four for this content, with the six scalar coefficients as declared and no bare fermion mass — eleven rows with nonzero coefficients, seven interaction types, ten constants, and three items outside the row count; the eleven rows are the Standard Model's five blocks, $\mathcal L_1+\mathcal L_{1/2}+\mathcal L_{1/2\otimes0}+\mathcal L_0+\mathcal L_{1,\mathrm{top}}$, with the gauge fixing and the ghosts outside:
+**Claim.** "Complete" means complete at dimension four for this content, with the six scalar coefficients as declared and no bare fermion mass — eleven rows with nonzero coefficients, seven interaction types, ten constants, and three items outside the row count; the eleven rows are the Standard Model's five blocks, $\mathcal L_1+\mathcal L_{1/2}+\mathcal L_0+\mathcal L_{1/2\otimes0}+\mathcal L_{1,\mathrm{top}}$, with the gauge fixing and the ghosts outside:
 
 $$
 11\ \text{rows},\quad 7\ \text{types},\quad 10=1+2+4+3,\quad 19=11+6+1+1 .
@@ -38,7 +38,7 @@ the commutator on the scalar and the matrix on the fermion being the two ways on
 With $V(\Xi)$ the potential of rows $4$–$9$ (the row table is below) and $\Xi_0=\Xi-\tfrac14(\operatorname{tr}\Xi)\mathbb{1}$ the traceless part,
 
 $$
-\mathcal L=\mathcal L_1+\mathcal L_{1/2}+\mathcal L_{1/2\otimes0}+\mathcal L_0+\mathcal L_{1,\mathrm{top}}+\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{gh}},
+\mathcal L=\mathcal L_1+\mathcal L_{1/2}+\mathcal L_0+\mathcal L_{1/2\otimes0}+\mathcal L_{1,\mathrm{top}}+\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{gh}},
 $$
 
 with
@@ -67,8 +67,8 @@ The row numbers are the census's, so every later article that cites a row still 
 |---|---|---|
 | $\mathcal L_1$ | $1$ | $g_4$ |
 | $\mathcal L_{1/2}$ | $2$ | $g_4$ |
-| $\mathcal L_{1/2\otimes0}$ | $10$, $11$ | $y$, $y'$ |
 | $\mathcal L_0$ | $3$–$9$ | $g_4$, $\mu_{\Xi}$, $\mu_s$, $\lambda_1,\dots,\lambda_4$ |
+| $\mathcal L_{1/2\otimes0}$ | $10$, $11$ | $y$, $y'$ |
 | $\mathcal L_{1,\mathrm{top}}$ | no row | $\theta_4$ |
 | $\mathcal L_{\mathrm{gf}}$, $\mathcal L_{\mathrm{gh}}$ | outside the eleven | $\zeta$ |
 

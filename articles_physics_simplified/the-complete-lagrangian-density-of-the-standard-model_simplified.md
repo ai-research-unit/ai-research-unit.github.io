@@ -9,12 +9,12 @@ $$
 \mathcal L
 =\mathcal L_{1}
 +\mathcal L_{1/2}
-+\mathcal L_{1/2\otimes0}
 +\mathcal L_{0}
++\mathcal L_{1/2\otimes0}
 +\mathcal L_{1,\mathrm{top}}.
 $$
 
-The five terms are the five blocks. $\mathcal L_1$ is the spin-1 term, the gauge kinetic term with the gauge self-interactions inside its curvatures. $\mathcal L_{1/2}$ is the spin-1/2 term, the fermion kinetic term with the gauge interactions inside $D_\mu$. $\mathcal L_{1/2\otimes0}$ is the spin-1/2–spin-0 interaction term, the Yukawa term. $\mathcal L_0$ is the spin-0 term, the Higgs kinetic term, the vector masses and the Higgs potential. $\mathcal L_{1,\mathrm{top}}$ is the spin-1 topological term, the $\theta_{\mathrm{QCD}}$ term. The first four are the spin blocks; the fifth is the topological term.
+The five terms are the five blocks. $\mathcal L_1$ is the spin-1 term, the gauge kinetic term with the gauge self-interactions inside its curvatures. $\mathcal L_{1/2}$ is the spin-1/2 term, the fermion kinetic term with the gauge interactions inside $D_\mu$. $\mathcal L_0$ is the spin-0 term, the Higgs kinetic term, the vector masses and the Higgs potential. $\mathcal L_{1/2\otimes0}$ is the spin-1/2–spin-0 interaction term, the Yukawa term. $\mathcal L_{1,\mathrm{top}}$ is the spin-1 topological term, the $\theta_{\mathrm{QCD}}$ term. The first four are the spin blocks; the fifth is the topological term.
 
 ## The Load-Bearing Ideas
 
@@ -24,8 +24,8 @@ The five terms are the five blocks. $\mathcal L_1$ is the spin-1 term, the gauge
 |---|---|---|---|
 | $\mathcal L_1$ | spin-1 term | $1$ | gauge kinetic and the six gauge self-interactions |
 | $\mathcal L_{1/2}$ | spin-1/2 term | $1/2$ | fermion kinetic and gauge interactions inside $D_\mu$ |
-| $\mathcal L_{1/2\otimes0}$ | spin-1/2–spin-0 interaction term | $1/2\otimes0$ | nine masses and nine $h\bar ff$ terms |
 | $\mathcal L_0$ | spin-0 term | $0$ | Higgs kinetic, vector masses, Higgs potential |
+| $\mathcal L_{1/2\otimes0}$ | spin-1/2–spin-0 interaction term | $1/2\otimes0$ | nine masses and nine $h\bar ff$ terms |
 | $\mathcal L_{1,\mathrm{top}}$ | spin-1 topological term | $1$ (top) | $\theta_{\mathrm{QCD}}$, a total derivative |
 
 The gauge interaction is inside the spin-1/2 term: with $D_\mu$ it is already in the fermion kinetic term, and written separately it is the gauge-interaction rewriting. The six gauge self-interactions are inside the gauge curvatures. Neither is a sixth term.
@@ -38,8 +38,8 @@ The five blocks are the regrouped contributions of the strong and electroweak fo
 |---|---|---|
 | $\mathcal L_1$ | $-\tfrac14\sum G G$ | $-\tfrac14\sum W W-\tfrac14\sum BB$ |
 | $\mathcal L_{1/2}$ | quark kinetic with $g_sT_aG_a$ | quark and lepton kinetic with $g\tau_aW_a+g_YYB$ |
-| $\mathcal L_{1/2\otimes0}$ | none at tree level | Yukawa couplings |
 | $\mathcal L_0$ | none | Higgs kinetic, potential, vector masses |
+| $\mathcal L_{1/2\otimes0}$ | none at tree level | Yukawa couplings |
 | $\mathcal L_{1,\mathrm{top}}$ | $\theta g_s^2G\tilde G/32\pi^2$ | none |
 
 Write $\mathcal L^{s}$ for the strong part and $\mathcal L^{ew}$ for the electroweak part. Then $\mathcal L=\mathcal L^{s}+\mathcal L^{ew}$, and the five blocks are the sum of the two contributions where both exist. The quark kinetic term carries both connections, so the split of $\mathcal L_{1/2}$ is a bookkeeping split of one covariant derivative, not a partition into two theories.
@@ -62,9 +62,9 @@ $$
 \begin{aligned}
 \mathcal L_{1}&=-\tfrac14\sum_a\sum_{\mu\nu}F_{a,\mu\nu}F_{a,\mu\nu},\\
 \mathcal L_{1/2}&=\sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f,\\
+\mathcal L_{0}&=\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
 \mathcal L_{1/2\otimes0}&=
 -\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)+\mathrm{h.c.},\\
-\mathcal L_{0}&=\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
 \mathcal L_{1,\mathrm{top}}&=\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu},
 \end{aligned}
 $$
@@ -93,11 +93,11 @@ $$
 -\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu},\\
 \mathcal L_{1/2}={}&
 \sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f,\\
-\mathcal L_{1/2\otimes0}={}&
--\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)+\mathrm{h.c.},\\
 \mathcal L_{0}={}&
 \sum_\mu(D_\mu H)^\dagger(D_\mu H)
 -\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
+\mathcal L_{1/2\otimes0}={}&
+-\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)+\mathrm{h.c.},\\
 \mathcal L_{1,\mathrm{top}}={}&
 \frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}.
 \end{aligned}
@@ -114,13 +114,13 @@ $$
 -\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu},\\
 \mathcal L_{1/2}={}&
 \sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f,\\
-\mathcal L_{1/2\otimes0}={}&
--\sum_f m_f\bar\psi_f\psi_f-\sum_f\tfrac{m_f}{v}h\,\bar\psi_f\psi_f,\\
 \mathcal L_{0}={}&
 \sum_\mu\tfrac12\partial_\mu h\,\partial_\mu h
 +\sum_\mu\tfrac{g^2}{8}(v+h)^2\left(W_{1,\mu}W_{1,\mu}+W_{2,\mu}W_{2,\mu}\right)
 +\sum_\mu\tfrac18(v+h)^2\left(gW_{3,\mu}-g_YB_\mu\right)^2\\
 &-\tfrac12m_h^2h^2-\tfrac{m_h^2}{2v}h^3-\tfrac{m_h^2}{8v^2}h^4,\\
+\mathcal L_{1/2\otimes0}={}&
+-\sum_f m_f\bar\psi_f\psi_f-\sum_f\tfrac{m_f}{v}h\,\bar\psi_f\psi_f,\\
 \mathcal L_{1,\mathrm{top}}={}&
 \frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}.
 \end{aligned}
@@ -138,8 +138,6 @@ $$
 -\tfrac12\sum_{\mu\nu}W^+_{\mu\nu}W^-_{\mu\nu},\\
 \mathcal L_{1/2}={}&
 \sum_i\sum_\mu\bar\psi_i\,i\gamma_\mu D_\mu\psi_i,\\
-\mathcal L_{1/2\otimes0}={}&
--\sum_f m_f\bar\psi_f\psi_f-\sum_f\frac{m_f}{v}h\,\bar\psi_f\psi_f,\\
 \mathcal L_{0}={}&
 \sum_\mu\tfrac12\partial_\mu h\,\partial_\mu h
 +\sum_\mu M_W^2W^+_\mu W^-_\mu
@@ -149,6 +147,8 @@ $$
 +\sum_\mu\tfrac{M_W^2}{v^2}h^2W^+_\mu W^-_\mu
 +\sum_\mu\tfrac{M_Z^2}{2v^2}h^2Z_\mu Z_\mu\\
 &-\tfrac12m_h^2h^2-\tfrac{m_h^2}{2v}h^3-\tfrac{m_h^2}{8v^2}h^4,\\
+\mathcal L_{1/2\otimes0}={}&
+-\sum_f m_f\bar\psi_f\psi_f-\sum_f\frac{m_f}{v}h\,\bar\psi_f\psi_f,\\
 \mathcal L_{1,\mathrm{top}}={}&
 \frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}.
 \end{aligned}

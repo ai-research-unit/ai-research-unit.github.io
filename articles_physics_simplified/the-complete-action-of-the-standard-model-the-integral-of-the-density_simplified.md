@@ -18,7 +18,7 @@ The scope is the same as the density article's: this is $S_{\mathrm{SM}}$, the i
 ### 1. The five block actions
 
 $$
-S_{\mathrm{SM}}=S_{1}+S_{1/2}+S_{1/2\otimes0}+S_{0}+S_{1,\mathrm{top}},
+S_{\mathrm{SM}}=S_{1}+S_{1/2}+S_{0}+S_{1/2\otimes0}+S_{1,\mathrm{top}},
 \qquad
 S_{i}=\frac{1}{c}\int_{\Omega}d^{4}r_{\Phi}\;\mathcal L_{i},
 $$
@@ -28,9 +28,9 @@ $$
 \begin{aligned}
 \mathcal L_{1}&=-\tfrac14\sum_a\sum_{\mu\nu}F_{a,\mu\nu}F_{a,\mu\nu},\\
 \mathcal L_{1/2}&=\sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f,\\
+\mathcal L_{0}&=\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
 \mathcal L_{1/2\otimes0}&=
 -\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)+\mathrm{h.c.},\\
-\mathcal L_{0}&=\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
 \mathcal L_{1,\mathrm{top}}&=\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}.
 \end{aligned}
 $$
@@ -41,8 +41,8 @@ The five blocks are the density's own — the strong and electroweak contributio
 |---|---|---|
 | $\mathcal L_{1}$ | gauge kinetic and the six gauge self-interactions | $S_{1}$ |
 | $\mathcal L_{1/2}$ | fermion kinetic with gauge interactions inside $D_\mu$ | $S_{1/2}$ |
-| $\mathcal L_{1/2\otimes0}$ | the chiral Yukawa couplings | $S_{1/2\otimes0}$ |
 | $\mathcal L_{0}$ | Higgs kinetic, vector masses and potential | $S_{0}$ |
+| $\mathcal L_{1/2\otimes0}$ | the chiral Yukawa couplings | $S_{1/2\otimes0}$ |
 | $\mathcal L_{1,\mathrm{top}}$ | the $\theta_{\mathrm{QCD}}$ density | $S_{1,\mathrm{top}}$ |
 
 ### 2. The measure, the conversion, and the dimension
@@ -119,8 +119,8 @@ The loop expansion is an expansion in the constant of action, $\Gamma=S+\frac{h}
 |---|---|---|---|
 | $\mathcal L_{1}$ | gauge kinetic and the six self-interactions | $S_{1}$ | the curvature terms are integrated unchanged |
 | $\mathcal L_{1/2}$ | fermion kinetic inside $D_\mu$ | $S_{1/2}$ | the covariant derivative is untouched |
-| $\mathcal L_{1/2\otimes0}$ | the chiral Yukawa couplings | $S_{1/2\otimes0}$ | the Yukawa matrix and its h.c. are untouched |
 | $\mathcal L_{0}$ | Higgs kinetic, vector masses and potential | $S_{0}$ | the $(v+h)^2$ squares are untouched |
+| $\mathcal L_{1/2\otimes0}$ | the chiral Yukawa couplings | $S_{1/2\otimes0}$ | the Yukawa matrix and its h.c. are untouched |
 | $\mathcal L_{1,\mathrm{top}}$ | $\theta_{\mathrm{QCD}}$ density | $S_{1,\mathrm{top}}$ | the total derivative integrates to a surface term |
 | dimension of each block | $ML^{-1}T^{-2}$ | $ML^{2}T^{-1}$ | the measure and conversion contribute $L^{3}T$ |
 

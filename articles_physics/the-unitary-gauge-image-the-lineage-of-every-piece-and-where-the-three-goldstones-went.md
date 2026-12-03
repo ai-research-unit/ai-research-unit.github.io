@@ -46,8 +46,8 @@ The six ancestor terms regroup into the five spin blocks:
 |---|---|---|
 | $\mathcal L_1$ | A and B | $4$ |
 | $\mathcal L_{1/2}$ | D | $17$ |
-| $\mathcal L_{1/2\otimes0}$ | E | $18$ |
 | $\mathcal L_0$ | C | $8$ |
+| $\mathcal L_{1/2\otimes0}$ | E | $18$ |
 | $\mathcal L_{1,\mathrm{top}}$ | — | $0$ |
 
 The arithmetic of the six. $4+8+17+18+0=47$. The topological term contributes nothing, because it is a total derivative and produces no vertex; it is one of the nineteen parameters and none of the pieces. In the five-block grouping it is not absent: it is $\mathcal L_{1,\mathrm{top}}$, the block with no row.
