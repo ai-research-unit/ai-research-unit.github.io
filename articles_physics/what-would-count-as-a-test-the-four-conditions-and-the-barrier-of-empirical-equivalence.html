@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What Would Count as a Test: The Four Conditions and the Barrier of Empirical Equivalence — Biquaternion Universe</title>
+  <meta name="description" content="The question. A measurement is a test of this framework, relative to a standard theory, if the framework predicts for it a value that differs from &#x27;s by…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="what-would-count-as-a-test-the-four-conditions-and-the-barrier-of-empirical-equivalence"><strong>What Would Count as a Test: The Four Conditions and the Barrier of Empirical Equivalence</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/what-would-count-as-a-test-the-four-conditions-and-the-barrier-of-empirical-equivalence_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> A measurement is a <em>test</em> of this framework, relative to a standard theory $S$, if the framework predicts for it a value that differs from $S$'s by an amount the framework itself fixes, and if the measurement can resolve the difference. This article states the four conditions such a candidate must satisfy, shows why they cannot all be met by the framework as developed, and then runs the ledger: every candidate that has been proposed, and what is wrong with each.</p>
+<p><strong>The answer, stated first, because it is the point.</strong> The framework is a <strong>reformulation</strong> of the pair $(M_2(\mathbb{C}),\ \text{Minkowski space})$, and every structure it deploys is one of that pair's. A quantity fixed by its algebra alone is fixed identically by the standard theory using the same algebra. So no candidate can succeed unless it deploys something the pair does not contain — a scale, a dynamics, or a selection principle — and the series has never derived one. <strong>The framework makes no prediction that distinguishes it from standard physics, and the honest consequence is that the work is to derive a framework-specific quantity or to prove the algebra cannot produce one.</strong></p>
+<p><strong>What this article is not.</strong> It is not a catalogue of confident predictions, and it is not a defence. Its subject is the criterion. <strong>The temptation it exists to resist</strong> is the opposite error: to take a structure the framework contains — the two-sector split, the local complex structure, the imaginary directions — call it a prediction, and name the experiment that would test it.</p>
+<p><strong>The three questions asked of every candidate.</strong></p>
+<ol>
+<li>Which framework-specific quantity does it depend on?</li>
+<li>Is that quantity <em>derived</em> anywhere in the series, or merely posited?</li>
+<li>What existing bound already constrains it?</li>
+</ol>
+<p>A candidate that traces to an undetermined parameter or an unverified claim is <strong>not a test</strong>; so is one whose "prediction" is the standard result rewritten.</p>
+<h2 id="the-four-conditions">The Four Conditions</h2>
+<p>A measurement $M$ tests the framework against $S$ only if all four hold together.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>condition</th>
+<th>requirement</th>
+<th>how a candidate fails it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>(S1) specific quantity</strong></td>
+<td>a $Q$ the framework determines and $S$ does not</td>
+<td>$Q$ is a structure with no number attached, e.g. the two-sector split taken as a cause</td>
+</tr>
+<tr>
+<td><strong>(S2) fixed value or scale</strong></td>
+<td>the framework fixes $Q$, or a scale for the deviation</td>
+<td>$Q$ is a free symbol; a dimensionless algebra importing all its constants fixes no scale</td>
+</tr>
+<tr>
+<td><strong>(S3) observable</strong></td>
+<td>$O=O_S+\delta(Q)$ with $\delta$ computed</td>
+<td>$O=O_S$ identically, so the framework is consistent and indistinguishable</td>
+</tr>
+<tr>
+<td><strong>(S4) resolution</strong></td>
+<td>the existing bound on $O-O_S$ is tighter than $\delta$</td>
+<td>$\delta$ is below the bound: an aspiration, not a test</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The barrier, in one paragraph.</strong> The framework's established content is $\mathbb{B}\cong M_2(\mathbb{C})$ — a theorem of the corpus, not a modelling choice — together with $\mathbb{B}_\Phi\cong\mathbb{R}^{3,1}$ under the Minkowski form and $\mathbb{B}_\Psi$, the Hermitian part of $M_2(\mathbb{C})$, which is the standard operator space of a two-state system. All three are shared with the standard formalism, and $\langle\cdot\rangle_{\natural}$, the product and the conjugations carry no scale. <strong>Any quantity the framework fixes by its algebra alone is a quantity the standard theory fixes identically</strong> (S1∧S3 fail together). A test therefore needs an input that is <em>not</em> algebra: a dynamics, a coupling, a scale, or a selection principle.</p>
+<p><strong>Two precisions about "empirical equivalence".</strong></p>
+<ul>
+<li>It is asserted <strong>case by case</strong>, for the domains actually developed, and not as a theorem about a completed theory: the framework does not reformulate the Standard Model, the dynamics of general relativity, or quantum field theory in general.</li>
+<li>Equivalence is a property of a <strong>transcription</strong>: a faithful reformulation makes the same predictions by construction, so agreement with experiment is not evidence for whatever the reformulation adds.</li>
+</ul>
+<h2 id="the-standing-agreement">The Standing Agreement</h2>
+<p>Every domain the companion articles develop agrees with standard physics, exactly:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>domain</th>
+<th>what is reproduced</th>
+<th>status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>one qubit</td>
+<td>Bloch ball, Born rule, projective update</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>relativistic mechanics</td>
+<td>the interval, the mass shell, the four-force constraints</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>Maxwell, Dirac</td>
+<td>the field equations</td>
+<td>transcription</td>
+</tr>
+<tr>
+<td>hydrogen spectrum, Casimir, Unruh</td>
+<td>the standard values</td>
+<td>reproduced, unmodified</td>
+</tr>
+<tr>
+<td>Bell/CHSH</td>
+<td>the standard bounds</td>
+<td>reproduced</td>
+</tr>
+<tr>
+<td>CPT</td>
+<td>the theorem</td>
+<td>transcribed, not established</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why this is not confirmation.</strong> When a reformulation reproduces a number, ask which of its structures produced it. If the answer is the standard one, the framework's distinctive content contributed nothing to the number and the agreement says nothing about it. <strong>Transcription is the reason for the agreement, not a reward for it.</strong></p>
+<h2 id="the-candidate-ledger">The Candidate Ledger</h2>
+<p>Each row is a candidate that has been proposed, with its verdict and the condition that fails.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>candidate</th>
+<th>framework-specific quantity?</th>
+<th>verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fundamental scale and modified dispersion</td>
+<td>none: no parameter whose absence could be filled</td>
+<td><strong>not a test</strong>; S1, S2</td>
+</tr>
+<tr>
+<td>the local complex structure as a physical medium</td>
+<td>the structure is real, the observable is not: a local dielectric response indistinguishable in the cases computed</td>
+<td><strong>not a test</strong>; S3</td>
+</tr>
+<tr>
+<td>a second light cone, hence vacuum birefringence</td>
+<td>the two sectors' forms have opposite inertia, but no coupling propagates between them</td>
+<td><strong>foreclosed by the algebra</strong>, S3</td>
+</tr>
+<tr>
+<td>the imaginary directions as extra space</td>
+<td>disclaimed by the corpus explicitly</td>
+<td><strong>not a test</strong>; S1</td>
+</tr>
+<tr>
+<td>a new material–informational coupling</td>
+<td>the framework's central interpretive claim, with no action written</td>
+<td><strong>not a test</strong>; S2, S3 — and the most natural completion</td>
+</tr>
+<tr>
+<td>gravity-induced entanglement</td>
+<td>a real test, of <em>gravity</em>, not of this framework</td>
+<td><strong>not a test here</strong>; S1</td>
+</tr>
+<tr>
+<td>deviations in quantum statistics</td>
+<td>the quaternionic alternative's prediction, not this framework's; a warning against borrowing it</td>
+<td><strong>not a test</strong>; S1</td>
+</tr>
+<tr>
+<td>derived dimensionless relations among standard parameters</td>
+<td>none yet, and this is the class that needs no new scale</td>
+<td><strong>most promising, and empty</strong>; S1</td>
+</tr>
+<tr>
+<td>the entropy functional on states</td>
+<td>an unverified claim; now partly verified in the qubit case (§ below)</td>
+<td><strong>was not a test; changed</strong>; S2</td>
+</tr>
+<tr>
+<td>external programmes (electro-gravimagnetic; extended relativity in Clifford spaces)</td>
+<td>each supplies a scale, none is this framework's</td>
+<td><strong>not a test</strong>, but the closest thing to a route</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The sharpest row is the penultimate one, because it has moved.</strong> The entropy functional was listed as an unverified claim, and an item whose test traces to an unverified claim is not a test until the claim is verified. In the finite algebra the claim is now verified and closed-form: the two-qubit construction gives the concurrence as a determinant, the monogamy inequality $C_{AB}^2+C_{AC}^2+|\vec s_A|^2\le1$ saturating at GHZ and $W$, and the replica moments $Z_n=\cos^{2n}\theta+\sin^{2n}\theta$ with $S_A=h(\cos^2\theta)$. <strong>What is verified is the algebra's own entropy, not a deviation from the standard one</strong> — so the row's verdict stands, but its reason changes from "unverified" to "verified and identical". That is the general pattern, stated once: <em>verification moves a candidate from "not yet a test" to "a test that shows nothing", and never to "a test".</em></p>
+<h2 id="the-three-routes-and-the-test-of-a-route">The Three Routes, and the Test of a Route</h2>
+<p>To break equivalence the framework must deploy a structure not already in the pair.</p>
+<ol>
+<li><strong>A scale.</strong> A fundamental length or energy, by deforming the algebra or by adding a dimensionful parameter. The bound is severe: a linear dispersion scale must already lie above the Planck scale, and the gravitational-wave and electromagnetic speeds agree to a few parts in $10^{15}$ of $c$.</li>
+<li><strong>A dynamics.</strong> An action coupling $\mathbb{B}_\Psi$ and $\mathbb{B}_\Phi$ beyond the Lorentz rotor. This is the most natural completion of the framework's own hypothesis: write the coupling, quantise it, compute the leading observable.</li>
+<li><strong>A selection principle.</strong> A boundary or quantisation condition, or a symmetry, that singles out one structure among the many the algebra permits. The curved-spacetime construction shows the need: the frame field is inserted by hand and every Lorentzian metric is representable, so the algebra excludes nothing and predicts nothing.</li>
+</ol>
+<p><strong>The test of a route is one word: forced or inserted.</strong> If the new input is forced by the algebra, the measurement tests the framework. If it is inserted, it tests the insertion, and the framework's contribution is the language in which the insertion is written — a real contribution, and not an empirical test of the algebra. <strong>Every route so far is inserted</strong>, and the corpus is explicit: the Dirac mass term, the representative of the Maxwell field and the frame field were all chosen rather than forced.</p>
+<h2 id="two-projects-that-need-no-new-scale">Two Projects That Need No New Scale</h2>
+<ol>
+<li><strong>The dimensionless search.</strong> Any relation among standard parameters — a ratio, a mixing angle, a sum rule — that the algebra implies and the standard formalism does not. This is testable immediately against constants known to many digits, and it is the one class whose failure mode is informative: a null result over the whole space of such relations would be evidence that the algebra cannot produce one.</li>
+<li><strong>The dispersive comparison.</strong> Whether the local-complex-structure reading differs from the standard one where the dielectric response is itself non-local or strongly dispersive. The burden is to exhibit a difference, not to reinterpret a standard result — and this is precisely where the framework's own two-sector language has the most room.</li>
+</ol>
+<h2 id="what-would-settle-it-either-way">What Would Settle It, Either Way</h2>
+<ul>
+<li><strong>Affirmatively</strong>: a single candidate meeting S1–S4, most plausibly from a specified sector coupling or a forced dimensionless relation.</li>
+<li><strong>Negatively</strong>: a proof that the algebra cannot produce a framework-specific quantity. <strong>That is a result about the framework as valuable as a test</strong>, and it is the outcome the obstructions catalogue has already begun to supply.</li>
+</ul>
+<p><strong>The standing obligation.</strong> Because the framework is a reformulation, its equivalence must be re-examined domain by domain as new domains are developed. An article that <em>derives</em> rather than transcribes a standard result, or that finds the algebra forcing a number, changes the status of its domain. That is the ledger's use: not a verdict on the programme, but a register that a new derivation can move.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>A test needs four things at once: a framework-specific quantity, a fixed value or scale, an observable, and resolution against an existing bound.</li>
+<li>The barrier is structural: the algebra is $M_2(\mathbb{C})$ and dimensionless, so anything it fixes by itself the standard theory fixes identically.</li>
+<li>Agreement across every developed domain is transcription's effect, not confirmation of the framework's distinctive content.</li>
+<li>Nine of the ten candidates fail on the first condition; the tenth — the entropy functional — was unverified and is now verified and identical, which is the pattern: verification never turns a candidate into a test.</li>
+<li>Three routes to break equivalence exist, and the test of each is whether its input is forced or inserted; every one so far is inserted, so the work is to force one, or to prove none can be forced.</li>
+</ul>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions.html">What the Biquaternion Algebra Cannot Do: A Catalogue of Algebraic Obstructions</a>. The negative programme: what would make the "cannot" verdicts theorems.</li>
+<li><a href="the-informational-sector-composition-entanglement-and-entropy.html">The Informational Sector: Composition, Entanglement and Entropy</a>. The entropy functional, now closed-form in the finite algebra.</li>
+<li><a href="the-hierarchy-problem-and-naturalness.html">The Hierarchy Problem and Naturalness</a>. Where a scale would have to enter, and what it would cost.</li>
+<li><a href="reading-an-extra-component-the-gursey-default-the-reversion-test-and-the-prior-art-warning.html">Reading an Extra Component: The Gürsey Default, the Reversion Test, and the Prior-Art Warning</a>. Why a surplus structure is not a prediction.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Informational Sector: Composition, Entanglement and Entropy — Biquaternion Universe</title>
+  <meta name="description" content="What this article is. The construction the sector above it presupposes. The Promotion builds one carrier&#x27;s state space out of a bracket; From the Fluid…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-informational-sector-composition-entanglement-and-entropy"><strong>The Informational Sector: Composition, Entanglement and Entropy</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-informational-sector-composition-entanglement-and-entropy_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>What this article is.</strong> The construction the sector above it presupposes. <em>The Promotion</em> builds one carrier's state space out of a bracket; <em>From the Fluid Equations to the Thermodynamic Equations</em> builds one carrier's entropy out of a state. Both are statements about <strong>one</strong> system. This article states what happens when the system is two, and the answer is not a second copy of either: it is a tensor product, a reduction, three obstructions, and an entropy that measures the failure of the product to be a product.</p>
+<p><strong>The claim, in three parts.</strong></p>
+<ol>
+<li><strong>Composition is a module operation, not an element operation.</strong> The state of one qubit is an element of $\mathbb{B}$ with three real parameters. The state of two is an element of $\mathbb{B}\otimes_{\mathbb{C}}\mathbb{B}\cong M_4(\mathbb{C})$ with fifteen, and the algebra's own Hermitian slice has four. So two systems leave the algebra for its tensor power, and the <em>module</em> is what composes.</li>
+<li><strong>Three obstructions survive the product, and they are the whole of the structure.</strong> The partial star does not descend to the quotient, so no per-subsystem sector label exists; the four sectors collapse to a single global distinction ($2^{n-1}$ for $n$ factors); the positivity of a two-qubit state is selected by the character condition $\epsilon_1\epsilon_2\epsilon_3=+1$; and the bit that the label would have carried is frozen rather than lost, as the central involution $\mathsf J=i\otimes i$.</li>
+<li><strong>Entropy is then the measure of the reduction.</strong> The partial trace is blind to the sign; the concurrence is a quadratic form of inertia $(2,2)$ and not an expectation; monogamy is the statement that the entanglement of one marginal plus its mixedness fills the unit Bloch ball; strong subadditivity is strict by one bit on GHZ; and the area law is the statement that the cut, not the region, sets the count.</li>
+</ol>
+<p><strong>What is used and what is new.</strong> The one-system construction — states, observables, the Born weight, the two sectors — is the corpus's. The tensor product $\mathbb{B}\otimes_{\mathbb{R}}\mathbb{B}=\bigoplus$ of two matrix algebras is the mathematics corpus's. What this article does is put the two together in one place, at the address where a reader meets the many-system question for the first time, and state which of the resulting facts are the framework's and which are standard quantum information restated.</p>
+<p><strong>The strongest objection, stated first.</strong> All of it is standard: $\mathbb{B}\cong M_2(\mathbb{C})$, so every statement here is a statement about density matrices, and the biquaternion letters are decoration. The objection is right about the mathematics and wrong about the ledger. Two of the statements below are not standard: the <strong>corner collapse</strong> (§<em>The Corner Collapse</em>) is an identity about which of the $2^n$ sector corners survive a tensor product, and the <strong>frozen central bit</strong> (§<em>The Central Bit</em>) is an object the matrix description does not name. Everything else is standard and is labelled as such, one section at a time, because a construction that does not say which of its parts are borrowed cannot be checked.</p>
+<p><strong>Why this article is here.</strong> It is the eighteenth slot and it is the first that needs the two above it: a product needs a state space (<em>The Promotion</em>, §<em>The Ladder and the State Space</em>) and an entropy for a part needs an entropy for the whole (the slot above). Nothing earlier has both, and nothing later is a statement about the model's own content rather than about what a case deletes (§<em>The Particular Cases</em>) or what the model declines (§<em>Neighbouring Objects</em>).</p>
+<p><strong>The order.</strong> <em>The Object That Composes</em> fixes the parameter count. <em>The Complex Tensor Product</em> fixes the algebra and its dimension. <em>The Three Obstructions</em> proves the antilinear obstruction and the corner collapse, derives the sign condition, and constructs the frozen bit. <em>The Reduction</em> treats the partial trace and the concurrence. <em>The Bell Basis</em> reads the four idempotents. <em>The Three Canonical Forms</em> fixes which of the three forms is the entanglement pairing and names the two traps. <em>Teleportation</em> puts the four idempotents, the reduction and the channel group to work. <em>Three Systems</em> shows why degree two fails. <em>Monogamy</em>, <em>Relative Entropy</em>, <em>Strong Subadditivity</em>, <em>Entanglement Entropy and the Replica</em>, <em>The Area Law</em> are the entropy chain. <em>What the Sector Supplies and Withholds</em> is the ledger. <em>Limits</em> says what breaks.</p>
+<h2 id="the-object-that-composes">The Object That Composes</h2>
+<p><strong>One system, three parameters.</strong> A state is $\tilde{Ϛ}_\Psi=\tfrac12(e_t+i\vec s_\Psi)$ with $|\vec s_\Psi|\le1$, by <em>States, Observables and the Born Weight</em>. Three real parameters, the Bloch ball; an observable is Hermitian, four real parameters of which one is the trace; a channel is a $*$-unitary congruence, four parameters.</p>
+<p><strong>Two systems, fifteen.</strong> A state of two qubits is a positive element of $M_4(\mathbb{C})$ of trace one, and the real dimension of that cone is $16-1=15$. The split is exact and it is the reason the algebra cannot hold it:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>part</th>
+<th style="text-align: right;">parameters</th>
+<th>matrix form</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>first marginal</td>
+<td style="text-align: right;">3</td>
+<td>$\vec s_A$</td>
+</tr>
+<tr>
+<td>second marginal</td>
+<td style="text-align: right;">3</td>
+<td>$\vec s_B$</td>
+</tr>
+<tr>
+<td>correlations</td>
+<td style="text-align: right;">9</td>
+<td>$T_{jk}=\langle\sigma_j\otimes\sigma_k\rangle$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The algebra's Hermitian slice has four real parameters. Fifteen minus six is nine, and <strong>nine is the number that has no representative in $\mathbb{B}$</strong>: no element, no product and no trace of the four-dimensional algebra carries nine independent correlations. That is the counting that closes the element route at one system.</p>
+<p><strong>The two routes, and their agreement.</strong> Let $S=\mathbb{C}^2$ be the defining module. The element route would compose two states as two elements of a larger algebra; the module route composes them as one element of the tensor product of modules, with the joint algebra $\operatorname{End}(S\otimes S)=M_4(\mathbb{C})$. The two agree on <strong>observables</strong> — the real span of the informational tensors $\vec e_{\imath}\otimes\vec e_{\jmath}$ is the whole Hermitian part of $M_4(\mathbb{C})$ — and they differ on <strong>exactly one object</strong>: the label. The algebra route, over $\mathbb{R}$, is $\bigoplus_{k=1}^{2^{n-1}}M_{2^n}(\mathbb{C})$ and carries a label per factor; over $\mathbb{C}$ it dies at the label, because the quotient of §<em>The Complex Tensor Product</em> identifies the two central scalars and the label has nothing left to distinguish. So the module route is not a compromise. It is the only route that survives the complex structure the framework actually uses.</p>
+<h2 id="the-complex-tensor-product">The Complex Tensor Product</h2>
+<p><strong>The two products and their dimensions.</strong> $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ has real dimension eight. The real tensor product $\mathbb{B}\otimes_{\mathbb{R}}\mathbb{B}$ has dimension sixty-four. The complex one is the quotient by the single relation that makes the two central scalars the same,</p>
+<p>$$
+\mathbb{B}\otimes_{\mathbb{C}}\mathbb{B}=\bigl(\mathbb{B}\otimes_{\mathbb{R}}\mathbb{B}\bigr)\big/\bigl(i\otimes e_t-e_t\otimes i\bigr),
+$$</p>
+<p>of complex dimension sixteen, real dimension thirty-two. <strong>One relation, and no other</strong>: $e_t\otimes\vec e_x\ne\vec e_x\otimes e_t$, and no relation between the quaternion units of the two factors is imposed.</p>
+<p><strong>The quotient is a matrix algebra.</strong> $\mathbb{B}\cong M_2(\mathbb{C})$ is central simple over $\mathbb{C}$, so the complex tensor product is $M_2(\mathbb{C})\otimes_{\mathbb{C}}M_2(\mathbb{C})\cong M_4(\mathbb{C})$: central simple of degree four, centre $\mathbb{C}\mathrm I$, no proper two-sided ideal. The class of $i\otimes e_t$ is the scalar $i\mathrm I_4$.</p>
+<p><strong>Why that class matters.</strong> The quotient does not merely <em>allow</em> the two imaginary units to be identified; it <strong>forces every element carrying one of them to carry the other</strong>. Every statement in the next section is a consequence of that sentence.</p>
+<h2 id="the-three-obstructions">The Three Obstructions</h2>
+<h3 id="the-antilinear-obstruction">The Antilinear Obstruction</h3>
+<p><strong>The partial star does not descend.</strong> The star of $\mathbb{B}$ extends to $\mathbb{B}\otimes_{\mathbb{R}}\mathbb{B}$ factor by factor. Take the star on the first factor alone and apply it to the defining relation:</p>
+<p>$$
+\bigl(i\otimes e_t-e_t\otimes i\bigr)^{\star_1}=-i\otimes e_t-e_t\otimes i\;\longmapsto\;-2i\,\mathrm I_4\ne0 .
+$$</p>
+<p>The relation is not sent to a multiple of itself, so the partial star is not well defined on the quotient. <strong>There is no per-subsystem conjugation and therefore no per-subsystem sector label.</strong> This is the obstruction in two lines, and it is the reason the corpus's notation $\mathbb{B}_\Psi\otimes\mathbb{B}_\Psi$ must be read as a symbol and not as a product of two sectors.</p>
+<p><strong>The total star does descend.</strong> Applying both stars changes the sign twice, and the two changes cancel on the relation; the total star is therefore well defined on $\mathbb{B}\otimes_{\mathbb{C}}\mathbb{B}$, and its fixed space is the Hermitian part of $M_4(\mathbb{C})$, of real dimension sixteen. So the involution survives and the <strong>splitting</strong> survives — what does not survive is the identification of either half with a four-dimensional slice carrying its own product.</p>
+<h3 id="the-corner-collapse">The Corner Collapse</h3>
+<p><strong>The identity.</strong> Write a sector corner as $(\sigma_1 e_{\imath_1})\otimes(\sigma_2 e_{\imath_2})$ with $\sigma_{1},\sigma_{2}\in\{1,i\}$. In the quotient $i\otimes i$ is the class of $(i\otimes e_t)(e_t\otimes i)=i\mathrm I_4\cdot i\mathrm I_4=-\mathrm I_4$, hence</p>
+<p>$$
+(i\vec e_\mu)\otimes(i\vec e_\mu)=-\vec e_\mu\otimes\vec e_\mu\qquad(\mu=x,y,z).
+$$</p>
+<p><strong>Four corners onto two.</strong> The four corners of one factor — informational $\times$ informational, informational $\times$ material, material $\times$ informational, material $\times$ material — therefore do not scatter. The first and the last are the same element up to sign, and the two mixed corners are the same element up to sign. Four collapse onto two.</p>
+<p><strong>The parity rule.</strong> For $n$ factors, the $2^n$ sign patterns of the corner labels collapse in pairs, and the surviving space is the pair (Hermitian, anti-Hermitian) of $M_{2^n}(\mathbb{C})$: $2^{n-1}$ distinctions, not $2^n$. The rank computation confirms it as an equality and not a containment, because the collapsed elements span.</p>
+<p><strong>What the collapse says.</strong> A tensor product of two sector pictures does not give four sectors. It gives one global bit, and that bit is the same bit for every corner. Any claim in the corpus that reads a product of two sector labels as four independent labels is read here as wrong, and this identity is why.</p>
+<h3 id="the-sign-condition">The Sign Condition</h3>
+<p><strong>Eight candidates.</strong> The economical two-qubit states are built from matched tensor products of the four units, with $e_t\otimes e_t=\mathrm I_4$:</p>
+<p>$$
+\tilde\Pi_{\epsilon}=\tfrac14\Bigl(e_t\otimes e_t+\sum_{\imath\in\{x,y,z\}}\epsilon_{\imath}\,\vec e_{\imath}\otimes\vec e_{\imath}\Bigr),\qquad \epsilon_{\imath}=\pm1 ,
+$$</p>
+<p>each Hermitian and of trace one, since $\operatorname{tr}(\vec e_{\imath}\otimes\vec e_{\imath})=\operatorname{tr}(\vec e_{\imath})^2=0$.</p>
+<p><strong>Four of the eight are states.</strong> Positivity requires $\epsilon_1\epsilon_2\epsilon_3=+1$. The four surviving sign patterns are $(+,+,+)$, $(+,-,-)$, $(-,+,-)$, $(-,-,+)$ — and those four are exactly the four <strong>characters of the Klein four-group</strong>, that is, the homomorphisms $\mathbb{Z}_2\times\mathbb{Z}_2\to\{\pm1\}$. The other four are not a group; they are the complement, and they give the elements $\tfrac12\mathrm I-p$ with spectrum $(-\tfrac12,\tfrac12,\tfrac12,\tfrac12)$, which are not positive.</p>
+<p><strong>The four are the Bell projectors.</strong> $\operatorname{tr}\tilde\Pi_\epsilon=1$; $\tilde\Pi_\epsilon\tilde\Pi_{\epsilon'}=\delta_{\epsilon\epsilon'}\tilde\Pi_\epsilon$; $\sum_\epsilon\tilde\Pi_\epsilon=\mathrm I_4$. So the four are orthogonal idempotents summing to the identity, and they are the corpus's Bell basis.</p>
+<h3 id="the-central-bit">The Central Bit</h3>
+<p><strong>Over $\mathbb{R}$ the product doubles.</strong> $\mathbb{B}\otimes_{\mathbb{R}}\mathbb{B}\cong M_2(\mathbb{C})\oplus M_2(\mathbb{C})$, split by the central involution $\mathsf J=i\otimes i$ with $\mathsf J^2=\mathrm I$. Its idempotents $u=\tfrac12(\mathrm I+\mathsf J)$ and $v=\tfrac12(\mathrm I-\mathsf J)$ select the two summands; one is the physical summand and the other is the frozen companion. <strong>In the complex quotient $\mathsf J=-1$</strong>, so the involution is the number minus one and the bit is not hidden — it is <em>frozen</em>, which is weaker than hidden and is worth naming precisely for that reason. For $n$ factors the doubling is $2^{n-1}$-fold.</p>
+<h2 id="the-reduction">The Reduction</h2>
+<p><strong>The partial trace is blind to the sign.</strong> Reducing $\tilde\Pi_\epsilon$ over either factor sends every one of the eight candidates — the four states and the four non-positive elements — to $\tfrac12e_t=\tfrac12\mathrm I_2$. The marginal sees the maximally mixed state and nothing else, so <strong>no sign, no sector and no entanglement is visible in a marginal</strong>: the reduction is exactly the operation that loses the information the joint state carries.</p>
+<p><strong>The concurrence is a determinant and not an expectation.</strong> Write a two-qubit state vector as $\tilde\Xi=\sum_{jk}c_{jk}\,\vec e_j\otimes\vec e_k$ with $c$ a $2\times2$ complex matrix. Then</p>
+<p>$$
+\omega\otimes\omega\,(\tilde\Xi,\tilde\Xi)=2\det c ,
+$$</p>
+<p>where $\omega$ is the alternating form of the one-qubit space, so $|\det c|$ is the concurrence and $4|\det c|^2$ is the tangle of the pair. The form $\omega\otimes\omega$ has inertia $(2,2)$: it is a split-signature pairing, not an inner product.</p>
+<p><strong>And it is not an expectation.</strong> Under a global phase $\tilde\Xi\mapsto e^{i\theta}\tilde\Xi$, the determinant scales by $e^{2i\theta}$ and an expectation does not. So no Hermitian element of $M_4(\mathbb{C})$ has the concurrence as its Born weight, and any attempt to write entanglement as an observable of the joint algebra fails on this one line. This is the sharpest structural statement the framework makes about entanglement: <strong>the measure of a correlation is a form on the state, not an observable of it.</strong></p>
+<p><strong>One invariance, corrected.</strong> $\omega\otimes\omega$ is invariant under $SL_2\times SL_2$ only up to a determinant factor, hence one-dimensional; it is invariant as a two-form only under the compact $SO_2\times SO_2$. The pairing is therefore invariant under the group that the framework's norm respects, and covariant under the larger one.</p>
+<h2 id="the-bell-basis">The Bell Basis</h2>
+<p><strong>Why the basis is the right one.</strong> The four $\tilde\Pi_\epsilon$ of §<em>The Sign Condition</em> are idempotent, orthogonal, Hermitian, of unit trace, and complete. They diagonalise every marginal, because every reduction is $\tfrac12e_t$; they are the stabiliser eigenbasis of the three commuting products $\vec e_{\imath}\otimes\vec e_{\imath}$; and their tensor structure is diagonal, which is what makes the maximal entanglement of each a one-line computation.</p>
+<p><strong>What the basis does not do.</strong> It does not enumerate the maximally entangled states. The claim that a finite list exhausts them was tested and fails: the maximally entangled set is the orbit of the Bell ray under the group that preserves $\omega\otimes\omega$, and that orbit is not a finite union of the four idempotents. The basis is a <em>spanning</em> device and not a classification.</p>
+<h2 id="the-three-canonical-forms-and-the-concurrence">The Three Canonical Forms and the Concurrence</h2>
+<p><strong>Three forms, two Gram matrices.</strong> The one-qubit space $\mathbb{C}^2$ carries three canonical forms, and the whole of the two-qubit entanglement measure is one of them applied to both factors. With $e_1=(1,0)$, $e_2=(0,1)$:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>form</th>
+<th>type</th>
+<th>Gram matrix</th>
+<th>what it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$H$</td>
+<td>sesquilinear, positive definite</td>
+<td>$\mathrm I_2$</td>
+<td>the Hilbert form of the module</td>
+</tr>
+<tr>
+<td>$B$</td>
+<td>bilinear, symmetric</td>
+<td>$\mathrm I_2$</td>
+<td>the complex bilinear pairing</td>
+</tr>
+<tr>
+<td>$\omega$</td>
+<td>bilinear, alternating</td>
+<td>$\begin{pmatrix}0&amp;1\\-1&amp;0\end{pmatrix}$</td>
+<td>the determinant form</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Two of them share a Gram matrix and are different forms.</strong> The reconstruction rules differ, $H(Q_1,Q_2)=Q_1^{\mathsf T}G\overline{Q_2}$ against $B(Q_1,Q_2)=Q_1^{\mathsf T}GQ_2$, so the same matrix gives different values on the same pair. The discriminator is the single vector $Q=(1,i)$:</p>
+<p>$$
+B(Q,Q)=1+i^{2}=0,\qquad H(Q,Q)=1+|i|^{2}=2 .
+$$</p>
+<p><strong>A Gram matrix is not the form</strong>, and every statement that reads the pairing off the matrix alone is wrong in exactly this way. This is the first place the corpus's convention pays for itself: the alphabet of forms is fixed, so a claimed identity between them can be tested on one vector.</p>
+<p><strong>The tensor square splits $3\oplus1$.</strong> Under the swap, $\mathbb{C}^2\otimes\mathbb{C}^2=\operatorname{Sym}^2\oplus\Lambda^2$ with dimensions $3+1$. The symmetric part is where the metric and the norm live; the alternating part is one-dimensional and its generator is $\omega\otimes\omega$, up to a scalar. <strong>The three tensor powers are three different instruments</strong>: $H\otimes H$ is a metric, $B\otimes B$ is a norm, and $\omega\otimes\omega$ is the entanglement pairing of §<em>The Reduction</em>. Only the last has a two-dimensional invariance group in the sense that matters, and only under $SO_2\times SO_2$; under $SL_2\times SL_2$ it is invariant one-dimensionally, up to a determinant factor.</p>
+<p><strong>Bilinearity is the criterion.</strong> A quantity that is to be read as a property of the <em>state vector</em> rather than of the state must be bilinear in the two factors. $\omega\otimes\omega(\tilde\Xi,\tilde\Xi)=2\det c$ is; an expectation is not bilinear and not conjugate-linear either, which is the second proof that the concurrence is not an observable (§<em>The Reduction</em> gives the phase argument).</p>
+<p><strong>Charge conjugation is the same pairing.</strong> $\mathcal{C}\otimes\mathcal{C}$ is the bilinear pairing on the two factors, so the operation that the corpus uses to relate a state to its conjugate is the same instrument as the one that measures entanglement. That is not a coincidence of notation: both are the alternating form, read once as a reality condition and once as a determinant.</p>
+<p><strong>Two traps, named.</strong> First, the <strong>Peirce doubling</strong> of an algebra is a <em>copy index</em> and not a second qubit: two Peirce components of one algebra are not two systems, and reading them as such reintroduces the per-subsystem label that §<em>The Antilinear Obstruction</em> removes. Second, the <strong>conjugation trap</strong>: the two conjugations $\sigma$ and $\kappa$ of the one-qubit space act differently on the forms, and an identity computed with one and stated with the other is off by a sign. Both traps are cheap to fall into and both are settled by evaluating on $Q=(1,i)$.</p>
+<h2 id="teleportation-as-a-test-of-the-reduction">Teleportation as a Test of the Reduction</h2>
+<p><strong>The protocol, in the framework's objects.</strong> Alice holds an unknown state $\tilde{Ϛ}_\Psi$; she and Bob share a Bell idempotent $\tilde\Pi_\epsilon$ on the pair; she performs the four-outcome projective measurement whose projectors are those same idempotents; each outcome leaves Bob's half in one of four $*$-unitary images of the input, and a correction gate, chosen by the two classical bits, restores it. The protocol is worth writing here because it is the one place where four constructions meet and where the differences between them are forced into the open.</p>
+<p><strong>Three structural points, each of which is a statement already made above.</strong></p>
+<ol>
+<li><strong>The resource is a state and not a transformation.</strong> $\tilde\Pi_\epsilon$ is Hermitian, idempotent and of unit trace, and it is <strong>not</strong> $*$-unitary: it is a projector, hence not invertible. So the entangled resource of the protocol is an <em>element of the state space</em>, and the correction gate is the only $*$-unitary in the protocol. This is the sharpest illustration of the corpus's distinction between a state and a channel: a maximally entangled pair is a state the algebra admits, while the operation that would <em>create</em> it from a product is not in the algebra.</li>
+<li><strong>No-signalling is the blindness of the partial trace.</strong> Bob's marginal, conditional on Alice's outcome, is $\tfrac12e_t$ for every outcome and every input — the statement proved in §<em>The Reduction</em>, that all eight diagonal candidates reduce to $\tfrac12e_t$. So the reason the protocol cannot transmit a signal is not a separate causality argument: <strong>it is the same computation that makes the marginal blind to the sign.</strong> One identity serves both.</li>
+<li><strong>No copying, from the same identity.</strong> The four images of the input are related by $*$-unitaries, so the branch-to-branch map is invertible; but the map from the input to the <em>mixture over branches</em> is completely positive and trace preserving and its image is the maximally mixed marginal, which carries no information about the input. <strong>A map whose image is independent of its argument cannot be inverted</strong>, and that is the no-cloning statement in this language.</li>
+</ol>
+<p><strong>Why it belongs to this slot rather than to a slot of its own.</strong> The protocol introduces no object the construction does not already have: the four idempotents are §<em>The Sign Condition</em>, the reduction is §<em>The Reduction</em>, the $*$-unitary group is the one-qubit channel group. It is placed here because it is the shortest demonstration that the three facts fit together — and because a reader who has just been told that the marginal is blind will want the one experiment in which that blindness is a physical requirement instead of a limitation.</p>
+<h2 id="three-systems-why-degree-two-fails">Three Systems: Why Degree Two Fails</h2>
+<p><strong>Parity forbids the quadratic invariant.</strong> The tensor cube of $\omega$ is symmetric or antisymmetric according to $(\omega^{\otimes n})^{\mathsf T}=(-1)^{n}\omega^{\otimes n}$. At $n=3$ it is antisymmetric on a space of odd dimension, so it vanishes identically. <strong>No degree-two invariant can distinguish three-qubit classes</strong>, and that is a parity statement, not a coincidence.</p>
+<p><strong>The first genuine invariant is quartic.</strong> It is Cayley's hyperdeterminant, and the three-tangle is its modulus:</p>
+<p>$$
+\tau=4\lvert\operatorname{Hdet}\rvert .
+$$</p>
+<p><strong>The two classes, with their numbers.</strong> With $C_{AB}$ the concurrence of the reduction to $AB$ and $\rho_A$ the one-qubit marginal:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th style="text-align: right;">$C_{AB}$ (each pair)</th>
+<th style="text-align: right;">$4\det\rho_A$</th>
+<th style="text-align: right;">$\tau$</th>
+<th style="text-align: right;">$\operatorname{Hdet}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GHZ $\tfrac{1}{\sqrt2}(\lvert000\rangle+\lvert111\rangle)$</td>
+<td style="text-align: right;">$0$</td>
+<td style="text-align: right;">$1$</td>
+<td style="text-align: right;">$1$</td>
+<td style="text-align: right;">$\ne0$</td>
+</tr>
+<tr>
+<td>W $\tfrac{1}{\sqrt3}(\lvert001\rangle+\lvert010\rangle+\lvert100\rangle)$</td>
+<td style="text-align: right;">$\tfrac23$</td>
+<td style="text-align: right;">$\tfrac89$</td>
+<td style="text-align: right;">$0$</td>
+<td style="text-align: right;">$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What a lost qubit leaves.</strong> In GHZ the remaining pair is a classical mixture with no coherence: all of the entanglement was three-way. In W each remaining pair keeps concurrence $\tfrac23$: the entanglement was distributed. That is the operational content of the polynomial, and it is the reason the classification has exactly two genuine classes.</p>
+<h2 id="monogamy-is-a-statement-about-one-marginal">Monogamy Is a Statement About One Marginal</h2>
+<p><strong>The inequality.</strong> For a pure three-qubit state and a chosen system $A$,</p>
+<p>$$
+C_{AB}^{2}+C_{AC}^{2}\le4\det\rho_A .
+$$</p>
+<p><strong>The reading.</strong> Since $\rho_A=\tfrac12(\mathrm I+\vec s_A\cdot\boldsymbol\sigma)$ and $\det\rho_A=\tfrac14(1-|\vec s_A|^2)$, the inequality is</p>
+<p>$$
+C_{AB}^{2}+C_{AC}^{2}+|\vec s_A|^{2}\le1 ,
+$$</p>
+<p>three numbers of one kind — two entanglements and one mixedness — filling the unit ball of one qubit. The deficit is the three-tangle. <strong>Monogamy is the statement that a marginal's entanglement with its partners plus its own mixedness cannot exceed the Bloch radius it has.</strong> In the standard form the three quantities are computed three different ways; in this form they are attached to one system and the statement is a geometric fact about its marginal.</p>
+<p><strong>The check.</strong> Three hundred random pure three-qubit states were generated and the inequality verified on all of them; the two extremes are exact, GHZ saturating with $C_{AB}=C_{AC}=0$ and $|\vec s_A|=0$, and $W$ saturating with $\tfrac49+\tfrac49+0=\tfrac89$. Saturation is the vanishing of the hyperdeterminant, so <strong>the boundary of monogamy is the boundary of the GHZ class</strong>.</p>
+<h2 id="relative-entropy">Relative Entropy</h2>
+<p><strong>The quantity is Umegaki's and is not modified.</strong> $S(\rho\|\sigma)=\operatorname{tr}\rho\log\rho-\operatorname{tr}\rho\log\sigma$. What the framework supplies is a closed form. With $\rho=\tfrac12(\mathrm I+\vec s\cdot\boldsymbol\sigma)$, $\sigma=\tfrac12(\mathrm I+\vec s'\cdot\boldsymbol\sigma)$, $r=|\vec s\,|$, $r'=|\vec s'|$ and $\hat s'=\vec s'/r'$, the weights $q_\pm=\tfrac12(1\pm\vec s\cdot\hat s')$ are the probabilities of the two outcomes of $\sigma$'s eigenprojectors in $\rho$, so</p>
+<p>$$
+S(\rho\|\sigma)=-h\!\left(\frac{1+r}{2}\right)-\sum_{\pm}q_\pm\log\frac{1\pm r'}{2},
+$$</p>
+<p>with $h$ the binary entropy. <strong>The check.</strong> On a generic pair the two orderings give $0.6046559092$ and $0.7233102495$; both agree with the matrix computation to twelve decimal places, and the asymmetry is $0.118654\ldots$ as it must be. Five further pairs, including boundary pairs and pairs with one argument at the centre, agree and are non-negative.</p>
+<p><strong>The boundary.</strong> $\log\rho$ exists as an algebra element exactly in the interior of the ball; on the pure boundary the state is a zero divisor and the algebra's logarithm fails, while the imported one extends continuously and diverges only when the supports do not nest. <strong>The zero-divisor cone is the locus where the algebra's own logarithm is not available</strong>, and that is a framework-specific statement about where the closed form stops being an algebra computation.</p>
+<h2 id="strong-subadditivity">Strong Subadditivity</h2>
+<p><strong>The inequality is inherited, not improved.</strong> $S(\rho_{ABC})+S(\rho_B)\le S(\rho_{AB})+S(\rho_{BC})$ holds for biquaternion states because they are density matrices; the framework neither strengthens nor weakens it. What the framework does is make the derivation explicit — from monotonicity of the relative entropy above, on the tensor power — and compute the three distinguishing cases exactly.</p>
+<p><strong>GHZ is strict by one bit.</strong> $\rho_{ABC}$ is pure, so $S(\rho_{ABC})=0$; the three one-subsystem marginals are $\tfrac12\mathrm I$ with entropy $\log2=0.693147$; the pair marginals are classically correlated, so $S(\rho_{AB})=S(\rho_{BC})=\log2$. Then</p>
+<p>$$
+S(\rho_{ABC})+S(\rho_B)=0.693147,\qquad S(\rho_{AB})+S(\rho_{BC})=1.386294,
+$$</p>
+<p>and the deficit is $\log2$: <strong>strong subadditivity is strict by a full bit on GHZ</strong>, which is the same statement as "GHZ is not a Markov chain". On W it is strict by less, and on a Markov state it is saturated, because a Markov state is exactly one that saturates the inequality with the middle system carrying the whole correlation.</p>
+<h2 id="entanglement-entropy-and-the-replica">Entanglement Entropy and the Replica</h2>
+<p><strong>The entropy of a part.</strong> $S_A=-2\,\mathrm{Sc}(\rho_A\log\rho_A)$ with $\rho_A=2\,\mathrm{Sc}_B\,\rho_{AB}$.</p>
+<p><strong>The moments are explicit.</strong> $Z_n=2\,\mathrm{Sc}\,\rho_A^n=\sum_i\eta_i^n$, the power sums of the reduced eigenvalues, and the replica identity is</p>
+<p>$$
+Z_n=2^{n}\,\mathrm{Sc}\Bigl[(\rho_{AB})^{\otimes n}\,\mathsf C_n\Bigr],
+$$</p>
+<p>with $\mathsf C_n$ the cyclic shift of the $n$ replicas. <strong>The check.</strong> On the two-qubit state $\rho_{AB}=\lvert\tilde\Xi_\theta\rangle\langle\tilde\Xi_\theta\rvert$ at $\theta=0.4$, both sides of the $n=2$ identity equal $0.7427001194$, which is $\cos^4\theta+\sin^4\theta$ to twelve digits; the purity is the swap expectation and $S_2=-\log Z_2$.</p>
+<p><strong>The one-parameter family is exact.</strong> $Z_n=\cos^{2n}\theta+\sin^{2n}\theta$, and $S_A=h(\cos^2\theta)$: at $\theta=0.2$, $0.1662545197$; at $\theta=0.4$, $0.4255547593$; at $\theta=\pi/4$, $\log2=0.6931471806$, where every Rényi entropy coincides because the marginal is maximally mixed. The continuation was checked directly, $S_{1.001}=0.4253642$ and $S_{0.999}=0.4257455$ bracketing $S_1=0.4255548$. <strong>The replica geometry is the tensor power and its shift</strong>: the $n$-sheeted cover is replaced by $\mathbb{B}^{\otimes n}$ and the cyclic permutation, and every step is closed-form.</p>
+<h2 id="the-area-law">The Area Law</h2>
+<p><strong>The bound.</strong> For a region $A$ of a chain of modes whose state is built by local operations,</p>
+<p>$$
+S_A\le|\partial A|\,\log2 ,
+$$</p>
+<p>because each bond crossing the boundary carries at most one bit of correlation when the one-particle module is $\mathbb{C}^2$. This is the discrete area law, and it is a locality statement, not a geometric one.</p>
+<p><strong>The bound is attained.</strong> Take four modes in a product of nearest-neighbour Bell pairs, $(1,2)$ and $(3,4)$. The entropy of a region is the number of cut pairs times $\log2$: one site at an end gives $\log2$; sites $\{2,3\}$ gives $2\log2$; the region $\{1,2\}$ gives $\log2$; the whole chain gives $0$. Each value was checked by partial trace. <strong>The entropy is proportional to the boundary and independent of the volume</strong>, and the transition is visible: a region that grows without new cuts does not grow its entropy.</p>
+<p><strong>What is imported.</strong> The coefficient $\kappa$ and its $\epsilon^{-(d-1)}$ divergence, the universal subleading constants, the logarithmic violation at a Fermi surface, Ryu–Takayanagi and the Bekenstein–Hawking quarter are field-theoretic and gravitational results. The framework supplies the finite boundary-proportional structure on which they rest, and nothing of their coefficient. The volume law is suppressed here for the same reason it is suppressed in a gapped system: local operations cannot build long-range correlation faster than the cuts allow.</p>
+<h2 id="what-the-sector-supplies-and-withholds">What the Sector Supplies and Withholds</h2>
+<p><strong>The ledger.</strong> Six statements, of which four are standard and two are the framework's:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>statement</th>
+<th>status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>two systems compose as a tensor product with fifteen parameters</td>
+<td>standard, and the counting is the algebra's contribution</td>
+</tr>
+<tr>
+<td>no per-subsystem sector label exists (the antilinear obstruction)</td>
+<td><strong>the framework's</strong></td>
+</tr>
+<tr>
+<td>the four corners collapse to $2^{n-1}$ (the corner identity)</td>
+<td><strong>the framework's</strong></td>
+</tr>
+<tr>
+<td>four of eight diagonal candidates are states ($\epsilon_1\epsilon_2\epsilon_3=+1$)</td>
+<td>standard, read through the Klein four-group</td>
+</tr>
+<tr>
+<td>the concurrence is a form of inertia $(2,2)$ and not an expectation</td>
+<td>standard, sharpened here</td>
+</tr>
+<tr>
+<td>monogamy, strong subadditivity, the replica, the area law</td>
+<td>standard, made closed-form</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What composition withholds.</strong> The single product, the single trace and the two slices are properties of $\mathbb{B}$, and $M_4(\mathbb{C})$ has none of them: it is central simple of degree four, its centre is one-dimensional, and there is no second product on either half of its Hermitian part. <strong>Every one-qubit statement in the corpus that is written as "the algebra does $X$" stops being available at two systems</strong>, and the stop is not a technicality — it is the count from four to fifteen.</p>
+<p><strong>The one question the sector cannot answer here.</strong> Whether a <em>family</em> label is a tensor factor or a direct-sum sector. The algebra supplies no second copy of the same carrier, so a generation number cannot be a tensor index without a second factor to index, and it cannot be a central projection because the centre is trivial. That question belongs to the Standard Model's instance of this slot and is not answered by this construction.</p>
+<h2 id="limits">Limits</h2>
+<ul>
+<li><strong>The construction is finite-dimensional and non-relativistic in its composition rule.</strong> The tensor product is the non-relativistic composition; the relativistic instance replaces it with the field algebra and the reduction with a partial trace over a type-III algebra, where the reduced state does not exist as a density matrix. The relativistic qubit's frame dependence is treated at the instance, not here.</li>
+<li><strong>The area law's coefficient is imported.</strong> No geometry, no cutoff and no dimension appear in this construction.</li>
+<li><strong>The superselection reading is a grading, not a sector structure.</strong> In the finite algebra the material/informational split is the $\pm1$ eigenspace decomposition of a real-structure involution; the centre is $\mathbb{C}\mathrm I$, so there is no central projection and no strict superselection. A genuine sector structure needs the infinite-volume limit, where characters replace central projections and disjointness replaces centrality — and there the two orderings of the limits fail to commute: in the mean-field magnet at $T=0.8$ the one-sided limits are $\pm0.7104118$ and the state at zero field is the symmetric mixture between them.</li>
+<li><strong>Nothing here is a new inequality.</strong> Every inequality quoted is standard and holds for density matrices; the contribution is the closed form and the reading.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The object that composes is the <strong>module</strong>, not the element: three parameters for one qubit, fifteen for two, and nine correlations with no representative in the algebra.</li>
+<li>The complex tensor product is $M_4(\mathbb{C})$, and the quotient that makes the two central scalars agree forces every element carrying one to carry the other.</li>
+<li>The partial star does not descend, so no per-subsystem sector label exists; the four corners collapse to two by $(i\vec e_\mu)\otimes(i\vec e_\mu)=-\vec e_\mu\otimes\vec e_\mu$, and to $2^{n-1}$ in general.</li>
+<li>Of the eight diagonal candidates, four are states, selected by the character condition $\epsilon_1\epsilon_2\epsilon_3=+1$; they are the Bell projectors.</li>
+<li>The central bit is not lost but frozen: $\mathsf J=i\otimes i$ splits the real product and is $-1$ in the complex quotient.</li>
+<li>The partial trace is blind; the concurrence is a determinant with inertia $(2,2)$ and is not an expectation.</li>
+<li>Degree two cannot separate three-qubit classes; the first invariant is quartic and the tangle is its modulus.</li>
+<li>Monogamy is the statement $C_{AB}^2+C_{AC}^2+|\vec s_A|^2\le1$: one marginal's entanglements plus its mixedness fill its own ball.</li>
+<li>Relative entropy is closed-form in the Bloch vectors, strong subadditivity is strict by $\log2$ on GHZ, the replica moments are power sums, and the area law is the count of cuts.</li>
+<li>The three canonical forms share two Gram matrices and are still three forms; the discriminator is $Q=(1,i)$, and $\omega\otimes\omega$ is the only one that measures entanglement.</li>
+<li>Teleportation is the slot's test case: the resource is a state and not a channel, no-signalling is the blindness of the partial trace, and no-cloning is the same identity read backwards.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$</td>
+<td>the biquaternion algebra, $\cong M_2(\mathbb{C})$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_\Psi,\mathbb{B}_\Phi$</td>
+<td>Hermitian and anti-Hermitian slices</td>
+</tr>
+<tr>
+<td>$S=\mathbb{C}^2$</td>
+<td>the defining module, the one-qubit carrier</td>
+</tr>
+<tr>
+<td>$e_t,\vec e_x,\vec e_y,\vec e_z$</td>
+<td>the units, $\vec e_{\imath}^2=-e_t$</td>
+</tr>
+<tr>
+<td>$\tilde{Ϛ}_\Psi=\tfrac12(e_t+i\vec s_\Psi)$</td>
+<td>a state, $|\vec s_\Psi|\le1$</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_\epsilon$</td>
+<td>the diagonal two-qubit candidate, $\epsilon\in\{\pm1\}^3$</td>
+</tr>
+<tr>
+<td>$\omega$</td>
+<td>the alternating form of the one-qubit space</td>
+</tr>
+<tr>
+<td>$\mathsf J=i\otimes i$</td>
+<td>the central involution</td>
+</tr>
+<tr>
+<td>$\mathsf C_n$</td>
+<td>the cyclic shift of $n$ replicas</td>
+</tr>
+<tr>
+<td>$h$</td>
+<td>the binary entropy</td>
+</tr>
+<tr>
+<td>$\tau=4\lvert\operatorname{Hdet}\rvert$</td>
+<td>the three-tangle</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="states-observables-and-the-born-weight.html">States, Observables and the Born Weight</a>. The one-system construction this article extends.</li>
+<li><a href="the-two-sectors-the-hermitian-split-and-the-four-bridges.html">The Two Sectors: the Hermitian Split and the Four Bridges</a>. The slices whose collapse is §<em>The Corner Collapse</em>.</li>
+<li><a href="the-spinor-module-in-biquaternionic-form-and-its-lorentz-action.html">The Spinor Module in Biquaternionic Form and Its Lorentz Action</a>. The module that composes.</li>
+<li><a href="the-biquaternion-universe-as-an-improvement-of-the-quaternionic-quantum-theory.html">The Biquaternion Universe as an Improvement of the Quaternionic Quantum Theory</a>. The tensor-product obstruction in its original setting.</li>
+<li><a href="../articles_maths/the-tensor-product-of-two-biquaternion-algebras.html">The Tensor Product of Two Biquaternion Algebras</a>. The two-summand structure over $\mathbb{R}$.</li>
+<li><a href="the-schrodinger-fluid.html">The Schrodinger Fluid</a>. The one-carrier fluid from which the thermodynamic slot above is built.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

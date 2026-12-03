@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Informational Sector in Electrodynamics: The Relativistic Qubit, the Non-Copy Reduction, and Frame Dependence (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. This is the only instance whose two sides are different carriers — a spin index and a helicity index — so the reduction is over a factor that is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-informational-sector-in-electrodynamics-the-relativistic-qubit-the-non-copy-reduction-and-frame-dependence-simplified"><strong>The Informational Sector in Electrodynamics: The Relativistic Qubit, the Non-Copy Reduction, and Frame Dependence (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-informational-sector-in-electrodynamics-the-relativistic-qubit-the-non-copy-reduction-and-frame-dependence.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> This is the only instance whose two sides are different carriers — a spin index and a helicity index — so the reduction is over a factor that is not a copy; and the frame dependence of entanglement is exactly the little group, invariant at sharp momentum and moving only through a momentum average.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-qubit-is-the-module-and-the-action-is-not-unitary">1. The qubit is the module, and the action is not unitary</h3>
+<p>$S=\mathbb{C}^2$ is the defining module; rank-one projectors on it are the unit-weight idempotents of $\mathbb{B}_\Psi$. $SL(2,\mathbb{C})$ preserves the biquaternion norm but <strong>not</strong> the Hilbert-space norm of a spinor, so the state space is invariant only under $SU(2)$. The pure states are the rays of $S$, hence the <strong>celestial sphere</strong>; the null-vector map is why a ray is a null direction.</p>
+<h3 id="2-a-mixed-state-is-a-ball-attached-to-a-four-velocity">2. A mixed state is a ball attached to a four-velocity</h3>
+<p>A boost does not map the Bloch ball to itself; it maps the ball at one four-velocity to the ball at another. The stabiliser is the <strong>little group</strong>, and its element is the <strong>Wigner rotation</strong>. Only the little group rotates the ball within itself.</p>
+<h3 id="3-the-two-factors-are-not-copies">3. The two factors are not copies</h3>
+<p>The electron's factor is the spinor module (spin index). The photon's is the vector carrier modulo the gauge direction — two transverse polarisations, a <strong>helicity</strong> index. Both are $\mathbb{C}^2$; the count $3+3+9$ is the same, and the nine correlations now mix spin with helicity, so <strong>no entry is a spin-spin correlation</strong>. The reduction is over a non-copy factor, and the invariance group of that factor is $U(1)$, not $SU(2)$.</p>
+<h3 id="4-frame-dependence-is-the-little-group-and-nothing-else">4. Frame dependence is the little group and nothing else</h3>
+<p>At sharp momenta a boost acts by $\tilde U_{\mathrm{Wig},1}\otimes\tilde U_{\mathrm{Wig},2}$: a product of local unitaries, so Schmidt coefficients, concurrence and entanglement entropy are <strong>invariant</strong>, exactly. With momentum superposition the Wigner angle is momentum-dependent, the two unitaries do not factor out of the state, and the reduced spin state changes with the frame.</p>
+<h3 id="5-the-mechanism-in-one-line">5. The mechanism in one line</h3>
+<p>The spin entropy is $h((1+|\vec s|)/2)$, a function of the <strong>radius</strong>. A boost rotates the Bloch vector and preserves its length, so the entropy is invariant for sharp momentum. A momentum average mixes directions, shortens the averaged vector, and raises the entropy. <strong>The radius is what a boost preserves and what a momentum average reduces.</strong></p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>No restatement of the tensor product, the count or the entropy chain: those are the Generic slot's.</li>
+<li>No field-theoretic entanglement: the reduction is over a finite polarisation index, not a region.</li>
+<li>No frame dependence at sharp momentum: there is none, and the invariance is exact.</li>
+<li>No computation of the QED vacuum's entanglement; this is the kinematics such a computation would rest on.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The qubit is the algebra's defining module, and the Lorentz action on it is not $*$-unitary, so only $SU(2)$ preserves the state space and the pure states form the celestial sphere.</li>
+<li>A mixed state is a Bloch ball attached to a four-velocity, rotated within itself only by the little group through the Wigner rotation.</li>
+<li>The joint electron–photon state has two factors of dimension two that are not copies, so its nine correlations mix spin with helicity.</li>
+<li>A boost at sharp momentum is a product of local unitaries and leaves every entanglement measure invariant.</li>
+<li>Momentum superposition makes the Wigner angle momentum-dependent, and since the spin entropy depends on the Bloch radius, the averaged radius shrinks and the entropy rises with the frame.</li>
+</ol>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

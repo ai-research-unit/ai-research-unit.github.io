@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Informational Sector in the Force-Free Layer: One Carrier, No Charge, and the Cut (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. With the vertex deleted there is no second carrier to be entangled with, so what this slot holds is not a composition but a cut: the free carrier&#x27;s…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-informational-sector-in-the-force-free-layer-one-carrier-no-charge-and-the-cut-simplified"><strong>The Informational Sector in the Force-Free Layer: One Carrier, No Charge, and the Cut (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-informational-sector-in-the-force-free-layer-one-carrier-no-charge-and-the-cut.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> With the vertex deleted there is no second carrier to be entangled with, so what this slot holds is not a composition but a <strong>cut</strong>: the free carrier's vacuum is entangled across every division, and the only content of the area law available is that the entropy counts the bonds and not the sites.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-de-gauging-removes-the-counterpart">1. De-gauging removes the counterpart</h3>
+<p>Couplings go to zero along the ray holding the masses fixed. The carrier keeps its mass and loses its charge, and with the charge go the constraint, the division into field and source, and the vertex. So two regions of the free field are not two coupled systems, and the Generic reduction — over a factor, into a reduced state of a subsystem — has no instance here.</p>
+<h3 id="2-the-area-law-has-two-readings">2. The area law has two readings</h3>
+<p>$$
+S_A\le|\partial A|\log2 .
+$$</p>
+<p>As a statement about <strong>the state</strong>, it needs a Hamiltonian and a vacuum. As a statement about <strong>the cut</strong>, it needs only locality: no state built by local operations carries more correlation across a division than the division has bonds. The free layer supports the second and not the first, because with no vertex there is no dynamics to fix a vacuum.</p>
+<h3 id="3-what-the-framework-actually-supplies">3. What the framework actually supplies</h3>
+<p>The bond dimension, exactly: the one-particle module is $\mathbb{C}^2$, so each cut carries at most $\log2$. The coefficient $\kappa$, the divergence, the subleading constants and the Bekenstein–Hawking quarter belong to the field theory and are imported, not derived. The slot says so rather than borrowing them.</p>
+<h3 id="4-why-an-equality-appears-here">4. Why an equality appears here</h3>
+<p>A free state is Gaussian, and the reduction across a cut of a Gaussian state is Gaussian, with entropy a function of the two-point function restricted to the cut. On a product of Bell pairs the bond count is therefore an <strong>equality</strong>, not a bound — and that equality is this instance's own content.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>No composition: the tensor product, the three obstructions and the nine correlations are cited, not applied.</li>
+<li>No coefficient and no geometry: the layer has no metric, no dimension and no cutoff.</li>
+<li>No vacuum entanglement beyond the free case.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The de-gauged layer has one free carrier per type, no charge, no vertex and no source.</li>
+<li>So there is nothing for a carrier to be entangled with except the vacuum across a division.</li>
+<li>The area law read as a statement about the state needs a vacuum; read as a statement about the cut it needs only locality, and only the second is available.</li>
+<li>The bond dimension $\log2$ is the framework's exact contribution, and the coefficient is imported.</li>
+<li>For a Gaussian free state the count of bonds is an equality on a product of Bell pairs.</li>
+</ol>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

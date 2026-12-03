@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Cokernel of Maxwell&#x27;s Symbol: Charge Conservation and the Second Condition on the Cone (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Charge conservation is the cokernel of Maxwell&#x27;s symbol, and on the light cone it is only half of it: the second member is a selection rule that no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-cokernel-of-maxwells-symbol-charge-conservation-and-the-second-condition-on-the-cone-simplified"><strong>The Cokernel of Maxwell's Symbol: Charge Conservation and the Second Condition on the Cone (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-cokernel-of-maxwells-symbol-charge-conservation-and-the-second-condition-on-the-cone.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Charge conservation is the cokernel of Maxwell's symbol, and on the light cone it is only half of it: the second member is a selection rule that no conservation law supplies.</p>
+<p>$$
+\dim\operatorname{coker}L_{2\pi i\tilde\Upsilon_\Phi}=4-\operatorname{rank}L_{2\pi i\tilde\Upsilon_\Phi}
+=\begin{cases}1,&amp;\nu_t^{\prime}\ne\nu_\Phi,\\ 2,&amp;\nu_t^{\prime}=\nu_\Phi.\end{cases}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-count">1. The count</h3>
+<p>Maxwell's equation $\tilde\nabla_\Phi\tilde F=-Z\tilde J_\Phi$ has a pure-vector unknown, so the symbol $L_{2\pi i\tilde\Upsilon_\Phi}$ maps three complex dimensions into four. The cokernel is the fourth dimension's cost: the conditions the equation places on its source. Off the cone, where the symbol is invertible in the algebra, the rank is three and the cokernel is one line. On the cone the wave-number biquaternion is a zero divisor, the rank drops to two, and the cokernel doubles.</p>
+<h3 id="2-off-the-cone-charge-conservation-is-everything">2. Off the cone, charge conservation is everything</h3>
+<p>The cokernel is the set of multipliers $M$ with $M\,2\pi i\tilde\Upsilon_\Phi$ central. Off the cone it is the single line spanned by $\tilde\Upsilon_\Phi^{\natural}$, and the functional it defines is</p>
+<p>$$
+\mathrm{Sc}\bigl(\tilde\Upsilon_\Phi^{\natural}\tilde J_\Phi\bigr)=\vec\nu_\Phi\cdot\vec J-\nu_t^{\prime}c\rho ,
+$$</p>
+<p>whose vanishing is $\mathrm{div}\,\vec J+c\,\partial\rho/\partial r'_t=0$ in wave-number variables. One condition, and nothing else: the map is a bijection onto its image there, so no amplitude is lost and no freedom appears. The medium factor $Z$ divides out and fixes no condition; it fixes the cone through $c=1/\sqrt{\epsilon\mu}$.</p>
+<h3 id="3-on-the-cone-a-second-member-appears">3. On the cone, a second member appears</h3>
+<p>Of the two circular directions $\varepsilon_\pm=(\varepsilon_1\pm i\varepsilon_2)/\sqrt2$ at the direction $\vec u_\Phi$, exactly one is in the cokernel, and it is the one that left-annihilates the symbol, $\varepsilon_L\,2\pi i\tilde\Upsilon_\Phi=0$. The other is the direction the symbol annihilates on the right, $2\pi i\tilde\Upsilon_\Phi\,\varepsilon_R=0$. Both are null and dual, $\mathrm{Sc}(\varepsilon_L\varepsilon_R)=-1$, so the pairing with $\varepsilon_L$ reads the coefficient of $\varepsilon_R$: the condition says the source carries no component along $\varepsilon_R$, the direction the symbol annihilates.</p>
+<h3 id="4-what-the-two-conditions-are">4. What the two conditions are</h3>
+<p>On the cone the two conditions are</p>
+<p>$$
+\vec u_\Phi\cdot\vec J=c\,\rho
+\qquad\text{and}\qquad
+\mathrm{Sc}\bigl(\varepsilon_L\tilde J_\Phi\bigr)=0 ,
+$$</p>
+<p>and the admissible sources are exactly $\tilde J_\Phi=a_\parallel\tilde\Upsilon_\Phi+a_L\varepsilon_L$ with two free complex amplitudes. Charge conservation is necessary and not sufficient: a source that conserves charge but carries a component along $\varepsilon_R$ has no field, and the least-squares defect is exactly that component. Adding $3\varepsilon_R$ to a solvable source leaves the charge condition intact to $10^{-15}$ and produces a defect of exactly $3$.</p>
+<h3 id="5-the-budget">5. The budget</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$\nu_t^{\prime}$ against $\nu_\Phi$</th>
+<th>rank</th>
+<th>cokernel</th>
+<th>field strengths</th>
+<th>conditions on the source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>off the cone</td>
+<td>$3$</td>
+<td>$1$</td>
+<td>$3$</td>
+<td>$1$ (charge conservation)</td>
+</tr>
+<tr>
+<td>on the cone</td>
+<td>$2$</td>
+<td>$2$</td>
+<td>$2$</td>
+<td>$2$ (charge conservation and the selection rule)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Rank plus cokernel is four everywhere. The amplitude the field loses on the cone is the freedom the second condition removes from the source; the two counts are one count read twice.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It is not a second conservation law: the second condition is a linear constraint on the source at one frequency, with no global form.</li>
+<li>It is not Gauss's law, which is a first-class constraint on the field and survives when the redundancy is removed.</li>
+<li>It says nothing about a quantised field: whether a photon state occupies the surviving polarisation belongs to the promotion slot.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The cokernel of Maxwell's symbol is the set of conditions the equation places on its source, and its dimension is four minus the rank.</li>
+<li>Off the cone the rank is three, the cokernel is one line, and its single functional is charge conservation.</li>
+<li>On the cone the rank is two and the cokernel is two-dimensional; the second member is a circular direction, not a conservation law.</li>
+<li>The second condition says the current has no component along the circular direction the symbol annihilates.</li>
+<li>Charge conservation is necessary and, on the cone, not sufficient; the defect is that component, measured exactly.</li>
+</ol>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

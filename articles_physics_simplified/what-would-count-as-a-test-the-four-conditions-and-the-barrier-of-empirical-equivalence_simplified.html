@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What Would Count as a Test: The Four Conditions and the Barrier of Empirical Equivalence (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The framework makes no prediction that distinguishes it from standard physics, and the reason is structural rather than temporary: it is a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="what-would-count-as-a-test-the-four-conditions-and-the-barrier-of-empirical-equivalence-simplified"><strong>What Would Count as a Test: The Four Conditions and the Barrier of Empirical Equivalence (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/what-would-count-as-a-test-the-four-conditions-and-the-barrier-of-empirical-equivalence.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The framework makes no prediction that distinguishes it from standard physics, and the reason is structural rather than temporary: it is a reformulation of $(M_2(\mathbb{C}),\ \text{Minkowski space})$ that adds nothing to the pair, so anything it fixes by its algebra alone the standard theory fixes identically.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-four-conditions-which-must-hold-together">1. Four conditions, which must hold together</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>condition</th>
+<th>typical failure</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S1</td>
+<td>a quantity the framework determines and the standard theory does not</td>
+<td>the two-sector split has no number attached</td>
+</tr>
+<tr>
+<td>S2</td>
+<td>a fixed value or scale</td>
+<td>a dimensionless algebra imports every constant</td>
+</tr>
+<tr>
+<td>S3</td>
+<td>an observable $O=O_S+\delta$ with $\delta$ computed</td>
+<td>$O=O_S$ identically</td>
+</tr>
+<tr>
+<td>S4</td>
+<td>the existing bound is tighter than $\delta$</td>
+<td>$\delta$ is unmeasurably small</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="2-the-barrier">2. The barrier</h3>
+<p>$\mathbb{B}\cong M_2(\mathbb{C})$ is a theorem, not a choice; $\mathbb{B}_\Phi\cong\mathbb{R}^{3,1}$ is Minkowski space; $\mathbb{B}_\Psi$ is the standard Hermitian operator space of a two-state system. All three are shared with the standard formalism, and nothing in the algebra carries a scale. <strong>So S1 and S3 fail together for every algebraic quantity</strong>, and a test must bring in a dynamics, a coupling, a scale or a selection principle.</p>
+<h3 id="3-agreement-is-transcriptions-effect">3. Agreement is transcription's effect</h3>
+<p>The Bloch ball, Born rule and projective update; the interval, mass shell and four-force; Maxwell and Dirac; hydrogen, Casimir, Unruh; Bell/CHSH — all reproduced exactly, and CPT transcribed rather than established. A faithful reformulation makes the same predictions by construction, so <strong>agreement cannot be evidence for what the reformulation adds</strong>.</p>
+<h3 id="4-nine-of-ten-candidates-fail-s1">4. Nine of ten candidates fail S1</h3>
+<p>Modified dispersion (no home for a scale); the local complex structure as a medium (no observable difference in the cases computed); a second light cone (no coupling propagates between the forms); imaginary directions as space (disclaimed); a material–informational coupling (no action written); gravity-induced entanglement (a test of gravity); quaternionic statistics (someone else's prediction); external programmes (each supplies a scale that is not this framework's).</p>
+<h3 id="5-the-tenth-candidate-moved-and-the-move-is-the-pattern">5. The tenth candidate moved, and the move is the pattern</h3>
+<p>The entropy functional was "not a test because unverified". It is now verified and closed-form — concurrence as a determinant, monogamy saturating at GHZ and W, $Z_n=\cos^{2n}\theta+\sin^{2n}\theta$ — and it is the <em>standard</em> entropy. <strong>Verification moved it from "not yet a test" to "a test that shows nothing", and never to "a test".</strong></p>
+<h3 id="6-the-one-word-that-judges-a-route">6. The one word that judges a route</h3>
+<p>A scale, a dynamics or a selection principle can break equivalence. For each, ask: <strong>forced or inserted?</strong> Every route so far is inserted — the Dirac mass term, the Maxwell representative and the frame field were chosen, not forced.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim equivalence as a theorem about a completed theory; it is asserted case by case for the domains actually developed.</li>
+<li>It does not catalogue predictions it does not have; it states a criterion.</li>
+<li>It does not say the programme is worthless: language in which an insertion is written is a real contribution, and proving the algebra <em>cannot</em> force a number would be a result as valuable as a test.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A test needs a framework-specific quantity, a fixed scale, an observable and resolution — and the algebra supplies none of the first two.</li>
+<li>Because the algebra is Minkowski space plus $M_2(\mathbb{C})$ and carries no scale, every algebraic quantity is standard.</li>
+<li>Agreement across every developed domain is what transcription guarantees, not evidence.</li>
+<li>Nine candidate tests fail the first condition, and the tenth changed only from "unverified" to "verified and identical".</li>
+<li>The work is to force a scale, a coupling or a selection principle out of the algebra, or to prove that it cannot.</li>
+</ol>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
