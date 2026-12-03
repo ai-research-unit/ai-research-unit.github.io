@@ -107,7 +107,7 @@ computing its moments. The two agree term by term; the functional road is the on
 visible, and the canonical road is the one that makes the Fock space visible.</p>
 <h2 id="the-canonical-road">The Canonical Road</h2>
 <p><strong>The gluon's modes.</strong> A massless vector in four dimensions has four components and two physical polarisations. The
-mode expansion is written with two transverse polarisation vectors $\varepsilon^{(\lambda)}_\imath$, $\lambda=1,2$,
+mode expansion is written with two transverse polarisation vectors $\varepsilon^{(\lambda)}_{\imath}$, $\lambda=1,2$,
 and the two creation operators per momentum satisfy
 $[a_\lambda(k),a^\dagger_{\lambda'}(k')]=\delta_{\lambda\lambda'}\delta(k-k')$. The colour index rides along: each
 mode carries an adjoint index, so a gluon state is labelled by $(k,\lambda,a)$.</p>
@@ -128,7 +128,7 @@ quadratic operator. That operator has a zero mode along every gauge orbit: two c
 transformation have the same curvature, so the integrand is constant along the orbit and the integral diverges. The
 divergence is not a physical infinity; it is an over-counting.</p>
 <p><strong>Faddeev–Popov, in three steps.</strong> Insert $1=\Delta[A]\int\mathcal D\alpha\,\delta\big(f(A^\alpha)\big)$ into the
-integral, where $f$ is the representative condition — $\sum_\imath\partial_\imath G_{a,\imath}=0$ for the Lorenz
+integral, where $f$ is the representative condition — $\sum_{\imath}\partial_{\imath} G_{a,\imath}=0$ for the Lorenz
 family — and $A^\alpha$ is the gauge transform of $A$. Change variables to $A^\alpha$, factor out the volume of the
 gauge group, and what remains is an integral over the slice with weight $\Delta[A]$. Then multiply by a Gaussian in
 $f$ with width $\zeta$, which is the fixing term, and write $\Delta$ as a fermionic integral, which is the ghost.</p>
@@ -139,32 +139,32 @@ physical particle: it never appears as an external state, and the quartet mechan
 cohomology.</p>
 <p><strong>Why the ghost couples through $f_{abc}$ and the electromagnetic one does not exist.</strong> In the abelian theory the
 representative condition's variation with respect to the gauge parameter is field-independent, so the determinant is a
-constant and there is no ghost. Here the variation produces $D_\imath c$, which contains the connection, so the
+constant and there is no ghost. Here the variation produces $D_{\imath} c$, which contains the connection, so the
 determinant depends on $A$ and the ghost couples to the gluon through the structure constants. The ghost's existence is
 a direct measure of the group's non-abelianity.</p>
 <h2 id="the-gauge-fixed-action">The Gauge-Fixed Action</h2>
 <p><strong>The terms.</strong></p>
 <p>$$
-\mathcal L_{\mathrm{gf}}=-\frac1{2\zeta}\sum_{a,\imath}\Big(\frac{\partial G_{a,\imath}}{\partial R_\imath}\Big)^2,
+\mathcal L_{\mathrm{gf}}=-\frac1{2\zeta}\sum_{a,\imath}\Big(\frac{\partial G_{a,\imath}}{\partial R_{\imath}}\Big)^2,
 \qquad
-\mathcal L_{\mathrm{gh}}=\sum_{a}\bar c_a\Big(-\frac{\partial^2}{\partial R_\imath\partial R_\imath}\Big)c_a
-+g_s\sum_{a,b,c}f_{abc}\Big(\frac{\partial\bar c_a}{\partial R_\imath}\Big)G_{b,\imath}c_c .
+\mathcal L_{\mathrm{gh}}=\sum_{a}\bar c_a\Big(-\frac{\partial^2}{\partial R_{\imath}\partial R_{\imath}}\Big)c_a
++g_s\sum_{a,b,c}f_{abc}\Big(\frac{\partial\bar c_a}{\partial R_{\imath}}\Big)G_{b,\imath}c_c .
 $$</p>
 <p><strong>What each term is.</strong> The first is the representative condition squared, weighted by $\zeta$; $\zeta=1$ is Feynman,
 $\zeta=0$ is Landau. The second is the ghost kinetic term; the third is the ghost–gluon vertex, which exists for the
 same reason the three-gluon vertex does.</p>
 <p><strong>The parameter is unphysical.</strong> No observable depends on $\zeta$. The statement is the Ward–Slavnov–Taylor identity of
 the gauge-identity article, and it is the reason $\zeta$ is not counted among the eight parameters.</p>
-<p><strong>BRST, and why the action is closed.</strong> With $sG_{a,\imath}=D_\imath c_a$, $sc_a=-\tfrac12g_sf_{abc}c_bc_c$,
+<p><strong>BRST, and why the action is closed.</strong> With $sG_{a,\imath}=D_{\imath} c_a$, $sc_a=-\tfrac12g_sf_{abc}c_bc_c$,
 $s\bar c_a=B_a$ and $sB_a=0$, where $B_a$ is the auxiliary field the Gaussian of the fixing term eliminates and whose
-equation of motion is $B_a=-\tfrac1\zeta\sum_\imath\partial_\imath G_{a,\imath}$, the operator $s$ is nilpotent,
+equation of motion is $B_a=-\tfrac1\zeta\sum_{\imath}\partial_{\imath} G_{a,\imath}$, the operator $s$ is nilpotent,
 $s^2=0$ — off shell while $B_a$ is kept, and on the antighost's equation of motion once it is eliminated — and the
 gauge-fixed action is $s$-exact up to the curvature term: $\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{gh}}=s(\cdots)$.
 A physical state is a class of the cohomology of $s$ at ghost number zero, and that definition is what replaces the
 Gupta–Bleuler condition of the abelian theory. Concretely: the longitudinal and timelike gluons and the ghosts form
 quartets and cancel out of every physical amplitude.</p>
 <h2 id="the-gribov-ambiguity">The Gribov Ambiguity</h2>
-<p><strong>The statement.</strong> The representative condition $\sum_\imath\partial_\imath G_{a,\imath}=0$ does not have a unique
+<p><strong>The statement.</strong> The representative condition $\sum_{\imath}\partial_{\imath} G_{a,\imath}=0$ does not have a unique
 solution on an orbit. For large fields there are several, related by transformations that are not infinitesimal. The
 Faddeev–Popov procedure assumed uniqueness, so its derivation is valid only inside a region where the condition cuts
 each orbit once — the Gribov region — and the boundary of that region is the Gribov horizon.</p>
@@ -179,6 +179,183 @@ from the density by terms that are either $\zeta$-dependent or ghost-valued, and
 <p><strong>Three things that are real.</strong> A Fock space, which is what a cross section is computed in; a ghost, which is what
 makes the loop calculations of the one-loop article correct; and a horizon, which is a genuine statement about where
 the perturbative description ends.</p>
+<h2 id="the-mode-expansion-written-out">The Mode Expansion, Written Out</h2>
+<p><strong>The gluon's modes.</strong> In a box of volume $V$ and at fixed time,</p>
+<p>$$
+G_{a,\imath}(x)=\int\!\frac{\mathrm d^3k}{(2\pi)^3}\frac{1}{\sqrt{2\omega_k}}\sum_{\lambda=\pm}
+\Bigl[\epsilon^{(\lambda)}_{\imath}(\vec k)\,a_{a,\lambda}(\vec k)\,e^{-ikx}
++\epsilon^{(\lambda)*}_{\imath}(\vec k)\,a^\dagger_{a,\lambda}(\vec k)\,e^{ikx}\Bigr],
+$$</p>
+<p>with $\omega_k=|\vec k|$, two transverse polarisation vectors per colour, and the commutator
+$[a_{a,\lambda}(\vec k),a^\dagger_{b,\lambda'}(\vec k')]=(2\pi)^3\delta_{ab}\delta_{\lambda\lambda'}
+\delta^{(3)}(\vec k-\vec k')$.</p>
+<p><strong>What the expansion shows.</strong> Two things at once: the eight colour states are a label on the ladder operators and not a
+spacetime structure, and the two polarisations are the transverse directions of the momentum. The colour index does
+nothing to the mode functions, which is the canonical-road version of the dictionary's boundary.</p>
+<p><strong>The quark's modes.</strong> $q_f(x)=\int!\frac{\mathrm d^3p}{(2\pi)^3}\frac{1}{\sqrt{2E_p}}\sum_s
+\bigl[b_{f,i,s}(\vec p)u_{i,s}(p)e^{-ipx}+d^\dagger_{f,i,s}(\vec p)v_{i,s}(p)e^{ipx}\bigr]$ with the triplet index
+$i$ carried by the operators and the spinors carrying the spin. The anticommutators are the standard ones, and the
+colour index is inert.</p>
+<p><strong>The ghost's modes.</strong> A scalar field in the adjoint with the wrong statistics:
+$\{c_a(\vec k),c^\dagger_b(\vec k')\}=(2\pi)^3\delta_{ab}\delta^{(3)}(\vec k-\vec k')$. Its modes are the ones the
+determinant's expansion produces, and the wrong statistics is what makes the loop's sign come out right.</p>
+<p><strong>The Fock space.</strong> The vacuum is annihilated by every $a$, $b$ and $c$; states are built by applying creation
+operators; and the physical states are the classes of the BRST cohomology at ghost number zero. The last clause is
+what removes the longitudinal gluons and the ghosts from the spectrum, and it is the precise statement of what the
+canonical road's "two physical polarisations" means.</p>
+<p><strong>Why the expansion is legitimate at all.</strong> Because the equal-time commutators are those of a free field, and the
+interaction is in the Hamiltonian. The promotion's content is that the bracket's substitution produces exactly these
+commutators when the action is the gauge-fixed one, and the check is that the canonical momentum of $G_{a,\imath}$
+reproduces the electric field.</p>
+<h2 id="the-ghost-what-it-is-not-and-what-it-is">The Ghost: What It Is Not, and What It Is</h2>
+<p><strong>It is not a particle.</strong> No asymptotic state carries a ghost; the cohomology removes it. The ghost is a
+bookkeeping device with a propagator and a vertex, and its loops cancel the unphysical gluon loops.</p>
+<p><strong>It is not a negative-norm state in the physical subspace.</strong> The ghost's norm is indefinite, but the physical
+subspace is defined by a cohomological condition and not by a norm, so the indefiniteness never reaches an observable.</p>
+<p><strong>It is the Jacobian.</strong> The determinant $\det(\delta f/\delta\alpha)$ is rewritten as a Grassmann integral, and the
+ghost field is the Grassmann variable of that integral. Every property of the ghost — its statistics, its coupling, its
+propagator — follows from the rewriting and not from a choice.</p>
+<p><strong>It is nilpotent's partner.</strong> With $sc_a=-\tfrac12g_sf_{abc}c_bc_c$ and $s\bar c_a=B_a$, $sB_a=0$, the BRST operator
+satisfies $s^2=0$. The ghost is the field that carries the transformation's parameter, and the nilpotency is what makes
+the cohomology the right state space.</p>
+<p><strong>Why it vanishes in the abelian limit.</strong> $f_{abc}=0$ makes $sc_a=0$, and the ghost decouples because the Jacobian is
+field-independent: $\det(\partial\cdot\partial)$ is a constant. The electromagnetic category therefore has no ghost, and
+the difference is the structure constants.</p>
+<p><strong>Why the ghost's sign matters.</strong> The ghost loop contributes with the opposite sign to the gluon loop and with the same
+sign as the quark loop in the beta function. The one-loop article's arithmetic, $b_0=\tfrac{11}{3}C_A-\tfrac23T_RN_f$,
+is exactly the statement.</p>
+<h2 id="brst-and-why-the-gauge-fixed-action-is-closed">BRST, and Why the Gauge-Fixed Action Is Closed</h2>
+<p><strong>The transformation.</strong> On the fields,
+$sG_{a,\imath}=D_{\imath} c_a=\partial_{\imath} c_a+g_sf_{abc}G_{b,\imath}c_c$,
+$sq_f=-ig_sc_aT_aq_f$, $sc_a=-\tfrac12g_sf_{abc}c_bc_c$, $s\bar c_a=B_a$, $sB_a=0$.</p>
+<p><strong>Nilpotency.</strong> $s^2G=D_{\imath}(sc_a)+\dots=0$ because the curvature's Bianchi identity and the Jacobi identity cancel
+the two orderings; $s^2q=0$ because $T_aT_b-T_bT_a=if_{abc}T_c$; $s^2c=0$ by the Jacobi identity. Three checks, all
+using the algebra's associativity.</p>
+<p><strong>The action's closure.</strong> $sS_{\mathrm{gf}}=0$ is the statement that the gauge-fixing and ghost terms are themselves
+BRST-exact: $S_{\mathrm{gf}}=s\Psi$ for a gauge-fixing fermion $\Psi$. The exactness is why the physical content does not
+depend on the gauge choice.</p>
+<p><strong>What follows.</strong> The physical states are $\mathrm{Ker}\,s/\mathrm{Im}\,s$ at ghost number zero, the observables are
+the operators that commute with $s$, and the $\zeta$-independence of every observable is a corollary. This is the
+precise version of the article's "no observable depends on $\zeta$".</p>
+<p><strong>The anomaly, in this language.</strong> The measure is not BRST invariant when the fermion content is chiral, and the
+obstruction is the anomaly. For QCD the fermion content is vector-like and the obstruction vanishes; for the full
+Standard Model it does not, and the cancellation is a constraint on the content.</p>
+<h2 id="the-gribov-region-quantified">The Gribov Region, Quantified</h2>
+<p><strong>The horizon.</strong> The representative condition $\partial_{\imath} G_{a,\imath}=0$ defines a hyperplane; the orbit intersects
+it more than once when the Faddeev–Popov operator $M=-D_{\imath}\partial_{\imath}$ develops a zero mode. The set where the
+lowest eigenvalue vanishes is the Gribov horizon $\partial\Omega$.</p>
+<p><strong>The first region.</strong> The Gribov region $\Omega$ is the set of configurations with $M&gt;0$; it is bounded, convex, and
+contains the origin. It is the natural domain of the gauge-fixed integral, and it cuts every orbit at least once but not
+exactly once.</p>
+<p><strong>The fundamental modular region.</strong> The set of absolute minima of the orbit's norm cuts every orbit exactly once, and it
+lies inside $\Omega$. Its boundary is where two copies are degenerate, and it is the correct domain.</p>
+<p><strong>What the restriction changes.</strong> The restriction to $\Omega$ modifies the infrared behaviour of the propagators and
+produces a gluon propagator that vanishes at zero momentum rather than diverging. That behaviour is what the lattice
+sees, and the coincidence is the category's one quantitative statement about the ambiguity.</p>
+<p><strong>What it does not change.</strong> Anything perturbative. The horizon is at field strengths of order $1/g_s$, which the loop
+expansion never reaches, so the perturbative series is unaffected and the coefficient article needs no correction.</p>
+<p><strong>Why the question is stated and not solved.</strong> Because a complete definition of the restriction requires a
+non-perturbative construction the category does not have. The lattice regulates it implicitly, and the article says
+so rather than presenting a solution it does not possess.</p>
+<h2 id="what-changes-on-the-lattice">What Changes on the Lattice</h2>
+<p><strong>The variables.</strong> Links $U_{\imath}(x)=\exp\bigl(iag_sG_{a,\imath}(x)T_a\bigr)$ in the fundamental, with the gauge
+field recovered in the limit $a\to0$. The link is the parallel transporter over one spacing, and the choice is forced
+by gauge invariance on a discrete set of points.</p>
+<p><strong>The measure.</strong> The Haar measure on each link, which is the unique invariant measure on a compact group. The measure's
+compactness is what makes the integral finite and what the continuum's gauge fixing is trying to imitate.</p>
+<p><strong>No ghost.</strong> The lattice integral is over the links and not over the algebra, so there is no orbit to divide by and no
+Jacobian. The ghost appears only when the continuum limit is taken, and its appearance is the statement that the
+gauge fixing is a continuum artefact.</p>
+<p><strong>The action.</strong> The Wilson plaquette, $\beta\sum_{\square}\bigl(1-\tfrac1{N_c}\mathrm{Re}\,\mathrm{Tr}\,U_\square\bigr)$
+with $\beta=2N_c/g_s^2$. Its expansion in $a$ reproduces the curvature square plus irrelevant terms, and the expansion's
+first correction is the smallest lattice artefact.</p>
+<p><strong>Reflection positivity.</strong> The Euclidean correlation functions satisfy it, which is what makes the lattice theory a
+quantum theory rather than a statistical model. The check is the lattice's version of the axioms, and it is the one
+property that must hold at every $a$.</p>
+<p><strong>What the lattice supplies the category.</strong> The non-perturbative numbers: the condensate, the transition temperature,
+the hadron masses, $\chi_t$, and the running at low scales. Every "measured" number in the category that is not
+measured in an experiment is measured on the lattice, and the two kinds of measurement are kept apart in the notation.</p>
+<h2 id="the-measure-and-why-it-is-the-whole-story">The Measure, and Why It Is the Whole Story</h2>
+<p><strong>The claim.</strong> Three of the category's central statements are statements about the measure rather than about the
+integrand: the anomaly, the ghost, and the theta term's physicality.</p>
+<p><strong>The anomaly.</strong> A symmetry of the integrand that is not a symmetry of the measure is anomalous. The axial rotation is
+the example: it leaves the density invariant when the quarks are massless and changes the measure by a Jacobian that is
+the topological density.</p>
+<p><strong>The ghost.</strong> The measure over connections is not a measure over orbits, and the division by the orbit's volume
+produces the determinant. The determinant is the measure's correction, and the ghost is its representation.</p>
+<p><strong>The theta term.</strong> The measure's sum over winding sectors is what makes the total derivative physical. The integrand's
+total derivative integrates to zero on a contractible configuration space and to $32\pi^2Q$ on the compactified one, and
+the compactification is a statement about the measure's domain.</p>
+<p><strong>Why this belongs in the promotion article.</strong> Because the promotion is where the integrand becomes an integral, and
+the integral's domain and measure are the promotion's own. A reader who thinks of the promotion as a formal
+substitution will miss that it is the step at which these three statements become available.</p>
+<p><strong>What the category does not do with it.</strong> It does not compute the measure's Jacobian for a general configuration; the
+anomaly's coefficient is computed by the triangle diagram instead, and the two computations agree. The agreement is the
+check that the measure's story and the diagram's story are the same story.</p>
+<h2 id="checks">Checks</h2>
+<p><strong>The commutator check.</strong> $[G_{a,\imath}(\vec x),\Pi_{b,\jmath}(\vec y)]=i\delta_{ab}\delta_{\imath\jmath}
+\delta^{(3)}(\vec x-\vec y)$ with $\Pi$ the canonical momentum, which the gauge-fixed action produces. The check is
+that the interaction does not change the equal-time bracket, which it does not because it contains no time derivatives
+of the connection.</p>
+<p><strong>The polarisation count.</strong> Four components, one constraint, one gauge freedom, two physical, times eight colours. The
+canonical road's count and the functional road's ghost count agree, and both agree with the thermodynamic article's
+$2(N_c^2-1)=16$.</p>
+<p><strong>The nilpotency check.</strong> $s^2=0$ on $G$, $q$, $c$, $\bar c$ and $B$. Four applications, each using a different
+identity: Bianchi, the algebra, Jacobi, and the definition.</p>
+<p><strong>The $\zeta$-independence check.</strong> The gluon propagator's $\zeta$-dependent piece is longitudinal and cancels against
+the ghost's contribution in every physical amplitude. The check is the Ward–Slavnov–Taylor identity's simplest case.</p>
+<p><strong>The ghost-sign check.</strong> The ghost loop enters the self-energy with the opposite sign to the gluon loop and the same
+sign as the quark loop. The resulting $b_0$ matches the splitting-function moment, and the two computations are the
+article's consistency check.</p>
+<p><strong>The lattice-limit check.</strong> The Wilson action's expansion reproduces $-\tfrac14G^2$ plus terms of order $a^2$, and
+the coefficient of the leading term is one. The check is dimensional and it fixes $\beta=2N_c/g_s^2$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$a_{a,\lambda}$, $a^\dagger_{a,\lambda}$</td>
+<td>gluon ladder operators</td>
+</tr>
+<tr>
+<td>$b$, $d$</td>
+<td>quark and antiquark operators</td>
+</tr>
+<tr>
+<td>$c_a$, $\bar c_a$</td>
+<td>ghost and antighost</td>
+</tr>
+<tr>
+<td>$B_a$</td>
+<td>Nakanishi–Lautrup field</td>
+</tr>
+<tr>
+<td>$s$</td>
+<td>BRST operator</td>
+</tr>
+<tr>
+<td>$\zeta$</td>
+<td>gauge parameter</td>
+</tr>
+<tr>
+<td>$\Omega$, $\partial\Omega$</td>
+<td>Gribov region and horizon</td>
+</tr>
+<tr>
+<td>$U_{\imath}(x)$</td>
+<td>lattice link variable</td>
+</tr>
+<tr>
+<td>$\beta$</td>
+<td>$2N_c/g_s^2$</td>
+</tr>
+</tbody>
+</table></div>
 <h2 id="summary">Summary</h2>
 <p>The promotion is one substitution, implemented by mode expansions or by a path integral. Its non-abelian complication
 is that the quadratic kernel is not invertible along an orbit; the representative condition lifts the flat direction,

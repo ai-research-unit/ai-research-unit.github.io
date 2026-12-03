@@ -88,17 +88,17 @@ the one place where the colour connection does something visible: it transports 
 without exerting a torque on its frame. That asymmetry — connection without rotation — is what distinguishes this fluid
 from the electromagnetic one, and it is worth a chart.</p>
 <h2 id="the-construction-in-one-paragraph">The Construction, in One Paragraph</h2>
-<p>The element $Q=q_\imath e_\imath$ is written in polar form, $Q=\sqrt\rho\,U$ with $U$ a unit element; the derivatives of
+<p>The element $Q=q_{\imath} e_{\imath}$ is written in polar form, $Q=\sqrt\rho\,U$ with $U$ a unit element; the derivatives of
 $\rho$ and of $U$ are separated; the density is rewritten in terms of $\rho$, the four-velocity read from $U$'s
 derivatives, and the connection; and the result is a set of conservation laws for a fluid with three currents — energy,
 momentum and charge. The construction is the same for every carrier, and what differs is the charge the connection
 couples to.</p>
 <h2 id="the-gluon-chart">The Gluon Chart</h2>
 <p><strong>The currents.</strong> Three: the energy current, the momentum current, and the colour current. The first two are the
-energy-momentum tensor's rows; the third is $j_{a,\imath}=-f_{abc}\sum_\jmath G_{b,\jmath}G_{c,\imath\jmath}$, the
+energy-momentum tensor's rows; the third is $j_{a,\imath}=-f_{abc}\sum_{\jmath} G_{b,\jmath}G_{c,\imath\jmath}$, the
 gluon's own colour current, which is nonzero because the gluon carries the adjoint.</p>
 <p><strong>The compressibility.</strong> The gluon fluid has one, because the curvature square is not conformally invariant at the
-level of the trace: $\Theta^\imath_\imath=(\beta_{g_s}/2g_s)\sum GG$ is nonzero and the fluid is therefore not
+level of the trace: $\Theta^{\imath}_{\imath}=(\beta_{g_s}/2g_s)\sum GG$ is nonzero and the fluid is therefore not
 conformally invariant even when the classical density is traceless. This is the fluid's reading of the trace anomaly.</p>
 <p><strong>The Proca limit.</strong> A mass term would add a constraint that fixes the density and removes one degree of freedom; the
 gluon has no such term, so the fluid has two transverse modes and no longitudinal one. The statement "the gluon is
@@ -114,11 +114,11 @@ and leaves the frame alone.</p>
 the <em>connection</em>, not about the field. The connection parallel-transports the colour index — it rotates the element's
 charge in the adjoint — and it does that without touching the element's spacetime frame, which the spin connection
 transports. The <em>curvature</em> is a different matter: $G_{a,\imath\jmath}$ accelerates the element exactly as the Lorentz
-force does, by $\mathrm dp_\imath/\mathrm d\tau=g_sQ_aG_{a,\imath\jmath}u^\jmath$, so a coloured element's
+force does, by $\mathrm dp_{\imath}/\mathrm d\tau=g_sQ_aG_{a,\imath\jmath}u^{\jmath}$, so a coloured element's
 trajectory is bent. What has no electromagnetic counterpart is that the charge the force acts on is itself moving: it
 is a Lorentz force with a precessing charge, which is the Wong equation of the next section.</p>
 <p><strong>The consequence for the equations.</strong> The quark chart's momentum equation carries the colour current as a source,
-$D_\imath T^{\imath\jmath}=g_s\sum_aG_{a,\jmath\imath}j_{a,\imath}$, and that current is itself not conserved but
+$D_{\imath} T^{\imath\jmath}=g_s\sum_aG_{a,\jmath\imath}j_{a,\imath}$, and that current is itself not conserved but
 covariantly conserved. So the colour field enters the spacetime equations twice: through the energy-momentum it carries
 and through the force it exerts on a coloured current. What it does <em>not</em> do is rotate the element's frame, and that is
 the exact sense in which the chart's spin is untorqued.</p>
@@ -153,6 +153,172 @@ confining theory they are not small.</p>
 It does not quantise: the occupation numbers are absent by construction, and the thermal state that supplies them is a
 trace over the Fock space of the promotion. And it does not compute anything about a real plasma: the numbers in the
 thermodynamic article are the lattice's and are quoted, not derived.</p>
+<h2 id="the-element-to-fluid-construction-applied">The Element-to-Fluid Construction, Applied</h2>
+<p><strong>The rule.</strong> One chart per carrier: the conserved currents of the single-particle theory become the fluid's fluxes,
+and the fluid's variables are the chart's densities and flows. The construction is first-quantised, so there is no
+occupation number and no statistics; the fluid is a description of a single element's possible motions, made
+thermodynamic by a closure in the next article.</p>
+<p><strong>The three carriers, and their charts.</strong> The gluon gives a vector chart with an energy current, a momentum current and
+a colour current; the quark gives a spinor chart with a particle current and a spin; the condensate gives a
+colour-space matrix chart whose diagonal is three densities and whose off-diagonal is a set of vorticities.</p>
+<p><strong>What the construction assumes.</strong> That the currents are the Noether currents of the density, that they are conserved
+(or covariantly conserved), and that the fluid's variables are local functions of them. The assumptions are the
+standard ones and the category states them once rather than at each chart.</p>
+<p><strong>What the construction does not assume.</strong> An equation of state. The chart is a kinematic object; the closure is what
+makes it a substance, and the closure is supplied separately.</p>
+<p><strong>Why three charts and not one.</strong> Because the three carriers have different currents: the gluon's is a vector with a
+colour index, the quark's is a spinor bilinear, and the condensate's is a matrix. A single chart would have to carry all
+three index structures, and the multi-fluid rule is the statement that the three are coupled rather than unified.</p>
+<p><strong>What a chart is worth.</strong> It is the classical description of a carrier's flow, and it is the object the thermodynamic
+article closes. Its equations are the conservation laws; its content is the index structure; its usefulness is that the
+index structure is exactly the colour's.</p>
+<h2 id="the-gluon-chart-written">The Gluon Chart, Written</h2>
+<p><strong>The currents.</strong> The energy-momentum tensor</p>
+<p>$$
+T_{\imath\jmath}=\sum_{a,\varkappa}G_{a,\imath\varkappa}G_{a,\jmath\varkappa}
+-\tfrac14\eta_{\imath\jmath}\sum_{a,\varkappa\lambda}G_{a,\varkappa\lambda}G_{a,\varkappa\lambda},
+$$</p>
+<p>and the colour current $J_{a,\imath}=g_sf_{abc}G_{b,\jmath}G_{c,\jmath\imath}$ carried by the field itself.</p>
+<p><strong>The conservation law.</strong> $\partial_{\imath} T_{\imath\jmath}=g_s\sum_aG_{a,\imath\jmath}j_{a,\imath}$, with $j$ the quark
+current: the gluon chart's energy-momentum is not conserved alone, and the exchange is with the quark chart.</p>
+<p><strong>The colour current's conservation.</strong> $\partial_{\imath} J_{a,\imath}+g_sf_{abc}G_{b,\imath}J_{c,\imath}=0$: covariantly
+conserved and not conserved, which is the fluid restatement of the field-equation article's statement.</p>
+<p><strong>The trace.</strong> $T^{\imath}_{\imath}=-\tfrac14G^2$ at the classical level, which is nonzero for a general configuration and
+vanishes for a plane wave. The gluon chart is therefore not conformally invariant configuration by configuration, and
+its equation of state has a trace anomaly term.</p>
+<p><strong>The compressibility.</strong> The chart has one because the trace is nonzero: a change of density costs energy in a way a
+conformal fluid's would not. The compressibility's value is the closure's, and the thermodynamic article states where
+it comes from.</p>
+<p><strong>What the chart says about a single gluon.</strong> Nothing directly: a single gluon is a quantum of the field and the chart
+is a fluid description of a configuration. The chart's variables are the field's, coarse-grained, and the coarse-graining
+is the chart's definition.</p>
+<h2 id="the-quark-chart-written">The Quark Chart, Written</h2>
+<p><strong>The currents.</strong> The particle current $j_{\imath}=\bar q\gamma_{\imath} q$, the axial current
+$j^5_{\imath}=\bar q\gamma_{\imath}\gamma_5q$, and the energy-momentum tensor
+$T_{\imath\jmath}=\tfrac{i}{4}\bar q(\gamma_{\imath}\overleftrightarrow{D}<em _jmath>{\jmath}+\gamma</em>
+\overleftrightarrow{D}_{\imath})q$.</p>
+<p><strong>The frame.</strong> A Dirac fluid has a four-velocity and a spin, and the spin's transport is governed by the
+Bargmann–Michel–Telegdi equation in the abelian case. The category's statement is that the colour connection does not
+add a torque to the spin: the spin's precession is the electromagnetic one, and the colour only transports the momentum.</p>
+<p><strong>Why no colour torque.</strong> Because the colour acts on the triplet index and the spin acts on the spinor index, and the
+two commute. The statement is the algebraic fact that $\Sigma_{\imath\jmath}$ and $T_a$ act on different factors of the
+tensor product, and it is the chart's structural point.</p>
+<p><strong>The chiral structure.</strong> The massless chart has separate left and right densities, and the mass couples them. The
+axial current's anomaly is the statement that the two densities are not separately conserved even when the mass
+vanishes, and the chart's equations carry the anomaly term.</p>
+<p><strong>The pressure.</strong> A free Dirac fluid has $p=\tfrac13\rho$ at zero mass, the conformal value. The interaction changes it,
+and the change is the closure's.</p>
+<p><strong>What the chart inherits from the field equation.</strong> The covariant derivative in the currents, hence the coupling to
+the gluon chart. The chart's momentum equation has the colour current as a source, which is the multi-fluid rule's
+first instance.</p>
+<h2 id="the-condensate-chart-counted">The Condensate Chart, Counted</h2>
+<p><strong>What the chart is.</strong> The $3\times3$ colour-space density matrix built from the quark bilinear
+$\langle\bar q_iq_j\rangle$, decomposed into a singlet piece and an octet piece,
+$\langle\bar q_iq_j\rangle=\tfrac13\delta_{ij}\langle\bar qq\rangle+\tfrac12\langle\bar q T_{a,ij}q\rangle T_a$.</p>
+<p><strong>The three densities.</strong> The diagonal of the matrix, one per colour. They are not independent: the singlet piece is
+their sum and the octet pieces are their differences, so the matrix has nine entries and the physical content is the
+singlet plus the octet's eight.</p>
+<p><strong>The eight vorticities.</strong> The off-diagonal entries, one per generator, read as the rotational parts of the colour
+flow. The name is the fluid's: a vorticity is the antisymmetric part of a flow's gradient, and the octet's components
+are the corresponding colour-space rotations.</p>
+<p><strong>The six constraints.</strong> The chart is the restriction of the parent's block to the $3\times3$ block, and the
+restriction persists only if the off-block source vanishes. The six equations $J_{\mathrm{ofb}}=0$ are the price, and
+they constrain the source rather than the flow.</p>
+<p><strong>Why six and not eight.</strong> Because the off-block directions of the $4\times4$ parent are six real dimensions in the
+relevant decomposition, and the constraint count is the dimension of the source's off-block part. The count is a
+statement about the enlarged carrier's decomposition and it is derived in the block-fluid article.</p>
+<p><strong>What the chart is for.</strong> It is the fluid reading of the condensate: a background whose gradients cost energy, whose
+densities are the order parameters, and whose vorticities are the colour orientations. The chiral transition is the
+chart's disappearance, and the thermodynamic article describes it as such.</p>
+<p><strong>The price, stated once.</strong> Where the quark source populates the off-block direction, the chart is a parametrisation
+and not a solution. The category says so in the block-fluid article and repeats it here, because the chart is used in
+the thermodynamics and a reader should know its standing.</p>
+<h2 id="the-multi-fluid-rule-and-why-superposition-fails">The Multi-Fluid Rule, and Why Superposition Fails</h2>
+<p><strong>The rule.</strong> The three charts share one connection. The same $G_{a,\imath}$ appears in the gluon's currents, the
+quark's covariant derivative and the condensate's covariant derivative, so the charts are coupled through the
+connection and not through a potential.</p>
+<p><strong>Why adding the stress tensors is wrong.</strong> Because the sum of three conserved tensors is conserved only if the three
+are separately conserved. The gluon's is not, the quark's is not, and the exchange terms cancel only when the equations
+are solved together. The sum is a conserved total and the individual pieces are not, which is exactly the structure the
+field-equation article's covariant conservation states.</p>
+<p><strong>The total current.</strong> $\partial_{\imath}\bigl(T^{\text{gluon}}+T^{\text{quark}}+T^{\text{condensate}}\bigr)_{\imath
+\jmath}=0$, with the exchange terms cancelling pairwise. The statement is the energy-momentum conservation of the
+coupled system and it is the multi-fluid rule's content.</p>
+<p><strong>The equilibrium limit.</strong> When the three charts share a four-velocity and a temperature, the system is one fluid with
+an effective equation of state. The limit is the thermodynamic article's starting point and it is exact only when the
+exchange terms vanish.</p>
+<p><strong>Why superposition fails even for small couplings.</strong> Because the coupling's presence changes the conserved quantities:
+the gluon's colour current is covariantly conserved, and a covariantly conserved current's integral over a volume is not
+constant unless the connection's contribution is included. The failure is structural and not a matter of the coupling's
+size.</p>
+<p><strong>What the rule buys.</strong> A consistent set of equations for the three charts, and a statement of what "one fluid" means
+when it is true. The article's value is in the second: a reader who knows when the charts unify knows when the
+thermodynamic description applies.</p>
+<h2 id="checks">Checks</h2>
+<p><strong>The current count.</strong> Gluon: two (energy-momentum and colour). Quark: three (vector, axial, energy-momentum).
+Condensate: one matrix. The counts are the charts' definitions and they are the article's first table.</p>
+<p><strong>The conservation check.</strong> $\partial_{\imath} T_{\imath\jmath}=g_sG_{\imath\jmath}j_{\imath}$ for the gluon, with the
+opposite sign in the quark's equation, so the total is conserved. The check is the pairwise cancellation.</p>
+<p><strong>The trace check.</strong> $T^{\imath}_{\imath}=-\tfrac14G^2$ classically and $(\beta/2g_s)G^2$ at the quantum level. The
+difference is the anomaly, and both expressions are used in the thermodynamic article.</p>
+<p><strong>The index check.</strong> The gluon's colour current carries an adjoint index and a spacetime index; the quark's carries a
+spacetime index only; the condensate's carries two triplet indices. The three charts' index structures are different,
+which is why the multi-fluid rule is a coupling and not a unification.</p>
+<p><strong>The constraint check.</strong> Three densities, eight vorticities, six constraints: $3+8-6=5$ independent variables per
+element, matching the block's $3\times3$ Hermitian matrix's nine entries minus the four off-diagonal constraint
+directions counted twice. The arithmetic is the block-fluid article's.</p>
+<p><strong>The consistency check with the field equation.</strong> The gluon chart's colour current is the field equation's source, and
+its covariant conservation is the field equation's Bianchi identity. The two articles' statements agree.</p>
+<p><strong>The consistency check with the thermodynamics.</strong> The closure the thermodynamic article supplies is the equation of
+state this article's charts lack, and the two articles' variables are the same. A reader should be able to move from one
+to the other without changing notation, and the notation tables are written to make that possible.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$T_{\imath\jmath}$</td>
+<td>energy-momentum tensor</td>
+</tr>
+<tr>
+<td>$j_{a,\imath}$</td>
+<td>colour current</td>
+</tr>
+<tr>
+<td>$j^5_{\imath}$</td>
+<td>axial current</td>
+</tr>
+<tr>
+<td>$G_{a,\imath\jmath}$</td>
+<td>field strength</td>
+</tr>
+<tr>
+<td>$\langle\bar q_iq_j\rangle$</td>
+<td>the condensate matrix</td>
+</tr>
+<tr>
+<td>$J_{\mathrm{ofb}}$</td>
+<td>off-block source</td>
+</tr>
+<tr>
+<td>$T_a$</td>
+<td>generators</td>
+</tr>
+<tr>
+<td>$f_{abc}$</td>
+<td>structure constants</td>
+</tr>
+<tr>
+<td>$\rho$, $p$</td>
+<td>density and pressure</td>
+</tr>
+</tbody>
+</table></div>
 <h2 id="summary">Summary</h2>
 <p>Three charts — gluon, quark, condensate — and one rule: coupled through one connection, not superposed. The gluon chart
 has a compressibility fixed by the trace anomaly and two transverse modes; the quark chart has a frame that the colour

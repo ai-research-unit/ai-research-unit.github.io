@@ -78,10 +78,10 @@
 <p>$$
 \mathcal L_{\mathrm{QCD}}
 =-\tfrac14\sum_{a,\imath,\jmath}G_{a,\imath\jmath}G_{a,\imath\jmath}
-+\sum_f\bar q_f\Big(-i\sum_\imath\varepsilon_\imath\gamma_\imath D_\imath-m_f\Big)q_f
++\sum_f\bar q_f\Big(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath} D_{\imath}-m_f\Big)q_f
 +\frac{\theta_{\mathrm{QCD}}g_s^2}{32\pi^2}\sum_{a,\imath,\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath},
 $$</p>
-<p>with $D_\imath=\partial_\imath-ig_sG_{a,\imath}T_a$ and $G_{a,\imath\jmath}=\partial_\imath G_{a,\jmath}-\partial_\jmath G_{a,\imath}+g_sf_{abc}G_{b,\imath}G_{c,\jmath}$.</p>
+<p>with $D_{\imath}=\partial_{\imath}-ig_sG_{a,\imath}T_a$ and $G_{a,\imath\jmath}=\partial_{\imath} G_{a,\jmath}-\partial_{\jmath} G_{a,\imath}+g_sf_{abc}G_{b,\imath}G_{c,\jmath}$.</p>
 <h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
 <h3 id="1-the-third-term-of-the-curvature-is-the-whole-difference">1. The third term of the curvature is the whole difference</h3>
 <p>The first two terms are the abelian curl. The structure-constant product is what makes the group non-commute, and every gluon self-interaction comes from it: expanding the square gives a term quadratic with two derivatives, cubic with one, quartic with none.</p>
@@ -93,8 +93,20 @@ $$</p>
 <p>$g_s$, six masses, $\theta_{\mathrm{QCD}}$. $\Lambda_{\mathrm{QCD}}$ is what the running produces — dimensional transmutation — and a reader who counts nine has counted the scale.</p>
 <h3 id="5-what-the-density-already-contains">5. What the density already contains</h3>
 <p>The equation of motion, the vertices and the anomaly's coefficient are all latent in these four terms. None of them needs a new piece.</p>
+<h3 id="6-the-curvature-term-by-term">6. The curvature, term by term</h3>
+<p>$G_{a,\imath\jmath}=\partial_{\imath} G_{a,\jmath}-\partial_{\jmath} G_{a,\imath}+g_sf_{abc}G_{b,\imath}G_{c,\jmath}$. The first two terms are the abelian curl; the third is the commutator, and squaring it is the source of the three-gluon and four-gluon vertices.</p>
+<h3 id="7-the-trace-normalisation">7. The trace normalisation</h3>
+<p>$\mathrm{Tr}(T_aT_b)=\tfrac12\delta_{ab}$ fixes every coefficient in the density: the $-\tfrac14$ of the curvature square, the $1$ of the Dirac term, and the $g_s$ in the covariant derivative. Change the normalisation and all four pieces rescale together, which is why the normalisation is a convention and not a parameter.</p>
+<h3 id="8-three-readings-of-the-theta-coefficient">8. Three readings of the theta coefficient</h3>
+<p>The theta term is a total derivative (so it does not affect the equations of motion), a topological charge (so on a compactified configuration space it is an integer times $g_s^2/32\pi^2$), and a vacuum parameter (so it labels a family of vacua with inequivalent physics). The article gives all three.</p>
+<h3 id="9-gauge-invariance-checked-on-each-piece">9. Gauge invariance, checked on each piece</h3>
+<p>The curvature square is invariant because the curvature transforms in the adjoint and the trace is invariant. The Dirac term is invariant because the covariant derivative's transformation cancels the spinor's. The mass term is invariant trivially. The theta term is invariant because it is a total derivative of an invariant.</p>
+<h3 id="10-what-an-action-adds-to-a-density">10. What an action adds to a density</h3>
+<p>A density is a local expression; an action is its integral, and the integral adds boundary data, the theta angle's quantisation, and the variational principle. The distinction is the reason the theta term is physical in the action and invisible in the equations of motion.</p>
+<h3 id="11-the-parameter-count-and-the-three-it-does-not-contain">11. The parameter count, and the three it does not contain</h3>
+<p>One coupling, six masses, one angle. The count does not contain $\hbar$ (a unit), $N_c$ (a group fact), or $\Lambda$ (a derived scale). A reader who counts four parameters has included one of the three.</p>
 <h2 id="the-one-line-version">The One-Line Version</h2>
-<p>Four pieces: a curvature square whose third term is the non-abelianity, a covariant kinetic term that is minimal coupling, a mass term the projection allows, and an angle the equations cannot fix.</p>
+<p>Four pieces: a curvature square whose third term is the non-abelianity, a covariant kinetic term that is minimal coupling, a mass term the projection allows, and an angle the equations cannot fix. And the four pieces are forced: the two invariants of dimension four that the census allows, plus the total derivative that the topology adds.</p>
       </div>
     </main>
   </div>

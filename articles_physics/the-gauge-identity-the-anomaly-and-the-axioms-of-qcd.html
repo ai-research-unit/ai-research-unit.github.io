@@ -104,10 +104,10 @@ combination of them is physical.</p>
 <p><strong>The classical statement.</strong> With $N_f$ massless quarks the density has the chiral symmetry of the previous section's
 effective theory, $\mathrm{SU}(N_f)_L\times\mathrm{SU}(N_f)_R$, and in addition a singlet axial symmetry
 $\mathrm{U}(1)_A$ that rotates all flavours together. The singlet current
-$j^{5}_\imath=\sum_f\bar q_f\varepsilon_\imath\gamma_\imath\gamma_5q_f$ is conserved classically.</p>
+$j^{5}_{\imath}=\sum_f\bar q_f\varepsilon_{\imath}\gamma_{\imath}\gamma_5q_f$ is conserved classically.</p>
 <p><strong>The quantum statement.</strong> It is not conserved:</p>
 <p>$$
-\sum_\imath\frac{\partial j^{5}_\imath}{\partial R_\imath}
+\sum_{\imath}\frac{\partial j^{5}_{\imath}}{\partial R_{\imath}}
 =\frac{g_s^2N_f}{16\pi^2}\sum_{a,\imath,\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath},
 $$</p>
 <p>up to the normalisation convention, with the coefficient of the topological density fixed by the triangle diagram and
@@ -123,7 +123,7 @@ triangle coefficient is a difference between the left-handed and right-handed co
 contributes equally to both. The axial current has no such cancellation. This asymmetry between the vector and the
 axial case is the whole content of the statement that QCD is a consistent gauge theory while its axial symmetry is
 broken.</p>
-<p><strong>The trace anomaly.</strong> $\Theta^\imath_\imath=(\beta_{g_s}/2g_s)\sum GG+\sum_fm_f(1+\gamma_{m_f})\bar q_fq_f$, the
+<p><strong>The trace anomaly.</strong> $\Theta^{\imath}_{\imath}=(\beta_{g_s}/2g_s)\sum GG+\sum_fm_f(1+\gamma_{m_f})\bar q_fq_f$, the
 quantum trace of the energy-momentum tensor. The same beta coefficient appears here as in the running, and it is what
 makes the proton's mass a strong-interaction number rather than a sum of quark masses.</p>
 <h2 id="the-theta-angle">The Theta Angle</h2>
@@ -150,6 +150,171 @@ integral, because no measure on the continuum configuration space has been const
 <p><strong>Where the construction stops.</strong> At the Gribov horizon and at the continuum limit. The first says the perturbative
 representative is local and not global; the second says the non-perturbative definition is a limit of lattice theories
 rather than a measure. Both are honest boundaries, and neither is a defect of this category in particular.</p>
+<h2 id="the-ward-identity-and-its-non-abelian-replacement">The Ward Identity and Its Non-Abelian Replacement</h2>
+<p><strong>The abelian identity.</strong> In QED the Ward identity $k^{\imath}\Gamma_{\imath}(p,p-k)=S^{-1}(p)-S^{-1}(p-k)$ follows from
+the gauge invariance of the effective action, and its consequence is the transversality of the vacuum polarisation and
+the equality $Z_1=Z_2$.</p>
+<p><strong>The non-abelian replacement.</strong> In QCD the identity acquires a ghost term:
+$k^{\imath}\Gamma_{a,\imath}(p,p-k)=g_sT_a\bigl[S^{-1}(p)-S^{-1}(p-k)\bigr]+\text{ghost}$, because the gauge
+transformation's parameter is a field. The extra term is not a correction; it is what restores the identity's
+consequence.</p>
+<p><strong>The identity for the three-gluon vertex.</strong> $k^{\imath}\Gamma^{3g}<em abc>{\imath\jmath\rho}
+=g_sf</em>(k_3)\bigr]$, with $\Pi$ the transverse part of the inverse
+propagator. The longitudinal part of the vertex is fixed by the propagator's transverse projection.}\bigl[\Pi_{\jmath\rho}(k_2)-\Pi_{\jmath\rho</p>
+<p><strong>Why the ghost is the price.</strong> The non-abelian gauge transformation is $G\mapsto\Omega G\Omega^{-1}+\Omega\partial
+\Omega^{-1}$, and the inhomogeneous term's derivative structure is not the same as the abelian one. The ghost carries
+the difference, and its coupling through $f_{abc}$ is the statement.</p>
+<p><strong>What the identities enforce.</strong> That the four vertices' renormalisations are equal to the wavefunction's:
+$Z_1/Z_3=Z_1^{3g}/Z_3=Z_1^{4g}/Z_3=1$ up to higher orders. The equality is why there is one coupling.</p>
+<p><strong>What they do not enforce.</strong> The gauge parameter's renormalisation is unphysical, and the ghost's wavefunction is
+gauge-dependent. The identities relate the physical combinations and leave the rest free, which is the statement that
+the gauge-fixing term is a choice.</p>
+<p><strong>The consistency with the one-loop article.</strong> The coefficient $b_0$ contains no $\zeta$, and the statement is the
+identities' simplest consequence. A reader who computes $b_0$ in a general gauge and finds $\zeta$ has made an error in
+the ghost's contribution.</p>
+<h2 id="the-triangle-diagram-computed">The Triangle Diagram, Computed</h2>
+<p><strong>The diagram.</strong> One axial current and two vector currents at one loop, with a fermion circulating. Its divergence is
+what the anomaly's coefficient is, and the computation is the category's one exact perturbative result that is not a
+running.</p>
+<p><strong>The result.</strong> $\partial_{\imath} j^5_{\imath}=\dfrac{g_s^2N_f}{16\pi^2}\sum_aG_{a,\imath\jmath}\tilde G_{a,\imath\jmath}
++2\sum_fm_f\bar q_fi\gamma_5q_f$, and the first term is not multiplied by any coupling that could make it small.</p>
+<p><strong>Why the coefficient is exact.</strong> Adler and Bardeen showed that the anomaly's coefficient receives no corrections
+beyond one loop: the diagram's divergence is fixed by the topology of the fermion triangle, and higher-loop diagrams
+renormalise the currents but not the anomaly. The statement is the theorem that makes the anomaly a
+non-perturbative statement accessible to a one-loop computation.</p>
+<p><strong>The normalisation, and where $16\pi^2$ comes from.</strong> From the trace over the loop momentum and the fermion's two
+chiralities: $1/(4\pi)^2=1/16\pi^2$. The factor $N_f$ is the number of flavours circulating; the factor $g_s^2$ is the
+two vertices' coupling.</p>
+<p><strong>Why the vector current is safe.</strong> The triangle with three vector currents vanishes by the antisymmetry of the
+trace, which is the statement that the colour current has no anomaly. QCD's fermion content is vector-like, so the
+cancellation is automatic; in the full Standard Model it is a constraint on the content and it holds per generation.</p>
+<p><strong>What the anomaly does to the axial $\mathrm{U}(1)$.</strong> It breaks the symmetry that would have produced a ninth
+Goldstone boson. The $\eta'$ is the would-be Goldstone, and its mass is the anomaly's measure — the subject of the next
+section.</p>
+<p><strong>The anomaly in the algebra's language.</strong> The topological density is a total derivative, so the anomaly is the
+statement that a classically conserved current's divergence is a total derivative with a nonzero integral. The algebra
+writes the density; the topology supplies the integral; and the coefficient is the trace's.</p>
+<h2 id="the-math34-problem-and-the-math35">The $\mathrm{U}(1)$ Problem, and the $\eta'$</h2>
+<p><strong>The problem.</strong> With $N_f$ massless flavours the chiral symmetry is $\mathrm{SU}(N_f)_L\times\mathrm{SU}(N_f)_R\times
+\mathrm{U}(1)_A$. Spontaneous breaking of the first factor gives $N_f^2-1$ Goldstones; breaking of the $\mathrm{U}(1)_A$
+would give one more, and the spectrum has none.</p>
+<p><strong>The resolution.</strong> The $\mathrm{U}(1)_A$ is not a symmetry of the quantum theory: the anomaly breaks it explicitly.
+There is no Goldstone boson because there is no spontaneously broken symmetry, and the $\eta'$ is massive for that
+reason.</p>
+<p><strong>The mass relation.</strong> The Witten–Veneziano relation,</p>
+<p>$$
+m_{\eta'}^2=\frac{2N_f}{f_\pi^2}\chi_t ,
+$$</p>
+<p>ties the $\eta'$'s mass to the topological susceptibility. With $N_f=3$, $f_\pi=92\ \mathrm{MeV}$ and
+$\chi_t\approx(180\ \mathrm{MeV})^4$, the relation gives $m_{\eta'}\approx950\ \mathrm{MeV}$ against the measured
+$958\ \mathrm{MeV}$. The agreement is the category's one quantitative success in the topological sector.</p>
+<p><strong>Why the relation works in the large-$N_c$ limit.</strong> The derivation assumes that the anomaly's contribution is
+suppressed by $1/N_c$, which is the large-$N_c$ counting. At $N_c=3$ the suppression is approximate and the relation
+holds to about ten per cent.</p>
+<p><strong>What the relation tells a reader.</strong> That the $\eta'$'s mass is a topological quantity, not a quark-mass one. The
+pions' masses come from the quark masses; the $\eta'$'s comes from the vacuum's topology. The two mechanisms are
+different and the spectrum's pattern is the evidence.</p>
+<p><strong>The $\mathrm{U}(1)_A$ restoration at high temperature.</strong> Above the chiral transition the anomaly's effect is
+expected to weaken, and the $\eta'$'s mass to fall. The statement is a prediction of the topological picture and the
+lattice tests it.</p>
+<h2 id="the-theta-angle-in-numbers">The Theta Angle, in Numbers</h2>
+<p><strong>The parameter.</strong> $\bar\theta=\theta_{\mathrm{QCD}}+\arg\det M_q$, the invariant combination. Only $\bar\theta$ is
+physical, because an axial rotation can move the angle between the two terms.</p>
+<p><strong>The bound.</strong> A nonzero $\bar\theta$ induces a neutron electric dipole moment
+$d_n\approx\bar\theta\times3\times10^{-16}\ e\cdot\mathrm{cm}$. The measured bound
+$|d_n|&lt;1.8\times10^{-26}\ e\cdot\mathrm{cm}$ gives $|\bar\theta|&lt;10^{-10}$.</p>
+<p><strong>Why the bound is a problem.</strong> Nothing in the category fixes $\bar\theta$; it is a parameter like a mass. The
+parameter's value is smaller than any other dimensionless number in the Standard Model by eight orders of magnitude,
+and the smallness is unexplained.</p>
+<p><strong>The two readings.</strong> Either a mechanism outside the category sets it to zero — the axion, which promotes the angle to
+a field and relaxes it — or the initial condition is fine-tuned. The category states both and adopts neither.</p>
+<p><strong>The experimental signature.</strong> A nonzero $\bar\theta$ also shifts the $\eta'$'s mass and the nucleon's mass splittings,
+but the electric dipole moment is the sharpest probe and the only one with a bound at the $10^{-10}$ level.</p>
+<p><strong>What the angle does at $\bar\theta=\pi$.</strong> The vacuum's CP symmetry is restored at $\theta=\pi$, and the spectrum
+has a degeneracy that the $\theta=0$ vacuum does not. The statement is a consistency check on the theta vacuum's
+construction and it is verified on the lattice.</p>
+<p><strong>The lattice's contribution.</strong> The topological susceptibility and the $\theta$-dependence are computed on the lattice,
+and the results are the inputs to the axion's mass and to the $\eta'$ relation. The category's quantitative statements
+in this sector are all lattice-mediated.</p>
+<h2 id="the-axioms-condition-by-condition">The Axioms, Condition by Condition</h2>
+<p><strong>Analyticity.</strong> The correlation functions are analytic in the external momenta away from the cuts. Perturbatively the
+statement is trivial; non-perturbatively it is the spectral representation's existence and it is not proven.</p>
+<p><strong>Invariance.</strong> The correlation functions are invariant under the Euclidean group and under the internal symmetries,
+with the anomalies understood as the measure's. The statement holds at every order and is expected non-perturbatively.</p>
+<p><strong>Reflection positivity.</strong> The correlation functions, reflected through a time-slice, define a positive inner product.
+The lattice satisfies it exactly at finite spacing; the continuum's status is the reconstruction theorem's hypothesis.</p>
+<p><strong>Clustering.</strong> Widely separated regions are decorrelated. The statement is what the theta vacuum's superposition
+supplies, since a single winding sector would not cluster.</p>
+<p><strong>The mass gap.</strong> Not an axiom, but the property whose absence would make the reconstruction trivial. QCD is expected
+to have one and the proof is a Millennium Problem.</p>
+<p><strong>What QCD satisfies and what it does not.</strong> Perturbatively, all five; non-perturbatively, the first three are
+expected and the last two — the reconstruction and the mass gap — are open. The article states the ledger, and the
+ledger is the reason the non-perturbative sector is described by the lattice rather than by a theorem.</p>
+<p><strong>Why the axioms are in this article.</strong> Because they are the precise version of "the theory exists", and the
+category's three structural statements — the anomaly, the gauge identity, the theta angle — are all statements that
+presuppose a measure. The axioms are the measure's specification.</p>
+<h2 id="checks">Checks</h2>
+<p><strong>The identity check.</strong> $Z_1/Z_3=1$ at one loop, and $Z_1/Z_2=\tilde Z_1/\tilde Z_3$. The check is the Slavnov–Taylor
+identity's consequence and it is verified in the $\overline{\mathrm{MS}}$ scheme.</p>
+<p><strong>The anomaly check.</strong> The triangle's coefficient is $N_f/16\pi^2$ times $g_s^2$, with no higher-order correction. The
+check is Adler–Bardeen's theorem and the agreement with the $\pi^0\to2\gamma$ rate.</p>
+<p><strong>The $\eta'$ check.</strong> $m_{\eta'}^2=(2N_f/f_\pi^2)\chi_t$ gives $m_{\eta'}\approx950\ \mathrm{MeV}$ against the
+measured $958\ \mathrm{MeV}$, a ten per cent agreement consistent with the large-$N_c$ truncation.</p>
+<p><strong>The theta check.</strong> $|d_n|\lesssim\bar\theta\times3\times10^{-16}\ e\cdot\mathrm{cm}$ and
+$|d_n|&lt;1.8\times10^{-26}\ e\cdot\mathrm{cm}$ give $|\bar\theta|&lt;10^{-10}$. The arithmetic is one multiplication.</p>
+<p><strong>The vector-current check.</strong> The triangle with three vector currents vanishes, so the colour current has no anomaly.
+The check is the trace's antisymmetry and it holds for any vector-like content.</p>
+<p><strong>The axiom check.</strong> Reflection positivity holds exactly on the lattice at finite spacing; the other conditions are
+verified order by order in perturbation theory. The check is the reconstruction theorem's hypothesis list.</p>
+<p><strong>The consistency check with the solutions article.</strong> The instanton's axial-charge violation is $2N_f$, matching the
+anomaly's integral; the theta period is $2\pi$ in both articles; the $\eta'$ mass appears in both with the same value.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Gamma_{a,\imath}$</td>
+<td>quark–gluon vertex</td>
+</tr>
+<tr>
+<td>$Z_1$, $Z_2$, $Z_3$</td>
+<td>renormalisation constants</td>
+</tr>
+<tr>
+<td>$j^5_{\imath}$</td>
+<td>axial current</td>
+</tr>
+<tr>
+<td>$\tilde G_{a,\imath\jmath}$</td>
+<td>dual field strength</td>
+</tr>
+<tr>
+<td>$\bar\theta$</td>
+<td>the invariant vacuum angle</td>
+</tr>
+<tr>
+<td>$\chi_t$</td>
+<td>topological susceptibility</td>
+</tr>
+<tr>
+<td>$m_{\eta'}$</td>
+<td>the $\eta'$ mass</td>
+</tr>
+<tr>
+<td>$d_n$</td>
+<td>neutron electric dipole moment</td>
+</tr>
+<tr>
+<td>$f_\pi$</td>
+<td>pion decay constant</td>
+</tr>
+</tbody>
+</table></div>
 <h2 id="summary">Summary</h2>
 <p>The gauge identity ties the renormalisations together and makes the gauge parameter unphysical; the anomaly breaks the
 singlet axial symmetry, removes the ninth Goldstone boson and gives the $\eta'$ its mass; the axioms say what the

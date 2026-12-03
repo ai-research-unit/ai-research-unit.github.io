@@ -81,20 +81,32 @@
 <h3 id="2-the-obstruction-is-an-over-counting">2. The obstruction is an over-counting</h3>
 <p>Two connections related by a gauge transformation have the same curvature, so the integrand is constant along the orbit and the integral diverges. Faddeev–Popov inserts $1=\Delta[A]\int\mathcal D\alpha\,\delta(f(A^\alpha))$, factors out the orbit, and leaves $\Delta=\det(\delta f/\delta\alpha)$ behind.</p>
 <h3 id="3-the-ghost-and-why-it-exists-only-here">3. The ghost, and why it exists only here</h3>
-<p>In the abelian theory $\delta f/\delta\alpha$ is field-independent, so the determinant is a constant. Here it produces $D_\imath c$, which contains the connection, so the determinant depends on $A$ and must be written as a Grassmann integral: a scalar in the adjoint with the wrong statistics. It couples through $f_{abc}$ and is removed from the spectrum by the quartet mechanism.</p>
+<p>In the abelian theory $\delta f/\delta\alpha$ is field-independent, so the determinant is a constant. Here it produces $D_{\imath} c$, which contains the connection, so the determinant depends on $A$ and must be written as a Grassmann integral: a scalar in the adjoint with the wrong statistics. It couples through $f_{abc}$ and is removed from the spectrum by the quartet mechanism.</p>
 <h3 id="4-the-gauge-fixed-action">4. The gauge-fixed action</h3>
 <p>$$
-\mathcal L_{\mathrm{gf}}=-\frac1{2\zeta}\sum_{a,\imath}\Big(\frac{\partial G_{a,\imath}}{\partial R_\imath}\Big)^2,
+\mathcal L_{\mathrm{gf}}=-\frac1{2\zeta}\sum_{a,\imath}\Big(\frac{\partial G_{a,\imath}}{\partial R_{\imath}}\Big)^2,
 \qquad
-\mathcal L_{\mathrm{gh}}=\sum_a\bar c_a\Big(-\frac{\partial^2}{\partial R_\imath\partial R_\imath}\Big)c_a+g_s\sum_{a,b,c}f_{abc}\Big(\frac{\partial\bar c_a}{\partial R_\imath}\Big)G_{b,\imath}c_c .
+\mathcal L_{\mathrm{gh}}=\sum_a\bar c_a\Big(-\frac{\partial^2}{\partial R_{\imath}\partial R_{\imath}}\Big)c_a+g_s\sum_{a,b,c}f_{abc}\Big(\frac{\partial\bar c_a}{\partial R_{\imath}}\Big)G_{b,\imath}c_c .
 $$</p>
 <p>$\zeta=1$ is Feynman, $\zeta=0$ is Landau, and no observable depends on $\zeta$.</p>
 <h3 id="5-brst-is-the-statement-that-the-action-closes">5. BRST is the statement that the action closes</h3>
-<p>$sG_{a,\imath}=D_\imath c_a$, $sc_a=-\tfrac12g_sf_{abc}c_bc_c$, $s\bar c_a=\partial_\imath G_{a,\imath}/\zeta$, with $s^2=0$, and the gauge-fixing plus ghost terms are $s$-exact. A physical state is a class of the cohomology at ghost number zero.</p>
+<p>$sG_{a,\imath}=D_{\imath} c_a$, $sc_a=-\tfrac12g_sf_{abc}c_bc_c$, $s\bar c_a=\partial_{\imath} G_{a,\imath}/\zeta$, with $s^2=0$, and the gauge-fixing plus ghost terms are $s$-exact. A physical state is a class of the cohomology at ghost number zero.</p>
 <h3 id="6-gribov">6. Gribov</h3>
 <p>The representative condition does not cut each orbit once for large fields. Perturbation theory never reaches the horizon; the lattice avoids the question by not fixing at all.</p>
+<h3 id="7-the-mode-expansion-written">7. The mode expansion, written</h3>
+<p>Two transverse polarisations times eight colours for the gluon, the triplet for the quark, the adjoint with the wrong statistics for the ghost. The colour index is a label on the ladder operators and does nothing to the mode functions.</p>
+<h3 id="8-the-ghost-what-it-is-not">8. The ghost: what it is not</h3>
+<p>Not a particle (the cohomology removes it), not a negative-norm physical state (the physical subspace is cohomological), but the Jacobian of the gauge fixing. It couples through $f_{abc}$ and vanishes in the abelian limit because the Jacobian there is a constant.</p>
+<h3 id="9-brst-and-why-the-action-is-closed">9. BRST, and why the action is closed</h3>
+<p>$s$ is nilpotent on $G$, $q$, $c$, $\bar c$; the gauge-fixing action is $s$-exact, $S_{\mathrm{gf}}=s\Psi$; physical states are $\mathrm{Ker}\,s/\mathrm{Im}\,s$ at ghost number zero; the $\zeta$-independence of observables is a corollary.</p>
+<h3 id="10-the-gribov-region-quantified">10. The Gribov region, quantified</h3>
+<p>The representative condition fails where the Faddeev–Popov operator has a zero mode. The first Gribov region is the set where it is positive; the fundamental modular region cuts each orbit once. The restriction modifies the infrared propagators and changes nothing perturbative, because the horizon is at field strengths of order $1/g_s$.</p>
+<h3 id="11-what-changes-on-the-lattice">11. What changes on the lattice</h3>
+<p>Link variables instead of the algebra, Haar measure instead of the gauge-fixing Jacobian, no ghost, the Wilson plaquette action, and reflection positivity at finite spacing. The lattice avoids the Gribov question by integrating over the group.</p>
+<h3 id="12-why-the-measure-is-the-whole-story">12. Why the measure is the whole story</h3>
+<p>The anomaly, the ghost and the theta term's physicality are all statements about the integral's domain and measure, not about the integrand. A reader who treats the promotion as a formal substitution will miss the three.</p>
 <h2 id="the-one-line-version">The One-Line Version</h2>
-<p>The substitution adds a Fock space, a ghost and a horizon — and nothing that can be measured except through them.</p>
+<p>The substitution adds a Fock space, a ghost and a horizon — and nothing that can be measured except through them. And the promotion's content is a Fock space, a ghost and a nilpotent operator — with the Gribov ambiguity as the one question the lattice answers and perturbation theory does not.</p>
       </div>
     </main>
   </div>
