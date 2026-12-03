@@ -1,0 +1,274 @@
+# __The Density and the Action of the Free Layer: The Four Lines and the Quadratic Action__
+
+----> <a href="../articles_physics_simplified/the-density-and-the-action-of-the-free-layer_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+## Introduction
+
+**The question.** The Fields article states the roster and the term list; the Field Equation article varies the
+action. What is the density that lies between them, how is it assembled from the surviving rows, and what
+does integrating it add? The question has a short answer and a long one. The short answer is that the density is four
+quadratic lines and the action is its four-volume integral. The long answer is the reason the four lines are the
+whole content and the reason the integral adds nothing to the count.
+
+**The answer.**
+
+$$
+\boxed{\;
+\mathcal L_{\mathrm{free}}
+=-\tfrac14\sum_{a=1}^{8}G_{a,\mu\nu}G_{a,\mu\nu}
+-\tfrac14F_{\mu\nu}F_{\mu\nu}
+-\tfrac14Z_{\mu\nu}Z_{\mu\nu}
+-\tfrac12W^+_{\mu\nu}W^-_{\mu\nu}
++\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2
++\sum_f\bar\psi_f(i\gamma_\mu\partial_\mu-m_f)\psi_f
++M_W^2W^+_\mu W^-_\mu+\tfrac12M_Z^2Z_\mu Z_\mu .\;}
+$$
+
+Every term is quadratic; every coefficient is a mass or a normalisation; no coupling appears. The four lines are the
+gauge line, the fermion line, the scalar line and the mass line, and the action is the integral of their sum.
+
+**Where the result sits.**
+This is the third rung. [The Origin article](origin-of-the-model-the-de-gauging.html) states the surgery and the
+ray; [the Fields article](the-fields-and-admissible-terms-of-the-free-layer.html) states the roster and the
+terms; this article assembles the density and the action; [the Field Equation
+article](the-field-equation-of-the-free-layer-proca-maxwell-dirac-and-klein-gordon.html) varies the action. The
+density is the object the remaining thirteen rungs act on.
+
+**What the article does not do.** It does not derive the free equations; the next rung does. It does not add a
+boundary term or a gravity coupling; the frame is flat and the measure is the flat measure. It writes the density,
+integrates it, computes its stress and states what the integral does not change.
+
+## The Four Lines
+
+**The gauge line.** The gauge line is the sum of the four curvature squares and the two vector masses:
+
+$$
+\mathcal L_1=-\tfrac14\sum_{a=1}^{8}G_{a,\mu\nu}G_{a,\mu\nu}
+-\tfrac14F_{\mu\nu}F_{\mu\nu}
+-\tfrac14Z_{\mu\nu}Z_{\mu\nu}
+-\tfrac12W^+_{\mu\nu}W^-_{\mu\nu}
++M_W^2W^+_\mu W^-_\mu+\tfrac12M_Z^2Z_\mu Z_\mu .
+$$
+
+The curvatures are built from the ordinary derivative, because the connection has been set to zero. The gluon
+curvature is $G_{a,\mu\nu}=\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu}+g_s f_{abc}G_{b,\mu}G_{c,\nu}$, and the
+structure-constant term multiplies $g_s$; at $g_s=0$ the curvature is Abelian. The same is true of the $W$ curvature.
+The $Z$ and photon curvatures are Abelian from the start.
+
+The coefficients $\tfrac14$ and $\tfrac12$ are the normalisations of the generators and the complex-field
+normalisation. The mass terms carry $M_W^2$ and $\tfrac12M_Z^2$, and the relative $\tfrac12$ is the same complex-field
+normalisation: $W^\pm$ is complex, $Z$ is real.
+
+**The fermion line.** The fermion line is the sum of the twelve Dirac kinetic terms and masses:
+
+$$
+\mathcal L_{1/2}=\sum_f\bar\psi_f\left(i\gamma_\mu\partial_\mu-m_f\right)\psi_f .
+$$
+
+The derivative is ordinary, because the gauge field has been removed from the covariant derivative. The mass term is
+the only place the Yukawa block survives: the $h\bar ff$ coupling is deleted, and the mass is kept.
+
+**The scalar line.** The scalar line is the kinetic term and the mass:
+
+$$
+\mathcal L_0=\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2 .
+$$
+
+The potential is absent. In the display the potential is
+$\lambda(H^\dagger H-v^2/2)^2$, and its expansion produces $h^3$, $h^4$, $hVV$ and $hhVV$; all four are deleted, and
+the surviving quadratic part is the mass term.
+
+**The mass line.** The mass line is not a separate sum; it is the collection of the mass parameters that the three
+lines carry: the nine fermion masses, \(m_h\), \(M_W\) and \(M_Z\). The line is printed separately in the ledger
+because the parameter count is the case's check, and the count is ten.
+
+## The Action
+
+The action is the integral of the density over the four-volume:
+
+$$
+S_{\mathrm{free}}=\int\mathrm d^4r\,\mathcal L_{\mathrm{free}},
+\qquad
+\mathcal L_{\mathrm{free}}=\mathcal L_1+\mathcal L_{1/2}+\mathcal L_0 .
+$$
+
+The measure is the flat measure of the frame, $\mathrm d^4r=\mathrm d r_t\,\mathrm d r_x\,\mathrm d r_y\,\mathrm d
+r_z$, and each coordinate is a length. The density has dimension four (energy per volume), and the measure has
+dimension four (length to the fourth), so the action has dimension one in the units where $\hbar=1$; with $\hbar$
+kept, the action has the dimension of $\hbar$.
+
+The integral is linear. Every count of the density survives it: the terms, the vertices, the spin blocks, the folded
+rows and the parameters are counts of the integrand, and not one of them is a count of the integration. The integral
+adds the boundary data and the variational principle; it does not add a term.
+
+The integral is also the reason the action is the object the later rungs use. The variation is a functional
+derivative of the action; the propagator is the inverse of the quadratic form the action defines; the phase is the
+exponential of the action. None of these exists for the density alone.
+
+## The Stress
+
+The stress is the response of the action to a translation of the frame. Because the density does not depend on the
+coordinates explicitly, the stress is conserved:
+
+$$
+\partial_\mu T_{\mu\nu}=0 .
+$$
+
+The stress is the sum of the three lines' stresses. The gauge line's stress is
+
+$$
+T^{(\mathrm g)}_{\mu\nu}
+=-G_{a,\mu\alpha}G_{a,\nu\alpha}-\tfrac14\eta_{\mu\nu}G^2
+-W^+_{\mu\alpha}W^-_{\nu\alpha}-\tfrac12\eta_{\mu\nu}W^+W^-
++\cdots,
+$$
+
+with the mass terms contributing $\eta_{\mu\nu}$ times the mass Lagrangian. The fermion line's stress is
+
+$$
+T^{(\mathrm f)}_{\mu\nu}
+=\tfrac{i}{2}\left(\bar\psi\gamma_\mu\partial_\nu\psi
+-\partial_\nu\bar\psi\gamma_\mu\psi\right)-\eta_{\mu\nu}\mathcal L_{1/2},
+$$
+
+and the scalar line's stress is
+
+$$
+T^{(\mathrm s)}_{\mu\nu}
+=\partial_\mu h\,\partial_\nu h-\eta_{\mu\nu}\mathcal L_0 .
+$$
+
+There is no exchange term between the lines, because there is no vertex through which they could exchange energy or
+momentum. The conservation is therefore line by line, not only in total. This is the stress's version of the
+no-vertex statement: in the display the lines exchange energy through the gauge vertices, and the divergence of each
+line's stress is a source term; in the free layer the source term is zero.
+
+The trace of the stress is the sum of the lines' traces. The gauge line's trace vanishes for the massless vectors and
+is proportional to the mass squared for the massive ones; the fermion line's trace is proportional to the mass; the
+scalar line's trace is proportional to the mass squared. The trace is not zero because the masses are kept. In the
+display the trace is the conformal anomaly's classical part; in the free layer it is the mass terms' contribution, and
+it is the case's one conformal statement.
+
+## The Variation
+
+The variation of the action is the functional derivative with respect to each field. The four variations are
+independent because the lines are independent.
+
+**The vector.** Varying $A_\mu$ in the gauge line gives
+
+$$
+\frac{\delta S}{\delta A_\nu}
+=\partial_\mu F_{\mu\nu}+m^2A_\nu=0,
+$$
+
+which is the Proca equation for the massive vectors and Maxwell's equation for the massless ones. The relative sign of
+the two terms is the one that makes the dispersion $k^2=m^2$ and the energy positive.
+
+**The fermion.** Varying $\bar\psi_f$ gives the Dirac equation:
+
+$$
+\frac{\delta S}{\delta\bar\psi_f}
+=\left(i\gamma_\mu\partial_\mu-m_f\right)\psi_f=0 .
+$$
+
+The variation with respect to $\psi_f$ gives the conjugate equation.
+
+**The scalar.** Varying $h$ gives the Klein–Gordon equation:
+
+$$
+\frac{\delta S}{\delta h}
+=-\Box h-m_h^2h=0 .
+$$
+
+The $\Box$ here is the real-time d'Alembertian, $\partial^2/\partial t^2-\nabla^2$. The series' $\Box_\Phi$ is its
+negative, so the same equation reads $(\Box_\Phi-m_h^2)h=0$, which is the form the table prints; the two are one
+equation and not two. The Proca row is read the same way: with the real-time writing the row's pole is $k^2=M^2$,
+which is the propagator the Chain rung prints.
+
+The three variations are the three block types. The fourth block type, the topological term, is absent, so it has no
+variation.
+
+The variations are linear in the fields, because the action is quadratic. A linear equation has the free solutions,
+and the free solutions are the plane waves the next rung solves. The linearity is the case's exactness: there is no
+nonlinear term to iterate and no perturbative expansion to truncate.
+
+## The Equations
+
+The four equations are:
+
+| field | the equation |
+|---|---|
+| photon, gluons | $\partial_\mu F_{\mu\nu}=0$ |
+| $W^\pm$, $Z$ | $\partial_\mu F_{\mu\nu}+M^2A_\nu=0$ |
+| fermions | $(i\gamma_\mu\partial_\mu-m_f)\psi_f=0$ |
+| scalar | $(\Box-m_h^2)h=0$ |
+
+The equations are the content the next rung solves. The density article states them because the variation is the
+density's output; the field-equation article solves them and states their dispersions.
+
+## What the Density Does Not Decide
+
+The density does not decide the couplings, because they are set to zero. It does not decide the vertices, because
+they are deleted. It does not decide the tower, because the tower is above dimension four. It decides the masses and
+the kinetic terms, and nothing else.
+
+The density is therefore the complete content of the free layer. Every other rung reads it; none adds to it. The
+statement is the case's closure: the kept rows are the whole density, and the density is the whole action's
+integrand.
+
+## The Composition with the Mass Terms
+
+The mass terms are the one place where the composition with the display is visible. In the display the vector masses
+are the images of \(g\), \(g_{\mathrm Y}\) and \(v\); in the free layer they are the parameters \(M_W\) and \(M_Z\).
+The composition is the statement that the same numbers appear in both, and that the free layer keeps the numbers and
+drops the derivation.
+
+The fermion masses are the eigenvalues of the Yukawa matrix; in the free layer they are the parameters of the Dirac
+equations. The scalar mass is the curvature of the potential; in the free layer it is the parameter of the
+Klein–Gordon equation. The three kinds of mass are the three ways the display's parameters become the case's
+parameters.
+
+The composition does not add a term. It changes the status of a term: what was a derived quantity becomes a
+parameter. The change of status is the case's content, and it is why the free layer is a case of the density and not a
+limit of it.
+
+## Five Checks
+
+**The term check.** Every term of the density is quadratic and dimension four. The kinetic terms, the mass terms and
+the normalisations are the whole list.
+
+**The parameter check.** The density carries ten parameters: the nine fermion masses and \(m_h\), with \(M_W\) and
+\(M_Z\) as Proca masses. No coupling appears.
+
+**The stress check.** The stress is conserved line by line, because there is no exchange vertex. The trace is
+proportional to the masses and is not zero.
+
+**The variation check.** The variation gives the four free equations: Maxwell, Proca, Dirac and Klein–Gordon.
+
+**The integral check.** The action is the four-volume integral of the density. The integral is linear and adds no
+term to the counts.
+
+## Summary
+
+The free density is four quadratic lines: the gauge kinetic with the Proca masses, the fermion kinetic and mass, the
+scalar kinetic and mass, and the mass parameters. The action is its four-volume integral. The stress is conserved
+line by line, the trace is proportional to the masses, and the variation gives the four free equations. The density
+decides the masses and the kinetic terms and nothing else.
+
+## Summary of Notation
+
+| symbol | meaning |
+|---|---|
+| $\mathcal L_1,\mathcal L_{1/2},\mathcal L_0$ | the gauge, fermion and scalar lines |
+| $G_{a,\mu\nu},F_{\mu\nu},Z_{\mu\nu},W^\pm_{\mu\nu}$ | the gauge curvatures |
+| $M_W,M_Z,m_f,m_h$ | the masses |
+| $S_{\mathrm{free}}$ | the free action |
+| $T_{\mu\nu}$ | the stress |
+
+## Further Reading
+
+- Michael E. Peskin and Daniel V. Schroeder, *An Introduction to Quantum Field Theory* (Addison-Wesley, 1995), for the quadratic action and the free equations.
+- Steven Weinberg, *The Quantum Theory of Fields*, vol. I (Cambridge University Press, 1995), for the stress tensor and its conservation.
+- Matthew D. Schwartz, *Quantum Field Theory and the Standard Model* (Cambridge University Press, 2014), for the variation of a quadratic action and the Proca equation.
+- The internal note *Reducing the Complete Standard Model Density to Its Cases*, for the four-line decomposition of the free density.

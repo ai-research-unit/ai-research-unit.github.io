@@ -44,6 +44,13 @@ The other two neutral states are massive, so below their masses only the photon'
 
 Maxwell's equations, the wave equation, the local invariance $A_\imath\to A_\imath+\partial_\imath\chi$, the field strength, the stress tensor, the Lagrangian $-\tfrac14F^2$ and the quantisation are unchanged: the mixture is a statement about the field's identity, used once at the field's definition. The compatibility with the corpus's own electromagnetism holds because the combination's coefficients are constants, so $F_{\imath\jmath}=\partial_\imath A_\jmath-\partial_\jmath A_{\imath}$ with no extra term; what would break it is a coefficient varying in spacetime, and a number that depends on the renormalisation scale is still constant in spacetime. Distinctions easy to lose: the direction is not the coefficients; the mixture does not modify Maxwell's equations; unobservable does not mean unimportant; the $\sqrt{2/3}$ is not a dynamical number; the photon is not $B$; and three neutral connections are not three scalars, the scalar sector's neutral states being a separate object.
 
+## What the Article Does Not Claim
+
+- It does not claim that the photon's dynamics changes.
+- It does not claim that photon mass or charge quantisation is modified.
+- It does not claim that the mixture is observable.
+- It does not compute the photon's coefficients in the three fixing condition fields.
+
 ## Five-Sentence Summary
 
 1. The frame supplies three neutral connections and the vacuum supplies two neutrality conditions, which leave exactly one direction in the neutral space.

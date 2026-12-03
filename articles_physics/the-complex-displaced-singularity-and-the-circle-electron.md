@@ -235,6 +235,23 @@ The third column is the same ring as the first, seen at a different member of a 
 
 Both are classical models in which the electron is a ring rather than a point, and both are recorded in the corpus as external programmes rather than as results. The decisive difference is the equation. Lanczos's ring lives on the **linear** Cauchy–Riemann equation, where the complex displacement is a symmetry of the equation and the ring is its image; the algebrodynamical ring lives on a **nonlinear, over-determined** primary equation, where the ring, the quantised charge and the induced metric are consequences of the nonlinearity. The linear ring has a free radius and no quantisation; the nonlinear ring has a fixed radius, a quantised charge and a metric. The corpus's linear framework reaches the first and is silent on the second, which is the boundary the algebrodynamical article states.
 
+
+## Checks
+
+1. **The radicand.** $r_x^2+r_y^2+(r_z+i\rho_{\mathrm{dsp}})^2=(r_x^2+r_y^2+r_z^2-\rho_{\mathrm{dsp}}^2)+2ir_z\rho_{\mathrm{dsp}}$, so $A=0$ and $B=0$ are two real conditions.
+2. **The ring.** $B=0$ gives $r_z=0$, and then $A=0$ gives $r_x^2+r_y^2=\rho_{\mathrm{dsp}}^2$: a curve of one dimension and radius $|\upsilon|$.
+3. **The disk's sign.** On $r_z=0$ and $r_x^2+r_y^2<\rho_{\mathrm{dsp}}^2$ the radicand is real and negative, so $\Xi$ is purely imaginary; outside the ring it is real and positive.
+4. **The caustic's clock.** $S'(\sigma)=0$ gives $r'_t-\sigma=iv(ia+v\sigma)$, hence $\sigma(1+v^2)=r'_t+av$ and $\sigma=(r'_t+av)/(1+v^2)$.
+5. **The radius.** $r_b^2=\rho^2(1+v^2)+(r_z-r_{0z})^2$ with $r_{0z}=-ia+ivr'_t$ vanishes on $r_z=0$ when $\rho^2(1+v^2)=(a-vr'_t)^2$, so $\rho_{\mathrm{dsp}}=|vr'_t-a|/\sqrt{1+v^2}$ and it collapses at $r'_t=a/v$.
+6. **The speed.** $d\rho_{\mathrm{dsp}}/dr'_t=v/\sqrt{1+v^2}$ is below $1$ for every finite $v$, since $v^2<1+v^2$.
+7. **The two limits.** At $r'_t=0$ the radius is $a/\sqrt{1+v^2}$; at $v=0$ it is $a$ for every $r'_t$, the Lanczos ring.
+8. **The distance.** $r_b^2=(r_z-r_{0z})^2+\rho^2(1+v^2)$ reduces at $v=0$ to $\rho^2+(r_z+ia)^2$, the static radicand.
+9. **The residues.** $\frac{\varepsilon+\rho_{\mathrm{dsp}}u}{u(\varepsilon+2\rho_{\mathrm{dsp}}u)^2}$ has residue $+1/\varepsilon$ at the simple pole $u=0$ and $-1/\varepsilon$ at the double pole $u=-\varepsilon/(2\rho_{\mathrm{dsp}})$, both inside the unit circle for $\varepsilon<2\rho_{\mathrm{dsp}}$, and the two cancel.
+10. **The oblate identity.** $\rho^2=(r^2+a^2)\sin^2\theta$ with $r_z=r\cos\theta$ gives $\rho^2+(r_z+ia)^2=r^2-a^2\cos^2\theta+2iar\cos\theta=(r+ia\cos\theta)^2$.
+11. **The Kerr ring.** $r=0$, $\cos\theta=0$ gives $r_z=0$ and $\rho^2=a^2$: the circle electron at $\rho_{\mathrm{dsp}}=a$, with $\Sigma=|r+ia\cos\theta|^2=r^2+a^2\cos^2\theta$.
+12. **The null circle.** With $g^{tt}=1$ and $g^{\varphi\varphi}=-a^{-2}$ the covector $k=dt-a\,d\theta_{\mathrm{azm}}$ has norm $1-a^2/a^2=0$, so $\partial/\partial h_t+a^{-1}\partial/\partial\theta_{\mathrm{azm}}$ is lightlike.
+13. **The static spinor.** At $v=0$ and $a\to0$, $r_b\to r$, and $g=(1+iv)(r_x+ir_y)/((r_z-r_{0z})\pm r_b)$ becomes $(r_x+ir_y)/(r_z\pm r)$.
+
 ## Summary
 
 Lanczos's circle electron is the displacement of a point singularity of the vacuum field off the material subspace $\mathbb{B}_{\Phi}$ and into the informational sector $\mathbb{B}_{\Psi}$. With the displacement $\delta\tilde{Q}=-i\rho_{\mathrm{dsp}} \vec e_z$, the singular set of the displaced Coulomb potential $Ξ=1/\sqrt{r_x^2+r_y^2+(r_z+i\rho_{\mathrm{dsp}})^2}$ is the ring $\Gamma: r_z=0$, $r_x^2+r_y^2=\rho_{\mathrm{dsp}}^2$, of radius equal to the magnitude of the imaginary displacement; the disk it bounds is a branch locus, not a second singularity, and the point electron is the limit $\rho_{\mathrm{dsp}}\to0$. The field of the ring is complex, carrying a second component that is polar under space reflection and that Gsponer and Hurni call mesomagnetic; it is appreciable only near the ring, and the far field is the point field.

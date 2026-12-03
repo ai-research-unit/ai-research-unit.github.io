@@ -348,6 +348,23 @@ again with $|D-R\kappa| = 0$ and the field identity holding to $7\times10^{-12}$
 
 **6. The sibling case.** Specialise every result to $d\vec v/dt'_{\mathrm{ret}} = 0$ and reconstruct the Heaviside ellipsoid field of *Exercise: The Electromagnetic Field of a Uniformly Moving Charge*, including the equivalence with the boosted Coulomb field of Problem 5. Compare the two routes for economy and for the transparency of the sign conventions.
 
+## Checks
+
+1. **The retarded-time derivative.** $\partial t'_{\mathrm{ret}}/\partial t'=1+(\vec u_R\cdot\vec v/c)\,\partial t'_{\mathrm{ret}}/\partial t'$ rearranges to $(1-\vec u_R\cdot\vec\beta)\,\partial t'_{\mathrm{ret}}/\partial t'=1$, that is $\partial t'_{\mathrm{ret}}/\partial t'=1/\kappa$ with $\kappa=1-\vec u_R\cdot\vec\beta$.
+2. **The retarded gradient.** $\vec\nabla_\Phi R=\vec u_R-(\vec u_R\cdot\vec v)\vec\nabla_\Phi t'_{\mathrm{ret}}$ and $\kappa\vec\nabla_\Phi t'_{\mathrm{ret}}=-\vec u_R/c$ give $\vec\nabla_\Phi t'_{\mathrm{ret}}=-\vec u_R/(c\kappa)$.
+3. **The denominator.** $D=R-\vec R\cdot\vec\beta=R(1-\vec u_R\cdot\vec\beta)=R\kappa$.
+4. **The scalar pairing.** $\mathrm{Sc}((ic\,e_t+\vec v)(iRe_t-\vec R))=(ic)(iR)-\vec v\cdot(-\vec R)=-cR+\vec v\cdot\vec R=-cD$, so $D=-\mathrm{Sc}((\tilde V_{\Phi}/\gamma)(iRe_t+\vec R)^{\natural})/c$.
+5. **The null separation.** $\langle iRe_t+\vec R\rangle_{\natural}=(iR)^2+|\vec R|^2=-R^2+R^2=0$.
+6. **The four-velocity norms.** $\langle\tilde V_{\Phi}\rangle_{\natural}=\gamma^2(-c^2+|\vec v|^2)=-c^2\gamma^2(1-\beta^2)=-c^2$, and dividing by $\gamma^2$ gives $\langle\tilde V_{\Phi}/\gamma\rangle_{\natural}=-c^2/\gamma^2$.
+7. **The potential split.** $\xi_{\mathrm{scp}}=ϙ/(4\pi\epsilon D)$ and $\vec A=(\mu ϙ/4\pi D)\vec v=(\vec v/c^2)\xi_{\mathrm{scp}}$, since $\mu c^2=1/\epsilon$.
+8. **The null gradient.** $N(-ie_t+\vec u_R)=(-i)^2+|\vec u_R|^2=-1+1=0$, so $\tilde\Lambda_{\Phi,\mathrm{ret}}=(-ie_t+\vec u_R)/(c\kappa)$ is a zero divisor and the light cone enters the differentiation.
+9. **The velocity field.** $\vec E_v=ϙ(1-\beta^2)(\vec u_R-\vec\beta)/(4\pi\epsilon\kappa^3R^2)$ and $\vec u_R\cdot\vec E_v=ϙ(1-\beta^2)\kappa/(4\pi\epsilon\kappa^3R^2)=ϙ(1-\beta^2)/(4\pi\epsilon\kappa^2R^2)$, since $\vec u_R\cdot(\vec u_R-\vec\beta)=\kappa$.
+10. **The velocity invariants.** $I_{1,v}=\vec E_v^2-|\vec u_R\times\vec E_v|^2=(\vec u_R\cdot\vec E_v)^2>0$ and $I_{2,v}=0$: electric type, with $\langle\tilde F_v\rangle_{\natural}=-\epsilon I_{1,v}\neq0$.
+11. **The acceleration field.** $\vec E_a=ϙ\vec u_R\times[(\vec u_R-\vec\beta)\times d\vec\beta/dt'_{\mathrm{ret}}]/(4\pi\epsilon c\kappa^3R)$ is transverse by the double cross product, and $I_{1,a}=I_{2,a}=0$ gives $\tilde F_a^2=-\langle\tilde F_a\rangle_{\natural}=0$.
+12. **The falloffs.** With the retarded configuration fixed, $R^2|\vec E_v|=0.110513$ and $R|\vec E_a|=0.067453$ for $R=2.5,5,10,20$, while $|\vec E_v|/|\vec E_a|=4.905,\,2.453,\,1.226,\,0.613$ at $R=1,2,4,8$, halving as $R$ doubles.
+13. **The Coulomb limit.** $\vec\beta=0$, $\kappa=1$ gives $\vec E_v=ϙ\vec u_R/(4\pi\epsilon R^2)$ and $\vec B_v=0$, and $ϙ\to-ϙ$ reverses both $\vec E_v$ and $\vec E_a$ exactly.
+14. **The boost test.** $\vec E=(0.3,-0.7,0.4)$, $\vec B=(0.5,0.2,-0.6)$, $\vec v_b=0.6c\,\vec u_z$, $\gamma=1.25$: $0.6\vec e_z\times\vec B_\perp=(-0.12,0.30,0)$, so $\vec E_\perp=1.25[(0.3,-0.7,0)+(-0.12,0.30,0)]=(0.225,-0.5,0)$ with $\vec E_z=0.4$, and $\vec B_\perp=1.25[(0.5,0.2,0)-(0.42,0.18,0)]=(0.1,0.025,0)$.
+
 ## Summary
 
 The Liénard–Wiechert potential of a point charge is the single biquaternion $\tilde{A}_{\Phi} = \frac{\mu ϙ}{4\pi D}\tilde{V}_{\Phi}/\gamma$, built from the null retarded separation $iR\,e_t+\vec R$ and the four-velocity $\tilde{V}_{\Phi} = \gamma\left(ic\,e_t+\vec v(t'_{\mathrm{ret}})\right)$, paired through $D = R\kappa = -\frac{1}{c\gamma}\,\mathrm{Sc}\!\left(\tilde{V}_{\Phi}(iR\,e_t+\vec R)^{\natural}\right)$ with $\kappa = 1-\vec u_R\cdot\vec\beta$. Differentiating it once with the biquaternionic gradient gives the whole field, because the retarded time satisfies $(\tilde\nabla_\Phi)^{\natural}t'_{\mathrm{ret}} = \frac{1}{c\kappa}\left(-ie_t+\vec u_R\right)$, a null biquaternion. The field separates exactly into a part independent of the acceleration and a part linear in it,

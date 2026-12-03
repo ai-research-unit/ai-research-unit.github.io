@@ -41,6 +41,13 @@ Two potentials give the same field if they differ by a local gradient, $\tilde A
 
 The vacuum equation $\tilde\nabla_\Phi\tilde F=0$ is the four-dimensional generalisation of the Cauchy–Riemann analyticity condition, as Lanczos observed in 1919, with the function theory that behind it — Fueter's for real quaternions (1932), later extended to biquaternions — supplying a regularity content: the homogeneous Maxwell pair says the field is a regular biquaternionic function of position, with the Cauchy representation $\tilde F(X)=\frac{-1}{2\pi^2}\int_\Sigma\frac{R}{|R|^4}d^3\Sigma\,\tilde F(Y)$, $R=Y-X$, $|R|^2=R\bar R$. The factor $-1/2\pi^2$ is the Cauchy kernel's normalisation and does not conflict with the $1/4\pi^2$ of the d'Alembertian's fundamental solution. Written with the time derivative alone, $i\partial/\partial r_t^{\prime}\tilde F+D\tilde F=0$; at fixed frequency, $(D_3-\omega/c)\tilde F=0$ with $D_3=\vec e_x\partial/\partial R_x+\vec e_y\partial/\partial R_y+\vec e_z\partial/\partial R_z$ and $2\pi\nu_\Phi=\omega/c=\omega\sqrt{\epsilon\mu}$, whose scalar part is $\operatorname{div}\vec F=0$ — so the field is regular for the shifted three-dimensional Cauchy–Riemann operator. The internal freedom: the equation is Lorentz covariant, a change of frame acting on the left, and since a constant passes through the operator, $\tilde\nabla_\Phi(\tilde F\tilde q_0)=(\tilde\nabla_\Phi\tilde F)\tilde q_0=0$ for any constant $\tilde q_0$ with $\langle\tilde q_0\rangle_\natural=1$, the residual of that identity being at the level of the finite-difference truncation. So the homogeneous equations fix only the left action and leave the right one free up to that constant, and the choice of $\tilde q_0$ decides which Lorentz object the field is: the vacuum Maxwell equation does not determine the spin content of its own solution.
 
+## What the Article Does Not Claim
+
+- It does not take the fluid correspondence as an explanation of electromagnetism.
+- It does not present the elimination route as equivalent.
+- It does not claim the vacuum equation determines the spin content of its solutions.
+- It does not close the source's biquaternionic system.
+
 ## Five-Sentence Summary
 
 1. The field strength is a pure-vector biquaternion built from the antisymmetric part of the potential's gradient, with imaginary electric and real magnetic parts.

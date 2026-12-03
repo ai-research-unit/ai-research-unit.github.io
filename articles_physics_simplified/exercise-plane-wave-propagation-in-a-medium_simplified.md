@@ -43,6 +43,12 @@ With the harmonic dependence $\exp(-i\theta_{\mathrm{pwt}})$, $\theta_{\mathrm{p
 
 The conditions are asserted, not derived, in the parent — a reader cannot tell which plane-wave statements are inputs and which are consequences without this derivation. Every result uses $c(\omega)$ real, which holds in a transparent frequency window; near a resonance the absorbing case lies outside the framework as written. The energy density used is the non-dispersive one, whereas the standard dispersive density is the Brillouin form $W=\frac12\big(\frac{d(\omega\epsilon)}{d\omega}\vec E^2+\frac{d(\omega\mu)}{d\omega}\vec H^2\big)$, so the conservation law is proved for the non-dispersive expression. And the label "Lorentz invariant" for $I_1=\vec E^2-c^2\vec B^2$ and $I_2=\vec E\cdot\vec B$ is inherited from the vacuum parent and is not established for a medium.
 
+## What the Article Does Not Claim
+
+- It does not close the absorbing case.
+- It does not work out the dispersive Brillouin energy density.
+- It does not establish the Lorentz-invariant label for a field in a medium.
+
 ## Five-Sentence Summary
 
 1. A plane wave makes the biquaternionic gradient a constant left multiplier, turning $\tilde\nabla_\Phi\tilde F=0$ into $\tilde P_\Phi\tilde F_0=0$.

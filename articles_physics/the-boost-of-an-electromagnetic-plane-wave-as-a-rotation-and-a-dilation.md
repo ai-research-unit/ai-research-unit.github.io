@@ -191,6 +191,24 @@ What the identity does **not** say is equally worth stating. The rotation $\tild
 
 A second caution is the medium. The identity is an identity of the vacuum algebra, where the source-free system is Lorentz covariant and the field strength transforms in the bivector representation. In a material medium the Lorentz action on the field needs the constitutive relations, and the plane-wave exercise records that the medium setting does not by itself establish the Lorentz covariance of the invariants; the wave element $\tilde P_{\Phi}$ and the boost rotor are unaffected, since they are kinematic, but the field statement is a vacuum statement unless the medium is at rest in a frame in which the constitutive laws are prescribed.
 
+
+## Checks
+
+1. **The pacwoman.** $\vec u_\Phi(i+\vec u_\Phi)=i\vec u_\Phi+\vec u_\Phi^2=i\vec u_\Phi-e_t=i(i+\vec u_\Phi)$, the three forms equal.
+2. **The nullity.** $\langle\tilde P_{\Phi}\rangle_{\natural}=\frac{\omega^2}{c^2}(i^2-\vec u_\Phi^2)=\frac{\omega^2}{c^2}(-1+1)=0$.
+3. **The flagpole's square.** $(e_t+i\vec u_\Phi)^2=e_t+2i\vec u_\Phi+\vec u_\Phi^2=2(e_t+i\vec u_\Phi)=2\tilde\Pi_{\mathrm{id}}$, and $\tilde\Pi_{\mathrm{id}}^2=\tfrac14(e_t+2i\vec u_\Phi+\vec u_\Phi^2)=\tilde\Pi_{\mathrm{id}}$.
+4. **The norm of the factor.** $\tilde D\tilde D^{\natural}=(\cosh\tfrac w2-\sinh\tfrac w2\cos\theta_{\mathrm{wav}})^2+\sinh^2\tfrac w2\sin^2\theta_{\mathrm{wav}}=\cosh w-\sinh w\cos\theta_{\mathrm{wav}}$, the cross terms cancelling.
+5. **The dilation.** With $\tilde D=\exp(d/2)\tilde u$ that norm is $\exp(d)=\cosh w-\sinh w\cos\theta_{\mathrm{wav}}$; transversely $\cos\theta_{\mathrm{wav}}=0$ gives $\exp(d)=\cosh w=\gamma$.
+6. **The parallel case.** $\cos\theta_{\mathrm{wav}}=\pm1$ gives $\exp(d)=\cosh w\mp\sinh w=e^{\mp w}$: no rotation, pure dilation.
+7. **The aberration.** $\tan\frac{\theta}{2}=\sinh\tfrac w2\sin\theta_{\mathrm{wav}}/(\cosh\tfrac w2-\sinh\tfrac w2\cos\theta_{\mathrm{wav}})$, which at $\cos\theta_{\mathrm{wav}}=0$ is $\tanh\frac w2$.
+8. **The angle's cosine.** $\tan\frac{\theta}{2}=\tanh\frac w2$ gives $\cos\theta=(1-\tanh^2\tfrac w2)/(1+\tanh^2\tfrac w2)=\operatorname{sech}w$, with $\sin\theta=\tanh w$.
+9. **The half-dilation.** Transversely $e^{d/2}\cos\frac{\theta}{2}=\cosh\frac w2$, so $\exp(d/2)=\cosh\frac w2/\cos\frac{\theta}{2}$ and $\exp(d)=\cosh w$.
+10. **The product rule.** $\vec u\vec u_\Phi=-\cos\theta_{\mathrm{wav}}e_t+\vec u\times\vec u_\Phi$, and $|\vec u\times\vec u_\Phi|^2=\sin^2\theta_{\mathrm{wav}}$ is what carries the magnitude into (4).
+11. **The transverse direction.** $\vec u_e=(\vec u-\cos\theta_{\mathrm{wav}}\vec u_\Phi)/\sin\theta_{\mathrm{wav}}$ has norm $(1-2\cos^2\theta_{\mathrm{wav}}+\cos^2\theta_{\mathrm{wav}})^{1/2}/\sin\theta_{\mathrm{wav}}=1$ and $\vec u_e\cdot\vec u_\Phi=0$.
+12. **The rotated direction.** $\tilde u\,\vec u_\Phi\,\tilde u^{*}=\cos\theta\,\vec u_\Phi-\sin\theta\,\vec u_e$ preserves the norm, $\cos^2\theta+\sin^2\theta=1$.
+13. **The intensity.** $\tilde F_2=\exp(d)\,\tilde u\tilde F\tilde u^{*}$ is quadratic in the field and $\tilde u$ is unitary, so the intensity scales by $\exp(2d)$ and $\langle\tilde F_2\rangle_{\natural}=\exp(2d)\langle\tilde F\rangle_{\natural}=0$.
+14. **The boost rotor.** $\langle\tilde U_{\Psi,\mathrm b}\rangle_{\natural}=\cosh^2\frac w2-\sinh^2\frac w2=e_t$, so $\tilde U^{\natural}=\tilde U^{-1}$ and the star is not an inversion.
+
 ## Summary
 
 A boost of an electromagnetic plane wave is a rotation of physical space composed with a dilation, and the rotation and the dilation are the same for the wave element and for the field. The whole result rests on the **pacwoman property** of the null element, $\vec u_\Phi(i+\vec u_\Phi) = i(i+\vec u_\Phi) = (i+\vec u_\Phi)\vec u_\Phi$, which factors the boost rotor against the null element,

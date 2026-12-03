@@ -378,6 +378,23 @@ The third is the scope of $(14)$. The correspondence $\ker N\cong\ker(D_3-\alpha
 
 The fourth is physical. Nothing here is a new prediction. The article records a reformulation, a correspondence and a family of integral representations; the observables are those of the classical time-harmonic system, and the content is that the time-harmonic field has the structure of a pair of hyperholomorphic functions — which is what makes the boundary-value problems and the numerical methods of the programme possible. The chiral case $\beta\neq0$, where the two wavenumbers separate and the optical activity appears, is the subject of *Maxwell's Equations in Chiral Media: The Quaternionic Reformulation*, and is not repeated here.
 
+## Checks
+
+1. **The system.** The fourth equation of $(1)$ follows from the divergence of the second, and the divergence of the first gives $\mathrm{div}\,\vec j-i\omega\rho=0$: three independent equations plus one consistency condition.
+2. **The Helmholtz parameter.** $\digamma_{\mathrm{hlm}}=i\omega\mu\sigma_*+\omega^2\mu\epsilon$; at $\sigma_*=0$ it is $\omega^2\mu\epsilon$, so $\alpha=2\pi\nu_\Phi=\omega\sqrt{\epsilon\mu}=\omega/c$.
+3. **The operator and its square.** $D_3\vec f=-\mathrm{div}\,\vec f+\mathrm{rot}\,\vec f$ and $D_3^2=-\Delta_\Phi$; when $\mathrm{div}\,\vec f=0$, $D_3\vec f=\mathrm{rot}\,\vec f$.
+4. **The matrix action.** $N(\vec E,\vec H)=(D_3\vec E-i\omega\mu\vec H,\ D_3\vec H-\sigma\vec E)=(-\rho/\epsilon,\ \vec j)$, using $D_3\vec E-\mathrm{rot}\,\vec E=-\rho/\epsilon$ and $D_3\vec H-\sigma\vec E=\vec j$.
+5. **The scalar square.** $NN^\dagger=-(\Delta_\Phi+\digamma_{\mathrm{hlm}})I_2$, the off-diagonal cross terms cancelling because the coefficients are scalars and commute with $D_3$.
+6. **The coherence factor.** $b=i\omega\mu/\alpha$ gives $b\sigma=(i\omega\mu/\alpha)(\sigma_*-i\omega\epsilon)=(i\omega\mu\sigma_*+\omega^2\mu\epsilon)/\alpha=\alpha^2/\alpha=\alpha$, which is what makes the first row of $CN$ proportional to $(D_3-\alpha)$.
+7. **The diagonalisation.** $CNC^{-1}=\mathrm{diag}(D_3-\alpha,D_3+\alpha)$ with $C=\begin{pmatrix}1&b\\1&-b\end{pmatrix}$ and $C^{-1}=\tfrac12\begin{pmatrix}1&1\\b^{-1}&-b^{-1}\end{pmatrix}$, the right multiplication cancelling the off-diagonal entries.
+8. **The conjugate squares.** $-(D_3-\alpha)(D_3+\alpha)=-(D_3+\alpha)(D_3-\alpha)=\Delta_\Phi+\alpha^2$, the two factors multiplying to the Helmholtz operator.
+9. **The correspondence.** $\ker N\cong\ker(D_3-\alpha)\times\ker(D_3+\alpha)$, the bijection being the explicit matrix $C$.
+10. **The lossless variables.** At $\sigma_*=0$, $\alpha=2\pi\nu_\Phi$ and $b=iZ$, so $\Xi\propto\tilde E_\Phi+i\tilde H$ and $\tilde\Xi\propto\tilde E_\Phi-i\tilde H$, the two circular combinations of the chiral reduction at $\beta=0$.
+11. **The Beltrami limit.** On a pure vector $(D_3\mp\alpha)\vec f=0$ reads $\mathrm{rot}\,\vec f=\pm\alpha\vec f$ together with $\mathrm{div}\,\vec f=0$, so $(12)$ is the pair of Beltrami equations of the ordinary medium.
+12. **The rotated null-set.** $\mathcal{R}_\imath=\mathcal{X}_{1,k}\oplus\mathcal{X}_{2,k}=B_1^{-1}(\ker N)\oplus B_2^{-1}(\ker N)$ with $Q_x+Q_y=I$, $Q_i^2=Q_i$ and $Q_xQ_y=Q_yQ_x=0$: the Helmholtz null-set is two rotated copies of the Maxwell null-set.
+13. **The kernel identity.** $(\Delta_\Phi+\alpha^2)\mathrm{Sd}_\alpha=\delta$ and $\mathcal{V}_{\mathrm{vek},\pm\alpha}=-(D_3\mp\alpha)\mathrm{Sd}_\alpha$ give $(D_3\pm\alpha)\mathcal{V}_{\mathrm{vek},\pm\alpha}=-(D_3\pm\alpha)(D_3\mp\alpha)\mathrm{Sd}_\alpha=(\Delta_\Phi+\alpha^2)\mathrm{Sd}_\alpha=\delta$.
+14. **The Cauchy formula.** $f=\mathcal{V}_{\mathrm{vek},N}[f]+\mathcal{T}_NN[f]$ in $\Omega$, and $f=\mathcal{V}_{\mathrm{vek},N}[f]$ whenever $N[f]=0$: the boundary values determine the field.
+
 ## Summary
 
 The ordinary time-harmonic Maxwell system in a homogeneous isotropic medium, possibly lossy, is the system $(1)$, with the conduction absorbed into the complex conductivity $\sigma=\sigma_*-i\omega\epsilon$ and the Helmholtz reduction carried by the single complex parameter $\digamma_{\mathrm{hlm}}=i\omega\mu\sigma_*+\omega^2\mu\epsilon$, whose square root $\alpha$ is the medium wavenumber. The quaternionic Maxwell operator is the $2\times2$ matrix $N$ of $(6)$; it acts on all pairs of complex-quaternionic functions, its restriction to solenoidal pairs is the physical Maxwell operator, and its square is the scalar Helmholtz operator, $NN^{\dagger}=-(\Delta_\Phi+\digamma_{\mathrm{hlm}})I_2$. That scalar square is what the physical operator lacks and what makes the function theory available.

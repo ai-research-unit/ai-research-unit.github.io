@@ -391,6 +391,24 @@ No external source was consulted for the mathematics.
 
 **The boundaries.** The article records an external paper. It does not adopt the nonlinear equation as a corpus formulation, and it does not displace the corpus's $\tilde\nabla_\Phi\tilde F = -Z\,\tilde J_{\Phi}$: the derived system is weaker than Maxwell's equations and cannot displace them. The particle programme of sections 13 and 14 — singularities as particles, complex electromagnetic charge, coherence by phase, and the wave description of charge — is the paper's, recorded and not endorsed; the parts of it that are algebra (non-additivity, the Lorentz force, the singularity's current) are verified and the parts that are interpretation are labelled. The claim in section 6 that the energy flow's structure permits an interpretation in which time flows backwards is recorded as the paper's speculation and is not developed here. The corpus's *The Empirical Status of the Biquaternion Framework* remains the place where the question of what would count as evidence is asked, and nothing in this paper changes its standing.
 
+
+## Checks
+
+1. **The corrigendum.** With $s_2\vec q_y$ the product is $(1,\mathbf 0)(s,\vec q)=(s,(1+s)\vec q)$, not $(s,\vec q)$; with $s_2\vec q_x$ it is $(s,\vec q)$.
+2. **The two bases.** $\vec e_{\imath,\text{source}}=i\vec e_{\imath,\text{corpus}}$ gives $(i\vec e_{\imath})^2=i^2(-e_t)=+e_t$, the paper's positive square.
+3. **The dictionary.** The paper's $\vec E+i\vec H$ enters the corpus's vector slot as $i(\vec E+i\vec H)=i\vec E-\vec H$, which is $\tilde F$ with the magnetic field in units of $\vec E/c$.
+4. **The placements.** $2^6=64$ placements of the conjugations across the three laws, of which exactly four close, the printed one among them.
+5. **The rank.** Four equations linear in the six quantities $\partial/\partial r'_t\vec E$ and $\partial/\partial r'_t\vec H$ have rank four, so $6-4=2$ directions of the time derivative are free.
+6. **The stress trace.** $\sigma_{\alpha\alpha}=\vec E^2+\vec H^2-\tfrac32(\vec E^2+\vec H^2)=-\tfrac12(\vec E^2+\vec H^2)=-W$, and $T_{\alpha\beta}=-\sigma_{\alpha\beta}$ is what makes the divergence equation the momentum equation.
+7. **The continuity sign.** $\partial e_t/\partial r'_t=\vec\nabla_\Phi\cdot\partial\vec E/\partial r'_t$ and $\vec\nabla_\Phi\cdot\vec J_0=\vec\nabla_\Phi\cdot\partial\vec E/\partial r'_t$, the curl dropping: the two are equal, and the printed sum is $2\vec\nabla_\Phi\cdot\partial\vec E/\partial r'_t$.
+8. **The charge.** $\vec\nabla_\Phi\cdot(\alpha\vec r/r^3)=4\pi\alpha\,\delta(\vec r)$ compared with the singular current $e(1,\vec v)\delta$ gives $e=4\pi\alpha$.
+9. **The correct closed form.** $(\vec a-i\vec b)^2=\vec a^2-\vec b^2-2i\vec a\cdot\vec b=0$ for orthonormal $\vec a,\vec b$, so $F^2=f^2e^{2i\theta_{\mathrm{pha}}}(\vec a-i\vec b)^2=0$ identically.
+10. **The printed closed form.** At $\theta_{\mathrm{pha}}=0$ the printed $(\vec a+\vec b)f$ squares to $\vec a^2+\vec b^2+\vec a\vec b+\vec b\vec a=2$, since $\vec a\cdot\vec b=0$, while $f(\vec a-i\vec b)$ squares to $\vec a^2-\vec b^2-i(\vec a\vec b+\vec b\vec a)=0$; the two agree exactly at $\theta_{\mathrm{pha}}=\pi/4$, where $e^{-i\pi/4}=-i\,e^{i\pi/4}$.
+11. **The twist.** $\Omega=2f(\vec b\,\partial_af-\vec a\,\partial_bf)$ at $\vec a=\vec e_x$, $\vec b=\vec e_y$ is $\bigl(-2f\partial_{r_y}f,\,2f\partial_{r_x}f,\,0\bigr)$.
+12. **The counterexample.** $f=(1+r'_t+r_z)\exp(r_x)$ with $\theta_{\mathrm{pha}}=-r_y$ has $\partial_{r'_t}f=\partial_{r_z}f=e^{r_x}$, $\partial_{r_z}\theta_{\mathrm{pha}}=0$, $\partial_{r_x}f=f=-f\partial_{r_y}\theta_{\mathrm{pha}}$, $\partial_{r_y}f=0=f\partial_{r_x}\theta_{\mathrm{pha}}$: all four Maxwell conditions hold.
+13. **Its three null properties.** $|\vec E|=|\vec H|$, $\vec E\cdot\vec H=0$ and $F^2=0$ hold for that field to zero residue, so it is a flat normal null field.
+14. **The energy split.** $(F^{*}DF)=2\operatorname{Re}\{F^{*}DF\}$, whose scalar part is $\partial/\partial r'_tW+\vec\nabla_\Phi\cdot\vec S=0$, and whose vector part is $\partial/\partial r'_t\vec S+\vec\nabla_\Phi W=Q$.
+
 ## Summary
 
 The paper derives a system of nonlinear field equations from one principle — the conservation of the energy–momentum flow of the field in space-time — using a quadratic form in the field that is real-valued and transforms as a four-vector, and it embeds the linear Maxwell equations in the result. The algebra of the derivation is correct: the quadratic form is the right one, its covariance law is the paper's, and the four-equation system, its energy form, its tensor form and its regular-current form are all the same identity, verified exactly. Maxwell's equations imply the new system exactly.

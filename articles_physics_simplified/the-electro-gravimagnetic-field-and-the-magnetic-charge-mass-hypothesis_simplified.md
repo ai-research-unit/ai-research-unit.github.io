@@ -36,6 +36,13 @@ From the free-field and interaction equations the programme builds a law structu
 
 In the static limit the modified system is compared with Newtonian gravity, with the added scalar field entering as $\operatorname{rot}\vec H+c^2\operatorname{grad}\alpha_1=\vec j_E$ and its companion, and the 2017 paper fixes the representation by imposing the Lorentz condition $\partial\xi_{\mathrm{scp}}/\partial\tau=\operatorname{div}\vec\Xi$ rather than choosing it. Four empirical consequences are offered: solenoidal electric fields from rotating masses, by the electric–magnetic symmetry of the model; an electromass force from the Sun's electric field shifting planetary orbits; a comparison with the "cogravity" term that Matos and Tajmar added to the two-body Newtonian equations for Mercury's anomalous perihelion advance; and a claimed description of "some regularities of chemical reactions", for which no reaction, rate or selection rule is named. They are recorded as attributed claims, not endorsed; and the corpus's standing objection applies with full force: a field identified with gravity must pass the equivalence-principle and torsion-balance tests that constrain any fifth force, and the programme states no range and no independent coupling strength. The identification of magnetic charge with gravitational mass is inserted, not forced: the corpus can host the language, and it must state the cost.
 
+## What the Article Does Not Claim
+
+- It does not derive the identification of magnetic charge with gravitational mass.
+- It does not predict Newton's constant.
+- It does not distinguish the programme from standard physics.
+- It does not carry the coefficients of the stress pseudotensor.
+
 ## Five-Sentence Summary
 
 1. The programme reads the biquaternionic field strength as an electro-gravimagnetic field, with one complex Maxwell equation, a complex charge–current source, and energy read off the field's modulus.

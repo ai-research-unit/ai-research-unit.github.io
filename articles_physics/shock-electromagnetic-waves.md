@@ -391,6 +391,22 @@ In each case, the dissipation is described by an effective absorption term in th
 
 These are open questions, and they are the subject of ongoing research in nonlinear electrodynamics and plasma physics.
 
+
+## Checks
+
+1. **The characteristics.** $(\digamma_{\mathrm{wav},4}/c_0)^2-\|\digamma_{\mathrm{wav}}\|^2=0$ reads $\digamma_{\mathrm{wav},4}=\pm c_0\|\digamma_{\mathrm{wav}}\|$: two sheets, the light cone.
+2. **The two cases of the jump.** $\tilde U_{\mathrm n}[\tilde{F}]_S=0$ with $\tilde U_{\mathrm n}$ invertible forces $[\tilde{F}]_S=0$; on a characteristic surface $\tilde U_{\mathrm n}\tilde U_{\mathrm n}^{\natural}=0$ makes it a zero divisor and leaves a non-trivial kernel.
+3. **The normal.** $\tilde U_{\mathrm n}=i\digamma_{\mathrm{wav},t}e_t+\vec u$ with $\digamma_{\mathrm{wav},t}^2+|\vec u|^2=1$; a spatial surface has $\digamma_{\mathrm{wav},t}=0$ and $\tilde U_{\mathrm n}=\vec u$.
+4. **The joint system.** Substituting $c[\vec B]=\vec u\times[\vec E]$ into $[\vec E]=c[\vec B]\times\vec u$ returns $\vec u(\vec u\cdot[\vec E])$ subtracted from $[\vec E]$, so the pair is consistent exactly when $(\vec u,[\vec E])=0$.
+5. **No surface charge.** $([\tilde F]_{F_t},\vec u)=0$ gives $([\vec E]_{F_t},\vec u)=([\vec H]_{F_t},\vec u)=0$: the normal components are continuous across the front.
+6. **The polarisations.** One complex amplitude for the transverse jump is two real parameters, the two transverse polarisations.
+7. **The energy jump.** $[W]_{F_t}=c^{-1}(\vec u,[\vec P]_{F_t})$ balances energy density against a flux divided by a speed, so the dimensions agree.
+8. **The charge–current characteristics.** $\digamma_{\mathrm{wav},t}(\digamma_{\mathrm{wav},t}^2-c^2\|\vec u_{\mathrm{sh}}\|^2)=0$ leaves three roots: $\pm c\|\vec u_{\mathrm{sh}}\|$ and the simple null root $\digamma_{\mathrm{wav},t}=0$.
+9. **The consistency of its jumps.** $[\vec J]_{F_\tau}=\vec m[\rho]_{F_\tau}-i\vec m\times[\vec J]_{F_\tau}$ has inner product $\vec m\cdot[\vec J]_{F_\tau}=[\rho]_{F_\tau}-i\vec m\cdot(\vec m\times[\vec J]_{F_\tau})=[\rho]_{F_\tau}$, which is the first relation.
+10. **The longitudinal part.** That inner product is the charge jump, so a non-zero $[\rho]_{F_\tau}$ puts a longitudinal component into $[\vec J]_{F_\tau}$ and the shock is transverse only for $[\rho]_{F_\tau}=0$.
+11. **The bigradient form.** Normalising the wave vector gives $n_0=-1$, so $(-1,\vec u)$ is lightlike with $|\vec u|=1$; the scalar equation $[b]+i(\vec u,[\vec B])=0$ then reads $(\vec u,[\vec B])=0$ for $[b]=0$, the transversality of the light-cone condition.
+12. **The energy balance.** $[\tilde U_{\mathrm n}\tilde\Sigma_{\Psi}]_S=-[\tilde{\mathcal F}]_S$ carries the same surface term as the scalar jump $[W]_{F_t}=c^{-1}(\vec u,[\vec P]_{F_t})$, one power of the normal each side.
+
 ## Summary
 
 Shock electromagnetic waves are not a feature of linear Maxwell equations in vacuum. The linearity of the equations, together with the constancy of the wave speed, prevents the formation of discontinuities from smooth initial data. Smooth data produces smooth solutions for all time.

@@ -40,6 +40,14 @@ Einstein, following Poincaré and Ehrenfest, asked whether a purely electromagne
 
 Established: the non-null progressive solutions, and the spinor-bilinear representation with the linearisation to one real coefficient and one real mass under a conserved current. The source's route through the bundle of forms is an external formalism, related to the corpus's biquaternion treatment through the dictionary rather than identified with it; the "superluminal" is a pattern speed; the purely electromagnetic particle is a programme item; and the mass spectrum is a proposal — the muon from one algebra with an unfixed $n=1$, the tau from a further hypothesis, and the arithmetic beyond the muon not closing. One printed relation is corrected: the projection family's sum is $\tilde\Xi_{\mathrm{dua},\theta}+\tilde\Xi_{\theta_{\mathrm{dua}}+\pi}=\tilde\Xi$, the printed $=$ missing a $+$ and a $\tilde\Xi$.
 
+## What the Article Does Not Claim
+
+- It does not identify the bundle-of-forms route with the biquaternion one.
+- It does not read ‘superluminal’ as a signalling speed.
+- It does not construct the purely electromagnetic particle.
+- It does not derive the mass spectrum.
+- It does not fix the monopole quantum number.
+
 ## Five-Sentence Summary
 
 1. A Hertz potential built on a spherical Helmholtz solution gives a stationary free field with non-null invariants and a force-free helical structure, and its moving family obeys a massive dispersion relation with group velocity below $c$.

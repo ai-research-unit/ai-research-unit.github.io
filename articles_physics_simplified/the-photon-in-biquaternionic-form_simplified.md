@@ -42,6 +42,13 @@ No ladder. The photon operators obey $[a_{\mathrm{fop},r},a_{\mathrm{fop},s}^\da
 | photon as one-particle state, its own antiparticle | represented | identification, neutrality; not derived |
 | any empirical discriminator | outside | none visible at this level |
 
+## What the Article Does Not Claim
+
+- It does not supply a bosonic ladder in $\mathbb{B}$.
+- It does not own the principle that fixes the representative.
+- It does not derive masslessness or neutrality.
+- It does not treat interactions, radiative corrections or an empirical discriminator.
+
 ## Five-Sentence Summary
 
 1. The four polarization directions with their $\sigma_{\mathrm{met},0}=-1$ form are literally the four directions of the material sector and its biquaternion norm.

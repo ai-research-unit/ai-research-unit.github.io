@@ -41,6 +41,13 @@ Lanczos's purpose is the self-energy: in the stationary field the Hamiltonian fu
 
 The third column is the same ring as the first at a different member of a family: its field is the complex boost of the Coulomb field and its equation is linear, so it adds time dependence rather than a new model. The decisive difference between the first two is the equation: Lanczos's ring lives on the linear Cauchy–Riemann equation, the algebrodynamical ring on a nonlinear one, which is why only the latter fixes its radius and quantises its charge. Both are classical models in which the electron is a ring rather than a point, recorded in the corpus as external programmes rather than as results, and nothing in the construction is a result of the biquaternion framework.
 
+## What the Article Does Not Claim
+
+- It does not derive a zero electromagnetic mass for the physical electron.
+- It does not present the construction as a result of the biquaternion framework.
+- It does not fix the ring's radius as a property of the construction.
+- It does not establish the finite self-energy as a property of the physical electron.
+
 ## Five-Sentence Summary
 
 1. A purely imaginary displacement $-i\rho_{\mathrm{dsp}}\vec e_z$ makes the Coulomb distance complex and turns the point singularity into a ring of radius $\rho_{\mathrm{dsp}}$.

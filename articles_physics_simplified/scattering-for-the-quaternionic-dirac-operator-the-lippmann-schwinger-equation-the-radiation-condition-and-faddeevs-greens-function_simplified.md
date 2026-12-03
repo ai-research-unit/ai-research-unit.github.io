@@ -44,6 +44,13 @@ The two differ because the two sides of the multiplication differ. Isozaki's bou
 
 Recomputed here: the vector factorisation and the plane-wave substitution identities in both orderings, and the identification $C_\imath=\mathcal V_{\mathrm{vek},+2\pi\nu_\Phi}$. Transcribed from the source: the far-field asymptotics, the boundary representation, both forms of the radiation condition, the Lippmann–Schwinger equation and its equivalence, the compactness and unique-continuation inputs, and Faddeev's construction with its bounds. Not established, and left visible: the inverse problem itself — the motivation is inverse scattering but what the uniqueness theorem decides is the direct problem; a quaternion-valued scattering theory, since the vector-field restriction is carried through the whole paper and the scalar part is exactly the part the Maxwell interpretation constrains; the zero-divisor case, handled by adding the hypothesis $u_{\mathrm{sc}}=o(1)$ rather than by a theory; and compatibility with the corpus's $D_\alpha$, since the source's variable-coefficient operator of the force-free section is a third operator, distinct from both the corpus's constant-parameter shift and the gradient-coefficient operator. One printed bound is inconsistent: a second estimate $\|g_\gamma\|_{(L^{2,s}\to H^{\alpha,s})}\le C(\digamma_{\mathrm{spc}}+|z|)^{\alpha}$ has the opposite dependence on $\digamma_{\mathrm{spc}}+|z|$ from the proposition above it, and the two ranges of $\alpha$ do not coincide.
 
+## What the Article Does Not Claim
+
+- It does not solve the inverse problem.
+- It does not cover a quaternion-valued scattering theory.
+- It does not supply a theory of the zero-divisor case.
+- It does not identify the source's operator with the corpus's $D_\alpha$.
+
 ## Five-Sentence Summary
 
 1. On vector fields $D_3$ is minus the divergence plus the curl, which makes the algebra the natural language for Maxwell's equations and makes the side of the multiplication matter.

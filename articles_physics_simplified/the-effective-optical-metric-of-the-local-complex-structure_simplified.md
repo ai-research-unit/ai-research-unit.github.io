@@ -32,6 +32,13 @@ In an ideal plasma with $\epsilon(\omega)=\epsilon_0(1-\omega_p^2/\omega^2)$ the
 
 It adds the exact identification of the framework's local metric with Gordon's optical metric in the static case, the reading of the algebra's null cone as the optical-metric cone, and the three boundaries, of which the change of sign pattern is the substantial one. It adds no new prediction: the optical metric is standard, and the framework's contribution is a repackaging in which the conformal factor is the algebra's own scale. In particular the reading does not deliver gravity: for a constant medium the interval is the flat Minkowski interval in the complex time coordinate, so it carries no curvature, and for a varying one the framework's class of metrics is the class with flat spatial slices, which admits no non-flat vacuum geometry — no Weyl curvature, no gravitational waves, no black-hole exteriors; the optical metric is a causal structure, not a gravitational one. The conformal factor reads as a dilaton shape — each point carries a scale $\log c$, and a change of local complex structure is a change of that scale rather than of the algebra, so the framework's scalar partner of a metric is the logarithm of the local light speed and not a new field.
 
+## What the Article Does Not Claim
+
+- It does not derive the optical metric of a moving dielectric.
+- It does not carry the two indices of an anisotropic or birefringent medium.
+- It does not deliver gravity.
+- It does not add a new prediction.
+
 ## Five-Sentence Summary
 
 1. The local complex structure induces a Lorentzian metric of inertia $(3,1)$ from the algebra itself, in the unit $45^\circ$ form.

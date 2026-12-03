@@ -405,6 +405,23 @@ This last estimate is printed with the *opposite* dependence on $\digamma_{\math
 
 5. **Is the vector-field restriction removable by the material/informational split?** A general quaternion-valued field splits into a scalar part and a vector part, and the corpus reads those two parts as the informational and the material sectors (*States, Observables and the Born Weight*, *Four-Vectors and the Interval*). The source discards one half; the corpus's interpretation would keep both. Does the scattering theory of the full field split into two coupled problems along the same line?
 
+
+## Checks
+
+1. **The operator's square.** $\sum_{\imath}\vec e_{\imath}^2\partial^2/\partial R_{\imath}^2=-\Delta_\Phi$, the cross terms cancelling between symmetric derivatives and antisymmetric products.
+2. **Its action.** $D_3u=-\mathrm{div}\,u+\mathrm{curl}\,u$: $\vec e_{\imath}\vec e_{\imath}=-e_t$ on the diagonal and $\vec e_{\imath}\vec e_{\jmath}=\varepsilon_{\imath\jmath k}\vec e_k$ off it.
+3. **The four-dimensional factorisation.** $(\partial/\partial r'_t+iD_3)(\partial/\partial r'_t-iD_3)=\partial^2/\partial{r'_t}^2+D_3^2=\partial^2/\partial{r'_t}^2-\Delta_\Phi$; with the same factor twice the cross terms add and the right side is $\partial^2/\partial{r'_t}^2+\Delta_\Phi+2i\partial/\partial r'_tD_3$.
+4. **The vector factorisation.** $(D_3\pm2\pi\vec\nu_\Phi)(D_3\mp2\pi\vec\nu_\Phi)=-\Delta_\Phi-4\pi^2\vec\nu_\Phi^2=-\Delta_\Phi+|2\pi\vec\nu_\Phi|^2$, using $4\pi^2\vec\nu_\Phi^2=-|2\pi\vec\nu_\Phi|^2$.
+5. **The imaginary shift.** $2\pi\vec\nu_\Phi\mapsto i2\pi\vec\nu_\Phi$ in the same line gives $-\Delta_\Phi-i^24\pi^2\vec\nu_\Phi^2=-\Delta_\Phi-|2\pi\vec\nu_\Phi|^2$, the Helmholtz companion.
+6. **The vector products.** $kb=-k\cdot b+k\times b$ and $bk=-k\cdot b-k\times b$ add to $-2k\cdot b$: the cross terms cancel and the sum is a pure scalar.
+7. **The shifted kernel.** $\partial_r\mathrm{Sd}_\alpha=(i\alpha-1/r)\mathrm{Sd}_\alpha$ with $e^{i\alpha r}/(4\pi r^2)=-\mathrm{Sd}_\alpha/r$ gives $-(D_3-\alpha)\mathrm{Sd}_\alpha=(\alpha+\hat r/r-i\alpha\hat r)\mathrm{Sd}_\alpha$.
+8. **The far field.** $|x-y|=|x|-\vec u_x\cdot y+O(|x|^{-1})$ turns the kernel's phase into $e^{2\pi i\nu_{\Phi}|x|}e^{-2\pi i\nu_{\Phi}\vec u_x\cdot y}$, and the next term is $O(|x|^{-2})$.
+9. **The refractive index.** $N=n+i\kappa$ gives $N^2=n^2-\kappa^2+2in\kappa$, so $\operatorname{Re}\mu_r\epsilon_r=n^2-\kappa^2$ and $\operatorname{Im}\mu_r\epsilon_r=2n\kappa$.
+10. **The zero divisor.** $(1+i\vec u_x)(1-i\vec u_x)=1+|\vec u_x|^2=0$, so the radiation condition cannot be divided by it and the extra hypothesis $f=o(r^{-1})$ carries the decay.
+11. **The variable coefficient.** $D_\alpha\vec B=D_3\vec B+\vec B\alpha(x)=-\mathrm{div}\,\vec B+\mathrm{curl}\,\vec B+\alpha\vec B$, so $D_\alpha\vec B=0$ is $\mathrm{div}\,\vec B=0$ together with $\mathrm{curl}\,\vec B+\alpha\vec B=0$.
+12. **The Faddeev symbol.** $-\Delta_\Phi-2it\gamma\cdot\nabla-\digamma_{\mathrm{spc}}^2$ has symbol $\zeta^2+2t\gamma\cdot\zeta-\digamma_{\mathrm{spc}}^2$ with $\digamma_{\mathrm{spc}}^2=4\pi^2\nu_\Phi^2-t^2$, invertible for $\operatorname{Im}z\ne0$.
+13. **The wavenumber.** $2\pi\nu_\Phi=\omega\sqrt{\epsilon\mu}=\omega/c$ gives $\nu_\Phi=\omega/(2\pi c)$ and a phase $\exp(-i\theta_{\mathrm{pwt}})$ of modulus one.
+
 ## Summary
 
 The corpus's theory of the shifted operator $D_\alpha$ is a direct theory: it decides boundary-value problems. This article states the scattering theory of the same operator, in the three-dimensional spatial setting, as it stands in a short paper of the quaternionic-analysis school. The subject is the operator $D_3+R_{\imath}$ with a compactly supported quaternionic potential $m(x)$, and the objects that make the theory work are three.

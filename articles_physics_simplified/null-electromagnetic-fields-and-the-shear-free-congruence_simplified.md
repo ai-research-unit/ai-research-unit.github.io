@@ -41,6 +41,12 @@ Take $G=\frac{x+iy}{z+r}=\tan\frac\theta2 e^{i\theta_{\mathrm{azm}}}$ and the ad
 
 A static null field exists, and it settles a question of wording: a null field has $|\vec S|=cW$ pointwise and vanishing invariants, and the corpus calls it radiative; but the example is static, has a singular locus and no source varying in time. What the radiation field has that the example lacks is a source that changes in time: the acceleration field of a moving charge falls as $1/R$, is transverse and null, and comes from a source that accelerates. What the example gives the programme is the simplest case in which a singular locus is interpreted as a particle and the congruence emanating from it carries the field.
 
+## What the Article Does Not Claim
+
+- It does not re-derive Bateman's representation or the Mariot–Robinson theorem.
+- It does not supply the spin-coefficient propagation equations.
+- It does not treat a medium.
+
 ## Five-Sentence Summary
 
 1. Nullness ($I_1=I_2=0$, $\tilde F^2=0$) and duality-purity ($\star C=\pm iC$) are independent conditions, leaving eight and six real parameters respectively and four when both hold.

@@ -534,6 +534,23 @@ which is the quickest check of a computed flow. Its generator has the four eigen
 
 **Boundary.** The section adds an interpretation and no dynamics. It does not refine the classification of the paragraphs above, and it computes no flow that the field equations ask for. What it records is that the pair which already fixed the frame displaying the field also fixes what the field generates: the invariants are the spectral data of the flow. The standard forms of the four types, their normalisations and their classification up to conjugacy are not developed here; they are Minguzzi's, and *Further Reading* cites them.
 
+## Checks
+
+1. **The scalar part.** $\tilde F=i\vec E-c\vec B$ has $F_0=0$: it is a pure vector with six real components, neither a four-vector nor an element of $\mathbb{B}_\Phi$.
+2. **The norm.** $\langle\tilde F\rangle_\natural=\sum_{\imath}F_{\imath}^2=-(I_1+2icI_2)$ with $I_1=\vec E^2-c^2\vec B^2$ and $I_2=\vec E\cdot\vec B$: real part $-I_1$, imaginary part $-2cI_2$.
+3. **The Riemann–Silberstein identity.** $i\vec N=i(\vec E+ic\vec B)=i\vec E-c\vec B=\tilde F$ and $\vec N\cdot\vec N=I_1+2icI_2$, so $\langle\tilde F\rangle_\natural=i^2\vec N\cdot\vec N$.
+4. **The dual.** $\star(\vec E,\vec B)=(c\vec B,-\vec E/c)$ has $\star^2=-1$; on $\vec N$ it is multiplication by $-i$, so $\star(F\pm i\star F)=\mp i(F\pm i\star F)$.
+5. **The two halves.** $F+i\star F\leftrightarrow2\vec N$ is self-dual ($\star$-eigenvalue $-i$) and $F-i\star F\leftrightarrow2\vec N^*$ anti-self-dual ($+i$); $\vec N$ alone already carries the six real field components.
+6. **The duality rotation.** $\vec N\mapsto e^{-i\theta_{\mathrm{dua}}}\vec N$ sends $I_1\mapsto I_1\cos2\theta_{\mathrm{dua}}+2cI_2\sin2\theta_{\mathrm{dua}}$ and $2cI_2\mapsto2cI_2\cos2\theta_{\mathrm{dua}}-I_1\sin2\theta_{\mathrm{dua}}$, a rotation of $(I_1,2cI_2)$ by $-2\theta_{\mathrm{dua}}$ that leaves $I_1^2+4c^2I_2^2$ fixed.
+7. **The quarter turn.** $\theta_{\mathrm{dua}}=\pi/2$ gives $\vec E\mapsto c\vec B$ and $\vec B\mapsto-\vec E/c$, the classical electric–magnetic duality.
+8. **The reflection.** $\vec E\to-\vec E$ and $\vec B\to\vec B$ give $I_1\to I_1$ and $I_2\to-I_2$: $I_1$ is a scalar and $I_2$ a pseudoscalar.
+9. **The Hermitian form.** $\tilde F\tilde F^*=(2W/\epsilon)e_t+2ic\,\vec E\times\vec B$ and $\tilde F^*\tilde F=(2W/\epsilon)e_t-2ic\,\vec E\times\vec B$, with $W=\tfrac12(\epsilon\vec E^2+\mu\vec H^2)$ and $\vec S=\vec E\times\vec H$: scalar part non-negative, unlike the indefinite norm.
+10. **The energy–momentum contraction.** $\langle\tilde\Sigma_\Psi\rangle_\natural=W^2-\|\vec S\|^2/c^2=\tfrac{\epsilon^2}{4}I_1^2+\tfrac{\epsilon}{\mu}I_2^2$, and in vacuum $\tfrac14I_1^2+I_2^2$.
+11. **The flow's spectral data.** $\sigma^2-\omega^2=I_1$, $\sigma\omega=cI_2$ and $\sigma^2+\omega^2=\sqrt{I_1^2+4c^2I_2^2}$, so $\omega$ is positive exactly when $I_2$ is and $\tilde F^2=(\sigma+i\omega)^2e_t$.
+12. **The characteristic polynomial and trace.** $\det(\eta\mathbb{1}-F)=\eta^4-(I_1/c^2)\eta^2-I_2^2/c^2$, with eigenvalues $\pm\sigma/c$ and $\pm i\omega/c$; $2\,\mathrm{Sc}\Lambda(t)=2\cosh(t\sigma/c)+2\cos(t\omega/c)$ and $\det\Lambda(t)=1$.
+13. **The null row.** $I_1=I_2=0$ gives $\tilde F^2=0$ with $\tilde F\neq0$, and $U(t)=e_t+\tfrac12t\tilde F$ truncates at the linear term: the flow is unipotent, not the identity.
+14. **The numerical test.** Over $100$ random fields with $c\in[0.6,1.8]$ and $t=0.4,0.9$, the trace agreed with $2\cosh(t\sigma/c)+2\cos(t\omega/c)$ to $3\times10^{-15}$, $\det\Lambda=1$ held to $8\times10^{-15}$, and the $\eta^2$ coefficient agreed with $-I_1/c^2$ to $2\times10^{-15}$.
+
 ## Summary
 
 The field-strength biquaternion $\tilde{F} = i\vec E - c\vec B$ is a pure-vector biquaternion with vanishing scalar part. It lies in the six-dimensional real vector part of $\mathbb{B}$, decomposed into an imaginary electric piece in the Hermitian subspace $\mathbb{B}_{\Psi}$ and a real magnetic piece in the anti-Hermitian subspace $\mathbb{B}_{\Phi}$. This is why the field strength is neither a four-vector nor an element of $\mathbb{B}_{\Phi}$: it is an antisymmetric rank-two tensor, whose electric and magnetic pieces occupy the two complementary sectors of the algebra.

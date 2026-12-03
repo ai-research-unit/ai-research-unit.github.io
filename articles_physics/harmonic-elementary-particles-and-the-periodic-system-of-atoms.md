@@ -338,6 +338,23 @@ Not established, and not derivable from the algebra.
 4. **No atoms.** The "elementary hydrogen atom" is a single standing wave with a free frequency: no proton, no electron, no Coulomb field, no Rydberg series, no comparison with the measured hydrogen spectrum.
 5. **No periodic system.** The tone-to-element map is never fixed; the row lengths of the periodic table are not reproduced; and the mass-ratio prediction fails in mass order and is vacuous when the octave is left free.
 
+## Checks
+
+1. **The monochromatic reduction.** $\partial/\partial\tau\to-i\omega$ turns $D_-\tilde J_{\Phi,\mathrm{eg}}=0$ into $-i(\omega+\vec\nabla_\Phi)\tilde J_{\Phi,\mathrm{eg}}=0$, that is $(\omega+\vec\nabla_\Phi)\tilde J_{\Phi,\mathrm{eg}}=0$.
+2. **The factorisation.** $\vec\nabla_\Phi\circ\nabla=-\Delta_\Phi$ gives $(\omega+\vec\nabla_\Phi)(\omega-\vec\nabla_\Phi)=\omega^2+\Delta_\Phi$, the Helmholtz operator.
+3. **The Bessel asymptotics.** $j_n(z)\sim z^n/(2n+1)!!$ gives $j_0(0)=1$ and $j_1(z)\sim z/3$, so a scalar part built on $j_1$ carries one power of $r$ and vanishes at the origin.
+4. **The pulsar.** With $\mathrm{grad}\,j_0(\omega r)=-\omega j_1(\omega r)\vec u_x$ from $dj_0/dz=-j_1$, the amplitude is $\omega(j_0(\omega r)+j_1(\omega r)\vec u_x)$, scalar part $\omega j_0$ and radial vector part $\omega j_1$.
+5. **The pulsar density.** $W_{00}^{\,0}=\tfrac12\omega^2(j_0^2+j_1^2)$ and $\vec P_{00}^{\,0}\equiv0$; the vanishing holds for real amplitude components because the vector part $-s\bar{\vec V}+\bar s\vec V-[\vec V,\bar{\vec V}]_{\mathrm{vec}}$ of the product vanishes identically.
+6. **The centre values.** $\rho_{00}^{\,0}\to\omega j_0(0)=\omega$, $\|\vec J_{00}^{\,0}\|\to\omega^2r/3$ from $j_1\sim\omega r/3$, $W_{00}^{\,0}\to\tfrac12\omega^2$, $\vec P_{00}^{\,0}\equiv0$.
+7. **The far field.** $j_0(\omega r)=\sin(\omega r)/(\omega r)$ gives $\rho_{00}^{\,0}=\omega j_0=\sin(\omega r)/r$ and $W_{00}^{\,0}\to\tfrac12\omega^2(\omega r)^{-2}=1/(2r^2)$.
+8. **The nodes.** $j_0(\omega r)=0$ gives the nodal spheres of the charge density, verified for $k=1,\dots,4$; the energy node condition, cleared of denominators, is $x^2+\sin^2x-x\sin2x=0$ with $x=\omega r$, which has no positive root, so the energy density has no nodes.
+9. **The spinor.** $\tilde J_{\Phi,\mathrm{eg},00}^{\,1}=-\omega j_1r_{,1}+\omega(j_0\vec e_x+j_1(r_{,3}\vec e_y-r_{,2}\vec e_z))$, whose scalar part is $\mathrm{div}(j_0\vec e_x)=\partial j_0/\partial r_1=-\omega j_1r_{,1}$, carrying $j_1$ and vanishing at the origin.
+10. **The spinor density.** $\sum_{\imath}r_{,\imath}^2=1$ makes the weights $r_{,1}^2$ and $r_{,2}^2+r_{,3}^2$ complete, so $W_{00}^{\,1}=\tfrac12\omega^2(j_0^2+j_1^2)$, the pulsar's density.
+11. **The dichotomy.** The central scalar part is $\omega$ for the spherical pulsar and $0$ for every spinor and every pulsar with $n\geq1$: one heavy particle and an unlimited light family.
+12. **The convolution.** $D(S_{\vec s}f)=S_{\vec s}(Df)$ because a shift commutes with a derivative, so $K=\sum_{l,m,n}a_{lmn}\delta(r_x-lh_l)\delta(r_y-mh_m)\delta(r_z-nh_n)$ gives a lattice of shifted particles that is again a monochromatic solution.
+13. **The scale.** Ratios $1,\tfrac98,\tfrac54,\tfrac43,\tfrac32,\tfrac53,\tfrac{15}8,2$ with $\omega_{n\imath}=2^n\gamma_{\imath}\omega$: eight tones per octave and consecutive octaves differing by the factor $2$.
+14. **The mass test.** Helium at $\tfrac98$ of hydrogen against the measured $3.97$; lithium at $6.885$ within $1.6\%$ of $7$, and $7$ is not one of the $2^n\gamma_{\imath}$.
+
 ## Summary
 
 The 2019 formulation of the electro-gravimagnetic programme takes the **monochromatic** sector of its free charge–current field and proposes to read the solutions as elementary particles. The monochromatic sector is a clean piece of algebra: the free equation is $(\omega+\vec\nabla_\Phi)\tilde J_{\Phi,\mathrm{eg}}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,\omega) = 0$, the operator factors so that $(\omega+\vec\nabla_\Phi)(\omega-\vec\nabla_\Phi) = \omega^2+\Delta_\Phi$, and every solution is generated from a Helmholtz potential by the single operator $\omega - \vec\nabla_\Phi$. The regular Helmholtz solutions are the spherical harmonics, and they split into **pulsars**, from a scalar potential, and **spinors**, from a vector one.

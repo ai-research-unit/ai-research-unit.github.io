@@ -41,6 +41,13 @@ Because the source enters linearly, representations compose: every emitted monoc
 
 Four things, and they are small: the one-line description of the EGM field as the classical biquaternion Maxwell form with the zero-scalar-part restriction dropped, which is exactly true as algebra and locates the whole difference in one constraint; the exact plane-mode amplitudes and the locking of the two halves; the longitudinal mode as the programme's characteristic prediction, a member of the same family the corpus's shock and front articles carry; and the reduction of a monochromatic emitted field to a source convolved with one kernel. The corpus does not take the ether, the photon interpretation — a monochromatic classical wave under a quantum name — the cloud, the ball-lightning remark, or the gravitational-wave claim, which is contradicted by the observation it would have to survive.
 
+## What the Article Does Not Claim
+
+- It does not adopt the ether.
+- It does not adopt the photon interpretation.
+- It does not adopt the cloud or the ball-lightning remark.
+- It does not adopt the gravitational-wave claim.
+
 ## Five-Sentence Summary
 
 1. The ether is the EGM field under another name, the classical biquaternion Maxwell field with the zero-scalar-part restriction dropped, and a name the algebra does not force.

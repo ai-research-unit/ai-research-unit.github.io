@@ -1,0 +1,93 @@
+# __The Current Algebra of Electrodynamics: The Vector, the Axial, and the Charge in the Polar Chart (simplified)__
+
+----> <a href="../articles_physics/the-current-algebra-of-electrodynamics-the-vector-the-axial-and-the-charge-in-the-polar-chart.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+**Claim.** The abelian charges commute, so the algebra is trivial at the charge level, while the current level carries the Schwinger term and the axial anomaly: $[Q,Q']=0$, $[j_0(\vec x),j_k(\vec y)]=i\partial_k\delta^{3}(\vec x-\vec y)+\text{the Schwinger term}$, and $\rho_Q=ϙ\,\psi^{\natural}\psi$. The c-number fixes the representation, the axial current closes on the same algebra with an anomalous divergence, and the polar chart writes the charge density as the amplitude squared.
+
+## The Load-Bearing Ideas
+
+### 1. The two levels, and why the charges commute
+
+The canonical brackets bracket fields, but a current is a bilinear, and a quadratic map turns a commutator into a sum of anticommutators; the current algebra is therefore a different object, the only place the quadratic structure is visible in the abelian case.
+
+| level | the object | its bracket | what fixes the bracket |
+|---|---|---|---|
+| charge | $Q=\int\mathrm d^{3}x\,j_0(\vec x)$ | $[Q,Q']=0$ | abelian group; the contact term is a total divergence |
+| density | $j_0(\vec x)=ϙ\,n(\vec x)$ | $[j_0(\vec x),j_0(\vec y)]=0$ for $(\vec x-\vec y)^2>0$ | locality; the bilinear is neutral |
+| vector current | $j_k(\vec x)=ϙ\,n v_k$ | $[j_0,j_k]=i\partial_k\delta^3+S_k\delta^3$ | canonical normalisation; $S_k$ is the Schwinger term |
+| axial current | $j^{5}_k(\vec x)$ | the same form, with $S^{5}_k$ | the triangle, which fixes $S^{5}_k$ and cannot remove it |
+
+The commutativity is an integration: $[Q,Q']=\int\mathrm d^3x\int\mathrm d^3y\,[j_0(\vec x),j'_0(\vec y)]$ is supported on the light cone, vanishes at equal times for $\vec x\neq\vec y$, and collapses to a contact term that for the abelian current is a total spatial divergence, whose integral is a surface term at infinity. Locality and conservation, not the group beyond its being abelian, give $[Q,Q']=0$.
+
+### 2. Superselection and the charge's expression
+
+If a local operator shifts the charge by $q_\mathcal O$, then $\langle q'|[Q,\mathcal O]|q\rangle=(q'-q)\langle q'|\mathcal O|q\rangle=q_\mathcal O\langle q'|\mathcal O|q\rangle$, so $\langle q'|\mathcal O|q\rangle$ vanishes unless $q'=q+q_\mathcal O$: the Hilbert space splits into sectors no local operator connects. As an operator the charge is the number weighted by the charges,
+
+$$
+Q=\frac{2\piϙ}{h}\sum_f Q_f\int\mathrm d^{3}x\,\psi_f^{\dagger}\psi_f ,
+$$
+
+with $2\pi/h$ the one-quantum-per-$h$ conversion, so the eigenvalues are integer multiples of $ϙ Q_f$. For copper $n=8.5\times10^{28}\ \mathrm{m^{-3}}$ gives $\rho_Q=en=1.602\times10^{-19}\times8.5\times10^{28}=1.36\times10^{10}\ \mathrm{C\,m^{-3}}$, the number density being $\psi^{\natural}\psi=n$.
+
+### 3. The vector current and the Schwinger term
+
+The equal-time commutator is $[j_0(\vec x),j_k(\vec y)]=i\partial_k\delta^3(\vec x-\vec y)+\text{a c-number}$. The derivative term is classical: the density generates the current's divergence, the derivative is forced by the index count, and its coefficient is the canonical normalisation. The c-number is the Schwinger term, a central extension that shifts no operator and changes no equation of motion yet changes the representation, because a central charge fixes the two-point function's short-distance behaviour. Integrating over $\vec x$ gives $[Q,j_k(\vec y)]=S_k(\vec y)$, but the current is neutral and gauge invariant — the charge shifts $\varsigma\mapsto\varsigma+ϙ\chi$, and $j_k$ is built from $\partial_k\varsigma-ϙ A_k$, which that shift does not move — so $[Q,j_k]=0$ and the regulated vector coefficient vanishes. The derivative term survives: density and current do not commute at coincident points even though their integrated charges do.
+
+| setting | the c-number $S_k$ | status |
+|---|---|---|
+| $3+1$ vector, regulated | $0$ | a removable contact term; $[Q,j_k]=0$ |
+| $3+1$ axial | $\proptoϙ^{2}\epsilon_{0kji}\partial_jA_i$ | fixed by the triangle; the regulator cannot remove it |
+| $1+1$ vector (Schwinger model) | $ϙ^{2}/\pi$ | a genuine central charge, $c=1$; the photon acquires the mass $ϙ/\sqrt{\pi}$ |
+
+### 4. The axial current and its anomaly
+
+The axial current obeys the same equal-time algebra, with the same Schwinger term, and its divergence is the anomaly:
+
+$$
+\partial_\mu j^{5}_\mu=\frac{ϙ^{2}}{16\pi^{2}}F\tilde F+\frac{2m}{h}\bar\psi i\gamma_5\psi .
+$$
+
+With $ϙ^2=4\pi\alpha$ the anomaly coefficient is $\alpha/(4\pi)=1/(137.036\times4\pi)=5.81\times10^{-4}$, loop-suppressed, dimensionless and the model's only anomaly because one species sums against nothing. The mass coefficient $2m/h$ is a frequency: for the electron $2m_ec^2/h=2.47\times10^{20}\ \mathrm{s^{-1}}$. The algebra ties the pseudoscalar to the scalar condensate — with $P=\bar\psi i\gamma_5\psi$, $\delta P=2i\alpha\bar\psi\psi$, so $[Q_5,P]=2i\bar\psi\psi$ — and Goldberger–Treiman $g_Am_N=f_\pi g_{\pi NN}$ illustrates it: $1.27\times938.9=1192\ \mathrm{MeV}$ against $92.1\times13.2=1216\ \mathrm{MeV}$, about two per cent. The vector charge commutes with the axial current, $[Q,j^{5}_\mu]=0$, and the anomaly shifts the divergence by a fixed multiple of $F\tilde F$ without changing any commutator.
+
+### 5. The polar chart
+
+$$
+\rho_Q=ϙ\,\psi^{\natural}\psi=ϙ\,n,
+\qquad
+\vec j_Q=ϙ\,n\,\vec v,
+\qquad
+\vec v=\frac{\nabla\varsigma-ϙ\vec A}{m}.
+$$
+
+With $\psi=\sqrt{n}\,U$, $U=e^{2\pi i\varsigma/h}$ in the abelian case, the charge density is the amplitude squared and the current is density times velocity; the velocity is the gauge-invariant phase gradient. It is a vector of the base — one tangent vector at each point — while $U^{\natural}\partial_\mu U$ is an algebra element and a connection rather than a velocity; the two coincide up to $2\pi i/h$ in the abelian case because a $U(1)$ connection is a pure gradient. Under $\varsigma\mapsto\varsigma+ϙ\chi$ and $A_\mu\mapsto A_\mu+\partial_\mu\chi$ the combination moves by $ϙ\partial_\mu\chi-ϙ\partial_\mu\chi=0$, so velocity is gauge invariant and phase is not; a closed loop encloses $2\pi$ per flux quantum $h/ϙ$, which is $h/e=4.136\times10^{-15}\ \mathrm{Wb}$.
+
+### 6. The chart's bracket and a worked flow
+
+The phase and number are conjugate, $[\varsigma(\vec x),n(\vec y)]=i(h/2\pi)\delta^3(\vec x-\vec y)$, and integrating against the charge gives $[Q,\varsigma(\vec y)]=-iϙ$, so the charge shifts the phase by $ϙ$. The density's commutator with the current follows from the same bracket, $[n(\vec x),j_k(\vec y)]=n(\vec y)\partial^{y}_k[n(\vec x),\varsigma(\vec y)]/m$, a total derivative of a delta that integrates to zero — the abelian algebra reproduced by the chart. With $n=8.5\times10^{28}\ \mathrm{m^{-3}}$ and $v=1\ \mathrm{mm\,s^{-1}}$, $j=ϙ nv=1.36\times10^{7}\ \mathrm{A\,m^{-2}}$; with the phase frozen $\vec j=-(ϙ^2n/m)\vec A$, so $\nabla^2\vec B=(ϙ^2n/m)\vec B$ and $\lambda=c/\omega_p=1.8\times10^{-8}\ \mathrm{m}$.
+
+## What the Article Does Not Claim
+
+- It does not construct the non-abelian algebra, where structure constants make the charges non-commuting.
+- It does not break the axial symmetry spontaneously: the non-conservation is the anomaly's, not a Goldstone's.
+- It does not compute the Schwinger coefficient from first principles; the coefficient is the vacuum polarisation's.
+- It does not treat the pion: the model has one species, and Goldberger–Treiman is an illustration.
+- It does not make the regulated $3+1$ vector algebra centrally extended.
+
+## Five-Sentence Summary
+
+1. The abelian charges commute and are superselected, with $\langle q'|\mathcal O|q\rangle\propto\delta_{q',q+q_\mathcal O}$.
+2. The current algebra is not trivial: the equal-time commutator carries the derivative term and the Schwinger term, a c-number central extension.
+3. In the regulated vector case the coefficient vanishes because the current is neutral, so $[Q,j_k]=0$ while the local derivative term survives.
+4. The axial current closes with the anomaly $ϙ^2F\tilde F/(16\pi^2)+2m\bar\psi i\gamma_5\psi/h$, whose coefficient is $\alpha/4\pi=5.81\times10^{-4}$.
+5. The polar chart writes $\rho_Q=ϙ n$ and $\vec j_Q=ϙ n\vec v$, and its bracket reproduces the algebra.
+
+## One-Sentence Version
+
+The abelian charges commute and are superselected, the current commutator carries a Schwinger term whose regulated vector coefficient vanishes, the axial current closes with an anomaly of coefficient $\alpha/4\pi$, and the polar chart writes the charge as $ϙ n$.
+
+## What This Simplification Omits
+
+- The non-abelian construction, the full proofs of the commutator's support, the anomaly's loop computation, the fluid's base-valued-versus-internal discussion in full, the second chart check, the checks list, the summary of notation, the summary, and the further reading.
+
+Kept: the boxed algebra; the two-level table and the integration proof of $[Q,Q']=0$; superselection and the charge expression with the copper density; the vector commutator with the derivative and Schwinger terms; the three-setting table with $0$, the axial coefficient and $ϙ^2/\pi$; the axial divergence, $\alpha/4\pi=5.81\times10^{-4}$, $2m_ec^2/h=2.47\times10^{20}\ \mathrm{s^{-1}}$ and Goldberger–Treiman; the polar chart with $\rho_Q$, $\vec j_Q$ and gauge invariance; and the phase bracket, the $1.36\times10^{7}\ \mathrm{A\,m^{-2}}$ current and $\lambda=1.8\times10^{-8}\ \mathrm{m}$.

@@ -44,6 +44,13 @@ $R|\vec E_a|$ is independent of $R$ where the velocity field falls one power fas
 
 The field strength is a rank-two object, so the four-vector law $\tilde Q\mapsto\tilde U\tilde Q\tilde U^*$ does not apply to it; the correct boost is the similarity $\tilde F_2=\tilde U_{\Psi,\mathrm b}^\natural\tilde F\tilde U_{\Psi,\mathrm b}=\tilde U_{\Psi,\mathrm b}^{-1}\tilde F\tilde U_{\Psi,\mathrm b}$, which reproduces $\vec E_{\parallel,2}=\vec E_\parallel$, $\vec E_{\perp,2}=\gamma(\vec E_\perp+\vec v_b\times\vec B_\perp)$ and $\vec B_{\perp,2}=\gamma(\vec B_\perp-\frac{1}{c^2}\vec v_b\times\vec E_\perp)$. Across six random boosts and random test fields the similarity matched the standard formulas to $4\times10^{-16}$. Boosting the rest-frame Coulomb field to the lab reproduces the velocity field exactly: for $\vec v=(0.35,-0.25,0.45)c$ with $R=2.609$ and $\kappa=0.439$, the two agreed to $7\times10^{-18}$.
 
+## What the Article Does Not Claim
+
+- It does not expand the two biquaternion brackets symbolically.
+- It does not derive the field transformation from the rank-two representation.
+- It does not treat the caustic or the superluminal case.
+- It does not include radiation reaction.
+
 ## Five-Sentence Summary
 
 1. The retarded time is implicit and its derivatives carry the denominator $\kappa=1-\vec u_R\cdot\vec\beta$, which is not bounded below by one.

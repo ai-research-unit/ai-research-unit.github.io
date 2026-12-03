@@ -41,6 +41,13 @@ Across a surface between two media the physical fields obey the standard conditi
 
 The vacuum is the case $\epsilon=\epsilon_0$, $\mu=\mu_0$, $c=c_0$, $Z=Z_0$, and every formula must reduce to its vacuum statement — the consistency check on all the conventions. Beyond a linear constitutive map there are three departures: rescale the parameters (position or frequency dependence), which keeps order and kernel and recovers the vacuum limit point by point; raise the order (the chiral relations), which is why that case is developed separately; and lose linearity, where the displacement and induction acquire quadratic terms, the equations keep their first order but the reduction performed here does not apply. Two warnings follow: plane waves can survive a nonlinearity, so "plane wave" does not imply a linear theory; and an energy density exists only if the constitutive map is integrable, that is only if $\vec E\cdot\delta\vec D+\vec H\cdot\delta\vec B$ is an exact one-form.
 
+## What the Article Does Not Claim
+
+- It does not settle whether $c_0$ or $(\epsilon_0,\mu_0)$ is fundamental.
+- It does not apply its reduction to a non-linear constitutive map.
+- It does not replace the four interface conditions with a single biquaternionic statement.
+- It does not repeat the time-harmonic chiral reduction.
+
 ## Five-Sentence Summary
 
 1. The medium enters the biquaternionic operator only through $c=1/\sqrt{\epsilon\mu}$ in the temporal slot, so the single Maxwell equation keeps its form in every medium.

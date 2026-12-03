@@ -606,6 +606,23 @@ the Lorentz force density has the same form as the Lamb force density $\rho\,\ve
 
 Two things must be kept apart in using it. First, it is a *formal* correspondence between the equations of two theories, with the limits stated in the Maxwell article; it is not a derivation of the force law, and the relativistic account of magnetism remains the standard one. Second, it lives in three-vector language and is not a biquaternion formula. It is recorded here because it supplies a second *why* for the shape of the force law, alongside the relativistic one, and not because it competes with the product formula of this article, which remains the biquaternionic statement.
 
+## Checks
+
+1. **The component form.** $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}=i\gamma\mathrm{ϙ}(\vec E\cdot\vec v)/c\,e_t+\gamma\mathrm{ϙ}(\vec E+\vec v\times\vec B)$ has a purely imaginary scalar part and a real vector part, so it is anti-Hermitian and lies in $\mathbb{B}_\Phi$.
+2. **The tensor contraction.** The $k=0$ term vanishes because $F_{00}=0$, leaving $K_0=\mathrm{ϙ}(iE_{\imath}/c)\gamma v_{\imath}=i\gamma\mathrm{ϙ}\vec E\cdot\vec v/c$; the spatial part is $\mathrm{ϙ}(-iE_{\imath}/c)(i\gamma c)+\mathrm{ϙ}\epsilon_{\imath jl}B_l\gamma v_j=\gamma\mathrm{ϙ}(\vec E+\vec v\times\vec B)_{\imath}$.
+3. **The product obstruction.** $\tilde F\tilde V_\Phi$ has scalar part $-\gamma\tilde F\cdot\vec v$, a complex number, so $\operatorname{Re}(\tilde F\tilde V_\Phi)$ has a real scalar part while the four-force requires a purely imaginary one.
+4. **The projection.** $(\tilde V_\Phi\tilde F)^\dagger=\tilde F^*\tilde V_\Phi^*=-\tilde F^*\tilde V_\Phi$, so $\tilde V_\Phi\tilde F+\tilde F^*\tilde V_\Phi=2P_{\mathbb{B}_\Phi}(\tilde V_\Phi\tilde F)$ and the force is $-\mathrm{ϙ}/c$ times that projection.
+5. **The two products.** With $\tilde F^{(+)}=i\vec E$ and $\tilde F^{(-)}=-c\vec B$, $\tilde V_\Phi\tilde F+\tilde F^*\tilde V_\Phi=\{\tilde V_\Phi,\tilde F^{(+)}\}+[\tilde V_\Phi,\tilde F^{(-)}]$: the electric field couples through the anticommutator and the magnetic field through the commutator.
+6. **The rest case.** At $\vec v=0$, $\tilde V_\Phi=ic$ and $-\tfrac{i\mathrm{ϙ}}{2}(\tilde F+\tilde F^*)=-\tfrac{i\mathrm{ϙ}}{2}(2i\vec E)=\mathrm{ϙ}\vec E$, with vanishing scalar part.
+7. **The pure magnetic case.** With $\vec E=0$, $\tilde F^*=-\tilde F=c\vec B$ and $-\tfrac{\mathrm{ϙ}}{2c}(-c\tilde V_\Phi\vec B+c\vec B\tilde V_\Phi)=\mathrm{ϙ}\gamma(\vec v\times\vec B)$, with vanishing scalar part.
+8. **The numerical identity.** $-\mathrm{ϙ}P_{\mathbb{B}_\Phi}(\tilde V_\Phi\tilde F)/c$ was checked against the component form at random configurations, with maximum relative discrepancy of order $10^{-15}$.
+9. **The mass shell.** $\tilde V_\Phi\tilde V_\Phi^\natural=-c^2$ and $\tilde P_\Phi\tilde P_\Phi^\natural=-m^2c^2$; differentiation gives $\tilde{\mathcal F}\tilde P_\Phi^\natural+\tilde P_\Phi\tilde{\mathcal F}^\natural=0$, whose components are $-\gamma^2mP_{\text{mech}}+\gamma^2m\vec f\cdot\vec v=0$ since $\vec f\cdot\vec v=P_{\text{mech}}$.
+10. **The field types in the force.** In the electric frame the force is $i\gamma\mathrm{ϙ}(\vec E\cdot\vec v)/c\,e_t+\gamma\mathrm{ϙ}\vec E$; in the magnetic frame it is $\gamma\mathrm{ϙ}\vec v\times\vec B$ with no work; in the generic frame $E_0^2=(I_1+\sqrt{I_1^2+4c^2I_2^2})/2$ and $B_0=I_2/E_0$.
+11. **The eigenvalues.** $\det(\eta\mathbb{1}-F)=\eta^4-(I_1/c^2)\eta^2-I_2^2/c^2$ and $\eta_\pm^2=(I_1\pm\sqrt{I_1^2+4c^2I_2^2})/(2c^2)$; a pure magnetic field gives $\pm iB$ with $\omega=\mathrm{ϙ}B/m$, a pure electric field $\pm E/c$.
+12. **The null invariant.** A null field has $\sum_{\imath}\nu_{\Phi,\imath}F_{\imath\jmath}=0$, and then $d(k\cdot P)/d\tau=(\mathrm{ϙ}/m)\sum_{\imath,\jmath}2\pi\nu_{\Phi,\imath}F_{\imath\jmath}P_{\jmath}=0$, so $k\cdot P$ is constant precisely when $I_1=I_2=0$.
+13. **The boost law.** $K_2^0=\gamma_b(K_0-i\vec v_b\cdot\vec K/c)$ and $\vec K_2=\vec K+\frac{\gamma_b-1}{v_b^2}(\vec v_b\cdot\vec K)\vec v_b-\gamma_b\frac{K_0}{c}\vec v_b$ agree with the components of $\tilde U\tilde{\mathcal F}\tilde U^*$ to order $10^{-15}$.
+14. **The field's rank-two law.** $\tilde F_2=\tilde U^\natural\tilde F\tilde U$ reproduces the bivector transformation and leaves $I_1$ and $I_2$ fixed; it is not the vector rule, which is why the field strength is not a four-vector.
+
 ## Summary
 
 The Lorentz four-force has the component form

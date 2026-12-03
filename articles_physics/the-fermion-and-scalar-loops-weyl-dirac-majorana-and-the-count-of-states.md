@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The claim.** The matter half of the coefficient is two numbers, $+\frac43T_RN_f$ and $+\frac16T_Sn_s$, and both are fixed by the same arithmetic: a closed loop's minus sign, a trace over components, and a factor of two that distinguishes a real from a complex field. This article computes them, and then fixes the counting of states that the arithmetic consumes — Weyl against Dirac against Majorana, colour multiplied or not — because that counting is where a factor of two enters silently and where an earlier draft of this corpus's census was wrong by sixteen.
+**The claim.** The matter half of the coefficient is two numbers, $+\frac43T_RN_f$ and $+\frac16T_Sn_s$, and both are fixed by the same arithmetic: a closed loop's minus sign, a trace over components, and a factor of two that distinguishes a real from a complex field. This article computes them, and then fixes the counting of states that the arithmetic consumes — Weyl against Dirac against Majorana, colour multiplied or not — because that counting is where a factor of two enters silently.
 
 **The standing.** Standard theory. The fermion loop's $-\frac43$ is QED's vacuum polarisation, the best-measured loop in physics; nothing here is new except the bookkeeping, and the bookkeeping is the point.
 
@@ -67,7 +67,7 @@ and the per-Weyl coefficient is $\frac23$. This is the single most useful identi
 
 **The corpus's convention, stated once.** In this corpus the representation index is carried by $T_R$ and $N_f$, and **not** multiplied into the state count a second time. Eight Weyl fields in the quartet therefore contribute sixteen on-shell states and a fermion term $-\frac83$: sixteen states from eight fields at two each, and the quartet's colour already inside $T_R=\frac12$. Multiplying the colour into the state count would give $64$ states and a fermion term $-\frac{32}{3}$, and $b_0=\frac{44}{3}-\frac{32}{3}-\frac{2}{3}=\frac{10}{3}$ in place of $\frac{34}{3}$.
 
-**The failure signatures, tabulated.** Because the errors are all factors of two, each has a distinct signature in $b_0$, and a reader who obtains one of these numbers knows which mistake was made:
+**The failure signatures, tabulated.** Because the errors are all factors of two, each has a distinct signature in $b_0$:
 
 | error | fermion term | scalar term | $b_0$ | correct |
 | --- | --- | --- | --- | --- |
@@ -77,7 +77,7 @@ and the per-Weyl coefficient is $\frac23$. This is the single most useful identi
 | colour multiplied into the states | $-\frac{32}{3}$ | $-\frac23$ | $\frac{10}{3}=3.333$ | ✗ |
 | the scalar's dimension used for its index | $-\frac83$ | $-\frac83$ | $\frac{28}{3}=9.333$ | ✗ |
 
-**Why this table is in a physics article.** Because two of these four rows were this section's own answer in earlier drafts — a state count with the colour multiplied in, and a scalar term taken from sixteen components — and a reader who has the table can place any future disagreement in one line rather than in a review.
+**Why this table is in a physics article.** Because every entry is a factor of two, the table is the map from a wrong $b_0$ to the mistake that produces it: a reader who obtains one of these numbers reads off which count went wrong, without a second calculation.
 
 ## The Scalar Loop
 

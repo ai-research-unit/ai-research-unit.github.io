@@ -161,6 +161,24 @@ the energy density is $W=|\digamma_{\mathrm{amp}}|^2$, and $|\vec S|=cW$ pointwi
 
 **What the example gives the programme.** In the programme the singular locus of the principal field is interpreted as a particle, and the congruence emanating from it is the object that carries the field. The example is the simplest instance in which that interpretation can be checked: the congruence is the radial one from the point $r=0$, the string lies on the axis of the stereographic chart, and the field is null without being radiation. Whether the string is an artefact of the chart or a property of the solution is a question this article leaves open.
 
+
+## Checks
+
+1. **The count for nullness.** $\vec E$ and $\vec B$ are six complex numbers, twelve real parameters; $I_1=I_2=0$ is two complex conditions and leaves $12-4=8$.
+2. **The count for duality-purity.** $\vec E\pm i\vec B=0$ is three complex conditions and leaves $12-6=6$.
+3. **The count for both.** Four complex conditions leave $12-8=4$, the row the example of the last section occupies.
+4. **The counterexample.** $\vec E=(1,1,0)$, $\vec B=(1,-1,0)$: $I_1=2-2=0$, $I_2=1-1=0$, while $\vec E+i\vec B=(1+i,1-i,0)\ne0$ and $\vec E-i\vec B=(1-i,1+i,0)\ne0$.
+5. **The duality-pure identity.** $\vec B=i\vec E$ gives $I_1=\vec E^2-\vec B^2=\vec E^2+\vec E^2=2\vec E^2$ and $I_2=i\vec E^2$, hence $I_1+2iI_2=2\vec E^2-2\vec E^2=0$.
+6. **The other sign.** $\vec B=-i\vec E$ gives $I_1-2iI_2=0$, so either sign forces $I_1^2+4I_2^2=(I_1+2iI_2)(I_1-2iI_2)=0$.
+7. **The one further condition.** $\vec E=(1,0,0)$, $\vec B=(i,0,0)$: $I_1=1+1=2$, $I_2=i$, $I_1^2+4I_2^2=4-4=0$, so the pair is duality-pure and not null.
+8. **The vanishing carrier.** On the $+i$ sign $\tilde F=i(\vec E+ic\vec B)=i\vec E(1+c\,i\cdot i)=i\vec E(1-c)$, which vanishes at $\vec B=i\vec E$ in the units $c=1$.
+9. **The stereographic coordinate.** $|G|=\sqrt{r_x^2+r_y^2}/(r_z+r)=r\sin\theta/(r(1+\cos\theta))=\tan\frac{\theta}{2}$.
+10. **The amplitude.** $\partial_{\hat\theta}G=\tfrac12\sec^2\frac{\theta}{2}e^{i\theta_{\mathrm{azm}}}$ and $\partial_{\hat{\mathrm{azm}}}G=iG$, with $|G|/\sin\theta=\tfrac12\sec^2\frac{\theta}{2}$, give the two components $\digamma_{\mathrm{amp}}$ and $i\digamma_{\mathrm{amp}}$ of modulus $\digamma_{\mathrm{amp}}=1/(2r\cos^2\frac{\theta}{2})$, so $|dG|^2=2\digamma_{\mathrm{amp}}^2$ while the complexified norm $\digamma_{\mathrm{amp}}^2(1+i\cdot i)$ vanishes.
+11. **The Poynting vector.** $\vec H_1=-\vec u_r\times\vec E_1=-\digamma_{\mathrm{amp},I}\vec u_\theta-\digamma_{\mathrm{amp},R}\vec u_{\mathrm{azm}}$, and the two cross products combine to $\vec S=\vec E_1\times\vec H_1=-(\digamma_{\mathrm{amp},R}^2+\digamma_{\mathrm{amp},I}^2)\vec u_r$.
+12. **The invariants.** $|\vec E_1|^2=|\vec H_1|^2=\digamma_{\mathrm{amp},R}^2+\digamma_{\mathrm{amp},I}^2$ and $\vec E_1\cdot\vec H_1=-\digamma_{\mathrm{amp},R}\digamma_{\mathrm{amp},I}+\digamma_{\mathrm{amp},I}\digamma_{\mathrm{amp},R}=0$, so $|\vec S|=W$ with $c=1$.
+13. **The components.** $C=-\digamma_{\mathrm{amp}}(\vec u_t+\vec u_r)\wedge(\vec u_\theta+i\vec u_{\mathrm{azm}})$ has $C_{\vec u_t\vec u_r}=C_{\vec u_\theta\vec u_{\mathrm{azm}}}=0$, two entries equal to $-\digamma_{\mathrm{amp}}$ and two to $-i\digamma_{\mathrm{amp}}$.
+14. **The string.** $\cos^2\frac{\theta}{2}\approx\rho_{\mathrm{axs}}^2/(4r^2)$ at $\theta=\pi-\rho_{\mathrm{axs}}/r$ makes the density $\approx4r^2/\rho_{\mathrm{axs}}^4$, whose integral against $\rho_{\mathrm{axs}}\,d\rho_{\mathrm{axs}}$ diverges at $\rho_{\mathrm{axs}}=0$.
+
 ## Summary
 
 A null field and a shear-free geodesic null congruence are two descriptions of one object in linear Maxwell theory. Bateman's representation writes a real null field as the real part of $C=d\alpha\wedge d\beta$, built from two eikonal functions that are mutually orthogonal; closure is then automatic, the eikonal conditions make $C$ null and duality-pure, and the Maxwell equations hold because $dC=0$ and $\star C$ is a constant multiple of $C$. The principal null direction annihilates the field and is unique for a real field; the Mariot–Robinson theorem states that it is tangent to a congruence that is geodesic and shear-free, and that every such congruence arises this way. In coordinates the direction is the Bloch vector of the congruence's spinor, $n_{\imath}=\zeta^{\dagger}\sigma_{\imath}\zeta/(\zeta^{\dagger}\zeta)$, which in the eikonal chart is the inverse stereographic map from $G$ to $S^2$; geodesy is the transport equation $\partial\vec n/\partial r'_t+(\vec n\cdot\vec\nabla_\Phi)\vec n=0$.

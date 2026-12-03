@@ -38,6 +38,12 @@ The field strength of a source-free plane wave is a null pure vector tied to the
 
 The rotation $\tilde u$ is a rotation of physical space, not a Lorentz transformation of spacetime: the Lorentz character of the boost has been entirely absorbed into the dilation and the rotation, and this is possible only because the wave is null — for a massive particle the boost of a timelike four-velocity mixes temporal and spatial components irreducibly, and no dilation and rotation of three-space reproduces it, so the reduction is a property of light, not of the Lorentz group. The identity is also an identity of the vacuum algebra, where the source-free system is Lorentz covariant and the field strength transforms in the bivector representation; in a material medium the Lorentz action on the field needs the constitutive relations, and the wave element and boost rotor are unaffected because they are kinematic, but the field statement is a vacuum statement.
 
+## What the Article Does Not Claim
+
+- It does not present the rotation as a Lorentz transformation of spacetime.
+- It does not extend the reduction to a massive particle.
+- It does not establish the field statement in a material medium.
+
 ## Five-Sentence Summary
 
 1. The plane wave is the null element $\frac{\omega}{c}(i+\vec u_\Phi)$, whose nullity follows from the pacwoman lemma $\vec u_\Phi(i+\vec u_\Phi)=i(i+\vec u_\Phi)$.

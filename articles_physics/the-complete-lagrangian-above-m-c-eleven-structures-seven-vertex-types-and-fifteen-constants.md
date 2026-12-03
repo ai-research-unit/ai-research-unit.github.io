@@ -5,21 +5,51 @@
 
 ## Introduction
 
-**The question.** What is the whole Lagrangian of this phase, written once, and which of its pieces are interactions?
+**The assembly.** Above $M_{\mathrm{VR}}$ there is one force: the group is $\mathrm{SU}(4)$, and every term of the density is built from its one connection $A_{a,\imath}$, its curvature $F_{\imath\jmath}$, its one coupling $g_{4}$, and the representations the group admits. The complete density is assembled in §*The Assembly from the Primordial Force* below: the curvature gives the gauge kinetic block, the covariant derivative on the quartet gives the fermion kinetic block, the adjoint action on $\Xi$ gives the scalar block, the invariant contraction $\bar\xi\Xi\xi$ gives the Yukawa block, and the dual curvature square gives the topological block.
 
-**The answer.**
+**The result.** The complete Lagrangian density is five physical blocks plus the two gauge rows:
 
 $$
-\boxed{\;11\ \text{rows},\quad 7\ \text{types},\quad 10=1+2+4+3,\quad 19=11+6+1+1.\;}
+\mathcal L
+=\mathcal L_{1}
++\mathcal L_{1/2}
++\mathcal L_{0}
++\mathcal L_{1/2\otimes0}
++\mathcal L_{1,\mathrm{top}}
++\mathcal L_{\mathrm{gf}}
++\mathcal L_{\mathrm{gh}}.
 $$
 
-Eleven rows with nonzero coefficients, seven interaction types, ten constants, and three items outside the row count. The eleven rows are the Standard Model's five blocks — $\mathcal L_{1}+\mathcal L_{1/2}+\mathcal L_{0}+\mathcal L_{1/2\otimes0}+\mathcal L_{1,\mathrm{top}}$ — with the gauge fixing and the ghosts outside.
+$\mathcal L_{1}$ is the spin-1 term: the gauge kinetic term and the gauge self-interactions inside its curvatures. $\mathcal L_{1/2}$ is the spin-1/2 term: the fermion kinetic term with the gauge interactions inside $D_{\imath}$. $\mathcal L_{0}$ is the spin-0 term: the scalar kinetic term and the potential $V(\Xi)$. $\mathcal L_{1/2\otimes0}$ is the spin-1/2–spin-0 interaction term: the two Yukawa contractions. $\mathcal L_{1,\mathrm{top}}$ is the spin-1 topological term: the dual curvature square. $\mathcal L_{\mathrm{gf}}$ and $\mathcal L_{\mathrm{gh}}$ are the gauge-fixing and ghost rows. They are not a sixth physical block; they are the price of a representative in a phase with no vacuum, and they are written after the five.
 
-"Complete" means complete at dimension four, for the content of §*The Assembly from the Primordial Force*, with the six scalar coefficients as declared in [the boundary](the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four.html) and no bare fermion mass. The tower above dimension four, and the general potential with its cubics restored, are outside this article; both are named at the end.
+**The counts.** Eleven rows carry a nonzero coefficient, and they are the five blocks: row $1$ is $\mathcal L_{1}$; row $2$ is $\mathcal L_{1/2}$; rows $3$–$9$ are $\mathcal L_{0}$; rows $10$–$11$ are $\mathcal L_{1/2\otimes0}$; $\mathcal L_{1,\mathrm{top}}$ has no row. The eleven rows give seven interaction types and ten constants:
 
-Three items sit outside the eleven: the gauge-fixing row, the ghost row and the vacuum angle. Two of them carry a parameter and one carries none, and the distinction is stated in §*The Gauge Rows and the Vacuum Angle*.
+| constants in the eleven rows | count |
+|---|---|
+| $g_{4}$ | $1$ |
+| $\mu_{\Xi}$, $\mu_{s}$ | $2$ |
+| $\lambda_{1},\dots,\lambda_{4}$ | $4$ |
+| the three physical Yukawa numbers in $y$, $y'$ | $3$ |
+| total | $10$ |
 
-What this article is for. The pieces are built one at a time in the articles of this category. This article puts them in one expression and reads the interactions off it. The count that produces the eleven is [the census](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html)'s argument and is not repeated here. The warrants of the six zeros are [the boundary](the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four.html)'s and are not repeated either. What is new here is the assembly, the five-block writing and the vertex list.
+The seven types are $AAA$, $AAAA$, $\bar\xi A\xi$, $A\Xi\Xi$, $AA\Xi\Xi$, $\Xi\Xi\Xi\Xi$ and $\bar\xi\xi\Xi$; §*The Interactions, Type by Type* reads each from its row. The gauge-fixing and ghost rows sit outside the eleven. $\zeta$ is the one gauge parameter in the fixing; $\theta_{4}$ is one angle with no row at all.
+
+**The two ledgers.** Nineteen candidate structures enter the census, and the row ledger is also nineteen, but the two ledgers are not the same list:
+
+| ledger | entries | count |
+|---|---|---|
+| candidates | eleven written $+$ six declared zero $+$ one removed by canonical normalisation $+$ one total derivative | $19$ |
+| rows | eleven written $+$ six declared zero $+$ two gauge rows | $19$ |
+
+The eleven written and the six zeros are common to both. The extra two on the candidate side are the second scalar kinetic term $(\partial_{\imath}\operatorname{tr}\Xi)^{2}$ and the total derivative $\theta_{4}$. The extra two on the row side are the gauge-fixing and ghost rows. The normalisation term and $\theta_{4}$ are not the same objects as the fixing and the ghosts; the counts are equal by arithmetic, not by identity. §*The Gauge Rows and the Vacuum Angle* keeps them apart.
+
+**The question.** The writings below are not rival theories. They are the same density in different groupings. No one of them is more correct than another. The question is what each one makes visible: the five blocks make the spin content visible, and the row table makes the census's numbering visible.
+
+**The domain.** The Primordial Model exists above $M_{\mathrm{VR}}$, the energy of the vacuum restructuring. The group is $\mathrm{SU}(4)$, the fifteen directions are massless, and there is no vacuum. Below $M_{\mathrm{VR}}$ the group is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$, and [the Standard Model's complete density](the-complete-lagrangian-density-of-the-standard-model.html) is the corresponding expression.
+
+"Complete" means complete at dimension four, for the content of §*The Assembly from the Primordial Force*, with the six scalar coefficients as declared in [the boundary](the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four.html) and no bare fermion mass. The tower above dimension four, and the general potential with its cubics restored, lie outside this article; both are named at the end.
+
+**What this article is for.** The pieces are built one at a time in the articles of this category. This article puts them in one expression and reads the interactions off it. The count that produces the eleven is [the census](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html)'s argument and is not repeated here. The warrants of the six zeros are [the boundary](the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four.html)'s and are not repeated either. What is new here is the assembly, the five-block decomposition and the vertex list.
 
 **The scope sentence.** The eleven are dimension four or below, one canonical kinetic term per field, with hermitian conjugates counted once, coefficients invisible and nothing that is a total derivative. The gauge rows of the expression are outside that scope and are written anyway: a fixing, its ghosts and a vacuum angle are what a complete expression carries, and they are not what the eleven count.
 
@@ -49,11 +79,11 @@ The commutator on the scalar and the matrix on the fermion are the two ways one 
 
 The content is vector-like, and that is what makes the expression gauge-consistent. It is $2\cdot\mathbf4\oplus2\cdot\bar{\mathbf4}$, so the cubic anomaly $\mathrm{Tr}\,[t_{a}\{t_{b},t_{c}\}]$ cancels between the $\mathbf4$ and the $\bar{\mathbf4}$ within one copy. The cancellation is a property of the content and not of a coefficient, and it is the reason no row below is adjusted to secure it. [The anomalies article](anomalies-and-anomaly-cancellation.html) states the condition and its solution.
 
-Numbered as the census numbers them — the row table is in §*The Five-Block Writing* below — rows $4$–$9$ are one potential: two quadratics and four quartics. They are the invariant monomials of a Hermitian $4\times4$ matrix — the eleven monomials of the potential, the six zeros and the partition count $1,2,3,5$ are [the scalar article](five-quartics-and-three-cubics-above-m-c-what-a-four-by-four-matrix-admits.html)'s.
+Numbered as the census numbers them — the row table is in §*The Five-Block Decomposition* below — rows $4$–$9$ are one potential: two quadratics and four quartics. They are the invariant monomials of a Hermitian $4\times4$ matrix — the eleven monomials of the potential, the six zeros and the partition count $1,2,3,5$ are [the scalar article](five-quartics-and-three-cubics-above-m-c-what-a-four-by-four-matrix-admits.html)'s.
 
-Rows $10$ and $11$ are the tie the corpus writes. Writing one matrix $y\,\bar\xi\Xi\xi$ sets $y'=\tfrac14y$. The tie is a choice of coefficient and not a group-theoretic fact, and [the Yukawa article](the-yukawa-block-above-m-c-two-matrices-eight-numbers-and-no-phase.html) prices it: eight numbers against two.
+Rows $10$ and $11$ are the tie the corpus writes. Writing one matrix $y\,\bar\xi\Xi\xi$ sets $y'=\tfrac14y$. The tie is a choice of coefficient and not a group-theoretic fact, and [the Yukawa article](the-yukawa-block-above-m-c-two-matrices-eight-numbers-and-no-phase.html) prices it: eight real entries against two structures, three physical numbers after the axial rotation.
 
-## The Five-Block Writing
+## The Five-Block Decomposition
 
 **The density is five blocks plus the two gauge rows.** With $V(\Xi)$ the potential of rows $4$–$9$ (the row table is below) and $\Xi_{0}=\Xi-\tfrac14(\operatorname{tr}\Xi)\mathbb 1$ the traceless part,
 
@@ -113,7 +143,7 @@ Seven types, and each one is read off a written row.
 | $A\Xi\Xi$ | $\mathcal L_{0}$ | $3$ | $g_{4}$ | $15$ |
 | $AA\Xi\Xi$ | $\mathcal L_{0}$ | $3$ | $g_{4}^{2}$ | $120$ symmetric pairs |
 | $\Xi\Xi\Xi\Xi$ | $\mathcal L_{0}$ | $6$–$9$ | $6$ | four monomials |
-| $\bar\xi\xi\Xi$ | $\mathcal L_{1/2\otimes0}$ | $10$, $11$ | $8$ | two structures |
+| $\bar\xi\xi\Xi$ | $\mathcal L_{1/2\otimes0}$ | $10$, $11$ | $3$ | two structures |
 
 The fifth column counts arrays and not couplings. $80$ is not eighty couplings and $120$ is not a hundred and twenty. The coupling is one number in each row, and the arrays are the components the group forces it into.
 
@@ -147,15 +177,7 @@ Rows $10$ and $11$ are two structures and one vertex type. The traceless contrac
 
 ## The Gauge Rows and the Vacuum Angle
 
-Nineteen candidates and nineteen rows, and they are two different nineteens.
-
-$$
-\underbrace{11+6+1+1}_{\text{candidates}}=19
-\qquad\text{against}\qquad
-\underbrace{11+6+2}_{\text{rows}}=19 .
-$$
-
-The left is the census's ladder: eleven written, six declared zero, one removed by canonical normalisation, one removed as a total derivative. **The right is the row count**: the same eleven, the same six zeros, and the two gauge rows the group does not act on. The normalisation term and the vacuum angle are on one side and the fixing and the ghosts on the other, and each pair cancels — which is why the two nineteens are equal and not the same.
+The two ledgers were stated in the Introduction. The candidate side has the eleven written, the six zeros, the normalisation removal and the total derivative; the row side has the eleven written, the six zeros, the two gauge rows. The two extra entries on the candidate side are not the same objects as the two gauge rows, and the equality is arithmetic, not identity.
 
 The fixing and the ghosts carry one parameter between them, and it is not physical. $\zeta$ cancels from every observable, and the ghost's interactions belong to $\zeta$'s row and not to the eleven.
 
@@ -163,7 +185,7 @@ The broken phase's complete Lagrangian omits both, and is right to. [That expres
 
 **$\theta_{4}$ carries no row.** The structure it multiplies is a total derivative, so the fourth condition removed it before the row count began, and the angle survives as a parameter of the theory with no piece in the expression. [The census](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html) states the removal; this article states the consequence for the ledger.
 
-The ledger therefore has three kinds of entry. Fifteen parameters in the eleven rows, one in the fixing, and one in no row at all: seventeen, of which fifteen multiply a row of the expression above.
+The ledger therefore has three kinds of entry: ten constants in the eleven rows, one gauge parameter $\zeta$ in the fixing, and one angle $\theta_{4}$ with no row. The ghost shares $\zeta$'s row.
 
 ## The Closure
 
@@ -171,13 +193,17 @@ The ladder's four rungs are four kinds of absence, and the article has now named
 
 The third term is $(\partial_{\imath}\operatorname{tr}\Xi)^{2}$, which the four conditions admit and canonical normalisation removes. **The fourth is $\theta_{4}$**, which the fourth condition removes. Neither is a zero coefficient, and that is why the ladder has four rungs and not two. The six zeros between them are [the boundary](the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four.html)'s warrant, and they are a decline, a forced zero, one symmetry and one separate declaration rather than six decisions.
 
-The audit closes in both directions. Every constant reaches a vertex and every vertex traces to a row.
+The audit closes in both directions. Every constant that multiplies a row reaches a vertex, and every vertex traces to a row.
 
 $$
-\{g_{4}\}\cup\{\mu_{\Xi},\mu_{s}\}\cup\{\lambda_{1},\dots,\lambda_{4}\}\cup\{y,y'\}=15 .
+\underbrace{1}_{g_{4}}
++\underbrace{2}_{\mu_{\Xi},\mu_{s}}
++\underbrace{4}_{\lambda_{1},\dots,\lambda_{4}}
++\underbrace{3}_{y,y'}
+=10 .
 $$
 
-A count of appearances would give twenty-one — [the audit](the-audit-above-m-c-every-constant-against-every-piece.html) does the sum — because one constant can reach several types. The union gives fifteen, and fifteen is the number of constants the theory has.
+A count of appearances would count the same constant several times, because one constant can reach several types. The union over the rows gives ten, and ten is the number of constants the eleven rows carry.
 
 **Two controls.** $\theta_{4}$ reaches no vertex, which is correct and not a failure: its structure is a total derivative and carries no interaction. The ghost reaches a vertex that belongs to $\zeta$'s row and not to the eleven, **which is also correct**: a gauge choice produces its own interactions.
 
@@ -195,9 +221,9 @@ No term above dimension four. No $F^{3}$, no Pauli term, no four-fermion term. T
 
 ## Summary
 
-Eleven rows, seven interaction types, ten constants, and two gauge rows the group does not act on. One coupling reaches five of the seven types because the covariant derivative sits in all three kinetic terms; the quartics and the Yukawa matrices are the reverse, four and eight constants behind one shape each, with the two masses on the two-point vertices and not on the four-point one.
+Eleven rows, seven interaction types, ten constants, and two gauge rows the group does not act on. One coupling reaches five of the seven types because the covariant derivative sits in all three kinetic terms; the quartics and the Yukawa numbers are the reverse, four and three constants behind one shape each, with the two masses on the two-point vertices and not on the four-point one.
 
-The closure is nineteen candidates against nineteen rows — $11+6+1+1$ against $11+6+2$ — **and the audit is a union.** The controls are $\theta_{4}$, which reaches no vertex because its structure is a total derivative, and the ghost, which reaches a vertex that belongs to the gauge-fixing row.
+The closure is nineteen candidates against nineteen rows, with the two ledgers kept apart as in §*The Gauge Rows and the Vacuum Angle*: eleven written plus six zeros plus one normalisation and the total derivative among the candidates, and eleven written plus six zeros plus the two gauge rows among the rows. **The audit closes in both directions.** The controls are $\theta_{4}$, which reaches no vertex because its structure is a total derivative, and the ghost, which reaches a vertex that belongs to the gauge-fixing row.
 
 The expression is complete at dimension four and silent above it. What it does not contain — the electroweak sector, the strong sector, flavour mixing beyond the two Yukawa structures, and every scale — is what the phase would have to acquire, and the article that lists those absences is the category's last.
 

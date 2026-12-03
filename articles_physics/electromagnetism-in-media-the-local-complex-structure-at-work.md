@@ -965,6 +965,23 @@ The product of the four is taken in the order in which the basis operators stand
 
 **The display.** Every array printed in this section is given twice: in the Peirce display first, labelled $\mathrm{pau}$, whose arrays are the ones the literature prints, and in the axis-free display after it, labelled $\mathrm{axf}$, which is the display of the body and of the corpus. The two are carried into one another by $L_{\mathrm{axf},e_{\imath}}=C_{\Pi}L_{\mathrm{pau},e_{\imath}}C_{\Pi}^{-1}$, and a conjugation by $C_{\Pi}$ changes no product, no anticommutator, no trace and no determinant, so every identity of the section holds in both. An array is a statement about one display; a basis operator named in the running text keeps the Peirce label, and its axis-free array is the conjugate. The label names the array and not the operator.
 
+## Checks
+
+1. **The two parameters.** $c=1/\sqrt{\epsilon\mu}$ and $Z=\sqrt{\mu/\epsilon}$ invert to $\epsilon=1/(cZ)$ and $\mu=Z/c$, whose product is $\epsilon\mu=1/c^2$.
+2. **The vacuum impedance.** $Z_0=\sqrt{\mu_0/\epsilon_0}\approx376.73\ \Omega$, with $c_0=1/\sqrt{\epsilon_0\mu_0}$, so $\epsilon_0\mu_0=1/c_0^2$.
+3. **The d'Alembertian sign.** $\partial/\partial R_t=-i\,\partial/\partial r'_t$ squares to $-\partial^2/\partial {r'_{t}}^2$, so $\Box_\Phi=\Delta_\Phi-\partial^2/\partial {r'_{t}}^2$.
+4. **The two halves.** $\tfrac12(\tilde{F}+\tilde{F}^{*})=i\,\vec E$ and $\tfrac12(\tilde{F}-\tilde{F}^{*})=-c\,\vec B$; adding gives $\tilde{F}=i\,\vec E-c\,\vec B$.
+5. **The energy weight.** $\|\tilde F\|^2=\vec E^2+c^2\vec B^2$ and $\tfrac{\epsilon}{2}c^2\vec B^2=\tfrac{\epsilon}{2}\tfrac{\mu}{\epsilon}\vec H^2=\tfrac{\mu}{2}\vec H^2$, so $\tfrac{\epsilon}{2}\|\tilde F\|^2=\tfrac12(\epsilon\vec E^2+\mu\vec H^2)=W$.
+6. **The source normalisation.** $Z=1/(c\epsilon)$ gives $Zc=1/\epsilon$, hence $Z\,\tilde J_{\Phi}=R_0+\vec R$ with $R_0=iZc\,\rho=i\rho/\epsilon$ and $\vec R=Z\vec J$.
+7. **The four equations.** $\tilde\nabla_\Phi\tilde{F}=-Z\tilde{J}_{\Phi}$ splits into $\mathrm{div}\,\vec E=\rho/\epsilon$, $\mathrm{div}\,\vec H=0$, $\mathrm{rot}\,\vec H=c\,\partial\vec D/\partial r'_t+\vec J$, $\mathrm{rot}\,\vec E=-c\,\partial\vec B/\partial r'_t$.
+8. **The spectral eigenvalue.** $\partial/\partial R_t=-i\,\partial/\partial r'_t\to-i\,(-i\omega/c)=-\omega/c$, real at every $\omega$.
+9. **The dispersion.** $4\pi^{2}\nu_{\Phi}^2=\omega^2\epsilon\mu=\omega^2/c^2$ with $\nu_{\Phi}=n(\omega)\omega/c_0$; the phase velocity is $\omega/\nu_{\Phi}=c$ and the group velocity $c_0/(n+\omega\,dn/d\omega)$.
+10. **The Fresnel coefficients.** $r=(Z_2-Z_1)/(Z_2+Z_1)$ and $t_{\mathrm{tr}}=2Z_2/(Z_1+Z_2)$; at $Z_1=Z_2$ they give $r=0$, $t_{\mathrm{tr}}=1$, and $R+T=1$.
+11. **The interface jump.** $\vec u\times\tilde{F}=i(\vec u\times\vec E)-c(\vec u\times\vec B)$: the two tangential vectors are continuous, so the jump of $\vec u\times\tilde{F}$ is carried by the jump of $c$ alone.
+12. **The plane-wave amplitudes.** $\vec H_0=Z^{-1}\vec u_\Phi\times\vec E_0$ with $|\vec u_\Phi\times\vec E_0|=|\vec E_0|$ gives $|\vec E_0|=Z|\vec H_0|=c|\vec B_0|$, so the two halves $i\vec E_0$ and $-c\vec B_0$ have equal magnitude and $\langle\tilde{F}_0\rangle_{\natural}=\sum_k(F_{0k})^2=-(\vec E_0^2-c^2\vec B_0^2)=0$.
+13. **The chiral branches.** With $2\pi\nu_{\Phi}=\omega/c$, $2\pi\nu_{\Phi,\tau}=2\pi\nu_{\Phi}/(1-\tau\nu_{\Phi}\beta)$ gives $n_\tau(\omega)=c\,2\pi\nu_{\Phi,\tau}/\omega=1/(1-\tau\beta\omega/c)$, and at $\beta=0$ both branches collapse to $2\pi\nu_{\Phi}=\omega/c$.
+14. **The time-averaged energy.** $\langle W\rangle=\tfrac14(\epsilon|\vec E_0|^2+\mu|\vec H_0|^2)$, $\langle\vec S\rangle=\tfrac12\mathrm{Re}(\vec E_0\times\vec H_0^{*})$, and $c\langle W\rangle=|\langle\vec S\rangle|$ because $c\epsilon=1/Z$.
+
 ## Summary
 
 Electromagnetism in a material medium is developed here as the general case, with the vacuum as its limit. The constitutive relations $\vec D=\epsilon\vec E$ and $\vec B=\mu\vec H$ supply the two parameters of a homogeneous medium, which may be taken as the speed $c=1/\sqrt{\epsilon\mu}$ and the impedance $Z=\sqrt{\mu/\epsilon}$, or equivalently as $\epsilon=1/(cZ)$ and $\mu=Z/c$.

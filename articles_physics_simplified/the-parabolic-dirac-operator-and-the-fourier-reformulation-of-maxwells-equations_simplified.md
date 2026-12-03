@@ -38,6 +38,13 @@ In Gaussian units with $\operatorname{rot}\vec E=-\partial\vec B/\partial r_t^{\
 
 What the source does not do: it solves no boundary-value problem, treats no inhomogeneous or chiral medium (the medium enters only through the single constant $\digamma_{\mathrm{prm}}=\sqrt{\epsilon\mu}$), does not quantise, and claims no physical interpretation of the parabolic operators beyond their use as a computational route.
 
+## What the Article Does Not Claim
+
+- It does not solve a boundary-value problem.
+- It does not treat an inhomogeneous or chiral medium.
+- It does not verify all the source's constants.
+- It does not establish the kernel as a fundamental solution in the classical sense.
+
 ## Five-Sentence Summary
 
 1. The wave operator factors into two first-order parabolic Dirac operators in either ordering, the real-time twin of the corpus's elliptic factorisation.

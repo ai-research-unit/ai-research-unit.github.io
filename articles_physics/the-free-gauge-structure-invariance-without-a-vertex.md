@@ -1,0 +1,225 @@
+# __The Gauge Structure of the Free Layer: Invariance Without a Vertex__
+
+----> <a href="../articles_physics_simplified/the-free-gauge-structure-invariance-without-a-vertex_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+## Introduction
+
+**The question.** The display's gauge structure is the local symmetry that produces the vertices. The free layer has
+deleted the vertices, so what remains of the structure? The answer has two halves: the massless sector keeps the
+invariance and has no vertex to produce; the massive sector loses the invariance and keeps the mass.
+
+**The answer.**
+
+$$
+\boxed{\;
+\text{massless: }A_\mu\to A_\mu+\partial_\mu\alpha,\ \text{no vertex};\qquad
+\text{massive: no invariance, the mass}.\;}
+$$
+
+The free layer's gauge structure is the massless sector's invariance, present and unused, and the massive sector's
+absence, present and exact. The two halves are the two rows of the gauge ledger.
+
+**Where the result sits.**
+This is the thirteenth rung. [The Effective
+rung](the-free-effective-theory-the-leading-term-and-the-interaction-sized-error.html) places the free layer in
+the tower; this rung states the symmetry that survives the surgery. The gauge rung is the free layer's symmetry
+content.
+
+**What the article does not do.** It does not gauge a generator; there is no vertex. It does not add a Stueckelberg
+field to the density; the Stueckelberg form is a rewriting. It states the massless invariance, the massive absence
+and the anomaly's zero.
+
+## The Massless Sector
+
+The massless vectors are the photon and the gluons. Their density is
+
+$$
+-\tfrac14F_{\mu\nu}F_{\mu\nu}-\tfrac14G_{a,\mu\nu}G_{a,\mu\nu}.
+$$
+
+The density is invariant under the gauge transformation
+
+$$
+A_\mu\to A_\mu+\partial_\mu\alpha,
+\qquad
+G_{a,\mu}\to G_{a,\mu}+\partial_\mu\alpha_a+f_{abc}\alpha_bG_{c,\mu}.
+$$
+
+The invariance is present. It is the display's invariance, restricted to the kinetic term.
+
+The invariance has no vertex to produce. In the display the same invariance requires the gauge field to couple to
+the matter current; in the free layer there is no matter current, because the vertex is deleted. The invariance is
+therefore unused: it acts on the vector and on nothing else.
+
+## The Massive Sector
+
+The massive vectors are the $W^\pm$ and the $Z$. Their density is
+
+$$
+-\tfrac12W^+_{\mu\nu}W^-_{\mu\nu}+M_W^2W^+_\mu W^-_\mu
+-\tfrac14Z_{\mu\nu}Z_{\mu\nu}+\tfrac12M_Z^2Z_\mu Z_\mu .
+$$
+
+The mass term breaks the gauge invariance:
+
+$$
+M^2A_\mu A_\mu\to M^2A_\mu A_\mu+2M^2A_\mu\partial_\mu\alpha+\cdots,
+$$
+
+and the transformed density is not invariant. The breaking is exact, not spontaneous: the free layer has no scalar
+whose expectation value could restore the invariance.
+
+The massive sector's gauge structure is therefore absent. The vector has three polarisations, and the third is the
+longitudinal mode that the mass adds. The mode is not a Goldstone in the free layer; it is the mass's direction.
+
+## The Stueckelberg Form
+
+The massive vector's density can be rewritten as a gauge theory with an extra scalar:
+
+$$
+-\tfrac14F_{\mu\nu}F_{\mu\nu}
++\tfrac12m^2\left(A_\mu-\frac{1}{m}\partial_\mu\pi\right)^2 .
+$$
+
+The field $\pi$ is the Stueckelberg field. The rewritten density is invariant under
+
+$$
+A_\mu\to A_\mu+\partial_\mu\alpha,
+\qquad
+\pi\to\pi+m\alpha .
+$$
+
+The invariance is restored by the extra field. The field is not a physical degree of freedom; it is the longitudinal
+polarisation, written as a scalar.
+
+The Stueckelberg form is a rewriting, not an addition. The free layer's density has no $\pi$; the form introduces it
+to exhibit the invariance. The physical content is the same: three polarisations and one mass.
+
+## The BRST
+
+The BRST symmetry is the gauge invariance's ghost version. In the massless sector the BRST transformation is
+
+$$
+sA_\mu=\partial_\mu c,
+\qquad
+sc=0,
+\qquad
+s\bar c=B,
+\qquad
+sB=0 .
+$$
+
+In the free layer the transformation is nilpotent, $s^2=0$, and the physical states are the cohomology of $s$. The
+cohomology is the two transverse polarisations.
+
+The BRST is trivial in the free layer, because there is no vertex to complicate it. The massless sector's BRST is the
+display's BRST restricted to the kinetic term; the massive sector's is absent, because the mass breaks the
+invariance.
+
+## The Anomaly
+
+The anomaly is the failure of a classical symmetry at the quantum level. It is computed from the triangle diagram,
+and the triangle diagram needs a vertex.
+
+The free layer has no triangle diagram, so the anomaly is zero:
+
+$$
+\mathcal A=0 .
+$$
+
+The zero is exact, like the coefficient's. The statement is the gauge rung's version of the no-vertex theorem: no
+vertex, no triangle, no anomaly.
+
+## The Gauge Ledger
+
+| column | the massless sector | the massive sector |
+|---|---|---|
+| invariance | present | absent |
+| vertex | none | none |
+| polarisations | two | three |
+| longitudinal mode | none | the mass's direction |
+| BRST | trivial | absent |
+| anomaly | zero | zero |
+
+The ledger is the case's symmetry content. The massless sector keeps the invariance and loses the vertex; the massive
+sector loses both and keeps the mass.
+
+## The Case Tree
+
+The gauge structure is one branch of the case tree, and its position is fixed by the mass.
+
+**The parent.** The display's gauge structure is the local symmetry with the vertices; the free layer's is the same
+symmetry without the vertices.
+
+**The children.** The massless leaves (Maxwell, the gluons) keep the invariance; the massive leaves (Proca, the $Z$)
+lose it. The Dirac and Klein–Gordon leaves have no gauge structure of their own; they carry the labels.
+
+**The siblings.** The interacting cases have the vertex and the anomaly; the free case has neither. The difference is
+the vertex.
+
+## The Radius
+
+The gauge structure's radius is the vertex.
+
+**Inside the radius.** The invariance of the massless sector, the polarisation count and the mass of the massive
+sector. These are exact.
+
+**Outside the radius.** The vertex, the anomaly, the BRST cohomology of an interacting theory and the gauge boson's
+self-energy. These need a vertex.
+
+**The boundary.** The boundary is the vertex. A statement that needs a vertex is outside; a statement about the
+kinetic term is inside.
+
+## Five Checks
+
+**The massless check.** The photon and gluon densities are gauge invariant. The check is the transformation.
+
+**The massive check.** The Proca mass breaks the invariance. The check is the transformed mass term.
+
+**The Stueckelberg check.** The massive density can be rewritten as a gauge theory with a Stueckelberg field. The check
+is the rewriting.
+
+**The anomaly check.** The triangle diagram is absent, so the anomaly is zero. The check is the diagram.
+
+**The BRST check.** The massless BRST is nilpotent and trivial; the massive one is absent. The check is the
+transformation.
+
+## The Unused Invariance
+
+The massless sector's invariance is present and unused, and the phrase is precise. The invariance acts on the vector;
+it does not act on a matter current, because the current is deleted. The invariance is therefore a symmetry of the
+density with no charged object to transform.
+
+The unused invariance is still an invariance. It removes the longitudinal polarisation, and it makes the photon and
+gluon have two polarisations. The removal is the invariance's only effect in the free layer.
+
+## The Gauge Ledger, Read
+
+The gauge ledger has two rows and one column of zeros. The two rows are the massless and the massive sectors; the
+zero column is the vertex. The ledger is the case's symmetry content, and it is the same content as the Fields rung's
+polarisation count.
+
+## Summary
+
+The free layer's gauge structure is the massless sector's invariance, present and unused, and the massive sector's
+absence, present and exact. The Stueckelberg form rewrites the massive vector as a gauge theory with an extra scalar;
+the BRST is trivial; the anomaly is zero. The vertex is the one object the structure lacks.
+
+## Summary of Notation
+
+| symbol | meaning |
+|---|---|
+| $A_\mu$ | the massless vector |
+| $W^\pm_\mu,Z_\mu$ | the massive vectors |
+| $\alpha$ | the gauge parameter |
+| $\pi$ | the Stueckelberg field |
+| $s$ | the BRST operator |
+| $\mathcal A$ | the anomaly |
+
+## Further Reading
+
+- Steven Weinberg, *The Quantum Theory of Fields*, vol. II (Cambridge University Press, 1996), for the Stueckelberg form and the massive vector.
+- Carlo Becchi, Alain Rouet and Raymond Stora, “Renormalization of Gauge Theories,” *Annals of Physics* 98 (1976), for the BRST symmetry.
+- Michael E. Peskin and Daniel V. Schroeder, *An Introduction to Quantum Field Theory* (Addison-Wesley, 1995), for the anomaly and the triangle diagram.
+- The internal note *Reducing the Complete Standard Model Density to Its Cases*, for the free-layer gauge content.

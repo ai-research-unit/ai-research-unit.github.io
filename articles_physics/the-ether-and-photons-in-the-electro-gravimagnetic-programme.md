@@ -371,6 +371,22 @@ is that a biquaternion description "allows determining its characteristics at an
 space-time what is impossible in models of quantum physics" — which is true of any classical field
 description, and is the same claim the harmonic article has already examined.
 
+## Checks
+
+1. **The dictionary.** At $\partial/\partial\tau\to-i\omega$, $\omega+\vec\nabla_\Phi=iD_-$ and $\omega-\vec\nabla_\Phi=iD_+$; the photon equation is therefore the EGM postulate at fixed frequency, the factor $i$ being the paper's convention.
+2. **The factorisation.** $\vec\nabla_\Phi\circ\vec\nabla_\Phi=-\Delta_\Phi$ gives $(\omega-\vec\nabla_\Phi)(\omega+\vec\nabla_\Phi)=\omega^2+\Delta_\Phi$, and the reversed order gives the same scalar Helmholtz operator.
+3. **The count.** The biwave system is eight real first-order equations, and the complex three-vector form halves the count to four.
+4. **The Helmholtz kernel.** $\tilde\Xi_0=-e^{i\omega r}/(4\pi r)$ satisfies $(\Delta_\Phi+\omega^2)\tilde\Xi_0=\delta$, and its flux through a small sphere is exactly $+1$.
+5. **The elementary photon.** For $\tilde J_{\Phi,\mathrm{eg}}=-i\delta$, $|\alpha_0|=\omega/(4\pi r)$ and $\|\tilde F_0\|=\sqrt{\omega^2+1/r^2}/(4\pi r)$: both fall as $r^{-1}$ and grow with $\omega$, and the tension splits into the $1/r$ near and radiated powers.
+6. **The elementary energy.** $\tfrac12\tilde\Xi_0\tilde\Xi^{0*}$ has $w\propto\omega^2+1/(2r^2)$ and $i\vec P\propto i\omega^2\vec u_x$ with $\vec u_x=\vec r/r$, both under one shared prefactor.
+7. **The scalar mode.** For $j=0$, $\vec E=-\omega\sin\theta\,\vec u_\Phi$ and $\vec H=(\omega\cos\theta/Z)\vec u_\Phi$; both fields lie along the wave vector, so the mode is longitudinal.
+8. **The vector modes.** $\alpha=-2\pi\nu_j\xi$ vanishes exactly when $\vec e_j\perp\vec\nu_\Phi$, and then $\vec E\perp\vec\nu_\Phi$, $\vec H\perp\vec\nu_\Phi$ and $\vec E\perp\vec H$: the tensional wave has zero ether density.
+9. **The energy density.** $\tfrac12\tilde\Xi\tilde\Xi^*$ has real scalar part $\omega^2$, independent of position, and vector part $i\omega^2\vec u_\Phi$, for every mode.
+10. **The rank.** The free equation $\tilde\Xi=i\vec u_\Phi\tilde\Xi$ has a two-complex-dimensional solution space; the four amplitudes have rank two, so the four modes carry four real parameters, not eight.
+11. **The cloud.** $\Lambda=\int_{\omega_1}^{\omega_2}\tilde\Xi\,e^{-i\theta_{\mathrm{mat}}}\,d\omega$ and $\tilde\Sigma_{\Psi,\Lambda}=\Lambda\Lambda^*$; summing four modes with four independent weights carries twice the two-dimensional solution space's degrees of freedom.
+12. **The ether's return.** At $\alpha=0$ the energy–momentum biquaternion collapses to the classical energy density and Poynting vector, and the scalar part that returns is the ether density — exactly the constraint the programme drops.
+13. **The locked halves.** No mode of the four has one half identically zero: the longitudinal mode has both non-zero and parallel, the tensional mode both non-zero and perpendicular, and the scalar-potential mode both non-zero whatever the phase; the no-pure-wave statement is thus about the biquaternion, and its observational form fails.
+
 ## Summary
 
 The 2020 formulation of the electro-gravimagnetic programme names the EGM field the **ether** and

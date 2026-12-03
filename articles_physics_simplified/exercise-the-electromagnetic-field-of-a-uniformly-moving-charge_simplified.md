@@ -38,6 +38,14 @@ The true field points along $\vec d$, which tempts a Coulomb formula about the p
 
 Checks: the closed form and the parent's retarded formula agreed componentwise to better than $10^{-15}$, with quoted discrepancies from $7\times10^{-21}$ to $2.2\times10^{-16}$; $|\vec E\times\vec d|$ and $|\vec B-\vec v\times\vec E/c^2|$ never exceeded $2\times10^{-17}$; $d^2|\vec E|$ at fixed direction was constant to eight significant figures under $d\mapsto2d,4d,8d$; and for $\beta=0.9,\,0.99,\,0.999,\,0.9999$ — that is $\gamma=2.294$ through $70.712$ — the transverse field equalled $\gamma$ times Coulomb and the axial field $1/\gamma^2$ times it, with $E_\parallel/E_\perp$ at $45^\circ$ equal to $1.000000$ for every $\gamma$.
 
+## What the Article Does Not Claim
+
+- It does not use the reduction beyond strictly uniform motion.
+- It does not bound the almost-uniform correction.
+- It does not treat the caustic or superluminal worldlines.
+- It does not derive the similarity law from the rank-two representation.
+- It does not re-examine the overall normalization.
+
 ## Five-Sentence Summary
 
 1. Uniform motion makes the retarded separation explicit, $\vec R=\vec d+\vec\beta R$, with root $R$ from a quadratic and $D=R\kappa=\sqrt{d_\parallel^2+d_\perp^2/\gamma^2}$.

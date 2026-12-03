@@ -41,6 +41,13 @@ For a pure spatial rotation the rotor is a real quaternion $\tilde U=\cos(\theta
 
 The two cases require different orderings, so no single one of these adjoint actions is the general Lorentz law of $\tilde F$ — that is the gap the parent leaves open.
 
+## What the Article Does Not Claim
+
+- It does not present duality as a Lorentz transformation.
+- It does not make duality a symmetry with electric sources alone.
+- It does not supply a biquaternion Lorentz transformation law for the field strength.
+- It does not verify the parent's claim that the self-dual and anti-self-dual pieces transform independently.
+
 ## Five-Sentence Summary
 
 1. The duality rotation of the real fields rotates $(\vec E,c\vec B)$ orthogonally and is exactly a phase on $\vec N$, hence on $\tilde F$.

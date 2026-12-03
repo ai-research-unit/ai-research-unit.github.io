@@ -38,6 +38,13 @@ First, the continuity relation: the printed first line $\partial e_t/\partial r_
 
 The article records an external paper: it does not adopt the nonlinear equation as a corpus formulation, and it does not displace the corpus's $\tilde\nabla_\Phi\tilde F=-Z\tilde J_\Phi$, because the derived system is strictly weaker than Maxwell's equations. The Appendix's completeness proof of the uniqueness statement was not reproduced; the candidate and its covariant behaviour were verified directly, the completeness claim was not.
 
+## What the Article Does Not Claim
+
+- It does not adopt the nonlinear equation as a corpus formulation.
+- It does not displace the corpus's Maxwell equation.
+- It does not endorse the particle programme.
+- It does not develop the backwards-time reading.
+
 ## Five-Sentence Summary
 
 1. The paper derives its system from one principle — conservation of the field's energy–momentum flow — which becomes $\mathrm{Re}\{F^*DF\}=0$ and expands into four equations.

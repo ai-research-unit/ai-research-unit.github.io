@@ -437,6 +437,23 @@ The reformulation and the diagonalisation $(18)$–$(20)$ are recomputed and exa
 
 Two restrictions bound the scope. The chirality parameter is taken real and the medium lossless; the absorbing case, in which $\beta$ is complex and the two circular polarisations are absorbed differently — circular dichroism — is not treated, in parallel with the absorbing case declined in *Electromagnetism in Media*. And the explicit solutions $(43,44)$ are one-dimensional in the medium variation: $\alpha$ depends on the single coordinate $x_1$, so the construction describes a stratified rather than a fully inhomogeneous medium, the general slowly changing case being reached only to leading order.
 
+## Checks
+
+1. **The constitutive relations.** $\vec D=\epsilon(\vec E+\beta\,\mathrm{rot}\,\vec E)$ and $\vec B=\mu(\vec H+\beta\,\mathrm{rot}\,\vec H)$; at $\beta=0$ they return $\vec D=\epsilon\vec E$, $\vec B=\mu\vec H$.
+2. **The chiral system.** $\mathrm{rot}\,\vec{\mathcal E}=ik_\Phi(\vec{\mathcal H}+\beta\,\mathrm{rot}\,\vec{\mathcal H})$ and $\mathrm{rot}\,\vec{\mathcal H}=-ik_\Phi(\vec{\mathcal E}+\beta\,\mathrm{rot}\,\vec{\mathcal E})+\vec j_{\mathrm n}$; at $\beta=0$ this is the ordinary pair $\mathrm{rot}\,\vec{\mathcal E}=ik_\Phi\vec{\mathcal H}$, $\mathrm{rot}\,\vec{\mathcal H}=-ik_\Phi\vec{\mathcal E}+\vec j_{\mathrm n}$.
+3. **The two combinations.** $Ξ=\vec{\mathcal E}+i\vec{\mathcal H}$ and $\tilde{Ξ}=\vec{\mathcal E}-i\vec{\mathcal H}$ invert to $\vec{\mathcal E}=\tfrac12(Ξ+\tilde{Ξ})$, $\vec{\mathcal H}=\tfrac12(Ξ-\tilde{Ξ})/i$.
+4. **The wavenumbers.** $\nu_{\Phi}^+=\nu_{\Phi}/(1+\nu_{\Phi}\beta)$, $\nu_{\Phi}^-=\nu_{\Phi}/(1-\nu_{\Phi}\beta)$; at $\beta=0$ both equal $\nu_{\Phi}$ and $(20)$ reduces to one equation.
+5. **The three combinations.** With $x=\nu_{\Phi}\beta$, $\nu_{\Phi}^+\nu_{\Phi}^-=\nu_{\Phi}^2/(1-x^2)$, $\nu_{\Phi}^--\nu_{\Phi}^+=\nu_{\Phi}(1/(1-x)-1/(1+x))=2\nu_{\Phi}^2\beta/(1-x^2)$, $\nu_{\Phi}^++\nu_{\Phi}^-=\nu_{\Phi}(1/(1-x)+1/(1+x))=2\nu_{\Phi}/(1-x^2)$.
+6. **The rotation angle.** The plane of polarisation rotates by half the wavenumber difference per unit length, $\tfrac12(\nu_{\Phi}^--\nu_{\Phi}^+)=\nu_{\Phi}^2\beta/(1-\nu_{\Phi}^2\beta^2)$, the summary's "half of it per unit length".
+7. **The diagonal system.** $(D_3-2\pi\nu_{\Phi}^-)Ξ=0$, $(D_3+2\pi\nu_{\Phi}^+)\tilde{Ξ}=0$; in vectors these are the Beltrami pair $\mathrm{rot}\,Ξ-2\pi\nu_{\Phi}^-Ξ=0$, $\mathrm{rot}\,\tilde{Ξ}+2\pi\nu_{\Phi}^+\tilde{Ξ}=0$.
+8. **The field-strength bridge.** $\tilde F=i\vec E-c\vec B=i\vec E-Z\vec H=i(\vec E+i\vec H)=iΞ$, so $Ξ=-i\tilde F=i\tilde F^{\natural}$ because $\tilde F^{\natural}=-\tilde F$ on pure vectors.
+9. **The factorisation.** $\Delta_\Phi+\alpha^2=-(D_3+\alpha)(D_3-\alpha)$, the four-dimensional $\Box_\Phi$ one dimension down, with $D_{3\pm\alpha}=D_3\pm\alpha$.
+10. **The Helmholtz kernel.** $\mathrm{Sd}_\alpha(x)=-\exp(i\alpha|x|)/(4\pi|x|)$ solves $(\Delta_\Phi+\alpha^2)\mathrm{Sd}_\alpha=\delta$, and $\mathcal V_{\mathrm{vek},\pm\alpha}=-(D_3\mp\alpha)\mathrm{Sd}_\alpha$ solves $D_{3\pm\alpha}\mathcal V_{\mathrm{vek},\pm\alpha}=\delta$.
+11. **The projectors.** $P_\alpha=\tfrac12(I+S_\alpha)$ and $Q_\alpha=I-P_\alpha=\tfrac12(I-S_\alpha)$; the involutiveness $S_\alpha^2=I$ makes $P_\alpha^2=\tfrac14(I+2S_\alpha+S_\alpha^2)=\tfrac12(I+S_\alpha)=P_\alpha$.
+12. **The eigenvalue identities.** $\vec e_x(1-i\vec e_x)=\vec e_x-i\vec e_x^2=\vec e_x+i=+i(1-i\vec e_x)$ and $\vec e_x(1+i\vec e_x)=\vec e_x+i\vec e_x^2=\vec e_x-i=-i(1+i\vec e_x)$; they fix which exponential belongs to the kernel of $D_3+\partial\Theta/\partial x_1$.
+13. **The eikonal.** $(\vec\nabla_\Phi\xi)^2=\alpha^2$ gives $\tilde Q_+\tilde Q_-=(\alpha+\nabla\xi)(\alpha-\nabla\xi)=\alpha^2-(\nabla\xi)^2=0$, the zero-divisor factorisation of $D_3+\alpha$.
+14. **The degenerate frequency.** $\beta\sqrt{\epsilon\mu}\,\omega=1$ gives $\omega=1/(\beta\sqrt{\epsilon\mu})=c/\beta$, where the prefactor $i(\beta\sqrt{\epsilon\mu}\omega-1)$ of $\mathcal M(\omega)$ vanishes; there the operator loses its derivative and the reduction becomes algebraic.
+
 ## Summary
 
 A chiral medium is an isotropic medium with a magnetoelectric response, described by the Drude–Born–Fedorov relations with the third parameter $\beta$. Its time-harmonic Maxwell system is diagonalised by the two combinations $Ξ=\vec{\mathcal E}+i\vec{\mathcal H}$ and $\tilde{Ξ}=\vec{\mathcal E}-i\vec{\mathcal H}$, each of which satisfies a first-order equation of Beltrami type with one of the two chiral wavenumbers

@@ -40,6 +40,14 @@ The last step orders atoms by frequency, identifies frequency with mass, and pla
 
 Established and recomputed: the monochromatic factorisation and the equivalence with Helmholtz potentials; the closed forms of the spherical pulsar and spinor with identical energy densities and vanishing Poynting biquaternion; the general vanishing of that biquaternion for real-amplitude standing solutions; the centre densities $\omega$ and $0$ from the Bessel asymptotics; the nodal spheres of the pulsar's charge density; the rationality and octave-doubling of the just scale; and the preservation of solutions under convolution with any structural biquaternion. Not established and not derivable: no boundary condition, hence no spectrum — the discreteness of the "periodic system" is imported from the musical scale; no coupling constant, hence no masses — frequency-to-mass fixes no units, exactly as the companion article's charge-to-mass identification fixed no value of $G$; no spin, statistics or exclusion, so the borrowed names name nothing beyond a value at the origin; no atoms, since the "hydrogen" has no proton, no electron, no Coulomb field, no Rydberg series and no comparison with the measured spectrum; and no periodic system, since the map is unfixed and the mass-ratio prediction fails or is vacuous.
 
+## What the Article Does Not Claim
+
+- It does not select a spectrum.
+- It does not predict masses.
+- It does not supply spin, statistics or an exclusion principle.
+- It does not describe atoms.
+- It does not fix the periodic system.
+
 ## Five-Sentence Summary
 
 1. The free charge–current law factors in the monochromatic sector into $(\omega-\vec\nabla_\Phi)$ and $(\omega+\vec\nabla_\Phi)$, so every monochromatic solution is a Helmholtz potential and every Helmholtz solution generates one.

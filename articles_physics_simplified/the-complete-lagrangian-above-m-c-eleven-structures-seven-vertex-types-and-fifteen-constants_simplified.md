@@ -3,11 +3,19 @@
 ----> <a href="../articles_physics/the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** "Complete" means complete at dimension four for this content, with the six scalar coefficients as declared and no bare fermion mass — eleven rows with nonzero coefficients, seven interaction types, ten constants, and three items outside the row count; the eleven rows are the Standard Model's five blocks, $\mathcal L_1+\mathcal L_{1/2}+\mathcal L_0+\mathcal L_{1/2\otimes0}+\mathcal L_{1,\mathrm{top}}$, with the gauge fixing and the ghosts outside:
+**The assembly.** Above $M_{\mathrm{VR}}$ there is one force. The group is $\mathrm{SU}(4)$, and every term is built from its one connection $A_{a,\imath}$, its curvature $F_{\imath\jmath}$, its one coupling $g_4$, and the representations the group admits.
+
+**The result.** The complete density is five physical blocks plus the two gauge rows:
 
 $$
-11\ \text{rows},\quad 7\ \text{types},\quad 10=1+2+4+3,\quad 19=11+6+1+1 .
+\mathcal L=\mathcal L_1+\mathcal L_{1/2}+\mathcal L_0+\mathcal L_{1/2\otimes0}+\mathcal L_{1,\mathrm{top}}+\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{gh}}.
 $$
+
+The five physical blocks are the gauge kinetic term, the fermion kinetic term, the scalar kinetic and potential term, the Yukawa term, and the topological term. The gauge-fixing and ghost rows are not a sixth physical block; an unbroken phase has no vacuum to supply a gauge, so a usable expression carries them.
+
+**The counts.** Eleven rows carry a nonzero coefficient: row 1 is $\mathcal L_1$, row 2 is $\mathcal L_{1/2}$, rows 3–9 are $\mathcal L_0$, rows 10–11 are $\mathcal L_{1/2\otimes0}$, and $\mathcal L_{1,\mathrm{top}}$ has no row. They give seven interaction types and ten constants: one coupling $g_4$, two scalar masses $\mu_\Xi,\mu_s$, four quartics $\lambda_1,\dots,\lambda_4$, and three physical Yukawa numbers in $y,y'$. The gauge parameter $\zeta$ sits in the fixing row; the angle $\theta_4$ has no row.
+
+**The two ledgers.** Nineteen candidate structures enter the census: eleven written, six declared zero, one removed by canonical normalisation, and one total derivative. The row ledger is also nineteen: the same eleven, the same six zeros, and the two gauge rows. The two extra entries are not the same objects, and the equality is arithmetic.
 
 ## The Load-Bearing Ideas
 
@@ -33,7 +41,7 @@ $$
 
 the commutator on the scalar and the matrix on the fermion being the two ways one connection can act.
 
-### 2. The five-block writing
+### 2. The five-block decomposition
 
 With $V(\Xi)$ the potential of rows $4$–$9$ (the row table is below) and $\Xi_0=\Xi-\tfrac14(\operatorname{tr}\Xi)\mathbb{1}$ the traceless part,
 
@@ -84,27 +92,27 @@ These are the Standard Model's five blocks. The difference is the group, the con
 | $A\Xi\Xi$ | $\mathcal L_0$ | $3$ | $g_4$ | $15$ |
 | $AA\Xi\Xi$ | $\mathcal L_0$ | $3$ | $g_4^2$ | $120$ symmetric pairs |
 | $\Xi\Xi\Xi\Xi$ | $\mathcal L_0$ | $6$–$9$ | $6$ | four monomials |
-| $\bar\xi\xi\Xi$ | $\mathcal L_{1/2\otimes0}$ | $10$, $11$ | $8$ | two structures |
+| $\bar\xi\xi\Xi$ | $\mathcal L_{1/2\otimes0}$ | $10$, $11$ | $3$ | two structures |
 
 The fifth column counts arrays and not couplings: $80$ is not eighty couplings and $120$ is not a hundred and twenty — the coupling is one number in each row and the arrays are the components the group forces it into. Row $1$ carries both gauge vertices with their ratio fixed, the quartic being the square of the commutator, so it exists because the triple does and a theory with no triple vertex has no quartic one. Row $2$ carries one gamma structure and hence one vertex shape, since at dimension four the bilinear can carry $\gamma_{\imath}$ and nothing else, the Pauli term being dimension five. Row $3$ produces the two mixed vertices with one and two generator indices, a hundred and twenty and not two hundred and twenty-five because $\operatorname{tr}[A_a,\Xi]^{\dagger}[A_b,\Xi]$ is symmetric in the pair. Rows $6$–$9$ are one shape with four monomials and no vertex separates $\lambda_1$ from $\lambda_2$: the amplitude is $\lambda_1\mathcal{O}_1+\dots+\lambda_4\mathcal{O}_4$ on the four external legs, and four constants stand behind that vertex and not six because rows $4$ and $5$ are quadratic and $\partial^4(\mu_{\Xi}\operatorname{tr}\Xi^2)=0$ identically. Rows $10$ and $11$ are one shape in the Feynman rules and two rows in the ledger, which is why eleven rows give seven types and not eleven.
 
-### 4. The gauge rows and the two nineteens
+### 4. The gauge rows and the two ledgers
 
-$$
-\underbrace{11+6+1+1}_{\text{candidates}}=19\qquad\text{against}\qquad \underbrace{11+6+2}_{\text{rows}}=19 .
-$$
-
-The left is the census's ladder — eleven written, six declared zero, one removed by canonical normalisation, one removed as a total derivative; the right is the row count — the same eleven, the same six zeros, and the two gauge rows the group does not act on. The normalisation term and the vacuum angle are on one side and the fixing and the ghosts on the other, and each pair cancels, which is why the two nineteens are equal and not the same. The fixing and the ghosts carry one parameter between them, and it is not physical: $\zeta$ cancels from every observable, and the ghost's interactions belong to $\zeta$'s row and not to the eleven. The broken phase's complete Lagrangian omits both and is right to, being written in unitary gauge, which exists there because the Goldstones are eaten and the physical field basis is available; a phase with no vacuum has no such basis, so an unbroken Lagrangian carries the fixing and its ghosts or it cannot be used — and this is where the two complete expressions differ. $\theta_4$ carries no row: the structure it multiplies is a total derivative, so the fourth condition removed it before the row count began, and the angle survives as a parameter with no piece in the expression. The ledger therefore has three kinds of entry — fifteen parameters in the eleven rows, one in the fixing, one in no row at all: seventeen, of which fifteen multiply a row of the expression above.
+The two ledgers were stated in the introduction. The candidate side has the eleven written, the six zeros, the normalisation removal and the total derivative; the row side has the eleven written, the six zeros, the two gauge rows. The two extra entries on the candidate side are not the same objects as the two gauge rows, and the equality is arithmetic, not identity. The fixing and the ghosts carry one parameter between them, and it is not physical: $\zeta$ cancels from every observable, and the ghost's interactions belong to $\zeta$'s row and not to the eleven. The broken phase's complete Lagrangian omits both and is right to, being written in unitary gauge, which exists there because the Goldstones are eaten and the physical field basis is available; a phase with no vacuum has no such basis, so an unbroken Lagrangian carries the fixing and its ghosts or it cannot be used — and this is where the two complete expressions differ. $\theta_4$ carries no row: the structure it multiplies is a total derivative, so the fourth condition removed it before the row count began, and the angle survives as a parameter with no piece in the expression. The ledger therefore has three kinds of entry: ten constants in the eleven rows, one gauge parameter $\zeta$ in the fixing, and one angle $\theta_4$ with no row. The ghost shares $\zeta$'s row.
 
 ### 5. The closure, in both directions
 
-The ladder's four rungs are four kinds of absence: the third term $(\partial_{\imath}\operatorname{tr}\Xi)^2$ is admitted by the four conditions and removed by canonical normalisation, the fourth is $\theta_4$ removed by the fourth condition, and neither is a zero coefficient — which is why the ladder has four rungs and not two. The audit closes in both directions, every constant reaching a vertex and every vertex tracing to a row:
+The ladder's four rungs are four kinds of absence: the third term $(\partial_{\imath}\operatorname{tr}\Xi)^2$ is admitted by the four conditions and removed by canonical normalisation, the fourth is $\theta_4$ removed by the fourth condition, and neither is a zero coefficient — which is why the ladder has four rungs and not two. The audit closes in both directions, every constant that multiplies a row reaching a vertex and every vertex tracing to a row:
 
 $$
-\{g_4\}\cup\{\mu_{\Xi},\mu_s\}\cup\{\lambda_1,\dots,\lambda_4\}\cup\{y,y'\}=15 .
+\underbrace{1}_{g_4}
++\underbrace{2}_{\mu_{\Xi},\mu_s}
++\underbrace{4}_{\lambda_1,\dots,\lambda_4}
++\underbrace{3}_{y,y'}
+=10 .
 $$
 
-A count of appearances would give twenty-one, because one constant can reach several types; the union gives fifteen, and fifteen is the number of constants the theory has. Two controls: $\theta_4$ reaches no vertex, which is correct and not a failure, its structure being a total derivative with no interaction; and the ghost reaches a vertex that belongs to $\zeta$'s row and not to the eleven, which is also correct, a gauge choice producing its own interactions. What the closure cannot check: it cannot check a value, a sign, or whether a structure nobody wrote exists — it checks presence, row and power, and it says so.
+A count of appearances would count the same constant several times, because one constant can reach several types; the union over the rows gives ten, and ten is the number of constants the eleven rows carry. Two controls: $\theta_4$ reaches no vertex, which is correct and not a failure, its structure being a total derivative with no interaction; and the ghost reaches a vertex that belongs to $\zeta$'s row and not to the eleven, which is also correct, a gauge choice producing its own interactions. What the closure cannot check: it cannot check a value, a sign, or whether a structure nobody wrote exists — it checks presence, row and power, and it says so.
 
 ### 6. What is not in it
 
@@ -115,15 +123,15 @@ No term above dimension four: no $F^3$, no Pauli term, no four-fermion term, the
 1. Eleven rows, seven types and ten constants, with the gauge fixing, ghosts and $\theta_4$ that complete the expression without belonging to the eleven.
 2. The two covariant derivatives are a commutator on the scalar and $t_a\otimes\mathbb{1}_2$ on the fermion, both carrying the one coupling.
 3. The seven types are read off the rows, and their realisation counts — eighty brackets, a hundred and twenty pairs, fifteen generators — are arrays and not couplings.
-4. The gauge rows make two different nineteens equal: eleven plus six plus one plus one for the candidates against eleven plus six plus two for the rows, with the normalisation term and the angle on one side and the fixing and ghosts on the other.
-5. The audit closes both ways with a union of fifteen, appearance counts would give twenty-one, and the expression contains nothing above dimension four, no bare mass, no vector mass and no scale.
+4. The two ledgers are both nineteen but not the same list: eleven written plus six zeros plus one normalisation and the total derivative among the candidates, and eleven written plus six zeros plus the two gauge rows among the rows; the equality is arithmetic.
+5. The audit closes both ways with a union of ten, an appearance count that reuses constants, and an expression that contains nothing above dimension four, no bare mass, no vector mass and no scale.
 
 ## One-Sentence Version
 
-Eleven rows and seven types built from ten constants, completed by the gauge fixing, ghosts and an angle that carries no row, with the audit closing in both directions to fifteen.
+Eleven rows and seven types built from ten constants, completed by the gauge fixing, ghosts and an angle that carries no row, with the audit closing in both directions to ten.
 
 ## What This Simplification Omits
 
 - The introduction's remarks on scope and purpose, the checks, the summary, and the notation table and further reading; the per-vertex articles' derivations are left to their own simplifications.
 
-Kept: the assembly from the one force, the five-block writing, the traceless-part definition and the gauge rows; both covariant derivatives; the seven-type table; every realisation count and the arrays-not-couplings warning; both nineteens; the unitary-gauge contrast; the $\theta_4$ no-row statement and the seventeen-entry ledger; the four rungs; the union display and the twenty-one appearances; both controls; and all four "not in it" items.
+Kept: the assembly from the one force, the five-block decomposition, the traceless-part definition and the gauge rows; both covariant derivatives; the seven-type table; every realisation count and the arrays-not-couplings warning; both ledgers; the unitary-gauge contrast; the $\theta_4$ no-row statement and the twelve-entry ledger; the four rungs; the union display and the appearance count; both controls; and all four "not in it" items.

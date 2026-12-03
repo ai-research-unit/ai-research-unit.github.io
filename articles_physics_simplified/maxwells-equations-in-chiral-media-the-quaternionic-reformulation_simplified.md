@@ -36,6 +36,13 @@ Equations of the form $D_{3\pm\alpha}u=0$ with scalar shift $\alpha$ satisfy $\D
 
 Applying the quaternionic Stokes theorem to the pair of fields gives the energy balance as a corollary: the flux of the complex Poynting vector $\langle[\vec{\mathcal E}\times\vec{\mathcal H}^*],\vec u\rangle$ through the boundary equals the stored and dissipated terms in the volume, with coefficients $\frac{2\pi i\nu_\Phi^*}{1-2\pi\nu_\Phi^{*2}\beta^{*2}}$ and $\frac{2\pi i\nu_\Phi}{1-4\pi^2\nu_\Phi^2\beta^2}$ on the two field pairings and the current terms on the right. Two restrictions bound the scope: $\beta$ is taken real and the medium lossless, so the absorbing case in which $\beta$ is complex and the two circular polarisations are absorbed differently — circular dichroism — is not treated. The reformulation, the diagonalisation and the two differential identities it rests on are recomputed and exact; the boundary-integral identity itself is recorded as attributed rather than re-derived, and the numerical method's convergence is reported from the source rather than proved here. Inhomogeneous and stratified media are covered by letting $\epsilon$, $\mu$ and $\beta$ be continuously differentiable functions of position.
 
+## What the Article Does Not Claim
+
+- It does not re-derive the boundary-integral energy identity.
+- It does not reproduce the completeness proof.
+- It does not treat the absorbing case.
+- It does not treat a fully inhomogeneous medium.
+
 ## Five-Sentence Summary
 
 1. A chiral medium is an isotropic medium with a magnetoelectric response, described by the Drude–Born–Fedorov relations and one extra parameter $\beta$ of dimension length.

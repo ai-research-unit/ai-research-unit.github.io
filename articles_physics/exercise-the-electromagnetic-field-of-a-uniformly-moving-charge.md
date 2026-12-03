@@ -368,6 +368,23 @@ The field is of electric type, is **not** null, and is not a zero divisor: $\lan
 4. **The similarity law is used, not derived.** We inherited $\tilde{F}_2 = \tilde U^{\natural}_{\vec v_b}\tilde{F}\tilde U_{\vec v_b}$ from the parent and verified it numerically against the standard boost, but did not derive it from the biquaternion representation of the rank-two field. That derivation remains the parent's Further Problem 3.
 5. **The overall normalization of $\tilde{F} = (\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi}$.** The Maxwell article records a normalization caveat for this identification; we used the parent's fixed normalization and did not re-examine it.
 
+## Checks
+
+1. **The retarded separation.** $\vec R=\vec d+\vec\beta R$ with $\vec d$ the present separation, exactly, because the charge has travelled $\vec\beta R$ since emission.
+2. **The quadratic.** $R^2=|\vec d+\vec\beta R|^2=d^2+2\beta d_\parallel R+\beta^2R^2$ rearranges to $(1-\beta^2)R^2-2\beta d_\parallel R-d^2=0$.
+3. **The root.** $R=(\beta d_\parallel\pm\sqrt{\beta^2d_\parallel^2+(1-\beta^2)d^2})/(1-\beta^2)$, and since $\sqrt{\beta^2d_\parallel^2+(1-\beta^2)d^2}\ge\beta|d_\parallel|\ge\beta d_\parallel$ the minus branch is non-positive.
+4. **The denominator.** $D=R(1-\beta^2)-\beta d_\parallel=\sqrt{\beta^2d_\parallel^2+(1-\beta^2)d^2}=\sqrt{d_\parallel^2+(1-\beta^2)d_\perp^2}=\sqrt{d_\parallel^2+d_\perp^2/\gamma^2}$.
+5. **The present-direction identities.** $\vec u_R-\vec\beta=(\vec R-R\vec\beta)/R=\vec d/R$, and $\vec u_R\cdot\vec d=d^2/R+\beta d_\parallel=D$ by the quadratic.
+6. **The closed field.** $\vec E_v=(ϙ/4\pi\epsilon)(1-\beta^2)\vec d/(\kappa^3R^3)=ϙ(1-\beta^2)\vec d/(4\pi\epsilon D^3)$, parallel to $\vec d$; then $\vec u_R\times\vec E=\vec d\times\vec E/R+\vec\beta\times\vec E=\vec\beta\times\vec E$, so $\vec B=\vec u_R\times\vec E/c=\vec v\times\vec E/c^2$.
+7. **The Heaviside ellipsoid.** $\vec u_R\cdot\vec E=ϙ(1-\beta^2)/(4\pi\epsilon D^2)$, and $D=d\sqrt{\cos^2\theta+\sin^2\theta/\gamma^2}$ makes $|\vec E|=(ϙ/4\pi\epsilon)(1-\beta^2)/(d^2(\cos^2\theta+\sin^2\theta/\gamma^2)^{3/2})$; the constant-$D$ surfaces $d_\parallel^2+d_\perp^2/\gamma^2=D_0^2$ have semiaxes $D_0$ and $\gamma D_0$.
+8. **The electric type.** $I_1=\vec E^2-c^2\vec B^2=(\vec u_R\cdot\vec E)^2>0$ and $I_2=\vec E\cdot\vec B=0$, so $\langle\tilde F\rangle_{\natural}=-I_1\neq0$ and $\tilde F^2\neq0$: not a radiation field.
+9. **The Coulomb limit.** $\beta\to0$ gives $D\to d$, $\vec E\to(ϙ/4\pi\epsilon)\vec u_d/d^2$, $\vec B\to0$, and $R\to d$ with the offset $\beta R\to0$.
+10. **The correction.** $|E|/E_C=(1-\beta^2)/(1-\beta^2\sin^2\theta)^{3/2}=1+\beta^2(\tfrac32\sin^2\theta-1)+O(\beta^4)$: no linear term, suppression $\beta^2$ at $\theta=0$ and enhancement $\tfrac12\beta^2$ at $\theta=\pi/2$ (e.g. $1.005038$ at $\beta=0.1$).
+11. **The transverse enhancement.** At $\theta=\pi/2$ the factor is $1/(\gamma^2(1-\beta^2)^{3/2})=1/(\gamma^2\gamma^{-3})=\gamma$; at $\theta=0$ it is $1/\gamma^2$.
+12. **The pancake width.** The half-maximum condition gives $\delta_{1/2}^2=(2^{2/3}-1)/\gamma^2$, that is $\delta_{1/2}\approx0.766/\gamma$.
+13. **The longitudinal maximum.** $|E_\parallel|$ peaks at $|d_\parallel|=b/(\sqrt2\gamma)$ with $\max|E_\parallel|=(ϙ/4\pi\epsilon b^2)/(\sqrt2(3/2)^{3/2})=0.3849\,ϙ/(4\pi\epsilon b^2)$, a factor $0.3849/\gamma$ below the transverse peak.
+14. **The representative case.** $\vec\beta=0.9(1,1,1)/\sqrt3$, $r'_t=3$, $(r_x,r_y,r_z)=(2,-1.3,0.7)$: $d=3.0175$, $R=2.362563$, $\kappa=0.910632$, $D=R\kappa=2.151426$, and $\beta R=0.9\cdot2.362563=2.1263$, some $70\%$ of $d$.
+
 ## Summary
 
 The field of a charge in uniform motion is the exactly solvable case of the parent's Liénard–Wiechert problem, and the reason it is solvable is that the retarded position is available in closed form. With $R = c(t'-t'_{\mathrm{ret}})$ and the present separation $\vec d = r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-(x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z)$, the identity $\vec R = \vec d+\vec\beta R$ gives the quadratic $(1-\beta^2)R^2-2\beta d_\parallel R-d^2=0$, whose physical root is the plus branch; from it follow

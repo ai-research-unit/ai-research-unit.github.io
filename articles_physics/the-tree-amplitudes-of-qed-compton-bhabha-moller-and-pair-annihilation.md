@@ -1,0 +1,411 @@
+# __The Tree Amplitudes of QED: Compton, Bhabha, Møller, and Pair Annihilation__
+
+----> <a href="../articles_physics_simplified/the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+## Introduction
+
+**The question.** The category has one vertex, two propagators and five tree processes. What do the five share, what
+does each add, and how much of each answer is kinematics rather than dynamics?
+
+**The claim.** Every tree amplitude has the same shape: the coupling squared, a spinor string, and a propagator. The
+five processes are two diagrams each, and crossing makes the pairs one analytic function of the Mandelstam variables.
+The category's tree is exact and contains no loop: every number below is an order-$ϙ^{2}$ number, and the
+corrections are the one-loop slot's.
+
+**The answer.**
+
+| process | the channels | the detailed article |
+|---|---|---|
+| $\gamma e^{-}\to\gamma e^{-}$ | $s$, $u$ | Thomson and Compton |
+| $e^{+}e^{-}\to e^{+}e^{-}$ | $s$, $t$ | Bhabha |
+| $e^{-}e^{-}\to e^{-}e^{-}$ | $t$, $u$ | Møller |
+| $e^{-}Z\to e^{-}Z$ | $t$ | Coulomb and Rutherford |
+| $e^{+}e^{-}\to\gamma\gamma$ | $t$, $u$ | this article's crossing |
+
+$$
+\boxed{\;
+i\mathcal M=(-iϙ)^{2}\,(\text{a spinor string})\,(\text{a propagator}),
+\qquad
+\overline{|\mathcal M|^{2}}\ \text{a polynomial in }s,t,u,
+\qquad
+s+t+u=\sum_i m_i^{2}
+\;}
+$$
+
+**What it does not do.** It does not carry the loop corrections, the running of $\alpha$, the bound-state effects or
+the $Z$ exchange. It does not make a cross section finite at $\theta=0$, where the exchanged photon's propagator is
+singular and the electron mass, or a detector's acceptance, is what cuts the divergence off. The tree is the
+category's, and the loops are the one-loop slot's.
+
+## The Rules, Assembled
+
+The whole dynamics is five lines and one table. Each external leg carries a free spinor, each internal line a
+propagator, each vertex the coupling times the algebra's vector, and each closed fermion line a trace with a minus.
+
+| object | expression | index structure |
+|---|---|---|
+| incoming fermion | $u_s(p)$ | spinor |
+| outgoing fermion | $\bar u_s(p)$ | co-spinor |
+| incoming antifermion | $\bar v_s(p)$ | co-spinor |
+| outgoing antifermion | $v_s(p)$ | spinor |
+| photon | $\epsilon_\mu(k)$ | vector |
+| fermion propagator | $i(\gamma_\mu p_\mu+m)/(p^{2}-m^{2}+i\epsilon)$ | $2\times2$ |
+| photon propagator | $-i\delta_{\mu\nu}/(k^{2}+i\epsilon)$ | $4\times4$ |
+| vertex | $-iϙ\,\gamma_\mu$ | vector |
+| closed fermion loop | $-1$ and a trace | — |
+| exchange of two fermions | $-1$ | — |
+
+The two propagators are the completeness relations read off shell:
+
+$$
+S(p)=\frac{i}{\gamma_\mu p_\mu-m+i\epsilon}=\frac{i(\gamma_\mu p_\mu+m)}{p^{2}-m^{2}+i\epsilon},
+\qquad
+D_{\mu\nu}(k)=\frac{-i\delta_{\mu\nu}}{k^{2}+i\epsilon},
+$$
+
+where the numerator of $S$ is $\sum_s u_s(p)\bar u_s(p)$ in the massless case and $\gamma\cdot p+m$ in general. The
+photon's numerator is Feynman gauge's; the gauge-dependent part is proportional to $k_\mu k_\nu$ and drops against a
+conserved current, which is the Ward identity of the section below.
+
+**The power of the coupling.** Every amplitude is a product of vertices, so its order is the vertex count. All five
+processes have two vertices and are order $ϙ^{2}$; the Coulomb amplitude is the one exception in appearance, a
+single vertex against an external static source, and its cross section is still order $ϙ^{2}$ because the source
+current carries one power.
+
+**The two signs.** $-1$ per closed fermion loop and $-1$ per exchange of two fermions. At tree level the second rule is
+the only one that acts, and it acts in Møller and Bhabha. The first rule is zero here by construction: a tree has no
+loop.
+
+## The Kinematics
+
+The three invariants are
+
+$$
+s=(p_1+p_2)^{2},\qquad t=(p_1-p_3)^{2},\qquad u=(p_1-p_4)^{2},
+$$
+
+and they are not independent. In the centre-of-mass frame of two equal masses $m$,
+
+$$
+s=4E^{2},\qquad
+t=-4p^{2}\sin^{2}\tfrac{\theta}{2},\qquad
+u=-4p^{2}\cos^{2}\tfrac{\theta}{2},\qquad
+p^{2}=E^{2}-m^{2},
+$$
+
+so that $s+t+u=4m^{2}$. The check is one line: $t=2m^{2}-2(E^{2}-p^{2}\cos\theta)=-2p^{2}(1-\cos\theta)$. In the
+massless limit $p=E=\sqrt{s}/2$ and
+
+$$
+t=-\frac{s}{2}(1-\cos\theta),\qquad u=-\frac{s}{2}(1+\cos\theta),\qquad s+t+u=0 .
+$$
+
+| $\theta$ | $t/s$ (massless) | $u/s$ (massless) | the channel that dominates |
+|---|---|---|---|
+| $0^\circ$ | $0$ | $-1$ | $t$, forward, divergent |
+| $60^\circ$ | $-0.25$ | $-0.75$ | mixed |
+| $90^\circ$ | $-0.5$ | $-0.5$ | mixed, $t=u$ |
+| $180^\circ$ | $-1$ | $0$ | $u$, backward, divergent |
+
+At $\sqrt{s}=1\ \mathrm{GeV}$ the electron's momentum is $p=\sqrt{0.25-2.61\times10^{-7}}\approx0.4999997\ \mathrm{GeV}$,
+so the mass is negligible for the angular map but not for the collinear cut-off. At $90^\circ$ the table's $t=u=-s/2$
+is exact to the digits shown: $t=-0.5000000\ \mathrm{GeV}^{2}$.
+
+## The Worked Example
+
+The cleanest case is $e^{+}e^{-}\to\mu^{+}\mu^{-}$, one $s$-channel photon:
+
+$$
+i\mathcal M=iϙ^{2}\,\bar v(p_2)\gamma_\mu u(p_1)\;
+\frac{1}{s}\;\bar u(p_3)\gamma_\mu v(p_4),
+$$
+
+and its spin-summed, averaged square is
+
+$$
+\overline{|\mathcal M|^{2}}=2ϙ^{4}\frac{t^{2}+u^{2}}{s^{2}}
+=ϙ^{4}\bigl(1+\cos^{2}\theta\bigr)
+$$
+
+in the massless limit, with $t=-s(1-\cos\theta)/2$ and $u=-s(1+\cos\theta)/2$.
+
+**The trace step.** The average is one quarter, two spins for each initial fermion, and the square contracts two
+fermion currents:
+
+$$
+\frac14\sum_{\mathrm{spins}}|\mathcal M|^{2}
+=\frac{ϙ^{4}}{4s^{2}}\,L^{e}_{\mu\nu}L_{e}^{\mu\nu},
+\qquad
+L_{\mu\nu}=4\bigl[p_\mu q_\nu+p_\nu q_\mu-(p\cdot q)\delta_{\mu\nu}\bigr]
+$$
+
+in the massless limit. Contracting two such tensors gives
+$32[(p_1\cdot p_3)(p_2\cdot p_4)+(p_1\cdot p_4)(p_2\cdot p_3)]$, and the invariants replace the dot products by
+$-t/2$ and $-u/2$:
+
+$$
+L^{e}\cdot L^{\mu}=32\left[\frac{t^{2}}{4}+\frac{u^{2}}{4}\right]=8(t^{2}+u^{2}).
+$$
+
+The $1/4$ and the $8$ combine to the $2$ of the displayed square. Finally
+$t^{2}+u^{2}=(s^{2}/2)(1+\cos^{2}\theta)$, because $(1-c)^{2}+(1+c)^{2}=2(1+c^{2})$, which is the second equality.
+
+**The cross section.** With $\mathrm d\sigma/\mathrm d\Omega=\overline{|\mathcal M|^{2}}/(64\pi^{2}s)$ and
+$ϙ^{2}=4\pi\alpha$,
+
+$$
+\frac{\mathrm d\sigma}{\mathrm d\Omega}
+=\frac{\alpha^{2}}{4s}\bigl(1+\cos^{2}\theta\bigr).
+$$
+
+The angular integral is $\alpha^{2}/(4s)\times16\pi/3=4\pi\alpha^{2}/(3s)$, which with $\alpha^{-1}=137.036$ is
+$86.9\ \mathrm{nb}$ at $\sqrt{s}=1\ \mathrm{GeV}$ and $10.4\ \mathrm{pb}$ at $\sqrt{s}=91.2\ \mathrm{GeV}$; with the
+$Z$-pole value $\alpha^{-1}=127.95$ the $91.2\ \mathrm{GeV}$ number is $12.0\ \mathrm{pb}$. The differential value at
+$90^\circ$ is $5.18\ \mathrm{nb/sr}$ at $1\ \mathrm{GeV}$ with $\alpha^{-1}=137.036$; the scaling is $1/s$, so doubling
+the energy quarters the cross section. The conversion is $1\ \mathrm{GeV^{-2}}=3.894\times10^{5}\ \mathrm{nb}$, which
+is the one number that turns every display above into a measured rate.
+
+**Why this example.** It has one diagram, no identical-fermion sign and no photon in the final state, so the structure
+is visible without the bookkeeping. The other four add one diagram, one sign or one polarisation sum.
+
+## The Five Processes
+
+**Compton.** Two diagrams, the $s$- and $u$-channel fermion exchange, with the photon polarisations summed. The
+low-energy limit is the Thomson cross section $\sigma_T=8\pi r_e^{2}/3=6.6524587\times10^{-29}\ \mathrm{m^{2}}$;
+the full result is Klein–Nishina,
+
+$$
+\frac{\mathrm d\sigma}{\mathrm d\Omega}
+=\frac{\alpha^{2}}{2m^{2}}\Bigl(\frac{\omega'}{\omega}\Bigr)^{2}
+\Bigl[\frac{\omega'}{\omega}+\frac{\omega}{\omega'}-\sin^{2}\theta\Bigr],
+\qquad
+\frac{\omega'}{\omega}=\frac{1}{1+(\omega/m)(1-\cos\theta)} .
+$$
+
+At $x=\omega/m=10^{-4}$ the integrated Klein–Nishina cross section is $8.3760\,r_e^{2}$ against the Thomson
+$8\pi r_e^{2}/3=8.3776\,r_e^{2}$, a relative difference of $2\times10^{-4}$; the difference is the recoil and it
+vanishes as $x\to0$.
+
+**Bhabha.** Two diagrams, the $s$-channel annihilation and the $t$-channel exchange. The spin-averaged square is
+
+$$
+\overline{|\mathcal M|^{2}}
+=2ϙ^{4}\left[\frac{s^{2}+u^{2}}{t^{2}}+\frac{t^{2}+u^{2}}{s^{2}}
++\frac{2u^{2}}{st}\right],
+$$
+
+and the interference term is negative because $st<0$. At small angles $t\to0^{-}$ and the bracket tends to
+$2s^{2}/t^{2}$, so $\mathrm d\sigma/\mathrm d(\cos\theta)\sim2\pi\alpha^{2}s/t^{2}$: the forward peak that makes the
+process a luminosity monitor. At $\sqrt{s}=1\ \mathrm{GeV}$ and $90^\circ$ the bracket is $4.5$ and
+$\mathrm d\sigma/\mathrm d\Omega=46.7\ \mathrm{nb/sr}$, nine times the muon-pair value at the same angle.
+
+**Møller.** Two diagrams, the $t$- and $u$-channel exchange, with the relative minus sign of identical fermions. The
+sign is the anticommutator's and it is the difference from Bhabha. The two limits are
+
+$$
+\frac{\mathrm d\sigma}{\mathrm d\Omega}
+=\frac{2m^{2}\alpha^{2}}{p^{4}\sin^{4}\theta}
+\quad(m\gg p),
+\qquad
+\frac{\mathrm d\sigma}{\mathrm d\Omega}
+=\frac{\alpha^{2}}{E_{\mathrm{CM}}^{2}\sin^{4}\theta}(3+\cos^{2}\theta)^{2}
+\quad(m\ll p).
+$$
+
+The low-energy form is the Coulomb $1/p^{4}$ with the identical-fermion factor: it diverges as $p\to0$, and the Born
+term is no longer a good approximation there. The high-energy form is $(3+\cos^{2}\theta)^{2}/\sin^{4}\theta$, which is
+$9$ at $90^\circ$ and $16$ forward. At $\sqrt{s}=1\ \mathrm{GeV}$ and $90^\circ$ it gives $187\ \mathrm{nb/sr}$.
+
+**Coulomb.** The $t$-channel photon exchange in the static limit; the non-relativistic reduction is Rutherford's
+formula,
+
+$$
+\frac{\mathrm d\sigma}{\mathrm d\Omega}
+=\frac{(Z\alpha)^{2}}{4p^{2}\beta^{2}\sin^{4}(\theta/2)},
+$$
+
+with $\beta=v/c$. At $p=1\ \mathrm{MeV}$, $Z=1$ and $\theta=90^\circ$ it is
+$\alpha^{2}/p^{2}=5.33\times10^{-5}\ \mathrm{MeV}^{-2}=20.7\ \mathrm{mb/sr}$; the $1/\sin^{4}(\theta/2)$ is the
+photon propagator's $1/t^{2}$ rewritten, since $t=-4p^{2}\sin^{2}(\theta/2)$.
+
+**Annihilation.** Two diagrams, the $t$- and $u$-channel fermion exchange; it is Compton crossed. In the massless limit
+
+$$
+\frac{\mathrm d\sigma}{\mathrm d\Omega}
+=\frac{\alpha^{2}}{2s}\Bigl(\frac{u}{t}+\frac{t}{u}\Bigr),
+$$
+
+which is $\alpha^{2}/s=20.7\ \mathrm{nb/sr}$ at $90^\circ$ and $\sqrt{s}=1\ \mathrm{GeV}$. The digits coincide
+with Rutherford's $20.7\ \mathrm{mb/sr}$ at $1\ \mathrm{MeV}$ and the two values are not equal: the ratio is
+$(1\ \mathrm{GeV}/1\ \mathrm{MeV})^{2}=10^{6}$, which the unit table shows as $\mathrm{mb}$ against $\mathrm{nb}$. The
+coincidence is the unit table's, not the physics', and it is the reason every number in this article carries its
+energy scale. The total is collinear divergent in the massless limit; with the electron mass,
+
+$$
+\sigma(e^{+}e^{-}\to\gamma\gamma)=\frac{4\pi\alpha^{2}}{s}
+\left[\ln\frac{s}{m^{2}}-1\right],
+$$
+
+which is $3.7\ \mu\mathrm{b}$ at $1\ \mathrm{GeV}$: the logarithm of $s/m^{2}=3.8\times10^{6}$ is $15.2$, and it is
+the whole difference between a finite total and the $1/t$ and $1/u$ spikes.
+
+## Gauge Invariance on the External Legs
+
+Each amplitude is invariant under $\epsilon\to\epsilon+\lambda k$ for an external photon, and the invariance is the
+Ward identity on the external legs. The check is the spinor identity
+
+$$
+k_\mu\,\bar u(p')\gamma_\mu u(p)
+=\bar u(p')\bigl[(\gamma\cdot p')-(\gamma\cdot p)\bigr]u(p)=0
+\qquad(p'=p+k,\ \text{both on shell}),
+$$
+
+because $\gamma\cdot p\,u(p)=m\,u(p)$ and $\bar u(p')\gamma\cdot p'=m\,\bar u(p')$. The same identity contracts the
+internal photon: $k_\mu\Pi_{\mu\nu}=0$, so the $k_\mu k_\nu$ part of the propagator never meets a conserved current
+and the amplitude is independent of the gauge parameter and of the longitudinal polarisation. This is why the
+Feynman-gauge numerator above is enough.
+
+## Signs, Averages and Identical Particles
+
+| process | diagrams | relative sign | initial average | final-state factor |
+|---|---|---|---|---|
+| $e^{+}e^{-}\to\mu^{+}\mu^{-}$ | $1$ | — | $1/4$ | $1$ |
+| $e^{+}e^{-}\to e^{+}e^{-}$ | $2$ | $-$ between $s$ and $t$ | $1/4$ | $1$ |
+| $e^{-}e^{-}\to e^{-}e^{-}$ | $2$ | $-$ between $t$ and $u$ | $1/4$ | $1/2$ (identical) |
+| $\gamma e^{-}\to\gamma e^{-}$ | $2$ | $+$ | $1/4$ | $1$ |
+| $e^{+}e^{-}\to\gamma\gamma$ | $2$ | $+$ | $1/4$ | $1/2$ (identical) |
+
+The last column is the phase-space symmetry factor, not a dynamical sign: two identical particles in the final state
+are one configuration counted twice, so the integral is divided by $2!$. The Møller and Bhabha rows carry no such
+factor in the differential cross section, where the two final electrons are labelled by their momenta; the $1/2$
+belongs to the total cross section, where the two halves of the angular range are the same configuration.
+
+**The averaging.** An initial-state average divides by the number of spin states, $2$ per fermion and $2$ per photon.
+The averaged square is the observable, and the division is the flux factor's. The photon's two polarisations are the
+two transverse states; the longitudinal and timelike states are not states of the massless field, and the Ward
+identity above is what removes their would-be contributions from the sum.
+
+## The Traces
+
+A closed fermion line becomes a trace, and the trace is the reason the amplitudes are polynomials in the Mandelstam
+variables. The four identities that do all the work are
+
+$$
+\operatorname{tr}\mathbf 1=4,\qquad
+\operatorname{tr}(\gamma\cdot a\,\gamma\cdot b)=4\,a\cdot b,
+$$
+$$
+\operatorname{tr}(\gamma\cdot a\,\gamma\cdot b\,\gamma\cdot c\,\gamma\cdot d)
+=4\bigl[(a\cdot b)(c\cdot d)-(a\cdot c)(b\cdot d)+(a\cdot d)(b\cdot c)\bigr],
+\qquad
+\operatorname{tr}\gamma_5(\text{two vectors})=0 .
+$$
+
+The first two are the reason a massless amplitude is homogeneous in the momenta; the third is the reason the muon-pair
+square is a sum of two terms, $t^{2}$ and $u^{2}$, rather than four. The trace algebra is the $4$ and $7$ of the
+effective theory, read at the tree. The $\gamma_5$ trace vanishes for two vectors, which is why the parity-even
+processes of this article carry no $\epsilon^{\mu\nu\rho\sigma}$; the parity-odd ones appear when four vectors meet
+the axial vertex.
+
+## The Cross Section
+
+$$
+\mathrm d\sigma=\frac{\overline{|\mathcal M|^{2}}}{4\sqrt{(p_1\cdot p_2)^{2}-m_1^{2}m_2^{2}}}\;\mathrm d\Phi_n ,
+$$
+
+with the flux, the averaged square and the phase space. In the massless limit the flux is $2s$ and the two-body phase
+space is $\mathrm d\Omega/(8\pi)^{2}$, so the cross section is $\overline{|\mathcal M|^{2}}/(16\pi^{2}s)$ per unit
+solid angle. For equal masses the flux factor is $4p\sqrt{s}=2\sqrt{s(s-4m^{2})}$, which is the $\lambda^{1/2}$ that
+the general formula carries; the massless $2s$ is its $m\to0$ limit.
+
+**The units.** The amplitude is dimensionless in the unit-action convention, and the cross section has the dimension of
+an area. The conversion to the corpus's units restores the $2\pi/h$ factors at each vertex. One
+$\mathrm{GeV}^{-2}$ is $0.389379\ \mathrm{mb}$, which is the factor behind every nanobarn above.
+
+## Where the Details Live
+
+Each process has its own article, and the articles carry the traces, the polarisation algebra and the limits.
+
+**Compton.** [Thomson and Compton Scattering](thomson-and-compton-scattering-the-biquaternion-polarization-algebra.html)
+carries the polarisation algebra and the Klein–Nishina formula.
+
+**Bhabha.** [Bhabha Scattering](bhabha-scattering-in-biquaternionic-form.html) carries the two diagrams and the
+interference.
+
+**Møller.** [Møller Scattering](moller-scattering-in-biquaternionic-form.html) carries the identical-fermion sign.
+
+**Coulomb.** [Coulomb Scattering and Rutherford's Formula](coulomb-scattering-and-rutherfords-formula-in-biquaternionic-form.html)
+carries the static limit.
+
+## What the Tree Does Not Do
+
+**It does not run.** $\alpha$ is a constant here, evaluated at zero momentum. The one-loop slot makes it
+$\alpha(\mu)$ with $\alpha^{-1}(0)=137.036$ and $\alpha^{-1}(M_Z)=127.95$; the difference is $9.09$ in the inverse,
+and it is a loop effect of order $\alpha$ relative to everything above.
+
+**It does not make the collinear region finite.** The $t$- and $u$-channel photon exchanges diverge as $\theta\to0$
+and $\theta\to\pi$; the electron mass cuts the divergence at $\theta\sim m/E$, and the integrated cross section then
+carries $\ln(s/m^{2})$. The tree's $1/t^{2}$ is the Coulomb singularity, and it is physical until the detector's
+angular cut or the mass removes it.
+
+**It does not include the $Z$.** Above $\sqrt{s}\sim M_Z$ the neutral current contributes, and the $Z$-exchange
+interference is the parity-violating asymmetry of the Møller article. The category's photon is the whole gauge sector
+here.
+
+**It does not bind.** Positronium, the Coulomb bound states and the resonances are non-perturbative in the
+non-relativistic regime; the tree cross section is the Born term those corrections resum.
+
+## Checks
+
+1. The processes. Five, two diagrams each; the Coulomb limit is one diagram against a static source.
+2. The coupling power. $ϙ^{2}$ for all five, from two vertices.
+3. The constraint. $s+t+u=4m^{2}$; massless, $s+t+u=0$.
+4. Right angles. $t=u=-s/2$; at $\sqrt{s}=1\ \mathrm{GeV}$, $t=-0.5\ \mathrm{GeV}^{2}$.
+5. The worked square. $2ϙ^{4}(t^{2}+u^{2})/s^{2}=ϙ^{4}(1+\cos^{2}\theta)$.
+6. The differential cross section. $\mathrm d\sigma/\mathrm d\Omega=\alpha^{2}(1+\cos^{2}\theta)/(4s)$.
+7. The numbers at $1\ \mathrm{GeV}$. $5.18\ \mathrm{nb/sr}$ at $90^\circ$; $86.9\ \mathrm{nb}$ total.
+8. The scaling. $\sigma\propto1/s$; at $2\ \mathrm{GeV}$ the total is $21.7\ \mathrm{nb}$.
+9. The $Z$ scale. $10.4\ \mathrm{pb}$ at $91.2\ \mathrm{GeV}$ with $\alpha^{-1}=137.036$, $12.0\ \mathrm{pb}$ with $127.95$; photon exchange alone in both.
+10. Thomson. $8\pi r_e^{2}/3=6.6524587\times10^{-29}\ \mathrm{m^{2}}=0.6652\ \mathrm{b}$.
+11. Klein–Nishina at $x=10^{-4}$. $8.3760\,r_e^{2}$ against $8.3776\,r_e^{2}$.
+12. Bhabha at $90^\circ$, $1\ \mathrm{GeV}$. Bracket $4.5$; $46.7\ \mathrm{nb/sr}$.
+13. Møller at $90^\circ$, $1\ \mathrm{GeV}$. $(3+0)^{2}=9$; $187\ \mathrm{nb/sr}$.
+14. Rutherford at $1\ \mathrm{MeV}$, $90^\circ$. $\alpha^{2}/p^{2}=20.7\ \mathrm{mb/sr}$; the ratio to the $90^\circ$ annihilation value at $1\ \mathrm{GeV}$ is $4\times10^{6}$, which is $(1\ \mathrm{GeV}/1\ \mathrm{MeV})^{2}$ times the angular factor $4$.
+
+## Summary
+
+Five tree processes, two diagrams each, one coupling. The amplitude is the coupling squared times a spinor string times
+a propagator; the signs are the exchange's; and the gauge invariance is the Ward identity on the external legs.
+
+The worked $s$-channel example gives $\overline{|\mathcal M|^{2}}=ϙ^{4}(1+\cos^{2}\theta)$ and
+$\mathrm d\sigma/\mathrm d\Omega=\alpha^{2}(1+\cos^{2}\theta)/(4s)$, which is $5.18\ \mathrm{nb/sr}$ at $90^\circ$ and
+$1\ \mathrm{GeV}$. The other four add one diagram, one sign or one polarisation sum, and each has its own article.
+
+What the tree leaves out is stated rather than hidden: the loop that runs $\alpha$, the mass that cuts the collinear
+singularity, the $Z$ that takes over above $91\ \mathrm{GeV}$, and the binding that the Born term only approximates.
+
+## Summary of Notation
+
+| symbol | meaning |
+|---|---|
+| $\mathcal M$ | the invariant amplitude |
+| $s,t,u$ | the Mandelstam variables, $s+t+u=\sum m_i^{2}$ |
+| $u_s,v_s$ | the spinors; $\bar u,\bar v$ their conjugates |
+| $\epsilon_\mu$ | the photon polarisation |
+| $ϙ$ | the charge, $ϙ^{2}=4\pi\alpha$ |
+| $r_e$ | the classical electron radius, $\alpha/m$ |
+| $E_{\mathrm{CM}}$ | $\sqrt{s}$ |
+| $\mathrm d\Phi_n$ | the $n$-body phase space |
+
+## Further Reading
+
+- [The QED Feynman Rules](the-qed-feynman-rules-two-propagators-the-vertex-and-the-tree-amplitudes.html). The rules these amplitudes use.
+- [Crossing in Electrodynamics](crossing-in-electrodynamics-one-amplitude-four-processes.html). Why one function serves four processes.
+- [Thomson and Compton Scattering](thomson-and-compton-scattering-the-biquaternion-polarization-algebra.html). The polarisation algebra.
+- [Bhabha Scattering](bhabha-scattering-in-biquaternionic-form.html). The $s$–$t$ pair.
+- [Møller Scattering](moller-scattering-in-biquaternionic-form.html). The identical-fermion sign.
+- [Coulomb Scattering and Rutherford's Formula](coulomb-scattering-and-rutherfords-formula-in-biquaternionic-form.html). The static limit.
+- [Scalar Electrodynamics at Tree Level](scalar-electrodynamics-at-tree-level-the-seagull-and-the-charge-sign.html). The scalar's amplitudes.
+- [The Chain of Electrodynamics](the-chain-of-electrodynamics-the-propagators-the-generating-functional-and-the-cross-section.html). The ladder these amplitudes sit on.
+- [The One-Loop Coefficient](the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running.html). Where the tree's constants acquire a scale.

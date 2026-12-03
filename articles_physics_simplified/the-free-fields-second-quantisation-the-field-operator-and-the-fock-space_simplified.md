@@ -1,0 +1,85 @@
+# __The Free Field's Second Quantisation: The Field Operator and the Fock Space (simplified)__
+
+----> <a href="../articles_physics/the-free-fields-second-quantisation-the-field-operator-and-the-fock-space.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+**Claim.** The free field is an operator-valued distribution. The smearing makes it an operator, the canonical algebra
+is the equal-time bracket, and the Fock space is the algebra's irreducible representation with a vacuum.
+
+## The Load-Bearing Ideas
+
+### 1. The field operator
+
+$$
+\hat\phi(x)=\int\frac{\mathrm d^3k}{(2\pi)^3}\frac{1}{\sqrt{2\omega_k}}
+\left(\hat a_k e^{ikx}+\hat b_k^\dagger e^{-ikx}\right).
+$$
+
+The operator satisfies $(\Box-m^2)\hat\phi=0$.
+
+### 2. The smearing
+
+$$
+\hat\phi(f)=\int\mathrm d^4x\,f(x)\hat\phi(x).
+$$
+
+The field is a distribution; the smeared field is an operator.
+
+### 3. The canonical algebra
+
+$$
+[\hat\phi(f),\hat\pi(g)]=i\int\mathrm d^3x\,f(x)g(x).
+$$
+
+The bracket is a commutator for integer spin and an anticommutator for half-integer spin.
+
+### 4. The Fock representation
+
+$$
+|k_1,\dots,k_n\rangle
+=\hat a_{k_1}^\dagger\cdots\hat a_{k_n}^\dagger|0\rangle .
+$$
+
+The representation is irreducible and has a vacuum.
+
+### 5. The vacuum
+
+$$
+\hat a_k|0\rangle=0 .
+$$
+
+The vacuum is cyclic; every state is a polynomial in the creation operators applied to it.
+
+### 6. The Hamiltonian and the charge
+
+$$
+\hat H=\int\frac{\mathrm d^3k}{(2\pi)^3}\,\omega_k\,\hat a_k^\dagger\hat a_k,\qquad
+\hat Q=\int\frac{\mathrm d^3k}{(2\pi)^3}\left(\hat a_k^\dagger\hat a_k-\hat b_k^\dagger\hat b_k\right).
+$$
+
+### 7. The statistics
+
+The commutator gives Bose–Einstein; the anticommutator gives Fermi–Dirac. The Pauli principle is the anticommutator's.
+
+### 8. The ledger
+
+| column | the free field |
+|---|---|
+| operator | distribution |
+| algebra | canonical |
+| representation | Fock |
+| vacuum | cyclic |
+| statistics | the bracket's |
+
+## What the Article Does Not Do
+
+It does not add an interaction; the algebra is the free one. It does not construct a general representation.
+
+## The Checks
+
+The operator check: the smearing. The algebra check: the bracket. The representation check: the cyclic vacuum. The
+Hamiltonian check: positive. The statistics check: the spin.
+
+## The Bottom Line
+
+One field operator, one canonical algebra, one Fock space.

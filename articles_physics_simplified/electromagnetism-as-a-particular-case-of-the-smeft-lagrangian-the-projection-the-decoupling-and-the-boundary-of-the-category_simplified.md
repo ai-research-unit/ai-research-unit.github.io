@@ -48,6 +48,12 @@ The correspondence is one-to-one between a group and a kind of article. The phot
 
 Not one equation is touched: the articles were written as electrodynamics and remain electrodynamics, and the naming adds the answer to a question none asked — of what is this a case? Three things change and all are about placement: it fixes the category's position relative to the free layer, which is now two selections from one Lagrangian differing by one vertex; it fixes the position relative to the lattice, electromagnetism being a specialisation and not a corner, its classical, non-relativistic, eikonal and fluid faces being corners composed within it; and it fixes what the category cannot be asked for — charge quantisation, a monopole, a running coupling at tree level or a resolution of the hierarchy will not be found, and the reason is a counted one: twenty rows, ten parameters, no scalar, no second carrier. The residual group is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ with colour dropped, the abelian factor kept and $Q=T_3+Y$, and the linearity is exact because $\mathrm{U}(1)$ has no structure constants, so superposition holds.
 
+## What the Article Does Not Claim
+
+- It does not touch any equation in the category.
+- It does not make the category deliver charge quantisation, a monopole, a tree-level running coupling or a resolution of the hierarchy.
+- It does not claim the category is a corner of the lattice.
+
 ## Five-Sentence Summary
 
 1. The chain from the SMEFT Lagrangian to this category is four arrows long, and only the projection and the derivative cut change a count.

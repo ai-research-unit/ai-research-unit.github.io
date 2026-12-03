@@ -36,7 +36,7 @@ $$
 \log_{10}=4.17 .
 $$
 
-Four decades. The figure of "five and a half" that an earlier draft gave is a factor of twenty wrong in the ratio — a five-and-a-half-decade separation would place the pole at $0.8\ \mathrm{GeV}$ — and the arithmetic above, not the prose, settles it.
+Four decades. A five-and-a-half-decade separation would place the pole at $0.8\ \mathrm{GeV}$, and the arithmetic above excludes it: the ratio is a factor of twenty larger than that separation allows.
 
 **The general rule.** The crossing's *direction* follows from the sign of $b_0$. For $b_0>0$, $1/g^{2}$ decreases as $\mu$ decreases, so the line crosses zero below the starting scale: an infrared pole, the perturbative shadow of strong coupling at long distance. For $b_0<0$ the reciprocal decreases as $\mu$ *increases* and the crossing is an ultraviolet Landau pole. The sign of $b_0$ therefore decides which end of the line is a boundary — [the direction article](the-direction-of-the-running-what-the-sign-of-b-zero-says-and-what-it-does-not.html) states this; here it is a number.
 

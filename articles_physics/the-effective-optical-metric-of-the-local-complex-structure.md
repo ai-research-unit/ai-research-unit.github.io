@@ -110,6 +110,22 @@ The local complex structure reads as an **optical metric**: the medium's refract
 
 Read further, the conformal factor is a **dilaton** shape: the scene at each point carries a scale $\log c$, and a change of the local complex structure is a change of that scale rather than of the algebra, so the framework's version of the scalar partner of a metric is the logarithm of the local light speed and not a new field (*Algebra and Element Conventions*).
 
+## Checks
+
+1. **The interval.** $(i\,dr'_t)^2+dr_x^2+dr_y^2+dr_z^2=i^2d{r'_t}^2+d\vec r^2=-d{r'_t}^2+d\vec r^2$: one minus among four terms, inertia $(3,1)$.
+2. **The rest metric.** At $v_\imath=(i,0,0,0)$ with $v_\imath v_\imath=-1$, $g_{\mathrm{J},tt}=1+(1-1/n^2)(-1)=1/n^2$, so the Gordon interval is $-(1/n^2)d{r'_t}^2+d\vec r^2$.
+3. **The cone.** $-(d{r'_t}^2/n^2)+d\vec r^2=0$ gives $|d\vec r/dr'_t|=1/n=c$, the medium's coordinate light speed.
+4. **The agreement.** With $n=c_0/c$, $c_0^2/n^2=c^2$; the framework's interval and Gordon's are the same quadratic form at $n=1.00$, $1.50$, $2.00$ and $3.30$, to $10^{-14}$ or better.
+5. **The scale identity.** $n=c_0/c=1/c$ at $c_0=1$, equivalently $c=1/n$: the algebra's single scale is the index.
+6. **The structural equality.** Gordon's static conformal factor $1/n^2=1/(\epsilon\mu)$ equals the framework's $dt'^2$ coefficient $c^2=1/(\epsilon\mu)$, which is why the agreement needs no extra assumption.
+7. **The length-coordinate form.** In $r'_t$ the interval is $-d{r'_t}^2+d\vec r^2$, with coefficient $1$ and no $c$; the medium appears only in the conversion $t'=r'_t/c$.
+8. **The aperture.** For $n=1.50$ and $c_0=1$, $c=1/n=0.666667$ on the algebraic cone and on the optical cone alike.
+9. **The drag entry.** For $n=1.5$ and $v=0.3c_0$, $1-1/n^2=0.555556$ and $\gamma^2v=1.0989\times0.3=0.329670$, so $(1-1/n^2)\gamma^2v=0.183150$; the imaginary $v_t=i\gamma$ together with $Q_t=i q_t$ makes the interval coefficient $-0.183150$, the printed entry, while the framework's cross term is $0$ identically.
+10. **The sign pattern.** $\epsilon\mu>0$ gives $c^2>0$, one minus and inertia $(3,1)$; $\epsilon\mu<0$ gives $c^2<0$, no minus and inertia $(4,0)$.
+11. **The plasma point.** $\epsilon_r=1-\omega_p^2/\omega^2=-1$ at $\omega=\omega_p/\sqrt2$, so $c^2=1/(\epsilon\mu)<0$ and $n=1/c$ is imaginary.
+12. **The Wick rotation.** $c=i|c|$ gives $ir'_t=ic\,t'=i(i|c|)t'=-|c|t'$, real: the imaginary time direction has become the real one, and the inertia has changed from $(3,1)$ to $(4,0)$.
+13. **The dimension count.** The interval has four terms; $(3,1)$ has $3+1=4$ and $(4,0)$ has $4+0=4$, the two sign patterns exhausting the same four directions.
+
 ## Summary
 
 The framework's local complex structure produces at each point the unit interval $-d{r'_{t}}^2+dr_x^2+dr_y^2+dr_z^2$, which in the clock time $t'=r'_t/c$ reads $-c^2d{t'}^2+dr_x^2+dr_y^2+dr_z^2$ with $c=1/\sqrt{\epsilon\mu}$. This article identifies it with the optical metric of the medium: in the static case $g_{\mathrm J}$ is exactly Gordon's metric $g_{\mathrm{J},\imath\jmath}=\delta_{\imath\jmath}+(1-1/n^2)v_{\imath} v_{\jmath}$ with $v$ at rest, the identification being $n=c_0/c$, and and the null cone of the algebra, read in the clock time, is the optical-metric cone of aperture $c=1/n$.

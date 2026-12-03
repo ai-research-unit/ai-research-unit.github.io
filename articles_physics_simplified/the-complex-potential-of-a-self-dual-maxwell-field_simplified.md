@@ -44,6 +44,12 @@ The Coulomb scalar is the first member of the family $G_{ϙ}=ϙ\bar w/(z+r)$, wi
 
 The reduced pair is implied by self-duality in the two-component representative, and it is strictly weaker: the plane-wave superpotential $G=\exp i(2\pi\vec\nu_\Phi\cdot\vec r-\omega h_t)$ with $\omega^2=2\pi\vec\nu_\Phi\cdot2\pi\vec\nu_\Phi$ satisfies the pair exactly, being $\Box_\Phi G=0$ together with an identity, yet the potential built from it does not satisfy duality purity, and the failure is of the order of the field itself — checked at five wave vectors, $|\vec E+i\vec H|$ is between $1.1$ and $1.3$ times $|\vec E|$, and $|\vec E-i\vec H|$ between $0.86$ and $0.96$ times it. This is the linear face of induced nonlinearity: the linear equations of the potential admit far more solutions than the self-dual fields, and what restricts them is a nonlinear condition on the generating function, imposed not for convenience but as the definition of the admissible class.
 
+## What the Article Does Not Claim
+
+- It does not identify the source's bilinear with the corpus's sesquilinear energy density.
+- It does not make the reduced system equivalent to self-duality.
+- It does not contradict the corpus's energy–momentum tensor.
+
 ## Five-Sentence Summary
 
 1. A complex potential produces a complex field, and the homogeneous Maxwell equations are exactly the duality-purity condition $\vec E+i\vec H=0$, three complex conditions on four complex unknowns.

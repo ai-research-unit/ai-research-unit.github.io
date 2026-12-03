@@ -1,0 +1,95 @@
+# __The Free Components: Maxwell, Proca, Dirac and Klein–Gordon (simplified)__
+
+----> <a href="../articles_physics/the-free-components-maxwell-proca-dirac-and-klein-gordon.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+**Claim.** The free layer has four leaves — Maxwell, Proca, Dirac and Klein–Gordon — and each is one block type with
+its own density, equation, propagator and ledger.
+
+## The Load-Bearing Ideas
+
+### 1. Maxwell
+
+$$
+\mathcal L_{\mathrm{Maxwell}}=-\tfrac14F_{\mu\nu}F_{\mu\nu},
+\qquad
+\partial_\mu F_{\mu\nu}=0 .
+$$
+
+One row, zero vertices, zero parameters.
+
+### 2. Proca
+
+$$
+\mathcal L_{\mathrm{Proca}}
+=-\tfrac12W^+_{\mu\nu}W^-_{\mu\nu}+M_W^2W^+_\mu W^-_\mu,
+\qquad
+\partial_\mu F_{\mu\nu}+M_W^2W_\nu=0 .
+$$
+
+Two rows, zero vertices, one parameter.
+
+### 3. Dirac
+
+$$
+\mathcal L_{\mathrm{Dirac}}
+=\bar\psi_e(i\gamma_\mu\partial_\mu-m_e)\psi_e,
+\qquad
+(i\gamma_\mu\partial_\mu-m_e)\psi_e=0 .
+$$
+
+Two rows, zero vertices, one parameter.
+
+### 4. Klein–Gordon
+
+$$
+\mathcal L_{\mathrm{KG}}
+=\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2,
+\qquad
+(\Box-m_h^2)h=0 .
+$$
+
+Two rows, zero vertices, one parameter.
+
+### 5. The case tree
+
+$$
+\text{display}\longrightarrow\text{free layer}\longrightarrow
+\begin{cases}
+\text{Maxwell}\\
+\text{Proca}\\
+\text{Dirac}\\
+\text{Klein–Gordon}
+\end{cases}
+$$
+
+### 6. The ledger
+
+| leaf | rows | parameters |
+|---|---|---|
+| Maxwell | 1 | 0 |
+| Proca | 2 | 1 |
+| Dirac | 2 | 1 |
+| Klein–Gordon | 2 | 1 |
+
+### 7. The consistency
+
+The four leaves' rows and parameters are the free ledger restricted to the leaf. The components are not a separate
+list; they are the free layer's floor.
+
+### 8. The radius
+
+Inside a leaf is its own density; outside are the other three block types. The boundary is the deletion.
+
+## What the Article Does Not Do
+
+It does not add a new density; the four densities are the free density's four block types.
+
+## The Checks
+
+The density check: one term each. The equation check: the variation. The propagator check: the inverse. The ledger
+check: the restricted count. The tree check: the deletion.
+
+## The Bottom Line
+
+Four leaves, four densities, one case tree.

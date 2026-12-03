@@ -40,6 +40,14 @@ The outgoing fundamental solution of the Helmholtz operator is $\mathrm{Sd}_\alp
 
 Translated back, the Cauchy formula is an integral representation of the field whose vector form is the classical Stratton–Chu formula: the Stratton–Chu formula is the Cauchy integral formula for the electromagnetic field. The boundary-value problem is solved by using both components: for the Dirichlet problem the conditions are $Q_{-\alpha}(\vec E_\Gamma+b\vec H_\Gamma)=0$ and $Q_\alpha(\vec E_\Gamma-b\vec H_\Gamma)=0$ on $\Gamma$, with $Q_{\pm\alpha}=I-P_{\pm\alpha}$, and each is a condition on a boundary function of four components rather than three. For the exterior problem the representation is closed by the Silver–Müller radiation condition with $W=\sqrt{\mu/\epsilon}$, and on a charged interface the same kernel gives the familiar jump conditions. What is not claimed: the "better algebraic and analytic properties" are in the source a qualitative claim, and what is verified here is the precise part — $N$ is defined on all pairs where the physical operator needs the solenoidal domain; the correspondence $\ker N\cong\ker(D_3-\alpha)\times\ker(D_3+\alpha)$ is stated for the sourceless system on a domain where the decomposition exists; and nothing here is a new prediction — the observables are those of the classical time-harmonic system.
 
+## What the Article Does Not Claim
+
+- It does not reproduce the source's own matrices.
+- It does not re-prove the source's qualitative claims about the general operator.
+- It does not extend the correspondence to sourced or variable-coefficient systems.
+- It does not make a new prediction.
+- It does not treat the chiral case.
+
 ## Five-Sentence Summary
 
 1. The time-harmonic system reduces to Helmholtz with $\digamma_{\mathrm{hlm}}=i\omega\mu\sigma_*+\omega^2\mu\epsilon$, and the identity $D_3\vec f=-\operatorname{div}\vec f+\operatorname{rot}\vec f$ turns its curls into a first-order quaternionic problem.

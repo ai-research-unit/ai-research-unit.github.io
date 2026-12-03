@@ -39,6 +39,13 @@ The angular power per unit of observer time is $dP/d\Omega=R^2\vec S_a\cdot\vec 
 
 A radiating charge must feel a back-reaction; in the point-particle idealization this is the Abraham–Lorentz–Dirac equation $m\,du_\imath/d\tau=f_{\text{ext}\,\imath}+\frac{ϙ^2}{6\pi\epsilon c^3}(d^2u_\imath/d\tau^2-\frac{u_\imath}{c^2}\sum_\jmath(du_\jmath/d\tau)^2)$, whose bracketed term $K_{\mathrm{rad}\,\imath}$ is orthogonal to the worldline, $\sum_\imath K_{\mathrm{rad}\,\imath}u_\imath=0$, so it does no work in the instantaneous rest frame. Two caveats are stated plainly: the framework does not resolve the equation's pathologies — runaway solutions and pre-acceleration from treating the self-force as a local differential operator — and it does not derive the self-force. A rigorous derivation exists outside the framework, due to A. Gsponer, who defines the retarded field's energy flow and obtains the self-force in closed form, recovering the Abraham–von Laue expression and the Lorentz–Dirac equation; and an independent quaternion route to the same equation was taken by Paul Weiss in 1941. The point charge is an idealisation carrying infinite self-energy, and the limit of a classical extended charge is the boundary that derivation makes precise.
 
+## What the Article Does Not Claim
+
+- It does not re-derive the retarded solution it specializes.
+- It does not resolve the runaway and pre-acceleration pathologies of the Lorentz–Dirac equation.
+- It does not derive the self-force from the biquaternion framework.
+- It does not remove the divergence of the point-charge self-energy.
+
 ## Five-Sentence Summary
 
 1. The retarded potential is one biquaternion, $\frac{\mu ϙ}{4\pi D}\tilde V_\Phi/\gamma$, built from the null retarded separation and the timelike four-velocity.

@@ -44,6 +44,13 @@ For a field with free charge density $\rho$ and current $\vec J$ satisfying Maxw
 
 For the plane wave of the earlier problem the only surviving entries are $T_{00}=W$, $T_{03}=T_{30}=\frac1cS_z=W$ and $T_{33}=-\sigma_{33}=W$, since $\sigma_{33}=-W$ and $\sigma_{11}=\sigma_{22}=0$; so $T_{\imath\jmath}=W\begin{pmatrix}1&0&0&1\\0&0&0&0\\0&0&0&0\\1&0&0&1\end{pmatrix}=\frac{W}{(\omega/c)^2}2\pi\nu_{\Phi,\imath}2\pi\nu_{\Phi,\jmath}$ with $2\pi\nu_{\Phi,\imath}=(\omega/c,0,0,k)$ and $k=\omega/c$. The tensor is manifestly rank one: one nonzero eigenvalue $2W$, along the null direction $\vec\nu_\Phi$, annihilating every vector orthogonal to $k$, and its trace vanishes, $-T_{00}+T_{33}=-W+W=0$. The rank-one character is the energy–momentum expression of the vanishing biquaternion norm: a null field, $\langle\tilde F\rangle_\natural=0$, is $N$-degenerate, a zero divisor, and its energy–momentum tensor collapses to one direction — which is also the case on which the real form's conservation law fails and on which the Hermitian form and the constructed tensor both work.
 
+## What the Article Does Not Claim
+
+- It does not adopt the real four-component form.
+- It does not settle the Abraham–Minkowski question.
+- It does not extend tracelessness, symmetry or conservation to a non-commutative arena.
+- It does not identify the source's classical trace anomaly with the corpus's conformal anomaly.
+
 ## Five-Sentence Summary
 
 1. A biquaternion has eight real dimensions and the tensor has ten components, so each index must be supplied by a unit inserted into a bilinear.

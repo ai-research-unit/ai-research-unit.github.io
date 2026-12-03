@@ -46,6 +46,12 @@ Null fields: $I_1=I_2=0$, so $\vec E\perp\vec B$ and $|\vec E|=c|\vec B|$ at eve
 
 Read as a generator, the field is a bivector — an element of the Lorentz Lie algebra — and its flow $U(t)=\exp(\frac12t\tilde F)$ carries the same pair: with $\vec N=(\sigma+i\omega)\tilde u$, $\tilde u\cdot\tilde u=e_t$ and $\tilde F=i(\sigma+i\omega)\tilde u$, one has $\sigma^2-\omega^2=I_1$, $\sigma\omega=cI_2$ and $\sigma^2+\omega^2=\sqrt{I_1^2+4c^2I_2^2}$, so an electric field boosts at rate $\sigma/c$, a magnetic one rotates at $\omega/c$, a null one is a null rotation, and a generic one is a boost composed with a rotation. Checked over $100$ random fields with $c$ drawn from $[0.6,1.8]$ and $t=0.4,0.9$: the trace of the defining representation agreed with $2\cosh(t\sigma/c)+2\cos(t\omega/c)$ to $3\times10^{-15}$ and $\det\Lambda(t)=1$ held to $8\times10^{-15}$.
 
+## What the Article Does Not Claim
+
+- It does not give the self-dual split as a Lorentz-covariant factorisation.
+- It does not let the invariants determine the field.
+- It does not supply dynamics.
+
 ## Five-Sentence Summary
 
 1. The field strength is a pure-vector biquaternion $\tilde F=i\vec E-c\vec B$, with imaginary electric and real magnetic parts and no scalar part at all.

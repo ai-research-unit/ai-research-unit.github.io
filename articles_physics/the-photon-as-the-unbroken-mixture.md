@@ -219,6 +219,22 @@ The photon is not $B$. The $\mathrm{U}(1)$ boson at the end of the chain is $B$;
 
 Three neutral connections are not three scalars. All three are connections, and the scalar sector's neutral states are a separate object.
 
+## Checks
+
+1. **The counting.** Three neutral fields with two independent vacuum conditions leave $3-2=1$ direction: the photon is the last stabiliser, not a chosen combination.
+2. **The charge vector.** $Q=T_{3L}+T_{3R}+\tfrac12(B-L)=T_{3L}+T_{3R}+\sqrt{\tfrac23}\,T^{15}$ has coefficient vector $d=(1,1,\sqrt{2/3})$ in $(T_{3L},T_{3R},T^{15})$.
+3. **The cross product.** $a_1\times a_2\propto(\sqrt{\tfrac38},\sqrt{\tfrac38},\tfrac12)$, whose ratios with the first entry normalised to one are $(1,1,\tfrac12\sqrt{\tfrac83})=(1,1,\sqrt{\tfrac23})$.
+4. **The numeric value.** $\sqrt{2/3}=0.816497$.
+5. **Neutrality on the first vacuum.** $a_1\cdot d=0+\tfrac12-\sqrt{\tfrac38}\sqrt{\tfrac23}=\tfrac12-\tfrac12=0$.
+6. **Neutrality on the second vacuum.** $a_2\cdot d=-\tfrac12+0+\sqrt{\tfrac38}\sqrt{\tfrac23}=-\tfrac12+\tfrac12=0$.
+7. **The cancellation.** $\sqrt{\tfrac38}\cdot\sqrt{\tfrac23}=\sqrt{\tfrac14}=\tfrac12$ exactly, which is why both neutrality tests close.
+8. **Nullness for every vev.** $\mathcal{M}^2d=\sum_i v_i^2a_i(a_i\cdot d)=0$ identically, for every pair of vevs and every ratio.
+9. **The first vacuum's norm.** $|a_1|^2=\tfrac14+\tfrac38=\tfrac58=0.625$.
+10. **The rank.** Two rank-one terms $v_i^2a_ia_i^{\mathsf T}$ in three dimensions give rank $2$, hence one null direction.
+11. **The two conditions.** $\tfrac12b-\sqrt{\tfrac38}c=0$ and $-\tfrac12a+\sqrt{\tfrac38}c=0$ give $a=b=2\sqrt{\tfrac38}c$, whose ratios are $(1,1,\sqrt{2/3})$.
+12. **The third entry.** $\sqrt{2/3}=\tfrac12\cdot\sqrt{8/3}$: the $\tfrac12$ is the coefficient of $B-L$ in $Q$, the $\sqrt{8/3}$ converts $B-L$ to $T^{15}$ under $\operatorname{tr}(T^{15})^2=\tfrac12$.
+13. **The field strength.** Linear combination with constant coefficients gives $F_{\imath\jmath}=\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}$ with no extra term, so $F=\mathrm{d}A$ and the category's bivector construction applies verbatim.
+
 ## Summary
 
 **The statement.** The photon's direction in the neutral space is $d=(1,1,\sqrt{2/3})$ in $(T_{3L},T_{3R},T^{15})$, forced by two vacuum conditions in a three-dimensional neutral space.
