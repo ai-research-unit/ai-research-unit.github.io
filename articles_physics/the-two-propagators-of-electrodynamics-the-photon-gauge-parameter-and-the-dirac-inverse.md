@@ -177,7 +177,7 @@ what excludes the counterexample.
 $\epsilon_\mu\mapsto\epsilon_\mu+\lambda k_\mu$, and the amplitude is invariant only if $k_\mu\mathcal{M}_\mu=0$; a
 longitudinal polarisation then decouples. The cancellation is diagram by diagram once the identity is used, and not a
 cancellation between diagrams — a distinction that matters when a subset of diagrams is computed.
-[The Propagator Table and the Gauge Parameter](the-propagator-table-and-the-gauge-parameter-what-an-amplitude-may-depend-on.html)
+[The Propagator Table and the Gauge Parameter](the-two-propagators-of-electrodynamics-the-photon-gauge-parameter-and-the-dirac-inverse.html)
 states the two-step proof and the polynomial argument in $(\xi-1)$.
 
 ## The Dirac Propagator
@@ -346,8 +346,8 @@ theory is exact at the order it is written.
 - [The Klein–Gordon Propagator and Its Green's Functions](the-klein-gordon-propagator-and-its-greens-functions-in-biquaternionic-form.html). The scalar's.
 - [The Chain of Electrodynamics](the-chain-of-electrodynamics-the-propagators-the-generating-functional-and-the-cross-section.html). Where the two lines sit.
 - [The QED Feynman Rules](the-qed-feynman-rules-two-propagators-the-vertex-and-the-tree-amplitudes.html). The rules that use them.
-- [The Propagator Table and the Gauge Parameter](the-propagator-table-and-the-gauge-parameter-what-an-amplitude-may-depend-on.html). The cancellation theorem in full.
-- [The Vacuum Polarisation](vacuum-polarisation-for-one-abelian-charge.html). The photon's dressing.
+- [The Propagator Table and the Gauge Parameter](the-two-propagators-of-electrodynamics-the-photon-gauge-parameter-and-the-dirac-inverse.html). The cancellation theorem in full.
+- [The Vacuum Polarisation](the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running.html). The photon's dressing.
 - [The Vector Ward Identity](the-vector-ward-identity-and-why-the-charge-is-not-renormalised.html). Why $\xi$ cancels.
-- [Canonical Quantisation of the Maxwell Field](canonical-quantization-of-the-biquaternion-maxwell-field.html). The modes behind the propagator.
+- [Canonical Quantisation of the Maxwell Field](the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html). The modes behind the propagator.
 - [The Hamiltonian and the Constraints](the-hamiltonian-and-the-constraints-of-electrodynamics-gauss-law-as-a-first-class-constraint.html). The gauge zero mode's origin.

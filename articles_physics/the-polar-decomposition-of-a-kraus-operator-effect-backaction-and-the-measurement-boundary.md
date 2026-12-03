@@ -428,7 +428,7 @@ The channel-level statement is the correction that the polar programme makes to 
 - [POVMs and the Positive Cone in Biquaternionic Form](povms-and-the-positive-cone-in-biquaternionic-form.html), for effects, the effect body, and the Born rule.
 - [The Measurement Problem in Algebraic Form](decoherence-as-idempotent-projection.html), for the selection problem and the $*$-unitary-versus-idempotent acting element.
 - [Decoherence as Idempotent Projection](decoherence-as-idempotent-projection.html), for the dephasing channel and the pointer basis.
-- [Quantum Physics in Biquaternionic Form](quantum-physics-in-biquaternionic-form.html), for the state space and the measurement update.
+- [Quantum Physics in Biquaternionic Form](states-observables-and-the-born-weight.html), for the state space and the measurement update.
 - [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), for the trace reading of the Born weight.
 - K. Kraus, *States, Effects, and Operations* (Springer, 1983), for the original formulation of completely positive maps and instruments.
 - [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html), for the input-free operator-to-state map and the purity table that the three outcome strata follow.

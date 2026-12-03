@@ -197,5 +197,5 @@ The three findings. The contact is an exact Gaussian elimination followed by a m
 - [The Weak Force in Biquaternionic Form](the-weak-force-in-biquaternionic-form.html) — the parent: the contact, the rates, the pion-to-lepton ratio.
 - [The Lagrangian and the W and Z Bosons](the-lagrangian-and-the-w-and-z-bosons.html) — the action the eliminated field belongs to.
 - [The Lagrangian and the Electroweak Theory](the-lagrangian-and-the-electroweak-theory.html) — the charged and neutral currents in one action.
-- [Møller Scattering in Biquaternionic Form](moller-scattering-in-biquaternionic-form.html) — the neutral-current counterpart of the elimination.
+- [Møller Scattering in Biquaternionic Form](the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation.html) — the neutral-current counterpart of the elimination.
 - [Anomalies and Anomaly Cancellation: Four Conditions Become None](anomalies-and-anomaly-cancellation.html) — the divergence of the axial current this action fixing conditions.

@@ -248,6 +248,20 @@ The minimal-idempotent interpretation is not a diminution of the field vacuum. I
 fields of definite value are the ones that sit on it with a density that never vanishes — is [The Domain of the Polar Decomposition: Invertible Elements and the Zero-Divisor Cone](the-domain-of-the-polar-decomposition-invertible-elements-and-the-zero-divisor-cone.html), in
 the fluid-physics block.
 
+## The Zero-Point Sum, and Why Its Coefficient Is $2$ and Not $4$
+
+**The vacuum's energy is the place where the metric's signature becomes a number, and the number is not the one a naive count gives.** Expanding the free potential in the four covariant polarisations and normal-ordering, the constant discarded per mode is $\sum_r\sigma_{\mathrm{met},r}\,\tfrac12 hf_{\mathrm{frq},k}$, and
+
+$$
+\sum_{r=0}^{3}\sigma_{\mathrm{met},r}=-1+1+1+1=2 ,
+$$
+
+so the zero-point contribution is $hf_{\mathrm{frq},k}$ per mode and not $2hf_{\mathrm{frq},k}$. **The four polarisations do not contribute four half-quanta: the negative-metric one cancels one of the positive ones**, and the coefficient $2$ is the signature's trace.
+
+**What that buys is the Casimir subtraction, stated as a statement about type.** The zero-point sum diverges, and the divergence is a **central scalar**: it is the trace part, the same in every frame and independent of the separation of any two boundaries. **A force is a derivative with respect to separation, so a central constant cannot contribute to it** — which is why the parallel-plate force is finite and why the subtraction that makes it finite is a subtraction in the central direction rather than a cancellation of two large numbers that happen to be equal.
+
+**And the framework's reading of the subtraction.** Normal ordering discards the constant, and the article's earlier sections say what that act is: the vacuum is not an element of the algebra but a state in a module, so the constant it contributes is a *c-number* attached to the state and not an operator in the algebra. **Discarding it is therefore not throwing away physics; it is choosing not to count a property of the state among the properties of the field** — and the Casimir force is the part that survives because it depends on the state's *boundaries* and not on the state's norm.
+
 ## Summary
 
 For a single fermionic mode the vacuum of the biquaternion framework is a concrete algebra element: the Hermitian, idempotent, normalised, **minimal** idempotent
@@ -295,4 +309,4 @@ For a field the vacuum is a state in a module and not an element of the algebra:
 - F. R. Gantmacher, *The Theory of Matrices*, Vol. I (Chelsea, 1959), for the rank classification of projectors and the determinant as a rank test.
 - P. Lounesto, *Clifford Algebras and Spinors* (Cambridge, 2001), for the matrix representation of biquaternions, idempotents, and the fundamental module.
 - J. C. Várilly and J. M. Gracia-Bondía, "Connes' noncommutative differential geometry and the standard model," *Journal of Geometry and Physics* **12** (1993) 223–301, for minimal left ideals as fermion modules in the algebraic interpretation of particle multiplets.
-- Companion articles: [Fock Space and Creation/Annihilation Operators in Biquaternionic Form](fock-space-and-creation-annihilation-operators-in-biquaternionic-form.html), for the single-mode ladder, the number operator, and the fermion-parity grading; [The Hermitian GNS Construction in the Biquaternion Framework](the-hermitian-gns-construction-in-the-biquaternion-framework.html), for the reconstruction that the pure state's minimality makes irreducible; [The Vacuum State and the Casimir Effect in Biquaternionic Form](the-vacuum-state-and-the-casimir-effect-in-biquaternionic-form.html), for the field vacuum as a module state and the absence of a bosonic ladder; [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), for the state space, the Hermitian pairing, and the Bloch ball.
+- Companion articles: [Fock Space and Creation/Annihilation Operators in Biquaternionic Form](fock-space-and-creation-annihilation-operators-in-biquaternionic-form.html), for the single-mode ladder, the number operator, and the fermion-parity grading; [The Hermitian GNS Construction in the Biquaternion Framework](the-hermitian-gns-construction-in-the-biquaternion-framework.html), for the reconstruction that the pure state's minimality makes irreducible; §*The Zero-Point Sum, and Why Its Coefficient Is $2$ and Not $4$* above, for the field vacuum as a module state and the absence of a bosonic ladder; [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), for the state space, the Hermitian pairing, and the Bloch ball.

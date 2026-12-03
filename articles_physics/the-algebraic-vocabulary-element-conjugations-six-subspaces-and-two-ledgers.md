@@ -354,6 +354,18 @@ The first four rows are one representative for each block and the fifth is a com
 
 The boundary. An intersection is a subspace and not a collection of physical objects. A shared time is one direction and not one clock reading: the two sectors carry different coordinates on the central plane, $h_t$ and $i r'_t$, and the shared block says only that both descriptions use that axis.
 
+## What Is Posited, and What Follows
+
+**The claim.** The framework posits **two** things — the quaternion algebra and its complexification — and derives the rest: the conjugations, the sector split, the reduction functional and the norm. Stating which is which is not bookkeeping: every "the framework requires" argument is an argument about the base, and an object that is derived cannot be used as independent evidence.
+
+**The criterion.** Relative to a fixed base $\mathcal{S}$, an object $X$ is **derived** when a construction from $\mathcal{S}$ produces it and every structure-preserving bijection of $\mathcal{S}$ fixes it — *rigidly derived* if the construction is unique, *derived up to presentation* if it is determined only up to such a bijection. $X$ is **fundamental** when two structures satisfying $\mathcal{S}$ agree on everything derived and disagree on $X$. A **presentation** is a choice — a basis, a sign, a normalisation — moved by a symmetry of the base and fixed by no construction.
+
+**The base.** (B1) the real algebra $\mathbb{H}$ with its multiplication and its standard involution ${}^{\natural}$, which is intrinsic to $\mathbb{H}$ and not an extra posit; (B2) a central element $i$ with $i^{2}=-e_t$, equivalently $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$. Nothing else.
+
+**What follows.** ${}^{\natural}$ is rigidly derived from $\mathbb{H}$; $\bar{\cdot}$ is derived from the complexification; ${}^{*}={}^{\natural}\circ\bar{\cdot}$ and ${}^{\flat}=-{}^{*}$ are derived, the latter up to sign, which is the one presentation left in the conjugation table. The sector split $\mathbb{B}=\mathbb{B}_{\Psi}\oplus\mathbb{B}_{\Phi}$ is the eigenspace split of a derived involution and so is derived. The norm $\tilde Q\tilde Q^{\natural}$ and the scalar functional $2\,\mathrm{Sc}$ are rigidly derived. The scalar imaginary $i$ is derived only **up to sign** — the two signs are the presentation that the complexification cannot remove.
+
+**Why it matters here.** Two of this article's results become sharper. First, the four conjugations are not four independent structures: two are posited and two follow, so a disagreement among them is a disagreement inside one construction. Second, the sector split cannot be used to *explain* the two-sector structure of the physics, because it is not independent of the algebra: it is the algebra's own involution read on its eigenspaces. What is fundamental is small, and what is derived is most of what the corpus argues with.
+
 ## The Limits
 
 The entry reads the linear structure and the two operations. It does not read the product's full table, the spectrum, the norms beyond their definitions, the topology or the analysis. Each belongs to a later entry, and each entry that uses a result from this one links back to it.

@@ -38,7 +38,7 @@ The moment is not a density. The band's $\vec\mu$ is the moment of one current d
 
 The precession is not a continuity equation. The Larmor equation is an ordinary differential equation for a vector attached to a trajectory; it has no divergence, no flux and no spatial argument. A fluid equation is a partial differential equation for a field, and the band has neither the field nor the equation.
 
-The $g$-factor is the band's one sharp number. [The classical origin of $g=2$](the-classical-origin-of-g-2-in-biquaternionic-form.html) derives the value for the intrinsic carrier, and [the Einstein–de Haas and Barnett effects](the-einstein-de-haas-and-barnett-effects-in-biquaternionic-form.html) relate the moment's change to a mechanical rotation. Those are the band's results, and they are results about a body and not about a continuum.
+The $g$-factor is the band's one sharp number. [The classical origin of $g=2$](larmor-precession-and-the-classical-magnetic-moment-in-biquaternionic-form.html) derives the value for the intrinsic carrier, and [the Einstein–de Haas and Barnett effects](the-einstein-de-haas-and-barnett-effects-in-biquaternionic-form.html) relate the moment's change to a mechanical rotation. Those are the band's results, and they are results about a body and not about a continuum.
 
 ## Why a Continuum Is Not Written
 
@@ -116,5 +116,5 @@ The count of two states is exact and it is not a fluid equation. The band's flui
 
 - [Larmor Precession and the Classical Magnetic Moment](larmor-precession-and-the-classical-magnetic-moment-in-biquaternionic-form.html). The moment and its precession.
 - [The Einstein–de Haas and Barnett Effects](the-einstein-de-haas-and-barnett-effects-in-biquaternionic-form.html). The coupled moment-and-rotor solution.
-- [The Classical Origin of $g=2$](the-classical-origin-of-g-2-in-biquaternionic-form.html). The band's sharp number.
+- [The Classical Origin of $g=2$](larmor-precession-and-the-classical-magnetic-moment-in-biquaternionic-form.html). The band's sharp number.
 - [The Galilean Spin-Half Thermodynamics](the-galilean-spin-half-thermodynamics-the-intrinsic-moment-and-the-only-thermal-law-the-band-owns.html). The thermal slot that inherits this absence.

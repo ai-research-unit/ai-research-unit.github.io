@@ -72,6 +72,10 @@ With $\psi=\sqrt{n}\,U$, $U=e^{2\pi i\varsigma/h}$ in the abelian case, the char
 
 The phase and number are conjugate, $[\varsigma(\vec x),n(\vec y)]=i(h/2\pi)\delta^3(\vec x-\vec y)$, and integrating against the charge gives $[Q,\varsigma(\vec y)]=-iϙ$, so the charge shifts the phase by $ϙ$. The density's commutator with the current follows from the same bracket, $[n(\vec x),j_k(\vec y)]=n(\vec y)\partial^{y}_k[n(\vec x),\varsigma(\vec y)]/m$, a total derivative of a delta that integrates to zero — the abelian algebra reproduced by the chart. With $n=8.5\times10^{28}\ \mathrm{m^{-3}}$ and $v=1\ \mathrm{mm\,s^{-1}}$, $j=ϙ nv=1.36\times10^{7}\ \mathrm{A\,m^{-2}}$; with the phase frozen $\vec j=-(ϙ^2n/m)\vec A$, so $\nabla^2\vec B=(ϙ^2n/m)\vec B$ and $\lambda=c/\omega_p=1.8\times10^{-8}\ \mathrm{m}$.
 
+### 8. Zitterbewegung, and what the sector split does not explain
+
+The trembling is the interference of the $\pm$-frequency branches: angular frequency $2mc^{2}/\hbar\approx2.47\times10^{20}$ s$^{-1}$ and amplitude $\hbar/(2mc)\approx1.93\times10^{-13}$ m for the electron. The frequency is twice the rest-energy phase's rate because the trembling phase is the **square** of the evolution phase. The spin term of the Gordon split is the current this trembling contributes. What fails is the identification of the $\pm$-energy parts with the two sectors: the energy sign comes from a right-multiplication and the sector from a conjugation, so they cut the space differently. A relation of scale and phase survives; an identity does not.
+
 ## What the Article Does Not Claim
 
 - It does not construct the non-abelian algebra, where structure constants make the charges non-commuting.

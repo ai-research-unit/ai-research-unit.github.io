@@ -13,7 +13,7 @@ The finding is stated at the outset, in the shape the parents use.
 
 - **What the algebra supplies.** The exact calculus. Complete positivity, the Kraus form, the Choi rank, Stinespring dilation, the partial trace over a factor of $\mathbb{B}^{\otimes N}$, and the monotonicity of relative entropy are all established in the corpus, and every one of them is used below without re-derivation. The step is a map of a shape the corpus already writes: a reduction followed by a unitary.
 - **What it does not supply, and what is therefore imported.** The interacting fixed point. The statement that a fixed point's step is an isometry is a theorem about a theory with a scale-invariant vacuum, and the corpus has no action, so no such vacuum. The theorem is quoted from the source and checked here only on the finite chain, where the objects are the corpus's own.
-- **The gap, left visible.** The construction is exact on a finite chain of modes and stops there. In the continuum the reduction the article is built on does not exist, because a local algebra of a quantum field theory is a type III factor, which carries no trace and no density matrix — the corpus says so itself, in [the relative-entropy article](relative-entropy-and-the-biquaternion-framework.html). What survives the continuum is relative entropy, and that is the second half of the article.
+- **The gap, left visible.** The construction is exact on a finite chain of modes and stops there. In the continuum the reduction the article is built on does not exist, because a local algebra of a quantum field theory is a type III factor, which carries no trace and no density matrix — the corpus says so itself, in [the relative-entropy article](the-modular-hamiltonian-and-the-first-law-of-entanglement-in-biquaternionic-form.html). What survives the continuum is relative entropy, and that is the second half of the article.
 
 The article proceeds as follows. The two kinds of coarse-graining are separated and tabulated. The step is written as a completely positive map and its four properties established. The second law of the corpus is shown not to apply, with two states that settle the matter in opposite directions. The monotone that does apply is stated, and the fixed-point theorem is derived from purity preservation rather than quoted as a formula. The boundary of the construction is then located at the type III algebra, and the thermal failure is stated as the open end.
 
@@ -29,7 +29,7 @@ $$
 \mathrm{Tr}_{>m}\big(\mathrm{I}^{\otimes N}\big) = 2^{N-m}\,\mathrm{I}^{\otimes m},
 $$
 
-normalised so that $\mathrm{Tr}$ is $2\,\mathrm{Sc}$ on one factor. This is the map of [the area-law article](the-area-law-of-entanglement-entropy-in-biquaternionic-form.html) and of [the entanglement exercise](exercise-entanglement-entropy-and-the-partial-trace.html).
+normalised so that $\mathrm{Tr}$ is $2\,\mathrm{Sc}$ on one factor. This is the map of [the area-law article](the-informational-sector-composition-entanglement-and-entropy.html) and of [the entanglement exercise](exercise-entanglement-entropy-and-the-partial-trace.html).
 
 **The two differ in three of the four defining properties**, and the differences are not technical.
 
@@ -86,6 +86,18 @@ The first row is the one every reader expects: the discarded mode was carrying t
 
 **The moral is a scoping and not a defect.** The two laws are about different forgettings. A conditional expectation forgets a distinction inside a description one has chosen to keep; it cannot lose that description's information, because it never loses the description. A reduction forgets the description itself, and with it the account of where the information went. The corpus proved the first law; this article is about the second map, and the second law for it is not an inequality in entropy.
 
+## Strong Subadditivity Survives Because Relative Entropy Does
+
+**Strong subadditivity is a theorem about the relative entropy, not about the entropy.** For a tripartite state,
+
+$$
+S(\rho_{AB})+S(\rho_{BC})\ \ge\ S(\rho_{B})+S(\rho_{ABC}),
+$$
+
+and the standard proof derives it from monotonicity of $D(\rho\|\sigma)$ under a completely positive map. **The corpus's entropy is not monotone in scale; the relative entropy is.** So the inequality survives the coarse-graining step even though the second law of the corpus does not, and the two failures are independent.
+
+**This is why the informational sector can carry a non-monotone entropy and still obey the strongest known constraint on correlations.** A non-monotone entropy rules out a thermodynamic reading of the scale flow; it does not license a violation of subadditivity, and the distinction is the one that keeps the sector consistent. **The surviving monotone is also the sharper tool**: monotonicity of the relative entropy gives the data-processing inequality for every channel at once, which a monotone entropy alone would not.
+
 ## The Monotone That Survives: Relative Entropy
 
 **The data-processing inequality.** For a completely positive trace-preserving map and any two states,
@@ -94,7 +106,7 @@ $$
 \mathcal{S}\!\left(\tilde{Ϛ}\big\|\tilde{σ}\right) \;\ge\; \mathcal{S}\!\left(Ξ(\tilde{Ϛ})\big\|Ξ(\tilde{σ})\right),
 $$
 
-the statement that no physical process can make two states more distinguishable. It needs no unitality and no idempotency. It holds for the reduction, for the step, and for every channel in the corpus, and it is the content of [the relative-entropy article](relative-entropy-and-the-biquaternion-framework.html).
+the statement that no physical process can make two states more distinguishable. It needs no unitality and no idempotency. It holds for the reduction, for the step, and for every channel in the corpus, and it is the content of [the relative-entropy article](the-modular-hamiltonian-and-the-first-law-of-entanglement-in-biquaternionic-form.html).
 
 **This is the second law along the scale, and it is a statement about a pair.** The entropy of a single state is not monotone under the step, as the two rows above show; the *relative* entropy of a state against a reference state is. The reference is the physical input that the naive statement omits. In the Wilsonian setting the reference is the fixed point, or the vacuum, or the state the flow is approaching, and the monotonicity says that the flow cannot make the state more distinguishable from it as the scale is lowered. That is a statement an experiment could in principle test, and it is the only monotone statement available.
 
@@ -208,4 +220,4 @@ Two boundaries are left visible. The construction is exact on a finite chain and
 - D. Petz, "Monotonicity of quantum relative entropy revisited," *Reviews in Mathematical Physics* **15** (2003) 79–91, for the precise statement of the monotone used above.
 - E. Witten, "Notes on some entanglement properties of quantum field theory," *Reviews of Modern Physics* **90** (2018) 045003, for the type III obstruction to a subsystem entropy in the continuum and for relative entropy as the replacement.
 - R. Haag, *Local Quantum Physics* (Springer, 1996), for the local algebras and the absence of a trace.
-- Companion articles: [Coarse-Graining and the Biquaternion Entropy Functional](coarse-graining-and-the-biquaternion-entropy-functional.html); [Quantum Channels and the Reversible/Irreversible Dichotomy](quantum-channels-and-the-reversible-irreversible-dichotomy.html); [Covariant Qubit Channels](covariant-qubit-channels.html); [Relative Entropy and the Biquaternion Framework](relative-entropy-and-the-biquaternion-framework.html); [The Area Law of Entanglement Entropy in Biquaternionic Form](the-area-law-of-entanglement-entropy-in-biquaternionic-form.html); [The Renormalization Group in Biquaternionic Form](the-renormalization-group-in-biquaternionic-form.html); [The KMS Condition and the Biquaternion Framework](the-kms-condition-and-the-biquaternion-framework.html).
+- Companion articles: [Coarse-Graining and the Biquaternion Entropy Functional](coarse-graining-and-the-biquaternion-entropy-functional.html); [Quantum Channels and the Reversible/Irreversible Dichotomy](quantum-channels-and-the-reversible-irreversible-dichotomy.html); [Covariant Qubit Channels](covariant-qubit-channels.html); [Relative Entropy and the Biquaternion Framework](the-modular-hamiltonian-and-the-first-law-of-entanglement-in-biquaternionic-form.html); [The Area Law of Entanglement Entropy in Biquaternionic Form](the-informational-sector-composition-entanglement-and-entropy.html); [The Renormalization Group in Biquaternionic Form](the-renormalization-group-in-biquaternionic-form.html); [The KMS Condition and the Biquaternion Framework](the-kms-condition-and-the-biquaternion-framework.html).

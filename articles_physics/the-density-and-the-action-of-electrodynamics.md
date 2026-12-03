@@ -53,7 +53,7 @@ does, which is why the massive theory has no separate chiral conservation law an
 **The scalar line.** The three scalar structures have the coefficients $1$, $-m_0^2$ and $-\varpi_{\mathrm{cpl}}/4$,
 the first fixed by the normalisation of $\Xi$. The line is optional. When it is present the scalar carries the same
 charge as the fermions in the derivative and adds a second vertex, the seagull, which
-[Scalar Electrodynamics at Tree Level](scalar-electrodynamics-at-tree-level-the-seagull-and-the-charge-sign.html)
+[Scalar Electrodynamics at Tree Level](the-qed-feynman-rules-two-propagators-the-vertex-and-the-tree-amplitudes.html)
 computes with its sign.
 
 **What is not in the density.** No $A_\mu A_\mu$, no $F^{3}$, no $F^{4}$, no four-fermion term, no magnetic-moment
@@ -226,7 +226,7 @@ mismatch at order $ϙ^{2}$.
 
 **The theorem, in one line.** Minimal coupling is the unique local coupling of a Dirac field to an abelian connection,
 and the constant it introduces is the charge that appears in the shift of the connection. The derivation is
-[The Minimal Coupling of the Biquaternion Dirac Field](the-minimal-coupling-of-the-biquaternion-dirac-field-to-electromagnetism.html)'s,
+[The Minimal Coupling of the Biquaternion Dirac Field](the-minimal-coupling-in-biquaternionic-form.html)'s,
 and it is repeated here only to fix the sign convention: this article uses
 $A\mapsto A-\frac{h}{2\pi ϙ}\partial\Lambda$ with $D=\partial+\frac{2\pi iϙ}{h}A$, and the pair is kept together.
 
@@ -334,10 +334,10 @@ number is the whole of the interaction.
 ## Further Reading
 
 - [The Complete Action of Electrodynamics](the-complete-action-of-electrodynamics-the-integral-of-the-density.html). The integral, the boundary and the dimension.
-- [The Minimal Coupling of the Biquaternion Dirac Field](the-minimal-coupling-of-the-biquaternion-dirac-field-to-electromagnetism.html). The derivation of the one derivative.
+- [The Minimal Coupling of the Biquaternion Dirac Field](the-minimal-coupling-in-biquaternionic-form.html). The derivation of the one derivative.
 - [The Noether Current and the Traceless Stress Tensor](the-noether-current-and-the-traceless-stress-tensor-of-electrodynamics.html). Where the current and the stress come from.
 - [The Hamiltonian and the Constraints](the-hamiltonian-and-the-constraints-of-electrodynamics-gauss-law-as-a-first-class-constraint.html). The same density read as a constrained system.
-- [The Lagrangian and Quantum Electrodynamics](the-lagrangian-and-quantum-electrodynamics.html). The same action written in the algebra.
-- [Scalar Electrodynamics at Tree Level](scalar-electrodynamics-at-tree-level-the-seagull-and-the-charge-sign.html). The optional line and its seagull.
+- [The Lagrangian and Quantum Electrodynamics](the-lagrangian-and-the-electroweak-theory.html). The same action written in the algebra.
+- [Scalar Electrodynamics at Tree Level](the-qed-feynman-rules-two-propagators-the-vertex-and-the-tree-amplitudes.html). The optional line and its seagull.
 - [The Fields and Admissible Terms of Electrodynamics](the-fields-and-admissible-terms-of-electrodynamics.html). The list this density writes.
 - [De-Gauging](the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html). Why $e=0$ is a deletion and not a limit.

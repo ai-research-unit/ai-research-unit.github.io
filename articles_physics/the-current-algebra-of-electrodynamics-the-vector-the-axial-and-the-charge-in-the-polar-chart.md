@@ -266,6 +266,20 @@ same numbers give the London scale: with the phase frozen, $\vec j=-(ϙ^{2}n/m)\
 $\nabla^{2}\vec B=(ϙ^{2}n/m)\vec B$ and the penetration depth is $\lambda=c/\omega_p=1.8\times10^{-8}\ \mathrm{m}$
 at this density.
 
+## Zitterbewegung, and the Two Frequencies
+
+**The claim.** The trembling motion is the interference of the positive- and negative-frequency branches, its frequency is twice the rest-energy phase's rate, and the algebra's sector split does **not** explain it.
+
+**The standard picture.** The velocity operator has eigenvalues $\pm c$, so a Dirac particle has no sharp velocity; a wave packet built from both branches has a mean position carrying a rapid oscillation. For a particle at rest the angular frequency is $2c\,2\pi\nu_m=2mc^{2}/\hbar\approx2.47\times10^{20}$ s$^{-1}$ for the electron, and the amplitude is $\hbar/(2mc)=1/(4\pi\nu_m)\approx1.93\times10^{-13}$ m.
+
+**Why the frequency doubles.** With $\theta_{\mathrm{rst}}=r'_t\,2\pi\nu_m$ the free-evolution phase is $\exp(-i\theta_{\mathrm{rst}})=\cos\theta_{\mathrm{rst}}\,e_t-\sin\theta_{\mathrm{rst}}\,(ie_t)$. The trembling phase is the **square** of that phase, since it is an interference of a branch with its conjugate, so its frequency is twice the sector-rotation frequency. The relation is one of scale and phase, not of identity: the mass sets both rates.
+
+**What the Gordon split says about it.** The spin term of the Gordon decomposition — the divergence of $\bar\psi\sigma^{\mu\nu}\psi$ — is the current the trembling contributes; the convection term is the mean motion. The split of the current into mean and spin parts and the split of the position into mean and trembling part are the same separation read at two levels, which is why the spin term is the place the trembling is visible in an observable.
+
+**What does not survive.** The tempting identification $\pm$-energy parts $=$ the two sectors $\mathbb{B}_{\Phi}/\mathbb{B}_{\Psi}$ is **false**. The energy sign is fixed by a map that multiplies on the right; the sector is fixed by a conjugation of the value. The two decompositions cut the same space along different planes, and the interference is between energy branches, which are not the sectors. So the split does no work beyond relabelling the Hermitian decomposition *here*, and this is a place where the framework's structure is present without being explanatory.
+
+**What survives.** A relation of scale and phase: the mass term and the two sectors are simultaneously visible, the trembling frequency is twice the sector rotation, and the amplitude is the Compton wavelength over $4\pi$. That is a legitimate point of contact between the Dirac solutions and the sector decomposition, and it is not an identity.
+
 ## What It Does Not Do
 
 It does not give the non-abelian algebra, where the structure constants make the charges non-commuting and the
@@ -326,7 +340,7 @@ is one.
 ## Further Reading
 
 - [Current Algebra](the-current-algebra.html). The general construction.
-- [The Gordon Decomposition of the Dirac Current](the-gordon-decomposition-of-the-dirac-current-in-biquaternionic-form.html). The algebra's currents in the corpus's form.
+- [The Gordon Decomposition of the Dirac Current](the-current-algebra-of-electrodynamics-the-vector-the-axial-and-the-charge-in-the-polar-chart.html). The algebra's currents in the corpus's form.
 - [The Vector Ward Identity](the-vector-ward-identity-and-why-the-charge-is-not-renormalised.html). The identity the algebra encodes.
 - [The Gauge Identity and the Axioms](the-gauge-identity-the-anomaly-and-the-axioms-of-electrodynamics.html). The anomaly beside the algebra.
 - [The Electrodynamic Fluid](the-electrodynamic-fluid-three-charts-and-the-multi-fluid-rule.html). The polar chart in full.

@@ -337,6 +337,6 @@ One gap is left visible and is not closed. The framework's scalar lies in the ce
 - [Four-Vectors and the Interval](four-vectors-and-the-interval.html) — the sector's basis, its four-vectors, and the imaginary-scalar/real-vector structure of the connection.
 - [States, Observables and the Born Weight](states-observables-and-the-born-weight.html) — the Hermitian sector and the pairing formula.
 - [Maxwell's Equations in the Biquaternionic Formulation](maxwells-equations-in-the-biquaternionic-formulation.html) — the abelian potential and field strength that the connection mass modifies.
-- [The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism](the-minimal-coupling-of-the-biquaternion-dirac-field-to-electromagnetism.html) — the left/right matter-representation question that the non-abelian scalar inherits.
-- [Canonical Quantization of the Biquaternion Maxwell Field](canonical-quantization-of-the-biquaternion-maxwell-field.html) — the framework's inability to fix the representative, which the unitary fixing condition here chooses rather than derives.
+- [The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism](the-minimal-coupling-in-biquaternionic-form.html) — the left/right matter-representation question that the non-abelian scalar inherits.
+- [Canonical Quantization of the Biquaternion Maxwell Field](the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html) — the framework's inability to fix the representative, which the unitary fixing condition here chooses rather than derives.
 - [Conventions in the Biquaternion Universe](algebra-and-element-conventions.html) — the multiplication rule, the conjugations, and the centre used throughout.

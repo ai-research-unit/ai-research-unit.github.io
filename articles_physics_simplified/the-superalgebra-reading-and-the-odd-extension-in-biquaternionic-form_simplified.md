@@ -79,6 +79,10 @@ $$
 
 every supercharge is a $\mathbb{B}$-multiple of $u$, and the odd slot carries the Hermitian form $\langle su,tu\rangle_{*}=-q(u)\langle s,t\rangle_{*}$ with $\langle s,tu\rangle_{*}=0$ — the elementwise identity without the scalar part being false, since a vector need not commute with an even element. The factor $-q(u)$ is $+1$ for a spacelike odd unit ($q(u)=-1$) and $-1$ for a timelike one ($q(u)=+1$), a property of the chosen unit and not of the superalgebra. Two independent copies of the algebra would have no bracket $\{\cdot,\cdot\}\to\mathbb{B}$ between them, no grading and no adjoint pairing, so they would not be a superalgebra; the single graded algebra $A=\mathbb{B}\oplus\mathbb{B}u$ has all of them, and $\mathbb{B}$ is its even part.
 
+### 6. Supersymmetric quantum mechanics, beyond the superalgebra
+
+The superalgebra gives the grading and the supercharge; supersymmetric quantum mechanics gives three further statements. The Hamiltonian factorises, $H_+=A^{\dagger}A$ and $H_-=AA^{\dagger}$, so the two sectors' spectra agree above zero. The partner potentials are $V_\pm=W^{2}\mp W'$ with $W$ the superpotential, and they are the two values of one Hermitian element. A zero mode exists exactly when $A\psi=0$ is normalisable — the criterion for unbroken supersymmetry — and the imbalance of zero modes, $\mathrm{Tr}(-1)^{F}$, is the Witten index, invariant under gap-preserving deformations. In the framework the chiral pair *is* the factorisation, the mass is the superpotential, and the Dirac oscillator is the solvable realisation; the index's dynamics is imported, not supplied.
+
 ## What the Article Does Not Claim
 
 - It does not claim the biquaternion algebra is a superalgebra by itself: the parity of the ambient algebra puts all of $\mathbb{B}$ in the even part, and the odd slot or an explicit further grading is needed. The $L/R$ subscript takes two values but labels a part of an element in a declared frame and is not a second grading.

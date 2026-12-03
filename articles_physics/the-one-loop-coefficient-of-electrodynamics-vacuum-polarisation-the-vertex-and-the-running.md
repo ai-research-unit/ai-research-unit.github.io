@@ -246,7 +246,7 @@ $$
 
 which is the $\beta$ function integrated at one loop. The coefficient $\frac{2\alpha_0}{3\pi}$ is the same
 $\frac{\alpha}{3\pi}$ of the polarisation, read at the scale instead of at the momentum. [The Running of the Charge](the-running-of-the-charge-the-thresholds-and-the-piecewise-coupling.html)
-integrates it across the thresholds; [The Vacuum Polarisation for One Abelian Charge](vacuum-polarisation-for-one-abelian-charge.html)
+integrates it across the thresholds; [The Vacuum Polarisation for One Abelian Charge](the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running.html)
 carries the diagram.
 
 **One species, worked.** For the electron alone and $\mu_0=m_e$, the logarithm to $m_Z$ is
@@ -314,7 +314,7 @@ as outside.
 
 ## Further Reading
 
-- [The Vacuum Polarisation for One Abelian Charge](vacuum-polarisation-for-one-abelian-charge.html). The bubble in full.
+- [The Vacuum Polarisation for One Abelian Charge](the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running.html). The bubble in full.
 - [What the One-Loop Coefficient Is For](what-the-one-loop-coefficient-is-for-in-electrodynamics.html). The polarisation's atomic effect, in the three-term bookkeeping that keeps the Uehling term's sign and size straight.
 - §*The Sectors of the Three Structures: Why the Charge's Correction Is Absorbed and the Moment's Is Not*, above. The triangle's finite part, and which sector carries it.
 - [The Running of the Charge](the-running-of-the-charge-the-thresholds-and-the-piecewise-coupling.html). The integrated beta function.

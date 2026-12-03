@@ -289,6 +289,6 @@ The framework fixes none of the nineteen. Its own parameters — the charge $ϙ$
 - [The Seesaw Mechanism and Majorana Mass in Biquaternionic Form](the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.html). The seven or eight parameters that a neutrino mass costs.
 - [The Axion and the Peccei–Quinn Mechanism in Biquaternionic Form](the-axion-and-the-peccei-quinn-mechanism-in-biquaternionic-form.html). The vacuum angle and the mechanism that sets it to zero.
 - [The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators](the-compact-sector-of-the-biquaternions-is-u2.html). Why the group factor of the first table lies outside the algebra.
-- [The Empirical Status of the Biquaternion Framework](the-empirical-status-of-the-biquaternion-framework.html). What agreement with this content does and does not establish.
+- [The Empirical Status of the Biquaternion Framework](what-would-count-as-a-test-the-four-conditions-and-the-barrier-of-empirical-equivalence.html). What agreement with this content does and does not establish.
 
 The two companions this article names but does not carry — the QCD Lagrangian and the electroweak precision observables — are written, as articles 9 and 8 of the series, and the references above point to them.

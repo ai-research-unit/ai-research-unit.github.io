@@ -952,7 +952,7 @@ The cone of squares. [The Biquaternion Algebra as a JB-Algebra](../articles_math
 
 The previous entry of the section. [Four-Vectors and the Interval](four-vectors-and-the-interval.html) is the material sector read as spacetime, and its §*The Lorentz Action* is the action that the last section of this entry reads on the ball.
 
-The relativistic qubit. [The Relativistic Qubit in Biquaternionic Form](the-relativistic-qubit-in-biquaternionic-form.html) treats the module, the rays, the celestial sphere and the little group, and it states the failure of the state space to be Lorentz-invariant.
+The relativistic qubit. [The Relativistic Qubit in Biquaternionic Form](the-informational-sector-in-electrodynamics-the-relativistic-qubit-the-non-copy-reduction-and-frame-dependence.html) treats the module, the rays, the celestial sphere and the little group, and it states the failure of the state space to be Lorentz-invariant.
 
 The measurement. [The Polar Decomposition of a Kraus Operator: Effect, Backaction and the Measurement Boundary](the-polar-decomposition-of-a-kraus-operator-effect-backaction-and-the-measurement-boundary.html) is where the update that the interval does not supply is constructed.
 

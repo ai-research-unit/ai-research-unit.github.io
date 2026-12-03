@@ -257,6 +257,18 @@ The article's title promises the hydrogen atom in biquaternionic form. What has 
 
 A fifth, smaller point is worth a line. The corpus's biquaternion special-functions article defines Laguerre polynomials $L_n(\tilde Q)$ for a biquaternion argument. Those are not the functions used above: the radial variable is a real scalar, $\rho=2r/(na_0)$, so the radial functions are the ordinary associated Laguerre polynomials with a real argument. The biquaternion-valued special functions are a separate construction and are not needed here; writing them in would be a misapplication.
 
+## The Relativistic Spectrum Is the Same Closed Form
+
+**The relativistic case is solved by the same three steps, with one substitution.** The radial reduction produces a two-component system whose angular part is labelled by the Dirac–Coulomb quantum number $\kappa=\pm(j+\tfrac12)$ rather than by $\ell$; the bound-state solution is again a Laguerre polynomial times a power; and the spectrum is the Sommerfeld–Dirac formula
+
+$$
+E_{n\kappa}=mc^{2}\left[1+\frac{(Z\alpha)^{2}}{\bigl(n-|\kappa|+\sqrt{\kappa^{2}-(Z\alpha)^{2}}\bigr)^{2}}\right]^{-1/2},
+$$
+
+which **reproduces the Balmer series at order $(Z\alpha)^{2}$ and adds the fine structure at order $(Z\alpha)^{4}$**.
+
+**The correction is a correction to the energy, not to the state.** The angular labels change — $\kappa$ replaces $\ell$ and the degeneracy is lifted — but the closed form is the same shape, and the non-relativistic article's separation survives it. **That is the point of stating the two together**: the relativistic case is not a new solution method, it is the same method with the angular quantum number replaced by the one the Dirac equation admits, and the difference it makes is precisely the fine structure the non-relativistic treatment cannot supply.
+
 ## Where the Relativistic Case Differs
 
 The companion article *The Hydrogen Atom in Biquaternionic Form: The Relativistic Case* would begin from the biquaternion Dirac equation with the Coulomb potential rather than from the Schrödinger equation. Four differences from the present treatment are structural, and each is already visible in the framework's angular-momentum machinery.

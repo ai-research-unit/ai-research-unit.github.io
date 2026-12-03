@@ -43,6 +43,10 @@ Every operation the algebra supplies is a product $\tilde Q\mapsto a\tilde Q b$,
 
 Of the four antisymmetric parts of the products, only the plain one closes as a Lie bracket; the three that carry a conjugation fail the Jacobi identity. The bracket that interference and the quantum pairings need is thus not a Lie algebra, and the failures are read as the first operations of a higher structure.
 
+### 6. Why there are exactly three charge classes
+
+**Frobenius closes the list**: $\mathbb R$, $\mathbb C$, $\mathbb H$ and nothing else, so a division-ring charge has **three classes and no fourth**. "Truly neutral" is not a fourth — it is the real one. This is the catalogue's one **classification** rather than impossibility: the search is not hard, it is impossible.
+
 ## The Catalogue in One Table
 
 | Obstruction | Algebraic locus | Remedy |

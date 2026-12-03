@@ -109,6 +109,10 @@ The deficit is $14-13=1$, and the missing relation is the constitutive one for t
 
 What the spin sector needs instead: a constitutive law $J_{\Psi,\mathrm{spn},k}=-\kappa_{\mathrm{spn}}\partial_{\imath}\mu_{\mathrm{spn}}+\cdots$ that introduces the current as a new field, and the Israel–Stewart resolution applied to the spin channel as it is applied to heat: the current becomes an independent variable, its relaxation equation $\tau_{\mathrm{spn}}\dot J_{\Psi,\mathrm{spn},k}+J_{\Psi,\mathrm{spn},k}=-\kappa_{\mathrm{spn}}\partial_{\imath}\mu_{\mathrm{spn}}$ supplies the missing relation, and each field the relaxation equation introduces arrives with the equation that determines it, so the deficit is carried along rather than closed. What finally removes it is a modelling choice and not a dynamical equation — the spin equation of state, or the convention fixing which of the two spin tensors is physical — and the article says so rather than presenting a closed system it has not got. $\kappa_{\mathrm{spn}}$, $\tau_{\mathrm{spn}}$ and the spin-rotation coupling remain parameters, constrained in sign by the second law and in no other way here.
 
+### 7. The charged spin-half fluid, and where the charge enters
+
+The charged equations differ from the free ones in **one place**: $\partial_{\imath}\theta_{\mathrm{pha}}\mapsto\partial_{\imath}\theta_{\mathrm{pha}}+\frac{2\pi\varkappa}{h}A_{\imath}$, with $eA_0$ in the chemical potential. Continuity, spin transport and the quantum stress are **copied from the free page** — the charge couples to the phase, never to the amplitude.
+
 ## What the Article Does Not Claim
 
 - That the spin channel closes — the deficit is carried, not removed; the final step is a modelling choice.

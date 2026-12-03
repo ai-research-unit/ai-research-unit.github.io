@@ -65,6 +65,10 @@ The closure is the choice of a section, and the need for one is general for a fl
 
 The obvious objection — that this makes the fluid arbitrary — fails on what the choices can move: two fluids differing in all three have the same streamlines, the same total angular momentum and the same conserved charges, and differ only in what they say about internal motion, so a choice changing no observable is a choice of coordinates on the same state. The second objection — that the corpus should have chosen once and for all — is a fair request this article does not satisfy; what it does is state where the choice is made, so a later article can make it explicitly rather than by silence.
 
+### 8. The action in fluid variables, and the rate it cannot reach
+
+Varied in fluid variables the action returns the same equations. The connection is one additive term in the phase's gradient, and being **central it pairs no parameters**, so **the rate list is the free one** — one changed object, from the fluid side as from the field side.
+
 ## What the Article Does Not Claim
 
 - It does not claim any of the three choices is better: the corpus has not compared them on a solution.

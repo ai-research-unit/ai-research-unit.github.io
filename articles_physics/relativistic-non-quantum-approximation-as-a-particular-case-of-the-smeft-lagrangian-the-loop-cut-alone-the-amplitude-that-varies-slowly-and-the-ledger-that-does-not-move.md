@@ -176,6 +176,12 @@ The lattice's rule applies and gives the combination. Errors from independent co
 
 And the radius of usability is a comparison, not a threshold. The corner is usable while the observable's loop correction is smaller than the effect being discussed: for a parity-violating asymmetry at tree level the correction is a few per cent and the corner is adequate; for a magnetic moment the correction is the entire signal and the corner is useless. That sentence is the error bar's operational form, and it is the one to quote.
 
+## Four Quadrants, and a Category That Is a Union
+
+**Two cuts that do not imply one another give four quadrants, not two.** One removes the quantum loop, the other removes the relativistic correction; a theory can keep either, both or neither, so the plane has four cells and no cell is a degenerate case of its neighbour. **The category named by this article is the union of two parents** — the relativistic classical band and the non-quantum limit of a relativistic theory — and the union is a genuine one: a member may be reached from either side, and the two routes need not agree on every term.
+
+**Two consequences follow, and both are checks rather than remarks.** A claim about the category has to be verified on **both** routes, because a property of each parent need not survive the union when the two derivations differ on a subleading term. And a term that one cut removes and the other keeps is a term the category does not remove at all — it is inherited from whichever parent keeps it, which is why the ledger must be read per quadrant and not per category.
+
 ## The Corners Inside It
 
 A case that has cut nothing in the velocity cannot be uniform in content, and this category carries two of the section's other cases inside it — as neighbouring objects, beside the equations they derive from.

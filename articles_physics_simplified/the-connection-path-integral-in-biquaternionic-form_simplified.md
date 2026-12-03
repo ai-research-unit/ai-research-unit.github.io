@@ -118,6 +118,10 @@ Three structural remarks. The measure is on the material sector $\mathbb{B}_{\Ph
 
 The fixing condition has a natural biquaternionic form: the scalar part $S=\mathrm{Sc}((\tilde\nabla_{\Phi})^{\natural}\tilde A_{\Phi})$ is what a local transformation shifts, $S\mapsto S-\Box_{\Phi}\Gamma$, and $\langle\tilde\nabla_{\Phi},\tilde A_{\Phi}\rangle_{\natural}=0$ is the statement that this scalar vanishes. A choice of representative is a choice of value of the scalar part of $(\tilde\nabla_{\Phi})^{\natural}\tilde A_{\Phi}$ at each point, and the delta functional is a delta on that scalar. The canonical companion arrives at the same condition as the Gauss law, first class and generating the local transformations; the path-integral route arrives at it as a fixing function — the same scalar, and the choice of representative is the choice of its value.
 
+### 7. The coupled scalar's exponent: one substitution, two interaction shapes
+
+The connection sits **inside the exponent**, in the phase's gradient — a substitution, not an added term. **Two shapes follow**: a quartic potential becomes a **vertex**, while the derivative coupling **changes the Gaussian's covariance** and moves the propagator. Only the second requires a counterterm.
+
 ## What the Article Does Not Claim
 
 - It does not derive the functional-integral framework, the Faddeev–Popov trick, the auxiliary field, the Gaussian evaluation or the ghost representation: these are imported.

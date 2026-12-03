@@ -586,6 +586,6 @@ Every term of the reduced Hamiltonian is Hermitian and therefore lies in $\mathb
 - C. Itzykson and J.-B. Zuber, *Quantum Field Theory* (McGraw-Hill, 1980), for the fine structure and the hydrogen spectrum.
 - [The Dirac Equation in Biquaternionic Form](the-dirac-equation-in-biquaternionic-form.html), for the two forms and the mass term.
 - [The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit](the-dirac-equation-in-biquaternionic-form-solutions-and-the-non-relativistic-limit.html), the parent of this exercise, for the Pauli limit at leading order.
-- [The Foldy–Wouthuysen Transformation in Biquaternionic Form](the-foldy-wouthuysen-transformation-in-biquaternionic-form.html), for the transformation in the algebra.
-- [Quantum Physics in Biquaternionic Form](quantum-physics-in-biquaternionic-form.html), for the sector structure and the observables.
+- [The Foldy–Wouthuysen Transformation in Biquaternionic Form](the-lagrangian-and-the-pauli-equation.html), for the transformation in the algebra.
+- [Quantum Physics in Biquaternionic Form](states-observables-and-the-born-weight.html), for the sector structure and the observables.
 - [Operator and Calculus Conventions](operator-and-calculus-conventions.html), for the gradient, its conjugate, the d'Alembertian and the covariant gradient.

@@ -60,7 +60,13 @@ The four involutions make the diagnosis exact — the same gradient and the same
 
 The failure is not a property of $\flat$ alone nor of one choice among the three antilinear involutions: it is a property of every antilinear self-pairing of the algebra.
 
-### 5. What the antilinear structure is for
+### 5. The three charge classes are the three division rings
+
+The trichotomy charged / neutral / truly neutral is usually a list of examples and is a theorem: there are exactly three real division algebras (Frobenius), so there are exactly three classes. $\mathbb{R}$: conjugation does nothing, the field is its own antiparticle — **truly neutral** ($\gamma$, $Z$, $\pi_0$). $\mathbb{C}$: a nontrivial involution with two eigenspaces — **charged**, two distinct states $\pm1$. $\mathbb{H}$: fixes a real line and reverses three units — **neutral**, same charge, distinct state, its own name for the antiparticle.
+
+**'Neutral' is not the absence of charge but a conjugation with a fixed line and no fixed phase** — a fact about the carrier, not a measurement. And **no fourth class can exist**, because it would need a fourth division algebra: the exhaustiveness is Frobenius's, not the particle list's.
+
+### 6. What the antilinear structure is for
 
 The algebra's real structure is retained, and used in four ways, none a Dirac mass: the $\mathbb{B}_\Psi/\mathbb{B}_\Phi$ split itself, whose sectors are the fixed spaces of $\flat$ and ${}^{*}$; the invariant bilinear pairings and the trace, where $\mathrm{Re}\,\mathrm{Sc}(\tilde Q^{\flat}\tilde P_\Phi)$ is the negative of the Euclidean inner product of $\mathbb{R}^8$ and $\mathrm{Re}\,\mathrm{Sc}(\tilde Q^{*}\tilde P_\Phi)$ is that inner product itself; Kramers degeneracy, which an antiunitary operator commuting with the Hamiltonian and squaring to $-1$ forces; and the discrete symmetries, charge conjugation and time reversal, whose antilinearity the CPT companion shows is forced.
 

@@ -187,4 +187,4 @@ It gives no transport equation, no gauge choice, no global statement and no quan
 - [Hamiltonian Field Theory in Biquaternionic Form](hamiltonian-field-theory-in-biquaternionic-form.html), for the regular transform and the two constrained fields this article takes up.
 - [Criterion for a Fluid Equation](criterion-for-a-fluid-equation-one-polar-coordinates-euler-lagrange-equation-not-a-combination.html), for the closure test, the corank and the family of fluids that this article identifies with the count and the orbit.
 - [Two Filters That Never Meet: Invariance and Helmholtz's Conditions](two-filters-that-never-meet-invariance-and-helmholtz.html), for the question of an action, which is prior to the question of its constraints.
-- [Canonical Quantization of the Biquaternion Klein–Gordon Field](canonical-quantization-of-the-biquaternion-klein-gordon-field.html), for the quantisation that imports the Dirac bracket.
+- [Canonical Quantization of the Biquaternion Klein–Gordon Field](the-free-fields-second-quantisation-the-field-operator-and-the-fock-space.html), for the quantisation that imports the Dirac bracket.

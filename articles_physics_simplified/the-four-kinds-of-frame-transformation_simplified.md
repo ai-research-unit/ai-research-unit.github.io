@@ -54,6 +54,10 @@ The negative hyperbolic trace: $\tau<-2$ is hyperbolic with both eigenvalues neg
 
 The boundary: $\lvert\tau\rvert\to2$ from below is a rotation whose angle tends to $0$ or $2\pi$; from above is a boost whose rapidity tends to $0$ with the sign of trace fixed by the sheet — so the same boundary is approached from two sides by two different one-parameter families, and the boundary point itself is unipotent and belongs to neither. Infinite rapidity is *not* on this boundary: a boost of rapidity $\theta_{\mathrm{rpd}}$ has $\lvert\tau\rvert=2\cosh(\theta_{\mathrm{rpd}}/2)$, which runs to infinity, so the light-like limit is at infinity and not at $\lvert\tau\rvert=2$.
 
+### 8. A frame freezes the description, not the data
+
+In a frozen frame two of the eight parameters belong to the frame, giving the **two-and-two** count; **releasing the frame restores them with no equation re-solved**. A **central field takes no constraint from a frame** at all, since a central element commutes with every generator.
+
 ## What the Article Does Not Claim
 
 - The class name is not the word's name: hyperbolic means conjugate to a boost, not a boost in the frame written.

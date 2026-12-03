@@ -29,6 +29,10 @@ The ansatz $\tilde\Xi_{nll_zs_z}=R_{nl}(r)Y_{l,l_z}(\theta,\theta_{\mathrm{azm}}
 
 The bound-state space is not a module over $\mathbb{B}$: the algebra is finite-dimensional with one irreducible module carrying spin-$\frac12$, while the bound states span $L^{2}(\mathbb{R}^{3})\otimes\mathbb{C}^{2}$. There is no position–momentum pair in $\mathbb{B}_\Psi$, since the canonical commutator has no solution there. The $n^{2}$ degeneracy across $l$ has no algebraic account: it is the $SO(4)$ symmetry of the Runge–Lenz vector, recorded elsewhere as an open question. The potential is inserted and no deviation is predicted: the non-relativistic spectrum agrees with the standard one term by term. And the biquaternion special-functions' Laguerre polynomials $L_n(\tilde Q)$ are not the functions used here, because the radial variable is a real scalar $\rho=2r/(na_0)$.
 
+### 6. The relativistic spectrum is the same closed form
+
+The same three steps, with $\kappa=\pm(j+\tfrac12)$ replacing $\ell$: radial reduction, Laguerre closed form, and the **Sommerfeld–Dirac** spectrum, which reproduces Balmer at $(Z\alpha)^{2}$ and adds the **fine structure** at $(Z\alpha)^{4}$. The correction is to the **energy**, not to the method.
+
 ## Five-Sentence Summary
 
 1. The kinetic term needs an explicit minus sign because the quaternion square of a pure vector is minus the Euclidean square.

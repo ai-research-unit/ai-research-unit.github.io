@@ -556,42 +556,6 @@ def menu_sections(menu_md, folder):
     return sections
 
 
-def write_ai_physics_overview():
-    """Write articles_internal/ai-physics-overview.md from the physics menu.
-
-    Every physics article as one complete https url under its menu category, on
-    its own line. The urls are left bare, not wrapped in angle brackets, so
-    nothing on the page is a link: the text is the address, to be copied or
-    fetched, not clicked. Two trailing spaces per line are the markdown line
-    break that keeps one url per line in the rendered page.
-
-    It sits in the internal collection, so no menu links it and no sitemap lists
-    it: it is a stand-in list for a reader given the corpus, not a page the site
-    advertises.
-
-    Left untouched when its content would not change, so neither the page nor
-    its mtime moves on a build that changes nothing.
-    """
-    host = SITEMAPS[0][1]
-    blocks, n = [], 0
-    for title, slugs in menu_sections("physics.md", "articles_physics"):
-        urls = [f"{host}/articles_physics/{slug}.html  " for slug in slugs]
-        if not urls:
-            continue
-        blocks.append(f"## {title}\n\n" + "\n".join(urls))
-        n += len(urls)
-    head = ("# __AI Physics Overview__\n\n"
-            "Every physics article of the corpus, as one complete url under its "
-            "menu category, one url per line.  \n")
-    text = head + "\n" + "\n\n".join(blocks) + "\n"
-    out = SRC / "articles_internal" / "ai-physics-overview.md"
-    if out.exists() and out.read_text(encoding="utf-8") == text:
-        print(f"ai-physics-overview.md unchanged ({n} urls)")
-        return
-    out.write_text(text, encoding="utf-8")
-    print(f"Wrote ai-physics-overview.md ({n} urls)")
-
-
 def plain_summary(html_text, limit=155, min_chars=60):
     """First substantial paragraph of a rendered body, as plain text.
 
@@ -793,7 +757,6 @@ def main():
     sync_index()
     started = datetime.now()
 
-    write_ai_physics_overview()
     collect_articles()
     if not any(c["articles"] for c in COLLECTIONS):
         print("No md files found in articles_maths/ or articles_physics/. Add some and re-run.")

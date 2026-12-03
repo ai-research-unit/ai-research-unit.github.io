@@ -317,10 +317,10 @@ whole difference between a Landau pole and asymptotic freedom.
 ## Further Reading
 
 - [The Beta Function as the Residue of a Counterterm](the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html). The general statement.
-- [The Running of the Charge and the Two Thresholds](the-running-of-the-charge-and-the-two-thresholds.html). The detailed calculation.
+- [The Running of the Charge and the Two Thresholds](the-running-of-the-charge-the-thresholds-and-the-piecewise-coupling.html). The detailed calculation.
 - [The Second Coefficient](the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html). What is scheme-independent.
 - [What the One-Loop Coefficient Is For](what-the-one-loop-coefficient-is-for-in-electrodynamics.html). The measurements the running serves.
 - [The Regulator and the Subtraction](the-regulator-and-the-subtraction-of-electrodynamics-z-three-the-ward-identity-and-the-beta-function.html). The residue the running integrates.
 - [The Renormalisation Group](the-renormalization-group-in-biquaternionic-form.html). The group.
 - [The Electromagnetic Projection](the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html). Where the one input comes from.
-- [The Vacuum Polarisation](vacuum-polarisation-for-one-abelian-charge.html). The diagram behind the slope.
+- [The Vacuum Polarisation](the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running.html). The diagram behind the slope.

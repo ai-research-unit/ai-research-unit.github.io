@@ -256,6 +256,22 @@ derivative. The effect is the free vacuum's one measurable consequence, and it n
 The Casimir is the promotion's finite remainder. The divergent part is removed by normal ordering; the finite part
 is the boundary dependence. The regulator rung states the details.
 
+## Six Modes, Not Ten Components
+
+**The claim.** The model has **six** on-shell modes: two photon polarisations, two fermion states, two scalar states. The fields carry ten real components between them, and the count of modes is not the count of components; it is what survives the constraints and the free equations, and the arithmetic is $2+2+2$.
+
+**Why the count is a check, not a remark.** Every construction above rests on a mode expansion: one creation operator per mode, one Fock space per carrier, one propagator per carrier. Were the count ten, the Fock spaces would carry the wrong species and every amplitude built on them would belong to a different theory. The count is the single place where the classical half of the category and its quantised half are checked against each other.
+
+**The photon's two.** $k^{2}=0$ is the masslessness; $k\cdot\epsilon=0$ is the Lorenz condition, removing one of the four components of $\epsilon$ and leaving three; the residual gauge transformation $\epsilon\mapsto\epsilon+ik$ identifies one further direction. Two remain. The three removals are a first-class pair and a gauge choice, and the little group of a null momentum, $E(2)$, is where the two-dimensional representation lives.
+
+**The fermion's two.** The Dirac equation is four equations for four components, but $\slashed p$ has eigenvalues $\pm mc$ on shell and hence rank two, so the solution space is two-dimensional — the two spin projections. The massless case also gives two, because $E(2)$ carries a two-dimensional spin-$\tfrac12$ representation: the one place where massive and massless counts agree.
+
+**The scalar's two.** The Klein–Gordon equation is second order, so its solution space at fixed momentum is two-dimensional; for a complex scalar those two real dimensions are particle and antiparticle.
+
+**Modes are not species.** Each fermion mode has a positive- and a negative-frequency branch, and promotion turns the second into the antiparticle's creation operators: **two modes, four species**. On the photon the same bookkeeping gives two modes and two species, because the negative-frequency branch is not a separate particle. Confusing the two counts is how a Fock space acquires twice the states it has.
+
+**What the count does not depend on.** Interactions. They change which asymptotic states are connected, not how many there are; and where a count depends on the mass — the vector's third polarisation — the article owning the massive branch says so.
+
 ## Five Checks
 
 **The bracket check.** The commutator gives Bose–Einstein, the anticommutator Fermi–Dirac. The check is the

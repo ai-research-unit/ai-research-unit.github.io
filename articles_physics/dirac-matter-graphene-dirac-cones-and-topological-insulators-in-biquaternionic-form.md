@@ -114,6 +114,10 @@ In three dimensions the surface carries a two-dimensional gapless **Dirac cone**
 
 Graphene's massless Dirac electrons show the Klein effect of the companion article. A **$p$–$n$ junction** — a region where the Fermi level is shifted from one side of the Dirac point to the other — is an electrostatic step for the Dirac cone, and the massless limit of the Klein calculation gives unit transmission for normal incidence regardless of the step height. The **physical interpretation** is that the electron crosses by briefly becoming a hole inside the barrier, so it never occupies a classically forbidden state; the framework's interpretation, from the companion article, is that the step shifts the mass shell and exchanges the two frequency branches. Normal-incidence transmission in graphene $p$–$n$ junctions is the clean experimental instance of the effect.
 
+## A Step in the Mass Cannot Exchange the Roots
+
+**The reasoning that locates the Klein paradox in graphene is usually stated as a property of the potential. It is really a statement about where each term sits, and it has a converse.** The electrostatic potential is *central* — a scalar multiple of the identity — so its only effect is to shift the mass shell, and a large enough shift carries the transmitted state past zero onto the other root. The mass, by contrast, is the *chirality-mixing* pair, off-diagonal in the two letters. **A central term can move a frequency; a term that mixes the letters cannot.** A step in the mass therefore moves no frequency at all, however large, and cannot exchange the roots: above the local mass the wave number turns imaginary and the wave is evanescent — total internal reflection, not pair production. **The potential is the only term with a diagonal action on the letters, so it is the only term that can produce a pair**, which is why the Klein literature varies the potential and never the mass. The graphene reading is the same statement: the gap is a mass, and a gap that varies in space bounds states rather than creating pairs.
+
 ## The Biquaternion Reading
 
 ### What the framework transcribes
@@ -138,6 +142,38 @@ Three things, none of them a derivation from first principles.
 ### What the framework does not supply
 
 It does not supply the honeycomb lattice, the hopping $\gamma_0$, the Fermi velocity $v_F$, the positions of the Dirac points, the valley degeneracy $g_v=2$, the Berry phase $\pi$, the $\mathbb Z_2$ value of any material, or the band inversion that produces it. All of these are material and many-body inputs. The framework is a language in which the effective equation can be written and the gap and protection terms named; it is not a theory of which crystals are topological insulators. The corpus's standing disclaimer applies without modification.
+
+## The One-Particle Truncation and Its Error
+
+**The claim.** A Klein step is treated by scattering one wavefunction and reading off a transmission coefficient. That is a truncation of the state space to one particle, and its error is **first order in the pair amplitude** — of order $e^{-\pi m^{2}/(2qE)}$, not of order $q$.
+
+**The amplitude's structure.** The exact one-particle-to-vacuum amplitude is
+$$
+\mathcal{A}_{1\to0}=A_1+A_3+A_5+\cdots,
+$$
+where $A_{2k+1}$ carries $k$ pairs in addition to the original particle. The truncation keeps $A_1$ alone.
+
+**The dropped terms' size.** $A_3\sim A_1\,e^{-\pi m^{2}/(2qE)}=A_1\,e^{-\pi E_c/(2E)}$. The factor $\tfrac12$ in the exponent is the key number: a pair created *in addition* to a particle costs half the vacuum's action, so the truncation's error is **larger** than the vacuum decay rate it is usually compared with.
+
+**Why the error is not a power of $q$.** The exponential has no expansion in the coupling. An estimate that says "the correction is $\mathcal{O}(q^{2})$" is wrong by an exponential, and the error is a function of $E/E_c$ alone.
+
+**Where the truncation is safe.** For $e^{-\pi E_c/(2E)}\ll1$, roughly $E\ll E_c/10$, the error is astronomically small and the one-particle numbers are correct for practical purposes. The step and well potentials of this family are weak by that standard, so their transmission coefficients are right at leading order, and the qualitative resolution — the "paradoxical" transmission is pair creation — is untouched.
+
+**Where it fails.** Near $E=E_c$ the exponential is of order one, the dropped terms are as large as the kept one, and the truncated result is not an approximation to anything. The failure is not quantitative but categorical: what is dropped is the feedback of the created pairs on the potential, the multi-pair correlations, and the exact rate, and no reorganisation of the one-particle calculation recovers them.
+
+**What this adds here.** The graphene step is the cleanest place to say it, because the "transmission" there is a real measured quantity: it is the truncation's $A_1$, exact at leading exponential order and silent about the pairs the step creates.
+
+## A Step Emits, a Well Keeps: The Charged Vacuum
+
+**The claim.** A step potential and a well potential create the same pair by the same central mass shift, and they differ in what happens next: the **step carries the charge to infinity as a current**, the **well keeps it in one level** and leaves the vacuum charged.
+
+**The step.** The transmitted wave is a negative-frequency state on the far side, and the current it carries runs away from the step. The negative-frequency branch is the antiparticle's, so the current that leaves is a positron current, and the missing electron goes with it. Nothing accumulates: the step's output is a steady flux.
+
+**The well.** When the level has crossed the threshold it is degenerate with the filled sea, so an electron may occupy it at no energy cost and the sea is left with a hole. The hole is a positron, emitted where the level sits; if the well is in otherwise empty space the positron propagates away, which is **spontaneous positron emission** — the process the overcritical Coulomb problem exhibits. What remains is the well with the crossed level occupied: one electron more than the neutral vacuum, so a field charge $-e$ per crossed level, and $-2e$ in three dimensions where the level carries both spin projections. The escaping positron carries $+e$ and the total is conserved.
+
+**Why the distinction is structural and not a detail.** The step's answer is a *transport* statement and can be read off a transmission coefficient. The well's answer is a *spectral* statement: it needs the level's trajectory as the depth grows, the degeneracy at threshold, and the occupation of the level afterwards. A calculation that truncates to one particle cannot see the second, because the second is the filling of a level that the one-particle theory has already declared empty.
+
+**What it changes.** The vacuum is not a passive background once a level has crossed: it carries a charge that a distant observer can measure, and the charge is an integer per level because the level either is or is not occupied. The "charged vacuum" is therefore the sharpest statement in this family, and the well is the only place it can be made.
 
 ## Open Questions
 
@@ -184,4 +220,4 @@ The biquaternion framework transcribes these equations exactly and locates two s
 - B. A. Bernevig, T. L. Hughes and S.-C. Zhang, "Quantum spin Hall effect and topological phase transition in HgTe quantum wells," *Science* **314** (2006) 1757–1761, and M. König *et al.*, "Quantum spin Hall insulator state in HgTe quantum wells," *Science* **318** (2007) 766–770, for the prediction and observation.
 - M. Z. Hasan and C. L. Kane, "Colloquium: Topological insulators," *Reviews of Modern Physics* **82** (2010) 3045–3067, and X.-L. Qi and S.-C. Zhang, "Topological insulators and superconductors," *Reviews of Modern Physics* **83** (2011) 1057–1110, for the reviews.
 - M. I. Katsnelson, K. S. Novoselov and A. K. Geim, "Chiral tunnelling and the Klein paradox in graphene," *Nature Physics* **2** (2006) 620–625, for Klein tunnelling in graphene.
-- The companion articles of this series: [The Dirac Equation in Biquaternionic Form](the-dirac-equation-in-biquaternionic-form.html), [Kramers Degeneracy and Antiunitary Symmetry in Biquaternionic Form](kramers-degeneracy-and-antiunitary-symmetry-in-biquaternionic-form.html), [The Klein Paradox in Biquaternionic Form](the-klein-paradox-in-biquaternionic-form.html), and [Fermion Doubling and the Nielsen–Ninomiya Theorem in Biquaternionic Form](fermion-doubling-and-the-nielsen-ninomiya-theorem-in-biquaternionic-form.html).
+- The companion articles of this series: [The Dirac Equation in Biquaternionic Form](the-dirac-equation-in-biquaternionic-form.html), [Kramers Degeneracy and Antiunitary Symmetry in Biquaternionic Form](kramers-degeneracy-and-antiunitary-symmetry-in-biquaternionic-form.html), [The Klein Paradox in Biquaternionic Form](dirac-matter-graphene-dirac-cones-and-topological-insulators-in-biquaternionic-form.html), and [Fermion Doubling and the Nielsen–Ninomiya Theorem in Biquaternionic Form](fermion-doubling-and-the-nielsen-ninomiya-theorem-in-biquaternionic-form.html).

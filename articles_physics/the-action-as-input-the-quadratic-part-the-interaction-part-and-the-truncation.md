@@ -98,7 +98,7 @@ What the invariance of the sum buys. Because every one of the three leaves $\mat
 
 ## The Split Moves: The Quartic about a Background
 
-The worked case is the corpus's own quartic. [The Lagrangian and the Interacting Scalar Field](the-lagrangian-and-the-interacting-scalar-field.html) writes
+The worked case is the corpus's own quartic. [The Lagrangian and the Interacting Scalar Field](the-lagrangian-and-the-central-scalar-field.html) writes
 
 $$
 \mathcal L_{\mathrm{int}}=-\frac{\varpi_{\mathrm{cpl}}}{4}N^{2},\qquad N=\mathrm{Sc}\bigl(\tilde\Xi^{*}\tilde\Xi\bigr),
@@ -132,7 +132,7 @@ The list is different at every rung, and the difference is the whole of the rung
 | QED | the free Dirac density plus the free Maxwell density; no fixing, no ghost, because the corpus's QED article stops at the classical action | $\frac{2\pi q}{h}\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde A_{\Phi}\tilde\Xi\bigr]$ | one, the fermion–photon |
 | Yang–Mills | the quadratic connection density plus the fixing term plus the ghost term | the three- and four-gluon terms and the ghost–gluon term, all from the commutator in the curvature | four, with the ghost |
 
-Each row is a truncation and not a derivation. The scalar's list is [the interacting scalar article's](the-lagrangian-and-the-interacting-scalar-field.html). The QED list is [the QED article's](the-lagrangian-and-quantum-electrodynamics.html), which states in as many words that it has no fixing term, no ghost term and no vertex, and that the vertex is a quantisation's object. The Yang–Mills list is [the Yang–Mills action article's](the-yang-mills-equation-in-biquaternionic-form.html), with the fixing and the ghosts from [The Connection Path Integral](the-connection-path-integral-in-biquaternionic-form.html).
+Each row is a truncation and not a derivation. The scalar's list is [the interacting scalar article's](the-lagrangian-and-the-central-scalar-field.html). The QED list is [the QED article's](the-lagrangian-and-the-electroweak-theory.html), which states in as many words that it has no fixing term, no ghost term and no vertex, and that the vertex is a quantisation's object. The Yang–Mills list is [the Yang–Mills action article's](the-yang-mills-equation-in-biquaternionic-form.html), with the fixing and the ghosts from [The Connection Path Integral](the-connection-path-integral-in-biquaternionic-form.html).
 
 The QED row is the one that shows why the truncation is a stage. The classical article collects three terms and stops. The method's stage $0$ must add the fixing term and the ghost term, because without them $\mathcal L_{2}$ is not invertible and stage $2$ has nothing to invert. The fixing and the ghost are not physics added to QED; they are the price of writing its quadratic part as an invertible operator, and [the boundaries of the method](the-lagrangian-method-from-a-truncated-effective-lagrangian-to-the-feynman-diagram.html) is where that price is named.
 
@@ -377,7 +377,7 @@ Two senses of relevant must be kept apart: the operator that grows as the scale 
 - [Which Terms Survive, and What Invariance Cannot Decide](which-terms-survive-and-what-invariance-cannot-decide-a-linear-condition-and-the-coefficients-it-leaves-open.html), the three sources of a coefficient.
 - [Power Counting on a Frame](power-counting-on-a-frame.html), the corpus's frame-parameter grading.
 - [The Leading Order: Tree Diagrams as the Stationary Phase, and the Ladder to the Observables](the-leading-order-tree-diagrams-as-the-stationary-phase-and-the-ladder-to-the-observables.html), the one case in which the loop grading and the coupling grading agree, and where the scale $Q$ of the question is defined.
-- [The Lagrangian and the Interacting Scalar Field](the-lagrangian-and-the-interacting-scalar-field.html), the quartic this article expands, and the reason its coefficient is $\frac{\varpi_{\mathrm{cpl}}}{4}$.
-- [The Lagrangian and Quantum Electrodynamics](the-lagrangian-and-quantum-electrodynamics.html), the collection that stops at the classical action and says so.
+- [The Lagrangian and the Interacting Scalar Field](the-lagrangian-and-the-central-scalar-field.html), the quartic this article expands, and the reason its coefficient is $\frac{\varpi_{\mathrm{cpl}}}{4}$.
+- [The Lagrangian and Quantum Electrodynamics](the-lagrangian-and-the-electroweak-theory.html), the collection that stops at the classical action and says so.
 - [The Feynman Rules and the Diagram Expansion: From the Gaussian to the Amputated Amplitude](the-feynman-rules-and-the-diagram-expansion-from-the-gaussian-to-the-amputated-amplitude.html), the stage that inverts what this one isolated.
 - [Five Steps from a Lagrangian to Fluid Equations](five-steps-from-a-lagrangian-to-fluid-equations.html), the classical counterpart's step S1, where the same density is read as a fluid's two terms.

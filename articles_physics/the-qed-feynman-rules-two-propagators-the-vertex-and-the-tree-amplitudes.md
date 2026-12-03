@@ -160,7 +160,7 @@ $\bar\psi\sigma_{\mu\nu}F_{\mu\nu}\psi$ is dimension five, with a coefficient of
 [The Census Rule](the-census-rule-of-electrodynamics-one-charge-matrix-and-the-four-term-list.html) puts it in the
 tower. The one-loop correction generates it anyway, $F_2(0)=\alpha/2\pi$, so
 $g-2=\alpha/\pi=0.0023193$; that number is not in this table, and
-[The Anomalous Magnetic Moment](the-anomalous-magnetic-moment-in-biquaternionic-form.html) computes it.
+[The Anomalous Magnetic Moment](the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running.html) computes it.
 
 ## The Second Vertex
 
@@ -197,7 +197,7 @@ connections.
 
 The seagull is the price of a charged scalar: the two-photon vertex exists because the scalar's kinetic term is
 quadratic in the connection. The fermion sector alone has one vertex;
-[Scalar Electrodynamics at Tree Level](scalar-electrodynamics-at-tree-level-the-seagull-and-the-charge-sign.html)
+[Scalar Electrodynamics at Tree Level](the-qed-feynman-rules-two-propagators-the-vertex-and-the-tree-amplitudes.html)
 computes the two and fixes their signs.
 
 **Why the photon has no seagull.** The Maxwell term is quadratic in derivatives of $A_\mu$ and has no $A^{2}$ piece,
@@ -266,17 +266,17 @@ $$
 
 and its spin-summed square is the Klein–Nishina cross section. At low energy it reduces to the Thomson value
 $\sigma_{\mathrm T}=8\pi r_e^{2}/3$ with $r_e=ϙ^{2}/(4\pi m)$; numerically $r_e=\alpha/m=2.82$ fm and
-$\sigma_{\mathrm T}=0.665$ b. [Thomson and Compton Scattering](thomson-and-compton-scattering-the-biquaternion-polarization-algebra.html)
+$\sigma_{\mathrm T}=0.665$ b. [Thomson and Compton Scattering](the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation.html)
 carries the polarisation algebra.
 
 **Bhabha scattering**, $e^{+}e^{-}\to e^{+}e^{-}$. The $s$-channel annihilation and the $t$-channel exchange, with a
 relative sign. The $t$-channel's $1/t$ is the forward peak, and the $s$-channel's $1/s$ is the annihilation's.
-[Bhabha Scattering](bhabha-scattering-in-biquaternionic-form.html) computes it.
+[Bhabha Scattering](crossing-one-amplitude-four-processes-and-the-continuation-that-relates-them.html) computes it.
 
 **Møller scattering**, $e^{-}e^{-}\to e^{-}e^{-}$. The $t$- and $u$-channel exchange with the relative minus sign of
 two identical fermions. The minus is the only difference from a distinguishable-fermion computation, and it reverses
 the sign of the interference term between the two channels.
-[Møller Scattering](moller-scattering-in-biquaternionic-form.html) computes it.
+[Møller Scattering](the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation.html) computes it.
 
 **Coulomb scattering**, $e^{-}Z\to e^{-}Z$. The $t$-channel photon exchange in the static limit, whose
 non-relativistic reduction is the Rutherford formula,
@@ -383,11 +383,11 @@ pattern with one more diagram, one sign or one polarisation sum.
 
 - [The Tree Amplitudes of QED](the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation.html). The five processes in one notation.
 - [Crossing in Electrodynamics](crossing-in-electrodynamics-one-amplitude-four-processes.html). Why one function serves four processes.
-- [Thomson and Compton Scattering](thomson-and-compton-scattering-the-biquaternion-polarization-algebra.html). The polarisation algebra of the Compton amplitude.
-- [Bhabha Scattering](bhabha-scattering-in-biquaternionic-form.html). The $s$–$t$ pair.
-- [Møller Scattering](moller-scattering-in-biquaternionic-form.html). The identical-fermion sign.
+- [Thomson and Compton Scattering](the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation.html). The polarisation algebra of the Compton amplitude.
+- [Bhabha Scattering](crossing-one-amplitude-four-processes-and-the-continuation-that-relates-them.html). The $s$–$t$ pair.
+- [Møller Scattering](the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation.html). The identical-fermion sign.
 - [Coulomb Scattering and Rutherford's Formula](coulomb-scattering-and-rutherfords-formula-in-biquaternionic-form.html). The static limit.
-- [Scalar Electrodynamics at Tree Level](scalar-electrodynamics-at-tree-level-the-seagull-and-the-charge-sign.html). The second and third vertices.
+- [Scalar Electrodynamics at Tree Level](the-qed-feynman-rules-two-propagators-the-vertex-and-the-tree-amplitudes.html). The second and third vertices.
 - [The Feynman Rules and the Diagram Expansion](the-feynman-rules-and-the-diagram-expansion-from-the-gaussian-to-the-amputated-amplitude.html). The general rules.
 - [The Chain of Electrodynamics](the-chain-of-electrodynamics-the-propagators-the-generating-functional-and-the-cross-section.html). The ladder these rules stand on.
-- [The Lagrangian and Quantum Electrodynamics](the-lagrangian-and-quantum-electrodynamics.html). The action these rules come from.
+- [The Lagrangian and Quantum Electrodynamics](the-lagrangian-and-the-electroweak-theory.html). The action these rules come from.

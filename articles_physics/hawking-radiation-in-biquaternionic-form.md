@@ -577,7 +577,7 @@ The biquaternion framework supplies the algebraic home for the effect — the ma
 - [Introduction to the Biquaternion Universe](introduction-to-the-biquaternion-universe.html), for the algebra and the notation.
 - [The Klein–Gordon Equation in Biquaternionic Form](the-klein-gordon-equation-in-biquaternionic-form.html), for the material-sector wave equation whose modes are mixed.
 - [Fock Space and Creation/Annihilation Operators in Biquaternionic Form](fock-space-and-creation-annihilation-operators-in-biquaternionic-form.html), for the single-mode occupation and its parity grading.
-- [The Vacuum State and the Casimir Effect in Biquaternionic Form](the-vacuum-state-and-the-casimir-effect-in-biquaternionic-form.html), for the framework's treatment of another quantum-vacuum effect and its observational status.
+- [The Vacuum State and the Casimir Effect in Biquaternionic Form](the-biquaternion-vacuum-as-a-minimal-idempotent.html), for the framework's treatment of another quantum-vacuum effect and its observational status.
 - [The Lorentz Transformation as a Biquaternionic Rotation](the-lorentz-transformation-as-a-biquaternionic-rotation.html), for the boost structure used at the horizon.
 - [The Partition Function in Biquaternionic Form](the-partition-function-in-biquaternionic-form.html), for the thermal trace and its imaginary-time formulation.
 

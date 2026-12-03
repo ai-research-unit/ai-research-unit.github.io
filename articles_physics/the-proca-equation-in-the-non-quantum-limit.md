@@ -173,6 +173,6 @@ The complex carrier of the coupled article restores the phase, and with it the e
 
 - [The Proca Equation in Biquaternionic Polar Variables](the-proca-equation-in-biquaternionic-polar-variables.html), the parent: the two branches, the two brackets, the two boxed equations and the Lorenz condition.
 - [The Coupled Proca Equation in the Non-Quantum Limit](the-coupled-proca-equation-in-the-non-quantum-limit.html), the companion, where the complex carrier restores the phase and the eikonal.
-- [The Proca Equation: Massive Spin 1 in Biquaternionic Form](the-proca-equation-massive-spin-1-in-biquaternionic-form.html), the element parent, where the field is not decomposed.
+- [The Proca Equation: Massive Spin 1 in Biquaternionic Form](the-field-equation-of-the-free-layer-proca-maxwell-dirac-and-klein-gordon.html), the element parent, where the field is not decomposed.
 - [The Klein–Gordon Equation in the Non-Quantum Limit](the-klein-gordon-equation-in-the-non-quantum-limit.html), the scalar companion, where the phase is available and the amplitude is slow.
 - [The Non-Quantum Limit of the Biquaternion Model](the-non-quantum-limit-of-the-biquaternion-model.html), for the parameter and the difference between the limit and the approximation.

@@ -56,6 +56,20 @@ Folding $Q_{\mathrm{qnt}}$ into the potential is the standard repair, and it is 
 
 That price is stated exactly: the repaired $p$ depends on $\nabla^{2}\sqrt{\rho}/\sqrt{\rho}$, so it is a functional and not a function, and integrability in the strict sense is recovered only for a state whose density is linear in the coordinates.
 
+## The Quantum Counterpart: the Trace Is a Variance
+
+**The classical band's trace is a pressure defect; the quantised band's trace is a variance, and the identity that says so is one line.** For the free scalar of mass $m$,
+
+$$
+\varepsilon-3p=m^{2}\bigl\langle\xi_{\mathrm{scl}}^{2}\bigr\rangle ,
+$$
+
+the field's variance times the mass squared. At $T\gg m$ the variance is $\propto T^{2}$, so the trace is $O(m^{2}T^{2})$ and vanishes at $m=0$: the mass is what breaks the conformal trace, and the breaking is measured by a spread in the field and not by a temperature.
+
+**And the variance is not a thermometer, which is the point the classical article cannot make.** A thermal bath, a coherent state and a squeezed vacuum all have non-zero variance and therefore non-zero trace — but the coherent state and the squeezed vacuum have **zero entropy**. A cold coherent state of amplitude $\xi_{\mathrm{scl},0}$ has trace $m^{2}\xi_{\mathrm{scl},0}^{2}/2$ independent of any temperature; a squeezed vacuum has trace $m^{2}\sinh^{2}r$ at exactly zero entropy. **So a non-zero trace does not require a state to be hot, and reading $\varepsilon-3p$ as a temperature is valid only for a bath.**
+
+**What that fixes about this article's reading.** The trace here was called a pressure defect, which is a statement about a fluid; the quantum statement is that the defect measures *coherence* — how spread the field is — and the two agree wherever the state is thermal. **The band's lesson is therefore negative and exact: the trace cannot stand in for the entropy**, and the corpus's habit of treating a trace as a thermometer is a habit about baths, not a theorem about traces.
+
 ## Their Solutions
 
 Three, and the first two are the interval's ends.

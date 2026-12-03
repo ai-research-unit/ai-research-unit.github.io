@@ -301,4 +301,4 @@ The description is the standard qubit entropy, and it predicts nothing new. What
 - I. Bengtsson and K. Życzkowski, *Geometry of Quantum States* (Cambridge, 2006), for the state space as a cone slice and for the geometric meaning of positivity and purity.
 - M. Ohya and D. Petz, *Quantum Entropy and Its Use* (Springer, 1993), for the axiomatic characterization of entropy and the relative entropy.
 - T. M. Cover and J. A. Thomas, *Elements of Information Theory* (Wiley, 2006), for the Shannon function $h$ and the source-coding interpretation of the entropy.
-- The companion articles of this series: [Quantum Physics in Biquaternionic Form](quantum-physics-in-biquaternionic-form.html), [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), and [Decoherence as Idempotent Projection](decoherence-as-idempotent-projection.html).
+- The companion articles of this series: [Quantum Physics in Biquaternionic Form](states-observables-and-the-born-weight.html), [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), and [Decoherence as Idempotent Projection](decoherence-as-idempotent-projection.html).

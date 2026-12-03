@@ -140,7 +140,11 @@ $$
 
 equals the canonical free-boson one, with $c=1$ matching the fermionic $c=1$; the framework adds only the naming of the current's $\mathrm{U}(1)$ as the abelian part of the algebra's symmetry.
 
-### 7. Non-abelian bosonization is placed, not derived
+### 7. Why the interaction is cubic, and what the three models differ in
+
+A quartic term built from two bilinears varies into a **cubic** equation — the free equation is first order, so every current is bilinear. The generic form is $\sum e_\imath\partial_\imath\tilde\Xi\,\vec e_{\mathrm{spt}}-2\pi\nu_m\tilde\Xi+g\,\Xi(\tilde\Xi)=0$ with $\Xi$ cubic, and **the models differ only in which bilinear builds $\Xi$**: Thirring squares the vector current, Nambu–Jona-Lasinio the scalar pairing, Hehl–Datta the axial current torsion couples to. In two dimensions the current-current term is the only derivative-free quartic the pairing allows, which is why the model is solvable and the correspondence with a free scalar exact.
+
+### 8. Non-abelian bosonization is placed, not derived
 
 Fermions in a representation of a group are equivalent to a sigma model with a Wess–Zumino term whose level $k$ is fixed by the representation ($k=1$ for the fundamental of $SU(N)$ at the appropriate normalisation), the stress tensor being the Sugawara form of the current algebra. The group theory belongs to the framework's connection material and the level's quantisation to the topology of the vacuum article; the framework does not derive the Wess–Zumino term, it places it, contributing the same thing as in the abelian case.
 

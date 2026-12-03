@@ -119,8 +119,8 @@ no invariant, and the parity-odd $F\tilde F$ is a total derivative.
 
 **The derivation route.** The proper-time representation of the fermion determinant,
 $\ln\det(i\gamma\cdot D-m)=-\int\mathrm ds/s\,e^{-sm^{2}}\,\mathrm{tr}\,e^{s\ldots}$, expands in the field strength
-and produces the two structures. [The Euler–Heisenberg Action](the-euler-heisenberg-action.html) carries the
-calculation. The expansion's first term is the Maxwell action, the second is the quartic density, and the truncation
+and produces the two structures. The calculation is the section above: the trace gives the $4$ and the $7$, and
+the scalar's line is the exact quarter. The expansion's first term is the Maxwell action, the second is the quartic density, and the truncation
 drops the sixth power, suppressed by $(p/m_e)^{4}$ again.
 
 ## The Dictionary
@@ -194,6 +194,26 @@ theory is the vacuum case; the medium case is the same algebra with the backgrou
 classical optics the corpus treats elsewhere. [Waves in a Medium](exercise-plane-wave-propagation-in-a-medium.html)
 carries the classical side.
 
+## The Vacuum's Decay Rate, and Why Statistics Is a Sign
+
+**The claim.** The imaginary part of the Euler–Heisenberg Lagrangian is a decay rate, and the rate's *series alternates for a fermion and does not for a scalar*. The alternation is the one place in electrodynamics where the two matter carriers' statistics changes an observable's structure rather than a coefficient.
+
+**The two rates.** With $E$ the field and $m$ the carrier's mass,
+$$
+\Gamma_{\text{scalar}}=\frac{(qE)^{2}}{8\pi^{3}}\sum_{n=1}^{\infty}\frac{1}{n^{2}}\exp\Bigl(-\frac{n\pi m^{2}}{qE}\Bigr),
+\qquad
+\Gamma_{\text{fermion}}=\frac{(qE)^{2}}{8\pi^{3}}\sum_{n=1}^{\infty}\frac{(-1)^{n+1}}{n^{2}}\exp\Bigl(-\frac{n\pi m^{2}}{qE}\Bigr)\times 2 .
+$$
+The $n$-th term is the $n$-pair amplitude: the proper-time integral is periodic and its windings are the pairs, $1/n^{2}$ is the winding's measure, and the exponential is the $n$-pair action.
+
+**Why the sign differs.** Bosons add coherently, so the $n$-pair amplitude is the $n$-th power of the one-pair amplitude and is positive. Fermions are Pauli-blocked: arranging $n$ pairs costs the anticommutator's sign $(-1)^{n+1}$. The sign that the Dirac bracket supplies at the operator level reappears here as a *rate's* sign.
+
+**Why the sign is measurable in principle.** The sums differ. In the small-field limit the scalar's series is $\pi^{2}/6=1.644934$ times the prefactor and the fermion's is $\pi^{2}/12=0.822467$; the ratio is two, which is exactly the spin degeneracy, so the *alternation* carries no net suppression at leading order — it changes the series' structure and its next terms, not the leading coefficient.
+
+**The scale.** $E_c=m^{2}c^{3}/(q\hbar)\approx1.32\times10^{18}$ V/m for the electron, and the exponential's argument is $\pi E_c/E$. At $E=E_c$ the one-pair term is $e^{-\pi}\approx0.043$ and the series converges slowly; below it the exponential suppresses every term. The rate is non-perturbative — $e^{-1/q}$, which no power series in $q$ can produce — and the *form*, not the number, is what the quantised field predicts.
+
+**What this adds to the effective theory.** The derivative cut of this article truncates the effective action at a fixed order in derivatives. The imaginary part is not a derivative term at all: it is the statement that the truncated effective theory has a *decay channel*, and the channel's statistics dependence is fixed before any cut is chosen.
+
 ## What It Does Not Do
 
 It does not produce pairs. Pair production is the imaginary part of the fermion determinant above $2m$, and it is a
@@ -251,7 +271,6 @@ and the ratio $4:7$ is the part of the answer that the trace computes.
 
 ## Further Reading
 
-- [The Euler–Heisenberg Action](the-euler-heisenberg-action.html). The determinant and the two coefficients.
 - [The Derivative Cut](the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html). The general cut.
 - [Local and Low Energy](local-and-low-energy-the-derivative-cut.html). The effective theory's logic.
 - [Integrating Out, Matching, and the Dictionary](integrating-out-matching-and-the-dictionary-from-one-member-of-the-family-to-another.html). The matching procedure.

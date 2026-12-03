@@ -345,6 +345,18 @@ $$
 
 whose four eigenvalue pairs $(s_1,s_3)\in\{\pm1\}^2$ label the four Bell states: $(+,+)$ for $\tfrac{1}{\sqrt2}(|\!\uparrow\uparrow\rangle+|\!\downarrow\downarrow\rangle)$, $(+,-)$ for $\tfrac{1}{\sqrt2}(|\!\uparrow\downarrow\rangle+|\!\downarrow\uparrow\rangle)$, $(-,+)$ for $\tfrac{1}{\sqrt2}(|\!\uparrow\uparrow\rangle-|\!\downarrow\downarrow\rangle)$, and $(-,-)$ for the singlet. Both are complete sets of commuting observables, and they are related by a fixed $*$-unitary rotation — the Hadamard transformation on the pair of outer states — which is not a product of one-particle operations, since it maps a product state to a Bell state. The two-spin system therefore carries, already at this level, two inequivalent physical questions — "what is the total spin" and "which Bell state is it" — whose answers are bases of the same algebra.
 
+## Why $\mathbb{B}\otimes\mathbb{B}$ Is Not a Biquaternion Algebra
+
+**The tensor product of two biquaternion algebras is sixteen real dimensional, and sixteen is not a division algebra.** As an algebra
+
+$$
+\mathbb{B}\otimes_{\mathbb R}\mathbb{B}\ \cong\ M_{4}(\mathbb R)\ \cong\ M_{2}(\mathbb H),
+$$
+
+so the product has zero divisors that neither factor has: a product of two elements can vanish with neither factor vanishing. **The composition of two one-particle descriptions is therefore not itself a one-particle description**, and no relabelling inside $\mathbb{B}$ repairs it.
+
+**The multi-qubit boundary is exactly this failure.** $n$ qubits need $(\mathbb C^{2})^{\otimes n}$, whose operator algebra is $M_{2^{n}}(\mathbb C)$; the biquaternion algebra supplies the case $n=1$ and nothing beyond it. **The obstruction is dimensional rather than interpretive**, which is why this section's assumption of composition has to be an assumption: the algebra does not contain the tensor product, and the coupling term is written by hand in the product space rather than derived inside the factor.
+
 ## The Assumption of Composition
 
 Everything above rests on one assumption that the framework does not derive: that two spin-$\tfrac12$ particles are described by the tensor product $\mathbb{B}\otimes\mathbb{B}$ of their algebras. The algebra is available; the state space $\mathbb{B}\otimes\mathbb{B}\cong M_4(\mathbb{C})$ with its scalar part is well defined; the reductions are natural. But whether the composition of two fundamental systems is *forced* by the structure of $\mathbb{B}$, or is a further postulate, is one of the open questions recorded by the companion articles on biquaternionic quantum physics. Nothing in this article depends on the answer, and every statement is a statement about the algebra $\mathbb{B}\otimes\mathbb{B}$ once granted.

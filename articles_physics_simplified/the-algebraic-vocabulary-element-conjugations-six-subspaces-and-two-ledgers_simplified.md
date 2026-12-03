@@ -102,6 +102,10 @@ The linearity matches the symmetry: parity is $\mathbb{C}$-linear, the algebraic
 
 The central $i$ is one generator with four names, because it is central and acts through the centre in every subspace: the global phase on $\mathbb{B}_C$, the duality rotation (electric for magnetic) on $\mathbb{B}_V$, the Wick rotation between $\mathbb{B}_H$ and $\mathbb{B}_{iH}$, and the material–informational exchange between $\mathbb{B}_\Psi$ and $\mathbb{B}_\Phi$. It is invertible, so it is not a measurement or a collapse, and it reverses the sign of the norms, so it is not an isometry; the sector exchange is a change of writing and not a process with dynamics or coupling.
 
+### 7. Two posits, and everything else derived
+
+The framework posits the quaternion algebra and its complexification, and nothing else. Relative to that base an object is **derived** if a construction produces it and every symmetry of the base fixes it, and **fundamental** if two structures agreeing on the base can disagree on it. On that criterion the quaternion conjugation is rigidly derived, the complex conjugation is derived from the complexification, Hermitian and anti-Hermitian conjugation follow, the two-sector split is the eigenspace split of a derived involution, and the norm and scalar functional are rigidly derived. Only the sign of $i$ is left as a **presentation**. So the sector split cannot be used as independent evidence for the physics: it is the algebra's own involution read on its eigenspaces.
+
 ## What the Article Does Not Claim
 
 - The entry reads the linear structure and the two operations; it does not read the product's full table, the spectrum, the norms beyond their definitions, the topology or the analysis.

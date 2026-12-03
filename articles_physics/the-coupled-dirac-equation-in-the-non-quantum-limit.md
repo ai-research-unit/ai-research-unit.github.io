@@ -7,7 +7,7 @@
 
 The limit in one sentence. The coupling is one addition to the phase's bracket, so the limit's order zero is the mechanical mass shell with the boost carrying the kinetic velocity, order one is the three transport laws in the mechanical variables, and the spin's own transport stays the free one.
 
-The parent's single substitution. [The Coupled Dirac Equation in Biquaternionic Polar Variables](the-coupled-dirac-equation-in-biquaternionic-polar-variables.html) shows that the whole of the classical coupling is one addition to the wavevector,
+The parent's single substitution. [The Coupled Dirac Equation in Biquaternionic Polar Variables](the-coupled-dirac-equation-in-the-non-quantum-limit.html) shows that the whole of the classical coupling is one addition to the wavevector,
 
 $$
 \tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+\frac{ϙ}{h}\tilde A_\Phi,
@@ -180,9 +180,9 @@ The order structure is the free one, and the equation being first order means th
 
 ## Further Reading
 
-- [The Coupled Dirac Equation in Biquaternionic Polar Variables](the-coupled-dirac-equation-in-biquaternionic-polar-variables.html), the parent: the one addition, the kinetic velocity, the reparameterisation and the spin-transport limitation.
+- [The Coupled Dirac Equation in Biquaternionic Polar Variables](the-coupled-dirac-equation-in-the-non-quantum-limit.html), the parent: the one addition, the kinetic velocity, the reparameterisation and the spin-transport limitation.
 - [The Dirac Equation in the Non-Quantum Limit](the-dirac-equation-in-the-non-quantum-limit.html), the free companion: the four brackets and the three laws.
-- [The Coupled Dirac Equation in the Non-Quantum Limit](the-coupled-dirac-equation-in-the-non-quantum-limit.html), for the Lorentz force and the precession verified from the wave.
+- [The Coupled Dirac Equation in the Non-Quantum Limit](the-lagrangian-and-the-coupled-dirac-equation-in-the-non-quantum-limit.html), for the Lorentz force and the precession verified from the wave.
 - [Relativistic Mechanics from the Dirac Wave](relativistic-mechanics-from-the-dirac-wave.html), for the velocity's transport and the Thomas term.
 - [The Coupled Klein–Gordon Equation in the Non-Quantum Limit](the-coupled-klein-gordon-equation-in-the-non-quantum-limit.html), the scalar companion, where the coupling likewise costs no accuracy.
 - [The Non-Quantum Limit of the Biquaternion Model](the-non-quantum-limit-of-the-biquaternion-model.html), for the parameter and the difference between the limit and the approximation.

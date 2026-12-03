@@ -75,8 +75,8 @@ and this is what makes the two regimes legible. The entropy is a function of the
 
 ## Further Reading
 
-- [The Relativistic Qubit in Biquaternionic Form](the-relativistic-qubit-in-biquaternionic-form.html). The module, the non-unitary action, the celestial sphere and the little group.
-- [Frame-Dependent Entanglement and Relativistic Quantum Information in Biquaternionic Form](frame-dependent-entanglement-and-relativistic-quantum-information-in-biquaternionic-form.html). The boost action and the Wigner angle.
-- [Spin Entropy and the Lorentz Group in Biquaternionic Form](spin-entropy-and-the-lorentz-group-in-biquaternionic-form.html). The entropy as a function of the Bloch radius.
+- [The Relativistic Qubit in Biquaternionic Form](the-informational-sector-in-electrodynamics-the-relativistic-qubit-the-non-copy-reduction-and-frame-dependence.html). The module, the non-unitary action, the celestial sphere and the little group.
+- [Frame-Dependent Entanglement and Relativistic Quantum Information in Biquaternionic Form](the-informational-sector-in-electrodynamics-the-relativistic-qubit-the-non-copy-reduction-and-frame-dependence.html). The boost action and the Wigner angle.
+- [Spin Entropy and the Lorentz Group in Biquaternionic Form](the-wigner-rotation-and-the-information-content-of-a-boost-in-biquaternionic-form.html). The entropy as a function of the Bloch radius.
 - [The Informational Sector: Composition, Entanglement and Entropy](the-informational-sector-composition-entanglement-and-entropy.html). The construction this category instantiates.
 - [The Field-Strength Biquaternion and Its Invariants](the-field-strength-biquaternion-and-its-invariants.html). The carrier whose gauge quotient is the polarisation space.

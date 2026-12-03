@@ -43,6 +43,8 @@ The four vanishing momenta — three parameters, one of them two-component — a
 
 The count is a count of rates and not of equations: eight parameters and eight equations, and fewer than eight rates, the difference being the number of primary constraints, read off the coefficients rather than argued. What the article does not produce is the bracket algebra among the constraints, and it says so instead of assuming it — and it does not close the constrained system, so the flow is not the element equation's flow.
 
+**And coupling changes nothing here.** The connection is central and enters the phase bracket only, so it multiplies no rate: $\pi_\varrho$ is still zero, six parameters still carry no momentum, and the count of primary constraints is the free one. **A coupled polar action has the same constraint structure, not a dual one**, which is why the count carries over without recomputation.
+
 ### 5. The mass term needs a fixed direction that reverses the value
 
 With $\tilde\Xi_L=\tilde\Xi\Pi_+$ and $\tilde\Xi_R=\tilde\Xi\Pi_-$, $\mathrm{Sc}[\tilde\Xi_L^{*}\tilde\Xi_R]=\mathrm{Sc}[\Pi_+\tilde\Xi^{*}\tilde\Xi\Pi_-]=\mathrm{Sc}[\Pi_-\Pi_+\tilde\Xi^{*}\tilde\Xi]=0$, using $\Pi_+^{*}=\Pi_+$, cyclicity and $\Pi_-\Pi_+=0$; the conjugate term vanishes the same way, and nothing beyond the idempotents and the trace property is assumed.

@@ -37,6 +37,10 @@ The singlet belongs to both the coupled basis and the Bell basis, $\tilde\Pi_{\m
 
 $\tilde H_\Psi=-J_{\mathrm{ex}}\sum_\imath\tilde S^{(1)}_{\Psi,k}\tilde S^{(2)}_{\Psi,k}=-\frac{h^{2}J_{\mathrm{ex}}}{8\pi^{2}}F+\frac{h^{2}J_{\mathrm{ex}}}{16\pi^{2}}e_t\otimes e_t$ is Hermitian, hence a legitimate observable, and its spectral decomposition is immediate: $\tilde H_\Psi=-\frac{h^{2}J_{\mathrm{ex}}}{16\pi^{2}}\tilde\Pi_{\mathrm{id,sym}}+\frac{3h^{2}J_{\mathrm{ex}}}{16\pi^{2}}\tilde\Pi_{\mathrm{id,asym}}$. So $E_{\text{triplet}}=-\frac{h^{2}J_{\mathrm{ex}}}{16\pi^{2}}$ with multiplicity $3$ and $E_{\text{singlet}}=+\frac{3h^{2}J_{\mathrm{ex}}}{16\pi^{2}}$ with multiplicity $1$, the splitting being $\frac{h^{2}}{4\pi^{2}}J_{\mathrm{ex}}$. For $J_{\mathrm{ex}}>0$ (ferromagnetic) the triplet lies lower; for $J_{\mathrm{ex}}<0$ (antiferromagnetic) the singlet lies lower. Not claimed: the singlet is not a single quaternion — the framework composes into $\mathbb B\otimes\mathbb B$, so no element of $\mathbb B$ alone can be an entangled pair — and the composition rule itself is assumed, not derived.
 
+### 6. Why $\mathbb{B}\otimes\mathbb{B}$ is not a biquaternion algebra
+
+$\mathbb{B}\otimes_{\mathbb R}\mathbb{B}\cong M_4(\mathbb R)$ is **sixteen-dimensional and not a division algebra**, so a product of two non-zero elements can vanish: **composition of two one-particle descriptions is not a one-particle description**. $n$ qubits need $M_{2^n}(\mathbb C)$; the **multi-qubit boundary is this dimensional failure**.
+
 ## Five-Sentence Summary
 
 1. The arena is $\mathbb B\otimes_\mathbb C\mathbb B$, with the tensor product an assumed composition rule rather than a derived one.

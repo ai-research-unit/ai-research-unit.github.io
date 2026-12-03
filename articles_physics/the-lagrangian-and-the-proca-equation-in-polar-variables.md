@@ -281,7 +281,7 @@ The chart is a diffeomorphism onto the branch, so its Euler–Lagrange equations
 
 - [The Proca Equation in Biquaternionic Polar Variables](the-proca-equation-in-biquaternionic-polar-variables.html), for the word and the equation in the chart.
 - [The Lagrangian and the Proca Equation](the-lagrangian-and-the-proca-equation.html), for the element-form action, its variation and the currents.
-- [The Proca Equation: Massive Spin 1 in Biquaternionic Form](the-proca-equation-massive-spin-1-in-biquaternionic-form.html), for the equation, the Lorenz condition and the polarizations.
+- [The Proca Equation: Massive Spin 1 in Biquaternionic Form](the-field-equation-of-the-free-layer-proca-maxwell-dirac-and-klein-gordon.html), for the equation, the Lorenz condition and the polarizations.
 - [Canonical Quantization of the Biquaternion Proca Field](../articles_internal/archives/Charged-Proca/canonical-quantization-of-the-biquaternion-proca-field.html), for the Legendre transform and the constraint structure in the component variables.
 - [The Lagrangian and the Schrödinger Equation in Polar Variables](the-lagrangian-and-the-schrodinger-equation-in-polar-variables.html), for the first-order case, whose constrained structure is the contrast used here.
 - [The Self-Dual and Anti-Self-Dual Split: Spin 1 from the Bivector Plane](the-self-dual-and-anti-self-dual-split-spin-1-from-the-bivector-plane.html), for the carrier and the reality obstruction.

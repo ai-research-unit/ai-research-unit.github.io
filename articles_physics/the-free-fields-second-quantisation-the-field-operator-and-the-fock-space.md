@@ -149,6 +149,20 @@ anticommutator's: two fermions cannot occupy the same state. The Bose enhancemen
 The statistics is the free layer's, and it is forced by the spin. The field operator's algebra is the free one, and
 the algebra's representation is the Fock space.
 
+## The Classical Limit Is Bosonic
+
+**The claim.** The classical field is the expectation of the quantised field in a **coherent state**, and for a fermion that construction does not produce a commuting classical field at all. The correspondence principle holds for the photon and the scalar and fails *in kind* for the electron.
+
+**The bosonic case.** For $a\lvert\alpha\rangle=\alpha\lvert\alpha\rangle$ the expectation of the field is the classical amplitude, the spread is $\sqrt{\hbar}$, and the limit $\hbar\to0$ is the statement that the mean is $O(1)$ while the spread vanishes. No separate axiom is needed: the coherent state *is* the bridge between the operator field and the classical one, and the limit reproduces the classical functional from which the quantisation started.
+
+**The fermionic exception.** The annihilation operators anticommute, so a coherent state's eigenvalue must anticommute with the operator that produces it. The eigenvalue is therefore **Grassmann-valued**, and the "classical" fermion field is a nilpotent object with no numerical values.
+
+**What the exception means.** The fermion has no ordinary classical limit. What is usually called the classical Dirac field — a spinor solving the Dirac equation — is a **one-particle** object, not a field's expectation value. The distinction matters because the two are routinely conflated: the one-particle picture is not the field's classical limit, and a limit that takes $\hbar\to0$ at fixed particle number is a different operation from the one that takes the occupation numbers to infinity.
+
+**Why it is not a defect.** It is the statistics' consequence. A commuting classical limit for a fermion would violate the anticommutator, so the Grassmann limit is the consistent one; the exception is the theory's consistency rather than its failure.
+
+**What it changes for the framework.** The two sectors do not behave alike under the limit either: whatever carries the bosonic classical limit is the sector whose algebra element can be read as a field, and the fermionic sector's "classical" reading is restricted to the one-particle module.
+
 ## Five Checks
 
 **The operator check.** The field is an operator-valued distribution. The check is the smearing.

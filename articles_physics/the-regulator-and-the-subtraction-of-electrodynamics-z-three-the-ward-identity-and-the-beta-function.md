@@ -326,6 +326,18 @@ the $c$, $b$ and $\tau$ thresholds switch their contributions on only above thei
 sum of the lepton $4.84$ and the hadronic $4.25$; the hadronic piece is the one number in the table that the category
 does not compute.
 
+## Seven Counterterms, One Identity, One Protected Zero
+
+**The claim.** The model needs **seven** counterterms, one per independent structure of the functional; **one** Ward identity makes one of them dependent; and **one** counterterm a naive count would demand is **forbidden** — the photon's mass. Seven, six independent, one protected zero is the model's whole statement about renormalisability.
+
+**The seven.** $\delta Z_A$ for the photon's transverse divergence, $\delta Z_\psi$ and $\delta m_\psi$ for the fermion's wavefunction and mass, $\delta Z_\Xi$ and $\delta m_\Xi$ for the scalar's, $\delta q$ for the vertex, $\delta\varpi$ for the quartic. Seven because the functional has seven independent structures — one kinetic per carrier, one mass per matter carrier, one vertex, one quartic — and a counterterm must match a structure the functional has.
+
+**The identity.** $\delta q/q=\tfrac12\,\delta Z_A$. The Ward identity $Z_1=Z_2$ makes the vertex's renormalisation equal the fermion's, so $Z_q=Z_1^{-1}Z_2Z_A^{-1/2}=Z_A^{-1/2}$ and one divergence is not independent. The factor of $\tfrac12$ is the field strength's square root at a three-field vertex; a missing half gives a beta function wrong by two.
+
+**The protected zero.** $\delta m_A^{2}=0$, protected rather than assumed: a photon mass term would break the local phase symmetry, and the same Ward identity that makes the vacuum polarisation transverse forbids the counterterm that would cancel it. With no mass term and no mechanism to generate one, the photon is exactly massless — a prediction confirmed to twenty orders of magnitude, $m_\gamma<10^{-18}$ eV.
+
+**What the count buys.** A reader with the inventory can read off the model's divergences without computing a loop: seven structures, six independent, one forbidden. The count is also the reason the theory is renormalisable in the strict sense — no structure missing, none added.
+
 ## What Is Not Subtracted
 
 **The fermion mass.** It is multiplicatively renormalised and its divergence is proportional to $m_f$. A massless
@@ -405,7 +417,7 @@ twice.
 
 ## Further Reading
 
-- [The Vacuum Polarisation for One Abelian Charge](vacuum-polarisation-for-one-abelian-charge.html). The diagram this article subtracts.
+- [The Vacuum Polarisation for One Abelian Charge](the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running.html). The diagram this article subtracts.
 - [The Vector Ward Identity](the-vector-ward-identity-and-why-the-charge-is-not-renormalised.html). Why $Z_1=Z_2$ and the charge is renormalised by $Z_3$ alone.
 - [The Beta Function as the Residue of a Counterterm](the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html). The general statement.
 - [The Second Coefficient](the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html). What is and is not scheme-independent.

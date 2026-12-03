@@ -511,6 +511,20 @@ With the weight on the summed index they are $4I_4$, $-2\gamma_\alpha$, $4\varep
 
 **The display.** Every array printed in this section is given twice: in the Peirce display first, labelled $\mathrm{pau}$, whose arrays are the ones the literature prints, and in the axis-free display after it, labelled $\mathrm{axf}$, which is the display of the body and of the corpus. The two are carried into one another by $L_{\mathrm{axf},e_{\imath}}=C_{\Pi}L_{\mathrm{pau},e_{\imath}}C_{\Pi}^{-1}$, and a conjugation by $C_{\Pi}$ changes no product, no anticommutator, no trace and no determinant, so every identity of the section holds in both. An array is a statement about one display; a basis operator named in the running text keeps the Peirce label, and its axis-free array is the conjugate. The label names the array and not the operator.
 
+## The Three Charge Classes Are the Three Division Rings
+
+**The classification charged, neutral, truly neutral is usually presented as a list of examples, and it is a theorem.** Three classes of particle are distinguished by what charge conjugation does to them, and there are exactly three because there are exactly three real division algebras: $\mathbb{R}$, $\mathbb{C}$ and $\mathbb{H}$ — Frobenius's theorem. **The trichotomy of the charge classes is the trichotomy of the coefficient rings**, read through the involution.
+
+| the ring | what the conjugation does | the class |
+|---|---|---|
+| $\mathbb{R}$ | nothing: the field is fixed | **truly neutral** — the photon, the $Z$, the $\pi_0$, the field its own antiparticle |
+| $\mathbb{C}$ | a nontrivial involution with two eigenspaces | **charged** — two distinct states $\pm1$, neither its own antiparticle |
+| $\mathbb{H}$ | fixes a real line and reverses three units | **neutral** — same charge, distinct state, its own name for the antiparticle |
+
+**The middle row is the one the list obscures.** The electron is charged because its carrier is complex, and the neutron and $K^0$ are neutral-not-truly-neutral because their conjugation is quaternionic: it fixes a line and not the whole field, so the state and its conjugate can both exist at zero charge and still be different states. **"Neutral" is therefore not the absence of charge but a conjugation with a fixed line and no fixed phase** — and that is a fact about the carrier and not about a measurement.
+
+**What the exhaustiveness buys.** No fourth class can exist, because a fourth class would need a fourth real division algebra. **The corpus's reading is that this is not a coincidence of the standard model's particle content but the reason the content is what it is**: a particle's self-conjugacy class is decided by the ring its field lives in, so the three classes are exhaustive in the same sense that the division rings are.
+
 ## Summary
 
 1. **Four involutions, four fixed spaces.** The algebra carries quaternion conjugation (linear) and complex, Hermitian and anti-Hermitian conjugation (all antilinear), with fixed spaces of real dimensions $2, 4, 4, 4$. The two sectors are the fixed spaces of the last two, and the one that is the fixed space of the *linear* involution is not a sector at all.
@@ -558,7 +572,7 @@ With the weight on the summed index they are $4I_4$, $-2\gamma_\alpha$, $4\varep
 - Foundational articles: [Introduction to the Biquaternion Universe](introduction-to-the-biquaternion-universe.html); [Four-Vectors and the Interval](four-vectors-and-the-interval.html); [States, Observables and the Born Weight](states-observables-and-the-born-weight.html); [Conventions in the Biquaternion Universe](algebra-and-element-conventions.html) (the mass-term convention, the real structure $\flat$, and the dispersion failure this article expands).
 - The Dirac mass in biquaternionic form: [The Dirac Equation in Biquaternionic Form](the-dirac-equation-in-biquaternionic-form.html) (the linear chiral pair and the massless limit $\tilde\nabla_\Phi\tilde{Ξ} = 0$); [The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit](the-dirac-equation-in-biquaternionic-form-solutions-and-the-non-relativistic-limit.html).
 - The Majorana side: [The Neutrino and Majorana Fermions in Biquaternionic Form](the-neutrino-and-majorana-fermions-in-biquaternionic-form.html) (charge conjugation on the module, the Majorana condition, and the obstruction by which $\mathbb{B}_{\Phi}$ fails to be a reality condition); [Chiral Fermions in the Biquaternion Framework](chiral-fermions-in-the-biquaternion-framework.html) (why a chiral fermion cannot carry a bare Dirac mass).
-- The antilinear discrete symmetries: [The CPT Theorem in Biquaternionic Form](the-cpt-theorem-in-biquaternionic-form.html) ($C$ and $T$ antilinear, and why a linear $T$ is not a symmetry).
-- On the reflection parity that antilinearity shifts: [The Reflection and the Rotation in Biquaternionic Form](the-reflection-and-the-rotation-in-biquaternionic-form.html).
+- The antilinear discrete symmetries: [The CPT Theorem in Biquaternionic Form](the-algebraic-vocabulary-element-conjugations-six-subspaces-and-two-ledgers.html) ($C$ and $T$ antilinear, and why a linear $T$ is not a symmetry).
+- On the reflection parity that antilinearity shifts: [The Reflection and the Rotation in Biquaternionic Form](the-spinor-module-in-biquaternionic-form-and-its-lorentz-action.html).
 - The Clifford structures: [Conventions of the Matrix Models](matrix-representations-conventions.html), §*The Clifford Structure and the Frame*; *Spinors*.
-- The $\mathrm{Spin}^c$ structure and its obstruction: the definition of $\mathrm{Spin}^c$, of $W_3$, and of $w_2$ as the mod $2$ reduction of an integral class; [The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism](the-minimal-coupling-of-the-biquaternion-dirac-field-to-electromagnetism.html) (the localized central phase and the $\digamma_{\mathrm{cph}} = \pm 1$ obstruction).
+- The $\mathrm{Spin}^c$ structure and its obstruction: the definition of $\mathrm{Spin}^c$, of $W_3$, and of $w_2$ as the mod $2$ reduction of an integral class; [The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism](the-minimal-coupling-in-biquaternionic-form.html) (the localized central phase and the $\digamma_{\mathrm{cph}} = \pm 1$ obstruction).

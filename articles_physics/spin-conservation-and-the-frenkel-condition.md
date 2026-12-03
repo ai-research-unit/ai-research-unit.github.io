@@ -233,7 +233,7 @@ Supplies: the precession equation without a separate postulate. The rotor's loga
 
 Supplies: the antisymmetric structure of the torque. The spin is antisymmetric in its labels and the connection's symmetric part is invisible to it, so the source is a commutator. The structure of the conservation law follows from the algebra's own product rule.
 
-Does not supply: the connection's equation. $\vec\Omega_{\imath}$ is written and not derived; the equation that determines it is the dynamics of a specific field, and in the Dirac case it is the magnetic coupling that [The Classical Origin of g = 2 in Biquaternionic Form](the-classical-origin-of-g-2-in-biquaternionic-form.html) writes. The conservation law's source is therefore determined only once $\vec\Omega_{\imath}$ is, which is the article's honest boundary.
+Does not supply: the connection's equation. $\vec\Omega_{\imath}$ is written and not derived; the equation that determines it is the dynamics of a specific field, and in the Dirac case it is the magnetic coupling that [The Classical Origin of g = 2 in Biquaternionic Form](larmor-precession-and-the-classical-magnetic-moment-in-biquaternionic-form.html) writes. The conservation law's source is therefore determined only once $\vec\Omega_{\imath}$ is, which is the article's honest boundary.
 
 Does not supply: the value of the spin. That the spin element carries $\frac{h}{2\pi 2}$ is the corpus's normalisation for a spin-$\tfrac12$ field, quoted from the polar-form article; a different field would carry a different factor, and the algebra does not fix it.
 

@@ -338,4 +338,4 @@ $$\mathbb{C}e_t=\{Q:[Q,X]=0\ \forall X\}=\{Q:\text{fixed by every inner automorp
 - [The Spinor Module in Biquaternionic Form and Its Lorentz Action](the-spinor-module-in-biquaternionic-form-and-its-lorentz-action.html). The module that composes.
 - [The Biquaternion Universe as an Improvement of the Quaternionic Quantum Theory](the-biquaternion-universe-as-an-improvement-of-the-quaternionic-quantum-theory.html). The tensor-product obstruction in its original setting.
 - [The Tensor Product of Two Biquaternion Algebras](../articles_maths/the-tensor-product-of-two-biquaternion-algebras.html). The two-summand structure over $\mathbb{R}$.
-- [The Schrodinger Fluid](the-schrodinger-fluid.html). The one-carrier fluid from which the thermodynamic slot above is built.
+- [The Schrodinger Fluid](schrodinger-fluid-equations-from-the-polar-action.html). The one-carrier fluid from which the thermodynamic slot above is built.

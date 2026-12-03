@@ -7,7 +7,7 @@
 
 The limit in one sentence. The connection enters the parent's factorisation as one additive term inside the phase's gradient, so it changes the mass shell, the transport current and the criterion, and it changes no order: order zero becomes a mass shell in the mechanical four-momentum, and its gradient is the Lorentz force.
 
-The parent proves the factorisation and prints the pair. [The Coupled Klein–Gordon Equation in Biquaternionic Polar Variables](the-coupled-klein-gordon-equation-in-biquaternionic-polar-variables.html) shows that for the central field the covariant derivative factors exactly, $\tilde\nabla_{\mathrm{gco},\Phi,\imath}(\varrho\,e^{i\theta_{\mathrm{pha}}}e_{t})=e^{i\theta_{\mathrm{pha}}}\left(\partial_{\imath} \varrho+i\varrho\kappa_{\mathrm{kin},\imath}\right)e_{t}$ with $\kappa_{\mathrm{kin},\imath}=\partial_{\imath}\theta_{\mathrm{pha}}+\frac{2\pi ϙ}{h}A_{\imath}$, and that the square of that parenthesis gives the two boxed equations. The coupling is one term inside one square, and that is the whole of its structure.
+The parent proves the factorisation and prints the pair. [The Coupled Klein–Gordon Equation in Biquaternionic Polar Variables](the-coupled-klein-gordon-equation-in-the-non-quantum-limit.html) shows that for the central field the covariant derivative factors exactly, $\tilde\nabla_{\mathrm{gco},\Phi,\imath}(\varrho\,e^{i\theta_{\mathrm{pha}}}e_{t})=e^{i\theta_{\mathrm{pha}}}\left(\partial_{\imath} \varrho+i\varrho\kappa_{\mathrm{kin},\imath}\right)e_{t}$ with $\kappa_{\mathrm{kin},\imath}=\partial_{\imath}\theta_{\mathrm{pha}}+\frac{2\pi ϙ}{h}A_{\imath}$, and that the square of that parenthesis gives the two boxed equations. The coupling is one term inside one square, and that is the whole of its structure.
 
 The consequence for the limit is one substitution. Every display of the free article survives with $S\to$ the mechanical action, that is with $\partial_{\imath} S$ replaced by $\partial_{\imath} S$ minus the potential's contribution. The orders are untouched because the substitution is inside a term and does not create one.
 
@@ -240,7 +240,7 @@ Order two is the free quantum potential, with the free size in both denominators
 
 ## Further Reading
 
-- [The Coupled Klein–Gordon Equation in Biquaternionic Polar Variables](the-coupled-klein-gordon-equation-in-biquaternionic-polar-variables.html), the parent: the exact factorisation, the pair, the connection action on the chart and the mechanical current.
+- [The Coupled Klein–Gordon Equation in Biquaternionic Polar Variables](the-coupled-klein-gordon-equation-in-the-non-quantum-limit.html), the parent: the exact factorisation, the pair, the connection action on the chart and the mechanical current.
 - [The Klein–Gordon Equation in the Non-Quantum Limit](the-klein-gordon-equation-in-the-non-quantum-limit.html), the free companion: the two parameters and the two denominators.
 - [The Lagrangian and the Coupled Klein–Gordon Equation in the Non-Quantum Limit](the-lagrangian-and-the-coupled-klein-gordon-equation-in-the-non-quantum-limit.html), the same limit on the parent's action.
 - [The Coupled Schrödinger Equation in the Non-Quantum Limit](the-coupled-schrodinger-equation-in-the-non-quantum-limit.html), the non-relativistic companion, where the two vorticities coincide.

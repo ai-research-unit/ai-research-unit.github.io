@@ -57,6 +57,6 @@ The first reading is physical and needs a Hamiltonian and a vacuum. The second i
 
 ## Further Reading
 
-- [The Area Law of Entanglement Entropy in Biquaternionic Form](the-area-law-of-entanglement-entropy-in-biquaternionic-form.html). The bound, its attainment and the imported coefficient.
+- [The Area Law of Entanglement Entropy in Biquaternionic Form](the-informational-sector-composition-entanglement-and-entropy.html). The bound, its attainment and the imported coefficient.
 - [The Informational Sector: Composition, Entanglement and Entropy](the-informational-sector-composition-entanglement-and-entropy.html). The construction this layer cites and cannot apply.
-- [The Schrodinger Fluid](the-schrodinger-fluid.html). The free carrier's own fluid, from which the layer's thermodynamics is built.
+- [The Schrodinger Fluid](schrodinger-fluid-equations-from-the-polar-action.html). The free carrier's own fluid, from which the layer's thermodynamics is built.

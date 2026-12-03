@@ -171,7 +171,7 @@ with $M$ the number of complete assignments of the monomial's $m$ field slots to
 
 The matching counts were computed, not guessed. Differentiating $N^{2}$ four times symbolically on the corpus's own field, with $N=\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$ written as a sum of eight real squares, gave $24$ for four legs on one component, $8$ for two legs on each of two components and $8$ for the crossed assignment. The fourth derivative of $\Xi^{4}$ is $24$. The three rows are one rule and not three conventions.
 
-The corpus's $\frac14$ is fixed by the equation of motion, and the vertex inherits the consequence. [The Lagrangian and the Interacting Scalar Field](the-lagrangian-and-the-interacting-scalar-field.html) chooses $\frac{\varpi_{\mathrm{cpl}}}{4}$ so that the field equation's right side carries $\varpi_{\mathrm{cpl}}$ and not $2\varpi_{\mathrm{cpl}}$. The vertex is whatever the matching count then gives, which for four legs on one component is $-6i\varpi_{\mathrm{cpl}}$. A density written $-\frac{\varpi_{\mathrm{cpl}}}{24}N^{2}$ would give the vertex $-i\varpi_{\mathrm{cpl}}$ and the equation's right side $\frac{\varpi_{\mathrm{cpl}}}{6}N\tilde\Xi$; the two normalisations cannot be chosen independently, and this is the one place where the corpus's classical convention shows through into the diagrams.
+The corpus's $\frac14$ is fixed by the equation of motion, and the vertex inherits the consequence. [The Lagrangian and the Interacting Scalar Field](the-lagrangian-and-the-central-scalar-field.html) chooses $\frac{\varpi_{\mathrm{cpl}}}{4}$ so that the field equation's right side carries $\varpi_{\mathrm{cpl}}$ and not $2\varpi_{\mathrm{cpl}}$. The vertex is whatever the matching count then gives, which for four legs on one component is $-6i\varpi_{\mathrm{cpl}}$. A density written $-\frac{\varpi_{\mathrm{cpl}}}{24}N^{2}$ would give the vertex $-i\varpi_{\mathrm{cpl}}$ and the equation's right side $\frac{\varpi_{\mathrm{cpl}}}{6}N\tilde\Xi$; the two normalisations cannot be chosen independently, and this is the one place where the corpus's classical convention shows through into the diagrams.
 
 ## The Pairing Is Wick's Theorem
 
@@ -288,7 +288,7 @@ Four rule sets are collected in the corpus, and they stop at different places.
 
 | rule set | what the article actually writes | where |
 |---|---|---|
-| QED | the action and its two classical equations; it states in as many words that it has no propagator and no vertex | [QED](the-lagrangian-and-quantum-electrodynamics.html) |
+| QED | the action and its two classical equations; it states in as many words that it has no propagator and no vertex | [QED](the-lagrangian-and-the-electroweak-theory.html) |
 | QCD | the quark, gluon and ghost propagators; the three- and four-gluon vertices and the ghost–gluon vertex | [QCD](the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules.html) |
 | $\mathrm{SU}(4)$ | the sixteen's propagators and the full vertex list: $120$ entries, $48+12$ per half | [the $\mathrm{SU}(4)$ rules](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html) |
 | electroweak | the five propagators and the $R_{\xi}$ family, $\frac{P}{\Pi-M^{2}}+\frac{\zeta L}{\Pi-\zeta M^{2}}$, with the $\zeta$-cancellation | [$R_{\xi}$](fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem.html) |
@@ -373,7 +373,7 @@ Amputation and the shell make the amplitude. Multiplication by $\mathcal M$ retu
 - [The Feynman Propagator in Biquaternionic Form](the-feynman-propagator-in-biquaternionic-form.html), the displayed propagator whose sign this article checks.
 - [The Functional Determinant in Biquaternionic Form](the-functional-determinant-in-biquaternionic-form.html), the leftover factor and its regularisation.
 - [The Wick Theorem in Biquaternionic Form](the-wick-theorem-in-biquaternionic-form.html), the pairing, the sign and the one-mode identity.
-- [The Lagrangian and the Interacting Scalar Field](the-lagrangian-and-the-interacting-scalar-field.html), the quartic whose coefficient this article reads as a vertex.
+- [The Lagrangian and the Interacting Scalar Field](the-lagrangian-and-the-central-scalar-field.html), the quartic whose coefficient this article reads as a vertex.
 - [Three Diagrams of the Primordial Model: The Kaon, the Proton Chain and a Gluon Exchange](three-diagrams-of-the-primordial-model-the-kaon-the-proton-chain-and-a-gluon-exchange.html), the diagrams drawn, with the signs and the factors explicit.
 - [The Mass Shell and the Scalar Part: What a Congruence Preserves](the-mass-shell-and-the-scalar-part.html), the level set that $N$ and $\mathcal M$ define, and what the congruence preserves on it.
 - [The LSZ Reduction Formula in Biquaternionic Form](the-lsz-reduction-formula-in-biquaternionic-form.html), the four operations that turn a correlator into an amplitude.

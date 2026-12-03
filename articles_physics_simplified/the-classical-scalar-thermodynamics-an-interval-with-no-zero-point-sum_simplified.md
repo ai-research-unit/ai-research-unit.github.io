@@ -21,6 +21,10 @@ The arithmetic is one line: $E_{\mathrm{zp}}=\sum_{\mathrm{modes}}\frac{h}{4\pi}
 
 A field at rest: $w=-1$, $\varepsilon=V(\xi_{\mathrm{scl}})$, $p=-V$ — a potential-dominated configuration, indistinguishable in equation of state from a cosmological constant and distinguishable in origin. A fast roll: $w\to+1$, the stiff end, reached by a classical field with no quantum potential to spoil it. These two are why the band is used.
 
+### 4. The trace is a variance, not a thermometer
+
+$\varepsilon-3p=m^{2}\langle\xi^{2}\rangle$ is the field's **variance**. A **squeezed vacuum has zero entropy and non-zero trace** (a pure state with a non-thermal spread), so the trace **cannot be a thermometer** — it measures uncertainty, not temperature. What is missing is a mixed, Gibbs state.
+
 ## What the Article Does Not Claim
 
 It does not claim to solve the cosmological constant problem: the zero vacuum energy is a property of the limit and not a solution to anything. It does not claim a vacuum energy from a constant: the $w=-1$ case has $\varepsilon=V$, a potential's energy. It does not define an entropy density: $\sigma$ is undefined. It does not claim the quantum potential's anisotropy survives, and it does not claim pair creation. The scope is the classical Klein–Gordon field: one component, no $h$, no pair creation, $w\in[-1,1]$.

@@ -40,7 +40,11 @@ $$
 
 Two rows, zero vertices, one parameter.
 
-### 4. Klein–Gordon
+### 4. Four readings of one equation, and why a list of components mixes them
+
+Daviau's four readings differ only in which coefficient's real part is taken as scalar, and they are a **single free transitive orbit** of $D=\Gamma_{1,3}/\Gamma^0_{1,3}$ — the Klein four of the conjugations, whose characters index the four coordinate blocks. **Of the three maps between readings, two are the conjugation, hence anti-linear, so complex-linear combinations cannot carry one into another.** A column-of-numbers formalism does exactly those complex-linear things, so it mixes readings the algebra keeps apart — which is why QED needs four separate operator pairs.
+
+### 5. Klein–Gordon
 
 $$
 \mathcal L_{\mathrm{KG}}
@@ -51,7 +55,7 @@ $$
 
 Two rows, zero vertices, one parameter.
 
-### 5. The case tree
+### 6. The case tree
 
 $$
 \text{display}\longrightarrow\text{free layer}\longrightarrow
@@ -63,7 +67,7 @@ $$
 \end{cases}
 $$
 
-### 6. The ledger
+### 7. The ledger
 
 | leaf | rows | parameters |
 |---|---|---|
@@ -72,12 +76,12 @@ $$
 | Dirac | 2 | 1 |
 | Klein–Gordon | 2 | 1 |
 
-### 7. The consistency
+### 8. The consistency
 
 The four leaves' rows and parameters are the free ledger restricted to the leaf. The components are not a separate
 list; they are the free layer's floor.
 
-### 8. The radius
+### 9. The radius
 
 Inside a leaf is its own density; outside are the other three block types. The boundary is the deletion.
 

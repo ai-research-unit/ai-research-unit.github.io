@@ -7,7 +7,7 @@
 
 An element of the biquaternion algebra holds eight real numbers. The claim of this article is that this one algebra writes three bodies of physics — relativity, wave mechanics, and the fluid physics of the Dirac field — with one product, and that the physical content of the corpus is that product applied at successive levels.
 
-The claim is about pertinence, not about novelty. The framework predicts no number that the standard formalism does not predict, and [The Empirical Status of the Biquaternion Framework](the-empirical-status-of-the-biquaternion-framework.html) records the parity domain by domain. What the algebra offers instead is economy of one specific kind. One element is the point, one element is the field, one element is the derivative, and the multiplication is the algebra's own. No matrix, no column, no minimal ideal, no projector and no basis enters the equations, and an array appears only as a display of an element.
+The claim is about pertinence, not about novelty. The framework predicts no number that the standard formalism does not predict, and [The Empirical Status of the Biquaternion Framework](what-would-count-as-a-test-the-four-conditions-and-the-barrier-of-empirical-equivalence.html) records the parity domain by domain. What the algebra offers instead is economy of one specific kind. One element is the point, one element is the field, one element is the derivative, and the multiplication is the algebra's own. No matrix, no column, no minimal ideal, no projector and no basis enters the equations, and an array appears only as a display of an element.
 
 The economy appears first in relativity, where the signs of spacetime are a fact about $i^{2}$ and the metric is read off the multiplication table. It appears next in wave mechanics, where the Schrödinger and Klein–Gordon equations are one equation read at two speeds. It pays best in the Dirac field, where the spin-half fluid that Takabayasi, Bohm and Hestenes each built by hand comes out as a factorisation of one element.
 
@@ -247,7 +247,7 @@ $$
 j_{\imath}=j_{\mathrm{conv},\imath}+j_{\mathrm{spin},\imath},
 $$
 
-the first the orbital current of the momentum and the second the divergence of a spin density ([The Gordon Decomposition of the Dirac Current in Biquaternionic Form](the-gordon-decomposition-of-the-dirac-current-in-biquaternionic-form.html)). The second term fixes the tree-level gyromagnetic factor at $g=2$, and its radiative correction is the anomalous moment.
+the first the orbital current of the momentum and the second the divergence of a spin density ([The Gordon Decomposition of the Dirac Current in Biquaternionic Form](the-current-algebra-of-electrodynamics-the-vector-the-axial-and-the-charge-in-the-polar-chart.html)). The second term fixes the tree-level gyromagnetic factor at $g=2$, and its radiative correction is the anomalous moment.
 
 The algebra writes the split without a spinor bilinear list. The current is the pairing of the field with the element the generator carries into it, $j_{\imath}=\bar{\tilde\Xi}\,i e_{\imath}\tilde\Xi\,\vec e_{\mathrm{spt}(\imath)}$, a scalar part of a product of elements. The algebra also says where the two terms sit. The convection term is the central direction, and the spin term is the bivector direction, with its magnetic part in the informational sector. The identity holds on solutions because the equation is used once for the field and once for its adjoint, and the mass divides both terms, which is why the covariant form needs $m\neq0$ and the massless case has its own reading.
 
@@ -315,7 +315,7 @@ The ceiling is exact and it is stated as a result rather than a hope. The algebr
 
 ### Antimatter
 
-The negative-frequency branch of the Dirac equation is the branch the second-order form keeps, and the algebra resolves it the way quantum field theory does. If the modes commuted the energy would be unbounded below; the anticommutator makes the negative-frequency modes positive-energy antiparticles ([Canonical Quantization of the Biquaternion Dirac Field](canonical-quantization-of-the-biquaternion-dirac-field.html)). The hole theory of 1930 is the historical form of the same statement, and the algebra carries its variables without a separate fermion sea being added ([The Dirac Sea, Hole Theory and Antimatter](the-dirac-sea-hole-theory-and-antimatter-in-biquaternionic-form.html)).
+The negative-frequency branch of the Dirac equation is the branch the second-order form keeps, and the algebra resolves it the way quantum field theory does. If the modes commuted the energy would be unbounded below; the anticommutator makes the negative-frequency modes positive-energy antiparticles ([Canonical Quantization of the Biquaternion Dirac Field](the-spin-statistics-theorem-in-biquaternionic-form.html)). The hole theory of 1930 is the historical form of the same statement, and the algebra carries its variables without a separate fermion sea being added ([The Dirac Sea, Hole Theory and Antimatter](fock-space-and-creation-annihilation-operators-in-biquaternionic-form.html)).
 
 ### Thermodynamics
 
@@ -331,7 +331,7 @@ The framework is flat so far, and the gravitational articles are a programme rat
 
 ### No new number
 
-The framework reproduces and does not predict. The parity list is long and it is the corpus's own: the Bloch ball, the Born rule and the projective update; the interval, the mass shell and the four-force constraints; Maxwell and Dirac as transcriptions; the hydrogen spectrum, the Casimir force, the Unruh temperature and the Bell bounds ([The Empirical Status of the Biquaternion Framework](the-empirical-status-of-the-biquaternion-framework.html)).
+The framework reproduces and does not predict. The parity list is long and it is the corpus's own: the Bloch ball, the Born rule and the projective update; the interval, the mass shell and the four-force constraints; Maxwell and Dirac as transcriptions; the hydrogen spectrum, the Casimir force, the Unruh temperature and the Bell bounds ([The Empirical Status of the Biquaternion Framework](what-would-count-as-a-test-the-four-conditions-and-the-barrier-of-empirical-equivalence.html)).
 
 So the objection is correct at the level of numbers, and the answer has to be at another level. What the framework changes is the number of objects a reader must hold at once. Before, the spin-half fluid is three constructions and a consistency condition; after, it is three factors and a product. Before, the Lorentz group is a group whose invariance is checked; after, it is the group of the one form the algebra has. Before, the Lorentzian minus is a convention declared in each article; after, it is $i^{2}$. None of that is a measurement, and the corpus says so.
 
@@ -459,16 +459,16 @@ The corpus articles, in the order in which this article uses them:
 - [The Dirac Equation in Biquaternionic Form](the-dirac-equation-in-biquaternionic-form.html). The chiral pair, the factorisation reading, and the constructions the equation does not need.
 - [The Dirac Equation in Biquaternionic Polar Variables](the-dirac-equation-in-biquaternionic-polar-variables.html). The word, the four brackets, the current, the spin, and the domain.
 - [The Spin-Half Fluid of the Biquaternion Dirac Field](the-spin-half-fluid-of-the-biquaternion-dirac-field.html). The vorticity, the frozen-frame sector, and the fluid reading.
-- [The Gordon Decomposition of the Dirac Current in Biquaternionic Form](the-gordon-decomposition-of-the-dirac-current-in-biquaternionic-form.html). The convection and spin parts, and $g=2$.
+- [The Gordon Decomposition of the Dirac Current in Biquaternionic Form](the-current-algebra-of-electrodynamics-the-vector-the-axial-and-the-charge-in-the-polar-chart.html). The convection and spin parts, and $g=2$.
 - [The Nodal Set and Quantized Circulation](the-nodal-set-and-quantized-circulation.html). The cone, the phase winding, and the quantum of circulation.
 - [The Klein–Gordon Equation in Biquaternionic Polar Variables](the-klein-gordon-equation-in-biquaternionic-polar-variables.html). The Madelung pair and its relativistic form.
 - [The AXF Matrices: Axis-Free, Integer Entries](the-axf-matrices-axis-free-integer-entries.html#why-the-pauli-and-the-gamma-displays-are-refused). The direction an array display writes, and the axis-free display.
 - [The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators](the-compact-sector-of-the-biquaternions-is-u2.html). $\mathrm{SU}(2)$ from the vector units, and why the strong group is outside.
 - [The KMS Condition and the Biquaternion Framework](the-kms-condition-and-the-biquaternion-framework.html). Imaginary time as a coordinate.
 - [Coarse-Graining and the Biquaternion Entropy Functional](coarse-graining-and-the-biquaternion-entropy-functional.html). States, entropy, and the null cone.
-- [Canonical Quantization of the Biquaternion Dirac Field](canonical-quantization-of-the-biquaternion-dirac-field.html). The anticommutator and the antiparticles.
+- [Canonical Quantization of the Biquaternion Dirac Field](the-spin-statistics-theorem-in-biquaternionic-form.html). The anticommutator and the antiparticles.
 - [What the Biquaternion Algebra Cannot Do](what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions.html). O17 on the declared direction and O22 on the chirality-blindness of multiplication.
-- [The Empirical Status of the Biquaternion Framework](the-empirical-status-of-the-biquaternion-framework.html). The parity list, and what a test would have to be.
+- [The Empirical Status of the Biquaternion Framework](what-would-count-as-a-test-the-four-conditions-and-the-barrier-of-empirical-equivalence.html). The parity list, and what a test would have to be.
 - [Algebra and Element Conventions](algebra-and-element-conventions.html). The rule a concept must meet, and the concepts the corpus writes only under a declaration.
 - [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html). The word, its domain and its four factors.
 - [The Polar Decomposition of an N-Degenerate Biquaternion](../articles_maths/the-polar-decomposition-of-an-n-degenerate-biquaternion.html). The two-factor decomposition that survives on the cone.

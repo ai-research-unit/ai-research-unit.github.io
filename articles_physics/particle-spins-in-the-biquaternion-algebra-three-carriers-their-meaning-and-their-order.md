@@ -269,7 +269,7 @@ The order is a cost and not a rank. The thinnest band in the menu is the one tha
 - §*Spin Is the Casimir Label, and the Arrow Is a Shadow* and §*Why These Two Structures and Not Another Pair*, above, for the same three values read as Casimir labels and for the dimension count that forces two lists.
 - [The Centre of the Biquaternion Algebra as the Classical Sector](the-informational-sector-composition-entanglement-and-entropy.html), for the commutant and the superselection structure.
 - [Spin Zero and the Centre: Why the Scalar Field Lies Outside the State Module](spin-zero-and-the-centre-why-the-scalar-field-lies-outside-the-state-module.html), for the spin-zero carrier's exclusion from the amplitude space.
-- [Integer Spin Quantization and the Adjoint Action on the Material Sector](particle-spins-in-the-biquaternion-algebra-three-carriers-their-meaning-and-their-order.html), for the quantization of the adjoint carrier.
+- [Integer Spin Quantization and the Adjoint Action on the Material Sector](the-spin-statistics-theorem-in-biquaternionic-form.html), for the quantization of the adjoint carrier.
 - [The Third Polarization and the Self-Dual Split of the Massive Field Strength](the-third-polarization-and-the-self-dual-split-of-the-massive-field-strength.html), for the longitudinal mode and the two helicities.
 - [Canonical Quantization of the Biquaternion Proca Field](../articles_internal/archives/Charged-Proca/canonical-quantization-of-the-biquaternion-proca-field.html), for the three polarizations as oscillators.
 - [The Covariant Derivative and Connection in Biquaternionic Form](the-covariant-derivative-and-connection-in-biquaternionic-form.html), for the connection as the carrier's field.

@@ -104,5 +104,5 @@ The classical magnetic moment has a rotor and no path integral. The Larmor equat
 
 - [Larmor Precession and the Classical Magnetic Moment](larmor-precession-and-the-classical-magnetic-moment-in-biquaternionic-form.html). The equation and the rotor.
 - [The Einstein--de Haas and Barnett Effects](the-einstein-de-haas-and-barnett-effects-in-biquaternionic-form.html). The reciprocity.
-- [The Classical Origin of $g=2$](the-classical-origin-of-g-2-in-biquaternionic-form.html). The double-cover factor.
+- [The Classical Origin of $g=2$](larmor-precession-and-the-classical-magnetic-moment-in-biquaternionic-form.html). The double-cover factor.
 - [Biquaternion Universe Non Relativistic Non Quantum Approximation](../physics.html). The category.

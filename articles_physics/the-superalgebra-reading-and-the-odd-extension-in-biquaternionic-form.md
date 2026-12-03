@@ -242,6 +242,20 @@ the third step using $u^{2}=q(u)e_t$, which is central and may be moved past $s$
 
 **Remark (why this is the answer to the two-copies question).** A superalgebra needs an even part, an odd part, the graded bracket between them and the adjoint; it does not need two algebras. The pair $(\mathbb{B},\mathbb{B})$ of two independent copies has no bracket $\{\cdot,\cdot\}\to\mathbb{B}$ between the copies, no grading and no adjoint pairing across them, so it is not a superalgebra. The single graded algebra $A=\mathbb{B}\oplus\mathbb{B}u$ has all of them, and the biquaternion algebra is its even part.
 
+## Supersymmetric Quantum Mechanics, Beyond the Superalgebra
+
+**The claim.** The superalgebra supplies the grading, the supercharge and the graded commutator. **Supersymmetric quantum mechanics supplies what the algebra alone does not**: that the Hamiltonian factorises into partner operators, that the partners' spectra agree except possibly at zero, and that the imbalance at zero is an invariant — the Witten index.
+
+**The factorisation.** With $\{\mathcal{Q},\mathcal{Q}^{\dagger}\}=H$ and $\mathcal{Q}^{2}=0$, the grading splits the states into two sectors on which $H$ reads as $H_+=A^{\dagger}A$ and $H_-=AA^{\dagger}$ for a first-order $A$. Every eigenstate of $H_+$ above zero pairs with one of $H_-$ at the same energy — $A$ and $A^{\dagger}$ map each sector's states into the other's — so the spectra agree level by level.
+
+**The partner potentials.** With $A=\tfrac{1}{\sqrt2}(p+iW)$ the potentials are $V_\pm=W^{2}\mp W'$, $W$ the superpotential. The two are the two values of one Hermitian element, and the statement that their spectra agree above zero is a statement about that element, not about two unrelated problems.
+
+**Unbroken supersymmetry.** A zero-energy state exists exactly when $A\psi=0$ has a normalisable solution, which is exactly when $\int W$ is bounded at both ends. The zero mode is the ground state, and its existence is the criterion that the supersymmetry is unbroken — a spectral statement, not a symmetry-breaking parameter.
+
+**The Witten index.** $\mathrm{Tr}(-1)^{F}=n_{B}^{0}-n_{F}^{0}$ counts the imbalance of zero modes between the sectors and is invariant under deformations that close no gap. That is why it can be computed in a free limit and trusted in the interacting case.
+
+**Where the framework sits.** The chiral pair is exactly a supersymmetric factorisation: one first-order operator whose square is the central d'Alembertian, two members carrying no mass, the mass the only term naming the other value. So the mass is the superpotential, the two values of the subscript are the graded sectors, and the Dirac oscillator is the exactly solvable relativistic realisation of the partner structure. What the framework cannot supply is the index's *dynamics*; that is imported, and saying so separates the algebra's content from the physics built on it.
+
 ## Honest Limits
 
 - **The algebra is not a superalgebra by itself.** The parity of the ambient algebra puts all of $\mathbb{B}$ in the even part. The subscript $L$ or $R$ of an element takes two values, and it labels a part of an element in a declared frame; the values are exactly two and only the zero element carries both, and a general element is the sum of an $L$ part and an $R$ part and carries no letter of its own, so the subscript is not a second grading. The statement that the biquaternion algebra is a superalgebra needs the odd slot or an explicit further grading, and this article does not make it.

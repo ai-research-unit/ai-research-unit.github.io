@@ -420,6 +420,34 @@ The scalar field $S$ has no independent physical meaning. It is an artifact of t
 
 **The phase function as a velocity potential.** There is an interpretation of the redundancy, older than the relativistic one and independent of it, in which the phase function is a *velocity potential*. Under $\tilde{A}_{\Phi} \to \tilde{A}_{\Phi} - \tilde\nabla_\Phi\Gamma$ only the gradient of $\Gamma$ matters, exactly as in the fluid statement that only the gradient of a potential matters for a velocity and its curl. On the fluid dictionary set out below, the vector potential is the image of the fluid velocity, the field strength is the image of its vorticity, and the local transformation is the freedom to add the gradient of a scalar to the velocity — a change that leaves the vorticity and hence the Lamb vector untouched. This is a formal correspondence and not an explanation of local invariance, which the algebraic account above settles on its own; it is recorded because the corpus's own representative discussion stops at "a choice of representative, not a physical condition", and the fluid picture supplies a concrete image of why only a gradient is free.
 
+## The Dirac Equation Is the Maxwell Equation with a Mass, and the Mass Is a Condition
+
+**The identity of form is one line.** The homogeneous biquaternion Maxwell equation is $\tilde\nabla_\Phi\tilde F=-4\pi\tilde J_\Phi$, which in vacuum is $\tilde\nabla_\Phi\tilde F=0$. The massless Dirac equation of this series is the same display, and the massive one is $\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_m\tilde\Xi_L$ together with its conjugate. **The operator is shared; the object is not.** $\tilde F$ is a vector of the algebra — spin one — while the fermion field is a general element carrying a value — spin one half — and the mass term is what the Maxwell equation has no slot for.
+
+**The correspondence is a condition, and the condition is the dispersion relation.** Read on time-harmonic fields, both equations are pairs of Beltrami fields, and the projection that splits either pair into its two circular pieces holds in both directions **if and only if** the two wave numbers agree:
+
+$$
+4\pi^{2}\nu_{\Phi}^{2}=\alpha^{2},\qquad
+\alpha=-\Bigl(\frac{iE}{hc}\vec e_x+\vec e_y\,2\pi\nu_m\Bigr),\qquad
+\alpha^{2}=\frac{(2\pi)^{2}E^{2}}{h^{2}c^{2}}-4\pi^{2}\nu_m^{2},
+$$
+
+the square being central because the two units anticommute. With $\omega=2\pi c\,\nu_\Phi$,
+
+$$
+\boxed{\;\frac{\omega^{2}}{c^{2}}=\frac{(2\pi)^{2}E^{2}}{h^{2}c^{2}}-4\pi^{2}\nu_m^{2}\iff E^{2}=p^{2}c^{2}+m^{2}c^{4}.\;}
+$$
+
+**So the relativistic dispersion relation is the price of the correspondence rather than an input to it**, and at $\nu_m=0$ no condition is needed at all — which is why the massless case is the exact identity and the massive one is an identity only on shell.
+
+**Lanczos read the identity as a statement about matter, and his reading exhibits what the two-equation form hides.** He derived the Dirac equation from $\tilde\nabla_\Phi\tilde Q_1=\tilde Q_2\,2\pi\nu_m$ and $\tilde\nabla_\Phi\tilde Q_2=\tilde Q_1\,2\pi\nu_m$: the first is Maxwell's equation, and the second is a **feedback** in which the field acts back on its own source with strength $\nu_m$. **The mass is the feedback strength.** Superposing the pair along a unit vector $\vec u_{\mathrm{sp}}$ collapses them into
+
+$$
+\tilde\nabla_\Phi D=D^{*}\,i\vec u_{\mathrm{sp}}\,2\pi\nu_m ,
+$$
+
+strictly equivalent to Dirac's equation, and the unit vector on the right is the point: **the spin quantisation axis is present in the physics and absent from a fixed-frame pair.** That is the one thing the two-equation form of this series cannot show.
+
 ## The Fluid Form of the Equations
 
 A second interpretation of the same equations, older than the relativistic one and independent of it, comes from fluid physics. It is a formal correspondence with a specific provenance, not an alternative derivation, and its limits are stated with it.

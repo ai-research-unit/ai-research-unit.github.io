@@ -127,7 +127,7 @@ The corner's lesson for the lattice is that the size of an error is not the size
 
 ## Further Reading
 
-- [Non Relativistic Approximation of Quantum Theory as a Particular Case of the SMEFT Lagrangian](non-relativistic-approximation-of-quantum-theory-as-a-particular-case-of-the-smeft-lagrangian-the-tower-that-grows-and-the-deletion-that-loses-nothing.html). The same corner carried across the category's Generalities: the tower that grows, deletion as compression, and the error below its expansion parameter.
+- [Non Relativistic Approximation of Quantum Theory as a Particular Case of the SMEFT Lagrangian](relativistic-quantum-theory-nineteen-parameters-to-four-and-the-fields-that-do-not-survive.html). The same corner carried across the category's Generalities: the tower that grows, deletion as compression, and the error below its expansion parameter.
 - [Classical Non-Relativistic: $h\to0$ First, Then $v/c\to0$](classical-non-relativistic-planck-first-then-velocity.html). The same coordinate in the other order.
 - [Local and Low Energy: The Derivative Cut](local-and-low-energy-the-derivative-cut.html). The other corner that works by deleting a field.
 - [Exercise: The Non-Relativistic Limit and the Pauli Equation](exercise-the-non-relativistic-limit-and-the-pauli-equation.html). The leading order of the arrow.

@@ -13,14 +13,14 @@ The sixteen are not a block. They are distributed, because an import is bound to
 
 **Where the postulate sits.** In the six canonical-quantisation articles, and nowhere else. They write $[\hat\xi_{\mathrm{pot}},\hat\pi]=i \frac{h}{2\pi}\delta$, and the other ten use the result. The classical half of that equation is the family's, and [The Lagrangian and the Second Quantisation](the-lagrangian-and-the-second-quantisation.html) derives it from the action.
 
-Where each of the sixteen sits. The six quantisations are in the spin band of their carrier: Maxwell and Proca in *Biquaternion Universe Quantum Electrodynamics* and *Biquaternion Universe Relativistic Quantum Theory*, Dirac and Klein–Gordon in *Biquaternion Universe Relativistic Quantum Theory*, Rarita–Schwinger there too, the graviton in *Biquaternion Universe Gravity and Cosmology*. The ladder — vacuum, Fock space — and the functional integral are in *The Promotion*, and the spin–statistics theorem is there as well, because it is a statement about the bracket and not about a field. The rest of the objects follow the chain into the sections below it: the Wick theorem, the determinant and the Schwinger–Dyson equations in *The Chain*, the S-matrix and LSZ in *The Diagram and the Cross Section*, and the group flow in *The Regulator and the Subtraction*, where the running of a coupling is a statement about the measure and not a classical continuation.
+Where each of the sixteen sits. The six quantisations are in the spin band of their carrier: Maxwell and Proca in *Biquaternion Universe Quantum Electrodynamics* and *The Promotion of the Free Fields*, Dirac and Klein–Gordon in *The Promotion of the Free Fields*, Rarita–Schwinger in *The Rarita–Schwinger Equation*, the graviton in *Biquaternion Universe Gravity and Cosmology*. The ladder — vacuum, Fock space — and the functional integral are in *The Promotion*, and the spin–statistics theorem is there as well, because it is a statement about the bracket and not about a field. The rest of the objects follow the chain into the sections below it: the Wick theorem, the determinant and the Schwinger–Dyson equations in *The Chain*, the S-matrix and LSZ in *The Diagram and the Cross Section*, and the group flow in *The Regulator and the Subtraction*, where the running of a coupling is a statement about the measure and not a classical continuation.
 
 ## The Six Quantisations
 
-- [Canonical Quantization of the Biquaternion Klein–Gordon Field](canonical-quantization-of-the-biquaternion-klein-gordon-field.html)
-- [Canonical Quantization of the Biquaternion Dirac Field](canonical-quantization-of-the-biquaternion-dirac-field.html)
+- [Canonical Quantization of the Biquaternion Klein–Gordon Field](the-free-fields-second-quantisation-the-field-operator-and-the-fock-space.html)
+- [Canonical Quantization of the Biquaternion Dirac Field](the-spin-statistics-theorem-in-biquaternionic-form.html)
 - [Canonical Quantization of the Biquaternion Proca Field](../articles_internal/archives/Charged-Proca/canonical-quantization-of-the-biquaternion-proca-field.html)
-- [Canonical Quantization of the Biquaternion Maxwell Field](canonical-quantization-of-the-biquaternion-maxwell-field.html)
+- [Canonical Quantization of the Biquaternion Maxwell Field](the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html)
 - [Canonical Quantization of the Rarita–Schwinger Field from the Vector Carrier and the Dirac Field](../articles_internal/archives/canonical-quantization-of-the-rarita-schwinger-field-from-the-vector-carrier-and-the-dirac-field.html)
 - [Canonical Quantization of the Biquaternion Graviton Field](../articles_internal/archives/canonical-quantization-of-the-biquaternion-graviton-field.html)
 

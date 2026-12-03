@@ -57,7 +57,11 @@ $$
 
 is the vacuum manifold, with three properties immediate from the definitions: the correspondence is one-to-one, since the idempotent's vector part is $\tfrac{i}{2}\vec u$; it is the Bloch sphere of the state space, since writing a normalised element as $\tfrac12(e_{t}+i\vec s_{\Psi})$ the idempotent condition forces $|\vec s_{\Psi}|=1$ while a general state fills the Bloch ball $|\vec s_{\Psi}|\le1$; and it is a single rotation orbit, since conjugation by a unit real quaternion $\tilde u\in\mathbb{B}_{H}$ with $\langle\tilde u\rangle_{\natural}=e_{t}$ acts on the vector part as a rotation of $\vec u$ and reaches every unit vector from every other. So the framework by itself does not distinguish a vacuum: the vacuum is a spontaneously chosen element, and the manifold is the order-parameter space of that choice. Whether the framework provides a dynamics that selects one — a Hamiltonian whose ground projector is a particular $\tilde\Pi_{\mathrm{id}}(\vec u)$ — is a question about the dynamics, not about the state, and is not settled by the algebra alone.
 
-### 6. For a field the vacuum is not an element at all
+### 6. The zero-point sum: the coefficient is $2$, not $4$
+
+Normal-ordering the four covariant polarisations leaves, per mode, $\sum_r\sigma_{{\mathrm{met}},r}\,\tfrac12 hf=-1+1+1+1=2$ halves — so the zero-point contribution is $hf$ per mode, and **the coefficient $2$ is the signature's trace**, not the polarisation count. **The divergence is a central scalar**, the same in every frame and independent of separation, so **a force (a derivative with respect to separation) cannot see it**: the parallel-plate Casimir force is finite, and the subtraction that makes it finite happens in the central direction. Discarding the constant is not throwing physics away — it is declining to count a property of the *state* (a c-number in a module) among the properties of the field.
+
+### 7. For a field the vacuum is not an element at all
 
 The Fock space of a field is a module over the algebra rather than a subalgebra of it: the one-particle space is a module, the many-particle space its tensor algebra, and beyond one mode not even the operator algebra is inside $\mathbb{B}$. In particular there is no bosonic ladder in $\mathbb{B}$, because a bosonic mode requires $[a_{\mathrm{fop}},a_{\mathrm{fop}}^{\dagger}]=e_{t}$ while
 

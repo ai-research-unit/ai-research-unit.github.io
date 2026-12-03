@@ -94,7 +94,7 @@ so the one-sided limits as $h\to0_{\pm}$ are $\pm0.7104118$, and the state at ex
 
 ## Further Reading
 
-- [The Material-Informational Split as a Superselection Structure in Biquaternionic Form](the-material-informational-split-as-a-superselection-structure-in-biquaternionic-form.html). The split, its involution and the factor property.
-- [Phases Without a Centre: Extremal States and the Gelfand Decomposition of the Field Algebra](phases-without-a-centre-extremal-states-and-the-gelfand-decomposition.html). The characters, the two limits and the numbers.
+- [The Material-Informational Split as a Superselection Structure in Biquaternionic Form](the-informational-sector-in-the-primordial-model-the-grading-the-gelfand-route-and-the-three-densities.html). The split, its involution and the factor property.
+- [Phases Without a Centre: Extremal States and the Gelfand Decomposition of the Field Algebra](the-informational-sector-in-the-primordial-model-the-grading-the-gelfand-route-and-the-three-densities.html). The characters, the two limits and the numbers.
 - [The Informational Sector: Composition, Entanglement and Entropy](the-informational-sector-composition-entanglement-and-entropy.html). The construction this category instantiates.
-- [The Multi-Qubit Boundary: What $\mathbb{B}\otimes\mathbb{B}$ Would Require](the-multi-qubit-boundary-what-b-tensor-b-would-require.html). The count that the grading does not supply.
+- [The Multi-Qubit Boundary: What $\mathbb{B}\otimes\mathbb{B}$ Would Require](the-informational-sector-composition-entanglement-and-entropy.html). The count that the grading does not supply.

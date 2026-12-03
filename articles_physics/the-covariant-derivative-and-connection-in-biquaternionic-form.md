@@ -161,6 +161,16 @@ The centrality of $\digamma_{\mathrm{cph}}$ is what makes the transformation law
 
 The reality of the phase function is inherited as well. A real $\Gamma$ keeps $\tilde{A}_{\Phi}$ in the material sector: $\tilde\nabla_\Phi\Gamma$ has an imaginary scalar coefficient and real vector coefficients, exactly the membership condition of $\mathbb{B}_{\Phi}$; a complex $\Gamma$ would move the connection out of it.
 
+## A Central Connection Multiplies No Rate
+
+**In polar variables a rate is a pairing of two parameters of the word, and a central connection cannot make one.** The word carries eight real parameters; a rate is one of the pairings among them, and the free count is the number of independent pairings the equation actually uses. The covariant bracket adds the connection as
+
+$$
+\mathcal{A}^{\mathrm{gco}}_{\mu}=\mathcal{A}_{\mu}+\frac{2\pi\,\mathrm i\varkappa}{h}A_{\mu},
+$$
+
+and in the time slot this is a central imaginary — a scalar multiple of the identity. **A scalar multiple of the identity commutes with every parameter, so it cannot pair two distinct ones**, and the rate list is the free one, term for term. The coupling therefore changes exactly one object — the velocity, which becomes mechanical — and the count of eight parameters against fewer than eight rates is untouched. **That neutrality is the algebraic content of "minimal coupling adds no term": a central element is invisible to the rate structure**, which is why the same one-line count appears for the scalar, the spinor and the fluid.
+
 ## The Connection as an Orbit
 
 The transformation law makes the connection's status precise.
@@ -466,10 +476,10 @@ The identity is the square of the chiral pair $\tilde\nabla_{\mathrm{gco},\Phi}\
 - [Maxwell's Equations in the Biquaternionic Formulation](maxwells-equations-in-the-biquaternionic-formulation.html) — the potential, the field strength, the scalar part $S$, and the Maxwell equation.
 - [The Field-Strength Biquaternion and Its Invariants](the-field-strength-biquaternion-and-its-invariants.html) — the invariant content of $\tilde{F}$, which this article uses but does not develop.
 - [The Dirac Equation in Biquaternionic Form](the-dirac-equation-in-biquaternionic-form.html) — the massless field equation $\tilde\nabla_\Phi\tilde{Ξ} = 0$ and the minimal-coupling question.
-- [The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism](the-minimal-coupling-of-the-biquaternion-dirac-field-to-electromagnetism.html) — the coupled Dirac equation, the left/right matter-representation question, and the companion that names the covariant-derivative article.
+- [The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism](the-minimal-coupling-in-biquaternionic-form.html) — the coupled Dirac equation, the left/right matter-representation question, and the companion that names the covariant-derivative article.
 - [The Klein–Gordon Equation in Biquaternionic Form](the-klein-gordon-equation-in-biquaternionic-form.html) — the free scalar equation $(\Box_\Phi - 4\pi^{2}\nu_m^{2})\tilde{Ξ} = 0$ whose covariantization is the gap discussed here.
 - [Chiral Fermions in the Biquaternion Framework](chiral-fermions-in-the-biquaternion-framework.html) — the covariant derivative read on the two parts named by the subscript, and the charge-operator representation.
-- [Canonical Quantization of the Biquaternion Maxwell Field](canonical-quantization-of-the-biquaternion-maxwell-field.html) — the framework's inability to fix the representative, which bounds the orbit treated here.
+- [Canonical Quantization of the Biquaternion Maxwell Field](the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html) — the framework's inability to fix the representative, which bounds the orbit treated here.
 - [Four-Vectors and the Interval](four-vectors-and-the-interval.html) and [States, Observables and the Born Weight](states-observables-and-the-born-weight.html) — the sector decomposition, the four-vectors, and the pairing formula.
 - [Curved Spacetime and the Biquaternion Framework](curved-spacetime-and-the-biquaternion-framework.html) — the two-sided gravitational connection, distinct from the one-sided connection of this article, and the record of the Lorentz-making local / Euler–Lagrange ambiguity.
 - J. Fredsted, "Obtaining consistent Lorentz gauging for a gravitationally coupled fermion," arXiv:1906.12200v3 [physics.gen-ph] (2019), for the external result recorded in *The Connection and the Gravitational Connection*: the non-commutativity of internal-gauge localization (which this article's abelian construction enjoys) with the Euler–Lagrange variation when the symmetry group is the Lorentz group, and the world-index formalism in which they commute again. Cited as an external claim and not adopted.

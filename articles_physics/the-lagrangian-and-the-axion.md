@@ -196,7 +196,7 @@ The three findings. The periodicity is consistent with the anomaly because the t
 ## Further Reading
 
 - [The Axion and the Peccei–Quinn Mechanism in Biquaternionic Form](the-axion-and-the-peccei-quinn-mechanism-in-biquaternionic-form.html) — the parent: the mechanism, the potential, the window.
-- [The Lagrangian and the Goldstone Effective Action](the-lagrangian-and-the-goldstone-effective-action.html) — the derivative-only action whose shift the anomaly breaks.
+- [The Lagrangian and the Goldstone Effective Action](goldstones-theorem-in-biquaternionic-form.html) — the derivative-only action whose shift the anomaly breaks.
 - [The Lagrangian and the Central Scalar Field](the-lagrangian-and-the-central-scalar-field.html) — the field the axion is, before the periodicity.
 - [The Theta Vacuum in Biquaternionic Form](the-theta-vacuum-in-biquaternionic-form.html) — the vacuum energy the potential promotes.
 - [The Theta Parameter and Strong CP in Biquaternionic Form](the-theta-parameter-and-strong-cp-in-biquaternionic-form.html) — the problem the axion answers.

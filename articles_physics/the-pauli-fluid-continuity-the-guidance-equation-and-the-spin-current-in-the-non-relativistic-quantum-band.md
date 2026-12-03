@@ -19,7 +19,7 @@ Two statements, and the second is the boundary. The Pauli equation supplies a co
 
 **The scope.** Non-relativistic spin-$\tfrac12$, Galilean kinematics, $h$ present, an external electromagnetic field, no pair creation. **The band's action slot is empty**; the equation is the band's content and the fluid is its reading.
 
-**Position.** The band's fluid slot, between [the band's content](spin-1-2-quantum-physics-in-biquaternionic-form.html) and [the band's thermal slot](the-non-relativistic-spin-half-thermodynamics-the-pauli-gas-the-band-does-not-write-and-the-limit-that-would-produce-it.html). It is the Galilean companion of [the Schrödinger fluid](the-schrodinger-fluid.html).
+**Position.** The band's fluid slot, between [the band's content](spin-1-2-quantum-physics-in-biquaternionic-form.html) and [the band's thermal slot](the-non-relativistic-spin-half-thermodynamics-the-pauli-gas-the-band-does-not-write-and-the-limit-that-would-produce-it.html). It is the Galilean companion of [the Schrödinger fluid](schrodinger-fluid-equations-from-the-polar-action.html).
 
 The received letters, recorded once. The literature writes the electric scalar potential φ; this article writes $\omicron_{\mathrm{pot}}$.
 
@@ -166,6 +166,6 @@ The band's missing action is the only gap. The fluid has stresses and no equatio
 ## Further Reading
 
 - [Spin-1/2 Quantum Physics in Biquaternionic Form](spin-1-2-quantum-physics-in-biquaternionic-form.html). The spinor and its bilinears.
-- [The Schrödinger Fluid](the-schrodinger-fluid.html). The spin-zero Galilean fluid this one extends.
+- [The Schrödinger Fluid](schrodinger-fluid-equations-from-the-polar-action.html). The spin-zero Galilean fluid this one extends.
 - [The Stern–Gerlach Experiment in Biquaternionic Form](the-stern-gerlach-experiment-in-biquaternionic-form.html). The spin force's solution.
 - [The Non-Relativistic Spin-Half Thermodynamics](the-non-relativistic-spin-half-thermodynamics-the-pauli-gas-the-band-does-not-write-and-the-limit-that-would-produce-it.html). The thermal slot that follows this fluid.

@@ -40,6 +40,10 @@ The constants are not all of one kind: $c$ is derived from the multiplicativity 
 
 The loop cut's error is the size of the first loop dropped: $\mathcal O(\alpha/\pi)=2.3\times10^{-3}$ for an electroweak observable, $\mathcal O(\alpha_s/\pi)\approx3.8\%$ for a QCD observable, and a process involving both is a $4\%$ calculation. The gradient cut's error is $\epsilon$, an inverse length set by the problem through $L$ and not a constant of nature. Independent coordinates add in quadrature and one coordinate's errors do not, so $\epsilon$ and $\alpha/\pi$ add in quadrature, one being a property of the state and the other of the theory; the radius of usability is a comparison rather than a threshold — the corner is usable while the observable's loop correction is smaller than the effect being discussed. Inside the category sit two of the section's other cases as neighbouring objects: the Pauli equation (Cases $3$ and $4$, the velocity cut) beside the Dirac equation, Thomas precession and the BMT equation (Case $5$, the adiabatic corner), and the central scalar's classical dynamics (Case $2$ itself, applied to a potential) — each an independently known result reproduced by a move the article states.
 
+### 7. Four quadrants, and a category that is a union
+
+Two **independent** cuts — the quantum loop and the relativistic correction — give **four quadrants**, and the category is the **union of two parents**. A claim must therefore be checked on **both routes**, and a term one cut removes and the other keeps is not removed by the category at all.
+
 ## What the Category Cannot Do
 
 It cannot produce the anomalous moment, running, $h\to\gamma\gamma$, the Lamb shift, or screening: those are named zeros, not imprecisions, and the first and second of them are structural. It cannot produce interference between two rays. And it is not uniform across the algebra's sectors: the corpus states where the passage fails. The fluid subsections exist as headings and hold no articles, so the fluid reading of Case $2$ is stated in the corner article rather than here.

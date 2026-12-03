@@ -46,7 +46,6 @@ def main():
 
     # The url list is regenerated every run, before the sitemaps that follow it:
     # a new article must never be missing from it either.
-    AI_do_not_build.write_ai_physics_overview()
     AI_do_not_build.collect_articles()
     if not any(c["articles"] for c in AI_do_not_build.COLLECTIONS):
         print("No md files found in articles_maths/ or articles_physics/. Add some and re-run.")

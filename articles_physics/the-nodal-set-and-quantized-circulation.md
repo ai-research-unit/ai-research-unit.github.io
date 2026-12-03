@@ -89,7 +89,7 @@ $$
 
 the second form using $\nu_m=\frac{mc}{h}$. The result is exact, it does not depend on the shape or the radius of the loop, and it does not depend on the amplitude profile: only the map's degree enters.
 
-The object integrated is the mechanical momentum over the mass, and the three-velocity is a different integral. $\tilde V_\Phi=\tilde P_\Phi/m$ is the flow variable of the word; the physical three-velocity is $\vec v=\vec p/(m\gamma)$, so $\oint\vec v\cdot\mathrm{d}\vec l=\kappa_1 n/\gamma$ is quantised only where $\gamma$ is constant on the loop, which is [The Spin-Zero Fluid](the-spin-zero-fluid.html)'s qualification. At the first-order rung the two integrals coincide, $\vec v=\vec\nabla_\Phi S/m$ with no factor, and [The Schrödinger Fluid](the-schrodinger-fluid.html) reads the statement on $\vec v$ directly.
+The object integrated is the mechanical momentum over the mass, and the three-velocity is a different integral. $\tilde V_\Phi=\tilde P_\Phi/m$ is the flow variable of the word; the physical three-velocity is $\vec v=\vec p/(m\gamma)$, so $\oint\vec v\cdot\mathrm{d}\vec l=\kappa_1 n/\gamma$ is quantised only where $\gamma$ is constant on the loop, which is [The Spin-Zero Fluid](the-spin-zero-fluid.html)'s qualification. At the first-order rung the two integrals coincide, $\vec v=\vec\nabla_\Phi S/m$ with no factor, and [The Schrödinger Fluid](schrodinger-fluid-equations-from-the-polar-action.html) reads the statement on $\vec v$ directly.
 
 ### The loop's independence, checked
 
@@ -147,7 +147,7 @@ $$
 Q_{\mathrm{qnt}}=-\frac{hc}{8\pi^{2}\nu_m}\frac{1}{r^{2}} .
 $$
 
-The potential diverges as $-1/r^{2}$ at the node. The quantum energy density does not: it is the density times the potential, and in the form of [The Quantum Stress Tensor of the Biquaternion Scalar Field](the-quantum-stress-tensor-of-the-biquaternion-scalar-field.html) it is
+The potential diverges as $-1/r^{2}$ at the node. The quantum energy density does not: it is the density times the potential, and in the form of [The Quantum Stress Tensor of the Biquaternion Scalar Field](stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html) it is
 
 $$
 w_{\mathrm{qnt}}=\rho_{\mathrm{num}}Q_{\mathrm{qnt}}
@@ -211,7 +211,7 @@ There is a payoff that the phase description cannot give. The logarithm of an el
 The algebra supplies the quantisation and not the dynamics. Three things are outside what has been shown.
 
 - Existence. Whether the field equation has a solution with a nodal line of given winding is not settled here. A vortex ansatz solves the amplitude equation and the transport equation only under conditions on the profile, and the conditions are the field equation's business.
-- Stability. A nodal solution can be unstable, and the stability is a question about the energy functional of [The Quantum Stress Tensor of the Biquaternion Scalar Field](the-quantum-stress-tensor-of-the-biquaternion-scalar-field.html). Nothing here addresses it.
+- Stability. A nodal solution can be unstable, and the stability is a question about the energy functional of [The Quantum Stress Tensor of the Biquaternion Scalar Field](stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html). Nothing here addresses it.
 - Interaction. Two nodal lines with windings $n_1$ and $n_2$ have a total winding $n_1+n_2$, and whether they attract or repel is again dynamical.
 
 The quantisation itself is kinematic and exact: it follows from the degree of a map and needs no approximation, no weak field and no small parameter.

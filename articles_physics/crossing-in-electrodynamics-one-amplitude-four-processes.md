@@ -342,9 +342,9 @@ remembers the $1/(64\pi^{2}s)$ has the measurement.
 
 - [Crossing: One Amplitude, Four Processes](crossing-one-amplitude-four-processes-and-the-continuation-that-relates-them.html). The general statement.
 - [The Tree Amplitudes of QED](the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation.html). The five processes.
-- [Bhabha Scattering](bhabha-scattering-in-biquaternionic-form.html). The $s$–$t$ pair.
-- [Møller Scattering](moller-scattering-in-biquaternionic-form.html). The identical-fermion sign.
-- [Thomson and Compton Scattering](thomson-and-compton-scattering-the-biquaternion-polarization-algebra.html). The fermion-photon function.
+- [Bhabha Scattering](crossing-one-amplitude-four-processes-and-the-continuation-that-relates-them.html). The $s$–$t$ pair.
+- [Møller Scattering](the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation.html). The identical-fermion sign.
+- [Thomson and Compton Scattering](the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation.html). The fermion-photon function.
 - [The S-Matrix](the-s-matrix-in-biquaternionic-form.html). The analytic structure.
 - [The LSZ Reduction Formula](the-lsz-reduction-formula-in-biquaternionic-form.html). Where the amplitude comes from.
 - [The QED Feynman Rules](the-qed-feynman-rules-two-propagators-the-vertex-and-the-tree-amplitudes.html). The rules crossing acts on.

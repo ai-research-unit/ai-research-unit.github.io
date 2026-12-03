@@ -222,7 +222,7 @@ It is not a collision term. A collision term is an integral operator built from 
 
 It is not the whole of the quantum correction to transport. The term shown is the leading one in the gradient expansion of the free equation. The corrections from a finite collision width, from the off-shell behaviour of the self-energy, and from the $\frac{h}{2\pi}$ corrections to the collision integral are the Kadanoff–Baym structure's, and they are in [The Schwinger–Keldysh Formalism in Biquaternionic Form](the-schwinger-keldysh-formalism-in-biquaternionic-form.html). This article's term is the one that survives when the collision integral is switched off, which is the sense in which it is the "quantum Vlasov" correction.
 
-It is not a thermal pressure either. The correction redistributes momentum at fixed particle number; a thermal pressure does work at fixed entropy and changes the density. The two objects have the same dimensions and different symmetries, and the mistake of identifying them is the one [The Quantum Stress Tensor of the Biquaternion Scalar Field](the-quantum-stress-tensor-of-the-biquaternion-scalar-field.html) warns against in the stress language.
+It is not a thermal pressure either. The correction redistributes momentum at fixed particle number; a thermal pressure does work at fixed entropy and changes the density. The two objects have the same dimensions and different symmetries, and the mistake of identifying them is the one [The Quantum Stress Tensor of the Biquaternion Scalar Field](stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html) warns against in the stress language.
 
 ## The Relativistic Form
 

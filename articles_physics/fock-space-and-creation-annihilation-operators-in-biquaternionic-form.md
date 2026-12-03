@@ -145,6 +145,20 @@ The operators split into an even part commuting with $(-1)^F$ and an odd part an
 
 The three structures are distinct in every case. The parity grading is an algebra grading; the sector splitting is not, though it grades the symmetrized product; the number grading is a grading of the state space by a non-negative integer. The grading of the ambient Clifford algebra that carries the parity, with the twist as the conjugation by the volume element and the composition of two odd steps, is *The Grading, Fermion Parity and the Two Sectors in Biquaternionic Form*; the graded bracket and the odd extension of the algebra are *The Superalgebra Reading and the Odd Extension in Biquaternionic Form*.
 
+## Three Objects Called "an Excitation", and Their Three Homes
+
+**"An excitation and its state" packs three different objects into one phrase, and every sector question becomes answerable only after they are separated.** The separation is a table, and the table is the point: the objects are not the same kind of thing, so they cannot share an algebraic home.
+
+| object | definition | algebraic home |
+|---|---|---|
+| **mode function** | a definite solution $w^{(r)}(\vec p)\exp(-i\theta_{\mathrm{pwp}})$ | the spinor module $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ for the Dirac field; the vector space $\mathrm{Vect}(\mathbb{B}_{\Phi})$ for a Maxwell polarisation |
+| **excitation operator** | $\vec\Pi_{\mathrm{nil},y}$, equivalently $a_{\mathrm{fop},r}^{\dagger}(\vec p)$ | **neither** $\mathbb{B}_{\Psi}$ nor $\mathbb{B}_{\Phi}$, and **not Hermitian** |
+| **occupation state** | $\lvert n\rangle$, or the density matrix $\tilde\varpi_{\Psi}$ | the module for a state vector; $\mathbb{B}_{\Psi}$ for the density matrix of one fermionic mode |
+
+**The middle row is the one that is usually misplaced.** The creation operator is not an element of the algebra, and its failure to be Hermitian is not a defect of the construction: it is a *raising* operator, and the algebra's Hermitian elements are observables. **A question of the form "which sector does the excitation live in" has no single answer, because the excitation is the one object of the three that is not in a sector at all** — it is a map between sectors, and maps are not points.
+
+**And the third row is why the informational articles need the first.** A density matrix lives in the algebra, a state vector lives in the module, and a mode function lives in a *definite* solution's space; **the three are related by construction and not by identity**, so a computation that silently substitutes one for another is answering a different question. This is the same separation the informational sector's articles rely on when they ask what a state knows and what an operator does.
+
 ## What the Algebra Itself Hosts: One Fermionic Mode
 
 We now ask the question the article is named for in its sharpest finite-dimensional form: which creation and annihilation operators are elements of $\mathbb{B}$?
@@ -268,6 +282,36 @@ The consequence for the framework is worth stating plainly. The Maxwell quantiza
 
 The table's last row is the article's finding in one line. The statistics is carried by the (anti)commutation rule — the Dirac article states this for the mode algebra — and the KMS article reaches the same point from the thermal side, where the statistics enters through the time-ordered correlation functions and the $\mathbb{Z}/2$ grading of the operator algebra rather than through the bracket of the mode operators itself. The finite-dimensional algebra can carry the fermionic bracket for a single mode and cannot carry the bosonic bracket for any mode. The asymmetry is not a preference of the framework for fermions. It is the finite dimension of $\mathbb{B}$ acting on a dimension count and a trace identity, and it disappears as soon as the construction moves to the infinite-dimensional module where the fields actually live, where both the exterior and the symmetric algebra are available on the same footing.
 
+## Why There Is No Sea: the Anticommutator, the Constant, and the Relabelling
+
+**The hole is a picture of an operation, and the operation can be stated without the picture.** The one-particle algebra of this article has no room for an infinite occupied set: its Fock space is built from the algebra's own finite-dimensional core, and a "filled sea" is an occupation of every negative-branch mode. **The corpus can therefore say exactly what the sea is — a normal-ordering constant together with a relabelling — and can say, with equal exactness, that it never needs to fill anything.**
+
+**The instability, and what removes it.** Write the second-quantised energy with commuting modes and it is
+
+$$
+H=\sum_{\vec p}E_{\vec p}\bigl(a^{\dagger}_{\vec p}a_{\vec p}-b^{\dagger}_{\vec p}b_{\vec p}\bigr),
+$$
+
+**unbounded below, with no stable vacuum.** Anticommuting them fixes the sign of the second term, and the same display then reads as an energy in which the $b$-modes carry positive energy — which is the hole's relabelling performed by the algebra rather than by a postulate about an unobservable filling. **So the content of hole theory is the anticommutator, and the "sea" is what the anticommutator's effect looks like when it is drawn.**
+
+**The infinity is a constant, and the corpus can name it.** It does not sit in the one-particle structure at all; it appears only when the field is quantised:
+
+$$
+E_0=-2V\!\int\!\frac{d^{3}p}{h^{3}}E_{\vec p},
+$$
+
+removed by the standard prescription and correctly described as **an ultraviolet feature of the free field**. **That is the whole of the "infinite charge of the sea": a zero-point sum, not a reservoir.** The corpus's added question — whether the biquaternion structure singles out a distinguished regularisation, or gives $E_0$ a geometric meaning — is answered in the negative: the algebra supplies the grading and the sign, and supplies nothing that fixes a cutoff.
+
+**The relabelling has a field-level form, and it is the conjugation already in the corpus.** The map that turns a negative-energy electron into a positive-energy positron is charge conjugation, and on the biquaternion field it is the anti-linear involution
+
+$$
+F_{\mathrm{pos}}=\overline{F_{\mathrm{el}}},
+$$
+
+with the bar the coefficient conjugation — the same object the antilinear-structure article keeps apart from the algebra's real structure $\flat$, acting here on the field rather than on the module.
+
+**The framework-consistent reading, in one sentence each.** The two mass-shell branches are the two frequency solutions; charge conjugation is the real structure on the doubled module; the creation operators on the negative branch are the operator form of the sea; **the filled sea itself has no place in the one-particle algebra and there is no framework-natural reason to prefer it to the reinterpretation**; and the infinite vacuum charge is the normal-ordering constant, which the framework does not explain.
+
 ## What This Article Establishes and What It Does Not
 
 **Established, and recomputed here.**
@@ -330,4 +374,4 @@ The capacity is one mode and no more: $m$ fermionic modes generate $M_{2^m}(\mat
 - O. Bratteli and D. W. Robinson, *Operator Algebras and Quantum Statistical Mechanics* 2 (Springer, 1997), for the CAR and CCR algebras and the Fock representations generated by finitely and infinitely many modes.
 - P. A. M. Dirac, *The Principles of Quantum Mechanics* (Oxford, 1930), for the occupation-number treatment of the oscillator and its two-level truncation.
 - Pertti Lounesto, *Clifford Algebras and Spinors* (Cambridge, 2001), and H. Blaine Lawson and Marie-Louise Michelsohn, *Spin Geometry* (Princeton, 1989), for the Clifford algebras $\mathrm{Cl}(2N)$ and the isomorphism $\mathrm{Cl}(2)\cong M_2(\mathbb{C})$ used in the capacity count.
-- Companion articles: [Canonical Quantization of the Biquaternion Dirac Field](canonical-quantization-of-the-biquaternion-dirac-field.html); [Canonical Quantization of the Biquaternion Maxwell Field](canonical-quantization-of-the-biquaternion-maxwell-field.html); [The Harmonic Oscillator in Biquaternionic Form](the-harmonic-oscillator-in-biquaternionic-form.html); [Angular Momentum and Spin in Biquaternionic Form](angular-momentum-and-spin-in-biquaternionic-form.html); [States, Observables and the Born Weight](states-observables-and-the-born-weight.html); [The Vacuum and the Nilpotent Ladder](the-vacuum-and-the-nilpotent-ladder.html); [BRST Symmetry in Biquaternionic Form](brst-symmetry-in-biquaternionic-form.html); [Excitation, Mode Function, and the Informational Sector](excitation-mode-function-and-the-informational-sector.html).
+- Companion articles: [Canonical Quantization of the Biquaternion Dirac Field](the-spin-statistics-theorem-in-biquaternionic-form.html); [Canonical Quantization of the Biquaternion Maxwell Field](the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html); [The Harmonic Oscillator in Biquaternionic Form](the-harmonic-oscillator-in-biquaternionic-form.html); [Angular Momentum and Spin in Biquaternionic Form](addition-of-angular-momenta-and-clebsch-gordan-coefficients-in-biquaternionic-form.html); [States, Observables and the Born Weight](states-observables-and-the-born-weight.html); [The Vacuum and the Nilpotent Ladder](the-vacuum-and-the-nilpotent-ladder.html); [BRST Symmetry in Biquaternionic Form](brst-symmetry-in-biquaternionic-form.html); [Excitation, Mode Function, and the Informational Sector](fock-space-and-creation-annihilation-operators-in-biquaternionic-form.html).

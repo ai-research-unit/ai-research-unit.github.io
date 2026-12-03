@@ -290,7 +290,7 @@ the two.
 ## Further Reading
 
 - [The Running of the Charge](the-running-of-the-charge-the-thresholds-and-the-piecewise-coupling.html). The staircase in full.
-- [The Anomalous Magnetic Moment](the-anomalous-magnetic-moment-in-biquaternionic-form.html). The moment's calculation.
+- [The Anomalous Magnetic Moment](the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running.html). The moment's calculation.
 - §*The Shift Is Three Terms, and the Smallest One Has the Memorable Sign*, above. The atomic signature's bookkeeping, with the Uehling term's sign and size kept separate from the vertex's.
 - [The One-Loop Coefficient of Electrodynamics](the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running.html). The coefficient these uses read.
 - [The Regulator and the Subtraction](the-regulator-and-the-subtraction-of-electrodynamics-z-three-the-ward-identity-and-the-beta-function.html). The subtraction behind the finite parts.

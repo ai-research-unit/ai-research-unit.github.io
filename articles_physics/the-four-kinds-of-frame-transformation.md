@@ -116,6 +116,12 @@ Read the eigenvalues as data about the frame:
 
 The class is a conjugacy-class label, not a label of the word. A product of a boost and a rotation about *different* axes can be hyperbolic: the example $\tilde B_x\tilde R_z$ with rapidity $0.9$ and angle $0.7$ has $\tau=2.072$ real, so it is hyperbolic, and its eigenvalues are real and positive, $1.3072$ and $0.7650$. It is not a boost in the frame it was written in, and it is one in another frame. So "hyperbolic" means "conjugate to a boost", not "a boost".
 
+## A Frame Freezes the Description, Not the Data
+
+**Choosing a frame removes an ambiguity of the display and leaves the field alone.** When a polar decomposition is written in a frozen frame, two of the eight real parameters are handed to the frame rather than to the field — the familiar count of two and two — and the equation in the remaining six is the same equation. **So the frame restricts the description of the data; it does not restrict the data.** The test is immediate: releasing the frame restores the two parameters without any equation having to be re-solved, which would be impossible if the frame had imposed a condition.
+
+**The corollary is that a central field acquires no constraint from a frame choice.** A central element commutes with every generator, so nothing in the frame's definition can reach it; the count of constraints on the central sector is zero in every frame, and the frozen frame's two-and-two split is a statement about the non-central part alone.
+
 ## What Each Does to a Frame
 
 ### The Elliptic Case

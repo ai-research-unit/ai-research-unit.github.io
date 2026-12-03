@@ -70,7 +70,11 @@ Reality: complex conjugation exchanges the two factors and hence the two indices
 
 Descent: since $-e_t$ acts on $(s,s_2)$ by $(-1)^{2s+2s_2}$, the representation descends to $SO^{+}(1,3)$ when $s+s_2\in\mathbb{Z}$ and is a genuine spin representation of the double cover otherwise — the vector and two-form representations descend, the two chiralities and $(\tfrac32,0)$ do not. Unitarity: all of these are non-$*$-unitary except the trivial one, by the same argument; the finite-dimensional representation theory of the Lorentz group is a theory of non-$*$-unitary representations, a property of the group and not a defect of the biquaternion realization.
 
-### 5. Where the algebra stops
+### 5. The carrier is a choice of where the imaginary sits
+
+Hestenes' $\mathrm{Cl}_{1,3}$, Baylis' $\mathrm{Cl}_{3,0}$ and Daviau's space form are one carrier — eight real parameters, the even part. **What separates them is where the imaginary sits**: in odd dimension the volume element is central and *is* the scalar imaginary; in $\mathrm{Cl}_{1,3}$ it must be adjoined, and the cost is repaid as an extra conjugation for the Minkowski form. The Dirac–Hestenes mass is an **odd** vector $v_0$, which is why it needs a right action — two even factors cannot make an odd element. None of the three adds physics.
+
+### 6. Where the algebra stops
 
 $\mathbb{B}$ is a complex vector space of dimension $4$, and its natural self-actions carry a short list. As a left module over itself $\mathbb{B}\cong S\oplus S$, so left multiplication carries two copies of the defining representation, $\mathbb{B}\cong2\times(\tfrac12,0)$. As a right module $\mathbb{B}\cong S^{*}\oplus S^{*}$ with $S^{*}\cong S$, so right multiplication carries two copies of the same chirality and does *not* produce the right-handed one — both one-sided multiplications see a single chirality. Under conjugation the algebra is irreducible, $\mathbb{B}\cong(\tfrac12,\tfrac12)$. So
 

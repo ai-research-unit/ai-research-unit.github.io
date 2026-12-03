@@ -67,6 +67,10 @@ check: the four inverses. The vacuum check: normal ordering.
 The Fock space is the direct sum of the $n$-particle spaces. The vacuum is the $n=0$ term; the number operator counts
 the particles.
 
+### 8. Six modes, not ten components
+
+The fields carry ten real components; the model has six on-shell modes. The photon contributes two — $k^{2}=0$ removes nothing, transversality removes one of four, and the residual gauge direction removes another. The fermion contributes two, because $\slashed p$ has rank two on shell although the equation has four components; the massless case also gives two. The scalar contributes two, since the Klein–Gordon equation is second order, and for a complex scalar those are particle and antiparticle. Six is the count that the Fock spaces and propagators are built on, so it is the check that the classical and quantised halves describe one theory. Modes are not species: two fermion modes give four species once the negative-frequency branch becomes the antiparticle's.
+
 ## The Ledger
 
 | field | the bracket | the states |

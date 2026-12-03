@@ -350,7 +350,7 @@ The symmetry group translates $\theta_{\mathrm{pha}}$ and nothing else, so the c
 - [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the word's bijection on which the closure rests.
 - [The Covariant Derivative and Connection in Biquaternionic Form](the-covariant-derivative-and-connection-in-biquaternionic-form.html), for the operator's two slots.
 - [The Minimal Coupling in Biquaternionic Form](the-minimal-coupling-in-biquaternionic-form.html), for the localisation that becomes the chart's redundant direction.
-- [The Coupled Dirac Equation in Biquaternionic Polar Variables](the-coupled-dirac-equation-in-biquaternionic-polar-variables.html), for the same chart in the spinor case, where the connection reaches all four brackets.
+- [The Coupled Dirac Equation in Biquaternionic Polar Variables](the-coupled-dirac-equation-in-the-non-quantum-limit.html), for the same chart in the spinor case, where the connection reaches all four brackets.
 - [The Reverse Madelung Map: Fluid to Nonlinear Wave](the-reverse-madelung-map-fluid-to-nonlinear-wave.html), for the fluid reading of the central-field action.
 - [Landau Levels in Biquaternionic Form](landau-levels-in-biquaternionic-form.html), for the operator setting in a constant magnetic field, where the diamagnetic term is the whole spectrum.
 - E. Madelung, "Quantentheorie in hydrodynamischer Form," *Zeitschrift für Physik* 40, 322 (1927).

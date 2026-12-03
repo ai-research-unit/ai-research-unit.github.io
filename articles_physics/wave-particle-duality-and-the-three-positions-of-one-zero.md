@@ -302,6 +302,26 @@ This is the centrality the corpus proves twice, from two directions. *Unitarity 
 
 The counterweight is that the selection is not obviously central. The determinant that picks one position out of the graph is a scalar in every case treated here, because the potential is central in the module and the matching is componentwise. Whether a non-central potential leaves the determinant scalar is a question this article does not answer, and it is the natural place for the centrality argument to fail. The graph would survive; the selection might not.
 
+## What the Galilean Limit Truncates: the Affine Symbol and the Degree
+
+**The non-relativistic limit is a change of variable, and the change is what "affine" names.** Write the energy wave number as the rest value plus an excess,
+
+$$
+\nu_t^{\prime}=\nu_m+\nu_{\mathrm{s}},\qquad \nu_{\mathrm{s}}:=\frac{E-mc^{2}}{hc},
+$$
+
+so $\nu_{\mathrm{s}}$ is the energy above rest in the corpus's units. In it the non-relativistic symbol is simple:
+
+$$
+\sigma_{\mathrm{s}}(\nu_{\mathrm{s}},\vec\nu_\Phi)=\nu_{\mathrm{s}}-\frac{\nu_\Phi^{2}}{2\nu_m},
+$$
+
+and its zero is a **parabola** through the rest wave number, where the relativistic zero is a circle of radius $\nu_m$. Sending $c\to\infty$ sends $\nu_m\to\infty$, so the ceiling $\kappa\le\nu_m$ recedes and the circle opens into the parabola.
+
+**The word affine is exact, and the test is homogeneity.** Under $\nu_{\mathrm{s}}\mapsto\gamma\nu_{\mathrm{s}}$, $\vec\nu_\Phi\mapsto\gamma\vec\nu_\Phi$ with $\gamma>0$ the first term scales as $\gamma$ and the second as $\gamma^{2}$. **No degree $n$ does both**, so the symbol is not homogeneous of any degree: it is a degree-one piece plus a degree-two piece. That is what the limit does — it replaces one homogeneous object by a sum of two, and the two degrees are the rest clock and the excess.
+
+**Why that matters for the duality.** A homogeneous symbol evaluates on a projective cone and its level sets are similar; a sum of two degrees has a scale, and the scale is the mass. **So the Galilean limit is not a restriction of the relativistic theory to slow motion: it is the regime in which the theory acquires a preferred degree decomposition**, and every quantity that survives the limit can be graded by the degree of $\nu_{\mathrm{s}}$ it carries. Everything carrying a higher degree is what the limit truncates, and that truncation — not an approximation error — is the content of "non-relativistic".
+
 ## Limits
 
 The positions are properties of constant coefficients. The graph is written for a region in which $\nu_m$ and the potential are constant, and every use of it here is a use inside such a region. A varying coefficient turns the graph into a condition on a symbol that depends on position, and the position of a zero then depends on where it is asked for. No display in this article leans on the difference, because each is an identity between numbers in one region.

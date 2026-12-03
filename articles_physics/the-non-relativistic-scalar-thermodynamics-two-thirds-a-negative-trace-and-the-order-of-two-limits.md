@@ -88,4 +88,4 @@ The band's only subtlety is the order of two limits, and the free field makes it
 
 - [Schrödinger Fluid Equations from the Polar Action](schrodinger-fluid-equations-from-the-polar-action.html). The density and current this closure uses.
 - [The Charged Schrödinger Fluid](charged-schrodinger-fluid-equations-from-the-polar-action.html). The same band with a gauge field.
-- [The Free Scalar Thermodynamics](the-free-scalar-thermodynamics-bose-enhancement-one-potential-and-a-trace-that-measures-coherence.html). The relativistic band this one is the limit of.
+- [The Free Scalar Thermodynamics](the-spin-zero-fluid-thermodynamics-a-pressure-that-is-not-a-function-of-the-density-and-the-quantum-stress.html). The relativistic band this one is the limit of.

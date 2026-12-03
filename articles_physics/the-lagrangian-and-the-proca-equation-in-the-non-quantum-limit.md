@@ -195,7 +195,7 @@ The comparison with the other families is the ledger: the Klein–Gordon and Dir
 ## Further Reading
 - [The Proca Equation in the Non-Quantum Limit](the-proca-equation-in-the-non-quantum-limit.html), the companion: the two brackets, the two boxed equations and the absent parameter.
 - [The Lagrangian and the Proca Equation in Polar Variables](the-lagrangian-and-the-proca-equation-in-polar-variables.html), the parent: the action and its two variations.
-- [The Proca Equation: Massive Spin 1 in Biquaternionic Form](the-proca-equation-massive-spin-1-in-biquaternionic-form.html), the element parent.
+- [The Proca Equation: Massive Spin 1 in Biquaternionic Form](the-field-equation-of-the-free-layer-proca-maxwell-dirac-and-klein-gordon.html), the element parent.
 - [The Lagrangian and the Klein–Gordon Equation in the Non-Quantum Limit](the-lagrangian-and-the-klein-gordon-equation-in-the-non-quantum-limit.html), the scalar companion, where the deleted term is one order higher and the truncation is controlled.
 - [The Non-Quantum Limit of the Biquaternion Model](the-non-quantum-limit-of-the-biquaternion-model.html), for the parameter and the difference between the limit and the approximation.
 ## Verification

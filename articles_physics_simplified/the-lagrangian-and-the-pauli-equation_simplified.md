@@ -33,6 +33,10 @@ The moment's coefficient is the ratio of the spin current to the mass current, a
 
 The global phase is a symmetry of the limit and its current is the parent's bilinear, $\rho_{\mathrm{num}}=\mathrm{Sc}(\tilde\chi^{*}\tilde\chi)$, $\vec j=\rho_{\mathrm{num}}\vec v$ with $\vec v=(\vec\nabla_\Phi S-q\vec A)/m$; the spin term contributes nothing, being a function of $\vec B$ and the spin direction with no derivative of the field. The spin is not transported as a separate current here: the rotor's dynamics is reduced to an algebraic dependence, and the spin precesses under $\frac{q}{m}\vec S\cdot\vec B$ without a conservation law of its own. The energy density is the Schrödinger one plus the spin term's contribution $-\frac{q}{m}\vec S\cdot\vec B$ with the sign of the display; its positivity is not automatic, since the spin term can be negative and the bound is the parent's. The charge's sign is $q$'s, while the moment's sign is the product of $q$'s sign and the spin's orientation — the reason a spin-up and a spin-down electron have opposite magnetic moments.
 
+### 7. Foldy–Wouthuysen is the odd part divided by the mass
+
+Splitting the Hamiltonian into even and odd parts, the generator that removes the odd part at first order is $S=-iO/2m$: **the odd part divided by twice the mass**. The split is not a matrix trick but **the algebra's parity grading**, and the expansion converges in $1/m$ because each order applies the same split to the new odd part.
+
 ## What the Article Does Not Claim
 
 It is not a derivation of the anomalous moment, which needs the quantised theory; it is not a discussion of the fine structure, the Darwin term or the spin-orbit coupling, all of order $1/m^{2}$ and unreachable from an action written to order $1/m$; and it is not a replacement for the polar companion. It does not decide the rest frame: the expansion about $e^{-ik_m r_t'}\tilde\chi$ is a choice of chart the action does not supply. It does not build the bracket, and it does not claim the spinor is unconstrained — the first-order pair is a constraint. It claims no Gauss law, and it does not claim the number $g=2$ as new: the Dirac equation already fixes it.

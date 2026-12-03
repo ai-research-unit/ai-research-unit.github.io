@@ -245,4 +245,4 @@ The boundary. The target, the metric and the flat current are the algebra's; the
 - [The Chiral Theory and the Lagrangian: The Pion and the Decay Constant](the-chiral-theory-and-the-lagrangian-the-pion-and-the-decay-constant.html) — the same action read as the pion theory, with the explicit-breaking terms.
 - [The Lagrangian and the Skyrme Model](the-lagrangian-and-the-skyrme-model.html) — the four-derivative term that stabilises a soliton.
 - [Goldstone's Theorem in Biquaternionic Form](goldstones-theorem-in-biquaternionic-form.html) — why the three fields are massless, and the soft limit.
-- [The Lagrangian and the Interacting Scalar Field](the-lagrangian-and-the-interacting-scalar-field.html) — the linear model this one is the constrained limit of.
+- [The Lagrangian and the Interacting Scalar Field](the-lagrangian-and-the-central-scalar-field.html) — the linear model this one is the constrained limit of.

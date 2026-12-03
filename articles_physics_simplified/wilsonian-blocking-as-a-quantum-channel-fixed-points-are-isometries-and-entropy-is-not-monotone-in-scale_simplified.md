@@ -65,6 +65,10 @@ The reduction exists because the algebra is a finite tensor product of matrix al
 
 A KMS state is not pure, so purity preservation — the hypothesis of the isometry — fails at finite temperature. The relative entropy is still monotone and the sharp entropy-free statement is gone. Whether a modular Hamiltonian's flow can supply the isometry that purity supplied is the open question the article ends on; the corpus has the modular machinery and no answer.
 
+### 8. Strong subadditivity survives because relative entropy does
+
+Strong subadditivity, $S(AB)+S(BC)\ge S(B)+S(ABC)$, follows from **monotonicity of $D(\rho\|\sigma)$ under a channel**. The corpus's entropy is **not** monotone in scale; the relative entropy is — so **the inequality survives the coarse-graining even though the second law of the corpus does not**. The two failures are independent.
+
 ## What the Article Does Not Claim
 
 - That the framework derives a Wilsonian action, or a fixed-point vacuum to which the isometry theorem could be applied. It has neither, so the theorem is quoted and only its finite-chain form is established here.

@@ -361,8 +361,8 @@ motion, the parameters and the vertex are unchanged.
 - [The Fock Space of Electrodynamics](the-fock-space-of-electrodynamics-two-statistics-and-two-transverse-polarisations.html). The space, the vacuum and the two polarisations.
 - [The Lagrangian and the Second Quantisation](the-lagrangian-and-the-second-quantisation.html). The same substitution stated for a general density.
 - [The Promotion of the Free Fields](the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html). The four canonical quantisations of the free layer.
-- [Canonical Quantisation of the Maxwell Field](canonical-quantization-of-the-biquaternion-maxwell-field.html). The photon's quantisation in the algebra.
-- [Canonical Quantisation of the Dirac Field](canonical-quantization-of-the-biquaternion-dirac-field.html). The fermion's quantisation in the algebra.
+- [Canonical Quantisation of the Maxwell Field](the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html). The photon's quantisation in the algebra.
+- [Canonical Quantisation of the Dirac Field](the-spin-statistics-theorem-in-biquaternionic-form.html). The fermion's quantisation in the algebra.
 - [Fock Space and Creation/Annihilation Operators](fock-space-and-creation-annihilation-operators-in-biquaternionic-form.html). The general construction.
 - [The Spin–Statistics Theorem](the-spin-statistics-theorem-in-biquaternionic-form.html). Why the sign is forced.
 - [The Photon in Biquaternionic Form](the-photon-in-biquaternionic-form.html). The quantised photon read as a particle.

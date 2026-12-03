@@ -378,7 +378,7 @@ belong to the effective theory. Twenty rows of the display survive, and every ab
 - [The Complete Action of Electrodynamics](the-complete-action-of-electrodynamics-the-integral-of-the-density.html). The density integrated.
 - [The Photon as the Unbroken Mixture](the-photon-as-the-unbroken-mixture.html). Where the photon comes from before the projection.
 - [The Field-Strength Biquaternion and Its Invariants](the-field-strength-biquaternion-and-its-invariants.html). The curvature in the algebra, with its two invariants.
-- [The Minimal Coupling of the Biquaternion Dirac Field](the-minimal-coupling-of-the-biquaternion-dirac-field-to-electromagnetism.html). The derivative, derived rather than assumed.
+- [The Minimal Coupling of the Biquaternion Dirac Field](the-minimal-coupling-in-biquaternionic-form.html). The derivative, derived rather than assumed.
 - [The QED Piece](the-qed-piece-one-charge-matrix-and-the-charge-table-it-fixes.html). The same table from the Standard Model's side.
 - [The Fields and Admissible Terms of the Free Layer](the-fields-and-admissible-terms-of-the-free-layer.html). The same slot with the charge set to zero.
 - [The Electromagnetic Projection](the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html). The move that produces the content.

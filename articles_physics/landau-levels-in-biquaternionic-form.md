@@ -238,6 +238,22 @@ The particle treated here has spin 0, and the consequences are exact. There is n
 
 This is the sharpest illustration in the subcategory of what "spin 0" buys. The magnetic field is the most obvious external field that could couple to an orientation, and it does not: in the spin-0 framework the field couples only through the central commutator of the mechanical momenta. The absence of the Zeeman term is not an approximation or a small-coupling statement; it is the statement that no non-central operator is present to produce it.
 
+## An Exactly Solvable Relativistic Oscillator
+
+**The claim.** The free Dirac Hamiltonian becomes exactly solvable under a **non-minimal** substitution,
+$$
+\vec p\ \longrightarrow\ \vec p-i m\omega\beta\vec r ,
+$$
+introduced by Moshinsky and Szczepaniak. It is non-minimal in the precise sense that no potential produces it: it adds, to the frame-anticommuting part of the operator, a term linear in position.
+
+**Why it is solvable.** The two first-order operators of the chiral pair multiply in closed form, and the product is a second-order operator, central apart from a single spin–orbit term. With the linear addition that product is a harmonic oscillator — $p^{2}+m^{2}\omega^{2}r^{2}$ plus a spin–orbit coupling — so the spectrum is closed-form, with levels equally spaced in $E^{2}$ rather than in $E$. The equal spacing in $E^{2}$ is the relativistic signature no non-relativistic oscillator has.
+
+**Why $\beta$ is there.** Without it the substitution is not Hermitian under the algebra's conjugation: $\vec p$ is anti-Hermitian as a derivative and $\vec r$ Hermitian, so the addition needs the frame-anticommuting $\beta$ to be Hermitian. The same $\beta$ carries the mass term, which is why the addition is confining and covariant at once.
+
+**The non-relativistic limit.** A three-dimensional isotropic oscillator together with a spin–orbit coupling of the same order as the level spacing. That the two are of one order is the point: in the Coulomb problem the spin–orbit term is smaller than the level spacing by $\alpha^{2}$; here it is not a correction at all.
+
+**Why it belongs in this family.** It is the second exactly solvable external-potential problem of the theory beside the Coulomb atom, solved by a different mechanism — a central field and a second-order radial reduction there, a closed-form product of two first-order operators here. Its zero modes are the partner structure of the supersymmetric reading: the oscillator is where the partner potentials can be written down and solved.
+
 ## What the Biquaternion Form Adds
 
 **Standard quantum physics, transcribed.** The minimal coupling, the canonical commutator of the mechanical momenta, the Landau fixing condition reduction, the Landau spectrum and wave functions, the symmetric fixing condition and the angular momentum quantum number, the guiding centre, the magnetic length, and the degeneracy as a flux count are all standard.

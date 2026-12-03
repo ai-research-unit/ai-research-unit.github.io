@@ -31,7 +31,7 @@ The order of the article. §*Operator Chirality in One Page* gives the definitio
 | The free field equation of a massive field, in its one-sided pair and its two-sided variant | [The Dirac Equation in Biquaternionic Form](the-dirac-equation-in-biquaternionic-form.html) |
 | The mass as a breaking: a right multiplication by an element that anticommutes with $u$, not a left multiplication | [What the Biquaternion Algebra Cannot Do](what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions.html) |
 | The two statements kept apart: the mass shell belongs to the gradient equation, the chirality to the right multiplication | [The Spectrum and the Two Modes](the-spectrum-and-the-two-modes.html) |
-| The two forms of the equation on the algebra, and the statement that the pair needs no carrier beyond the algebra | [The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism](the-minimal-coupling-of-the-biquaternion-dirac-field-to-electromagnetism.html) |
+| The two forms of the equation on the algebra, and the statement that the pair needs no carrier beyond the algebra | [The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism](the-minimal-coupling-in-biquaternionic-form.html) |
 
 ## Operator Chirality in One Page
 
@@ -128,6 +128,26 @@ Two readings of one word, kept apart. The pair and the operator statement are bo
 
 Commutation, and the anticommutation a reader will expect. On $\mathbb{B}$ the basis operator multiplies on the right and the derivative on the left, so the two commute, and the commutation says that the basis operator preserves each of its own eigenspaces. In a matrix display the basis operator is diagonal and the derivative is off-diagonal, and the anticommutation of the two is that display's way of saying the derivative carries one eigenspace into the other. The anticommutation is therefore a statement about the derivative, and it is true of the display's derivative and not of the algebra's left multiplier. The display's four frame basis operators are $iL_{e_a}R_{e_{\mathrm{spt}(a)}}$, and each of the four anticommutes with the basis operator: that is the standard chiral structure, and it is a property of those four operators rather than of the basis operator. The conclusion for a solution is the same in either account and needs no display: if $\tilde{Ξ}$ is massless then $-iR_u\tilde{Ξ}$ is massless too.
 
+## Two Chirality Words, and Why Only One Is Basis-Invariant
+
+**The corpus uses one word for two objects, and the difference is exactly the difference between a basis and a structure.** An operator is chiral *by its side*: a basis operator $L_aR_b$ multiplies on the left, on the right, or on both, and that label is a property of the operator and of nothing else. A field is chiral *by its light-cone component*: the projection onto one of the two isotropic parts of a null direction. The two are constantly identified, and they are not the same kind of object.
+
+**The light basis is a basis of zero divisors.** Take a right-handed triad $(\vec A,\vec B,\vec u)$ with $\vec A\perp\vec B$, $\lvert\vec A\rvert=\lvert\vec B\rvert$, $\vec A\times\vec B=\vec u$, and form
+
+$$
+\vec q=\tfrac12(\vec A+i\vec B),\quad \vec q^{*}=\tfrac12(\vec A-i\vec B),\quad N=\tfrac12(1,\vec u),\quad \bar N=\tfrac12(1,-\vec u),
+$$
+
+with
+
+$$
+\vec q\,\vec q^{*}=N,\qquad \vec q^{*}\vec q=\bar N,\qquad \vec q^{2}=(\vec q^{*})^{2}=0,\qquad N^{2}=N,\qquad \bar N^{2}=\bar N,\qquad N\bar N=\bar N N=0 .
+$$
+
+Four null elements, two of them idempotents annihilating each other. **In this basis the algebra's product is nothing but a table of which coordinate multiplies which** — and that is the honest content of the "four multiplication types" of the literature: four *pairings* of the same four coordinates, of which only one (the ordinary product, there called outer) is the algebra's product, the others being constructions that happen to be useful (one for spin, one for the correspondence with two-by-two arrays). They are not four algebras.
+
+**The load-bearing sentence.** A change of basis can exchange $\vec q$ with $\vec q^{*}$ and $N$ with $\bar N$; it can rotate the null direction; it can move every light-cone label. **It cannot move a side.** Left and right multiplication are defined before any basis is chosen and are preserved by every change of it, so operator chirality is a structural invariant while light-cone chirality is a coordinate. **A statement about "the chiral part of the field" is therefore either a statement about a side — basis-free, and the one the mass term uses — or a statement about a null projection, which a basis change can undo.** The corpus's field equations use the first; the literature's Weyl language usually uses the second; and reading one as the other is the single most common error in this neighbourhood.
+
 ## The Eleven Objects the Physics Does Not Need
 
 **The list.** The mathematics article separates operator chirality from eleven objects. The table repeats the separation and states, for each object, what a physicist would otherwise think it is doing.
@@ -209,7 +229,7 @@ The limit is stated once and it is not small: the two values of the basis operat
 
 - [Operator Chirality on the Biquaternion Algebra](../articles_maths/operator-chirality-on-the-biquaternion-algebra.html), for the definition, the dimensions, the swap, the conjugation and the list of unrelated objects.
 - [The Dirac Equation in Biquaternionic Form](the-dirac-equation-in-biquaternionic-form.html), for the chiral pair, the one-sided and the two-sided equation, and the plane-wave solutions.
-- [The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism](the-minimal-coupling-of-the-biquaternion-dirac-field-to-electromagnetism.html), for the two forms of the equation and the covariance of the pair on the algebra.
+- [The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism](the-minimal-coupling-in-biquaternionic-form.html), for the two forms of the equation and the covariance of the pair on the algebra.
 - [The Unpolarized Module of the Biquaternion Algebra](../articles_maths/the-unpolarized-module-of-the-biquaternion-algebra.html), for the distinction the limit of this article points to: the left-handed field and its conjugate are not two copies of one thing.
 - [Chiral Fermions in the Biquaternion Framework](chiral-fermions-in-the-biquaternion-framework.html), for the chiral projectors and the mass selection rule in the physics corpus.
 - [The Two Chiralities of $M_4(\mathbb{C})$](../articles_maths/the-two-chiralities-of-m4c.html), for the comparison with the matrix case.

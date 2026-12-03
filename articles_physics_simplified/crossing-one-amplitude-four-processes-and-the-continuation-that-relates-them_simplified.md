@@ -17,7 +17,7 @@ Two invariants suffice for $2\to2$, and three are used because with two the rela
 
 ### 2. The antiparticle is the negative-energy leg
 
-The mode expansion has two halves and the second half is the conjugate carrier. An external leg is one mode with four combinations of energy sign and leg direction, so moving a particle to the outgoing side and calling it an antiparticle is a **relabelling with a reversed four-momentum** — nothing else about the leg changes. [Møller](../articles_physics/moller-scattering-in-biquaternionic-form.html) identifies the operation with the charge-conjugation real structure $\mathcal C$ on $S\oplus\bar S$: the analytic continuation is "the momentum-space face of the same relabelling". That is the algebra's whole share; the analyticity is the amplitude's, not the module's.
+The mode expansion has two halves and the second half is the conjugate carrier. An external leg is one mode with four combinations of energy sign and leg direction, so moving a particle to the outgoing side and calling it an antiparticle is a **relabelling with a reversed four-momentum** — nothing else about the leg changes. [Møller](../articles_physics/the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation.html) identifies the operation with the charge-conjugation real structure $\mathcal C$ on $S\oplus\bar S$: the analytic continuation is "the momentum-space face of the same relabelling". That is the algebra's whole share; the analyticity is the amplitude's, not the module's.
 
 Caution: this is a statement about external, asymptotic legs. An internal line's momentum runs over both signs and the propagator's prescription — not the mode expansion — decides what it means.
 

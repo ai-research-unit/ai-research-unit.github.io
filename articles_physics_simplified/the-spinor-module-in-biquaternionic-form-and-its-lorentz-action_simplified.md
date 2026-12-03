@@ -51,9 +51,23 @@ $$
 
 the statement that the four-vector of one field lies on the light cone. The level set $h(\tilde X,\tilde X)=2r$ is the set of fields whose Hermitian image has scalar part $r$, the spatial coefficients forming the sphere of radius $r$; with the indefinite form the same construction gives the two-sheeted hyperboloid — these are the two models of the source, and the sphere, the two-sheeted and the single-sheeted hyperboloid are the images of the level sets of the three forms read with the three inertias.
 
-### 6. Why the action is one-sided
+### 6. A point and an operator: the doubling the algebra builds in
+
+**A basis operator of a matrix algebra is at once a point and an operator**: a unit quaternion is a point of $S^3$ and the rotation by conjugation; a unit Lorentz rotor is a point of $SL(2,\mathbb{C})$ and the map $Q\mapsto \tilde U_{\mathrm{lor}}Q\tilde U_{\mathrm{lor}}{}^{*}$. **The representation is not an action added from outside**: it is an element of the algebra read as a map, which is why the module's structure is the algebra's and not a choice.
+
+**The Hermitian split is the reflection count**: a boost rotor is Hermitian and collapses to $\tilde U_{\mathrm b}Q\tilde U_{\mathrm b}$, a spatial rotation is unitary, and the two are one operator read in two sectors — **reflection and rotation are not two operations**. What is fixed is the *form* of every admissible transformation; what a Lagrangian supplies is which element.
+
+### 7. Why the action is one-sided
 
 A two-sided operator has three factors and a module action has two: the difference is the difference between an endomorphism of a module and an endomorphism of the algebra, and the two are not the same object. Each action has its own invariant subspace: the two-sided operator carries $\mathbb{B}_\Phi$ into itself, the one-sided action carries each value into itself. Equal real dimension, different kind: the vector action is a real form, real four-dimensional, whose complexification is $S\otimes\bar S=(\tfrac12,\tfrac12)$ of complex dimension four, while the one-sided action is genuinely complex two-dimensional and carries no invariant real structure, since such a structure would be an isomorphism $S\cong\bar S$ and the two labels are inequivalent. A common mistake is to "fix" the one-sided action by composing it with the two-sided operator: that composition changes the representation, multiplying the factors by two and carrying the field into the algebra — the field transforms in $(\tfrac12,0)$, while $\tilde U_{\mathrm{lor}}\tilde Q\tilde U_{\mathrm{lor}}{}^{*}$ transforms in $(\tfrac12,0)\otimes(0,\tfrac12)=(\tfrac12,\tfrac12)$, the complexified vector representation, whose Hermitian slice is the four-vector. The one-sided action is therefore not a vector action in disguise; it is the fundamental action from which the vector action is built by tensor product.
+
+### 8. The spinor as an s-vector
+
+The field here is an element of $\mathbb{B}$ with the Lorentz group acting from the left. There is a second representation of the same group, on the complex four-vector $G_{\imath}=B_{\imath}+iN_{\imath}$ made from the real and imaginary coefficient four-vectors — the **s-vector**. It is built on Chevalley's neutral elements: a timelike $u_{\imath}$, an orthogonal spacelike $j_{\imath}$, and two neutral elements $u,v$, with $u\cdot u=1$, $j\cdot j=-1$, $u\cdot j=0$. The four generator actions are $C_{\imath}:\tilde{\Xi}\mapsto i\,a_{\imath}\tilde{\Xi}\,b_{\imath}$, and the dictionary they build reproduces the composition law of the complexified quaternions, with the normed condition on $G$ the image of $\tilde{\Xi}\tilde{\Xi}^{\natural}$. What it costs is a preferred timelike direction: the choice of $u_{\imath}$ is a presentation the metric does not supply, so the representation is invariant only up to rotations of $u_{\imath}$.
+
+### 9. Triality has no four-dimensional analogue
+
+$\mathrm{Spin}(8)$ has three eight-dimensional real representations — $8_v$, $8_s$, $8_c$ — permuted by an outer automorphism of order three. $\mathrm{Spin}(1,3)$ has three four-dimensional spaces but **no** order-three outer automorphism, so the equal dimensions buy nothing. What replaces it is extra data: a trilinear form built from the four generator operators and the timelike neutral vector, and an order-three map $J$ — the **ding** construction, with the biquaternion algebra in place of the octonions. Two invariants must be kept apart: the trilinear form $\varepsilon$, which is the triality invariant, and the cubic form $C$, which is an interaction. The order-three permutation survives; the invariance does not, and the neutral element is the price.
 
 ## What the Article Does Not Claim
 

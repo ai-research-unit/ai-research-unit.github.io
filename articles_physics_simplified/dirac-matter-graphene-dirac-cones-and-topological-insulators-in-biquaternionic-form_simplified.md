@@ -40,6 +40,18 @@ A $p$–$n$ junction is an electrostatic step for the massless cone, and the mas
 
 What the framework adds is not a derivation: the location of the mass (the term coupling $S$ and $S_{\mathrm{c}}$), the sign structure of protection ($\mathcal T^{2}=-e_t$ in the algebra, with the commutant a quaternionic line, the algebraic content of $\mathbb Z_2$), and the counting caution above. What it does not supply: the honeycomb lattice, the hopping $\gamma_0$, the Fermi velocity $v_F$, the positions of the Dirac points, the valley degeneracy $g_v=2$, the Berry phase $\pi$, the $\mathbb Z_2$ value of any material, or the band inversion producing it.
 
+### 6. A step in the mass cannot exchange the roots
+
+The potential is **central** and only shifts the mass shell, so a large step can carry the transmitted state onto the other root. The mass is the **chirality-mixing** pair, so a step in the mass moves no frequency and cannot exchange the roots: the wave turns evanescent instead. **Only a term with diagonal action on the letters can produce a pair** — which is why the Klein literature varies the potential and never the mass, and why a spatially varying gap in graphene bounds states instead of creating pairs.
+
+### 7. The one-particle truncation, and the size of its error
+
+Scattering one wavefunction off a step and reading a transmission coefficient is a truncation to one particle. The exact amplitude is $A_1+A_3+\cdots$, and the dropped terms are of order $e^{-\pi m^{2}/(2qE)}=e^{-\pi E_c/(2E)}$ — first order in the pair amplitude, with a half in the exponent because an extra pair costs half the vacuum's action. The error is therefore **not** of order $q^{2}$; it is exponential and depends on $E/E_c$ alone. Safe below $E_c/10$, where the transmission coefficient is right at leading order; meaningless near $E_c$, where the dropped terms are as large as the kept one.
+
+### 8. A step emits, a well keeps
+
+A step and a well create the same pair by the same mass shift, and differ afterwards. The step's transmitted wave is negative-frequency, so the charge leaves as a current and nothing accumulates. A well of finite width keeps the crossed level in place: once the level is degenerate with the filled sea an electron occupies it at no cost, a positron is emitted, and the well is left with $-e$ per crossed level ($-2e$ in three dimensions with both spin projections). That is spontaneous positron emission and a **charged vacuum**. The step's answer is transport and sits in a transmission coefficient; the well's is spectral, and a one-particle truncation cannot see it.
+
 ## Five-Sentence Summary
 
 1. Graphene's low-energy electrons obey $H=v_F\boldsymbol\sigma\cdot\vec p$ with $v_F\approx10^{6}\,\mathrm{m/s}$, giving gapless cones $E=\pm v_F\lvert\vec p\rvert$.

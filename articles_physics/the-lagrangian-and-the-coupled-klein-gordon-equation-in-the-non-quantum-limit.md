@@ -6,7 +6,7 @@
 ## Introduction
 The limit in one sentence. Write the parent's coupled polar action, delete the scale's kinetic term — the same Lorentz scalar the free family deletes — and the two variations of what is left are the mechanical mass shell and the covariant transport equation.
 
-The parent prints the action in the mechanical variables. [The Lagrangian and the Coupled Klein–Gordon Equation in Polar Variables](the-lagrangian-and-the-coupled-klein-gordon-equation-in-polar-variables.html) writes the action first in the general element with the covariant logarithmic derivative and then for the central field, where the connection appears in the phase's two brackets and nowhere else. The scale's block is untouched by the coupling, so the limit here is the free limit applied to a shifted phase.
+The parent prints the action in the mechanical variables. [The Coupled Klein–Gordon Equation in Biquaternionic Polar Variables](the-coupled-klein-gordon-equation-in-the-non-quantum-limit.html) writes the action first in the general element with the covariant logarithmic derivative and then for the central field, where the connection appears in the phase's two brackets and nowhere else. The scale's block is untouched by the coupling, so the limit here is the free limit applied to a shifted phase.
 
 The deletion is the free deletion, and it is one Lorentz scalar. $(\partial_{r'_{t}}\varrho)^{2}-\lvert\vec\nabla_\Phi \varrho\rvert^{2}$ is invariant under boosts of the material sector, and the connection does not enter it. The limit therefore commutes with the Lorentz group and with the symmetry group, because the deleted block is a scalar of both.
 
@@ -189,7 +189,7 @@ The coupling survives entire: both interaction pieces are order zero, the quadra
 | $\nu_m=\frac{mc}{h}$ | The mass wave number |
 | $\epsilon=1/(\pi_{\Phi}L)$ | The parameter; one power per derivative of the scale |
 ## Further Reading
-- [The Lagrangian and the Coupled Klein–Gordon Equation in Polar Variables](the-lagrangian-and-the-coupled-klein-gordon-equation-in-polar-variables.html), the parent: the covariant logarithmic derivative, the central action, and the interaction's two pieces.
+- [The Coupled Klein–Gordon Equation in Biquaternionic Polar Variables](the-coupled-klein-gordon-equation-in-the-non-quantum-limit.html), the parent: the covariant logarithmic derivative, the central action, and the interaction's two pieces.
 - [The Coupled Klein–Gordon Equation in the Non-Quantum Limit](the-coupled-klein-gordon-equation-in-the-non-quantum-limit.html), the companion: the same limit on the parent's pair, the Lorentz force, and the two vorticities.
 - [The Lagrangian and the Klein–Gordon Equation in the Non-Quantum Limit](the-lagrangian-and-the-klein-gordon-equation-in-the-non-quantum-limit.html), the free variational companion, where the same scalar is deleted.
 - [The Lagrangian and the Coupled Schrödinger Equation in the Non-Quantum Limit](the-lagrangian-and-the-coupled-schrodinger-equation-in-the-non-quantum-limit.html), the non-relativistic companion, where the deleted term is frame dependent.

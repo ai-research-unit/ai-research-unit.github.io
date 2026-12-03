@@ -241,6 +241,6 @@ The algebra splits into the material and the informational sectors, the eigenspa
 - [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html), for the two-sided operator and the rotors.
 - [Four-Vectors and the Interval](four-vectors-and-the-interval.html), for the interval and the Lorentz action read at length.
 - [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), for the state space and the Born pairing.
-- [The Material-Informational Split as a Superselection Structure in Biquaternionic Form](the-material-informational-split-as-a-superselection-structure-in-biquaternionic-form.html), for the negative statement and the real-structure grading.
+- [The Material-Informational Split as a Superselection Structure in Biquaternionic Form](the-informational-sector-in-the-primordial-model-the-grading-the-gelfand-route-and-the-three-densities.html), for the negative statement and the real-structure grading.
 - [Relational Time from the Sector Exchange: The Material and Informational Clocks](relational-time-from-the-sector-exchange-the-material-and-informational-clocks.html), for the clock interpretation of the central imaginary.
 - [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html), §*The Three Splits*, for the Cartan exponents and the difference between a split and a pairing.

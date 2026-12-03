@@ -19,7 +19,7 @@ Why the assignment is worth making even so. Under the equation route the spin cu
 
 **The strongest objection.** *The polar companion already prints the momentum table, so the momenta are known and this article adds a vocabulary.* The objection names the article's real scope. The momenta are known. What is not in the polar companion is the statement of which fluid equation each momentum's equation is, and the statement that at this rung one of them is a constraint rather than an evolution, which is the structural difference between the spin-half fluid and the two scalar fluids.
 
-**Position in the block.** This is the variational companion of [The Spin-Half Fluid of the Biquaternion Dirac Field](the-spin-half-fluid-of-the-biquaternion-dirac-field.html) and the free member of the pair whose coupled member is [The Charged Spin-Half Fluid from the Polar Action](charged-spin-half-fluid-equations-from-the-polar-action.html). It sits above the scalar rungs and below the vector rung.
+**Position in the block.** This is the variational companion of [The Spin-Half Fluid of the Biquaternion Dirac Field](the-spin-half-fluid-of-the-biquaternion-dirac-field.html) and the free member of the pair whose coupled member is [The Charged Spin-Half Fluid from the Polar Action](spin-fluid-physics-in-biquaternionic-form.html). It sits above the scalar rungs and below the vector rung.
 
 ## Conventions
 

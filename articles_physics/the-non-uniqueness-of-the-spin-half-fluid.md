@@ -96,6 +96,12 @@ The complete polar decomposition makes one choice and calls it the frame. With $
 
 **What the freedom cannot touch is the total angular momentum.** The improvement moves the spin's contribution between the orbital and the intrinsic parts and leaves the sum fixed. That is the Belinfante statement, and it is the reason the corpus can say that its own separation of the two parts by construction is a simplification rather than a loss.
 
+## The Action in Fluid Variables, and the Rate It Cannot Reach
+
+**Written in fluid variables the spin-half action varies back to the same equations, and the central connection still multiplies no rate.** The action's terms are the density, the phase's gradient and the spin's transport; the connection joins the phase's gradient as a single additive term, central imaginary in the time slot.
+
+**Because a central element commutes with every parameter of the word, it cannot pair two of them, so the rate list is the free one.** This is the same neutrality found on the Dirac side, reached here from the fluid rather than from the field: the coupling changes the velocity into the mechanical one and leaves the amplitude's objects — the density, the quantum stress, the spin current — untouched. **The count of changed objects is one in both derivations**, which is what makes the statement a property of the algebra rather than of the chart the derivation happens to use.
+
 ## The Subsidiary Condition
 
 The field equation does not fix the transport of the spin, and every formulation closes the system by adding a condition. In the algebra the statement is the non-closure of the four brackets: the derivative of the word has four terms of four types and the equation constrains them jointly without fixing any one.

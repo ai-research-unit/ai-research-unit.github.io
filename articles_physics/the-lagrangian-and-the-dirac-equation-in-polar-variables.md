@@ -239,6 +239,8 @@ Which parameters those are is the type table's answer, and nothing else supplies
 
 The count is a count of rates and not of equations. Eight parameters and eight equations, and fewer than eight rates: the difference is the number of primary constraints, read off the coefficients rather than argued. That is why the count is stated here and not derived: it is a fact about the density's linear structure.
 
+**And the coupling leaves the count exactly as it is, which is the one thing the coupled polar action adds.** The connection is central and enters the phase bracket only, so it multiplies no rate: the coefficient of $\partial_{r'_t}\varrho$ is still zero, the six parameters still carry no momentum, and the count of primary constraints is the free one. **A coupled polar action therefore states the same constraint structure as this one and not a dual one** — and that is why the count is safe to carry over to the coupled article without recomputation.
+
 **What it does not produce.** It does not produce the bracket algebra among the constraints, and the variation section says so instead of assuming it. The claim is narrower and exact: the momenta are the coefficients, the parameters without them are constrained, and the constraint is primary because no equation of motion removes it.
 
 ## The Structural Consequence: The Mass Term and the Fixed Direction

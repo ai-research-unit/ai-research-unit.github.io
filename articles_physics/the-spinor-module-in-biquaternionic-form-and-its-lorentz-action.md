@@ -355,6 +355,50 @@ The dictionary is complex-linear: the five basis operators are a complex frame, 
 
 **The display.** Every array printed in this section is given twice: in the Peirce display first, labelled $\mathrm{pau}$, whose arrays are the ones the literature prints, and in the axis-free display after it, labelled $\mathrm{axf}$, which is the display of the body and of the corpus. The two are carried into one another by $L_{\mathrm{axf},e_{\imath}}=C_{\Pi}L_{\mathrm{pau},e_{\imath}}C_{\Pi}^{-1}$, and a conjugation by $C_{\Pi}$ changes no product, no anticommutator, no trace and no determinant, so every identity of the section holds in both. An array is a statement about one display; a basis operator named in the running text keeps the Peirce label, and its axis-free array is the conjugate. The label names the array and not the operator.
 
+## The Spinor as an s-Vector
+
+**The claim.** The Dirac field of this article is an element of $\mathbb{B}$ acted on by the Lorentz group from the left. There is a **second** linear representation of the same group, on a complex four-vector $G_{\imath}=B_{\imath}+iN_{\imath}$ built from the real and imaginary coefficient four-vectors of the element, and the two are related by fixed neutral elements. The four-vector $G$ is the **s-vector**, and the dictionary between the two representations turns every Dirac bilinear into a bilinear in $G$ and its conjugate.
+
+**The basis.** Chevalley's neutral elements supply it: a timelike $u_{\imath}$, a spacelike $j_{\imath}$ orthogonal to it, and two neutral elements $u,v$ of $\mathbb{B}$, normalised so that $u\cdot u=1$, $j\cdot j=-1$, $u\cdot j=0$ and $u^{\dagger}C_0u=1$, $v^{\dagger}C_0v=-1$, $u^{\dagger}C_0v=0$. The units split into left multipliers $a_{0}=e_t$, $a_{\imath}=\vec e_{\imath}$ and right multipliers $b_{0}=\vec e_x$, $b_{\imath}=\vec e_y$, and the generator of index $\mu$ is the action
+$$
+C_{\imath}:\tilde{\Xi}\longmapsto i\,a_{\imath}\tilde{\Xi}\,b_{\imath},
+$$
+with $C_0$ multiplying on the right alone.
+
+**The composition law.** The trilinear form the dictionary reproduces is the composition law of the *complexified quaternions*, which is why a biquaternionic representation of the field and a vector representation of it are one object under two names. The normed condition on $G$, the s-vector's length, is the image of the element's norm $\tilde{\Xi}\tilde{\Xi}^{\natural}$.
+
+**The two parts as four-vectors.** $\tilde B=\sum_{\imath}B_{\imath}a_{\imath}$ and $\tilde N=\sum_{\imath}N_{\imath}a_{\imath}$ are real quaternions and $G=\tilde B+i\tilde N$ their complex combination. The reading is literal: the real part of the s-vector is the quaternion part of the field, the imaginary part is the $i$-times-quaternion part, and the complex structure the s-vector carries is the algebra's own central $i$, not an added one.
+
+**What is paid.** A preferred timelike direction. The dictionary needs $u_{\imath}$, which the metric does not supply: the neutral element's *choice* among timelike directions is a presentation, fixed by no construction. So the representation is Lorentz-invariant only up to the rotation of $u_{\imath}$ — the price of every formulation built on a fixed frame.
+
+**Why it belongs here.** It makes the module's structure visible. The left action of the Lorentz group on $\mathbb{B}$ is the framework's own statement; the s-vector is what that action looks like when the element is read in a basis of neutral elements, and the dictionary is the explicit intertwiner. The physics is unchanged — the field is the same element — but a reader who wants the older literature's variables now has the translation.
+
+## Triality Has No Four-Dimensional Analogue
+
+**The claim.** $\mathrm{Spin}(8)$ has three inequivalent eight-dimensional real representations — the vector $8_v$ and the two half-spin representations $8_s,8_c$ — and an outer automorphism of order three permutes them. **Nothing of the kind exists in $1+3$.** The three spaces there do have dimensions four, four and four, but $\mathrm{Spin}(1,3)$ has no order-three outer automorphism, so the coincidence of dimensions buys nothing on its own.
+
+**What replaces it.** Extra data. A trilinear form on (Lorentz vector) $\times$ (first four-vector) $\times$ (second four-vector) is built from the four generator basis operators and the timelike neutral vector $u_{\imath}$, and an order-three map $J$ exists on the product of the three spaces. This is the **ding** construction, the four-dimensional analogue of Cartan's triality with the biquaternion algebra in place of the octonions. The order-three permutation survives; what replaces the coincidence of three eight-dimensional representations is the coincidence of the three real dimensions.
+
+**Two invariants, not one.** The **trilinear** form $\varepsilon$ takes one argument in each space and is linear in each — that is the triality invariant. The **cubic** form $C$ takes a vector and a field, is quadratic in the field, and splits into a quadratic and a trilinear part — that is the interaction the s-vector dictionary uses. Keeping them apart matters: an argument that treats the cubic form as the triality invariant attributes an interaction's properties to a symmetry.
+
+**Why the dimension matters.** Triality is available exactly where the three representations have equal dimension *and* an order-three automorphism permutes them, and the composition law that comes with the permutation is the octonion product. In eight dimensions that is a theorem; in four it is a construction, and a construction needs the neutral element.
+
+**What it says about the framework.** The biquaternion algebra is the four-dimensional stand-in for the octonions: it carries the order-three structure that $\mathrm{Spin}(1,3)$ refuses, at the cost of a preferred direction. That is the honest form of the claim that the algebra does what eight dimensions do — true of the permutation, false of the invariance.
+
+## A Point and an Operator: the Doubling the Algebra Builds In
+
+**A basis operator of a matrix algebra is at once a point and an operator, and the quaternions show the doubling most plainly.** A unit quaternion is a point of the three-sphere and it is also the rotation that acts on vectors by conjugation; the same element, read two ways. This article's rotor is the same object at the next level: a Lorentz rotor of unit norm is a point of $SL(2,\mathbb{C})$, the double cover of the restricted Lorentz group, and it is the operator
+
+$$
+Q\mapsto \tilde U_{\mathrm{lor}}\,Q\,\tilde U_{\mathrm{lor}}{}^{*}
+$$
+
+on the material element. **The representation is therefore not an action added from outside the algebra: it is one of the algebra's own elements read as a map**, and that is why the module's structure is fixed by the algebra rather than by a choice of representation.
+
+**The Hermitian split is the reflection count.** For a pure boost the rotor is Hermitian and the action collapses to $Q\mapsto\tilde U_{\mathrm b}Q\tilde U_{\mathrm b}$; for a spatial rotation it is unitary, and the two differ by which half of the algebra the rotor occupies. **So "reflection" and "rotation" are not two operations but two readings of one operator, distinguished by the Hermitian sector it lies in** — and the count of the two halves is the count of the two kinds of frame transformation.
+
+**What that fixes and what it leaves open.** It fixes the *form* of every transformation the module admits: each is conjugation by an element, and the element's sector decides whether the map reverses orientation. It leaves open which element, which is the physical content a Lagrangian supplies. **A reader who takes the rotor for a matrix acting on a column has the statement backwards**: the column is a module over the algebra and the rotor is an element of it, so the action is multiplication inside one structure rather than a map between two.
+
 ## Summary
 
 The module is the unique simple module of $\mathbb{B}\cong M_2(\mathbb{C})$. It is the carrier of the defining action of $SL(2,\mathbb{C})$ and of its conjugate, and it is the object on which the group acts by left multiplication. The main results are:
@@ -400,7 +444,7 @@ What the article does **not** supply is a dynamics. It supplies the carrier, the
 - [The Lorentz Group in Biquaternionic Form: Structure and Representations](the-lorentz-group-in-biquaternionic-form-structure-and-representations.html) — the classification $(\tfrac12,0)$ and $(0,\tfrac12)$ used here.
 - [The Dirac Equation in Biquaternionic Form](the-dirac-equation-in-biquaternionic-form.html) — the one-sided chiral pair and its two-sided Kravchenko form.
 - [The Unpolarized Module of the Biquaternion Algebra](../articles_maths/the-unpolarized-module-of-the-biquaternion-algebra.html) — the central sign of the complexification and the two halves.
-- [The Reflection and the Rotation in Biquaternionic Form](the-reflection-and-the-rotation-in-biquaternionic-form.html) — the discrete symmetries that exchange the two halves.
+- §*A Point and an Operator: the Doubling the Algebra Builds In* above — the discrete symmetries that exchange the two halves.
 - [Matrix Representations: Conventions](matrix-representations-conventions.html) — the two frames, the two displays, and the subscript on an element.
 
 **External references.**

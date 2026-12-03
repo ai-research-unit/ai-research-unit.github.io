@@ -47,6 +47,14 @@ Every mode's zero-point energy is proportional to $h$, so the classical vacuum's
 
 The corollary is worth stating carefully. The classical band's $w=-1$ configuration has $p=-\varepsilon$ with $\varepsilon=V$ and not $\varepsilon=\Lambda$: a potential's energy and a vacuum's are the same equation of state and different origins, and the band separates them by having no constant term at all.
 
+## The Trace Is a Variance, Not a Thermometer
+
+**For the free scalar, $\varepsilon-3p=m^{2}\langle\xi^{2}\rangle$ is the variance of the field and not a temperature.** The trace of the stress is the mass squared times the field's spread, so it measures how uncertain the field is in the state, and it does so whether or not the state is thermal.
+
+**A squeezed vacuum has zero entropy and non-zero trace.** It is a pure state, so $S=0$; its field variance is not the thermal one, so $\varepsilon-3p\neq0$. **The trace therefore cannot serve as a thermometer**: a quantity that is non-zero at zero entropy is not a monotone function of the temperature, and the equation of state of the scalar is not thermal in the sense $\varepsilon-3p=0$ would suggest.
+
+**What is missing is the one ingredient a thermometer needs** — a mixed state, with a Gibbs form and a temperature in it. The free scalar's vacuum and its squeezed relatives are pure, and the trace reads their variance. This is the sharpest reason the classical band's thermodynamics is an interval structure rather than a thermodynamics: the quantities survive, and the thermometer does not.
+
 ## Their Solutions
 
 Two, and the first is why the band is used.

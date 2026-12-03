@@ -352,6 +352,14 @@ The orbit of a state under the Hamiltonian flows is the sphere of constant $r$. 
 
 **Remedy.** Read the failure measurements as the low operations of a **higher structure**: the associator and the Jacobi defect are the first terms of an $A_\infty$ and an $L_\infty$ algebra, and the repair is to state the higher identities rather than to look for a bracket that closes (*The Physical Interpretation of the 12 Products*; *A-Infinity and L-Infinity Algebras*).
 
+## Why There Are Exactly Three Charge Classes
+
+**This entry of the catalogue is a classification rather than an impossibility, and it is the only one of its kind here.** Frobenius' theorem leaves exactly three finite-dimensional real division algebras — $\mathbb{R}$, $\mathbb{C}$ and $\mathbb{H}$ — so a charge that is a division ring is real, complex or quaternionic and nothing else. **A fourth class cannot exist**, and no construction inside the algebra can manufacture one.
+
+**"Truly neutral" is not a fourth class; it is the real one.** A real charge is a central scalar, and the field it acts on is real, so the particle is its own antiparticle for the reason the class $\mathbb{R}$ gives and not for a reason of its own. The three names — charged, neutral, truly neutral — are the classes $\mathbb{C}$, $\mathbb{H}$ and $\mathbb{R}$ in that order, and the counting is exhaustive by theorem.
+
+**Why this belongs in a catalogue of obstructions.** Every other entry says what the algebra cannot do; this one says what nothing can do, and the difference is worth keeping: the list is closed by a classical theorem, so a search for a fourth charge class is not hard but impossible.
+
 ## The Catalogue in One Table
 
 | Obstruction | Algebraic locus | Remedy |

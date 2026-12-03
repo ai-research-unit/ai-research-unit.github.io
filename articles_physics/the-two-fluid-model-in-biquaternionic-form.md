@@ -23,7 +23,7 @@ The condensation is what makes the split necessary. The polar form of [The Klein
 
 The zero-temperature limit is the article's check. At $T\to0$ the normal density vanishes, the entropy density vanishes with it, the normal flow becomes undefined because there is nothing to carry it, and the equations reduce exactly to the polar-form article's. That limit is shown explicitly and in full, because a two-fluid model that does not reduce to the one-fluid model is not a model of the same substance.
 
-What the article cites and what it does not repeat. The stress-energy element is [The Quantum Stress Tensor of the Biquaternion Scalar Field](the-quantum-stress-tensor-of-the-biquaternion-scalar-field.html)'s; the entropy current and its Hermiticity declaration are [The Local Entropy Current](the-local-entropy-current.html)'s; the equation of state is [The Equation of State in Biquaternion Form](the-equation-of-state-in-biquaternion-form.html)'s. The article adds the second element, the split of the density, the exchange, and the limit.
+What the article cites and what it does not repeat. The stress-energy element is [The Quantum Stress Tensor of the Biquaternion Scalar Field](stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html)'s; the entropy current and its Hermiticity declaration are [The Local Entropy Current](the-local-entropy-current.html)'s; the equation of state is [The Equation of State in Biquaternion Form](the-equation-of-state-in-biquaternion-form.html)'s. The article adds the second element, the split of the density, the exchange, and the limit.
 
 ## The Two Elements
 

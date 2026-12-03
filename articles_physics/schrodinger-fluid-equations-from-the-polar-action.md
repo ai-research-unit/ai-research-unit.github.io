@@ -5,7 +5,7 @@
 
 ## Introduction
 
-[The Schrödinger Fluid](the-schrodinger-fluid.html) reads the wave equation and names a density, a velocity and a quantum potential. [The Lagrangian and the Schrödinger Equation in Polar Variables](the-lagrangian-and-the-schrodinger-equation-in-polar-variables.html) substitutes the polar word into the action and reports the flow. Neither writes the fluid's equations as the variations of a functional.
+[The Schrödinger Fluid](schrodinger-fluid-equations-from-the-polar-action.html) reads the wave equation and names a density, a velocity and a quantum potential. [The Lagrangian and the Schrödinger Equation in Polar Variables](the-lagrangian-and-the-schrodinger-equation-in-polar-variables.html) substitutes the polar word into the action and reports the flow. Neither writes the fluid's equations as the variations of a functional.
 
 This article does. It varies the polar action in the eight parameters of the word and reads the result as fluid equations. The phase's variation is the continuity equation. The scale's variation is the guidance equation, with the quantum potential. The four frame variations are the transport of the boost axis and of the rotor, and the fluid neither needs them nor carries them.
 
@@ -17,7 +17,7 @@ The agreement is not the point. The point is what each route can see. The equati
 
 The answer has two parts. First, for the central class the objection holds and the article says so: that case is closed, standard, and cited. Second, the central class is the case in which the word collapses to $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_t$ and four of the eight parameters are frozen. It cannot show the frame, and the frame is not decoration. The density of the biquaternionic field is $\varrho^{2}$, the charge density is $\gamma\varrho^{2}$ with $\gamma=\cosh\theta_{\mathrm{rpd}}$, and the phase's conjugate momentum is $-\frac{h}{2\pi}\varrho^{2}\cosh\theta_{\mathrm{rpd}}$. A chart in which the momentum of the phase is not the density is a chart in which the identification "phase momentum equals $-\frac{h}{2\pi}\rho_{\mathrm{num}}$" has already failed, and the failure is a statement about the fluid: the fluid's density is the proper density, and the phase moves the charge.
 
-**Position in the block.** This is the variational companion of [The Schrödinger Fluid](the-schrodinger-fluid.html), and the fluid-variable form of the action is the section above, so the two charts sit on one page. The difference between them is the chart: the section above writes the action in the fluid's two variables, $\varrho$ and $S_{\tilde\Xi}$, and this one writes it in the eight parameters of the complete word. The two-field chart is the central class of this one, and the six parameters it drops are the frame.
+**Position in the block.** This is the variational companion of [The Schrödinger Fluid](schrodinger-fluid-equations-from-the-polar-action.html), and the fluid-variable form of the action is the section above, so the two charts sit on one page. The difference between them is the chart: the section above writes the action in the fluid's two variables, $\varrho$ and $S_{\tilde\Xi}$, and this one writes it in the eight parameters of the complete word. The two-field chart is the central class of this one, and the six parameters it drops are the frame.
 
 ## Conventions
 
@@ -146,7 +146,7 @@ $$
 \vec v=\frac{\vec\nabla_\Phi S_{\tilde\Xi}}{m},
 $$
 
-which is the continuity equation of [The Schrödinger Fluid](the-schrodinger-fluid.html) with the velocity as the phase gradient over the mass.
+which is the continuity equation of [The Schrödinger Fluid](schrodinger-fluid-equations-from-the-polar-action.html) with the velocity as the phase gradient over the mass.
 
 **Three statements about this equation, and each is a warrant.**
 

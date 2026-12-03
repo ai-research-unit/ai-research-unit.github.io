@@ -65,6 +65,10 @@ $$
 | non-relativistic | the small component or the antiparticle branch |
 | static | the retardation |
 
+### 8. A mass can be topological
+
+A spin-one mass can be Proca — second order, scalar, needing a metric to contract $A$ with itself — or topological — first order, one derivative, one power of $m$, a Levi-Civita symbol, no metric. In $2+1$ dimensions the topological term is Chern–Simons. One parent action in the s-vector variables has two eliminations: removing the auxiliary potential returns the Dirac Lagrangian, removing the Dirac field returns a second-order Lagrangian whose mass term is first order. In four dimensions that term is the cubic form; on the three-dimensional spin manifold it is Maxwell plus Chern–Simons. The topological branch propagates a self-dual field strength, the Proca branch both helicities. The duality is classical and exact, not an approximation; the quantum statements need the determinant's sign handled.
+
 ## The Checks
 
 The dispersion check: every equation has the shell \(E^2=p^2c^2+m^2c^4\). The polarisation check: three, two, four

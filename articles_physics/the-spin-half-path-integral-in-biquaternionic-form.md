@@ -205,6 +205,20 @@ which is precisely the stereographic coordinate of the Majorana construction. Th
 
 In the algebra the coherent state is the idempotent $\tilde\Pi_{\mathrm{id},1}(\vec u(z))$, so the coherent-state path integral is an integral over the sphere of idempotents, with the plain form supplying the energy, read as the bilinear pairing $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*})$. The spinor integral is the lift to the double cover. The saddle point is a rotor in $\mathbb{B}_{H}$ — the unit real quaternion that carries $\vec u(0)$ into $\vec u(r'_t)$ — and the Wess–Zumino term is the central phase of that rotor along the path. The biquaternion algebra thus holds both integrals at once: the idempotent is the point, the spinor is the lift, and the geometric phase is the fibre.
 
+## The Fermionic Gaussian Is a Pfaffian, and the Pairing Must Exist
+
+**A fermionic Gaussian integral is not a determinant; it is its square root.** For Grassmann variables the defining integral gives
+
+$$
+\int \mathrm{d}\xi_{1}\cdots\mathrm{d}\xi_{2n}\,\exp\Bigl(\tfrac12\xi^{\mathsf T}A\xi\Bigr)=\mathrm{Pf}(A)=\pm\sqrt{\det A},
+$$
+
+so the object the expansion produces is the **Pfaffian**, and the determinant appears only after squaring.
+
+**The antisymmetric form $A$ is not assumed; the algebra supplies it.** The involution's companion $\flat=-*$ pairs an element with its reflection, and the pairing is antisymmetric in the graded sense on the odd part — which is exactly the property a Grassmann bilinear needs. **The existence of the pairing is therefore a fact about $\flat$, not about a measure**, and this is the one place where the path integral is cleaner in the algebra than in a column formalism, where $A$ must be carried alongside the field.
+
+**The sign is not a choice of branch.** The ordering sign records the parity of the number of odd components exchanged, so it separates the two **Majorana parity sectors** of the same integral rather than selecting one of them. A single evaluation therefore contains both sectors, and the sector is read off the ordering rather than imposed on the measure.
+
 ## Topological Consequences
 
 ### The Wess–Zumino Term Is a Theta Term
@@ -220,6 +234,18 @@ the flux of a unit charge, and the Chern number of the spin-1/2 band is non-zero
 ### Spin Tunnelling and Its Quenching
 
 For a spin in a magnetic field with an easy-axis anisotropy the classical ground states are two opposite directions, and the tunnelling between them is described by an instanton (a "sphaleron" trajectory on the sphere). The on-shell action of the instanton contains the Wess–Zumino term, which contributes an imaginary part proportional to the solid angle swept. For a half-integer spin this imaginary part is an odd multiple of $i\pi$, so the two instanton amplitudes cancel and the tunnelling is **quenched**; for an integer spin the phase is a multiple of $2\pi$ and the tunnelling survives. This is the standard Kramers-degeneracy statement in path-integral language, and it is the cleanest physical consequence of the topological term. The framework reproduces it; it does not alter it.
+
+## The Labels Cannot Be Numbers
+
+**The claim.** A fermionic coherent state cannot be labelled by complex numbers. Its eigenvalue must anticommute with the operator that produces it, so the labels are **Grassmann numbers** — and Grassmann numbers are not elements of $\mathbb{B}$.
+
+**The bosonic contrast.** The oscillator's coherent states are labelled by $\alpha\in\mathbb{C}$, and that labelling is what turns the mode operators into derivatives and the trace into a Gaussian integral over a plane. The label's being a *number* is what makes the phase space exist.
+
+**The fermionic case.** For one mode, $c\lvert\xi\rangle=\xi\lvert\xi\rangle$ forces $\xi\eta=-\eta\xi$ for any other label $\eta$, and $\xi^{2}=0$. The label therefore has no numerical value, the "phase space" is nilpotent, and the analytic representation of a state is a polynomial of degree at most the occupation number.
+
+**Where this leaves the algebra.** The coherent state itself is an element — the idempotent $\tilde\Pi_{\mathrm{id}}(\vec u)$ — but the *label* is outside $\mathbb{B}$: the algebra's product is associative and commutative in its centre, and it contains no nilpotent that anticommutes with everything. So the fermionic coherent-state integral is not an integral over a subset of the algebra; it is an integral over a Grassmann algebra attached to the module. This is an obstruction of the same kind as the missing bosonic ladder: the algebra supplies the state, not the coordinate.
+
+**The thermal reading.** The same labels give the thermal kernel, and the imaginary-time boundary condition is where the Grassmann-ness shows: the fermionic trace runs over antiperiodic paths and the bosonic over periodic ones, so the two statistics are the two boundary conditions of one integral. The Fermi factor is not inserted by hand; it is the antiperiodic class's weight.
 
 ## What the Algebra Adds and What It Does Not
 

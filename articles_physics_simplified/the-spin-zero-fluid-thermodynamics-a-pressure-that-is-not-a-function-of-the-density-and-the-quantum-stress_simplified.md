@@ -25,7 +25,11 @@ The spatial gradient is the third argument, and it is where the quantum potentia
 
 A field at rest, $\dot\xi_{\mathrm{scl}}=0$: $p=-V$, $\varepsilon=V$, $w=-1$ — a vacuum-like equation of state from a non-vacuum configuration, the identity the corpus's $w=-1$ warnings rely on. A fast roll, $\dot\xi_{\mathrm{scl}}^2\gg V$: $p\approx\varepsilon$, $w\approx+1$, the stiff end and the Proca value. A nodal configuration, $\rho\to0$ somewhere: $Q_{\mathrm{qnt}}$ diverges there, the pressure's anisotropy diverges with it, and the closure stops — not numerically but structurally, because the density is not a good variable where it vanishes.
 
-### 5. What the trace fills
+### 5. The quantum counterpart: the trace is a variance
+
+For the quantised free scalar $\varepsilon-3p=m^2\langle\xi^2\rangle$: **the trace is the field's variance times $m^2$**, vanishing at $m=0$. A bath, a coherent state and a squeezed vacuum all have non-zero variance, but **the coherent and squeezed states have zero entropy** — trace $m^2\xi_0^2/2$ and $m^2\sinh^2r$ at exactly $s=0$. So **a non-zero trace does not require a hot state, and reading $\varepsilon-3p$ as a temperature is valid only for a bath**. The classical pressure defect and the quantum variance agree wherever the state is thermal, which is why the classical reading survives.
+
+### 6. What the trace fills
 
 The trace identity $4V-\dot\xi_{\mathrm{scl}}^2$ is filled by this one field: the scalar is the field whose equation of state sweeps an interval, where the spin-one fluid pins $w=+1$ exactly. The scope is the free scalar in the polar word, mass $m$, four parameters, no coupling, no quantisation; the quantised band is one category down.
 

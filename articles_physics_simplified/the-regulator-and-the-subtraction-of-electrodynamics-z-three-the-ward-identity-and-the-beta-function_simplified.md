@@ -95,6 +95,10 @@ The place the choice reaches the answer is the axial triangle. A regulator that 
 
 The fermion mass is multiplicatively renormalised with a divergence proportional to $m_f$, so a massless fermion stays massless; the photon mass is not generated, because the regulator preserves gauge invariance; the $\theta$ angle needs and admits no counterterm, since $F\tilde F$ is a total derivative; and the axial anomaly's divergence is finite and not subtracted, the one place where the regulator's consistency matters. The finite magnetic moment survives: at zero momentum $a=(g-2)/2=\alpha/(2\pi)=1.1614\times10^{-3}$, against the measured $0.00115965$ and $g=2.00231930$, the difference $1.7\times10^{-6}$ being the finite two-loop and hadronic series. The running's numbers are $\alpha^{-1}(0)=137.036$ and $\alpha^{-1}(M_Z)=127.95$, a difference $9.09$, split into leptons $2.57+1.43+0.84=4.84$ and hadrons $4.25$ — the one entry the category does not compute. Treating all nine species as massless from $m_e$ to $M_Z$ gives $0.990\times12.09=11.97$, overcounting by $2.88$ because the $c$, $b$ and $\tau$ thresholds switch on only above their masses.
 
+### 7. Seven counterterms, one identity, one protected zero
+
+Seven structures in the functional give seven counterterms: $\delta Z_A$; $\delta Z_\psi$ and $\delta m_\psi$; $\delta Z_\Xi$ and $\delta m_\Xi$; $\delta q$; and $\delta\varpi$. The Ward identity $Z_1=Z_2$ gives $\delta q/q=\tfrac12\delta Z_A$, so one divergence is dependent and six are independent — the factor $\tfrac12$ is the field strength's square root at a three-field vertex. The seventh, a photon mass, is not merely absent but **forbidden**: a mass term breaks the local phase symmetry, and the same identity that makes the vacuum polarisation transverse forbids the counterterm that would cancel it. So $\delta m_A^{2}=0$ at every order, and $m_\gamma<10^{-18}$ eV is a test of the protection rather than of a tuning.
+
 ## What the Article Does Not Claim
 
 - It does not compute the finite part; the one-loop slot does.

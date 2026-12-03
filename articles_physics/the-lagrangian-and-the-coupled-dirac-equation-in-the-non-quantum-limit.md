@@ -157,7 +157,7 @@ The surviving system is a constrained one: seven momenta zero or fixed, two evol
 | $\vec\pi=\vec p-q\vec A$, $\mathcal E=E-q\omicron_{\mathrm{pot}}$ | Mechanical momentum and energy |
 | $\epsilon=1/(\pi_{\Phi}L)$, $\delta=1/(2\pi\nu_mL)$ | The two parameters of the deleted terms' size |
 ## Further Reading
-- [The Lagrangian and the Coupled Dirac Equation in Polar Variables](the-lagrangian-and-the-coupled-dirac-equation-in-polar-variables.html), the parent: the two actions, the type table, the constraint count and the reconstruction conjecture.
+- [The Lagrangian and the Dirac Equation in Polar Variables](the-lagrangian-and-the-dirac-equation-in-polar-variables.html), the parent: the two actions, the type table, the constraint count and the reconstruction conjecture.
 - [The Coupled Dirac Equation in the Non-Quantum Limit](the-coupled-dirac-equation-in-the-non-quantum-limit.html), the companion: the one addition to the wavevector, the kinetic frame and the three laws.
 - [The Lagrangian and the Dirac Equation in the Non-Quantum Limit](the-lagrangian-and-the-dirac-equation-in-the-non-quantum-limit.html), the free companion, where the same constraint reading applies without a potential.
 - [The Lagrangian and the Coupled Klein–Gordon Equation in the Non-Quantum Limit](the-lagrangian-and-the-coupled-klein-gordon-equation-in-the-non-quantum-limit.html), the scalar companion, where the deleted term is the scale's kinetic term.

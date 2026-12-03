@@ -264,7 +264,7 @@ The energy is $E=\mathrm{Sc}(\tilde\Xi^{*}\tilde H_{\rm gco,\Psi}\tilde\Xi)$ in 
 - [Noether's Theorem in Biquaternionic Form](noethers-theorem-in-biquaternionic-form.html), for the construction of the current from the symmetry.
 - [Stress–Energy, Conservation Laws and the Field Action in Biquaternionic Form](stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html), for the stress tensor and the improvement terms that §*The Two Settings: The Energy* leaves out.
 - [Maxwell's Equations in the Biquaternionic Formulation](maxwells-equations-in-the-biquaternionic-formulation.html), for the equation that this article's current sources.
-- [The Coupled Klein–Gordon Equation in Biquaternionic Form](the-coupled-klein-gordon-equation-in-biquaternionic-form.html), for the second-order case, where the same identities have a different completion.
-- [The Coupled Dirac Equation in Biquaternionic Form](the-coupled-dirac-equation-in-biquaternionic-form.html) and [The Lagrangian and the Coupled Dirac Equation](the-lagrangian-and-the-coupled-dirac-equation.html), for the spinor case, where the current is not a derivative bilinear.
+- [The Coupled Klein–Gordon Equation in Biquaternionic Form](the-lagrangian-and-the-coupled-schrodinger-equation.html), for the second-order case, where the same identities have a different completion.
+- [The Minimal Coupling in Biquaternionic Form](the-minimal-coupling-in-biquaternionic-form.html) and [The Lagrangian and the Coupled Dirac Equation in Momentum Space](the-lagrangian-and-the-coupled-schrodinger-equation-in-momentum-space.html), for the spinor case, where the current is not a derivative bilinear.
 - J. D. Bjorken and S. D. Drell, *Relativistic Quantum Mechanics* (McGraw-Hill, 1964), for the standard action, current and minimal coupling.
 - L. D. Landau and E. M. Lifshitz, *The Classical Theory of Fields* (Pergamon, 1975), for the stress tensor and the Lorentz force as its divergence.

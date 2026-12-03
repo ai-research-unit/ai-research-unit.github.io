@@ -29,6 +29,10 @@ In $\vec A=\frac12\vec B\times\vec r=\frac{B}{2}(-r_y,r_x,0)$ the central angula
 
 The particle has spin 0: no term couples the field to an internal magnetic moment, so there is no Zeeman splitting, the Landau levels are not doubled, and each level carries the degeneracy above. This is the sharpest illustration in the subcategory of what "spin 0" buys: the magnetic field is the most obvious external field that could couple to an orientation, and it does not, coupling only through the central commutator.
 
+### 6. An exactly solvable relativistic oscillator
+
+The substitution $\vec p\to\vec p-i m\omega\beta\vec r$ is non-minimal: no potential produces it, and it adds a position-linear term to the frame-anticommuting part of the operator. The $\beta$ makes it Hermitian and is the same object that carries the mass. The two first-order operators of the chiral pair multiply in closed form, and the product is a harmonic oscillator — $p^{2}+m^{2}\omega^{2}r^{2}$ plus one spin–orbit term — so the spectrum is exact and its levels are equally spaced in $E^{2}$, not in $E$. In the non-relativistic limit it becomes a three-dimensional isotropic oscillator with a spin–orbit coupling of the *same order* as the level spacing, not an $\alpha^{2}$ correction. Its zero modes are the partner structure of the supersymmetric reading.
+
 ## Five-Sentence Summary
 
 1. The magnetic field enters as a central commutator, so the whole Hamiltonian sits in the centre.

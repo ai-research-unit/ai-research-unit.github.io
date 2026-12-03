@@ -41,6 +41,14 @@ A path contributes a **phase**, so the weight needs a root of $-1$. The algebra 
 
 The Wess–Zumino term cannot be written as the integral of a local function of $\vec u$ alone, because the symplectic form of the sphere is not exact: $\lvert\int_{S^{2}}\omega\rvert=2\pi\frac{h}{2\pi}$, the flux of a unit charge, and the Chern number of the spin-$\frac12$ band is non-zero. It is a theta term whose coefficient is the spin $s$ in units of $\frac{h}{2\pi}$; for spin-$\frac12$ the coefficient gives the half-integer phase $\theta_{\mathrm{sol}}/2$. For a spin in a field with easy-axis anisotropy the classical ground states are two opposite directions and tunnelling between them is an instanton; the on-shell action contains the Wess–Zumino term with an imaginary part proportional to the solid angle swept. For a half-integer spin that imaginary part is an odd multiple of $i\pi$, so the two instanton amplitudes cancel and tunnelling is quenched; for an integer spin the phase is a multiple of $2\pi$ and tunnelling survives — the Kramers-degeneracy statement in path-integral language, which the framework reproduces and does not alter. Not claimed: the Hamiltonian, the field and the initial and final states are external data — the path integral represents the dynamics, it does not supply it.
 
+### 7. The fermionic Gaussian is a Pfaffian, and the pairing must exist
+
+The Grassmann integral gives $\mathrm{Pf}(A)=\pm\sqrt{\det A}$ — **the Pfaffian, not the determinant**. The antisymmetric form is supplied by $\flat=-*$ on the odd part, so **the pairing is a fact about the involution, not about a measure**. The sign is the ordering parity, so one evaluation contains **both Majorana parity sectors**.
+
+### 8. The labels cannot be numbers
+
+A bosonic coherent state is labelled by a complex number, and that is what turns operators into derivatives. A fermionic one cannot be: its eigenvalue must anticommute with the operator, so the label is a Grassmann number with $\xi^{2}=0$ and no numerical value. The coherent state itself is an algebra element, but the **label is outside** $\mathbb{B}$ — the algebra has no nilpotent that anticommutes with everything — so the fermionic integral runs over a Grassmann algebra attached to the module, not over a subset of the algebra. At finite temperature the same fact is the antiperiodic boundary condition of the fermionic trace.
+
 ## Five-Sentence Summary
 
 1. The spin-$\frac12$ propagator is a path integral over coherent states on $\mathbb{CP}^1$ with the invariant measure $\frac{2}{\pi}\frac{d^{2}z}{(1+\lvert z\rvert^{2})^{2}}$.
