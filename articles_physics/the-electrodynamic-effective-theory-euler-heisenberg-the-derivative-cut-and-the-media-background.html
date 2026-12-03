@@ -195,8 +195,8 @@ structure: $F^{3}$ vanishes in four dimensions because the totally antisymmetric
 no invariant, and the parity-odd $F\tilde F$ is a total derivative.</p>
 <p><strong>The derivation route.</strong> The proper-time representation of the fermion determinant,
 $\ln\det(i\gamma\cdot D-m)=-\int\mathrm ds/s\,e^{-sm^{2}}\,\mathrm{tr}\,e^{s\ldots}$, expands in the field strength
-and produces the two structures. <a href="the-euler-heisenberg-action.html">The Euler–Heisenberg Action</a> carries the
-calculation. The expansion's first term is the Maxwell action, the second is the quartic density, and the truncation
+and produces the two structures. The calculation is the section above: the trace gives the $4$ and the $7$, and
+the scalar's line is the exact quarter. The expansion's first term is the Maxwell action, the second is the quartic density, and the truncation
 drops the sixth power, suppressed by $(p/m_e)^{4}$ again.</p>
 <h2 id="the-dictionary">The Dictionary</h2>
 <p>The matching is the statement that the effective density reproduces the full theory's Green's functions below the
@@ -252,6 +252,19 @@ same effective density with the background's $\epsilon$ and $\mu$ in place of th
 theory is the vacuum case; the medium case is the same algebra with the background's parameters, and it is the
 classical optics the corpus treats elsewhere. <a href="exercise-plane-wave-propagation-in-a-medium.html">Waves in a Medium</a>
 carries the classical side.</p>
+<h2 id="the-vacuums-decay-rate-and-why-statistics-is-a-sign">The Vacuum's Decay Rate, and Why Statistics Is a Sign</h2>
+<p><strong>The claim.</strong> The imaginary part of the Euler–Heisenberg Lagrangian is a decay rate, and the rate's <em>series alternates for a fermion and does not for a scalar</em>. The alternation is the one place in electrodynamics where the two matter carriers' statistics changes an observable's structure rather than a coefficient.</p>
+<p><strong>The two rates.</strong> With $E$ the field and $m$ the carrier's mass,
+$$
+\Gamma_{\text{scalar}}=\frac{(qE)^{2}}{8\pi^{3}}\sum_{n=1}^{\infty}\frac{1}{n^{2}}\exp\Bigl(-\frac{n\pi m^{2}}{qE}\Bigr),
+\qquad
+\Gamma_{\text{fermion}}=\frac{(qE)^{2}}{8\pi^{3}}\sum_{n=1}^{\infty}\frac{(-1)^{n+1}}{n^{2}}\exp\Bigl(-\frac{n\pi m^{2}}{qE}\Bigr)\times 2 .
+$$
+The $n$-th term is the $n$-pair amplitude: the proper-time integral is periodic and its windings are the pairs, $1/n^{2}$ is the winding's measure, and the exponential is the $n$-pair action.</p>
+<p><strong>Why the sign differs.</strong> Bosons add coherently, so the $n$-pair amplitude is the $n$-th power of the one-pair amplitude and is positive. Fermions are Pauli-blocked: arranging $n$ pairs costs the anticommutator's sign $(-1)^{n+1}$. The sign that the Dirac bracket supplies at the operator level reappears here as a <em>rate's</em> sign.</p>
+<p><strong>Why the sign is measurable in principle.</strong> The sums differ. In the small-field limit the scalar's series is $\pi^{2}/6=1.644934$ times the prefactor and the fermion's is $\pi^{2}/12=0.822467$; the ratio is two, which is exactly the spin degeneracy, so the <em>alternation</em> carries no net suppression at leading order — it changes the series' structure and its next terms, not the leading coefficient.</p>
+<p><strong>The scale.</strong> $E_c=m^{2}c^{3}/(q\hbar)\approx1.32\times10^{18}$ V/m for the electron, and the exponential's argument is $\pi E_c/E$. At $E=E_c$ the one-pair term is $e^{-\pi}\approx0.043$ and the series converges slowly; below it the exponential suppresses every term. The rate is non-perturbative — $e^{-1/q}$, which no power series in $q$ can produce — and the <em>form</em>, not the number, is what the quantised field predicts.</p>
+<p><strong>What this adds to the effective theory.</strong> The derivative cut of this article truncates the effective action at a fixed order in derivatives. The imaginary part is not a derivative term at all: it is the statement that the truncated effective theory has a <em>decay channel</em>, and the channel's statistics dependence is fixed before any cut is chosen.</p>
 <h2 id="what-it-does-not-do">What It Does Not Do</h2>
 <p>It does not produce pairs. Pair production is the imaginary part of the fermion determinant above $2m$, and it is a
 threshold effect the local expansion cannot see.</p>
@@ -331,7 +344,6 @@ and the ratio $4:7$ is the part of the answer that the trace computes.</p>
 </table></div>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
-<li><a href="the-euler-heisenberg-action.html">The Euler–Heisenberg Action</a>. The determinant and the two coefficients.</li>
 <li><a href="the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html">The Derivative Cut</a>. The general cut.</li>
 <li><a href="local-and-low-energy-the-derivative-cut.html">Local and Low Energy</a>. The effective theory's logic.</li>
 <li><a href="integrating-out-matching-and-the-dictionary-from-one-member-of-the-family-to-another.html">Integrating Out, Matching, and the Dictionary</a>. The matching procedure.</li>
