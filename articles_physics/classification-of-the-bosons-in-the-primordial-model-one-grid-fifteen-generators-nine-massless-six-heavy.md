@@ -365,7 +365,7 @@ Not in this article at all. The values of the coupling; the masses of the $W$ an
 | the vector count in the fifteen's ledger | $15$ massless, then $9+6$ | $15$, unchanged; the stage adds six fields |
 | the Cartan charge of a diagonal direction | $[H,H']=0$ | $0$ |
 
-The neutral sector's checks are not here, because the neutral sector is not here. The mixing of three neutral directions, its rank two and its null direction belong to [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html), which is a statement about the four-factor phase.
+The neutral sector's checks are not here, because the neutral sector is not here. The mixing of three neutral directions, its rank two and its null direction belong to [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-of-rank-two-a-charged-pair-and-rho-equals-one.html), which is a statement about the four-factor phase.
 
 ## Distinctions That Are Easy to Lose
 

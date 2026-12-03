@@ -1,6 +1,6 @@
 # __The Connection Below the Restructuring: Three Pieces, Three Couplings, and One Relation from Orthogonality (simplified)__
 
-----> <a href="../articles_physics/the-connection-below-the-breaking.html">Full version of this article</a>
+----> <a href="../articles_physics/the-connection-below-the-restructuring.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** The one covariant derivative is not rewritten when the group breaks but *restricted* — fifteen connections and one $g_4$ above $M_{\mathrm{VR}}$, twelve connections and three couplings in between, nine massless connections and two couplings below $M_W$ — and hypercharge's coupling is not a fourth input but a combination, $1/g_Y^2=1/g_R^2+1/(2g_{B-L})^2$, with the factor of two being the same $\tfrac12$ that appears in $Y=T_{3R}+\tfrac12(B-L)$.

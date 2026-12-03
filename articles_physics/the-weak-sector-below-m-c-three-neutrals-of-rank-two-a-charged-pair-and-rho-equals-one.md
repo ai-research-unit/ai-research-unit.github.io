@@ -1,6 +1,6 @@
 # __The Weak Sector Below $M_{\mathrm{VR}}$: Three Neutrals of Rank Two, a Charged Pair, and $\rho=1$ at Tree Level__
 
-----> <a href="../articles_physics_simplified/the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet_simplified.html">Simplified version of this article</a>
+----> <a href="../articles_physics_simplified/the-weak-sector-below-m-c-three-neutrals-of-rank-two-a-charged-pair-and-rho-equals-one_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction

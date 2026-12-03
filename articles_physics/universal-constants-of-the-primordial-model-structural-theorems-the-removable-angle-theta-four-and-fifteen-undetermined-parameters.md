@@ -343,7 +343,7 @@ Three numerals are refused as structures. The trace norm is one direction printe
 - [The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html), for eleven rows, seven interaction types, and one coupling reaching five of them.
 - [Charge Quantisation from the Fourth Line](charge-quantisation-from-the-fourth-line-one-trace-one-third.html), for the three normalisations of one direction and their norms.
 - [Construction of the Axf Matrices of the Fifteen Generators](construction-of-the-axf-matrices-of-the-fifteen-generators.html), for the printed arrays, the norm two on all fifteen, and the $-3$ that survives only in the sum.
-- [The Yukawa Sector of the Primordial Model](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html), for $8-6=2$ and the single matrix the model writes.
+- [The Yukawa Sector of the Primordial Model](the-yukawa-sector-of-the-primordial-model-one-number-and-its-modulus.html), for $8-6=2$ and the single matrix the model writes.
 - [The Eight Weyl Fields Above $M_{\mathrm{VR}}$](the-eight-weyl-fields-above-m-c.html), for the masslessness by assumption that makes the rotation legitimate.
 - [The Primordial Model: Four Lines, Fifteen Generators, One Declaration](the-primordial-model-four-lines-fifteen-generators-one-declaration.html), for the simplicity of the fifteen and the one-group construction.
 - [The Symmetry Group SU(3) of the Strong Force](the-symmetry-group-su3-of-the-strong-force.html), for the octet as the stabiliser of a line and the degeneration of the frame at $v_t=0$.

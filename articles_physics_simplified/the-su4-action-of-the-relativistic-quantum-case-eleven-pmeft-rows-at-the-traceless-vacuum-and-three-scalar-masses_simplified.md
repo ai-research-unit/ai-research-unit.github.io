@@ -1,6 +1,6 @@
 # __The $\mathrm{SU}(4)$ Action of the Relativistic Quantum Case: Eleven PMEFT Rows at the Traceless Vacuum and Three Scalar Masses (simplified)__
 
-----> <a href="../articles_physics/the-su4-action-of-the-relativistic-quantum-case-eleven-pfeft-rows-at-the-traceless-vacuum-and-three-scalar-masses.html">Full version of this article</a>
+----> <a href="../articles_physics/the-su4-action-of-the-relativistic-quantum-case-eleven-pmeft-rows-at-the-traceless-vacuum-and-three-scalar-masses.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** This case uses the PMEFT Lagrangian unchanged — the same eleven rows, six scalar coefficients, six monomials and one $g_4$ — and what differs is not the Lagrangian but three things around it: the vacuum $\langle\Xi\rangle=\operatorname{diag}(v,v,v,-3v)$, the Yukawa tie $y'=\tfrac14y$, and the polar chart, so nothing at dimension four is dropped and no coefficient is set to zero.

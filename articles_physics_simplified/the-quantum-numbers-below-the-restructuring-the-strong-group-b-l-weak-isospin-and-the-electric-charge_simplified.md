@@ -1,6 +1,6 @@
 # __The Quantum Numbers Below the Restructuring: The Strong Group, $B-L$, Weak Isospin and the Electric Charge (simplified)__
 
-----> <a href="../articles_physics/the-quantum-numbers-below-the-breaking-the-strong-group-b-l-weak-isospin-and-the-electric-charge.html">Full version of this article</a>
+----> <a href="../articles_physics/the-quantum-numbers-below-the-restructuring-the-strong-group-b-l-weak-isospin-and-the-electric-charge.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** A symmetry charge is conserved if and only if its generator annihilates the vacuum — equivalently it is in $\mathfrak{h}$ (the unbroken subalgebra), equivalently its boson is massless — and on that one criterion $Q$ (the electric charge) and the strong charge survive exactly, $B-L$ (baryon number minus lepton number) keeps its eigenvalue while losing its charge at $M_{\mathrm{VR}}$, and $T_{3L}$, $T_{3R}$, $Y$ are broken at $M_W$, $M_{\mathrm{VR}}$, $M_W$ respectively.

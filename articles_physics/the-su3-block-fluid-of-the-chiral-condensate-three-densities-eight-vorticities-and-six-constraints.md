@@ -19,7 +19,7 @@ Two statements, and the second is the price. The $\mathrm{SU}(4)$ chart restrict
 
 **The scope.** Below $M_{\mathrm{VR}}$: group $\mathrm{SU}(3)$, the eight connections, the $3\times3$ block of the scalar matrix, the quark source reduced to three colours. The singlet line is kept as a spectator. No confinement statement is made and none is needed: this is a chart of the sector's action, not a claim about its spectrum.
 
-**Position.** The strong sector's fluid slot, between [the sector's field equation](../physics.html) and [the sector's thermodynamics](the-strong-sector-thermodynamics-a-condensate-without-a-chart-and-a-closure-that-waits-on-the-fluid.html). It is the restriction of [the $\mathrm{SU}(4)$ fluid](su4-fluid-equations-from-the-primordial-action.html).
+**Position.** The strong sector's fluid slot, between [the sector's field equation](../physics.html) and [the sector's thermodynamics](the-strong-sector-thermodynamics-the-block-chart-the-trace-anomaly-and-the-free-energy-that-waits.html). It is the restriction of [the $\mathrm{SU}(4)$ fluid](su4-fluid-equations-from-the-primordial-action.html).
 
 ## The Block Decomposition
 
@@ -155,7 +155,7 @@ $$
 
 so the condensate's modulus is one number and the two traceless directions are the label differences. The identification is the chart's reading and not a derivation of the condensate's value; the value is the sector's dynamics and the corpus does not compute it.
 
-The pressure is not the trace anomaly. [The sector's thermodynamics](the-strong-sector-thermodynamics-a-condensate-without-a-chart-and-a-closure-that-waits-on-the-fluid.html) supplies the anomaly identity $\varepsilon-3p=(\beta/2g)\langle F^{2}\rangle$, which is one combination. The equation of state above is the piece the thermal closure was missing, and it is available here because the block's potential is available.
+The pressure is not the trace anomaly. [The sector's thermodynamics](the-strong-sector-thermodynamics-the-block-chart-the-trace-anomaly-and-the-free-energy-that-waits.html) supplies the anomaly identity $\varepsilon-3p=(\beta/2g)\langle F^{2}\rangle$, which is one combination. The equation of state above is the piece the thermal closure was missing, and it is available here because the block's potential is available.
 
 ## Their Solutions
 
@@ -208,4 +208,4 @@ The restriction costs six constraints. The off-block components of the parent's 
 - [The $\mathrm{SU}(4)$ Fluid Equations from the Primordial Action](su4-fluid-equations-from-the-primordial-action.html). The chart this article restricts.
 - [The Symmetry Group SU(3) of the Strong Force](the-symmetry-group-su3-of-the-strong-force.html). The stabiliser, the eight and the wall.
 - [The QCD Piece: Eight Generators, Three Colours, One Coupling](the-qcd-piece-eight-generators-three-colours-one-coupling.html). The eight in the action.
-- [The Strong Sector's Thermodynamics](the-strong-sector-thermodynamics-a-condensate-without-a-chart-and-a-closure-that-waits-on-the-fluid.html). The thermal slot, and the identity that waits on this chart.
+- [The Strong Sector's Thermodynamics](the-strong-sector-thermodynamics-the-block-chart-the-trace-anomaly-and-the-free-energy-that-waits.html). The thermal slot, and the identity that waits on this chart.

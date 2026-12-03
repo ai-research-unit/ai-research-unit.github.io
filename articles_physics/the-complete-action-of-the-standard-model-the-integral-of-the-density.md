@@ -272,7 +272,7 @@ $$
 
 with $\Gamma_1$ dimensionless, so every term has the dimension of $h$. In a writing that sets $h$ at $2\pi$ the powers are absorbed into the loop counting and the statement is hidden; with the constant carried it is the statement that the loop expansion counts powers of the same unit that makes $S$ an action. So the dimension of the action is not decoration: it is the expansion parameter of the quantum theory, and the classical action is its zeroth term.
 
-The other actions of the corpus are the same construction. Above $M_{\mathrm{VR}}$, [The $\mathrm{SU}(4)$ Action](the-su4-action-of-the-relativistic-quantum-case-eleven-pfeft-rows-at-the-traceless-vacuum-and-three-scalar-masses.html) integrates the PMEFT density, with the same $d^{4}r_{\Phi}$ and the same dimension; the frame actions replace $d^{4}r_{\Phi}$ by $\sqrt{|g|}\,d^{4}r_{\Phi}$, which is dimensionless in the same way because $\sqrt{|g|}$ carries the Jacobian. What differs between them is the integrand and the measure, not the definition of $S$.
+The other actions of the corpus are the same construction. Above $M_{\mathrm{VR}}$, [The $\mathrm{SU}(4)$ Action](the-su4-action-of-the-relativistic-quantum-case-eleven-pmeft-rows-at-the-traceless-vacuum-and-three-scalar-masses.html) integrates the PMEFT density, with the same $d^{4}r_{\Phi}$ and the same dimension; the frame actions replace $d^{4}r_{\Phi}$ by $\sqrt{|g|}\,d^{4}r_{\Phi}$, which is dimensionless in the same way because $\sqrt{|g|}$ carries the Jacobian. What differs between them is the integrand and the measure, not the definition of $S$.
 
 ## What the Integral Does Not Change
 
@@ -357,4 +357,4 @@ The density is the integrand and the action is the integral, and the difference 
 - [The Large-Coupling Corner](the-large-coupling-corner-the-non-perturbative-limit-and-what-it-refuses.html) — the instanton weight $e^{i\theta_{\mathrm{QCD}}n}$ and the non-perturbative corner.
 - [What the List Omits: Ghosts, the Theta Term, Neutrino Mass and Gravity](what-the-list-omits-ghosts-the-theta-term-neutrino-mass-and-gravity.html) — why the angle is a parameter and not a block.
 - [A Particular Case of the SMEFT Lagrangian](a-particular-case-of-the-smeft-lagrangian-dimension-four-the-coupling-blind-tower-and-why-the-truncation-comes-first.html) — the tower, and why the truncation comes first.
-- [The $\mathrm{SU}(4)$ Action of the Relativistic Quantum Case](the-su4-action-of-the-relativistic-quantum-case-eleven-pfeft-rows-at-the-traceless-vacuum-and-three-scalar-masses.html) — the same construction above $M_{\mathrm{VR}}$.
+- [The $\mathrm{SU}(4)$ Action of the Relativistic Quantum Case](the-su4-action-of-the-relativistic-quantum-case-eleven-pmeft-rows-at-the-traceless-vacuum-and-three-scalar-masses.html) — the same construction above $M_{\mathrm{VR}}$.

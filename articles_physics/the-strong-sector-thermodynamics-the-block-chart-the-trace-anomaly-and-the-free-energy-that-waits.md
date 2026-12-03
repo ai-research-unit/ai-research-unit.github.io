@@ -1,6 +1,6 @@
 # __The Strong Sector's Thermodynamics: The Block Chart, the Trace Anomaly and the Free Energy That Waits__
 
-----> <a href="../articles_physics_simplified/the-strong-sector-thermodynamics-a-condensate-without-a-chart-and-a-closure-that-waits-on-the-fluid_simplified.html">Simplified version of this article</a>
+----> <a href="../articles_physics_simplified/the-strong-sector-thermodynamics-the-block-chart-the-trace-anomaly-and-the-free-energy-that-waits_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction

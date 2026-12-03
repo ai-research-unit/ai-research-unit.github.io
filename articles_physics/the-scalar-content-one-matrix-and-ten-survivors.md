@@ -26,7 +26,7 @@ The trace is a mode and not a constraint. No condition is imposed on $Ξ$, and t
 
 What it does not establish. A potential, a mass for any survivor, or a Yukawa matrix. It is a census, and the articles that need the numbers cite it rather than recounting them.
 
-**Where the neighbours are.** The breaking that eats the six is [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). The restructuring is [The Matching at $M_{\mathrm{VR}}$](matching-at-m-c.html). The field that waits for the electroweak scale is [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html). The operator the matrix index makes possible is [The Yukawa Sector](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html).
+**Where the neighbours are.** The breaking that eats the six is [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). The restructuring is [The Matching at $M_{\mathrm{VR}}$](matching-at-m-c.html). The field that waits for the electroweak scale is [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-of-rank-two-a-charged-pair-and-rho-equals-one.html). The operator the matrix index makes possible is [The Yukawa Sector](the-yukawa-sector-of-the-primordial-model-one-number-and-its-modulus.html).
 
 ## The Field
 
@@ -106,7 +106,7 @@ $$
 
 The ten split as eight octet, one singlet, one radial. No other scalar exists in the content at this scale, and any count that reports a different total has doubled an index that no generator acts on.
 
-The doublets are different fields. The stage doublet $\Delta_R\in(\mathbf4,\mathbf1,\mathbf2)$ carries the right index, four real components, three of them eaten at $M_{\mathrm{VR}}$ and one a radial mode; it is not part of this matrix. The electroweak doublet $H$ that the weak sector uses is blind to the block, four real components, three of them eaten at $v$ and one the Higgs; it is not part of this matrix either. Neither is counted here; they are counted in [The Rank-Five Stage](the-rank-five-stage-the-left-right-group-at-m-vr-its-zero-width-and-the-scalar-census-it-costs.html) and [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html).
+The doublets are different fields. The stage doublet $\Delta_R\in(\mathbf4,\mathbf1,\mathbf2)$ carries the right index, four real components, three of them eaten at $M_{\mathrm{VR}}$ and one a radial mode; it is not part of this matrix. The electroweak doublet $H$ that the weak sector uses is blind to the block, four real components, three of them eaten at $v$ and one the Higgs; it is not part of this matrix either. Neither is counted here; they are counted in [The Rank-Five Stage](the-rank-five-stage-the-left-right-group-at-m-vr-its-zero-width-and-the-scalar-census-it-costs.html) and [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-of-rank-two-a-charged-pair-and-rho-equals-one.html).
 
 Why the doublet cannot be a component of $Ξ$. $Ξ$ carries two indices and no left index, so its survivors are octets and singlets, and a singlet is neutral under the left factor. The standard Higgs mechanism needs a field that transforms under the left factor and carries hypercharge, and no component of a spatial matrix does.
 

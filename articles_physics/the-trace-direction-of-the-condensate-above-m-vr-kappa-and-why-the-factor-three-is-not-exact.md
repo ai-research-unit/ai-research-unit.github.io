@@ -395,4 +395,4 @@ Nothing else moves: the stabiliser, the nine, the six, the charges, and $B-L$ ar
 - [The Broken Vacuum](the-broken-vacuum-the-matrix-direction-id-the-negative-minimum-and-the-classical-source.html). The matrix direction $iD$, the negative minimum and the stress.
 - [The Symmetric Diagonal Frame](the-symmetric-diagonal-frame-of-the-fifteen.html). Why $D$ is the sum of the three frame directions.
 - [The Scalar's Two Indices](the-scalars-two-indices-and-the-count-sixteen.html). Why $\mathbf 6$ and $\mathbf{10}$ cannot write the mass operator.
-- [The Yukawa Sector](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html). The factor three and its falsification, now conditional on $\lambda_{5}=-\lambda_{1}$.
+- [The Yukawa Sector](the-yukawa-sector-of-the-primordial-model-one-number-and-its-modulus.html). The factor three and its falsification, now conditional on $\lambda_{5}=-\lambda_{1}$.

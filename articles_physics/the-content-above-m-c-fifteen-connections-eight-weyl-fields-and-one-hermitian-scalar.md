@@ -85,7 +85,7 @@ Three verdicts, and they are not the same verdict.
 | scalar mass | permitted, two of them | $\operatorname{tr}\Xi^{2}$ and $(\operatorname{tr}\Xi)^{2}$ |
 | gravity | absent | no slot in the connection |
 
-The vector mass's prohibition is a theorem and the fermion mass's absence is a choice. A reader who treats them alike will think the model forbids $\bar\xi\xi$; it does not, and [the Yukawa sector](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html) says what that costs. The corpus omits the bare mass because the ledger carries one source of fermion mass and not two.
+The vector mass's prohibition is a theorem and the fermion mass's absence is a choice. A reader who treats them alike will think the model forbids $\bar\xi\xi$; it does not, and [the Yukawa sector](the-yukawa-sector-of-the-primordial-model-one-number-and-its-modulus.html) says what that costs. The corpus omits the bare mass because the ledger carries one source of fermion mass and not two.
 
 The scalar's two masses are the only dimensionful constants in the phase. Combined with $g_{4}$ they give one scale and one ratio, and **no vacuum expectation value appears** — $v$ is what the restructuring creates, and above $M_{\mathrm{VR}}$ the potential's minimum is the symmetric point $\Xi=0$.
 

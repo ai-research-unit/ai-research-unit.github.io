@@ -465,7 +465,7 @@ Three kinds of nonzero entry and no more. A cosine that stays, a sine that moves
 
 The role of a boson is read off its rotor in two comparisons. Eight rotors fix the lepton line and are the octet; seven do not, and they are the corner, which phases it, and the six mixed planes, which move it. Nine rotors commute with $D$ and six do not — a statement about the algebra above $M_{\mathrm{VR}}$, and the mass split, $0$ against $32v^{2}$, only below it.
 
-The corner is the only rotor that reaches the centre, four times a turn with values $i^{k}$, and it is the only one that can be central because it is the only one with no fixed line. That is the rotor form of "$B-L$'s eigenvalue is fixed at every scale", and it is one line: the array the vacuum is made of is the array whose rotor can be a multiple of the identity. The charge itself is a different statement, and it goes at the restructuring ([The Quantum Numbers Below the Restructuring](the-quantum-numbers-below-the-breaking-the-strong-group-b-l-weak-isospin-and-the-electric-charge.html)).
+The corner is the only rotor that reaches the centre, four times a turn with values $i^{k}$, and it is the only one that can be central because it is the only one with no fixed line. That is the rotor form of "$B-L$'s eigenvalue is fixed at every scale", and it is one line: the array the vacuum is made of is the array whose rotor can be a multiple of the identity. The charge itself is a different statement, and it goes at the restructuring ([The Quantum Numbers Below the Restructuring](the-quantum-numbers-below-the-restructuring-the-strong-group-b-l-weak-isospin-and-the-electric-charge.html)).
 
 ## Summary of Notation
 

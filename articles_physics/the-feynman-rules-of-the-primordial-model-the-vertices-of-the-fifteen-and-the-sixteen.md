@@ -189,7 +189,7 @@ Nothing is eaten above VR, and the count is sixteen. Sixteen real components of 
 
 No $W$, no $Z$, no photon. The model has one unbroken $\mathrm{U}(1)$ and, below $M_{\mathrm{VR}}$, eight gluons; the electroweak connections arrive at $M_{\mathrm{VR}}$, and so do their vertices. A rule set that printed a $Wff$ vertex would be printing a vertex of a different Lagrangian.
 
-No fermion masses and no mixing angles. The eight Weyl fields are massless above VR; the Yukawa matrix that masses them is made by the condensate and is [the Yukawa article](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html), in *Biquaternion Universe Vacuum Restructuring (VR)*. No CKM matrix and no PMNS matrix: both need two factors and a second condensate.
+No fermion masses and no mixing angles. The eight Weyl fields are massless above VR; the Yukawa matrix that masses them is made by the condensate and is [the Yukawa article](the-yukawa-sector-of-the-primordial-model-one-number-and-its-modulus.html), in *Biquaternion Universe Vacuum Restructuring (VR)*. No CKM matrix and no PMNS matrix: both need two factors and a second condensate.
 
 No value for $g_{4}$ and no loop correction. The coupling is symbolic throughout. **The rules are tree level**: a one-loop statement would need a regulator, a renormalisation scheme, and a counterterm Lagrangian, and none of the three is in the corpus.
 
@@ -241,6 +241,6 @@ What the rules do not contain is the low-energy list, and it is short because th
 - [The Commutation Table of the Fifteen Generators](the-commutation-table-of-the-fifteen-generators-225-entries-105-independent-80-nonzero-and-five-rules.html). The $80$ nonzero brackets and the five rules that generate them.
 - [The Fifteen AXF Matrices of the Bosons in Detail](the-15-axf-matrices-of-the-bosons-in-detail.html). Every array, its entries, and its mass.
 - [The Fermion–Connection vertex in the Quartet Basis](the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.html). The $120$ entries, one generator at a time.
-- [The Yukawa Sector of the Primordial Model](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html). Where the fermion masses come from.
+- [The Yukawa Sector of the Primordial Model](the-yukawa-sector-of-the-primordial-model-one-number-and-its-modulus.html). Where the fermion masses come from.
 - [Three Diagrams of the Primordial Model](three-diagrams-of-the-primordial-model-the-kaon-the-proton-chain-and-a-gluon-exchange.html). Three rules from this list, drawn.
 - [The Classification of the Fermions](classification-of-the-fermions-in-the-primordial-model-eight-weyl-fields-closed-under-c-and-cp.html). The sixteen, the $B-L$ column, and the two copies.

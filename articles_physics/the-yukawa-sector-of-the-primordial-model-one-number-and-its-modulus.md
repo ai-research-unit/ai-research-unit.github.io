@@ -1,6 +1,6 @@
 # __The Yukawa Sector of the Primordial Model: One Number and Its Modulus__
 
-----> <a href="../articles_physics_simplified/the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation_simplified.html">Simplified version of this article</a>
+----> <a href="../articles_physics_simplified/the-yukawa-sector-of-the-primordial-model-one-number-and-its-modulus_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction

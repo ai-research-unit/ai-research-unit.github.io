@@ -1,6 +1,6 @@
 # __The Electroweak Sector's Thermodynamics: The Doublet Chart, the Two Charges and the Free Energy the Sector Does Not Write (simplified)__
 
-----> <a href="../articles_physics/the-electroweak-thermodynamics-a-condensate-without-a-chart-and-the-pair-the-sector-does-not-write.html">Full version of this article</a>
+----> <a href="../articles_physics/the-electroweak-sector-thermodynamics-the-doublet-chart-the-two-charges-and-the-free-energy-the-sector-does-not-write.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** The electroweak sector's thermodynamics is fixed in its bookkeeping and missing in its dynamics: the condensate leaves exactly one charge, $B-L$, the thermodynamic identity $\mathrm{d}\varepsilon=T\,\mathrm{d}\sigma+\mu_B\,\mathrm{d}n_B+\mu_L\,\mathrm{d}n_L$ holds perturbatively in two charges $B$ and $L$, and the finite-temperature free energy that would turn that identity into a pressure is not written — so no thermal solution exists.

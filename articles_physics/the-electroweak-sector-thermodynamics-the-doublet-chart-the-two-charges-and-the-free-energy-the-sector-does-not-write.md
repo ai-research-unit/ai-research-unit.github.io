@@ -1,6 +1,6 @@
 # __The Electroweak Sector's Thermodynamics: The Doublet Chart, the Two Charges and the Free Energy the Sector Does Not Write__
 
-----> <a href="../articles_physics_simplified/the-electroweak-thermodynamics-a-condensate-without-a-chart-and-the-pair-the-sector-does-not-write_simplified.html">Simplified version of this article</a>
+----> <a href="../articles_physics_simplified/the-electroweak-sector-thermodynamics-the-doublet-chart-the-two-charges-and-the-free-energy-the-sector-does-not-write_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction
@@ -82,4 +82,4 @@ That is the slot's content: an exact statement about labels and an explicit refu
 - [The Electroweak Force](../physics.html). The sector and its fluid chart.
 - [The Electroweak Fluid of the Scalar Doublet](the-electroweak-fluid-of-the-scalar-doublet-one-modulus-three-goldstone-directions-and-four-vorticities.html). The chart this article uses.
 - [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). The vacuum split into four factors, and the label that survives.
-- [The Strong Sector's Thermodynamics](the-strong-sector-thermodynamics-a-condensate-without-a-chart-and-a-closure-that-waits-on-the-fluid.html). The same refusal, with one identity available.
+- [The Strong Sector's Thermodynamics](the-strong-sector-thermodynamics-the-block-chart-the-trace-anomaly-and-the-free-energy-that-waits.html). The same refusal, with one identity available.

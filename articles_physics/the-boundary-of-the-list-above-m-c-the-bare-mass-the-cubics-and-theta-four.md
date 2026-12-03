@@ -54,7 +54,7 @@ $$
 
 It is allowed and omitted. The ledger carries $\Xi$ as the one source of fermion mass, and a bare mass would be a second source the ledger does not hold.
 
-**What the omission costs.** Two real parameters, and the whole question of whether the fermion masses come from the condensate or from a bare term. The corpus's choice is that they come from the condensate, and [the Yukawa sector](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html) shows what that predicts: $m_{\ell}=3m_{q}$, **which is wrong by twenty-seven.**
+**What the omission costs.** Two real parameters, and the whole question of whether the fermion masses come from the condensate or from a bare term. The corpus's choice is that they come from the condensate, and [the Yukawa sector](the-yukawa-sector-of-the-primordial-model-one-number-and-its-modulus.html) shows what that predicts: $m_{\ell}=3m_{q}$, **which is wrong by twenty-seven.**
 
 The honest reading is that the bare mass is the model's most tempting repair and the corpus refuses it. A model that added it would rescue the ratio and lose the claim that the condensate is the only source. That trade is stated here and not hidden.
 
@@ -132,6 +132,6 @@ Conflating "declined" with "forbidden" is the error this article exists to preve
 
 - [The Census Above $M_{\mathrm{VR}}$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html). The six declared zeros and their warrants.
 - [The Coefficients Above $M_{\mathrm{VR}}$](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html). The seven sleeping constants.
-- [The Yukawa Sector](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html). What the bare mass's absence costs.
+- [The Yukawa Sector](the-yukawa-sector-of-the-primordial-model-one-number-and-its-modulus.html). What the bare mass's absence costs.
 - [The Content Above $M_{\mathrm{VR}}$](the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html). Why the vector mass is forbidden.
 - [The Census Rule Above $M_{\mathrm{VR}}$](the-census-rule-above-m-c-four-conditions-two-counting-conventions-and-the-eighteen-candidates.html). $\theta_4$'s exclusion.

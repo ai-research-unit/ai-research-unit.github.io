@@ -103,7 +103,7 @@ $$
 m_{\ell}=3m_{q}\quad\text{at equal } y,
 $$
 
-a factor of three from the lepton line against the spatial lines. With one coefficient multiplying all four lines the ratio needs **no identification** — the lepton and the spatial components are entries of one quartet, so one $y$ and one diagonal give $3:1$ and there is no second copy in which the two could differ. That ratio is the sector's whole quantitative content, and [the Yukawa sector's article](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html) shows it to be wrong by a factor of twenty-seven against the electron and the down quark.
+a factor of three from the lepton line against the spatial lines. With one coefficient multiplying all four lines the ratio needs **no identification** — the lepton and the spatial components are entries of one quartet, so one $y$ and one diagonal give $3:1$ and there is no second copy in which the two could differ. That ratio is the sector's whole quantitative content, and [the Yukawa sector's article](the-yukawa-sector-of-the-primordial-model-one-number-and-its-modulus.html) shows it to be wrong by a factor of twenty-seven against the electron and the down quark.
 
 So the sector's one quantitative statement misses the world, and says so. That is not a defect of the counting; **it is the counting's consequence**. The statement is the ratio at a traceless condensate, and relaxing the trace does not repair it: the ratio is $\kappa=(\tau-3)/(\tau+1)$, the data need $\tau>2.2$, and the potential's vacuum has $\tau<0$, so $\lvert m_{\ell}/m_{q}\rvert\ge2.1$ and the lepton entry carries the opposite sign. The census is worth writing because it says which single coefficient the data would have to fix, and how far off that coefficient is.
 
@@ -149,7 +149,7 @@ The sector's one quantitative statement is $m_{\ell}=3m_{q}$, forced by one coef
 
 ## Further Reading
 
-- [The Yukawa Sector of the Primordial Model](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html). The diagonalisation and the falsification.
+- [The Yukawa Sector of the Primordial Model](the-yukawa-sector-of-the-primordial-model-one-number-and-its-modulus.html). The diagonalisation and the falsification.
 - [The Census Above $M_{\mathrm{VR}}$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html). Rows $10$ and $11$ and the tie.
 - [The Coefficients Above $M_{\mathrm{VR}}$](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html). The three numbers in the ledger.
 - [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html). The doubling, and why the two-valued index is the weak factor.

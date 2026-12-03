@@ -1,6 +1,6 @@
 # __The Strong Sector's Thermodynamics: The Block Chart, the Trace Anomaly and the Free Energy That Waits (simplified)__
 
-----> <a href="../articles_physics/the-strong-sector-thermodynamics-a-condensate-without-a-chart-and-a-closure-that-waits-on-the-fluid.html">Full version of this article</a>
+----> <a href="../articles_physics/the-strong-sector-thermodynamics-the-block-chart-the-trace-anomaly-and-the-free-energy-that-waits.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** The strong sector has exactly one thermodynamic identity — the trace anomaly $T^{\mu}{}_{\mu}=\varepsilon-3p=\frac{\beta(g)}{2g}\langle F^{a}_{\mu\nu}F^{a\mu\nu}\rangle$ — and it is one equation in two unknowns; what is missing is the pressure, and it is missing because the free energy below $M_{\mathrm{VR}}$ (the scale below which the corpus's strong-sector description applies) is not computed, not because the chart is absent.

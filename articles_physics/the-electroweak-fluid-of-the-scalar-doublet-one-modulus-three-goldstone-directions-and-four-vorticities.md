@@ -19,7 +19,7 @@ Two statements, and the second is the sector's mark. The doublet's polar decompo
 
 **The scope.** Below $M_{\mathrm{VR}}$: the group $\mathrm{SU}(2)_{L}\times\mathrm{U}(1)_{Y}$, one complex doublet of hypercharge $\tfrac12$, four connections. **No fermion source is carried**; the current is the doublet's own.
 
-**Position.** The electroweak sector's fluid slot, between [the sector's field equation](../physics.html) and [the sector's thermodynamics](the-electroweak-thermodynamics-a-condensate-without-a-chart-and-the-pair-the-sector-does-not-write.html).
+**Position.** The electroweak sector's fluid slot, between [the sector's field equation](../physics.html) and [the sector's thermodynamics](the-electroweak-sector-thermodynamics-the-doublet-chart-the-two-charges-and-the-free-energy-the-sector-does-not-write.html).
 
 The received letters, recorded once. The literature writes the doublet's modulus φ; this article writes $\xi_{\mathrm{scl}}$.
 
@@ -168,4 +168,4 @@ The chart's flow is the Goldstone direction. After gauge fixing the flow vanishe
 - [Electroweak Symmetry Breaking: the Doublet, the Potential and the Vector-Boson Masses](electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html). The doublet, the potential and the masses this chart reads.
 - [The Symmetry Group SU(2)\_L × U(1)\_Y of the Electroweak Force](the-symmetry-group-su2l-times-u1y-of-the-electroweak-force.html). The group and the hypercharge.
 - [The Unitary-Gauge Image](the-unitary-gauge-image-the-lineage-of-every-piece-and-where-the-three-goldstones-went.html). Where the three Goldstones go.
-- [The Electroweak Sector's Thermodynamics](the-electroweak-thermodynamics-a-condensate-without-a-chart-and-the-pair-the-sector-does-not-write.html). The thermal slot that follows this chart.
+- [The Electroweak Sector's Thermodynamics](the-electroweak-sector-thermodynamics-the-doublet-chart-the-two-charges-and-the-free-energy-the-sector-does-not-write.html). The thermal slot that follows this chart.

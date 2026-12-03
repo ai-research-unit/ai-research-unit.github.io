@@ -1,6 +1,6 @@
 # __The Yukawa Sector of the Primordial Model: One Number and Its Modulus (simplified)__
 
-----> <a href="../articles_physics/the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html">Full version of this article</a>
+----> <a href="../articles_physics/the-yukawa-sector-of-the-primordial-model-one-number-and-its-modulus.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** The Yukawa sector is one operator with one complex number $y$ — one physical parameter, no phase, and the ratio $m_\ell=3m_q$ — so its sharpest statement, $m_e/m_d=3$ against the measured $0.109$, is wrong by $27$, and that is the model's boundary rather than an error to be patched.

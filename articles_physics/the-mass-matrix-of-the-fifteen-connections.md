@@ -11,7 +11,7 @@ six leptoquark directions take $32v^{2}$ at the restructuring. $9+6=15$. This is
 **The model.** One model, the Primordial Model, set out in [The Primordial Model: Four Lines, Fifteen Generators, Rank
 Three](the-primordial-model-four-lines-fifteen-generators-one-declaration.html). Its connection content is the fifteen generators of $\mathfrak{su}(4)$ and
 nothing else. There is no weak factor in the algebra and no weak connection in the ledger: $W_{\pm}$, $Z$, $Z_R$ and the photon are not directions of this
-model. They arrive at $M_{\mathrm{VR}}$ with the doublet index of the condensate, and their masses are computed below the restructuring, in [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html).
+model. They arrive at $M_{\mathrm{VR}}$ with the doublet index of the condensate, and their masses are computed below the restructuring, in [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-of-rank-two-a-charged-pair-and-rho-equals-one.html).
 
 What the article computes, and what it borrows. It states the two blocks, derives the sextet's mass from the adjoint action of the vacuum, and shows that
 the kernel is nine-dimensional. The entry-by-entry leakage is [The Restructuring of the Primordial
@@ -70,7 +70,7 @@ The corner is the vacuum's own direction, and its mass term vanishes identically
 normalisation, so the mass functional $2v^{2}\langle[D,[D,A]],A\rangle$ at $A=D$ is $2v^{2}\langle[D,[D,D]],D\rangle=0$. The ninth zero is not a
 stabiliser accident but the statement that $B'$ is the direction the vacuum points along.
 
-What happens to it later. $B'$ is massless *as a direction of the fifteen* at $M_{\mathrm{VR}}$, but it does not stay massless. The stage doublet $\Delta_R$ breaks $\mathrm{SU}(2)_R$ in the same vacuum, and $B'$ mixes with $T_{3R}$: the massless combination is hypercharge, while the orthogonal combination is $Z_R$ with $M_{Z_R}^{2}=\tfrac58g^{2}v_C^{2}$. The photon is the later null direction after $H$ breaks hypercharge. Its masslessness here is not a claim about the low-energy spectrum; it is the statement that the fifteen have nine zeros at the restructuring. The computation is [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html)'s.
+What happens to it later. $B'$ is massless *as a direction of the fifteen* at $M_{\mathrm{VR}}$, but it does not stay massless. The stage doublet $\Delta_R$ breaks $\mathrm{SU}(2)_R$ in the same vacuum, and $B'$ mixes with $T_{3R}$: the massless combination is hypercharge, while the orthogonal combination is $Z_R$ with $M_{Z_R}^{2}=\tfrac58g^{2}v_C^{2}$. The photon is the later null direction after $H$ breaks hypercharge. Its masslessness here is not a claim about the low-energy spectrum; it is the statement that the fifteen have nine zeros at the restructuring. The computation is [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-of-rank-two-a-charged-pair-and-rho-equals-one.html)'s.
 
 ## The Leptoquark Block: Six at $32v^{2}$
 
@@ -114,7 +114,7 @@ It does not fix a coupling. $g_4$ is symbolic, and so is the matching that produ
 It does not compute the sextet's mass beyond tree level. Threshold corrections at $M_{\mathrm{VR}}$ are the effective-potential article's.
 
 It does not treat the weak bosons. They are not generators of the model and they have no row in this matrix. Their masses, their mixing and
-the bidoublet that would mix them are [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html)'s.
+the bidoublet that would mix them are [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-of-rank-two-a-charged-pair-and-rho-equals-one.html)'s.
 
 It does not treat a $(\mathbf{15},2,2)$ bidoublet. Its components include octets, and a vacuum expectation value in them breaks the strong group directly;
 then the spatial block is no longer zero and the two-block split is lost. That is a different model, not a correction to this one.
@@ -164,5 +164,5 @@ entry by entry, and the general-vacuum formula.
 Which cell of the grid each of the fifteen occupies, and which four particles are not in the model.
 - [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html). The sextet's quantum numbers, its mass ratio and the
 $K_L\to\mu e$ bound.
-- [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html). What happens to $B'$ below the restructuring, the weak charged
+- [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-of-rank-two-a-charged-pair-and-rho-equals-one.html). What happens to $B'$ below the restructuring, the weak charged
 masses, $\rho=1$, and the bidoublet that would mix $W_L$ to $W_R$.

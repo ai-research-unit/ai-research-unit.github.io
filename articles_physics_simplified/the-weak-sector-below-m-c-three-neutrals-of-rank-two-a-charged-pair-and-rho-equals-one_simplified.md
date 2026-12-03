@@ -1,6 +1,6 @@
 # __The Weak Sector Below $M_{\mathrm{VR}}$: Three Neutrals of Rank Two, a Charged Pair, and $\rho=1$ at Tree Level (simplified)__
 
-----> <a href="../articles_physics/the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html">Full version of this article</a>
+----> <a href="../articles_physics/the-weak-sector-below-m-c-three-neutrals-of-rank-two-a-charged-pair-and-rho-equals-one.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** Below the restructuring, seven weak vector fields — three neutral and two charged pairs — are acted on by two vacua, and the answer is one line per half: the neutral half is a $3\times3$ matrix of rank two, leaving one null direction (the photon) and two masses, $\tfrac25g^2v^2$ and $\tfrac58g^2v_C^2$, while the charged half is diagonal because each vacuum carries one weak index and no field carries both, giving $M_W^2=\tfrac14g_L^2v^2$ and $M_{W_R}^2=\tfrac14g_R^2v_C^2$; the two halves are one article because they meet in one number, $\rho=M_W^2/(M_Z^2\cos^2\theta_W)$, which is exactly $1$ at tree level for that same reason.

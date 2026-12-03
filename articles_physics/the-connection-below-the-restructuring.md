@@ -1,6 +1,6 @@
 # __The Connection Below the Restructuring: Three Pieces, Three Couplings, and One Relation from Orthogonality__
 
-----> <a href="../articles_physics_simplified/the-connection-below-the-breaking_simplified.html">Simplified version of this article</a>
+----> <a href="../articles_physics_simplified/the-connection-below-the-restructuring_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction

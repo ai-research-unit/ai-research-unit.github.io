@@ -214,7 +214,7 @@ What it buys is one exact ratio and one parameter. What it costs is that the pha
 - [The Mass Content Above $M_{\mathrm{VR}}$](the-mass-content-above-m-c-fifteen-zeros-by-theorem-two-by-choice-and-two-masses-by-parameter.html). The three sectors' verdicts side by side.
 - [Classification of the Fermions in the Primordial Model](classification-of-the-fermions-in-the-primordial-model-eight-weyl-fields-closed-under-c-and-cp.html). Why the content is closed under $C$ and $CP$.
 - [The Closure of the Term List](the-closure-of-the-term-list-dimension-locality-and-the-count-that-ends-the-search.html). Why one bilinear of dimension three exists and not two.
-- [The Yukawa Sector of the Primordial Model](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html). The one number, the ratio $3:1:1:1$, and the factor $27$.
+- [The Yukawa Sector of the Primordial Model](the-yukawa-sector-of-the-primordial-model-one-number-and-its-modulus.html). The one number, the ratio $3:1:1:1$, and the factor $27$.
 - [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html). The even minimum at the origin that keeps the Yukawa inert.
 - [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). Where the four masses are made.
 - [The Hierarchy Problem and Naturalness](the-hierarchy-problem-and-naturalness.html). The corpus's statement that a fermion mass is technically natural; this article's fixed-point argument reproduces it without a chiral gauge symmetry.

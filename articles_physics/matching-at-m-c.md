@@ -154,7 +154,7 @@ Three absences, and each one is a place where the corpus stands unchanged.
 
 The weak group is not passed down; it is born at the matching. Above $M_{\mathrm{VR}}$ it does not exist; at $M_{\mathrm{VR}}$ it does, and only the left factor survives below. So the matching is the moment of birth and of the right factor's death at once, and the word *matching* is used for the spectrum and the group factor, which are transferred, and not for the weak factors, which arrive.
 
-The photon is not passed down; it is a mixture formed later. At $M_{\mathrm{VR}}$ there is the corner $B'$, the right Cartan's surviving direction and the left Cartan; the photon is the null direction of a $3\times3$ matrix built from the two vacua, and it does not exist as a separate factor at any point. The corpus computes it in [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html), and the migration does not touch that calculation.
+The photon is not passed down; it is a mixture formed later. At $M_{\mathrm{VR}}$ there is the corner $B'$, the right Cartan's surviving direction and the left Cartan; the photon is the null direction of a $3\times3$ matrix built from the two vacua, and it does not exist as a separate factor at any point. The corpus computes it in [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-of-rank-two-a-charged-pair-and-rho-equals-one.html), and the migration does not touch that calculation.
 
 The mixing angle is not passed down; it is computed downstream. This is why the $45^\circ$ of the additive identities cannot be the mixing: the mixing is a property of a mass matrix that needs $H$'s vacuum to exist. The identities are a statement about a basis; the angle is a statement about a vacuum, and the second vacuum is later.
 
@@ -245,5 +245,5 @@ The corpus below $M_{\mathrm{VR}}$ stands. It is the second and third sections o
 
 - [Rank Five From Three: A Condensate Index, Five Ranks From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html). The construction that makes the group appear at $M_{\mathrm{VR}}$.
 - [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). The group factor and the twelve massless vectors that stand at the boundary.
-- [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-a-diagonal-charged-pair-and-the-bidoublet.html). The photon and the mixing angle, both formed after the matching.
+- [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-of-rank-two-a-charged-pair-and-rho-equals-one.html). The photon and the mixing angle, both formed after the matching.
 - [The One Coupling That Returns the Standard Model](the-one-coupling-that-returns-the-standard-model.html). The boundary condition and its four-decade failure.

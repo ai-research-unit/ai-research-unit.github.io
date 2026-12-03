@@ -60,7 +60,7 @@ There is no second index to help. The algebra is simple, so the only matrix comm
 
 A flavour-changing channel needs two matrices that disagree, and this phase has one coefficient per structure and no index for a matrix.
 
-The Yukawa sector is one number $y$, and the mass matrix is $y\,vD_{\imath}\delta_{\imath\jmath}$ — a multiple of one diagonal in the quartet index. Two sectors would need two matrices; one number is aligned with itself by construction, so the mixing is the identity and the phase is absent ([the Yukawa article](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html)).
+The Yukawa sector is one number $y$, and the mass matrix is $y\,vD_{\imath}\delta_{\imath\jmath}$ — a multiple of one diagonal in the quartet index. Two sectors would need two matrices; one number is aligned with itself by construction, so the mixing is the identity and the phase is absent ([the Yukawa article](the-yukawa-sector-of-the-primordial-model-one-number-and-its-modulus.html)).
 
 The ratio that follows is wrong at the traceless point, and only there. $m_{\ell}=3m_{q}$ with no identification needed, given $\lambda_{5}=-\lambda_{1}$ ([the trace direction](the-trace-direction-of-the-condensate-above-m-vr-kappa-and-why-the-factor-three-is-not-exact.html)), against a measured $m_{e}/m_{d}=0.109$: **wrong by a factor $27$.** The same article shows what the trace direction does when the coefficient is not zero: the ratio is $\kappa=(\tau-3)/(\tau+1)$ exactly, the data need $\tau>2.2$, and no minimum of the potential has a $\tau$ there — the vacuum gives $\tau<0$ and $\lvert\kappa\rvert\ge2.1$ for every admissible coupling, with the lepton entry of the **opposite sign** to the quark entries. A metastable branch reaches the measured magnitude at $\mu_{s}\approx0.007\,\mu_{\Xi}$, but it lies $2.1\,\mu_{\Xi}^{2}$ above the vacuum. So the verdict is a falsification in sign as well as in size, and the sign is what makes it robust. So the model's one matrix cannot be the whole story, and a second one is needed below $M_{\mathrm{VR}}$. The corpus does not write that second matrix, and an article that pretends otherwise is inventing a coefficient.
 
@@ -148,7 +148,7 @@ What the restructuring must supply is named and not invented: a second matrix, a
 ## Further Reading
 
 - [The Fermion–Connection vertex in the Quartet Basis](the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen.html). The selection rule this article applies, and the $128$ entries behind it.
-- [The Yukawa Sector of the Primordial Model](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html). The one matrix, the aligned mass basis, and the factor three.
+- [The Yukawa Sector of the Primordial Model](the-yukawa-sector-of-the-primordial-model-one-number-and-its-modulus.html). The one matrix, the aligned mass basis, and the factor three.
 - [The Classification of the Fermions](classification-of-the-fermions-in-the-primordial-model-eight-weyl-fields-closed-under-c-and-cp.html). The eight fields, and why there is no index to be a generation.
 - [An Introduction to Flavour](an-introduction-to-flavour.html). Why an index the algebra cannot see is invisible to every symmetry measurement.
 - [Three Diagrams of the Primordial Model](three-diagrams-of-the-primordial-model-the-kaon-the-proton-chain-and-a-gluon-exchange.html). The same operator, drawn, with the kaon rate and the group factor.

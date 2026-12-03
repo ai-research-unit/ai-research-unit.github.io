@@ -160,6 +160,6 @@ The arithmetic $3+5+7=15$ is exact about simple groups and silent about abelian 
 - [*The Electroweak Pair in the Biquaternion Framework: The Quotient and the Parity Lock*](the-electroweak-pair-in-the-biquaternion-framework-the-quotient-and-the-parity-lock.html), for $\mathrm{U}(2)$ against the product.
 - [*The Photon as the Unbroken Mixture*](the-photon-as-the-unbroken-mixture.html), for $\mathrm{U}(1)_{\mathrm{em}}$ as an intersection of three stabilisers.
 - [*Rank Five From Three: The Weak Factors as a Condensate Index*](rank-five-from-three-the-weak-factors-as-a-condensate-index.html), for the rank lemma and the index.
-- [*The Quantum Numbers Below the Restructuring*](the-quantum-numbers-below-the-breaking-the-strong-group-b-l-weak-isospin-and-the-electric-charge.html), for $B-L$, weak isospin and the electric charge.
+- [*The Quantum Numbers Below the Restructuring*](the-quantum-numbers-below-the-restructuring-the-strong-group-b-l-weak-isospin-and-the-electric-charge.html), for $B-L$, weak isospin and the electric charge.
 - [*The Three Lines in $\mathrm{SU}(3)$: A Coordinate Label on the Eight, Not a Charge*](the-three-lines-in-su3-a-coordinate-label-on-the-eight-not-a-charge.html), for the ninth slot made traceless.
 - [*The Force Content of the Primordial Model: One Connection, a Nine-Dimensional Kernel, and Rank Five*](the-force-content-of-the-primordial-model-one-connection-a-nine-dimensional-kernel-and-rank-five.html), for the kernel and the rank ledger.

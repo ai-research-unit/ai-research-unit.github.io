@@ -57,7 +57,7 @@ No symmetry measurement could distinguish two copies, because there are none. A 
 
 No connection changes a line at tree level. A connection vertex is diagonal in the quartet index, so a vertex that joined two different lines would have to be off-diagonal in it; only the six mixed planes are, and they move between the lepton line and a spatial line, never within a type. So no misalignment can be generated here, and a charged current exists only below $M_{\mathrm{VR}}$.
 
-The only free object in the sector is the Yukawa coupling, and it is one number. Since no generator can distinguish anything inside a cell, the difference between lines sits where the algebra does not constrain — [the Yukawa article](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html) is that place, and it holds one modulus.
+The only free object in the sector is the Yukawa coupling, and it is one number. Since no generator can distinguish anything inside a cell, the difference between lines sits where the algebra does not constrain — [the Yukawa article](the-yukawa-sector-of-the-primordial-model-one-number-and-its-modulus.html) is that place, and it holds one modulus.
 
 What the lemma does not give, and the honest sentence. The measured flavour data are a *three*-column table, and this model has no generation index: the three columns describe the weak sector, and every number below is data. The lemma is quoted because it is the reason no symmetry measurement can ever explain them, not because it produces them.
 
@@ -94,7 +94,7 @@ The name, mass and lifetime columns do not change between a row and its copies. 
 
 The same columns do not change between a chiral pair. Rows 2 and 10 carry one number twice, because a mass is a property of the Dirac particle and not of a chirality.
 
-So the sixteen rows carry four distinct masses per generation, and twelve distinct masses in the whole table: nine electrically charged fermion masses and three neutrino masses. That is the entire flavour content of the measured table, and it is what the three handles below have to explain. This model supplies none of the twelve numbers, and the one it does supply, $m_{\ell}=3m_{q}$ at the traceless point, is wrong by a factor $27$ in [the Yukawa article](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html).
+So the sixteen rows carry four distinct masses per generation, and twelve distinct masses in the whole table: nine electrically charged fermion masses and three neutrino masses. That is the entire flavour content of the measured table, and it is what the three handles below have to explain. This model supplies none of the twelve numbers, and the one it does supply, $m_{\ell}=3m_{q}$ at the traceless point, is wrong by a factor $27$ in [the Yukawa article](the-yukawa-sector-of-the-primordial-model-one-number-and-its-modulus.html).
 
 The rows name particles, and the masses are the particles'. Charge conjugation does not add a row: the antiparticle of a field is a conjugate mode of that same field, with the same mass, the opposite $Q$, the opposite $B-L$ and the conjugate triplet index, and the charges are listed in [The Fermions of One Generation](classification-of-the-fermions-in-the-primordial-model-eight-weyl-fields-closed-under-c-and-cp.html), §*The Antiparticle Quantum Numbers*. So the sixteen rows are the whole of the matter and the antiparticles add no mass, no lifetime and no branching ratio. **Antiparticles are not a fourth handle.** They are the same three handles with the signs of the charges reversed, which is why they are mentioned here once and not tabulated twice.
 
@@ -288,7 +288,7 @@ Every number below was recomputed from the values in *The Sixteen Rows* before i
 - [The Fermions of One Generation](classification-of-the-fermions-in-the-primordial-model-eight-weyl-fields-closed-under-c-and-cp.html). The sixteen cells of one generation, named, and no flavour.
 - [The Excitation Ladder Theory of Flavour](the-excitation-ladder-theory-of-flavour.html). The companion article, which takes these three handles and asks whether the columns are levels of one tower.
 - [The Number of Generations and the Biquaternion Algebra](the-number-of-generations-and-the-biquaternion-algebra.html). Why the algebra does not count them.
-- [The Yukawa Sector of the Primordial Model: One Matrix and Its Diagonalisation](the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation.html). Where the mass matrix is written and why its eigenvalues are input.
+- [The Yukawa Sector of the Primordial Model: One Matrix and Its Diagonalisation](the-yukawa-sector-of-the-primordial-model-one-number-and-its-modulus.html). Where the mass matrix is written and why its eigenvalues are input.
 - [The CKM Matrix and CP Violation in Biquaternionic Form](the-ckm-matrix-and-cp-violation-in-biquaternionic-form.html). The misalignment between the flavour basis and the mass basis.
 - [Lepton Flavour in the Primordial Model: No Generator Joins the Two Copies](lepton-flavour-in-the-primordial-model.html). The flavour-blind coupling, its mixing matrix and its predicted pattern.
 
