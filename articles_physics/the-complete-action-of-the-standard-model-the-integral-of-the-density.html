@@ -101,7 +101,7 @@ $$</p>
 <p>The action is one integral of the density, and the density is five blocks. Written once, in full,</p>
 <p>$$
 S_{\mathrm{SM}}=\frac{1}{c}\int d^{4}r_{\Phi}\;\mathcal L_{\mathrm{SM}}^{(4)}
-=\frac{1}{c}\int d^{4}r_{\Phi}\left(\mathcal L_{1}+\mathcal L_{1/2}+\mathcal L_{1/2\otimes0}+\mathcal L_{0}+\mathcal L_{1,\mathrm{top}}\right).
+=\frac{1}{c}\int d^{4}r_{\Phi}\left(\mathcal L_{1}+\mathcal L_{1/2}+\mathcal L_{0}+\mathcal L_{1/2\otimes0}+\mathcal L_{1,\mathrm{top}}\right).
 $$</p>
 <p>The measure is four lengths, and the conversion stands once. In the older writing $d^{4}x=dt\,d^{3}x=(dr'_{t}/c)\,d^{3}r=d^{4}r_{\Phi}/c$, so the two displays are the same number: one counts a time and three lengths, the other counts four lengths and divides by $c$. <strong>The corpus integrates in $d^{4}r_{\Phi}$</strong>, because $r'_{t}$ is the temporal coefficient of the element and the element keeps four lengths.</p>
 <p>The integrand is the compact five-block writing of the density article, reproduced without a change of coefficient:</p>
@@ -109,10 +109,10 @@ $$</p>
 \begin{aligned}
 \mathcal L_{1}&amp;=-\tfrac14\sum_a\sum_{\mu\nu}F_{a,\mu\nu}F_{a,\mu\nu},\\
 \mathcal L_{1/2}&amp;=\sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f,\\
+\mathcal L_{0}&amp;=\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
 \mathcal L_{1/2\otimes0}&amp;=
 -\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)\\
 &amp;\quad-\sum_{u,d,e}\left(y_u^*\bar u_R\tilde H^\dagger Q_L+y_d^*\bar d_R H^\dagger Q_L+y_e^*\bar e_R H^\dagger L_L\right),\\
-\mathcal L_{0}&amp;=\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
 \mathcal L_{1,\mathrm{top}}&amp;=\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}.
 \end{aligned}
 $$</p>
@@ -128,7 +128,7 @@ S_{i}\equiv\frac{1}{c}\int_{\Omega}d^{4}r_{\Phi}\;\mathcal L_{i},
 $$</p>
 <p>so that</p>
 <p>$$
-S_{\mathrm{SM}}=S_{1}+S_{1/2}+S_{1/2\otimes0}+S_{0}+S_{1,\mathrm{top}}.
+S_{\mathrm{SM}}=S_{1}+S_{1/2}+S_{0}+S_{1/2\otimes0}+S_{1,\mathrm{top}}.
 $$</p>
 <p>The sum is finite and each block is separately integrable. This is the whole of the linearity: the integral of a finite sum is the sum of the integrals, and the block decomposition survives the integral term by term. No coefficient is changed by the integration, and no block is added by it.</p>
 <div class="table-scroll"><table>
@@ -151,14 +151,14 @@ $$</p>
 <td>$S_{1/2}$</td>
 </tr>
 <tr>
-<td>$\mathcal L_{1/2\otimes0}$</td>
-<td>the chiral Yukawa couplings, hence the masses and the $h\bar ff$ terms</td>
-<td>$S_{1/2\otimes0}$</td>
-</tr>
-<tr>
 <td>$\mathcal L_{0}$</td>
 <td>Higgs kinetic, vector masses and the Higgs potential</td>
 <td>$S_{0}$</td>
+</tr>
+<tr>
+<td>$\mathcal L_{1/2\otimes0}$</td>
+<td>the chiral Yukawa couplings, hence the masses and the $h\bar ff$ terms</td>
+<td>$S_{1/2\otimes0}$</td>
 </tr>
 <tr>
 <td>$\mathcal L_{1,\mathrm{top}}$</td>
@@ -305,16 +305,16 @@ $$</p>
 <td>the covariant derivative is untouched by the spacetime integral</td>
 </tr>
 <tr>
-<td>$\mathcal L_{1/2\otimes0}$</td>
-<td>the chiral Yukawa couplings</td>
-<td>$S_{1/2\otimes0}$</td>
-<td>the Yukawa matrix and its h.c. are untouched</td>
-</tr>
-<tr>
 <td>$\mathcal L_{0}$</td>
 <td>Higgs kinetic, vector masses and potential</td>
 <td>$S_{0}$</td>
 <td>the $(v+h)^2$ squares are untouched</td>
+</tr>
+<tr>
+<td>$\mathcal L_{1/2\otimes0}$</td>
+<td>the chiral Yukawa couplings</td>
+<td>$S_{1/2\otimes0}$</td>
+<td>the Yukawa matrix and its h.c. are untouched</td>
 </tr>
 <tr>
 <td>$\mathcal L_{1,\mathrm{top}}$</td>
@@ -348,7 +348,7 @@ S\equiv\frac{1}{c}\int d^{4}r_{\Phi}\,\mathcal L,
 \qquad
 [\mathcal L]=ML^{-1}T^{-2},\quad[d^{4}r_{\Phi}]=L^{4},\quad[1/c]=TL^{-1},\quad ML^{-1}T^{-2}\cdot L^{3}T=ML^{2}T^{-1}.
 $$</p>
-<p>The density is the integrand and the action is the integral, and the difference is exactly the density times a four-volume, divided by $c$, over one region. The blocks belong to the density: $\mathcal L_1$, $\mathcal L_{1/2}$, $\mathcal L_{1/2\otimes0}$, $\mathcal L_0$ and $\mathcal L_{1,\mathrm{top}}$. <strong>The dimension belongs to the action</strong>: it is the unit in which $h$ is quoted, the exponent of the path integral is $2\pi S/h$, and the classical limit is $\delta S=0$. What the integral adds is a functional, a variational principle, a phase and a boundary; what it does not add is a block. The tower above dimension four adds integrals of operators of dimension $d$ with coefficients of dimension $4-d$, so it changes the value of the action and leaves its dimension alone; the vacuum angle adds no local block and changes the action by $\frac{h}{2\pi}\theta_{\mathrm{QCD}}n$; and the zero of the action is fixed by no density term at all.</p>
+<p>The density is the integrand and the action is the integral, and the difference is exactly the density times a four-volume, divided by $c$, over one region. The blocks belong to the density: $\mathcal L_1$, $\mathcal L_{1/2}$, $\mathcal L_0$, $\mathcal L_{1/2\otimes0}$ and $\mathcal L_{1,\mathrm{top}}$. <strong>The dimension belongs to the action</strong>: it is the unit in which $h$ is quoted, the exponent of the path integral is $2\pi S/h$, and the classical limit is $\delta S=0$. What the integral adds is a functional, a variational principle, a phase and a boundary; what it does not add is a block. The tower above dimension four adds integrals of operators of dimension $d$ with coefficients of dimension $4-d$, so it changes the value of the action and leaves its dimension alone; the vacuum angle adds no local block and changes the action by $\frac{h}{2\pi}\theta_{\mathrm{QCD}}n$; and the zero of the action is fixed by no density term at all.</p>
 <p><strong>Read without the $1/c$.</strong> The integral itself, $\int d^{4}r_{\Phi}\,\mathcal L=c\,S$, then carries $ML^{3}T^{-2}$: an action times a velocity, an energy times a length, a mass times a velocity squared times a length. The $1/c$ is what buys the missing time, and it is the only thing between a joule-metre and a joule-second.</p>
 <p><strong>One sentence.</strong> The Standard Model's content is the five-block density, and the Standard Model's physics is the action — the same five blocks, raised to a phase by one integration.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>

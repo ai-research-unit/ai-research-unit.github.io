@@ -81,11 +81,11 @@
 \mathcal L
 =\mathcal L_{1}
 +\mathcal L_{1/2}
-+\mathcal L_{1/2\otimes0}
 +\mathcal L_{0}
++\mathcal L_{1/2\otimes0}
 +\mathcal L_{1,\mathrm{top}}.
 $$</p>
-<p>The five terms are the five blocks. $\mathcal L_{1}$ is the spin-1 term; $\mathcal L_{1/2}$ the spin-1/2 term; $\mathcal L_{1/2\otimes0}$ the spin-1/2–spin-0 interaction term; $\mathcal L_{0}$ the spin-0 term; and $\mathcal L_{1,\mathrm{top}}$ the spin-1 topological term. The first four are the spin blocks; the fifth is the topological term.</p>
+<p>The five terms are the five blocks. $\mathcal L_{1}$ is the spin-1 term; $\mathcal L_{1/2}$ the spin-1/2 term; $\mathcal L_{0}$ the spin-0 term; $\mathcal L_{1/2\otimes0}$ the spin-1/2–spin-0 interaction term; and $\mathcal L_{1,\mathrm{top}}$ the spin-1 topological term. The first four are the spin blocks; the fifth is the topological term.</p>
 <p><strong>The question.</strong> The writings below are not rival theories. They are the same density in different variables, different gauges and different groupings. No one of them is more correct than another. The question is what each one makes visible.</p>
 <p><strong>The domain.</strong> The Standard Model exists below $M_{\mathrm{VR}}$, the energy of the vacuum restructuring. Above it the group is $\mathrm{SU}(4)$ and the fifteen directions are massless; below it the group is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$, and the five terms below are the theory. Every term here is a below-VR object.</p>
 <p>"Complete" means complete at dimension four, with the field content of the minimal Standard Model. The tower above dimension four, and the covariant-gauge form with its ghosts, lie outside this article. The first is a different truncation; the second is the same theory in another gauge.</p>
@@ -119,20 +119,20 @@ $$</p>
 <td>quark and lepton kinetic with $\mathrm{SU}(2)\times\mathrm{U}(1)$</td>
 </tr>
 <tr>
-<td>$\mathcal L_{1/2\otimes0}$</td>
-<td>spin-1/2–spin-0 interaction term</td>
-<td>$1/2\otimes0$</td>
-<td>nine masses and nine $h\bar ff$ terms</td>
-<td>none at tree level</td>
-<td>Yukawa couplings</td>
-</tr>
-<tr>
 <td>$\mathcal L_{0}$</td>
 <td>spin-0 term</td>
 <td>$0$</td>
 <td>Higgs kinetic, vector masses, Higgs potential</td>
 <td>none</td>
 <td>Higgs kinetic, potential, vector masses</td>
+</tr>
+<tr>
+<td>$\mathcal L_{1/2\otimes0}$</td>
+<td>spin-1/2–spin-0 interaction term</td>
+<td>$1/2\otimes0$</td>
+<td>nine masses and nine $h\bar ff$ terms</td>
+<td>none at tree level</td>
+<td>Yukawa couplings</td>
 </tr>
 <tr>
 <td>$\mathcal L_{1,\mathrm{top}}$</td>
@@ -168,14 +168,14 @@ $$</p>
 <td>quark and lepton kinetic with $g\tau_aW_{a,\mu}+g_YYB_\mu$</td>
 </tr>
 <tr>
-<td>$\mathcal L_{1/2\otimes0}$</td>
-<td>none at tree level</td>
-<td>$-\sum_{u,d,e}(y_u\bar Q_L\tilde H u_R+\dots)+\mathrm{h.c.}$</td>
-</tr>
-<tr>
 <td>$\mathcal L_0$</td>
 <td>none</td>
 <td>$\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda(H^\dagger H-v^2/2)^2$</td>
+</tr>
+<tr>
+<td>$\mathcal L_{1/2\otimes0}$</td>
+<td>none at tree level</td>
+<td>$-\sum_{u,d,e}(y_u\bar Q_L\tilde H u_R+\dots)+\mathrm{h.c.}$</td>
 </tr>
 <tr>
 <td>$\mathcal L_{1,\mathrm{top}}$</td>
@@ -192,8 +192,8 @@ and the five blocks are
 $$
 \mathcal L_1=\mathcal L_1^{s}+\mathcal L_1^{ew},\quad
 \mathcal L_{1/2}=\mathcal L_{1/2}^{s}+\mathcal L_{1/2}^{ew},\quad
-\mathcal L_{1/2\otimes0}=\mathcal L_{1/2\otimes0}^{ew},\quad
 \mathcal L_0=\mathcal L_0^{ew},\quad
+\mathcal L_{1/2\otimes0}=\mathcal L_{1/2\otimes0}^{ew},\quad
 \mathcal L_{1,\mathrm{top}}=\mathcal L_{1,\mathrm{top}}^{s}.
 $$
 The quark kinetic term carries both connections, so the split of $\mathcal L_{1/2}$ is a bookkeeping split of one covariant derivative; the gauge-invariant object is the sum. The table is a ledger of where each term comes from, not a partition into two theories: the quark kinetic term carries both connections, and the gauge-invariant object is the one covariant derivative, not either cell alone.</p>
@@ -202,8 +202,8 @@ The quark kinetic term carries both connections, so the split of $\mathcal L_{1/
 \mathcal L
 =\mathcal L_{1}
 +\mathcal L_{1/2}
-+\mathcal L_{1/2\otimes0}
 +\mathcal L_{0}
++\mathcal L_{1/2\otimes0}
 +\mathcal L_{1,\mathrm{top}},
 $$
 with
@@ -211,10 +211,10 @@ $$
 \begin{aligned}
 \mathcal L_{1}&amp;=-\tfrac14\sum_a\sum_{\mu\nu}F_{a,\mu\nu}F_{a,\mu\nu},\\
 \mathcal L_{1/2}&amp;=\sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f,\\
+\mathcal L_{0}&amp;=\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
 \mathcal L_{1/2\otimes0}&amp;=
 -\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)\\
 &amp;\quad-\sum_{u,d,e}\left(y_u^*\bar u_R\tilde H^\dagger Q_L+y_d^*\bar d_R H^\dagger Q_L+y_e^*\bar e_R H^\dagger L_L\right),\\
-\mathcal L_{0}&amp;=\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
 \mathcal L_{1,\mathrm{top}}&amp;=\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}.
 \end{aligned}
 $$</p>
@@ -241,12 +241,12 @@ Here $\mathcal L_{1/2}(\partial)$ is the same block with $D_\mu$ replaced by $\p
 -\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu},\\
 \mathcal L_{1/2}={}&amp;
 \sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f,\\
-\mathcal L_{1/2\otimes0}={}&amp;
--\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)\\
-&amp;-\sum_{u,d,e}\left(y_u^*\bar u_R\tilde H^\dagger Q_L+y_d^*\bar d_R H^\dagger Q_L+y_e^*\bar e_R H^\dagger L_L\right),\\
 \mathcal L_{0}={}&amp;
 \sum_\mu(D_\mu H)^\dagger(D_\mu H)
 -\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
+\mathcal L_{1/2\otimes0}={}&amp;
+-\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)\\
+&amp;-\sum_{u,d,e}\left(y_u^*\bar u_R\tilde H^\dagger Q_L+y_d^*\bar d_R H^\dagger Q_L+y_e^*\bar e_R H^\dagger L_L\right),\\
 \mathcal L_{1,\mathrm{top}}={}&amp;
 \frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu},
 \end{aligned}
@@ -256,8 +256,8 @@ $$
 \mathcal L
 =\mathcal L_{1}
 +\mathcal L_{1/2}
-+\mathcal L_{1/2\otimes0}
 +\mathcal L_{0}
++\mathcal L_{1/2\otimes0}
 +\mathcal L_{1,\mathrm{top}}.
 $$</p>
 <p>This separates the three gauge factors. The curvatures contain the gauge self-interactions, so the triple and quartic vertices are not written separately. The covariant derivative is
@@ -278,13 +278,13 @@ $$</p>
 -\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu},\\
 \mathcal L_{1/2}={}&amp;
 \sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f,\\
-\mathcal L_{1/2\otimes0}={}&amp;
--\sum_f m_f\bar\psi_f\psi_f-\sum_f\tfrac{m_f}{v}h\,\bar\psi_f\psi_f,\\
 \mathcal L_{0}={}&amp;
 \sum_\mu\tfrac12\partial_\mu h\,\partial_\mu h
 +\sum_\mu\tfrac{g^2}{8}(v+h)^2\left(W_{1,\mu}W_{1,\mu}+W_{2,\mu}W_{2,\mu}\right)
 +\sum_\mu\tfrac18(v+h)^2\left(gW_{3,\mu}-g_YB_\mu\right)^2\\
 &amp;-\tfrac12m_h^2h^2-\tfrac{m_h^2}{2v}h^3-\tfrac{m_h^2}{8v^2}h^4,\\
+\mathcal L_{1/2\otimes0}={}&amp;
+-\sum_f m_f\bar\psi_f\psi_f-\sum_f\tfrac{m_f}{v}h\,\bar\psi_f\psi_f,\\
 \mathcal L_{1,\mathrm{top}}={}&amp;
 \frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu},
 \end{aligned}
@@ -294,8 +294,8 @@ $$
 \mathcal L
 =\mathcal L_{1}
 +\mathcal L_{1/2}
-+\mathcal L_{1/2\otimes0}
 +\mathcal L_{0}
++\mathcal L_{1/2\otimes0}
 +\mathcal L_{1,\mathrm{top}}.
 $$</p>
 <p>This is unitary gauge with the gauge sector still in the unbroken basis. The Goldstones are absent. The vector masses are the constant terms of the two $(v+h)^2$ squares; expanding them gives the $W$ and $Z$ masses and the $hVV$ and $hhVV$ couplings. The gauge curvatures still contain the gauge self-interactions.</p>
@@ -308,12 +308,12 @@ $$</p>
 -\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu},\\
 \mathcal L_{1/2}={}&amp;
 \sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f,\\
-\mathcal L_{1/2\otimes0}={}&amp;
--\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)\\
-&amp;-\sum_{u,d,e}\left(y_u^*\bar u_R\tilde H^\dagger Q_L+y_d^*\bar d_R H^\dagger Q_L+y_e^*\bar e_R H^\dagger L_L\right),\\
 \mathcal L_{0}={}&amp;
 \sum_\mu(D_\mu H)^\dagger(D_\mu H)
 -\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
+\mathcal L_{1/2\otimes0}={}&amp;
+-\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)\\
+&amp;-\sum_{u,d,e}\left(y_u^*\bar u_R\tilde H^\dagger Q_L+y_d^*\bar d_R H^\dagger Q_L+y_e^*\bar e_R H^\dagger L_L\right),\\
 \mathcal L_{1,\mathrm{top}}={}&amp;
 \frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu},
 \end{aligned}
@@ -323,8 +323,8 @@ $$
 \mathcal L
 =\mathcal L_{1}
 +\mathcal L_{1/2}
-+\mathcal L_{1/2\otimes0}
 +\mathcal L_{0}
++\mathcal L_{1/2\otimes0}
 +\mathcal L_{1,\mathrm{top}},
 $$
 with
@@ -348,8 +348,6 @@ and $\mathcal L_W^{\mathrm{exp}}$ the same expression with $W_{a,\mu}$, $g$ and 
 -\tfrac12\sum_{\mu\nu}W^+_{\mu\nu}W^-_{\mu\nu},\\
 \mathcal L_{1/2}={}&amp;
 \sum_i\sum_\mu\bar\psi_i\,i\gamma_\mu D_\mu\psi_i,\\
-\mathcal L_{1/2\otimes0}={}&amp;
--\sum_f m_f\bar\psi_f\psi_f-\sum_f\frac{m_f}{v}h\,\bar\psi_f\psi_f,\\
 \mathcal L_{0}={}&amp;
 \sum_\mu\tfrac12\partial_\mu h\,\partial_\mu h
 +\sum_\mu M_W^2W^+_\mu W^-_\mu
@@ -359,6 +357,8 @@ and $\mathcal L_W^{\mathrm{exp}}$ the same expression with $W_{a,\mu}$, $g$ and 
 +\sum_\mu\tfrac{M_W^2}{v^2}h^2W^+_\mu W^-_\mu
 +\sum_\mu\tfrac{M_Z^2}{2v^2}h^2Z_\mu Z_\mu\\
 &amp;-\tfrac12m_h^2h^2-\tfrac{m_h^2}{2v}h^3-\tfrac{m_h^2}{8v^2}h^4,\\
+\mathcal L_{1/2\otimes0}={}&amp;
+-\sum_f m_f\bar\psi_f\psi_f-\sum_f\frac{m_f}{v}h\,\bar\psi_f\psi_f,\\
 \mathcal L_{1,\mathrm{top}}={}&amp;
 \frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu},
 \end{aligned}
@@ -368,8 +368,8 @@ $$
 \mathcal L
 =\mathcal L_{1}
 +\mathcal L_{1/2}
-+\mathcal L_{1/2\otimes0}
 +\mathcal L_{0}
++\mathcal L_{1/2\otimes0}
 +\mathcal L_{1,\mathrm{top}}.
 $$
 Here
